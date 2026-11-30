@@ -301,3 +301,25 @@ db.book_progress.createIndex({ user_id: 1, book: 1 }, { name: "uniq_user_book", 
 
 // --------------------------------------------------------- book_chapter_state
 db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapter", unique: true });
+
+// --------------------------------------------------------- mock_papers
+// Full-length mock papers: the published list, and an author's own drafts.
+db.mock_papers.createIndex({ status: 1, created_at: -1 }, { name: "status_recent" });
+db.mock_papers.createIndex({ created_by: 1, created_at: -1 }, { name: "creator_recent" });
+
+// --------------------------------------------------------- mock_paper_attempts
+db.mock_paper_attempts.createIndex({ paper_id: 1, user_id: 1, started_at: -1 }, { name: "paper_user_recent" });
+db.mock_paper_attempts.createIndex({ user_id: 1, started_at: -1 }, { name: "user_recent" });
+
+// --------------------------------------------------------- My course PDFs
+db.course_files.createIndex({ user_id: 1, created_at: -1 }, { name: "user_course_files" });
+db.course_files.createIndex(
+  { user_id: 1, content_hash: 1 },
+  { name: "user_course_hash", partialFilterExpression: { content_hash: { $type: "string" } } },
+);
+db.course_pages.createIndex({ file_id: 1, page: 1 }, { name: "file_page", unique: true });
+db.course_pages.createIndex({ user_id: 1 }, { name: "user_pages" });
+db.course_sections.createIndex({ file_id: 1, from: 1 }, { name: "file_sections" });
+db.course_sections.createIndex({ user_id: 1, subject: 1, topic: 1 }, { name: "user_topic_sections" });
+db.course_page_marks.createIndex({ user_id: 1, file_id: 1, page: 1 }, { name: "user_file_page", unique: true });
+db.course_page_marks.createIndex({ user_id: 1, updated_at: -1 }, { name: "user_marks_recent" });

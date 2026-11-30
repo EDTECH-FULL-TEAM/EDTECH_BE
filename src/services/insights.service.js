@@ -80,13 +80,15 @@ function answersOf(userId) {
 async function loadAnswers(userId) {
   const [practice, mocks] = await Promise.all([
     PracticeAttempt.find({ user_id: userId }).sort({ created_at: -1 }).limit(5000).select('question_id subject topic correct category created_at source').lean(),
-    MockSession.find({ user_id: userId, status: 'SUBMITTED' }).sort({ submitted_at: -1 }).limit(50).select('config.subject config.category submitted_at result.per_question').lean(),
+    MockSession.find({ user_id: userId, status: 'SUBMITTED' }).sort({ submitted_at: -1 }).limit(50).select('config.subject config.category submitted_at result.per_question questions.seq questions.subject').lean(),
   ]);
   const answers = practice.map((a) => ({ qid: String(a.question_id), subject: a.subject, topic: a.topic, correct: a.correct, category: a.category, at: a.created_at, source: a.source ?? 'practice' }));
   for (const m of mocks) {
+    // A full model paper mixes subjects; each question keeps its own.
+    const own = new Map((m.questions || []).filter((q) => q.subject).map((q) => [q.seq, q.subject]));
     for (const p of m.result?.per_question || []) {
       if (p.outcome !== 'CORRECT' && p.outcome !== 'INCORRECT') continue;
-      answers.push({ qid: String(p.qid), subject: m.config.subject, topic: p.topic, correct: p.outcome === 'CORRECT', category: m.config.category, at: m.submitted_at, difficulty: p.difficulty, source: 'test' });
+      answers.push({ qid: String(p.qid), subject: own.get(p.seq) ?? m.config.subject, topic: p.topic, correct: p.outcome === 'CORRECT', category: m.config.category, at: m.submitted_at, difficulty: p.difficulty, source: 'test' });
     }
   }
   answers.sort((a, b) => b.at - a.at);

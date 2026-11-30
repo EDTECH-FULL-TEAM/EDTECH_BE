@@ -18,6 +18,12 @@ const {
   DIFFICULTY_MIX,
 } = require('./mockGenerator.pipeline');
 
+/** seq -> subject of that question: its own subject in a multi-subject paper, else the test's. */
+function subjectLookup(session) {
+  const own = new Map((session.questions || []).filter((q) => q.subject).map((q) => [q.seq, q.subject]));
+  return (seq) => own.get(seq) ?? session.config.subject;
+}
+
 function shuffle(arr) {
   for (let i = arr.length - 1; i > 0; i--) {
     const j = crypto.randomInt(i + 1);
@@ -329,16 +335,18 @@ async function submitSession(userId, { sessionId, responses: submitted }) {
     throw AppError.conflict('SESSION_NOT_ACTIVE', 'Session is no longer active');
   }
 
+  // A full model paper mixes subjects: each question keeps its own (questions[].subject).
+  const subjectOf = subjectLookup(session);
   for (const p of result.per_question) {
     if (p.outcome === 'CORRECT' || p.outcome === 'INCORRECT') {
       statsBuffer.record(p.qid, { correct: p.outcome === 'CORRECT', timeSpentSec: p.time_spent_sec });
     }
     // Wrong answers join the revision queue (skipped ones do not: nothing was learnt wrong).
     if (p.outcome === 'INCORRECT') {
-      review.recordMistake(userId, { questionId: p.qid, subject: session.config.subject, topic: p.topic, selectedOptionId: p.selected_option_id, source: 'mock' });
+      review.recordMistake(userId, { questionId: p.qid, subject: subjectOf(p.seq), topic: p.topic, selectedOptionId: p.selected_option_id, source: 'mock' });
     }
     // Stuck questions join revision too, whatever the final answer was.
-    if (p.stuck) review.recordStuck(userId, { questionId: p.qid, subject: session.config.subject, topic: p.topic, reason: p.stuck.reason }, now);
+    if (p.stuck) review.recordStuck(userId, { questionId: p.qid, subject: subjectOf(p.seq), topic: p.topic, reason: p.stuck.reason }, now);
   }
 
   return presentResult({ ...session, status: 'SUBMITTED', submitted_at: now, result });
@@ -402,6 +410,7 @@ module.exports = {
   presentConfig,
   presentCustom,
   recentlyServedQuestionIds,
+  subjectLookup,
   shuffle,
   deadlinePassed,
 };

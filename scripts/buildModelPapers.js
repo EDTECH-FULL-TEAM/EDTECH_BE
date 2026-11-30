@@ -1,0 +1,225 @@
+'use strict';
+
+/**
+ * Builds the fixed WBPSC Clerkship Part-I model papers (db/model_papers/wbpsc_clerkship.js)
+ * from the published bank and freezes the chosen question codes in
+ * db/model_papers/wbpsc_clerkship.papers.json. Nothing in the bank is changed.
+ *
+ *   node --env-file=.env scripts/buildModelPapers.js            build (keeps an existing file)
+ *   node --env-file=.env scripts/buildModelPapers.js --rebuild  build afresh (new papers!)
+ *   node --env-file=.env scripts/buildModelPapers.js --check    every frozen code still published?
+ *
+ * Selection is deterministic for a seed: each question gets a rank from sha1(seed:code), so
+ * the same bank gives the same papers. Rebuilding changes papers students may already have
+ * taken, so --rebuild is explicit.
+ */
+
+const crypto = require('node:crypto');
+const fs = require('node:fs');
+const path = require('node:path');
+const mongoose = require('mongoose');
+const def = require('../db/model_papers/wbpsc_clerkship');
+const { Question } = require('../src/models');
+
+const OUT = path.join(__dirname, '../db/model_papers/wbpsc_clerkship.papers.json');
+const SEED = 'wbpsc-clerkship-model-2026-11';
+
+const rank = (code) => crypto.createHash('sha1').update(`${SEED}:${code}`).digest('hex');
+
+// Questions made automatically from a study table or a fact's statement lines (codes like
+// GKQ-SGK-300-T4, GKQ-DAY-005-S15) read like a lookup ("which X goes with Y?"), not like an
+// exam question, so papers leave them out.
+const TABLE_MADE = /-[TS]\d+$/; // -T: from a pack table; -S: from a fact's statement lines
+// Geometry is not in the Clerkship Arithmetic syllabus; a few such items sit under other chapters.
+const GEOMETRY = /triangle|circle|circumcent|incent|∠|chord|tangent|polygon|quadrilateral/i;
+// Current affairs: no "how many / total number" counting trivia, and nothing above exam level.
+const CA_TRIVIA = /how many|total number|how much/i;
+const MAX_SAME = 2; // per paper: questions sharing a sub-topic, or the same opening words
+
+// GS: two questions in one paper must not share a rare word (a name like "Talikota" or
+// "Monazite") or a GK fact, or one would give away the other's answer.
+const RARE_DF = 12; // a word in at most this many GS questions counts as rare
+const words = (text) => new Set((text || '').toLowerCase().match(/[a-z]{5,}/g) || []);
+
+const opening = (stem) => (stem || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 6).join(' ');
+
+/** A question a paper may use beyond the database filter (wording checks). */
+function usable(subject, topic, q) {
+  if (TABLE_MADE.test(q.code)) return false;
+  if (subject === 'quant' && GEOMETRY.test(q.stem)) return false;
+  if (topic === 'current_affairs' && CA_TRIVIA.test(q.stem)) return false;
+  return true;
+}
+
+/** Question filter a model paper may use; shared with the --check run and the tests. */
+function eligibility(section) {
+  const f = {
+    status: 'PUBLISHED',
+    subject: section.subject,
+    topic: { $in: Object.keys(section.topics) },
+    'stem.en': { $nin: [null, ''] },
+    'stem.bn': { $nin: [null, ''] },
+    media: { $in: [null, []] },
+    'pyq.refs.exam_name': { $not: /Clerkship/ },
+  };
+  if (section.subject === 'gs') {
+    f.$or = [
+      { 'source_check.status': 'SOURCE_VERIFIED', topic: { $ne: 'current_affairs' } },
+      { topic: 'current_affairs', subtopic: def.currentAffairsSubtopic },
+    ];
+  }
+  return f;
+}
+
+/** Target difficulty for each slot of a section: the section's mix, spread evenly. */
+function difficultySlots(n) {
+  const out = [];
+  const entries = Object.entries(def.difficultyMix).map(([d, s]) => [Number(d), s * n]);
+  const counts = entries.map(([d, x]) => [d, Math.floor(x), x - Math.floor(x)]);
+  let left = n - counts.reduce((a, [, c]) => a + c, 0);
+  for (const c of [...counts].sort((a, b) => b[2] - a[2])) if (left-- > 0) c[1] += 1;
+  for (const [d, c] of counts) for (let i = 0; i < c; i++) out.push(d);
+  // Interleave so each topic meets a spread of levels: 3,2,3,4,3,2,...
+  return out.sort((a, b) => ((a * 7919) % 5) - ((b * 7919) % 5));
+}
+
+const NEAREST = { 2: [2, 3, 1, 4], 3: [3, 2, 4, 1, 5], 4: [4, 3, 5, 2] };
+const CA_NEAREST = { 2: [2, 3], 3: [3, 2], 4: [3, 2] };
+
+/**
+ * Picks every paper. `pools` maps subject -> topic -> questions sorted by rank.
+ * A question is used once across all papers; inside a paper a pattern appears once when
+ * the pool allows, so two questions never test the same trick.
+ */
+function pickPapers(pools) {
+  const used = new Set();
+  const papers = [];
+  for (let p = 0; p < def.count; p++) {
+    const sections = [];
+    for (const section of def.sections) {
+      const slots = difficultySlots(section.count);
+      const patterns = new Set();
+      const seen = new Map(); // "sub:<subtopic>" / "open:<first words>" -> count in this paper
+      const bump = (k) => seen.set(k, (seen.get(k) || 0) + 1);
+      const terms = new Set(); // rare words and fact ids already in this paper (GS)
+      const clashes = (q) => (q.rare || []).some((w) => terms.has(w));
+      const roomFor = (q) => !clashes(q) && (!q.subtopic || (seen.get(`sub:${q.subtopic}`) || 0) < MAX_SAME) && (seen.get(`open:${q.opening}`) || 0) < MAX_SAME;
+      const chosen = [];
+      let s = 0;
+      let owedHard = 0; // level-4 slots a topic could not fill; the next topic that can, does
+      for (const [topic, n] of Object.entries(section.topics)) {
+        const pool = pools[section.subject]?.[topic] ?? [];
+        for (let k = 0; k < n; k++) {
+          const slot = slots[(s + p * 7) % slots.length];
+          const want = slot === 3 && owedHard > 0 && topic !== 'current_affairs' && pool.some((q) => q.difficulty === 4 && !used.has(q.code)) ? 4 : slot;
+          s += 1;
+          const free = pool.filter((q) => !used.has(q.code));
+          const varied = free.filter(roomFor);
+          const fresh = varied.filter((q) => !q.pattern || !patterns.has(q.pattern));
+          const order = topic === 'current_affairs' ? CA_NEAREST[want] : NEAREST[want];
+          let pick = null;
+          for (const list of [fresh, varied, free.filter((q) => !clashes(q)), free]) {
+            for (const d of order) {
+              pick = list.find((q) => q.difficulty === d);
+              if (pick) break;
+            }
+            if (pick) break;
+          }
+          if (!pick) throw new Error(`Model paper ${p + 1}: no question left for ${section.subject}/${topic}`);
+          used.add(pick.code);
+          if (slot === 4 && pick.difficulty < 4) owedHard += 1;
+          if (want === 4 && slot !== 4 && pick.difficulty === 4) owedHard -= 1;
+          if (pick.pattern) patterns.add(pick.pattern);
+          if (pick.subtopic) bump(`sub:${pick.subtopic}`);
+          bump(`open:${pick.opening}`);
+          for (const w of pick.rare || []) terms.add(w);
+          chosen.push({ code: pick.code, subject: section.subject, topic, difficulty: pick.difficulty });
+        }
+      }
+      sections.push(chosen);
+    }
+    papers.push({ code: `${def.prefix}-${p + 1}`, questions: layout(sections) });
+  }
+  return papers;
+}
+
+/** Q1–30 English, then GS and Arithmetic spread evenly through the rest (as in the 2023 paper). */
+function layout([english, gs, quant]) {
+  const rest = [];
+  const total = gs.length + quant.length;
+  let qi = 0;
+  let gi = 0;
+  for (let i = 0; i < total; i++) {
+    const quantDue = Math.floor(((i + 1) * quant.length) / total) > Math.floor((i * quant.length) / total);
+    if (quantDue && qi < quant.length) rest.push(quant[qi++]);
+    else if (gi < gs.length) rest.push(gs[gi++]);
+    else rest.push(quant[qi++]);
+  }
+  return [...english, ...rest];
+}
+
+async function loadPools() {
+  const pools = {};
+  for (const section of def.sections) {
+    const docs = await Question.find(eligibility(section)).select('code topic subtopic difficulty pattern stem.en options.text.en fact_ids').lean();
+    const rows = [];
+    for (const q of docs) {
+      const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', r: rank(q.code) };
+      if (!usable(section.subject, q.topic, row)) continue;
+      row.opening = opening(row.stem);
+      row.words = words(`${row.stem} ${(q.options || []).map((o) => o.text?.en ?? '').join(' ')}`);
+      row.facts = (q.fact_ids || []).map((f) => `fact:${f}`);
+      rows.push(row);
+    }
+    if (section.subject === 'gs') {
+      const df = new Map();
+      for (const r of rows) for (const w of r.words) df.set(w, (df.get(w) || 0) + 1);
+      for (const r of rows) r.rare = [...[...r.words].filter((w) => df.get(w) <= RARE_DF), ...r.facts];
+    }
+    const byTopic = {};
+    for (const row of rows) {
+      delete row.words;
+      (byTopic[row.topic] ??= []).push(row);
+    }
+    for (const list of Object.values(byTopic)) list.sort((a, b) => (a.r < b.r ? -1 : 1));
+    pools[section.subject] = byTopic;
+  }
+  return pools;
+}
+
+/** Codes in the frozen file that are no longer published (they make a paper unavailable). */
+async function missingCodes(file) {
+  const codes = file.papers.flatMap((p) => p.questions.map((q) => q.code));
+  const live = new Set((await Question.find({ code: { $in: codes }, status: 'PUBLISHED' }).select('code').lean()).map((q) => q.code));
+  return codes.filter((c) => !live.has(c));
+}
+
+async function main(argv = process.argv.slice(2)) {
+  await mongoose.connect(process.env.MONGODB_URI);
+  try {
+    if (argv.includes('--check')) {
+      const file = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+      const missing = await missingCodes(file);
+      console.log(missing.length ? `MISSING ${missing.length}: ${missing.join(', ')}` : `All ${file.papers.length} model papers are complete.`);
+      process.exitCode = missing.length ? 1 : 0;
+      return;
+    }
+    if (fs.existsSync(OUT) && !argv.includes('--rebuild')) {
+      console.log(`${path.basename(OUT)} exists; pass --rebuild to choose new questions.`);
+      return;
+    }
+    const papers = pickPapers(await loadPools());
+    const out = { exam: def.exam, seed: SEED, built_at: new Date().toISOString().slice(0, 10), papers };
+    fs.writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`);
+    for (const p of papers) {
+      const by = (k) => Object.entries(p.questions.reduce((a, q) => ({ ...a, [q[k]]: (a[q[k]] || 0) + 1 }), {})).map(([x, n]) => `${x}:${n}`).join(' ');
+      console.log(`${p.code}: ${p.questions.length} questions · ${by('subject')} · difficulty ${by('difficulty')}`);
+    }
+  } finally {
+    await mongoose.disconnect();
+  }
+}
+
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
+
+module.exports = { eligibility, usable, difficultySlots, pickPapers, layout, missingCodes, SEED };

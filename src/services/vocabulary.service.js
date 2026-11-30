@@ -482,6 +482,10 @@ async function answerPractice({ token, questionId, selectedOptionId, userId }) {
     correctOptionId: savedItem.correct_option_id,
     review,
     explanation: {
+      // The word itself (revealed only after answering, so fill-in modes are not given away), to read aloud.
+      word: word.word,
+      pronunciation: word.pronunciation || null,
+      pronunciationSource: word.pronunciation_source || null,
       definitionEn: word.definition_en,
       meaningBn: word.meaning_bn,
       explanationBn: word.explanation_bn || null,

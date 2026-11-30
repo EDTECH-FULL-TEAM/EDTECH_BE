@@ -166,6 +166,25 @@ test('drills.json is valid and names only facts in the library or the batch-3/4 
   const known = new Set([...lib, ...b3, ...b4].map((r) => r.code));
   assert.deepEqual(drills.validateDrills(drills.loadDrills(), known), []);
   assert.deepEqual(drills.validateDrills([{ id: 'Bad Id', order: 1, title: { en: 'x', bn: 'x' }, intro: { en: 'y', bn: 'য' }, facts: ['GK-WBG-900'] }]).map((e) => e.message), ['id must be a lowercase slug', 'title.bn has no Bengali text', 'a drill needs at least 2 facts']);
+  const grouped = (g) => drills.validateDrills([{ id: 'ok', order: 1, title: { en: 'x', bn: 'ক' }, intro: { en: 'y', bn: 'খ' }, facts: ['GK-WBG-900', 'GK-WBG-901'], grouped_tables: g }]).map((e) => e.message);
+  assert.deepEqual(grouped({ facts: ['GK-WBG-900'], group_by: 'State' }), []);
+  assert.deepEqual(grouped({ facts: ['GK-WBG-902'], group_by: ' ' }), ['grouped_tables.group_by must name a table column', "grouped_tables fact GK-WBG-902 is not one of the drill's facts"]);
+});
+
+test('API: a drill with grouped_tables lists the pack tables that have the group column', async () => {
+  const table = { caption: { en: 'Dances', bn: 'নৃত্য' }, columns: [{ en: 'Dance', bn: 'নৃত্য' }, { en: 'State', bn: 'রাজ্য' }], rows: [[{ en: 'Garba', bn: 'গরবা' }, { en: 'Gujarat', bn: 'গুজরাত' }]] };
+  await GkFact.updateOne({ code: 'GK-WBG-900' }, { $set: { 'pack.table': table } });
+  await GkFact.updateOne({ code: 'GK-WBG-901' }, { $set: { 'pack.table': { ...table, columns: [{ en: 'Dance', bn: 'নৃত্য' }, { en: 'Region', bn: 'অঞ্চল' }] } } });
+  try {
+    drills.useDrills([{ id: 'dances', order: 1, title: { en: 'D', bn: 'ড' }, intro: { en: 'i', bn: 'ই' }, facts: ['GK-WBG-900', 'GK-WBG-901', 'GK-WBG-902'], grouped_tables: { facts: ['GK-WBG-900', 'GK-WBG-901'], group_by: 'State' } }]);
+    const [d] = (await api('GET', '/gk/drills', null, null)).body.data.drills;
+    assert.equal(d.tableView.groupBy, 'State');
+    assert.deepEqual(d.tableView.tables.map((t) => t.code), ['GK-WBG-900'], 'a table without the State column is left out');
+    assert.deepEqual(d.tableView.tables[0].rows[0][1], { en: 'Gujarat', bn: 'গুজরাত' });
+  } finally {
+    await GkFact.updateMany({ code: { $in: ['GK-WBG-900', 'GK-WBG-901'] } }, { $unset: { pack: 1 } });
+    drills.useDrills(null);
+  }
 });
 
 test('interleave: neighbouring questions come from different facts', () => {

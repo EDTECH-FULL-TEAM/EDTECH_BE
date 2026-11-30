@@ -22,6 +22,7 @@
  *   --modules <list>   only these generator modules (suffix match, e.g. quant_chase), to
  *                      seed one new question type without touching the other chapters
  *   --patterns <list>  only questions whose pattern is in the list (tops up one type)
+ *   --topics <list>    only these chapters (catalogue codes, e.g. spelling,prepositions)
  *
  * Schema mapping (the Question model differs from the brief's field names):
  *   category                -> exam_targets[{category, tier}]
@@ -106,6 +107,7 @@ function parseArgs(argv) {
     perTopic: null,
     modules: null,
     patterns: null,
+    topics: null,
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -127,6 +129,7 @@ function parseArgs(argv) {
       case '--dry-run': opts.dryRun = true; break;
       case '--modules': opts.modules = val().split(',').map((s) => s.trim()).filter(Boolean); break;
       case '--patterns': opts.patterns = val().split(',').map((s) => s.trim()).filter(Boolean); break;
+      case '--topics': opts.topics = val().split(',').map((s) => s.trim()).filter(Boolean); break;
       case '--help': case '-h':
         console.log(require('fs').readFileSync(__filename, 'utf8').split('*/')[0]);
         process.exit(0);
@@ -397,6 +400,8 @@ async function main(opts = parseArgs(process.argv.slice(2)), { embedded = false,
     const meta = SUBJECTS[subject];
     seed(opts.seed + si * 7919);
     const spec = loadSpec(subject, opts.modules);
+    // --topics: only these chapters (catalogue codes), e.g. to seed newly written banks alone.
+    if (opts.topics) spec.topics = spec.topics.filter((t) => opts.topics.includes(normalizeTopic(subject, t.topic).topic));
     if (opts.patterns) {
       // Keep only generators that can produce the wanted patterns; each draw retries until it does.
       const want = new Set(opts.patterns);
@@ -434,7 +439,7 @@ async function main(opts = parseArgs(process.argv.slice(2)), { embedded = false,
     const covered = new Set(spec.topics.map((t) => normalizeTopic(subject, t.topic).topic));
     const syllabusTopics = [...new Set(catalog.flatMap((c) => c.subjects.filter((x) => x.code === subject).flatMap((x) => x.topics.map((t) => t.code))))];
     const uncovered = syllabusTopics.filter((t) => !covered.has(t));
-    if (uncovered.length && !opts.modules) console.warn(`  ! ${meta.label}: no generator or fact bank yet for: ${uncovered.join(', ')}`);
+    if (uncovered.length && !opts.modules && !opts.topics) console.warn(`  ! ${meta.label}: no generator or fact bank yet for: ${uncovered.join(', ')}`);
     if (!spec.topics.length) continue;
 
     // --per-topic N: top every chapter up to N generated questions (or add N each with --append).

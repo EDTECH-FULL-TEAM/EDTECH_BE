@@ -117,6 +117,35 @@ for (const topic of TOPICS) {
   });
 }
 
+test('percentage: owner-pasted sample questions (2026-11-29) agree with the independent solver', () => {
+  const s = require('../scripts/generators/hard/solvers/percentage');
+  const near = (got, want) => assert.ok(Math.abs(got - want) < 1e-6, `${got} ≠ ${want}`);
+  near(s.pct_comparison_chain('common_base', { a: 40, c: 30 }), 50); // sugar 40% above salt, dal 30% below → dal 50% below sugar
+  near(s.pct_population_groups('find_men', { N: 50000, m: 10, w: 5, o: 8 }), 30000);
+  near(s.pct_dimension_reverse('rectangle', { a: 20, c: 44, _cSign: 1 }), 20);
+  near(s.pct_election('margin_to_total', { n: 20, i: 10, w: 60, margin: 3600 }), 25000);
+  near(s.pct_income_savings('savings_change', { s: 20, a: 25, b: 20 }), 45);
+  near(s.pct_pass_marks('max_marks', { a: 30, b: 42, m: 45, n: 51 }), 800);
+  near(s.pct_expenditure_consumption('price_fall', { a: 25 }), 100 / 3);
+  near(s.pct_overlap_fail('failed_one_subject', { N: 3000, x: 40, y: 25, z: 10 }), 1350);
+  near(s.pct_reverse_successive('final_value', { a: 20, b: 10, final: 54000 }), 50000);
+  // Salary chain as pasted (X 25% above Y, Y 20% below Z) makes X = Z, so "X earns ₹1500 less" has
+  // no answer; the generator drops d = 0. With 20% above / 25% below it is ₹15,000.
+  assert.throws(() => s.pct_salary_chain('difference_known', { a: 25, b: 20, d: 1500 }));
+  near(s.pct_salary_chain('difference_known', { a: 20, b: 25, d: 1500 }), 15000);
+});
+
+test('ratio: owner-pasted "add water to reach a new ratio" questions (2026-11-29) agree with the independent solver', () => {
+  const s = require('../scripts/generators/hard/solvers/ratio_proportion');
+  // [V litres, old p : q1, new r : s, water to add] — includes LCM rescaling (5:3 → 3:4, 5:2 → 3:2).
+  const keys = [[60, 3, 2, 1, 1, 12], [80, 5, 3, 5, 4, 10], [90, 7, 2, 7, 5, 30], [100, 4, 1, 2, 1, 20], [65, 8, 5, 4, 5, 25],
+    [120, 5, 3, 3, 4, 55], [84, 5, 2, 3, 2, 16], [110, 6, 5, 3, 4, 30], [45, 4, 5, 2, 3, 5], [130, 9, 4, 3, 2, 20]];
+  for (const [V, p, q1, r, sNew, want] of keys) {
+    const got = s.r_mixture_change('add_water', { V, p, q1, r, s: sNew });
+    assert.ok(Math.abs(got - want) < 1e-6, `${V} L ${p}:${q1} → ${r}:${sNew}: ${got} ≠ ${want}`);
+  }
+});
+
 test('the bank refuses stems it already has (duplicate detection across top-ups)', () => {
   const { registry, generators } = require('../scripts/generators/hard/percentage');
   const first = generateBank('percentage', registry, generators, 100, { seed: 5 });

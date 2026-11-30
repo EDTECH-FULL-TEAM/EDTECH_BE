@@ -71,8 +71,32 @@ function validateDrills(list, knownCodes = null) {
       else if (knownCodes && !knownCodes.has(c)) err(at, `unknown fact ${c}`);
     }
     if (new Set(d.facts || []).size !== (d.facts || []).length) err(at, 'repeated fact code');
+    if (d.grouped_tables !== undefined) {
+      const g = d.grouped_tables;
+      if (!g?.group_by?.trim?.()) err(at, 'grouped_tables.group_by must name a table column');
+      if (!Array.isArray(g?.facts) || !g.facts.length) err(at, 'grouped_tables.facts must list at least one fact');
+      else for (const c of g.facts) if (!(d.facts || []).includes(c)) err(at, `grouped_tables fact ${c} is not one of the drill's facts`);
+    }
   });
   return errors;
+}
+
+/**
+ * A drill's grouped view (drills.json `grouped_tables`): the pack tables of the named published
+ * facts, to be shown merged and grouped by one column (e.g. dances by "State"). Only tables that
+ * have that column are kept. Null when the drill has no such view or none of its tables is live.
+ */
+async function groupedTables(d) {
+  const g = d.grouped_tables;
+  if (!g) return null;
+  const facts = await GkFact.find({ code: { $in: g.facts }, status: 'PUBLISHED' }).select('code title pack.table').lean();
+  const byCode = new Map(facts.map((f) => [f.code, f]));
+  const list = (xs) => (xs || []).map(compactLocalized).filter(Boolean);
+  const tables = g.facts
+    .map((c) => byCode.get(c))
+    .filter((f) => f?.pack?.table && (f.pack.table.columns || []).some((col) => col.en === g.group_by))
+    .map((f) => ({ code: f.code, title: compactLocalized(f.title), caption: compactLocalized(f.pack.table.caption), columns: list(f.pack.table.columns), rows: (f.pack.table.rows || []).map(list) }));
+  return tables.length ? { groupBy: g.group_by, tables } : null;
 }
 
 /** Per drill fact (in drill order): its published question ids; plus the published facts' titles. */
@@ -97,7 +121,8 @@ async function listDrills(userId = null) {
     const ids = [...new Set(perFact.flat())];
     const live = ids.length ? (await Question.distinct('_id', { _id: { $in: ids }, status: 'PUBLISHED' })).map(String) : [];
     if (live.length >= MIN_QUESTIONS) {
-      out.push({ id: d.id, group: d.group ?? null, title: compactLocalized(d.title), intro: compactLocalized(d.intro), questionCount: Math.min(live.length, MAX_QUESTIONS), poolSize: live.length, facts: perFact.facts });
+      const tableView = await groupedTables(d);
+      out.push({ id: d.id, group: d.group ?? null, title: compactLocalized(d.title), intro: compactLocalized(d.intro), questionCount: Math.min(live.length, MAX_QUESTIONS), poolSize: live.length, facts: perFact.facts, ...(tableView && { tableView }) });
       pools.push(live);
     }
   }

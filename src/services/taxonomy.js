@@ -23,7 +23,7 @@ const TOPIC_ALIASES = {
   },
   english: {
     error_detection: 'error_spotting',
-    prepositions: ['grammar', 'prepositions'],
+    // "prepositions" is its own chapter since 2026-11-25 (no longer an alias of grammar).
     subject_verb_agreement: ['grammar', 'subject_verb_agreement'],
     conjunctions: ['grammar', 'conjunctions'],
   },

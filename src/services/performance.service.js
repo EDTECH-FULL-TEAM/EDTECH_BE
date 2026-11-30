@@ -16,6 +16,8 @@ const NAMES = (() => {
       for (const t of s.topics) topics[`${s.code}.${t.code}`] ??= t.name;
     }
   }
+  // A fixed full-length model paper (services/modelPapers.service.js) spans every subject.
+  subjects.full_paper = { en: 'Full paper', bn: 'পূর্ণ প্রশ্নপত্র', hi: 'पूर्ण प्रश्नपत्र' };
   return { subjects, topics };
 })();
 

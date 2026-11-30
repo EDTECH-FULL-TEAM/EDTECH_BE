@@ -13,6 +13,8 @@ const SessionQuestionSchema = new Schema(
   {
     qid: { type: Schema.Types.ObjectId, ref: 'Question', required: true },
     seq: { type: Number, required: true },
+    // Set when one test spans several subjects (a full model paper); otherwise config.subject.
+    subject: { type: String, match: SLUG_RE },
     topic: { type: String, required: true },
     difficulty: { type: Number, required: true },
     // Adaptive practice: learning | exam_pattern | pyq | challenge (shown on the question).
@@ -80,6 +82,8 @@ const MockSessionSchema = new Schema(
       // Live screens show per-session question aliases instead of real ids
       // (signedToken.mockQuestionAlias). Unset on sessions created before aliases existed.
       question_aliases: { type: Boolean, default: false },
+      // A fixed full-length model paper (services/modelPapers.service.js), e.g. "CLK-MP-1".
+      model_paper: { type: String },
     },
 
     // Set only on a student-built chapter test (services/customTest.service.js). Standard

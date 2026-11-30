@@ -201,7 +201,8 @@ function prepositionQ() {
   const wrong = sample(PREPS.filter((p) => p !== prep && !ex.includes(p)), 3);
   const sentence = `${who} ${pre} ___ ${obj}.`;
   return build({
-    topic: 'prepositions', subtopic: 'fixed_prepositions', tags: ['grammar', 'prepositions'], difficulty: ri(1, 3), time: 20,
+    // Template questions stay in Grammar (as before); the Prepositions chapter is the hand-checked factbank.
+    topic: 'grammar', subtopic: 'prepositions', tags: ['grammar', 'prepositions', 'fixed_prepositions'], difficulty: ri(1, 3), time: 20,
     stem: T(`Fill in the blank with the correct preposition:\n${sentence}`, `শূন্যস্থানে সঠিক Preposition বসাও:\n${sentence}`),
     correct: S(prep), wrong: wrong.map(S),
     steps: [
@@ -529,7 +530,7 @@ module.exports = {
   subject: 'english',
   topics: [
     { topic: 'error_detection', weight: 5, gens: errTemplates.map(errorDetectionGen) },
-    { topic: 'prepositions', weight: 4, gens: [prepositionQ] },
+    { topic: 'grammar', weight: 4, gens: [prepositionQ] }, // preposition templates (subtopic prepositions)
     { topic: 'subject_verb_agreement', weight: 4, gens: [svaQ] },
     { topic: 'idioms_phrases', weight: 4, gens: [idiomQ] },
     { topic: 'synonyms_antonyms', weight: 4, gens: [synAntQ] },

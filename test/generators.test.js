@@ -100,8 +100,8 @@ test('re-run migrates legacy topic codes and untags synthetic PYQs, deleting not
     ...seedDoc,
     code: 'QA-LEGACY-2',
     subject: 'english',
-    topic: 'prepositions',
-    subtopic: 'fixed_prepositions',
+    topic: 'conjunctions',
+    subtopic: 'correlatives',
     stem: { en: 'Legacy 2', bn: 'পুরনো ২' },
     pyq: { refs: [{ exam_name: 'SSC CGL', tier: 'TIER_1', year: 2019, question_code: 'SSC_CGL-2019-SYN-QA-LEGACY-2' }] },
   });
@@ -115,7 +115,7 @@ test('re-run migrates legacy topic codes and untags synthetic PYQs, deleting not
   const l1 = await Question.findOne({ code: 'QA-LEGACY-1' }).lean();
   assert.equal(l1.topic, 'time_speed_distance');
   const l2 = await Question.findOne({ code: 'QA-LEGACY-2' }).lean();
-  assert.deepEqual([l2.topic, l2.subtopic], ['grammar', 'prepositions']);
-  assert.ok(l2.concept_tags.includes('fixed_prepositions'), 'the finer subtopic is kept as a tag');
+  assert.deepEqual([l2.topic, l2.subtopic], ['grammar', 'conjunctions']);
+  assert.ok(l2.concept_tags.includes('correlatives'), 'the finer subtopic is kept as a tag');
   assert.deepEqual([l2.pyq.is_pyq, l2.pyq.refs.length, l2.latest_pyq_year], [false, 0, null]);
 });

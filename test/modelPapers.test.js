@@ -1,0 +1,213 @@
+'use strict';
+
+/**
+ * WBPSC Clerkship model papers: the frozen papers follow the official pattern, and a
+ * student can take one end to end (printed order, 90 min, +1/−0.25, section scores,
+ * mistakes filed under each question's own subject, ranks only within the same paper).
+ */
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const mongoose = require('mongoose');
+const { MongoMemoryServer } = require('mongodb-memory-server');
+const { createApp } = require('../src/app');
+const { Question, ExamCategory, MockSession, ReviewItem } = require('../src/models');
+const statsBuffer = require('../src/services/questionStats.buffer');
+const catalog = require('../db/seed/catalog');
+const def = require('../db/model_papers/wbpsc_clerkship');
+const frozen = require('../db/model_papers/wbpsc_clerkship.papers.json');
+const exams = require('../db/seed/exams');
+const service = require('../src/services/modelPapers.service');
+const { difficultySlots, layout, usable } = require('../scripts/buildModelPapers');
+
+/* ----------------------------------------------------------- the papers */
+
+test('the pattern is the official Clerkship Part-I scheme', () => {
+  const stage = exams.WBPSC_CLERKSHIP.stages[0];
+  assert.equal(def.minutes, stage.duration_min);
+  for (const s of def.sections) {
+    const official = stage.sections.find((x) => x.subject === s.subject);
+    assert.ok(official, s.subject);
+    assert.equal(s.count, official.num_questions, s.subject);
+    assert.equal(Object.values(s.topics).reduce((a, b) => a + b, 0), s.count, `${s.subject} topic counts add up`);
+    assert.equal(def.marking.positive, official.marks_per_question);
+    assert.equal(def.marking.negative, official.negative_marks);
+  }
+});
+
+test('five frozen papers: 100 questions, the section counts, the layout and no repeats', () => {
+  assert.equal(frozen.papers.length, 5);
+  const all = new Set();
+  for (const p of frozen.papers) {
+    assert.equal(p.questions.length, 100, p.code);
+    for (const s of def.sections) {
+      const qs = p.questions.filter((q) => q.subject === s.subject);
+      assert.equal(qs.length, s.count, `${p.code} ${s.subject}`);
+      for (const [topic, n] of Object.entries(s.topics)) assert.equal(qs.filter((q) => q.topic === topic).length, n, `${p.code} ${topic}`);
+    }
+    // Q1–30 English, then GS and Arithmetic mixed (as in the 2023 paper).
+    assert.ok(p.questions.slice(0, 30).every((q) => q.subject === 'english'), p.code);
+    assert.ok(p.questions.slice(30).every((q) => q.subject !== 'english'), p.code);
+    const tail = p.questions.slice(30, 60).map((q) => q.subject);
+    assert.ok(tail.includes('gs') && tail.includes('quant'), `${p.code}: GS and Arithmetic are interleaved`);
+    // Mostly exam level, some easier, some harder.
+    const hard = p.questions.filter((q) => q.difficulty >= 4).length;
+    const easy = p.questions.filter((q) => q.difficulty <= 2).length;
+    assert.ok(hard >= 10 && hard <= 25, `${p.code} hard ${hard}`);
+    assert.ok(easy >= 15 && easy <= 35, `${p.code} easy ${easy}`);
+    for (const q of p.questions) {
+      assert.ok(!all.has(q.code), `${q.code} repeats`);
+      all.add(q.code);
+      assert.ok(usable(q.subject, q.topic, { code: q.code, stem: '' }), `${q.code} is a table-made question`);
+    }
+  }
+});
+
+test('builder helpers: difficulty slots follow the mix; layout spreads Arithmetic through GS', () => {
+  const slots = difficultySlots(40);
+  assert.equal(slots.length, 40);
+  assert.deepEqual([2, 3, 4].map((d) => slots.filter((x) => x === d).length), [10, 22, 8]);
+  const mk = (s, n) => Array.from({ length: n }, (_, i) => ({ subject: s, i }));
+  const out = layout([mk('english', 30), mk('gs', 40), mk('quant', 30)]);
+  assert.equal(out.length, 100);
+  const firstQuant = out.findIndex((q) => q.subject === 'quant');
+  assert.ok(firstQuant > 30 && firstQuant < 35);
+  assert.ok(!out.slice(30).some((q, i, a) => i > 2 && a[i - 1].subject === 'quant' && a[i - 2].subject === 'quant' && q.subject === 'quant'), 'never three Arithmetic in a row');
+  // Wording checks: geometry and current-affairs counting trivia are left out.
+  assert.equal(usable('quant', 'number_system', { code: 'X', stem: 'O is the circumcentre of triangle ABC' }), false);
+  assert.equal(usable('gs', 'current_affairs', { code: 'X', stem: 'How many medals were given?' }), false);
+  assert.equal(usable('gs', 'static_gk', { code: 'GKQ-SGK-300-T4', stem: 'x' }), false);
+  assert.equal(usable('gs', 'indian_gk', { code: 'GKQ-DAY-005-S15', stem: 'x' }), false);
+  assert.equal(usable('gs', 'polity', { code: 'GKQ-POL-1', stem: 'Who appoints the Governor?' }), true);
+});
+
+/* ------------------------------------------------------------------ API */
+
+let mongod;
+let server;
+let base;
+
+async function api(method, url, body, user) {
+  const res = await fetch(base + url, {
+    method,
+    headers: { 'content-type': 'application/json', ...(user && { 'x-user-id': user }) },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  return { status: res.status, body: await res.json() };
+}
+
+/** Stand-in published questions carrying the frozen codes of papers 1 and 2. */
+function stand(q, i) {
+  const ids = ['a', 'b', 'c', 'd'].map((c) => `opt_${String(i).padStart(5, '0')}${c}`);
+  return {
+    code: q.code,
+    exam_targets: [{ category: 'WBPSC', tier: 'PRELIMS' }],
+    subject: q.subject,
+    topic: q.topic,
+    difficulty: q.difficulty,
+    stem: { en: `Model paper question ${i}`, bn: `প্রশ্ন ${i}` },
+    options: ids.map((oid, k) => ({ oid, text: { en: `${i}-${k}`, bn: `${i}-${k}` } })),
+    correct_option_id: ids[0],
+    solution: { steps: [{ en: 'Step', bn: 'ধাপ' }] },
+    status: 'PUBLISHED',
+  };
+}
+
+test.before(async () => {
+  mongod = await MongoMemoryServer.create({ instance: { launchTimeout: 90_000 } });
+  await mongoose.connect(mongod.getUri('model_papers'));
+  await Promise.all([Question.init(), ExamCategory.init(), MockSession.init(), ReviewItem.init()]);
+  await ExamCategory.insertMany(catalog);
+  await Question.insertMany([...frozen.papers[0].questions, ...frozen.papers[1].questions].map(stand));
+  server = createApp().listen(0);
+  base = `http://127.0.0.1:${server.address().port}/api/v1`;
+});
+
+test.after(async () => {
+  server?.close();
+  await statsBuffer.stop();
+  await mongoose.disconnect();
+  await mongod?.stop();
+});
+
+async function keyOf(sessionId) {
+  const { mockQuestionAlias } = require('../src/services/signedToken');
+  const doc = await MockSession.findById(sessionId).select('+answer_key').lean();
+  return Object.fromEntries(doc.questions.map((q) => [mockQuestionAlias(sessionId, String(q.qid)), { right: doc.answer_key[String(q.qid)], subject: q.subject }]));
+}
+
+test('list: anyone can see the papers; a paper with a missing question is not offered', async () => {
+  service._resetAvailability();
+  const res = await api('GET', '/model-papers');
+  assert.equal(res.status, 200);
+  const { papers, pattern } = res.body.data;
+  assert.equal(papers.length, 5);
+  assert.equal(pattern.minutes, 90);
+  assert.deepEqual(pattern.sections.map((s) => s.count), [30, 40, 30]);
+  assert.deepEqual(papers.map((p) => p.available), [true, true, false, false, false]);
+  assert.equal(papers[0].title.en, 'WBPSC Clerkship Part-I · Model Paper 1');
+});
+
+test('start needs sign-in; an incomplete or unknown paper is refused', async () => {
+  assert.equal((await api('POST', '/model-papers/CLK-MP-1/start', {})).status, 401);
+  assert.equal((await api('POST', '/model-papers/CLK-MP-3/start', {}, 'u1')).status, 503);
+  assert.equal((await api('POST', '/model-papers/CLK-MP-9/start', {}, 'u1')).status, 404);
+  assert.equal((await api('POST', '/model-papers/bad/start', {}, 'u1')).status, 400);
+});
+
+test('a full attempt: printed order, official marking, section scores, mistakes per subject, same-paper ranks', async () => {
+  const user = 'paper_taker';
+  const started = await api('POST', '/model-papers/CLK-MP-1/start', { language: 'bn' }, user);
+  assert.equal(started.status, 201, JSON.stringify(started.body));
+  const s = started.body.data;
+  assert.equal(s.questions.length, 100);
+  assert.equal(s.config.timeLimitMinutes, 90);
+  assert.equal(s.config.allowPause, false);
+  assert.equal(s.config.subject, 'full_paper');
+  assert.deepEqual([s.config.markingScheme.positive, s.config.markingScheme.negative, s.config.markingScheme.basis], [1, 0.25, 'OFFICIAL']);
+  assert.equal(s.topicNames.percentage.en, 'Percentage');
+
+  const doc = await MockSession.findById(s.sessionId).lean();
+  assert.equal(doc.config.model_paper, 'CLK-MP-1');
+  assert.deepEqual(doc.questions.map((q) => q.subject), frozen.papers[0].questions.map((q) => q.subject), 'printed order kept');
+
+  // English all right, GS all wrong, Arithmetic skipped.
+  const key = await keyOf(s.sessionId);
+  const responses = s.questions
+    .filter((q) => key[q.questionId].subject !== 'quant')
+    .map((q) => ({
+      questionId: q.questionId,
+      selectedOptionId: key[q.questionId].subject === 'english' ? key[q.questionId].right : q.options.find((o) => o.optionId !== key[q.questionId].right).optionId,
+      timeSpentSec: 30,
+    }));
+  const sub = await api('POST', '/mock/submit-session', { sessionId: s.sessionId, responses }, user);
+  assert.equal(sub.status, 200, JSON.stringify(sub.body));
+  assert.equal(sub.body.data.score, 30 - 40 * 0.25);
+
+  const mistakes = await ReviewItem.find({ user_id: user, from_mistake: true }).lean();
+  assert.equal(mistakes.length, 40);
+  assert.ok(mistakes.every((m) => m.subject === 'gs'), 'mistakes are filed under GS, not "full_paper"');
+
+  const a = await api('GET', `/mock/session/${s.sessionId}/analytics`, null, user);
+  assert.equal(a.status, 200, JSON.stringify(a.body));
+  const sections = Object.fromEntries(a.body.data.sectionBreakdown.map((r) => [r.subject, r]));
+  assert.deepEqual([sections.english.marks, sections.gs.marks, sections.quant.marks], [30, -10, 0]);
+  assert.equal(sections.quant.unattempted, 30);
+  assert.match(sections.english.name.en, /^English/);
+  assert.equal(a.body.data.subject.name.en, 'Full paper');
+  assert.equal(a.body.data.modelPaper, 'CLK-MP-1');
+  assert.ok(a.body.data.topicNames.percentage && a.body.data.topicNames.grammar, 'topic names from every section');
+
+  // Peers: only the same paper counts.
+  const other = await api('POST', '/model-papers/CLK-MP-2/start', {}, 'someone_else');
+  await api('POST', '/mock/submit-session', { sessionId: other.body.data.sessionId, responses: [] }, 'someone_else');
+  const again = await api('GET', `/mock/session/${s.sessionId}/analytics`, null, user);
+  assert.equal(again.body.data.peers.peers, 0);
+
+  // The list shows the student's best score.
+  service._resetAvailability();
+  const list = await api('GET', '/model-papers', null, user);
+  const p1 = list.body.data.papers[0];
+  assert.equal(p1.attempts, 1);
+  assert.equal(p1.best.score, 20);
+});

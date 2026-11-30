@@ -23,6 +23,7 @@ router.use('/review', require('./review.routes'));
 router.use('/challenge', require('./challenge.routes'));
 router.use('/mock', require('./mock.routes'));
 router.use('/mock-papers', require('./mockPapers.routes'));
+router.use('/model-papers', require('./modelPapers.routes'));
 router.use('/custom-tests', require('./customTest.routes'));
 router.use('/pyq', require('./pyq.routes'));
 router.use('/plan', require('./plan.routes'));

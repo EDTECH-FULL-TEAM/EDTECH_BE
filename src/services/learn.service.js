@@ -138,11 +138,12 @@ function levelPools(counts = {}, { subject, topic } = {}) {
       level,
       difficulties: ds,
       count,
-      timed,
+      // No questions = no quiz, so no timer either (the card said "Timer: 0 min").
+      timed: timed && count > 0,
       source: bank && level === 'advanced' ? 'hard_bank' : 'general',
       borrowed,
       questionCount: Math.min(QUIZ_SIZE, count),
-      timeLimitSec: timed ? Math.min(QUIZ_SIZE, count) * SECONDS_PER_ADVANCED_QUESTION : null,
+      timeLimitSec: timed && count > 0 ? Math.min(QUIZ_SIZE, count) * SECONDS_PER_ADVANCED_QUESTION : null,
     };
   });
 }

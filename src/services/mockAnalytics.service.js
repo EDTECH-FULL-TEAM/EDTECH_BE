@@ -10,6 +10,24 @@ const { learnLinksSafe } = require('./learnLinks.service');
 const MIN_PEERS = 5;
 const PEER_SAMPLE = 5000;
 const round1 = (x) => Math.round(x * 10) / 10;
+const FULL_PAPER_NAME = { en: 'Full paper', bn: 'পূর্ণ প্রশ্নপত্র' };
+
+/** Marks per section of a multi-subject paper, in the order the sections first appear. */
+function sectionBreakdown(session, subjects) {
+  const subjectOf = new Map(session.questions.map((q) => [q.seq, q.subject]));
+  const { positive, negative } = session.config.marking;
+  const rows = new Map();
+  for (const p of session.result?.per_question || []) {
+    const code = subjectOf.get(p.seq);
+    if (!code) continue;
+    const r = rows.get(code) ?? { subject: code, total: 0, correct: 0, incorrect: 0, unattempted: 0, marks: 0 };
+    r.total += 1;
+    if (p.outcome === 'CORRECT') { r.correct += 1; r.marks += positive; } else if (p.outcome === 'INCORRECT') { r.incorrect += 1; r.marks -= negative; } else r.unattempted += 1;
+    rows.set(code, r);
+  }
+  const names = new Map(subjects.map((s) => [s.code, compactLocalized(s.name)]));
+  return [...rows.values()].map((r) => ({ ...r, name: names.get(r.subject) ?? null, marks: Math.round(r.marks * 100) / 100, maxMarks: r.total * positive }));
+}
 
 /**
  * Percentile among submitted tests of the same kind: same category, subject
@@ -28,6 +46,8 @@ async function peerStanding(session) {
     'config.category': c.category,
     'config.subject': c.subject,
     'config.question_count': c.question_count,
+    // A model paper is compared only with others who took the same paper.
+    'config.model_paper': c.model_paper ?? { $exists: false },
     _id: { $ne: session._id },
   })
     .sort({ submitted_at: -1 })
@@ -148,11 +168,18 @@ async function getAnalytics(userId, sessionId) {
     .sort((a, b) => b.marksLost - a.marksLost || b.incorrect - a.incorrect);
 
   const subject = category?.subjects.find((s) => s.code === session.config.subject);
+  // A full model paper spans several subjects: names come from all of them, and the report
+  // adds a score per section (English, GS, Arithmetic).
+  const multi = (session.questions || []).some((q) => q.subject);
+  const subjects = multi ? (category?.subjects || []).filter((s) => session.questions.some((q) => q.subject === s.code)) : [subject].filter(Boolean);
+  const topicNames = {};
+  for (const s of subjects) for (const t of s.topics || []) topicNames[t.code] ??= compactLocalized(t.name);
   return {
     sessionId: String(session._id),
     category: { code: session.config.category, name: compactLocalized(category?.name) },
-    subject: { code: session.config.subject, name: compactLocalized(subject?.name) },
-    topicNames: Object.fromEntries((subject?.topics || []).map((t) => [t.code, compactLocalized(t.name)])),
+    subject: { code: session.config.subject, name: multi ? FULL_PAPER_NAME : compactLocalized(subject?.name) },
+    topicNames,
+    ...(multi && { modelPaper: session.config.model_paper ?? null, sectionBreakdown: sectionBreakdown(session, subjects) }),
     marking: session.config.marking,
     result,
     review,
