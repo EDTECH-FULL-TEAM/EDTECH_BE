@@ -20,8 +20,9 @@ router.use((_req, res, next) => {
   next();
 });
 
-// Streamed to a temp file (books can be hundreds of MB), then into GridFS: the temp file is
-// deleted right after the upload, and the bytes live in the database, surviving restarts.
+// Streamed to a temp file (books can be hundreds of MB), then into the object store:
+// the temp file is deleted right after the upload, and the bytes live in the store,
+// surviving restarts.
 // The temp folder sits next to the storage, on the same drive: a move across drives (C: temp
 // -> E: storage) fails on Windows with EXDEV.
 const incoming = path.join(config.course.storageDir, '_incoming');
@@ -95,7 +96,8 @@ function parseRange(header, length) {
 }
 
 // The original PDF, with Range support so the reader loads only the pages it shows.
-// Bytes come from GridFS (the database), not the server's temporary disk.
+// Bytes come from the configured object store (GridFS or Supabase), not the
+// server's temporary disk.
 router.get('/files/:id/pdf', validate({ params: idParams }), async (req, res, next) => {
   try {
     const stat = await course.pdfStat(req.user.id, req.valid.params.id);
@@ -116,7 +118,7 @@ router.get('/files/:id/pdf', validate({ params: idParams }), async (req, res, ne
       res.status(206).set('Content-Range', `bytes ${start}-${end}/${stat.length}`);
     }
     if (req.method === 'HEAD') return res.end();
-    const stream = course.pdfStream(stat.gridfsId, { start, end: end + 1 });
+    const stream = await course.pdfStream(stat.handle, { start, end: end + 1 });
     stream.on('error', (err) => {
       if (!res.headersSent) next(err);
       else res.destroy(err);

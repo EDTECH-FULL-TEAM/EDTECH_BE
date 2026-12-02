@@ -5,9 +5,9 @@ const { Schema, model } = require('mongoose');
 /**
  * "My course": one PDF a student uploaded (purchased course material). Private to that
  * student: every query is by user_id. The file's bytes live in GridFS (course_pdfs bucket,
- * gridfs_id); pages and sections are in CoursePage / CourseSection. Records from before
- * permanent storage have gridfs_id null and their bytes are gone: the reader asks for a
- * re-upload instead of failing.
+ * gridfs_id) or in Supabase Storage (storage_path); pages and sections are in CoursePage /
+ * CourseSection. Records from before permanent storage have both null and their bytes are
+ * gone: the reader asks for a re-upload instead of failing.
  *
  * status: queued -> processing -> ready (or failed). kind is decided while processing:
  * text (the PDF has a text layer), scanned (images, read by OCR), handwritten (OCR finds little;
@@ -22,6 +22,9 @@ const CourseFileSchema = new Schema(
     // GridFS file id (course_pdfs bucket). Null for uploads from before permanent
     // storage: their bytes were wiped with the server's temporary disk.
     gridfs_id: { type: Schema.Types.ObjectId, default: null },
+    // Supabase Storage object key ("<userId>/<uuid>.pdf"). Null unless the record's
+    // bytes were stored in Supabase; gridfs_id and storage_path are never both set.
+    storage_path: { type: String, default: null },
     size: { type: Number, required: true },
     // SHA-256 of the file's bytes: the same PDF uploaded again under another name is caught.
     content_hash: { type: String, default: null },

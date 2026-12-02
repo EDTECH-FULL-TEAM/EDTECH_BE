@@ -36,9 +36,18 @@ module.exports = Object.freeze({
   course: {
     storageDir: process.env.COURSE_STORAGE_DIR || require('node:path').join(__dirname, '../../storage/course'),
     maxUploadMb: int(process.env.COURSE_MAX_UPLOAD_MB, 400),
-    // All stored PDFs together must fit the shared database (Atlas free tier): refuse
-    // new uploads past this total so the question bank is never squeezed out.
-    maxStorageMb: int(process.env.COURSE_MAX_STORAGE_MB, 300),
+    // Where new PDF bytes go: "gridfs" (the database itself) or "supabase" (a
+    // private Supabase Storage bucket, service_role key only on the server).
+    // Records keep serving from the store they were stored in either way.
+    storageBackend: process.env.COURSE_STORAGE_BACKEND || 'gridfs',
+    supabaseUrl: process.env.SUPABASE_URL || null,
+    supabaseServiceKey: process.env.SUPABASE_SERVICE_ROLE_KEY || null,
+    supabaseBucket: process.env.SUPABASE_STORAGE_BUCKET || 'course-pdfs',
+    // All stored PDFs together must fit the store's budget (Atlas free tier for
+    // GridFS, Supabase free plan's 1 GB for Supabase): refuse new uploads past
+    // this total so the question bank is never squeezed out. Null = the
+    // backend's own default (300 MB GridFS, 950 MB Supabase).
+    maxStorageMb: process.env.COURSE_MAX_STORAGE_MB ? int(process.env.COURSE_MAX_STORAGE_MB, 300) : null,
     // OCR for scanned pages (Tesseract CLI + its language data). Missing = scanned pages are not read.
     tesseractPath: process.env.TESSERACT_PATH || 'C:/Program Files/Tesseract-OCR/tesseract.exe',
     tessdataDir: process.env.TESSDATA_DIR || require('node:path').join(__dirname, '../../vendor/tessdata'),

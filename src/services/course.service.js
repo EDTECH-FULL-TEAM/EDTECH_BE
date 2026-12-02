@@ -2,9 +2,10 @@
 
 /**
  * "My course": a student's own PDFs (purchased course material), private to that student.
- * Upload -> stored in GridFS (the database survives a server restart; a temporary disk
- * does not) -> a worker process reads every page (text layer or local OCR) and
- * builds chapter sections -> the student reads the original pages, chapter by chapter, searches
+ * Upload -> stored in the configured object store (GridFS in the database, or Supabase
+ * Storage: either survives a server restart; a temporary disk does not) -> a worker
+ * process reads every page (text layer or local OCR) and builds chapter sections ->
+ * the student reads the original pages, chapter by chapter, searches
  * across all their PDFs, and fixes any section the automatic split got wrong.
  *
  * One worker runs at a time (OCR is CPU-heavy); queued files wait their turn and resume after
@@ -17,7 +18,7 @@ const crypto = require('node:crypto');
 const { fork } = require('node:child_process');
 const config = require('../config');
 const { CourseFile, CoursePage, CourseSection, CoursePageMark } = require('../models');
-const storage = require('./courseStorage');
+const { objectStore } = require('./courseObjectStore');
 const { topicName, subjectName } = require('./catalogNames');
 const AppError = require('../utils/AppError');
 
@@ -140,12 +141,13 @@ async function ownFile(userId, id) {
   return f;
 }
 
-/** Refuse an upload that would push all stored PDFs past the shared database's budget. */
+/** Refuse an upload that would push all stored PDFs past the object store's budget. */
 async function assertStorageRoom(newBytes, excludeBytes = 0) {
-  const total = await storage.storedBytesTotal();
-  const limit = config.course.maxStorageMb * 1024 * 1024;
+  const total = await objectStore.storedBytesTotal();
+  const limitMb = objectStore.quotaLimitMb();
+  const limit = limitMb * 1024 * 1024;
   if (total - excludeBytes + newBytes > limit) {
-    throw new AppError(413, 'STORAGE_FULL', `No room for this PDF: ${config.course.maxStorageMb} MB of stored PDFs is the limit. Delete a PDF you no longer need and try again.`);
+    throw new AppError(413, 'STORAGE_FULL', `No room for this PDF: ${limitMb} MB of stored PDFs is the limit. Delete a PDF you no longer need and try again.`);
   }
 }
 
@@ -157,10 +159,10 @@ function hashFile(file) {
 }
 
 /**
- * A new upload (multer has written it to a temp path): stream its bytes into GridFS and
- * queue it. The temp file is deleted whatever happens. The same PDF again (same bytes,
- * any file name, e.g. "test (1).pdf") is not stored or read twice: the answer is
- * 409 DUPLICATE_PDF with the copy already there.
+ * A new upload (multer has written it to a temp path): stream its bytes into the
+ * object store and queue it. The temp file is deleted whatever happens. The same
+ * PDF again (same bytes, any file name, e.g. "test (1).pdf") is not stored or read
+ * twice: the answer is 409 DUPLICATE_PDF with the copy already there.
  */
 async function addFile(userId, upload) {
   if (!upload) throw AppError.badRequest('Choose a PDF file');
@@ -178,6 +180,7 @@ async function addFile(userId, upload) {
       throw new AppError(409, 'DUPLICATE_PDF', `This PDF is already in your course as "${same.title}"`, { fileId: String(same._id), title: same.title, status: same.status });
     }
     await assertStorageRoom(upload.size);
+    objectStore.assertFileSizeOk(upload.size);
     const stored = `${crypto.randomUUID()}.pdf`;
     // Browsers send the name as latin1; restore UTF-8 (Bengali file names).
     const original = Buffer.from(upload.originalname, 'latin1').toString('utf8');
@@ -191,7 +194,7 @@ async function addFile(userId, upload) {
       gridfs_id: null,
     });
     try {
-      f.gridfs_id = await storage.storePdf({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash });
+      f.set(await objectStore.storePdfFor({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash }));
       await f.save();
     } catch (e) {
       // The bytes did not land: drop the record so a retry starts clean.
@@ -275,20 +278,20 @@ async function bookmarks(userId, { limit = 100 } = {}) {
 }
 
 /**
- * A stored PDF's size and GridFS id, for streaming. The record can outlive its bytes
- * (uploads from before permanent storage): say so with a 404, so the reader can ask
- * for a re-upload instead of failing.
+ * A stored PDF's size and a handle for streaming it, whichever store holds it. The
+ * record can outlive its bytes (uploads from before permanent storage): say so with
+ * a 404, so the reader can ask for a re-upload instead of failing.
  */
 async function pdfStat(userId, id) {
   const f = await ownFile(userId, id);
-  const stored = await storage.findPdf(f._id);
+  const stored = await objectStore.findStored(f);
   if (!stored) throw new AppError(404, 'COURSE_PDF_MISSING', 'The PDF file is no longer stored. Upload it again.');
-  return { length: stored.length, filename: f.stored_name, gridfsId: stored._id };
+  return { length: stored.length, filename: f.stored_name, handle: stored.handle };
 }
 
 /** A byte range of a stored PDF, as a stream. `end` is exclusive. */
-function pdfStream(gridfsId, { start = 0, end = null } = {}) {
-  return storage.openPdfStream(gridfsId, { start, end });
+async function pdfStream(handle, { start = 0, end = null } = {}) {
+  return objectStore.openStream(handle, { start, end });
 }
 
 /**
@@ -312,13 +315,14 @@ async function replaceFile(userId, id, upload) {
     if (f.content_hash && contentHash !== f.content_hash) {
       throw AppError.unprocessable('WRONG_PDF', 'This is a different PDF. To add it, use Add PDF; to restore this one, upload the same file again.');
     }
-    await assertStorageRoom(upload.size, f.gridfs_id ? f.size : 0);
+    await assertStorageRoom(upload.size, objectStore.hasBytes(f) ? f.size : 0);
+    objectStore.assertFileSizeOk(upload.size);
     const stored = `${crypto.randomUUID()}.pdf`;
-    const gridfsId = await storage.storePdf({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash });
-    const oldGridfsId = f.gridfs_id;
-    f.set({ gridfs_id: gridfsId, stored_name: stored, size: upload.size, content_hash: contentHash, status: 'queued', error: null, progress: { done: 0, total: f.pages } });
+    const placed = await objectStore.storePdfFor({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash });
+    const oldHandle = f.storage_path ? { backend: 'supabase', key: f.storage_path } : f.gridfs_id ? { backend: 'gridfs', gridfsId: f.gridfs_id } : null;
+    f.set({ ...placed, stored_name: stored, size: upload.size, content_hash: contentHash, status: 'queued', error: null, progress: { done: 0, total: f.pages } });
     await f.save();
-    if (oldGridfsId) await storage.deletePdfById(oldGridfsId).catch(() => {});
+    if (oldHandle) await objectStore.deleteByHandle(oldHandle).catch(() => {});
     pump().catch((e) => console.error('[course] queue:', e.message));
     return getFile(userId, id);
   } finally {
@@ -359,7 +363,7 @@ async function deleteFile(userId, id) {
   const f = await ownFile(userId, id);
   if (running === String(f._id)) throw AppError.conflict('COURSE_FILE_BUSY', 'This file is being read right now; delete it when it finishes');
   await Promise.all([CoursePage.deleteMany({ file_id: f._id }), CourseSection.deleteMany({ file_id: f._id }), CoursePageMark.deleteMany({ file_id: f._id }), CourseFile.deleteOne({ _id: f._id })]);
-  await storage.deletePdf(f._id).catch(() => {});
+  await objectStore.deleteStoredFor(f).catch(() => {});
   // Legacy disk copy (uploads from before permanent storage, on a local machine).
   fs.rmSync(path.join(userDir(userId), f.stored_name), { force: true });
   return { deleted: true };
