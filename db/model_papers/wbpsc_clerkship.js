@@ -33,6 +33,27 @@ module.exports = {
   title: (n) => t(`WBPSC Clerkship Part-I · Model Paper ${n}`, `WBPSC ক্লার্কশিপ পার্ট-I · মডেল প্রশ্নপত্র ${bnNum(n)}`),
   // Share of each difficulty in a section: mostly exam level (3), some easier, some harder.
   difficultyMix: { 2: 0.25, 3: 0.55, 4: 0.2 },
+  // Paper levels. Same pattern, topic mix and marking at every level; only the share of
+  // easier and harder questions changes. "standard" is the real exam's level.
+  levels: {
+    easy: { name: t('Easy', 'সহজ'), mix: { 1: 0.2, 2: 0.5, 3: 0.3 } },
+    standard: { name: t('Exam level', 'পরীক্ষার মান'), mix: { 2: 0.25, 3: 0.55, 4: 0.2 } },
+    hard: { name: t('Hard', 'কঠিন'), mix: { 3: 0.4, 4: 0.45, 5: 0.15 } },
+  },
+  // Papers 1–5 (the first build, all exam level) stay frozen. Batch 2 adds papers 6–15
+  // with their own seed, never reusing a question from an earlier paper.
+  batches: [
+    { seed: 'wbpsc-clerkship-model-2026-11', first: 1, levels: ['standard', 'standard', 'standard', 'standard', 'standard'] },
+    {
+      seed: 'wbpsc-clerkship-model-2026-12',
+      first: 6,
+      levels: ['easy', 'easy', 'easy', 'standard', 'standard', 'standard', 'standard', 'hard', 'hard', 'hard'],
+      // Only 35 unused geography questions have both Bengali and English text, too few for
+      // 5 per paper; the two freed slots go to West Bengal GK (which includes WB geography)
+      // and Indian GK. The GS total stays 40.
+      topics: { gs: { geography: 3, west_bengal_gk: 3, indian_gk: 6 } },
+    },
+  ],
   sections: [
     {
       subject: 'english',

@@ -99,6 +99,36 @@ async function groupedTables(d) {
   return tables.length ? { groupBy: g.group_by, tables } : null;
 }
 
+/**
+ * A drill's "revise in a table" view: the pack tables of its published facts, in drill order.
+ * A drill with no pack table gets one quick table instead, built from its facts' titles
+ * ("Justice Surya Kant: 53rd Chief Justice of India" → Topic | Key fact). Null for an unknown drill.
+ */
+async function drillTables(id) {
+  const d = id.startsWith(MIX_PREFIX) ? mixDrill(id) : loadDrills().find((x) => x.id === id);
+  if (!d) return null;
+  const facts = await GkFact.find({ code: { $in: d.facts }, status: 'PUBLISHED' }).select('code title pack.table').lean();
+  const byCode = new Map(facts.map((f) => [f.code, f]));
+  const ordered = d.facts.map((c) => byCode.get(c)).filter(Boolean);
+  const list = (xs) => (xs || []).map(compactLocalized).filter(Boolean);
+  const tables = ordered
+    .filter((f) => f.pack?.table?.rows?.length)
+    .map((f) => ({ code: f.code, title: compactLocalized(f.title), caption: compactLocalized(f.pack.table.caption), columns: list(f.pack.table.columns), rows: f.pack.table.rows.map(list) }));
+  if (tables.length) return { tables, quick: null };
+  // Split each title at its first ": " in both languages; a title without one stays whole.
+  const split = (t) => {
+    const i = t.indexOf(': ');
+    return i > 0 ? [t.slice(0, i), t.slice(i + 2)] : [t, ''];
+  };
+  const rows = ordered.map((f) => {
+    const title = compactLocalized(f.title);
+    const [enK, enV] = split(title.en);
+    const [bnK, bnV] = split(title.bn ?? title.en);
+    return { code: f.code, cells: [{ en: enK, bn: bnK }, { en: enV, bn: bnV }] };
+  });
+  return { tables: [], quick: rows.length ? rows : null };
+}
+
 /** Per drill fact (in drill order): its published question ids; plus the published facts' titles. */
 async function publishedQuestionIds(codes) {
   const facts = await GkFact.find({ code: { $in: codes }, status: 'PUBLISHED' }).select('code title question_ids').lean();
@@ -181,4 +211,4 @@ async function drillQuestions(id, language = 'en', rng = Math.random) {
   };
 }
 
-module.exports = { listDrills, drillQuestions, validateDrills, interleave, loadDrills, useDrills, DRILLS_FILE, GROUPS };
+module.exports = { listDrills, drillQuestions, drillTables, validateDrills, interleave, loadDrills, useDrills, DRILLS_FILE, GROUPS };

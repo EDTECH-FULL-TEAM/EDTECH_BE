@@ -306,6 +306,8 @@ db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapt
 // Full-length mock papers: the published list, and an author's own drafts.
 db.mock_papers.createIndex({ status: 1, created_at: -1 }, { name: "status_recent" });
 db.mock_papers.createIndex({ created_by: 1, created_at: -1 }, { name: "creator_recent" });
+db.mock_papers.createIndex({ import_key: 1 }, { name: "import_key_unique", unique: true, partialFilterExpression: { import_key: { $type: "string" } } });
+db.mock_papers.createIndex({ fingerprint: 1 }, { name: "fingerprint_unique", unique: true, partialFilterExpression: { fingerprint: { $type: "string" } } });
 
 // --------------------------------------------------------- mock_paper_attempts
 db.mock_paper_attempts.createIndex({ paper_id: 1, user_id: 1, started_at: -1 }, { name: "paper_user_recent" });

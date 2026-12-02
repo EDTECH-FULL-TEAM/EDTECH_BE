@@ -10,6 +10,7 @@ const importantDays = require('../services/importantDays.service');
 const topicPacks = require('../services/topicPacks.service');
 const gkDrills = require('../services/gkDrills.service');
 const { language } = require('../validators/common');
+const AppError = require('../utils/AppError');
 const { CARDS, SUBTOPICS, EXAM_RELEVANCE, GK_TOPICS } = require('../services/gkTaxonomy');
 
 // Open to everyone; a signed-in student also gets their own progress and fact state.
@@ -75,6 +76,12 @@ router.get('/drills', async (req, res) => {
 router.get('/drills/:id/questions', validate({ params: z.object({ id: z.string().regex(/^[a-z0-9_]{2,60}$/) }), query: z.object({ language: language.default('en') }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await gkDrills.drillQuestions(req.valid.params.id, req.valid.query.language) });
+});
+// A drill's facts as tables, to revise and compare before (or instead of) the quiz.
+router.get('/drills/:id/tables', validate({ params: z.object({ id: z.string().regex(/^[a-z0-9_]{2,60}$/) }) }), async (req, res) => {
+  const data = await gkDrills.drillTables(req.valid.params.id);
+  if (!data) throw AppError.notFound('GK_DRILL_NOT_FOUND', 'Drill not found');
+  res.json({ success: true, data });
 });
 router.get('/facts/:code/pyqs', validate({ params: z.object({ code: factCode }), query: z.object({ language: language.default('en') }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');

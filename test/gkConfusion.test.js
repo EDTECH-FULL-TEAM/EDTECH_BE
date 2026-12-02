@@ -187,6 +187,28 @@ test('API: a drill with grouped_tables lists the pack tables that have the group
   }
 });
 
+test('API: drill tables give the pack tables, or a quick Topic | Key fact table from titles', async () => {
+  const table = { caption: { en: 'Ministers', bn: 'মন্ত্রী' }, columns: [{ en: 'Ministry', bn: 'মন্ত্রক' }, { en: 'Minister', bn: 'মন্ত্রী' }], rows: [[{ en: 'Finance', bn: 'অর্থ' }, { en: 'A', bn: 'এ' }]] };
+  await GkFact.updateOne({ code: 'GK-WBG-901' }, { $set: { 'pack.table': table } });
+  try {
+    drills.useDrills([
+      { id: 'with_table', order: 1, title: { en: 'T', bn: 'ট' }, intro: { en: 'i', bn: 'ই' }, facts: ['GK-WBG-900', 'GK-WBG-901'] },
+      { id: 'no_table', order: 2, title: { en: 'N', bn: 'ন' }, intro: { en: 'i', bn: 'ই' }, facts: ['GK-WBG-900', 'GK-WBG-902'] },
+    ]);
+    const a = (await api('GET', '/gk/drills/with_table/tables', null, null)).body.data;
+    assert.deepEqual(a.tables.map((t) => t.code), ['GK-WBG-901']);
+    assert.equal(a.quick, null);
+    const b = (await api('GET', '/gk/drills/no_table/tables', null, null)).body.data;
+    assert.deepEqual(b.tables, []);
+    assert.deepEqual(b.quick.map((r) => r.code), ['GK-WBG-900', 'GK-WBG-902']);
+    assert.equal(b.quick[0].cells.length, 2);
+    assert.equal((await api('GET', '/gk/drills/nope/tables', null, null)).status, 404);
+  } finally {
+    await GkFact.updateMany({ code: 'GK-WBG-901' }, { $unset: { pack: 1 } });
+    drills.useDrills(null);
+  }
+});
+
 test('interleave: neighbouring questions come from different facts', () => {
   const out = drills.interleave([['a1', 'a2', 'a3'], ['b1', 'b2'], ['c1']], () => 0.5);
   assert.equal(out.length, 6);

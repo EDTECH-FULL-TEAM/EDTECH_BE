@@ -1,8 +1,8 @@
 'use strict';
 
 /**
- * WBPSC Clerkship Part-I model papers (db/model_papers/wbpsc_clerkship.js): five fixed
- * 100-question papers in the official pattern. A start is an ordinary timed MockSession
+ * WBPSC Clerkship Part-I model papers (db/model_papers/wbpsc_clerkship.js): fifteen fixed
+ * 100-question papers at three levels (easy, exam level, hard) in the official pattern. A start is an ordinary timed MockSession
  * in printed order, with official marking, so the existing test page, results, analysis,
  * mistake book and peer standing all work. Every question keeps its own subject
  * (English, GS, Arithmetic); config.subject is FULL_PAPER and config.model_paper names
@@ -21,7 +21,8 @@ const mock = require('./mock.service');
 const FULL_PAPER = 'full_paper';
 const AVAILABILITY_TTL_MS = 10 * 60_000;
 
-const papers = frozen.papers.map((p, i) => ({ ...p, number: i + 1 }));
+// Papers 1–5 were built before levels existed; they are all exam level.
+const papers = frozen.papers.map((p, i) => ({ ...p, number: i + 1, level: p.level ?? 'standard' }));
 const byCode = new Map(papers.map((p) => [p.code, p]));
 
 /** Topic names of every subject in the paper, for the test page and the report. */
@@ -53,6 +54,8 @@ function presentPaper(p, { missing = 0, attempts = [] } = {}) {
     code: p.code,
     number: p.number,
     title: def.title(p.number),
+    level: p.level,
+    levelName: def.levels[p.level].name,
     exam: def.exam,
     questionCount: p.questions.length,
     minutes: def.minutes,
@@ -77,6 +80,7 @@ async function listPapers(userId = null) {
     .map((s) => ({ score: s.result?.score ?? 0, maxScore: s.result?.max_score ?? 0, submittedAt: s.submitted_at, sessionId: String(s._id) }));
   return {
     exam: def.exam,
+    levels: Object.entries(def.levels).map(([code, l]) => ({ code, name: l.name })),
     pattern: { minutes: def.minutes, marking: def.marking, sections: def.sections.map((s) => ({ subject: s.subject, name: s.name, count: s.count })) },
     papers: papers.map((p) => presentPaper(p, { missing: missing.get(p.code) ?? 0, attempts: attemptsOf(p.code) })),
   };

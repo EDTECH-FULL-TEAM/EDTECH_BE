@@ -86,16 +86,62 @@ function toStoredQuestion(q) {
   };
 }
 
-function toStoredEditQuestion(q) {
+/**
+ * An edited question from the review screen. Section and the review flag carry over from the
+ * stored question with the same number when the client leaves them out; giving an answer to
+ * a question that was waiting for review clears the flag (the editor has checked it).
+ */
+function toStoredEditQuestion(q, before = null) {
+  const correct = q.correctIndex ?? null;
+  const flagged = q.needsReview ?? before?.needs_review ?? false;
   return {
     n: q.n,
     stem_en: q.stemEn ?? null,
     stem_bn: q.stemBn ?? null,
     options: [...q.options],
-    correct_index: q.correctIndex ?? null,
+    correct_index: correct,
     explanation_en: q.explanationEn ?? null,
     explanation_bn: q.explanationBn ?? null,
     warnings: [...(q.warnings || [])],
+    section: q.section ?? before?.section ?? null,
+    needs_review: correct === null ? flagged : (q.needsReview ?? (before?.needs_review && before.correct_index === correct)) === true,
+    review_note: q.reviewNote ?? before?.review_note ?? null,
+  };
+}
+
+/** A question counts for marks only with an answer nobody has doubted. */
+const isScored = (q) => q.correct_index !== null && q.correct_index !== undefined && !q.needs_review;
+
+const markingOf = (paper) => ({ positive: paper.marking?.positive ?? 1, negative: paper.marking?.negative ?? 0 });
+const timeLimitOf = (paper) => paper.time_limit_min ?? (paper.questions || []).length;
+const maxMarksOf = (paper) => (paper.questions || []).filter(isScored).length * markingOf(paper).positive;
+
+function presentSource(source) {
+  if (!source) return null;
+  return {
+    name: source.name,
+    url: source.url ?? null,
+    fileUrl: source.file_url ?? null,
+    publishedAt: source.published_at ?? null,
+    licence: source.licence,
+    alsoAt: (source.also_at || []).map((a) => ({ name: a.name, url: a.url })),
+    note: source.note ?? null,
+  };
+}
+
+/** Paper facts shown on the list, the detail page and to the admin. */
+function presentMeta(paper) {
+  const questions = paper.questions || [];
+  return {
+    exam: paper.exam ?? null,
+    source: presentSource(paper.source),
+    marking: markingOf(paper),
+    totalMarks: maxMarksOf(paper),
+    difficulty: paper.difficulty ?? null,
+    topics: [...(paper.topics || [])],
+    sections: [...new Set(questions.map((q) => q.section).filter(Boolean))].map((name) => ({ name, count: questions.filter((q) => q.section === name).length })),
+    reviewCount: questions.filter((q) => !isScored(q)).length,
+    shuffle: paper.shuffle !== false,
   };
 }
 
@@ -107,6 +153,9 @@ function presentAdminPaper(paper) {
     subject: paper.subject ?? null,
     language: paper.language,
     status: paper.status,
+    importKey: paper.import_key ?? null,
+    timeLimitMin: timeLimitOf(paper),
+    ...presentMeta(paper),
     questions: (paper.questions || []).map((q) => ({
       n: q.n,
       stemEn: q.stem_en ?? null,
@@ -116,6 +165,9 @@ function presentAdminPaper(paper) {
       explanationEn: q.explanation_en ?? null,
       explanationBn: q.explanation_bn ?? null,
       warnings: [...(q.warnings || [])],
+      section: q.section ?? null,
+      needsReview: Boolean(q.needs_review),
+      reviewNote: q.review_note ?? null,
     })),
     unparsed: (paper.unparsed || []).map((u) => ({ text: u.text })),
     createdAt: paper.created_at,
@@ -131,7 +183,8 @@ function presentSummary(paper) {
     subject: paper.subject ?? null,
     language: paper.language,
     questionCount: (paper.questions || []).length,
-    timeLimitMin: (paper.questions || []).length,
+    timeLimitMin: timeLimitOf(paper),
+    ...presentMeta(paper),
     createdAt: paper.created_at,
   };
 }
@@ -187,7 +240,10 @@ async function listAdminPapers() {
       language: p.language,
       status: p.status,
       questionCount: (p.questions || []).length,
-      missingAnswerCount: (p.questions || []).filter((q) => q.correct_index === null || q.correct_index === undefined).length,
+      missingAnswerCount: (p.questions || []).filter((q) => (q.correct_index === null || q.correct_index === undefined) && !q.needs_review).length,
+      reviewCount: (p.questions || []).filter((q) => q.needs_review).length,
+      exam: p.exam ?? null,
+      licence: p.source?.licence ?? null,
       unparsedCount: (p.unparsed || []).length,
       createdAt: p.created_at,
     })),
@@ -228,7 +284,8 @@ async function updatePaper(paperId, body) {
   if (body.sourceLabel !== undefined) paper.source_label = body.sourceLabel;
   if (body.subject !== undefined) paper.subject = body.subject;
   if (body.questions !== undefined) {
-    paper.questions = recomputeWarnings(body.questions.map(toStoredEditQuestion));
+    const before = new Map((paper.questions || []).map((q) => [q.n, q.toObject ? q.toObject() : q]));
+    paper.questions = recomputeWarnings(body.questions.map((q) => toStoredEditQuestion(q, before.get(q.n))));
     paper.language = deriveLanguage(paper.questions);
   }
   if (body.unparsed !== undefined) paper.unparsed = body.unparsed.map((u) => ({ text: u.text }));
@@ -242,8 +299,13 @@ async function publishPaper(paperId) {
   if ((paper.questions || []).length === 0) {
     throw AppError.conflict('EMPTY_PAPER', 'A paper with no questions cannot be published');
   }
-  if ((paper.questions || []).some((q) => q.correct_index === null || q.correct_index === undefined)) {
-    throw AppError.conflict('MISSING_ANSWERS', 'Every question needs an answer before publishing');
+  // A question may lack an answer only when it is openly marked for review (never guessed);
+  // it then carries no marks. At least one question must count.
+  if ((paper.questions || []).some((q) => (q.correct_index === null || q.correct_index === undefined) && !q.needs_review)) {
+    throw AppError.conflict('MISSING_ANSWERS', 'Every question needs an answer (or a review mark) before publishing');
+  }
+  if (!(paper.questions || []).some(isScored)) {
+    throw AppError.conflict('MISSING_ANSWERS', 'At least one question needs a checked answer');
   }
   if ((paper.unparsed || []).length > 0) {
     throw AppError.conflict('UNPARSED_BLOCKS', 'Unparsed blocks must be fixed or discarded before publishing');
@@ -315,6 +377,7 @@ async function getPaper(paperId, userId) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      section: q.section ?? null,
     })),
     myAttempts: attempts.map(presentAttemptSummary),
   };
@@ -337,13 +400,15 @@ function questionsInOrder(paper, order) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      section: q.section ?? null,
     };
   });
 }
 
 async function startAttempt(paperId, userId) {
   const paper = await getPublishedPaperOr404(paperId);
-  const order = shuffleOrder(paper.questions.length);
+  // An imported paper keeps its printed order (shuffle: false); a pasted one is shuffled.
+  const order = paper.shuffle === false ? paper.questions.map((_, i) => i) : shuffleOrder(paper.questions.length);
   const attempt = await MockPaperAttempt.create({
     paper_id: paper._id,
     user_id: userId,
@@ -351,8 +416,8 @@ async function startAttempt(paperId, userId) {
     answers: [],
     status: 'ACTIVE',
     score: null,
-    total: paper.questions.length,
-    time_limit_min: paper.questions.length,
+    total: maxMarksOf(paper),
+    time_limit_min: timeLimitOf(paper),
     started_at: new Date(),
     submitted_at: null,
   });
@@ -402,6 +467,9 @@ function buildResult(paper, attempt) {
       selected,
       correctIndex: q.correct_index ?? null,
       correct: selected !== null && selected !== undefined && selected === q.correct_index,
+      scored: isScored(q),
+      section: q.section ?? null,
+      reviewNote: q.review_note ?? null,
       explanationEn: q.explanation_en ?? null,
       explanationBn: q.explanation_bn ?? null,
     };
@@ -416,6 +484,8 @@ function buildResult(paper, attempt) {
       total: attempt.total,
       timeUsedSec,
       submittedAt: attempt.submitted_at,
+      marking: markingOf(paper),
+      questionCount: paper.questions.length,
     },
     review,
   };
@@ -449,11 +519,16 @@ async function submitAttempt(attemptId, userId, answers) {
     question_index: questionIndex,
     selected: byIndex.has(questionIndex) ? byIndex.get(questionIndex) : null,
   }));
+  // Official-style marking: +positive for a right answer, -negative for a wrong one, 0 for a
+  // skip. Questions waiting for review carry no marks either way.
+  const { positive, negative } = markingOf(paper);
   let score = 0;
   for (const a of storedAnswers) {
     const q = paper.questions[a.question_index];
-    if (q && a.selected !== null && a.selected !== undefined && a.selected === q.correct_index) score += 1;
+    if (!q || !isScored(q) || a.selected === null || a.selected === undefined) continue;
+    score += a.selected === q.correct_index ? positive : -negative;
   }
+  score = Math.round(score * 100) / 100;
   const submittedAt = new Date();
   attempt.answers = storedAnswers;
   attempt.status = 'SUBMITTED';

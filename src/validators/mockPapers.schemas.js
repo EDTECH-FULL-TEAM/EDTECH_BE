@@ -40,6 +40,9 @@ const mockQuestion = z
     // Invalid warning values are stripped by the service, not rejected:
     // warnings are advisory, and a bad value must never block a save.
     warnings: z.array(z.string().trim()).default([]),
+    section: z.string().trim().max(80).nullable().optional(),
+    needsReview: z.boolean().optional(),
+    reviewNote: z.string().trim().max(1000).nullable().optional(),
   })
   .refine((q) => (q.stemEn && q.stemEn.length > 0) || (q.stemBn && q.stemBn.length > 0), {
     message: 'at least one stem must be non-empty',

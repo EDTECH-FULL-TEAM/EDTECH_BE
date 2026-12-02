@@ -284,6 +284,20 @@ test('reader: the original PDF streams with Range support; last page is remember
   assert.equal((await api('GET', '/course/files')).body.data.files[0].lastPage, 7);
 });
 
+test('reader: a PDF whose file vanished from disk (temporary host disk) answers 404 COURSE_PDF_MISSING', async () => {
+  const stored = await CourseFile.findById(fileId).lean();
+  const onDisk = path.join(storage, 'stu_a', stored.stored_name);
+  const aside = `${onDisk}.aside`;
+  fs.renameSync(onDisk, aside);
+  try {
+    const res = await api('GET', `/course/files/${fileId}/pdf`, { raw: true });
+    assert.equal(res.status, 404);
+    assert.equal((await res.json()).error.code, 'COURSE_PDF_MISSING');
+  } finally {
+    fs.renameSync(aside, onDisk);
+  }
+});
+
 test('delete: removes the file, its pages and sections, and the stored PDF', async () => {
   const stored = await CourseFile.findById(fileId).lean();
   assert.equal((await api('DELETE', `/course/files/${fileId}`, { user: 'stu_b' })).status, 404);

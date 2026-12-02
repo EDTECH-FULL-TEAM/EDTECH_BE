@@ -7,6 +7,7 @@
  *
  *   node --env-file=.env scripts/buildModelPapers.js            build (keeps an existing file)
  *   node --env-file=.env scripts/buildModelPapers.js --rebuild  build afresh (new papers!)
+ *   node --env-file=.env scripts/buildModelPapers.js --add      append later batches (keeps papers already built)
  *   node --env-file=.env scripts/buildModelPapers.js --check    every frozen code still published?
  *
  * Selection is deterministic for a seed: each question gets a rank from sha1(seed:code), so
@@ -24,7 +25,8 @@ const { Question } = require('../src/models');
 const OUT = path.join(__dirname, '../db/model_papers/wbpsc_clerkship.papers.json');
 const SEED = 'wbpsc-clerkship-model-2026-11';
 
-const rank = (code) => crypto.createHash('sha1').update(`${SEED}:${code}`).digest('hex');
+const rankWith = (seed) => (code) => crypto.createHash('sha1').update(`${seed}:${code}`).digest('hex');
+const rank = rankWith(SEED);
 
 // Questions made automatically from a study table or a fact's statement lines (codes like
 // GKQ-SGK-300-T4, GKQ-DAY-005-S15) read like a lookup ("which X goes with Y?"), not like an
@@ -72,9 +74,9 @@ function eligibility(section) {
 }
 
 /** Target difficulty for each slot of a section: the section's mix, spread evenly. */
-function difficultySlots(n) {
+function difficultySlots(n, mix = def.difficultyMix) {
   const out = [];
-  const entries = Object.entries(def.difficultyMix).map(([d, s]) => [Number(d), s * n]);
+  const entries = Object.entries(mix).map(([d, s]) => [Number(d), s * n]);
   const counts = entries.map(([d, x]) => [d, Math.floor(x), x - Math.floor(x)]);
   let left = n - counts.reduce((a, [, c]) => a + c, 0);
   for (const c of [...counts].sort((a, b) => b[2] - a[2])) if (left-- > 0) c[1] += 1;
@@ -83,21 +85,32 @@ function difficultySlots(n) {
   return out.sort((a, b) => ((a * 7919) % 5) - ((b * 7919) % 5));
 }
 
-const NEAREST = { 2: [2, 3, 1, 4], 3: [3, 2, 4, 1, 5], 4: [4, 3, 5, 2] };
-const CA_NEAREST = { 2: [2, 3], 3: [3, 2], 4: [3, 2] };
+// Each list ends with every level, so a topic with no question at the wanted level still fills
+// the slot from the nearest level it has (extending a list only changes picks that used to fail).
+const NEAREST = { 1: [1, 2, 3, 4, 5], 2: [2, 3, 1, 4, 5], 3: [3, 2, 4, 1, 5], 4: [4, 3, 5, 2, 1], 5: [5, 4, 3, 2, 1] };
+// Current affairs never goes above exam level (3), even in a hard paper.
+const CA_NEAREST = { 1: [1, 2, 3], 2: [2, 3], 3: [3, 2], 4: [3, 2], 5: [3, 2] };
+// Hard papers pick first (hard questions are scarcest), then easy, then exam level.
+const LEVEL_ORDER = { hard: 0, easy: 1, standard: 2 };
 
 /**
  * Picks every paper. `pools` maps subject -> topic -> questions sorted by rank.
  * A question is used once across all papers; inside a paper a pattern appears once when
  * the pool allows, so two questions never test the same trick.
  */
-function pickPapers(pools) {
-  const used = new Set();
+function pickPapers(pools, batch = null, used = new Set()) {
+  // No batch: the first build exactly as it was made (five exam-level papers).
+  const levels = batch ? batch.levels : Array(def.count).fill(null);
+  const first = batch ? batch.first : 1;
+  const order = levels.map((l, i) => i).sort((a, b) => (LEVEL_ORDER[levels[a]] ?? 2) - (LEVEL_ORDER[levels[b]] ?? 2) || a - b);
   const papers = [];
-  for (let p = 0; p < def.count; p++) {
+  for (const p of order) {
+    const level = levels[p];
+    const mix = level ? def.levels[level].mix : def.difficultyMix;
     const sections = [];
     for (const section of def.sections) {
-      const slots = difficultySlots(section.count);
+      const topics = { ...section.topics, ...(batch?.topics?.[section.subject] ?? {}) };
+      const slots = difficultySlots(section.count, mix);
       const patterns = new Set();
       const seen = new Map(); // "sub:<subtopic>" / "open:<first words>" -> count in this paper
       const bump = (k) => seen.set(k, (seen.get(k) || 0) + 1);
@@ -107,7 +120,7 @@ function pickPapers(pools) {
       const chosen = [];
       let s = 0;
       let owedHard = 0; // level-4 slots a topic could not fill; the next topic that can, does
-      for (const [topic, n] of Object.entries(section.topics)) {
+      for (const [topic, n] of Object.entries(topics)) {
         const pool = pools[section.subject]?.[topic] ?? [];
         for (let k = 0; k < n; k++) {
           const slot = slots[(s + p * 7) % slots.length];
@@ -125,7 +138,7 @@ function pickPapers(pools) {
             }
             if (pick) break;
           }
-          if (!pick) throw new Error(`Model paper ${p + 1}: no question left for ${section.subject}/${topic}`);
+          if (!pick) throw new Error(`Model paper ${first + p}: no question left for ${section.subject}/${topic}`);
           used.add(pick.code);
           if (slot === 4 && pick.difficulty < 4) owedHard += 1;
           if (want === 4 && slot !== 4 && pick.difficulty === 4) owedHard -= 1;
@@ -138,7 +151,7 @@ function pickPapers(pools) {
       }
       sections.push(chosen);
     }
-    papers.push({ code: `${def.prefix}-${p + 1}`, questions: layout(sections) });
+    papers[p] = { code: `${def.prefix}-${first + p}`, ...(level ? { level } : {}), questions: layout(sections) };
   }
   return papers;
 }
@@ -158,13 +171,13 @@ function layout([english, gs, quant]) {
   return [...english, ...rest];
 }
 
-async function loadPools() {
+async function loadPools(rankOf = rank) {
   const pools = {};
   for (const section of def.sections) {
     const docs = await Question.find(eligibility(section)).select('code topic subtopic difficulty pattern stem.en options.text.en fact_ids').lean();
     const rows = [];
     for (const q of docs) {
-      const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', r: rank(q.code) };
+      const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', r: rankOf(q.code) };
       if (!usable(section.subject, q.topic, row)) continue;
       row.opening = opening(row.stem);
       row.words = words(`${row.stem} ${(q.options || []).map((o) => o.text?.en ?? '').join(' ')}`);
@@ -194,6 +207,14 @@ async function missingCodes(file) {
   return codes.filter((c) => !live.has(c));
 }
 
+function report(papers) {
+  for (const p of papers) {
+    const by = (k) => Object.entries(p.questions.reduce((a, q) => ({ ...a, [q[k]]: (a[q[k]] || 0) + 1 }), {})).map(([x, n]) => `${x}:${n}`).join(' ');
+    const avg = (p.questions.reduce((a, q) => a + q.difficulty, 0) / p.questions.length).toFixed(2);
+    console.log(`${p.code} ${p.level ?? 'standard'}: ${p.questions.length} questions · ${by('subject')} · difficulty ${by('difficulty')} · avg ${avg}`);
+  }
+}
+
 async function main(argv = process.argv.slice(2)) {
   await mongoose.connect(process.env.MONGODB_URI);
   try {
@@ -204,6 +225,21 @@ async function main(argv = process.argv.slice(2)) {
       process.exitCode = missing.length ? 1 : 0;
       return;
     }
+    if (argv.includes('--add')) {
+      const file = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+      const have = new Set(file.papers.map((p) => p.code));
+      const used = new Set(file.papers.flatMap((p) => p.questions.map((q) => q.code)));
+      for (const batch of def.batches.slice(1)) {
+        if (have.has(`${def.prefix}-${batch.first}`)) continue;
+        const added = pickPapers(await loadPools(rankWith(batch.seed)), batch, used);
+        file.papers.push(...added);
+        (file.batches ??= [{ seed: file.seed, built_at: file.built_at, first: 1 }]).push({ seed: batch.seed, built_at: new Date().toISOString().slice(0, 10), first: batch.first });
+        report(added);
+      }
+      fs.writeFileSync(OUT, `${JSON.stringify(file, null, 1)}
+`);
+      return;
+    }
     if (fs.existsSync(OUT) && !argv.includes('--rebuild')) {
       console.log(`${path.basename(OUT)} exists; pass --rebuild to choose new questions.`);
       return;
@@ -211,10 +247,7 @@ async function main(argv = process.argv.slice(2)) {
     const papers = pickPapers(await loadPools());
     const out = { exam: def.exam, seed: SEED, built_at: new Date().toISOString().slice(0, 10), papers };
     fs.writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`);
-    for (const p of papers) {
-      const by = (k) => Object.entries(p.questions.reduce((a, q) => ({ ...a, [q[k]]: (a[q[k]] || 0) + 1 }), {})).map(([x, n]) => `${x}:${n}`).join(' ');
-      console.log(`${p.code}: ${p.questions.length} questions · ${by('subject')} · difficulty ${by('difficulty')}`);
-    }
+    report(papers);
   } finally {
     await mongoose.disconnect();
   }

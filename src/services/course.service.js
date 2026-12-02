@@ -267,7 +267,11 @@ async function bookmarks(userId, { limit = 100 } = {}) {
 /** Absolute path of the stored PDF, for streaming (express handles Range requests). */
 async function pdfPath(userId, id) {
   const f = await ownFile(userId, id);
-  return path.join(userDir(userId), f.stored_name);
+  const file = path.join(userDir(userId), f.stored_name);
+  // The record can outlive its file: a host with a temporary disk (Render free plan) wipes
+  // uploads on restart. Say so plainly instead of a 500, so the reader can ask for a re-upload.
+  if (!fs.existsSync(file)) throw new AppError(404, 'COURSE_PDF_MISSING', 'The PDF file is no longer on the server. Upload it again.');
+  return file;
 }
 
 async function setLastPage(userId, id, page) {

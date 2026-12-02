@@ -1,0 +1,37 @@
+[
+ {
+  "file": "factbank/indian_history.js",
+  "stem": "Alexander fought King Porus in 326 BCE on the banks of which river?",
+  "problem": "Not wrong, but NCERT gives the invasion as c. 327-325 BCE (a range), so 326 BCE is inside the range and not an NCERT year. The river name is not in the NCERT text fetched.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+  "quote": "327-325 BCE Invasion of Alexander of Macedon"
+ },
+ {
+  "file": "pyq/wbpsc-clerkship-2019-afternoon.json",
+  "stem": "When did Alexander invade India?",
+  "problem": "Answer 326 B.C. is the usual exam year; NCERT gives c. 327-325 BCE. Treat as consistent but not exact-sourced.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+  "quote": "327-325 BCE Invasion of Alexander of Macedon"
+ },
+ {
+  "file": "factbank/indian_history_2.js",
+  "stem": "Muhammad bin Qasim conquered Sindh in which year?",
+  "problem": "NCERT only says Arabs conquered Sind c. 712; the name Muhammad bin Qasim is not in the NCERT text fetched, so it was not linked.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+  "quote": "c. 712 Arabs conquer Sind"
+ },
+ {
+  "file": "factbank/indian_history_2.js",
+  "stem": "The Gupta era is counted from which year?",
+  "problem": "Answer 319-320 CE. NCERT says only c. 320 CE for the beginning of Gupta rule and does not say an era is counted from it, so not linked.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+  "quote": "c. 320 CE Beginning of Gupta rule"
+ },
+ {
+  "file": "(brief)",
+  "stem": "Kalinga war c. 261 BCE; Tarain 1191/1192; Morley-Minto name; 1940 Lahore Resolution; 1798 Subsidiary Alliance; 1848-49 Punjab",
+  "problem": "DROPPED rows or details: no allowed source fetched states them in a form that names both year and event. NCERT does not date the Kalinga war; Britannica pages returned bot-block pages to curl/WebFetch; NCERT text gives 1192 for the defeat of Prithviraj Chauhan without the name Tarain and has no 1191; the 1909 NCERT sentence does not use the name Morley-Minto; the 1940 and 1848-49 timeline entries are split across columns; the 1798 date is only inside \"Governor-General (1798-1805)\".",
+  "source_url": "https://ncert.nic.in/textbook/pdf/hees102.pdf",
+  "quote": "formed after the defeat in 1192 of King Prithviraj Chauhan"
+ }
+]

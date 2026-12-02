@@ -1,0 +1,93 @@
+[
+ {
+  "item": "First naturalised citizen to receive the Bharat Ratna (Mother Teresa, 1980)",
+  "reason": "No fetched allowed source states her citizenship or a \"first\". Nobel biography gives only birth in Skopje; Gazette 1980 and the portal list give the 1980 award and place West Bengal. Dropped.",
+  "tried": [
+   "nobelprize.org biographical",
+   "padmaawards.gov.in list",
+   "Gazette 1980"
+  ],
+  "source_url": "https://www.nobelprize.org/prizes/peace/1979/teresa/biographical/"
+ },
+ {
+  "item": "First film actor (M. G. Ramachandran, 1988)",
+  "reason": "Portal field for MGR is Public Affairs, no source calls him the first film actor; dropped.",
+  "tried": [
+   "portal list"
+  ],
+  "source_url": "https://www.padmaawards.gov.in/assets/Dashboard-DbQmrVxe.js"
+ },
+ {
+  "item": "First film-maker (Satyajit Ray, 1992)",
+  "reason": "Reworded as first awardee in the field Art (portal field). \"Film-maker\" is not stated on a fetched allowed page (Britannica returned 403; web search unavailable).",
+  "tried": [
+   "portal list",
+   "Britannica (403)"
+  ],
+  "source_url": "https://www.padmaawards.gov.in/assets/Dashboard-DbQmrVxe.js"
+ },
+ {
+  "item": "Youngest Bharat Ratna recipient (Sachin Tendulkar)",
+  "reason": "No birth-date source fetched; dropped.",
+  "tried": [],
+  "source_url": ""
+ },
+ {
+  "item": "First non-Indian explicitly stated as \"first non-Indian\" for Khan Abdul Ghaffar Khan",
+  "reason": "Britannica blocked (403) and no allowed page found; kept only as \"first awardee listed under a foreign country\" derived from the portal list.",
+  "tried": [
+   "Britannica (403)",
+   "Bing and DuckDuckGo search (unusable)"
+  ],
+  "source_url": "https://www.padmaawards.gov.in/assets/Dashboard-DbQmrVxe.js"
+ },
+ {
+  "item": "First \"Bengali\" Bharat Ratna",
+  "reason": "Expressed as first awardee from West Bengal (portal place). No source for ethnicity; B. C. Roy birthplace not fetched.",
+  "tried": [
+   "portal list"
+  ],
+  "source_url": ""
+ },
+ {
+  "item": "Param Vir Chakra designed by Savitri Khanolkar",
+  "reason": "Not on any fetched official page (Army Param Vir Chakra page describes the design, names no designer); dropped.",
+  "tried": [
+   "indianarmy.nic.in PVC page",
+   "gallantryawards.gov.in"
+  ],
+  "source_url": "https://www.indianarmy.nic.in/honours/honours-awards-site-main/param-vir-chakra-honours--awards-gallantry-awards"
+ },
+ {
+  "item": "First living Param Vir Chakra recipient",
+  "reason": "No allowed source says so; Army list order suggests Rane (1948) but this would be author inference; dropped.",
+  "tried": [
+   "Army page",
+   "Gallantry portal"
+  ],
+  "source_url": ""
+ },
+ {
+  "item": "Total number of Param Vir Chakra recipients sourced",
+  "reason": "Kept: 21 from Gallantry Awards Portal (Showing 1 - 12 of 21 / 13 - 21 of 21). Not a drop; note for review since the Army page lists only 20 (Army only).",
+  "tried": [],
+  "source_url": "https://gallantryawards.gov.in/awardees?award=Param%20Vir%20Chakra"
+ },
+ {
+  "item": "Official Bharat Ratna list PDF (MHA / padmaawards.gov.in)",
+  "reason": "No single list PDF found. padmaawards.gov.in is a single-page app; the list was read from the portal data file Dashboard-DbQmrVxe.js (53 Bharat Ratna entries 1954-2024), cross-checked against the MHA backgrounder count (48 to Jan 2022) and per-year Gazette PDFs (padmaawards.gov.in/Document/pdf/Notifications/BharatRatna/YYYYBR.pdf). Several Gazette PDFs (1957, 1958, 1962, 1992 Ray, 1998) are scans without text.",
+  "tried": [
+   "mha.gov.in (SPA, no list)",
+   "india.gov.in (403)",
+   "knowindia (DNS)"
+  ],
+  "source_url": "https://www.padmaawards.gov.in/"
+ },
+ {
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "Who was the first recipient of the Bharat Ratna, awarded in 1954?",
+  "problem": "Not wrong (PIB says first recipient) but the official year-wise list orders Radhakrishnan first within 1954 and the Gazette names Rajagopalachari first; the three were notified together. Consider a note in SGK-104.",
+  "source_url": "https://www.padmaawards.gov.in/Document/pdf/Notifications/BharatRatna/1954BR.pdf",
+  "quote": "The President is pleased to award the Bharat Ratna to;-- Shri Chakravarti RAJAGOPALACHARI. Shri Sarvapalli RADHAKRISHNAN. Shri Chandrasekhara Venkata RAMAN."
+ }
+]

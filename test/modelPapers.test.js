@@ -35,32 +35,61 @@ test('the pattern is the official Clerkship Part-I scheme', () => {
   }
 });
 
-test('five frozen papers: 100 questions, the section counts, the layout and no repeats', () => {
-  assert.equal(frozen.papers.length, 5);
+test('batches: every batch topic override keeps the section total; levels are known', () => {
+  for (const b of def.batches) {
+    for (const l of b.levels) assert.ok(def.levels[l], l);
+    for (const s of def.sections) {
+      const topics = { ...s.topics, ...(b.topics?.[s.subject] ?? {}) };
+      assert.equal(Object.values(topics).reduce((a, x) => a + x, 0), s.count, `${b.seed} ${s.subject}`);
+    }
+  }
+});
+
+test('fifteen frozen papers: 100 questions, the section counts, the layout, the level and no repeats', () => {
+  assert.equal(frozen.papers.length, 15);
+  const batchOf = (n) => [...def.batches].reverse().find((b) => n >= b.first);
   const all = new Set();
-  for (const p of frozen.papers) {
+  const avg = { easy: [], standard: [], hard: [] };
+  for (const [i, p] of frozen.papers.entries()) {
+    const batch = batchOf(i + 1);
+    const level = p.level ?? 'standard';
+    assert.equal(level, batch.levels[i + 1 - batch.first], p.code);
+    assert.equal(p.code, `CLK-MP-${i + 1}`);
     assert.equal(p.questions.length, 100, p.code);
     for (const s of def.sections) {
       const qs = p.questions.filter((q) => q.subject === s.subject);
       assert.equal(qs.length, s.count, `${p.code} ${s.subject}`);
-      for (const [topic, n] of Object.entries(s.topics)) assert.equal(qs.filter((q) => q.topic === topic).length, n, `${p.code} ${topic}`);
+      const topics = { ...s.topics, ...(batch.topics?.[s.subject] ?? {}) };
+      for (const [topic, n] of Object.entries(topics)) assert.equal(qs.filter((q) => q.topic === topic).length, n, `${p.code} ${topic}`);
     }
+    avg[level].push(p.questions.reduce((a, q) => a + q.difficulty, 0) / p.questions.length);
     // Q1–30 English, then GS and Arithmetic mixed (as in the 2023 paper).
     assert.ok(p.questions.slice(0, 30).every((q) => q.subject === 'english'), p.code);
     assert.ok(p.questions.slice(30).every((q) => q.subject !== 'english'), p.code);
     const tail = p.questions.slice(30, 60).map((q) => q.subject);
     assert.ok(tail.includes('gs') && tail.includes('quant'), `${p.code}: GS and Arithmetic are interleaved`);
-    // Mostly exam level, some easier, some harder.
     const hard = p.questions.filter((q) => q.difficulty >= 4).length;
     const easy = p.questions.filter((q) => q.difficulty <= 2).length;
-    assert.ok(hard >= 10 && hard <= 25, `${p.code} hard ${hard}`);
-    assert.ok(easy >= 15 && easy <= 35, `${p.code} easy ${easy}`);
+    if (level === 'standard') {
+      // Mostly exam level, some easier, some harder.
+      assert.ok(hard >= 5 && hard <= 25, `${p.code} hard ${hard}`);
+      assert.ok(easy >= 15 && easy <= 40, `${p.code} easy ${easy}`);
+    } else if (level === 'easy') {
+      assert.equal(hard, 0, `${p.code} has no hard question`);
+      assert.ok(easy >= 60, `${p.code} easy ${easy}`);
+    } else {
+      assert.ok(hard >= 30, `${p.code} hard ${hard}`);
+      assert.ok(easy <= 15, `${p.code} easy ${easy}`);
+    }
     for (const q of p.questions) {
       assert.ok(!all.has(q.code), `${q.code} repeats`);
       all.add(q.code);
       assert.ok(usable(q.subject, q.topic, { code: q.code, stem: '' }), `${q.code} is a table-made question`);
     }
   }
+  // The levels really differ: every easy paper is easier than every exam-level one, and so on.
+  assert.ok(Math.max(...avg.easy) < Math.min(...avg.standard), JSON.stringify(avg));
+  assert.ok(Math.max(...avg.standard) < Math.min(...avg.hard), JSON.stringify(avg));
 });
 
 test('builder helpers: difficulty slots follow the mix; layout spreads Arithmetic through GS', () => {
@@ -141,17 +170,20 @@ test('list: anyone can see the papers; a paper with a missing question is not of
   const res = await api('GET', '/model-papers');
   assert.equal(res.status, 200);
   const { papers, pattern } = res.body.data;
-  assert.equal(papers.length, 5);
+  assert.equal(papers.length, 15);
   assert.equal(pattern.minutes, 90);
   assert.deepEqual(pattern.sections.map((s) => s.count), [30, 40, 30]);
-  assert.deepEqual(papers.map((p) => p.available), [true, true, false, false, false]);
+  assert.deepEqual(papers.map((p) => p.available), [true, true, ...Array(13).fill(false)]);
+  assert.deepEqual(res.body.data.levels.map((l) => l.code), ['easy', 'standard', 'hard']);
+  assert.deepEqual(papers.map((p) => p.level), [...Array(5).fill('standard'), 'easy', 'easy', 'easy', 'standard', 'standard', 'standard', 'standard', 'hard', 'hard', 'hard']);
+  assert.equal(papers[12].levelName.bn, 'কঠিন');
   assert.equal(papers[0].title.en, 'WBPSC Clerkship Part-I · Model Paper 1');
 });
 
 test('start needs sign-in; an incomplete or unknown paper is refused', async () => {
   assert.equal((await api('POST', '/model-papers/CLK-MP-1/start', {})).status, 401);
   assert.equal((await api('POST', '/model-papers/CLK-MP-3/start', {}, 'u1')).status, 503);
-  assert.equal((await api('POST', '/model-papers/CLK-MP-9/start', {}, 'u1')).status, 404);
+  assert.equal((await api('POST', '/model-papers/CLK-MP-99/start', {}, 'u1')).status, 404);
   assert.equal((await api('POST', '/model-papers/bad/start', {}, 'u1')).status, 400);
 });
 

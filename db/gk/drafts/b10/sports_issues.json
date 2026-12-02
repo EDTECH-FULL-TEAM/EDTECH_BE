@@ -1,0 +1,25 @@
+{
+  "dropped": [
+    {"item": "Arjuna Award: first recipient (1961)", "reason": "The Department of Sports online list for Arjuna starts at 2011; no fetched official page names the 1961 awardees. Table cell says so instead of guessing."},
+    {"item": "Tenzing Norgay National Adventure Award: first recipient", "reason": "Ministry page and PIB give only start year (1994), categories and prize; no awardee list fetched."},
+    {"item": "Dhyan Chand Award: start year and 'renamed 2023'", "reason": "No fetched source states a start year or rename year. The 2002 in the table is only the earliest year on the Department's Dhyan Chand list. PIB 20 Dec 2023 (NSA 2023) still calls it 'Dhyan Chand Award for Lifetime achievement'; PIB 2 Jan 2025 (NSA 2024) and the scheme amended 14.10.2024 use 'Arjuna Award (Lifetime)' / 'erstwhile known as Dhyan Chand Award'. The official old name has no 'Major'."},
+    {"item": "Khel Ratna rename date (2021) as an explicit statement", "reason": "No fetched page states the renaming sentence; DuckDuckGo/Bing searches were blocked or returned nothing. The facts say only what the Department lists show (Rajeev Gandhi Khel Ratna list to 2020, Major Dhyan Chand Khel Ratna list from 2021). Needs a PIB/PMO release URL if the owner wants the date stated."},
+    {"item": "Khel Ratna first recipient = Viswanathan Anand alone", "reason": "Department list shows two 1991-92 entries (Anand, Geet Sethi). Table gives both."},
+    {"item": "Dronacharya (Lifetime) start year; Arjuna (Lifetime) cash amount", "reason": "Not stated separately in any fetched source."},
+    {"item": "Khelo India as a national sports award", "reason": "No fetched Ministry page lists it as a national sports award."},
+    {"item": "'Highest sporting honour' wording for Khel Ratna", "reason": "No official page fetched states it; left out of table and facts."}
+  ],
+  "source_disagreements": [
+    {"topic": "Dhyan Chand Award vs Arjuna Award (Lifetime)", "detail": "2023 PIB list uses old name; 2024 PIB list and 2024 scheme use new name. The new name first appears with the 2024 awards, not 2023."},
+    {"topic": "MAKA Trophy criterion", "detail": "PIB 2023: top performing university in inter-university tournaments. PIB 2024: top performing university in Khelo India University Games. Both stated in the table/fact."},
+    {"topic": "Khel Ratna first awardee", "detail": "Department list: two names for 1991-92 (matches GK-SGK-108); brief and common answers say Anand."},
+    {"topic": "Spelling", "detail": "Scheme: Rashtriya Khel Protsahan Puraskar / Colace vs PIB Colaco; Department site 'Puruskar', 'Vishwanath Anand', 'Rajeev Gandhi' vs brief 'Rajiv'."},
+    {"topic": "awards.gov.in quotes", "detail": "Start years 1961/1985/1991/2009/1956 come from the National Portal for Awards via WebFetch; curl fails on that host (TLS), so those quotes were not script-checked. Arjuna 1961 rests on that one official page."}
+  ],
+  "existing_links": [
+    {"file": "db/pyq/wbpsc-clerkship-2007.json", "stem": "The Dronacharya Award is given for excellence in", "linked_to": "GK-SGK-447"},
+    {"file": "db/pyq/wbcs-prelims-2021.json", "stem": "Who among the following cricketers won the Rajiv Gandhi Khel Ratna award, 2020?", "relates_to": "GK-SGK-108 (existing, not edited)"},
+    {"file": "scripts/generators/factbank/current_affairs_2026_09.js", "stem": "In the Tenzing Norgay National Adventure Awards 2024 (announced September 2026), who was named in the Water Adventure category?", "relates_to": "GK-SGK-445 (not linked: asks a different fact, a 2024 awardee)"}
+  ],
+  "existing_question_issues": []
+}

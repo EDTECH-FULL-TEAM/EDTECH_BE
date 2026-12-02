@@ -1,0 +1,163 @@
+[
+ {
+  "file": "db/gk/indian_history.jsonl",
+  "stem": "Who was the first Governor-General, holding office from 1773 to 1785?",
+  "problem": "Says the first Governor-General held office from 1773 to 1785. Mersey and the 1885 Gazetteer date his Governor-Generalship from 1774 (Governor of Bengal from 1772); 1773 is the year of the Regulating Act. The existing GK-HIS-026 statement says \"from 1773 to 1785\" and the factbank in indian_history_2.js says NCERT gives 1773 to 1785. Source disagreement; the question is answerable (Warren Hastings) either way.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "Governor of Bengal 1772-1774 Governor-General 1774-1785"
+ },
+ {
+  "file": "db/pyq/wbcs-prelims-2022.json",
+  "stem": "The Montagu-Chelmsford Reforms were announced in the year",
+  "problem": "Stored key is option B (1918); option A is 1919. The fetched sources date only the Government of India Bill implementing the proposals (1919) and say nothing of 1918, so the key cannot be confirmed from them; 1919 is also defensible depending on whether the Report or the Act is meant. Ambiguous.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "1919 The Government of India Bill, implementing the Montagu-Chelmsford proposals."
+ },
+ {
+  "file": "db/pyq/misc-2023.json",
+  "stem": "Who was the last Viceroy and last Governor-General of India?",
+  "problem": "Key D (Mountbatten and Rajagopalachari). Mountbatten as last Viceroy is supported; Rajagopalachari is only supported as his successor in June 1948 (Mersey). No fetched source states when the office ended, so \"last Governor-General\" is not confirmed.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "he temporarily accepted the post of Governor-General of the Dominion of India until June 1948, when he was succeeded by Mr Rajagopalchari"
+ },
+ {
+  "file": "db/pyq/wbpsc-clerkship-2009-session-2.json",
+  "stem": "Who was the last Governor-General of independent India?",
+  "problem": "Key D (C. Rajagopalachari). The succession in June 1948 is supported, but no fetched source says he was the last holder or when the office ended.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "he temporarily accepted the post of Governor-General of the Dominion of India until June 1948, when he was succeeded by Mr Rajagopalchari"
+ },
+ {
+  "file": "db/pyq/ido-2019.json",
+  "stem": "Who was the first Indian Governor-General of free India?",
+  "problem": "Asks for the first Indian Governor-General. The fetched sources confirm only that Rajagopalachari succeeded Mountbatten in June 1948, not that he was the first or only Indian holder. Answer plausible, unconfirmed.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "when he was succeeded by Mr Rajagopalchari, a distinguished high-caste Hindu"
+ },
+ {
+  "file": "db/pyq/wbcs-prelims-2022.json",
+  "stem": "Who was the first Indian Governor General of free India?",
+  "problem": "Asks for the first Indian Governor-General. The fetched sources confirm only that Rajagopalachari succeeded Mountbatten in June 1948, not that he was the first or only Indian holder. Answer plausible, unconfirmed.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "when he was succeeded by Mr Rajagopalchari, a distinguished high-caste Hindu"
+ },
+ {
+  "file": "db/pyq/wbpsc-clerkship-2019-afternoon.json",
+  "stem": "The first Indian Governor-General of independent India was",
+  "problem": "Asks for the first Indian Governor-General. The fetched sources confirm only that Rajagopalachari succeeded Mountbatten in June 1948, not that he was the first or only Indian holder. Answer plausible, unconfirmed.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "when he was succeeded by Mr Rajagopalchari, a distinguished high-caste Hindu"
+ },
+ {
+  "file": "db/pyq/wbcs-prelims-2017.json",
+  "stem": "Who was the First Governor General of independent India?",
+  "problem": "Key D (Mountbatten) agrees with the fetched sources (Governor-General of the Dominion of India from independence to June 1948). A reader who takes it as first Indian Governor-General would pick option A, so the stem is ambiguous; Mountbatten is the better-supported answer.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/hees202.pdf",
+  "quote": "A new government, led by Prime Minister Jawaharlal Nehru and Governor-General Mountbatten, took charge of the new nation"
+ },
+ {
+  "file": "scripts/generators/factbank/indian_history_2.js",
+  "stem": "Which Viceroy is called the \"Father of Local Self-Government\" in India?",
+  "problem": "The title Father of Local Self-Government is in no fetched source. The Gazetteer says the Government of Lord Ripon issued orders in 1881-2 greatly extending local self-government. Answer Ripon is consistent; the title itself is unsourced.",
+  "source_url": "https://archive.org/details/imperialgazettee04grea",
+  "quote": "in 1881-2, the Government of Lord Ripon issued orders which had the effect of greatly extending the principle of local self-government"
+ },
+ {
+  "file": "scripts/generators/factbank/indian_history_2.js",
+  "stem": "Lord Ripon resolution of 1882 laid the foundation of local self-government.",
+  "problem": "Calls it the Lord Ripon resolution of 1882; the Gazetteer says orders of 1881-2. Small date difference.",
+  "source_url": "https://archive.org/details/imperialgazettee04grea",
+  "quote": "in 1881-2, the Government of Lord Ripon issued orders which had the effect of greatly extending the principle of local self-government"
+ },
+ {
+  "file": "scripts/generators/factbank/indian_history.js",
+  "stem": "The Ilbert Bill (1883) under Lord Ripon sought to let Indian judges try Europeans, provoking a European backlash.",
+  "problem": "Dates the Ilbert Bill to 1883; no fetched source gives a year for it (Mersey names the Bill under Ripon only). Unconfirmed, not contradicted.",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.211088",
+  "quote": "This measure, the \"Ilbert Bill,\" was so unpopular"
+ },
+ {
+  "file": "scripts/generators/factbank/indian_history_2.js",
+  "stem": "Which Indian state was the first to accept Wellesley Subsidiary Alliance (1798)?",
+  "problem": "Nizam of Hyderabad as the first state to accept the Subsidiary Alliance (also pyq wbcs-prelims-2024: Who was the first Indian ruler to join the Subsidiary Alliance?) is not stated in any fetched source. NCERT gives Wellesley 1798 as the devisor and Awadh 1801. Unconfirmed.",
+  "source_url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+  "quote": "Subsidiary Alliance was a system devised by Lord Wellesley in 1798."
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "first railway 1853 (Dalhousie)",
+  "problem": "No fetched source gives 1853 for the first railway (indianrailways.gov.in returned 403). Mersey only says railways and telegraphs were laid under Dalhousie (1850-56).",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "census of 1872 (Mayo) and first synchronous census 1881 (Ripon)",
+  "problem": "No fetched source states either census year or the viceroy; the censusindia.gov.in pages reached carried no history text.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Wavell Plan / Simla Conference 1945",
+  "problem": "NCERT says only that Wavell brought the Congress and the League together for talks; Mersey is silent. No single fact; the GK-HIS-204 row says only that.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Ilbert Bill year 1883",
+  "problem": "Year not in any fetched source; GK-HIS-216 has no year.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Rajagopalachari as first and only Indian Governor-General; office ended 26 January 1950",
+  "problem": "Not in any fetched source (only that he succeeded Mountbatten in June 1948). GK-HIS-205 has two rows and no end date in must_remember; no separate single fact.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Exam names Third Mysore War, Third Maratha War, August Offer",
+  "problem": "Not in the fetched sources; plain descriptions used instead.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Warren Hastings founded the Asiatic Society of Bengal",
+  "problem": "The Mersey sentence is OCR-garbled and no second source was fetched; not claimed.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Durand Line 1893 (Lansdowne)",
+  "problem": "Mersey says only a settlement with Afghanistan in 1893; the name is not claimed.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Durbar of 1903, Younghusband expedition, Universities Act (Curzon)",
+  "problem": "No clean quote; the Curzon row keeps the Tibet treaty, the new North-Western Province and the Partition of Bengal.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Acting Governors-General (Macpherson, Barlow, Adam, Metcalfe)",
+  "problem": "Optional in the brief; omitted.",
+  "source_url": "",
+  "quote": ""
+ },
+ {
+  "file": "drafts/b11/governors.jsonl (dropped, not written)",
+  "stem": "Hardinge I and the Doctrine of Lapse / Sati ban / English education",
+  "problem": "Covered by GK-HIS-023; only referenced.",
+  "source_url": "",
+  "quote": ""
+ }
+]

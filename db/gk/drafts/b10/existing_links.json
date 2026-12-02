@@ -1,0 +1,68 @@
+[
+ {
+  "existing_fact": "GK-SGK-104",
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "Who was the first recipient of the Bharat Ratna, awarded in 1954?",
+  "supports": "GK-SGK-430 row 1; answer C. Rajagopalachari agrees with PIB and the 1954 Gazette"
+ },
+ {
+  "existing_fact": "GK-SGK-104",
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "The Bharat Ratna and the Padma series of awards were instituted in which year?",
+  "supports": "agrees (PIB backgrounder: instituted 1954)"
+ },
+ {
+  "existing_fact": "GK-SGK-112",
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "Major Somnath Sharma of 4 Kumaon, a Param Vir Chakra winner (1947, posthumous), fought tribal raiders near which place on 3 November 1947?",
+  "supports": "GK-SGK-431 / 432 first row; Army page also says India's first and highest wartime gallantry medal"
+ },
+ {
+  "existing_fact": "GK-SGK-110",
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "The Param Vir Chakra is awarded for most conspicuous bravery or valour:",
+  "supports": "GK-SGK-431 pack related"
+ },
+ {
+  "existing_fact": "GK-SGK-111",
+  "file": "db/gk/static_gk.jsonl",
+  "stem": "The Param Vir Chakra corresponds to which British decoration, according to the Indian Army background page?",
+  "supports": "GK-SGK-431 pack related"
+ },
+ {
+  "existing_fact": "GK-ART-140",
+  "file": "db/gk/art_culture.jsonl",
+  "stem": "Who was the first musician to be awarded the Bharat Ratna (1998)?",
+  "supports": "GK-SGK-430 row First musician (same two REFERENCE sources, The Daily Star and ThePrint)"
+ },
+ {
+  "existing_fact": null,
+  "file": "scripts/generators/factbank/west_bengal_gk_2.js",
+  "stem": "Dr. Bidhan Chandra Roy was awarded the Bharat Ratna in:",
+  "supports": "copied into linked_existing of GK-SGK-436 (answer 1961 agrees with the 1961 Gazette and the list)"
+ },
+ {
+  "existing_fact": null,
+  "file": "db/pyq/wbcs-prelims-2022.json",
+  "stem": "Lata Mangeskar was awarded Bharat Ratna in the year —",
+  "supports": "list entry 2001 (Ms. Lata Dinanath Mangeshkar); not a row of the new packs"
+ },
+ {
+  "existing_fact": null,
+  "file": "db/pyq/wbpsc-clerkship-2023-session-2.json",
+  "stem": "In which year did former President Pranab Mukherjee receive the Bharat Ratna?",
+  "supports": "list entry 2019; not a row of the new packs"
+ },
+ {
+  "existing_fact": null,
+  "file": "db/pyq/wbpsc-clerkship-2023-session-1.json",
+  "stem": "Who among the following is the winner of Bharat Ratna in 2024?",
+  "supports": "list has five 2024 entries (Narasimha Rao, Charan Singh, M. S. Swaminathan, Karpoori Thakur, L. K. Advani); CHANGING-type, not in the packs"
+ },
+ {
+  "existing_fact": null,
+  "file": "db/pyq/misc-2023.json",
+  "stem": "ভারতীয় সেনাবাহিনীর সর্বোচ্চ সামরিক পদক—",
+  "supports": "Bengali-only stem, Param Vir Chakra; relevant to GK-SGK-110/431"
+ }
+]
