@@ -20,6 +20,7 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 const { createApp } = require('../src/app');
 const { CourseFile, CoursePage, CourseSection, CoursePageMark } = require('../src/models');
 const course = require('../src/services/course.service');
+const storageSvc = require('../src/services/courseStorage');
 const C = require('../src/services/courseClassify.logic');
 const { run, brokenText } = require('../scripts/courseWorker');
 const statsBuffer = require('../src/services/questionStats.buffer');
@@ -151,20 +152,6 @@ test('OCR quality tells handwriting from print', () => {
   assert.equal(C.textQuality('too short'), null);
 });
 
-test('moving an upload across drives (EXDEV) falls back to copy + delete', () => {
-  const from = path.join(storage, 'exdev-src.bin');
-  const to = path.join(storage, 'exdev-dst.bin');
-  fs.writeFileSync(from, 'pdf bytes');
-  const crossDrive = () => {
-    throw Object.assign(new Error('cross-device link not permitted'), { code: 'EXDEV' });
-  };
-  course.moveFile(from, to, { rename: crossDrive });
-  assert.equal(fs.readFileSync(to, 'utf8'), 'pdf bytes');
-  assert.equal(fs.existsSync(from), false);
-  assert.throws(() => course.moveFile(to, to, { rename: () => { throw Object.assign(new Error('denied'), { code: 'EPERM' }); } }), /denied/, 'other errors are not hidden');
-  fs.rmSync(to, { force: true });
-});
-
 // ------------------------------------------------------------------ upload -> worker -> sections
 
 let fileId;
@@ -178,18 +165,19 @@ test('upload: only signed-in students, only real PDFs; the file is queued privat
   assert.equal(r.body.data.status, 'queued');
   fileId = r.body.data.id;
   const stored = await CourseFile.findById(fileId).lean();
-  assert.ok(fs.existsSync(path.join(storage, 'stu_a', stored.stored_name)));
+  assert.ok(stored.gridfs_id, 'the bytes are stored in GridFS, not on disk');
+  assert.equal((await storageSvc.findPdf(fileId)).length, pdf.length);
   assert.equal((await api('GET', `/course/files/${fileId}`, { user: 'stu_b' })).status, 404, 'another student cannot see it');
 });
 
 test('duplicate: the same PDF under another name is not stored or read again; another student may add it', async () => {
   const pdf = makePdf([INTRO.repeat(3), ...Array(6).fill(PL.repeat(3)), ...Array(5).fill(TSD.repeat(3))]);
-  const files = await fs.promises.readdir(path.join(storage, 'stu_a'));
+  const filesBefore = await mongoose.connection.db.collection(`${storageSvc.BUCKET_NAME}.files`).countDocuments();
   const again = await uploadPdf(pdf, 'Mathematics notes (1).pdf');
   assert.equal(again.status, 409);
   assert.equal(again.body.error.code, 'DUPLICATE_PDF');
   assert.deepEqual(again.body.error.details, { fileId, title: 'Mathematics notes', status: 'queued' });
-  assert.deepEqual(await fs.promises.readdir(path.join(storage, 'stu_a')), files, 'nothing new stored');
+  assert.equal(await mongoose.connection.db.collection(`${storageSvc.BUCKET_NAME}.files`).countDocuments(), filesBefore, 'nothing new stored');
   assert.equal(await CourseFile.countDocuments({ user_id: 'stu_a' }), 1);
   const other = await uploadPdf(pdf, 'mine.pdf', 'stu_c');
   assert.equal(other.status, 201, 'duplicates are per student');
@@ -284,28 +272,31 @@ test('reader: the original PDF streams with Range support; last page is remember
   assert.equal((await api('GET', '/course/files')).body.data.files[0].lastPage, 7);
 });
 
-test('reader: a PDF whose file vanished from disk (temporary host disk) answers 404 COURSE_PDF_MISSING', async () => {
-  const stored = await CourseFile.findById(fileId).lean();
-  const onDisk = path.join(storage, 'stu_a', stored.stored_name);
-  const aside = `${onDisk}.aside`;
-  fs.renameSync(onDisk, aside);
+test('reader: a PDF whose bytes are gone answers 404 COURSE_PDF_MISSING until the same PDF restores it', async () => {
+  // The bytes are lost (as a temporary host disk would lose them): the record, its
+  // chapters and marks stay, the reader says so, and re-uploading the same file restores it.
+  assert.equal(await storageSvc.deletePdf(fileId), true);
   try {
     const res = await api('GET', `/course/files/${fileId}/pdf`, { raw: true });
     assert.equal(res.status, 404);
     assert.equal((await res.json()).error.code, 'COURSE_PDF_MISSING');
   } finally {
-    fs.renameSync(aside, onDisk);
+    const pdf = makePdf([INTRO.repeat(3), ...Array(6).fill(PL.repeat(3)), ...Array(5).fill(TSD.repeat(3))]);
+    const restored = await uploadPdf(pdf, 'Mathematics notes.pdf');
+    assert.equal(restored.status, 409, 'the record is still there: the same PDF is a duplicate, not a new file');
+    const replaced = await api('POST', `/course/files/${fileId}/replace`, { body: (() => { const f = new FormData(); f.append('file', new Blob([pdf], { type: 'application/pdf' }), 'Mathematics notes.pdf'); return f; })() });
+    assert.equal(replaced.status, 200);
+    assert.equal((await api('GET', `/course/files/${fileId}/pdf`, { raw: true })).status, 200);
   }
 });
 
 test('delete: removes the file, its pages and sections, and the stored PDF', async () => {
-  const stored = await CourseFile.findById(fileId).lean();
   assert.equal((await api('DELETE', `/course/files/${fileId}`, { user: 'stu_b' })).status, 404);
   assert.equal((await api('DELETE', `/course/files/${fileId}`)).status, 200);
   assert.equal(await CoursePage.countDocuments({ file_id: fileId }), 0);
   assert.equal(await CourseSection.countDocuments({ file_id: fileId }), 0);
   assert.equal(await CoursePageMark.countDocuments({ file_id: fileId }), 0, "and the student's marks on it");
-  assert.equal(fs.existsSync(path.join(storage, 'stu_a', stored.stored_name)), false);
+  assert.equal(await storageSvc.findPdf(fileId), null, 'and the stored bytes');
 });
 
 test('chapters list for the fix picker covers Math, English, GK', async () => {

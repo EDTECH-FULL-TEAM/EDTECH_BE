@@ -21,6 +21,7 @@ const mongoose = require('mongoose');
 const config = require('../src/config');
 const { CourseFile, CoursePage, CourseSection } = require('../src/models');
 const C = require('../src/services/courseClassify.logic');
+const { readPdfBuffer } = require('../src/services/courseStorage');
 
 const MAX_TEXT = 8000; // characters kept per page (search + classification)
 const RENDER_SCALE = 2; // ~150 dpi for an A4 page: enough for OCR, small enough to be quick
@@ -103,8 +104,10 @@ async function run(fileId, { connect = true, ocr: allowOcr = true, token = null 
   const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const { createCanvas } = require('@napi-rs/canvas');
 
-  const pdfPath = path.join(config.course.storageDir, file.user_id, file.stored_name);
-  const doc = await pdfjs.getDocument({ data: new Uint8Array(fs.readFileSync(pdfPath)), disableFontFace: true, verbosity: 0, isEvalSupported: false }).promise;
+  // The bytes live in GridFS (the database); a missing file means the record outlived its
+  // bytes (uploads from before permanent storage) and the file must be re-uploaded.
+  const data = await readPdfBuffer(file._id);
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(data), disableFontFace: true, verbosity: 0, isEvalSupported: false }).promise;
   const total = doc.numPages;
   const canOcr = allowOcr && ocrAvailable();
   const guess = C.subjectOf(file.original_name);

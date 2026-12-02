@@ -2,7 +2,8 @@
 
 /**
  * "My course": a student's own PDFs (purchased course material), private to that student.
- * Upload -> stored on disk -> a worker process reads every page (text layer or local OCR) and
+ * Upload -> stored in GridFS (the database survives a server restart; a temporary disk
+ * does not) -> a worker process reads every page (text layer or local OCR) and
  * builds chapter sections -> the student reads the original pages, chapter by chapter, searches
  * across all their PDFs, and fixes any section the automatic split got wrong.
  *
@@ -16,6 +17,7 @@ const crypto = require('node:crypto');
 const { fork } = require('node:child_process');
 const config = require('../config');
 const { CourseFile, CoursePage, CourseSection, CoursePageMark } = require('../models');
+const storage = require('./courseStorage');
 const { topicName, subjectName } = require('./catalogNames');
 const AppError = require('../utils/AppError');
 
@@ -107,6 +109,7 @@ function failReason(f) {
   const msg = f.error || '';
   if (/password/i.test(msg)) return 'password';
   if (/invalid pdf|corrupt|xref|formaterror|unexpected end/i.test(msg)) return 'damaged';
+  if (/no longer stored|re-upload/i.test(msg)) return 'missing';
   return 'server';
 }
 
@@ -137,16 +140,12 @@ async function ownFile(userId, id) {
   return f;
 }
 
-// ------------------------------------------------------------------ files
-
-/** Move a file; across drives (EXDEV) rename cannot work, so copy and delete instead. */
-function moveFile(from, to, { rename = fs.renameSync } = {}) {
-  try {
-    rename(from, to);
-  } catch (err) {
-    if (err.code !== 'EXDEV') throw err;
-    fs.copyFileSync(from, to);
-    fs.rmSync(from, { force: true });
+/** Refuse an upload that would push all stored PDFs past the shared database's budget. */
+async function assertStorageRoom(newBytes, excludeBytes = 0) {
+  const total = await storage.storedBytesTotal();
+  const limit = config.course.maxStorageMb * 1024 * 1024;
+  if (total - excludeBytes + newBytes > limit) {
+    throw new AppError(413, 'STORAGE_FULL', `No room for this PDF: ${config.course.maxStorageMb} MB of stored PDFs is the limit. Delete a PDF you no longer need and try again.`);
   }
 }
 
@@ -158,41 +157,52 @@ function hashFile(file) {
 }
 
 /**
- * A new upload (multer has written it to a temp path): move it into the student's folder and queue it.
- * The same PDF again (same bytes, any file name, e.g. "test (1).pdf") is not stored or read twice:
- * the answer is 409 DUPLICATE_PDF with the copy already there.
+ * A new upload (multer has written it to a temp path): stream its bytes into GridFS and
+ * queue it. The temp file is deleted whatever happens. The same PDF again (same bytes,
+ * any file name, e.g. "test (1).pdf") is not stored or read twice: the answer is
+ * 409 DUPLICATE_PDF with the copy already there.
  */
 async function addFile(userId, upload) {
   if (!upload) throw AppError.badRequest('Choose a PDF file');
-  const head = Buffer.alloc(5);
-  const fd = fs.openSync(upload.path, 'r');
-  fs.readSync(fd, head, 0, 5, 0);
-  fs.closeSync(fd);
-  if (head.toString('latin1') !== '%PDF-') {
+  try {
+    const head = Buffer.alloc(5);
+    const fd = fs.openSync(upload.path, 'r');
+    fs.readSync(fd, head, 0, 5, 0);
+    fs.closeSync(fd);
+    if (head.toString('latin1') !== '%PDF-') {
+      throw AppError.unprocessable('NOT_A_PDF', 'Only PDF files can be added');
+    }
+    const contentHash = await hashFile(upload.path);
+    const same = await CourseFile.findOne({ user_id: userId, content_hash: contentHash }).lean();
+    if (same) {
+      throw new AppError(409, 'DUPLICATE_PDF', `This PDF is already in your course as "${same.title}"`, { fileId: String(same._id), title: same.title, status: same.status });
+    }
+    await assertStorageRoom(upload.size);
+    const stored = `${crypto.randomUUID()}.pdf`;
+    // Browsers send the name as latin1; restore UTF-8 (Bengali file names).
+    const original = Buffer.from(upload.originalname, 'latin1').toString('utf8');
+    const f = await CourseFile.create({
+      user_id: userId,
+      title: original.replace(/\.pdf$/i, '').replace(/[_]+/g, ' ').trim().slice(0, 200) || 'Course PDF',
+      original_name: original.slice(0, 300),
+      stored_name: stored,
+      size: upload.size,
+      content_hash: contentHash,
+      gridfs_id: null,
+    });
+    try {
+      f.gridfs_id = await storage.storePdf({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash });
+      await f.save();
+    } catch (e) {
+      // The bytes did not land: drop the record so a retry starts clean.
+      await CourseFile.deleteOne({ _id: f._id }).catch(() => {});
+      throw e;
+    }
+    pump().catch((e) => console.error('[course] queue:', e.message));
+    return presentFile(f.toObject(), []);
+  } finally {
     fs.rmSync(upload.path, { force: true });
-    throw AppError.unprocessable('NOT_A_PDF', 'Only PDF files can be added');
   }
-  const contentHash = await hashFile(upload.path);
-  const same = await CourseFile.findOne({ user_id: userId, content_hash: contentHash }).lean();
-  if (same) {
-    fs.rmSync(upload.path, { force: true });
-    throw new AppError(409, 'DUPLICATE_PDF', `This PDF is already in your course as "${same.title}"`, { fileId: String(same._id), title: same.title, status: same.status });
-  }
-  const stored = `${crypto.randomUUID()}.pdf`;
-  fs.mkdirSync(userDir(userId), { recursive: true });
-  moveFile(upload.path, path.join(userDir(userId), stored));
-  // Browsers send the name as latin1; restore UTF-8 (Bengali file names).
-  const original = Buffer.from(upload.originalname, 'latin1').toString('utf8');
-  const f = await CourseFile.create({
-    user_id: userId,
-    title: original.replace(/\.pdf$/i, '').replace(/[_]+/g, ' ').trim().slice(0, 200) || 'Course PDF',
-    original_name: original.slice(0, 300),
-    stored_name: stored,
-    size: upload.size,
-    content_hash: contentHash,
-  });
-  pump().catch((e) => console.error('[course] queue:', e.message));
-  return presentFile(f.toObject(), []);
 }
 
 async function listFiles(userId) {
@@ -264,14 +274,56 @@ async function bookmarks(userId, { limit = 100 } = {}) {
   };
 }
 
-/** Absolute path of the stored PDF, for streaming (express handles Range requests). */
-async function pdfPath(userId, id) {
+/**
+ * A stored PDF's size and GridFS id, for streaming. The record can outlive its bytes
+ * (uploads from before permanent storage): say so with a 404, so the reader can ask
+ * for a re-upload instead of failing.
+ */
+async function pdfStat(userId, id) {
   const f = await ownFile(userId, id);
-  const file = path.join(userDir(userId), f.stored_name);
-  // The record can outlive its file: a host with a temporary disk (Render free plan) wipes
-  // uploads on restart. Say so plainly instead of a 500, so the reader can ask for a re-upload.
-  if (!fs.existsSync(file)) throw new AppError(404, 'COURSE_PDF_MISSING', 'The PDF file is no longer on the server. Upload it again.');
-  return file;
+  const stored = await storage.findPdf(f._id);
+  if (!stored) throw new AppError(404, 'COURSE_PDF_MISSING', 'The PDF file is no longer stored. Upload it again.');
+  return { length: stored.length, filename: f.stored_name, gridfsId: stored._id };
+}
+
+/** A byte range of a stored PDF, as a stream. `end` is exclusive. */
+function pdfStream(gridfsId, { start = 0, end = null } = {}) {
+  return storage.openPdfStream(gridfsId, { start, end });
+}
+
+/**
+ * Restore a record's bytes with the same PDF uploaded again (the bytes were lost with
+ * the old temporary disk). The record, its chapters, notes and marks stay: only the
+ * bytes are replaced, and the file is read again. A different PDF is refused.
+ */
+async function replaceFile(userId, id, upload) {
+  const f = await ownFile(userId, id);
+  if (running === String(f._id)) throw AppError.conflict('COURSE_FILE_BUSY', 'This file is being read right now; replace it when it finishes');
+  if (!upload) throw AppError.badRequest('Choose a PDF file');
+  try {
+    const head = Buffer.alloc(5);
+    const fd = fs.openSync(upload.path, 'r');
+    fs.readSync(fd, head, 0, 5, 0);
+    fs.closeSync(fd);
+    if (head.toString('latin1') !== '%PDF-') {
+      throw AppError.unprocessable('NOT_A_PDF', 'Only PDF files can be added');
+    }
+    const contentHash = await hashFile(upload.path);
+    if (f.content_hash && contentHash !== f.content_hash) {
+      throw AppError.unprocessable('WRONG_PDF', 'This is a different PDF. To add it, use Add PDF; to restore this one, upload the same file again.');
+    }
+    await assertStorageRoom(upload.size, f.gridfs_id ? f.size : 0);
+    const stored = `${crypto.randomUUID()}.pdf`;
+    const gridfsId = await storage.storePdf({ fileId: f._id, userId, filename: stored, sourcePath: upload.path, contentHash });
+    const oldGridfsId = f.gridfs_id;
+    f.set({ gridfs_id: gridfsId, stored_name: stored, size: upload.size, content_hash: contentHash, status: 'queued', error: null, progress: { done: 0, total: f.pages } });
+    await f.save();
+    if (oldGridfsId) await storage.deletePdfById(oldGridfsId).catch(() => {});
+    pump().catch((e) => console.error('[course] queue:', e.message));
+    return getFile(userId, id);
+  } finally {
+    fs.rmSync(upload.path, { force: true });
+  }
 }
 
 async function setLastPage(userId, id, page) {
@@ -307,6 +359,8 @@ async function deleteFile(userId, id) {
   const f = await ownFile(userId, id);
   if (running === String(f._id)) throw AppError.conflict('COURSE_FILE_BUSY', 'This file is being read right now; delete it when it finishes');
   await Promise.all([CoursePage.deleteMany({ file_id: f._id }), CourseSection.deleteMany({ file_id: f._id }), CoursePageMark.deleteMany({ file_id: f._id }), CourseFile.deleteOne({ _id: f._id })]);
+  await storage.deletePdf(f._id).catch(() => {});
+  // Legacy disk copy (uploads from before permanent storage, on a local machine).
   fs.rmSync(path.join(userDir(userId), f.stored_name), { force: true });
   return { deleted: true };
 }
@@ -422,6 +476,6 @@ async function sectionsForTopic(userId, subject, topic) {
 }
 
 module.exports = {
-  markPage, markRange, bookmarks, moveFile, addFile, listFiles, getFile, pdfPath, setLastPage, renameFile, reprocess, deleteFile,
+  markPage, markRange, bookmarks, addFile, listFiles, getFile, pdfStat, pdfStream, replaceFile, setLastPage, renameFile, reprocess, deleteFile,
   addSection, updateSection, deleteSection, search, sectionsForTopic, chapterChoices, resumeQueue, setWorkerEnabled, pump, failReason,
 };

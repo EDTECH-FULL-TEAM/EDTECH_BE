@@ -20,7 +20,8 @@ router.use((_req, res, next) => {
   next();
 });
 
-// Streamed to a temp file (books can be hundreds of MB), then moved into the student's folder.
+// Streamed to a temp file (books can be hundreds of MB), then into GridFS: the temp file is
+// deleted right after the upload, and the bytes live in the database, surviving restarts.
 // The temp folder sits next to the storage, on the same drive: a move across drives (C: temp
 // -> E: storage) fails on Windows with EXDEV.
 const incoming = path.join(config.course.storageDir, '_incoming');
@@ -43,16 +44,29 @@ const sectionBody = z.object({
   to: page.optional(),
 });
 
-router.post('/files', (req, res, next) => {
-  upload.single('file')(req, res, async (err) => {
-    if (err) return next(err.code === 'LIMIT_FILE_SIZE' ? new AppError(413, 'FILE_TOO_LARGE', `The file is larger than ${config.course.maxUploadMb} MB`) : AppError.badRequest(err.message));
-    try {
-      res.status(201).json({ success: true, data: await course.addFile(req.user.id, req.file) });
-    } catch (e) {
-      next(e);
-    }
-  });
-});
+/** One file upload: multer's errors become the same answers for add and replace. */
+function withUpload(handler) {
+  return (req, res, next) => {
+    upload.single('file')(req, res, async (err) => {
+      if (err) return next(err.code === 'LIMIT_FILE_SIZE' ? new AppError(413, 'FILE_TOO_LARGE', `The file is larger than ${config.course.maxUploadMb} MB`) : AppError.badRequest(err.message));
+      try {
+        await handler(req, res);
+      } catch (e) {
+        next(e);
+      }
+    });
+  };
+}
+
+router.post('/files', withUpload(async (req, res) => {
+  res.status(201).json({ success: true, data: await course.addFile(req.user.id, req.file) });
+}));
+
+// Restore a record's bytes with the same PDF uploaded again (the old bytes were lost with
+// the server's temporary disk). The record, its chapters, notes and marks stay.
+router.post('/files/:id/replace', validate({ params: idParams }), withUpload(async (req, res) => {
+  res.json({ success: true, data: await course.replaceFile(req.user.id, req.valid.params.id, req.file) });
+}));
 
 router.get('/files', async (req, res) => {
   res.json({ success: true, data: await course.listFiles(req.user.id) });
@@ -62,10 +76,55 @@ router.get('/files/:id', validate({ params: idParams }), async (req, res) => {
   res.json({ success: true, data: await course.getFile(req.user.id, req.valid.params.id) });
 });
 
+/** A single `bytes=start-end` Range, or null when the header is absent or malformed. */
+function parseRange(header, length) {
+  if (!header) return null;
+  const m = /^bytes=(\d*)-(\d*)$/.exec(header.trim());
+  if (!m) return null;
+  let start = m[1] === '' ? null : Number(m[1]);
+  let end = m[2] === '' ? null : Number(m[2]);
+  if (start == null && end == null) return null;
+  if (start == null) {
+    start = Math.max(0, length - end);
+    end = length - 1;
+  } else if (end == null) {
+    end = length - 1;
+  }
+  if (!Number.isFinite(start) || !Number.isFinite(end)) return null;
+  return { start, end };
+}
+
 // The original PDF, with Range support so the reader loads only the pages it shows.
+// Bytes come from GridFS (the database), not the server's temporary disk.
 router.get('/files/:id/pdf', validate({ params: idParams }), async (req, res, next) => {
-  const file = await course.pdfPath(req.user.id, req.valid.params.id);
-  res.sendFile(file, { headers: { 'Content-Type': 'application/pdf', 'Cache-Control': 'private, max-age=3600' }, acceptRanges: true }, (err) => err && !res.headersSent && next(err));
+  try {
+    const stat = await course.pdfStat(req.user.id, req.valid.params.id);
+    const range = parseRange(req.headers.range, stat.length);
+    if (req.headers.range && range && (range.start >= stat.length || range.start > range.end)) {
+      res.set('Content-Range', `bytes */${stat.length}`);
+      return res.sendStatus(416);
+    }
+    const start = range?.start ?? 0;
+    const end = range?.end ?? stat.length - 1;
+    res.set({
+      'Content-Type': 'application/pdf',
+      'Cache-Control': 'private, max-age=3600',
+      'Accept-Ranges': 'bytes',
+      'Content-Length': String(end - start + 1),
+    });
+    if (range) {
+      res.status(206).set('Content-Range', `bytes ${start}-${end}/${stat.length}`);
+    }
+    if (req.method === 'HEAD') return res.end();
+    const stream = course.pdfStream(stat.gridfsId, { start, end: end + 1 });
+    stream.on('error', (err) => {
+      if (!res.headersSent) next(err);
+      else res.destroy(err);
+    });
+    stream.pipe(res);
+  } catch (e) {
+    next(e);
+  }
 });
 
 router.patch('/files/:id', validate({ params: idParams, body: z.object({ title: z.string().trim().min(1).max(200) }) }), async (req, res) => {

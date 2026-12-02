@@ -36,6 +36,9 @@ module.exports = Object.freeze({
   course: {
     storageDir: process.env.COURSE_STORAGE_DIR || require('node:path').join(__dirname, '../../storage/course'),
     maxUploadMb: int(process.env.COURSE_MAX_UPLOAD_MB, 400),
+    // All stored PDFs together must fit the shared database (Atlas free tier): refuse
+    // new uploads past this total so the question bank is never squeezed out.
+    maxStorageMb: int(process.env.COURSE_MAX_STORAGE_MB, 300),
     // OCR for scanned pages (Tesseract CLI + its language data). Missing = scanned pages are not read.
     tesseractPath: process.env.TESSERACT_PATH || 'C:/Program Files/Tesseract-OCR/tesseract.exe',
     tessdataDir: process.env.TESSDATA_DIR || require('node:path').join(__dirname, '../../vendor/tessdata'),
