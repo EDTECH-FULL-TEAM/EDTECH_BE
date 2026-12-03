@@ -255,9 +255,9 @@ test('the x-user-id shortcut needs a local NODE_ENV and an explicit opt-in; bad 
     return JSON.parse(r.stdout);
   };
   assert.deepEqual(ok({ NODE_ENV: 'production', AUTH_SECRET: strong, ALLOW_DEV_USER_HEADER: 'true' }), { env: 'production', dev: false });
-  assert.deepEqual(ok({ NODE_ENV: 'development' }), { env: 'development', dev: false });
-  assert.deepEqual(ok({ NODE_ENV: 'development', ALLOW_DEV_USER_HEADER: 'true' }), { env: 'development', dev: true });
-  assert.deepEqual(ok({ NODE_ENV: 'test', ALLOW_DEV_USER_HEADER: '1' }), { env: 'test', dev: false }, 'only the exact value "true" opts in');
+  assert.deepEqual(ok({ NODE_ENV: 'development', AUTH_SECRET: strong }), { env: 'development', dev: false });
+  assert.deepEqual(ok({ NODE_ENV: 'development', AUTH_SECRET: strong, ALLOW_DEV_USER_HEADER: 'true' }), { env: 'development', dev: true });
+  assert.deepEqual(ok({ NODE_ENV: 'test', AUTH_SECRET: strong, ALLOW_DEV_USER_HEADER: '1' }), { env: 'test', dev: false }, 'only the exact value "true" opts in');
 
   // Missing NODE_ENV means production: without a strong secret the process refuses to start.
   assert.notEqual(loadConfig({}).status, 0);

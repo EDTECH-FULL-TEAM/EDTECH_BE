@@ -9,11 +9,25 @@ if (!KNOWN_ENVS.includes(env)) {
 }
 const isLocal = env === 'development' || env === 'test';
 
-const int = (v, d) => (v === undefined || v === '' ? d : Number.parseInt(v, 10));
+const required = (name) => {
+  const value = process.env[name];
+  if (!value) throw new Error(`${name} is required`);
+  return value;
+};
+const int = (name) => {
+  const value = Number(required(name));
+  if (!Number.isSafeInteger(value)) throw new Error(`${name} must be an integer`);
+  return value;
+};
+const bool = (name) => {
+  const value = required(name);
+  if (value !== 'true' && value !== 'false') throw new Error(`${name} must be true or false`);
+  return value === 'true';
+};
 
-// Signs session tokens. Outside development and test a long random AUTH_SECRET
-// is required: with a guessable secret anyone could forge a login.
-const authSecret = process.env.AUTH_SECRET || (isLocal ? 'dev-only-insecure-auth-secret' : null);
+// Signs session tokens. AUTH_SECRET must be supplied in every environment;
+// production requires a long random value so sessions cannot be forged.
+const authSecret = required('AUTH_SECRET');
 if (!isLocal && (!authSecret || authSecret.length < 32)) {
   throw new Error(`AUTH_SECRET (at least 32 characters) is required when NODE_ENV=${env}`);
 }
@@ -26,25 +40,25 @@ const devUserHeader = isLocal && process.env.ALLOW_DEV_USER_HEADER === 'true';
 module.exports = Object.freeze({
   env,
   isProd: env === 'production',
-  port: int(process.env.PORT, 3000),
-  mongoUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/edtech',
+  port: int('PORT'),
+  mongoUri: required('MONGODB_URI'),
   // Number of proxy hops in front of the app (load balancer, CDN). Needed so
   // req.ip, and therefore IP rate limiting, sees the real client address.
-  trustProxy: int(process.env.TRUST_PROXY_HOPS, 1),
+  trustProxy: int('TRUST_PROXY_HOPS'),
 
   mock: {
     // Grace window for network latency on submit after the deadline.
-    submitGraceSec: int(process.env.MOCK_SUBMIT_GRACE_SEC, 60),
+    submitGraceSec: int('MOCK_SUBMIT_GRACE_SEC'),
     // Sessions that allow pausing cannot be wall-clock bounded; cap their lifetime instead.
-    pausableSessionTtlHours: int(process.env.MOCK_PAUSABLE_TTL_HOURS, 72),
+    pausableSessionTtlHours: int('MOCK_PAUSABLE_TTL_HOURS'),
     // Exclude questions served in the user's last N sessions.
-    recentSessionsToExclude: int(process.env.MOCK_RECENT_EXCLUDE, 5),
+    recentSessionsToExclude: int('MOCK_RECENT_EXCLUDE'),
   },
 
   auth: {
     secret: authSecret,
-    sessionDays: int(process.env.AUTH_SESSION_DAYS, 30),
-    cookieName: 'edtech_session',
+    sessionDays: int('AUTH_SESSION_DAYS'),
+    cookieName: required('AUTH_COOKIE_NAME'),
     devUserHeader,
     // Comma-separated emails that may open the admin portal. Empty = nobody.
     adminEmails: (process.env.ADMIN_EMAILS || '')
@@ -55,15 +69,15 @@ module.exports = Object.freeze({
 
   seed: {
     // On startup, build indexes and fill missing reference data (see src/db/bootstrap.js). Idempotent.
-    auto: process.env.AUTO_SEED !== 'false',
+    auto: bool('AUTO_SEED'),
     // Every chapter is topped up to this many generated questions. 0 = skip.
-    questionsPerTopic: int(process.env.SEED_QUESTIONS_PER_TOPIC, 300),
+    questionsPerTopic: int('SEED_QUESTIONS_PER_TOPIC'),
   },
 
   stats: {
-    flushIntervalMs: int(process.env.STATS_FLUSH_MS, 5000),
-    maxBufferedQuestions: int(process.env.STATS_MAX_BUFFER, 2000),
+    flushIntervalMs: int('STATS_FLUSH_MS'),
+    maxBufferedQuestions: int('STATS_MAX_BUFFER'),
     // Below this many attempts, "percent correct" is noise and is not shown.
-    minAttemptsForPercent: int(process.env.STATS_MIN_ATTEMPTS, 30),
+    minAttemptsForPercent: int('STATS_MIN_ATTEMPTS'),
   },
 });

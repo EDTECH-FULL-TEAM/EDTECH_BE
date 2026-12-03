@@ -103,7 +103,7 @@ test('seating arrangement: brute force confirms exactly one line-up fits the clu
 
 test('every fact bank is valid and big enough (100 questions; 30 for a month of current affairs)', () => {
   const dir = path.join(__dirname, '../scripts/generators/factbank');
-  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js') && f !== 'validate.js');
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js') && !['validate.js', 'subtopics.js'].includes(f));
   assert.ok(files.length > 0);
   for (const f of files) {
     const bank = require(path.join(dir, f));

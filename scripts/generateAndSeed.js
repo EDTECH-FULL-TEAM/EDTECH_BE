@@ -89,7 +89,7 @@ function parseArgs(argv) {
     seed: 20240601,
     pyqRatio: 0,
     untagSyntheticPyq: false,
-    uri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/edtech',
+    uri: process.env.MONGODB_URI || (process.argv.includes('--dry-run') ? undefined : require('../src/config').mongoUri),
     reset: false,
     append: false,
     dryRun: false,

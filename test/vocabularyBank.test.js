@@ -41,7 +41,7 @@ test('batch 1: at least 250 unique, valid entries in known categories', () => {
 test('lexicon-checks.json matches the current entries (reproducible checks)', async () => {
   const { computeChecks, serialize } = await import('../scripts/vocabulary/checkLexicon.mjs');
   const fresh = serialize(await computeChecks());
-  assert.equal(fs.readFileSync(bank.CHECKS_FILE, 'utf8'), fresh, 'run npm run vocab:check');
+  assert.equal(fs.readFileSync(bank.CHECKS_FILE, 'utf8').replace(/\r\n/g, '\n'), fresh, 'run npm run vocab:check');
 });
 
 test('every entry passes the publish rule; exam claims only with official paper and key', () => {

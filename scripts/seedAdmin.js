@@ -31,7 +31,7 @@ async function main() {
   const generated = !supplied;
   const password = supplied || crypto.randomBytes(12).toString('base64url');
 
-  await mongoose.connect(process.env.MONGODB_URI || config.mongoUri || 'mongodb://127.0.0.1:27017/edtech');
+  await mongoose.connect(config.mongoUri);
   const existing = await User.findOne({ email }).select('_id');
   if (existing && !reset) {
     console.log(`Admin account ${email} already exists. Use --reset to set a new password.`);

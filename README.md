@@ -6,10 +6,13 @@ Multilingual (English / বাংলা / हिन्दी) question bank with
 
 ```
 cp .env.example .env          # npm scripts load .env (Node --env-file-if-exists; Node >= 22.9)
+# Set AUTH_SECRET in .env before starting the server.
 npm install
 npm test                      # unit + end-to-end against an in-memory mongod
 npm run dev                   # or: npm start
 ```
+
+For separate GitHub Dockerfile deployments in Dokploy, follow [DOKPLOY.md](DOKPLOY.md).
 
 **No manual seeding needed.** On every start the server runs [src/db/bootstrap.js](src/db/bootstrap.js), which is idempotent:
 
@@ -261,7 +264,7 @@ Passwords are hashed with scrypt ([src/services/auth.service.js](src/services/au
 - Set `AUTH_SECRET` to at least 32 random characters. Production refuses to start without it; generate one with `node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"`.
 - The cookie is `Secure` whenever the request came over HTTPS. Behind a proxy that needs `TRUST_PROXY_HOPS`.
 - Signed-in practice answers are stored in `practice_attempts`; mock results are already per user. Anonymous practice still works, but it isn't tracked.
-- `NODE_ENV` must be `development`, `test` or `production`. A missing value counts as production; any other value stops startup, as does a missing or short `AUTH_SECRET` outside development/test.
+- `NODE_ENV` must be `development`, `test` or `production`. A missing value counts as production; any other value stops startup. `AUTH_SECRET` is required in every environment and must be at least 32 characters in production. Other runtime settings are required; copy `.env.example` as a starting point.
 - An `x-user-id` header is accepted as the signed-in user **only** when `NODE_ENV` is `development` or `test` **and** `ALLOW_DEV_USER_HEADER=true` ([src/middleware/auth.js](src/middleware/auth.js)). `npm test` sets both through [test/test.env](test/test.env).
 - `users.uniq_mobile` (unique mobile, partial on string values) is in `db/indexes.mongo.js`. Before deploying to an existing database, run `npm run db:check-mobile-index`: it lists numbers shared by several accounts (masked) and changes nothing. With no duplicates, `npm run db:check-mobile-index -- --create` builds the index. If duplicates exist, the startup index step logs and skips just this index; resolve those accounts by hand first.
 
