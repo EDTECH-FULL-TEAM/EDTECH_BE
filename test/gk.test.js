@@ -279,6 +279,7 @@ test('API: facts are paginated, searchable in both languages, and filterable', a
   assert.equal((await list('q=metro')).facts.length, 1);
   assert.equal((await list('card=current_affairs&year=2026&month=10')).facts.length, 1);
   assert.equal((await list('card=current_affairs&year=2026&month=9')).facts.length, 0);
+  assert.equal((await list('card=current_affairs&exam=WBPSC_IDO')).facts.length, 0, 'accepts the WBPSC IDO filter without inventing tagged facts');
   const page = await list('limit=1&offset=0');
   assert.equal(page.facts.length, 1);
   assert.equal(page.pagination.hasMore, true);
@@ -288,7 +289,7 @@ test('API: facts are paginated, searchable in both languages, and filterable', a
   assert.equal((await api('GET', '/gk/facts?month=10', null, { asAdmin: false })).status, 400, 'month needs a year');
   assert.equal((await api('GET', '/gk/facts/GK-IGK-002', null, { asAdmin: false })).status, 404, 'a draft fact cannot be fetched');
   const months = (await api('GET', '/gk/current-affairs/months', null, { asAdmin: false })).body.data.months;
-  assert.deepEqual(months, [{ year: 2026, month: 10, factCount: 1 }]);
+  assert.deepEqual(months, [{ year: 2026, month: 10, factCount: 1, categories: [{ code: 'economy_banking', factCount: 1 }] }]);
 });
 
 test('admin: access control', async () => {

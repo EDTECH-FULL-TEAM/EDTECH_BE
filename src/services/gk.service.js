@@ -302,14 +302,22 @@ async function getFact(code, userId) {
   return { ...presentFact(f, states ? states.get(String(f._id)) ?? null : undefined, related.get(String(f._id))), highlights };
 }
 
-/** Months that have current-affairs facts, for the month/year filter. */
+/** Published current-affairs counts by month and topic, for the archive and month filter. */
 async function currentAffairsMonths() {
   const rows = await GkFact.aggregate([
     { $match: { status: 'PUBLISHED', topic: 'current_affairs', 'dates.event_date': { $type: 'date' } } },
-    { $group: { _id: { y: { $year: '$dates.event_date' }, m: { $month: '$dates.event_date' } }, n: { $sum: 1 } } },
-    { $sort: { '_id.y': -1, '_id.m': -1 } },
+    { $group: { _id: { y: { $year: '$dates.event_date' }, m: { $month: '$dates.event_date' }, s: '$subtopic' }, n: { $sum: 1 } } },
+    { $sort: { '_id.y': -1, '_id.m': -1, '_id.s': 1 } },
   ]);
-  return rows.map((r) => ({ year: r._id.y, month: r._id.m, factCount: r.n }));
+  const months = new Map();
+  for (const row of rows) {
+    const key = `${row._id.y}-${row._id.m}`;
+    if (!months.has(key)) months.set(key, { year: row._id.y, month: row._id.m, factCount: 0, categories: [] });
+    const current = months.get(key);
+    current.factCount += row.n;
+    current.categories.push({ code: row._id.s, factCount: row.n });
+  }
+  return [...months.values()];
 }
 
 // ---- A student's facts: bookmarks, revision, Daily GK -------------------------

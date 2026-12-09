@@ -76,10 +76,10 @@ test('Profit & Loss Hard keeps its intended difficulty band without easier fallb
   assert.equal(hard.count, 6);
 });
 
-test('GET /subjects: Math and English', async () => {
+test('GET /subjects: Math, English, Reasoning and GK', async () => {
   const { status, body } = await call('/subjects');
   assert.equal(status, 200);
-  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'gs']);
+  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'reasoning', 'gs']);
   assert.equal(body.data.subjects[0].questionCount, 130, 'English-only questions are not counted');
 });
 
@@ -91,7 +91,18 @@ test('GET /subjects/:subject lists every chapter with level counts', async () =>
   // never borrows Intermediate ones.
   assert.deepEqual(pct.levels.map((l) => l.count), [25, 5, 0]);
   assert.deepEqual(pct.levels.map((l) => [l.source, l.borrowed]), [['general', false], ['general', true], ['hard_bank', false]]);
-  assert.equal((await call('/subjects/reasoning')).status, 400);
+  assert.equal((await call('/subjects/history')).status, 400);
+});
+
+test('GET /subjects/reasoning lists the reasoning chapters with their lessons', async () => {
+  const { status, body } = await call('/subjects/reasoning');
+  assert.equal(status, 200);
+  assert.ok(body.data.chapters.length >= 7);
+  const series = body.data.chapters.find((c) => c.topic === 'series');
+  assert.ok(series, 'series chapter is listed');
+  const chapter = await call('/subjects/reasoning/chapters/series');
+  assert.equal(chapter.status, 200);
+  assert.equal(chapter.body.data.lesson?.subject, 'reasoning');
 });
 
 test('GET chapter returns the lesson slot and neighbours', async () => {

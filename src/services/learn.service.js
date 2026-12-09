@@ -41,6 +41,7 @@ const { HARD_AUTHORS, MIX: HARD_MIX, MIN_PATTERNS_PER_QUIZ, MAX_PER_PATTERN, har
 const SUBJECTS = [
   { code: 'quant', title: { en: 'Math', bn: 'গণিত', hi: 'गणित' }, emoji: '🔢' },
   { code: 'english', title: { en: 'English', bn: 'ইংরেজি', hi: 'अंग्रेज़ी' }, emoji: '🔤' },
+  { code: 'reasoning', title: { en: 'Reasoning', bn: 'যুক্তি', hi: 'तर्क' }, emoji: '🧩' },
   // General Knowledge: the GS chapters. Its dashboard (cards, facts) is served by gk.service.
   { code: 'gs', title: { en: 'General Knowledge', bn: 'সাধারণ জ্ঞান', hi: 'सामान्य ज्ञान' }, emoji: '🌏' },
 ];

@@ -17,7 +17,7 @@
  *   4. book chapter   a GS question whose subtopic is covered by exactly ONE published chapter of the
  *                      matching book (the chapter's declared `subtopics`); two or more candidates → no link,
  *                      and never for a PYQ that chapter's pyq_map entry marks taught:false
- *   5. lesson          a Math / English question whose chapter has a lesson (db/lessons)
+ *   5. lesson          a Math / English / Reasoning question whose chapter has a lesson (db/lessons)
  *   6. concept sheet   a Reasoning / Math / English question whose chapter has a published concept sheet
  *                      (TopicSummary), shown on the /exams/... study page. Not used for GS: a GS sheet is a
  *                      chapter-wide study tip, not a place to learn a fact.

@@ -11,7 +11,7 @@
  * may use Markdown and KaTeX ($inline$, $$display$$).
  *
  * module.exports = {
- *   subject: 'quant' | 'english',
+ *   subject: 'quant' | 'english' | 'reasoning',
  *   topic: '<catalogue topic code>',          // db/seed/catalog.js
  *   title: T,                                 // chapter name
  *   emoji: '💯',                              // one emoji for the chapter card
@@ -29,8 +29,9 @@
  *   tips: [T],                                // >= 3 "remember / common mistake" lines
  * };
  *
- * Mathematics additionally requires ten Basic examples with given/find/method/why
- * fields, a bilingual problem-solving strategy, and a short independent exercise.
+ * Mathematics and Reasoning additionally require ten Basic examples with
+ * given/find/method/why fields, a bilingual problem-solving strategy, and a short
+ * independent exercise (the guided lesson view).
  */
 
 const path = require('node:path');
@@ -39,6 +40,8 @@ const catalog = require('../seed/catalog');
 const { loadLessons } = require('./index');
 
 const LEVELS = ['basic', 'intermediate', 'advanced'];
+// Subjects taught in the guided format (worked Basic examples, strategy, practice).
+const GUIDED_SUBJECTS = ['quant', 'reasoning'];
 const BENGALI = /[ঀ-৿]/;
 const topicsBySubject = {};
 for (const c of catalog) for (const s of c.subjects) for (const t of s.topics) (topicsBySubject[s.code] ||= new Set()).add(t.code);
@@ -104,16 +107,16 @@ function validateLesson(lesson, file = '') {
     });
   }
 
-  if (lesson.subject === 'quant') {
+  if (GUIDED_SUBJECTS.includes(lesson.subject)) {
     const basic = levels.find((lv) => lv.level === 'basic');
-    if (!(basic?.examples?.length >= 10)) errors.push(`${at}: Math Basic needs at least 10 solved examples`);
+    if (!(basic?.examples?.length >= 10)) errors.push(`${at}: Basic needs at least 10 solved examples`);
     (basic?.examples || []).forEach((ex, i) => {
       for (const field of ['given', 'find', 'method', 'why']) {
         checkText(ex[field], `${at} basic example ${i + 1} ${field}`, errors);
       }
     });
     checkText(lesson.strategy?.heading, `${at} strategy heading`, errors);
-    if (!(lesson.strategy?.sections?.length >= 5)) errors.push(`${at}: Math strategy needs at least 5 sections`);
+    if (!(lesson.strategy?.sections?.length >= 5)) errors.push(`${at}: strategy needs at least 5 sections`);
     (lesson.strategy?.sections || []).forEach((section, i) => {
       checkText(section.heading, `${at} strategy section ${i + 1} heading`, errors);
       checkText(section.body, `${at} strategy section ${i + 1} body`, errors);
@@ -135,7 +138,7 @@ function validateLesson(lesson, file = '') {
   return errors;
 }
 
-module.exports = { LEVELS, validateLesson };
+module.exports = { LEVELS, GUIDED_SUBJECTS, validateLesson };
 
 if (require.main === module) {
   const files = process.argv.slice(2);

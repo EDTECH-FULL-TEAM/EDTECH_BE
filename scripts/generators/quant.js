@@ -335,6 +335,30 @@ function siDoubling() {
   });
 }
 
+// Reverse of siDoubling: rate given, years asked
+// (e.g. WBBSE: "বার্ষিক 5% সরল সুদের হারে কত বছরে কোনো আসল সুদে-আসলে দ্বিগুণ হবে?").
+function siDoublingTime() {
+  const k = pick([2, 2, 2, 3]);
+  const R = pick(k === 2 ? [4, 5, 8, 10, 12.5, 20, 25] : [4, 5, 8, 10, 20, 25]);
+  const t = ((k - 1) * 100) / R;
+  const yrs = unit('years', 'বছর');
+  const o = numOptions(t, yrs, [
+    hint((k * 100) / R, `Becoming ${k} times means interest = ${k - 1} × P, not ${k} × P.`, `${k} গুণ হওয়া মানে সুদ = ${k - 1} × আসল, ${k} × আসল নয়।`),
+    hint(R, 'The rate itself is not the time; use R × T = 100 × (n − 1).', 'হারটিই সময় নয়; R × T = 100 × (n − 1) ব্যবহার করো।'),
+  ]);
+  const kEn = k === 2 ? 'double' : 'three times', kBn = k === 2 ? 'দ্বিগুণ' : '3 গুণ';
+  return build({
+    topic: 'simple_compound_interest', subtopic: 'doubling_time', tags: ['simple_interest'], difficulty: 2, time: 40,
+    stem: T(`In how many years will a sum of money become ${kEn} itself at ${n2(R)}% per annum simple interest?`, `বার্ষিক ${n2(R)}% সরল সুদের হারে কত বছরে কোনো আসল সুদে-আসলে ${kBn} হবে?`),
+    ...o,
+    steps: [
+      T(`Let P = ₹100. Amount = ₹${k * 100}, so interest = ₹${(k - 1) * 100}`, `ধরি আসল = ₹100। সুদ-আসল = ₹${k * 100}, তাই সুদ = ₹${(k - 1) * 100}`),
+      T(`${(k - 1) * 100} = 100 × ${n2(R)} × T / 100 ⇒ T = ${(k - 1) * 100}/${n2(R)} = ${n2(t)} years`, `${(k - 1) * 100} = 100 × ${n2(R)} × T / 100 ⇒ T = ${(k - 1) * 100}/${n2(R)} = ${n2(t)} বছর`),
+    ],
+    shortcut: T(`At SI, becoming n times: R × T = 100 × (n − 1).`, `সরল সুদে n গুণ হলে: R × T = 100 × (n − 1)।`),
+  });
+}
+
 function ciCompound() {
   const R = pick([4, 5, 8, 10, 12, 20]);
   const t = pick([2, 2, 3]);
@@ -903,7 +927,7 @@ module.exports = {
     { topic: 'percentage', weight: 1, gens: [pctOfNumber, numberAfterChange, whatPercent, successivePct] },
     { topic: 'profit_loss', weight: 1, gens: [plSellingPrice, plCostPrice, plMarkupDiscount, plSamePriceTwoArticles, plArticlesExchange] },
     { topic: 'ratio_proportion', weight: 1, gens: [ratioTwoShares, ratioThreeShares, fourthProportional, ratioSumDifference, compoundRatio] },
-    { topic: 'simple_compound_interest', weight: 1, gens: [siFindInterest, siFindRate, siFindPrincipal, siDoubling, ciCompound, ciMinusSi] },
+    { topic: 'simple_compound_interest', weight: 1, gens: [siFindInterest, siFindRate, siFindPrincipal, siDoubling, siDoublingTime, ciCompound, ciMinusSi] },
     { topic: 'time_work', weight: 1, gens: [twTogether, twFindOther, twLeaves, twEfficiency, twWages] },
     { topic: 'speed_distance', weight: 1, gens: [sdDistance, sdAverageSpeed, sdTrainLength, sdPlatform, sdOppositeTrains, sdMeeting] },
     { topic: 'averages', weight: 1, gens: [avgNatural, avgNewNumber, avgTeacherAge, avgGroups, avgConsecutive] },

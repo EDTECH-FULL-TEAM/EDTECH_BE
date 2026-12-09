@@ -52,12 +52,18 @@ const PYQ_QUANT_MODS = ['ages', 'algebra', 'average', 'interest', 'mixture_allig
   .map((c) => `./generators/supplement/pyq_${c}`)
   .filter((m) => require('fs').existsSync(require('path').join(__dirname, `${m}.js`)));
 
+// One generator per Reasoning chapter added for WBP / KP Constable (2026-12-09):
+// scripts/generators/supplement/reasoning_<chapter>.js; a chapter without one is skipped.
+const REASONING_MORE_MODS = ['alphabet_test', 'classification', 'ranking_order', 'mathematical_operations', 'clock', 'calendar', 'inequality']
+  .map((c) => `./generators/supplement/reasoning_${c}`)
+  .filter((m) => require('fs').existsSync(require('path').join(__dirname, `${m}.js`)));
+
 // Each subject merges Copilot's generators with supplements (chapters they don't
 // cover yet) and hand-authored fact banks. Topics with the same code are merged.
 const SUBJECTS = {
   quant: { label: 'Math', prefix: 'QNT', mods: ['./generators/quant', './generators/supplement/quant', './generators/supplement/quant2', './generators/supplement/quant_more', './generators/supplement/quant_chase', ...PYQ_QUANT_MODS] },
   english: { label: 'English', prefix: 'ENG', mods: ['./generators/english'], factbanks: true },
-  reasoning: { label: 'Reasoning', prefix: 'RSN', mods: ['./generators/reasoning', './generators/supplement/reasoning'] },
+  reasoning: { label: 'Reasoning', prefix: 'RSN', mods: ['./generators/reasoning', './generators/supplement/reasoning', ...REASONING_MORE_MODS] },
   gs: { label: 'General Studies', prefix: 'GS', mods: ['./generators/supplement/gs'], factbanks: true },
 };
 

@@ -287,6 +287,10 @@ test('options list has all 16 exams with honest support levels and PYQ counts', 
   assert.equal(byCode.get('WBPSC_CLERKSHIP').planRoute, '/plan');
   assert.equal(byCode.get('WBPSC_IDO').planCode, 'IDO');
   assert.equal(byCode.get('WBPSC_IDO').planRoute, '/plan/ido');
+  assert.equal(byCode.get('WBCS').sourceUrl, 'https://psc.wb.gov.in/Download?param1=20251114121739_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement');
+  assert.equal(byCode.get('WBCS').patternAsOf, 'WBCS 2024 scheme (Advt 08/2024)');
+  assert.equal(byCode.get('WBCS').stages[0].tier, 'PRELIMS');
+  assert.deepEqual(byCode.get('WBCS').stages.slice(1).map((s) => s.name.en), ['Mains', 'Personality test']);
   assert.equal(byCode.get('WBCS').planCode, null);
   assert.equal(byCode.get('WBCS').hasPattern, true);
   assert.equal(byCode.get('WB_POST_GDS').hasPattern, false);

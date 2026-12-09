@@ -404,7 +404,7 @@ const cardOf = (code) => CARDS.find((c) => c.code === code) || null;
 const cardForTopic = (topic) => CARDS.find((c) => c.topics.includes(topic)) || null;
 const SUBTOPICS = Object.freeze(Object.fromEntries(CARDS.map((c) => [c.code, Object.keys(c.subtopics)])));
 
-const EXAM_RELEVANCE = Object.freeze(['WBPSC_CLERKSHIP', 'WBCS', 'WBPSC_MISC', 'SSC', 'RAILWAY', 'BANK', 'WB_POST']);
+const EXAM_RELEVANCE = Object.freeze(['WBPSC_CLERKSHIP', 'WBCS', 'WBPSC_MISC', 'WBPSC_IDO', 'SSC', 'RAILWAY', 'BANK', 'WB_POST']);
 const QUESTION_FORMATS = Object.freeze(['DIRECT', 'STATEMENT', 'MATCH', 'CHRONOLOGY', 'PAIRS', 'ASSERTION_REASON']);
 
 module.exports = { SECTIONS, cardsInSection, SUBTOPIC_ALIASES, storedSubtopics, subtopicFor, CARDS, FACT_TOPICS, GK_TOPICS, NEW_TOPICS, SUBTOPICS, EXAM_RELEVANCE, QUESTION_FORMATS, cardOf, cardForTopic };

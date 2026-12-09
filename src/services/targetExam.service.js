@@ -201,6 +201,11 @@ async function listTargetExams(language) {
         pyqCount: pyqName ? pyq.countByExam.get(pyqName) ?? 0 : 0,
         hasPattern: (e.stages || []).some((s) => (s.sections || []).length > 0),
         patternAsOf: e.pattern_as_of ?? null,
+        sourceUrl: e.source_url ?? null,
+        stages: [
+          ...(e.stages || []).map((stage) => ({ tier: stage.tier, name: compactLocalized(stage.name) })),
+          ...(e.next_stages || []).map((name) => ({ tier: null, name: compactLocalized(name) })),
+        ],
       });
     }
   }

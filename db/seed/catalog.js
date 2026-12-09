@@ -42,6 +42,13 @@ const T = {
   direction_sense: L('Direction Sense', 'দিক নির্ণয়', 'दिशा ज्ञान'),
   syllogism: L('Syllogism', 'সিলোজিজম (ন্যায় অনুমান)', 'न्याय निगमन (सिलोजिज्म)'),
   seating_arrangement: L('Seating Arrangement', 'বসার বিন্যাস', 'बैठक व्यवस्था'),
+  alphabet_test: L('Alphabet Test', 'বর্ণমালা পরীক্ষা', 'वर्णमाला परीक्षण'),
+  classification: L('Classification (Odd One Out)', 'শ্রেণিবিভাগ (বেমানান খোঁজা)', 'वर्गीकरण (विषम को चुनें)'),
+  ranking_order: L('Ranking & Order', 'ক্রম ও স্থান নির্ণয়', 'क्रम और स्थान'),
+  mathematical_operations: L('Mathematical Operations', 'গাণিতিক চিহ্ন ও প্রক্রিয়া', 'गणितीय संक्रियाएँ'),
+  clock: L('Clock', 'ঘড়ি', 'घड़ी'),
+  calendar: L('Calendar', 'ক্যালেন্ডার', 'कैलेंडर'),
+  inequality: L('Inequality', 'অসমতা', 'असमानता'),
   // English
   // Foundations for a beginner (added 2026-11-05), first in the Learn order.
   parts_of_speech: L('Parts of Speech', 'পদ প্রকরণ (Parts of Speech)', 'शब्द भेद (Parts of Speech)'),
@@ -169,6 +176,8 @@ const QUANT = topics(
 );
 const REASONING = topics(
   'analogy', 'coding_decoding', 'series', 'blood_relations', 'direction_sense', 'syllogism', 'seating_arrangement',
+  // Added 2026-12-09 for WBP / KP Constable (asked in their General Intelligence sections).
+  'alphabet_test', 'classification', 'ranking_order', 'mathematical_operations', 'clock', 'calendar', 'inequality',
 );
 const ENGLISH = topics(
   'sentence_basics', 'parts_of_speech', 'articles', 'tenses', 'grammar', 'prepositions',
