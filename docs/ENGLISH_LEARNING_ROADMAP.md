@@ -672,8 +672,12 @@ correct · every item explanation present · no invented PYQ.
   — pure `summary.logic.js`; submit returns `summary` (stored on the attempt); `GET /results`, `GET /results/:attemptId`
 - [x] P3-06 FE: item renderers, quiz page (practice/test modes), result page — `QuizItems.jsx` (one input per type),
   `EnglishQuizPage.jsx` (`/english/book/:chapterId/:partId/practice?mode=`, `/english/revision`), `EnglishResultView.jsx`
-- [ ] P3-07 FE: mistake notebook page
-- [ ] P3-08 Tests (logic, API, FE)
+- [x] P3-07 FE: mistake notebook page — BE `mistake.service.js`: `GET /mistakes?status=open|resolved|all&concept=`
+  (counts, open topics with lesson links, entries), `PATCH /mistakes/:id` `{resolved?, note?}` (owner only);
+  `POST /mock/revision` takes `concepts[]` (≤ 20). FE `/english/mistakes` (`EnglishMistakesPage.jsx`); "practise these"
+  opens `/english/revision?concepts=…&mode=practice`
+- [x] P3-08 Tests (logic, API, FE) — BE `englishGrading`, `englishRevision`, `englishSummary`, `englishApi` (21),
+  `englishContent` + security: 58/58; FE `english.test.jsx` 17/17
 - [ ] P3-C1 Content wave 2: rest of Level 0 (L0-01…L0-11)
 
 ### Phase 4 — Sentence Builder
@@ -744,6 +748,26 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 11: mistake notebook (P3-07, P3-08)
+- **Implemented:** EDTECH_BE `src/services/english/mistake.service.js` — `listMistakes` (status open / resolved / all,
+  optional concept; counts; open topics most-first with the lesson to re-read: the mistake's own part when it teaches
+  the concept, else the first visible part that does), `updateMistake` (resolve / reopen, personal note ≤ 500 chars,
+  owner only, 404 `MISTAKE_NOT_FOUND`). `EnglishMistake.note` field. Routes `GET /mistakes`, `PATCH /mistakes/:id`
+  (empty body 400). `createRevisionQuiz` accepts `concepts` (pool limited to those concepts; none → `NOTHING_TO_REVISE`).
+  EDTECH_FE `EnglishMistakesPage` (`/english/mistakes`): open / fixed / all, topic chips, each entry with your answer,
+  the right answer, the rule, "read again", note, mark fixed / keep; "practise these topics" → revision quiz in practice
+  mode on those concepts (quiz page reads `?concepts=&mode=`). Links from the English home revision card and from a
+  saved result with wrong answers.
+- **Files changed:** BE `src/services/english/{mistake,quiz}.service.js`, `src/models/EnglishMistake.js`,
+  `src/routes/english.routes.js`, `test/englishApi.test.js`, this roadmap. FE `src/App.jsx`,
+  `src/lib/{englishCopy,englishSource,dataSource}.js`, `src/pages/english/{EnglishMistakesPage,EnglishQuizPage,
+  EnglishResultView,EnglishHomePage}.jsx`, `src/test/english.test.jsx` (+3).
+- **Tested:** BE English + security 58/58. FE english 17/17; full FE 397/398 (known `patterns.test.jsx`); build ok.
+- **Exact next task:** **P4-03** — AI provider interface (P4-01 needs the owner's free Gemini key; P4-02 eval set can
+  be drafted alongside): `src/services/english/ai/` with `rules` (offline checks: capital / full stop, a/an, repeated
+  word, subject–verb agreement for he/she/it + simple present, common Bengali-English slips) and `fake` adapters,
+  `gemini` adapter behind config `ai` (key from env only, never sent to the browser); zod-validated JSON result.
 
 ### 2026-12-16 — Session 10: quiz UI (P3-06)
 - **Implemented (EDTECH_FE):** `englishSource.js` calls `startEnglishQuiz`, `startEnglishRevision`, `checkEnglishItem`,
