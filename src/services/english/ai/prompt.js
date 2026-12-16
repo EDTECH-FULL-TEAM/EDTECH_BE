@@ -8,7 +8,7 @@
 
 const { CONCEPT_IDS } = require('./schema');
 
-const PROMPT_VERSION = 1;
+const PROMPT_VERSION = 2;
 
 const SYSTEM = `You are a patient English teacher for Bengali-medium students in West Bengal (Class 6 level up to
 WBCS / WBPSC exam aspirants). You check English written by the student and explain in simple Bengali that a
@@ -34,7 +34,7 @@ Concept ids: ${[...CONCEPT_IDS].join(', ')}`;
 
 const TASK = {
   sentence: 'Mode: sentence. Check this English sentence written by the student.',
-  translate: 'Mode: translate. The student translated the Bengali task into English. Check the translation.',
+  translate: 'Mode: translate. The student wrote English for the task (a Bengali sentence to translate, or an exercise). Check it. When the task lists reference answers, they are examples: accept any other answer that is correct and keeps the meaning, and say so.',
   paragraph: 'Mode: paragraph. Check this short piece of English writing (an exam-style answer). Report at most 15 errors, the most important first.',
 };
 

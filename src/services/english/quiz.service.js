@@ -20,6 +20,7 @@ const { signToken, verifySignedToken } = require('../signedToken');
 const content = require('./content');
 const { gradeItem, toPublic } = require('./grading');
 const attempts = require('./attempt.service');
+const writing = require('./write.service');
 const { selectRevision } = require('./revision.logic');
 const { buildSummary } = require('./summary.logic');
 const { EnglishProgress, EnglishAttempt, EnglishConceptState } = require('../../models');
@@ -194,4 +195,24 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
   };
 }
 
-module.exports = { createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };
+/** Item types whose written answer can have more right forms than the accepted list (P4-08). */
+const AI_CHECK_TYPES = new Set(['translate', 'build', 'correct']);
+
+/**
+ * "Is my answer also right?": a practice-mode typed answer that did not match the accepted answers is sent to the
+ * Sentence Builder (translate mode) with the question and the accepted answers as reference. Uses the student's
+ * daily AI quota and is recorded like any Sentence Builder check. Signed-in students only.
+ */
+async function aiCheckItem({ quizToken, itemId, text }, { userId, preview = false, now = Date.now() } = {}) {
+  const quiz = issued(quizToken, now);
+  if (quiz.mode !== 'practice') throw new AppError(403, 'CHECK_NOT_ALLOWED', 'Answers are shown after a test is submitted');
+  const item = quiz.items.find((it) => it.id === itemId);
+  if (!item) throw new AppError(403, 'ITEM_NOT_IN_QUIZ', 'This question is not part of this quiz');
+  if (!AI_CHECK_TYPES.has(item.type)) throw AppError.unprocessable('AI_CHECK_NOT_AVAILABLE', 'This kind of question has one right answer');
+  if (gradeItem(item, { text }).correct) throw AppError.unprocessable('ANSWER_ALREADY_RIGHT', 'This answer is already marked right');
+  const question = [item.prompt?.bn, item.prompt?.en].filter(Boolean).join('\n');
+  const task = `${question}\nReference answers (other correct answers may exist): ${item.accept.slice(0, 5).join(' | ')}`;
+  return writing.analyzeWriting(userId, { mode: 'translate', text, task }, { preview, now: new Date(now) });
+}
+
+module.exports = { aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };

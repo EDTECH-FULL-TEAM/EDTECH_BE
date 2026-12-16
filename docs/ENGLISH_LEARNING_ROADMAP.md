@@ -702,7 +702,10 @@ correct · every item explanation present · no invented PYQ.
   (source "sentence"); `EnglishSubmission`. `test/englishWriteApi.test.js` 4 pass
 - [x] P4-07 FE writing interface, result view with highlights, history & improvement view — EDTECH_FE
   `EnglishWritePage.jsx` (`/english/write`; home card now opens it)
-- [ ] P4-08 AI-check option for `translate` items that do not match
+- [x] P4-08 AI-check option for `translate` items that do not match — `POST /quiz/ai-check` (auth, practice only,
+  translate / build / correct items, refused when the answer already matches; question + accepted answers sent as
+  reference; uses the daily quota, stored as a Sentence Builder check). FE: "Is my answer also right? Ask the AI"
+  under a wrong written answer (signed in). Prompt v2 says reference answers are examples
 - [x] P4-09 Tests (fake provider, stubbed fetch, quota, failure → fallback) — BE `englishAi` 9 + `englishWriteApi` 4;
   FE 3 Sentence Builder tests
 - [ ] P4-C1 Content wave 3: Level 2 tenses (L2-01…L2-15)
@@ -781,7 +784,7 @@ correct · every item explanation present · no invented PYQ.
 - **Tested:** BE English + security 71/71. FE english 20/20; full FE 400/401 (known `patterns.test.jsx`); build ok.
 - **Not done / owner:** P4-01 free Gemini key (until then the rules check answers, labelled "not AI"); P4-02
   evaluation set and model choice need the key; real-model output has not been seen yet.
-- **Exact next task:** **P4-08** — "Check with AI" for `translate` / `typed` quiz items whose answer did not match:
+- **Done after this log:** P4-08 (see checklist). **Exact next task:** **P5-01** (old note: P4-08 — "Check with AI" for `translate` / `typed` quiz items whose answer did not match:
   `POST /quiz/ai-check {quizToken, itemId, text}` (auth, practice mode only, quota) → analysis in translate mode with
   the item's Bengali prompt as task and the accepted answers as hints; FE button under the feedback of a wrong
   typed answer.

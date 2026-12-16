@@ -126,6 +126,14 @@ router.post('/quiz/check-item', englishCheckLimiter, validate({
   res.json({ success: true, data: quiz.checkItem(req.valid.body) });
 });
 
+router.post('/quiz/ai-check', requireAuth, englishWriteLimiter, validate({
+  query: previewQuery,
+  body: z.object({ quizToken, itemId, text: z.string().trim().min(2).max(500) }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await quiz.aiCheckItem(req.valid.body, { userId: req.user.id, preview: await previewOf(req) }) });
+});
+
 router.post('/quiz/submit', englishQuizLimiter, validate({
   query: previewQuery,
   body: z.object({

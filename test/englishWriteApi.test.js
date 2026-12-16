@@ -132,3 +132,28 @@ test('write: history, one submission (owner only) and stats', async () => {
   assert.ok(stats.errorsPer100Words.latest > 0);
   assert.equal((await api('GET', '/write/stats', null, null)).status, 401);
 });
+
+test('quiz ai-check: a non-matching typed answer in practice goes to the Sentence Builder with the question', async () => {
+  const u = 'w_quiz';
+  const q = (await api('POST', '/quiz/part', { partId: 'L2-02-p01', mode: 'practice', size: 15 }, u)).body.data;
+  const tr = q.items.find((it) => it.type === 'translate' && it.prompt.bn.includes('জল')); // accept: I drink water.
+  const mcq = q.items.find((it) => it.type === 'mcq');
+  const body = { quizToken: q.quizToken, itemId: tr.id, text: 'I am drinking water.' };
+  assert.equal((await api('POST', '/quiz/ai-check', body, null)).status, 401);
+
+  const r = await api('POST', '/quiz/ai-check', body, u);
+  assert.equal(r.status, 200);
+  // The app-wide cap (3) was used up by the tests above, so the basic check answers; the flow is the same.
+  assert.deepEqual([r.body.data.source, r.body.data.reason], ['rules', 'GLOBAL_QUOTA']);
+  const saved = await EnglishSubmission.findById(r.body.data.id).lean();
+  assert.equal(saved.mode, 'translate');
+  assert.match(saved.task, /আমি জল খাই/);
+  assert.match(saved.task, /Reference answers.*I drink water\./);
+
+  const right = await api('POST', '/quiz/ai-check', { ...body, text: 'I drink water.' }, u);
+  assert.equal(right.body.error.code, 'ANSWER_ALREADY_RIGHT');
+  assert.equal((await api('POST', '/quiz/ai-check', { ...body, itemId: mcq.id }, u)).body.error.code, 'AI_CHECK_NOT_AVAILABLE');
+  const test = (await api('POST', '/quiz/part', { partId: 'L2-02-p01', mode: 'test' }, u)).body.data;
+  const t2 = test.items.find((it) => it.type === 'translate');
+  assert.equal((await api('POST', '/quiz/ai-check', { quizToken: test.quizToken, itemId: t2.id, text: 'x y' }, u)).status, 403);
+});
