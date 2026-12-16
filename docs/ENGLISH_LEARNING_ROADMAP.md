@@ -663,7 +663,9 @@ correct · every item explanation present · no invented PYQ.
 - [x] P3-02 Mock A: quiz endpoint, signed token, check-item, submit — `src/services/english/quiz.service.js`;
   `POST /quiz/part` `{partId, mode: practice|test, size 10–15, exclude[]}`, `POST /quiz/check-item` (practice only),
   `POST /quiz/submit` (score, per-concept totals, per-item results). Guests allowed; nothing stored yet (P3-03)
-- [ ] P3-03 Models `EnglishAttempt`, `EnglishConceptState`, `EnglishMistake`; state updates on submit
+- [x] P3-03 Models `EnglishAttempt`, `EnglishConceptState`, `EnglishMistake`; state updates on submit — pure
+  `revision.logic.js`, `attempt.service.js` (once per quiz token; mistakes reopen / resolve), Mock A avoids the last 2
+  attempts' items for signed-in students
 - [ ] P3-04 Mock B selection logic (pure) + endpoint
 - [ ] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
 - [ ] P3-06 FE: item renderers, quiz page (practice/test modes), result page
@@ -739,6 +741,26 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 7: attempts, concept states, mistakes (P3-03)
+- **Implemented:** `src/services/english/revision.logic.js` (pure, clock passed in: stage ±, 12 h climb gap, due dates
+  from `INTERVALS`, shaky flag, weighted mastery of last 10, level 1–3); models `EnglishAttempt`
+  (`english_attempts`, unique `{user_id, token_hash}`), `EnglishConceptState` (`english_concept_states`, unique
+  `{user_id, concept}`, `{user_id, due_at}`), `EnglishMistake` (`english_mistakes`, unique `{user_id, item}` for quiz
+  mistakes); `attempt.service.js` — on a signed-in submit: store the attempt once per token (a re-submit returns the
+  first, never counts twice), update concept states, add / reopen mistakes for wrong answers (skipped are not
+  mistakes), resolve open ones answered right; `recentItemIds` feeds Mock A's "recently seen". `grading.js` gains
+  `answerText` / `rightText`. Submit response adds `recorded`, `attemptId`, `duplicate`.
+- **Files changed (EDTECH_BE):** `src/models/{EnglishAttempt,EnglishConceptState,EnglishMistake,index}.js`,
+  `db/indexes.mongo.js`, `src/services/english/{revision.logic,attempt.service,quiz.service,grading}.js`,
+  `src/routes/english.routes.js`, `test/{englishRevision,englishApi}.test.js`, this roadmap.
+- **Tested:** English tests + security 48/48 (revision rules; stored attempt, state, mistake; duplicate submit;
+  guests not stored; fresh-first selection from stored attempts; mistake resolved by a later right answer).
+- **Exact next task:** **P3-04** — Mock B: pure `selectRevision` in `revision.logic.js` (pool = items of parts the
+  student completed or quizzed + current part; concept priority per §8; weighted sampling with injectable rng; ≤ 3 per
+  concept, ≥ 3 types, ≥ 30 % current chapter when given, ~10 % mastered-not-due; prefer unseen items and a different
+  type than last time) and `POST /mock/revision` (auth) issuing a quiz token of kind `revision` that the existing
+  check / submit handle.
 
 ### 2026-12-16 — Session 6: part quiz, Mock A (P3-02)
 - **Implemented:** `src/services/english/quiz.service.js` — `selectItems` (pure: size, ≥ 1 of every type the part has,

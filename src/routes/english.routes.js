@@ -85,7 +85,7 @@ router.put('/progress', requireAuth, validate({
   res.json({ success: true, data: await progress.saveProgress(req.user.id, req.valid.body, { preview: await previewOf(req) }) });
 });
 
-// ---- Part quiz (Mock A). Open to guests; nothing is stored yet (attempts arrive with P3-03).
+// ---- Part quiz (Mock A). Open to guests; for a signed-in student the attempt, concept states and mistakes are stored.
 
 router.post('/quiz/part', englishQuizLimiter, validate({
   query: previewQuery,
@@ -97,7 +97,7 @@ router.post('/quiz/part', englishQuizLimiter, validate({
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
-  res.json({ success: true, data: quiz.createPartQuiz(req.valid.body, { preview: await previewOf(req) }) });
+  res.json({ success: true, data: await quiz.createPartQuiz(req.valid.body, { preview: await previewOf(req), userId: req.user?.id || null }) });
 });
 
 router.post('/quiz/check-item', englishCheckLimiter, validate({
@@ -112,9 +112,9 @@ router.post('/quiz/submit', englishQuizLimiter, validate({
     quizToken,
     responses: z.array(z.object({ itemId, response: itemResponse })).max(30).default([]),
   }),
-}), (req, res) => {
+}), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
-  res.json({ success: true, data: quiz.submitQuiz(req.valid.body) });
+  res.json({ success: true, data: await quiz.submitQuiz(req.valid.body, { userId: req.user?.id || null }) });
 });
 
 module.exports = router;

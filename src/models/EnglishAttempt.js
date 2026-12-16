@@ -1,0 +1,47 @@
+'use strict';
+
+const { Schema, model } = require('mongoose');
+
+/**
+ * One submitted English Book quiz by a signed-in student (roadmap §7.1). Kinds: part (Mock A); revision (Mock B),
+ * daily and diagnostic come later. Only submitted quizzes are stored. `token_hash` (sha256 of the quiz token) makes a
+ * second submit of the same quiz return the first result instead of counting twice.
+ */
+const ItemSchema = new Schema(
+  {
+    id: { type: String, required: true },
+    concept: { type: String, required: true },
+    type: { type: String, required: true },
+    ok: { type: Boolean, default: false },
+    skipped: { type: Boolean, default: false },
+    given: { type: String, default: null }, // what the student answered, as text (null when skipped)
+  },
+  { _id: false },
+);
+
+const EnglishAttemptSchema = new Schema(
+  {
+    user_id: { type: String, required: true },
+    kind: { type: String, enum: ['part', 'revision', 'daily', 'diagnostic'], required: true },
+    mode: { type: String, enum: ['practice', 'test'], required: true },
+    part: { type: String, default: null },
+    chapter: { type: String, default: null },
+    items: { type: [ItemSchema], default: [] },
+    score: {
+      total: { type: Number, default: 0 },
+      correct: { type: Number, default: 0 },
+      wrong: { type: Number, default: 0 },
+      skipped: { type: Number, default: 0 },
+      percent: { type: Number, default: 0 },
+    },
+    token_hash: { type: String, required: true },
+    submitted_at: { type: Date, required: true },
+  },
+  { collection: 'english_attempts', timestamps: { createdAt: 'created_at', updatedAt: false } },
+);
+
+EnglishAttemptSchema.index({ user_id: 1, token_hash: 1 }, { name: 'uniq_english_attempt_token', unique: true });
+EnglishAttemptSchema.index({ user_id: 1, submitted_at: -1 }, { name: 'english_attempt_user_time' });
+EnglishAttemptSchema.index({ user_id: 1, part: 1, submitted_at: -1 }, { name: 'english_attempt_user_part' });
+
+module.exports = model('EnglishAttempt', EnglishAttemptSchema);

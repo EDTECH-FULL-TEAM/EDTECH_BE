@@ -150,4 +150,36 @@ function toPublic(item, { rng = Math.random } = {}) {
   return pub;
 }
 
-module.exports = { gradeItem, toPublic, wordDiff, MAX_TEXT };
+/** What the student answered, as plain text for history and the mistake notebook (null when nothing was given). */
+function answerText(item, response) {
+  const r = response && typeof response === 'object' ? response : {};
+  switch (item.type) {
+    case 'mcq':
+      return isIndex(r.choice, item.options.length) ? item.options[r.choice] : null;
+    case 'error':
+      return isIndex(r.segment, item.segments.length) ? item.segments[r.segment] : null;
+    case 'order':
+      return Array.isArray(r.words) && r.words.length ? r.words.map(String).join(' ').slice(0, MAX_TEXT) : null;
+    default: {
+      const t = text(r.text);
+      if (t) return t;
+      return item.type === 'fill' && Array.isArray(item.options) && isIndex(r.choice, item.options.length) ? item.options[r.choice] : null;
+    }
+  }
+}
+
+/** The right answer as plain text. Error items: the wrong segment and its fix ("go → goes"). */
+function rightText(item) {
+  switch (item.type) {
+    case 'mcq':
+      return item.options[item.answer];
+    case 'error':
+      return `${item.segments[item.wrong]} → ${item.fix}`;
+    case 'order':
+      return item.answer.join(' ');
+    default:
+      return item.accept[0];
+  }
+}
+
+module.exports = { gradeItem, toPublic, wordDiff, answerText, rightText, MAX_TEXT };

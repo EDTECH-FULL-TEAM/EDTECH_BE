@@ -8,7 +8,8 @@
  *   grading.toPublic (no answers) with a signed token listing their ids, the part and the mode.
  * - checkItem: "check answer" for one item — practice mode only, so a test cannot be answered by checking.
  * - submitQuiz: grades every item of the token (unanswered = skipped) and returns results, score and per-concept
- *   totals. Storing attempts, concept states and mistakes is P3-03.
+ *   totals. For a signed-in student the attempt, concept states and mistakes are stored (attempt.service), and their
+ *   last 2 attempts at the part count as recently seen.
  *
  * The token is the only state: a quiz survives a server restart, and checking / submitting can only ever touch the
  * items the server issued (no looking up answers to arbitrary items).
@@ -18,6 +19,7 @@ const AppError = require('../../utils/AppError');
 const { signToken, verifySignedToken } = require('../signedToken');
 const content = require('./content');
 const { gradeItem, toPublic } = require('./grading');
+const attempts = require('./attempt.service');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
 const TOKEN_TTL_SEC = 6 * 60 * 60;
@@ -63,9 +65,10 @@ function partOrThrow(partId, preview) {
   return hit;
 }
 
-function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, exclude = [] }, { preview = false, rng = Math.random, now = Date.now() } = {}) {
+async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, exclude = [] }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
   if (!MODES.includes(mode)) throw AppError.badRequest(`mode must be one of ${MODES.join(', ')}`);
   const { part, chapter } = partOrThrow(partId, preview);
+  if (userId) exclude = [...new Set([...exclude, ...(await attempts.recentItemIds(userId, part.id))])];
   const chosen = selectItems(part.items, { size: Math.min(Math.max(size, SIZE.min), SIZE.max), exclude, rng });
   return {
     partId: part.id,
@@ -85,7 +88,7 @@ function issued(quizToken, now) {
   }
   const hit = content.partWithItems(t.p);
   const byId = new Map((hit?.part.items || []).map((it) => [it.id, it]));
-  return { partId: t.p, chapterId: hit?.chapter.id || null, mode: t.m, items: t.q.map((id) => byId.get(id)).filter(Boolean) };
+  return { token: quizToken, partId: t.p, chapterId: hit?.chapter.id || null, mode: t.m, items: t.q.map((id) => byId.get(id)).filter(Boolean) };
 }
 
 function checkItem({ quizToken, itemId, response }, { now = Date.now() } = {}) {
@@ -96,7 +99,7 @@ function checkItem({ quizToken, itemId, response }, { now = Date.now() } = {}) {
   return gradeItem(item, response);
 }
 
-function submitQuiz({ quizToken, responses = [] }, { now = Date.now() } = {}) {
+async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = Date.now() } = {}) {
   const quiz = issued(quizToken, now);
   const allowed = new Set(quiz.items.map((it) => it.id));
   const given = new Map();
@@ -118,11 +121,17 @@ function submitQuiz({ quizToken, responses = [] }, { now = Date.now() } = {}) {
     else row.wrong += 1;
     perConcept.set(r.concept, row);
   }
+  const score = { total, correct, wrong: total - correct - skipped, skipped, percent: total ? Math.round((correct / total) * 100) : 0 };
+  const graded = { results, score };
+  const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now)) : null;
   return {
     partId: quiz.partId,
     chapterId: quiz.chapterId,
     mode: quiz.mode,
-    score: { total, correct, wrong: total - correct - skipped, skipped, percent: total ? Math.round((correct / total) * 100) : 0 },
+    recorded: Boolean(saved),
+    attemptId: saved?.attemptId || null,
+    duplicate: Boolean(saved?.duplicate),
+    score,
     concepts: [...perConcept.values()].sort((a, b) => a.correct / a.total - b.correct / b.total),
     results,
   };

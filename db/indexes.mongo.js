@@ -303,6 +303,17 @@ db.book_progress.createIndex({ user_id: 1, book: 1 }, { name: "uniq_user_book", 
 // English Book reading state, one document per student (docs/ENGLISH_LEARNING_ROADMAP.md).
 db.english_progress.createIndex({ user_id: 1 }, { name: "uniq_english_progress_user", unique: true });
 
+// --------------------------------------------------------- english_attempts / english_concept_states / english_mistakes
+// English Book quizzes (one per submitted quiz; the token hash stops double counting), spaced-revision state per
+// concept, and the mistake notebook.
+db.english_attempts.createIndex({ user_id: 1, token_hash: 1 }, { name: "uniq_english_attempt_token", unique: true });
+db.english_attempts.createIndex({ user_id: 1, submitted_at: -1 }, { name: "english_attempt_user_time" });
+db.english_attempts.createIndex({ user_id: 1, part: 1, submitted_at: -1 }, { name: "english_attempt_user_part" });
+db.english_concept_states.createIndex({ user_id: 1, concept: 1 }, { name: "uniq_english_concept_state", unique: true });
+db.english_concept_states.createIndex({ user_id: 1, due_at: 1 }, { name: "english_concept_due" });
+db.english_mistakes.createIndex({ user_id: 1, item: 1 }, { name: "uniq_english_mistake_item", unique: true, partialFilterExpression: { source: "quiz" } });
+db.english_mistakes.createIndex({ user_id: 1, resolved_at: 1, last_at: -1 }, { name: "english_mistake_open" });
+
 // --------------------------------------------------------- book_chapter_state
 db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapter", unique: true });
 
