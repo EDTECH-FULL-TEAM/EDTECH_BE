@@ -104,6 +104,12 @@ const CONCEPTS = Object.freeze([
   k('prep.movement', 'L1-06', 'Into, onto, across, through', 'গতির preposition: into, onto, across, through'),
   k('prep.by_with_about', 'L1-06', 'By / with, about / of / for', 'By বনাম with, আর about, of, for'),
   k('prep.end_of_question', 'L1-06', 'Prepositions with verbs and at the end of questions', 'ক্রিয়ার সঙ্গে preposition ও প্রশ্নের শেষে preposition'),
+  // L1-07 Conjunction
+  k('conj.coordinating', 'L1-07', 'And, but, or, so, yet', 'সংযোজক: and, but, or, so, yet'),
+  k('conj.subordinating', 'L1-07', 'Because, although, when, if, unless', 'অধীন বাক্যাংশের সংযোজক: because, although, when, if, unless'),
+  k('conj.correlative', 'L1-07', 'Either…or, neither…nor, both…and, not only…but also', 'জোড়া সংযোজক: either…or, neither…nor, not only…but also'),
+  k('conj.vs_preposition', 'L1-07', 'Because / because of, although / despite, while / during', 'Because বনাম because of, although বনাম despite'),
+  k('conj.fixed_pairs_errors', 'L1-07', 'Fixed pairs and common errors (no sooner…than, lest…should)', 'নির্দিষ্ট জোড়া ও সাধারণ ভুল (no sooner…than, lest…should)'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
