@@ -98,6 +98,12 @@ const CONCEPTS = Object.freeze([
   k('adv.frequency', 'L1-05', 'Adverbs of frequency and their position', 'কতবার — always, often, never-এর অবস্থান'),
   k('adv.degree_too_enough', 'L1-05', 'Very, too and enough', 'Very, too ও enough'),
   k('adv.confusing_pairs', 'L1-05', 'Hard / hardly, late / lately, near / nearly', 'বিভ্রান্তিকর জোড়া — hard / hardly, late / lately'),
+  // L1-06 Preposition
+  k('prep.time_detail', 'L1-06', 'Since, for, during, by, until', 'সময়ের preposition: since, for, during, by, until'),
+  k('prep.between_among_beside', 'L1-06', 'Between / among, beside / besides', 'Between বনাম among, beside বনাম besides'),
+  k('prep.movement', 'L1-06', 'Into, onto, across, through', 'গতির preposition: into, onto, across, through'),
+  k('prep.by_with_about', 'L1-06', 'By / with, about / of / for', 'By বনাম with, আর about, of, for'),
+  k('prep.end_of_question', 'L1-06', 'Prepositions with verbs and at the end of questions', 'ক্রিয়ার সঙ্গে preposition ও প্রশ্নের শেষে preposition'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
