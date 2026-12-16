@@ -299,6 +299,10 @@ db.study_plan_progress.createIndex({ user_id: 1, plan: 1 }, { name: "uniq_user_s
 // --------------------------------------------------------- book_progress
 db.book_progress.createIndex({ user_id: 1, book: 1 }, { name: "uniq_user_book", unique: true });
 
+// --------------------------------------------------------- english_progress
+// English Book reading state, one document per student (docs/ENGLISH_LEARNING_ROADMAP.md).
+db.english_progress.createIndex({ user_id: 1 }, { name: "uniq_english_progress_user", unique: true });
+
 // --------------------------------------------------------- book_chapter_state
 db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapter", unique: true });
 

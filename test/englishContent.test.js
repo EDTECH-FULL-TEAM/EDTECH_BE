@@ -10,49 +10,7 @@ const { loadChapterFiles } = require('../db/english');
 const { validateAll, validateChapter, validateCourse, MIN } = require('../db/english/validate');
 const { normalize, matches, variants } = require('../src/services/english/normalize');
 
-const bn = (n) => Array.from({ length: n }, () => 'আমরা সহজ বাংলায় ইংরেজি শিখি।').join(' ');
-
-/** A complete, valid one-part chapter using every item type. */
-function fixtureChapter() {
-  const P = 'L0-05-p01';
-  const base = (n, extra) => ({ id: `${P}-q${String(n).padStart(2, '0')}`, difficulty: (n % 3) + 1, concept: 'svo.order', explain: { bn: 'ইংরেজিতে আগে কর্তা, তারপর ক্রিয়া, তারপর কর্ম বসে।' }, ...extra });
-  const items = [
-    base(1, { type: 'mcq', prompt: { bn: '"আমি ভাত খাই" বাক্যের ঠিক ইংরেজি কোনটি?' }, options: ['I eat rice.', 'I rice eat.', 'Rice I eat.'], answer: 0, whyWrong: [null, 'ক্রিয়া কর্মের পরে বসেছে।', 'কর্ম শুরুতে বসেছে।'] }),
-    base(2, { type: 'fill', prompt: { en: 'She ___ a book.' }, accept: ['reads'] }),
-    base(3, { type: 'error', prompt: { bn: 'ভুল অংশটি বেছে নাও।' }, segments: ['They', 'football', 'play.'], wrong: 1, fix: 'play football' }),
-    base(4, { type: 'correct', prompt: { en: 'I rice eat.' }, accept: ['I eat rice.'] }),
-    base(5, { type: 'translate', prompt: { bn: 'আমি জল খাই।' }, accept: ['I drink water.'] }),
-    base(6, { type: 'build', prompt: { bn: 'এই শব্দগুলো দিয়ে বাক্য বানাও: he, milk, drinks' }, accept: ['He drinks milk.'] }),
-    base(7, { type: 'order', prompt: { bn: 'ঠিক ক্রমে সাজাও।' }, answer: ['We', 'play', 'cricket.'] }),
-  ];
-  for (let n = 8; n <= 13; n += 1) items.push(base(n, { type: 'translate', prompt: { bn: `প্রশ্ন ${n}: আমি বই পড়ি।`.replace('প্রশ্ন', `অনুশীলন ${n}`) }, accept: ['I read a book.', 'I read books.'] }));
-  return {
-    id: 'L0-05',
-    level: 0,
-    status: 'DRAFT',
-    review: { by: null, at: null, notes: '' },
-    summary: { bn: 'কর্তা, ক্রিয়া আর কর্ম চেনা।', en: 'Subject, verb and object.' },
-    prerequisites: ['L0-04'],
-    parts: [{
-      id: P,
-      title: { en: 'Word order', bn: 'শব্দের ক্রম' },
-      minutes: 12,
-      concepts: ['svo.order', 'svo.subject'],
-      learn: bn(10), why: bn(10), concept: bn(10), explain: bn(15), realLife: bn(2),
-      rules: [{ formula: 'Subject + Verb + Object', note: 'আগে কর্তা, তারপর ক্রিয়া, তারপর কর্ম।' }],
-      examples: Array.from({ length: 6 }, (_, i) => ({ bn: `আমি ভাত খাই ${i}।`, en: `I eat rice ${i}.`, breakdown: [['আমি', 'I', 'Subject'], ['খাই', 'eat', 'Verb'], ['ভাত', 'rice', 'Object']] })),
-      translate: Array.from({ length: 4 }, (_, i) => ({ bn: `সে বই পড়ে ${i}।`, en: `He reads a book ${i}.`, literal: `He book reads ${i}.` })),
-      rightWrong: [
-        { wrong: 'I rice eat.', right: 'I eat rice.', why: 'ক্রিয়া কর্তার ঠিক পরে বসে।' },
-        { wrong: 'He book reads.', right: 'He reads a book.', why: 'ক্রিয়া কর্মের আগে বসে।' },
-        { wrong: 'They football play.', right: 'They play football.', why: 'ইংরেজিতে S-V-O ক্রম।' },
-      ],
-      mistakes: [{ title: 'বাংলার ক্রমে লেখা', body: 'বাংলায় ক্রিয়া শেষে বসে, ইংরেজিতে মাঝখানে।' }, { title: 'ক্রিয়া বাদ দেওয়া', body: 'ইংরেজি বাক্যে ক্রিয়া লাগবেই।' }],
-      revision: ['কর্তা আগে।', 'ক্রিয়া মাঝে।', 'কর্ম শেষে।'],
-      items,
-    }],
-  };
-}
+const { fixtureChapter } = require('./englishFixture');
 
 const errorsOf = (mutate) => {
   const ch = fixtureChapter();
@@ -92,7 +50,7 @@ test('item rules are enforced', () => {
   assert.match(errorsOf((_, p) => { item(p, 'mcq').whyWrong[1] = null; }), /whyWrong\[1\]: missing/);
   assert.match(errorsOf((_, p) => { item(p, 'mcq').options[2] = 'None of these'; }), /all\/none of the above/);
   assert.match(errorsOf((_, p) => { item(p, 'fill').prompt = { en: 'She reads a book.' }; }), /needs a blank/);
-  assert.match(errorsOf((_, p) => { item(p, 'correct').accept = ['i rice eat'] ; }), /already matches an accepted answer/);
+  assert.match(errorsOf((_, p) => { item(p, 'correct').accept = ['i rice eat 1']; }), /already matches an accepted answer/);
   assert.match(errorsOf((_, p) => { item(p, 'error').fix = 'football'; }), /fix is the same as the wrong segment/);
   assert.match(errorsOf((_, p) => { item(p, 'translate').prompt = { bn: 'I drink water.' }; }), /must be in Bengali/);
   assert.match(errorsOf((_, p) => { item(p, 'order').alsoAccept = [['We', 'cricket.']]; }), /exactly the same words/);

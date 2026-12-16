@@ -1,0 +1,174 @@
+'use strict';
+
+/**
+ * English Book content (db/english): loads the table of contents, the concept map and the chapter files, checks
+ * them with db/english/validate.js, and builds what students see (roadmap §3, §7.2).
+ *
+ * - An invalid chapter file is reported in `errors` (and logged once) and left out; it never hides the others.
+ * - A chapter reaches students when it is PUBLISHED. DRAFT and REVIEWED chapters are shown only in preview
+ *   (config.english.showDrafts, or an admin's ?preview=1).
+ * - Nothing here ever returns an item's answer: parts carry only an item count. Quizzes come from the quiz service.
+ * - Every chapter of the table of contents is listed, written or not ("coming soon"), and none is ever locked.
+ */
+
+const path = require('node:path');
+const { LEVELS, CHAPTERS } = require('../../../db/english/course');
+const { CONCEPTS } = require('../../../db/english/concepts');
+const { CHAPTERS_DIR, loadChapterFiles } = require('../../../db/english');
+const { validateCourse, validateConcepts, validateChapter } = require('../../../db/english/validate');
+
+// ENGLISH_CHAPTERS_DIR lets tests point at a fixture folder.
+const DIR = process.env.ENGLISH_CHAPTERS_DIR || CHAPTERS_DIR;
+
+let cache = null;
+
+function load({ dir = DIR, fresh = false } = {}) {
+  if (cache && !fresh && cache.dir === dir) return cache;
+  const errors = [...validateCourse(), ...validateConcepts()];
+  const files = new Map();
+  for (const { file, chapter } of loadChapterFiles(dir)) {
+    const errs = validateChapter(chapter, file);
+    if (!errs.length && files.has(chapter.id)) errs.push(`${chapter.id}: two files for one chapter`);
+    if (errs.length) {
+      errors.push(...errs.map((e) => `${path.basename(file)}: ${e}`));
+      continue;
+    }
+    files.set(chapter.id, chapter);
+  }
+  const concepts = new Map(CONCEPTS.map((k) => [k.id, k]));
+  const parts = new Map(); // part id → { part, chapter }
+  const conceptParts = new Map(); // concept id → [part id] (every written part, published or not)
+  for (const chapter of files.values()) {
+    for (const part of chapter.parts) {
+      parts.set(part.id, { part, chapter });
+      for (const k of part.concepts) conceptParts.set(k, [...(conceptParts.get(k) || []), part.id]);
+    }
+  }
+  if (errors.length) console.warn(`[english] ${errors.length} content error(s); invalid chapters are hidden:\n  ${errors.slice(0, 20).join('\n  ')}`);
+  cache = { dir, files, concepts, parts, conceptParts, errors };
+  return cache;
+}
+
+const isPublished = (chapter) => chapter?.status === 'PUBLISHED';
+const visible = (chapter, preview) => Boolean(chapter) && (isPublished(chapter) || preview);
+const tocOf = (id) => CHAPTERS.find((c) => c.id === id) || null;
+const levelOf = (id) => Number(id[1]);
+
+/** The chapter's public summary card (used in the course list, prerequisites and prev/next links). */
+function chapterCard(toc, { files }, preview) {
+  const chapter = files.get(toc.id);
+  const available = visible(chapter, preview);
+  return {
+    id: toc.id,
+    level: levelOf(toc.id),
+    number: Number(toc.id.slice(3)),
+    title: toc.title,
+    exam: Boolean(toc.exam),
+    available,
+    draft: available && !isPublished(chapter),
+    minutes: available ? chapter.parts.reduce((s, p) => s + p.minutes, 0) : null,
+    partCount: available ? chapter.parts.length : 0,
+  };
+}
+
+/** Table of contents: every level and chapter, with each written chapter's part titles. */
+function getCourse({ preview = false } = {}) {
+  const c = load();
+  const levels = LEVELS.map((l) => ({
+    level: l.level,
+    title: l.title,
+    summary: l.summary,
+    chapters: CHAPTERS.filter((ch) => levelOf(ch.id) === l.level).map((toc) => {
+      const card = chapterCard(toc, c, preview);
+      const chapter = c.files.get(toc.id);
+      return { ...card, parts: card.available ? chapter.parts.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes })) : [] };
+    }),
+  }));
+  const all = levels.flatMap((l) => l.chapters);
+  return {
+    levels,
+    totals: { chapters: all.length, available: all.filter((ch) => ch.available).length, parts: all.reduce((s, ch) => s + ch.partCount, 0) },
+  };
+}
+
+/** Ordered list of the part ids students can open (TOC order), for previous / next across chapters. */
+function readingOrder(preview) {
+  const c = load();
+  return CHAPTERS.flatMap((toc) => (visible(c.files.get(toc.id), preview) ? c.files.get(toc.id).parts.map((p) => p.id) : []));
+}
+
+/** One chapter's overview. A chapter that is not written (or not visible) is returned with available: false. */
+function getChapter(id, { preview = false } = {}) {
+  const toc = tocOf(id);
+  if (!toc) return null;
+  const c = load();
+  const chapter = c.files.get(id);
+  const card = chapterCard(toc, c, preview);
+  const idx = CHAPTERS.indexOf(toc);
+  const neighbour = (t) => (t ? chapterCard(t, c, preview) : null);
+  return {
+    ...card,
+    summary: card.available ? chapter.summary : null,
+    examTopics: toc.examTopics,
+    prerequisites: card.available ? (chapter.prerequisites || []).map((p) => neighbour(tocOf(p))) : [],
+    parts: card.available ? chapter.parts.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, concepts: p.concepts.map((k) => conceptCard(k)), itemCount: p.items.length })) : [],
+    previous: neighbour(CHAPTERS[idx - 1]),
+    next: neighbour(CHAPTERS[idx + 1]),
+  };
+}
+
+function conceptCard(id) {
+  const k = load().concepts.get(id);
+  return k ? { id: k.id, title: k.title, chapter: k.chapter } : { id, title: null, chapter: null };
+}
+
+/** A part as students read it: all teaching content, no item answers (only how many practice items it has). */
+function getPart(id, { preview = false } = {}) {
+  const c = load();
+  const hit = c.parts.get(id);
+  if (!hit || !visible(hit.chapter, preview)) return null;
+  const { part, chapter } = hit;
+  const order = readingOrder(preview);
+  const i = order.indexOf(id);
+  const link = (pid) => {
+    if (!pid) return null;
+    const h = c.parts.get(pid);
+    return { id: pid, chapter: h.chapter.id, title: h.part.title, chapterTitle: tocOf(h.chapter.id).title };
+  };
+  return {
+    id: part.id,
+    number: chapter.parts.indexOf(part) + 1,
+    of: chapter.parts.length,
+    chapter: { id: chapter.id, title: tocOf(chapter.id).title, level: chapter.level, draft: !isPublished(chapter) },
+    title: part.title,
+    minutes: part.minutes,
+    concepts: part.concepts.map(conceptCard),
+    learn: part.learn,
+    why: part.why,
+    concept: part.concept,
+    explain: part.explain,
+    rules: part.rules,
+    examples: part.examples,
+    translate: part.translate,
+    rightWrong: part.rightWrong,
+    mistakes: part.mistakes,
+    realLife: part.realLife,
+    revision: part.revision,
+    itemCount: part.items.length,
+    previous: link(order[i - 1]),
+    next: link(order[i + 1]),
+  };
+}
+
+/** True when a part id exists and students (in this mode) can open it. */
+function partExists(id, { preview = false } = {}) {
+  const hit = load().parts.get(id);
+  return Boolean(hit) && visible(hit.chapter, preview);
+}
+
+/** Internal (answers included) — for the quiz and revision services only, never for a response as is. */
+function partWithItems(id) {
+  return load().parts.get(id) || null;
+}
+
+module.exports = { load, getCourse, getChapter, getPart, partExists, partWithItems, conceptCard, readingOrder, isPublished, visible };

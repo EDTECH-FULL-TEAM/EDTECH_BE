@@ -641,9 +641,9 @@ correct · every item explanation present · no invented PYQ.
 
 ### Phase 2 — English Book foundation
 - [x] P2-01 BE: `db/english/` scaffold — `course.js` (all 98 chapters as TOC, status DRAFT), `concepts.js` (initial set for L0 + L2), `validate.js`, `README.md` authoring guide — done 2026-12-16: `db/english/{course,concepts,index,validate}.js`, `README.md`, `src/services/english/normalize.js`, `test/englishContent.test.js` (8 pass), `npm run english:check`
-- [ ] P2-02 BE: content loader `services/english/content.js` (+ cache, answer-stripping presenter)
-- [ ] P2-03 BE: models `EnglishProgress`; routes `GET /course`, `/chapters/:id`, `/parts/:id`, `GET/PUT /progress`; indexes in `db/indexes.mongo.js`
-- [ ] P2-04 BE tests: content + API
+- [x] P2-02 BE: content loader `services/english/content.js` (+ cache, answer-stripping presenter) — done 2026-12-16; drafts visible when `ENGLISH_SHOW_DRAFTS=true` (default on in development) or admin `?preview=1`
+- [x] P2-03 BE: models `EnglishProgress`; routes `GET /course`, `/chapters/:id`, `/parts/:id`, `GET/PUT /progress`; indexes in `db/indexes.mongo.js` — done 2026-12-16: `src/models/EnglishProgress.js`, `src/services/english/progress.service.js`, `src/routes/english.routes.js` (mounted at `/api/v1/english`), `src/config/index.js` (`english.showDrafts`)
+- [x] P2-04 BE tests: content + API — done 2026-12-16: `test/englishContent.test.js` (8 pass), `test/englishApi.test.js` (9 pass), shared fixture `test/englishFixture.js`; `test/security.test.js` index check passes
 - [ ] P2-05 FE: `englishCopy.js`, `englishSource.js` (HTTP + fixture stubs), lazy routes `/english/*`, nav child under "শেখো" (+ update nav tests)
 - [ ] P2-06 FE: English home (Book card live; Sentence Builder / Spoken cards say "শীঘ্রই আসছে" until built)
 - [ ] P2-07 FE: Book home (levels, chapters, statuses, free navigation, suggested next)
@@ -732,6 +732,23 @@ correct · every item explanation present · no invented PYQ.
 
 ## 13. Session log (latest first)
 
+### 2026-12-16 — Session 2: English Book backend foundation (P2-01…P2-04)
+- **Implemented:** table of contents (98 chapters), concept map (73 concepts, Levels 0 and 2), content validator
+  enforcing §5/§6, typed-answer normaliser, authoring guide; content service (never sends answers), progress model,
+  service and API (`GET /course`, `/chapters/:id`, `/parts/:id`, `GET/PUT /progress`).
+- **Files changed (EDTECH_BE):** `db/english/{course,concepts,index,validate}.js`, `db/english/README.md`,
+  `src/services/english/{normalize,content,progress.service}.js`, `src/models/EnglishProgress.js`,
+  `src/models/index.js`, `src/routes/english.routes.js`, `src/routes/index.js`, `src/config/index.js`,
+  `db/indexes.mongo.js`, `package.json` (`english:check`), `test/english{Content,Api}.test.js`,
+  `test/englishFixture.js`.
+- **Tested:** `node --env-file=test/test.env --test test/englishContent.test.js test/englishApi.test.js` → 17/17 pass;
+  `test/security.test.js` index check passes; `npm run english:check` → all valid.
+- **Owner instruction:** commits carry no AI co-author line (see §14 D-12).
+- **Incomplete:** no chapter content yet (P2-C1); frontend not started.
+- **Exact next task:** **P2-05** — FE: `src/lib/englishCopy.js`, `src/lib/englishSource.js` (HTTP + fixture stubs),
+  lazy routes `/english/*` in `App.jsx`, nav child under "শেখো" in `SiteNav.jsx` (+ update `siteNav`/`mobileMenu`
+  tests). Then P2-06…P2-10. In parallel, P2-C1 pilot content (L0-05, L2-02).
+
 ### 2026-12-16 — Session 1: audit and roadmap
 - **Implemented:** project audit (BE + FE), curriculum, architecture, AI research, this roadmap. No code changed.
 - **Files changed:** `EDTECH_BE/docs/ENGLISH_LEARNING_ROADMAP.md` (new; first written at the workspace root, moved
@@ -739,7 +756,7 @@ correct · every item explanation present · no invented PYQ.
 - **Owner decisions:** D-01 (roadmap in `EDTECH_BE/docs/`), D-07 (free AI only, Gemini free tier).
 - **Tested:** nothing to test (no code). Both repos verified clean on branch `test`.
 - **Incomplete:** P1-09, P1-10 (official exam syllabi), P1-11 (owner review of curriculum §4 still open).
-- **Exact next task:** **P2-01** — create `EDTECH_BE/db/english/` scaffold: `course.js` with the §4 table of
+- **Exact next task (done in session 2):** **P2-01** — create `EDTECH_BE/db/english/` scaffold: `course.js` with the §4 table of
   contents, `concepts.js` for L0 + L2, `validate.js` implementing §5/§6 rules, `README.md`. Then P2-02…P2-04.
 
 ---
@@ -759,6 +776,7 @@ correct · every item explanation present · no invented PYQ.
 | D-09 | Content never generated in bulk; per-chapter waves with validator + human review; status DRAFT → REVIEWED → PUBLISHED (owner) | Brief §13 quality rules; same model as the GK books |
 | D-10 | Guests may read and take part quizzes; revision, mocks B, daily, AI need sign-in | AI cost and history need an account; learning stays open |
 | D-11 | No pronunciation score; recognition-transcript comparison only | Web Speech API cannot measure pronunciation reliably |
+| D-12 | Commits are made in the owner's name only, with **no AI co-author trailer**; agents commit locally after each verified step and the owner pushes from GitHub Desktop (the terminal's GitHub account cannot push) (owner, 2026-12-16) | Owner instruction |
 
 ---
 

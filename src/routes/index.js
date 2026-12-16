@@ -19,6 +19,7 @@ router.use('/books', require('./books.routes'));
 router.use('/admin/gk', require('./gkAdmin.routes'));
 router.use('/admin/books', require('./bookAdmin.routes'));
 router.use('/vocabulary', require('./vocabulary.routes'));
+router.use('/english', require('./english.routes'));
 router.use('/review', require('./review.routes'));
 router.use('/challenge', require('./challenge.routes'));
 router.use('/mock', require('./mock.routes'));

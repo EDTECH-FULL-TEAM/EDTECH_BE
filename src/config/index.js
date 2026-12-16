@@ -54,6 +54,13 @@ module.exports = Object.freeze({
     ocrConcurrency: int(process.env.COURSE_OCR_CONCURRENCY, 3),
   },
 
+  // English Book (db/english, docs/ENGLISH_LEARNING_ROADMAP.md).
+  english: {
+    // Show DRAFT and REVIEWED chapters to everyone, so the owner can read new content before publishing it.
+    // On by default in development only; ENGLISH_SHOW_DRAFTS=true/false overrides. Admins can always add ?preview=1.
+    showDrafts: process.env.ENGLISH_SHOW_DRAFTS ? process.env.ENGLISH_SHOW_DRAFTS === 'true' : env === 'development',
+  },
+
   mock: {
     // Grace window for network latency on submit after the deadline.
     submitGraceSec: int(process.env.MOCK_SUBMIT_GRACE_SEC, 60),

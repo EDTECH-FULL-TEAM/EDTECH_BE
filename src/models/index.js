@@ -27,6 +27,7 @@ module.exports = {
   GkFact: require('./GkFact'),
   ContentRevision: require('./ContentRevision'),
   LearnProgress: require('./LearnProgress'),
+  EnglishProgress: require('./EnglishProgress'),
   GkFactProgress: require('./GkFactProgress'),
   GkDailySet: require('./GkDailySet'),
   StudyPlanProgress: require('./StudyPlanProgress'),
