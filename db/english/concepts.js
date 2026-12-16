@@ -120,6 +120,12 @@ const CONCEPTS = Object.freeze([
   k('article.zero_detail', 'L1-09', 'No article: meals, languages, games, institutions', 'যেখানে article নেই: খাবার, ভাষা, খেলা, প্রতিষ্ঠান'),
   k('article.proper_nouns', 'L1-09', 'Articles with proper nouns', 'নামবাচক বিশেষ্যের সঙ্গে article'),
   k('article.exam_traps', 'L1-09', 'Article position and exam traps', 'Article-এর অবস্থান ও পরীক্ষার ফাঁদ'),
+  // L1-10 Subject-Verb Agreement
+  k('sva.basic', 'L1-10', 'The basic rule: singular subject, singular verb', 'মূল নিয়ম: একবচন কর্তা, একবচন ক্রিয়া'),
+  k('sva.there_is_are', 'L1-10', 'There is / there are, here is / here are', 'There is / there are-এর মিল'),
+  k('sva.joined_subjects', 'L1-10', 'Subjects joined by and, with, or, nor', 'and, with, or, nor দিয়ে জোড়া কর্তা'),
+  k('sva.indefinite_collective', 'L1-10', 'Each, everyone, nobody and collective nouns', 'Each, everyone, nobody ও সমষ্টিবাচক বিশেষ্যের মিল'),
+  k('sva.plural_looking', 'L1-10', 'News, mathematics, amounts and pairs', 'News, mathematics, পরিমাণ ও জোড়া জিনিসের মিল'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
