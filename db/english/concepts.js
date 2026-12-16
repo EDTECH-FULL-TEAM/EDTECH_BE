@@ -81,6 +81,11 @@ const CONCEPTS = Object.freeze([
   k('pronoun.relative_basic', 'L1-02', 'Who, which, that: first look', 'সম্বন্ধবাচক সর্বনাম: who, which, that'),
   k('pronoun.indefinite', 'L1-02', 'Someone, everyone, each, none', 'অনির্দিষ্ট সর্বনাম: someone, everyone, each, none'),
   k('pronoun.case_errors', 'L1-02', 'Between you and me, than I', 'সর্বনামের সাধারণ ভুল: between you and me, than I'),
+  // L1-03 Verb
+  k('verb.transitive_intransitive', 'L1-03', 'Transitive and intransitive verbs', 'সকর্মক ও অকর্মক ক্রিয়া'),
+  k('verb.regular_forms', 'L1-03', 'Regular verbs: V1, V2, V3 and -ed spelling', 'নিয়মিত ক্রিয়া: V1, V2, V3 ও -ed-এর বানান'),
+  k('verb.irregular_forms', 'L1-03', 'Irregular verbs in groups', 'অনিয়মিত ক্রিয়া (দলে ভাগ করে)'),
+  k('verb.linking', 'L1-03', 'Linking verbs (seem, become, look, feel)', 'সংযোজক ক্রিয়া (seem, become, look, feel)'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
