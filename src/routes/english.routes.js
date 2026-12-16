@@ -9,6 +9,7 @@ const config = require('../config');
 const content = require('../services/english/content');
 const progress = require('../services/english/progress.service');
 const quiz = require('../services/english/quiz.service');
+const attempts = require('../services/english/attempt.service');
 const { englishQuizLimiter, englishCheckLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
 
@@ -121,13 +122,24 @@ router.post('/quiz/check-item', englishCheckLimiter, validate({
 });
 
 router.post('/quiz/submit', englishQuizLimiter, validate({
+  query: previewQuery,
   body: z.object({
     quizToken,
     responses: z.array(z.object({ itemId, response: itemResponse })).max(30).default([]),
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
-  res.json({ success: true, data: await quiz.submitQuiz(req.valid.body, { userId: req.user?.id || null }) });
+  res.json({ success: true, data: await quiz.submitQuiz(req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });
+});
+
+router.get('/results', requireAuth, validate({ query: z.object({ limit: z.coerce.number().int().min(1).max(100).default(20) }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await attempts.listAttempts(req.user.id, { limit: req.valid.query.limit }) });
+});
+
+router.get('/results/:attemptId', requireAuth, validate({ params: z.object({ attemptId: z.string().max(64) }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await attempts.getAttempt(req.user.id, req.valid.params.attemptId) });
 });
 
 module.exports = router;

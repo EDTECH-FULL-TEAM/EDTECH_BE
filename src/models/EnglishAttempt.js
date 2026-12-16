@@ -34,6 +34,7 @@ const EnglishAttemptSchema = new Schema(
       skipped: { type: Number, default: 0 },
       percent: { type: Number, default: 0 },
     },
+    summary: { type: Schema.Types.Mixed, default: null }, // services/english/summary.logic.js, as shown after submit
     token_hash: { type: String, required: true },
     submitted_at: { type: Date, required: true },
   },

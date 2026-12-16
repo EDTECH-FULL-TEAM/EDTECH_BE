@@ -21,6 +21,7 @@ const content = require('./content');
 const { gradeItem, toPublic } = require('./grading');
 const attempts = require('./attempt.service');
 const { selectRevision } = require('./revision.logic');
+const { buildSummary } = require('./summary.logic');
 const { EnglishProgress, EnglishAttempt, EnglishConceptState } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
@@ -101,6 +102,25 @@ function issued(quizToken, now) {
   };
 }
 
+/** Result summary (summary.logic) with lesson links: the part the item came from when it teaches the concept, else
+ * the first visible part that does. */
+function summaryFor(quiz, results, { before, after, preview }) {
+  const chapterOf = new Map();
+  const partOf = quiz.partOf || new Map();
+  const c = content.load();
+  for (const partId of new Set([...partOf.values(), ...[...c.conceptParts.values()].flat()])) {
+    const hit = c.parts.get(partId);
+    if (hit) chapterOf.set(partId, hit.chapter.id);
+  }
+  const teaches = (partId, concept) => Boolean(c.parts.get(partId)?.part.concepts.includes(concept));
+  const lessonOf = (concept, parts) =>
+    parts.find((p) => teaches(p, concept)) ||
+    (c.conceptParts.get(concept) || []).find((p) => content.visible(c.parts.get(p)?.chapter, preview)) ||
+    parts[0] ||
+    null;
+  return buildSummary({ results, partOf, chapterOf, concept: content.conceptCard, lessonOf, before, after });
+}
+
 /**
  * Mock B: a cumulative revision set over every part the student completed or quizzed (plus the part they are on),
  * weakest and most overdue concepts first (revision.logic.selectRevision). Signed-in students only.
@@ -142,7 +162,7 @@ function checkItem({ quizToken, itemId, response }, { now = Date.now() } = {}) {
   return gradeItem(item, response);
 }
 
-async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = Date.now() } = {}) {
+async function submitQuiz({ quizToken, responses = [] }, { userId = null, preview = false, now = Date.now() } = {}) {
   const quiz = issued(quizToken, now);
   const allowed = new Set(quiz.items.map((it) => it.id));
   const given = new Map();
@@ -155,18 +175,11 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = 
   const skipped = results.filter((r) => r.skipped).length;
   const total = results.length;
 
-  const perConcept = new Map();
-  for (const r of results) {
-    const row = perConcept.get(r.concept) || { ...content.conceptCard(r.concept), total: 0, correct: 0, wrong: 0, skipped: 0 };
-    row.total += 1;
-    if (r.correct) row.correct += 1;
-    else if (r.skipped) row.skipped += 1;
-    else row.wrong += 1;
-    perConcept.set(r.concept, row);
-  }
   const score = { total, correct, wrong: total - correct - skipped, skipped, percent: total ? Math.round((correct / total) * 100) : 0 };
   const graded = { results, score };
-  const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now)) : null;
+  const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview });
+  const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now), { summarize }) : null;
+  const summary = saved?.summary || summarize();
   return {
     kind: quiz.kind,
     partId: quiz.partId,
@@ -176,7 +189,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = 
     attemptId: saved?.attemptId || null,
     duplicate: Boolean(saved?.duplicate),
     score,
-    concepts: [...perConcept.values()].sort((a, b) => a.correct / a.total - b.correct / b.total),
+    summary,
     results,
   };
 }

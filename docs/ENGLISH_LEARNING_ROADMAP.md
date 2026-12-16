@@ -668,7 +668,8 @@ correct · every item explanation present · no invented PYQ.
   attempts' items for signed-in students
 - [x] P3-04 Mock B selection logic (pure) + endpoint — `revision.logic.selectRevision` + `POST /mock/revision` (auth;
   `{mode, size 10–30, chapterId?, partId?}`); submitted through `/quiz/submit`, stored as kind `revision`
-- [ ] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
+- [x] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
+  — pure `summary.logic.js`; submit returns `summary` (stored on the attempt); `GET /results`, `GET /results/:attemptId`
 - [ ] P3-06 FE: item renderers, quiz page (practice/test modes), result page
 - [ ] P3-07 FE: mistake notebook page
 - [ ] P3-08 Tests (logic, API, FE)
@@ -742,6 +743,26 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 9: result summary (P3-05)
+- **Implemented:** `src/services/english/summary.logic.js` `buildSummary` — per concept (right / wrong / skipped,
+  accuracy, level after, lesson link), per chapter, `weak` (< 60 % here or level 1 after), `forgotten` (mastery ≥ 0.6
+  with ≥ 2 right before, wrong or skipped now), `recommendations` (≤ 5 lessons, forgotten first, one entry per
+  lesson). Lesson link = the item's own part when it teaches the concept, else the first visible teaching part.
+  Submit now returns `summary` (replaces the earlier `concepts` field) and stores it on the attempt; the attempt
+  service computes concept states before / after first, so "forgotten" uses the state from before the test.
+  `GET /results` (owner's list) and `GET /results/:attemptId` (owner only: score, summary, each item with the
+  answer given, the right answer, explanation and question from the current content).
+- **Files changed (EDTECH_BE):** `src/services/english/{summary.logic,attempt.service,quiz.service}.js`,
+  `src/models/EnglishAttempt.js`, `src/routes/english.routes.js`, `test/{englishSummary,englishApi}.test.js`,
+  this roadmap.
+- **Tested:** English + security 56/56.
+- **Exact next task:** **P3-06** — FE (EDTECH_FE): `src/lib/englishSource.js` quiz / revision / results calls +
+  fixture stubs; item renderers for all 7 types (`src/pages/english/items/*`: mcq, fill (type or pick), error (tap a
+  segment), correct, translate, build, order (tap tiles)); `PartQuizPage` at `/english/book/:chapterId/:partId/practice`
+  (practice mode with "Check", test mode; submit), result view (score, per-concept table, weak / forgotten,
+  recommendations linking to lessons, every item with right answer and explanation); "Practice this lesson" button
+  on the part page replacing the "coming soon" note; Vitest tests. Bengali-first copy in `englishCopy.js`.
 
 ### 2026-12-16 — Session 8: revision test, Mock B (P3-04)
 - **Implemented:** `selectRevision(pool, states, {size, currentChapter, currentPart, now, rng})` in
