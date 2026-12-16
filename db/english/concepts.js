@@ -199,6 +199,8 @@ const CONCEPTS = Object.freeze([
   k('tense.perfect_vs_past_compare', 'L2-14', 'Perfect or past: present perfect, past, past perfect', 'Perfect না past: তিনটের তুলনা'),
   k('tense.future_forms_compare', 'L2-14', 'Choosing a future form', 'ভবিষ্যতের কোন রূপ বাছব'),
   k('tense.choose_from_time_words', 'L2-14', 'Choosing the tense from time words', 'সময়ের শব্দ দেখে tense বাছাই'),
+  k('tense.aux_form_errors', 'L2-15', 'Helping verb with the wrong verb form (did went, has wrote)', 'সাহায্যকারীর সঙ্গে ভুল রূপ (did went, has wrote)'),
+  k('tense.time_word_errors', 'L2-15', 'Wrong tense with time words (since, ago, if)', 'সময়ের শব্দের সঙ্গে ভুল tense (since, ago, if)'),
   k('tense.consistency', 'L2-15', 'Keeping the same tense in a passage', 'একটি লেখায় tense ঠিক রাখা'),
 ]);
 
