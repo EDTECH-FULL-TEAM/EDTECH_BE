@@ -34,6 +34,7 @@ module.exports = {
   EnglishAiCache: require('./EnglishAiCache'),
   EnglishAiUsage: require('./EnglishAiUsage'),
   EnglishSubmission: require('./EnglishSubmission'),
+  EnglishSpokenProgress: require('./EnglishSpokenProgress'),
   GkFactProgress: require('./GkFactProgress'),
   GkDailySet: require('./GkDailySet'),
   StudyPlanProgress: require('./StudyPlanProgress'),

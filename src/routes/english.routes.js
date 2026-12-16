@@ -12,6 +12,7 @@ const quiz = require('../services/english/quiz.service');
 const attempts = require('../services/english/attempt.service');
 const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
+const spoken = require('../services/english/spoken.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
@@ -206,6 +207,48 @@ router.get('/write/stats', requireAuth, validate({ query: previewQuery }), async
 router.get('/write/:id', requireAuth, validate({ params: z.object({ id: z.string().max(64) }), query: previewQuery }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await writing.getSubmission(req.user.id, req.valid.params.id, { preview: await previewOf(req) }) });
+});
+
+// ---- Spoken English (reading and practice open to everyone; progress for signed-in students).
+
+const spokenId = z.string().regex(/^S[1-4]-\d{2}$/);
+
+router.get('/spoken', validate({ query: previewQuery }), async (req, res) => {
+  const preview = await previewOf(req);
+  cacheFor(res, preview);
+  res.json({ success: true, data: spoken.getSpokenCourse({ preview }) });
+});
+
+router.get('/spoken/progress', requireAuth, async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await spoken.getSpokenProgress(req.user.id) });
+});
+
+router.put('/spoken/progress', requireAuth, validate({
+  body: z.object({
+    lessons: z.array(z.object({ id: spokenId, done: z.boolean().optional(), match: z.number().min(0).max(100).optional() })).max(50).default([]),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await spoken.saveSpokenProgress(req.user.id, req.valid.body) });
+});
+
+router.post('/spoken/check', englishCheckLimiter, validate({
+  query: previewQuery,
+  body: z.object({ id: z.string().regex(/^S[1-4]-\d{2}-t\d{2}$/), text: z.string().max(500) }),
+}), async (req, res) => {
+  const data = spoken.checkSpokenPractice(req.valid.body, { preview: await previewOf(req) });
+  if (!data) throw AppError.notFound('PRACTICE_NOT_FOUND', 'This practice is not available');
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data });
+});
+
+router.get('/spoken/:id', validate({ params: z.object({ id: spokenId }), query: previewQuery }), async (req, res) => {
+  const preview = await previewOf(req);
+  const data = spoken.getSpokenModule(req.valid.params.id, { preview });
+  if (!data) throw AppError.notFound('SPOKEN_NOT_FOUND', 'This lesson is not available yet');
+  cacheFor(res, preview);
+  res.json({ success: true, data });
 });
 
 module.exports = router;

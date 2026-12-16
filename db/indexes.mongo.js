@@ -321,6 +321,9 @@ db.english_ai_usage.createIndex({ user_id: 1, day: 1 }, { name: "uniq_english_ai
 db.english_ai_usage.createIndex({ created_at: 1 }, { name: "english_ai_usage_ttl", expireAfterSeconds: 259200 });
 db.english_submissions.createIndex({ user_id: 1, created_at: -1 }, { name: "english_submission_user_time" });
 
+// --------------------------------------------------------- english_spoken_progress
+db.english_spoken_progress.createIndex({ user_id: 1 }, { name: "uniq_english_spoken_progress_user", unique: true });
+
 // --------------------------------------------------------- book_chapter_state
 db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapter", unique: true });
 
