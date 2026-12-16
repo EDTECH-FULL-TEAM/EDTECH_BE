@@ -760,7 +760,7 @@ correct · every item explanation present · no invented PYQ.
 | Level | Chapters | Drafted | Reviewed | Published |
 |---|---|---|---|---|
 | L0 | 11 | 11 (all) | 0 | 0 |
-| L1 | 14 | 2 (L1-01, L1-02) | 0 | 0 |
+| L1 | 14 | 6 (L1-01 … L1-06) | 0 | 0 |
 | L2 | 15 | 1 (L2-02) | 0 | 0 |
 | L3 | 19 | 0 | 0 | 0 |
 | L4 | 12 | 0 | 0 | 0 |
@@ -780,8 +780,8 @@ correct · every item explanation present · no invented PYQ.
   tested with mcq / error items, not `correct` / `translate`. Tables do not count toward the 150 Bengali words — each
   explain needs Bengali prose. Every note / explain / whyWrong needs at least one Bengali word.
 - **Tested:** `npm run english:check` — 12 chapter files, all valid. App tests deferred to the end (owner request).
-- **Then (same session):** L1-01 Noun (6 parts) and L1-02 Pronoun (5 parts) with their concepts in `concepts.js`.
-- **Exact next task:** Level 1 chapters from L1-03 Verb, then L2 (except L2-02), one commit per chapter; owner reviews L0 drafts.
+- **Then (same session):** L1-01 Noun (6 parts), L1-02 Pronoun (5), L1-03 Verb (4), L1-04 Adjective (5), L1-05 Adverb (5), L1-06 Preposition (5), each with its concepts in `concepts.js`, one commit per chapter.
+- **Exact next task:** Level 1 chapters from L1-07 Conjunction, then L2 (except L2-02), one commit per chapter; owner reviews L0 drafts.
 
 ### 2026-12-16 — Session 12: Sentence Builder (P4-03…P4-07, P4-09)
 - **Implemented (EDTECH_BE):** `src/services/english/ai/` — `schema.js` (zod + JSON schema, `normalize`), `prompt.js`,
