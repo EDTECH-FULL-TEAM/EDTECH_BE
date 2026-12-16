@@ -679,6 +679,8 @@ correct · every item explanation present · no invented PYQ.
 - [x] P3-08 Tests (logic, API, FE) — BE `englishGrading`, `englishRevision`, `englishSummary`, `englishApi` (21),
   `englishContent` + security: 58/58; FE `english.test.jsx` 17/17
 - [ ] P3-C1 Content wave 2: rest of Level 0 (L0-01…L0-11)
+  [!] All 10 drafts written and valid (2026-12-16): L0-01 (5 parts), L0-02, L0-03, L0-04, L0-06, L0-08, L0-09 (3 each),
+  L0-07, L0-10, L0-11 (4 each); every part meets the §6 minimums, `npm run english:check` passes. Tick after owner review.
 
 ### Phase 4 — Sentence Builder
 - [ ] P4-01 Owner: create a free Gemini API key in AI Studio (no billing, D-07); set `GEMINI_API_KEY` in BE env; read the project's free RPM/RPD in AI Studio → set `AI_DAILY_LIMIT_GLOBAL` below it
@@ -757,7 +759,7 @@ correct · every item explanation present · no invented PYQ.
 ### Content tracker
 | Level | Chapters | Drafted | Reviewed | Published |
 |---|---|---|---|---|
-| L0 | 11 | 1 (L0-05) | 0 | 0 |
+| L0 | 11 | 11 (all) | 0 | 0 |
 | L1 | 14 | 0 | 0 | 0 |
 | L2 | 15 | 1 (L2-02) | 0 | 0 |
 | L3 | 19 | 0 | 0 | 0 |
@@ -769,6 +771,16 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 13: Level 0 content (P3-C1)
+- **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·
+  L0-03 words-and-formation · L0-04 parts-of-speech-intro · L0-06 basic-sentence-structure · L0-07 singular-and-plural ·
+  L0-08 articles-basic · L0-09 basic-pronouns · L0-10 basic-prepositions · L0-11 basic-helping-verbs. One commit each.
+- **Notes for writers:** typed answers forgive case and final punctuation, so capital-letter and punctuation skills are
+  tested with mcq / error items, not `correct` / `translate`. Tables do not count toward the 150 Bengali words — each
+  explain needs Bengali prose. Every note / explain / whyWrong needs at least one Bengali word.
+- **Tested:** `npm run english:check` — 12 chapter files, all valid. App tests deferred to the end (owner request).
+- **Exact next task:** Level 1 chapters (L1-01…), then L2 (except L2-02), one commit per chapter; owner reviews L0 drafts.
 
 ### 2026-12-16 — Session 12: Sentence Builder (P4-03…P4-07, P4-09)
 - **Implemented (EDTECH_BE):** `src/services/english/ai/` — `schema.js` (zod + JSON schema, `normalize`), `prompt.js`,
