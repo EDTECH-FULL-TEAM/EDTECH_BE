@@ -40,7 +40,7 @@ const CONCEPTS = Object.freeze([
   k('svo.object', 'L0-05', 'Finding the object', 'Object (কর্ম) চেনা'),
   k('svo.order', 'L0-05', 'English word order: Subject + Verb + Object', 'ইংরেজির শব্দক্রম: Subject + Verb + Object'),
   // L0-06 Basic sentence structure
-  k('sentence.capital_full_stop', 'L0-06', 'Capital letter and full stop', 'বড় হাতের অক্ষর ও দাঁড়ি (full stop)'),
+  k('sentence.capital_full_stop', 'L0-06', 'Capital letter and full stop', 'বড় হাতের অক্ষর ও full stop (.)'),
   k('sentence.be_complement', 'L0-06', 'Subject + am/is/are + word', 'Subject + am/is/are + শব্দ'),
   k('sentence.place_time_order', 'L0-06', 'Order of place and time', 'স্থান ও সময়ের শব্দের ক্রম'),
   // L0-07 Singular and plural

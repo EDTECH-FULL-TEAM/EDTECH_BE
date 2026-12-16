@@ -68,7 +68,7 @@ behind it). Optional `strictPunctuation: true` when punctuation is what is being
 | `mcq` | picks one option | `options` (3–4, distinct, no "all/none of the above"), `answer` (index), `whyWrong` (one Bengali reason per option, `null` for the correct one) |
 | `fill` | fills the blank `___` | `accept` (all correct fillers); optional `options` to pick from |
 | `error` | taps the wrong part of a sentence | `segments` (≥ 3), `wrong` (index), `fix` (the corrected segment) |
-| `correct` | rewrites a wrong sentence | `prompt.en` = the wrong sentence, `accept` = every natural correct version |
+| `correct` | rewrites a wrong sentence | `prompt.en` = the wrong sentence, `accept` = every natural correct version. Typed answers ignore case and final punctuation, so teach capital letters and full stops with `mcq` or `error` items instead |
 | `translate` | translates Bengali into English | `prompt.bn`, `accept` = every natural correct translation |
 | `build` | makes a sentence from words or a pattern | `accept`, optional `words` |
 | `order` | puts shuffled words in order | `answer` (the words in order), optional `alsoAccept` (other correct orders) |

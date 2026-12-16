@@ -651,6 +651,9 @@ correct · every item explanation present · no invented PYQ.
 - [x] P2-09 FE: guest progress in localStorage + merge on login
 - [x] P2-10 FE tests — `src/test/english.test.jsx` (9 pass). [!] Visual check in a real browser (phone / desktop, dark mode) waits for real content (P2-C1); then record it here
 - [ ] P2-C1 Content wave 1 (pilot, full quality): **L0-05 Subject, Verb and Object** and **L2-02 Present Indefinite** — all parts, all items; owner review of the pilot sets the standard for everything after
+  [!] Both drafts written and valid (2026-12-16): `L0-05-subject-verb-object.js` (7 parts, 91 items) and
+  `L2-02-present-indefinite.js` (8 parts, 104 items), `status: 'DRAFT'`. **Waiting for owner review** (read in the app
+  at `/english/book/L0-05` in development). Tick only after review; review notes go in each file's `review.notes`
 
 ### Phase 3 — Assessment and revision
 - [ ] P3-01 Item grading service + normalisation (all 7 types)
@@ -719,9 +722,9 @@ correct · every item explanation present · no invented PYQ.
 ### Content tracker
 | Level | Chapters | Drafted | Reviewed | Published |
 |---|---|---|---|---|
-| L0 | 11 | 0 | 0 | 0 |
+| L0 | 11 | 1 (L0-05) | 0 | 0 |
 | L1 | 14 | 0 | 0 | 0 |
-| L2 | 15 | 0 | 0 | 0 |
+| L2 | 15 | 1 (L2-02) | 0 | 0 |
 | L3 | 19 | 0 | 0 | 0 |
 | L4 | 12 | 0 | 0 | 0 |
 | L5 | 12 | 0 | 0 | 0 |
@@ -731,6 +734,27 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 4: pilot content (P2-C1)
+- **Implemented:** pilot chapters, full §5 standard, Bengali-first, `status: 'DRAFT'`:
+  **L0-05 Subject, Verb and Object** — 7 parts (what a sentence is · subject · verb · object · Bengali S-O-V vs English
+  S-V-O · finding S, V, O · building S-V-O from Bengali), 91 items. **L2-02 Present Indefinite** — 8 parts (use ·
+  positive and subject–verb link · -s / -es / -ies / has spelling · do not / does not · Do / Does questions and short
+  answers · WH questions incl. "who" as subject · Bengali → English traps (তিনি / আপনি, "আছে" = have / has) ·
+  routines and an error-spotting checklist), 104 items. Later topics are named, not taught (e.g. a / an → L0-08,
+  am / is / are → L0-06, -ing → L2-03).
+- **Validator fixes (D-13):** error `fix`, rightWrong pairs and mcq options are compared as exact text (a capital or a
+  full stop can be the lesson); the duplicate-question key includes mcq options. Tests added. Concept
+  `sentence.capital_full_stop` Bengali title no longer calls the full stop "দাঁড়ি".
+- **Files changed (EDTECH_BE):** `db/english/chapters/{L0-05-subject-verb-object,L2-02-present-indefinite}.js`,
+  `db/english/{validate.js,concepts.js,README.md}`, `test/englishContent.test.js`, this roadmap.
+- **Tested:** `npm run english:check` — 2 chapter files, all valid; BE English tests 17/17; FE `english.test.jsx` 9/9;
+  typed contractions (doesn't / don't) match accepted "does not" / "do not".
+- **Incomplete:** owner review of both pilots; P2-10 visual check in a real browser (now possible with real content).
+- **Exact next task:** owner reviews L0-05 and L2-02 in the app (development shows drafts) and writes notes in
+  `review.notes`; apply the notes. Meanwhile, without waiting: **P3-01** — item grading service for all 7 item types
+  (`src/services/english/grading.js`, uses `normalize.matches`; mcq index, fill / translate / build / correct typed,
+  error segment index + fix, order word list incl. `alsoAccept`), with unit tests over the pilot items.
 
 ### 2026-12-16 — Session 3: English Book frontend (P2-05…P2-10)
 - **Implemented:** `/english` home (Book card live; Sentence Builder and Spoken marked "coming soon", not links),
@@ -797,6 +821,7 @@ correct · every item explanation present · no invented PYQ.
 | D-10 | Guests may read and take part quizzes; revision, mocks B, daily, AI need sign-in | AI cost and history need an account; learning stays open |
 | D-11 | No pronunciation score; recognition-transcript comparison only | Web Speech API cannot measure pronunciation reliably |
 | D-12 | Commits are made in the owner's name only, with **no AI co-author trailer**; agents commit locally after each verified step and the owner pushes from GitHub Desktop (the terminal's GitHub account cannot push) (owner, 2026-12-16) | Owner instruction |
+| D-13 | Validator compares error fixes, rightWrong pairs and mcq options as exact text, and counts mcq options in the duplicate-question key; typed answers stay forgiving (case, final punctuation, contractions) | A capital letter or a full stop can be the very mistake taught; typed answers that test those use mcq / error items instead |
 
 ---
 

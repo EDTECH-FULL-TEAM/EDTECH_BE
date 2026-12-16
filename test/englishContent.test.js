@@ -52,11 +52,19 @@ test('item rules are enforced', () => {
   assert.match(errorsOf((_, p) => { item(p, 'fill').prompt = { en: 'She reads a book.' }; }), /needs a blank/);
   assert.match(errorsOf((_, p) => { item(p, 'correct').accept = ['i rice eat 1']; }), /already matches an accepted answer/);
   assert.match(errorsOf((_, p) => { item(p, 'error').fix = 'football'; }), /fix is the same as the wrong segment/);
+  assert.deepEqual(errorsOf((_, p) => { Object.assign(item(p, 'error'), { segments: ['i', 'drink', 'water.'], wrong: 0, fix: 'I' }); }), '', 'a capital letter can be the error');
+  assert.deepEqual(errorsOf((_, p) => { p.rightWrong[0] = { wrong: 'I eat rice\u0964', right: 'I eat rice.', why: 'ইংরেজিতে দাঁড়ি নয়, full stop বসে।' }; }), '', 'punctuation can be the error');
   assert.match(errorsOf((_, p) => { item(p, 'translate').prompt = { bn: 'I drink water.' }; }), /must be in Bengali/);
   assert.match(errorsOf((_, p) => { item(p, 'order').alsoAccept = [['We', 'cricket.']]; }), /exactly the same words/);
   assert.match(errorsOf((_, p) => { item(p, 'build').source = 'pyq'; }), /never PYQ/);
   assert.match(errorsOf((_, p) => { p.items[1].id = p.items[0].id; }), /duplicate item id/);
   assert.match(errorsOf((_, p) => { p.items[12] = { ...p.items[11], id: p.items[12].id }; }), /same question as/);
+  assert.deepEqual(errorsOf((_, p) => { item(p, 'mcq').options = ['i like tea.', 'I like tea.', 'I like tea\u0964']; }), '', 'options may differ only by a capital or a full stop');
+  assert.match(errorsOf((_, p) => { item(p, 'mcq').options = ['I like tea.', 'I like tea.', 'I like milk.']; }), /options must be distinct/);
+  assert.deepEqual(errorsOf((_, p) => {
+    const mcq = item(p, 'mcq');
+    p.items[12] = { ...mcq, id: p.items[12].id, options: ['We eat rice.', 'We rice eat.', 'Rice we eat.'] };
+  }), '', 'the same prompt with other options is another question');
 });
 
 test('chapter rules are enforced', () => {

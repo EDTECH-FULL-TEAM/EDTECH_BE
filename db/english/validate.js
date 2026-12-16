@@ -140,7 +140,7 @@ function checkItem(item, part, conceptIds, errors) {
         errors.push(`${at}: mcq needs 3-4 options`);
         break;
       }
-      if (new Set(o.map((x) => x.trim().toLowerCase())).size !== o.length) errors.push(`${at}: options must be distinct`);
+      if (new Set(o.map((x) => x.trim())) /* exact: 'i like tea.' vs 'I like tea.' can be the lesson */.size !== o.length) errors.push(`${at}: options must be distinct`);
       if (o.some((x) => /all of the above|none of (these|the above)/i.test(x))) errors.push(`${at}: "all/none of the above" is not allowed`);
       if (!Number.isInteger(item.answer) || item.answer < 0 || item.answer >= o.length) errors.push(`${at}: answer must be the index of the correct option`);
       if (!Array.isArray(item.whyWrong) || item.whyWrong.length !== o.length) {
@@ -172,7 +172,8 @@ function checkItem(item, part, conceptIds, errors) {
       }
       if (!Number.isInteger(item.wrong) || item.wrong < 0 || item.wrong >= s.length) errors.push(`${at}: wrong must be the index of the wrong segment`);
       checkEn(item.fix, `${at} fix`, errors);
-      if (isText(item.fix) && s[item.wrong] && normalize(item.fix) === normalize(s[item.wrong])) errors.push(`${at}: fix is the same as the wrong segment`);
+      // Exact text: a capital letter or a full stop can be the very mistake being taught.
+      if (isText(item.fix) && s[item.wrong] && item.fix.trim() === s[item.wrong].trim()) errors.push(`${at}: fix is the same as the wrong segment`);
       break;
     }
     case 'correct': {
@@ -249,7 +250,7 @@ function checkPart(part, n, chapterId, conceptIds, errors) {
     checkEn(r?.wrong, `${at} rightWrong[${i}].wrong`, errors);
     checkEn(r?.right, `${at} rightWrong[${i}].right`, errors);
     checkBn(r?.why, `${at} rightWrong[${i}].why`, errors);
-    if (isText(r?.wrong) && isText(r?.right) && normalize(r.wrong) === normalize(r.right)) errors.push(`${at} rightWrong[${i}]: wrong and right are the same`);
+    if (isText(r?.wrong) && isText(r?.right) && r.wrong.trim() === r.right.trim()) errors.push(`${at} rightWrong[${i}]: wrong and right are the same`);
   });
   list('mistakes', MIN.mistakes).forEach((m, i) => {
     checkBn(m?.title, `${at} mistakes[${i}].title`, errors);
@@ -271,8 +272,8 @@ function checkPart(part, n, chapterId, conceptIds, errors) {
   }
 }
 
-/** Key that identifies an item's question, to catch the same question written twice. */
-const itemKey = (item) => `${item.type}:${normalize(item.prompt?.en || '')}|${(item.prompt?.bn || '').replace(/\s+/g, ' ').trim()}|${(item.segments || []).join(' ')}|${(Array.isArray(item.answer) ? item.answer : []).join(' ')}`;
+/** Key that identifies an item's question, to catch the same question written twice. Options count: "Which sentence is correct?" with other options is another question. */
+const itemKey = (item) => `${item.type}:${normalize(item.prompt?.en || '')}|${(item.prompt?.bn || '').replace(/\s+/g, ' ').trim()}|${(item.segments || []).join(' ')}|${(Array.isArray(item.answer) ? item.answer : []).join(' ')}|${(item.options || []).join(' / ')}`;
 
 function validateChapter(chapter, file = '', concepts = CONCEPTS) {
   const errors = [];
