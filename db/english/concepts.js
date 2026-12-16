@@ -11,7 +11,7 @@
  *   chapter  the chapter that mainly teaches it (course.js id)
  *   title    { en, bn } — short, what the student sees in "weak topics"
  *
- * Concepts are added level by level as chapters are written. Current coverage: Level 0, Level 2.
+ * Concepts are added level by level as chapters are written. Current coverage: Level 0, Level 1 (from L1-01), Level 2.
  */
 
 const k = (id, chapter, en, bn) => Object.freeze({ id, chapter, title: Object.freeze({ en, bn }) });
@@ -68,6 +68,13 @@ const CONCEPTS = Object.freeze([
   k('aux.do_forms', 'L0-11', 'Do, does, did', 'Do, does, did-এর ব্যবহার'),
   k('aux.helping_vs_main', 'L0-11', 'Helping verb vs main verb', 'সাহায্যকারী ক্রিয়া বনাম মূল ক্রিয়া'),
 
+  // L1-01 Noun
+  k('noun.proper_common', 'L1-01', 'Proper and common nouns', 'নামবাচক ও জাতিবাচক বিশেষ্য'),
+  k('noun.collective', 'L1-01', 'Collective nouns', 'সমষ্টিবাচক বিশেষ্য (Collective noun)'),
+  k('noun.material_abstract', 'L1-01', 'Material and abstract nouns', 'বস্তুবাচক ও ভাববাচক বিশেষ্য'),
+  k('noun.countable_uncountable', 'L1-01', 'Countable or uncountable', 'গণনাযোগ্য না অগণনাযোগ্য'),
+  k('noun.gender', 'L1-01', 'Gender of nouns', 'বিশেষ্যের লিঙ্গ'),
+  k('noun.possessive', 'L1-01', "Possessive: 's or of", "সম্বন্ধ পদ: 's না of"),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
