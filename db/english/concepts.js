@@ -174,6 +174,7 @@ const CONCEPTS = Object.freeze([
   k('tense.present_perfect_vs_past', 'L2-04', 'Present perfect or past indefinite', 'Present perfect না past indefinite'),
   // L2-05 Present perfect continuous
   k('tense.present_perfect_continuous', 'L2-05', 'Present perfect continuous', 'পুরাঘটিত ঘটমান বর্তমান (present perfect continuous)'),
+  k('tense.present_perfect_continuous_vs_perfect', 'L2-05', 'Present perfect continuous or present perfect', 'Present perfect continuous না present perfect'),
   // L2-06 Past indefinite
   k('tense.past_simple.use', 'L2-06', 'Past indefinite: when to use it', 'Past indefinite: কখন ব্যবহার করব'),
   k('tense.past_simple.positive', 'L2-06', 'Past indefinite: verb in V2', 'Past indefinite: verb-এর V2 রূপ'),
