@@ -221,6 +221,10 @@ const CONCEPTS = Object.freeze([
   k('neg.do_support', 'L3-04', 'Do / does / did not + V1', 'সাহায্যকারী না থাকলে do / does / did not'),
   k('neg.no_not_never', 'L3-04', 'No, not, never, nothing, nobody', 'No, not, never, nothing, nobody — না-বাচক শব্দ'),
   k('neg.double', 'L3-04', 'Double negatives (hardly, unless, lest)', 'দ্বৈত না-বাচক (hardly, unless, lest)'),
+  // L3-05 Interrogative sentences
+  k('q.yesno_aux', 'L3-05', 'Yes / no questions with be, have and modals', 'হ্যাঁ / না প্রশ্ন — be, have ও modal দিয়ে'),
+  k('q.yesno_do', 'L3-05', 'Yes / no questions with do / does / did', 'হ্যাঁ / না প্রশ্ন — do / does / did দিয়ে'),
+  k('q.short_answer_intonation', 'L3-05', 'Short answers and question intonation', 'ছোট উত্তর ও প্রশ্নের সুর'),
 ]);
 
 module.exports = { CONCEPTS };
