@@ -132,6 +132,13 @@ const CONCEPTS = Object.freeze([
   k('aux.have_uses', 'L1-11', 'Have: perfect, possession, have got, have to', 'Have — perfect, অধিকার, have got, have to'),
   k('aux.short_answers', 'L1-11', 'Short answers, so do I, neither do I', 'ছোট উত্তর, so do I, neither do I'),
   k('aux.contractions', 'L1-11', 'Contractions: isn\'t, won\'t, it\'s / its', 'সংক্ষিপ্ত রূপ: isn\'t, won\'t, it\'s বনাম its'),
+  // L1-12 Modal Verbs
+  k('modal.can_could', 'L1-12', 'What modals are; can, could, be able to', 'Modal কী; can, could, be able to'),
+  k('modal.may_might', 'L1-12', 'May and might: permission and possibility', 'May ও might: অনুমতি ও সম্ভাবনা'),
+  k('modal.must_have_to', 'L1-12', 'Must and have to: obligation and certainty', 'Must ও have to: বাধ্যবাধকতা ও নিশ্চিত অনুমান'),
+  k('modal.should_ought', 'L1-12', 'Should and ought to: advice and duty', 'Should ও ought to: পরামর্শ ও কর্তব্য'),
+  k('modal.will_would_shall', 'L1-12', 'Will, would, shall: future, offers, requests', 'Will, would, shall: ভবিষ্যৎ, প্রস্তাব, অনুরোধ'),
+  k('modal.need_dare_used_to', 'L1-12', 'Need, dare, used to', 'Need, dare ও used to-র ব্যবহার'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
