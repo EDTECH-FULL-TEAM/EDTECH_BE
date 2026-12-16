@@ -9,12 +9,16 @@
  *   (config.english.showDrafts, or an admin's ?preview=1).
  * - Nothing here ever returns an item's answer: parts carry only an item count. Quizzes come from the quiz service.
  * - Every chapter of the table of contents is listed, written or not ("coming soon"), and none is ever locked.
+ * - In development a saved, added or removed chapter file is picked up on the next request (no server restart:
+ *   `npm run dev` restarts only for src/). Elsewhere content is loaded once.
  */
 
+const fs = require('node:fs');
 const path = require('node:path');
+const config = require('../../config');
 const { LEVELS, CHAPTERS } = require('../../../db/english/course');
 const { CONCEPTS } = require('../../../db/english/concepts');
-const { CHAPTERS_DIR, loadChapterFiles } = require('../../../db/english');
+const { CHAPTERS_DIR, CHAPTER_FILE, loadChapterFiles } = require('../../../db/english');
 const { validateCourse, validateConcepts, validateChapter } = require('../../../db/english/validate');
 
 // ENGLISH_CHAPTERS_DIR lets tests point at a fixture folder.
@@ -27,9 +31,35 @@ for (const cat of require('../../../db/seed/catalog')) {
 }
 
 let cache = null;
+const WATCH = config.env === 'development';
+const RECHECK_MS = 1000;
 
-function load({ dir = DIR, fresh = false } = {}) {
-  if (cache && !fresh && cache.dir === dir) return cache;
+/** Names, sizes and save times of the chapter files: changes when any file is saved, added or removed. */
+function signature(dir) {
+  try {
+    return fs
+      .readdirSync(dir)
+      .filter((f) => CHAPTER_FILE.test(f))
+      .sort()
+      .map((f) => {
+        const st = fs.statSync(path.join(dir, f));
+        return `${f}:${st.size}:${st.mtimeMs}`;
+      })
+      .join('|');
+  } catch {
+    return '';
+  }
+}
+
+function load({ dir = DIR, fresh = false, watch = WATCH } = {}) {
+  if (cache && !fresh && cache.dir === dir) {
+    if (!watch || Date.now() - cache.checkedAt < RECHECK_MS) return cache;
+    cache.checkedAt = Date.now();
+    if (signature(dir) === cache.signature) return cache;
+  }
+  const sig = signature(dir);
+  // require() keeps old copies of chapter files; drop them so an edited file is read again.
+  for (const key of Object.keys(require.cache)) if (path.dirname(key) === path.resolve(dir)) delete require.cache[key];
   const errors = [...validateCourse(), ...validateConcepts()];
   const files = new Map();
   for (const { file, chapter } of loadChapterFiles(dir)) {
@@ -51,7 +81,7 @@ function load({ dir = DIR, fresh = false } = {}) {
     }
   }
   if (errors.length) console.warn(`[english] ${errors.length} content error(s); invalid chapters are hidden:\n  ${errors.slice(0, 20).join('\n  ')}`);
-  cache = { dir, files, concepts, parts, conceptParts, errors };
+  cache = { dir, files, concepts, parts, conceptParts, errors, signature: sig, checkedAt: Date.now() };
   return cache;
 }
 

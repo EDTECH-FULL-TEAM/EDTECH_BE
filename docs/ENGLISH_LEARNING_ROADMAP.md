@@ -656,7 +656,10 @@ correct · every item explanation present · no invented PYQ.
   at `/english/book/L0-05` in development). Tick only after review; review notes go in each file's `review.notes`
 
 ### Phase 3 — Assessment and revision
-- [ ] P3-01 Item grading service + normalisation (all 7 types)
+- [x] P3-01 Item grading service + normalisation (all 7 types) — `src/services/english/grading.js`: `gradeItem(item, response)`
+  (mcq `{choice}`, fill `{text}`/`{choice}`, typed `{text}`, error `{segment}`, order `{words}`; empty/malformed = skipped),
+  `reveal` (answer + explanation), feedback (mcq whyWrong, typed nearest accepted answer + word diff), `toPublic(item, {rng})`
+  (no answers; shuffled order tiles). `test/englishGrading.test.js` 8 pass — also grades every pilot item both ways
 - [ ] P3-02 Mock A: quiz endpoint, signed token, check-item, submit
 - [ ] P3-03 Models `EnglishAttempt`, `EnglishConceptState`, `EnglishMistake`; state updates on submit
 - [ ] P3-04 Mock B selection logic (pure) + endpoint
@@ -734,6 +737,26 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 5: grading service (P3-01)
+- **Implemented:** `src/services/english/grading.js` — pure grading for all 7 item types, skipped handling, answer
+  reveal, wrong-answer feedback (mcq reason; typed: nearest accepted answer with a word-level diff), and
+  `toPublic()` that strips every answer field and shuffles order tiles (never into the solved order).
+  Error items are graded on the tapped segment; the fix is shown in the reveal (typed fix not graded).
+- **Files changed (EDTECH_BE):** `src/services/english/{grading,content}.js`, `test/{englishGrading,englishContent}.test.js`,
+  this roadmap.
+- **Tested:** `test/englishGrading.test.js` 8/8 — includes a sweep over all 195 pilot items: each accepted answer
+  grades right, every other mcq option / error segment / fill option grades wrong, no public item leaks an answer.
+  Full BE suite: 688 tests, 679 pass, 9 fail — all 9 pre-existing (the same 7 lesson / pattern / mastery / concept-sheet
+  tests fail at commit fc930a5, before any English work, plus the known fact-bank and lexicon tests; K-03).
+- **Fixed:** the book showed "0 chapters ready" in development because content was loaded once and `npm run dev`
+  restarts only for `src/`. In development the content service now re-reads chapter files when one is saved, added
+  or removed (checked at most once a second); elsewhere it still loads once. Test added (`englishContent.test.js`).
+- **Exact next task:** **P3-02** — Mock A: `src/services/english/quiz.service.js` + routes `POST /quiz/part`
+  (10–15 items, all the part's types, difficulty ramp 1 → 3, public items + HMAC-signed token holding item ids,
+  part id, issue time; the secret from config, never sent), `POST /quiz/check-item` (practice mode, one item),
+  `POST /quiz/submit` (verify token, grade with `gradeItem`, return per-item results + score; storing attempts and
+  concept states is P3-03). zod validation, guests allowed, drafts only when `showDrafts` / admin preview.
 
 ### 2026-12-16 — Session 4: pilot content (P2-C1)
 - **Implemented:** pilot chapters, full §5 standard, Bengali-first, `status: 'DRAFT'`:

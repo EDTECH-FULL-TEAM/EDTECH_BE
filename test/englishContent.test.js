@@ -10,7 +10,7 @@ const { loadChapterFiles } = require('../db/english');
 const { validateAll, validateChapter, validateCourse, MIN } = require('../db/english/validate');
 const { normalize, matches, variants } = require('../src/services/english/normalize');
 
-const { fixtureChapter } = require('./englishFixture');
+const { fixtureChapter, writeFixtureDir } = require('./englishFixture');
 
 const errorsOf = (mutate) => {
   const ch = fixtureChapter();
@@ -94,4 +94,28 @@ test('typed answers: forgiving about form, strict about words', () => {
   assert.ok(!matches('I rice eat.', ['I eat rice.']));
   assert.ok(!matches('Yes I do', ['Yes, I do.'], { keepPunctuation: true }));
   assert.ok(matches('Yes, I do.', ['Yes, I do.'], { keepPunctuation: true }));
+});
+
+test('in development, saved, added and removed chapter files are picked up without a restart', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { CHAPTERS: TOC } = require('../db/english/course');
+  const { load } = require('../src/services/english/content');
+  const dir = writeFixtureDir([fixtureChapter({ id: 'L0-05' })]);
+  const again = () => { load({ dir, watch: true }).checkedAt = 0; return load({ dir, watch: true }); };
+  assert.deepEqual([...load({ dir, fresh: true }).files.keys()], ['L0-05']);
+
+  const toc = TOC.find((c) => c.id === 'L2-02');
+  const file = path.join(dir, `${toc.id}-${toc.slug}.js`);
+  fs.writeFileSync(file, `module.exports = ${JSON.stringify(fixtureChapter({ id: 'L2-02', level: 2 }))};\n`);
+  assert.deepEqual([...again().files.keys()].sort(), ['L0-05', 'L2-02'], 'added file');
+
+  const edited = fixtureChapter({ id: 'L2-02', level: 2 });
+  edited.summary.en = 'Edited summary, longer than before.';
+  fs.writeFileSync(file, `module.exports = ${JSON.stringify(edited)};\n`);
+  assert.equal(again().files.get('L2-02').summary.en, 'Edited summary, longer than before.', 'edited file');
+
+  fs.unlinkSync(file);
+  assert.deepEqual([...again().files.keys()], ['L0-05'], 'removed file');
+  assert.equal(load({ dir, watch: false }).files.size, 1, 'outside development the cache is kept');
 });
