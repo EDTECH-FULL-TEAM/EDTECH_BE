@@ -31,7 +31,7 @@ async function updateConceptStates(userId, results, at) {
   return after;
 }
 
-async function updateMistakes(userId, { partId, items, results, responses }, at) {
+async function updateMistakes(userId, { partId, partOf, items, results, responses }, at) {
   const byId = new Map(items.map((it) => [it.id, it]));
   const ops = [];
   for (const r of results) {
@@ -47,7 +47,7 @@ async function updateMistakes(userId, { partId, items, results, responses }, at)
         update: {
           $set: {
             concept: item.concept,
-            part: partId,
+            part: partOf?.get(item.id) || partId,
             type: item.type,
             prompt: item.prompt || null,
             text_wrong: answerText(item, responses.get(item.id)),
@@ -66,7 +66,7 @@ async function updateMistakes(userId, { partId, items, results, responses }, at)
 }
 
 /**
- * Record a graded part quiz. `quiz`: { token, partId, chapterId, mode, items (full, with answers) },
+ * Record a graded quiz (part or revision). `quiz`: { token, kind, partId, chapterId, mode, items (full), partOf },
  * `graded`: quiz.service submit result, `responses`: Map itemId → response. Returns { attemptId, duplicate }.
  */
 async function recordPartAttempt(userId, quiz, graded, responses, at = new Date()) {
@@ -78,7 +78,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
   try {
     doc = await EnglishAttempt.create({
       user_id: userId,
-      kind: 'part',
+      kind: quiz.kind || 'part',
       mode: quiz.mode,
       part: quiz.partId,
       chapter: quiz.chapterId,
@@ -102,7 +102,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
     throw e;
   }
   await updateConceptStates(userId, graded.results, at);
-  await updateMistakes(userId, { partId: quiz.partId, items: quiz.items, results: graded.results, responses }, at);
+  await updateMistakes(userId, { partId: quiz.partId, partOf: quiz.partOf, items: quiz.items, results: graded.results, responses }, at);
   return { attemptId: String(doc._id), duplicate: false };
 }
 

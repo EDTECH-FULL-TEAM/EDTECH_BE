@@ -322,3 +322,42 @@ test('quiz: a signed-in student gets fresh items first, and a later right answer
   assert.ok(m.resolved_at, 'resolved by a right answer');
   assert.equal(m.count, 1);
 });
+
+test('revision (Mock B): sign-in needed; nothing to revise until something was studied', async () => {
+  assert.equal((await api('POST', '/mock/revision', {}, null)).status, 401);
+  const none = await api('POST', '/mock/revision', {}, 'student_new');
+  assert.equal(none.status, 422);
+  assert.equal(none.body.error.code, 'NOTHING_TO_REVISE');
+  assert.equal((await api('POST', '/mock/revision', { size: 5 }, 'student_new')).status, 400);
+});
+
+test('revision (Mock B): draws from completed and quizzed parts, grades and stores as kind "revision"', async () => {
+  const user = 'student_rev';
+  await api('PUT', '/progress', { parts: [{ id: 'L0-06-p01', completed: true }] }, user);
+  const q = (await api('POST', '/quiz/part', { partId: 'L0-05-p02' }, user)).body.data;
+  await api('POST', '/quiz/submit', { quizToken: q.quizToken, responses: [] }, user); // all skipped: weak everywhere
+
+  const { status, body } = await api('POST', '/mock/revision', { size: 20 }, user);
+  assert.equal(status, 200);
+  const r = body.data;
+  assert.equal(r.kind, 'revision');
+  assert.equal(r.mode, 'test');
+  assert.equal(r.items.length, 20);
+  assert.deepEqual(new Set(r.items.map((it) => it.partId)), new Set(['L0-05-p02', 'L0-06-p01']));
+  assert.ok(!JSON.stringify(r.items).includes('"accept"'));
+  assert.ok(new Set(r.items.map((it) => it.type)).size >= 3);
+
+  const pick = r.items.find((it) => it.type === 'mcq');
+  const res = (await api('POST', '/quiz/submit', { quizToken: r.quizToken, responses: [{ itemId: pick.id, response: { choice: 1 } }] }, user)).body.data;
+  assert.equal(res.kind, 'revision');
+  assert.equal(res.score.total, 20);
+  assert.equal(res.recorded, true);
+  const stored = await EnglishAttempt.findById(res.attemptId).lean();
+  assert.equal(stored.kind, 'revision');
+  assert.equal(stored.part, null);
+  const mistake = await EnglishMistake.findOne({ user_id: user, item: pick.id }).lean();
+  assert.equal(mistake.part, pick.partId, 'a revision mistake remembers its own part');
+
+  // A part draft is never drawn for students without preview.
+  assert.ok(r.items.every((it) => !it.id.startsWith('L2-02')));
+});

@@ -100,6 +100,19 @@ router.post('/quiz/part', englishQuizLimiter, validate({
   res.json({ success: true, data: await quiz.createPartQuiz(req.valid.body, { preview: await previewOf(req), userId: req.user?.id || null }) });
 });
 
+router.post('/mock/revision', requireAuth, englishQuizLimiter, validate({
+  query: previewQuery,
+  body: z.object({
+    mode: z.enum(quiz.MODES).default('test'),
+    size: z.number().int().min(quiz.REVISION_SIZE.min).max(quiz.REVISION_SIZE.max).optional(),
+    chapterId: chapterId.optional(),
+    partId: partId.optional(),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await quiz.createRevisionQuiz(req.valid.body, { userId: req.user.id, preview: await previewOf(req) }) });
+});
+
 router.post('/quiz/check-item', englishCheckLimiter, validate({
   body: z.object({ quizToken, itemId, response: itemResponse }),
 }), (req, res) => {

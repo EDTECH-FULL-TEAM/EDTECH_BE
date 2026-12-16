@@ -666,7 +666,8 @@ correct · every item explanation present · no invented PYQ.
 - [x] P3-03 Models `EnglishAttempt`, `EnglishConceptState`, `EnglishMistake`; state updates on submit — pure
   `revision.logic.js`, `attempt.service.js` (once per quiz token; mistakes reopen / resolve), Mock A avoids the last 2
   attempts' items for signed-in students
-- [ ] P3-04 Mock B selection logic (pure) + endpoint
+- [x] P3-04 Mock B selection logic (pure) + endpoint — `revision.logic.selectRevision` + `POST /mock/revision` (auth;
+  `{mode, size 10–30, chapterId?, partId?}`); submitted through `/quiz/submit`, stored as kind `revision`
 - [ ] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
 - [ ] P3-06 FE: item renderers, quiz page (practice/test modes), result page
 - [ ] P3-07 FE: mistake notebook page
@@ -741,6 +742,27 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 8: revision test, Mock B (P3-04)
+- **Implemented:** `selectRevision(pool, states, {size, currentChapter, currentPart, now, rng})` in
+  `revision.logic.js` — concept priority per §8 (never-practised = weakness + unseen = 3, no invented overdue bonus),
+  weighted sampling, ≤ 3 per concept (relaxed only when the pool is too small), mastered-not-due concepts get ~10 %
+  of the slots, per concept prefer items not seen this week, then a type other than last time, then difficulty
+  near the concept's level; ≥ 30 % current chapter; ≥ 3 types (never more than the set size); mixed order.
+  `quiz.service.createRevisionQuiz` (pool = completed parts from `EnglishProgress` + parts with stored attempts +
+  current part; visible parts only; `NOTHING_TO_REVISE` 422 when empty). Tokens now carry kind `k`; item lookup is
+  by id across parts (`content.itemWithContext`), so `/quiz/check-item` and `/quiz/submit` serve both kinds.
+  Revision attempts are stored with `kind: 'revision'`; each mistake keeps its own part.
+- **Files changed (EDTECH_BE):** `src/services/english/{revision.logic,quiz.service,attempt.service,content}.js`,
+  `src/routes/english.routes.js`, `test/{englishRevision,englishApi}.test.js`, this roadmap.
+- **Tested:** English + security 53/53 (selection over the pilot items with 20 seeds: size, no repeats, cap, types;
+  weak concept chosen > 1.5× an average one, mastered gets 1–2 of 20; current chapter ≥ 30 %; recently seen avoided;
+  API: 401 guest, 422 nothing studied, 400 size, pool from progress + attempts, stored as revision).
+- **Exact next task:** **P3-05** — result summary: `GET /results/:attemptId` (auth, own attempts only) and a
+  richer submit summary: topic-wise (per concept with title and its lesson part link), weak concepts (accuracy < 60 %
+  in this test or concept level 1), "forgotten rules" (concepts answered right before, wrong now), recommendations
+  (parts to re-read, ordered), per-item explanations already in `results`. Pure builder in
+  `src/services/english/summary.logic.js`, unit-tested.
 
 ### 2026-12-16 — Session 7: attempts, concept states, mistakes (P3-03)
 - **Implemented:** `src/services/english/revision.logic.js` (pure, clock passed in: stage ±, 12 h climb gap, due dates

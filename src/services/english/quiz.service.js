@@ -20,10 +20,13 @@ const { signToken, verifySignedToken } = require('../signedToken');
 const content = require('./content');
 const { gradeItem, toPublic } = require('./grading');
 const attempts = require('./attempt.service');
+const { selectRevision } = require('./revision.logic');
+const { EnglishProgress, EnglishAttempt, EnglishConceptState } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
 const TOKEN_TTL_SEC = 6 * 60 * 60;
 const SIZE = { min: 10, max: 15, default: 12 };
+const REVISION_SIZE = { min: 10, max: 30, default: 20 };
 const MODES = ['practice', 'test'];
 
 function shuffle(list, rng) {
@@ -75,7 +78,7 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
     chapterId: chapter.id,
     title: part.title,
     mode,
-    quizToken: signToken(TOKEN_PURPOSE, { p: part.id, m: mode, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
+    quizToken: signToken(TOKEN_PURPOSE, { k: 'part', p: part.id, m: mode, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
     items: chosen.map((it) => toPublic(it, { rng })),
   };
 }
@@ -83,12 +86,52 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
 /** The issued quiz behind a token, with its items (items removed from the content since are dropped). */
 function issued(quizToken, now) {
   const t = verifySignedToken(TOKEN_PURPOSE, quizToken, now);
-  if (!t || typeof t.p !== 'string' || !Array.isArray(t.q) || !MODES.includes(t.m)) {
-    throw new AppError(403, 'QUIZ_TOKEN_INVALID', 'This quiz has expired or was not issued by the server. Start a new quiz.');
+  const kind = t?.k || 'part';
+  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((kind === 'part' && typeof t.p === 'string') || kind === 'revision');
+  if (!valid) throw new AppError(403, 'QUIZ_TOKEN_INVALID', 'This quiz has expired or was not issued by the server. Start a new quiz.');
+  const hits = t.q.map((id) => content.itemWithContext(id)).filter(Boolean); // items removed from the content since are dropped
+  return {
+    token: quizToken,
+    kind,
+    partId: kind === 'part' ? t.p : null,
+    chapterId: kind === 'part' ? content.partWithItems(t.p)?.chapter.id || null : null,
+    mode: t.m,
+    items: hits.map((h) => h.item),
+    partOf: new Map(hits.map((h) => [h.item.id, h.part.id])),
+  };
+}
+
+/**
+ * Mock B: a cumulative revision set over every part the student completed or quizzed (plus the part they are on),
+ * weakest and most overdue concepts first (revision.logic.selectRevision). Signed-in students only.
+ */
+async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default, chapterId = null, partId = null }, { userId, preview = false, rng = Math.random, now = Date.now() } = {}) {
+  if (!userId) throw new AppError(401, 'AUTH_REQUIRED', 'Sign in to take a revision test');
+  const [progressDoc, attemptedParts] = await Promise.all([
+    EnglishProgress.findOne({ user_id: userId }, { parts: 1 }).lean(),
+    EnglishAttempt.distinct('part', { user_id: userId, part: { $ne: null } }),
+  ]);
+  const completed = Object.entries(progressDoc?.parts || {}).filter(([, v]) => v?.completedAt).map(([id]) => id);
+  const partIds = new Set([...completed, ...attemptedParts, ...(partId ? [partId] : [])]);
+  const pool = [];
+  for (const id of partIds) {
+    const hit = content.partWithItems(id);
+    if (!hit || !content.visible(hit.chapter, preview)) continue;
+    for (const item of hit.part.items) pool.push({ item, partId: hit.part.id, chapterId: hit.chapter.id });
   }
-  const hit = content.partWithItems(t.p);
-  const byId = new Map((hit?.part.items || []).map((it) => [it.id, it]));
-  return { token: quizToken, partId: t.p, chapterId: hit?.chapter.id || null, mode: t.m, items: t.q.map((id) => byId.get(id)).filter(Boolean) };
+  if (!pool.length) throw AppError.unprocessable('NOTHING_TO_REVISE', 'Finish a lesson or take a lesson quiz first; revision draws from what you have studied');
+  const concepts = [...new Set(pool.map((e) => e.item.concept))];
+  const docs = await EnglishConceptState.find({ user_id: userId, concept: { $in: concepts } }).lean();
+  const states = new Map(docs.map((d) => [d.concept, d]));
+  const n = Math.min(Math.max(size, REVISION_SIZE.min), REVISION_SIZE.max);
+  const chosen = selectRevision(pool, states, { size: n, currentChapter: chapterId, currentPart: partId, now: new Date(now), rng });
+  return {
+    kind: 'revision',
+    mode,
+    parts: [...new Set(chosen.map((c) => c.partId))],
+    quizToken: signToken(TOKEN_PURPOSE, { k: 'revision', p: null, m: mode, q: chosen.map((c) => c.item.id) }, TOKEN_TTL_SEC, now),
+    items: chosen.map((c) => ({ ...toPublic(c.item, { rng }), partId: c.partId })),
+  };
 }
 
 function checkItem({ quizToken, itemId, response }, { now = Date.now() } = {}) {
@@ -125,6 +168,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = 
   const graded = { results, score };
   const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now)) : null;
   return {
+    kind: quiz.kind,
     partId: quiz.partId,
     chapterId: quiz.chapterId,
     mode: quiz.mode,
@@ -137,4 +181,4 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, now = 
   };
 }
 
-module.exports = { createPartQuiz, checkItem, submitQuiz, selectItems, SIZE, MODES, TOKEN_PURPOSE };
+module.exports = { createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };

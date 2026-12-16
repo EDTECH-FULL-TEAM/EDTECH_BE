@@ -74,14 +74,16 @@ function load({ dir = DIR, fresh = false, watch = WATCH } = {}) {
   const concepts = new Map(CONCEPTS.map((k) => [k.id, k]));
   const parts = new Map(); // part id → { part, chapter }
   const conceptParts = new Map(); // concept id → [part id] (every written part, published or not)
+  const items = new Map(); // item id → { item, part, chapter }
   for (const chapter of files.values()) {
     for (const part of chapter.parts) {
       parts.set(part.id, { part, chapter });
+      for (const item of part.items) items.set(item.id, { item, part, chapter });
       for (const k of part.concepts) conceptParts.set(k, [...(conceptParts.get(k) || []), part.id]);
     }
   }
   if (errors.length) console.warn(`[english] ${errors.length} content error(s); invalid chapters are hidden:\n  ${errors.slice(0, 20).join('\n  ')}`);
-  cache = { dir, files, concepts, parts, conceptParts, errors, signature: sig, checkedAt: Date.now() };
+  cache = { dir, files, concepts, parts, items, conceptParts, errors, signature: sig, checkedAt: Date.now() };
   return cache;
 }
 
@@ -203,8 +205,13 @@ function partExists(id, { preview = false } = {}) {
 }
 
 /** Internal (answers included) — for the quiz and revision services only, never for a response as is. */
+/** A practice item with its part and chapter (answers included: server use only). */
+function itemWithContext(id) {
+  return load().items.get(id) || null;
+}
+
 function partWithItems(id) {
   return load().parts.get(id) || null;
 }
 
-module.exports = { load, getCourse, getChapter, getPart, partExists, partWithItems, conceptCard, readingOrder, isPublished, visible };
+module.exports = { load, getCourse, getChapter, getPart, partExists, partWithItems, itemWithContext, conceptCard, readingOrder, isPublished, visible };
