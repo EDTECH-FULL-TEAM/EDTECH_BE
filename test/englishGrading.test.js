@@ -121,3 +121,24 @@ test('every written item grades its own answers right and known wrong answers wr
     for (const key of ['"answer"', '"accept"', '"whyWrong"', '"fix"', '"explain"']) assert.ok(!pub.includes(key), `${item.id} leaks ${key}`);
   }
 });
+
+test('quiz selection on every pilot part: right size, every type, easy to hard, fresh items first', () => {
+  const { selectItems } = require('../src/services/english/quiz.service');
+  let seed = 7;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (const { chapter } of loadChapterFiles()) {
+    for (const part of chapter.parts) {
+      const types = new Set(part.items.map((it) => it.type));
+      const picked = selectItems(part.items, { size: 12, rng });
+      assert.equal(picked.length, Math.min(12, part.items.length), part.id);
+      assert.equal(new Set(picked.map((it) => it.id)).size, picked.length, `${part.id}: no repeats`);
+      assert.deepEqual(new Set(picked.map((it) => it.type)), types, `${part.id}: every type`);
+      const d = picked.map((it) => it.difficulty);
+      assert.deepEqual(d, [...d].sort((a, b) => a - b), `${part.id}: easy to hard`);
+      const seen = picked.map((it) => it.id);
+      const next = selectItems(part.items, { size: 12, exclude: seen, rng });
+      const fresh = part.items.filter((it) => !seen.includes(it.id));
+      for (const it of fresh) assert.ok(next.some((n) => n.id === it.id), `${part.id}: fresh ${it.id} picked next time`);
+    }
+  }
+});

@@ -8,6 +8,8 @@ const { isAdminRequest } = require('../middleware/admin');
 const config = require('../config');
 const content = require('../services/english/content');
 const progress = require('../services/english/progress.service');
+const quiz = require('../services/english/quiz.service');
+const { englishQuizLimiter, englishCheckLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
 
 /**
@@ -20,6 +22,15 @@ const router = Router();
 const chapterId = z.string().regex(/^L[0-6]-\d{2}$/);
 const partId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}$/);
 const previewQuery = z.object({ preview: z.enum(['0', '1']).optional() });
+const itemId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}-q\d{2}$/);
+const quizToken = z.string().min(10).max(4096);
+/** One answer; which field is used depends on the item type (services/english/grading.js). */
+const itemResponse = z.object({
+  choice: z.number().int().min(0).max(20).optional(),
+  text: z.string().max(500).optional(),
+  segment: z.number().int().min(0).max(50).optional(),
+  words: z.array(z.string().max(80)).max(40).optional(),
+}).optional();
 
 async function previewOf(req) {
   if (config.english.showDrafts) return true;
@@ -72,6 +83,38 @@ router.put('/progress', requireAuth, validate({
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await progress.saveProgress(req.user.id, req.valid.body, { preview: await previewOf(req) }) });
+});
+
+// ---- Part quiz (Mock A). Open to guests; nothing is stored yet (attempts arrive with P3-03).
+
+router.post('/quiz/part', englishQuizLimiter, validate({
+  query: previewQuery,
+  body: z.object({
+    partId,
+    mode: z.enum(quiz.MODES).default('practice'),
+    size: z.number().int().min(quiz.SIZE.min).max(quiz.SIZE.max).optional(),
+    exclude: z.array(itemId).max(200).default([]),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: quiz.createPartQuiz(req.valid.body, { preview: await previewOf(req) }) });
+});
+
+router.post('/quiz/check-item', englishCheckLimiter, validate({
+  body: z.object({ quizToken, itemId, response: itemResponse }),
+}), (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: quiz.checkItem(req.valid.body) });
+});
+
+router.post('/quiz/submit', englishQuizLimiter, validate({
+  body: z.object({
+    quizToken,
+    responses: z.array(z.object({ itemId, response: itemResponse })).max(30).default([]),
+  }),
+}), (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: quiz.submitQuiz(req.valid.body) });
 });
 
 module.exports = router;

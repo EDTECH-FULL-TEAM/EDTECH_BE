@@ -167,3 +167,92 @@ test('invalid progress input is rejected', async () => {
   assert.equal((await api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completedAt: 'yesterday' }] })).status, 400);
   assert.equal((await api('PUT', '/progress', { last: 'L0-05' })).status, 400);
 });
+
+// ---- Part quiz (Mock A)
+
+/** A correct response for a fixture item (the fixture file is the answer key). */
+function rightAnswer(item) {
+  if (item.type === 'mcq') return { choice: item.answer };
+  if (item.type === 'error') return { segment: item.wrong };
+  if (item.type === 'order') return { words: item.answer };
+  return { text: item.accept[0] };
+}
+const keyOf = (partId) => {
+  const ch = fixtureChapter({ id: 'L0-05', status: 'PUBLISHED', parts: 2 });
+  return new Map(ch.parts.find((p) => p.id === partId).items.map((it) => [it.id, it]));
+};
+
+test('quiz: a guest gets 10–15 items, every type, easy to hard, and no answers', async () => {
+  const { status, body, cache } = await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, null);
+  assert.equal(status, 200);
+  assert.match(cache, /no-store/);
+  const q = body.data;
+  assert.equal(q.mode, 'practice');
+  assert.equal(q.chapterId, 'L0-05');
+  assert.equal(q.items.length, 12);
+  assert.equal(new Set(q.items.map((it) => it.type)).size, 7);
+  const diffs = q.items.map((it) => it.difficulty);
+  assert.deepEqual(diffs, [...diffs].sort((a, b) => a - b));
+  const json = JSON.stringify(q.items);
+  for (const leak of ['"answer"', '"accept"', '"whyWrong"', '"fix"', '"wrong"', '"explain"']) assert.ok(!json.includes(leak), leak);
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 15 })).body.data.items.length, 13, 'capped by the part');
+});
+
+test('quiz: recently seen items are avoided while others remain', async () => {
+  const ids = [...keyOf('L0-05-p01').keys()];
+  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 10, exclude: ids.slice(0, 10) });
+  const got = body.data.items.map((it) => it.id);
+  for (const fresh of ids.slice(10)) assert.ok(got.includes(fresh), `${fresh} is fresh and should be picked`);
+});
+
+test('quiz: drafts, unknown parts and bad input are refused', async () => {
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L2-02-p01' })).status, 404);
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-07-p01' })).status, 404);
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 9 })).status, 400);
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-05-p01', mode: 'exam' })).status, 400);
+  assert.equal((await api('POST', '/quiz/part', { partId: 'nope' })).status, 400);
+});
+
+test('quiz: practice mode checks one item; test mode does not; only issued items', async () => {
+  const key = keyOf('L0-05-p01');
+  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01' });
+  const { quizToken, items } = body.data;
+  const mcq = items.find((it) => it.type === 'mcq');
+  const ok = await api('POST', '/quiz/check-item', { quizToken, itemId: mcq.id, response: rightAnswer(key.get(mcq.id)) });
+  assert.equal(ok.status, 200);
+  assert.equal(ok.body.data.correct, true);
+  assert.ok(ok.body.data.reveal.explain);
+  const wrong = await api('POST', '/quiz/check-item', { quizToken, itemId: mcq.id, response: { choice: 1 } });
+  assert.equal(wrong.body.data.correct, false);
+  assert.ok(wrong.body.data.feedback.whyWrong);
+
+  const notIssued = [...key.keys()].find((id) => !items.some((it) => it.id === id)) || 'L0-05-p02-q01';
+  assert.equal((await api('POST', '/quiz/check-item', { quizToken, itemId: notIssued, response: { choice: 0 } })).body.error.code, 'ITEM_NOT_IN_QUIZ');
+  assert.equal((await api('POST', '/quiz/check-item', { quizToken: `${quizToken.slice(0, -2)}xx`, itemId: mcq.id, response: { choice: 0 } })).body.error.code, 'QUIZ_TOKEN_INVALID');
+
+  const t = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', mode: 'test' })).body.data;
+  const r = await api('POST', '/quiz/check-item', { quizToken: t.quizToken, itemId: t.items[0].id, response: { choice: 0 } });
+  assert.equal(r.status, 403);
+  assert.equal(r.body.error.code, 'CHECK_NOT_ALLOWED');
+});
+
+test('quiz: submit grades every issued item — right, wrong and unanswered', async () => {
+  const key = keyOf('L0-05-p01');
+  const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', mode: 'test' }, null)).body.data;
+  const [wrongOne, skippedOne, ...rest] = items;
+  const responses = rest.map((it) => ({ itemId: it.id, response: rightAnswer(key.get(it.id)) }));
+  responses.push({ itemId: wrongOne.id, response: wrongOne.type === 'mcq' ? { choice: 2 } : wrongOne.type === 'error' ? { segment: 0 } : wrongOne.type === 'order' ? { words: ['cricket.', 'play', 'We'] } : { text: 'zzz' } });
+  const { status, body } = await api('POST', '/quiz/submit', { quizToken, responses }, null);
+  assert.equal(status, 200);
+  const d = body.data;
+  assert.deepEqual(d.score, { total: 12, correct: 10, wrong: 1, skipped: 1, percent: 83 });
+  assert.equal(d.results.length, 12);
+  assert.equal(d.results.find((r) => r.itemId === skippedOne.id).skipped, true);
+  assert.ok(d.results.every((r) => r.reveal && 'explain' in r.reveal));
+  assert.equal(d.concepts[0].id, 'svo.order');
+  assert.ok(d.concepts[0].title.bn);
+
+  const foreign = await api('POST', '/quiz/submit', { quizToken, responses: [{ itemId: 'L0-05-p02-q01', response: { choice: 0 } }] });
+  assert.equal(foreign.body.error.code, 'ITEM_NOT_IN_QUIZ');
+  assert.equal((await api('POST', '/quiz/submit', { quizToken, responses: [{ itemId: items[0].id, response: { text: 'x'.repeat(501) } }] })).status, 400);
+});

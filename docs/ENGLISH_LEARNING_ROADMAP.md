@@ -660,7 +660,9 @@ correct · every item explanation present · no invented PYQ.
   (mcq `{choice}`, fill `{text}`/`{choice}`, typed `{text}`, error `{segment}`, order `{words}`; empty/malformed = skipped),
   `reveal` (answer + explanation), feedback (mcq whyWrong, typed nearest accepted answer + word diff), `toPublic(item, {rng})`
   (no answers; shuffled order tiles). `test/englishGrading.test.js` 8 pass — also grades every pilot item both ways
-- [ ] P3-02 Mock A: quiz endpoint, signed token, check-item, submit
+- [x] P3-02 Mock A: quiz endpoint, signed token, check-item, submit — `src/services/english/quiz.service.js`;
+  `POST /quiz/part` `{partId, mode: practice|test, size 10–15, exclude[]}`, `POST /quiz/check-item` (practice only),
+  `POST /quiz/submit` (score, per-concept totals, per-item results). Guests allowed; nothing stored yet (P3-03)
 - [ ] P3-03 Models `EnglishAttempt`, `EnglishConceptState`, `EnglishMistake`; state updates on submit
 - [ ] P3-04 Mock B selection logic (pure) + endpoint
 - [ ] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
@@ -737,6 +739,25 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 6: part quiz, Mock A (P3-02)
+- **Implemented:** `src/services/english/quiz.service.js` — `selectItems` (pure: size, ≥ 1 of every type the part has,
+  fresh before recently seen, ordered easy → hard, random within a difficulty), `createPartQuiz` (public items + token
+  signed with purpose `english-part-quiz`, 6 h, holding part id, mode and item ids), `checkItem` (practice mode only:
+  a test cannot be answered by checking; only issued items), `submitQuiz` (every issued item graded, unanswered =
+  skipped; score; per-concept totals weakest first; per-item reveal). Routes in `english.routes.js` with zod bodies and
+  two new limiters (`englishQuizLimiter` 60 / 10 min, `englishCheckLimiter` 60 / min). The client sends `exclude`
+  (ids seen recently) until attempts are stored server-side (P3-03).
+- **Files changed (EDTECH_BE):** `src/services/english/quiz.service.js`, `src/routes/english.routes.js`,
+  `src/middleware/rateLimiters.js`, `test/{englishApi,englishGrading}.test.js`, this roadmap.
+- **Tested:** English tests 32/32 (API: quiz shape, no answers leak, size cap, exclude, drafts / unknown / bad input
+  refused, check in practice, refused in test mode, forged token, foreign item, submit score and concepts; unit:
+  selection over every pilot part); `security.test.js` 9/9. Smoke test on the dev server with L0-05-p05.
+- **Exact next task:** **P3-03** — models `EnglishAttempt` (user, part, mode, item results, score, time),
+  `EnglishConceptState` (user × concept: stage, due, streak, recent answers, mastery, last wrong, shaky flag) and
+  `EnglishMistake` (user × item: count, last given answer, resolved); pure `revision.logic.js` for the §8 state update
+  (injectable clock); on submit by a signed-in student store the attempt, update states and mistakes; use stored
+  attempts for Mock A `exclude` (last 2 attempts of the part). Indexes in `db/indexes.mongo.js`.
 
 ### 2026-12-16 — Session 5: grading service (P3-01)
 - **Implemented:** `src/services/english/grading.js` — pure grading for all 7 item types, skipped handling, answer
