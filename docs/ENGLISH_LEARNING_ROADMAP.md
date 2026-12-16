@@ -692,8 +692,14 @@ correct · every item explanation present · no invented PYQ.
   `EnglishAiCache` (30-day TTL, no user data). Rules checker: SVA, do/does/did + V1, modal + V1, have + V3, a/an by
   sound, am/is/are, stative -ing, since/for, double negatives, repeated words, 14 Bengali-English phrases, capitals,
   end mark; verdict "unchecked" when nothing found. `test/englishAi.test.js` 9 pass
-- [ ] P4-05 Quota (`EnglishAiUsage`), per-user limiter, global cap; errors in Bengali
-- [ ] P4-06 `POST /write/analyze`, history, stats; concept mapping → mistakes + concept states
+- [x] P4-05 Quota (`EnglishAiUsage`), per-user limiter, global cap; errors in Bengali — `quota.service.js` (atomic
+  reserve per IST day, per student then global `*`, refund when the global cap refuses); only real model calls count
+  (cache hits and rules are free); over quota → rules answer with `reason` USER_QUOTA / GLOBAL_QUOTA;
+  `englishWriteLimiter` 10/min per student
+- [x] P4-06 `POST /write/analyze`, history, stats; concept mapping → mistakes + concept states — `write.service.js`;
+  `GET /write/history`, `GET /write/:id` (owner), `GET /write/stats` (error-free %, errors per 100 words earlier vs
+  latest, top 5 mistake topics, usage); error concepts → one wrong per concept in concept states + notebook entries
+  (source "sentence"); `EnglishSubmission`. `test/englishWriteApi.test.js` 4 pass
 - [ ] P4-07 FE writing interface, result view with highlights, history & improvement view
 - [ ] P4-08 AI-check option for `translate` items that do not match
 - [ ] P4-09 Tests (fake provider, stubbed fetch, quota, failure → fallback)
