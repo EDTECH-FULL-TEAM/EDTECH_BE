@@ -212,6 +212,10 @@ const CONCEPTS = Object.freeze([
   k('pattern.svoo', 'L3-02', 'Two objects: gave him a book', 'দুটি কর্ম: gave him a book'),
   k('pattern.svoc', 'L3-02', 'Complements: became a doctor, made him captain', 'পূরক: became a doctor, made him captain'),
   k('pattern.five_patterns', 'L3-02', 'The five basic sentence patterns', 'বাক্যের পাঁচটি মূল ছাঁচ'),
+  // L3-03 Positive sentences
+  k('pattern.positive_build', 'L3-03', 'Building a positive sentence from Bengali', 'বাংলা থেকে হ্যাঁ-বাচক বাক্য গড়া'),
+  k('pattern.word_order', 'L3-03', 'Word-order checklist', 'শব্দক্রমের চেকলিস্ট'),
+  k('pattern.positive_tenses', 'L3-03', 'Positive sentences in all tenses', 'সব tense-এ হ্যাঁ-বাচক বাক্য'),
 ]);
 
 module.exports = { CONCEPTS };
