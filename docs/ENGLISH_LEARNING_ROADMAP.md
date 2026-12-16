@@ -670,7 +670,8 @@ correct · every item explanation present · no invented PYQ.
   `{mode, size 10–30, chapterId?, partId?}`); submitted through `/quiz/submit`, stored as kind `revision`
 - [x] P3-05 Result summary (topic-wise, weak concepts, forgotten rules, recommendations, per-item explanations, lesson links)
   — pure `summary.logic.js`; submit returns `summary` (stored on the attempt); `GET /results`, `GET /results/:attemptId`
-- [ ] P3-06 FE: item renderers, quiz page (practice/test modes), result page
+- [x] P3-06 FE: item renderers, quiz page (practice/test modes), result page — `QuizItems.jsx` (one input per type),
+  `EnglishQuizPage.jsx` (`/english/book/:chapterId/:partId/practice?mode=`, `/english/revision`), `EnglishResultView.jsx`
 - [ ] P3-07 FE: mistake notebook page
 - [ ] P3-08 Tests (logic, API, FE)
 - [ ] P3-C1 Content wave 2: rest of Level 0 (L0-01…L0-11)
@@ -743,6 +744,24 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 10: quiz UI (P3-06)
+- **Implemented (EDTECH_FE):** `englishSource.js` calls `startEnglishQuiz`, `startEnglishRevision`, `checkEnglishItem`,
+  `submitEnglishQuiz`, `getEnglishResults`, `getEnglishResult` (offline fixture source rejects them as OFFLINE).
+  `QuizItems.jsx`: one input per item type (mcq / fill-pick radios, typed text, error = tap a segment, order = tap
+  tiles, undo), `ItemFeedback` (role=status; right answer, explanation, why-wrong, nearest answer). `EnglishQuizPage`
+  (kind part | revision): one question at a time, Previous / Next, "Check" only in practice mode, Submit with an
+  unanswered-count confirm, then `EnglishResultView` (score, lessons to re-read, topic table, weak / forgotten, every
+  item with your answer, the right answer and the explanation). Part page block 12 has Practice / Test links; English
+  home shows a revision card for signed-in students who have started. Guests can practise; the result says it is not saved.
+- **Files changed (EDTECH_FE):** `src/App.jsx`, `src/lib/{englishSource,dataSource,englishCopy}.js`,
+  `src/pages/english/{QuizItems,EnglishQuizPage,EnglishResultView,EnglishPartPage,EnglishHomePage}.jsx`,
+  `src/test/english.test.jsx` (+5 tests). EDTECH_BE: this roadmap.
+- **Tested:** `english.test.jsx` 14/14; full FE run 393/395 — the 2 failures are the known `patterns.test.jsx` and
+  `arenaTime.test.jsx` (flaky in the full run, passes alone); `vite build` ok.
+- **Exact next task:** **P3-07** — BE `GET /mistakes` (open / resolved filter, concept, part; owner only) and
+  `PATCH /mistakes/:id` (mark resolved / reopen, personal note), then FE `/english/mistakes` notebook page grouped by
+  concept with lesson links and "practise these" (revision quiz on those concepts).
 
 ### 2026-12-16 — Session 9: result summary (P3-05)
 - **Implemented:** `src/services/english/summary.logic.js` `buildSummary` — per concept (right / wrong / skipped,
