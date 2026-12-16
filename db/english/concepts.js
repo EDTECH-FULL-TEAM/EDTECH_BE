@@ -11,7 +11,7 @@
  *   chapter  the chapter that mainly teaches it (course.js id)
  *   title    { en, bn } — short, what the student sees in "weak topics"
  *
- * Concepts are added level by level as chapters are written. Current coverage: Level 0, Level 1 (from L1-01), Level 2.
+ * Concepts are added level by level as chapters are written. Current coverage: Level 0, Level 1, Level 2, Level 3 (from L3-01).
  */
 
 const k = (id, chapter, en, bn) => Object.freeze({ id, chapter, title: Object.freeze({ en, bn }) });
@@ -202,6 +202,11 @@ const CONCEPTS = Object.freeze([
   k('tense.aux_form_errors', 'L2-15', 'Helping verb with the wrong verb form (did went, has wrote)', 'সাহায্যকারীর সঙ্গে ভুল রূপ (did went, has wrote)'),
   k('tense.time_word_errors', 'L2-15', 'Wrong tense with time words (since, ago, if)', 'সময়ের শব্দের সঙ্গে ভুল tense (since, ago, if)'),
   k('tense.consistency', 'L2-15', 'Keeping the same tense in a passage', 'একটি লেখায় tense ঠিক রাখা'),
+  // L3-01 Subject + Verb
+  k('pattern.sv', 'L3-01', 'Subject + Verb: intransitive verbs', 'Subject + Verb: অকর্মক ক্রিয়ার বাক্য'),
+  k('pattern.sv_adverb', 'L3-01', 'Subject + Verb + adverb (how)', 'Subject + Verb + কীভাবে (adverb)'),
+  k('pattern.sv_place_time', 'L3-01', 'Subject + Verb + place + time', 'Subject + Verb + কোথায় + কখন'),
+  k('pattern.sv_translate', 'L3-01', 'Translating short Bengali sentences (S + V)', 'ছোট বাংলা বাক্যের অনুবাদ (S + V)'),
 ]);
 
 module.exports = { CONCEPTS };
