@@ -185,6 +185,7 @@ const CONCEPTS = Object.freeze([
   k('tense.when_while', 'L2-07', 'When and while', 'When ও while'),
   // L2-08, L2-09 Past perfect (continuous)
   k('tense.past_perfect', 'L2-08', 'Had + V3: the earlier of two past actions', 'Had + V3: অতীতের দুটি কাজের আগেরটি'),
+  k('tense.past_perfect_connectors', 'L2-08', 'Before, after, when, by the time with the past perfect', 'Past perfect-এ before, after, when, by the time'),
   k('tense.past_perfect_continuous', 'L2-09', 'Past perfect continuous', 'পুরাঘটিত ঘটমান অতীত (past perfect continuous)'),
   // L2-10 … L2-13 Future
   k('tense.future_simple', 'L2-10', 'Will / shall + V1', 'সাধারণ ভবিষ্যতের গঠন: will / shall + V1'),
