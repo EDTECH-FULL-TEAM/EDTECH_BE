@@ -86,6 +86,12 @@ const CONCEPTS = Object.freeze([
   k('verb.regular_forms', 'L1-03', 'Regular verbs: V1, V2, V3 and -ed spelling', 'নিয়মিত ক্রিয়া: V1, V2, V3 ও -ed-এর বানান'),
   k('verb.irregular_forms', 'L1-03', 'Irregular verbs in groups', 'অনিয়মিত ক্রিয়া (দলে ভাগ করে)'),
   k('verb.linking', 'L1-03', 'Linking verbs (seem, become, look, feel)', 'সংযোজক ক্রিয়া (seem, become, look, feel)'),
+  // L1-04 Adjective
+  k('adj.position_kinds', 'L1-04', 'Where adjectives go and their kinds', 'বিশেষণের অবস্থান ও প্রকার'),
+  k('adj.order', 'L1-04', 'Order of adjectives', 'একাধিক বিশেষণের ক্রম'),
+  k('adj.some_any_each_every', 'L1-04', 'Some / any, each / every', 'Some / any, each / every-এর ব্যবহার'),
+  k('adj.ed_ing', 'L1-04', '-ed and -ing adjectives (bored / boring)', '-ed ও -ing বিশেষণ (bored / boring)'),
+  k('adj.vs_adverb', 'L1-04', 'Adjective or adverb', 'বিশেষণ না ক্রিয়া-বিশেষণ'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),

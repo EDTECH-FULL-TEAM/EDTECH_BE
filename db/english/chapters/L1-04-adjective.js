@@ -1,0 +1,492 @@
+'use strict';
+
+/**
+ * L1-04 Adjective. Format: db/english/README.md. Check: npm run english:check
+ *
+ * Scope: position (before a noun / after be) and kinds, order of several adjectives, some / any and each / every,
+ * -ed vs -ing adjectives, adjective vs adverb (incl. "a ten-year-old boy" no s). much / many / few / little → L1-01
+ * p4; degrees of comparison → L4-04.
+ */
+
+const pad = (n) => String(n).padStart(2, '0');
+const q = (type, difficulty, concept, fields, explain) => ({ type, difficulty, concept, ...fields, explain: { bn: explain } });
+const ex = (bn, en, note) => ({ bn, en, ...(note && { note }) });
+const TAP = { bn: 'ভুল অংশটি বেছে নাও।' };
+
+function part(n, body) {
+  const id = `L1-04-p${pad(n)}`;
+  return { id, ...body, items: body.items.map((it, i) => ({ id: `${id}-q${pad(i + 1)}`, ...it })) };
+}
+
+module.exports = {
+  id: 'L1-04',
+  level: 1,
+  status: 'DRAFT',
+  review: { by: null, at: null, notes: '' },
+  summary: {
+    bn: 'বিশেষণ বাক্যে কোথায় বসে আর তার প্রকারভেদ, একাধিক বিশেষণের ক্রম, some / any আর each / every, bored আর boring-এর তফাত, আর বিশেষণ না ক্রিয়া-বিশেষণ — কীভাবে বাছবে।',
+    en: 'Position and kinds of adjectives, order of adjectives, some/any and each/every, -ed vs -ing, adjective or adverb.',
+  },
+  prerequisites: ['L1-03'],
+  parts: [
+    // ------------------------------------------------------------------------------------------------ Part 1
+    part(1, {
+      title: { en: 'Where adjectives go and their kinds', bn: 'বিশেষণের অবস্থান ও প্রকার' },
+      minutes: 12,
+      concepts: ['adj.position_kinds'],
+      learn: 'বিশেষণ (adjective) বিশেষ্যের বর্ণনা দেয় — কেমন, কত, কোনটা। ইংরেজিতে বিশেষণ বসে দুই জায়গায়: **বিশেষ্যের আগে** (a **red** car) আর **be / look / seem-এর পরে** (The car is **red**)। এই পাঠে অবস্থানের নিয়ম আর বিশেষণের প্রধান প্রকারগুলো।',
+      why: 'বাংলায় "গাড়িটা লাল" আর "লাল গাড়ি" — দুটোই স্বাভাবিক। ইংরেজিতেও তাই, কিন্তু **"a car red"** বা **"reds cars"** — ভুল। ইংরেজি বিশেষণের বহুবচন হয় না, আর বিশেষ্যের পরে সাধারণত বসে না। পরীক্ষায় "Identify the adjective" আর "kind of adjective" প্রশ্নও আসে।',
+      concept: `বাংলা: "**লাল** গাড়ি", "**পাঁচটা** আম", "**এই** বই" — বিশেষণ বিশেষ্যের আগে।
+ইংরেজি: "a **red** car", "**five** mangoes", "**this** book" — ঠিক একই জায়গায়।
+
+বাংলায় বিশেষণ বহুবচনে বদলায় না ("লাল গাড়িগুলো"), ইংরেজিতেও না: **red cars** — "reds cars" নয়।`,
+      explain: `**দুই অবস্থান:**
+
+| অবস্থান | উদাহরণ |
+|---|---|
+| বিশেষ্যের **আগে** | a **tall** boy, **fresh** fish, **old** buildings |
+| be / become / look / seem-এর **পরে** | The boy is **tall**. The fish looks **fresh**. |
+
+**বিশেষণ কখনো বহুবচন হয় না:** two **big** houses (✗ bigs houses)।
+
+**প্রধান প্রকার:**
+
+| প্রকার | প্রশ্ন | উদাহরণ |
+|---|---|---|
+| গুণবাচক (quality) | কেমন? | good, honest, red, big, beautiful |
+| সংখ্যাবাচক (number) | কয়টা? | one, five, first, second, many, few |
+| পরিমাণবাচক (quantity) | কতটা? | much, little, some, enough, whole |
+| নির্দেশক (demonstrative) | কোনটা? | this, that, these, those |
+| প্রশ্নবাচক (interrogative) | — | which, what, whose (+ বিশেষ্য) |
+| সম্বন্ধবাচক (possessive) | কার? | my, your, his, her, our, their |
+| নামবাচক (proper) | — | Indian tea, Bengali food, French wine |
+
+**সর্বনাম না বিশেষণ?** একই শব্দ দুই কাজ করতে পারে — পরে বিশেষ্য থাকলে বিশেষণ:
+- **This** book is mine. (book আছে — বিশেষণ)
+- **This** is mine. (একা — সর্বনাম)
+
+**নামবাচক বিশেষণ বড় হাতে:** an **Indian** player, **Bengali** sweets।
+
+**কৌশল:** বিশেষণ খুঁজতে প্রতিটা বিশেষ্যের দিকে তাকাও আর প্রশ্ন করো — "কেমন / কয়টা / কোনটা?" যে শব্দ উত্তর দেয়, সেটাই বিশেষণ।
+
+**অনুবাদের সময়:** বাংলা বাক্যে বিশেষণ আগে খুঁজে নাও, তারপর ইংরেজিতে সেটা বিশেষ্যের ঠিক আগে বসাও। বহুবচনে শুধু বিশেষ্যে s যোগ হবে, বিশেষণে কখনো নয়।`,
+      rules: [
+        { formula: 'adjective + noun · be / look / seem + adjective', note: 'বিশেষণ বসে বিশেষ্যের আগে বা be / look-এর পরে।' },
+        { formula: 'adjectives never take -s (two big houses)', note: 'ইংরেজি বিশেষণের বহুবচন হয় না।' },
+      ],
+      examples: [
+        ex('এটা একটা লাল গাড়ি।', 'This is a red car.', 'বিশেষ্যের আগে — red।'),
+        ex('গাড়িটা লাল।', 'The car is red.', 'is-এর পরে — red।'),
+        ex('আমাদের দুটো বড় ঘর আছে।', 'We have two big rooms.', 'big — বহুবচনেও বদলায় না।'),
+        ex('সে একজন সৎ মানুষ।', 'He is an honest man.', 'গুণবাচক — honest।'),
+        ex('আমি বাঙালি খাবার ভালোবাসি।', 'I love Bengali food.', 'নামবাচক বিশেষণ — বড় হাতে।'),
+        ex('এই বইটা আমার।', 'This book is mine.', 'this + বিশেষ্য — নির্দেশক বিশেষণ।'),
+      ],
+      translate: [
+        { bn: 'মাছটা টাটকা দেখাচ্ছে।', en: 'The fish looks fresh.', note: 'looks-এর পরে বিশেষণ।' },
+        { bn: 'আমার তিনটে নতুন জামা আছে।', en: 'I have three new shirts.', note: 'new — বহুবচনে বদলায় না।' },
+        { bn: 'সে একজন ভারতীয় খেলোয়াড়।', en: 'He is an Indian player.' },
+        { bn: 'আকাশটা আজ পরিষ্কার।', en: 'The sky is clear today.' },
+      ],
+      rightWrong: [
+        { wrong: 'We have two bigs rooms.', right: 'We have two big rooms.', why: 'বিশেষণের বহুবচন হয় না।' },
+        { wrong: 'I bought a shirt blue.', right: 'I bought a blue shirt.', why: 'বিশেষণ বিশেষ্যের আগে বসে।' },
+        { wrong: 'I love bengali sweets.', right: 'I love Bengali sweets.', why: 'নামবাচক বিশেষণ বড় হাতের অক্ষরে।' },
+      ],
+      mistakes: [
+        { title: 'বিশেষণে s জোড়া', body: '**goods boys, news books, olds houses** — ভুল। বিশেষণ সবসময় একই: **good boys, new books, old houses**।' },
+        { title: 'বিশেষণ বিশেষ্যের পরে', body: '**a dress red, the boy tall** — ভুল (be ছাড়া)। বিশেষ্যের আগে: **a red dress, the tall boy**; অথবা be দিয়ে: **The boy is tall.**' },
+      ],
+      realLife: 'বিজ্ঞাপনে: **"Fresh vegetables at low prices."** নিজের পরিচয়ে: **"I am a hardworking and honest person."** দোকানে: **"I want a blue cotton shirt."**',
+      revision: [
+        'বিশেষণ বসে বিশেষ্যের আগে (a red car) বা be / look-এর পরে (The car is red)।',
+        'বিশেষণের বহুবচন হয় না: two big rooms।',
+        'প্রকার: গুণবাচক, সংখ্যাবাচক, পরিমাণবাচক, নির্দেশক, সম্বন্ধবাচক, নামবাচক।',
+        'নামবাচক বিশেষণ বড় হাতে: Indian, Bengali।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.position_kinds', { prompt: { en: 'She has a beautiful voice.', bn: 'বিশেষণ কোনটি?' }, options: ['She', 'beautiful', 'voice'], answer: 1, whyWrong: ['She সর্বনাম।', null, 'voice বিশেষ্য।'] }, 'কেমন কণ্ঠ? beautiful — বিশেষণ।'),
+        q('mcq', 1, 'adj.position_kinds', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['two bigs houses', 'two big houses', 'two houses bigs'], answer: 1, whyWrong: ['বিশেষণে s নেই।', null, 'বিশেষণ বিশেষ্যের আগে, আর s নেই।'] }, 'বিশেষণ — বহুবচন নেই, বিশেষ্যের আগে।'),
+        q('mcq', 2, 'adj.position_kinds', { prompt: { en: 'I have five mangoes.', bn: '"five" কোন ধরনের বিশেষণ?' }, options: ['গুণবাচক', 'সংখ্যাবাচক', 'নির্দেশক'], answer: 1, whyWrong: ['five কেমন বোঝায় না — কয়টা বোঝায়।', null, 'নির্দেশক — this, that।'] }, 'কয়টা? five — সংখ্যাবাচক।'),
+        q('mcq', 2, 'adj.position_kinds', { prompt: { bn: 'কোন বাক্যে "this" বিশেষণ?' }, options: ['This is my pen.', 'This pen is mine.', 'I like this.'], answer: 1, whyWrong: ['this একা — সর্বনাম।', null, 'this একা — সর্বনাম।'] }, 'পরে বিশেষ্য pen আছে — বিশেষণ।'),
+        q('mcq', 3, 'adj.position_kinds', { prompt: { bn: 'কোন বাক্যটি পুরোপুরি ঠিক?' }, options: ['She wore a saree red.', 'She wore a red saree.', 'She wore a reds saree.'], answer: 1, whyWrong: ['বিশেষণ বিশেষ্যের আগে।', null, 'বিশেষণে s নেই।'] }, 'বিশেষণ বিশেষ্যের আগে, s ছাড়া: a red saree।'),
+        q('fill', 1, 'adj.position_kinds', { prompt: { en: 'The weather is ___ today.', bn: '"আজ আবহাওয়া ভালো।"' }, accept: ['good', 'nice', 'fine'], options: ['good', 'well', 'goodly'] }, 'is-এর পরে বিশেষণ good।'),
+        q('fill', 2, 'adj.position_kinds', { prompt: { en: 'I love ___ sweets.', bn: '"আমি বাঙালি মিষ্টি ভালোবাসি।"' }, accept: ['Bengali'] }, 'নামবাচক বিশেষণ — Bengali (বড় হাতে)।'),
+        q('error', 2, 'adj.position_kinds', { prompt: TAP, segments: ['My uncle owns', 'three olds', 'buses.'], wrong: 1, fix: 'three old' }, 'বিশেষণে s নেই।'),
+        q('error', 3, 'adj.position_kinds', { prompt: TAP, segments: ['I want', 'a shirt cotton', 'for summer.'], wrong: 1, fix: 'a cotton shirt' }, 'বিশেষণ বিশেষ্যের আগে।'),
+        q('order', 1, 'adj.position_kinds', { prompt: { bn: 'বাক্য সাজাও: "এটা একটা লাল গাড়ি।"' }, answer: ['This', 'is', 'a', 'red', 'car.'] }, 'বিশেষণ red বিশেষ্য car-এর আগে।'),
+        q('correct', 2, 'adj.position_kinds', { prompt: { en: 'We have two bigs rooms.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['We have two big rooms.'] }, 'বিশেষণে s নেই।'),
+        q('translate', 2, 'adj.position_kinds', { prompt: { bn: 'মাছটা টাটকা দেখাচ্ছে।' }, accept: ['The fish looks fresh.'] }, 'looks-এর পরে বিশেষণ fresh।'),
+        q('translate', 3, 'adj.position_kinds', { prompt: { bn: 'আমার তিনটে নতুন জামা আছে।' }, accept: ['I have three new shirts.', 'I have three new dresses.', 'I\'ve got three new shirts.'] }, 'new — বহুবচনে বদলায় না।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 2
+    part(2, {
+      title: { en: 'Order of adjectives', bn: 'একাধিক বিশেষণের ক্রম' },
+      minutes: 12,
+      concepts: ['adj.order'],
+      learn: 'একটা বিশেষ্যের আগে দুই-তিনটে বিশেষণ বসলে ইংরেজিতে একটা নির্দিষ্ট ক্রম মানতে হয়: **a beautiful small old red Indian wooden** box। এই পাঠে সেই ক্রম আর মনে রাখার সহজ কৌশল।',
+      why: 'বাংলায় "একটা লাল ছোট বাক্স" বা "একটা ছোট লাল বাক্স" — দুটোই চলে। ইংরেজিতে **a small red box** ঠিক, **a red small box** অস্বাভাবিক। শব্দক্রমের প্রশ্নে (sentence arrangement) আর বর্ণনামূলক লেখায় এটা কাজে লাগে।',
+      concept: `ইংরেজিভাষীরা নিয়ম না ভেবেই একটা ক্রম মেনে চলে — সাধারণ থেকে নির্দিষ্ট: আগে **মতামত** (কেমন লাগে), শেষে **কী দিয়ে তৈরি / কী কাজে**।
+
+a **nice** (মত) **big** (আকার) **old** (বয়স) **brown** (রং) **wooden** (উপাদান) table
+
+বাংলায় যেমন "সুন্দর বড় পুরোনো বাড়ি" স্বাভাবিক শোনায়, ইংরেজিতেও প্রায় একই ভাব।`,
+      explain: `**ক্রম (OSASCOMP):**
+
+| ক্রম | ধরন | উদাহরণ |
+|---|---|---|
+| ১ | **O**pinion — মতামত | beautiful, nice, good, ugly |
+| ২ | **S**ize — আকার | big, small, tall, long |
+| ৩ | **A**ge — বয়স | old, new, young |
+| ৪ | **S**hape — আকৃতি | round, square, flat |
+| ৫ | **C**olour — রং | red, white, blue |
+| ৬ | **O**rigin — কোথাকার | Indian, Bengali, Chinese |
+| ৭ | **M**aterial — উপাদান | wooden, cotton, gold, plastic |
+| ৮ | **P**urpose — কী কাজে | sleeping (bag), cricket (bat), dining (table) |
+
+**উদাহরণ:**
+- a **lovely little** cottage (মত + আকার)
+- a **big old** house (আকার + বয়স)
+- a **new white cotton** shirt (বয়স + রং + উপাদান)
+- an **old Bengali** song (বয়স + উৎস)
+
+**সংখ্যা আর নির্দেশক সবার আগে:** **those two** big boxes, **my first** English book।
+
+**বাস্তবে:** দুটো বা বড়জোর তিনটে বিশেষণ একসঙ্গে বসে। বেশি হলে বাক্য ভারী লাগে।
+
+**কমা:** একই ধরনের দুটো মতামতের মাঝে কমা বা and: a **kind, honest** man।
+
+**কৌশল:** "OSASCOMP" শব্দটা মনে রাখো, অথবা ছোট করে — **মত → আকার → বয়স → রং → কোথাকার → কী দিয়ে**। পরীক্ষায় সাধারণত এই ক্রমের দুটো-তিনটে ধাপই আসে।`,
+      rules: [
+        { formula: 'Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose + noun', note: 'মত, আকার, বয়স, আকৃতি, রং, উৎস, উপাদান, কাজ — এই ক্রমে।' },
+        { formula: 'number / this / my come first', note: 'সংখ্যা, নির্দেশক আর সম্বন্ধবাচক সবার আগে: those two big boxes।' },
+      ],
+      examples: [
+        ex('একটা সুন্দর ছোট বাড়ি', 'a beautiful small house', 'মত, তারপর আকার।'),
+        ex('একটা বড় পুরোনো গাছ', 'a big old tree', 'আকার, তারপর বয়স।'),
+        ex('একটা নতুন সাদা সুতির জামা', 'a new white cotton shirt', 'বয়স, রং, উপাদান।'),
+        ex('একটা পুরোনো বাংলা গান', 'an old Bengali song', 'বয়স, তারপর উৎস।'),
+        ex('একটা গোল কাঠের টেবিল', 'a round wooden table', 'আকৃতি, তারপর উপাদান।'),
+        ex('ওই দুটো বড় বাক্স', 'those two big boxes', 'নির্দেশক আর সংখ্যা সবার আগে।'),
+      ],
+      translate: [
+        { bn: 'আমার একটা ছোট লাল ব্যাগ আছে।', en: 'I have a small red bag.', note: 'আকার আগে, রং পরে।' },
+        { bn: 'সে একটা সুন্দর নীল শাড়ি পরেছে।', en: 'She is wearing a beautiful blue saree.' },
+        { bn: 'আমরা একটা বড় পুরোনো বাড়িতে থাকি।', en: 'We live in a big old house.' },
+        { bn: 'এটা একটা দামি সোনার আংটি।', en: 'This is an expensive gold ring.' },
+      ],
+      rightWrong: [
+        { wrong: 'She bought a red small bag.', right: 'She bought a small red bag.', why: 'আকার (small) রং (red)-এর আগে।' },
+        { wrong: 'He lives in an old big house.', right: 'He lives in a big old house.', why: 'আকার (big) বয়স (old)-এর আগে।' },
+        { wrong: 'I want a cotton white shirt.', right: 'I want a white cotton shirt.', why: 'রং (white) উপাদান (cotton)-এর আগে।' },
+      ],
+      mistakes: [
+        { title: 'রং আগে বসানো', body: 'বাংলার মতো "লাল ছোট" থেকে **a red small car** — অস্বাভাবিক। রং আসে আকার আর বয়সের পরে: **a small red car**।' },
+        { title: 'উপাদান মাঝখানে', body: '**a wooden big table** — ভুল ক্রম। উপাদান প্রায় শেষে, বিশেষ্যের ঠিক আগে: **a big wooden table**।' },
+      ],
+      realLife: 'হারানো জিনিসের বিজ্ঞাপনে: **"Lost: a small black leather wallet."** দোকানে: **"Show me a cheap white cotton kurta."** — ঠিক ক্রমে বললে শ্রোতা দ্রুত বোঝে।',
+      revision: [
+        'ক্রম: মত → আকার → বয়স → আকৃতি → রং → উৎস → উপাদান → কাজ।',
+        'উদাহরণ মনে রাখো: a small red bag, a big old house, a white cotton shirt।',
+        'সংখ্যা ও নির্দেশক সবার আগে: those two big boxes।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.order', { prompt: { bn: 'কোনটি স্বাভাবিক ক্রম?' }, options: ['a red small car', 'a small red car', 'a car small red'], answer: 1, whyWrong: ['রং আকারের পরে।', null, 'বিশেষণ বিশেষ্যের আগে।'] }, 'আকার, তারপর রং।'),
+        q('mcq', 1, 'adj.order', { prompt: { bn: 'কোনটি স্বাভাবিক ক্রম?' }, options: ['an old big tree', 'a big old tree', 'a tree big old'], answer: 1, whyWrong: ['আকার বয়সের আগে।', null, 'বিশেষণ বিশেষ্যের আগে।'] }, 'আকার, তারপর বয়স।'),
+        q('mcq', 2, 'adj.order', { prompt: { bn: 'কোনটি স্বাভাবিক ক্রম?' }, options: ['a cotton white shirt', 'a white cotton shirt', 'a shirt white cotton'], answer: 1, whyWrong: ['রং উপাদানের আগে।', null, 'বিশেষণ বিশেষ্যের আগে।'] }, 'রং, তারপর উপাদান।'),
+        q('mcq', 2, 'adj.order', { prompt: { bn: 'কোনটি স্বাভাবিক ক্রম?' }, options: ['a beautiful old Bengali song', 'an old beautiful Bengali song', 'a Bengali beautiful old song'], answer: 0, whyWrong: [null, 'মত আগে, বয়স পরে।', 'উৎস শেষের দিকে।'] }, 'মত → বয়স → উৎস।'),
+        q('mcq', 3, 'adj.order', { prompt: { bn: 'কোনটি স্বাভাবিক ক্রম?' }, options: ['two those big boxes', 'those two big boxes', 'big those two boxes'], answer: 1, whyWrong: ['নির্দেশক সংখ্যার আগে।', null, 'নির্দেশক আর সংখ্যা সবার আগে।'] }, 'নির্দেশক → সংখ্যা → আকার।'),
+        q('order', 1, 'adj.order', { prompt: { bn: 'সাজাও: "একটা ছোট নীল ব্যাগ"' }, answer: ['a', 'small', 'blue', 'bag'] }, 'আকার, তারপর রং।'),
+        q('order', 2, 'adj.order', { prompt: { bn: 'সাজাও: "একটা বড় গোল টেবিল"' }, answer: ['a', 'big', 'round', 'table'] }, 'আকার, তারপর আকৃতি।'),
+        q('order', 3, 'adj.order', { prompt: { bn: 'সাজাও: "একটা সুন্দর নতুন সুতির শাড়ি"' }, answer: ['a', 'beautiful', 'new', 'cotton', 'saree'] }, 'মত → বয়স → উপাদান।'),
+        q('error', 2, 'adj.order', { prompt: TAP, segments: ['She lives in', 'an old big', 'house.'], wrong: 1, fix: 'a big old' }, 'আকার বয়সের আগে।'),
+        q('error', 3, 'adj.order', { prompt: TAP, segments: ['He gave me', 'a wooden small', 'box.'], wrong: 1, fix: 'a small wooden' }, 'আকার আগে, উপাদান শেষে।'),
+        q('correct', 2, 'adj.order', { prompt: { en: 'She bought a red small bag.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['She bought a small red bag.'] }, 'আকার, তারপর রং।'),
+        q('translate', 2, 'adj.order', { prompt: { bn: 'আমার একটা ছোট লাল ব্যাগ আছে।' }, accept: ['I have a small red bag.', 'I\'ve got a small red bag.'] }, 'আকার, তারপর রং।'),
+        q('translate', 3, 'adj.order', { prompt: { bn: 'আমরা একটা বড় পুরোনো বাড়িতে থাকি।' }, accept: ['We live in a big old house.', 'We live in a large old house.'] }, 'আকার, তারপর বয়স।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 3
+    part(3, {
+      title: { en: 'Some / any, each / every', bn: 'Some / any, each / every-এর ব্যবহার' },
+      minutes: 12,
+      concepts: ['adj.some_any_each_every'],
+      learn: '**some** আর **any** — দুটোরই মানে "কিছু", কিন্তু ব্যবহার আলাদা: হ্যাঁ-বাচকে **some**, না-বাচক আর প্রশ্নে **any**। **each** আর **every** — দুটোরই মানে "প্রত্যেক", আর দুটোর পরেই **একবচন বিশেষ্য ও একবচন ক্রিয়া**। এই পাঠে চারটে শব্দ বিশেষণ হিসেবে।',
+      why: '**"I don\'t have some money", "Every students are present", "Each boys has"** — এগুলো পরীক্ষার error spotting-এর পরিচিত ভুল। অনুরোধ আর প্রস্তাবে some কেন (Would you like some tea?) — সেটা জানলে কথাও স্বাভাবিক শোনায়।',
+      concept: `বাংলায় "কিছু চা আছে", "কোনো চা নেই", "কিছু চা আছে কি?" — "কিছু / কোনো" দিয়ে কাজ চলে।
+
+ইংরেজিতে:
+- There is **some** tea. (হ্যাঁ-বাচক)
+- There isn't **any** tea. (না-বাচক)
+- Is there **any** tea? (প্রশ্ন)
+
+আর "প্রত্যেক ছাত্র" — **every student** / **each student** — একবচন, যদিও বাংলায় মনে হয় সবাই।`,
+      explain: `**some বনাম any:**
+
+| বাক্য | শব্দ | উদাহরণ |
+|---|---|---|
+| হ্যাঁ-বাচক | **some** | I have **some** friends here. |
+| না-বাচক | **any** | I don't have **any** money. |
+| প্রশ্ন | **any** | Do you have **any** questions? |
+| অনুরোধ / প্রস্তাব (উত্তর "হ্যাঁ" আশা করি) | **some** | Would you like **some** tea? Can I have **some** water? |
+| "যেকোনো" অর্থে হ্যাঁ-বাচকে | **any** | You can take **any** book. |
+
+some / any দুটোই গোনা যায় (বহুবচন) আর গোনা যায় না — দুই ধরনের বিশেষ্যের সঙ্গে চলে।
+
+**each বনাম every:**
+
+| | each | every |
+|---|---|---|
+| মানে | প্রত্যেকে আলাদা আলাদা করে | সবাই মিলে, ব্যতিক্রম ছাড়া |
+| কতজনে | দুই বা তার বেশি | তিন বা তার বেশি |
+| উদাহরণ | **Each** hand has five fingers. | **Every** student must come. |
+| of-এর সঙ্গে | **each of** the boys ✓ | every of ✗ → **every one of** |
+
+**দুটোর পরেই একবচন বিশেষ্য + একবচন ক্রিয়া:**
+- **Every student has** a book. (✗ every students have)
+- **Each boy was** given a prize.
+
+**সময়ে every:** every day, every week, every morning — "প্রতিদিন"।
+
+**কৌশল:** বাক্যে not বা প্রশ্নচিহ্ন দেখলে any; অনুরোধে some। আর each / every দেখলেই পরের বিশেষ্য আর ক্রিয়া একবচনে করো।
+
+**অনুবাদের সময়:** "কোনো" শব্দটা না-বাচক বা প্রশ্নে থাকলে any লেখো, আর "প্রত্যেক" দেখলে every বা each দিয়ে একবচন রাখো।`,
+      rules: [
+        { formula: 'some: positive & offers · any: negative & questions', note: 'হ্যাঁ-বাচক ও প্রস্তাবে some; না-বাচক ও প্রশ্নে any।' },
+        { formula: 'each / every + singular noun + singular verb', note: 'each, every-র পরে একবচন বিশেষ্য আর একবচন ক্রিয়া।' },
+      ],
+      examples: [
+        ex('আমার এখানে কিছু বন্ধু আছে।', 'I have some friends here.', 'হ্যাঁ-বাচক — some।'),
+        ex('আমার কাছে কোনো টাকা নেই।', 'I don\'t have any money.', 'না-বাচক — any।'),
+        ex('তোমার কি কোনো প্রশ্ন আছে?', 'Do you have any questions?', 'প্রশ্ন — any।'),
+        ex('একটু চা খাবে?', 'Would you like some tea?', 'প্রস্তাব — some।'),
+        ex('প্রত্যেক ছাত্রের একটা বই আছে।', 'Every student has a book.', 'every + একবচন।'),
+        ex('প্রত্যেক হাতে পাঁচটা আঙুল।', 'Each hand has five fingers.', 'each — আলাদা আলাদা করে।'),
+      ],
+      translate: [
+        { bn: 'আমাকে কিছু জল দাও।', en: 'Give me some water.', note: 'অনুরোধ — some।' },
+        { bn: 'ঘরে কোনো চেয়ার নেই।', en: 'There are not any chairs in the room.', note: 'না-বাচক — any।' },
+        { bn: 'প্রত্যেক খেলোয়াড় ক্লান্ত।', en: 'Every player is tired.' },
+        { bn: 'আমি প্রতিদিন হাঁটি।', en: 'I walk every day.' },
+      ],
+      rightWrong: [
+        { wrong: 'I don\'t have some money.', right: 'I don\'t have any money.', why: 'না-বাচকে any।' },
+        { wrong: 'Every students are present.', right: 'Every student is present.', why: 'every + একবচন বিশেষ্য ও ক্রিয়া।' },
+        { wrong: 'Each of the boy has a bat.', right: 'Each of the boys has a bat.', why: 'each of-এর পরে বহুবচন বিশেষ্য, কিন্তু ক্রিয়া একবচন।' },
+      ],
+      mistakes: [
+        { title: 'না-বাচকে some', body: '**"I didn\'t buy some fruit"** — ভুল। না-বাচকে **any**: I didn\'t buy any fruit.' },
+        { title: 'every-র পরে বহুবচন', body: '"প্রত্যেক ছাত্র" — বাংলায় সবাই, তাই **every students** লেখা হয়। every-র পরে সবসময় একবচন: **every student**।' },
+      ],
+      realLife: 'অতিথিকে: **"Would you like some sweets?"** দোকানে: **"Do you have any change?"** নোটিসে: **"Every candidate must bring an admit card."**',
+      revision: [
+        'হ্যাঁ-বাচক আর অনুরোধে some; না-বাচক আর প্রশ্নে any।',
+        '"যেকোনো" অর্থে any হ্যাঁ-বাচকেও চলে: take any book।',
+        'each / every + একবচন বিশেষ্য + একবচন ক্রিয়া।',
+        'each of + বহুবচন বিশেষ্য (ক্রিয়া একবচন); every of নয়।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.some_any_each_every', { prompt: { en: 'I have ___ friends in Siliguri.', bn: 'ঠিকটা বাছো।' }, options: ['some', 'any', 'every'], answer: 0, whyWrong: [null, 'হ্যাঁ-বাচকে any নয় (এই অর্থে)।', 'every-র পরে একবচন।'] }, 'হ্যাঁ-বাচক — some।'),
+        q('mcq', 1, 'adj.some_any_each_every', { prompt: { en: 'Do you have ___ questions?', bn: 'ঠিকটা বাছো।' }, options: ['some', 'any', 'each'], answer: 1, whyWrong: ['প্রশ্নে সাধারণত any।', null, 'each-এর পরে একবচন।'] }, 'প্রশ্ন — any।'),
+        q('mcq', 2, 'adj.some_any_each_every', { prompt: { en: 'Would you like ___ tea?', bn: 'অতিথিকে প্রস্তাব — ঠিকটা বাছো।' }, options: ['some', 'any', 'every'], answer: 0, whyWrong: [null, 'প্রস্তাবে some।', 'every এখানে বসে না।'] }, 'প্রস্তাব — some।'),
+        q('mcq', 2, 'adj.some_any_each_every', { prompt: { en: 'Every ___ must wear a uniform.', bn: 'ঠিকটা বাছো।' }, options: ['student', 'students', 'student\'s'], answer: 0, whyWrong: [null, 'every-র পরে একবচন।', 'এখানে সম্বন্ধ পদ নয়।'] }, 'every + একবচন।'),
+        q('mcq', 3, 'adj.some_any_each_every', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['Every of the boys came.', 'Each of the boys came.', 'Each of the boy came.'], answer: 1, whyWrong: ['every of বসে না।', null, 'each of-এর পরে বহুবচন বিশেষ্য।'] }, 'each of + বহুবচন বিশেষ্য।'),
+        q('mcq', 3, 'adj.some_any_each_every', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['Every student have a book.', 'Every student has a book.', 'Every students has a book.'], answer: 1, whyWrong: ['every — একবচন ক্রিয়া has।', null, 'every-র পরে একবচন বিশেষ্য।'] }, 'every + একবচন বিশেষ্য + has।'),
+        q('fill', 1, 'adj.some_any_each_every', { prompt: { en: 'There isn\'t ___ milk in the fridge.', bn: 'some না any?' }, accept: ['any'], options: ['any', 'some'] }, 'না-বাচক — any।'),
+        q('fill', 2, 'adj.some_any_each_every', { prompt: { en: 'Can I have ___ water, please?', bn: 'অনুরোধ — some না any?' }, accept: ['some'], options: ['some', 'any'] }, 'অনুরোধ — some।'),
+        q('error', 2, 'adj.some_any_each_every', { prompt: TAP, segments: ['I did not buy', 'some vegetables', 'today.'], wrong: 1, fix: 'any vegetables' }, 'না-বাচক — any।'),
+        q('error', 3, 'adj.some_any_each_every', { prompt: TAP, segments: ['Every players', 'is', 'tired.'], wrong: 0, fix: 'Every player' }, 'every + একবচন।'),
+        q('correct', 2, 'adj.some_any_each_every', { prompt: { en: 'Every students are present.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['Every student is present.', 'All students are present.', 'All the students are present.'] }, 'every + একবচন; অথবা all + বহুবচন।'),
+        q('translate', 2, 'adj.some_any_each_every', { prompt: { bn: 'আমাকে কিছু জল দাও।' }, accept: ['Give me some water.', 'Please give me some water.'] }, 'অনুরোধ — some।'),
+        q('translate', 3, 'adj.some_any_each_every', { prompt: { bn: 'প্রত্যেক খেলোয়াড় ক্লান্ত।' }, accept: ['Every player is tired.', 'Each player is tired.'] }, 'every / each + একবচন।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 4
+    part(4, {
+      title: { en: '-ed and -ing adjectives', bn: '-ed ও -ing বিশেষণ (bored / boring)' },
+      minutes: 12,
+      concepts: ['adj.ed_ing'],
+      learn: 'অনেক বিশেষণ ক্রিয়া থেকে আসে, দুই রূপে: **-ed** — মানুষ **কেমন অনুভব করছে** (I am **bored**); **-ing** — জিনিসটা **কেমন** (The film is **boring**)। এই পাঠে bored / boring, interested / interesting, tired / tiring-এর মতো জোড়া।',
+      why: '**"I am boring"** বললে মানে দাঁড়ায় "আমি একঘেয়ে মানুষ" — যা বলতে চাওনি! **"I am interesting in music"** — ভুল। ইন্টারভিউ আর কথোপকথনে এই ভুল খুব কানে লাগে, আর পরীক্ষাতেও আসে।',
+      concept: `বাংলায়: "আমি **বিরক্ত**" আর "সিনেমাটা **বিরক্তিকর**" — দুটো আলাদা শব্দ।
+ইংরেজিতে: "I am **bored**" আর "The film is **boring**" — একই মূল, শেষটা আলাদা।
+
+সহজ সূত্র: **-ed = ভেতরে অনুভূতি**, **-ing = বাইরে কারণ**।
+সিনেমাটা (কারণ) **boring** → তাই আমি (অনুভব করছি) **bored**।`,
+      explain: `**জোড়াগুলো:**
+
+| -ed (কেমন লাগছে — মানুষ) | -ing (কেমন — জিনিস / ঘটনা / মানুষের স্বভাব) |
+|---|---|
+| bored (বিরক্ত) | boring (বিরক্তিকর) |
+| interested (আগ্রহী) | interesting (আকর্ষণীয়) |
+| tired (ক্লান্ত) | tiring (ক্লান্তিকর) |
+| excited (উত্তেজিত) | exciting (উত্তেজনাপূর্ণ) |
+| surprised (অবাক) | surprising (অবাক করার মতো) |
+| confused (বিভ্রান্ত) | confusing (গোলমেলে) |
+| frightened (ভীত) | frightening (ভয়ংকর) |
+| satisfied (সন্তুষ্ট) | satisfying (সন্তোষজনক) |
+
+**উদাহরণ:**
+- The journey was **tiring**. I was **tired**.
+- The match was **exciting**. We were **excited**.
+- This book is **interesting**. I am **interested in** history.
+
+**preposition:** interested **in**, bored **with**, tired **of** (বিরক্ত), excited **about**, surprised **at / by**।
+
+**মানুষের সঙ্গে -ing:** মানুষটার স্বভাব বোঝায় — "He is **boring**" = তার সঙ্গে কথা বললে বিরক্ত লাগে। তাই নিজের অনুভূতি বলতে সবসময় **-ed**।
+
+**কৌশল:** নিজেকে জিজ্ঞেস করো — এখানে কি কারও **অনুভূতি** বলছি? তাহলে -ed। নাকি কোনো জিনিস বা ঘটনার **বর্ণনা** দিচ্ছি, যেটা অনুভূতি তৈরি করে? তাহলে -ing।
+
+**অনুবাদের সময়:** বাংলায় "আমি বিরক্ত, ক্লান্ত, অবাক, আগ্রহী" — এগুলো সবসময় -ed দিয়ে হবে। আর "বিরক্তিকর, ক্লান্তিকর, আকর্ষণীয়, গোলমেলে" — যেখানে শব্দের শেষে "-কর" বা "-নীয়" ভাব আছে, সেখানে -ing বসবে। এই ছোট সূত্রটা মনে রাখলে পরীক্ষার প্রায় সব প্রশ্ন সহজে মিলবে।`,
+      rules: [
+        { formula: '-ed = how someone feels · -ing = what causes the feeling', note: '-ed অনুভূতি (I am bored); -ing কারণ বা বর্ণনা (The film is boring)।' },
+        { formula: 'interested in · tired of · excited about · bored with', note: 'এই বিশেষণগুলোর পরে নির্দিষ্ট preposition।' },
+      ],
+      examples: [
+        ex('আমি বিরক্ত।', 'I am bored.', 'অনুভূতি — -ed।'),
+        ex('সিনেমাটা বিরক্তিকর।', 'The film is boring.', 'জিনিসের বর্ণনা — -ing।'),
+        ex('আমি ইতিহাসে আগ্রহী।', 'I am interested in history.', 'আগ্রহী বোঝাতে — interested in।'),
+        ex('বইটা আকর্ষণীয়।', 'The book is interesting.', '-ing — বইয়ের বর্ণনা।'),
+        ex('যাত্রাটা ক্লান্তিকর ছিল। আমি ক্লান্ত ছিলাম।', 'The journey was tiring. I was tired.', 'কারণ -ing, অনুভূতি -ed।'),
+        ex('খেলাটা খুব উত্তেজনাপূর্ণ ছিল।', 'The match was very exciting.', 'ঘটনার বর্ণনা — -ing।'),
+      ],
+      translate: [
+        { bn: 'আমি খুব ক্লান্ত।', en: 'I am very tired.', note: 'অনুভূতি — tired।' },
+        { bn: 'খবরটা অবাক করার মতো।', en: 'The news is surprising.' },
+        { bn: 'আমি গানে আগ্রহী।', en: 'I am interested in music.', note: 'আগ্রহী বোঝাতে — interested in।' },
+        { bn: 'নিয়মগুলো গোলমেলে।', en: 'The rules are confusing.' },
+      ],
+      rightWrong: [
+        { wrong: 'I am very boring in this class.', right: 'I am very bored in this class.', why: 'নিজের অনুভূতি — bored।' },
+        { wrong: 'I am interesting in politics.', right: 'I am interested in politics.', why: 'আগ্রহী — interested in।' },
+        { wrong: 'The film was very excited.', right: 'The film was very exciting.', why: 'সিনেমার বর্ণনা — exciting।' },
+      ],
+      mistakes: [
+        { title: 'নিজের অনুভূতিতে -ing', body: '**"I am boring", "I am interesting"** বললে মানে দাঁড়ায় তুমি নিজেই বিরক্তিকর বা আকর্ষণীয় মানুষ। অনুভূতি বলতে: **I am bored. I am interested.**' },
+        { title: 'interested-এর পরে ভুল preposition', body: '**interested on, interested about** — ভুল। সবসময় **interested in**: I am interested in cricket.' },
+      ],
+      realLife: 'ইন্টারভিউয়ে: **"I am interested in this job."** বন্ধুকে: **"The trip was tiring, but very exciting."** অফিসে: **"These instructions are confusing."**',
+      revision: [
+        '-ed = মানুষের অনুভূতি (bored, tired, interested)।',
+        '-ing = জিনিস বা ঘটনার বর্ণনা (boring, tiring, interesting)।',
+        'নিজের অনুভূতিতে সবসময় -ed: I am bored।',
+        'নির্দিষ্ট preposition বসে: interested in, tired of, excited about।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.ed_ing', { prompt: { en: 'The lecture was very ___.', bn: '"বক্তৃতাটা খুব বিরক্তিকর ছিল।"' }, options: ['bored', 'boring', 'bore'], answer: 1, whyWrong: ['বক্তৃতার বর্ণনা — -ing।', null, 'এখানে বিশেষণ লাগবে।'] }, 'জিনিসের বর্ণনা — boring।'),
+        q('mcq', 1, 'adj.ed_ing', { prompt: { en: 'I am ___ after the long walk.', bn: '"লম্বা হাঁটার পরে আমি ক্লান্ত।"' }, options: ['tired', 'tiring', 'tire'], answer: 0, whyWrong: [null, 'নিজের অনুভূতি — -ed।', 'এখানে বিশেষণ লাগবে।'] }, 'অনুভূতি — tired।'),
+        q('mcq', 2, 'adj.ed_ing', { prompt: { en: 'I am ___ in history.', bn: 'ঠিকটা বাছো।' }, options: ['interesting', 'interested', 'interest'], answer: 1, whyWrong: ['নিজের অনুভূতি — -ed।', null, 'এখানে বিশেষণ লাগবে।'] }, 'আগ্রহী বোঝাতে — interested in।'),
+        q('mcq', 2, 'adj.ed_ing', { prompt: { en: 'The final match was really ___.', bn: 'ঠিকটা বাছো।' }, options: ['excited', 'exciting', 'excite'], answer: 1, whyWrong: ['ম্যাচের বর্ণনা — -ing।', null, 'এখানে বিশেষণ লাগবে।'] }, 'ঘটনার বর্ণনা — exciting।'),
+        q('mcq', 3, 'adj.ed_ing', { prompt: { bn: '"I am boring." — এর মানে কী দাঁড়ায়?' }, options: ['আমি বিরক্ত', 'আমি একঘেয়ে / বিরক্তিকর মানুষ', 'আমি ক্লান্ত'], answer: 1, whyWrong: ['"আমি বিরক্ত" = I am bored।', null, '"আমি ক্লান্ত" = I am tired।'] }, '-ing মানুষের স্বভাব বোঝায় — বিরক্তিকর মানুষ।'),
+        q('mcq', 3, 'adj.ed_ing', { prompt: { bn: 'কোন জোড়াটি পুরোপুরি ঠিক?' }, options: ['The film was boring, so we were bored.', 'The film was bored, so we were boring.', 'The film was boring, so we were boring.'], answer: 0, whyWrong: [null, 'দুটোই উল্টো।', 'আমাদের অনুভূতি — bored।'] }, 'কারণ -ing, অনুভূতি -ed।'),
+        q('fill', 1, 'adj.ed_ing', { prompt: { en: 'This book is very ___.', bn: 'interest থেকে ঠিক বিশেষণ: "বইটা খুব আকর্ষণীয়।"' }, accept: ['interesting'], options: ['interesting', 'interested'] }, 'বইয়ের বর্ণনা — interesting।'),
+        q('fill', 2, 'adj.ed_ing', { prompt: { en: 'We were ___ to hear the news.', bn: '"খবরটা শুনে আমরা অবাক হলাম।"' }, accept: ['surprised'], options: ['surprised', 'surprising'] }, 'অনুভূতি — surprised।'),
+        q('error', 2, 'adj.ed_ing', { prompt: TAP, segments: ['I am', 'interesting in', 'this job.'], wrong: 1, fix: 'interested in' }, 'অনুভূতি — interested in।'),
+        q('error', 3, 'adj.ed_ing', { prompt: TAP, segments: ['The rules of the game', 'are very', 'confused.'], wrong: 2, fix: 'confusing.' }, 'নিয়মের বর্ণনা — confusing।'),
+        q('correct', 2, 'adj.ed_ing', { prompt: { en: 'I am very boring in this class.', bn: 'নিজের অনুভূতি বোঝাতে বাক্যটি ঠিক করে লেখো।' }, accept: ['I am very bored in this class.', 'I feel very bored in this class.'] }, 'অনুভূতি — bored।'),
+        q('translate', 2, 'adj.ed_ing', { prompt: { bn: 'আমি গানে আগ্রহী।' }, accept: ['I am interested in music.', 'I am interested in songs.', 'I am interested in singing.'] }, 'আগ্রহী বোঝাতে — interested in।'),
+        q('translate', 3, 'adj.ed_ing', { prompt: { bn: 'যাত্রাটা ক্লান্তিকর ছিল।' }, accept: ['The journey was tiring.', 'The trip was tiring.'] }, 'বর্ণনা — tiring।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 5
+    part(5, {
+      title: { en: 'Adjective or adverb', bn: 'বিশেষণ না ক্রিয়া-বিশেষণ' },
+      minutes: 12,
+      concepts: ['adj.vs_adverb'],
+      learn: 'L0-04-এ দেখেছ: বিশেষ্যের বর্ণনা — **adjective**, কাজের বর্ণনা — **adverb**। এবার পরীক্ষার স্তরে: **a careful driver / drives carefully**, **friendly, lovely, lonely** (দেখতে -ly, কিন্তু বিশেষণ), আর **fast, hard, late, early** (দুই রকমই)।',
+      why: 'error spotting-এ adjective-adverb-এর গোলমাল প্রায় প্রতিটা সেটে থাকে: **"He speaks English fluent", "She is a friendly girl" (ঠিক!), "He behaved friendly" (ভুল)**। -ly দেখেই adverb ভাবলে ফাঁদে পড়বে।',
+      concept: `প্রশ্ন একটাই — শব্দটা **কার** বর্ণনা দিচ্ছে?
+
+- বিশেষ্য বা সর্বনামের (কেমন মানুষ / জিনিস) → **adjective**: a **careful** driver, She is **careful**.
+- ক্রিয়ার (কীভাবে করল) বা অন্য বিশেষণের (কতটা) → **adverb**: He drives **carefully**. **very** careful।
+
+বাংলায় "সাবধানী চালক" আর "সাবধানে চালায়" — দুটো আলাদা শব্দ; ইংরেজিতে careful আর carefully।`,
+      explain: `**নিয়ম:**
+
+| বর্ণনা কার | শব্দ | উদাহরণ |
+|---|---|---|
+| বিশেষ্য (কেমন) | adjective | a **quick** reply, a **fluent** speaker |
+| linking verb-এর পরে | adjective | She seems **quiet**. |
+| ক্রিয়া (কীভাবে) | adverb | He replied **quickly**. She speaks **fluently**. |
+| বিশেষণ / adverb (কতটা) | adverb | **very** good, **extremely** fast |
+
+**ফাঁদ ১ — -ly কিন্তু বিশেষণ:**
+**friendly, lovely, lonely, ugly, silly, costly, likely, elderly, cowardly**
+- ✓ She is **friendly**. ✓ a **lovely** day
+- এদের adverb রূপ নেই — "friendlily" নয়। বলো: She behaved **in a friendly way / manner**।
+
+**ফাঁদ ২ — একই রূপ, দুই কাজ:**
+| শব্দ | adjective | adverb |
+|---|---|---|
+| fast | a **fast** train | runs **fast** (✗ fastly) |
+| hard | **hard** work | works **hard** |
+| late | a **late** reply | came **late** |
+| early | an **early** bus | got up **early** |
+| daily | a **daily** paper | comes **daily** |
+
+**ফাঁদ ৩ — -ly যোগে মানে বদলায়:** hard (পরিশ্রম করে) ≠ **hardly** (প্রায় না); late (দেরিতে) ≠ **lately** (সম্প্রতি)।
+
+**good / well:** good = বিশেষণ (a good singer), well = adverb (sings well)। ব্যতিক্রম: স্বাস্থ্য বোঝাতে well বিশেষণ — I am **well**।
+
+**কৌশল:** শব্দটা সরিয়ে দেখো পাশে কী আছে — বিশেষ্য থাকলে adjective, ক্রিয়া থাকলে adverb। আর -ly দেখে আন্দাজ কোরো না।
+
+**অনুবাদের সময়:** বাংলায় "-ভাবে" বা "-এ" দিয়ে শেষ হওয়া শব্দ — সাবধানে, দ্রুত, সুন্দরভাবে, সাবলীলভাবে — সাধারণত ইংরেজিতে -ly রূপ নেয়, কারণ সেগুলো কাজটা কীভাবে হল তা বলে। আর "সাবধানী, দ্রুত, সুন্দর" যখন কোনো মানুষ বা জিনিসের আগে বসে, তখন বিশেষণ রূপটাই লাগবে।
+
+**পরীক্ষার ফাঁদ:** প্রশ্নে যদি ক্রিয়ার ঠিক পরে কোনো বিশেষণ দেখো (speaks fluent, sings beautiful), প্রায় নিশ্চিতভাবে সেটাই ভুল অংশ। তবে linking verb (is, seems, looks, feels)-এর পরে বিশেষণই ঠিক — She looks happy, এখানে happily নয়।`,
+      rules: [
+        { formula: 'describes a noun → adjective · describes a verb → adverb', note: 'বিশেষ্যের বর্ণনা বিশেষণ, ক্রিয়ার বর্ণনা ক্রিয়া-বিশেষণ।' },
+        { formula: 'friendly, lovely, lonely = adjectives · fast, hard, late = both', note: 'কিছু -ly শব্দ বিশেষণ; fast, hard, late দুই কাজই করে।' },
+      ],
+      examples: [
+        ex('সে একজন সাবধানী চালক।', 'He is a careful driver.', 'driver-এর বর্ণনা — careful।'),
+        ex('সে সাবধানে গাড়ি চালায়।', 'He drives carefully.', 'চালানোর বর্ণনা — carefully।'),
+        ex('সে সাবলীল ইংরেজি বলে।', 'She speaks fluent English.', 'English-এর বর্ণনা — fluent।'),
+        ex('সে সাবলীলভাবে ইংরেজি বলে।', 'She speaks English fluently.', 'বলার বর্ণনা — fluently।'),
+        ex('আমাদের প্রতিবেশী খুব বন্ধুত্বপূর্ণ।', 'Our neighbour is very friendly.', 'friendly বিশেষণ।'),
+        ex('ট্রেনটা দ্রুত চলে।', 'The train runs fast.', 'fast — adverb, fastly নয়।'),
+      ],
+      translate: [
+        { bn: 'সে খুব দ্রুত উত্তর দিল।', en: 'He replied very quickly.', note: 'উত্তর দেওয়ার বর্ণনা — quickly।' },
+        { bn: 'এটা একটা সুন্দর দিন।', en: 'It is a lovely day.', note: 'lovely — বিশেষণ।' },
+        { bn: 'সে খুব পরিশ্রম করে।', en: 'He works very hard.' },
+        { bn: 'বৃদ্ধ লোকটা একা থাকেন।', en: 'The old man lives alone.' },
+      ],
+      rightWrong: [
+        { wrong: 'He speaks English fluent.', right: 'He speaks English fluently.', why: 'বলার বর্ণনা — adverb fluently।' },
+        { wrong: 'She behaved very friendly.', right: 'She behaved in a very friendly way.', why: 'friendly বিশেষণ — কাজের বর্ণনায় in a friendly way।' },
+        { wrong: 'He works hardly to pass.', right: 'He works hard to pass.', why: 'পরিশ্রম করে — hard; hardly মানে প্রায় না।' },
+      ],
+      mistakes: [
+        { title: '-ly দেখেই adverb ভাবা', body: '**friendly, lovely, lonely, costly** — বিশেষণ। "a friendly person" ঠিক, কিন্তু "spoke friendly" ভুল — বলো **spoke in a friendly way**।' },
+        { title: 'ক্রিয়ার পরে বিশেষণ', body: '**speaks fluent, drives careful, replied quick** — ভুল। ক্রিয়ার বর্ণনায় -ly: **speaks fluently, drives carefully, replied quickly**।' },
+      ],
+      realLife: 'বায়োডেটায়: **"I can speak English fluently."** বা **"I am a fluent English speaker."** — দুটোই ঠিক, কিন্তু "I speak fluent" ভুল। হোটেলের রিভিউ: **"The staff were very friendly."**',
+      revision: [
+        'বিশেষ্যের বর্ণনা — বিশেষণ (a careful driver); ক্রিয়ার বর্ণনা — adverb (drives carefully)।',
+        'friendly, lovely, lonely, costly — দেখতে -ly, কিন্তু বিশেষণ।',
+        'fast, hard, late, early, daily — দুই কাজই করে; fastly বলে শব্দ নেই।',
+        'hardly = প্রায় না; lately = সম্প্রতি।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.vs_adverb', { prompt: { en: 'He is a ___ driver.', bn: 'ঠিকটা বাছো।' }, options: ['careful', 'carefully', 'care'], answer: 0, whyWrong: [null, 'driver (বিশেষ্য)-এর বর্ণনা — বিশেষণ।', 'এখানে বিশেষণ লাগবে।'] }, 'বিশেষ্যের বর্ণনা — careful।'),
+        q('mcq', 1, 'adj.vs_adverb', { prompt: { en: 'He drives ___.', bn: 'ঠিকটা বাছো।' }, options: ['careful', 'carefully', 'carefulness'], answer: 1, whyWrong: ['চালানোর বর্ণনা — adverb।', null, 'এখানে বিশেষ্য নয়।'] }, 'ক্রিয়ার বর্ণনা — carefully।'),
+        q('mcq', 2, 'adj.vs_adverb', { prompt: { bn: 'কোন শব্দটি বিশেষণ, যদিও শেষে -ly?' }, options: ['quickly', 'friendly', 'slowly'], answer: 1, whyWrong: ['quickly ক্রিয়া-বিশেষণ।', null, 'slowly ক্রিয়া-বিশেষণ।'] }, 'friendly — বিশেষণ।'),
+        q('mcq', 2, 'adj.vs_adverb', { prompt: { en: 'She speaks English ___.', bn: 'ঠিকটা বাছো।' }, options: ['fluent', 'fluently', 'fluency'], answer: 1, whyWrong: ['বলার বর্ণনা — adverb।', null, 'এখানে বিশেষ্য নয়।'] }, 'ক্রিয়ার বর্ণনা — fluently।'),
+        q('mcq', 3, 'adj.vs_adverb', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['The train runs fastly.', 'The train runs fast.', 'The train runs faster than.'], answer: 1, whyWrong: ['fastly শব্দ নেই।', null, 'than-এর পরে কিছু লাগবে।'] }, 'fast — নিজেই adverb।'),
+        q('mcq', 3, 'adj.vs_adverb', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['She talked to me friendly.', 'She talked to me in a friendly way.', 'She talked to me friendlily.'], answer: 1, whyWrong: ['friendly বিশেষণ — কাজের বর্ণনায় বসে না।', null, 'friendlily প্রচলিত শব্দ নয়।'] }, 'friendly বিশেষণ, তাই বলো — in a friendly way।'),
+        q('fill', 1, 'adj.vs_adverb', { prompt: { en: 'It is a ___ day.', bn: '"এটা একটা সুন্দর দিন।"' }, accept: ['lovely', 'beautiful', 'nice'], options: ['lovely', 'lovelily'] }, 'বিশেষ্যের বর্ণনা — lovely।'),
+        q('fill', 2, 'adj.vs_adverb', { prompt: { en: 'He replied ___ to my letter.', bn: 'quick না quickly?' }, accept: ['quickly'], options: ['quickly', 'quick'] }, 'উত্তর দেওয়ার বর্ণনা — quickly।'),
+        q('fill', 3, 'adj.vs_adverb', { prompt: { en: 'I have not seen him ___.', bn: '"সম্প্রতি তাকে দেখিনি।" — late না lately?' }, accept: ['lately'], options: ['lately', 'late'] }, 'সম্প্রতি — lately।'),
+        q('error', 2, 'adj.vs_adverb', { prompt: TAP, segments: ['She sings', 'beautiful', 'at every function.'], wrong: 1, fix: 'beautifully' }, 'গাওয়ার বর্ণনা — beautifully।'),
+        q('error', 3, 'adj.vs_adverb', { prompt: TAP, segments: ['He works', 'hardly', 'to support his family.'], wrong: 1, fix: 'hard' }, 'পরিশ্রম করে — hard।'),
+        q('correct', 2, 'adj.vs_adverb', { prompt: { en: 'He speaks English fluent.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['He speaks English fluently.', 'He speaks fluent English.'] }, 'ক্রিয়ার বর্ণনা — fluently।'),
+        q('translate', 2, 'adj.vs_adverb', { prompt: { bn: 'সে খুব দ্রুত উত্তর দিল।' }, accept: ['He replied very quickly.', 'She replied very quickly.', 'He answered very quickly.', 'She answered very quickly.'] }, 'উত্তর দেওয়ার বর্ণনা — quickly।'),
+      ],
+    }),
+  ],
+};
