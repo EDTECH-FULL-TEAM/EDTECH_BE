@@ -126,6 +126,12 @@ const CONCEPTS = Object.freeze([
   k('sva.joined_subjects', 'L1-10', 'Subjects joined by and, with, or, nor', 'and, with, or, nor দিয়ে জোড়া কর্তা'),
   k('sva.indefinite_collective', 'L1-10', 'Each, everyone, nobody and collective nouns', 'Each, everyone, nobody ও সমষ্টিবাচক বিশেষ্যের মিল'),
   k('sva.plural_looking', 'L1-10', 'News, mathematics, amounts and pairs', 'News, mathematics, পরিমাণ ও জোড়া জিনিসের মিল'),
+  // L1-11 Auxiliary Verbs
+  k('aux.be_main_aux', 'L1-11', 'Be as main verb and as auxiliary; be to, being', 'Be — মূল ক্রিয়া ও সাহায্যকারী; be to, being'),
+  k('aux.do_emphasis', 'L1-11', 'Do in questions, negatives, emphasis and as a substitute', 'Do — প্রশ্ন, না-বাচক, জোর ও পুনরাবৃত্তি এড়াতে'),
+  k('aux.have_uses', 'L1-11', 'Have: perfect, possession, have got, have to', 'Have — perfect, অধিকার, have got, have to'),
+  k('aux.short_answers', 'L1-11', 'Short answers, so do I, neither do I', 'ছোট উত্তর, so do I, neither do I'),
+  k('aux.contractions', 'L1-11', 'Contractions: isn\'t, won\'t, it\'s / its', 'সংক্ষিপ্ত রূপ: isn\'t, won\'t, it\'s বনাম its'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
