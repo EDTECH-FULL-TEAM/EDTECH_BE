@@ -10,6 +10,7 @@ const content = require('../services/english/content');
 const progress = require('../services/english/progress.service');
 const quiz = require('../services/english/quiz.service');
 const attempts = require('../services/english/attempt.service');
+const mistakes = require('../services/english/mistake.service');
 const { englishQuizLimiter, englishCheckLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
 
@@ -25,6 +26,7 @@ const partId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}$/);
 const previewQuery = z.object({ preview: z.enum(['0', '1']).optional() });
 const itemId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}-q\d{2}$/);
 const quizToken = z.string().min(10).max(4096);
+const conceptId = z.string().regex(/^[a-z0-9_]+(\.[a-z0-9_]+)*$/).max(80);
 /** One answer; which field is used depends on the item type (services/english/grading.js). */
 const itemResponse = z.object({
   choice: z.number().int().min(0).max(20).optional(),
@@ -108,6 +110,7 @@ router.post('/mock/revision', requireAuth, englishQuizLimiter, validate({
     size: z.number().int().min(quiz.REVISION_SIZE.min).max(quiz.REVISION_SIZE.max).optional(),
     chapterId: chapterId.optional(),
     partId: partId.optional(),
+    concepts: z.array(conceptId).max(20).optional(),
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
@@ -140,6 +143,30 @@ router.get('/results', requireAuth, validate({ query: z.object({ limit: z.coerce
 router.get('/results/:attemptId', requireAuth, validate({ params: z.object({ attemptId: z.string().max(64) }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await attempts.getAttempt(req.user.id, req.valid.params.attemptId) });
+});
+
+// ---- Mistake notebook (owner only).
+
+router.get('/mistakes', requireAuth, validate({
+  query: previewQuery.extend({
+    status: z.enum(mistakes.STATUSES).default('open'),
+    concept: conceptId.optional(),
+    limit: z.coerce.number().int().min(1).max(200).default(100),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  const { status, concept, limit } = req.valid.query;
+  res.json({ success: true, data: await mistakes.listMistakes(req.user.id, { status, concept, limit, preview: await previewOf(req) }) });
+});
+
+router.patch('/mistakes/:id', requireAuth, validate({
+  params: z.object({ id: z.string().max(64) }),
+  query: previewQuery,
+  body: z.object({ resolved: z.boolean().optional(), note: z.string().max(mistakes.NOTE_MAX).optional() })
+    .refine((b) => b.resolved !== undefined || b.note !== undefined, { message: 'Nothing to change' }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await mistakes.updateMistake(req.user.id, req.valid.params.id, req.valid.body, { preview: await previewOf(req) }) });
 });
 
 module.exports = router;

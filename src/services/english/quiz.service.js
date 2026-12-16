@@ -125,7 +125,7 @@ function summaryFor(quiz, results, { before, after, preview }) {
  * Mock B: a cumulative revision set over every part the student completed or quizzed (plus the part they are on),
  * weakest and most overdue concepts first (revision.logic.selectRevision). Signed-in students only.
  */
-async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default, chapterId = null, partId = null }, { userId, preview = false, rng = Math.random, now = Date.now() } = {}) {
+async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default, chapterId = null, partId = null, concepts: only = null }, { userId, preview = false, rng = Math.random, now = Date.now() } = {}) {
   if (!userId) throw new AppError(401, 'AUTH_REQUIRED', 'Sign in to take a revision test');
   const [progressDoc, attemptedParts] = await Promise.all([
     EnglishProgress.findOne({ user_id: userId }, { parts: 1 }).lean(),
@@ -137,7 +137,7 @@ async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default,
   for (const id of partIds) {
     const hit = content.partWithItems(id);
     if (!hit || !content.visible(hit.chapter, preview)) continue;
-    for (const item of hit.part.items) pool.push({ item, partId: hit.part.id, chapterId: hit.chapter.id });
+    for (const item of hit.part.items) if (!only?.length || only.includes(item.concept)) pool.push({ item, partId: hit.part.id, chapterId: hit.chapter.id });
   }
   if (!pool.length) throw AppError.unprocessable('NOTHING_TO_REVISE', 'Finish a lesson or take a lesson quiz first; revision draws from what you have studied');
   const concepts = [...new Set(pool.map((e) => e.item.concept))];

@@ -396,3 +396,62 @@ test('results: the summary is stored with the attempt; list and detail are the o
   assert.equal((await api('GET', '/results/not-an-id', null, user)).status, 404);
   assert.equal((await api('GET', '/results', null, null)).status, 401);
 });
+
+test('mistake notebook: owner lists open / resolved by concept with lesson links, resolves, reopens, notes', async () => {
+  const user = 'student_book';
+  assert.equal((await api('GET', '/mistakes', null, null)).status, 401);
+  for (const partId of ['L0-05-p01', 'L0-06-p01']) {
+    const q = (await api('POST', '/quiz/part', { partId }, user)).body.data;
+    const mcq = q.items.find((it) => it.type === 'mcq');
+    await api('POST', '/quiz/submit', { quizToken: q.quizToken, responses: [{ itemId: mcq.id, response: { choice: 1 } }] }, user);
+  }
+
+  const { status, body, cache } = await api('GET', '/mistakes', null, user);
+  assert.equal(status, 200);
+  assert.match(cache, /no-store/);
+  const book = body.data;
+  assert.equal(book.status, 'open');
+  assert.deepEqual(book.counts, { open: 2, resolved: 0 });
+  assert.deepEqual(book.concepts.map((k) => k.id).sort(), ['sentence.be_complement', 'svo.order']);
+  assert.ok(book.concepts.every((k) => k.open === 1 && k.title && k.lesson));
+  const svo = book.items.find((m) => m.concept.id === 'svo.order');
+  assert.equal(svo.wrong, 'I rice eat.');
+  assert.equal(svo.right, 'I eat rice.');
+  assert.ok(svo.explain);
+  assert.equal(svo.note, '');
+  assert.deepEqual(svo.lesson, { partId: 'L0-05-p01', chapterId: 'L0-05' });
+  assert.ok(!JSON.stringify(book).includes('"accept"'));
+
+  const one = (await api('GET', '/mistakes?concept=svo.order', null, user)).body.data;
+  assert.deepEqual(one.items.map((m) => m.id), [svo.id]);
+
+  const done = await api('PATCH', `/mistakes/${svo.id}`, { resolved: true, note: '  verb before object  ' }, user);
+  assert.equal(done.status, 200);
+  assert.ok(done.body.data.resolvedAt);
+  assert.equal(done.body.data.note, 'verb before object');
+  assert.equal((await api('GET', '/mistakes', null, user)).body.data.items.length, 1);
+  const resolved = (await api('GET', '/mistakes?status=resolved', null, user)).body.data;
+  assert.deepEqual(resolved.items.map((m) => m.id), [svo.id]);
+  assert.deepEqual(resolved.counts, { open: 1, resolved: 1 });
+  assert.equal((await api('GET', '/mistakes?status=all', null, user)).body.data.items.length, 2);
+
+  const reopened = (await api('PATCH', `/mistakes/${svo.id}`, { resolved: false }, user)).body.data;
+  assert.equal(reopened.resolvedAt, null);
+  assert.equal(reopened.note, 'verb before object', 'a note survives reopening');
+
+  assert.equal((await api('PATCH', `/mistakes/${svo.id}`, { resolved: true }, 'someone_else')).status, 404);
+  assert.equal((await api('PATCH', '/mistakes/not-an-id', { resolved: true }, user)).status, 404);
+  assert.equal((await api('PATCH', `/mistakes/${svo.id}`, {}, user)).status, 400);
+  assert.equal((await api('PATCH', `/mistakes/${svo.id}`, { note: 'x'.repeat(501) }, user)).status, 400);
+  assert.equal((await api('GET', '/mistakes?status=bad', null, user)).status, 400);
+});
+
+test('revision (Mock B) on chosen concepts: "practise these" from the notebook', async () => {
+  const user = 'student_book';
+  const r = (await api('POST', '/mock/revision', { concepts: ['sentence.be_complement'] }, user)).body.data;
+  assert.ok(r.items.length > 0);
+  assert.ok(r.items.every((it) => it.partId === 'L0-06-p01'), 'only items on the chosen concept');
+  const none = await api('POST', '/mock/revision', { concepts: ['tense.present_simple.positive'] }, user);
+  assert.equal(none.body.error.code, 'NOTHING_TO_REVISE');
+  assert.equal((await api('POST', '/mock/revision', { concepts: ['Bad Id!'] }, user)).status, 400);
+});

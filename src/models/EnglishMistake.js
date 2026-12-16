@@ -22,6 +22,7 @@ const EnglishMistakeSchema = new Schema(
     count: { type: Number, default: 1 },
     last_at: { type: Date, required: true },
     resolved_at: { type: Date, default: null },
+    note: { type: String, default: '', maxlength: 500 }, // the student's own note (notebook page)
   },
   { collection: 'english_mistakes', timestamps: { createdAt: 'created_at', updatedAt: 'updated_at' } },
 );
