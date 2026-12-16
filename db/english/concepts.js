@@ -75,6 +75,12 @@ const CONCEPTS = Object.freeze([
   k('noun.countable_uncountable', 'L1-01', 'Countable or uncountable', 'গণনাযোগ্য না অগণনাযোগ্য'),
   k('noun.gender', 'L1-01', 'Gender of nouns', 'বিশেষ্যের লিঙ্গ'),
   k('noun.possessive', 'L1-01', "Possessive: 's or of", "সম্বন্ধ পদ: 's না of"),
+  // L1-02 Pronoun
+  k('pronoun.reflexive', 'L1-02', 'Reflexive and emphatic pronouns', 'আত্মবাচক ও জোর-দেওয়া সর্বনাম (myself)'),
+  k('pronoun.demonstrative_interrogative', 'L1-02', 'This / that, who / which / what', 'নির্দেশক ও প্রশ্নবাচক সর্বনাম'),
+  k('pronoun.relative_basic', 'L1-02', 'Who, which, that: first look', 'সম্বন্ধবাচক সর্বনাম: who, which, that'),
+  k('pronoun.indefinite', 'L1-02', 'Someone, everyone, each, none', 'অনির্দিষ্ট সর্বনাম: someone, everyone, each, none'),
+  k('pronoun.case_errors', 'L1-02', 'Between you and me, than I', 'সর্বনামের সাধারণ ভুল: between you and me, than I'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
