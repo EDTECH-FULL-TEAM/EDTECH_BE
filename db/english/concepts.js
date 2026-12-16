@@ -216,6 +216,11 @@ const CONCEPTS = Object.freeze([
   k('pattern.positive_build', 'L3-03', 'Building a positive sentence from Bengali', 'বাংলা থেকে হ্যাঁ-বাচক বাক্য গড়া'),
   k('pattern.word_order', 'L3-03', 'Word-order checklist', 'শব্দক্রমের চেকলিস্ট'),
   k('pattern.positive_tenses', 'L3-03', 'Positive sentences in all tenses', 'সব tense-এ হ্যাঁ-বাচক বাক্য'),
+  // L3-04 Negative sentences
+  k('neg.not_position', 'L3-04', 'Where not goes', 'not কোথায় বসে'),
+  k('neg.do_support', 'L3-04', 'Do / does / did not + V1', 'সাহায্যকারী না থাকলে do / does / did not'),
+  k('neg.no_not_never', 'L3-04', 'No, not, never, nothing, nobody', 'No, not, never, nothing, nobody — না-বাচক শব্দ'),
+  k('neg.double', 'L3-04', 'Double negatives (hardly, unless, lest)', 'দ্বৈত না-বাচক (hardly, unless, lest)'),
 ]);
 
 module.exports = { CONCEPTS };
