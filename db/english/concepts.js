@@ -110,6 +110,10 @@ const CONCEPTS = Object.freeze([
   k('conj.correlative', 'L1-07', 'Either…or, neither…nor, both…and, not only…but also', 'জোড়া সংযোজক: either…or, neither…nor, not only…but also'),
   k('conj.vs_preposition', 'L1-07', 'Because / because of, although / despite, while / during', 'Because বনাম because of, although বনাম despite'),
   k('conj.fixed_pairs_errors', 'L1-07', 'Fixed pairs and common errors (no sooner…than, lest…should)', 'নির্দিষ্ট জোড়া ও সাধারণ ভুল (no sooner…than, lest…should)'),
+  // L1-08 Interjection
+  k('interj.common', 'L1-08', 'Common interjections and their feelings', 'প্রচলিত interjection ও তাদের অনুভূতি'),
+  k('interj.punctuation', 'L1-08', 'Punctuation with interjections', 'Interjection-এর সঙ্গে বিরামচিহ্ন'),
+  k('interj.speech_vs_formal', 'L1-08', 'Interjections in speech and formal writing', 'কথায় ও আনুষ্ঠানিক লেখায় interjection'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
