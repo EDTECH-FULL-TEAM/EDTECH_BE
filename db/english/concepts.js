@@ -92,6 +92,12 @@ const CONCEPTS = Object.freeze([
   k('adj.some_any_each_every', 'L1-04', 'Some / any, each / every', 'Some / any, each / every-এর ব্যবহার'),
   k('adj.ed_ing', 'L1-04', '-ed and -ing adjectives (bored / boring)', '-ed ও -ing বিশেষণ (bored / boring)'),
   k('adj.vs_adverb', 'L1-04', 'Adjective or adverb', 'বিশেষণ না ক্রিয়া-বিশেষণ'),
+  // L1-05 Adverb
+  k('adv.forming_ly', 'L1-05', 'Forming adverbs with -ly', '-ly দিয়ে ক্রিয়া-বিশেষণ তৈরি'),
+  k('adv.manner_place_time', 'L1-05', 'Manner, place and time: order', 'ধরন, স্থান ও সময়ের ক্রিয়া-বিশেষণ ও ক্রম'),
+  k('adv.frequency', 'L1-05', 'Adverbs of frequency and their position', 'কতবার — always, often, never-এর অবস্থান'),
+  k('adv.degree_too_enough', 'L1-05', 'Very, too and enough', 'Very, too ও enough'),
+  k('adv.confusing_pairs', 'L1-05', 'Hard / hardly, late / lately, near / nearly', 'বিভ্রান্তিকর জোড়া — hard / hardly, late / lately'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
