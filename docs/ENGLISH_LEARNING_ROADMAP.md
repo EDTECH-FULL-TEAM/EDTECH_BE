@@ -682,7 +682,10 @@ correct · every item explanation present · no invented PYQ.
 
 ### Phase 4 — Sentence Builder
 - [ ] P4-01 Owner: create a free Gemini API key in AI Studio (no billing, D-07); set `GEMINI_API_KEY` in BE env; read the project's free RPM/RPD in AI Studio → set `AI_DAILY_LIMIT_GLOBAL` below it
-- [ ] P4-02 Build the 40-sentence evaluation set; choose model (§10.2)
+- [ ] P4-02 Build the 40-sentence evaluation set; choose model (§10.2) — **set built** (`db/english/ai-eval.js`: 30
+  with mistakes / 32 expected fixes, 10 correct) + runner `npm run english:ai-eval` (found / fixed / false alarms /
+  Bengali / fallbacks / time). Rules baseline 2026-12-16: found 26/32, fixed 25/32, false alarms 0/10. **Open:** run
+  with the owner's key for gemini-2.5-flash vs a Flash-Lite model, pick the cheapest that passes, note it here
 - [x] P4-03 Provider interface + `gemini` + `rules` + `fake` adapters; config `ai` group — `src/services/english/ai/`
   (`index.analyze({mode, text, task})` → `{source: ai|rules, model, cached, reason, analysis}`); `config.ai` (`AI_PROVIDER`,
   `GEMINI_API_KEY`, `GEMINI_MODEL` default gemini-2.5-flash, `AI_TIMEOUT_MS`, daily limits); no key → rules

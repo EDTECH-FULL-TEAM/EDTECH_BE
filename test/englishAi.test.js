@@ -36,6 +36,19 @@ const RULE_CASES = [
   ['The the boy is here.', 'The boy is here.', [null]],
   ['Myself Rahul', 'I am Rahul.', [null, 'sentence.capital_full_stop']],
   ['A MLA visited an UPSC office.', 'An MLA visited a UPSC office.', ['article.a_an_sound']],
+  ['They was late. I were tired.', 'They were late. I was tired.', ['aux.be_forms']],
+  ['I am living here since 2015.', 'I have been living here since 2015.', ['tense.present_perfect_continuous']],
+  ['I am knowing him for ten years.', 'I have known him for ten years.', ['tense.present_continuous.stative']],
+  ['If it will rain, we will stay home.', 'If it rains, we will stay home.', ['tense.no_will_after_if']],
+  ['Yesterday I have gone to the market.', 'Yesterday I went to the market.', ['tense.present_perfect_vs_past']],
+  ['She is best student in the class.', 'She is the best student in the class.', ['article.the_specific']],
+  ['He is tall than me.', 'He is taller than me.', [null]],
+  ['Each of the boys have a pen.', 'Each of the boys has a pen.', [null]],
+  ['There are many tree. People of my village is kind.', 'There are many trees. People of my village are kind.', ['number.plural_after_number', null]],
+  ['I will meet you in Monday.', 'I will meet you on Monday.', ['prep.time_in_on_at']],
+  ['My head is paining.', 'I have a headache.', [null]],
+  ['My village name is Rampur. My father name is Ajoy.', 'The name of my village is Rampur. My father\'s name is Ajoy.', [null, 'pronoun.possessive']],
+  ['We discussed about it and reached at Kolkata.', 'We discussed it and reached Kolkata.', [null]],
 ];
 
 const RIGHT_ALREADY = [
@@ -49,6 +62,20 @@ const RIGHT_ALREADY = [
   'They had had enough by then.',
   'I have lived here for two years.',
   'She would like to go.',
+  'If I were you, I would wait.',
+  'I do not know when he will come.',
+  'I wonder if she will agree.',
+  'He is best at chess.',
+  'It is best to wait.',
+  'She has lived here since 2010.',
+  'Two of my friends are here.',
+  'People say it is true.',
+  'He is older than me.',
+  'I was in Kolkata last year.',
+  'They have been waiting for an hour.',
+  'We reached at night.',
+  'He is staying for two days.',
+  'These books are mine.',
 ];
 
 test('rules: common mistakes are found and corrected, each tagged with its concept', () => {
@@ -73,6 +100,23 @@ test('rules: correct sentences are left alone, and are never called "correct"', 
     assert.equal(a.verdict, 'unchecked', 'rules cannot vouch for a sentence');
     assert.match(a.encouragement_bn, /AI যাচাই নয়/);
   }
+});
+
+test('rules: the evaluation set — no false alarm on its correct sentences, and most mistakes found', () => {
+  const { EVAL } = require('../db/english/ai-eval');
+  assert.equal(EVAL.length, 40);
+  assert.equal(new Set(EVAL.map((e) => e.id)).size, 40);
+  let found = 0;
+  let expected = 0;
+  for (const e of EVAL) {
+    const a = analyzeRules({ text: e.text });
+    if (!e.fixes.length) assert.deepEqual(a.errors.map((x) => x.wrong), [], e.id);
+    for (const [wrong] of e.fixes) {
+      expected += 1;
+      if (a.errors.some((x) => x.wrong && (x.wrong.toLowerCase().includes(wrong.toLowerCase()) || wrong.toLowerCase().includes(x.wrong.toLowerCase())))) found += 1;
+    }
+  }
+  assert.ok(found >= 26, `rules found ${found}/${expected}`);
 });
 
 test('rules: a / an goes by sound, not spelling', () => {

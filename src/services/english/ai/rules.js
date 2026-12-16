@@ -134,6 +134,46 @@ const TEXT = {
     explain_bn: '"দুই বছর" একটা পরিমাণ, তাই for।',
     avoid_bn: 'since 2020, since Monday — কিন্তু for two years, for three days।',
   },
+  perfectContinuous: {
+    rule_bn: 'কাজ অতীতে শুরু হয়ে এখনো চলছে (since / for থাকলে) → have / has been + verb-ing।',
+    explain_bn: 'since / for আছে, তাই am / is / are + -ing নয়।',
+    avoid_bn: 'I am living here since 2015 নয় — I have been living here since 2015।',
+  },
+  ifWill: {
+    rule_bn: 'If / unless দিয়ে শুরু শর্তের অংশে will বসে না — present indefinite বসে।',
+    explain_bn: 'If it rains, … — will থাকবে শুধু অন্য অংশে।',
+    avoid_bn: 'If it will rain নয় — If it rains।',
+  },
+  perfectPast: {
+    rule_bn: 'yesterday, ago, last week-এর মতো শেষ হয়ে যাওয়া সময় থাকলে past indefinite (V2), have / has + V3 নয়।',
+    explain_bn: 'নির্দিষ্ট অতীত সময় বলা আছে, তাই V2।',
+    avoid_bn: 'Yesterday I have gone নয় — Yesterday I went।',
+  },
+  superlative: {
+    rule_bn: 'best, tallest-এর মতো সবচেয়ে-বোঝানো শব্দের আগে the বসে।',
+    explain_bn: 'superlative-এর আগে the লাগে।',
+    avoid_bn: 'She is best student নয় — She is the best student।',
+  },
+  comparative: {
+    rule_bn: 'than দিয়ে তুলনা করলে adjective-এর তুলনার রূপ (-er / more) বসে।',
+    explain_bn: 'than-এর আগে taller, bigger, better।',
+    avoid_bn: 'tall than নয় — taller than।',
+  },
+  eachOf: {
+    rule_bn: 'Each of / one of / neither of + বহুবচন হলেও কর্তা আসলে একজন — verb একবচনে।',
+    explain_bn: 'Each of the boys has … — has / is / does।',
+    avoid_bn: 'of-এর পরের শব্দ দেখে নয়, each / one দেখে verb বেছে নাও।',
+  },
+  pluralAfter: {
+    rule_bn: 'many, two, these-এর পরে noun বহুবচনে বসে।',
+    explain_bn: 'একের বেশি বোঝাচ্ছে, তাই -s / -es।',
+    avoid_bn: 'many tree নয় — many trees।',
+  },
+  people: {
+    rule_bn: 'People বহুবচন — এর সঙ্গে are / were / have বসে।',
+    explain_bn: 'People is নয় — people are।',
+    avoid_bn: 'people-এর পরে is / was / has লিখবে না।',
+  },
   capital: {
     rule_bn: 'বাক্যের প্রথম অক্ষর আর "I" সবসময় বড় হাতের।',
     explain_bn: 'এখানে বড় হাতের অক্ষর লাগবে।',
@@ -148,8 +188,13 @@ const TEXT = {
 
 /** Fixed phrases Bengali-medium students often write; each with the natural English. */
 const PHRASES = [
+  { re: /\bin (Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/g, right: (m) => `on ${m[1]}`, concept: 'prep.time_in_on_at', category: 'preposition', bn: ['বারের নামের আগে on বসে।', 'on Monday, on Sunday — in নয়।', 'বার / তারিখ → on; মাস / বছর → in; ঘড়ির সময় → at।'] },
+  { re: /\bmy (head|stomach|tooth) is paining\b/gi, right: (m) => `I have a ${{ head: 'headache', stomach: 'stomach ache', tooth: 'toothache' }[m[1].toLowerCase()]}`, concept: null, category: 'naturalness', bn: ['"মাথা ব্যথা করছে" ইংরেজিতে I have a headache।', 'ইংরেজিতে মানুষটির ব্যথা হয় — I have a headache / toothache।', 'my head is paining লিখবে না।'] },
+  { re: /^your name is what\b/gi, right: () => 'What is your name', concept: 'svo.order', category: 'structure', bn: ['প্রশ্নে WH-শব্দ (what, where) বাক্যের শুরুতে বসে।', '"তোমার নাম কী?" = What is your name?', 'বাংলার ক্রমে শব্দ সাজিও না।'] },
+  { re: /\bmy (village|school|town|district|college|city) name is\b/gi, right: (m) => `the name of my ${m[1].toLowerCase()} is`, concept: null, category: 'structure', bn: ['জায়গার নাম বলতে: The name of my village is ...।', '"আমার গ্রামের নাম" = The name of my village।', 'my village name লিখবে না।'] },
+  { re: /\bmy (father|mother|brother|sister|friend|teacher) name\b/gi, right: (m) => `my ${m[1].toLowerCase()}'s name`, concept: 'pronoun.possessive', category: 'grammar', bn: ['কারও জিনিস বোঝাতে \'s লাগে।', '"আমার বাবার নাম" = my father\'s name।', 'my father name নয় — my father\'s name।'] },
   { re: /\b(am|is|are) agree\b/gi, right: () => 'agree', concept: null, category: 'grammar', bn: ['Agree নিজেই verb — এর আগে am / is / are বসে না।', '"আমি একমত" = I agree।', 'I am agree নয় — I agree।'] },
-  { re: /\bdiscuss about\b/gi, right: () => 'discuss', concept: null, category: 'preposition', bn: ['Discuss-এর পরে about বসে না।', 'discuss the problem — "সম্পর্কে" কথাটা discuss-এর মধ্যেই আছে।', 'discuss about নয় — discuss।'] },
+  { re: /\bdiscuss(es|ed|ing)? about\b/gi, right: (m) => `discuss${m[1] || ''}`, concept: null, category: 'preposition', bn: ['Discuss-এর পরে about বসে না।', 'discuss the problem — "সম্পর্কে" কথাটা discuss-এর মধ্যেই আছে।', 'discuss about নয় — discuss।'] },
   { re: /\breturn back\b/gi, right: () => 'return', concept: null, category: 'naturalness', bn: ['Return মানেই ফিরে আসা — back বাড়তি।', 'শুধু return লেখো।', 'return back / repeat again লিখবে না।'] },
   { re: /\brepeat again\b/gi, right: () => 'repeat', concept: null, category: 'naturalness', bn: ['Repeat মানেই আবার করা — again বাড়তি।', 'শুধু repeat লেখো।', 'repeat again লিখবে না।'] },
   { re: /\bcousin (brother|sister)\b/gi, right: () => 'cousin', concept: null, category: 'vocabulary', bn: ['ইংরেজিতে শুধু cousin — ভাই না বোন আলাদা করে বলা হয় না।', 'cousin brother / sister নয় — cousin।', 'দরকার হলে my cousin Rina লেখো।'] },
@@ -158,13 +203,25 @@ const PHRASES = [
   { re: /\bcope up with\b/gi, right: () => 'cope with', concept: null, category: 'preposition', bn: ['cope with — মাঝে up বসে না।', 'cope up with ভুল।', 'cope with the pressure।'] },
   { re: /\bexplain me\b/gi, right: () => 'explain to me', concept: 'prep.to_from_with_by', category: 'preposition', bn: ['Explain-এর পরে মানুষ বসাতে হলে to লাগে।', 'explain to me / explain it to me।', 'explain me নয়।'] },
   { re: /\bmarried with\b/gi, right: () => 'married to', concept: null, category: 'preposition', bn: ['"কারও সঙ্গে বিয়ে হয়েছে" = married to।', 'married with নয় — married to।', 'She is married to a doctor।'] },
-  { re: /\breach(ed|es)? at(?= (?:the|a|an|my|his|her|our|their|your|home|school|office|college)\b)/gi, right: (m) => `reach${m[1] || ''}`, concept: null, category: 'preposition', bn: ['Reach-এর পরে at বসে না।', 'reach the station — সরাসরি জায়গা।', 'reach at নয় — reach।'] },
+  { re: /\b[Rr]each(ed|es)? at(?= (?:the|a|an|my|his|her|our|their|your|home|school|office|college)\b| [A-Z])/g, right: (m) => `${m[0][0]}each${m[1] || ''}`, concept: null, category: 'preposition', bn: ['Reach-এর পরে at বসে না।', 'reach the station — সরাসরি জায়গা।', 'reach at নয় — reach।'] },
   { re: /\bcomprises? of\b/gi, right: (m) => m[0].replace(/\s+of$/i, ''), concept: null, category: 'preposition', bn: ['Comprise-এর পরে of বসে না (consist of বসে)।', 'comprises five members অথবা consists of five members।', 'comprise of লিখবে না।'] },
   { re: /\bmore (better|worse|bigger|smaller|taller|faster|easier|harder|higher|longer)\b/gi, right: (m) => m[1], concept: null, category: 'grammar', bn: ['Better, bigger নিজেই তুলনা বোঝায় — আগে more বসে না।', 'more better নয় — better।', '-er শব্দের আগে more নয়।'] },
   { re: /^myself\s+([A-Za-z]+)/gi, right: (m) => `I am ${m[1]}`, concept: null, category: 'structure', bn: ['নিজের পরিচয় দিতে Myself ... নয়, I am ... বা My name is ...।', 'I am Rahul / My name is Rahul।', 'Myself Rahul কথ্য ভুল।'] },
 ];
 
 const STATIVE_BASE = { knowing: 'know', liking: 'like', wanting: 'want', understanding: 'understand', believing: 'believe', loving: 'love', hating: 'hate', owning: 'own', needing: 'need', preferring: 'prefer' };
+const STATIVE_V3 = { know: 'known', like: 'liked', want: 'wanted', understand: 'understood', believe: 'believed', love: 'loved', hate: 'hated', own: 'owned', need: 'needed', prefer: 'preferred' };
+const PARTICIPLE_TO_PAST = Object.fromEntries(Object.entries(PAST_TO_PARTICIPLE).map(([past, pp]) => [pp, past]).filter(([pp]) => pp !== 'come' && pp !== 'become' && pp !== 'run'));
+/** Finished past time in the same sentence: present perfect does not go with it. */
+const PAST_TIME = /\b(yesterday|ago|last (?:night|week|month|year|sunday|monday|tuesday|wednesday|thursday|friday|saturday)|in (?:19|20)\d\d)\b/i;
+const NOT_NOUN_AFTER = new Set(['at', 'in', 'of', 'for', 'to', 'when', 'if', 'and', 'but', 'with', 'on', 'by', 'than', 'because', 'that']);
+const COMPARABLE = new Set(['tall', 'short', 'big', 'small', 'old', 'young', 'rich', 'poor', 'strong', 'fast', 'clever', 'near', 'great', 'long', 'high', 'large', 'cheap', 'hard', 'heavy', 'busy', 'early', 'late', 'happy', 'easy', 'good', 'bad', 'nice', 'smart', 'weak', 'cold', 'hot', 'warm', 'kind', 'thin', 'fat', 'sad', 'wet']);
+const COMPARATIVE = { good: 'better', bad: 'worse', big: 'bigger', hot: 'hotter', fat: 'fatter', thin: 'thinner', sad: 'sadder', wet: 'wetter' };
+const comparative = (a) => COMPARATIVE[a] || (/[^aeiou]y$/.test(a) ? `${a.slice(0, -1)}ier` : /e$/.test(a) ? `${a}r` : `${a}er`);
+const COUNT_NOUNS = new Set(['tree', 'book', 'student', 'boy', 'girl', 'friend', 'house', 'river', 'flower', 'bird', 'school', 'village', 'day', 'year', 'room', 'car', 'teacher', 'child', 'man', 'woman', 'person', 'city', 'country', 'table', 'chair', 'pen', 'animal', 'cow', 'goat', 'shop', 'road', 'language', 'song', 'game', 'dog', 'cat', 'window', 'door', 'mango', 'apple', 'egg', 'brother', 'sister', 'month', 'week', 'hour', 'minute', 'question', 'answer', 'letter', 'word', 'sentence', 'paper', 'exam', 'subject', 'class', 'bus', 'train', 'box', 'leaf']);
+const IRREGULAR_PLURAL = { child: 'children', man: 'men', woman: 'women', person: 'people', leaf: 'leaves' };
+const pluralOf = (n) => IRREGULAR_PLURAL[n] || (/[^aeiou]y$/.test(n) ? `${n.slice(0, -1)}ies` : /(s|sh|ch|x|z)$/.test(n) ? `${n}es` : /o$/.test(n) && n !== 'radio' ? `${n}es` : `${n}s`);
+const NOT_SUBJUNCTIVE_BEFORE = new Set(['if', 'wish', 'though', 'as', 'even']);
 const NUM_WORDS = '\\d+|one|two|three|four|five|six|seven|eight|nine|ten|many|several|a few';
 
 function edit(m, offset, wrong, right, kind, extra = {}) {
@@ -194,6 +251,7 @@ function findMistakes(text) {
     if (verb === "don't") add('doesnt', edit(m, at, m[2], "doesn't", { category: 'sva', concept: 'tense.present_simple.negative' }));
     else if (verb === 'do' && /^\s+not\b/i.test(text.slice(m.index + m[0].length))) add('doesnt', edit(m, at, m[2], 'does', { category: 'sva', concept: 'tense.present_simple.negative' }));
     else if (verb === 'are' || verb === 'am') add('be', edit(m, at, m[2], 'is', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (verb === 'were' && !NOT_SUBJUNCTIVE_BEFORE.has(prevWord(text, m.index))) add('be', edit(m, at, m[2], 'was', { category: 'sva', concept: 'aux.be_forms' }));
     else if (verb === 'have') add('third', edit(m, at, m[2], 'has', { category: 'sva', concept: 'aux.have_forms' }));
     else if (BASES.has(verb) && !SAME_PAST.has(verb)) add('third', edit(m, at, m[2], third(verb), { category: 'sva', concept: 'tense.present_simple.third_person_s' }));
   }
@@ -206,6 +264,8 @@ function findMistakes(text) {
     const at = m[0].length - m[2].length;
     if (subj === 'i' && (verb === 'is' || verb === 'are')) add('be', edit(m, at, m[2], 'am', { category: 'sva', concept: 'aux.be_forms' }));
     else if (subj !== 'i' && (verb === 'is' || verb === 'am')) add('be', edit(m, at, m[2], 'are', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (subj !== 'i' && verb === 'was') add('be', edit(m, at, m[2], 'were', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (subj === 'i' && verb === 'were' && !NOT_SUBJUNCTIVE_BEFORE.has(prevWord(text, m.index))) add('be', edit(m, at, m[2], 'was', { category: 'sva', concept: 'aux.be_forms' }));
     else if (verb === 'has') add('have', edit(m, at, m[2], 'have', { category: 'sva', concept: 'aux.have_forms' }));
     else if (verb === "doesn't") add('doesnt', edit(m, at, m[2], "don't", { category: 'sva', concept: 'tense.present_simple.negative' }));
     else if (THIRD.has(verb) && verb !== 'is') add('plural', edit(m, at, m[2], THIRD.get(verb), { category: 'sva', concept: 'tense.present_simple.third_person_s' }));
@@ -264,13 +324,81 @@ function findMistakes(text) {
   const stative = /\b(I|you|we|they|he|she|it)\s+(am|is|are)\s+(knowing|liking|wanting|understanding|believing|loving|hating|owning|needing|preferring)\b/gi;
   while ((m = stative.exec(text))) {
     const base = STATIVE_BASE[m[3].toLowerCase()];
-    const verb = ['he', 'she', 'it'].includes(m[1].toLowerCase()) ? third(base) : base;
+    const one = ['he', 'she', 'it'].includes(m[1].toLowerCase());
+    const lasting = /\bsince\b|\bfor\s+(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|many|several|a long|a few|ages)\b/i.test(text.slice(m.index + m[0].length).split(/[.!?]/)[0]);
+    const verb = lasting ? `${one ? 'has' : 'have'} ${STATIVE_V3[base]}` : one ? third(base) : base;
     const at = m[1].length + m[0].slice(m[1].length).search(/\S/);
     add('stative', edit(m, at, m[0].slice(at), verb, { category: 'tense', concept: 'tense.present_continuous.stative' }));
   }
 
   const since = new RegExp(`\\bsince\\s+(${NUM_WORDS})\\s+(years?|months?|weeks?|days?|hours?|minutes?)\\b`, 'gi');
   while ((m = since.exec(text))) add('sinceFor', edit(m, 0, m[0].slice(0, 5), 'for', { category: 'preposition', concept: 'tense.since_for' }));
+
+  const sentences = [];
+  for (const s of text.matchAll(/[^.!?]+[.!?]*/g)) sentences.push({ at: s.index, text: s[0] });
+  const sentenceAt = (i) => sentences.find((s) => i >= s.at && i < s.at + s.text.length)?.text || '';
+  const restOf = (i) => {
+    const s = sentences.find((x) => i >= x.at && i < x.at + x.text.length);
+    return s ? s.text.slice(i - s.at) : '';
+  };
+
+  const cont = /\b(I|you|we|they|he|she|it)\s+(am|is|are)\s+([a-z]+ing)\b/gi;
+  while ((m = cont.exec(text))) {
+    if (STATIVE_BASE[m[3].toLowerCase()]) continue;
+    if (!/\bsince\b/i.test(restOf(m.index))) continue; // "for two days" can be a plan (He is staying for two days)
+    const at = m[1].length + m[0].slice(m[1].length).search(/\S/);
+    const have = ['he', 'she', 'it'].includes(m[1].toLowerCase()) ? 'has' : 'have';
+    add('perfectContinuous', edit(m, at, m[0].slice(at), `${have} been ${m[3]}`, { category: 'tense', concept: 'tense.present_perfect_continuous' }));
+  }
+
+  const ifWill = /(^|[.!?]\s+)(If|Unless|As soon as)\s+(I|you|we|they|he|she|it)\s+will\s+([a-z]+)\b/gi;
+  while ((m = ifWill.exec(text))) {
+    const subj = m[3].toLowerCase();
+    const v = m[4].toLowerCase();
+    const one = ['he', 'she', 'it'].includes(subj);
+    const right = v === 'be' ? (subj === 'i' ? 'am' : one ? 'is' : 'are') : one ? third(v) : v;
+    const wrong = `will ${m[4]}`;
+    add('ifWill', edit(m, m[0].length - wrong.length, m[0].slice(m[0].length - wrong.length), right, { category: 'tense', concept: 'tense.no_will_after_if' }));
+  }
+
+  const perfectPast = /\b(have|has)\s+([a-z]+)\b/gi;
+  while ((m = perfectPast.exec(text))) {
+    if (!PAST_TIME.test(sentenceAt(m.index))) continue;
+    const w = m[2].toLowerCase();
+    const past = PARTICIPLE_TO_PAST[w] || (PAST.has(w) && !IRREGULAR_PAST[w] ? w : null);
+    if (past) add('perfectPast', edit(m, 0, m[0], past, { category: 'tense', concept: 'tense.present_perfect_vs_past' }));
+  }
+
+  const sup = /\b(?:is|was|are|were|am)\s+(best|worst|biggest|smallest|tallest|largest|highest|longest|oldest|youngest|richest|poorest|strongest|fastest|greatest|nearest|cleverest|happiest|easiest)\s+([a-z]+)\b/gi;
+  while ((m = sup.exec(text))) {
+    if (NOT_NOUN_AFTER.has(m[2].toLowerCase())) continue;
+    add('superlative', edit(m, m[0].length - m[2].length - 1 - m[1].length, m[1], `the ${m[1]}`, { category: 'article', concept: 'article.the_specific' }));
+  }
+
+  const than = /\b([a-z]+)\s+than\b/gi;
+  while ((m = than.exec(text))) {
+    const adj = m[1].toLowerCase();
+    if (!COMPARABLE.has(adj) || ['more', 'less'].includes(prevWord(text, m.index))) continue;
+    add('comparative', edit(m, 0, m[1], comparative(adj), { category: 'grammar', concept: null }));
+  }
+
+  const eachOf = /\b(?:each|every one|neither|either|one) of (?:the|my|his|her|our|their|these|those|your) [a-z]+ (have|are|were|do|don't)\b/gi;
+  while ((m = eachOf.exec(text))) {
+    const right = { have: 'has', are: 'is', were: 'was', do: 'does', "don't": "doesn't" }[m[1].toLowerCase()];
+    add('eachOf', edit(m, m[0].length - m[1].length, m[1], right, { category: 'sva', concept: null }));
+  }
+
+  const many = /\b(many|several|few|two|three|four|five|six|seven|eight|nine|ten|these|those|both|various)\s+([a-z]+)\b/gi;
+  while ((m = many.exec(text))) {
+    const noun = m[2].toLowerCase();
+    if (!COUNT_NOUNS.has(noun)) continue;
+    add('pluralAfter', edit(m, m[0].length - m[2].length, m[2], pluralOf(noun), { category: 'grammar', concept: 'number.plural_after_number' }));
+  }
+
+  const people = /\bpeople(?:\s+(?:of|in|from)\s+(?:the\s+|my\s+|our\s+|this\s+|that\s+)?[a-z]+)?\s+(is|was|has)\b/gi;
+  while ((m = people.exec(text))) {
+    add('people', edit(m, m[0].length - m[1].length, m[1], { is: 'are', was: 'were', has: 'have' }[m[1].toLowerCase()], { category: 'sva', concept: null }));
+  }
 
   for (const p of PHRASES) {
     p.re.lastIndex = 0;
