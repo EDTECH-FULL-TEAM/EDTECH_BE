@@ -683,8 +683,15 @@ correct · every item explanation present · no invented PYQ.
 ### Phase 4 — Sentence Builder
 - [ ] P4-01 Owner: create a free Gemini API key in AI Studio (no billing, D-07); set `GEMINI_API_KEY` in BE env; read the project's free RPM/RPD in AI Studio → set `AI_DAILY_LIMIT_GLOBAL` below it
 - [ ] P4-02 Build the 40-sentence evaluation set; choose model (§10.2)
-- [ ] P4-03 Provider interface + `gemini` + `rules` + `fake` adapters; config `ai` group
-- [ ] P4-04 Prompt + JSON schema + zod validation + retry + cache
+- [x] P4-03 Provider interface + `gemini` + `rules` + `fake` adapters; config `ai` group — `src/services/english/ai/`
+  (`index.analyze({mode, text, task})` → `{source: ai|rules, model, cached, reason, analysis}`); `config.ai` (`AI_PROVIDER`,
+  `GEMINI_API_KEY`, `GEMINI_MODEL` default gemini-2.5-flash, `AI_TIMEOUT_MS`, daily limits); no key → rules
+- [x] P4-04 Prompt + JSON schema + zod validation + retry + cache — `prompt.js` (student text fenced as data,
+  concept ids listed, `PROMPT_VERSION`), `schema.js` (zod + `responseJsonSchema`; `normalize` re-locates error spans,
+  drops invented concepts, fixes verdict, flags `uncertain` when < 50 % of words survive), one retry on bad JSON,
+  `EnglishAiCache` (30-day TTL, no user data). Rules checker: SVA, do/does/did + V1, modal + V1, have + V3, a/an by
+  sound, am/is/are, stative -ing, since/for, double negatives, repeated words, 14 Bengali-English phrases, capitals,
+  end mark; verdict "unchecked" when nothing found. `test/englishAi.test.js` 9 pass
 - [ ] P4-05 Quota (`EnglishAiUsage`), per-user limiter, global cap; errors in Bengali
 - [ ] P4-06 `POST /write/analyze`, history, stats; concept mapping → mistakes + concept states
 - [ ] P4-07 FE writing interface, result view with highlights, history & improvement view

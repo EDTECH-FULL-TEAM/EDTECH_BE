@@ -61,6 +61,20 @@ module.exports = Object.freeze({
     showDrafts: process.env.ENGLISH_SHOW_DRAFTS ? process.env.ENGLISH_SHOW_DRAFTS === 'true' : env === 'development',
   },
 
+  // Sentence Builder AI (docs/ENGLISH_LEARNING_ROADMAP.md §10). Free Gemini tier only (D-07): the key stays in this
+  // process, is sent only in the x-goog-api-key header and never reaches the browser or the logs. No key = the
+  // offline rules checker answers (labelled "not AI").
+  ai: {
+    provider: process.env.AI_PROVIDER || (process.env.GEMINI_API_KEY ? 'gemini' : 'rules'),
+    geminiKey: process.env.GEMINI_API_KEY || null,
+    geminiModel: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+    geminiBaseUrl: process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta',
+    timeoutMs: int(process.env.AI_TIMEOUT_MS, 20000),
+    dailyLimitPerUser: int(process.env.AI_DAILY_LIMIT_PER_USER, 30),
+    // Keep below the project's free requests-per-day shown in AI Studio.
+    dailyLimitGlobal: int(process.env.AI_DAILY_LIMIT_GLOBAL, 1000),
+  },
+
   mock: {
     // Grace window for network latency on submit after the deadline.
     submitGraceSec: int(process.env.MOCK_SUBMIT_GRACE_SEC, 60),

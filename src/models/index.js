@@ -31,6 +31,7 @@ module.exports = {
   EnglishAttempt: require('./EnglishAttempt'),
   EnglishConceptState: require('./EnglishConceptState'),
   EnglishMistake: require('./EnglishMistake'),
+  EnglishAiCache: require('./EnglishAiCache'),
   GkFactProgress: require('./GkFactProgress'),
   GkDailySet: require('./GkDailySet'),
   StudyPlanProgress: require('./StudyPlanProgress'),

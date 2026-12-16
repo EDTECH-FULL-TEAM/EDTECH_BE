@@ -1,0 +1,355 @@
+'use strict';
+
+/**
+ * Offline "basic check" for the Sentence Builder (roadmap §10.2): used when no AI key is set, the free quota is used
+ * up or the model fails. It finds only common, certain mistakes of Bengali-medium students and never says a sentence
+ * is fully correct (verdict "unchecked" when it finds nothing). Pure: same text in, same result out.
+ */
+
+const BASE_VERBS = [
+  'go', 'eat', 'play', 'read', 'write', 'come', 'like', 'want', 'live', 'work', 'study', 'do', 'have', 'watch', 'take',
+  'make', 'know', 'speak', 'need', 'love', 'teach', 'run', 'sing', 'drink', 'see', 'get', 'say', 'sleep', 'walk', 'talk',
+  'help', 'give', 'buy', 'sell', 'open', 'close', 'start', 'finish', 'try', 'cry', 'fly', 'wash', 'catch', 'fix', 'miss',
+  'pass', 'push', 'reach', 'carry', 'marry', 'worry', 'stay', 'pray', 'enjoy', 'obey', 'pay', 'listen', 'understand',
+  'believe', 'think', 'feel', 'bring', 'send', 'tell', 'use', 'cook', 'clean', 'dance', 'swim', 'draw', 'drive', 'ride',
+  'wear', 'wait', 'visit', 'answer', 'ask', 'learn', 'travel', 'call', 'keep', 'leave', 'meet', 'sit', 'stand', 'win',
+  'lose', 'forget', 'remember', 'go', 'look', 'laugh', 'jump', 'agree', 'begin', 'break', 'choose', 'fall', 'find',
+  'hear', 'become', 'build', 'spend', 'grow', 'throw', 'want', 'hope', 'move', 'plan', 'stop', 'rain',
+];
+
+const IRREGULAR_PAST = {
+  went: 'go', ate: 'eat', came: 'come', saw: 'see', wrote: 'write', took: 'take', gave: 'give', did: 'do', had: 'have',
+  made: 'make', knew: 'know', spoke: 'speak', ran: 'run', sang: 'sing', drank: 'drink', got: 'get', said: 'say',
+  slept: 'sleep', taught: 'teach', bought: 'buy', sold: 'sell', brought: 'bring', sent: 'send', told: 'tell',
+  thought: 'think', felt: 'feel', kept: 'keep', left: 'leave', met: 'meet', sat: 'sit', stood: 'stand', won: 'win',
+  lost: 'lose', forgot: 'forget', drove: 'drive', rode: 'ride', wore: 'wear', swam: 'swim', drew: 'draw', flew: 'fly',
+  paid: 'pay', understood: 'understand', began: 'begin', broke: 'break', chose: 'choose', fell: 'fall', found: 'find',
+  heard: 'hear', became: 'become', caught: 'catch', built: 'build', spent: 'spend', grew: 'grow', threw: 'throw',
+};
+
+/** Simple-past form → past participle, where they differ (have + went → have gone). */
+const PAST_TO_PARTICIPLE = {
+  went: 'gone', did: 'done', ate: 'eaten', saw: 'seen', wrote: 'written', came: 'come', took: 'taken', gave: 'given',
+  spoke: 'spoken', broke: 'broken', began: 'begun', drank: 'drunk', ran: 'run', sang: 'sung', swam: 'swum', knew: 'known',
+  flew: 'flown', drove: 'driven', rode: 'ridden', forgot: 'forgotten', chose: 'chosen', wore: 'worn', fell: 'fallen',
+  grew: 'grown', threw: 'thrown', became: 'become', drew: 'drawn',
+};
+
+function third(v) {
+  if (v === 'have') return 'has';
+  if (v === 'do' || v === 'go') return `${v}es`;
+  if (/(s|sh|ch|x|z|o)$/.test(v)) return `${v}es`;
+  if (/[^aeiou]y$/.test(v)) return `${v.slice(0, -1)}ies`;
+  return `${v}s`;
+}
+
+function regularPast(v) {
+  if (/e$/.test(v)) return `${v}d`;
+  if (/[^aeiou]y$/.test(v)) return `${v.slice(0, -1)}ied`;
+  if (['stop', 'plan'].includes(v)) return `${v}${v.at(-1)}ed`;
+  return `${v}ed`;
+}
+
+const BASES = new Set(BASE_VERBS);
+const IRREGULAR_BASES = new Set(Object.values(IRREGULAR_PAST));
+const THIRD = new Map(BASE_VERBS.map((v) => [third(v), v]));
+const PAST = new Map([...Object.entries(IRREGULAR_PAST), ...BASE_VERBS.filter((v) => !IRREGULAR_BASES.has(v)).map((v) => [regularPast(v), v])]);
+
+/** After these words "he / she / it" is not the subject of a simple-present verb (Does he go? Let it go.). */
+const NOT_SUBJECT_BEFORE = new Set([
+  'do', 'does', 'did', "don't", "doesn't", "didn't", 'can', 'could', 'will', 'would', 'shall', 'should', 'may', 'might',
+  'must', 'let', 'lets', 'make', 'makes', 'made', 'help', 'helps', 'helped', 'watch', 'watched', 'see', 'saw', 'hear',
+  'heard', 'and', 'or', 'nor', 'to',
+]);
+/** V1 = V2: "He read it yesterday" is right, so these never count as a missing -s. */
+const SAME_PAST = new Set(['read', 'do']);
+const MODALS = 'can|could|will|would|shall|should|may|might|must';
+
+const keepCase = (orig, repl) => (orig[0] === orig[0].toUpperCase() && orig[0] !== orig[0].toLowerCase() ? repl[0].toUpperCase() + repl.slice(1) : repl);
+const prevWord = (text, i) => (text.slice(0, i).match(/([A-Za-z']+)\W*$/)?.[1] || '').toLowerCase();
+
+const TEXT = {
+  third: {
+    rule_bn: 'Present indefinite-এ he / she / it (বা একজন মানুষ / একটি জিনিস) কর্তা হলে verb-এর শেষে -s / -es বসে।',
+    explain_bn: 'কর্তা he / she / it, তাই verb-এর সঙ্গে -s / -es লাগবে।',
+    avoid_bn: 'কর্তা he / she / it হলে verb-এর শেষে -s আছে কিনা মিলিয়ে নাও।',
+  },
+  plural: {
+    rule_bn: 'I / you / we / they কর্তা হলে present indefinite-এ verb-এর শেষে -s বসে না।',
+    explain_bn: 'কর্তা I / you / we / they, তাই verb-এর মূল রূপ (V1) বসবে।',
+    avoid_bn: '-s শুধু he / she / it-এর সঙ্গে।',
+  },
+  doesnt: {
+    rule_bn: 'He / she / it-এর সঙ্গে do নয়, does (না-বাচকে does not / doesn\'t)।',
+    explain_bn: 'কর্তা he / she / it, তাই do-এর জায়গায় does বসবে।',
+    avoid_bn: 'I / you / we / they → do; he / she / it → does।',
+  },
+  doV1: {
+    rule_bn: 'Do / does / did-এর পরে verb সবসময় মূল রূপে (V1) থাকে — -s বা V2 নয়।',
+    explain_bn: '-s বা অতীতের চিহ্ন আগেই do / does / did নিয়েছে, তাই পরের verb-টা V1।',
+    avoid_bn: 'did-এর পরে went / ate নয় — go / eat।',
+  },
+  modal: {
+    rule_bn: 'Can / will / should / must ইত্যাদির পরে verb মূল রূপে (V1) বসে; মাঝে to বসে না।',
+    explain_bn: 'Modal verb-এর পরে V1 বসে — -s, V2 বা to নয়।',
+    avoid_bn: 'can goes / must to go নয় — can go / must go।',
+  },
+  be: {
+    rule_bn: 'I → am; he / she / it → is; you / we / they → are।',
+    explain_bn: 'কর্তার সঙ্গে am / is / are মেলেনি।',
+    avoid_bn: 'কর্তা দেখে am / is / are বেছে নাও।',
+  },
+  have: {
+    rule_bn: 'I / you / we / they → have; he / she / it → has।',
+    explain_bn: 'কর্তা I / you / we / they, তাই has নয়, have।',
+    avoid_bn: 'has শুধু he / she / it-এর সঙ্গে।',
+  },
+  perfect: {
+    rule_bn: 'Have / has / had-এর পরে verb-এর V3 (past participle) বসে, V2 নয়।',
+    explain_bn: 'Perfect tense-এ have / has / had + V3।',
+    avoid_bn: 'have went নয় — have gone; has ate নয় — has eaten।',
+  },
+  article: {
+    rule_bn: 'পরের শব্দের প্রথম আওয়াজ স্বরধ্বনি (অ, আ, ই, উ, এ, ও-র মতো) হলে an, না হলে a — বানান নয়, উচ্চারণ দেখে।',
+    explain_bn: 'পরের শব্দের প্রথম আওয়াজ দেখে a / an বসে।',
+    avoid_bn: 'an hour (h উচ্চারিত হয় না), a university (ইউ — ব্যঞ্জনের আওয়াজ)।',
+  },
+  repeat: {
+    rule_bn: 'একই শব্দ পরপর দুবার লেখা হয়েছে।',
+    explain_bn: 'একটি শব্দ বাদ দাও।',
+    avoid_bn: 'লেখার পরে একবার পড়ে নাও।',
+  },
+  negative: {
+    rule_bn: 'ইংরেজিতে এক বাক্যে দুটি না-বাচক শব্দ (not ... nothing) বসে না।',
+    explain_bn: 'not / never থাকলে nothing-এর বদলে anything (nobody → anybody)।',
+    avoid_bn: 'বাংলার "কিছুই না" → not ... anything।',
+  },
+  stative: {
+    rule_bn: 'know, like, want, understand, believe-এর মতো verb সাধারণত -ing রূপে বসে না।',
+    explain_bn: 'মনের অবস্থা বোঝায় এমন verb present indefinite-এ বসে: I know, she likes।',
+    avoid_bn: 'am knowing / is wanting লিখবে না।',
+  },
+  sinceFor: {
+    rule_bn: 'কতক্ষণ ধরে (সময়ের পরিমাণ) → for; কবে থেকে (শুরুর সময়) → since।',
+    explain_bn: '"দুই বছর" একটা পরিমাণ, তাই for।',
+    avoid_bn: 'since 2020, since Monday — কিন্তু for two years, for three days।',
+  },
+  capital: {
+    rule_bn: 'বাক্যের প্রথম অক্ষর আর "I" সবসময় বড় হাতের।',
+    explain_bn: 'এখানে বড় হাতের অক্ষর লাগবে।',
+    avoid_bn: 'বাক্য শুরু আর "I" — দুটোতেই capital।',
+  },
+  stop: {
+    rule_bn: 'বাক্যের শেষে full stop (.), প্রশ্নে (?) বা বিস্ময়ে (!) দিতে হয়।',
+    explain_bn: 'বাক্যের শেষে চিহ্ন নেই।',
+    avoid_bn: 'লেখা শেষ করে শেষ চিহ্নটা দেখে নাও।',
+  },
+};
+
+/** Fixed phrases Bengali-medium students often write; each with the natural English. */
+const PHRASES = [
+  { re: /\b(am|is|are) agree\b/gi, right: () => 'agree', concept: null, category: 'grammar', bn: ['Agree নিজেই verb — এর আগে am / is / are বসে না।', '"আমি একমত" = I agree।', 'I am agree নয় — I agree।'] },
+  { re: /\bdiscuss about\b/gi, right: () => 'discuss', concept: null, category: 'preposition', bn: ['Discuss-এর পরে about বসে না।', 'discuss the problem — "সম্পর্কে" কথাটা discuss-এর মধ্যেই আছে।', 'discuss about নয় — discuss।'] },
+  { re: /\breturn back\b/gi, right: () => 'return', concept: null, category: 'naturalness', bn: ['Return মানেই ফিরে আসা — back বাড়তি।', 'শুধু return লেখো।', 'return back / repeat again লিখবে না।'] },
+  { re: /\brepeat again\b/gi, right: () => 'repeat', concept: null, category: 'naturalness', bn: ['Repeat মানেই আবার করা — again বাড়তি।', 'শুধু repeat লেখো।', 'repeat again লিখবে না।'] },
+  { re: /\bcousin (brother|sister)\b/gi, right: () => 'cousin', concept: null, category: 'vocabulary', bn: ['ইংরেজিতে শুধু cousin — ভাই না বোন আলাদা করে বলা হয় না।', 'cousin brother / sister নয় — cousin।', 'দরকার হলে my cousin Rina লেখো।'] },
+  { re: /\btoday (morning|evening|night)\b/gi, right: (m) => (m[1].toLowerCase() === 'night' ? 'tonight' : `this ${m[1].toLowerCase()}`), concept: null, category: 'naturalness', bn: ['"আজ সকালে" = this morning; "আজ রাতে" = tonight।', 'today morning ইংরেজিতে বলা হয় না।', 'this morning, this evening, tonight।'] },
+  { re: /\byesterday night\b/gi, right: () => 'last night', concept: null, category: 'naturalness', bn: ['"গতকাল রাতে" = last night।', 'yesterday night নয় — last night।', 'yesterday morning চলে, কিন্তু রাতের বেলা last night।'] },
+  { re: /\bcope up with\b/gi, right: () => 'cope with', concept: null, category: 'preposition', bn: ['cope with — মাঝে up বসে না।', 'cope up with ভুল।', 'cope with the pressure।'] },
+  { re: /\bexplain me\b/gi, right: () => 'explain to me', concept: 'prep.to_from_with_by', category: 'preposition', bn: ['Explain-এর পরে মানুষ বসাতে হলে to লাগে।', 'explain to me / explain it to me।', 'explain me নয়।'] },
+  { re: /\bmarried with\b/gi, right: () => 'married to', concept: null, category: 'preposition', bn: ['"কারও সঙ্গে বিয়ে হয়েছে" = married to।', 'married with নয় — married to।', 'She is married to a doctor।'] },
+  { re: /\breach(ed|es)? at(?= (?:the|a|an|my|his|her|our|their|your|home|school|office|college)\b)/gi, right: (m) => `reach${m[1] || ''}`, concept: null, category: 'preposition', bn: ['Reach-এর পরে at বসে না।', 'reach the station — সরাসরি জায়গা।', 'reach at নয় — reach।'] },
+  { re: /\bcomprises? of\b/gi, right: (m) => m[0].replace(/\s+of$/i, ''), concept: null, category: 'preposition', bn: ['Comprise-এর পরে of বসে না (consist of বসে)।', 'comprises five members অথবা consists of five members।', 'comprise of লিখবে না।'] },
+  { re: /\bmore (better|worse|bigger|smaller|taller|faster|easier|harder|higher|longer)\b/gi, right: (m) => m[1], concept: null, category: 'grammar', bn: ['Better, bigger নিজেই তুলনা বোঝায় — আগে more বসে না।', 'more better নয় — better।', '-er শব্দের আগে more নয়।'] },
+  { re: /^myself\s+([A-Za-z]+)/gi, right: (m) => `I am ${m[1]}`, concept: null, category: 'structure', bn: ['নিজের পরিচয় দিতে Myself ... নয়, I am ... বা My name is ...।', 'I am Rahul / My name is Rahul।', 'Myself Rahul কথ্য ভুল।'] },
+];
+
+const STATIVE_BASE = { knowing: 'know', liking: 'like', wanting: 'want', understanding: 'understand', believing: 'believe', loving: 'love', hating: 'hate', owning: 'own', needing: 'need', preferring: 'prefer' };
+const NUM_WORDS = '\\d+|one|two|three|four|five|six|seven|eight|nine|ten|many|several|a few';
+
+function edit(m, offset, wrong, right, kind, extra = {}) {
+  const start = m.index + offset;
+  return { start, end: start + wrong.length, wrong, right: keepCase(wrong, right), severity: 'error', ...kind, ...extra };
+}
+
+function vowelSound(word) {
+  const w = word.toLowerCase();
+  if (/^[A-Z]{2,5}$/.test(word)) return /^[aefhilmnorsx]/i.test(word); // acronyms: "an MLA", "a UPSC exam"
+  if (/^(hour|honest|honou?r|heir)/.test(w)) return true;
+  if (/^(uni|use|usu|uti|ure|uro|eu|ewe|one|once|ufo)/.test(w)) return false;
+  return /^[aeiou]/.test(w);
+}
+
+/** Candidate mistakes in `text`, each { start, end, wrong, right, category, severity, concept, rule_bn, explain_bn, avoid_bn }. */
+function findMistakes(text) {
+  const out = [];
+  const add = (key, fields) => out.push({ ...TEXT[key], ...fields });
+  let m;
+
+  const heShe = /\b(he|she|it)\s+([a-z']+)\b/gi;
+  while ((m = heShe.exec(text))) {
+    if (NOT_SUBJECT_BEFORE.has(prevWord(text, m.index))) continue;
+    const verb = m[2].toLowerCase();
+    const at = m[0].length - m[2].length;
+    if (verb === "don't") add('doesnt', edit(m, at, m[2], "doesn't", { category: 'sva', concept: 'tense.present_simple.negative' }));
+    else if (verb === 'do' && /^\s+not\b/i.test(text.slice(m.index + m[0].length))) add('doesnt', edit(m, at, m[2], 'does', { category: 'sva', concept: 'tense.present_simple.negative' }));
+    else if (verb === 'are' || verb === 'am') add('be', edit(m, at, m[2], 'is', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (verb === 'have') add('third', edit(m, at, m[2], 'has', { category: 'sva', concept: 'aux.have_forms' }));
+    else if (BASES.has(verb) && !SAME_PAST.has(verb)) add('third', edit(m, at, m[2], third(verb), { category: 'sva', concept: 'tense.present_simple.third_person_s' }));
+  }
+
+  const plural = /\b(I|you|we|they)\s+([a-z']+)\b/gi;
+  while ((m = plural.exec(text))) {
+    if (NOT_SUBJECT_BEFORE.has(prevWord(text, m.index))) continue; // Rahul and I are …, Do they …
+    const subj = m[1].toLowerCase();
+    const verb = m[2].toLowerCase();
+    const at = m[0].length - m[2].length;
+    if (subj === 'i' && (verb === 'is' || verb === 'are')) add('be', edit(m, at, m[2], 'am', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (subj !== 'i' && (verb === 'is' || verb === 'am')) add('be', edit(m, at, m[2], 'are', { category: 'sva', concept: 'aux.be_forms' }));
+    else if (verb === 'has') add('have', edit(m, at, m[2], 'have', { category: 'sva', concept: 'aux.have_forms' }));
+    else if (verb === "doesn't") add('doesnt', edit(m, at, m[2], "don't", { category: 'sva', concept: 'tense.present_simple.negative' }));
+    else if (THIRD.has(verb) && verb !== 'is') add('plural', edit(m, at, m[2], THIRD.get(verb), { category: 'sva', concept: 'tense.present_simple.third_person_s' }));
+  }
+
+  const doQ = /\b(do|don't)\s+(he|she|it)\b/gi;
+  while ((m = doQ.exec(text))) add('doesnt', edit(m, 0, m[1], m[1].toLowerCase() === 'do' ? 'does' : "doesn't", { category: 'sva', concept: 'tense.present_simple.question' }));
+
+  const doV = /\b(do|does|did|don't|doesn't|didn't)(\s+not)?(\s+(?:I|you|we|they|he|she|it))?\s+([a-z]+)\b/gi;
+  while ((m = doV.exec(text))) {
+    const verb = m[4].toLowerCase();
+    const base = THIRD.get(verb) || PAST.get(verb);
+    if (!base || base === verb || BASES.has(verb)) continue;
+    const past = /^did/i.test(m[1]);
+    add('doV1', edit(m, m[0].length - m[4].length, m[4], base, { category: 'tense', concept: past ? 'tense.past_simple.did_v1' : 'tense.present_simple.negative' }));
+  }
+
+  const modal = new RegExp(`\\b(${MODALS})(\\s+not)?\\s+(to\\s+)?([a-z]+)\\b`, 'gi');
+  while ((m = modal.exec(text))) {
+    const verb = m[4].toLowerCase();
+    const base = THIRD.get(verb) || (IRREGULAR_PAST[verb] && !BASES.has(verb) ? IRREGULAR_PAST[verb] : null);
+    if (m[3] && (BASES.has(verb) || base)) {
+      const at = m[0].length - m[3].length - m[4].length;
+      add('modal', edit(m, at, `${m[3]}${m[4]}`, base || m[4], { category: 'grammar', concept: 'aux.helping_vs_main' }));
+    } else if (base) {
+      add('modal', edit(m, m[0].length - m[4].length, m[4], base, { category: 'grammar', concept: 'aux.helping_vs_main' }));
+    }
+  }
+
+  const perfect = /\b(have|has|had|having)\s+([a-z]+)\b/gi;
+  while ((m = perfect.exec(text))) {
+    const v3 = PAST_TO_PARTICIPLE[m[2].toLowerCase()];
+    if (v3 && v3 !== m[2].toLowerCase()) add('perfect', edit(m, m[0].length - m[2].length, m[2], v3, { category: 'tense', concept: 'tense.present_perfect.form' }));
+  }
+
+  const art = /\b(a|an)\s+([A-Za-z][\w'-]*)/gi;
+  while ((m = art.exec(text))) {
+    const needAn = vowelSound(m[2]);
+    const isAn = m[1].toLowerCase() === 'an';
+    if (needAn !== isAn) add('article', edit(m, 0, m[1], needAn ? 'an' : 'a', { category: 'article', concept: 'article.a_an_sound' }));
+  }
+
+  const rep = /\b([A-Za-z]+)\s+\1\b/gi;
+  while ((m = rep.exec(text))) {
+    if (['had', 'that'].includes(m[1].toLowerCase())) continue;
+    add('repeat', edit(m, 0, m[0], m[1], { category: 'clarity', concept: null }));
+  }
+
+  const neg = /\b(?:not|never|don't|doesn't|didn't|can't|won't|isn't|aren't|wasn't)\b[^.!?]{0,40}?\b(nothing|nobody|nowhere|no one)\b/gi;
+  while ((m = neg.exec(text))) {
+    const word = m[1];
+    const right = { nothing: 'anything', nobody: 'anybody', nowhere: 'anywhere', 'no one': 'anyone' }[word.toLowerCase()];
+    add('negative', edit(m, m[0].length - word.length, word, right, { category: 'grammar', concept: null }));
+  }
+
+  const stative = /\b(I|you|we|they|he|she|it)\s+(am|is|are)\s+(knowing|liking|wanting|understanding|believing|loving|hating|owning|needing|preferring)\b/gi;
+  while ((m = stative.exec(text))) {
+    const base = STATIVE_BASE[m[3].toLowerCase()];
+    const verb = ['he', 'she', 'it'].includes(m[1].toLowerCase()) ? third(base) : base;
+    const at = m[1].length + m[0].slice(m[1].length).search(/\S/);
+    add('stative', edit(m, at, m[0].slice(at), verb, { category: 'tense', concept: 'tense.present_continuous.stative' }));
+  }
+
+  const since = new RegExp(`\\bsince\\s+(${NUM_WORDS})\\s+(years?|months?|weeks?|days?|hours?|minutes?)\\b`, 'gi');
+  while ((m = since.exec(text))) add('sinceFor', edit(m, 0, m[0].slice(0, 5), 'for', { category: 'preposition', concept: 'tense.since_for' }));
+
+  for (const p of PHRASES) {
+    p.re.lastIndex = 0;
+    while ((m = p.re.exec(text))) {
+      const [rule_bn, explain_bn, avoid_bn] = p.bn;
+      out.push({ start: m.index, end: m.index + m[0].length, wrong: m[0], right: keepCase(m[0], p.right(m)), category: p.category, severity: 'error', concept: p.concept, rule_bn, explain_bn, avoid_bn });
+    }
+  }
+  return out;
+}
+
+/** Capital letters (sentence starts, "I") and the end mark, checked last and only where nothing else was found. */
+function findMechanics(text) {
+  const out = [];
+  let m;
+  const starts = /(^|[.!?]\s+)([a-z])/g;
+  while ((m = starts.exec(text))) {
+    if (afterAbbreviation(text, m.index)) continue;
+    const start = m.index + m[1].length;
+    out.push({ ...TEXT.capital, start, end: start + 1, wrong: m[2], right: m[2].toUpperCase(), category: 'punctuation', severity: 'error', concept: 'sentence.capital_full_stop' });
+  }
+  const lonely = /\bi\b(?!\.e\.)/g;
+  while ((m = lonely.exec(text))) {
+    if (m.index === 0 || /[.!?]\s+$/.test(text.slice(0, m.index))) continue; // already a sentence start
+    out.push({ ...TEXT.capital, start: m.index, end: m.index + 1, wrong: 'i', right: 'I', category: 'punctuation', severity: 'error', concept: 'sentence.capital_full_stop' });
+  }
+  const trimmed = text.replace(/\s+$/, '');
+  if (trimmed && !/[.!?]["')\]]?$/.test(trimmed)) {
+    out.push({ ...TEXT.stop, start: trimmed.length, end: trimmed.length, wrong: '', right: '.', category: 'punctuation', severity: 'error', concept: 'sentence.capital_full_stop' });
+  }
+  return out;
+}
+
+/** "e.g. the", "Mr. das": a full stop that does not end a sentence. */
+const afterAbbreviation = (text, i) => /\b(e\.g|i\.e|etc|mr|mrs|dr|vs|no)\.$/i.test(text.slice(0, i + 1).trimEnd());
+
+const overlaps = (a, b) => a.start < b.end && b.start < a.end;
+
+/** Apply non-overlapping edits (sorted by start) to text. */
+function applyEdits(text, edits) {
+  let out = '';
+  let at = 0;
+  for (const e of [...edits].sort((a, b) => a.start - b.start || a.end - b.end)) {
+    out += text.slice(at, e.start) + e.right;
+    at = e.end;
+  }
+  return out + text.slice(at);
+}
+
+/**
+ * The rules analysis in the shared shape (schema.js). `verdict` is "errors" when something was found, otherwise
+ * "unchecked": the rules cannot say a sentence is correct.
+ */
+function analyzeRules({ text }) {
+  const kept = [];
+  for (const e of findMistakes(text).sort((a, b) => a.start - b.start || b.end - a.end)) {
+    if (!kept.some((k) => overlaps(k, e))) kept.push(e);
+  }
+  for (const e of findMechanics(text)) {
+    if (!kept.some((k) => overlaps(k, e) || (e.start === e.end && k.start === e.start && k.end === e.end))) kept.push(e);
+  }
+  kept.sort((a, b) => a.start - b.start);
+  let corrected = applyEdits(text, kept);
+  corrected = corrected.replace(/(^|[.!?]\s+)([a-z])/g, (s, a, b, i, all) => (afterAbbreviation(all, i) ? s : a + b.toUpperCase())).replace(/\bi\b(?!\.e\.)/g, 'I');
+  const n = kept.length;
+  return {
+    original: text,
+    corrected,
+    verdict: n ? 'errors' : 'unchecked',
+    errors: kept,
+    steps_bn: [],
+    alternatives: [],
+    literal_note_bn: null,
+    practice: [],
+    encouragement_bn: n
+      ? `সাধারণ যাচাইয়ে ${n}টি ভুল পাওয়া গেছে। ঠিক করে আবার লিখে দেখো।`
+      : 'সাধারণ যাচাইয়ে চেনা কোনো ভুল পাওয়া যায়নি। তবে এটা AI যাচাই নয় — পুরো বাক্য ঠিক কিনা নিশ্চিত বলা যাচ্ছে না।',
+    uncertain: false,
+  };
+}
+
+module.exports = { analyzeRules, findMistakes, third, vowelSound };
