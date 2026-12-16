@@ -207,6 +207,11 @@ const CONCEPTS = Object.freeze([
   k('pattern.sv_adverb', 'L3-01', 'Subject + Verb + adverb (how)', 'Subject + Verb + কীভাবে (adverb)'),
   k('pattern.sv_place_time', 'L3-01', 'Subject + Verb + place + time', 'Subject + Verb + কোথায় + কখন'),
   k('pattern.sv_translate', 'L3-01', 'Translating short Bengali sentences (S + V)', 'ছোট বাংলা বাক্যের অনুবাদ (S + V)'),
+  // L3-02 Subject + Verb + Object
+  k('pattern.svo', 'L3-02', 'Subject + Verb + Object: one object', 'Subject + Verb + Object: একটি কর্ম'),
+  k('pattern.svoo', 'L3-02', 'Two objects: gave him a book', 'দুটি কর্ম: gave him a book'),
+  k('pattern.svoc', 'L3-02', 'Complements: became a doctor, made him captain', 'পূরক: became a doctor, made him captain'),
+  k('pattern.five_patterns', 'L3-02', 'The five basic sentence patterns', 'বাক্যের পাঁচটি মূল ছাঁচ'),
 ]);
 
 module.exports = { CONCEPTS };
