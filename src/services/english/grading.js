@@ -116,7 +116,8 @@ function gradeItem(item, response) {
         answer = item.options[r.choice];
       }
       if (!answer) return skip();
-      if (matches(answer, item.accept)) return done(true);
+      // Same rule as the content validator: a punctuation item keeps commas, apostrophes and end marks.
+      if (matches(answer, item.accept, { keepPunctuation: Boolean(item.strictPunctuation) })) return done(true);
       const near = nearest(answer, item.accept);
       return done(false, { nearest: near.answer, diff: near.diff });
     }

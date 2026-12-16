@@ -46,6 +46,14 @@ test('typed answers: contractions both ways, every accepted version, near-miss d
   assert.equal(gradeItem(translate, { text: 'x'.repeat(5000) }).correct, false, 'long input is cut, not crashing');
 });
 
+test('typed answers: strictPunctuation keeps commas and apostrophes (punctuation lessons)', () => {
+  const item = { id: 'x', type: 'correct', strictPunctuation: true, prompt: { en: 'the boys bag is here' }, accept: ["The boy's bag is here."], explain: { bn: 'ব্যাখ্যা' } };
+  assert.equal(gradeItem(item, { text: "the boy's bag is here." }).correct, true, 'case is still forgiven');
+  assert.equal(gradeItem(item, { text: 'The boys bag is here.' }).correct, false, 'a missing apostrophe is the mistake');
+  const plain = { ...item, strictPunctuation: undefined };
+  assert.equal(gradeItem(plain, { text: 'The boys, bag is here' }).correct, false, 'a different word still fails without the flag');
+});
+
 test('error: the tapped segment decides', () => {
   assert.equal(gradeItem(err, { segment: 1 }).correct, true);
   const wrong = gradeItem(err, { segment: 0 });
