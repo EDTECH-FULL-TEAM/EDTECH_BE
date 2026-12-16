@@ -700,9 +700,11 @@ correct · every item explanation present · no invented PYQ.
   `GET /write/history`, `GET /write/:id` (owner), `GET /write/stats` (error-free %, errors per 100 words earlier vs
   latest, top 5 mistake topics, usage); error concepts → one wrong per concept in concept states + notebook entries
   (source "sentence"); `EnglishSubmission`. `test/englishWriteApi.test.js` 4 pass
-- [ ] P4-07 FE writing interface, result view with highlights, history & improvement view
+- [x] P4-07 FE writing interface, result view with highlights, history & improvement view — EDTECH_FE
+  `EnglishWritePage.jsx` (`/english/write`; home card now opens it)
 - [ ] P4-08 AI-check option for `translate` items that do not match
-- [ ] P4-09 Tests (fake provider, stubbed fetch, quota, failure → fallback)
+- [x] P4-09 Tests (fake provider, stubbed fetch, quota, failure → fallback) — BE `englishAi` 9 + `englishWriteApi` 4;
+  FE 3 Sentence Builder tests
 - [ ] P4-C1 Content wave 3: Level 2 tenses (L2-01…L2-15)
 
 ### Phase 5 — Spoken English
@@ -761,6 +763,28 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-16 — Session 12: Sentence Builder (P4-03…P4-07, P4-09)
+- **Implemented (EDTECH_BE):** `src/services/english/ai/` — `schema.js` (zod + JSON schema, `normalize`), `prompt.js`,
+  `gemini.js` (REST, key in header only, AiError codes), `rules.js` (offline checker, §10.2 list), `fake.js`
+  (rules-backed, for tests / local runs), `index.analyze` (cache → quota reserve → model → validate, 1 retry →
+  rules fallback with reason). `quota.service.js` (IST day, per student + global), `write.service.js` (concept
+  states + notebook entries source "sentence", `EnglishSubmission` history, stats). Models `EnglishAiCache`,
+  `EnglishAiUsage`, `EnglishSubmission` (+ indexes). Routes `POST /write/analyze` (auth, 10/min),
+  `GET /write/history | /write/stats | /write/:id`. `config.ai`, `.env.example` entries.
+- **Implemented (EDTECH_FE):** `EnglishWritePage` (`/english/write`): three modes (sentence / translate / paragraph),
+  privacy note, character limit; result: verdict, AI-or-basic-check label with the reason, mistakes marked in the
+  student's own text (missing end mark shown as an insertion), corrected text, numbered explanations (rule / why /
+  next time), steps, alternatives, literal-vs-natural note, practice with hidden answers, lesson links, checks left
+  today; progress panel (total, error-free %, errors per 100 words earlier → latest, frequent mistake topics with
+  lesson links, recent writing → open). Source calls + offline fixture stubs; English home card enabled.
+- **Tested:** BE English + security 71/71. FE english 20/20; full FE 400/401 (known `patterns.test.jsx`); build ok.
+- **Not done / owner:** P4-01 free Gemini key (until then the rules check answers, labelled "not AI"); P4-02
+  evaluation set and model choice need the key; real-model output has not been seen yet.
+- **Exact next task:** **P4-08** — "Check with AI" for `translate` / `typed` quiz items whose answer did not match:
+  `POST /quiz/ai-check {quizToken, itemId, text}` (auth, practice mode only, quota) → analysis in translate mode with
+  the item's Bengali prompt as task and the accepted answers as hints; FE button under the feedback of a wrong
+  typed answer.
 
 ### 2026-12-16 — Session 11: mistake notebook (P3-07, P3-08)
 - **Implemented:** EDTECH_BE `src/services/english/mistake.service.js` — `listMistakes` (status open / resolved / all,
