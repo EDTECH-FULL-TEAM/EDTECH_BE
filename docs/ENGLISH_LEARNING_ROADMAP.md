@@ -762,7 +762,7 @@ correct · every item explanation present · no invented PYQ.
 | L0 | 11 | 11 (all) | 0 | 0 |
 | L1 | 14 | 14 (all) | 0 | 0 |
 | L2 | 15 | 15 (all) | 0 | 0 |
-| L3 | 19 | 0 | 0 | 0 |
+| L3 | 19 | 5 (L3-01 to L3-05) | 0 | 0 |
 | L4 | 12 | 0 | 0 | 0 |
 | L5 | 12 | 0 | 0 | 0 |
 | L6 | 15 | 0 | 0 | 0 |
@@ -782,7 +782,8 @@ correct · every item explanation present · no invented PYQ.
 - **Tested:** `npm run english:check` — 12 chapter files, all valid. App tests deferred to the end (owner request).
 - **Then (same session):** L1-01 Noun (6 parts), L1-02 Pronoun (5), L1-03 Verb (4), L1-04 Adjective (5), L1-05 Adverb (5), L1-06 Preposition (5), L1-07 Conjunction (5), L1-08 Interjection (3), L1-09 Articles in detail (5), L1-10 Subject-verb agreement (5), L1-11 Auxiliary verbs (5), L1-12 Modal verbs (6), L1-13 Punctuation & capitals (5, `strictPunctuation` items — grading honours the flag), L1-14 Basic sentence types (5), each with its concepts in `concepts.js`, one commit per chapter.
 - **Then (same session):** L2-01 Time & tense (4 parts), L2-03 Present continuous (5), L2-04 Present perfect (5), L2-05 Present perfect continuous (4), L2-06 Past indefinite (5), L2-07 Past continuous (4), L2-08 Past perfect (4), L2-09 Past perfect continuous (3), L2-10 Future indefinite (5), L2-11 Future continuous (3), L2-12 Future perfect (3), L2-13 Future perfect continuous (2), L2-14 Tense comparison (4), L2-15 Common tense errors (4), each with its concepts, one commit per chapter. Level 2 complete (149 concepts, 40 chapter files, all valid).
-- **Exact next task:** Level 3 chapters from L3-01, then L4–L6, one commit per chapter; owner reviews L0–L2 drafts. App tests at the end.
+- **Then (same session):** L3-01 Subject + Verb (4 parts), L3-02 Subject + Verb + Object (4), L3-03 Positive sentences (3), L3-04 Negative sentences (4), L3-05 Interrogative sentences (3), each with its concepts (new groups `pattern.*`, `neg.*`, `q.*`), one commit per chapter. Writer note: grading expands contractions (I'll = I will), so a `correct` item cannot test a contraction — use mcq for that. `npm run english:check`: 167 concepts, 45 chapter files, all valid.
+- **Exact next task:** L3-06 WH Questions, then L3-07 to L3-19, then L4–L6, one commit per chapter; owner reviews L0–L3 drafts. App tests at the end.
 
 ### 2026-12-16 — Session 12: Sentence Builder (P4-03…P4-07, P4-09)
 - **Implemented (EDTECH_BE):** `src/services/english/ai/` — `schema.js` (zod + JSON schema, `normalize`), `prompt.js`,
