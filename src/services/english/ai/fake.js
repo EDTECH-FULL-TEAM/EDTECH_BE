@@ -1,9 +1,13 @@
 'use strict';
 
 /**
- * Fake provider for tests and for running the app without a key (AI_PROVIDER=fake): answers with the queued raw
- * texts in order (string, object → JSON, Error → thrown), then a "correct" analysis echoing the student's text.
+ * Fake provider for tests and for running the app without a key (AI_PROVIDER=fake). Answers with the queued raw
+ * texts in order (string as is, object → JSON, Error → thrown); when the queue is empty it answers like the model
+ * would, built from the rules checker (so local runs show realistic errors).
  */
+
+const { analyzeRules } = require('./rules');
+
 function makeFakeGenerate(queue = []) {
   const calls = [];
   const generate = async (prompt) => {
@@ -12,8 +16,14 @@ function makeFakeGenerate(queue = []) {
     if (next instanceof Error) throw next;
     if (next !== undefined) return { text: typeof next === 'string' ? next : JSON.stringify(next), model: 'fake' };
     const text = prompt.user.match(/<student_text>\n([\s\S]*)\n<\/student_text>/)?.[1] || '';
+    const r = analyzeRules({ text });
     return {
-      text: JSON.stringify({ original: text, corrected: text, verdict: 'correct', errors: [], steps_bn: [], alternatives: [], practice: [], encouragement_bn: 'ঠিক আছে।' }),
+      text: JSON.stringify({
+        ...r,
+        verdict: r.errors.length ? 'errors' : 'correct',
+        errors: r.errors.map(({ start, end, ...e }) => e),
+        encouragement_bn: r.errors.length ? 'চেষ্টা ভালো — ভুলগুলো দেখে নাও।' : 'ঠিক আছে।',
+      }),
       model: 'fake',
     };
   };

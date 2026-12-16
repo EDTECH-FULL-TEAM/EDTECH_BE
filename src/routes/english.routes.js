@@ -11,7 +11,9 @@ const progress = require('../services/english/progress.service');
 const quiz = require('../services/english/quiz.service');
 const attempts = require('../services/english/attempt.service');
 const mistakes = require('../services/english/mistake.service');
-const { englishQuizLimiter, englishCheckLimiter } = require('../middleware/rateLimiters');
+const writing = require('../services/english/write.service');
+const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
+const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
 
 /**
@@ -167,6 +169,35 @@ router.patch('/mistakes/:id', requireAuth, validate({
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await mistakes.updateMistake(req.user.id, req.valid.params.id, req.valid.body, { preview: await previewOf(req) }) });
+});
+
+// ---- Sentence Builder (signed in: AI calls are counted per student and day; the rules check is the fallback).
+
+router.post('/write/analyze', requireAuth, englishWriteLimiter, validate({
+  query: previewQuery,
+  body: z.object({
+    mode: z.enum(WRITE_MODES).default('sentence'),
+    text: z.string().trim().min(2).max(MAX_CHARS.paragraph),
+    task: z.string().trim().max(1000).optional(),
+  }).refine((b) => b.text.length <= MAX_CHARS[b.mode], { message: 'Text is too long for this mode', path: ['text'] }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writing.analyzeWriting(req.user.id, req.valid.body, { preview: await previewOf(req) }) });
+});
+
+router.get('/write/history', requireAuth, validate({ query: z.object({ limit: z.coerce.number().int().min(1).max(100).default(20) }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writing.listSubmissions(req.user.id, { limit: req.valid.query.limit }) });
+});
+
+router.get('/write/stats', requireAuth, validate({ query: previewQuery }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writing.writingStats(req.user.id, { preview: await previewOf(req) }) });
+});
+
+router.get('/write/:id', requireAuth, validate({ params: z.object({ id: z.string().max(64) }), query: previewQuery }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writing.getSubmission(req.user.id, req.valid.params.id, { preview: await previewOf(req) }) });
 });
 
 module.exports = router;

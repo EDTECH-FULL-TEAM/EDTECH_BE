@@ -317,6 +317,9 @@ db.english_mistakes.createIndex({ user_id: 1, resolved_at: 1, last_at: -1 }, { n
 // --------------------------------------------------------- english_ai_cache (Sentence Builder; no user data, 30-day TTL)
 db.english_ai_cache.createIndex({ key: 1 }, { name: "uniq_english_ai_cache_key", unique: true });
 db.english_ai_cache.createIndex({ created_at: 1 }, { name: "english_ai_cache_ttl", expireAfterSeconds: 2592000 });
+db.english_ai_usage.createIndex({ user_id: 1, day: 1 }, { name: "uniq_english_ai_usage_day", unique: true });
+db.english_ai_usage.createIndex({ created_at: 1 }, { name: "english_ai_usage_ttl", expireAfterSeconds: 259200 });
+db.english_submissions.createIndex({ user_id: 1, created_at: -1 }, { name: "english_submission_user_time" });
 
 // --------------------------------------------------------- book_chapter_state
 db.book_chapter_state.createIndex({ book: 1, code: 1 }, { name: "uniq_book_chapter", unique: true });

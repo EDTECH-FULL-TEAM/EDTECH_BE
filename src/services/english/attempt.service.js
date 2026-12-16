@@ -169,4 +169,4 @@ async function listAttempts(userId, { limit = 20 } = {}) {
   return docs.map((d) => ({ id: String(d._id), kind: d.kind, mode: d.mode, partId: d.part, chapterId: d.chapter, score: d.score, submittedAt: d.submitted_at }));
 }
 
-module.exports = { recordPartAttempt, recentItemIds, getAttempt, listAttempts, tokenHash };
+module.exports = { recordPartAttempt, recentItemIds, getAttempt, listAttempts, tokenHash, conceptStates, writeConceptStates };

@@ -6,6 +6,7 @@
  *   JSON for the schema; cached 30 days by sha256(prompt version, model, mode, task, text) in EnglishAiCache.
  * - provider "rules" (no key), or any AI failure: the offline rules checker, labelled source "rules" with a reason.
  * - provider "fake": fake.js (tests, local runs without a key).
+ * - option `reserve()`: called once before the model is called; a returned reason (e.g. USER_QUOTA) gives the rules answer.
  * Returns { source: 'ai' | 'rules', model, cached, reason, analysis }.
  */
 
@@ -61,7 +62,7 @@ function defaultGenerate(provider) {
  * Analyse one piece of student English. `mode`: sentence | translate | paragraph; `task`: the Bengali sentence
  * (translate) or the question (paragraph). Input is checked by the route; here it is trimmed and length-capped again.
  */
-async function analyze({ mode, text, task = null }, { provider = config.ai.provider, generate = null, cache = true, model = config.ai.geminiModel } = {}) {
+async function analyze({ mode, text, task = null }, { provider = config.ai.provider, generate = null, cache = true, model = config.ai.geminiModel, reserve = null } = {}) {
   if (!MODES.includes(mode)) throw new TypeError(`unknown mode ${mode}`);
   const body = clean(text).slice(0, MAX_CHARS[mode]);
   const taskText = task ? clean(task).slice(0, 1000) : null;
@@ -73,6 +74,10 @@ async function analyze({ mode, text, task = null }, { provider = config.ai.provi
     const hit = await readCache(key);
     if (hit) return { source: 'ai', model: hit.model, cached: true, reason: null, analysis: hit.result };
   }
+
+  // Quota (quota.service): checked only when the model will really be called. A refusal reason → rules answer.
+  const refused = reserve ? await reserve() : null;
+  if (refused) return rulesResult(body, refused);
 
   const run = generate || defaultGenerate(provider);
   const prompt = { ...buildPrompt({ mode, text: body, task: taskText }), schema: JSON_SCHEMA };

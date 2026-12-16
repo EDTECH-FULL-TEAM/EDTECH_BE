@@ -43,6 +43,8 @@ module.exports = {
   // English Book part quizzes (start / submit) and practice-mode answer checks (one per item).
   englishQuizLimiter: limiter({ windowMs: 10 * 60_000, limit: 60, code: 'QUIZ_RATE_LIMITED' }),
   englishCheckLimiter: limiter({ windowMs: 60_000, limit: 60, code: 'CHECK_RATE_LIMITED' }),
+  // Sentence Builder: each call may reach the AI model (the daily quota is counted separately).
+  englishWriteLimiter: limiter({ windowMs: 60_000, limit: 10, code: 'WRITE_RATE_LIMITED' }),
   // Reports land in an editor queue; keep one person from flooding it.
   reportErrorLimiter: limiter({ windowMs: 10 * 60_000, limit: 10, code: 'REPORT_RATE_LIMITED' }),
   // Generation runs an aggregation over the question pool; the most expensive call we serve.
