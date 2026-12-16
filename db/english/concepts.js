@@ -114,6 +114,12 @@ const CONCEPTS = Object.freeze([
   k('interj.common', 'L1-08', 'Common interjections and their feelings', 'প্রচলিত interjection ও তাদের অনুভূতি'),
   k('interj.punctuation', 'L1-08', 'Punctuation with interjections', 'Interjection-এর সঙ্গে বিরামচিহ্ন'),
   k('interj.speech_vs_formal', 'L1-08', 'Interjections in speech and formal writing', 'কথায় ও আনুষ্ঠানিক লেখায় interjection'),
+  // L1-09 Articles in Detail
+  k('article.sound_detail', 'L1-09', 'A / an with abbreviations and tricky sounds', 'সংক্ষিপ্ত রূপ ও কঠিন উচ্চারণে a / an'),
+  k('article.the_uses', 'L1-09', 'Uses of the', 'The-এর ব্যবহার: অদ্বিতীয়, superlative, নদী, বাদ্যযন্ত্র'),
+  k('article.zero_detail', 'L1-09', 'No article: meals, languages, games, institutions', 'যেখানে article নেই: খাবার, ভাষা, খেলা, প্রতিষ্ঠান'),
+  k('article.proper_nouns', 'L1-09', 'Articles with proper nouns', 'নামবাচক বিশেষ্যের সঙ্গে article'),
+  k('article.exam_traps', 'L1-09', 'Article position and exam traps', 'Article-এর অবস্থান ও পরীক্ষার ফাঁদ'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
