@@ -20,6 +20,12 @@ const { validateCourse, validateConcepts, validateChapter } = require('../../../
 // ENGLISH_CHAPTERS_DIR lets tests point at a fixture folder.
 const DIR = process.env.ENGLISH_CHAPTERS_DIR || CHAPTERS_DIR;
 
+// Names of the existing English exam topics (db/seed/catalog.js), for the "exam practice on this topic" links.
+const TOPIC_NAMES = new Map();
+for (const cat of require('../../../db/seed/catalog')) {
+  for (const s of cat.subjects) if (s.code === 'english') for (const t of s.topics) if (!TOPIC_NAMES.has(t.code)) TOPIC_NAMES.set(t.code, { en: t.name.en, bn: t.name.bn });
+}
+
 let cache = null;
 
 function load({ dir = DIR, fresh = false } = {}) {
@@ -109,7 +115,7 @@ function getChapter(id, { preview = false } = {}) {
   return {
     ...card,
     summary: card.available ? chapter.summary : null,
-    examTopics: toc.examTopics,
+    examTopics: toc.examTopics.map((code) => ({ code, title: TOPIC_NAMES.get(code) || { en: code, bn: code } })),
     prerequisites: card.available ? (chapter.prerequisites || []).map((p) => neighbour(tocOf(p))) : [],
     parts: card.available ? chapter.parts.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, concepts: p.concepts.map((k) => conceptCard(k)), itemCount: p.items.length })) : [],
     previous: neighbour(CHAPTERS[idx - 1]),

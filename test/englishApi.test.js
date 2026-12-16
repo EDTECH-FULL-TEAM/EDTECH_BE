@@ -78,7 +78,8 @@ test('a chapter overview: parts, concepts, neighbours; an unwritten chapter is "
   assert.equal(body.data.parts[0].concepts[0].id, 'svo.order');
   assert.equal(body.data.previous.id, 'L0-04');
   assert.equal(body.data.next.id, 'L0-06');
-  assert.deepEqual(body.data.examTopics, ['sentence_basics']);
+  assert.deepEqual(body.data.examTopics.map((t) => t.code), ['sentence_basics']);
+  assert.match(body.data.examTopics[0].title.bn, /[\u0980-\u09FF]/);
 
   const soon = await api('GET', '/chapters/L1-01');
   assert.equal(soon.status, 200);

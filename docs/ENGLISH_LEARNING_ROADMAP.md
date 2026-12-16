@@ -644,12 +644,12 @@ correct · every item explanation present · no invented PYQ.
 - [x] P2-02 BE: content loader `services/english/content.js` (+ cache, answer-stripping presenter) — done 2026-12-16; drafts visible when `ENGLISH_SHOW_DRAFTS=true` (default on in development) or admin `?preview=1`
 - [x] P2-03 BE: models `EnglishProgress`; routes `GET /course`, `/chapters/:id`, `/parts/:id`, `GET/PUT /progress`; indexes in `db/indexes.mongo.js` — done 2026-12-16: `src/models/EnglishProgress.js`, `src/services/english/progress.service.js`, `src/routes/english.routes.js` (mounted at `/api/v1/english`), `src/config/index.js` (`english.showDrafts`)
 - [x] P2-04 BE tests: content + API — done 2026-12-16: `test/englishContent.test.js` (8 pass), `test/englishApi.test.js` (9 pass), shared fixture `test/englishFixture.js`; `test/security.test.js` index check passes
-- [ ] P2-05 FE: `englishCopy.js`, `englishSource.js` (HTTP + fixture stubs), lazy routes `/english/*`, nav child under "শেখো" (+ update nav tests)
-- [ ] P2-06 FE: English home (Book card live; Sentence Builder / Spoken cards say "শীঘ্রই আসছে" until built)
-- [ ] P2-07 FE: Book home (levels, chapters, statuses, free navigation, suggested next)
-- [ ] P2-08 FE: Part reader (sidebar, sections, prev/next, mark complete, bookmark, quick revision, progress)
-- [ ] P2-09 FE: guest progress in localStorage + merge on login
-- [ ] P2-10 FE tests
+- [x] P2-05 FE: `englishCopy.js`, `englishSource.js` (HTTP + fixture stubs), lazy routes `/english/*`, nav child under "শেখো" (+ update nav tests) — done 2026-12-16: pages lazy-loaded (≈9 KB gzip total); fixture source rejects with OFFLINE
+- [x] P2-06 FE: English home (Book card live; Sentence Builder / Spoken cards say "শীঘ্রই আসছে" until built)
+- [x] P2-07 FE: Book home (levels, chapters, statuses, free navigation, suggested next) — plus chapter overview page `/english/book/:chapterId` (read-first suggestion, lessons, exam-practice links to the existing `/learn/english/*` lessons)
+- [x] P2-08 FE: Part reader (sidebar, sections, prev/next, mark complete, bookmark, quick revision, progress)
+- [x] P2-09 FE: guest progress in localStorage + merge on login
+- [x] P2-10 FE tests — `src/test/english.test.jsx` (9 pass). [!] Visual check in a real browser (phone / desktop, dark mode) waits for real content (P2-C1); then record it here
 - [ ] P2-C1 Content wave 1 (pilot, full quality): **L0-05 Subject, Verb and Object** and **L2-02 Present Indefinite** — all parts, all items; owner review of the pilot sets the standard for everything after
 
 ### Phase 3 — Assessment and revision
@@ -732,6 +732,26 @@ correct · every item explanation present · no invented PYQ.
 
 ## 13. Session log (latest first)
 
+### 2026-12-16 — Session 3: English Book frontend (P2-05…P2-10)
+- **Implemented:** `/english` home (Book card live; Sentence Builder and Spoken marked "coming soon", not links),
+  `/english/book` (7 levels, all 98 chapters, statuses, search, suggested next), `/english/book/:chapterId`
+  (overview, read-first suggestion, lessons, exam-practice links), `/english/book/:chapterId/:partId` (reader: 12
+  steps in order, chapter sidebar / phone drawer, bookmark, mark complete, previous / next across chapters, jump to
+  quick revision); guest progress in localStorage, merged once at sign-in; "English" under the "শেখো" menu.
+  Backend: chapter overview now returns exam-topic names (`examTopics: [{ code, title }]`).
+- **Files changed (EDTECH_FE):** `src/App.jsx`, `src/components/navigation/SiteNav.jsx`, `src/lib/dataSource.js`,
+  `src/lib/{englishCopy,englishSource,englishProgress}.js`, `src/hooks/useEnglishProgress.js`,
+  `src/pages/english/{shared,EnglishHomePage,EnglishBookPage,EnglishChapterPage,EnglishPartPage}.jsx`,
+  `src/test/english.test.jsx`, `src/test/mobileMenu.test.jsx`.
+  **(EDTECH_BE):** `src/services/english/content.js`, `test/englishApi.test.js`, this roadmap.
+- **Tested:** FE `npx vitest run src/test/english.test.jsx` 9/9; full FE suite 389/390 — the 1 failure is the known
+  pre-existing `patterns.test.jsx` "Show next step (1/2)" (untouched files); `npx vite build` OK. BE English tests 17/17.
+- **Incomplete:** no lesson content yet, so the reader has only been tested with fixtures; visual check pending.
+- **Exact next task:** **P2-C1** — write the pilot chapter `EDTECH_BE/db/english/chapters/L0-05-subject-verb-object.js`
+  (all parts, full §5 standard, `status: 'DRAFT'`), check with `npm run english:check`, read it in the app
+  (drafts show in development), then `L2-02-present-indefinite.js`. Owner reviews the pilot before more content.
+  After the pilot: Phase 3 (P3-01 grading service).
+
 ### 2026-12-16 — Session 2: English Book backend foundation (P2-01…P2-04)
 - **Implemented:** table of contents (98 chapters), concept map (73 concepts, Levels 0 and 2), content validator
   enforcing §5/§6, typed-answer normaliser, authoring guide; content service (never sends answers), progress model,
@@ -745,7 +765,7 @@ correct · every item explanation present · no invented PYQ.
   `test/security.test.js` index check passes; `npm run english:check` → all valid.
 - **Owner instruction:** commits carry no AI co-author line (see §14 D-12).
 - **Incomplete:** no chapter content yet (P2-C1); frontend not started.
-- **Exact next task:** **P2-05** — FE: `src/lib/englishCopy.js`, `src/lib/englishSource.js` (HTTP + fixture stubs),
+- **Exact next task (done in session 3):** **P2-05** — FE: `src/lib/englishCopy.js`, `src/lib/englishSource.js` (HTTP + fixture stubs),
   lazy routes `/english/*` in `App.jsx`, nav child under "শেখো" in `SiteNav.jsx` (+ update `siteNav`/`mobileMenu`
   tests). Then P2-06…P2-10. In parallel, P2-C1 pilot content (L0-05, L2-02).
 
