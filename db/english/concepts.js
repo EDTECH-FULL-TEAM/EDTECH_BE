@@ -139,6 +139,12 @@ const CONCEPTS = Object.freeze([
   k('modal.should_ought', 'L1-12', 'Should and ought to: advice and duty', 'Should ও ought to: পরামর্শ ও কর্তব্য'),
   k('modal.will_would_shall', 'L1-12', 'Will, would, shall: future, offers, requests', 'Will, would, shall: ভবিষ্যৎ, প্রস্তাব, অনুরোধ'),
   k('modal.need_dare_used_to', 'L1-12', 'Need, dare, used to', 'Need, dare ও used to-র ব্যবহার'),
+  // L1-13 Punctuation and Capital Letters
+  k('punct.capitals', 'L1-13', 'Capital letters: names, days, languages, titles', 'বড় হাতের অক্ষর: নাম, দিন, ভাষা, পদবি'),
+  k('punct.end_marks', 'L1-13', 'Full stop, question mark, exclamation mark', 'Full stop, প্রশ্নচিহ্ন, বিস্ময়চিহ্ন'),
+  k('punct.comma', 'L1-13', 'The comma', 'কমা (,)-র ব্যবহার'),
+  k('punct.apostrophe', 'L1-13', 'The apostrophe: possession and contractions', 'Apostrophe: সম্বন্ধ ও সংক্ষিপ্ত রূপ'),
+  k('punct.quotes_colon_semicolon', 'L1-13', 'Quotation marks, colon and semicolon', 'উদ্ধৃতিচিহ্ন, কোলন ও সেমিকোলন'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
