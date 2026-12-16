@@ -640,7 +640,7 @@ correct · every item explanation present · no invented PYQ.
 - [ ] P1-11 Owner review of curriculum + decisions D-01…D-07
 
 ### Phase 2 — English Book foundation
-- [ ] P2-01 BE: `db/english/` scaffold — `course.js` (all 98 chapters as TOC, status DRAFT), `concepts.js` (initial set for L0 + L2), `validate.js`, `README.md` authoring guide
+- [x] P2-01 BE: `db/english/` scaffold — `course.js` (all 98 chapters as TOC, status DRAFT), `concepts.js` (initial set for L0 + L2), `validate.js`, `README.md` authoring guide — done 2026-12-16: `db/english/{course,concepts,index,validate}.js`, `README.md`, `src/services/english/normalize.js`, `test/englishContent.test.js` (8 pass), `npm run english:check`
 - [ ] P2-02 BE: content loader `services/english/content.js` (+ cache, answer-stripping presenter)
 - [ ] P2-03 BE: models `EnglishProgress`; routes `GET /course`, `/chapters/:id`, `/parts/:id`, `GET/PUT /progress`; indexes in `db/indexes.mongo.js`
 - [ ] P2-04 BE tests: content + API

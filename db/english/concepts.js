@@ -1,0 +1,117 @@
+'use strict';
+
+/**
+ * English concept map (roadmap §6, D-08): the one link between the Book, Sentence Builder, Spoken English, the
+ * mocks, spaced revision and daily practice. Every practice item and every AI-detected mistake names exactly one
+ * concept; the parts that teach a concept are found from the chapter files (a part lists its concepts), so this file
+ * never repeats part ids.
+ *
+ *   id       dotted lowercase, e.g. tense.present_simple.third_person_s — never renamed once used (progress data
+ *            and stored mistakes refer to it); retire one by leaving it in place with `retired: true`
+ *   chapter  the chapter that mainly teaches it (course.js id)
+ *   title    { en, bn } — short, what the student sees in "weak topics"
+ *
+ * Concepts are added level by level as chapters are written. Current coverage: Level 0, Level 2.
+ */
+
+const k = (id, chapter, en, bn) => Object.freeze({ id, chapter, title: Object.freeze({ en, bn }) });
+
+const CONCEPTS = Object.freeze([
+  // L0-01 Alphabet and sounds
+  k('alphabet.letters', 'L0-01', 'The 26 letters', '২৬টি অক্ষর'),
+  k('alphabet.capital_small', 'L0-01', 'Capital and small letters', 'বড় ও ছোট হাতের অক্ষর'),
+  k('alphabet.letter_vs_sound', 'L0-01', 'Letter name vs letter sound', 'অক্ষরের নাম বনাম উচ্চারণ'),
+  k('sound.confusable', 'L0-01', 'Sounds Bengali speakers mix up', 'যে উচ্চারণগুলো গুলিয়ে যায়'),
+  k('sound.silent_letters', 'L0-01', 'Silent letters', 'নীরব অক্ষর (Silent letter)'),
+  // L0-02 Vowels and consonants
+  k('vowel.letters', 'L0-02', 'Vowel and consonant letters', 'স্বরবর্ণ ও ব্যঞ্জনবর্ণ'),
+  k('vowel.sound_vs_letter', 'L0-02', 'Vowel sound vs vowel letter', 'স্বরধ্বনি বনাম স্বরবর্ণ'),
+  k('vowel.syllables', 'L0-02', 'Syllables', 'শব্দাংশ (Syllable)'),
+  // L0-03 Words and formation
+  k('word.prefix', 'L0-03', 'Prefixes', 'উপসর্গ (Prefix)'),
+  k('word.suffix', 'L0-03', 'Suffixes', 'প্রত্যয় (Suffix)'),
+  k('word.compound', 'L0-03', 'Compound words and word families', 'যৌগিক শব্দ ও শব্দ-পরিবার'),
+  // L0-04 Parts of speech
+  k('pos.identify', 'L0-04', 'Identifying parts of speech', 'পদ চেনা'),
+  k('pos.same_word_different_job', 'L0-04', 'Same word, different part of speech', 'একই শব্দ, ভিন্ন পদ'),
+  // L0-05 Subject, verb, object
+  k('svo.subject', 'L0-05', 'Finding the subject', 'Subject (কর্তা) চেনা'),
+  k('svo.verb', 'L0-05', 'Finding the verb', 'Verb (ক্রিয়া) চেনা'),
+  k('svo.object', 'L0-05', 'Finding the object', 'Object (কর্ম) চেনা'),
+  k('svo.order', 'L0-05', 'English word order: Subject + Verb + Object', 'ইংরেজির শব্দক্রম: Subject + Verb + Object'),
+  // L0-06 Basic sentence structure
+  k('sentence.capital_full_stop', 'L0-06', 'Capital letter and full stop', 'বড় হাতের অক্ষর ও দাঁড়ি (full stop)'),
+  k('sentence.be_complement', 'L0-06', 'Subject + am/is/are + word', 'Subject + am/is/are + শব্দ'),
+  k('sentence.place_time_order', 'L0-06', 'Order of place and time', 'স্থান ও সময়ের শব্দের ক্রম'),
+  // L0-07 Singular and plural
+  k('number.plural_s_es', 'L0-07', 'Plurals with -s and -es', '-s ও -es দিয়ে বহুবচন'),
+  k('number.plural_ies_ves', 'L0-07', 'Plurals with -ies and -ves', '-ies ও -ves দিয়ে বহুবচন'),
+  k('number.irregular_plural', 'L0-07', 'Irregular plurals', 'অনিয়মিত বহুবচন'),
+  k('number.uncountable', 'L0-07', 'Uncountable nouns', 'যে বিশেষ্য গোনা যায় না (Uncountable)'),
+  k('number.plural_after_number', 'L0-07', 'Plural after numbers', 'সংখ্যার পরে বহুবচন'),
+  // L0-08 Articles (basic)
+  k('article.a_an_sound', 'L0-08', 'A or an: the sound rule', 'A না an: উচ্চারণের নিয়ম'),
+  k('article.the_specific', 'L0-08', '"The" for a known thing', 'নির্দিষ্ট জিনিসের আগে "the"'),
+  k('article.zero_basic', 'L0-08', 'No article', 'যেখানে article বসে না'),
+  // L0-09 Pronouns (basic)
+  k('pronoun.subject_object', 'L0-09', 'I/me, he/him: subject and object forms', 'I/me, he/him: কর্তা ও কর্মের রূপ'),
+  k('pronoun.possessive', 'L0-09', 'My/mine: possessive forms', 'My/mine: সম্বন্ধের রূপ'),
+  k('pronoun.he_she_it', 'L0-09', 'He, she or it for the Bengali "se"', '"সে"-র জন্য he, she না it'),
+  // L0-10 Prepositions (basic)
+  k('prep.place_basic', 'L0-10', 'In, on, under, at for places', 'স্থানের preposition: in, on, under, at'),
+  k('prep.time_in_on_at', 'L0-10', 'In, on, at for time', 'সময়ের preposition: in, on, at'),
+  k('prep.to_from_with_by', 'L0-10', 'To, from, with, by', 'To, from, with, by-এর ব্যবহার'),
+  k('prep.bengali_case_endings', 'L0-10', 'Bengali case endings into prepositions', 'বাংলা বিভক্তি (-এ, -তে, -র, -কে) থেকে preposition'),
+  // L0-11 Helping verbs (basic)
+  k('aux.be_forms', 'L0-11', 'Am, is, are, was, were', 'Am, is, are, was, were-এর ব্যবহার'),
+  k('aux.have_forms', 'L0-11', 'Have, has, had', 'Have, has, had-এর ব্যবহার'),
+  k('aux.do_forms', 'L0-11', 'Do, does, did', 'Do, does, did-এর ব্যবহার'),
+  k('aux.helping_vs_main', 'L0-11', 'Helping verb vs main verb', 'সাহায্যকারী ক্রিয়া বনাম মূল ক্রিয়া'),
+
+  // L2-01 Time and tense
+  k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
+  k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
+  // L2-02 Present indefinite
+  k('tense.present_simple.use', 'L2-02', 'Present indefinite: when to use it', 'Present indefinite: কখন ব্যবহার করব'),
+  k('tense.present_simple.positive', 'L2-02', 'Present indefinite: positive sentences', 'Present indefinite: হ্যাঁ-বাচক বাক্য'),
+  k('tense.present_simple.negative', 'L2-02', 'Present indefinite: do not / does not', 'Present indefinite: না-বাচকে do not / does not'),
+  k('tense.present_simple.question', 'L2-02', 'Present indefinite: questions with do / does', 'Present indefinite: do / does দিয়ে প্রশ্ন'),
+  k('tense.present_simple.wh', 'L2-02', 'Present indefinite: WH questions', 'Present indefinite: WH প্রশ্ন'),
+  k('tense.present_simple.third_person_s', 'L2-02', 'He / she / it + verb-s', 'He / she / it + verb-এ s'),
+  // L2-03 Present continuous
+  k('tense.present_continuous.use', 'L2-03', 'Present continuous: when to use it', 'Present continuous: কখন ব্যবহার করব'),
+  k('tense.present_continuous.form', 'L2-03', 'Am / is / are + verb-ing', 'ঘটমান বর্তমানের গঠন: am / is / are + verb-ing'),
+  k('tense.present_continuous.stative', 'L2-03', 'Verbs not used in -ing (know, like, want)', 'যে verb সাধারণত -ing হয় না (know, like, want)'),
+  k('verb.ing_spelling', 'L2-03', 'Spelling of -ing forms', '-ing যোগ করার বানান'),
+  // L2-04 Present perfect
+  k('tense.present_perfect.use', 'L2-04', 'Present perfect: when to use it', 'Present perfect: কখন ব্যবহার করব'),
+  k('tense.present_perfect.form', 'L2-04', 'Have / has + V3', 'পুরাঘটিত বর্তমানের গঠন: have / has + V3'),
+  k('tense.present_perfect.adverbs', 'L2-04', 'Already, yet, just, ever, never', 'Already, yet, just, ever, never-এর ব্যবহার'),
+  k('tense.since_for', 'L2-04', 'Since or for', 'Since না for'),
+  k('tense.present_perfect_vs_past', 'L2-04', 'Present perfect or past indefinite', 'Present perfect না past indefinite'),
+  // L2-05 Present perfect continuous
+  k('tense.present_perfect_continuous', 'L2-05', 'Present perfect continuous', 'পুরাঘটিত ঘটমান বর্তমান (present perfect continuous)'),
+  // L2-06 Past indefinite
+  k('tense.past_simple.use', 'L2-06', 'Past indefinite: when to use it', 'Past indefinite: কখন ব্যবহার করব'),
+  k('tense.past_simple.positive', 'L2-06', 'Past indefinite: verb in V2', 'Past indefinite: verb-এর V2 রূপ'),
+  k('tense.past_simple.did_v1', 'L2-06', 'Did + V1 in negatives and questions', 'না-বাচক ও প্রশ্নে did + V1'),
+  k('tense.used_to', 'L2-06', 'Used to for past habits', 'অতীতের অভ্যাসে used to'),
+  // L2-07 Past continuous
+  k('tense.past_continuous', 'L2-07', 'Was / were + verb-ing', 'ঘটমান অতীতের গঠন: was / were + verb-ing'),
+  k('tense.when_while', 'L2-07', 'When and while', 'When ও while'),
+  // L2-08, L2-09 Past perfect (continuous)
+  k('tense.past_perfect', 'L2-08', 'Had + V3: the earlier of two past actions', 'Had + V3: অতীতের দুটি কাজের আগেরটি'),
+  k('tense.past_perfect_continuous', 'L2-09', 'Past perfect continuous', 'পুরাঘটিত ঘটমান অতীত (past perfect continuous)'),
+  // L2-10 … L2-13 Future
+  k('tense.future_simple', 'L2-10', 'Will / shall + V1', 'সাধারণ ভবিষ্যতের গঠন: will / shall + V1'),
+  k('tense.going_to', 'L2-10', 'Going to or will', 'Going to না will'),
+  k('tense.no_will_after_if', 'L2-10', 'No "will" after if / when', 'If / when-এর পরে will বসে না'),
+  k('tense.future_continuous', 'L2-11', 'Future continuous', 'ঘটমান ভবিষ্যৎ (future continuous)'),
+  k('tense.future_perfect', 'L2-12', 'Future perfect: by + time', 'Future perfect: by + সময়'),
+  k('tense.future_perfect_continuous', 'L2-13', 'Future perfect continuous', 'পুরাঘটিত ঘটমান ভবিষ্যৎ (future perfect continuous)'),
+  // L2-14, L2-15 Comparison and errors
+  k('tense.choose_from_time_words', 'L2-14', 'Choosing the tense from time words', 'সময়ের শব্দ দেখে tense বাছাই'),
+  k('tense.consistency', 'L2-15', 'Keeping the same tense in a passage', 'একটি লেখায় tense ঠিক রাখা'),
+]);
+
+module.exports = { CONCEPTS };
