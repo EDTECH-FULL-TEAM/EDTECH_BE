@@ -145,6 +145,12 @@ const CONCEPTS = Object.freeze([
   k('punct.comma', 'L1-13', 'The comma', 'কমা (,)-র ব্যবহার'),
   k('punct.apostrophe', 'L1-13', 'The apostrophe: possession and contractions', 'Apostrophe: সম্বন্ধ ও সংক্ষিপ্ত রূপ'),
   k('punct.quotes_colon_semicolon', 'L1-13', 'Quotation marks, colon and semicolon', 'উদ্ধৃতিচিহ্ন, কোলন ও সেমিকোলন'),
+  // L1-14 Basic Sentence Types
+  k('stype.assertive', 'L1-14', 'Assertive sentences: affirmative and negative', 'বিবৃতিমূলক বাক্য: হ্যাঁ-বাচক ও না-বাচক'),
+  k('stype.interrogative', 'L1-14', 'Interrogative sentences: yes/no and wh- questions', 'প্রশ্নবোধক বাক্য: হ্যাঁ/না ও wh- প্রশ্ন'),
+  k('stype.imperative', 'L1-14', 'Imperative sentences: command, request, advice', 'আদেশ, অনুরোধ ও উপদেশমূলক বাক্য'),
+  k('stype.exclamatory_optative', 'L1-14', 'Exclamatory and optative sentences', 'বিস্ময়সূচক ও প্রার্থনাসূচক বাক্য'),
+  k('stype.identify', 'L1-14', 'Identifying a sentence by its job', 'কাজ দেখে বাক্যের প্রকার চেনা'),
   // L2-01 Time and tense
   k('tense.time_vs_tense', 'L2-01', 'Time and tense', 'সময় ও tense'),
   k('tense.bengali_mapping', 'L2-01', 'Bengali verb endings and English tenses', 'বাংলা ক্রিয়ার রূপ থেকে ইংরেজি tense'),
