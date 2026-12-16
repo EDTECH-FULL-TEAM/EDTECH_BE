@@ -195,6 +195,9 @@ const CONCEPTS = Object.freeze([
   k('tense.future_perfect', 'L2-12', 'Future perfect: by + time', 'Future perfect: by + সময়'),
   k('tense.future_perfect_continuous', 'L2-13', 'Future perfect continuous', 'পুরাঘটিত ঘটমান ভবিষ্যৎ (future perfect continuous)'),
   // L2-14, L2-15 Comparison and errors
+  k('tense.simple_vs_continuous', 'L2-14', 'Simple or continuous', 'Indefinite না continuous'),
+  k('tense.perfect_vs_past_compare', 'L2-14', 'Perfect or past: present perfect, past, past perfect', 'Perfect না past: তিনটের তুলনা'),
+  k('tense.future_forms_compare', 'L2-14', 'Choosing a future form', 'ভবিষ্যতের কোন রূপ বাছব'),
   k('tense.choose_from_time_words', 'L2-14', 'Choosing the tense from time words', 'সময়ের শব্দ দেখে tense বাছাই'),
   k('tense.consistency', 'L2-15', 'Keeping the same tense in a passage', 'একটি লেখায় tense ঠিক রাখা'),
 ]);
