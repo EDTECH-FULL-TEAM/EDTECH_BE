@@ -268,6 +268,11 @@ const CONCEPTS = Object.freeze([
   k('expand.phrases', 'L3-14', 'Adding phrases: where, when, how, with whom', 'অব্যয়ের দল: কোথায়, কখন, কীভাবে, কার সঙ্গে'),
   k('expand.order', 'L3-14', 'The order of added detail (manner, place, time)', 'যোগ করা অংশের ক্রম (কীভাবে, কোথায়, কখন)'),
   k('expand.step_method', 'L3-14', 'Growing a sentence step by step', 'ধাপে ধাপে বাক্য বড় করা'),
+  // L3-15 Joining simple sentences
+  k('join.conjunctions', 'L3-15', 'Joining with and, but, so, because', 'And, but, so, because দিয়ে জোড়া'),
+  k('join.who_which', 'L3-15', 'Joining with who, which, whose', 'Who, which, whose দিয়ে জোড়া'),
+  k('join.participle', 'L3-15', 'Joining with a participle (Hearing the news, …)', 'ক্রিয়ার -ing রূপ দিয়ে জোড়া'),
+  k('join.too_so', 'L3-15', 'Too … to, so … that, enough … to', 'এত…যে পারে না — too…to, so…that, enough…to'),
 ]);
 
 module.exports = { CONCEPTS };
