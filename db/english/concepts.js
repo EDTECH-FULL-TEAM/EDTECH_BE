@@ -372,6 +372,10 @@ const CONCEPTS = Object.freeze([
   k('vocab.travel', 'L5-01', 'Travel words (fare, on foot, get off)', 'যাতায়াতের শব্দ'),
   k('vocab.health', 'L5-01', 'Health words (have a fever, it hurts, take medicine)', 'স্বাস্থ্য আর অসুখের শব্দ'),
   k('vocab.study', 'L5-01', 'Study and exam words (take an exam, marks, teach)', 'পড়াশোনা আর পরীক্ষার শব্দ'),
+  // L5-02 Synonyms
+  k('syn.basics', 'L5-02', 'What a synonym is; common exam pairs', 'সমার্থক শব্দ কাকে বলে — চেনা জোড়া'),
+  k('syn.context', 'L5-02', 'Near-synonyms: strength, tone, formality, collocation', 'কাছাকাছি অর্থ — জোর, ভাব, আনুষ্ঠানিকতা, শব্দজোড়া'),
+  k('syn.exam_method', 'L5-02', 'Exam method for synonym questions', 'synonym প্রশ্ন সমাধানের পদ্ধতি'),
 ]);
 
 module.exports = { CONCEPTS };
