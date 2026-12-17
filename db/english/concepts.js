@@ -235,6 +235,10 @@ const CONCEPTS = Object.freeze([
   k('be.present_main', 'L3-07', 'Am, is, are with nouns and adjectives', 'Am, is, are — বিশেষ্য ও বিশেষণের সঙ্গে'),
   k('be.place_condition', 'L3-07', 'Am, is, are for place, condition, age and feelings', 'Am, is, are — জায়গা, অবস্থা, বয়স ও অনুভূতি'),
   k('be.present_ing', 'L3-07', 'Am, is, are + -ing', 'Am, is, are + -ing — এখন যা ঘটছে'),
+  // L3-08 Using was, were
+  k('be.past_main', 'L3-08', 'Was and were as the main verb', 'মূল ক্রিয়া হিসেবে was ও were'),
+  k('be.past_ing', 'L3-08', 'Was and were + -ing', 'Was ও were + -ing — তখন করছিল'),
+  k('be.past_v3', 'L3-08', 'Was and were + V3 (was born, was built)', 'Was ও were + V3 — করা হয়েছিল, জন্মেছিল'),
 ]);
 
 module.exports = { CONCEPTS };
