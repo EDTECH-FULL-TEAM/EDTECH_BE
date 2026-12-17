@@ -376,6 +376,10 @@ const CONCEPTS = Object.freeze([
   k('syn.basics', 'L5-02', 'What a synonym is; common exam pairs', 'সমার্থক শব্দ কাকে বলে — চেনা জোড়া'),
   k('syn.context', 'L5-02', 'Near-synonyms: strength, tone, formality, collocation', 'কাছাকাছি অর্থ — জোর, ভাব, আনুষ্ঠানিকতা, শব্দজোড়া'),
   k('syn.exam_method', 'L5-02', 'Exam method for synonym questions', 'synonym প্রশ্ন সমাধানের পদ্ধতি'),
+  // L5-03 Antonyms
+  k('ant.basics', 'L5-03', 'What an antonym is; common exam pairs', 'বিপরীত শব্দ — চেনা জোড়া'),
+  k('ant.prefix', 'L5-03', 'Antonyms with prefixes (un-, in-, im-, il-, ir-, dis-) and -ful / -less', 'উপসর্গ আর প্রত্যয় দিয়ে বিপরীত শব্দ'),
+  k('ant.exam_method', 'L5-03', 'Exam method for antonym questions', 'antonym প্রশ্ন সমাধানের পদ্ধতি'),
 ]);
 
 module.exports = { CONCEPTS };
