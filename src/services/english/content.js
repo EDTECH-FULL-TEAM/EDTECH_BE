@@ -9,15 +9,16 @@
  *   (config.english.showDrafts, or an admin's ?preview=1).
  * - Nothing here ever returns an item's answer: parts carry only an item count. Quizzes come from the quiz service.
  * - Every chapter of the table of contents is listed, written or not ("coming soon"), and none is ever locked.
- * - In development a saved, added or removed chapter file is picked up on the next request (no server restart:
- *   `npm run dev` restarts only for src/). Elsewhere content is loaded once.
+ * - In development (or with ENGLISH_WATCH=true) a saved, added or removed chapter file, or a change to concepts.js,
+ *   is picked up on the next request (no server restart: `npm run dev` restarts only for src/). Elsewhere content
+ *   is loaded once.
  */
 
 const fs = require('node:fs');
 const path = require('node:path');
 const config = require('../../config');
 const { LEVELS, CHAPTERS } = require('../../../db/english/course');
-const { CONCEPTS } = require('../../../db/english/concepts');
+const CONCEPTS_FILE = require.resolve('../../../db/english/concepts');
 const { CHAPTERS_DIR, CHAPTER_FILE, loadChapterFiles } = require('../../../db/english');
 const { validateCourse, validateConcepts, validateChapter } = require('../../../db/english/validate');
 
@@ -31,13 +32,14 @@ for (const cat of require('../../../db/seed/catalog')) {
 }
 
 let cache = null;
-const WATCH = config.env === 'development';
+const WATCH = config.env === 'development' || process.env.ENGLISH_WATCH === 'true';
 const RECHECK_MS = 1000;
 
 /** Names, sizes and save times of the chapter files: changes when any file is saved, added or removed. */
 function signature(dir) {
   try {
-    return fs
+    const k = fs.statSync(CONCEPTS_FILE);
+    return `concepts:${k.size}:${k.mtimeMs}|` + fs
       .readdirSync(dir)
       .filter((f) => CHAPTER_FILE.test(f))
       .sort()
@@ -60,10 +62,12 @@ function load({ dir = DIR, fresh = false, watch = WATCH } = {}) {
   const sig = signature(dir);
   // require() keeps old copies of chapter files; drop them so an edited file is read again.
   for (const key of Object.keys(require.cache)) if (path.dirname(key) === path.resolve(dir)) delete require.cache[key];
-  const errors = [...validateCourse(), ...validateConcepts()];
+  delete require.cache[CONCEPTS_FILE];
+  const { CONCEPTS } = require(CONCEPTS_FILE);
+  const errors = [...validateCourse(), ...validateConcepts(CONCEPTS)];
   const files = new Map();
   for (const { file, chapter } of loadChapterFiles(dir)) {
-    const errs = validateChapter(chapter, file);
+    const errs = validateChapter(chapter, file, CONCEPTS);
     if (!errs.length && files.has(chapter.id)) errs.push(`${chapter.id}: two files for one chapter`);
     if (errs.length) {
       errors.push(...errs.map((e) => `${path.basename(file)}: ${e}`));
