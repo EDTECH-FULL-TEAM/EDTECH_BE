@@ -385,6 +385,11 @@ const CONCEPTS = Object.freeze([
   k('ows.places', 'L5-04', 'One-word substitution: places', 'এক কথায় প্রকাশ — জায়গা'),
   k('ows.actions_qualities', 'L5-04', 'One-word substitution: actions and qualities', 'এক কথায় প্রকাশ — কাজ আর গুণ'),
   k('ows.exam_method', 'L5-04', 'Word roots method for one-word substitution', 'শব্দমূল দিয়ে এক কথায় প্রকাশ'),
+  // L5-05 Idioms and phrases
+  k('idiom.basics', 'L5-05', 'What an idiom is and why literal reading fails', 'idiom কাকে বলে — আক্ষরিক অর্থে কেন ভুল'),
+  k('idiom.work_success', 'L5-05', 'Idioms of effort, success and failure', 'পরিশ্রম, সাফল্য আর ব্যর্থতার idiom'),
+  k('idiom.people_feelings', 'L5-05', 'Idioms of people, feelings and situations', 'মানুষ, অনুভূতি আর পরিস্থিতির idiom'),
+  k('idiom.usage', 'L5-05', 'Using idioms in writing: register, fixed form, Bengali matches', 'লেখায় idiom — কখন, কীভাবে'),
 ]);
 
 module.exports = { CONCEPTS };
