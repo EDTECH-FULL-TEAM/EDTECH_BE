@@ -253,6 +253,11 @@ const CONCEPTS = Object.freeze([
   k('modal.permission', 'L3-11', 'Permission: can, could, may', 'অনুমতি — can, could, may'),
   k('modal.possibility', 'L3-11', 'Possibility: may, might, could, can\'t', 'সম্ভাবনা — may, might, could, can\'t'),
   k('modal.request_offer', 'L3-11', 'Polite requests and offers (Could you …? Can I …?)', 'ভদ্র অনুরোধ ও সাহায্যের প্রস্তাব'),
+  // L3-12 Using must, should, would
+  k('modal.must', 'L3-12', 'Must, must not (and must for a sure guess)', 'অবশ্যই — must, must not'),
+  k('modal.should', 'L3-12', 'Should, ought to, should have + V3', 'উচিত — should, ought to, should have'),
+  k('modal.would', 'L3-12', 'Would: politeness and imagined situations', 'Would — ভদ্রতা আর কল্পনা'),
+  k('modal.would_like', 'L3-12', 'Would like, would rather', 'চাওয়া ও পছন্দ — would like, would rather'),
 ]);
 
 module.exports = { CONCEPTS };
