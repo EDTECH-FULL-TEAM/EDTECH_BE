@@ -248,6 +248,11 @@ const CONCEPTS = Object.freeze([
   k('do.choose_form', 'L3-10', 'Choosing do, does or did', 'Do, does না did — ঠিকটা বাছা'),
   k('do.emphasis', 'L3-10', 'Do, does, did for emphasis', 'জোর দিতে do, does, did'),
   k('do.main_verb', 'L3-10', 'Do as the main verb; do or make', 'মূল ক্রিয়া do — আর do না make'),
+  // L3-11 Using can, could, may, might
+  k('modal.ability', 'L3-11', 'Ability: can, could, be able to', 'পারা — can, could, be able to'),
+  k('modal.permission', 'L3-11', 'Permission: can, could, may', 'অনুমতি — can, could, may'),
+  k('modal.possibility', 'L3-11', 'Possibility: may, might, could, can\'t', 'সম্ভাবনা — may, might, could, can\'t'),
+  k('modal.request_offer', 'L3-11', 'Polite requests and offers (Could you …? Can I …?)', 'ভদ্র অনুরোধ ও সাহায্যের প্রস্তাব'),
 ]);
 
 module.exports = { CONCEPTS };
