@@ -287,6 +287,12 @@ const CONCEPTS = Object.freeze([
   k('cond.first', 'L3-18', 'First conditional: real future (no will after if)', 'ভবিষ্যতের বাস্তব শর্ত — first conditional'),
   k('cond.unless', 'L3-18', 'Unless = if … not', 'Unless — "না…লে"'),
   k('cond.bengali', 'L3-18', 'Translating Bengali if…then and the -le form', '"যদি…তবে" আর "-লে" থেকে ইংরেজি'),
+  // L3-19 Bengali-to-English translation patterns
+  k('bnpat.experiencer', 'L3-19', '"To me" sentences: I like, I have a fever, I remember', '"আমার ভালো লাগে" — আমিই কর্তা'),
+  k('bnpat.obligation', 'L3-19', 'Bengali "-te hobe": have to, had to, don\'t have to, should', '"আমাকে যেতে হবে" — have to / must'),
+  k('bnpat.seem', 'L3-19', 'Bengali "mone hoy": I think, look, seem', '"মনে হয়" — seem / look / I think'),
+  k('bnpat.progress', 'L3-19', 'Going on, getting + adjective, for and since with have been -ing', '"চলছে / হয়ে আসছে / ধরে" — চলমান কাজ'),
+  k('bnpat.passive_natural', 'L3-19', 'It is said, notices, and literal vs natural English', '"বলা হয়", "নিষেধ" — আক্ষরিক বনাম স্বাভাবিক'),
 ]);
 
 module.exports = { CONCEPTS };
