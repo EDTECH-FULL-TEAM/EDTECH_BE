@@ -417,6 +417,11 @@ const CONCEPTS = Object.freeze([
   k('link.contrast', 'L5-11', 'Contrast connectors: however, although, despite', 'বৈপরীত্যের সংযোজক'),
   k('link.cause_effect', 'L5-11', 'Cause and effect connectors', 'কারণ আর ফলের সংযোজক'),
   k('link.sequence_conclusion', 'L5-11', 'Sequence and conclusion connectors', 'ক্রম আর উপসংহারের সংযোজক'),
+  // L5-12 Useful expressions for writing
+  k('write.open_close', 'L5-12', 'Opening and closing lines', 'রচনা শুরু আর শেষ করার লাইন'),
+  k('write.opinion', 'L5-12', 'Stating opinions and agreeing', 'মত জানানো আর সম্মতি-অসম্মতি'),
+  k('write.support', 'L5-12', 'Supporting a point: facts, examples, emphasis', 'তথ্য, উদাহরণ আর জোর দিয়ে যুক্তি'),
+  k('write.letter_report', 'L5-12', 'Official letter and report phrases', 'আনুষ্ঠানিক চিঠি আর প্রতিবেদনের বাক্যাংশ'),
 ]);
 
 module.exports = { CONCEPTS };
