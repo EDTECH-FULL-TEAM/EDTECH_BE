@@ -330,6 +330,12 @@ const CONCEPTS = Object.freeze([
   k('phrase.adjective', 'L4-06', 'Adjective phrases (a man of wisdom, the boy standing there)', 'adjective phrase — নামপদের বর্ণনা'),
   k('phrase.adverb', 'L4-06', 'Adverb phrases (with care, in the morning)', 'adverb phrase — কীভাবে, কখন, কোথায়'),
   k('phrase.vs_clause', 'L4-06', 'Phrase vs clause: turning one into the other', 'phrase থেকে clause, clause থেকে phrase'),
+  // L4-07 Non-finite verbs
+  k('nonfinite.infinitive', 'L4-07', 'Finite and non-finite; the infinitive (with and without to)', 'সমাপিকা আর অসমাপিকা — infinitive'),
+  k('nonfinite.gerund', 'L4-07', 'The gerund (look forward to, be used to + -ing)', 'gerund — -ing নামপদ'),
+  k('nonfinite.participle', 'L4-07', 'Participles: -ing, V3 and having + V3', 'participle — -ing, V3 আর having + V3'),
+  k('nonfinite.verb_patterns', 'L4-07', 'Verb + -ing or verb + to (stop, remember, forget, try)', 'কোন ক্রিয়ার পরে -ing, কোনটার পরে to?'),
+  k('nonfinite.dangling', 'L4-07', 'The dangling participle and preposition + -ing errors', 'ঝুলন্ত participle আর অন্য ভুল'),
 ]);
 
 module.exports = { CONCEPTS };
