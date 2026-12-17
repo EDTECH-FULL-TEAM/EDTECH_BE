@@ -239,6 +239,11 @@ const CONCEPTS = Object.freeze([
   k('be.past_main', 'L3-08', 'Was and were as the main verb', 'মূল ক্রিয়া হিসেবে was ও were'),
   k('be.past_ing', 'L3-08', 'Was and were + -ing', 'Was ও were + -ing — তখন করছিল'),
   k('be.past_v3', 'L3-08', 'Was and were + V3 (was born, was built)', 'Was ও were + V3 — করা হয়েছিল, জন্মেছিল'),
+  // L3-09 Using has, have, had
+  k('have.possession', 'L3-09', 'Have, has, had for possession', 'কিছু থাকা — have, has, had'),
+  k('have.perfect_aux', 'L3-09', 'Have, has, had as helping verbs (+ V3)', 'সাহায্যকারী have, has, had (+ V3)'),
+  k('have.have_to', 'L3-09', 'Have to, has to, had to', 'Have to, has to, had to — করতে হবে'),
+  k('have.causative', 'L3-09', 'Have something done', 'অন্যকে দিয়ে কাজ করানো — have something done'),
 ]);
 
 module.exports = { CONCEPTS };
