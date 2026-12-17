@@ -225,6 +225,12 @@ const CONCEPTS = Object.freeze([
   k('q.yesno_aux', 'L3-05', 'Yes / no questions with be, have and modals', 'হ্যাঁ / না প্রশ্ন — be, have ও modal দিয়ে'),
   k('q.yesno_do', 'L3-05', 'Yes / no questions with do / does / did', 'হ্যাঁ / না প্রশ্ন — do / does / did দিয়ে'),
   k('q.short_answer_intonation', 'L3-05', 'Short answers and question intonation', 'ছোট উত্তর ও প্রশ্নের সুর'),
+  // L3-06 WH questions
+  k('wh.basic_order', 'L3-06', 'WH questions: what, where, when, why, how', 'WH প্রশ্ন: what, where, when, why, how'),
+  k('wh.who_whose_which', 'L3-06', 'Who, whom, whose, which', 'কে, কাকে, কার, কোনটা — who, whom, whose, which'),
+  k('wh.how_phrases', 'L3-06', 'How much, how many, how long, how often', 'কত দাম, কতগুলো, কতক্ষণ, কত বার — how much, many, long, often'),
+  k('wh.subject_question', 'L3-06', 'Subject questions without do (Who called you?)', 'কর্তা নিয়ে প্রশ্ন — do ছাড়া (Who called you?)'),
+  k('wh.indirect_question', 'L3-06', 'Indirect questions (Do you know where he lives?)', 'পরোক্ষ প্রশ্ন (Do you know where he lives?)'),
 ]);
 
 module.exports = { CONCEPTS };
