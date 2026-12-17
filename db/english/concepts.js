@@ -451,6 +451,10 @@ const CONCEPTS = Object.freeze([
   k('letter.informal', 'L6-06', 'Informal letter format', 'ব্যক্তিগত চিঠির কাঠামো'),
   k('letter.formal', 'L6-06', 'Formal letter format', 'আনুষ্ঠানিক চিঠির কাঠামো'),
   k('letter.tone', 'L6-06', 'Tone in letters', 'চিঠির সুর'),
+  // L6-07 Formal applications
+  k('appl.officer', 'L6-07', 'Applications to government officers', 'সরকারি কর্মকর্তাকে আবেদন'),
+  k('appl.types', 'L6-07', 'Leave, complaint and certificate applications', 'ছুটি, অভিযোগ আর শংসাপত্রের আবেদন'),
+  k('appl.checklist', 'L6-07', 'Application format checklist', 'আবেদনপত্রের ফরম্যাট-চেকলিস্ট'),
 ]);
 
 module.exports = { CONCEPTS };
