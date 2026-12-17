@@ -408,6 +408,10 @@ const CONCEPTS = Object.freeze([
   k('usage.parts_of_speech', 'L5-09', 'One word, many parts of speech (fast, light, hard / hardly)', 'একই শব্দ, নানা পদ'),
   k('usage.word_forms', 'L5-09', 'Word families and the right form of the word', 'শব্দ-পরিবার আর ঠিক রূপ'),
   k('usage.collocations', 'L5-09', 'Collocations: make / do, take / have, give / pay', 'শব্দজোড়া — make / do, take / have, give / pay'),
+  // L5-10 Formal and informal English
+  k('register.basics', 'L5-10', 'Register: choosing formal, neutral or informal English for the reader', 'register — পাঠক দেখে ভাষা'),
+  k('register.contractions_slang', 'L5-10', 'Contractions, slang and text-speak', 'সংক্ষিপ্ত রূপ, কথ্য শব্দ আর মেসেজের ভাষা'),
+  k('register.formal_equivalents', 'L5-10', 'Formal equivalents and polite requests for official writing', 'সরকারি লেখার আনুষ্ঠানিক শব্দ'),
 ]);
 
 module.exports = { CONCEPTS };
