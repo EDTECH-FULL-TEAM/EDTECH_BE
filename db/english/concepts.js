@@ -325,6 +325,11 @@ const CONCEPTS = Object.freeze([
   k('clause.adjective', 'L4-05', 'Adjective clauses: who, whom, whose, which, that', 'বিশেষণের কাজ করা clause — who, whom, whose, which, that'),
   k('clause.defining', 'L4-05', 'Defining and non-defining relative clauses', 'কমাসহ আর কমা ছাড়া relative clause'),
   k('clause.adverb', 'L4-05', 'Adverb clauses and their kinds', 'adverb clause আর তার প্রকার'),
+  // L4-06 Phrases
+  k('phrase.noun', 'L4-06', 'What a phrase is; noun phrases (infinitive and gerund)', 'phrase কী — noun phrase'),
+  k('phrase.adjective', 'L4-06', 'Adjective phrases (a man of wisdom, the boy standing there)', 'adjective phrase — নামপদের বর্ণনা'),
+  k('phrase.adverb', 'L4-06', 'Adverb phrases (with care, in the morning)', 'adverb phrase — কীভাবে, কখন, কোথায়'),
+  k('phrase.vs_clause', 'L4-06', 'Phrase vs clause: turning one into the other', 'phrase থেকে clause, clause থেকে phrase'),
 ]);
 
 module.exports = { CONCEPTS };
