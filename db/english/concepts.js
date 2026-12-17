@@ -404,6 +404,10 @@ const CONCEPTS = Object.freeze([
   k('spell.doubling_y', 'L5-08', 'Doubling the final consonant and y → i', 'শেষ ব্যঞ্জন দ্বিগুণ আর y থেকে i'),
   k('spell.able_ible', 'L5-08', '-able / -ible and -ance / -ence', '-able না -ible, -ance না -ence'),
   k('spell.exam_list', 'L5-08', 'Commonly misspelled exam words', 'পরীক্ষায় বারবার ভুল হওয়া বানান'),
+  // L5-09 Word usage
+  k('usage.parts_of_speech', 'L5-09', 'One word, many parts of speech (fast, light, hard / hardly)', 'একই শব্দ, নানা পদ'),
+  k('usage.word_forms', 'L5-09', 'Word families and the right form of the word', 'শব্দ-পরিবার আর ঠিক রূপ'),
+  k('usage.collocations', 'L5-09', 'Collocations: make / do, take / have, give / pay', 'শব্দজোড়া — make / do, take / have, give / pay'),
 ]);
 
 module.exports = { CONCEPTS };
