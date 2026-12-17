@@ -231,6 +231,10 @@ const CONCEPTS = Object.freeze([
   k('wh.how_phrases', 'L3-06', 'How much, how many, how long, how often', 'কত দাম, কতগুলো, কতক্ষণ, কত বার — how much, many, long, often'),
   k('wh.subject_question', 'L3-06', 'Subject questions without do (Who called you?)', 'কর্তা নিয়ে প্রশ্ন — do ছাড়া (Who called you?)'),
   k('wh.indirect_question', 'L3-06', 'Indirect questions (Do you know where he lives?)', 'পরোক্ষ প্রশ্ন (Do you know where he lives?)'),
+  // L3-07 Using is, am, are
+  k('be.present_main', 'L3-07', 'Am, is, are with nouns and adjectives', 'Am, is, are — বিশেষ্য ও বিশেষণের সঙ্গে'),
+  k('be.place_condition', 'L3-07', 'Am, is, are for place, condition, age and feelings', 'Am, is, are — জায়গা, অবস্থা, বয়স ও অনুভূতি'),
+  k('be.present_ing', 'L3-07', 'Am, is, are + -ing', 'Am, is, are + -ing — এখন যা ঘটছে'),
 ]);
 
 module.exports = { CONCEPTS };
