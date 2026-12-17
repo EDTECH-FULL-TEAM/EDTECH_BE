@@ -313,6 +313,12 @@ const CONCEPTS = Object.freeze([
   k('transform.interrogative', 'L4-03', 'Assertive and interrogative (rhetorical questions)', 'বিবৃতি থেকে প্রশ্ন — অলংকারিক প্রশ্ন'),
   k('transform.exclamatory', 'L4-03', 'Exclamatory and assertive', 'বিস্ময়বোধক থেকে বিবৃতি'),
   k('transform.too_degree', 'L4-03', 'Too … to, so … that, enough, and interchange of degree', 'too…to ↔ so…that, আর তুলনার অদলবদল'),
+  // L4-04 Degrees of comparison
+  k('degree.forms', 'L4-04', 'The three degrees and how to form them', 'তিন মাত্রা আর তাদের গঠন'),
+  k('degree.irregular', 'L4-04', 'Irregular forms: good, bad, little, far, old (elder / older)', 'অনিয়মিত রূপ — good, bad, little, far, old'),
+  k('degree.structures', 'L4-04', 'Than, as … as, the + superlative with in / of', 'than, as…as আর the + superlative'),
+  k('degree.interchange', 'L4-04', 'Interchange of degree (any other, no other, very few)', 'মাত্রার অদলবদল'),
+  k('degree.errors', 'L4-04', 'Comparison errors: senior to, prefer to, that of, unique', 'চেনা ভুল — senior to, prefer to, সমান জিনিসের তুলনা'),
 ]);
 
 module.exports = { CONCEPTS };
