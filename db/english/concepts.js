@@ -307,6 +307,12 @@ const CONCEPTS = Object.freeze([
   k('narr.questions', 'L4-02', 'Reported questions: if, whether and wh-', 'প্রশ্নের পরোক্ষ উক্তি — if / whether / wh-'),
   k('narr.commands', 'L4-02', 'Reported commands, requests and suggestions', 'আদেশ, অনুরোধ আর প্রস্তাব'),
   k('narr.exclamations', 'L4-02', 'Reported exclamations and wishes', 'বিস্ময় আর কামনার বাক্য'),
+  // L4-03 Transformation of sentences
+  k('transform.scc', 'L4-03', 'Simple, compound and complex transformation', 'সরল, যৌগিক আর জটিল বাক্যে বদল'),
+  k('transform.negative', 'L4-03', 'Affirmative to negative without changing meaning', 'হ্যাঁ-বাচক থেকে না-বাচক'),
+  k('transform.interrogative', 'L4-03', 'Assertive and interrogative (rhetorical questions)', 'বিবৃতি থেকে প্রশ্ন — অলংকারিক প্রশ্ন'),
+  k('transform.exclamatory', 'L4-03', 'Exclamatory and assertive', 'বিস্ময়বোধক থেকে বিবৃতি'),
+  k('transform.too_degree', 'L4-03', 'Too … to, so … that, enough, and interchange of degree', 'too…to ↔ so…that, আর তুলনার অদলবদল'),
 ]);
 
 module.exports = { CONCEPTS };
