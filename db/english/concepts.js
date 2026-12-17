@@ -293,6 +293,13 @@ const CONCEPTS = Object.freeze([
   k('bnpat.seem', 'L3-19', 'Bengali "mone hoy": I think, look, seem', '"মনে হয়" — seem / look / I think'),
   k('bnpat.progress', 'L3-19', 'Going on, getting + adjective, for and since with have been -ing', '"চলছে / হয়ে আসছে / ধরে" — চলমান কাজ'),
   k('bnpat.passive_natural', 'L3-19', 'It is said, notices, and literal vs natural English', '"বলা হয়", "নিষেধ" — আক্ষরিক বনাম স্বাভাবিক'),
+  // L4-01 Voice change
+  k('voice.basics', 'L4-01', 'Active and passive: the three steps', 'কর্তৃবাচ্য ও কর্মবাচ্য — তিন ধাপ'),
+  k('voice.tenses', 'L4-01', 'Passive in each tense (being, been)', 'প্রতিটা tense-এ passive'),
+  k('voice.modals', 'L4-01', 'Passive with modals: modal + be + V3', 'can / must / should-এর passive'),
+  k('voice.questions', 'L4-01', 'Questions and negatives in the passive (By whom)', 'প্রশ্ন ও না-বাচক বাক্যের passive'),
+  k('voice.imperative', 'L4-01', 'Imperatives: Let … be + V3, You are requested to', 'আদেশ-অনুরোধের passive — Let … be'),
+  k('voice.special', 'L4-01', 'Two objects, prepositions other than by, dropping the agent', 'দুই কর্ম, by ছাড়া অন্য preposition, by বাদ'),
 ]);
 
 module.exports = { CONCEPTS };
