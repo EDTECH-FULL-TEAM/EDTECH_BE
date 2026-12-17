@@ -437,6 +437,12 @@ const CONCEPTS = Object.freeze([
   k('idea.understand', 'L6-03', 'Understanding a saying: literal and hidden meaning', 'উক্তির আক্ষরিক আর গভীর অর্থ'),
   k('idea.structure', 'L6-03', 'The five-step structure of an expansion', 'ভাব-সম্প্রসারণের পাঁচ ধাপ'),
   k('idea.model', 'L6-03', 'Model expansions and common faults', 'নমুনা উত্তর আর সাধারণ ভুল'),
+  // L6-04 Précis writing
+  k('precis.basics', 'L6-04', 'What a précis is', 'précis কী — আর কী নয়'),
+  k('precis.method', 'L6-04', 'Précis: step-by-step method', 'précis-এর ধাপে ধাপে পদ্ধতি'),
+  k('precis.length_title', 'L6-04', 'Précis: one-third length and title', 'précis-এর দৈর্ঘ্য আর শিরোনাম'),
+  k('precis.faults', 'L6-04', 'Common faults in a précis', 'précis-এর সাধারণ ভুল'),
+  k('precis.practice', 'L6-04', 'Précis practice passages', 'précis অনুশীলন'),
 ]);
 
 module.exports = { CONCEPTS };
