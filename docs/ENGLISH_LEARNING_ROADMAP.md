@@ -763,7 +763,7 @@ correct · every item explanation present · no invented PYQ.
 | L1 | 14 | 14 (all) | 0 | 14 (2026-12-17, owner) |
 | L2 | 15 | 15 (all) | 0 | 15 (2026-12-17, owner) |
 | L3 | 19 | 19 (all) | 0 | 19 (2026-12-17/18, owner) |
-| L4 | 12 | 0 | 0 | 0 |
+| L4 | 12 | 12 (all) | 0 | 12 (2026-12-18, owner) |
 | L5 | 12 | 0 | 0 | 0 |
 | L6 | 15 | 0 | 0 | 0 |
 | Spoken | 23 modules | 0 | 0 | 0 |
@@ -781,7 +781,9 @@ correct · every item explanation present · no invented PYQ.
 - **Then (2026-12-18, published directly):** L3-14 Sentence expansion (4, `expand.*`), L3-15 Joining simple sentences (4, `join.*`), L3-16 Compound sentences (3, `compound.*`), L3-17 Complex sentences (4, `complex.*`). `npm run english:check`: 212 concepts, 57 chapter files, all valid; content + API tests 30 pass.
 - **Fixed:** new chapters stayed "শীঘ্রই আসছে" until a restart — the loader re-read chapter files only in development and never re-read `concepts.js`, so a new chapter with new concepts failed validation and was hidden. `src/services/english/content.js` now reloads `concepts.js` with the chapters, and `ENGLISH_WATCH=true` (added to the local `.env`) turns reloading on outside development. One restart needed to load the fix.
 - **Then (2026-12-18, published directly):** L3-18 Conditional sentences (4 parts, `cond.zero|first|unless|bengali`), L3-19 Bengali-to-English translation patterns (5, `bnpat.*`). Level 3 complete. `npm run english:check`: 221 concepts, 59 chapter files, all valid.
-- **Exact next task:** L4-01 Voice Change, then L4-02…L4-12, L5, L6, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
+- **Then (2026-12-18, published directly):** Level 4 — L4-01 Voice change (6 parts, `voice.*`), L4-02 Narration (6, `narr.*`), L4-03 Transformation (5, `transform.*`), L4-04 Degrees of comparison (5, `degree.*`), L4-05 Clauses (5, `clause.*`), L4-06 Phrases (4, `phrase.*`), L4-07 Non-finite verbs (5, `nonfinite.*`), L4-08 Conditional structures (5, `cond2.*`), L4-09 Question tags (4, `tag.*`), L4-10 Advanced prepositions (5, `prep.*`), L4-11 Advanced subject-verb agreement (5, `sva2.*`), L4-12 Common grammatical errors (6, `errors.*`). Level 4 complete. `npm run english:check`: 282 concepts, 71 chapter files, all valid.
+- **Split of work (owner, 2026-12-18):** Copilot owns Spoken English (`db/english/spoken*`); Claude writes only Book chapters and commits only its own files.
+- **Exact next task:** L5-01 Daily-use vocabulary, then L5-02…L5-12, L6, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
 
 ### 2026-12-16 — Session 13: Level 0 content (P3-C1)
 - **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·
