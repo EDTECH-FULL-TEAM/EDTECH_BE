@@ -352,6 +352,12 @@ const CONCEPTS = Object.freeze([
   k('prep.noun', 'L4-10', 'Noun + preposition', 'নামপদের পরে নির্দিষ্ট preposition'),
   k('prep.confusing_pairs', 'L4-10', 'Confusing preposition pairs', 'যে preposition জোড়া গুলিয়ে যায়'),
   k('prep.no_preposition', 'L4-10', 'Verbs that take no preposition', 'যে ক্রিয়ার পরে preposition বসে না'),
+  // L4-11 Advanced subject-verb agreement
+  k('sva2.long_subject', 'L4-11', 'Long subjects, one of the, one of those who', 'লম্বা কর্তা, one of the আর one of those who'),
+  k('sva2.linked_subjects', 'L4-11', 'As well as, along with, either … or, neither … nor', 'as well as বনাম either … or — প্রথম না কাছের কর্তা'),
+  k('sva2.number_proportion', 'L4-11', 'A number of, the number of, half, most, percent', 'a number of, the number of আর অংশ বোঝানো শব্দ'),
+  k('sva2.amounts_titles', 'L4-11', 'Amounts, titles, many a, more than one', 'পরিমাণ, বইয়ের নাম, many a, more than one'),
+  k('sva2.collective_uncountable', 'L4-11', 'Collective nouns, police and cattle, uncountable nouns', 'সমষ্টিবাচক আর অগণনীয় বিশেষ্য'),
 ]);
 
 module.exports = { CONCEPTS };
