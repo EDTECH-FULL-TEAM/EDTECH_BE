@@ -244,6 +244,10 @@ const CONCEPTS = Object.freeze([
   k('have.perfect_aux', 'L3-09', 'Have, has, had as helping verbs (+ V3)', 'সাহায্যকারী have, has, had (+ V3)'),
   k('have.have_to', 'L3-09', 'Have to, has to, had to', 'Have to, has to, had to — করতে হবে'),
   k('have.causative', 'L3-09', 'Have something done', 'অন্যকে দিয়ে কাজ করানো — have something done'),
+  // L3-10 Using do, does, did
+  k('do.choose_form', 'L3-10', 'Choosing do, does or did', 'Do, does না did — ঠিকটা বাছা'),
+  k('do.emphasis', 'L3-10', 'Do, does, did for emphasis', 'জোর দিতে do, does, did'),
+  k('do.main_verb', 'L3-10', 'Do as the main verb; do or make', 'মূল ক্রিয়া do — আর do না make'),
 ]);
 
 module.exports = { CONCEPTS };
