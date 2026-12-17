@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-14',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বারোটা tense শেখা হয়ে গেছে — এবার পাশাপাশি রেখে বাছাই। indefinite না continuous, present perfect না past, past না past perfect, will না going to, আর বাক্যের সময়ের শব্দ দেখে এক নজরে ঠিক tense চেনার কৌশল। শেষে বারোটা tense এক ছকে।',
     en: 'Choosing between tenses: simple vs continuous, perfect vs past, future forms, time words, and all twelve tenses in one table.',

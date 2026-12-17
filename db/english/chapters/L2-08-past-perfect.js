@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-08',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'অতীতের দুটো কাজের মধ্যে যেটা আগে ঘটেছিল — "ডাক্তার আসার আগেই রোগী মারা গিয়েছিল" — ইংরেজিতে had + V3। চার রূপ, before / after / when / by the time-এর সঙ্গে ব্যবহার, আর বাংলা "করেছিলাম" দেখে past perfect কখন লিখব আর কখন নয়।',
     en: 'The earlier of two past actions: had + V3, with before, after, when and by the time, and when not to use it.',

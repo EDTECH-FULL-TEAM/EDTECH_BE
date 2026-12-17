@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-09',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Have / has / had-এর চার কাজ: কিছু থাকা ("আমার একটা সাইকেল আছে" → I have a bicycle), perfect tense-এর সাহায্যকারী (I have finished), বাধ্যবাধকতা ("আমাকে যেতে হবে" → I have to go), আর অন্যকে দিয়ে কাজ করানো (I had my hair cut)।',
     en: 'Have, has and had for possession, in perfect tenses, for obligation (have to) and for services (have something done).',

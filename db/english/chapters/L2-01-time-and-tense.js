@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-01',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Tense মানে ক্রিয়ার রূপ দেখে কাজের সময় আর অবস্থা বোঝা। এই অধ্যায়ে সময় আর tense-এর পার্থক্য, তিন কাল × চার রূপ = ১২টা tense-এর মানচিত্র, কোন tense-এ ক্রিয়ার কোন রূপ (V1, V2, V3, -ing) লাগে, আর বাংলার "করি / করছি / করেছি / করেছিলাম / করব" কোন ইংরেজি tense-এ যায়।',
     en: 'Time vs tense, the twelve tenses as a 3 × 4 map, the verb forms they need, and Bengali verb endings mapped to English tenses.',

@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-11',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'তিন দল সাহায্যকারী ক্রিয়া — am / is / are / was / were, have / has / had, do / does / did — কোন কর্তার সঙ্গে কোনটা, আর একই শব্দ কখন মূল ক্রিয়া, কখন সাহায্যকারী।',
     en: 'Am/is/are/was/were, have/has/had, do/does/did, and helping verb vs main verb.',

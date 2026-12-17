@@ -22,8 +22,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-10',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Do / does / did-এর তিন কাজ: না-বাচক আর প্রশ্নে সাহায্যকারী (কঠিন কর্তা চিনে ঠিক রূপ বাছা), জোর দিতে (I do like it. Do come in.), আর মূল ক্রিয়া হিসেবে "করা" (do the work, did his duty) — সঙ্গে do বনাম make।',
     en: 'Do, does and did as helping verbs, for emphasis and as the main verb "do" (with do vs make).',

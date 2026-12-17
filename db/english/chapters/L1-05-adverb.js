@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-05',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বিশেষণ থেকে -ly দিয়ে ক্রিয়া-বিশেষণ বানানোর বানান-নিয়ম, ধরন-স্থান-সময়ের ক্রম, always / often / never কোথায় বসে, very / too / enough-এর তফাত, আর hard / hardly-র মতো বিভ্রান্তিকর জোড়া।',
     en: 'Forming -ly adverbs, manner-place-time order, frequency adverbs, very / too / enough, confusing pairs.',

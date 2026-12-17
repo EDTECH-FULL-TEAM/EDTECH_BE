@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-11',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ভবিষ্যতের কোনো মুহূর্তে যে কাজ চলতে থাকবে — "কাল এই সময় আমি ট্রেনে যাচ্ছি থাকব / পরীক্ষা দিতে থাকব" — ইংরেজিতে will be + -ing। চার রূপ, ভদ্রভাবে কারও পরিকল্পনা জানতে চাওয়া, will + V1-এর সঙ্গে পার্থক্য, আর বাংলা থেকে অনুবাদ।',
     en: 'Actions in progress at a future moment: will be + -ing, polite questions about plans, and how it differs from will + V1.',

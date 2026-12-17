@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-08',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Was / were দিয়ে অতীতের বাক্য: কে ছিল, কেমন ছিল, কোথায় ছিল (I was ill yesterday), was / were + -ing (তখন করছিল), আর was / were + V3 (তৈরি হয়েছিল, জন্মেছিল — I was born in 2004)।',
     en: 'Was and were as the main verb, with -ing, and with V3 (including "I was born").',

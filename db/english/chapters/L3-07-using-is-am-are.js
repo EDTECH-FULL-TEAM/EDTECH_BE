@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-07',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Am / is / are দিয়ে বাক্য: পরিচয় ও বর্ণনা (She is a nurse. He is tall.), জায়গা, অবস্থা, বয়স ও অনুভূতি — যেখানে বাংলায় ক্রিয়াই থাকে না ("সে ভালো", "আমার খিদে পেয়েছে") — আর am / is / are + -ing।',
     en: 'Am, is and are as the main verb (nouns, adjectives, place, condition, age, feelings) and with -ing.',

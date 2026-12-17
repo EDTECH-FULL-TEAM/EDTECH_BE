@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-10',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'জায়গার preposition (in, on, under, at), সময়ের preposition (in, on, at), to / from / with / by, আর বাংলা বিভক্তি (-এ, -তে, -র, -কে, থেকে, দিয়ে) থেকে কোন preposition বসবে।',
     en: 'Prepositions of place and time, to / from / with / by, and Bengali case endings into prepositions.',

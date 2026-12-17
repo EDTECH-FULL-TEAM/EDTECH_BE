@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-06',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'সময়ের since / for / during / by / until, দুজনের মধ্যে between আর অনেকের মধ্যে among, গতির into / across / through, by আর with-এর তফাত, আর listen to, wait for-এর মতো ক্রিয়া + preposition — প্রশ্নের শেষেও।',
     en: 'Since / for / during / by / until, between / among, beside / besides, movement prepositions, by / with, verb + preposition.',

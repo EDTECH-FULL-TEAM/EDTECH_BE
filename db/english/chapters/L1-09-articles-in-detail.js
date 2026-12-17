@@ -22,8 +22,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-09',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'L0-08-এর পরের ধাপ: MBA, FIR, European-এর মতো কঠিন শব্দে a না an, the কোথায় কোথায় বসে, খাবার-ভাষা-খেলা-স্কুলের আগে কেন article নেই, নদী-পর্বত-দেশের নামের নিয়ম, আর such a, half an hour, a number of-এর মতো পরীক্ষার ফাঁদ।',
     en: 'A / an with tricky sounds, uses of the, zero article, articles with proper nouns, position and exam traps.',

@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-04',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বিশেষণ বাক্যে কোথায় বসে আর তার প্রকারভেদ, একাধিক বিশেষণের ক্রম, some / any আর each / every, bored আর boring-এর তফাত, আর বিশেষণ না ক্রিয়া-বিশেষণ — কীভাবে বাছবে।',
     en: 'Position and kinds of adjectives, order of adjectives, some/any and each/every, -ed vs -ing, adjective or adverb.',

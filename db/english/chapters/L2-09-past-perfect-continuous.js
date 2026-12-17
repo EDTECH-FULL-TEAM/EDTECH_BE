@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-09',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'অতীতের কোনো মুহূর্তের আগে থেকে যে কাজ অনেকক্ষণ ধরে চলছিল — "বাস আসার আগে আমি এক ঘণ্টা ধরে অপেক্ষা করছিলাম" — ইংরেজিতে had been + -ing। চার রূপ, অতীতে for / since, past continuous আর past perfect-এর সঙ্গে পার্থক্য, আর বাংলা "ধরে করছিলাম" অনুবাদ।',
     en: 'An action that had been going on for some time before a past moment: had been + -ing, with for and since.',

@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-08',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'আবেগ প্রকাশের ছোট শব্দ — Alas, Hurrah, Wow, Ouch, Oops — কোনটা কোন অনুভূতি বোঝায়, এদের পরে বিস্ময়চিহ্ন না কমা, আর পরীক্ষার লেখায় বা উক্তি পরিবর্তনে এদের কী করতে হয়।',
     en: 'Common interjections and their feelings, punctuation, speech vs formal writing.',

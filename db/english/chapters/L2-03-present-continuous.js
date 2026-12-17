@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-03',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'এখন যে কাজ চলছে, এই কদিন যা চলছে, আর পাকা করা ভবিষ্যৎ পরিকল্পনা — "আমি পড়ছি / সে আসছে" — ইংরেজিতে am / is / are + -ing। হ্যাঁ-বাচক, না-বাচক, প্রশ্ন, -ing বানানের নিয়ম, আর যে ক্রিয়াগুলো সাধারণত -ing হয় না (know, like, want)।',
     en: 'Actions happening now or around now, temporary situations and fixed plans: am / is / are + -ing, spelling, and stative verbs.',

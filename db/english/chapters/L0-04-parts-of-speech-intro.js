@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-04',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ইংরেজির আটটি পদ — বিশেষ্য, সর্বনাম, ক্রিয়া, বিশেষণ, ক্রিয়া-বিশেষণ, পদান্বয়ী অব্যয়, সংযোজক অব্যয় আর আবেগসূচক অব্যয় — বাক্যে তাদের কাজ দেখে চেনা, আর একই শব্দ কীভাবে আলাদা বাক্যে আলাদা পদ হয়।',
     en: 'The eight parts of speech, identifying each by its job in the sentence, and the same word doing different jobs.',

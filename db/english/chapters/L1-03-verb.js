@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-03',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'সকর্মক ও অকর্মক ক্রিয়া, নিয়মিত ক্রিয়ার V1-V2-V3 আর -ed-এর বানান, অনিয়মিত ক্রিয়া দলে ভাগ করে মুখস্থ করার কৌশল, আর সংযোজক ক্রিয়া (look, seem, become) যার পরে বিশেষণ বসে।',
     en: 'Transitive and intransitive verbs, regular V1–V2–V3, irregular verbs in groups, and linking verbs.',

@@ -22,8 +22,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-02',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'আত্মবাচক সর্বনাম (myself), নির্দেশক ও প্রশ্নবাচক সর্বনাম (this, who, which), সম্বন্ধবাচক সর্বনামের প্রথম পরিচয় (who, which, that), অনির্দিষ্ট সর্বনাম (everyone, each, none) আর পরীক্ষার চেনা ভুল (between you and me)।',
     en: 'Reflexive, demonstrative, interrogative, relative (first look) and indefinite pronouns, and common case errors.',

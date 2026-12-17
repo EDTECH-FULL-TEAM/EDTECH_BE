@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-08',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'a আর an কখন বসে (প্রথম আওয়াজ দেখে), the কখন বসে (চেনা বা একটাই জিনিস), আর কোথায় কোনো article বসে না (নাম, ভাষা, খাবারের বেলা, সাধারণ অর্থে বহুবচন)।',
     en: 'A or an by sound, "the" for a known or unique thing, and where no article goes.',

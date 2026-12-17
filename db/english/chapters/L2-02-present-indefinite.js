@@ -30,8 +30,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-02',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'রোজকার অভ্যাস, চিরসত্য আর স্থায়ী কথা বলার tense — "আমি করি / সে করে / সে করে না / তুমি কি করো?" — ইংরেজিতে হ্যাঁ-বাচক, না-বাচক, প্রশ্ন আর WH প্রশ্ন, সঙ্গে he / she-র পরে verb-এ s-এর সব নিয়ম।',
     en: 'Habits, facts and permanent states: positive, negative, questions, WH questions and the he / she / it + verb-s rules.',

@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-04',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'না-বাচক বাক্য: not কোথায় বসে, সাহায্যকারী না থাকলে do / does / did not, no আর not-এর তফাত, never / nothing / nobody, আর পরীক্ষার প্রিয় দ্বৈত না-বাচকের ভুল (hardly … not, unless … not)।',
     en: 'Negative sentences: where not goes, do-support, no vs not, never / nothing / nobody, and double negatives.',

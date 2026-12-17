@@ -27,8 +27,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-05',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বাক্যের তিনটি মূল অংশ — Subject (কর্তা), Verb (ক্রিয়া) আর Object (কর্ম) — চেনা, আর বাংলার "আমি ভাত খাই" কেন ইংরেজিতে "I eat rice" হয়, তা বোঝা।',
     en: 'The three core parts of a sentence (subject, verb, object), and why English puts the verb in the middle.',

@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-11',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'L0-11-এ be, have, do-এর রূপ শিখেছ। এবার গভীরে: be কখন মূল ক্রিয়া আর কখন সাহায্যকারী, do দিয়ে জোর দেওয়া, have got আর have to, "Yes, I do" ধরনের ছোট উত্তর, so do I / neither do I, আর it\'s / its-এর মতো সংক্ষিপ্ত রূপের ফাঁদ।',
     en: 'Be as main and auxiliary, do for emphasis and substitution, uses of have, short answers, contractions.',

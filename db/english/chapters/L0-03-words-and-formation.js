@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-03',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'মূল শব্দের আগে উপসর্গ (prefix) আর পরে প্রত্যয় (suffix) জুড়ে কীভাবে নতুন শব্দ তৈরি হয়, বানানে কী বদলায়, আর দুটো শব্দ জুড়ে যৌগিক শব্দ ও শব্দ-পরিবার।',
     en: 'How prefixes and suffixes build new words from a root, the spelling changes, compound words and word families.',

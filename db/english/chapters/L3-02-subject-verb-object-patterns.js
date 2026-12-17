@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-02',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'কর্মওয়ালা বাক্য: একটা কর্ম (She bought a saree), দুটো কর্ম (He gave me a book), কর্মের পরে পূরক (They made him captain)। শেষে ইংরেজি বাক্যের পাঁচটা মূল ছাঁচ — যে-কোনো বাক্য এদের একটায় পড়ে।',
     en: 'Sentences with objects: one object, two objects, object + complement, and the five basic sentence patterns.',

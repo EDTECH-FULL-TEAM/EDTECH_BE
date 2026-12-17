@@ -759,10 +759,10 @@ correct · every item explanation present · no invented PYQ.
 ### Content tracker
 | Level | Chapters | Drafted | Reviewed | Published |
 |---|---|---|---|---|
-| L0 | 11 | 11 (all) | 0 | 0 |
-| L1 | 14 | 14 (all) | 0 | 0 |
-| L2 | 15 | 15 (all) | 0 | 0 |
-| L3 | 19 | 10 (L3-01 to L3-10) | 0 | 0 |
+| L0 | 11 | 11 (all) | 0 | 11 (2026-12-17, owner) |
+| L1 | 14 | 14 (all) | 0 | 14 (2026-12-17, owner) |
+| L2 | 15 | 15 (all) | 0 | 15 (2026-12-17, owner) |
+| L3 | 19 | 10 (L3-01 to L3-10) | 0 | 10 (2026-12-17, owner) |
 | L4 | 12 | 0 | 0 | 0 |
 | L5 | 12 | 0 | 0 | 0 |
 | L6 | 15 | 0 | 0 | 0 |
@@ -776,7 +776,8 @@ correct · every item explanation present · no invented PYQ.
 - **Written (EDTECH_BE, all DRAFT, one commit each):** L3-06 WH questions (4 parts, `wh.*`), L3-07 Is / am / are (3, `be.present_*`, `be.place_condition`), L3-08 Was / were (3, `be.past_*`), L3-09 Has / have / had (4, `have.*`), L3-10 Do / does / did (3, `do.*`). `npm run english:check`: 185 concepts, 50 chapter files, all valid.
 - **Writer notes:** every short note / explain / whyWrong / revision line needs at least one Bengali letter (the danda does not count), so write "does-এর পরে V1", not "does + V1।". `accept` lists may not hold versions that differ only by commas or contractions (the validator treats them as duplicates).
 - **Found:** the owner saw every chapter as "শীঘ্রই আসছে" because the local `.env` has `NODE_ENV=production`, which hides DRAFT content. Added `ENGLISH_SHOW_DRAFTS=true` to the local `.env` (git-ignored); the backend needs a restart. Remove it on a real production server.
-- **Exact next task:** L3-11 Can / could / may / might, then L3-12 to L3-19, then L4–L6, one commit per chapter; owner reviews L0–L3 drafts. App tests at the end.
+- **Published (owner instruction, same day):** all 50 written chapters (L0-01…L3-10) set to PUBLISHED with `review: { by: 'owner', at: '2026-12-17' }` and a note that line-by-line review is still pending. Content + API tests: 30 pass.
+- **Exact next task:** L3-11 Can / could / may / might, then L3-12 to L3-19, then L4–L6, one commit per chapter (owner may publish new chapters directly). App tests at the end.
 
 ### 2026-12-16 — Session 13: Level 0 content (P3-C1)
 - **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·

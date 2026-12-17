@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-05',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'হ্যাঁ / না প্রশ্ন: প্রথম সাহায্যকারীকে কর্তার আগে আনা, সাহায্যকারী না থাকলে do / does / did, না-বাচক প্রশ্ন, ছোট উত্তর (Yes, I do / No, she hasn\'t), আর প্রশ্নের সুর — কোথায় গলা ওঠে, কোথায় নামে।',
     en: 'Yes / no questions with helping verbs and with do / does / did, negative questions, short answers and intonation.',

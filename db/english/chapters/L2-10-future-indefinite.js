@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-10',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ভবিষ্যতের কাজ — "আমি যাব / সে আসবে / বৃষ্টি হবে" — ইংরেজিতে will / shall + V1। চার রূপ, will বনাম going to, সূচি আর পাকা পরিকল্পনায় বর্তমান tense, if / when-এর পরে will না বসানোর নিয়ম, আর বাংলা "করব" অনুবাদের ফাঁদ।',
     en: 'Talking about the future: will / shall + V1, going to, present tenses for plans and timetables, and no will after if / when.',

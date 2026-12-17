@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-01',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ইংরেজির ২৬টি অক্ষর, বড় ও ছোট হাতের অক্ষর কখন লিখতে হয়, অক্ষরের নাম আর তার আওয়াজের তফাত, বাঙালিরা যে আওয়াজগুলো গুলিয়ে ফেলে, আর যে অক্ষর লেখা হয় কিন্তু উচ্চারণ হয় না।',
     en: 'The 26 letters, capital and small letters, letter names vs sounds, sounds Bengali speakers mix up, and silent letters.',

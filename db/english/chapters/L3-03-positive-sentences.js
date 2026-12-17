@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-03',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'হ্যাঁ-বাচক বাক্য গড়ার পুরো পদ্ধতি: বাংলা বাক্য ভেঙে পাঁচ ধাপে ইংরেজি, শব্দক্রমের ছয় দফা চেকলিস্ট, আর বারোটা tense-এ হ্যাঁ-বাচক বাক্যের রূপ এক টেবিলে।',
     en: 'Building positive sentences: five steps from Bengali, a six-point word-order checklist, and the positive form in all twelve tenses.',

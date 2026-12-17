@@ -22,8 +22,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-07',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'দুটো বাক্য বা শব্দ জোড়ার শব্দ — and, but, or, so; because, although, unless; either…or, not only…but also; because আর because of-এর তফাত; আর no sooner…than, lest…should-এর মতো নির্দিষ্ট জোড়া, যেগুলো পরীক্ষায় বারবার আসে।',
     en: 'Coordinating, subordinating and correlative conjunctions, conjunction vs preposition, fixed pairs and common errors.',

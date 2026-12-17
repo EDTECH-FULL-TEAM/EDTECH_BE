@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-05',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'যে কাজ অতীতে শুরু হয়ে এখনো চলছে — "আমি দু\'ঘণ্টা ধরে পড়ছি / সকাল থেকে বৃষ্টি হচ্ছে" — ইংরেজিতে have / has been + -ing। চার রূপ, since / for-এর ব্যবহার, present perfect-এর সঙ্গে পার্থক্য, আর বাংলা "ধরে / থেকে করছি" অনুবাদের ফাঁদ।',
     en: 'Actions that started in the past and are still going on: have / has been + -ing, since / for, and how it differs from the present perfect.',

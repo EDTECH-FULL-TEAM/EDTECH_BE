@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-06',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'WH প্রশ্ন: WH শব্দ + হ্যাঁ / না প্রশ্নের ক্রম (Where do you live?), who / whom / whose / which, how much / many / long / often, কর্তা নিয়ে প্রশ্নে do লাগে না (Who called you?), আর পরোক্ষ প্রশ্নে ক্রম আবার সোজা (Do you know where he lives?)।',
     en: 'WH questions: WH word + question order, who / whom / whose / which, how + word, subject questions and indirect questions.',

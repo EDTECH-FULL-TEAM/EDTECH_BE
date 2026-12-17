@@ -26,8 +26,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-13',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'কোথায় বড় হাতের অক্ষর (নাম, দিন, মাস, ভাষা, পদবি), কোথায় full stop, প্রশ্নচিহ্ন আর বিস্ময়চিহ্ন, কমার ছয়টা প্রধান ব্যবহার, boy\'s আর boys\'-এর তফাত, আর উদ্ধৃতিচিহ্ন, কোলন ও সেমিকোলনের সহজ নিয়ম — "Punctuate the sentence" প্রশ্নের পুরো প্রস্তুতি।',
     en: 'Capital letters, end marks, the comma, the apostrophe, quotation marks, colon and semicolon.',

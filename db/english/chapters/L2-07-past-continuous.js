@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-07',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'অতীতের কোনো মুহূর্তে যে কাজ চলছিল — "আমি তখন পড়ছিলাম / সে রান্না করছিল" — ইংরেজিতে was / were + -ing। চার রূপ, when আর while-এর ব্যবহার, চলমান কাজের মাঝে হঠাৎ আরেকটা ঘটনা, আর বাংলা "করছিলাম" অনুবাদের ফাঁদ।',
     en: 'Actions in progress at a moment in the past: was / were + -ing, when and while, and the interrupted action.',

@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-02',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ইংরেজির পাঁচটি স্বরবর্ণ (a, e, i, o, u) আর ২১টি ব্যঞ্জনবর্ণ, স্বরবর্ণ অক্ষর আর স্বরধ্বনির তফাত (a / an-এর ভিত্তি), আর শব্দকে শব্দাংশে (syllable) ভাগ করা।',
     en: 'The five vowel letters and 21 consonants, vowel letter vs vowel sound (the base for a / an), and syllables.',

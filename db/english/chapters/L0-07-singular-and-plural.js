@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-07',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'একবচন থেকে বহুবচন: -s ও -es, -ies ও -ves, অনিয়মিত বহুবচন (man → men), যে বিশেষ্য গোনা যায় না (water, information), আর সংখ্যার পরে বহুবচন (two books)।',
     en: 'Making plurals: -s/-es, -ies/-ves, irregular plurals, uncountable nouns, and the plural after numbers.',

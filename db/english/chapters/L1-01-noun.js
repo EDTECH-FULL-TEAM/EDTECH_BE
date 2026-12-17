@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-01',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বিশেষ্যের প্রকারভেদ — নামবাচক, জাতিবাচক, সমষ্টিবাচক, বস্তুবাচক, ভাববাচক — গণনাযোগ্য ও অগণনাযোগ্য, লিঙ্গ, আর সম্বন্ধ পদ (\'s না of)।',
     en: 'Kinds of nouns, countable and uncountable, gender, and the possessive (\'s or of).',

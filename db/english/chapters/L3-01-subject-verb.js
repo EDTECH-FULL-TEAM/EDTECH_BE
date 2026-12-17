@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L3-01',
   level: 3,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Level 3 শুরু — এবার বাক্য গড়া। প্রথম ছাঁচ সবচেয়ে ছোট: কর্তা + ক্রিয়া (The baby slept.)। তারপর তাতে যোগ করব কীভাবে, কোথায় আর কখন — ঠিক ক্রমে। শেষে ছোট বাংলা বাক্য থেকে নির্ভুল ইংরেজি।',
     en: 'The shortest complete sentence (Subject + Verb), then adding how, where and when in the right order, and translating short Bengali sentences.',

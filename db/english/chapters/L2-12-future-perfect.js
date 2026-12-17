@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-12',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ভবিষ্যতের কোনো সময়ের আগেই যে কাজ শেষ হয়ে যাবে — "মার্চের মধ্যে আমি সিলেবাস শেষ করে ফেলব" — ইংরেজিতে will have + V3। by + সময় আর by the time-এর ব্যবহার, চার রূপ, ভবিষ্যতের অন্য রূপের সঙ্গে পার্থক্য, আর বাংলা "করে ফেলব / করে থাকবে" অনুবাদ।',
     en: 'Actions finished before a future moment: will have + V3 with by and by the time, and how it differs from the other futures.',

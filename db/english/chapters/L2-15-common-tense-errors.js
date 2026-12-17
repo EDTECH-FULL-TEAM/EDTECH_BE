@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-15',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Level 2-এর শেষ অধ্যায় — পরীক্ষায় যে tense-ভুলগুলো সবচেয়ে বেশি আসে, সেগুলো এক জায়গায়: সাহায্যকারী ক্রিয়ার পরে ভুল রূপ, সময়ের শব্দের সঙ্গে ভুল tense, একটা লেখার মধ্যে হঠাৎ tense বদলে যাওয়া, আর শেষে পরীক্ষার ধাঁচে মিশ্র সংশোধন অনুশীলন।',
     en: 'The tense errors examiners love: wrong verb forms after helping verbs, wrong tenses with time words, tense shifts in a passage, and a mixed drill.',

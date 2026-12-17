@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-06',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'একটা পূর্ণ ইংরেজি বাক্য কীভাবে শুরু আর শেষ হয়, ক্রিয়া ছাড়া বাংলা বাক্য ("রিনা শিক্ষক") ইংরেজিতে am/is/are দিয়ে লেখা, আর স্থান ও সময়ের শব্দ বাক্যে কোথায় বসে।',
     en: 'How a sentence starts and ends, Subject + am/is/are + word, and where place and time words go.',

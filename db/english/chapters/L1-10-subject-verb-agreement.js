@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-10',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'কর্তা একবচন হলে ক্রিয়া একবচন, বহুবচন হলে বহুবচন — শুনতে সহজ, কিন্তু আসল কর্তা খুঁজে পাওয়াই কঠিন। এই অধ্যায়ে one of, there is / are, and / with / or দিয়ে জোড়া কর্তা, everyone আর team, আর news, mathematics, scissors-এর মতো চালাক শব্দ।',
     en: 'Basic agreement and the real subject, there is / are, joined subjects, indefinite pronouns and collective nouns, plural-looking singulars.',

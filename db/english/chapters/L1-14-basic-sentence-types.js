@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-14',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'কাজ অনুযায়ী বাক্য পাঁচ রকম: বিবৃতি (assertive), প্রশ্ন (interrogative), আদেশ-অনুরোধ (imperative), বিস্ময় (exclamatory) আর প্রার্থনা (optative)। এই অধ্যায়ে প্রতিটার গঠন, হ্যাঁ-বাচক থেকে না-বাচক আর প্রশ্ন বানানো, আর পরীক্ষার "Identify the type of sentence" প্রশ্নের সহজ কৌশল।',
     en: 'Assertive, interrogative, imperative, exclamatory and optative sentences, and how to identify each.',

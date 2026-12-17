@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L1-12',
   level: 1,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'Modal ক্রিয়া — can, may, must, should, will, would — কাজটা পারা, অনুমতি, বাধ্যতা, পরামর্শ বা সম্ভাবনার ভাব যোগ করে। এই অধ্যায়ে প্রতিটার মানে, modal-এর পরে কেন মূল রূপ, mustn\'t আর don\'t have to-র তফাত, আর need, dare, used to-র বিশেষ নিয়ম।',
     en: 'Modal rules, can / could, may / might, must / have to, should / ought to, will / would / shall, need / dare / used to.',

@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-04',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'যে কাজ শেষ হয়েছে কিন্তু তার ফল বা যোগ এখনো আছে — "আমি খেয়েছি / সে চলে গেছে / আমি কখনো দার্জিলিং যাইনি" — ইংরেজিতে have / has + V3। চার রূপ, already / yet / just / ever / never, since বনাম for, আর present perfect বনাম past indefinite-এর পার্থক্য।',
     en: 'Finished actions linked to now: have / has + V3, already / yet / just / ever / never, since vs for, and present perfect vs past.',

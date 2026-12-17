@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-06',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'অতীতে শেষ হয়ে যাওয়া কাজ — "আমি গেলাম / সে খেয়েছিল / তারা আসেনি / তুমি কি দেখেছিলে?" — ইংরেজিতে V2, আর না-বাচক ও প্রশ্নে did + V1। -ed-এর বানান ও উচ্চারণ, জরুরি অনিয়মিত ক্রিয়া, used to দিয়ে অতীতের অভ্যাস, আর বাংলা "করলাম / করেছিলাম"-এর ফাঁদ।',
     en: 'Finished past actions: V2, did + V1 in negatives and questions, irregular verbs, used to, and Bengali past forms.',

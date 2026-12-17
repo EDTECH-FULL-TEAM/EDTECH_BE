@@ -20,8 +20,8 @@ function part(n, body) {
 module.exports = {
   id: 'L2-13',
   level: 2,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'ভবিষ্যতের কোনো মুহূর্ত পর্যন্ত যে কাজ কতদিন ধরে চলতে থাকবে — "আগামী জুনে আমি দশ বছর ধরে এখানে পড়াচ্ছি হবে" — ইংরেজিতে will have been + -ing। গঠন, for + by-এর জোড়া, future perfect-এর সঙ্গে পার্থক্য, আর বাংলা থেকে অনুবাদ।',
     en: 'How long an action will have been going on by a future moment: will have been + -ing, for + by, and how it differs from the future perfect.',

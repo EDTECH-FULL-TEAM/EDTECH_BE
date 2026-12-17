@@ -21,8 +21,8 @@ function part(n, body) {
 module.exports = {
   id: 'L0-09',
   level: 0,
-  status: 'DRAFT',
-  review: { by: null, at: null, notes: '' },
+  status: 'PUBLISHED',
+  review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
     bn: 'বাংলার "সে / তিনি" ইংরেজিতে he, she না it; কর্তা আর কর্মের রূপ (I / me, he / him, they / them); আর সম্বন্ধের রূপ (my / mine, your / yours)।',
     en: 'He, she or it for the Bengali "se"; subject and object forms; possessive forms.',
