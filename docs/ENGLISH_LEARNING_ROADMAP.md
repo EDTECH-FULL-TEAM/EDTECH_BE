@@ -762,7 +762,7 @@ correct · every item explanation present · no invented PYQ.
 | L0 | 11 | 11 (all) | 0 | 11 (2026-12-17, owner) |
 | L1 | 14 | 14 (all) | 0 | 14 (2026-12-17, owner) |
 | L2 | 15 | 15 (all) | 0 | 15 (2026-12-17, owner) |
-| L3 | 19 | 13 (L3-01 to L3-13) | 0 | 13 (2026-12-17, owner) |
+| L3 | 19 | 17 (L3-01 to L3-17) | 0 | 17 (2026-12-17/18, owner) |
 | L4 | 12 | 0 | 0 | 0 |
 | L5 | 12 | 0 | 0 | 0 |
 | L6 | 15 | 0 | 0 | 0 |
@@ -778,7 +778,9 @@ correct · every item explanation present · no invented PYQ.
 - **Found:** the owner saw every chapter as "শীঘ্রই আসছে" because the local `.env` has `NODE_ENV=production`, which hides DRAFT content. Added `ENGLISH_SHOW_DRAFTS=true` to the local `.env` (git-ignored); the backend needs a restart. Remove it on a real production server.
 - **Published (owner instruction, same day):** all 50 written chapters (L0-01…L3-10) set to PUBLISHED with `review: { by: 'owner', at: '2026-12-17' }` and a note that line-by-line review is still pending. Content + API tests: 30 pass.
 - **Then (same session, published directly — owner: "direct publish"):** L3-11 Can / could / may / might (4 parts, `modal.ability|permission|possibility|request_offer`), L3-12 Must / should / would (4, `modal.must|should|would|would_like`), L3-13 There is / there are and It (4, `there.*`, `it.*`). `npm run english:check`: 197 concepts, 53 chapter files, all valid.
-- **Exact next task:** L3-14 Sentence expansion, then L3-15 to L3-19, then L4–L6, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
+- **Then (2026-12-18, published directly):** L3-14 Sentence expansion (4, `expand.*`), L3-15 Joining simple sentences (4, `join.*`), L3-16 Compound sentences (3, `compound.*`), L3-17 Complex sentences (4, `complex.*`). `npm run english:check`: 212 concepts, 57 chapter files, all valid; content + API tests 30 pass.
+- **Fixed:** new chapters stayed "শীঘ্রই আসছে" until a restart — the loader re-read chapter files only in development and never re-read `concepts.js`, so a new chapter with new concepts failed validation and was hidden. `src/services/english/content.js` now reloads `concepts.js` with the chapters, and `ENGLISH_WATCH=true` (added to the local `.env`) turns reloading on outside development. One restart needed to load the fix.
+- **Exact next task:** L3-18 Conditional sentences, L3-19 Bengali-to-English patterns, then L4–L6, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
 
 ### 2026-12-16 — Session 13: Level 0 content (P3-C1)
 - **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·
