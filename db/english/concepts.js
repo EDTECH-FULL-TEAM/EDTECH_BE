@@ -263,6 +263,11 @@ const CONCEPTS = Object.freeze([
   k('there.ache_choice', 'L3-13', 'Bengali "ache" (to be there): there is, have or be', '"আছে"-র তিন রূপ — there is, have, be'),
   k('it.empty_subject', 'L3-13', '"It" for weather, time, date and distance', 'আবহাওয়া, সময়, তারিখ ও দূরত্বে "It"'),
   k('it.adj_to', 'L3-13', 'It is + adjective + to; it takes … to', 'It is + বিশেষণ + to; it takes … to'),
+  // L3-14 Sentence expansion
+  k('expand.adj_adv', 'L3-14', 'Adding adjectives and adverbs', 'বিশেষণ আর ক্রিয়াবিশেষণ যোগ করা'),
+  k('expand.phrases', 'L3-14', 'Adding phrases: where, when, how, with whom', 'অব্যয়ের দল: কোথায়, কখন, কীভাবে, কার সঙ্গে'),
+  k('expand.order', 'L3-14', 'The order of added detail (manner, place, time)', 'যোগ করা অংশের ক্রম (কীভাবে, কোথায়, কখন)'),
+  k('expand.step_method', 'L3-14', 'Growing a sentence step by step', 'ধাপে ধাপে বাক্য বড় করা'),
 ]);
 
 module.exports = { CONCEPTS };
