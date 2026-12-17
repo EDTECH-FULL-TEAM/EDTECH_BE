@@ -395,6 +395,10 @@ const CONCEPTS = Object.freeze([
   k('phrasal.separable', 'L5-06', 'Separable and inseparable phrasal verbs; pronoun position', 'ভাঙা যায় আর যায় না — সর্বনামের জায়গা'),
   k('phrasal.daily', 'L5-06', 'Phrasal verbs for daily life', 'প্রতিদিনের জীবনের phrasal verb'),
   k('phrasal.work_people', 'L5-06', 'Phrasal verbs for work, study and people', 'কাজ, পড়াশোনা আর সম্পর্কের phrasal verb'),
+  // L5-07 Confusing words
+  k('confuse.lookalike', 'L5-07', 'Look-alike pairs (affect / effect, advice / advise, principal / principle)', 'দেখতে কাছাকাছি শব্দজোড়া'),
+  k('confuse.homophones', 'L5-07', 'Sound-alike words (its / it\'s, their / there / they\'re, whether)', 'শুনতে এক, লেখায় আলাদা'),
+  k('confuse.bengali', 'L5-07', 'Bengali-specific confusions (say / tell, see / watch, win / beat, rob / steal)', 'বাংলার প্রভাবে গুলিয়ে যাওয়া জোড়া'),
 ]);
 
 module.exports = { CONCEPTS };
