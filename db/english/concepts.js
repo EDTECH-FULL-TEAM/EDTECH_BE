@@ -336,6 +336,12 @@ const CONCEPTS = Object.freeze([
   k('nonfinite.participle', 'L4-07', 'Participles: -ing, V3 and having + V3', 'participle — -ing, V3 আর having + V3'),
   k('nonfinite.verb_patterns', 'L4-07', 'Verb + -ing or verb + to (stop, remember, forget, try)', 'কোন ক্রিয়ার পরে -ing, কোনটার পরে to?'),
   k('nonfinite.dangling', 'L4-07', 'The dangling participle and preposition + -ing errors', 'ঝুলন্ত participle আর অন্য ভুল'),
+  // L4-08 Conditional structures
+  k('cond2.second', 'L4-08', 'Second conditional: imagined present or future (If I were you)', 'কল্পনার বর্তমান — second conditional'),
+  k('cond2.third', 'L4-08', 'Third conditional: imagined past', 'কল্পনার অতীত — third conditional'),
+  k('cond2.mixed', 'L4-08', 'Mixed conditionals', 'মিশ্র শর্ত — অতীত আর বর্তমান'),
+  k('cond2.linkers', 'L4-08', 'Provided, in case, otherwise, but for and inversion (Had I known)', 'provided, in case, otherwise আর Had I known'),
+  k('cond2.wish', 'L4-08', 'Wish, if only, as if, it\'s time', 'wish, if only, as if — ইচ্ছা আর ভান'),
 ]);
 
 module.exports = { CONCEPTS };
