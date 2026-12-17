@@ -342,6 +342,11 @@ const CONCEPTS = Object.freeze([
   k('cond2.mixed', 'L4-08', 'Mixed conditionals', 'মিশ্র শর্ত — অতীত আর বর্তমান'),
   k('cond2.linkers', 'L4-08', 'Provided, in case, otherwise, but for and inversion (Had I known)', 'provided, in case, otherwise আর Had I known'),
   k('cond2.wish', 'L4-08', 'Wish, if only, as if, it\'s time', 'wish, if only, as if — ইচ্ছা আর ভান'),
+  // L4-09 Question tags
+  k('tag.basic', 'L4-09', 'Question tags: the basic rule', 'মূল নিয়ম — উল্টো tag'),
+  k('tag.do_have', 'L4-09', 'Tags with do, does, did and have', 'সাহায্যকারী না থাকলে — do / does / did'),
+  k('tag.special_subjects', 'L4-09', 'Negative words (never, hardly) and special subjects (everyone, this, there)', 'never, nobody আর বিশেষ কর্তা'),
+  k('tag.imperative', 'L4-09', 'Imperatives, let\'s, and I am → aren\'t I', 'আদেশ, let\'s আর I am → aren\'t I'),
 ]);
 
 module.exports = { CONCEPTS };
