@@ -358,6 +358,13 @@ const CONCEPTS = Object.freeze([
   k('sva2.number_proportion', 'L4-11', 'A number of, the number of, half, most, percent', 'a number of, the number of আর অংশ বোঝানো শব্দ'),
   k('sva2.amounts_titles', 'L4-11', 'Amounts, titles, many a, more than one', 'পরিমাণ, বইয়ের নাম, many a, more than one'),
   k('sva2.collective_uncountable', 'L4-11', 'Collective nouns, police and cattle, uncountable nouns', 'সমষ্টিবাচক আর অগণনীয় বিশেষ্য'),
+  // L4-12 Common grammatical errors
+  k('errors.method', 'L4-12', 'A step-by-step method for error spotting', 'error spotting-এর ধাপে ধাপে পদ্ধতি'),
+  k('errors.noun_pronoun', 'L4-12', 'Common noun and pronoun errors', 'বিশেষ্য আর সর্বনামের চেনা ভুল'),
+  k('errors.verb_tense', 'L4-12', 'Common verb and tense errors', 'ক্রিয়া আর কালের চেনা ভুল'),
+  k('errors.adjective_adverb', 'L4-12', 'Common adjective, adverb and comparison errors', 'বিশেষণ, ক্রিয়াবিশেষণ আর তুলনার ভুল'),
+  k('errors.article_preposition', 'L4-12', 'Common article and preposition errors', 'article আর preposition-এর চেনা ভুল'),
+  k('errors.conjunction_parallel', 'L4-12', 'Conjunction pairs, parallel structure and redundancy', 'সংযোজকের জোড়া, সমান্তরাল গঠন আর বাড়তি শব্দ'),
 ]);
 
 module.exports = { CONCEPTS };
