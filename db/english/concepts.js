@@ -447,6 +447,10 @@ const CONCEPTS = Object.freeze([
   k('summary.vs_precis', 'L6-05', 'Summary vs précis', 'summary আর précis — পার্থক্য'),
   k('summary.method', 'L6-05', 'Summary method and reporting verbs', 'summary-র পদ্ধতি আর reporting verbs'),
   k('summary.practice', 'L6-05', 'Summary practice: news and story', 'summary অনুশীলন — খবর আর গল্প'),
+  // L6-06 Letter writing
+  k('letter.informal', 'L6-06', 'Informal letter format', 'ব্যক্তিগত চিঠির কাঠামো'),
+  k('letter.formal', 'L6-06', 'Formal letter format', 'আনুষ্ঠানিক চিঠির কাঠামো'),
+  k('letter.tone', 'L6-06', 'Tone in letters', 'চিঠির সুর'),
 ]);
 
 module.exports = { CONCEPTS };
