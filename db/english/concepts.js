@@ -365,6 +365,13 @@ const CONCEPTS = Object.freeze([
   k('errors.adjective_adverb', 'L4-12', 'Common adjective, adverb and comparison errors', 'বিশেষণ, ক্রিয়াবিশেষণ আর তুলনার ভুল'),
   k('errors.article_preposition', 'L4-12', 'Common article and preposition errors', 'article আর preposition-এর চেনা ভুল'),
   k('errors.conjunction_parallel', 'L4-12', 'Conjunction pairs, parallel structure and redundancy', 'সংযোজকের জোড়া, সমান্তরাল গঠন আর বাড়তি শব্দ'),
+  // L5-01 Daily-use vocabulary
+  k('vocab.home_family', 'L5-01', 'Home and family words', 'বাড়ি আর পরিবারের শব্দ'),
+  k('vocab.market_money', 'L5-01', 'Market and money words (borrow, lend, cost, change)', 'বাজার আর টাকার শব্দ'),
+  k('vocab.office', 'L5-01', 'Office and government office words', 'অফিস আর সরকারি দপ্তরের শব্দ'),
+  k('vocab.travel', 'L5-01', 'Travel words (fare, on foot, get off)', 'যাতায়াতের শব্দ'),
+  k('vocab.health', 'L5-01', 'Health words (have a fever, it hurts, take medicine)', 'স্বাস্থ্য আর অসুখের শব্দ'),
+  k('vocab.study', 'L5-01', 'Study and exam words (take an exam, marks, teach)', 'পড়াশোনা আর পরীক্ষার শব্দ'),
 ]);
 
 module.exports = { CONCEPTS };
