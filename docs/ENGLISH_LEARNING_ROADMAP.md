@@ -764,7 +764,7 @@ correct · every item explanation present · no invented PYQ.
 | L2 | 15 | 15 (all) | 0 | 15 (2026-12-17, owner) |
 | L3 | 19 | 19 (all) | 0 | 19 (2026-12-17/18, owner) |
 | L4 | 12 | 12 (all) | 0 | 12 (2026-12-18, owner) |
-| L5 | 12 | 0 | 0 | 0 |
+| L5 | 12 | 12 (all) | 0 | 12 (2026-12-18, owner) |
 | L6 | 15 | 0 | 0 | 0 |
 | Spoken | 23 modules | 0 | 0 | 0 |
 
@@ -783,7 +783,8 @@ correct · every item explanation present · no invented PYQ.
 - **Then (2026-12-18, published directly):** L3-18 Conditional sentences (4 parts, `cond.zero|first|unless|bengali`), L3-19 Bengali-to-English translation patterns (5, `bnpat.*`). Level 3 complete. `npm run english:check`: 221 concepts, 59 chapter files, all valid.
 - **Then (2026-12-18, published directly):** Level 4 — L4-01 Voice change (6 parts, `voice.*`), L4-02 Narration (6, `narr.*`), L4-03 Transformation (5, `transform.*`), L4-04 Degrees of comparison (5, `degree.*`), L4-05 Clauses (5, `clause.*`), L4-06 Phrases (4, `phrase.*`), L4-07 Non-finite verbs (5, `nonfinite.*`), L4-08 Conditional structures (5, `cond2.*`), L4-09 Question tags (4, `tag.*`), L4-10 Advanced prepositions (5, `prep.*`), L4-11 Advanced subject-verb agreement (5, `sva2.*`), L4-12 Common grammatical errors (6, `errors.*`). Level 4 complete. `npm run english:check`: 282 concepts, 71 chapter files, all valid.
 - **Split of work (owner, 2026-12-18):** Copilot owns Spoken English (`db/english/spoken*`); Claude writes only Book chapters and commits only its own files.
-- **Exact next task:** L5-01 Daily-use vocabulary, then L5-02…L5-12, L6, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
+- **Then (2026-12-18, published directly):** Level 5 — L5-01 Daily-use vocabulary (6 parts, `vocab.*`), L5-02 Synonyms (3, `syn.*`), L5-03 Antonyms (3, `ant.*`), L5-04 One-word substitution (4, `ows.*`), L5-05 Idioms and phrases (4, `idiom.*`), L5-06 Phrasal verbs (4, `phrasal.*`), L5-07 Confusing words (3, `confuse.*`), L5-08 Misspelled words (4, `spell.*`), L5-09 Word usage (3, `usage.*`), L5-10 Formal and informal (3, `register.*`), L5-11 Connectors and transitions (4, `link.*`), L5-12 Expressions for writing (4, `write.*`). Level 5 complete. Book check (`node db/english/validate.js`): 327 concepts, 83 chapter files, all valid. (`npm run english:check` also reports Copilot's in-progress spoken files.)
+- **Exact next task:** L6-01 Reading comprehension, then L6-02…L6-15, one commit per chapter, each written as PUBLISHED (owner decision 2026-12-17). App tests at the end.
 
 ### 2026-12-16 — Session 13: Level 0 content (P3-C1)
 - **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·
