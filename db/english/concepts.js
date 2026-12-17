@@ -319,6 +319,12 @@ const CONCEPTS = Object.freeze([
   k('degree.structures', 'L4-04', 'Than, as … as, the + superlative with in / of', 'than, as…as আর the + superlative'),
   k('degree.interchange', 'L4-04', 'Interchange of degree (any other, no other, very few)', 'মাত্রার অদলবদল'),
   k('degree.errors', 'L4-04', 'Comparison errors: senior to, prefer to, that of, unique', 'চেনা ভুল — senior to, prefer to, সমান জিনিসের তুলনা'),
+  // L4-05 Clauses
+  k('clause.basics', 'L4-05', 'Clause, phrase and sentence; main and subordinate clauses', 'clause, phrase আর sentence'),
+  k('clause.noun', 'L4-05', 'Noun clauses and their functions', 'noun clause আর তার কাজ'),
+  k('clause.adjective', 'L4-05', 'Adjective clauses: who, whom, whose, which, that', 'বিশেষণের কাজ করা clause — who, whom, whose, which, that'),
+  k('clause.defining', 'L4-05', 'Defining and non-defining relative clauses', 'কমাসহ আর কমা ছাড়া relative clause'),
+  k('clause.adverb', 'L4-05', 'Adverb clauses and their kinds', 'adverb clause আর তার প্রকার'),
 ]);
 
 module.exports = { CONCEPTS };
