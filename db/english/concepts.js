@@ -433,6 +433,10 @@ const CONCEPTS = Object.freeze([
   k('para.support', 'L6-02', 'Supporting sentences: unity and coherence', 'supporting sentences — ঐক্য আর সংগতি'),
   k('para.conclusion', 'L6-02', 'The concluding sentence', 'concluding sentence — শেষ বাক্য'),
   k('para.plan_write', 'L6-02', 'Planning and writing a 100–150 word paragraph', '১০০–১৫০ শব্দের অনুচ্ছেদ লেখা'),
+  // L6-03 Expansion of an idea
+  k('idea.understand', 'L6-03', 'Understanding a saying: literal and hidden meaning', 'উক্তির আক্ষরিক আর গভীর অর্থ'),
+  k('idea.structure', 'L6-03', 'The five-step structure of an expansion', 'ভাব-সম্প্রসারণের পাঁচ ধাপ'),
+  k('idea.model', 'L6-03', 'Model expansions and common faults', 'নমুনা উত্তর আর সাধারণ ভুল'),
 ]);
 
 module.exports = { CONCEPTS };
