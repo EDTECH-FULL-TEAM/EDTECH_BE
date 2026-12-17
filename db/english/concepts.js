@@ -428,6 +428,11 @@ const CONCEPTS = Object.freeze([
   k('rc.inference', 'L6-01', 'Details and inference', 'তথ্য খোঁজা আর অনুমান'),
   k('rc.vocab_context', 'L6-01', 'Vocabulary in context', 'প্রসঙ্গ থেকে শব্দের অর্থ'),
   k('rc.own_words', 'L6-01', 'Answering in your own words', 'নিজের ভাষায় পূর্ণ বাক্যে উত্তর'),
+  // L6-02 Paragraph writing
+  k('para.topic_sentence', 'L6-02', 'The topic sentence', 'topic sentence — অনুচ্ছেদের প্রথম বাক্য'),
+  k('para.support', 'L6-02', 'Supporting sentences: unity and coherence', 'supporting sentences — ঐক্য আর সংগতি'),
+  k('para.conclusion', 'L6-02', 'The concluding sentence', 'concluding sentence — শেষ বাক্য'),
+  k('para.plan_write', 'L6-02', 'Planning and writing a 100–150 word paragraph', '১০০–১৫০ শব্দের অনুচ্ছেদ লেখা'),
 ]);
 
 module.exports = { CONCEPTS };
