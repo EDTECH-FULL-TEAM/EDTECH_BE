@@ -347,6 +347,11 @@ const CONCEPTS = Object.freeze([
   k('tag.do_have', 'L4-09', 'Tags with do, does, did and have', 'সাহায্যকারী না থাকলে — do / does / did'),
   k('tag.special_subjects', 'L4-09', 'Negative words (never, hardly) and special subjects (everyone, this, there)', 'never, nobody আর বিশেষ কর্তা'),
   k('tag.imperative', 'L4-09', 'Imperatives, let\'s, and I am → aren\'t I', 'আদেশ, let\'s আর I am → aren\'t I'),
+  k('prep.verb', 'L4-10', 'Verb + preposition', 'ক্রিয়ার পরে নির্দিষ্ট preposition'),
+  k('prep.adjective', 'L4-10', 'Adjective + preposition', 'বিশেষণের পরে নির্দিষ্ট preposition'),
+  k('prep.noun', 'L4-10', 'Noun + preposition', 'নামপদের পরে নির্দিষ্ট preposition'),
+  k('prep.confusing_pairs', 'L4-10', 'Confusing preposition pairs', 'যে preposition জোড়া গুলিয়ে যায়'),
+  k('prep.no_preposition', 'L4-10', 'Verbs that take no preposition', 'যে ক্রিয়ার পরে preposition বসে না'),
 ]);
 
 module.exports = { CONCEPTS };
