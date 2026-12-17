@@ -399,6 +399,11 @@ const CONCEPTS = Object.freeze([
   k('confuse.lookalike', 'L5-07', 'Look-alike pairs (affect / effect, advice / advise, principal / principle)', 'দেখতে কাছাকাছি শব্দজোড়া'),
   k('confuse.homophones', 'L5-07', 'Sound-alike words (its / it\'s, their / there / they\'re, whether)', 'শুনতে এক, লেখায় আলাদা'),
   k('confuse.bengali', 'L5-07', 'Bengali-specific confusions (say / tell, see / watch, win / beat, rob / steal)', 'বাংলার প্রভাবে গুলিয়ে যাওয়া জোড়া'),
+  // L5-08 Commonly misspelled words
+  k('spell.ie_ei_e', 'L5-08', 'ie / ei and the silent final e', 'ie না ei, আর শেষের নীরব e'),
+  k('spell.doubling_y', 'L5-08', 'Doubling the final consonant and y → i', 'শেষ ব্যঞ্জন দ্বিগুণ আর y থেকে i'),
+  k('spell.able_ible', 'L5-08', '-able / -ible and -ance / -ence', '-able না -ible, -ance না -ence'),
+  k('spell.exam_list', 'L5-08', 'Commonly misspelled exam words', 'পরীক্ষায় বারবার ভুল হওয়া বানান'),
 ]);
 
 module.exports = { CONCEPTS };
