@@ -273,6 +273,10 @@ const CONCEPTS = Object.freeze([
   k('join.who_which', 'L3-15', 'Joining with who, which, whose', 'Who, which, whose দিয়ে জোড়া'),
   k('join.participle', 'L3-15', 'Joining with a participle (Hearing the news, …)', 'ক্রিয়ার -ing রূপ দিয়ে জোড়া'),
   k('join.too_so', 'L3-15', 'Too … to, so … that, enough … to', 'এত…যে পারে না — too…to, so…that, enough…to'),
+  // L3-16 Compound sentences
+  k('compound.coordinators', 'L3-16', 'Compound sentences: for, and, nor, but, or, yet, so', 'যৌগিক বাক্য ও সাতটা জোড়ার শব্দ'),
+  k('compound.punctuation', 'L3-16', 'Punctuation: comma, semicolon, however, run-ons', 'বিরামচিহ্ন: কমা, সেমিকোলন, however, জোড়া-লাগা বাক্য'),
+  k('compound.correlatives', 'L3-16', 'Either … or, neither … nor, both … and, not only … but also', 'জোড়ায় আসা শব্দ: either…or, neither…nor, both…and, not only…but also'),
 ]);
 
 module.exports = { CONCEPTS };
