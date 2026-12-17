@@ -443,6 +443,10 @@ const CONCEPTS = Object.freeze([
   k('precis.length_title', 'L6-04', 'Précis: one-third length and title', 'précis-এর দৈর্ঘ্য আর শিরোনাম'),
   k('precis.faults', 'L6-04', 'Common faults in a précis', 'précis-এর সাধারণ ভুল'),
   k('precis.practice', 'L6-04', 'Précis practice passages', 'précis অনুশীলন'),
+  // L6-05 Summary writing
+  k('summary.vs_precis', 'L6-05', 'Summary vs précis', 'summary আর précis — পার্থক্য'),
+  k('summary.method', 'L6-05', 'Summary method and reporting verbs', 'summary-র পদ্ধতি আর reporting verbs'),
+  k('summary.practice', 'L6-05', 'Summary practice: news and story', 'summary অনুশীলন — খবর আর গল্প'),
 ]);
 
 module.exports = { CONCEPTS };
