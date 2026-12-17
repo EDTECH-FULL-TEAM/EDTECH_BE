@@ -282,6 +282,11 @@ const CONCEPTS = Object.freeze([
   k('complex.relative_clause', 'L3-17', 'Relative clauses: who, which, where, when (commas)', 'বিশেষণের কাজ করা অংশ: who, which, where, when'),
   k('complex.adverb_clause', 'L3-17', 'Adverb clauses: when, because, although, so that', 'ক্রিয়াবিশেষণের কাজ করা অংশ: when, because, although, so that'),
   k('complex.bengali_patterns', 'L3-17', 'Bengali paired patterns into English (whoever, the more … the more)', 'বাংলার জোড়া ছাঁচ থেকে ইংরেজি জটিল বাক্য'),
+  // L3-18 Conditional sentences
+  k('cond.zero', 'L3-18', 'Zero conditional: general truths', 'সবসময় সত্য — zero conditional'),
+  k('cond.first', 'L3-18', 'First conditional: real future (no will after if)', 'ভবিষ্যতের বাস্তব শর্ত — first conditional'),
+  k('cond.unless', 'L3-18', 'Unless = if … not', 'Unless — "না…লে"'),
+  k('cond.bengali', 'L3-18', 'Translating Bengali if…then and the -le form', '"যদি…তবে" আর "-লে" থেকে ইংরেজি'),
 ]);
 
 module.exports = { CONCEPTS };
