@@ -412,6 +412,11 @@ const CONCEPTS = Object.freeze([
   k('register.basics', 'L5-10', 'Register: choosing formal, neutral or informal English for the reader', 'register — পাঠক দেখে ভাষা'),
   k('register.contractions_slang', 'L5-10', 'Contractions, slang and text-speak', 'সংক্ষিপ্ত রূপ, কথ্য শব্দ আর মেসেজের ভাষা'),
   k('register.formal_equivalents', 'L5-10', 'Formal equivalents and polite requests for official writing', 'সরকারি লেখার আনুষ্ঠানিক শব্দ'),
+  // L5-11 Connectors and transitions
+  k('link.addition', 'L5-11', 'Addition and example connectors', 'যোগ আর উদাহরণের সংযোজক'),
+  k('link.contrast', 'L5-11', 'Contrast connectors: however, although, despite', 'বৈপরীত্যের সংযোজক'),
+  k('link.cause_effect', 'L5-11', 'Cause and effect connectors', 'কারণ আর ফলের সংযোজক'),
+  k('link.sequence_conclusion', 'L5-11', 'Sequence and conclusion connectors', 'ক্রম আর উপসংহারের সংযোজক'),
 ]);
 
 module.exports = { CONCEPTS };
