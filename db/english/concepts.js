@@ -380,6 +380,11 @@ const CONCEPTS = Object.freeze([
   k('ant.basics', 'L5-03', 'What an antonym is; common exam pairs', 'বিপরীত শব্দ — চেনা জোড়া'),
   k('ant.prefix', 'L5-03', 'Antonyms with prefixes (un-, in-, im-, il-, ir-, dis-) and -ful / -less', 'উপসর্গ আর প্রত্যয় দিয়ে বিপরীত শব্দ'),
   k('ant.exam_method', 'L5-03', 'Exam method for antonym questions', 'antonym প্রশ্ন সমাধানের পদ্ধতি'),
+  // L5-04 One-word substitution
+  k('ows.people', 'L5-04', 'One-word substitution: people', 'এক কথায় প্রকাশ — মানুষ'),
+  k('ows.places', 'L5-04', 'One-word substitution: places', 'এক কথায় প্রকাশ — জায়গা'),
+  k('ows.actions_qualities', 'L5-04', 'One-word substitution: actions and qualities', 'এক কথায় প্রকাশ — কাজ আর গুণ'),
+  k('ows.exam_method', 'L5-04', 'Word roots method for one-word substitution', 'শব্দমূল দিয়ে এক কথায় প্রকাশ'),
 ]);
 
 module.exports = { CONCEPTS };
