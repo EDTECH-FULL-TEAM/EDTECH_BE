@@ -300,6 +300,13 @@ const CONCEPTS = Object.freeze([
   k('voice.questions', 'L4-01', 'Questions and negatives in the passive (By whom)', 'প্রশ্ন ও না-বাচক বাক্যের passive'),
   k('voice.imperative', 'L4-01', 'Imperatives: Let … be + V3, You are requested to', 'আদেশ-অনুরোধের passive — Let … be'),
   k('voice.special', 'L4-01', 'Two objects, prepositions other than by, dropping the agent', 'দুই কর্ম, by ছাড়া অন্য preposition, by বাদ'),
+  // L4-02 Narration
+  k('narr.basics', 'L4-02', 'Direct and indirect speech: say and tell', 'প্রত্যক্ষ ও পরোক্ষ উক্তি — say আর tell'),
+  k('narr.backshift', 'L4-02', 'Tense back-shift and its exceptions', 'tense এক ধাপ পিছোনো — আর ব্যতিক্রম'),
+  k('narr.pronouns_time', 'L4-02', 'Pronouns, time and place words in reported speech', 'সর্বনাম, সময় আর স্থানের শব্দ বদল'),
+  k('narr.questions', 'L4-02', 'Reported questions: if, whether and wh-', 'প্রশ্নের পরোক্ষ উক্তি — if / whether / wh-'),
+  k('narr.commands', 'L4-02', 'Reported commands, requests and suggestions', 'আদেশ, অনুরোধ আর প্রস্তাব'),
+  k('narr.exclamations', 'L4-02', 'Reported exclamations and wishes', 'বিস্ময় আর কামনার বাক্য'),
 ]);
 
 module.exports = { CONCEPTS };
