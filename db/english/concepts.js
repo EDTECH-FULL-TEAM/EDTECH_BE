@@ -390,6 +390,11 @@ const CONCEPTS = Object.freeze([
   k('idiom.work_success', 'L5-05', 'Idioms of effort, success and failure', 'পরিশ্রম, সাফল্য আর ব্যর্থতার idiom'),
   k('idiom.people_feelings', 'L5-05', 'Idioms of people, feelings and situations', 'মানুষ, অনুভূতি আর পরিস্থিতির idiom'),
   k('idiom.usage', 'L5-05', 'Using idioms in writing: register, fixed form, Bengali matches', 'লেখায় idiom — কখন, কীভাবে'),
+  // L5-06 Phrasal verbs
+  k('phrasal.basics', 'L5-06', 'Verb + particle: how the particle changes the meaning', 'ক্রিয়া + particle — অর্থ বদলে যায়'),
+  k('phrasal.separable', 'L5-06', 'Separable and inseparable phrasal verbs; pronoun position', 'ভাঙা যায় আর যায় না — সর্বনামের জায়গা'),
+  k('phrasal.daily', 'L5-06', 'Phrasal verbs for daily life', 'প্রতিদিনের জীবনের phrasal verb'),
+  k('phrasal.work_people', 'L5-06', 'Phrasal verbs for work, study and people', 'কাজ, পড়াশোনা আর সম্পর্কের phrasal verb'),
 ]);
 
 module.exports = { CONCEPTS };
