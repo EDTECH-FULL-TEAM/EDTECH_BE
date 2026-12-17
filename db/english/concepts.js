@@ -277,6 +277,11 @@ const CONCEPTS = Object.freeze([
   k('compound.coordinators', 'L3-16', 'Compound sentences: for, and, nor, but, or, yet, so', 'যৌগিক বাক্য ও সাতটা জোড়ার শব্দ'),
   k('compound.punctuation', 'L3-16', 'Punctuation: comma, semicolon, however, run-ons', 'বিরামচিহ্ন: কমা, সেমিকোলন, however, জোড়া-লাগা বাক্য'),
   k('compound.correlatives', 'L3-16', 'Either … or, neither … nor, both … and, not only … but also', 'জোড়ায় আসা শব্দ: either…or, neither…nor, both…and, not only…but also'),
+  // L3-17 Complex sentences
+  k('complex.noun_clause', 'L3-17', 'Noun clauses: that, what, whether, wh-words', 'বিশেষ্যের কাজ করা অংশ: that, what, wh-শব্দ'),
+  k('complex.relative_clause', 'L3-17', 'Relative clauses: who, which, where, when (commas)', 'বিশেষণের কাজ করা অংশ: who, which, where, when'),
+  k('complex.adverb_clause', 'L3-17', 'Adverb clauses: when, because, although, so that', 'ক্রিয়াবিশেষণের কাজ করা অংশ: when, because, although, so that'),
+  k('complex.bengali_patterns', 'L3-17', 'Bengali paired patterns into English (whoever, the more … the more)', 'বাংলার জোড়া ছাঁচ থেকে ইংরেজি জটিল বাক্য'),
 ]);
 
 module.exports = { CONCEPTS };
