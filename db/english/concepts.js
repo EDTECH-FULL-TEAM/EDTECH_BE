@@ -258,6 +258,11 @@ const CONCEPTS = Object.freeze([
   k('modal.should', 'L3-12', 'Should, ought to, should have + V3', 'উচিত — should, ought to, should have'),
   k('modal.would', 'L3-12', 'Would: politeness and imagined situations', 'Would — ভদ্রতা আর কল্পনা'),
   k('modal.would_like', 'L3-12', 'Would like, would rather', 'চাওয়া ও পছন্দ — would like, would rather'),
+  // L3-13 There is / there are and it
+  k('there.is_are', 'L3-13', 'There is, there are (existence)', 'There is, there are — কোথাও কিছু আছে'),
+  k('there.ache_choice', 'L3-13', 'Bengali "ache" (to be there): there is, have or be', '"আছে"-র তিন রূপ — there is, have, be'),
+  k('it.empty_subject', 'L3-13', '"It" for weather, time, date and distance', 'আবহাওয়া, সময়, তারিখ ও দূরত্বে "It"'),
+  k('it.adj_to', 'L3-13', 'It is + adjective + to; it takes … to', 'It is + বিশেষণ + to; it takes … to'),
 ]);
 
 module.exports = { CONCEPTS };
