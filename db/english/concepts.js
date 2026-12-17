@@ -422,6 +422,12 @@ const CONCEPTS = Object.freeze([
   k('write.opinion', 'L5-12', 'Stating opinions and agreeing', 'মত জানানো আর সম্মতি-অসম্মতি'),
   k('write.support', 'L5-12', 'Supporting a point: facts, examples, emphasis', 'তথ্য, উদাহরণ আর জোর দিয়ে যুক্তি'),
   k('write.letter_report', 'L5-12', 'Official letter and report phrases', 'আনুষ্ঠানিক চিঠি আর প্রতিবেদনের বাক্যাংশ'),
+  // L6-01 Reading comprehension
+  k('rc.skim_scan', 'L6-01', 'Skimming and scanning', 'skimming আর scanning'),
+  k('rc.main_idea', 'L6-01', 'Main idea and title', 'মূল ভাব আর শিরোনাম'),
+  k('rc.inference', 'L6-01', 'Details and inference', 'তথ্য খোঁজা আর অনুমান'),
+  k('rc.vocab_context', 'L6-01', 'Vocabulary in context', 'প্রসঙ্গ থেকে শব্দের অর্থ'),
+  k('rc.own_words', 'L6-01', 'Answering in your own words', 'নিজের ভাষায় পূর্ণ বাক্যে উত্তর'),
 ]);
 
 module.exports = { CONCEPTS };
