@@ -489,6 +489,11 @@ const CONCEPTS = Object.freeze([
   k('wbpsc.report','L6-14','Timed report from points','সময় ধরে প্রতিবেদন'),
   k('wbpsc.precis','L6-14','Timed précis','সময় ধরে সারসংক্ষেপ'),
   k('wbpsc.selfcheck','L6-14','Self-check and improvement','নিজে নম্বর দেওয়া আর উন্নতি'),
+  // L6-15 Writing practice for Police SI (exam)
+  k('police.report','L6-15','Police SI paper and report from points','Police SI পেপার আর বিন্দু থেকে প্রতিবেদন'),
+  k('police.translate','L6-15','Translation into English (police contexts)','ইংরেজিতে অনুবাদ — পুলিশি প্রসঙ্গ'),
+  k('police.precis','L6-15','Précis of a prose passage','গদ্যাংশ সংক্ষেপ'),
+  k('police.usage','L6-15','Word usage, correction, phrases, synonyms and antonyms','শব্দ ব্যবহার, সংশোধন, বাক্যাংশ, প্রতিশব্দ'),
 ]);
 
 module.exports = { CONCEPTS };
