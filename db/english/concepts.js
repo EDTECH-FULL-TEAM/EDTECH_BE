@@ -479,6 +479,11 @@ const CONCEPTS = Object.freeze([
   k('desc.planning','L6-12','Planning an answer','দু মিনিটে পরিকল্পনা'),
   k('desc.limits_time','L6-12','Word limits and time','শব্দসীমা আর সময় ভাগ'),
   k('desc.presentation','L6-12','Presentation','উপস্থাপনা'),
+  // L6-13 Grammar and error correction (exam)
+  k('spot.verb','L6-13','Checking order and verb errors','দেখার ক্রম আর ক্রিয়ার ভুল'),
+  k('spot.noun_pron','L6-13','Noun, pronoun and article errors','বিশেষ্য, সর্বনাম আর আর্টিকেলের ভুল'),
+  k('spot.modifier','L6-13','Modifier, preposition and conjunction errors','বিশেষণ, প্রিপোজিশন আর সংযোজকের ভুল'),
+  k('spot.improve','L6-13','Sentence improvement','বাক্য উন্নয়ন'),
 ]);
 
 module.exports = { CONCEPTS };
