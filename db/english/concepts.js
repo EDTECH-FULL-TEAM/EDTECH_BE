@@ -460,6 +460,11 @@ const CONCEPTS = Object.freeze([
   k('report.newspaper', 'L6-08', 'The newspaper report', 'সংবাদপত্রের প্রতিবেদন'),
   k('report.official', 'L6-08', 'Official report from given points', 'দেওয়া বিন্দু থেকে দাপ্তরিক প্রতিবেদন'),
   k('report.grammar_models', 'L6-08', 'Report tense, voice and model reports', 'প্রতিবেদনের কাল, বাচ্য আর নমুনা'),
+  // L6-09 Essay writing
+  k('essay.structure', 'L6-09', 'Essay structure and types', 'রচনার কাঠামো আর ধরন'),
+  k('essay.intro_conclusion', 'L6-09', 'Essay introduction and conclusion', 'রচনার ভূমিকা আর উপসংহার'),
+  k('essay.body', 'L6-09', 'Body paragraphs (PEEL)', 'মাঝের অনুচ্ছেদ — PEEL'),
+  k('essay.models', 'L6-09', 'Model essays', 'নমুনা রচনা'),
 ]);
 
 module.exports = { CONCEPTS };
