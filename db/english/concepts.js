@@ -474,6 +474,11 @@ const CONCEPTS = Object.freeze([
   k('ebtrans.method', 'L6-11', 'English to Bengali: method', 'ইংরেজি থেকে বাংলা অনুবাদের পদ্ধতি'),
   k('ebtrans.natural', 'L6-11', 'Writing natural Bengali', 'স্বাভাবিক বাংলা'),
   k('ebtrans.idioms', 'L6-11', 'English idioms and set phrases into Bengali', 'ইংরেজি বাগ্‌ধারার বাংলা অনুবাদ'),
+  // L6-12 Descriptive answer writing
+  k('desc.question','L6-12','Reading the question','প্রশ্ন পড়া — কাজের শব্দ আর সীমা'),
+  k('desc.planning','L6-12','Planning an answer','দু মিনিটে পরিকল্পনা'),
+  k('desc.limits_time','L6-12','Word limits and time','শব্দসীমা আর সময় ভাগ'),
+  k('desc.presentation','L6-12','Presentation','উপস্থাপনা'),
 ]);
 
 module.exports = { CONCEPTS };
