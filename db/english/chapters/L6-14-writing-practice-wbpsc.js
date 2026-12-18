@@ -412,5 +412,178 @@ module.exports = {
         q('translate', 3, 'wbpsc.selfcheck', { prompt: { bn: 'একই ভুল বারবার হলে অধ্যায়টা আবার পড়ো।' }, accept: ['If the same mistake keeps coming back, study that chapter again.', 'If you keep making the same mistake, study that chapter again.', 'If the same mistake is repeated, study the chapter again.', 'If the same mistake keeps happening, read that chapter again.'] }, 'keep + -ing — এই নিয়ম।'),
       ],
     }),
+    // ------------------------------------------------------------------------------------------------ Part 5
+    part(5, {
+      title: { en: 'Mock paper 1 (Clerkship English)', bn: 'মক পেপার ১ — Clerkship ইংরেজি' },
+      minutes: 40,
+      concepts: ['wbpsc.report', 'wbpsc.precis', 'wbpsc.selfcheck'],
+      learn: 'এটা Clerkship Part-II ইংরেজির যাচাই করা দুই কাজের একটা পূর্ণ **অনুশীলন পেপার** — বিন্দু থেকে প্রতিবেদন আর গদ্যাংশ সংক্ষেপ। **নিয়ম:** খাতা-কলম নাও, ঘড়িতে **৪০ মিনিট** ধরো (অনুশীলনের সময় — পরীক্ষার আসল সময় বিজ্ঞপ্তি থেকে নাও), দুটো প্রশ্নের উত্তর লেখো, তারপর মডেল উত্তর মিলিয়ে Part 4-এর চার মাপকাঠিতে নিজে নম্বর দাও। শেষে নিচের ছোট প্রশ্নগুলো করো — অ্যাপ নিজে মিলিয়ে দেয়। **নম্বর ভাগ (২৫ + ২৫ = ৫০)** শুধু অনুশীলনের জন্য আমাদের আন্দাজ; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
+      why: 'প্রতিবেদন আর précis উল্টো দিকের কাজ — একটায় বিন্দু বাড়িয়ে লিখতে হয়, অন্যটায় গদ্যাংশ কমাতে হয়। এক বসায় দুটো পরপর লিখলে মাথাকে দ্রুত দিক বদলাতে হয়, ঠিক যেমন পরীক্ষার হলে। পূর্ণ পেপার ঘড়ি ধরে লিখলে বোঝা যায় কোন কাজে সময় বেশি যাচ্ছে আর কোথায় নম্বর হারাচ্ছ।',
+      concept: `**পেপার (অনুশীলনের সময় ৪০ মিনিট · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+
+**1. Draft a report on the basis of the points given below. (25)**
+free health camp — Kalyanpur Gram Panchayat office — Sunday, 9 February — organised by the Block Health Office — doctors from the block primary health centre — about 300 villagers examined — free medicines, blood-sugar and blood-pressure tests — 12 patients referred to the district hospital — Panchayat Pradhan thanked the health team — camp to be held every three months
+
+**2. Make a précis of the following passage and add a suitable title. (25)**
+> Government offices today keep many of their records on computers, and citizens can apply for certificates, pay taxes and track their files online. This has reduced crowding at counters and cut down the time that people once spent travelling to offices again and again. However, the change has also created new duties for office staff. A clerk must now keep passwords safe, take regular backups of data and help citizens who are not familiar with computers. If records are lost or leaked, the damage can be far greater than with paper files. Digital work, therefore, demands not only speed but also care and responsibility.`,
+      explain: `**মডেল উত্তর**
+
+**1. Report**
+**Free Health Camp Held at Kalyanpur**
+Kalyanpur, 10 February: A free health camp was organised by the Block Health Office at the Kalyanpur Gram Panchayat office on Sunday, 9 February. Doctors from the block primary health centre examined about 300 villagers during the day. Blood-sugar and blood-pressure tests were done free of cost, and medicines were distributed to the patients. Twelve patients who needed further treatment were referred to the district hospital. At the end of the camp, the Panchayat Pradhan thanked the health team for their service. It was announced that such camps would be held every three months.
+
+**2. Précis (৪২ শব্দ — মূল ১০৪)**
+**Digital Offices Need Careful Staff**
+Online records and services have reduced crowding and travel for citizens. But clerks must now protect passwords, back up data and guide people unfamiliar with computers, since lost or leaked records cause serious harm. Digital work needs responsibility as well as speed.
+
+**মিলিয়ে দেখো:** প্রতিবেদনে "300 villagers", "12 patients referred", "every three months" — সব বিন্দু আছে? ভবিষ্যতের কথা "would be held" এসেছে? précis-এ সুবিধা আর নতুন দায়িত্ব — দুটো দিকই আছে? শব্দ গুনে নিচে লিখেছ?
+
+**মনে রাখার উপায়:** "প্রথমে বাড়াও (প্রতিবেদন), তারপর কমাও (précis) — মাঝখানে এক মিনিট থেমে দিক বদলাও।"
+
+**পরীক্ষার ফাঁদ:** précis-এ শুধু সুবিধাগুলো লেখা ("online services reduce crowding") আর নতুন দায়িত্বের অংশ বাদ দেওয়া — গদ্যাংশের মূল বক্তব্য "however"-এর পরে; সেটা বাদ গেলে মূল ভাবই বাদ।`,
+      rules: [
+        { formula: 'One sitting, both questions, against the clock; then compare with the model and score yourself', note: 'মক লেখার নিয়ম।' },
+        { formula: 'In a précis, the idea after "however / but" is usually the main point — never drop it', note: 'précis-এর সূত্র।' },
+      ],
+      examples: [
+        ex('ব্লক স্বাস্থ্য দপ্তর একটা বিনামূল্যে স্বাস্থ্য শিবির আয়োজন করল।', 'A free health camp was organised by the Block Health Office.', 'কর্মবাচ্য।'),
+        ex('প্রায় ৩০০ গ্রামবাসীকে পরীক্ষা করা হলো।', 'About 300 villagers were examined.', 'সংখ্যা রাখো।'),
+        ex('বারোজন রোগীকে জেলা হাসপাতালে পাঠানো হলো।', 'Twelve patients were referred to the district hospital.', 'refer — মনে রাখো।'),
+        ex('ঘোষণা করা হলো যে প্রতি তিন মাসে এমন শিবির হবে।', 'It was announced that such camps would be held every three months.', 'would — মনে রাখো।'),
+        ex('অনলাইন পরিষেবা ভিড় আর যাতায়াত কমিয়েছে।', 'Online services have reduced crowding and travel.', 'précis — মনে রাখো।'),
+        ex('ডিজিটাল কাজে গতির সঙ্গে দায়িত্বও লাগে।', 'Digital work needs responsibility as well as speed.', 'সিদ্ধান্ত।'),
+      ],
+      translate: [
+        { bn: 'বারোজন রোগীকে জেলা হাসপাতালে পাঠানো হলো।', en: 'Twelve patients were referred to the district hospital.', literal: 'Twelve patients were sent in district hospital.', note: 'refer to — মনে রাখো।' },
+        { bn: 'ঘোষণা করা হলো যে প্রতি তিন মাসে এমন শিবির হবে।', en: 'It was announced that such camps would be held every three months.' },
+        { bn: 'অনলাইন পরিষেবা ভিড় আর যাতায়াত কমিয়েছে।', en: 'Online services have reduced crowding and travel.' },
+        { bn: 'ডিজিটাল কাজে গতির সঙ্গে দায়িত্বও লাগে।', en: 'Digital work needs responsibility as well as speed.' },
+      ],
+      rightWrong: [
+        { wrong: 'Doctors examines about 300 villagers.', right: 'Doctors examined about 300 villagers.', why: 'অতীত কাল।' },
+        { wrong: 'It was announced that such camps will be held every three months.', right: 'It was announced that such camps would be held every three months.', why: 'অতীতের পরে would।' },
+        { wrong: 'Précis: Online services reduce crowding and save time for citizens.', right: 'Précis: Online services help citizens, but clerks must now handle data with care.', why: '"however"-এর ভাব রাখো।' },
+      ],
+      mistakes: [
+        { title: 'প্রতিবেদনে সংখ্যা বাদ', body: '"about 300", "12 patients" — বিন্দুর সংখ্যা প্রতিবেদনে রাখতেই হয় (précis-এ উল্টো — সংখ্যা সাধারণত বাদ)।' },
+        { title: 'précis-এ একপেশে সারাংশ', body: 'গদ্যাংশে সুবিধা আর দায়িত্ব — দুটো দিক; সারাংশেও দুটোই।' },
+      ],
+      realLife: 'পঞ্চায়েত বা ব্লক অফিসে শিবিরের পরে প্রতিবেদন পাঠানো আর নতুন ডিজিটাল নির্দেশিকা সংক্ষেপে সহকর্মীদের জানানো — Clerkship-এর পরে এটাই রোজকার কাজ।',
+      revision: [
+        'এক বসায় দুটো প্রশ্ন, ঘড়ি ধরে।',
+        'প্রতিবেদনে সংখ্যা রাখো; précis-এ সাধারণত বাদ।',
+        '"however"-এর পরের ভাব précis-এ রাখো।',
+        'মডেল মিলিয়ে চার মাপকাঠিতে নম্বর।',
+      ],
+      items: [
+        q('mcq', 1, 'wbpsc.report', { prompt: { bn: 'স্বাস্থ্য শিবিরের প্রতিবেদনের সবচেয়ে ভালো শিরোনাম?' }, options: ['Free Health Camp Held at Kalyanpur', 'A Sunday', 'Health Is Wealth'], answer: 0, whyWrong: [null, 'অস্পষ্ট।', 'রচনার শিরোনাম।'] }, 'খবর ধরে।'),
+        q('mcq', 2, 'wbpsc.report', { prompt: { en: 'Twelve patients were ___ to the district hospital.', bn: 'শব্দ।' }, options: ['referred', 'preferred', 'reflected'], answer: 0, whyWrong: [null, 'অর্থ আলাদা।', 'অর্থ আলাদা।'] }, 'refer to — এই নিয়ম।'),
+        q('mcq', 2, 'wbpsc.precis', { prompt: { bn: 'গদ্যাংশের মূল বক্তব্য কোথায়?' }, options: ['After "However": new duties of care for office staff', 'In the first line only: records are on computers', 'In the list of certificates and taxes'], answer: 0, whyWrong: [null, 'শুধু সূচনা।', 'খুঁটিনাটি।'] }, 'however-এর পরে।'),
+        q('mcq', 3, 'wbpsc.precis', { prompt: { bn: 'précis-এর জন্য সবচেয়ে ভালো শিরোনাম?' }, options: ['Digital Offices Need Careful Staff', 'Computers', 'How to Pay Taxes Online'], answer: 0, whyWrong: [null, 'অস্পষ্ট।', 'খুঁটিনাটি।'] }, 'বার্তা ধরে।'),
+        q('mcq', 3, 'wbpsc.report', { prompt: { en: 'It was announced that such camps ___ held every three months.', bn: 'ক্রিয়া।' }, options: ['would be', 'will be', 'are being'], answer: 0, whyWrong: [null, 'অতীতের পরে would।', 'কাল মেলে না।'] }, 'would — এই নিয়ম।'),
+        q('fill', 1, 'wbpsc.report', { prompt: { en: 'A free health camp was organised ___ the Block Health Office.', bn: 'কর্মবাচ্যের কর্তা।' }, accept: ['by'] }, 'by — এই নিয়ম।'),
+        q('fill', 2, 'wbpsc.precis', { prompt: { en: 'Digital work needs responsibility as well ___ speed.', bn: 'জোড়া শব্দ।' }, accept: ['as'] }, 'as well as — এই নিয়ম।'),
+        q('error', 2, 'wbpsc.report', { prompt: TAP, segments: ['Doctors from the health centre', 'examines', 'about 300 villagers.'], wrong: 1, fix: 'examined' }, 'অতীত।'),
+        q('error', 3, 'wbpsc.precis', { prompt: { bn: 'précis-এর কোন অংশ বাড়তি?' }, segments: ['Online services have reduced crowding.', 'Citizens can apply for certificates, pay taxes and track files.', 'But clerks must now handle data with care.'], wrong: 1, fix: 'Clerks must also guide people new to computers.' }, 'তালিকা বাদ।'),
+        q('order', 2, 'wbpsc.selfcheck', { prompt: { bn: 'মক লেখার ধাপগুলো সাজাও।' }, answer: ['Set the timer.', 'Write both answers.', 'Compare with the model answers.', 'Score yourself and log the mistakes.'] }, 'মকের ক্রম।'),
+        q('translate', 2, 'wbpsc.report', { prompt: { bn: 'প্রায় ৩০০ গ্রামবাসীকে পরীক্ষা করা হলো।' }, accept: ['About 300 villagers were examined.', 'About three hundred villagers were examined.', 'Nearly 300 villagers were examined.', 'Around 300 villagers were examined.'] }, 'কর্মবাচ্য।'),
+        q('translate', 3, 'wbpsc.precis', { prompt: { bn: 'অনলাইন পরিষেবা ভিড় আর যাতায়াত কমিয়েছে।' }, accept: ['Online services have reduced crowding and travel.', 'Online services have reduced crowds and travel.', 'Online services have cut down crowding and travel.', 'Online services have reduced crowding and travelling.'] }, 'present perfect — এই নিয়ম।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 6
+    part(6, {
+      title: { en: 'Mock paper 2 (Clerkship English)', bn: 'মক পেপার ২ — Clerkship ইংরেজি' },
+      minutes: 40,
+      concepts: ['wbpsc.report', 'wbpsc.precis', 'wbpsc.selfcheck'],
+      learn: 'দ্বিতীয় **অনুশীলন পেপার** — নিয়ম আগের মতো: **৪০ মিনিট ঘড়ি ধরে** দুটো প্রশ্ন লেখো, মডেল মিলিয়ে নিজে নম্বর দাও, শেষে অ্যাপের ছোট প্রশ্ন। এবার প্রতিবেদনটা **দাপ্তরিক প্রতিবেদন** — সংবাদপত্রের নয়: শুরুতে "To / From / Subject", তারপর তথ্য, শেষে সুপারিশ আর সই (L6-08)। মক ১-এর ভুলের খাতা আগে একবার দেখে নাও, যাতে একই ভুল আবার না হয়। নম্বর ভাগ (২৫ + ২৫) শুধু অনুশীলনের জন্য; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
+      why: 'প্রশ্নে "report" লেখা থাকলেও কোনটা সংবাদপত্রের ধাঁচ আর কোনটা অফিসের ধাঁচ — তা প্রশ্নের ভাষা থেকে বুঝতে হয় ("for a newspaper" না "to the Block Development Officer")। দুটো মকে দুটো ধাঁচ লিখলে পরীক্ষায় যে কোনোটা এলে আটকাবে না।',
+      concept: `**পেপার (অনুশীলনের সময় ৪০ মিনিট · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+
+**1. As the Panchayat Secretary of Sonapur, draft a report to the Block Development Officer on the following points. (25)**
+heavy rain, 14–16 August — river embankment broken near Sonapur — about 80 houses damaged, two village roads under water — 150 families shifted to the primary school — dry food and drinking water supplied by the Panchayat — no loss of life — urgent need: tarpaulin sheets, bleaching powder, repair of the embankment
+
+**2. Make a précis of the following passage and add a suitable title. (25)**
+> Ponds were once the lifeline of Bengal's villages. They stored rainwater, kept wells full, supplied fish and gave people a place to bathe and wash. In recent decades, many ponds have been filled up for houses and shops, while others have been choked by weeds and waste. As a result, groundwater levels have fallen in many areas, and the villages flood more easily during heavy rain because the water has nowhere to go. Reviving old ponds costs far less than building new water projects. If village communities clean and protect their ponds, they can secure water, food and safety for the coming generations.`,
+      explain: `**মডেল উত্তর**
+
+**1. Report (দাপ্তরিক)**
+To
+The Block Development Officer
+Sonapur Block
+
+From
+The Secretary, Sonapur Gram Panchayat
+
+Date: 17 August
+Subject: Report on flood damage in Sonapur
+
+Sir,
+Due to heavy rain from 14 to 16 August, the river embankment near Sonapur broke, and water entered the village. About 80 houses have been damaged, and two village roads are still under water. A total of 150 families have been shifted to the local primary school, where dry food and drinking water are being supplied by the Panchayat. Fortunately, there has been no loss of life.
+There is an urgent need for tarpaulin sheets and bleaching powder. It is also requested that the broken embankment be repaired at the earliest to prevent further flooding.
+
+Yours faithfully,
+(Signature)
+Secretary, Sonapur Gram Panchayat
+
+**2. Précis (৩৪ শব্দ — মূল ১০৩)**
+**Revive Village Ponds**
+Village ponds once stored water and supported daily life, but many have been filled or polluted. This has lowered groundwater and increased flooding. Reviving ponds is cheap and can secure water, food and safety.
+
+**মিলিয়ে দেখো:** দাপ্তরিক প্রতিবেদনে To-From-Date-Subject আছে? প্রয়োজনের তালিকা আর অনুরোধ আছে? précis-এ কারণ (filled, polluted) → ফল (groundwater, flood) → সমাধান (revive) — তিন ধাপ আছে?
+
+**মনে রাখার উপায়:** "প্রশ্নে কাকে লেখা — দেখে ধাঁচ: সংবাদপত্র হলে শিরোনাম, অফিস হলে To-From-Subject।"
+
+**পরীক্ষার ফাঁদ:** দাপ্তরিক প্রতিবেদনে সংবাদপত্রের মতো শিরোনাম আর "Sonapur, 17 August:" দিয়ে শুরু করা — প্রশ্নে "to the Block Development Officer" থাকলে অফিসের ধাঁচ।`,
+      rules: [
+        { formula: '"Report to an officer" → To · From · Date · Subject · facts · needs/request · signature', note: 'দাপ্তরিক ধাঁচ।' },
+        { formula: 'Précis of a problem passage: cause → effect → solution, in one paragraph', note: 'précis-এর ছক।' },
+      ],
+      examples: [
+        ex('সোনাপুরের কাছে নদীবাঁধ ভেঙে গেছে।', 'The river embankment near Sonapur has broken.', 'প্রতিবেদন।'),
+        ex('প্রায় ৮০টা বাড়ি ক্ষতিগ্রস্ত হয়েছে।', 'About 80 houses have been damaged.', 'present perfect passive — মনে রাখো।'),
+        ex('১৫০টা পরিবারকে প্রাথমিক বিদ্যালয়ে সরানো হয়েছে।', '150 families have been shifted to the primary school.', 'shift — মনে রাখো।'),
+        ex('অনুরোধ, যত তাড়াতাড়ি সম্ভব বাঁধটা মেরামত করা হোক।', 'It is requested that the embankment be repaired at the earliest.', 'দাপ্তরিক অনুরোধ।'),
+        ex('অনেক পুকুর ভরাট বা দূষিত হয়ে গেছে।', 'Many ponds have been filled or polluted.', 'précis — মনে রাখো।'),
+        ex('পুকুর বাঁচানো সস্তা।', 'Reviving ponds is cheap.', 'gerund কর্তা।'),
+      ],
+      translate: [
+        { bn: 'অনুরোধ, যত তাড়াতাড়ি সম্ভব বাঁধটা মেরামত করা হোক।', en: 'It is requested that the embankment be repaired at the earliest.', literal: 'Request, as soon as possible the dam may be repaired.', note: 'It is requested that … — মনে রাখো।' },
+        { bn: 'প্রায় ৮০টা বাড়ি ক্ষতিগ্রস্ত হয়েছে।', en: 'About 80 houses have been damaged.' },
+        { bn: 'অনেক পুকুর ভরাট বা দূষিত হয়ে গেছে।', en: 'Many ponds have been filled or polluted.' },
+        { bn: 'পুকুর বাঁচানো সস্তা।', en: 'Reviving ponds is cheap.' },
+      ],
+      rightWrong: [
+        { wrong: 'Flood Hits Sonapur (as the start of a report to the BDO)', right: 'To / The Block Development Officer … Subject: Report on flood damage in Sonapur', why: 'দাপ্তরিক ধাঁচ।' },
+        { wrong: 'About 80 houses has been damaged.', right: 'About 80 houses have been damaged.', why: 'houses — বহুবচন।' },
+        { wrong: 'Précis: Ponds give fish and a place to bathe and wash.', right: 'Précis: Village ponds once stored water and supported daily life.', why: 'তালিকা নয়, সাধারণ ভাব।' },
+      ],
+      mistakes: [
+        { title: 'ধাঁচ গুলিয়ে ফেলা', body: 'প্রশ্নে কাকে লেখা দেখো — সংবাদপত্র না অফিসার; ধাঁচ সেই অনুযায়ী।' },
+        { title: 'সমাধান বাদ', body: 'সমস্যার গদ্যাংশে শেষের সমাধানটাই প্রায়ই মূল বার্তা — précis-এ রাখো।' },
+      ],
+      realLife: 'বন্যা, ঝড় বা আগুনের পরে পঞ্চায়েত আর ব্লক অফিস থেকে ঠিক এমন ক্ষয়ক্ষতির প্রতিবেদন ওপরের দপ্তরে যায়, তার ভিত্তিতেই ত্রাণ আসে।',
+      revision: [
+        'অফিসারকে প্রতিবেদন: To-From-Date-Subject, তথ্য, প্রয়োজন, সই।',
+        'It is requested that … be + V3 — মনে রাখো।',
+        'সমস্যার précis: কারণ → ফল → সমাধান।',
+        'মক ১ আর মক ২-এর নম্বর পাশাপাশি মেলাও।',
+      ],
+      items: [
+        q('mcq', 1, 'wbpsc.report', { prompt: { bn: '"Draft a report to the Block Development Officer" — কোন ধাঁচ?' }, options: ['Official: To, From, Date, Subject', 'Newspaper: headline and place-date line', 'A personal letter to a friend'], answer: 0, whyWrong: [null, 'সংবাদপত্রের জন্য।', 'অনানুষ্ঠানিক।'] }, 'দাপ্তরিক ধাঁচ।'),
+        q('mcq', 1, 'wbpsc.precis', { prompt: { bn: 'পুকুরের গদ্যাংশের সবচেয়ে ভালো শিরোনাম?' }, options: ['Revive Village Ponds', 'Fish', 'Heavy Rain'], answer: 0, whyWrong: [null, 'খুঁটিনাটি।', 'বিষয়ের বাইরে।'] }, 'বার্তা ধরে।'),
+        q('mcq', 2, 'wbpsc.report', { prompt: { en: 'About 80 houses ___ damaged.', bn: 'ক্রিয়া।' }, options: ['have been', 'has been', 'is'], answer: 0, whyWrong: [null, 'houses বহুবচন।', 'বহুবচন আর কাল দুটোই ভুল।'] }, 'have been — এই নিয়ম।'),
+        q('mcq', 2, 'wbpsc.precis', { prompt: { bn: 'এই গদ্যাংশের précis-এর যুক্তিসংগত ক্রম কোনটা?' }, options: ['Past value → damage to ponds → effects → solution', 'Solution → fish → bathing', 'Only the effects'], answer: 0, whyWrong: [null, 'এলোমেলো।', 'অসম্পূর্ণ।'] }, 'কারণ → ফল → সমাধান।'),
+        q('mcq', 3, 'wbpsc.report', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের অনুরোধ-বাক্য কোনটা?' }, options: ['It is requested that the embankment be repaired at the earliest.', 'Please do it fast, sir, otherwise we will die.', 'The embankment must repair.'], answer: 0, whyWrong: [null, 'আবেগপ্রবণ, অদাপ্তরিক।', 'ব্যাকরণে ভুল।'] }, 'দাপ্তরিক অনুরোধ।'),
+        q('mcq', 3, 'wbpsc.precis', { prompt: { bn: '"stored rainwater, kept wells full, supplied fish and gave people a place to bathe" — précis-এ কীভাবে?' }, options: ['supported daily life', 'gave fish', 'leave the idea out completely'], answer: 0, whyWrong: [null, 'একটা খুঁটিনাটি।', 'ভাবটাও বাদ যায়।'] }, 'সাধারণ শব্দ।'),
+        q('fill', 1, 'wbpsc.report', { prompt: { en: '150 families have been ___ to the primary school.', bn: '"সরানো"' }, accept: ['shifted', 'moved'] }, 'shifted — এই নিয়ম।'),
+        q('fill', 2, 'wbpsc.report', { prompt: { en: 'It is requested that the embankment ___ repaired at the earliest.', bn: 'দাপ্তরিক অনুরোধের রূপ।' }, accept: ['be', 'may be', 'should be'] }, 'be + V3 — এই নিয়ম।'),
+        q('error', 2, 'wbpsc.precis', { prompt: TAP, segments: ['Reviving ponds', 'are', 'cheap and useful.'], wrong: 1, fix: 'is' }, 'gerund কর্তা — একবচন।'),
+        q('error', 3, 'wbpsc.report', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের কোন অংশ বেমানান?' }, segments: ['Subject: Report on flood damage in Sonapur', 'Sir, about 80 houses have been damaged.', 'Hope you are fine and your family is well.'], wrong: 2, fix: 'There is an urgent need for tarpaulin sheets.' }, 'ব্যক্তিগত কথা নয়।'),
+        q('order', 2, 'wbpsc.report', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের অংশগুলো সাজাও।' }, answer: ['To, From, Date and Subject', 'Facts of the damage', 'Needs and request', 'Signature and designation'] }, 'দাপ্তরিক ক্রম।'),
+        q('translate', 2, 'wbpsc.report', { prompt: { bn: 'প্রায় ৮০টা বাড়ি ক্ষতিগ্রস্ত হয়েছে।' }, accept: ['About 80 houses have been damaged.', 'About eighty houses have been damaged.', 'Nearly 80 houses have been damaged.', 'Around 80 houses have been damaged.'] }, 'have been — এই নিয়ম।'),
+        q('translate', 3, 'wbpsc.precis', { prompt: { bn: 'অনেক পুকুর ভরাট বা দূষিত হয়ে গেছে।' }, accept: ['Many ponds have been filled or polluted.', 'Many ponds have been filled up or polluted.', 'Many ponds have either been filled or polluted.', 'Many ponds have been filled in or polluted.'] }, 'present perfect passive — এই নিয়ম।'),
+      ],
+    }),
   ],
 };
