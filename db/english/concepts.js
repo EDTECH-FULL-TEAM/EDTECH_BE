@@ -470,6 +470,10 @@ const CONCEPTS = Object.freeze([
   k('trans.tense_voice', 'L6-10', 'Choosing tense and voice from Bengali clues', 'বাংলা সংকেত দেখে কাল আর বাচ্য'),
   k('trans.natural', 'L6-10', 'Idioms and natural English in translation', 'অনুবাদে স্বাভাবিক ইংরেজি'),
   k('trans.paragraph', 'L6-10', 'Paragraph translation', 'অনুচ্ছেদ অনুবাদ'),
+  // L6-11 Translation: English to Bengali
+  k('ebtrans.method', 'L6-11', 'English to Bengali: method', 'ইংরেজি থেকে বাংলা অনুবাদের পদ্ধতি'),
+  k('ebtrans.natural', 'L6-11', 'Writing natural Bengali', 'স্বাভাবিক বাংলা'),
+  k('ebtrans.idioms', 'L6-11', 'English idioms and set phrases into Bengali', 'ইংরেজি বাগ্‌ধারার বাংলা অনুবাদ'),
 ]);
 
 module.exports = { CONCEPTS };
