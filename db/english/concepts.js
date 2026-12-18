@@ -484,6 +484,11 @@ const CONCEPTS = Object.freeze([
   k('spot.noun_pron','L6-13','Noun, pronoun and article errors','বিশেষ্য, সর্বনাম আর আর্টিকেলের ভুল'),
   k('spot.modifier','L6-13','Modifier, preposition and conjunction errors','বিশেষণ, প্রিপোজিশন আর সংযোজকের ভুল'),
   k('spot.improve','L6-13','Sentence improvement','বাক্য উন্নয়ন'),
+  // L6-14 Writing practice for WBPSC exams
+  k('wbpsc.paper','L6-14','Know the paper','পেপারটা চেনো'),
+  k('wbpsc.report','L6-14','Timed report from points','সময় ধরে প্রতিবেদন'),
+  k('wbpsc.precis','L6-14','Timed précis','সময় ধরে সারসংক্ষেপ'),
+  k('wbpsc.selfcheck','L6-14','Self-check and improvement','নিজে নম্বর দেওয়া আর উন্নতি'),
 ]);
 
 module.exports = { CONCEPTS };
