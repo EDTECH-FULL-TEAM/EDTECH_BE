@@ -636,7 +636,7 @@ correct · every item explanation present · no invented PYQ.
 - [x] P1-07 Create this roadmap
 - [x] P1-08 Finalise the technical architecture (§3, §6, §7)
 - [!] P1-09 Verify the current official WBPSC Clerkship Part-II and WBCS Mains English syllabus (psc.wb.gov.in)
-- [!] P1-10 Verify the official WB Police SI final-exam English syllabus (wbpolice.gov.in / prb.wb.gov.in)
+- [x] P1-10 Verify the official WB Police SI final-exam English syllabus (wbpolice.gov.in / prb.wb.gov.in) — done 2026-12-18: WBPRB "Information to Applicants" WB Police SI 2024 (05-03-2024, prb.wb.gov.in/uploads/recruitment/170973964879105.pdf) and Kolkata Police SI 2023 revised (29-08-2023, …/169330759270570.pdf), same wording: Final exam Paper-II English, 50 marks, 1 hour, conventional; items: report from points/material, translation into English (from Bengali/Hindi/Urdu/Nepali), précis/summary, correct use of words / correction of sentences / common phrases / synonyms and antonyms. Preliminary has no English section. Older (2019–2021) notices and past papers not checked.
 - [ ] P1-11 Owner review of curriculum + decisions D-01…D-07
 
 ### Phase 2 — English Book foundation
@@ -722,7 +722,7 @@ correct · every item explanation present · no invented PYQ.
 - [ ] P5-04 Scripted role-play; optional AI role-play (quota)
 - [ ] P5-05 Text-mode practice; spoken progress
 - [ ] P5-06 Tests
-- [ ] P5-C1 Content: S3, S4
+- [x] P5-C1 Content: S3, S4
 
 ### Phase 6 — Smart learning engine
 - [ ] P6-01 Adaptive difficulty per concept wired into Mock A/B and daily
@@ -765,7 +765,7 @@ correct · every item explanation present · no invented PYQ.
 | L3 | 19 | 19 (all) | 0 | 19 (2026-12-17/18, owner) |
 | L4 | 12 | 12 (all) | 0 | 12 (2026-12-18, owner) |
 | L5 | 12 | 12 (all) | 0 | 12 (2026-12-18, owner) |
-| L6 | 15 | 14 (L6-15 held) | 0 | 14 (2026-12-18, owner) |
+| L6 | 15 | 15 (all) | 0 | 15 (2026-12-18, owner) |
 | Spoken | 23 modules | 0 | 0 | 0 |
 
 ---
@@ -785,7 +785,8 @@ correct · every item explanation present · no invented PYQ.
 - **Split of work (owner, 2026-12-18):** Copilot owns Spoken English (`db/english/spoken*`); Claude writes only Book chapters and commits only its own files.
 - **Then (2026-12-18, published directly):** Level 5 — L5-01 Daily-use vocabulary (6 parts, `vocab.*`), L5-02 Synonyms (3, `syn.*`), L5-03 Antonyms (3, `ant.*`), L5-04 One-word substitution (4, `ows.*`), L5-05 Idioms and phrases (4, `idiom.*`), L5-06 Phrasal verbs (4, `phrasal.*`), L5-07 Confusing words (3, `confuse.*`), L5-08 Misspelled words (4, `spell.*`), L5-09 Word usage (3, `usage.*`), L5-10 Formal and informal (3, `register.*`), L5-11 Connectors and transitions (4, `link.*`), L5-12 Expressions for writing (4, `write.*`). Level 5 complete. Book check (`node db/english/validate.js`): 327 concepts, 83 chapter files, all valid. (`npm run english:check` also reports Copilot's in-progress spoken files.)
 - **Then (2026-12-18, published directly):** Level 6 — L6-01 Reading comprehension (5 parts, `rc.*`), L6-02 Paragraph writing (4, `para.*`), L6-03 Expansion of an idea (3, `idea.*`), L6-04 Précis (5, `precis.*`), L6-05 Summary (3, `summary.*`), L6-06 Letters (3, `letter.*`), L6-07 Formal applications (3, `appl.*`), L6-08 Reports (4, `report.*`), L6-09 Essays (4, `essay.*`), L6-10 Bengali→English translation (4, `trans.*`), L6-11 English→Bengali translation (3, `ebtrans.*`), L6-12 Descriptive answers (4, `desc.*`), L6-13 Grammar and error correction (4, `spot.*`), L6-14 WBPSC writing practice (4, `wbpsc.*`; exam facts limited to the verified 2023 Clerkship Part-II scheme, student text says to check the latest notice; no WBCS Mains pattern claimed). **L6-15 Police SI held:** not written until P1-10 verifies the official syllabus. Book check: 380 concepts, 97 chapter files, all valid.
-- **Exact next task:** P1-10 (official WB Police SI English syllabus), then L6-15; P1-09 (current Clerkship Part-II / WBCS Mains notice) to confirm or extend L6-14. Owner line-by-line review of the published L3–L6 chapters.
+- **Then (2026-12-18):** P1-10 verified (see checklist); L6-15 Writing practice for Police SI written and published (4 parts, `police.*`: report, translation, précis, usage), original items only, no PYQ claimed. Coaching-site past-paper topics were not found (no working search); owner allows coaching sites for patterns/examples, labelled separately. **All 98 chapters written.** Book check: 384 concepts, 98 chapter files, all valid; content + API tests 30 pass.
+- **Exact next task:** P1-09 (current Clerkship Part-II / WBCS Mains notice) to confirm or extend L6-14; owner line-by-line review of the published L3–L6 chapters; then tick the content-wave checklist items and move to P6/P7.
 
 ### 2026-12-16 — Session 13: Level 0 content (P3-C1)
 - **Written (EDTECH_BE, all DRAFT):** `db/english/chapters/` L0-01 alphabet-and-sounds · L0-02 vowels-and-consonants ·
