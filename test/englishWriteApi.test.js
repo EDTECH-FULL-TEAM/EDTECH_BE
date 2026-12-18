@@ -157,3 +157,12 @@ test('quiz ai-check: a non-matching typed answer in practice goes to the Sentenc
   const t2 = test.items.find((it) => it.type === 'translate');
   assert.equal((await api('POST', '/quiz/ai-check', { quizToken: test.quizToken, itemId: t2.id, text: 'x y' }, u)).status, 403);
 });
+
+test('write: deep false is the free rules check — no AI call, no quota used', async () => {
+  const u = 'w_basic_first';
+  const r = await api('POST', '/write/analyze', { text: 'she go to market', deep: false }, u);
+  assert.equal(r.status, 200);
+  assert.deepEqual([r.body.data.source, r.body.data.reason], ['rules', 'basic_first']);
+  assert.ok(r.body.data.analysis.errors.some((e) => e.right === 'goes'));
+  assert.equal(await EnglishAiUsage.countDocuments({ user_id: u }), 0);
+});

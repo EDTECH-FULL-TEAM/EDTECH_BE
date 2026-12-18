@@ -49,9 +49,15 @@ async function recordLearning(userId, analysis, at, preview) {
 }
 
 /** Analyse, record and return { id, source, reason, cached, model, analysis, lessons, usage }. */
-async function analyzeWriting(userId, { mode, text, task = null }, { now = new Date(), preview = false, aiOptions = {} } = {}) {
+/**
+ * `deep`: false → the free rules check only (no AI call, no quota used); true or absent → AI on the daily quota,
+ * rules as the fallback. The page asks for the rules check first and calls AI only when the student asks for it.
+ */
+async function analyzeWriting(userId, { mode, text, task = null, deep }, { now = new Date(), preview = false, aiOptions = {} } = {}) {
   const started = Date.now();
-  const res = await ai.analyze({ mode, text, task }, { reserve: () => quota.reserve(userId, { now }), ...aiOptions });
+  const options = deep === false ? { ...aiOptions, provider: 'rules' } : aiOptions;
+  const res = await ai.analyze({ mode, text, task }, { reserve: () => quota.reserve(userId, { now }), ...options });
+  if (deep === false && res.reason === 'no_ai') res.reason = 'basic_first';
   const { analysis } = res;
   const concepts = [...new Set(analysis.errors.map((e) => e.concept).filter(Boolean))];
   await recordLearning(userId, analysis, now, preview);
@@ -152,4 +158,4 @@ async function writingStats(userId, { now = new Date(), preview = false } = {}) 
   };
 }
 
-module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats };
+module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats, recordLearning };

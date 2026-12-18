@@ -13,6 +13,7 @@ const attempts = require('../services/english/attempt.service');
 const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
 const spoken = require('../services/english/spoken.service');
+const paragraphs = require('../services/english/paragraph.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
@@ -188,6 +189,7 @@ router.post('/write/analyze', requireAuth, englishWriteLimiter, validate({
     mode: z.enum(WRITE_MODES).default('sentence'),
     text: z.string().trim().min(2).max(MAX_CHARS.paragraph),
     task: z.string().trim().max(1000).optional(),
+    deep: z.boolean().optional(),
   }).refine((b) => b.text.length <= MAX_CHARS[b.mode], { message: 'Text is too long for this mode', path: ['text'] }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
@@ -207,6 +209,35 @@ router.get('/write/stats', requireAuth, validate({ query: previewQuery }), async
 router.get('/write/:id', requireAuth, validate({ params: z.object({ id: z.string().max(64) }), query: previewQuery }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await writing.getSubmission(req.user.id, req.valid.params.id, { preview: await previewOf(req) }) });
+});
+
+// ---- Paragraph practice (Sentence Builder): read a Bengali paragraph, translate it sentence by sentence. Checked
+// without AI, so it is open to guests; a signed-in student's mistakes go to the notebook and revision.
+
+const paragraphId = z.string().regex(/^P-[EMH]\d{2}$/);
+
+router.get('/paragraphs', (req, res) => {
+  res.json({ success: true, data: paragraphs.listParagraphs() });
+});
+
+router.get('/paragraphs/:id', validate({ params: z.object({ id: paragraphId }) }), (req, res) => {
+  res.json({ success: true, data: paragraphs.getParagraph(req.valid.params.id) });
+});
+
+router.get('/paragraphs/:id/model', validate({ params: z.object({ id: paragraphId }) }), (req, res) => {
+  res.json({ success: true, data: paragraphs.modelParagraph(req.valid.params.id) });
+});
+
+router.post('/paragraphs/:id/check', englishCheckLimiter, validate({
+  query: previewQuery,
+  params: z.object({ id: paragraphId }),
+  body: z.object({ index: z.number().int().min(0).max(40), text: z.string().max(500) }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  const preview = await previewOf(req);
+  const userId = req.user?.id || null;
+  const record = userId ? (analysis) => writing.recordLearning(userId, analysis, new Date(), preview) : null;
+  res.json({ success: true, data: await paragraphs.checkSentence(req.valid.params.id, req.valid.body.index, req.valid.body.text, { record, preview }) });
 });
 
 // ---- Spoken English (reading and practice open to everyone; progress for signed-in students).
