@@ -455,6 +455,11 @@ const CONCEPTS = Object.freeze([
   k('appl.officer', 'L6-07', 'Applications to government officers', 'সরকারি কর্মকর্তাকে আবেদন'),
   k('appl.types', 'L6-07', 'Leave, complaint and certificate applications', 'ছুটি, অভিযোগ আর শংসাপত্রের আবেদন'),
   k('appl.checklist', 'L6-07', 'Application format checklist', 'আবেদনপত্রের ফরম্যাট-চেকলিস্ট'),
+  // L6-08 Report writing
+  k('report.basics', 'L6-08', 'What a report is and its parts', 'প্রতিবেদন কী আর তার অংশ'),
+  k('report.newspaper', 'L6-08', 'The newspaper report', 'সংবাদপত্রের প্রতিবেদন'),
+  k('report.official', 'L6-08', 'Official report from given points', 'দেওয়া বিন্দু থেকে দাপ্তরিক প্রতিবেদন'),
+  k('report.grammar_models', 'L6-08', 'Report tense, voice and model reports', 'প্রতিবেদনের কাল, বাচ্য আর নমুনা'),
 ]);
 
 module.exports = { CONCEPTS };
