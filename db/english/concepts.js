@@ -465,6 +465,11 @@ const CONCEPTS = Object.freeze([
   k('essay.intro_conclusion', 'L6-09', 'Essay introduction and conclusion', 'রচনার ভূমিকা আর উপসংহার'),
   k('essay.body', 'L6-09', 'Body paragraphs (PEEL)', 'মাঝের অনুচ্ছেদ — PEEL'),
   k('essay.models', 'L6-09', 'Model essays', 'নমুনা রচনা'),
+  // L6-10 Translation: Bengali to English
+  k('trans.method', 'L6-10', 'Sentence translation method (Bengali to English)', 'বাক্য অনুবাদের পদ্ধতি'),
+  k('trans.tense_voice', 'L6-10', 'Choosing tense and voice from Bengali clues', 'বাংলা সংকেত দেখে কাল আর বাচ্য'),
+  k('trans.natural', 'L6-10', 'Idioms and natural English in translation', 'অনুবাদে স্বাভাবিক ইংরেজি'),
+  k('trans.paragraph', 'L6-10', 'Paragraph translation', 'অনুচ্ছেদ অনুবাদ'),
 ]);
 
 module.exports = { CONCEPTS };
