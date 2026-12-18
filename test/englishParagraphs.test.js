@@ -21,10 +21,10 @@ test('content: ids, levels, Bengali text, accepted answers and concepts', () => 
   const ids = new Set();
   const conceptIds = new Set(CONCEPTS.map((k) => k.id));
   for (const p of PARAGRAPHS) {
-    assert.match(p.id, /^P-[EMH]\d{2}$/, p.id);
+    assert.match(p.id, /^P-[EMHX]\d{2}$/, p.id);
     assert.ok(!ids.has(p.id), `duplicate ${p.id}`);
     ids.add(p.id);
-    assert.equal(p.id[2], { easy: 'E', medium: 'M', hard: 'H' }[p.level], `${p.id} level`);
+    assert.equal(p.id[2], { easy: 'E', medium: 'M', hard: 'H', exam: 'X' }[p.level], `${p.id} level`);
     assert.ok(BN.test(p.title.bn) && p.title.en, `${p.id} title`);
     assert.ok(p.words.length >= 3, `${p.id} words`);
     assert.ok(p.sentences.length >= 4, `${p.id} sentences`);
@@ -113,14 +113,14 @@ test('api: list, read without answers, check as a guest; a signed-in mistake goe
 
   const list = await api('GET', '/paragraphs');
   assert.equal(list.status, 200);
-  assert.deepEqual(list.body.data.levels, ['easy', 'medium', 'hard']);
+  assert.deepEqual(list.body.data.levels, ['easy', 'medium', 'hard', 'exam']);
   assert.equal(list.body.data.paragraphs.length, PARAGRAPHS.length);
 
   const one = await api('GET', '/paragraphs/P-E01');
   assert.equal(one.status, 200);
   assert.ok(!JSON.stringify(one.body.data).includes('is a farmer'), 'no answers before checking');
   assert.equal(one.body.data.next.id, 'P-E02');
-  assert.equal((await api('GET', '/paragraphs/P-X01')).status, 400);
+  assert.equal((await api('GET', '/paragraphs/P-Z01')).status, 400);
   assert.equal((await api('GET', '/paragraphs/P-E99')).status, 404);
 
   const guest = await api('POST', '/paragraphs/P-E01/check', { index: 1, text: 'My father is a farmer.' });

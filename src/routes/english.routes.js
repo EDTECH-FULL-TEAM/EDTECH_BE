@@ -214,7 +214,7 @@ router.get('/write/:id', requireAuth, validate({ params: z.object({ id: z.string
 // ---- Paragraph practice (Sentence Builder): read a Bengali paragraph, translate it sentence by sentence. Checked
 // without AI, so it is open to guests; a signed-in student's mistakes go to the notebook and revision.
 
-const paragraphId = z.string().regex(/^P-[EMH]\d{2}$/);
+const paragraphId = z.string().regex(/^P-[EMHX]\d{2}$/);
 
 router.get('/paragraphs', (req, res) => {
   res.json({ success: true, data: paragraphs.listParagraphs() });

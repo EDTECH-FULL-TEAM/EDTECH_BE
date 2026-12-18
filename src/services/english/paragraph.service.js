@@ -18,7 +18,7 @@ const { analyzeRules } = require('./ai/rules');
 const content = require('./content');
 const { lessonFor } = require('./mistake.service');
 
-const LEVELS = ['easy', 'medium', 'hard'];
+const LEVELS = ['easy', 'medium', 'hard', 'exam'];
 const MAX_TEXT = 500;
 const BY_ID = new Map(PARAGRAPHS.map((p) => [p.id, p]));
 
