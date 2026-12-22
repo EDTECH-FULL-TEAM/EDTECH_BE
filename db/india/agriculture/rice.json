@@ -1,0 +1,193 @@
+{
+  "id": "rice",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": { "bn": "ধান", "en": "Rice" },
+  "summary": {
+    "bn": "ভারতের বেশিরভাগ মানুষের প্রধান খাদ্যশস্য। চাষের তাপমাত্রা ও বৃষ্টি, কোথায় হয়, আউশ-আমন-বোরো, আর পাঞ্জাব-হরিয়ানায় সেচ ও সবুজ বিপ্লবে ধান কীভাবে এল।",
+    "en": "The staple food of most Indians: temperature and rainfall needs, where it grows, Aus-Aman-Boro, and how irrigation and the Green Revolution brought rice to Punjab and Haryana."
+  },
+  "tags": ["kharif", "foodgrain", "cereal"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "পরিচয়", "en": "Basics" },
+      "items": [
+        { "id": "staple", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "ভারতের বেশিরভাগ মানুষের প্রধান খাদ্যশস্য", "en": "Staple food of the majority of Indians" },
+          "claims": ["c01", "c07"] },
+        { "id": "season", "level": 1,
+          "label": { "bn": "ফসল-ঋতু", "en": "Season" },
+          "value": { "bn": "খরিফ", "en": "Kharif" },
+          "claims": ["c02"] },
+        { "id": "fine_grain", "level": 2,
+          "label": { "bn": "দানাশস্যের কোন ভাগে", "en": "Which class of cereal" },
+          "value": { "bn": "সূক্ষ্ম দানাশস্য (fine grain), গমের সঙ্গে; জোয়ার, বাজরা, ভুট্টা, রাগি মোটা দানাশস্য", "en": "A fine grain, with wheat; jowar, bajra, maize and ragi are coarse grains" },
+          "claims": ["c14"] }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": { "bn": "চাষের শর্ত", "en": "Growing conditions" },
+      "items": [
+        { "id": "temperature", "level": 1,
+          "label": { "bn": "তাপমাত্রা", "en": "Temperature" },
+          "value": { "bn": "উচ্চ, ২৫° সেলসিয়াসের বেশি", "en": "High, above 25°C" },
+          "claims": ["c02"] },
+        { "id": "rain_humidity", "level": 1,
+          "label": { "bn": "বৃষ্টি ও আর্দ্রতা", "en": "Rainfall and humidity" },
+          "value": { "bn": "উচ্চ আর্দ্রতা; বছরে ১০০ সেমির বেশি বৃষ্টি", "en": "High humidity; annual rainfall above 100 cm" },
+          "claims": ["c02"] },
+        { "id": "irrigation", "level": 2,
+          "label": { "bn": "কম বৃষ্টির এলাকায়", "en": "In low-rainfall areas" },
+          "value": { "bn": "সেচের সাহায্যে চাষ হয়", "en": "Grown with the help of irrigation" },
+          "claims": ["c02"] },
+        { "id": "many_varieties", "level": 2,
+          "label": { "bn": "কোন অঞ্চলের ফসল", "en": "A crop of which region" },
+          "value": { "bn": "ক্রান্তীয় আর্দ্র অঞ্চলের ফসল বলে ধরা হয়, তবে বহু জাত থাকায় নানা কৃষি-জলবায়ু অঞ্চলে চাষ হয়", "en": "Considered a tropical humid crop, but its many varieties grow in different agro-climatic regions" },
+          "claims": ["c07"] },
+        { "id": "altitude_range", "level": 3,
+          "label": { "bn": "উচ্চতা ও এলাকার বিস্তার", "en": "Range of altitude and area" },
+          "value": { "bn": "সমুদ্রতল থেকে প্রায় ২,০০০ মিটার পর্যন্ত; পূর্ব ভারতের আর্দ্র এলাকা থেকে পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও উত্তর রাজস্থানের শুষ্ক কিন্তু সেচসেবিত এলাকা পর্যন্ত", "en": "Sea level to about 2,000 m; from humid eastern India to dry but irrigated Punjab, Haryana, western UP and northern Rajasthan" },
+          "claims": ["c07"] },
+        { "id": "wetland_crop", "level": 2,
+          "label": { "bn": "কোন ধরনের চাষের ফসল", "en": "Which farming type" },
+          "value": { "bn": "আর্দ্র চাষের (wetland farming) বেশি জলের ফসল, পাট ও আখের মতো", "en": "A water-intensive crop of wetland farming, like jute and sugarcane" },
+          "claims": ["c15"] },
+        { "id": "norwester", "level": 3,
+          "label": { "bn": "কালবৈশাখী ও ধান", "en": "Nor'westers and rice" },
+          "value": { "bn": "বাংলা ও অসমের কালবৈশাখীর বৃষ্টি চা, পাট ও ধান চাষে উপকারী", "en": "Nor'wester showers in Bengal and Assam help tea, jute and rice" },
+          "claims": ["c16"] }
+      ]
+    },
+    {
+      "id": "regions",
+      "title": { "bn": "কোথায় হয়", "en": "Where it grows" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান ধান অঞ্চল: অসম, পশ্চিমবঙ্গ, ওড়িশা, অন্ধ্রপ্রদেশ, তেলঙ্গানা, তামিলনাড়ু, কেরল, মহারাষ্ট্র, উত্তরপ্রদেশ, বিহার; সেচের জোরে ধান (কম বৃষ্টি): পাঞ্জাব, হরিয়ানা, রাজস্থান।", "en": "Picture: map of India with states coloured — Main rice regions: Assam, West Bengal, Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Kerala, Maharashtra, Uttar Pradesh, Bihar; Rice with irrigation (low rain): Punjab, Haryana, Rajasthan." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c04", "c03"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান ধান অঞ্চল", "en": "Main rice regions"}, "states": ["assam", "west_bengal", "odisha", "andhra_pradesh", "telangana", "tamil_nadu", "kerala", "maharashtra", "uttar_pradesh", "bihar"], "tone": "emerald" },
+            { "label": {"bn": "সেচের জোরে ধান (কম বৃষ্টি)", "en": "Rice with irrigation (low rain)"}, "states": ["punjab", "haryana", "rajasthan"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "plains_deltas", "level": 1,
+          "label": { "bn": "প্রধান অঞ্চল", "en": "Main areas" },
+          "value": { "bn": "উত্তর ও উত্তর-পূর্ব ভারতের সমভূমি, উপকূল অঞ্চল ও বদ্বীপ", "en": "Plains of north and north-east India, coastal areas and deltas" },
+          "claims": ["c03"] },
+        { "id": "main_regions", "level": 2,
+          "label": { "bn": "গুরুত্বপূর্ণ ধান-অঞ্চল", "en": "Important rice regions" },
+          "value": { "bn": "অসম, পশ্চিমবঙ্গ, ওড়িশার উপকূল, অন্ধ্রপ্রদেশ, তেলঙ্গানা, তামিলনাড়ু, কেরল, মহারাষ্ট্র (বিশেষ করে কোঙ্কণ উপকূল), সঙ্গে উত্তরপ্রদেশ ও বিহার", "en": "Assam, West Bengal, coastal Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Kerala, Maharashtra (Konkan coast), Uttar Pradesh and Bihar" },
+          "claims": ["c04"] },
+        { "id": "less_rain_areas", "level": 2,
+          "label": { "bn": "কম বৃষ্টির এলাকায় ধান", "en": "Rice in low-rainfall areas" },
+          "value": { "bn": "খাল ও নলকূপের ঘন জালের জন্য পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও রাজস্থানের কিছু অংশেও ধান হয়; সম্প্রতি পাঞ্জাব-হরিয়ানায় ধান গুরুত্বপূর্ণ ফসল", "en": "Dense canal and tubewell irrigation lets rice grow in Punjab, Haryana, western UP and parts of Rajasthan" },
+          "claims": ["c03", "c04"] }
+      ]
+    },
+    {
+      "id": "crops_a_year",
+      "title": { "bn": "বছরে কয় ফসল", "en": "Crops a year" },
+      "items": [
+        { "id": "aus_aman_boro", "level": 1,
+          "label": { "bn": "আউশ, আমন, বোরো", "en": "Aus, Aman, Boro" },
+          "value": { "bn": "অসম, পশ্চিমবঙ্গ ও ওড়িশায় বছরে ধানের তিন ফসল", "en": "Three paddy crops a year in Assam, West Bengal and Odisha" },
+          "claims": ["c05", "c08"] },
+        { "id": "two_three", "level": 2,
+          "label": { "bn": "দুই-তিন ফসল কোথায়", "en": "Where two or three crops" },
+          "value": { "bn": "দক্ষিণের রাজ্যগুলিতে ও পশ্চিমবঙ্গে, জলবায়ুর সুবিধায়", "en": "Southern states and West Bengal, thanks to the climate" },
+          "claims": ["c08"] },
+        { "id": "kharif_only", "level": 3,
+          "label": { "bn": "যেখানে শুধু এক ফসল", "en": "Where only one crop" },
+          "value": { "bn": "হিমালয় ও উত্তর-পশ্চিম ভারতে, দক্ষিণ-পশ্চিম মৌসুমির সময়ে খরিফ ফসল হিসেবে", "en": "Himalayas and the north-west: a kharif crop in the south-west monsoon" },
+          "claims": ["c08"] }
+      ]
+    },
+    {
+      "id": "green_revolution",
+      "title": { "bn": "সেচ, সবুজ বিপ্লব ও বাণিজ্যিক ধান", "en": "Irrigation, Green Revolution and commercial rice" },
+      "items": [
+        { "id": "commercial_subsistence", "level": 2,
+          "label": { "bn": "বাণিজ্যিক না জীবিকার ফসল", "en": "Commercial or subsistence" },
+          "value": { "bn": "হরিয়ানা ও পাঞ্জাবে বাণিজ্যিক ফসল, ওড়িশায় জীবিকার ফসল", "en": "Commercial in Haryana and Punjab, subsistence in Odisha" },
+          "claims": ["c06"] },
+        { "id": "punjab_new", "level": 2,
+          "label": { "bn": "পাঞ্জাব-হরিয়ানায় ধান কবে", "en": "When rice came to Punjab and Haryana" },
+          "value": { "bn": "এরা প্রথাগত ধান-এলাকা নয়; সেচসেবিত এলাকায় ধান চাষ শুরু ১৯৭০-এর দশকে, সবুজ বিপ্লবের পরে", "en": "Not traditional rice areas; rice came to their irrigated areas in the 1970s after the Green Revolution" },
+          "claims": ["c10"] },
+        { "id": "why_high_yield", "level": 3,
+          "label": { "bn": "সেখানে ফলন বেশি কেন", "en": "Why yields are higher there" },
+          "value": { "bn": "উন্নত জাতের বীজ, তুলনায় বেশি সার ও কীটনাশক, আর শুষ্ক জলবায়ুতে পোকার আক্রমণ কম", "en": "Improved seed, more fertiliser and pesticide, and fewer pests in the dry climate" },
+          "claims": ["c10", "c11"] },
+        { "id": "low_yield", "level": 3,
+          "label": { "bn": "যেখানে ফলন খুব কম", "en": "Where yields are very low" },
+          "value": { "bn": "মধ্যপ্রদেশ, ছত্তিশগড় ও ওড়িশার বৃষ্টিনির্ভর এলাকায়", "en": "Rainfed areas of Madhya Pradesh, Chhattisgarh and Odisha" },
+          "claims": ["c11"] },
+        { "id": "hyv_philippines", "level": 2,
+          "label": { "bn": "উচ্চফলনশীল (HYV) ধান কোথা থেকে", "en": "Where HYV rice came from" },
+          "value": { "bn": "ফিলিপিনস; ১৯৬০-এর দশকের মাঝামাঝি চাষের জন্য পাওয়া যায়", "en": "The Philippines; available by the mid-1960s" },
+          "claims": ["c13"] },
+        { "id": "world_2018", "level": 3,
+          "label": { "bn": "বিশ্বে ভারতের স্থান (২০১৮)", "en": "India's world position (2018)" },
+          "value": { "bn": "চিনের পরে দ্বিতীয়; বিশ্বের ধান উৎপাদনের ২২.০৭%", "en": "Second after China; 22.07 per cent of world rice production" },
+          "claims": ["c09"],
+          "as_of": "2018", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "ধানের বৃষ্টির শর্ত বছরে ১০০ সেমির বেশি; ৫০-৭৫ সেমি গমের শর্ত। দুটো উল্টে দেওয়া বিকল্পে সাবধান।" },
+      { "bn": "পাঞ্জাব-হরিয়ানা ধানের প্রথাগত অঞ্চল নয়: সেখানে ধান এসেছে সেচ আর সবুজ বিপ্লবের হাত ধরে, ১৯৭০-এর দশকে।" },
+      { "bn": "উচ্চফলনশীল বীজ: ধান ফিলিপিনস থেকে, গম মেক্সিকো থেকে।" },
+      { "bn": "একই ধান পাঞ্জাব-হরিয়ানায় বাণিজ্যিক ফসল, ওড়িশায় জীবিকার ফসল।" }
+    ],
+    "memory": { "bn": "ধান = ২৫° সে.-এর বেশি তাপ + ১০০ সেমির বেশি বৃষ্টি + উচ্চ আর্দ্রতা; বাংলার তিন ধান আউশ-আমন-বোরো।" },
+    "quick": [
+      { "bn": "ধান: খরিফ ফসল; ২৫° সে.-এর বেশি তাপমাত্রা; ১০০ সেমির বেশি বৃষ্টি" },
+      { "bn": "আউশ, আমন, বোরো: অসম, পশ্চিমবঙ্গ, ওড়িশা" },
+      { "bn": "উচ্চফলনশীল ধানের জাত: ফিলিপিনস থেকে" },
+      { "bn": "২০১৮: বিশ্বে দ্বিতীয়, চিনের পরে" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "foodgrains" },
+      { "book": "geography", "chapter": "GEO-07", "section": "seasons" }
+    ],
+    "facts": ["GK-GEO-010", "GK-GEO-022"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 32", "quote": "Rice: It is the staple food crop of a majority of the people in India." },
+    { "id": "c02", "source": "s1", "page": "p. 32", "quote": "It is a kharif crop which requires high temperature, (above 25°C) and high humidity with annual rainfall above 100 cm. In the areas of less rainfall, it grows with the help of irrigation." },
+    { "id": "c03", "source": "s1", "page": "p. 34", "quote": "Rice is grown in the plains of north and north-eastern India, coastal areas and the deltaic regions. Development of dense network of canal irrigation and tubewells have made it possible to grow rice in areas of less rainfall such as Punjab, Haryana and western Uttar Pradesh and parts of Rajasthan." },
+    { "id": "c04", "source": "s1", "page": "p. 32", "quote": "Some of the most important rice- growing regions are Assam, West Bengal, coastal regions of Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Kerala and Maharashtra, particularly the (Konkan coast) along with Uttar Pradesh and Bihar. Recently, paddy has also become an important crop of Punjab and Haryana." },
+    { "id": "c05", "source": "s1", "page": "p. 32", "quote": "In states like Assam, West Bengal and Odisha, three crops of paddy are grown in a year. These are Aus, Aman and Boro." },
+    { "id": "c06", "source": "s1", "page": "p. 31", "quote": "For example, rice is a commercial crop in Haryana and Punjab, but in Odisha, it is a subsistence crop." },
+    { "id": "c07", "source": "s2", "page": "p. 26", "quote": "Rice is a staple food for the overwhelming majority of population in India. Though, it is considered to be a crop of tropical humid areas, it has many varieties which are grown in different agro-climatic regions. These are successfully grown from sea level to about 2,000 m altitude and from humid areas in eastern India to dry but irrigated areas of Punjab, Haryana, western U.P. and northern Rajasthan." },
+    { "id": "c08", "source": "s2", "page": "p. 26", "quote": "In southern states and West Bengal the climatic conditions allow the cultivation of two or three crops of rice in an agricultural year. In West Bengal farmers grow three crops of rice called ‘aus’, ‘aman’ and ‘boro’. But in Himalayas and northwestern parts of the country, it is grown as a kharif crop during southwest Monsoon season." },
+    { "id": "c09", "source": "s2", "page": "p. 26", "quote": "India contributes 22.07 per cent of rice production in the world and ranked second after China in 2018." },
+    { "id": "c10", "source": "s2", "page": "p. 26", "quote": "Punjab and Haryana are not traditional rice growing areas. Rice cultivation in the irrigated areas of Punjab and Haryana was introduced in 1970s following the Green Revolution. Genetically improved varieties of seed, relatively high usage of fertilizers and pesticides and lower levels of susceptibility of the crop to pests due to dry climatic conditions" },
+    { "id": "c11", "source": "s2", "page": "p. 28", "quote": "are responsible for higher yield of rice in this region. The yield of this crop is very low in rainfed areas of Madhya Pradesh, Chhattisgarh and Odisha." },
+    { "id": "c13", "source": "s2", "page": "p. 36", "quote": "New seed varieties of wheat (Mexico) and rice (Philippines) known as high yielding varieties (HYVs) were available for cultivation by mid-1960s." },
+    { "id": "c14", "source": "s2", "page": "p. 26", "quote": "India produces a variety of cereals, which are classified as fine grains (rice, wheat) and coarse grains (jowar, bajra, maize, ragi), etc." },
+    { "id": "c15", "source": "s2", "page": "p. 26", "quote": "In wetland farming, the rainfall is in excess of soil moisture requirement of plants during rainy season. Such regions may face flood and soil erosion hazards. These areas grow various water intensive crops such as rice, jute and sugarcane and practise aquaculture in the fresh water bodies." },
+    { "id": "c16", "source": "s3", "page": "p. 35", "quote": "Nor Westers : These are dreaded evening thunderstorms in Bengal and Assam. Their notorious nature can be understood from the local nomenclature of ‘Kalbaisakhi’, a calamity of the month of Baisakh. These showers are useful for tea, jute and rice cultivation." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2018)." },
+  "bengali_review": { "status": "PENDING" }
+}

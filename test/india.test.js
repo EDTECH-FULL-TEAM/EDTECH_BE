@@ -1,0 +1,388 @@
+'use strict';
+
+/**
+ * India Knowledge Hub (db/india, services/india.js, /api/v1/india): the content check, the real files, and the API
+ * (public reading, signed-in progress) against a fixture folder.
+ */
+
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+
+// The hub folder is read when services/india.js is first required: point it at a fixture before the app loads.
+const REAL = path.join(__dirname, '../db/india');
+const FIXTURE = fs.mkdtempSync(path.join(os.tmpdir(), 'india-'));
+process.env.INDIA_DIR = FIXTURE;
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const mongoose = require('mongoose');
+const { MongoMemoryServer } = require('mongodb-memory-server');
+const { createApp } = require('../src/app');
+const { GkFact, IndiaHubProgress } = require('../src/models');
+const { validateEntity, validateSections, flattenNames, crossing } = require('../src/services/india.validate');
+const india = require('../src/services/india');
+
+const SECTIONS = require('../db/india/sections');
+const names = flattenNames(JSON.parse(fs.readFileSync(path.join(REAL, 'names.json'), 'utf8'))).names;
+const chapters = new Map([['geography', new Set(['GEO-01', 'GEO-02', 'GEO-03', 'GEO-11'])]]);
+const sectionOf = (id) => SECTIONS.SECTIONS.find((s) => s.id === id);
+
+/** A valid, published state entity; `over` replaces top-level fields. */
+function entity(over = {}) {
+  return {
+    id: 'west_bengal',
+    section: 'states',
+    kind: 'state',
+    status: 'PUBLISHED',
+    name: { bn: 'পশ্চিমবঙ্গ', en: 'West Bengal' },
+    summary: { bn: 'পূর্ব ভারতের রাজ্য; উত্তরে হিমালয়, দক্ষিণে বঙ্গোপসাগর।' },
+    tags: ['east'],
+    groups: [
+      {
+        id: 'basic',
+        title: { bn: 'মৌলিক তথ্য' },
+        items: [
+          { id: 'capital', level: 1, label: { bn: 'রাজধানী' }, value: { bn: 'কলকাতা' }, claims: ['c01'] },
+          { id: 'districts', level: 2, label: { bn: 'জেলা' }, value: { bn: '২৩' }, claims: ['c02'], as_of: '2026-12-22', figure_status: 'final', review_by: '2027-12-31' },
+        ],
+      },
+    ],
+    exam: { traps: [{ bn: 'রাজধানী কলকাতা, আয়তনে বড় জেলা নয়।' }], memory: { bn: 'মনে রাখার কৌশল' }, quick: [{ bn: 'রাজধানী কলকাতা' }] },
+    links: { book: [{ book: 'geography', chapter: 'GEO-11', section: 'location' }], facts: ['GK-WBG-001'] },
+    practice: { topic: 'geography', subtopic: 'states_capitals' },
+    claims: [
+      { id: 'c01', source: 's1', page: 'p. 1', quote: 'Kolkata is the capital of West Bengal.' },
+      { id: 'c02', source: 's1', page: 'p. 2', quote: 'The state has 23 districts.' },
+    ],
+    sources: [{ id: 's1', title: 'About West Bengal', publisher: 'Government of West Bengal', publisher_type: 'OFFICIAL', url: 'https://wb.gov.in/about', accessed_at: '2026-12-22' }],
+    verification: { status: 'VERIFIED', method: 'SOURCE_QUOTE', verified_at: '2026-12-22' },
+    bengali_review: { status: 'PENDING' },
+    ...over,
+  };
+}
+
+const codes = (e, ctx = {}) => validateEntity(e, { section: sectionOf(e.section), fileId: e.id, names, chapters, ...ctx }).map((x) => x.code);
+
+// ------------------------------------------------------------------ content check
+
+test('a complete, sourced entity is valid; English is optional (Bengali first)', () => {
+  assert.deepEqual(codes(entity()), []);
+  const bnOnly = entity({ name: { bn: 'পশ্চিমবঙ্গ' } });
+  assert.deepEqual(codes(bnOnly), []);
+});
+
+test('every fact needs a claim, every claim a quote and a used source', () => {
+  const e = entity();
+  e.groups[0].items[0].claims = [];
+  assert.ok(codes(e).includes('NO_CLAIM'));
+  const unknown = entity();
+  unknown.groups[0].items[0].claims = ['c09'];
+  assert.ok(codes(unknown).includes('UNKNOWN_CLAIM'));
+  const noQuote = entity();
+  noQuote.claims[0].quote = '';
+  assert.ok(codes(noQuote).includes('QUOTE'));
+  const spare = entity();
+  spare.sources.push({ ...spare.sources[0], id: 's2' });
+  assert.ok(codes(spare).includes('UNUSED_SOURCE'));
+});
+
+test('only official sources: Wikipedia, news and plain http are refused; UNESCO and Ramsar are allowed', () => {
+  for (const url of ['https://en.wikipedia.org/wiki/West_Bengal', 'https://www.thehindu.com/x', 'http://wb.gov.in/about', 'https://testbook.com/x']) {
+    const e = entity();
+    e.sources[0].url = url;
+    assert.ok(codes(e).includes('SOURCE_NOT_ALLOWED'), url);
+  }
+  for (const url of ['https://whc.unesco.org/en/list/452', 'https://rsis.ramsar.org/ris/1208', 'https://ncert.nic.in/textbook/pdf/kegy101.pdf', 'https://isro.gov.in/Chandrayaan3.html']) {
+    const e = entity();
+    e.sources[0].url = url;
+    assert.ok(!codes(e).includes('SOURCE_NOT_ALLOWED'), url);
+  }
+});
+
+test('Bengali is required in Bengali script; plain values such as numbers are allowed', () => {
+  assert.ok(codes(entity({ summary: { en: 'Only English' } })).includes('BN_REQUIRED'));
+  assert.ok(codes(entity({ summary: { bn: 'Written in English' } })).includes('BN_SCRIPT'));
+  const plain = entity();
+  plain.groups[0].items[0].value = { bn: 'NH-12' };
+  assert.deepEqual(codes(plain), []);
+});
+
+test('dynamic figures carry as_of, figure_status and review_by', () => {
+  const e = entity();
+  delete e.groups[0].items[1].figure_status;
+  e.groups[0].items[1].as_of = 'last year';
+  assert.ok(codes(e).includes('FIGURE_STATUS'));
+  assert.ok(codes(e).includes('AS_OF'));
+  const fy = entity();
+  fy.groups[0].items[1].as_of = 'FY2024-25';
+  assert.deepEqual(codes(fy), []);
+});
+
+test('names follow names.json, ids follow the file, kinds follow the section, links are real', () => {
+  assert.ok(codes(entity({ name: { bn: 'পশ্চিম বাংলা' } })).includes('NAME'));
+  assert.ok(codes(entity(), { fileId: 'bengal' }).includes('FILE_NAME'));
+  assert.ok(codes(entity({ kind: 'river' })).includes('KIND'));
+  assert.ok(codes(entity({ links: { book: [{ book: 'geography', chapter: 'GEO-99' }] } })).includes('CHAPTER'));
+  assert.ok(codes(entity({ links: { facts: ['WB-1'] } })).includes('FACT_CODE'));
+  assert.ok(codes(entity({ practice: { topic: 'geography', subtopic: 'cricket' } })).includes('PRACTICE'));
+});
+
+test('only VERIFIED entities can be published, and hub text never claims PYQs', () => {
+  assert.ok(codes(entity({ verification: { status: 'NEEDS_REVIEW' } })).includes('NOT_VERIFIED'));
+  assert.deepEqual(codes(entity({ status: 'DRAFT', verification: { status: 'UNVERIFIED' } })), []);
+  assert.ok(codes(entity({ summary: { bn: 'এটি একটি PYQ বিষয়' } })).includes('PYQ_CLAIM'));
+});
+
+test('the source is named at the bottom, not in the summary (owner, 2026-12-22)', () => {
+  assert.ok(codes(entity({ summary: { bn: 'মূল তথ্য, NCERT পাঠ্যবই থেকে।' } })).includes('SOURCE_IN_SUMMARY'));
+  assert.ok(codes(entity({ summary: { bn: 'পূর্ব ভারতের রাজ্য।', en: 'From the textbook.' } })).includes('SOURCE_IN_SUMMARY'));
+});
+
+/** A valid compass visual on the first group. */
+function withVisual(over = {}) {
+  const e = entity();
+  e.groups[0].visual = {
+    type: 'compass',
+    alt: { bn: 'ছবি: মাঝে পশ্চিমবঙ্গ, উত্তরে হিমালয়' },
+    claims: ['c01'],
+    data: { centre: { bn: 'পশ্চিমবঙ্গ' }, n: { bn: 'হিমালয়' }, nw: { bn: 'বিহার' }, ne: { bn: 'সিকিম' }, s: { bn: 'বঙ্গোপসাগর' } },
+    ...over,
+  };
+  return e;
+}
+
+test('group visuals: known type, data keys of that type, alt text, and claims behind them', () => {
+  assert.deepEqual(codes(withVisual()), []);
+  assert.ok(codes(withVisual({ type: 'photo' })).includes('VISUAL_TYPE'));
+  assert.ok(codes(withVisual({ claims: [] })).includes('NO_CLAIM'));
+  assert.ok(codes(withVisual({ claims: ['c09'] })).includes('UNKNOWN_CLAIM'));
+  assert.ok(codes(withVisual({ alt: undefined })).includes('REQUIRED'));
+  const missing = withVisual();
+  delete missing.groups[0].visual.data.n;
+  assert.ok(codes(missing).includes('REQUIRED'));
+  const extra = withVisual();
+  extra.groups[0].visual.data.colour = { bn: 'লাল' };
+  assert.ok(codes(extra).includes('UNKNOWN_KEY'));
+  const clock = withVisual({
+    type: 'clocks',
+    data: {
+      from_label: { bn: 'গ্রিনিচ' }, from_time: '6:30', from_text: { bn: 'সকাল ৬:৩০' }, to_label: { bn: 'ভারত' }, to_time: '12:00', to_text: { bn: 'দুপুর ১২:০০' },
+      diff: { bn: '+৫:৩০' }, ruler_start: { bn: '০°' }, ruler_end: { bn: '৮২°৩০´' }, ruler_step: { bn: '৭°৩০´' }, steps: 0,
+    },
+  });
+  assert.deepEqual(codes(clock).sort(), ['NUMBER', 'TIME']);
+  // A claim used only by a visual counts as used.
+  const onlyVisual = withVisual({ claims: ['c02'] });
+  onlyVisual.groups[0].items.pop();
+  assert.deepEqual(codes(onlyVisual), []);
+});
+
+test('bars and india_map visuals: rows, state ids from names.json, lines inside the map', () => {
+  const row = (label, value) => ({ label: { bn: label }, value, value_text: { bn: `${value} কিমি` } });
+  const bars = (rows) => withVisual({ type: 'bars', data: { unit: { bn: 'কিমি' }, rows } });
+  assert.deepEqual(codes(bars([row('বাংলাদেশ', 4096.7), { ...row('চীন', 3488), before: 3000, before_text: { bn: 'আগে ৩০০০' }, mark: true }])), []);
+  assert.ok(codes(bars([row('বাংলাদেশ', 4096.7)])).includes('LIST_SIZE'));
+  assert.ok(codes(bars([row('বাংলাদেশ', 4096.7), row('চীন', -1)])).includes('NUMBER'));
+  assert.ok(codes(bars([row('বাংলাদেশ', 4096.7), { ...row('চীন', 3488), colour: 'red' }])).includes('UNKNOWN_KEY'));
+  assert.ok(codes(bars([row('বাংলাদেশ', 4096.7), { ...row('চীন', 3488), mark: 'yes' }])).includes('BOOLEAN'));
+
+  const map = (data) => withVisual({ type: 'india_map', data });
+  const good = {
+    highlight: [{ label: { bn: 'কর্কটক্রান্তি যায়' }, states: ['gujarat', 'west_bengal'], tone: 'amber' }],
+    lines: [{ lat: 23.5, label: { bn: 'কর্কটক্রান্তি' }, short: { bn: '২৩°৩০´ উ' } }, { lon: 82.5, label: { bn: '৮২°৩০´ পূ' } }],
+    points: [{ lat: 25.15, lon: 82.57, label: { bn: 'মির্জাপুর' } }],
+  };
+  assert.deepEqual(codes(map(good)), []);
+  assert.ok(codes(map({ highlight: [{ label: { bn: 'ক' }, states: ['kolkata'] }] })).includes('UNKNOWN_PLACE'));
+  assert.ok(codes(map({ highlight: [{ label: { bn: 'ক' }, states: ['gujarat'], tone: 'pink' }] })).includes('TONE'));
+  assert.ok(codes(map({ lines: [{ lat: 23.5, lon: 82.5, label: { bn: 'ক' } }] })).includes('ONE_OF'));
+  assert.ok(codes(map({ lines: [{ label: { bn: 'ক' } }] })).includes('ONE_OF'));
+  assert.ok(codes(map({ points: [{ lat: 51.5, lon: 0, label: { bn: 'লন্ডন' } }] })).includes('NUMBER'));
+});
+
+test('MAP claims: the states a line crosses must equal what the hub map gives', () => {
+  const mapStates = new Map([
+    ['gujarat', [[68.1, 20.1, 74.5, 24.7]]],
+    ['rajasthan', [[69.5, 23.0, 78.3, 30.2]]],
+    ['kerala', [[74.9, 8.2, 77.4, 12.8]]],
+  ]);
+  assert.deepEqual(crossing(mapStates, 'lat', 23.5), ['gujarat', 'rajasthan']);
+  const withMap = (states, check = { lat: 23.5 }) => {
+    const e = entity();
+    e.claims.push({ id: 'c03', kind: 'MAP', check, states });
+    e.groups[0].items[0].claims.push('c03');
+    return e;
+  };
+  assert.deepEqual(codes(withMap(['gujarat', 'rajasthan']), { mapStates }), []);
+  assert.ok(codes(withMap(['gujarat']), { mapStates }).includes('MAP_MISMATCH'));
+  assert.ok(codes(withMap(['gujarat', 'rajasthan', 'kerala']), { mapStates }).includes('MAP_MISMATCH'));
+  assert.ok(codes(withMap(['gujarat', 'rajasthan'])).includes('NO_MAP'));
+  assert.ok(codes(withMap(['gujarat', 'rajasthan'], { lat: 23.5, lon: 82.5 }), { mapStates }).includes('MAP_CHECK'));
+  assert.ok(codes(withMap(['gujarat', 'atlantis']), { mapStates }).includes('UNKNOWN_PLACE'));
+});
+
+// ------------------------------------------------------------------ the real folder
+
+test('the hub map: India\'s extremes match NCERT/NIOS, all 36 states/UTs, the Tropic of Cancer\'s 8 states', () => {
+  const map = JSON.parse(fs.readFileSync(path.join(REAL, 'maps', 'india.json'), 'utf8'));
+  const near = (got, want, tol, what) => assert.ok(Math.abs(got - want) <= tol, `${what}: ${got} vs ${want}`);
+  near(map.extent.north, 37.1, 0.1, 'north 37°6′ N');
+  near(map.extent.west, 68 + 7 / 60, 0.05, 'west 68°7′ E');
+  near(map.extent.east, 97 + 25 / 60, 0.1, 'east 97°25′ E');
+  near(map.extent.mainland_south, 8 + 4 / 60, 0.03, 'Kanniyakumari 8°4′ N');
+  near(map.extent.south, 6.75, 0.02, 'Indira Point 6°45′ N');
+  assert.deepEqual(map.states.map((s) => s.id).sort(), [...names.entries()].filter(([, n]) => ['states', 'union_territories'].includes(n.group)).map(([id]) => id).sort());
+  const bounds = new Map(map.states.map((s) => [s.id, s.bounds]));
+  assert.deepEqual(crossing(bounds, 'lat', 23.5), ['gujarat', 'rajasthan', 'madhya_pradesh', 'chhattisgarh', 'jharkhand', 'west_bengal', 'tripura', 'mizoram']);
+  assert.deepEqual(crossing(bounds, 'lon', 82.5), ['uttar_pradesh', 'madhya_pradesh', 'chhattisgarh', 'odisha', 'andhra_pradesh']);
+  // The de facto lines inside Jammu & Kashmir and Ladakh are never drawn.
+  assert.deepEqual(map.states.filter((s) => s.stroke === false).map((s) => s.id).sort(), ['jammu_kashmir', 'ladakh']);
+});
+
+test('a MAP claim is shown with the map as its source and a measured sentence, not a quote', () => {
+  const loaded = india.loadHub({ dir: REAL, fresh: true });
+  const view = india.entityView('at_a_glance', 'location', loaded);
+  const c = view.entity.claims.find((x) => x.measured);
+  assert.ok(c, 'location has MAP claims');
+  assert.equal(c.source, 'map');
+  assert.equal(c.quote, null);
+  assert.match(c.measured.bn, /২৩°৩০´ উত্তর অক্ষাংশ.*৮টি.*গুজরাত/);
+  assert.equal(view.entity.sources.at(-1).id, 'map');
+  const map = india.mapView(loaded);
+  assert.equal(map.states.length, 36);
+  assert.ok(map.states.every((s) => !('bounds' in s)));
+});
+
+test('the real hub folder is valid: sections, names and every entity file', () => {
+  const loaded = india.loadHub({ dir: REAL, fresh: true });
+  assert.deepEqual(loaded.errors, []);
+  assert.equal(loaded.sections.length, 15);
+  assert.deepEqual(validateSections(SECTIONS, { chapters: new Map([...['geography', 'science', 'economy', 'history', 'polity'].map((b) => [b, new Set(require(`../db/books/${b}/toc.js`).CHAPTERS.map((c) => c.code))])]) }), []);
+});
+
+test('names.json lists 28 states and 8 UTs, spelt exactly as the verified Geography book', () => {
+  const json = JSON.parse(fs.readFileSync(path.join(REAL, 'names.json'), 'utf8'));
+  assert.equal(Object.keys(json.states).length, 28);
+  assert.equal(Object.keys(json.union_territories).length, 8);
+  const book = JSON.parse(fs.readFileSync(path.join(__dirname, '../db/books/geography/ch01-location-states.json'), 'utf8'));
+  const table = book.sections.find((s) => s.id === 'states_capitals').standard.normalize('NFC');
+  for (const { bn } of [...Object.values(json.states), ...Object.values(json.union_territories)]) assert.ok(table.includes(bn.normalize('NFC')), bn);
+});
+
+test('fact links in real hub files point to facts in the GK library', () => {
+  const library = new Set();
+  for (const f of fs.readdirSync(path.join(__dirname, '../db/gk')).filter((x) => x.endsWith('.jsonl'))) {
+    for (const line of fs.readFileSync(path.join(__dirname, '../db/gk', f), 'utf8').split('\n')) if (line.trim()) library.add(JSON.parse(line).code);
+  }
+  for (const byId of india.loadHub({ dir: REAL, fresh: true }).entities.values()) {
+    for (const e of byId.values()) for (const code of e.links?.facts || []) assert.ok(library.has(code), `${e.section}/${e.id}: ${code}`);
+  }
+});
+
+// ------------------------------------------------------------------ API (fixture folder)
+
+let mongod;
+let server;
+let api;
+
+test.before(async () => {
+  fs.copyFileSync(path.join(REAL, 'sections.js'), path.join(FIXTURE, 'sections.js'));
+  fs.copyFileSync(path.join(REAL, 'names.json'), path.join(FIXTURE, 'names.json'));
+  fs.mkdirSync(path.join(FIXTURE, 'maps'));
+  fs.copyFileSync(path.join(REAL, 'maps', 'india.json'), path.join(FIXTURE, 'maps', 'india.json'));
+  fs.mkdirSync(path.join(FIXTURE, 'states'));
+  fs.writeFileSync(path.join(FIXTURE, 'states', 'west_bengal.json'), JSON.stringify(entity({ order: 2 })));
+  fs.writeFileSync(path.join(FIXTURE, 'states', 'odisha.json'), JSON.stringify(entity({
+    id: 'odisha', order: 1, name: { bn: 'ওড়িশা', en: 'Odisha' }, links: {}, exam: undefined,
+  })));
+  fs.writeFileSync(path.join(FIXTURE, 'states', 'bihar.json'), JSON.stringify(entity({
+    id: 'bihar', name: { bn: 'বিহার', en: 'Bihar' }, status: 'DRAFT', verification: { status: 'UNVERIFIED' },
+  })));
+  fs.writeFileSync(path.join(FIXTURE, 'states', 'broken.json'), '{ not json');
+
+  mongod = await MongoMemoryServer.create();
+  await mongoose.connect(mongod.getUri('india_test'));
+  await Promise.all([GkFact.init(), IndiaHubProgress.init()]);
+  await GkFact.collection.insertOne({ code: 'GK-WBG-001', status: 'PUBLISHED', title: { en: 'Sorrow of Bengal', bn: 'বাংলার দুঃখ' } });
+  server = createApp().listen(0);
+  const root = `http://127.0.0.1:${server.address().port}/api/v1/india`;
+  api = async (method, p, { body, user } = {}) => {
+    const res = await fetch(root + p, {
+      method,
+      headers: { 'content-type': 'application/json', ...(user && { 'x-user-id': user }) },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    return { status: res.status, body: await res.json(), cache: res.headers.get('cache-control') };
+  };
+});
+
+test.after(async () => {
+  server?.close();
+  await mongoose.disconnect();
+  await mongod?.stop();
+  fs.rmSync(FIXTURE, { recursive: true, force: true });
+});
+
+test('hub home lists all 15 sections with published counts; a broken file is reported, not shown', async () => {
+  const { status, body, cache } = await api('GET', '/');
+  assert.equal(status, 200);
+  assert.match(cache, /public/);
+  assert.equal(body.data.sections.length, 15);
+  const states = body.data.sections.find((s) => s.id === 'states');
+  assert.equal(states.entityCount, 2);
+  assert.equal(states.live, true);
+  assert.equal(body.data.sections.find((s) => s.id === 'rivers').live, false);
+  assert.deepEqual(body.data.totals, { sections: 15, live: 1, entities: 2 });
+  assert.ok(india.loadHub().errors.some((e) => e.file === 'states/broken.json'));
+});
+
+test('the India map is public and cacheable, without the bounds used for checking', async () => {
+  const { status, body, cache } = await api('GET', '/map');
+  assert.equal(status, 200);
+  assert.match(cache, /public/);
+  assert.equal(body.data.states.length, 36);
+  assert.ok(body.data.projection.scale > 0);
+  assert.ok(body.data.india.startsWith('M'));
+  assert.ok(!('bounds' in body.data.states[0]));
+});
+
+test('a section lists published entities in order; drafts stay hidden', async () => {
+  const { body } = await api('GET', '/states');
+  assert.deepEqual(body.data.entities.map((e) => e.id), ['odisha', 'west_bengal']);
+  assert.equal(body.data.section.title.bn, 'রাজ্য ও কেন্দ্রশাসিত অঞ্চল');
+  assert.equal((await api('GET', '/states/bihar')).status, 404);
+  assert.equal((await api('GET', '/nowhere')).status, 400);
+});
+
+test('an entity page: groups with levels and dates, sources, exam box, resolved links, neighbours', async () => {
+  const { status, body } = await api('GET', '/states/west_bengal');
+  assert.equal(status, 200);
+  const { entity: e, links, neighbours } = body.data;
+  assert.equal(e.groups[0].items[1].asOf, '2026-12-22');
+  assert.equal(e.groups[0].items[1].figureStatus, 'final');
+  assert.equal(e.sources[0].publisherType, 'OFFICIAL');
+  assert.equal(e.exam.traps.length, 1);
+  assert.deepEqual(links.facts, [{ code: 'GK-WBG-001', title: { en: 'Sorrow of Bengal', bn: 'বাংলার দুঃখ' } }]);
+  assert.ok(Array.isArray(links.book));
+  assert.deepEqual(neighbours, { prev: { id: 'odisha', name: { bn: 'ওড়িশা', en: 'Odisha' } }, next: null });
+  assert.deepEqual(e.practice, { topic: 'geography', subtopic: 'states_capitals' });
+});
+
+test('progress: sign-in required; studied, bookmark and last viewed are saved per student', async () => {
+  assert.equal((await api('GET', '/progress')).status, 401);
+  const user = 'user-india-1';
+  let r = await api('PUT', '/progress/states/west_bengal', { user, body: { viewed: true } });
+  assert.equal(r.status, 200);
+  assert.deepEqual(r.body.data.last.entity, 'west_bengal');
+  r = await api('PUT', '/progress/states/west_bengal', { user, body: { studied: true, bookmarked: true } });
+  assert.deepEqual(r.body.data.counts, { studied: 1, bookmarked: 1 });
+  assert.ok(r.body.data.entities['states:west_bengal'].studiedAt);
+  r = await api('PUT', '/progress/states/west_bengal', { user, body: { studied: false } });
+  assert.equal(r.body.data.entities['states:west_bengal'].studiedAt, null);
+  assert.equal(r.body.data.entities['states:west_bengal'].bookmarked, true);
+  assert.equal((await api('GET', '/progress', { user: 'someone-else' })).body.data.counts.studied, 0);
+  assert.equal((await api('PUT', '/progress/states/bihar', { user, body: { studied: true } })).status, 404);
+  assert.equal((await api('PUT', '/progress/states/west_bengal', { user, body: {} })).status, 400);
+  assert.equal((await api('PUT', '/progress/states/west_bengal', { user, body: { score: 5 } })).status, 400);
+});

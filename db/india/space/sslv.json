@@ -1,0 +1,244 @@
+{
+  "id": "sslv",
+  "section": "space",
+  "kind": "vehicle",
+  "order": 23,
+  "status": "PUBLISHED",
+  "name": { "bn": "এসএসএলভি (স্মল স্যাটেলাইট লঞ্চ ভেহিকল)", "en": "SSLV (Small Satellite Launch Vehicle)" },
+  "summary": {
+    "bn": "ছোট উপগ্রহের জন্য ইসরোর 'লঞ্চ-অন-ডিমান্ড' যান: তিনটি কঠিন পর্যায় আর তরল-চালিত ভেলোসিটি ট্রিমিং মডিউল; ৫০০ কিমি কক্ষপথে প্রায় ৫০০ কেজি। প্রথম সফল উড়ান ২০২৩, প্রযুক্তি গেছে HAL-এর হাতে।",
+    "en": "ISRO's launch-on-demand rocket for small satellites: three solid stages and a liquid Velocity Trimming Module; about 500 kg to a 500 km orbit. First success in 2023; the technology has been transferred to HAL."
+  },
+  "tags": ["launch_vehicle", "sslv", "small_satellites", "kulasekarapattinam"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "full_form", "level": 1,
+          "label": { "bn": "পুরো নাম", "en": "Full form" },
+          "value": { "bn": "স্মল স্যাটেলাইট লঞ্চ ভেহিকল (ছোট উপগ্রহ উৎক্ষেপণ যান)", "en": "Small Satellite Launch Vehicle" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "purpose", "level": 1,
+          "label": { "bn": "কী কাজে", "en": "Purpose" },
+          "value": { "bn": "৫০০ কেজি পর্যন্ত উপগ্রহকে নিম্ন ভূ-কক্ষপথে 'লঞ্চ-অন-ডিমান্ড' (চাহিদামতো উৎক্ষেপণ) ভিত্তিতে পাঠানো", "en": "Launching satellites of up to 500 kg to low Earth orbit on a launch-on-demand basis" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "satellite_classes", "level": 2,
+          "label": { "bn": "কোন শ্রেণির উপগ্রহ", "en": "Satellite classes" },
+          "value": { "bn": "মিনি, মাইক্রো ও ন্যানো উপগ্রহ (১০ থেকে ৫০০ কেজি), ৫০০ কিমি সমতলীয় (planar) কক্ষপথে", "en": "Mini, micro and nano satellites (10 to 500 kg) to a 500 km planar orbit" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "key_features", "level": 2,
+          "label": { "bn": "মূল বৈশিষ্ট্য", "en": "Key features" },
+          "value": { "bn": "কম খরচ, অল্প সময়ে পরের উৎক্ষেপণের প্রস্তুতি (low turn-around), একসঙ্গে একাধিক উপগ্রহ, চাহিদামতো উৎক্ষেপণ, ন্যূনতম উৎক্ষেপণ-পরিকাঠামো", "en": "Low cost, low turn-around time, room for several satellites, launch on demand, minimal launch infrastructure" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "industrial", "level": 2,
+          "label": { "bn": "শিল্প ও বাজার", "en": "Industry and market" },
+          "value": { "bn": "দ্রুত প্রস্তুত, চাহিদামতো উৎক্ষেপণের যান, শিল্পে উৎপাদনের উপযোগী করে তৈরি; লক্ষ্য বিশ্বের ছোট উপগ্রহ উৎক্ষেপণের বাজার", "en": "A quick-turnaround, on-demand rocket designed for industrial production, aimed at the global small-satellite launch market" },
+          "claims": ["c16"]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": { "bn": "গঠন ও পর্যায়", "en": "Structure and stages" },
+      "items": [
+        {
+          "id": "stages", "level": 1,
+          "label": { "bn": "পর্যায়", "en": "Stages" },
+          "value": { "bn": "৩টি কঠিন জ্বালানির পর্যায়, আর শেষ ধাপে তরল-চালিত ভেলোসিটি ট্রিমিং মডিউল (VTM)", "en": "Three solid stages plus a liquid Velocity Trimming Module (VTM) as the terminal stage" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "size", "level": 2,
+          "label": { "bn": "মাপ ও ভর", "en": "Size and mass" },
+          "value": { "bn": "দৈর্ঘ্য ৩৪ মি, ব্যাস ২ মি, উৎক্ষেপণ-ভর প্রায় ১২০ টন", "en": "34 m long, 2 m wide, about 120 tonnes at lift-off" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "ss1", "level": 2,
+          "label": { "bn": "প্রথম পর্যায় (SS1)", "en": "First stage (SS1)" },
+          "value": { "bn": "HTPB-ভিত্তিক কঠিন জ্বালানি; সর্বোচ্চ (শূন্যে) থ্রাস্ট ২,৪৯৬ কিলোনিউটন; জ্বলে ৯৪.৩ সেকেন্ড", "en": "HTPB-based solid propellant; 2,496 kN maximum vacuum thrust; burns 94.3 s" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "ss2_ss3", "level": 3,
+          "label": { "bn": "দ্বিতীয় ও তৃতীয় পর্যায় (SS2, SS3)", "en": "Second and third stages (SS2, SS3)" },
+          "value": { "bn": "দুটিই HTPB-ভিত্তিক কঠিন; সর্বোচ্চ থ্রাস্ট যথাক্রমে ২৩৪.২ ও ১৬০ কিলোনিউটন; জ্বলে ১১৩.১ ও ১০৬.৯ সেকেন্ড", "en": "Both HTPB-based solids; 234.2 kN and 160 kN maximum thrust; burn 113.1 s and 106.9 s" },
+          "claims": ["c05", "c06"]
+        },
+        {
+          "id": "vtm", "level": 2,
+          "label": { "bn": "ভেলোসিটি ট্রিমিং মডিউল (VTM)", "en": "Velocity Trimming Module" },
+          "value": { "bn": "৫০ নিউটনের ১৬টি দ্বি-জ্বালানি থ্রাস্টার: ৮টি অবস্থান নিয়ন্ত্রণে (RCS), ৮টি বেগ বাড়াতে; জ্বালানি MMH + MON-3 (তরল)", "en": "Sixteen 50 N bipropellant thrusters: 8 for attitude control (RCS), 8 for adding velocity; MMH + MON-3 (liquid)" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "d1_stage_masses", "level": 3,
+          "label": { "bn": "তিন কঠিন পর্যায়ের ভর (SSLV-D1)", "en": "Masses of the three solid stages (SSLV-D1)" },
+          "value": { "bn": "৮৭ টন, ৭.৭ টন ও ৪.৫ টন", "en": "87 t, 7.7 t and 4.5 t" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
+      "items": [
+        {
+          "id": "capacity", "level": 1,
+          "label": { "bn": "কত ভার, কোন কক্ষপথে", "en": "How much, to which orbit" },
+          "value": { "bn": "৫০০ কিমি সমতলীয় কক্ষপথে প্রায় ৫০০ কেজির উপগ্রহ, শ্রীহরিকোটা থেকে", "en": "About 500 kg to a 500 km planar orbit, from Sriharikota" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "multiple", "level": 3,
+          "label": { "bn": "এক বা একাধিক উপগ্রহ", "en": "One or several satellites" },
+          "value": { "bn": "একটি উপগ্রহ হলে ৫০০ কেজি পর্যন্ত; একাধিক (তিনটি) উপগ্রহ হলে ১০ থেকে ৩০০ কেজির, ৫০০ কিমি সমতলীয় কক্ষপথে", "en": "One satellite up to 500 kg, or three satellites of 10 to 300 kg, to a 500 km planar orbit" },
+          "claims": ["c03"]
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "title": { "bn": "উন্নয়নমূলক উড়ান", "en": "Development flights" },
+      "items": [
+        {
+          "id": "d1", "level": 2,
+          "label": { "bn": "প্রথম উড়ান (SSLV-D1)", "en": "First flight (SSLV-D1)" },
+          "value": { "bn": "৭ আগস্ট ২০২২, শ্রীহরিকোটার প্রথম লঞ্চ প্যাড থেকে; EOS-02 ও AzaadiSAT উপগ্রহকে নির্দিষ্ট কক্ষপথে পৌঁছাতে পারেনি", "en": "7 August 2022 from the First Launch Pad; fell short of placing EOS-02 and AzaadiSAT in their orbits" },
+          "claims": ["c09", "c10", "c11"]
+        },
+        {
+          "id": "d2", "level": 1,
+          "label": { "bn": "প্রথম সফল উড়ান (SSLV-D2)", "en": "First successful flight (SSLV-D2)" },
+          "value": { "bn": "১০ ফেব্রুয়ারি ২০২৩, সকাল ৯টা ১৮, প্রথম লঞ্চ প্যাড থেকে; EOS-07, Janus-1 ও AzaadiSAT-2 উপগ্রহকে ৪৫০ কিমি বৃত্তাকার কক্ষপথে, ১৫ মিনিটের উড়ানে", "en": "10 February 2023 at 09:18 IST from the First Launch Pad; EOS-07, Janus-1 and AzaadiSAT-2 to a 450 km circular orbit in a 15-minute flight" },
+          "claims": ["c10", "c12"]
+        },
+        {
+          "id": "d2_payloads", "level": 3,
+          "label": { "bn": "SSLV-D2-এর উপগ্রহ", "en": "SSLV-D2's satellites" },
+          "value": { "bn": "EOS-07 (১৫৬.৩ কেজি, ইসরোর তৈরি; নতুন পরীক্ষা mm-Wave Humidity Sounder ও Spectrum Monitoring Payload); Janus-1 (১০.২ কেজি, আমেরিকার ANTARIS-এর)", "en": "EOS-07 (156.3 kg, by ISRO; new mm-wave humidity sounder and spectrum monitoring payload); Janus-1 (10.2 kg, ANTARIS, USA)" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "azaadisat_2", "level": 2,
+          "label": { "bn": "আজাদিস্যাট-২ (AzaadiSAT-2)", "en": "AzaadiSAT-2" },
+          "value": { "bn": "৮.৭ কেজির উপগ্রহ; সারা ভারতের প্রায় ৭৫০ জন ছাত্রীর যৌথ কাজ, পথ দেখিয়েছে চেন্নাইয়ের Space Kidz India", "en": "An 8.7 kg satellite built by about 750 girl students across India, guided by Space Kidz India, Chennai" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "d3", "level": 2,
+          "label": { "bn": "তৃতীয় উড়ান (SSLV-D3)", "en": "Third flight (SSLV-D3)" },
+          "value": { "bn": "১৬ আগস্ট ২০২৪: EOS-08 নিখুঁতভাবে কক্ষপথে; এতেই এসএসএলভি উন্নয়ন প্রকল্প শেষ, ভারতীয় শিল্প ও NSIL-এর হাতে কার্যকরী (operational) উৎক্ষেপণের পথ খোলে", "en": "16 August 2024: EOS-08 placed precisely; this completed the SSLV development project and opened operational missions to Indian industry and NSIL" },
+          "claims": ["c14", "c24"]
+        }
+      ]
+    },
+    {
+      "id": "industry_sites",
+      "title": { "bn": "শিল্পে হস্তান্তর ও উৎক্ষেপণ কেন্দ্র", "en": "Transfer to industry and launch sites" },
+      "items": [
+        {
+          "id": "tech_transfer", "level": 2,
+          "label": { "bn": "প্রযুক্তি হস্তান্তর", "en": "Technology transfer" },
+          "value": { "bn": "১০ সেপ্টেম্বর ২০২৫, ইসরোর সদর দপ্তর বেঙ্গালুরুতে: NSIL, ইসরো, IN-SPACe ও হিন্দুস্তান অ্যারোনটিক্স লিমিটেড (HAL)-এর মধ্যে এসএসএলভি প্রযুক্তি হস্তান্তরের চুক্তি", "en": "10 September 2025 at ISRO HQ, Bengaluru: agreement among NSIL, ISRO, IN-SPACe and HAL to transfer SSLV technology" },
+          "note": { "bn": "সরকারের মহাকাশ-ক্ষেত্র সংস্কারের ফলেই এই মাইলফলক।", "en": "A milestone made possible by the space-sector reforms." },
+          "claims": ["c15", "c17"]
+        },
+        {
+          "id": "launch_sites", "level": 2,
+          "label": { "bn": "কোথা থেকে উৎক্ষেপণ", "en": "Where it launches from" },
+          "value": { "bn": "হেলানো (inclined) কক্ষপথের উৎক্ষেপণ শ্রীহরিকোটা থেকে; মেরু (polar) উৎক্ষেপণের জন্য তামিলনাড়ুর কুলশেখরপট্টিনম", "en": "Inclined launches from Sriharikota; polar launches from Kulasekarapattinam, Tamil Nadu" },
+          "claims": ["c16", "c21"]
+        },
+        {
+          "id": "slc", "level": 2,
+          "label": { "bn": "কুলশেখরপট্টিনম উৎক্ষেপণ কমপ্লেক্স", "en": "Kulasekarapattinam launch complex" },
+          "value": { "bn": "তুতিকোরিন জেলা, তামিলনাড়ু: মূলত এসএসএলভি ও বেসরকারি সংস্থার (NGE) উৎক্ষেপণের জন্য আলাদা কমপ্লেক্স; প্রধানমন্ত্রী ভিত্তিপ্রস্তর স্থাপন করেন ২৮ ফেব্রুয়ারি ২০২৪", "en": "Tuticorin district, Tamil Nadu: a dedicated complex mainly for SSLV and non-governmental launches; the Prime Minister laid the foundation stone on 28 February 2024" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "slc_construction", "level": 3,
+          "label": { "bn": "নির্মাণ শুরু", "en": "Construction began" },
+          "value": { "bn": "৫ মার্চ ২০২৫, গ্রাউন্ড ব্রেকিং অনুষ্ঠানের মধ্য দিয়ে", "en": "5 March 2025, with a ground-breaking ceremony" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "first_launch_pad", "level": 3,
+          "label": { "bn": "শ্রীহরিকোটায় কোন প্যাড", "en": "Which pad at Sriharikota" },
+          "value": { "bn": "প্রথম লঞ্চ প্যাড (FLP), যেখান থেকে পিএসএলভি-ও ওড়ে", "en": "The First Launch Pad, which also serves PSLV" },
+          "claims": ["c23", "c12"]
+        },
+        {
+          "id": "improved_ss1", "level": 3,
+          "label": { "bn": "উন্নত প্রথম পর্যায়ের পরীক্ষা", "en": "Test of an improved first stage" },
+          "value": { "bn": "উন্নত SS1-এর স্থল-স্থির (ground static) পরীক্ষা: ১১ আগস্ট ২০২৬, সতীশ ধাওয়ান মহাকাশ কেন্দ্র, শ্রীহরিকোটা", "en": "Ground static test of an improved SS1 on 11 August 2026 at Sriharikota" },
+          "claims": ["c22"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "SSLV-D1 (৭ আগস্ট ২০২২) উপগ্রহ ঠিক কক্ষপথে পৌঁছাতে পারেনি; প্রথম সফল উড়ান SSLV-D2 (১০ ফেব্রুয়ারি ২০২৩)।" },
+      { "bn": "তিনটি পর্যায়ই কঠিন, কিন্তু শেষে তরল-চালিত ভেলোসিটি ট্রিমিং মডিউল (VTM) আছে; 'তিন পর্যায়ের সম্পূর্ণ কঠিন যান' কথাটি মূল তিন পর্যায়ের জন্য।" },
+      { "bn": "নতুন উৎক্ষেপণ কমপ্লেক্স কুলশেখরপট্টিনম তামিলনাড়ুতে (তুতিকোরিন জেলা); শ্রীহরিকোটা থেকে হেলানো, কুলশেখরপট্টিনম থেকে মেরু উৎক্ষেপণ।" },
+      { "bn": "এসএসএলভি প্রযুক্তি হস্তান্তর হয়েছে হিন্দুস্তান অ্যারোনটিক্স লিমিটেড (HAL)-কে, ১০ সেপ্টেম্বর ২০২৫।" }
+    ],
+    "memory": { "bn": "৫০০-৫০০: ৫০০ কেজি উপগ্রহ, ৫০০ কিমি কক্ষপথ। মাপ ৩৪ মি × ২ মি, ভর ১২০ টন। D1 ব্যর্থ (২০২২), D2 সফল (২০২৩), D3 সফল (২০২৪)।" },
+    "quick": [
+      { "bn": "দৈর্ঘ্য ৩৪ মি, ব্যাস ২ মি, ভর প্রায় ১২০ টন" },
+      { "bn": "৫০০ কিমি সমতলীয় কক্ষপথে প্রায় ৫০০ কেজি" },
+      { "bn": "SSLV-D3 (১৬ আগস্ট ২০২৪): উন্নয়ন প্রকল্প শেষ" },
+      { "bn": "AzaadiSAT-2: প্রায় ৭৫০ জন ছাত্রীর তৈরি, ৮.৭ কেজি" }
+    ]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "Small Satellite Launch Vehicle (SSLV) is a 3 stage Launch Vehicle configured with three Solid Propulsion Stages and liquid propulsion based Velocity Trimming Module (VTM) as a terminal stage." },
+    { "id": "c02", "source": "s1", "quote": "SSLV is 2m in diameter and 34m in length with lift off weight of ~120 tonnes. SSLV is capable of launching ~500kg satellite in 500km planar orbit from SDSC/SHAR. The key features of SSLV are Low cost, with low turn-around time, flexibility in accommodating multiple satellites, Launch on demand feasibility, minimal launch infrastructure requirements, etc." },
+    { "id": "c03", "source": "s1", "quote": "Single Satellite up to 500kg in 500km planar orbit Three Multiple satellites ranging from 10kg to 300kg into 500km Planar Orbit" },
+    { "id": "c04", "source": "s1", "quote": "Stage 1: SS1 Fuel : HTPB based Solid Propellant Max. vac Thrust : 2496 kN Burntime : 94.3 sec" },
+    { "id": "c05", "source": "s1", "quote": "Stage 2: SS2 Fuel : HTPB based Solid Propellant Max. vac Thrust : 234.2 kN Burntime : 113.1 sec" },
+    { "id": "c06", "source": "s1", "quote": "Stage 3: SS3 Fuel : HTPB based Solid Propellant Max. vac Thrust : 160 kN Burntime : 106.9 sec" },
+    { "id": "c07", "source": "s1", "quote": "Velocity Trimming Module based on 50N Bipropellant Thrusters with 8 nos. of 50N thrusters for RCS and 8 nos. of 50N axial thrusters of Velocity addition. Fuel : MMH + MON-3 (Liquid) Max. vac Thrust : 50 N x 16" },
+    { "id": "c08", "source": "s3", "quote": "ISRO developed a small satellite launch vehicle (SSLV) to cater to the launch of up to 500 kg satellites to Low Earth Orbits on a ‘launch-on-demand’ basis. SSLV is capable of launching Mini, Micro, or Nanosatellites (10 to 500 kg mass) to a 500 km planar orbit." },
+    { "id": "c09", "source": "s3", "quote": "The first developmental flight SSLV-D1/EOS-02 Mission was scheduled for August 7, 2022, at 09:18 am (IST) from the First Launch Pad of Satish Dhawan Space Centre, Sriharikota. SSLV-D1 was configured with three solid stages 87 t, 7.7 t and 4.5 t, where, the satellite insertion into the intended orbit would be achieved through a liquid propulsion-based velocity trimming module." },
+    { "id": "c10", "source": "s3", "quote": "SSLV-D1 was expected to launch EOS-02 and AzaadiSAT satellites. The vehicle, however, fell short of placing the satellites into their intended orbits. SSLV-D2, launched on February 10, 2023, became the first SSLV to launch satellites successfully." },
+    { "id": "c11", "source": "s2", "quote": "SSLV-D1/EOS-02 Mission Aug 07, 2022 SSLV EOS-02" },
+    { "id": "c12", "source": "s4", "quote": "The second developmental flight of Small Satellite Launch Vehicle (SSLV), SSLV-D2 is successfully launched on February 10, 2023 at 09:18 hours IST from the first launch pad at SDSC SHAR, Sriharikota. SSLV-D2 is intended to inject EOS-07, Janus-1 and AzaadiSAT-2 satellites into 450 km circular orbit, in its 15 minutes flight." },
+    { "id": "c13", "source": "s4", "quote": "EOS-07 is 156.3 kg satellite designed, developed and realized by ISRO. New experiments include mm-Wave Humidity Sounder and Spectrum Monitoring Payload. Janus-1, a 10.2 kg satellite belongs to ANTARIS, USA. A 8.7 kg satellite AzaadiSAT-2 is a combined effort of about 750 girl students across India guided by Space Kidz India, Chennai." },
+    { "id": "c14", "source": "s5", "quote": "The third developmental flight of SSLV is successful. The SSLV-D3 placed EOS-08 precisely into the orbit. The third developmental flight of SSLV is successfully launched on August 16, 2024. This flight completes the SSLV Development Project and enables operational missions by Indian industry and NSIL." },
+    { "id": "c15", "source": "s6", "quote": "A technology transfer agreement was signed on September 10, 2025 between NewSpace India Limited, ISRO, IN-SPACe & Hindustan Aeronautics Limited (HAL) for the transfer of the Small Satellite Launch Vehicle (SSLV) technology at ISRO Headquarters, Bangalore." },
+    { "id": "c16", "source": "s6", "quote": "The SSLV is a three-stage all-solid vehicle designed to launch satellites weighing up to 500 kg into Lower Earth Orbit (LEO). SSLV was developed by ISRO as a quick turnaround, on-demand launch vehicle that is amenable to industrial production and is targeted to cater to the global small satellite launch vehicle market. It can be launched from Sriharikota for inclined launches and also at the upcoming new launch site in Kulasekarapattinam for polar launches." },
+    { "id": "c17", "source": "s6", "quote": "The SSLV Technology Transfer Agreement is a major milestone enabled by the space-sector reforms announced by the Government of India." },
+    { "id": "c18", "source": "s7", "quote": "The SSLV Launch Complex is being established as a dedicated launch complex at Kulasekarapattinam, Tuticorin Dt., Tamil Nadu, in order to meet the growing launch demands of the country, primarily for SSLV launches and for the launch activities of Non-Governmental Enterprises (NGEs). Honourable Prime Minister had earlier laid the foundation stone for the SSLV Launch Complex on February 28, 2024 from Tuticorin." },
+    { "id": "c20", "source": "s8", "quote": "The construction of the SSLV Launch Complex (SLC) facilities at Kulasekarapattinam, Tamil Nadu commenced on March 05, 2025 with the ‘Ground breaking ceremony’ for the realisation of three major facilities." },
+    { "id": "c21", "source": "s8", "quote": "The launch complex planned at Kulasekarapattinam is primarily to address the polar launches of the Small Satellite Launch Vehicle (SSLV) which is envisaged to capture the global launch service market for small satellites up to 500kg." },
+    { "id": "c22", "source": "s9", "quote": "ISRO has successfully conducted the ground static test of an improved version of the solid booster stage (SS1) of Small Satellite Launch Vehicle (SSLV). The test was conducted on August 11, 2026 at the static test facility located at the Satish Dhawan Space Centre, Sriharikota." },
+    { "id": "c23", "source": "s10", "quote": "FLP was realized 30 years ago for PSLV and continues to provide launch support for PSLV & SSLV." },
+    { "id": "c24", "source": "s2", "quote": "SSLV-D3/EOS-08 Mission Aug 16, 2024 SSLV EOS-08" }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Small Satellite Launch Vehicle", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/sslv_CON.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "List of SSLV Launches", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SSLV_Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "SSLV-D1/EOS-02 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_SSLV_D1.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "SSLV-D2/EOS-07 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_SSLV_D2.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "SSLV-D3/EOS-08 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Mission_SSLV_D3.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "Technology Transfer Agreement signed for Small Satellite Launch Vehicle (SSLV)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Technology_Transfer_Agreement_SSLV.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "Foundation Stone Laid for Launch Pad at SSLV Launch Complex (SLC), Kulasekarapattinam", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Commencement of the construction of SSLV Launch Complex at Kulasekarapattinam, Tamil Nadu", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SSLVLaunchComplexKulasekarapattinam.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "ISRO tests an improved version of the first stage of Small Satellite Launch vehicle (SSLV)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/first_stage_of_Small_Satellite_Launch_vehicle.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the estimated ~100 kg payload gain from the improved SS1 (an estimate), the launch complex's 2025 progress and targets (status changes), and officials' names." },
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,391 @@
+{
+  "id": "biodiversity",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": { "bn": "জীববৈচিত্র্য: ভারতের সম্পদ ও সংরক্ষণ", "en": "Biodiversity: India's wealth and its conservation" },
+  "summary": {
+    "bn": "জীববৈচিত্র্যের তিন স্তর, ভারত কেন মেগা-বৈচিত্র্যের দেশ, হটস্পট, বিপন্ন প্রজাতি ও রেড লিস্ট, ইন সিটু ও এক্স সিটু সংরক্ষণ এবং রিও-র জীববৈচিত্র্য কনভেনশন।",
+    "en": "The three levels of biodiversity, why India is megadiverse, hotspots, threatened species and the Red List, in situ and ex situ conservation, and the Rio Convention on Biological Diversity."
+  },
+  "tags": ["biodiversity", "hotspots", "red_list", "conservation"],
+  "groups": [
+    {
+      "id": "meaning",
+      "title": { "bn": "জীববৈচিত্র্য কী", "en": "What biodiversity is" },
+      "items": [
+        {
+          "id": "definition", "level": 1,
+          "label": { "bn": "সংজ্ঞা", "en": "Definition" },
+          "value": {
+            "bn": "নির্দিষ্ট ভৌগোলিক অঞ্চলে জীবের সংখ্যা ও বৈচিত্র্য: উদ্ভিদ, প্রাণী ও অণুজীব, তাদের জিন আর তারা যে বাস্তুতন্ত্র গড়ে",
+            "en": "The number and variety of organisms in a region: plants, animals and micro-organisms, their genes and the ecosystems they form"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "three_levels", "level": 1,
+          "label": { "bn": "তিন স্তর", "en": "Three levels" },
+          "value": { "bn": "জিনগত বৈচিত্র্য, প্রজাতি বৈচিত্র্য ও বাস্তুতন্ত্রের বৈচিত্র্য", "en": "Genetic, species and ecosystem diversity" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "genetic_example", "level": 2,
+          "label": { "bn": "জিনগত বৈচিত্র্যের উদাহরণ", "en": "Example of genetic diversity" },
+          "value": {
+            "bn": "ভারতে ধানের ৫০,০০০-এর বেশি জিনগতভাবে আলাদা জাত আর আমের ১,০০০ জাত",
+            "en": "India has over 50,000 genetically different strains of rice and 1,000 varieties of mango"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "rauwolfia", "level": 3,
+          "label": { "bn": "সর্পগন্ধা জাতীয় ভেষজের উদাহরণ", "en": "The Rauwolfia example" },
+          "value": {
+            "bn": "হিমালয়ের নানা পর্বতশ্রেণিতে জন্মানো Rauwolfia vomitoria গাছে রিসারপিন রাসায়নিকের মাত্রা ও শক্তিতে ফারাক, এটাই জিনগত বৈচিত্র্য",
+            "en": "Rauwolfia vomitoria from different Himalayan ranges differs in the potency and concentration of reserpine: genetic diversity"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "species_example", "level": 2,
+          "label": { "bn": "প্রজাতি বৈচিত্র্যের উদাহরণ", "en": "Example of species diversity" },
+          "value": { "bn": "উভচর প্রজাতির বৈচিত্র্য পূর্বঘাটের চেয়ে পশ্চিমঘাটে বেশি", "en": "The Western Ghats have more amphibian species than the Eastern Ghats" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "ecosystem_example", "level": 2,
+          "label": { "bn": "বাস্তুতন্ত্রের বৈচিত্র্যের উদাহরণ", "en": "Example of ecosystem diversity" },
+          "value": {
+            "bn": "মরুভূমি, বৃষ্টি-অরণ্য, ম্যানগ্রোভ, প্রবাল প্রাচীর, জলাভূমি, মোহনা ও আল্পাইন তৃণভূমি থাকায় ভারতের বাস্তুতন্ত্র-বৈচিত্র্য নরওয়ের মতো স্ক্যান্ডিনেভীয় দেশের চেয়ে বেশি",
+            "en": "With deserts, rain forests, mangroves, coral reefs, wetlands, estuaries and alpine meadows, India has more ecosystem diversity than Norway"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "tropics", "level": 2,
+          "label": { "bn": "কোথায় বেশি", "en": "Where it is richest" },
+          "value": {
+            "bn": "ক্রান্তীয় অঞ্চলে সবসময় বেশি; মেরুর দিকে প্রজাতি কমে, প্রতিটির সংখ্যা বাড়ে",
+            "en": "Consistently richer in the tropics; towards the poles there are fewer species with larger populations"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "exotic", "level": 3,
+          "label": { "bn": "বহিরাগত (exotic) প্রজাতি", "en": "Exotic species" },
+          "value": { "bn": "যে প্রজাতি স্থানীয় বাসস্থানের স্বাভাবিক বাসিন্দা নয়, বাইরে থেকে আনা হয়েছে", "en": "Species introduced into a habitat where they are not natural inhabitants" },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": { "bn": "ভারতের জীববৈচিত্র্য", "en": "India's biodiversity" },
+      "items": [
+        {
+          "id": "india_share", "level": 1,
+          "label": { "bn": "বিশ্বে ভারতের ভাগ", "en": "India's share" },
+          "value": {
+            "bn": "পৃথিবীর স্থলভাগের মাত্র ২.৪%, কিন্তু বিশ্বের প্রজাতি-বৈচিত্র্যের ৮.১%; তাই ভারত মেগা-বৈচিত্র্যপূর্ণ দেশ",
+            "en": "Only 2.4% of the world's land but 8.1% of its species diversity, which makes India a megadiverse country"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "megadiverse_count", "level": 3,
+          "label": { "bn": "১২ না ১৭: মেগা-বৈচিত্র্যের তালিকা", "en": "12 or 17 megadiverse countries" },
+          "value": {
+            "bn": "পাঠ্যবইয়ে ভারত বিশ্বের ১২টি মেগা-বৈচিত্র্যপূর্ণ দেশের একটি; ২০২৬ সালের সরকারি নথিতে ১৭টি মেগা-বৈচিত্র্যপূর্ণ দেশের একটি, বিশ্বের নথিভুক্ত প্রজাতির প্রায় ৭–৮%",
+            "en": "The textbook counts India among 12 megadiverse countries; a 2026 government note counts it among 17, with about 7–8% of recorded species"
+          },
+          "claims": ["c09", "c10"]
+        },
+        {
+          "id": "megadiverse_12", "level": 3,
+          "label": { "bn": "১২টি মেগা-বৈচিত্র্যের দেশ (পাঠ্যবই)", "en": "The 12 megadiversity countries (textbook)" },
+          "value": {
+            "bn": "মেক্সিকো, কলম্বিয়া, ইকুয়েডর, পেরু, ব্রাজিল, কঙ্গো গণপ্রজাতন্ত্র, মাদাগাস্কার, চিন, ভারত, মালয়েশিয়া, ইন্দোনেশিয়া ও অস্ট্রেলিয়া",
+            "en": "Mexico, Colombia, Ecuador, Peru, Brazil, DR Congo, Madagascar, China, India, Malaysia, Indonesia and Australia"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "species_count", "level": 2,
+          "label": { "bn": "নথিভুক্ত প্রজাতি", "en": "Recorded species" },
+          "value": {
+            "bn": "প্রায় ৪৫,০০০ উদ্ভিদ প্রজাতি এবং তার প্রায় দ্বিগুণ প্রাণী প্রজাতি (সরকারি হিসাবে ৪৫,০০০-এর বেশি উদ্ভিদ ও ৯১,০০০ প্রাণী)",
+            "en": "Nearly 45,000 plant species and about twice as many animals (over 45,000 plants and 91,000 animals in the government's count)"
+          },
+          "claims": ["c12", "c13"]
+        },
+        {
+          "id": "birds", "level": 3,
+          "label": { "bn": "পাখির প্রজাতি", "en": "Bird species" },
+          "value": { "bn": "দেশের বেশিরভাগ ক্রান্তীয় অক্ষাংশে বলে ১,২০০-র বেশি", "en": "More than 1,200, since much of India lies in tropical latitudes" },
+          "claims": ["c14"]
+        }
+      ]
+    },
+    {
+      "id": "hotspots",
+      "title": { "bn": "জীববৈচিত্র্যের হটস্পট", "en": "Biodiversity hotspots" },
+      "items": [
+        {
+          "id": "hotspot_meaning", "level": 2,
+          "label": { "bn": "হটস্পট কী", "en": "What a hotspot is" },
+          "value": {
+            "bn": "যেখানে প্রজাতির প্রাচুর্য খুব বেশি আর স্থানিকতাও (endemism, অর্থাৎ শুধু সেখানেই পাওয়া যায় এমন প্রজাতি) খুব বেশি",
+            "en": "A region with very high species richness and high endemism (species found nowhere else)"
+          },
+          "claims": ["c15"]
+        },
+        {
+          "id": "hotspot_34", "level": 2,
+          "label": { "bn": "বিশ্বে কটি", "en": "How many in the world" },
+          "value": { "bn": "প্রথমে ২৫টি চিহ্নিত হয়, পরে আরও ৯টি যোগ হয়ে মোট ৩৪টি", "en": "25 at first, nine added later: 34 in all" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "hotspot_india_ncert", "level": 1,
+          "label": { "bn": "ভারতের হটস্পট (পাঠ্যবই)", "en": "India's hotspots (textbook)" },
+          "value": { "bn": "পশ্চিমঘাট ও শ্রীলঙ্কা, ইন্দো-বার্মা এবং হিমালয়", "en": "Western Ghats and Sri Lanka, Indo-Burma and Himalaya" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "hotspot_india_four", "level": 3,
+          "label": { "bn": "সরকারি হিসাবে চারটি", "en": "Four in the government's count" },
+          "value": {
+            "bn": "বিশ্বের ৩৪টি প্রধান হটস্পটের ৪টি ভারতে: হিমালয়, পশ্চিমঘাট, উত্তর-পূর্ব অঞ্চল ও নিকোবর দ্বীপপুঞ্জ",
+            "en": "India has 4 of the world's 34 major hotspots: the Himalayas, the Western Ghats, the north-east and the Nicobar Islands"
+          },
+          "claims": ["c18"]
+        },
+        {
+          "id": "hotspot_area", "level": 3,
+          "label": { "bn": "হটস্পটের মোট এলাকা", "en": "Area of all hotspots" },
+          "value": { "bn": "সব মিলিয়ে পৃথিবীর স্থলভাগের ২%-এরও কম, তবু প্রজাতির সংখ্যা বিপুল", "en": "Less than 2% of the earth's land, yet extremely rich in species" },
+          "claims": ["c19"]
+        }
+      ]
+    },
+    {
+      "id": "loss",
+      "title": { "bn": "জীববৈচিত্র্যের ক্ষয় ও বিপন্ন প্রজাতি", "en": "Loss of biodiversity and threatened species" },
+      "items": [
+        {
+          "id": "loss_causes", "level": 2,
+          "label": { "bn": "প্রধান কারণ", "en": "Main causes" },
+          "value": {
+            "bn": "বাসস্থান (বিশেষত বন) ধ্বংস ও খণ্ডিত হওয়া, অতিরিক্ত ব্যবহার, বহিরাগত প্রজাতির আক্রমণ এবং সহ-বিলুপ্তি",
+            "en": "Habitat (especially forest) loss and fragmentation, over-exploitation, biological invasions and co-extinctions"
+          },
+          "claims": ["c20"]
+        },
+        {
+          "id": "loss_rate", "level": 3,
+          "label": { "bn": "বিলুপ্তির হার", "en": "Rate of extinction" },
+          "value": { "bn": "অতীতের তুলনায় বর্তমান হার ১০০ থেকে ১০০০ গুণ বেশি, মূলত মানুষের কাজে", "en": "100 to 1,000 times the past rate, largely because of human activity" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "recent_extinct", "level": 3,
+          "label": { "bn": "সাম্প্রতিক বিলুপ্তির উদাহরণ", "en": "Recent extinctions" },
+          "value": {
+            "bn": "ডোডো (মরিশাস), কোয়াগা (আফ্রিকা), থাইলাসিন (অস্ট্রেলিয়া), স্টেলারের সামুদ্রিক গরু (রাশিয়া) এবং বাঘের তিন উপপ্রজাতি: বালি, জাভা ও কাস্পিয়ান",
+            "en": "Dodo (Mauritius), quagga (Africa), thylacine (Australia), Steller's sea cow (Russia) and three tiger subspecies: Bali, Javan, Caspian"
+          },
+          "claims": ["c22"]
+        },
+        {
+          "id": "rainforest_share", "level": 2,
+          "label": { "bn": "ক্রান্তীয় বৃষ্টি-অরণ্যের গুরুত্ব", "en": "Weight of tropical rain forests" },
+          "value": { "bn": "পৃথিবীর প্রজাতির ৫০% এই বনে, তাই এর ধ্বংস গোটা জীবমণ্ডলের পক্ষে বিপর্যয়", "en": "They hold 50% of the earth's species, so their destruction is disastrous" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "poaching", "level": 2,
+          "label": { "bn": "চোরাশিকার", "en": "Poaching" },
+          "value": {
+            "bn": "শিং, দাঁত, চামড়ার জন্য বাঘ, হাতি, গন্ডার, কুমির, মিংক ও পাখি নির্বিচারে মারা হয়েছে; ফলে কিছু প্রাণী বিপন্ন",
+            "en": "Tigers, elephants, rhinoceros, crocodiles, minks and birds were killed for horns, tusks and hides, making some endangered"
+          },
+          "claims": ["c24"]
+        },
+        {
+          "id": "red_list", "level": 1,
+          "label": { "bn": "রেড লিস্ট", "en": "Red List" },
+          "value": {
+            "bn": "IUCN বিশ্বজুড়ে বিপন্ন প্রজাতির তথ্য 'রেড লিস্ট অফ থ্রেটেনড স্পিসিস' নামে প্রকাশ করে; বিপন্ন (endangered) মানে বিলুপ্তির বিপদে থাকা প্রজাতি",
+            "en": "IUCN publishes data on endangered species worldwide as the Red List of threatened species; endangered means in danger of extinction"
+          },
+          "claims": ["c25"]
+        },
+        {
+          "id": "vulnerable", "level": 2,
+          "label": { "bn": "সংকটাপন্ন (vulnerable)", "en": "Vulnerable" },
+          "value": {
+            "bn": "বিপদের কারণগুলি চলতে থাকলে অদূর ভবিষ্যতে বিলুপ্তির বিপদে পড়বে; সংখ্যা অনেক কমে গেছে, টিকে থাকা নিশ্চিত নয়",
+            "en": "Likely to face extinction soon if the threats continue; numbers have fallen greatly and survival is not assured"
+          },
+          "claims": ["c26"]
+        },
+        {
+          "id": "red_panda", "level": 2,
+          "label": { "bn": "রেড পান্ডা", "en": "Red panda" },
+          "value": { "bn": "বিপন্ন (endangered) প্রজাতির উদাহরণ", "en": "An example of an endangered species" },
+          "claims": ["c27"]
+        }
+      ]
+    },
+    {
+      "id": "conservation",
+      "title": { "bn": "সংরক্ষণের পথ", "en": "Ways to conserve" },
+      "items": [
+        {
+          "id": "in_situ", "level": 1,
+          "label": { "bn": "ইন সিটু (স্থানে) সংরক্ষণ", "en": "In situ conservation" },
+          "value": {
+            "bn": "গোটা বাস্তুতন্ত্র রক্ষা করে সব স্তরের জীববৈচিত্র্য রক্ষা: 'বাঘ বাঁচাতে গোটা বন বাঁচাও'",
+            "en": "Protecting the whole ecosystem and so all levels of biodiversity: save the entire forest to save the tiger"
+          },
+          "claims": ["c28"]
+        },
+        {
+          "id": "in_situ_india", "level": 2,
+          "label": { "bn": "ভারতে ইন সিটু ব্যবস্থা", "en": "In situ protection in India" },
+          "value": { "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ), জাতীয় উদ্যান ও অভয়ারণ্য হিসেবে আইনি সুরক্ষা", "en": "Legal protection as biosphere reserves, national parks and sanctuaries" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "ex_situ", "level": 1,
+          "label": { "bn": "এক্স সিটু (স্থানান্তরে) সংরক্ষণ", "en": "Ex situ conservation" },
+          "value": {
+            "bn": "বিপন্ন প্রাণী ও উদ্ভিদকে প্রাকৃতিক বাসস্থান থেকে সরিয়ে বিশেষ যত্নে রাখা: চিড়িয়াখানা, বোটানিক্যাল গার্ডেন ও বন্যপ্রাণী সাফারি পার্ক",
+            "en": "Taking threatened plants and animals out of their habitat for special care: zoos, botanical gardens and wildlife safari parks"
+          },
+          "claims": ["c30"]
+        },
+        {
+          "id": "ex_situ_modern", "level": 3,
+          "label": { "bn": "আধুনিক এক্স সিটু পদ্ধতি", "en": "Modern ex situ methods" },
+          "value": {
+            "bn": "ক্রায়োপ্রিজারভেশনে জননকোষ সংরক্ষণ, ইন ভিট্রো নিষেক, টিস্যু কালচারে উদ্ভিদ বংশবৃদ্ধি, বীজ ব্যাংকে বীজ সংরক্ষণ",
+            "en": "Cryopreserved gametes, in vitro fertilisation, tissue-culture propagation and seed banks"
+          },
+          "claims": ["c31"]
+        },
+        {
+          "id": "cbd_rio", "level": 1,
+          "label": { "bn": "জীববৈচিত্র্য কনভেনশন (CBD)", "en": "Convention on Biological Diversity" },
+          "value": {
+            "bn": "১৯৯২ সালে রিও ডি জেনেইরোর 'বসুন্ধরা সম্মেলনে' (Earth Summit); সংরক্ষণ ও সুফলের টেকসই ব্যবহারের ডাক; ভারত ১৫৫টি দেশের সঙ্গে জুন ১৯৯২-এ স্বাক্ষর করে",
+            "en": "At the 1992 Earth Summit in Rio de Janeiro; it called for conservation and sustainable use; India signed with 155 other nations in June 1992"
+          },
+          "claims": ["c32", "c33"]
+        },
+        {
+          "id": "johannesburg", "level": 3,
+          "label": { "bn": "জোহানেসবার্গ সম্মেলন, ২০০২", "en": "Johannesburg, 2002" },
+          "value": {
+            "bn": "বিশ্ব টেকসই উন্নয়ন সম্মেলনে ১৯০টি দেশ ২০১০-এর মধ্যে জীববৈচিত্র্য ক্ষয়ের হার উল্লেখযোগ্যভাবে কমানোর অঙ্গীকার করে",
+            "en": "At the World Summit on Sustainable Development, 190 countries pledged a significant cut in the rate of biodiversity loss by 2010"
+          },
+          "claims": ["c34"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "হটস্পট: পাঠ্যবইয়ে ভারতের তিনটি (পশ্চিমঘাট-শ্রীলঙ্কা, ইন্দো-বার্মা, হিমালয়); সরকারের ২০২৫-এর নথিতে চারটি, নিকোবর দ্বীপপুঞ্জ সমেত। প্রশ্নে বিকল্প দেখে উত্তর দাও।" },
+      { "bn": "মেগা-বৈচিত্র্যের দেশ: পাঠ্যবইয়ের তালিকায় ১২টি, ২০২৬-এর সরকারি নথিতে ১৭টি; দুটিতেই ভারত আছে।" },
+      { "bn": "চিড়িয়াখানা, বোটানিক্যাল গার্ডেন, সাফারি পার্ক ও বীজ ব্যাংক এক্স সিটু; জাতীয় উদ্যান, অভয়ারণ্য ও জীবমণ্ডল সংরক্ষিত এলাকা ইন সিটু।" },
+      { "bn": "ভারতের স্থলভাগ বিশ্বের ২.৪%, কিন্তু প্রজাতি-বৈচিত্র্যের ভাগ ৮.১%; দুটি সংখ্যা গুলিয়ো না।" }
+    ],
+    "memory": { "bn": "তিন স্তরের তিন উদাহরণ: ধানের ৫০,০০০ জাত (জিন), পশ্চিমঘাটের ব্যাঙ (প্রজাতি), মরু থেকে প্রবাল প্রাচীর (বাস্তুতন্ত্র)।" },
+    "quick": [
+      { "bn": "বিশ্বে হটস্পট ৩৪টি (২৫ + ৯)" },
+      { "bn": "CBD: রিও ডি জেনেইরো, ১৯৯২" },
+      { "bn": "বর্তমান বিলুপ্তির হার: আগের ১০০–১০০০ গুণ" },
+      { "bn": "রেড লিস্ট প্রকাশ করে IUCN" }
+    ]
+  },
+  "links": {
+    "facts": ["GK-ENV-003", "GK-ENV-005", "GK-ENV-010"]
+  },
+  "practice": { "topic": "environment", "subtopic": "biodiversity" },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 115", "quote": "In simple terms, biodiversity is the number and variety of organisms found within a specified geographic region. It refers to the varieties of plants, animals and micro-organisms, the genes they contain and the ecosystems they form." },
+    { "id": "c02", "source": "s2", "page": "p. 115", "quote": "Biodiversity can be discussed at three levels : (i) Genetic diversity; (ii) Species diversity; (iii) Ecosystem diversity." },
+    { "id": "c03", "source": "s1", "page": "p. 217", "quote": "India has more than 50,000 genetically different strains of rice, and 1,000 varieties of mango." },
+    { "id": "c04", "source": "s1", "page": "p. 217", "quote": "The genetic variation shown by the medicinal plant Rauwolfia vomitoria growing in different Himalayan ranges might be in terms of the potency and concentration of the active chemical (reserpine) that the plant produces." },
+    { "id": "c05", "source": "s1", "page": "p. 217", "quote": "Species diversity: The diversity at the species level, for example, the Western Ghats have a greater amphibian species diversity than the Eastern Ghats." },
+    { "id": "c06", "source": "s1", "page": "p. 217", "quote": "Ecological diversity: At the ecosystem level, India, for instance, with its deserts, rain forests, mangroves, coral reefs, wetlands, estuaries, and alpine meadows has a greater ecosystem diversity than a Scandinavian country like Norway." },
+    { "id": "c07", "source": "s2", "page": "p. 115", "quote": "Biodiversity is not found evenly on the earth. It is consistently richer in the tropics. As one approaches the polar regions, one finds larger and larger populations of fewer and fewer species." },
+    { "id": "c08", "source": "s2", "page": "p. 117", "quote": "Species which are not the natural inhabitants of the local habitat but are introduced into the system, are called exotic species." },
+    { "id": "c09", "source": "s1", "page": "p. 219", "quote": "Although India has only 2.4 per cent of the world’s land area, its share of the global species diversity is an impressive 8.1 per cent. That is what makes our country one of the 12 mega diversity countries of the world." },
+    { "id": "c10", "source": "s3", "page": "p. 1", "quote": "As one of the world's 17 mega-biodiverse countries, India accounts for approximately 7–8% of recorded species worldwide, while it occupies only 2.4% of Earth's land area." },
+    { "id": "c11", "source": "s2", "page": "p. 118", "quote": "There are 12 such countries, namely Mexico, Columbia, Ecuador, Peru, Brazil, Democratic Republic of Congo, Madagascar, China, India, Malaysia, Indonesia and Australia in which these centres are located." },
+    { "id": "c12", "source": "s1", "page": "p. 219", "quote": "Nearly 45,000 species of plants and twice as many of animals have been recorded from India." },
+    { "id": "c13", "source": "s4", "page": "p. 2", "quote": "It is home to 7-8% of all known species, including over 45,000 types of plants and 91,000 types of animals." },
+    { "id": "c14", "source": "s1", "page": "p. 219", "quote": "India, with much of its land area in the tropical latitudes, has more than 1,200 species of birds." },
+    { "id": "c15", "source": "s1", "page": "p. 224", "quote": "They identified for maximum protection certain ‘biodiversity hotspots’ regions with very high levels of species richness and high degree of endemism (that is, species confined to that region and not found anywhere else)." },
+    { "id": "c16", "source": "s1", "page": "p. 224", "quote": "Initially 25 biodiversity hotspots were identified but subsequently nine more have been added to the list, bringing the total number of biodiversity hotspots in the world to 34." },
+    { "id": "c17", "source": "s1", "page": "p. 224", "quote": "Three of these hotspots – Western Ghats and Sri Lanka, Indo-Burma and Himalaya – cover our country’s exceptionally high biodiversity regions." },
+    { "id": "c18", "source": "s4", "page": "p. 2", "quote": "India also has 4 of the world’s 34 major biodiversity hotspots—the Himalayas, the Western Ghats, the Northeast region, and the Nicobar Islands—making it an important region for global conservation." },
+    { "id": "c19", "source": "s1", "page": "p. 224", "quote": "Although all the biodiversity hotspots put together cover less than 2 per cent of the earth’s land area, the number of species they collectively" },
+    { "id": "c20", "source": "s1", "page": "p. 226", "quote": "The causes of high extinction rates at present include habitat (particularly forests) loss and fragmentation, over -exploitation, biological invasions and co-extinctions." },
+    { "id": "c21", "source": "s1", "page": "p. 226", "quote": "Earth’s fossil history reveals incidence of mass extinctions in the past, but the present rates of extinction, largely attributed to human activities, are 100 to 1000 times higher." },
+    { "id": "c22", "source": "s1", "page": "p. 221", "quote": "Some examples of recent extinctions include the dodo (Mauritius), quagga (Africa), thylacine (Australia), Steller’s Sea Cow (Russia) and three subspecies (Bali, Javan, Caspian) of tiger." },
+    { "id": "c23", "source": "s2", "page": "p. 117", "quote": "As these tropical rain forests contain 50 per cent of the species on the earth, destruction of natural habitats have proved disastrous for the entire biosphere." },
+    { "id": "c24", "source": "s2", "page": "p. 117", "quote": "During the last few decades, some animals like tigers, elephants, rhinoceros, crocodiles, minks and birds were hunted mercilessly by poachers for their horn, tusks, hides, etc. It has resulted in the rendering of certain types of organisms as endangered category." },
+    { "id": "c25", "source": "s2", "page": "p. 117", "quote": "It includes those species which are in danger of extinction. The IUCN publishes information about endangered species world-wide as the Red List of threatened species." },
+    { "id": "c26", "source": "s2", "page": "p. 117", "quote": "This includes the species which are likely to be in danger of extinction in near future if the factors threatening to their extinction continue. Survival of these species is not assured as their population has reduced greatly." },
+    { "id": "c27", "source": "s2", "page": "p. 117", "quote": "Figure 14.2 : Red Panda — an endangered species" },
+    { "id": "c28", "source": "s1", "page": "p. 224", "quote": "When we conserve and protect the whole ecosystem, its biodiversity at all levels is protected - we save the entire forest to save the tiger. This approach is called in situ (on site) conservation." },
+    { "id": "c29", "source": "s1", "page": "p. 225", "quote": "In India, ecologically unique and biodiversity-rich regions are legally protected as biosphere reserves, national parks and sanctuaries." },
+    { "id": "c30", "source": "s1", "page": "p. 225", "quote": "Ex situ Conservation– In this approach, threatened animals and plants are taken out from their natural habitat and placed in special setting where they can be protected and given special care. Zoological parks, botanical gardens and wildlife safari parks serve this purpose." },
+    { "id": "c31", "source": "s1", "page": "p. 225", "quote": "Now gametes of threatened species can be preserved in viable and fertile condition for long periods using cryopreservation techniques, eggs can be fertilised in vitro, and plants can be propagated using tissue culture methods. Seeds of different genetic strains of commercially important plants can be kept for long periods in seed banks." },
+    { "id": "c32", "source": "s1", "page": "p. 225", "quote": "The historic Convention on Biological Diversity (‘The Earth Summit’) held in Rio de Janeiro in 1992, called upon all nations to take appropriate measures for conservation of biodiversity and sustainable utilisation of its benefits." },
+    { "id": "c33", "source": "s2", "page": "p. 118", "quote": "The Government of India along with 155 other nations have signed the Convention of Biodiversity at the Earth Summit held at Rio de Janeiro, Brazil in June 1992." },
+    { "id": "c34", "source": "s1", "page": "p. 225", "quote": "In a follow-up, the World Summit on Sustainable Development held in 2002 in Johannesburg, South Africa, 190 countries pledged their commitment to achieve by 2010, a significant reduction in the current rate of biodiversity loss at global, regional and local levels." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Biology (Class XII), Chapter 13: Biodiversity and Conservation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Fundamentals of Physical Geography (Class XI), Chapter 14: Biodiversity and Conservation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy214.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Biosphere Reserves in India: Celebrating the International Day for Biosphere Reserves (PIB backgrounder, 2 November 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10354_20261102_19022401.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: textbook statements that IUCN identified the hotspots, its old IUCN category list, and that biosphere reserves are declared under the 1972 Act."},
+  "bengali_review": { "status": "PENDING" }
+}

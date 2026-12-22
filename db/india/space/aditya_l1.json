@@ -1,0 +1,730 @@
+{
+  "id": "aditya_l1",
+  "section": "space",
+  "kind": "mission",
+  "order": 34,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "আদিত্য-এল১",
+    "en": "Aditya-L1"
+  },
+  "summary": {
+    "bn": "সূর্য পর্যবেক্ষণে ভারতের প্রথম মহাকাশ-মানমন্দির: ২ সেপ্টেম্বর ২০২৩ PSLV-C57-এ উৎক্ষেপণ, ৬ জানুয়ারি ২০২৪ পৃথিবী থেকে প্রায় ১৫ লক্ষ কিমি দূরে সূর্য-পৃথিবী L1 বিন্দুর হ্যালো কক্ষপথে; সাতটি দেশীয় যন্ত্র।",
+    "en": "India's first space observatory for the Sun: launched by PSLV-C57 on 2 September 2023, in a halo orbit around Sun-Earth L1, about 1.5 million km away, since 6 January 2024; seven indigenous instruments."
+  },
+  "tags": [
+    "sun",
+    "solar_observatory",
+    "lagrange_point",
+    "pslv"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it is"
+          },
+          "value": {
+            "bn": "সূর্য পর্যবেক্ষণের জন্য ভারতের প্রথম মহাকাশ-ভিত্তিক মানমন্দির (সৌর মানমন্দির)",
+            "en": "India's first space-based observatory to study the Sun"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "name_meaning",
+          "level": 1,
+          "label": {
+            "bn": "নামের অর্থ",
+            "en": "Meaning of the name"
+          },
+          "value": {
+            "bn": "আদিত্য = সংস্কৃতে সূর্য; L1 = সূর্য-পৃথিবী ব্যবস্থার প্রথম ল্যাগ্রাঞ্জ বিন্দু",
+            "en": "Aditya = the Sun in Sanskrit; L1 = Lagrange point 1 of the Sun-Earth system"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "l1_meaning",
+          "level": 2,
+          "label": {
+            "bn": "L1 বিন্দু কী",
+            "en": "What L1 is"
+          },
+          "value": {
+            "bn": "মহাকাশের এমন জায়গা যেখানে সূর্য ও পৃথিবীর মহাকর্ষ বল সাম্যাবস্থায় থাকে; সেখানে রাখা বস্তু দুটির সাপেক্ষেই মোটামুটি স্থির থাকে",
+            "en": "A point where the gravitational pulls of the Sun and Earth balance, so an object there stays relatively stable with respect to both"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "distance",
+          "level": 1,
+          "label": {
+            "bn": "পৃথিবী থেকে দূরত্ব",
+            "en": "Distance from Earth"
+          },
+          "value": {
+            "bn": "প্রায় ১৫ লক্ষ (১.৫ মিলিয়ন) কিমি, সূর্যের দিকে; পৃথিবী-সূর্য দূরত্বের প্রায় ১%",
+            "en": "About 1.5 million km towards the Sun, about 1% of the Earth-Sun distance"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "no_landing",
+          "level": 2,
+          "label": {
+            "bn": "সূর্যে নামবে কি",
+            "en": "Will it land on the Sun?"
+          },
+          "value": {
+            "bn": "না; সূর্যে নামবে না, সূর্যের আরও কাছেও যাবে না",
+            "en": "No: it will neither land on the Sun nor go any closer"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "launch",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ",
+            "en": "Launch"
+          },
+          "value": {
+            "bn": "২ সেপ্টেম্বর ২০২৩, বেলা ১১:৫০, শ্রীহরিকোটার সতীশ ধাওয়ান মহাকাশ কেন্দ্রের দ্বিতীয় উৎক্ষেপণ মঞ্চ থেকে",
+            "en": "2 September 2023, 11:50 hrs, from the Second Launch Pad, SDSC, Sriharikota"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "পিএসএলভি-সি৫৭ (PSLV-C57)",
+            "en": "PSLV-C57"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "parking_orbit",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কক্ষপথ",
+            "en": "First orbit"
+          },
+          "value": {
+            "bn": "৬৩ মিনিট ২০ সেকেন্ডের উড়ানের পর পৃথিবীর চারদিকে ২৩৫ × ১৯৫০০ কিমি উপবৃত্তাকার কক্ষপথে",
+            "en": "After 63 min 20 s of flight, an elliptical orbit of 235 × 19,500 km around the Earth"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "built_by",
+          "level": 2,
+          "label": {
+            "bn": "কোথায় তৈরি",
+            "en": "Where it was built"
+          },
+          "value": {
+            "bn": "বেঙ্গালুরুর ইউ আর রাও উপগ্রহ কেন্দ্রে (URSC), ইসরোর অন্যান্য কেন্দ্রের সহযোগিতায়",
+            "en": "At the U R Rao Satellite Centre (URSC), with other ISRO centres"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "title": {
+        "bn": "যাত্রা ও হ্যালো কক্ষপথ",
+        "en": "Journey and halo orbit"
+      },
+      "items": [
+        {
+          "id": "earth_burns",
+          "level": 3,
+          "label": {
+            "bn": "পৃথিবী-কক্ষপথ পর্ব",
+            "en": "Earth-orbit phase"
+          },
+          "value": {
+            "bn": "পাঁচটি তরল ইঞ্জিন-দহন; পঞ্চমটি হল ট্রান্স-L1 ইনজেকশন (TL1I)",
+            "en": "Five liquid engine burns; the fifth was the trans-L1 injection (TL1I)"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "tl1i",
+          "level": 3,
+          "label": {
+            "bn": "L1-এর পথে যাত্রা শুরু (TL1I)",
+            "en": "Start of the L1 transfer (TL1I)"
+          },
+          "value": {
+            "bn": "১৯ সেপ্টেম্বর ২০২৩",
+            "en": "19 September 2023"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "soi_exit",
+          "level": 3,
+          "label": {
+            "bn": "পৃথিবীর প্রভাব-বলয় ছাড়ে",
+            "en": "Left Earth's sphere of influence"
+          },
+          "value": {
+            "bn": "৩০ সেপ্টেম্বর ২০২৩-এর বার্তায় জানানো হয়",
+            "en": "Reported on 30 September 2023"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "cruise",
+          "level": 3,
+          "label": {
+            "bn": "ক্রুজ পর্ব",
+            "en": "Cruise phase"
+          },
+          "value": {
+            "bn": "প্রায় ১১০ দিন",
+            "en": "About 110 days"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "hoi",
+          "level": 1,
+          "label": {
+            "bn": "হ্যালো কক্ষপথে প্রবেশ (HOI)",
+            "en": "Halo-orbit insertion (HOI)"
+          },
+          "value": {
+            "bn": "৬ জানুয়ারি ২০২৪, বিকেল প্রায় ৪টে (ভারতীয় সময়)",
+            "en": "6 January 2024, about 16:00 IST"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "halo_period",
+          "level": 3,
+          "label": {
+            "bn": "হ্যালো কক্ষপথের পর্যায়কাল",
+            "en": "Period of the halo orbit"
+          },
+          "value": {
+            "bn": "প্রায় ১৭৭.৮৬ দিনে একবার পাক; চলমান সূর্য-পৃথিবী রেখার উপর, পৃথিবী থেকে প্রায় ১৫ লক্ষ কিমি দূরে",
+            "en": "About 177.86 Earth days, on the moving Sun-Earth line, about 1.5 million km from Earth"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "life",
+          "level": 2,
+          "label": {
+            "bn": "মিশনের আয়ু",
+            "en": "Mission life"
+          },
+          "value": {
+            "bn": "৫ বছর (এই হ্যালো কক্ষপথ বেছে নেওয়া হয়েছে কম জ্বালানিতে ৫ বছরের আয়ু নিশ্চিত করতে)",
+            "en": "5 years; this halo orbit was chosen to ensure it with minimum station-keeping fuel"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "halo_axes",
+          "level": 3,
+          "label": {
+            "bn": "লক্ষ্য হ্যালো কক্ষপথের মাপ",
+            "en": "Size of the target halo orbit"
+          },
+          "value": {
+            "bn": "অর্ধ-অক্ষ Ax ২,০৯,২০০ কিমি, Ay ৬,৬৩,২০০ কিমি, Az ১,২০,০০০ কিমি",
+            "en": "Semi-axes Ax 209,200 km, Ay 663,200 km, Az 120,000 km"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "orbit_plane",
+          "level": 3,
+          "label": {
+            "bn": "কক্ষপথের তল",
+            "en": "Plane of the orbit"
+          },
+          "value": {
+            "bn": "অনিয়মিত আকারের কক্ষপথ, পৃথিবী-সূর্য সংযোগরেখার মোটামুটি লম্ব তলে",
+            "en": "An irregular orbit in a plane roughly perpendicular to the Earth-Sun line"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "why_l1",
+          "level": 2,
+          "label": {
+            "bn": "L1-এ রাখার সুবিধা",
+            "en": "Why L1"
+          },
+          "value": {
+            "bn": "কোনো আড়াল বা গ্রহণ ছাড়াই সূর্যকে টানা দেখা যায়; সৌর কার্যকলাপ ও মহাকাশ-আবহাওয়ার উপর তার প্রভাব সঙ্গে সঙ্গে দেখা যায়",
+            "en": "Continuous view of the Sun without occultation or eclipses, so solar activity and its effect on space weather can be watched in real time"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "outside_magnetosphere",
+          "level": 3,
+          "label": {
+            "bn": "আরেকটি সুবিধা",
+            "en": "Another advantage"
+          },
+          "value": {
+            "bn": "জায়গাটি পৃথিবীর চৌম্বকমণ্ডলের (ম্যাগনেটোস্ফিয়ার) বাইরে, তাই সৌরবায়ু ও কণার সরাসরি নমুনা নেওয়ার উপযুক্ত; পৃথিবীর চৌম্বকক্ষেত্র ও বায়ুমণ্ডলে প্রভাবিত হওয়ার আগেই সৌর বিকিরণ ও চৌম্বক ঝড় ধরা যায়",
+            "en": "It lies outside Earth's magnetosphere, so solar wind and particles can be sampled in situ before Earth's field and atmosphere affect them"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "title": {
+        "bn": "সাতটি যন্ত্র",
+        "en": "The seven instruments"
+      },
+      "items": [
+        {
+          "id": "seven",
+          "level": 1,
+          "label": {
+            "bn": "যন্ত্রের সংখ্যা",
+            "en": "Number of instruments"
+          },
+          "value": {
+            "bn": "৭টি, সবই দেশে তৈরি: ৫টি ইসরোর, ২টি ভারতীয় শিক্ষা-গবেষণা প্রতিষ্ঠানের (ইসরোর সহযোগিতায়)",
+            "en": "7, all indigenous: 5 by ISRO and 2 by Indian academic institutes with ISRO"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "institutes",
+          "level": 2,
+          "label": {
+            "bn": "সহযোগী প্রতিষ্ঠান",
+            "en": "Partner institutes"
+          },
+          "value": {
+            "bn": "ইন্ডিয়ান ইনস্টিটিউট অব অ্যাস্ট্রোফিজিক্স (IIA), বেঙ্গালুরু; ইন্টার ইউনিভার্সিটি সেন্টার ফর অ্যাস্ট্রোনমি অ্যান্ড অ্যাস্ট্রোফিজিক্স (IUCAA), পুনে",
+            "en": "Indian Institute of Astrophysics (IIA), Bengaluru; IUCAA, Pune"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "split",
+          "level": 2,
+          "label": {
+            "bn": "যন্ত্রের ভাগ",
+            "en": "How they divide"
+          },
+          "value": {
+            "bn": "৪টি দূর থেকে সূর্য পর্যবেক্ষণ (রিমোট সেন্সিং), ৩টি L1-এ কণা ও ক্ষেত্রের সরাসরি (in-situ) পরিমাপ",
+            "en": "4 remote-sensing instruments view the Sun; 3 measure particles and fields in situ at L1"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "layers",
+          "level": 2,
+          "label": {
+            "bn": "সূর্যের কোন স্তর দেখে",
+            "en": "Which layers of the Sun"
+          },
+          "value": {
+            "bn": "আলোকমণ্ডল (ফোটোস্ফিয়ার), বর্ণমণ্ডল (ক্রোমোস্ফিয়ার) ও সবচেয়ে বাইরের স্তর করোনা",
+            "en": "Photosphere, chromosphere and the outermost layer, the corona"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "remote_payloads",
+          "level": 3,
+          "label": {
+            "bn": "৪টি রিমোট সেন্সিং যন্ত্র",
+            "en": "The 4 remote-sensing instruments"
+          },
+          "value": {
+            "bn": "VELC (করোনাগ্রাফ: করোনার ছবি ও বর্ণালি), SUIT (অতিবেগুনি টেলিস্কোপ: ফোটোস্ফিয়ার ও ক্রোমোস্ফিয়ারের ছবি), SoLEXS (নরম এক্স-রে বর্ণালিমাপক), HEL1OS (কঠিন এক্স-রে বর্ণালিমাপক)",
+            "en": "VELC (coronagraph), SUIT (ultraviolet imaging telescope), SoLEXS (soft X-ray spectrometer), HEL1OS (hard X-ray spectrometer)"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "insitu_payloads",
+          "level": 3,
+          "label": {
+            "bn": "৩টি ইন-সিটু যন্ত্র",
+            "en": "The 3 in-situ instruments"
+          },
+          "value": {
+            "bn": "ASPEX (সৌরবায়ুর প্রোটন ও ভারী আয়ন), PAPA (সৌরবায়ুর ইলেকট্রন ও ভারী আয়ন), উচ্চ-রেজোলিউশনের ত্রি-অক্ষ ডিজিটাল ম্যাগনেটোমিটার (চৌম্বকক্ষেত্র)",
+            "en": "ASPEX (solar-wind protons and heavier ions), PAPA (electrons and heavier ions), tri-axial digital magnetometers (magnetic field)"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "science_goals",
+          "level": 2,
+          "label": {
+            "bn": "বৈজ্ঞানিক লক্ষ্য",
+            "en": "Science goals"
+          },
+          "value": {
+            "bn": "করোনার উত্তাপের রহস্য, করোনাল মাস ইজেকশন (CME), সৌরশিখা (ফ্লেয়ার) ও তার আগের অবস্থা, মহাকাশ-আবহাওয়ার গতিপ্রকৃতি, কণা ও ক্ষেত্রের বিস্তার বোঝা",
+            "en": "Understand coronal heating, coronal mass ejections, pre-flare and flare activity, space-weather dynamics and the spread of particles and fields"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "data_start",
+          "level": 3,
+          "label": {
+            "bn": "বৈজ্ঞানিক তথ্য সংগ্রহ শুরু",
+            "en": "Science data collection began"
+          },
+          "value": {
+            "bn": "১৮ সেপ্টেম্বর ২০২৩",
+            "en": "18 September 2023"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "hel1os_first",
+          "level": 3,
+          "label": {
+            "bn": "HEL1OS-এর প্রথম পর্যবেক্ষণ",
+            "en": "HEL1OS's first look"
+          },
+          "value": {
+            "bn": "৭ নভেম্বর ২০২৩-এর বার্তা: সৌরশিখার প্রথম উচ্চ-শক্তির এক্স-রে ঝলক ধরা পড়ে",
+            "en": "Update of 7 November 2023: first high-energy X-ray glimpse of solar flares"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "mag_boom",
+          "level": 3,
+          "label": {
+            "bn": "ম্যাগনেটোমিটার বুম",
+            "en": "Magnetometer boom"
+          },
+          "value": {
+            "bn": "২৫ জানুয়ারি ২০২৪-এর বার্তা: হ্যালো কক্ষপথে ম্যাগনেটোমিটার বুম সফলভাবে খোলা হয়",
+            "en": "Update of 25 January 2024: magnetometer boom deployed in the halo orbit"
+          },
+          "claims": [
+            "c30"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "আদিত্য-এল১ সূর্যে নামবে না, সূর্যের কাছেও যাবে না; থাকে পৃথিবী থেকে প্রায় ১৫ লক্ষ কিমি দূরে, যা পৃথিবী-সূর্য দূরত্বের মাত্র ~১%।"
+      },
+      {
+        "bn": "উৎক্ষেপণ PSLV-C57-এ (২ সেপ্টেম্বর ২০২৩); L1-এর হ্যালো কক্ষপথে পৌঁছায় ৬ জানুয়ারি ২০২৪।"
+      },
+      {
+        "bn": "৭টি যন্ত্র = ৪টি রিমোট সেন্সিং + ৩টি ইন-সিটু; ৫টি ইসরোর, ২টি IIA ও IUCAA-র।"
+      },
+      {
+        "bn": "L1 পৃথিবীর চৌম্বকমণ্ডলের বাইরে, এবং সেখান থেকে গ্রহণ ছাড়াই সূর্যকে টানা দেখা যায়।"
+      }
+    ],
+    "memory": {
+      "bn": "আদিত্য = সূর্য, L1 = প্রথম ল্যাগ্রাঞ্জ বিন্দু। '৭ যন্ত্র, ৪ দেখে + ৩ ছোঁয়'; ২-৯-২৩ উড়ান → ৬-১-২৪ হ্যালো; ১৫ লক্ষ কিমি = ১%।"
+    },
+    "quick": [
+      {
+        "bn": "ভারতের প্রথম মহাকাশ-ভিত্তিক সৌর মানমন্দির"
+      },
+      {
+        "bn": "PSLV-C57, শ্রীহরিকোটা, ২ সেপ্টেম্বর ২০২৩"
+      },
+      {
+        "bn": "হ্যালো কক্ষপথে: ৬ জানুয়ারি ২০২৪; আয়ু ৫ বছর"
+      },
+      {
+        "bn": "তৈরি: URSC, বেঙ্গালুরু; যন্ত্রে সহযোগী IIA ও IUCAA"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s4",
+      "quote": "Aditya-L1 is the first Indian space based observatory to study the Sun from a halo orbit around first Sun-Earth Lagrangian point (L1), which is located roughly 1.5 million km from earth."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "India's first solar observatory has begun its journey to the destination of Sun-Earth L1 point"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Aditya in Sanskrit means the Sun. L1 here refers to Lagrange Point 1 of the Sun-Earth system."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "For common understanding, L1 is a location in space where the gravitational forces of two celestial bodies, such as the Sun and Earth, are in equilibrium. This allows an object placed there to remain relatively stable with respect to both celestial bodies."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "Quick Facts: Aditya-L1 will stay approximately 1.5 million km away from Earth, directed towards the Sun, which is about 1% of the Earth-Sun distance. The Sun is a giant sphere of gas and Aditya-L1 would study the outer atmosphere of the Sun. Aditya-L1 will neither land on the Sun nor approach the Sun any closer."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Today, on September 02, 2023, at 11.50 hrs, the Polar Satellite Launch Vehicle (PSLV-C57) successfully launched the Aditya-L1 spacecraft, from the Second Launch Pad of Satish Dhawan Space Centre (SDSC), Sriharikota."
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "quote": "After a flight duration of 63 minutes and 20 seconds, Aditya-L1 spacecraft was successfully injected into an elliptical orbit of 235x19500 km around the Earth."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "Aditya-L1 was designed and realised at UR Rao Satellite Centre (URSC) with participation from various ISRO centres. The payloads onboard Aditya-L1 were developed by Indian scientific laboratories, IIA, IUCAA and ISRO."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "Five liquid engine burns (LEB) were executed during Earth orbit phase; gradually raised the apogee of the EPO in order to attain the desired trajectory with the fifth burn, known as the trans-L1 injection (TL1I) maneuver."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "It was needed to correct the trajectory evaluated after tracking the Trans-Lagrangean Point 1 Insertion (TL1I) maneuvre performed on September 19, 2023."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "September 30, 2023 The spacecraft has escaped the sphere of Earth's influence, on its way to the Sun-Earth Lagrange Point 1(L1)."
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "The spacecraft underwent a cruise phase lasting approximately 110 days to achieve the present condition prior to HOI targeted on January 6, 2024."
+    },
+    {
+      "id": "c13",
+      "source": "s3",
+      "quote": "Halo-Orbit Insertion (HOI) of its solar observatory spacecraft, Aditya-L1 was accomplished at 16.00 Hrs (approx) on January 6, 2024 (IST)."
+    },
+    {
+      "id": "c14",
+      "source": "s3",
+      "quote": "The orbit of Aditya-L1 spacecraft is a periodic Halo orbit which is located roughly 1.5 million km from earth on the continuously moving Sun – Earth line with an orbital period of about 177.86 earth days."
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "quote": "This specific halo orbit is selected to ensure a mission lifetime of 5 years, minimising station-keeping manoeuvres and thus fuel consumption and ensuring a continuous, unobstructed view of sun."
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "quote": "The targeted Halo-orbit for Aditya-L1 is Ax: 209200 km, Ay : 663200 km and Az : 120000 km"
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "The satellite spends its whole mission life orbiting around L1 in an irregularly shaped orbit in a plane roughly perpendicular to the line joining the Earth and the Sun."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "A satellite placed in the halo orbit around the L1 point has the major advantage of continuously viewing the Sun without any occultation/eclipses. This will provide a greater advantage of observing the solar activities and its effect on space weather in real time."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "It is outside of the magnetosphere of Earth, thus suitable for the \"in situ\" sampling of the solar wind and particles."
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "This location also allows the satellite to access solar radiation and magnetic storms before they are influenced by Earth's magnetic field and atmosphere."
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "It has 7 distinct payloads developed, all developed indigenously. Five by ISRO and two by Indian academic institutes in collaboration with ISRO."
+    },
+    {
+      "id": "c22",
+      "source": "s4",
+      "quote": "Aditya-L1 carries seven scientific payloads indigenously developed by ISRO and national research laboratories including Indian Institute of Astrophysics (IIA), Bengaluru and Inter University Centre for Astronomy & Astrophysics (IUCAA), Pune."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "There are total seven payloads on-board with four of them carrying out remote sensing of the Sun and three of them carrying in-situ observation."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "The spacecraft carries seven payloads to observe the photosphere, chromosphere and the outermost layers of the Sun (the corona) using electromagnetic and particle and magnetic field detectors."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "Remote Sensing Payloads 1 Visible Emission Line Coronagraph(VELC) Corona/Imaging & Spectroscopy 2 Solar Ultraviolet Imaging Telescope (SUIT) Photosphere and Chromosphere Imaging- Narrow & Broadband 3 Solar Low Energy X-ray Spectrometer (SoLEXS) Soft X-ray spectrometer: Sun-as-a-star observation 4 High Energy L1 Orbiting X-ray Spectrometer(HEL1OS) Hard X-ray spectrometer: Sun-as-a-star observation"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "In-situ Payloads 5 Aditya Solar wind Particle Experiment(ASPEX) Solar wind/Particle Analyzer Protons & Heavier Ions with directions 6 Plasma Analyser Package For Aditya (PAPA) Solar wind/Particle Analyzer Electrons & Heavier Ions with directions 7 Advanced Tri-axial High Resolution Digital Magnetometers In-situ magnetic field (Bx, By and Bz)."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "The suits of Aditya L1 payloads are expected to provide most crucial informations to understand the problem of coronal heating, coronal mass ejection, pre-flare and flare activities and their characteristics, dynamics of space weather, propagation of particle and fields etc."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "September 18, 2023 Aditya-L1 has commenced the collection of scientific data."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "November 7, 2023 HEL1OS captures first High-Energy X-ray glimpse of Solar Flares"
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "January 25, 2024 Successful Deployment of Magnetometer Boom on Aditya-L1 in Halo Orbit"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Aditya-L1 (PSLV-C57/Aditya-L1 Mission)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Aditya_L1.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Aditya-L1 Mission Details",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Aditya_L1-MissionDetails.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Halo-Orbit Insertion of Aditya-L1 Successfully Accomplished (6 January 2024)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Successful Launch of PSLV-C57 with Aditya-L1 spacecraft - Press Release (2 September 2023)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/PSLVC57_AdityaL1_PressRelease.html",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: pre-launch press-release plan ('four earth-bound maneuvers', '127 days'); the post-event halo-orbit page is used instead. 'Operational' status (changing) and current officials not stated."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

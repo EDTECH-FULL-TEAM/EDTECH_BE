@@ -1,0 +1,210 @@
+{
+  "id": "fibre_crops",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": { "bn": "তন্তু ফসল: তুলা, পাট ও রেশম", "en": "Fibre crops: cotton, jute and silk" },
+  "summary": {
+    "bn": "ভারতের চার তন্তু ফসল তুলা, পাট, শণ ও রেশম: কালো মাটির তুলা আর বন্যা-সমভূমির 'সোনালি তন্তু' পাটের শর্ত, অঞ্চল, ব্যবহার, আর দেশভাগে কী হারাল।",
+    "en": "India's four fibres (cotton, jute, hemp and silk): growing conditions, regions and uses of black-soil cotton and the 'golden fibre' jute, and what partition cost."
+  },
+  "tags": ["cotton", "jute", "silk", "fibre", "kharif"],
+  "groups": [
+    {
+      "id": "fibres",
+      "title": { "bn": "তন্তু ফসল: পরিচয়", "en": "Fibre crops: basics" },
+      "items": [
+        { "id": "four_fibres", "level": 1,
+          "label": { "bn": "চার প্রধান তন্তু ফসল", "en": "Four major fibre crops" },
+          "value": { "bn": "তুলা, পাট, শণ (hemp) ও প্রাকৃতিক রেশম", "en": "Cotton, jute, hemp and natural silk" },
+          "claims": ["c01"] },
+        { "id": "two_main", "level": 2,
+          "label": { "bn": "প্রধান দুই", "en": "The main two" },
+          "value": { "bn": "তুলা ও পাট; কাপড়, ব্যাগ, বস্তা ইত্যাদির তন্তু জোগায়", "en": "Cotton and jute; fibre for cloth, bags, sacks and more" },
+          "claims": ["c10"] },
+        { "id": "silk_source", "level": 2,
+          "label": { "bn": "রেশম কোথা থেকে", "en": "Where silk comes from" },
+          "value": { "bn": "প্রথম তিনটি মাটিতে জন্মানো গাছ থেকে; রেশম আসে সবুজ পাতা, বিশেষ করে তুঁত পাতা খাওয়া রেশমপোকার গুটি থেকে", "en": "The first three grow in soil; silk comes from cocoons of silkworms fed on green leaves, especially mulberry" },
+          "claims": ["c01"] },
+        { "id": "sericulture", "level": 1,
+          "label": { "bn": "রেশমচাষ (Sericulture)", "en": "Sericulture" },
+          "value": { "bn": "রেশম তন্তুর জন্য রেশমপোকা পালন", "en": "Rearing silkworms for silk fibre" },
+          "claims": ["c01"] },
+        { "id": "kharif_fibres", "level": 2,
+          "label": { "bn": "ঋতু", "en": "Season" },
+          "value": { "bn": "তুলা ও পাট দুটোই খরিফ ফসল; খরিফ দক্ষিণ-পশ্চিম মৌসুমির সঙ্গে মেলে", "en": "Cotton and jute are both kharif crops of the south-west monsoon season" },
+          "claims": ["c13", "c14"] }
+      ]
+    },
+    {
+      "id": "cotton",
+      "title": { "bn": "তুলা: চাষের শর্ত", "en": "Cotton: growing conditions" },
+      "items": [
+        { "id": "cotton_home", "level": 1,
+          "label": { "bn": "তুলার আদি বাসভূমি", "en": "Original home of cotton" },
+          "value": { "bn": "ভারতকেই তুলাগাছের আদি বাসভূমি মনে করা হয়", "en": "India is believed to be the original home of the cotton plant" },
+          "claims": ["c02"] },
+        { "id": "cotton_industry", "level": 1,
+          "label": { "bn": "শিল্পে ব্যবহার", "en": "Industrial use" },
+          "value": { "bn": "সুতিবস্ত্র শিল্পের প্রধান কাঁচামালগুলির একটি", "en": "A main raw material of the cotton textile industry" },
+          "claims": ["c02"] },
+        { "id": "cotton_soil", "level": 1,
+          "label": { "bn": "মাটি", "en": "Soil" },
+          "value": { "bn": "দাক্ষিণাত্য মালভূমির কৃষ্ণমৃত্তিকার শুষ্কতর অংশে ভালো হয়; তুলার জন্য আদর্শ বলে কৃষ্ণমৃত্তিকাকে 'কালো তুলা মাটি' বলে", "en": "Drier parts of the Deccan's black soil, which is called black cotton soil for this reason" },
+          "claims": ["c03", "c07"] },
+        { "id": "cotton_needs", "level": 2,
+          "label": { "bn": "জলবায়ু", "en": "Climate" },
+          "value": { "bn": "উচ্চ তাপমাত্রা, অল্প বৃষ্টি বা সেচ, ২১০ দিন তুষারমুক্ত (frost-free) সময় ও উজ্জ্বল রোদ", "en": "High temperature, light rainfall or irrigation, 210 frost-free days and bright sunshine" },
+          "claims": ["c03"] },
+        { "id": "cotton_duration", "level": 2,
+          "label": { "bn": "ঋতু ও সময়", "en": "Season and duration" },
+          "value": { "bn": "খরিফ ফসল; পাকতে ৬ থেকে ৮ মাস", "en": "Kharif; 6 to 8 months to mature" },
+          "claims": ["c03"] },
+        { "id": "cotton_semiarid", "level": 2,
+          "label": { "bn": "কোন অঞ্চলের ফসল", "en": "A crop of which areas" },
+          "value": { "bn": "দেশের আধা-শুষ্ক অঞ্চলের ক্রান্তীয় খরিফ ফসল", "en": "A tropical kharif crop of semi-arid areas" },
+          "claims": ["c04"] },
+        { "id": "clear_sky", "level": 3,
+          "label": { "bn": "ফুল ফোটার সময়", "en": "At flowering" },
+          "value": { "bn": "পরিষ্কার আকাশ চাই", "en": "Needs a clear sky" },
+          "claims": ["c04"] }
+      ]
+    },
+    {
+      "id": "cotton_regions",
+      "title": { "bn": "তুলা: অঞ্চল ও ইতিহাস", "en": "Cotton: regions and history" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — উত্তর-পশ্চিম: পাঞ্জাব, হরিয়ানা, রাজস্থান; পশ্চিম: গুজরাত, মহারাষ্ট্র; দক্ষিণের মালভূমি: অন্ধ্রপ্রদেশ, কর্ণাটক, তামিলনাড়ু।", "en": "Picture: map of India with states coloured — North-west: Punjab, Haryana, Rajasthan; West: Gujarat, Maharashtra; Southern plateaus: Andhra Pradesh, Karnataka, Tamil Nadu." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c05"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "উত্তর-পশ্চিম", "en": "North-west"}, "states": ["punjab", "haryana", "rajasthan"], "tone": "rose" },
+            { "label": {"bn": "পশ্চিম", "en": "West"}, "states": ["gujarat", "maharashtra"], "tone": "amber" },
+            { "label": {"bn": "দক্ষিণের মালভূমি", "en": "Southern plateaus"}, "states": ["andhra_pradesh", "karnataka", "tamil_nadu"], "tone": "violet" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "three_areas", "level": 2,
+          "label": { "bn": "তিন তুলা-অঞ্চল", "en": "Three cotton areas" },
+          "value": { "bn": "উত্তর-পশ্চিমে পাঞ্জাব, হরিয়ানা ও উত্তর রাজস্থানের অংশ; পশ্চিমে গুজরাত ও মহারাষ্ট্র; দক্ষিণে অন্ধ্রপ্রদেশ, কর্ণাটক ও তামিলনাড়ুর মালভূমি", "en": "Parts of Punjab, Haryana and northern Rajasthan (north-west); Gujarat and Maharashtra (west); plateaus of AP, Karnataka and TN (south)" },
+          "claims": ["c05"] },
+        { "id": "staple", "level": 3,
+          "label": { "bn": "ছোট ও লম্বা আঁশের তুলা", "en": "Short and long staple" },
+          "value": { "bn": "ছোট আঁশের (ভারতীয়) আর লম্বা আঁশের (আমেরিকান) দুই রকমই হয়; উত্তর-পশ্চিমে লম্বা আঁশের তুলার নাম 'নরমা'", "en": "Both short staple (Indian) and long staple (American); the long staple of the north-west is called 'narma'" },
+          "claims": ["c04"] },
+        { "id": "partition_cotton", "level": 3,
+          "label": { "bn": "দেশভাগ ও তুলা", "en": "Partition and cotton" },
+          "value": { "bn": "দেশভাগে তুলা চাষের এলাকার বড় অংশ পাকিস্তানে চলে যায়; তবে গত ৫০ বছরে চাষের এলাকা অনেক বেড়েছে", "en": "A large share of the cotton area went to Pakistan; acreage has since grown considerably" },
+          "claims": ["c04"] },
+        { "id": "cotton_yield", "level": 3,
+          "label": { "bn": "ফলন", "en": "Yield" },
+          "value": { "bn": "উত্তর-পশ্চিমের সেচসেবিত এলাকায় বেশি; বৃষ্টিনির্ভর মহারাষ্ট্রে খুব কম", "en": "High under irrigation in the north-west; very low in rainfed Maharashtra" },
+          "claims": ["c06"] }
+      ]
+    },
+    {
+      "id": "jute",
+      "title": { "bn": "পাট", "en": "Jute" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — পাট উৎপাদক রাজ্য: পশ্চিমবঙ্গ, বিহার, অসম, ওড়িশা, মেঘালয়।", "en": "Picture: map of India with states coloured — Jute states: West Bengal, Bihar, Assam, Odisha, Meghalaya." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c08"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "পাট উৎপাদক রাজ্য", "en": "Jute states"}, "states": ["west_bengal", "bihar", "assam", "odisha", "meghalaya"], "tone": "emerald" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "golden_fibre", "level": 1,
+          "label": { "bn": "পাটের ডাকনাম", "en": "Jute's nickname" },
+          "value": { "bn": "সোনালি তন্তু (golden fibre)", "en": "The golden fibre" },
+          "claims": ["c08"] },
+        { "id": "jute_soil", "level": 2,
+          "label": { "bn": "মাটি", "en": "Soil" },
+          "value": { "bn": "বন্যা-সমভূমির জল-নিকাশি ভালো উর্বর মাটি, যেখানে প্রতি বছর মাটি নতুন হয়", "en": "Well-drained fertile flood-plain soils renewed every year" },
+          "claims": ["c08"] },
+        { "id": "jute_temp", "level": 2,
+          "label": { "bn": "তাপমাত্রা", "en": "Temperature" },
+          "value": { "bn": "বাড়ার সময় উচ্চ তাপমাত্রা লাগে", "en": "High temperature during growth" },
+          "claims": ["c08"] },
+        { "id": "jute_states", "level": 2,
+          "label": { "bn": "প্রধান পাট-উৎপাদক রাজ্য", "en": "Major jute states" },
+          "value": { "bn": "পশ্চিমবঙ্গ, বিহার, অসম, ওড়িশা ও মেঘালয়", "en": "West Bengal, Bihar, Assam, Odisha and Meghalaya" },
+          "claims": ["c08"] },
+        { "id": "jute_uses", "level": 1,
+          "label": { "bn": "ব্যবহার", "en": "Uses" },
+          "value": { "bn": "চটের বস্তা (গানি ব্যাগ), মাদুর, দড়ি, সুতো, কার্পেট, মোটা কাপড় ও শৌখিন জিনিস", "en": "Gunny bags, mats, ropes, yarn, carpets, coarse cloth and decorative items" },
+          "claims": ["c08", "c09"] },
+        { "id": "jute_cash", "level": 2,
+          "label": { "bn": "কোথাকার অর্থকরী ফসল", "en": "Cash crop of" },
+          "value": { "bn": "পশ্চিমবঙ্গ ও লাগোয়া পূর্ব ভারতের", "en": "West Bengal and adjoining eastern India" },
+          "claims": ["c09"] },
+        { "id": "jute_partition", "level": 3,
+          "label": { "bn": "দেশভাগ ও পাট", "en": "Partition and jute" },
+          "value": { "bn": "পাট চাষের বড় এলাকা পূর্ব পাকিস্তানে (বাংলাদেশ) চলে যায়", "en": "Large jute areas went to East Pakistan (Bangladesh)" },
+          "claims": ["c09"] },
+        { "id": "jute_wetland", "level": 3,
+          "label": { "bn": "কোন ধরনের চাষের ফসল", "en": "Which farming type" },
+          "value": { "bn": "আর্দ্র চাষের (wetland farming) বেশি জলের ফসল, ধান ও আখের মতো", "en": "A water-intensive wetland crop, like rice and sugarcane" },
+          "claims": ["c12"] },
+        { "id": "jute_norwester", "level": 3,
+          "label": { "bn": "কালবৈশাখী ও পাট", "en": "Nor'westers and jute" },
+          "value": { "bn": "বাংলা ও অসমের কালবৈশাখীর বৃষ্টি চা, পাট ও ধান চাষে উপকারী", "en": "Nor'wester showers help tea, jute and rice" },
+          "claims": ["c11"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "চার তন্তু ফসলের মধ্যে রেশম মাটিতে জন্মায় না: আসে রেশমপোকার গুটি থেকে।" },
+      { "bn": "তুলার শর্তে ২১০ দিন তুষারমুক্ত সময়, উজ্জ্বল রোদ আর ফুল ফোটার সময় পরিষ্কার আকাশ মনে রাখো।" },
+      { "bn": "'সোনালি তন্তু' পাট, তুলা নয়। 'নরমা' উত্তর-পশ্চিমের লম্বা আঁশের (আমেরিকান) তুলা।" },
+      { "bn": "দেশভাগে তুলার এলাকা গেছে পাকিস্তানে, পাটের এলাকা পূর্ব পাকিস্তানে (বাংলাদেশ)।" }
+    ],
+    "memory": { "bn": "তুলা = কালো মাটি + ২১০ দিন তুষারহীন + রোদ + খরিফ; পাট = বন্যা-সমভূমির প্রতি বছর নতুন হওয়া মাটি + গরম + সোনালি তন্তু।" },
+    "quick": [
+      { "bn": "চার তন্তু: তুলা, পাট, শণ, রেশম" },
+      { "bn": "রেশমচাষ (sericulture): তুঁত পাতা খাওয়া রেশমপোকা পালন" },
+      { "bn": "পাট: পশ্চিমবঙ্গ, বিহার, অসম, ওড়িশা, মেঘালয়" },
+      { "bn": "তুলার তিন অঞ্চল: উত্তর-পশ্চিম, পশ্চিম (গুজরাত-মহারাষ্ট্র), দক্ষিণের মালভূমি" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "fibres" },
+      { "book": "geography", "chapter": "GEO-05", "section": "soil_others" }
+    ],
+    "facts": ["GK-GEO-009", "GK-IND-001"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 38", "quote": "Cotton, jute, hemp and natural silk are the four major fibre crops grown in India. The first three are derived from the crops grown in the soil, the latter is obtained from cocoons of the silkworms fed on green leaves specially mulberry. Rearing of silk worms for the production of silk fibre is known as sericulture" },
+    { "id": "c02", "source": "s1", "page": "p. 38", "quote": "India is believed to be the original home of the cotton plant. Cotton is one of the main raw materials for cotton textile industry." },
+    { "id": "c03", "source": "s1", "page": "p. 38", "quote": "Cotton grows well in drier parts of the black cotton soil of the Deccan plateau. It requires high temperature, light rainfall or irrigation, 210 frost-free days and bright sun-shine for its growth. It is a kharif crop and requires 6 to 8 months to mature." },
+    { "id": "c04", "source": "s2", "page": "p. 32", "quote": "Cotton is a tropical crop grown in kharif season in semi-arid areas of the country. India lost a large proportion of cotton growing area to Pakistan during partition. However, its acreage has increased considerably during the last 50 years. India grows both short staple (Indian) cotton as well as long staple (American) cotton called ‘narma’ in north-western parts of the country. Cotton requires clear sky during flowering stage." },
+    { "id": "c05", "source": "s2", "page": "p. 32", "quote": "There are three cotton growing areas, i.e. parts of Punjab, Haryana and northern Rajasthan in north-west, Gujarat and Maharashtra in the west and plateaus of Andhra Pradesh, Karnataka and Tamil Nadu in south." },
+    { "id": "c06", "source": "s2", "page": "p. 32", "quote": "Per hectare output of cotton is high under irrigated conditions in north-western region of the country. Its yield is very low in Maharashtra where it is grown under rainfed conditions." },
+    { "id": "c07", "source": "s3", "page": "p. 7", "quote": "These soils are black in colour and are also known as regur soils. Black soil is ideal for growing cotton and is also known as black cotton soil." },
+    { "id": "c08", "source": "s1", "page": "p. 38", "quote": "It is known as the golden fibre. Jute grows well on well-drained fertile soils in the flood plains where soils are renewed every year. High temperature is required during the time of growth. West Bengal, Bihar, Assam, Odisha and Meghalaya are the major jute producing states. It is used in making gunny bags, mats, ropes, yarn, carpets and other artefacts." },
+    { "id": "c09", "source": "s2", "page": "p. 32", "quote": "Jute is used for making coarse cloth, bags, sacks and decorative items. It is a cash crop in West Bengal and adjoining eastern parts of the country. India lost large jute growing areas to East Pakistan (Bangladesh) during partition." },
+    { "id": "c10", "source": "s2", "page": "p. 32", "quote": "These crops provide us fibre for preparing cloth, bags, sacks and a number of other items. Cotton and jute are two main fibre crops grown in India." },
+    { "id": "c11", "source": "s4", "page": "p. 35", "quote": "Nor Westers : These are dreaded evening thunderstorms in Bengal and Assam. Their notorious nature can be understood from the local nomenclature of ‘Kalbaisakhi’, a calamity of the month of Baisakh. These showers are useful for tea, jute and rice cultivation." },
+    { "id": "c12", "source": "s2", "page": "p. 26", "quote": "In wetland farming, the rainfall is in excess of soil moisture requirement of plants during rainy season. Such regions may face flood and soil erosion hazards. These areas grow various water intensive crops such as rice, jute and sugarcane and practise aquaculture in the fresh water bodies." },
+    { "id": "c13", "source": "s1", "page": "p. 32", "quote": "Kharif crops are grown with the onset of monsoon in different parts of the country and these are harvested in September-October. Important crops grown during this season are paddy, maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut and soyabean." },
+    { "id": "c14", "source": "s2", "page": "p. 25", "quote": "The kharif season largely coincides with Southwest Monsoon under which the cultivation of tropical crops, such as rice, cotton, jute, jowar, bajra and tur is possible." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, jess101.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and shares (cotton second after China, West Bengal three-fourths of jute, India three-fifth of jute)." },
+  "bengali_review": { "status": "PENDING" }
+}

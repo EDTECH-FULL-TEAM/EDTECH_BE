@@ -1,0 +1,1002 @@
+{
+  "id": "chandrayaan_3",
+  "section": "space",
+  "kind": "mission",
+  "order": 32,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "চন্দ্রযান-৩",
+    "en": "Chandrayaan-3"
+  },
+  "summary": {
+    "bn": "চাঁদের দক্ষিণ মেরু অঞ্চলের কাছে ভারতের প্রথম নরম অবতরণ: ১৪ জুলাই ২০২৩ এলভিএম৩-এম৪-এ উৎক্ষেপণ, ২৩ আগস্ট ২০২৩ বিক্রম ল্যান্ডারের অবতরণ, প্রজ্ঞান রোভারের পরীক্ষা; অবতরণস্থল শিবশক্তি পয়েন্ট।",
+    "en": "India's first soft landing, near the lunar south pole: launched by LVM3-M4 on 14 July 2023, Vikram landed on 23 August 2023 and Pragyan roved; the site is Shiv Shakti point."
+  },
+  "tags": [
+    "moon",
+    "lunar_mission",
+    "lvm3",
+    "south_pole",
+    "soft_landing"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it was"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-২-এর পরবর্তী অভিযান: চাঁদে নিরাপদ অবতরণ ও রোভার চালানোর পূর্ণ (end-to-end) সক্ষমতা দেখানো",
+            "en": "Follow-on to Chandrayaan-2 to demonstrate end-to-end safe landing and roving on the Moon"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "objectives",
+          "level": 1,
+          "label": {
+            "bn": "তিনটি উদ্দেশ্য",
+            "en": "Three objectives"
+          },
+          "value": {
+            "bn": "১) চাঁদে নিরাপদ ও নরম অবতরণ দেখানো; ২) চাঁদে রোভার চালিয়ে দেখানো; ৩) চাঁদের মাটিতেই (in-situ) বৈজ্ঞানিক পরীক্ষা",
+            "en": "1) Safe and soft landing; 2) rover roving on the Moon; 3) in-situ scientific experiments"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "launch",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ",
+            "en": "Launch"
+          },
+          "value": {
+            "bn": "১৪ জুলাই ২০২৩, দুপুর ২:৩৫ (ভারতীয় সময়), শ্রীহরিকোটার সতীশ ধাওয়ান মহাকাশ কেন্দ্র থেকে",
+            "en": "14 July 2023, 14:35 IST, from SDSC SHAR, Sriharikota"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "এলভিএম৩-এম৪ (LVM3 M4)",
+            "en": "LVM3 M4"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "launch_pad",
+          "level": 2,
+          "label": {
+            "bn": "উৎক্ষেপণ মঞ্চ",
+            "en": "Launch pad"
+          },
+          "value": {
+            "bn": "দ্বিতীয় উৎক্ষেপণ মঞ্চ (Second Launch Pad)",
+            "en": "Second Launch Pad"
+          },
+          "note": {
+            "bn": "সরকারি বিজ্ঞপ্তিতে এলভিএম৩-এম৪ রকেটকে 'ফ্যাট বয়' ডাকনামে উল্লেখ করা হয়েছে।",
+            "en": "The official release mentions the LVM3-M4 rocket's nickname 'Fat Boy'."
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "cost",
+          "level": 2,
+          "label": {
+            "bn": "অনুমোদিত খরচ",
+            "en": "Approved cost"
+          },
+          "value": {
+            "bn": "২৫০ কোটি টাকা (উৎক্ষেপণ যানের খরচ বাদে)",
+            "en": "Rs 250 crore (excluding the launch vehicle)"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "parking_orbit",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কক্ষপথ",
+            "en": "First orbit"
+          },
+          "value": {
+            "bn": "প্রায় ১৭০ × ৩৬,৫০০ কিমি উপবৃত্তাকার পার্কিং কক্ষপথ (EPO)",
+            "en": "An elliptic parking orbit of about 170 × 36,500 km"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "title": {
+        "bn": "অবতরণ: ২৩ আগস্ট ২০২৩",
+        "en": "Landing: 23 August 2023"
+      },
+      "items": [
+        {
+          "id": "landing_date",
+          "level": 1,
+          "label": {
+            "bn": "অবতরণের তারিখ",
+            "en": "Landing date"
+          },
+          "value": {
+            "bn": "২৩ আগস্ট ২০২৩",
+            "en": "23 August 2023"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "landing_region",
+          "level": 1,
+          "label": {
+            "bn": "কোথায় নামল",
+            "en": "Where it landed"
+          },
+          "value": {
+            "bn": "চাঁদের দক্ষিণ মেরুর কাছে উচ্চ অক্ষাংশের উচ্চভূমি (highland) অঞ্চলে",
+            "en": "In the high-latitude highland region near the Moon's south pole"
+          },
+          "claims": [
+            "c08",
+            "c10"
+          ]
+        },
+        {
+          "id": "india_rank",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের স্থান",
+            "en": "India's place"
+          },
+          "value": {
+            "bn": "চাঁদে নরম অবতরণে সফল চতুর্থ দেশ; দক্ষিণ মেরু অঞ্চলে প্রথম দেশ",
+            "en": "Fourth country to soft-land on the Moon; the first to do so on the lunar south pole"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "shiv_shakti",
+          "level": 1,
+          "label": {
+            "bn": "অবতরণস্থলের নাম",
+            "en": "Name of the landing point"
+          },
+          "value": {
+            "bn": "শিবশক্তি পয়েন্ট",
+            "en": "Shiv Shakti point"
+          },
+          "note": {
+            "bn": "প্রধানমন্ত্রীর ব্যাখ্যা: 'শিব'-এ মানবকল্যাণের সংকল্প, 'শক্তি' সেই সংকল্প পূরণের বল; নামটি হিমালয় থেকে কন্যাকুমারীর সংযোগের বোধও দেয়।",
+            "en": "The Prime Minister explained: Shiv stands for the resolve for human welfare, Shakti for the strength to fulfil it; the name also links the Himalaya to Kanyakumari."
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "naming_when",
+          "level": 2,
+          "label": {
+            "bn": "নাম কবে, কোথায় ঘোষণা",
+            "en": "When and where the name was announced"
+          },
+          "value": {
+            "bn": "২৬ আগস্ট ২০২৩, বেঙ্গালুরুর ইসরো টেলিমেট্রি ট্র্যাকিং অ্যান্ড কমান্ড নেটওয়ার্কে (ISTRAC), প্রধানমন্ত্রী নরেন্দ্র মোদী",
+            "en": "26 August 2023, at ISTRAC, Bengaluru, by Prime Minister Narendra Modi"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "statio",
+          "level": 3,
+          "label": {
+            "bn": "আনুষ্ঠানিক নাম",
+            "en": "Formal name"
+          },
+          "value": {
+            "bn": "স্ট্যাটিও শিবশক্তি (Statio Shiv Shakti)",
+            "en": "Statio Shiv Shakti"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "space_day",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় মহাকাশ দিবস",
+            "en": "National Space Day"
+          },
+          "value": {
+            "bn": "প্রতি বছর ২৩ আগস্ট, চন্দ্রযান-৩-এর অবতরণের দিনটির স্মরণে",
+            "en": "23 August every year, the day of the Chandrayaan-3 landing"
+          },
+          "claims": [
+            "c15",
+            "c08"
+          ]
+        },
+        {
+          "id": "prime_site",
+          "level": 3,
+          "label": {
+            "bn": "পরিকল্পিত প্রধান অবতরণক্ষেত্র",
+            "en": "Planned prime landing site"
+          },
+          "value": {
+            "bn": "৪ কিমি × ২.৪ কিমি এলাকা; ৬৯.৩৬৭৬২১° দক্ষিণ, ৩২.৩৪৮১২৬° পূর্ব",
+            "en": "4 km × 2.4 km; 69.367621° S, 32.348126° E"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "buried_crater",
+          "level": 3,
+          "label": {
+            "bn": "অবতরণস্থলের ভূতত্ত্ব",
+            "en": "Geology of the landing site"
+          },
+          "value": {
+            "bn": "প্রায় ১৬০ কিমি চওড়া, ~৪.৪ কিমি গভীর এক চাপা পড়া প্রাচীন সংঘাত-গর্তের ভিতরে নেমেছে, যা সম্ভবত সাউথ পোল-এইটকেন (SPA) অববাহিকার চেয়েও পুরোনো; অবতরণস্থল SPA অববাহিকার কিনারা থেকে ~৩৫০ কিমি দূরে",
+            "en": "Landed inside a buried impact crater about 160 km wide and ~4.4 km deep, likely older than the South Pole-Aitken basin; the site is ~350 km from the SPA basin rim"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spacecraft",
+      "title": {
+        "bn": "মহাকাশযান ও যন্ত্র",
+        "en": "Spacecraft and instruments"
+      },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: চন্দ্রযান-৩-এর ভর: প্রপালশন মডিউল ২১৪৮ কেজি, ল্যান্ডার মডিউল (২৬ কেজির রোভারসহ) ১৭৫২ কেজি।", "en": "Picture: Chandrayaan-3 mass: Propulsion module 2148 kg, Lander module (with the 26 kg rover) 1752 kg." },
+        "caption": { "bn": "মোট ৩৯০০ কেজি; দণ্ডের মাপ ভরের অনুপাতে।", "en": "Total 3900 kg; bars in proportion to mass." },
+        "claims": ["c21"],
+        "data": {
+          "unit": { "bn": "কিলোগ্রাম", "en": "kilograms" },
+          "rows": [
+            { "label": {"bn": "প্রপালশন মডিউল", "en": "Propulsion module"}, "value": 2148, "value_text": {"bn": "২১৪৮ কেজি", "en": "2148 kg"}, "mark": true },
+            { "label": {"bn": "ল্যান্ডার মডিউল (২৬ কেজির রোভারসহ)", "en": "Lander module (with the 26 kg rover)"}, "value": 1752, "value_text": {"bn": "১৭৫২ কেজি", "en": "1752 kg"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "three_parts",
+          "level": 1,
+          "label": {
+            "bn": "তিনটি অংশ",
+            "en": "Three parts"
+          },
+          "value": {
+            "bn": "বিক্রম ল্যান্ডার, প্রজ্ঞান রোভার ও প্রপালশন মডিউল (PM); লক্ষ্য আন্তঃগ্রহ অভিযানের নতুন প্রযুক্তি তৈরি ও প্রদর্শন",
+            "en": "Vikram lander, Pragyan rover and a propulsion module, to develop and demonstrate technologies for interplanetary missions"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "mass",
+          "level": 2,
+          "label": {
+            "bn": "ভর",
+            "en": "Mass"
+          },
+          "value": {
+            "bn": "প্রপালশন মডিউল ২১৪৮ কেজি; ল্যান্ডার মডিউল ১৭৫২ কেজি (২৬ কেজির রোভারসহ); মোট ৩৯০০ কেজি",
+            "en": "Propulsion module 2148 kg; lander module 1752 kg including the 26 kg rover; total 3900 kg"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "power",
+          "level": 3,
+          "label": {
+            "bn": "বিদ্যুৎ উৎপাদন",
+            "en": "Power"
+          },
+          "value": {
+            "bn": "প্রপালশন মডিউল ৭৫৮ ওয়াট, ল্যান্ডার ৭৩৮ ওয়াট, রোভার ৫০ ওয়াট",
+            "en": "Propulsion module 758 W, lander 738 W, rover 50 W"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "pm_role",
+          "level": 2,
+          "label": {
+            "bn": "প্রপালশন মডিউলের কাজ",
+            "en": "Role of the propulsion module"
+          },
+          "value": {
+            "bn": "ল্যান্ডারকে চাঁদের ১০০ কিমি বৃত্তাকার মেরু-কক্ষপথ পর্যন্ত বয়ে নিয়ে গিয়ে আলাদা করে দেওয়া",
+            "en": "Carry the lander to a 100 km circular polar lunar orbit and separate it"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "life",
+          "level": 2,
+          "label": {
+            "bn": "ল্যান্ডার ও রোভারের আয়ু",
+            "en": "Life of lander and rover"
+          },
+          "value": {
+            "bn": "এক চান্দ্র দিন (পৃথিবীর প্রায় ১৪ দিন)",
+            "en": "One lunar day (about 14 Earth days)"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "communication",
+          "level": 3,
+          "label": {
+            "bn": "যোগাযোগ ব্যবস্থা",
+            "en": "Communication"
+          },
+          "value": {
+            "bn": "রোভার কথা বলে শুধু ল্যান্ডারের সঙ্গে; ল্যান্ডার কথা বলে ভারতীয় ডিপ স্পেস নেটওয়ার্ক (IDSN) ও রোভারের সঙ্গে; জরুরি সংযোগের জন্য চন্দ্রযান-২-এর অরবিটারও পরিকল্পনায় ছিল",
+            "en": "The rover talks only to the lander; the lander talks to IDSN and the rover; the Chandrayaan-2 orbiter was planned as a contingency link"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "touchdown_spec",
+          "level": 3,
+          "label": {
+            "bn": "চাঁদ ছোঁয়ার নির্ধারিত সীমা",
+            "en": "Touchdown limits"
+          },
+          "value": {
+            "bn": "উল্লম্ব বেগ ≤ ২ মিটার/সেকেন্ড, অনুভূমিক বেগ ≤ ০.৫ মিটার/সেকেন্ড, ঢাল ≤ ১২°",
+            "en": "Vertical ≤ 2 m/s, horizontal ≤ 0.5 m/s, slope ≤ 12°"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "lander_payloads",
+          "level": 2,
+          "label": {
+            "bn": "ল্যান্ডারের যন্ত্র",
+            "en": "Lander instruments"
+          },
+          "value": {
+            "bn": "ChaSTE (তাপ পরিবাহিতা ও তাপমাত্রা), ILSA (চন্দ্রকম্পন), ল্যাংমুয়ার প্রোব (প্লাজমা ঘনত্ব), নাসার নিষ্ক্রিয় লেজার রেট্রোরিফ্লেক্টর অ্যারে",
+            "en": "ChaSTE (thermal conductivity and temperature), ILSA (seismicity), Langmuir Probe (plasma density), NASA's passive Laser Retroreflector Array"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "rover_payloads",
+          "level": 2,
+          "label": {
+            "bn": "রোভারের যন্ত্র",
+            "en": "Rover instruments"
+          },
+          "value": {
+            "bn": "APXS ও LIBS: অবতরণস্থলের আশপাশের মৌলিক গঠন নির্ণয়",
+            "en": "APXS and LIBS, for the elemental composition around the landing site"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "pm_payload",
+          "level": 2,
+          "label": {
+            "bn": "প্রপালশন মডিউলের যন্ত্র",
+            "en": "Propulsion module instrument"
+          },
+          "value": {
+            "bn": "SHAPE: চাঁদের কক্ষপথ থেকে পৃথিবীকে বর্ণালি ও পোলারিমেট্রিক পর্যবেক্ষণ",
+            "en": "SHAPE: spectral and polarimetric observation of Earth from lunar orbit"
+          },
+          "claims": [
+            "c29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "title": {
+        "bn": "যাত্রাপথ ও চাঁদের মাটিতে কাজ",
+        "en": "Journey and work on the Moon"
+      },
+      "items": [
+        {
+          "id": "loi",
+          "level": 3,
+          "label": {
+            "bn": "চাঁদের কক্ষপথে প্রবেশ",
+            "en": "Lunar orbit insertion"
+          },
+          "value": {
+            "bn": "৫ আগস্ট ২০২৩; কক্ষপথ ১৬৪ কিমি × ১৮,০৭৪ কিমি",
+            "en": "5 August 2023; orbit 164 km × 18,074 km"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "separation",
+          "level": 3,
+          "label": {
+            "bn": "ল্যান্ডার আলাদা",
+            "en": "Lander separation"
+          },
+          "value": {
+            "bn": "১৭ আগস্ট ২০২৩, প্রপালশন মডিউল থেকে",
+            "en": "17 August 2023, from the propulsion module"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "rover_out",
+          "level": 2,
+          "label": {
+            "bn": "রোভার নামল",
+            "en": "Rover rolled out"
+          },
+          "value": {
+            "bn": "২৪ আগস্ট ২০২৩-এর বার্তা: রোভার ল্যান্ডার থেকে র‍্যাম্প বেয়ে নেমেছে, 'ভারত চাঁদে হাঁটল'",
+            "en": "Update of 24 August 2023: the rover ramped down from the lander and 'India took a walk on the moon'"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "distance",
+          "level": 2,
+          "label": {
+            "bn": "রোভার কত পথ গেল",
+            "en": "Distance covered by the rover"
+          },
+          "value": {
+            "bn": "প্রায় ১০১ মিটার",
+            "en": "About 101 m"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "sulphur",
+          "level": 2,
+          "label": {
+            "bn": "সালফারের প্রমাণ",
+            "en": "Sulphur confirmed"
+          },
+          "value": {
+            "bn": "রোভারের LIBS যন্ত্র দক্ষিণ মেরুর কাছে চাঁদের পৃষ্ঠে প্রথমবার সরাসরি (in-situ) মেপে সালফারের উপস্থিতি নিশ্চিত করে; কক্ষপথের যন্ত্রে এটা সম্ভব ছিল না",
+            "en": "The rover's LIBS made the first in-situ measurements near the south pole and confirmed sulphur, which orbiters could not do"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "libs_elements",
+          "level": 3,
+          "label": {
+            "bn": "LIBS-এ আর কী মিলল",
+            "en": "Other elements found by LIBS"
+          },
+          "value": {
+            "bn": "অ্যালুমিনিয়াম, সালফার, ক্যালসিয়াম, লোহা, ক্রোমিয়াম, টাইটানিয়াম; পরে ম্যাঙ্গানিজ, সিলিকন ও অক্সিজেন",
+            "en": "Al, S, Ca, Fe, Cr, Ti; later Mn, Si and O"
+          },
+          "note": {
+            "bn": "LIBS যন্ত্র তৈরি বেঙ্গালুরুর ল্যাবরেটরি ফর ইলেকট্রো-অপটিক্স সিস্টেমস (LEOS)-এ।",
+            "en": "LIBS was built at LEOS, Bengaluru."
+          },
+          "claims": [
+            "c35",
+            "c36"
+          ]
+        },
+        {
+          "id": "hop",
+          "level": 2,
+          "label": {
+            "bn": "বিক্রমের 'হপ' পরীক্ষা",
+            "en": "Vikram's 'hop'"
+          },
+          "value": {
+            "bn": "২ সেপ্টেম্বর ২০২৩ বিক্রম বাকি জ্বালানিতে ইঞ্জিন আবার চালিয়ে প্রায় ৫০ সেমি লাফ দেয়; ভবিষ্যতে চাঁদের নমুনা পৃথিবীতে ফেরানোর অভিযানের জন্য গুরুত্বপূর্ণ দক্ষতা",
+            "en": "On 2 September 2023 Vikram re-fired its engines on leftover propellant for a ~50 cm hop, a key skill for future sample-return missions"
+          },
+          "claims": [
+            "c37"
+          ]
+        },
+        {
+          "id": "sleep",
+          "level": 3,
+          "label": {
+            "bn": "স্লিপ মোড",
+            "en": "Sleep mode"
+          },
+          "value": {
+            "bn": "৪ সেপ্টেম্বর ২০২৩-এর বার্তা: ল্যান্ডার ও রোভার স্লিপ মোডে, ২২ সেপ্টেম্বরের কাছাকাছি জাগার অপেক্ষা",
+            "en": "Update of 4 September 2023: lander and rover in sleep mode, awaiting awakening around 22 September"
+          },
+          "claims": [
+            "c38"
+          ]
+        },
+        {
+          "id": "objectives_met",
+          "level": 2,
+          "label": {
+            "bn": "ফলাফল",
+            "en": "Outcome"
+          },
+          "value": {
+            "bn": "নির্ধারিত আয়ু অনুযায়ী ১ চান্দ্র দিন ল্যান্ডার ও রোভারের যন্ত্র টানা চলেছে; চন্দ্রযান-৩-এর উদ্দেশ্য সম্পূর্ণ পূরণ হয়েছে",
+            "en": "The lander and rover instruments ran for one lunar day as defined; the mission objectives were completely met"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "pm_return",
+          "level": 3,
+          "label": {
+            "bn": "প্রপালশন মডিউল পৃথিবীর কক্ষপথে",
+            "en": "Propulsion module back to Earth orbit"
+          },
+          "value": {
+            "bn": "আরেকটি অভিনব পরীক্ষায় প্রপালশন মডিউলকে চাঁদের কক্ষপথ থেকে পৃথিবীর কক্ষপথে ফেরানো হয় (ট্রান্স-আর্থ ইনজেকশন ১৩ অক্টোবর ২০২৩)",
+            "en": "In another unique experiment the propulsion module was moved from lunar orbit to Earth orbit (Trans-Earth Injection on 13 October 2023)"
+          },
+          "claims": [
+            "c40",
+            "c41"
+          ]
+        },
+        {
+          "id": "data_release",
+          "level": 3,
+          "label": {
+            "bn": "বৈজ্ঞানিক তথ্য প্রকাশ",
+            "en": "Science data released"
+          },
+          "value": {
+            "bn": "জাতীয় মহাকাশ দিবস ২০২৪-এ জনসাধারণের জন্য প্রকাশ; ISSDC-র PRADAN পোর্টালে পাওয়া যায়",
+            "en": "Released to the public on National Space Day 2024, on ISSDC's PRADAN portal"
+          },
+          "claims": [
+            "c42"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "উৎক্ষেপণ ১৪ জুলাই ২০২৩, অবতরণ ২৩ আগস্ট ২০২৩; জাতীয় মহাকাশ দিবস ২৩ আগস্ট (উৎক্ষেপণের দিন নয়)।"
+      },
+      {
+        "bn": "চাঁদে নরম অবতরণে ভারত চতুর্থ দেশ, কিন্তু দক্ষিণ মেরু অঞ্চলে প্রথম।"
+      },
+      {
+        "bn": "চন্দ্রযান-৩-এ আলাদা অরবিটার নেই: তিন অংশ ল্যান্ডার, রোভার ও প্রপালশন মডিউল; জরুরি যোগাযোগে চন্দ্রযান-২-এর অরবিটার।"
+      },
+      {
+        "bn": "শিবশক্তি = চন্দ্রযান-৩-এর অবতরণস্থল; তিরঙ্গা = চন্দ্রযান-২-এর ছাপের জায়গা।"
+      },
+      {
+        "bn": "উৎক্ষেপণ যান এলভিএম৩-এম৪, পিএসএলভি নয়; উৎক্ষেপণ হয় দ্বিতীয় উৎক্ষেপণ মঞ্চ থেকে।"
+      }
+    ],
+    "memory": {
+      "bn": "১৪/৭ উড়ান → ৫/৮ চাঁদের কক্ষপথ → ১৭/৮ বিচ্ছেদ → ২৩/৮ অবতরণ → ২/৯ হপ। খরচ ২৫০ কোটি; ভর ৩৯০০ কেজি; রোভার ~১০১ মিটার।"
+    },
+    "quick": [
+      {
+        "bn": "উৎক্ষেপণ: ১৪ জুলাই ২০২৩, এলভিএম৩-এম৪, শ্রীহরিকোটা"
+      },
+      {
+        "bn": "অবতরণ: ২৩ আগস্ট ২০২৩, দক্ষিণ মেরুর কাছে"
+      },
+      {
+        "bn": "ল্যান্ডার বিক্রম, রোভার প্রজ্ঞান; অবতরণস্থল শিবশক্তি পয়েন্ট"
+      },
+      {
+        "bn": "রোভারের LIBS চাঁদে সালফার নিশ্চিত করে"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Chandrayaan-3 is a follow-on mission to Chandrayaan-2 to demonstrate end-to-end capability in safe landing and roving on the lunar surface."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The mission objectives of Chandrayaan-3 are: To demonstrate Safe and Soft Landing on Lunar Surface To demonstrate Rover roving on the moon and To conduct in-situ scientific experiments."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "The satellite was successfully launched on-board LVM3 from SDSC SHAR, Sriharikota on July 14, 2023, at 14:35 Hrs. IST."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "LVM3 M4 vehicle successfully launched Chandrayaan-3 into orbit."
+    },
+    {
+      "id": "c05",
+      "source": "s12",
+      "quote": "At the end of the 25.30 hour countdown, the LVM3-M4 rocket, the largest and heaviest in its class and dubbed as 'Fat Boy' lifted off majestically blasted off exactly at 2. 35 hours and 17 seconds from the second launch pad of the Sathish Dhawan Space Centre."
+    },
+    {
+      "id": "c06",
+      "source": "s9",
+      "quote": "The approved cost of Chandrayaan-3 is Rs. 250 Crores (Excluding Launch Vehicle Cost)"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The launcher identified for Chandrayaan-3 is LVM3 M4 which will place the integrated module in an Elliptic Parking Orbit (EPO) of size ~170 x 36500 km."
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "in recognition of the historic soft landing of Chandrayaan-3’s Vikram lander near the lunar south polar region on August 23, 2023, Hon’ble Prime Minister Shri Narendra Modi declared August 23 as ‘National Space Day’."
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "The lander soft-landed on 23 August 2023 at the southern high latitudes on the Moon."
+    },
+    {
+      "id": "c10",
+      "source": "s10",
+      "quote": "The Chandrayaan-3 mission with the Vikram-lander and the Pragyan rover landed in the high latitude highland region near the south pole of the Moon."
+    },
+    {
+      "id": "c11",
+      "source": "s9",
+      "quote": "With the successful landing of Chandrayaan-3, India has become the fourth country to accomplish a soft landing on the lunar surface, and the very first country to achieve this endeavour on the south pole of the Moon."
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "The Prime Minister announced, “The point where the moon lander of Chandrayaan-3 landed will now be known as 'Shiv Shakti'”. “In Shiv, there is resolution for the welfare of humanity and Shakti gives us strength to fulfil those resolutions. This Shiv Shakti Point of the moon also gives a sense of connection with Himalaya to Kanyakumari”, he added."
+    },
+    {
+      "id": "c13",
+      "source": "s8",
+      "quote": "Posted On: 26 AUG 2023 9:34AM by PIB Delhi The Prime Minister, Shri Narendra Modi visited the ISRO Telemetry Tracking and Command Network (ISTRAC) in Bengaluru after his arrival from Greece and addressed Team ISRO on the success of Chandrayaan-3."
+    },
+    {
+      "id": "c14",
+      "source": "s10",
+      "quote": "This semi-circular structure encompassed the Statio Shiv Shakti (yellow star) as shown in the Figure 2."
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "The Prime Minister declared that 23rd August, the day of the soft landing of Chandrayaan 3 on the Moon will be commemorated as ‘National Space Day’."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Landing Site (Prime) 4 km x 2.4 km 69.367621 S, 32.348126 E"
+    },
+    {
+      "id": "c17",
+      "source": "s10",
+      "quote": "scientists from PRL and ISRO have shown that Indian Lunar mission Chandrayaan-3 landed within a buried impact crater, which is around 160 km in size, ~4.4 km deep, and likely to be older than the South Pole Atkin (SPA) basin."
+    },
+    {
+      "id": "c18",
+      "source": "s10",
+      "quote": "The landing site is located ~350 km from the South Pole-Aitken basin rim, an ancient and the largest impact basin in the Solar System."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Chandrayaan-3 consists of an indigenous Lander module (LM), Propulsion module (PM) and a Rover with an objective of developing and demonstrating new technologies required for Inter planetary missions."
+    },
+    {
+      "id": "c20",
+      "source": "s5",
+      "quote": "The Chandrayaan-3 mission consisted of a Vikram Lander, Pragyan Rover, and a propulsion module (PM)."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Mass Propulsion Module: 2148 kg Lander Module: 1752 kg including Rover of 26 kg Total: 3900 kg"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "Power generation Propulsion Module: 758 W Lander Module: 738W, WS with Bias Rover: 50W"
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "The main function of PM is to carry the LM from launch vehicle injection till final lunar 100 km circular polar orbit and separate the LM from PM."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "Mission Life (Lander & Rover) One lunar day (~14 Earth days)"
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "Communication Propulsion Module: Communicates with IDSN Lander Module: Communicates with IDSN and Rover. Chandrayaan-2 Orbiter is also planned for contingency link. Rover: Communicates only with Lander."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "Lander Touchdown specifications Vertical velocity: ≤ 2 m / sec Horizontal velocity: ≤ 0.5 m / sec Slope: ≤ 12 deg"
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "Chandra’s Surface Thermophysical Experiment (ChaSTE) to measure the thermal conductivity and temperature; Instrument for Lunar Seismic Activity (ILSA) for measuring the seismicity around the landing site; Langmuir Probe (LP) to estimate the plasma density and its variations. A passive Laser Retroreflector Array from NASA is accommodated for lunar laser ranging studies."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "Alpha Particle X-ray Spectrometer (APXS) and Laser Induced Breakdown Spectroscope (LIBS) for deriving the elemental composition in the vicinity of landing site."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "The propulsion module has Spectro-polarimetry of Habitable Planet Earth (SHAPE) payload to study the spectral and Polari metric measurements of Earth from the lunar orbit."
+    },
+    {
+      "id": "c30",
+      "source": "s2",
+      "quote": "August 05, 2023 Chandrayaan-3 is successfully inserted into the lunar orbit. The orbit achieved is 164 km x 18074 km, as intended."
+    },
+    {
+      "id": "c31",
+      "source": "s2",
+      "quote": "August 17, 2023 Lander Module is successfully separated from the Propulsion Module."
+    },
+    {
+      "id": "c32",
+      "source": "s2",
+      "quote": "August 24, 2023 Chandrayaan-3 ROVER: Made in India. Made for the MOON! The Ch-3 Rover ramped down from the Lander and India took a walk on the moon !"
+    },
+    {
+      "id": "c33",
+      "source": "s5",
+      "quote": "Post-landing, the rover moved around the landing site and covered ~101m distance."
+    },
+    {
+      "id": "c34",
+      "source": "s6",
+      "quote": "The Laser-Induced Breakdown Spectroscopy (LIBS) instrument onboard Chandrayaan-3 Rover has made the first-ever in-situ measurements on the elemental composition of the lunar surface near the south pole. These in-situ measurements confirm the presence of Sulphur (S) in the region unambiguously, something that was not feasible by the instruments onboard the orbiters."
+    },
+    {
+      "id": "c35",
+      "source": "s6",
+      "quote": "Preliminary analyses, graphically represented, have unveiled the presence of Aluminum (Al), Sulphur (S), Calcium (Ca), Iron (Fe), Chromium (Cr), and Titanium (Ti) on the lunar surface. Further measurements have revealed the presence of manganese (Mn), silicon (Si), and oxygen (O)."
+    },
+    {
+      "id": "c36",
+      "source": "s6",
+      "quote": "LIBS payload is developed at the Laboratory for Electro-Optics Systems (LEOS)/ISRO, Bengaluru."
+    },
+    {
+      "id": "c37",
+      "source": "s11",
+      "quote": "on September 02, 2023, the Chandrayaan-3 Vikram lander reignited its engines to perform a \"hop\" (~50 cm)by utilising the residual propellant.This 'hop' proved a critical skill for future missions that will bring lunar samples back to Earth."
+    },
+    {
+      "id": "c38",
+      "source": "s2",
+      "quote": "September 04, 2023 The lander and rover are in sleep mode. Awaiting their awakening around September 22, 2023."
+    },
+    {
+      "id": "c39",
+      "source": "s4",
+      "quote": "The scientific instruments in Lander and Rover were operated continuously for 1 lunar day as per the defined mission life. The mission objectives of Chandrayaan-3 have been completely met."
+    },
+    {
+      "id": "c40",
+      "source": "s4",
+      "quote": "In another unique experiment, like the hop experiment on the Vikram Lander, the Propulsion Module (PM) of Chandrayaan-3 was moved from an orbit around Moon to an orbit around Earth."
+    },
+    {
+      "id": "c41",
+      "source": "s4",
+      "quote": "The Trans-Earthinjection (TEI)maneuver was performed on October 13, 2023."
+    },
+    {
+      "id": "c42",
+      "source": "s5",
+      "quote": "Today, on the occasion of National Space Day - 2024, the science datasets are released to public by the Honb'le MoS (Space) Dr. Jitendra Singh at New Delhi."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chandrayaan-3 Details",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan3_Details.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Chandrayaan-3: LVM3-M4 mission updates",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan3.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Chandrayaan-3 Fly-by (13 November 2025)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan_3_Fly_by.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Returns to home Earth: Chandrayaan-3 Propulsion Module moved from Lunar orbit to Earth's orbit",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Release of Chandrayaan-3 science data to the Scientific Community",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "LIBS confirms the presence of Sulphur (S) on the lunar surface through unambiguous in-situ measurements (28 August 2023)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/LIBSResults.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "3rd National Space Day 2026 celebrated at Ahmedabad",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/3rd_National_Space_Day_2026.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "PM addresses Team ISRO on success of Chandrayaan-3 (26 August 2023)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1952360",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "Vice President greets ISRO on successful landing of Chandrayaan-3 (23 August 2023)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1951522",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "Discovery of a buried crater on the Moon! Chandrayaan-3 Vikram lander and Pragyan rover landed within it",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/ch3_Discovery_of_a_buried_crater_on_the_moon.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s11",
+      "title": "Chandrayaan-3 \"Hop\" Experiment Reveals Hidden Lunar Secrets",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan_3Hop_Experiment_Reveals.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s12",
+      "title": "ISRO successfully launches a 642-tonne heavy lift rocket LVM3 carrying Chandrayaan-3 from Sriharikota (14 July 2023)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1939558",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: PIB factsheet derived from NASA text (calls Vikram a rover); IAU approval date for Statio Shiv Shakti (not found on official pages); current officials; undated records."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

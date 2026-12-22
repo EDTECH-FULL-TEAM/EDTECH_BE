@@ -1,0 +1,790 @@
+{
+  "id": "northern_plains",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "উত্তরের সমভূমি",
+    "en": "The Northern Plains"
+  },
+  "summary": {
+    "bn": "সিন্ধু, গঙ্গা ও ব্রহ্মপুত্রের পলিতে গড়া বিশাল সমভূমি: কীভাবে তৈরি, মাপ, উত্তর থেকে দক্ষিণে ভাবর-তরাই-ভাঙর-খাদার, চার আঞ্চলিক ভাগ ও দোয়াব, জলবিভাজিকা, বদ্বীপ আর কৃষি।",
+    "en": "The great alluvial plain of the Indus, Ganga and Brahmaputra: origin, size, Bhabar–Tarai–Bhangar–Khadar, four regional divisions and doabs, the water divide, deltas and farming."
+  },
+  "tags": [
+    "plains",
+    "alluvium",
+    "bhabar",
+    "tarai",
+    "doab",
+    "ganga_plain",
+    "brahmaputra_plain"
+  ],
+  "groups": [
+    {
+      "id": "formation",
+      "title": {
+        "bn": "গঠন ও মাপ",
+        "en": "Formation and size"
+      },
+      "items": [
+        {
+          "id": "formed_by",
+          "level": 1,
+          "label": {
+            "bn": "কী দিয়ে তৈরি",
+            "en": "Made of"
+          },
+          "value": {
+            "bn": "সিন্ধু, গঙ্গা ও ব্রহ্মপুত্রের বয়ে আনা পলি",
+            "en": "Alluvium brought by the Indus, Ganga and Brahmaputra"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "depression",
+          "level": 2,
+          "label": {
+            "bn": "কীভাবে তৈরি",
+            "en": "How it formed"
+          },
+          "value": {
+            "bn": "হিমালয় তৈরির ফলে তার দক্ষিণে এক বিশাল নিম্নভূমি গড়ে ওঠে; হিমালয় ও উপদ্বীপ দুই দিকের নদীর পলিতে ধীরে ধীরে ভরাট হয়ে সমভূমি হয়েছে",
+            "en": "A vast depression formed south of the Himalayas as they rose; sediment from Himalayan and Peninsular rivers filled it"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "length_width",
+          "level": 1,
+          "label": {
+            "bn": "দৈর্ঘ্য ও প্রস্থ",
+            "en": "Length and width"
+          },
+          "value": {
+            "bn": "পূর্ব-পশ্চিমে প্রায় ৩,২০০ কিমি; গড় প্রস্থ ১৫০–৩০০ কিমি",
+            "en": "About 3,200 km east–west; 150–300 km wide on average"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "india_share",
+          "level": 2,
+          "label": {
+            "bn": "ভারতে কতটা",
+            "en": "How much lies in India"
+          },
+          "value": {
+            "bn": "সিন্ধুর মোহনা থেকে গঙ্গার মোহনা পর্যন্ত প্রায় ৩,২০০ কিমি, এর প্রায় ২,৪০০ কিমি ভারতে; পৃথিবীর বৃহত্তম পলিগঠিত সমভূমিগুলির একটি; আয়তন প্রায় ৭ লক্ষ বর্গকিমি; পূর্ব থেকে পশ্চিমে চওড়া হয়েছে",
+            "en": "About 3,200 km from the Indus mouth to the Ganga mouth, about 2,400 km in India; one of the largest alluvial plains; about 7 lakh sq km; widens from east to west"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "borders",
+          "level": 1,
+          "label": {
+            "bn": "সীমা",
+            "en": "Borders"
+          },
+          "value": {
+            "bn": "উত্তরে শিবালিক শ্রেণি, দক্ষিণে উপদ্বীপীয় মালভূমির অসমান কিনারা",
+            "en": "Shiwalik ranges north, the ragged edge of the Peninsular Plateau south"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "depth",
+          "level": 2,
+          "label": {
+            "bn": "পলির গভীরতা",
+            "en": "Depth of alluvium"
+          },
+          "value": {
+            "bn": "সর্বোচ্চ ১,০০০–২,০০০ মিটার",
+            "en": "Up to 1,000–2,000 m"
+          },
+          "claims": [
+            "c04",
+            "c03"
+          ]
+        },
+        {
+          "id": "elevation",
+          "level": 2,
+          "label": {
+            "bn": "উচ্চতা",
+            "en": "Elevation"
+          },
+          "value": {
+            "bn": "প্রায় বৈশিষ্ট্যহীন সমতল; সমুদ্রতল থেকে সাধারণত ৫০–১৫০ মিটার",
+            "en": "A featureless plain, generally 50–150 m above sea level"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zones",
+      "title": {
+        "bn": "উত্তর থেকে দক্ষিণে: ভাবর, তরাই, ভাঙর, খাদার",
+        "en": "North to south: Bhabar, Tarai, Bhangar, Khadar"
+      },
+      "items": [
+        {
+          "id": "three_zones",
+          "level": 1,
+          "label": {
+            "bn": "তিনটি বলয়",
+            "en": "Three belts"
+          },
+          "value": {
+            "bn": "ভাবর, তরাই আর পলিগঠিত সমভূমি; পলিগঠিত সমভূমি আবার খাদার ও ভাঙরে ভাগ",
+            "en": "Bhabar, Tarai and the alluvial plains, which divide into Khadar and Bhangar"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "bhabar",
+          "level": 1,
+          "label": {
+            "bn": "ভাবর",
+            "en": "Bhabar"
+          },
+          "value": {
+            "bn": "শিবালিকের পাদদেশে ঢাল ভাঙার জায়গায় ৮–১০ কিমি চওড়া সরু বলয়; পাহাড়ি নদী ভারী পাথর ও গোলাশিলা ফেলে, কখনও নদী এখানে হারিয়ে যায়",
+            "en": "An 8–10 km belt at the Shiwalik foot; streams drop rocks and boulders and sometimes vanish"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "tarai",
+          "level": 1,
+          "label": {
+            "bn": "তরাই",
+            "en": "Tarai"
+          },
+          "value": {
+            "bn": "ভাবরের দক্ষিণে, প্রায় ১০–২০ কিমি চওড়া; হারিয়ে যাওয়া নদী নির্দিষ্ট খাত ছাড়াই আবার ওপরে উঠে জলা-স্যাঁতসেঁতে ভূমি গড়ে; ঘন প্রাকৃতিক উদ্ভিদ ও নানা বন্যপ্রাণী",
+            "en": "South of the Bhabar, 10–20 km wide; streams re-emerge without channels, making marshy land with rich vegetation and wildlife"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "bhangar_khadar",
+          "level": 1,
+          "label": {
+            "bn": "ভাঙর ও খাদার",
+            "en": "Bhangar and Khadar"
+          },
+          "value": {
+            "bn": "তরাইয়ের দক্ষিণে: পুরনো পলি ভাঙর, নতুন পলি খাদার",
+            "en": "South of the Tarai: old alluvium Bhangar, new alluvium Khadar"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "kankar",
+          "level": 3,
+          "label": {
+            "bn": "কোনটি বেশি উর্বর",
+            "en": "Which is more fertile"
+          },
+          "value": {
+            "bn": "ভাঙরে কাঁকর-পিণ্ড (কঙ্কর) বেশি; খাদারে সূক্ষ্ম কণা বেশি, তাই খাদার ভাঙরের চেয়ে বেশি উর্বর",
+            "en": "Bhangar has more kankar nodules; Khadar has finer particles and is more fertile"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "landforms",
+          "level": 2,
+          "label": {
+            "bn": "পরিণত নদীর ভূমিরূপ",
+            "en": "Mature river landforms"
+          },
+          "value": {
+            "bn": "বালির চর, নদীবাঁক (মিয়েন্ডার), অশ্বক্ষুরাকৃতি হ্রদ ও বিনুনি খাত; ব্রহ্মপুত্র সমভূমি নদীদ্বীপ ও চরের জন্য বিখ্যাত",
+            "en": "Sand bars, meanders, ox-bow lakes and braided channels; the Brahmaputra plains are known for riverine islands and sand bars"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "piedmont",
+          "level": 3,
+          "label": {
+            "bn": "পাদদেশের মোটা দানার মাটি",
+            "en": "Coarse soils of the piedmont"
+          },
+          "value": {
+            "bn": "ঢাল ভাঙার কাছে নদী-উপত্যকার ওপরের অংশে মাটি মোটা দানার; দুয়ার্স, চোস ও তরাইয়ের মতো পাদদেশীয় সমভূমিতে এমন মাটি বেশি",
+            "en": "Near the break of slope soils are coarse, common in piedmont plains such as the Duars, Chos and Terai"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regions",
+      "title": {
+        "bn": "চার আঞ্চলিক ভাগ",
+        "en": "Four regional divisions"
+      },
+      "items": [
+        {
+          "id": "four",
+          "level": 2,
+          "label": {
+            "bn": "ভাগের ভিত্তি",
+            "en": "Basis of division"
+          },
+          "value": {
+            "bn": "নদী-ব্যবস্থা, নদীর প্রবাহের দিক ও ভূমিরূপ দেখে চার ভাগ: রাজস্থান, পাঞ্জাব-হরিয়ানা, গঙ্গা ও ব্রহ্মপুত্র সমভূমি",
+            "en": "By river system, flow direction and landforms: Rajasthan, Punjab–Haryana, Ganga and Brahmaputra plains"
+          },
+          "claims": [
+            "c12",
+            "c13",
+            "c15",
+            "c17",
+            "c19"
+          ]
+        },
+        {
+          "id": "rajasthan",
+          "level": 2,
+          "label": {
+            "bn": "রাজস্থান সমভূমি",
+            "en": "Rajasthan plain"
+          },
+          "value": {
+            "bn": "সবচেয়ে পশ্চিমের ভাগ, থর মরুভূমি এর মধ্যে; আরাবল্লী শ্রেণির পশ্চিমে; প্রধান নদী মরসুমি লুনি; লবণ হ্রদ সম্ভর, দিদওয়ানা ও সারগোল",
+            "en": "Westernmost, includes the Thar; west of the Aravali; the seasonal Luni; salt lakes Sambhar, Didwana and Sargol"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "punjab_haryana",
+          "level": 2,
+          "label": {
+            "bn": "পাঞ্জাব-হরিয়ানা সমভূমি",
+            "en": "Punjab–Haryana plain"
+          },
+          "value": {
+            "bn": "রাজস্থান সমভূমির পূর্ব ও উত্তর-পূর্বে, পূর্ব সীমা যমুনা; ঢাল পশ্চিমে; সতলুজ, ঝিলম, চেনাব, রাভি ও বিয়াসের পলিতে গড়া; পাঁচটি প্রধান দোয়াবে বিভক্ত",
+            "en": "East and north-east of the Rajasthan plain up to the Yamuna; slopes west; built by the Satluj, Jhelum, Chenab, Ravi and Beas; five main doabs"
+          },
+          "claims": [
+            "c15",
+            "c24"
+          ]
+        },
+        {
+          "id": "doabs",
+          "level": 3,
+          "label": {
+            "bn": "পাঁচ দোয়াব",
+            "en": "The five doabs"
+          },
+          "value": {
+            "bn": "দোয়াব = দুই নদীর মাঝের জমি, যারা পরে মিলে যায়। বিস্ত-জলন্ধর: বিয়াস-সতলুজ; বারি: বিয়াস-রাভি; রচনা: রাভি-চেনাব; চজ: চেনাব-ঝিলম; সিন্ধ-সাগর: সিন্ধু ও ঝিলম-চেনাব",
+            "en": "Doab = land between two rivers that later join. Bist-Jalandhar: Beas–Satluj; Bari: Beas–Ravi; Rachna: Ravi–Chenab; Chaj: Chenab–Jhelum; Sindh-Sagar: Indus and Jhelum–Chenab"
+          },
+          "claims": [
+            "c24",
+            "c16",
+            "c25",
+            "c26",
+            "c27",
+            "c28"
+          ]
+        },
+        {
+          "id": "water_divide",
+          "level": 2,
+          "label": {
+            "bn": "সিন্ধু ও গঙ্গার জলবিভাজিকা",
+            "en": "Indus–Ganga water divide"
+          },
+          "value": {
+            "bn": "হরিয়ানা ও দিল্লি",
+            "en": "Haryana and Delhi"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "ganga_plain",
+          "level": 2,
+          "label": {
+            "bn": "গঙ্গা সমভূমি",
+            "en": "Ganga plain"
+          },
+          "value": {
+            "bn": "পশ্চিমে যমুনা থেকে পূর্বে বাংলাদেশ পর্যন্ত; প্রায় ৩.৭৫ লক্ষ বর্গকিমি; গড় উচ্চতা প্রায় ২০০ মিটার; ঢাল পূর্ব ও দক্ষিণ-পূর্বে; তিন ভাগ: উচ্চ, মধ্য ও নিম্ন গঙ্গা সমভূমি",
+            "en": "From the Yamuna to Bangladesh; about 3.75 lakh sq km; about 200 m high; slopes east and south-east; upper, middle and lower plains"
+          },
+          "claims": [
+            "c17",
+            "c29",
+            "c30"
+          ]
+        },
+        {
+          "id": "ganga_parts",
+          "level": 3,
+          "label": {
+            "bn": "উচ্চ, মধ্য ও নিম্ন গঙ্গা সমভূমির সীমা",
+            "en": "Limits of the upper, middle and lower Ganga plain"
+          },
+          "value": {
+            "bn": "উচ্চ: দিল্লি থেকে এলাহাবাদ; মধ্য: এলাহাবাদ থেকে ফারাক্কা; নিম্ন: বদ্বীপ অঞ্চল ও পশ্চিমবঙ্গ",
+            "en": "Upper: Delhi–Allahabad; middle: Allahabad–Farakka; lower: the delta and West Bengal"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "brahmaputra_plain",
+          "level": 2,
+          "label": {
+            "bn": "ব্রহ্মপুত্র সমভূমি (আসাম উপত্যকা)",
+            "en": "Brahmaputra plain (Assam valley)"
+          },
+          "value": {
+            "bn": "সবচেয়ে পূর্বের ভাগ; অসমের পূর্ব প্রান্ত থেকে বাংলাদেশ সীমান্তের কাছে ধুবড়ির পশ্চিম পর্যন্ত প্রায় ৭২০ কিমি লম্বা, ৬০–৭০ কিমি চওড়া; বেশিরভাগ অসমে; পলল পাখায় (অ্যালুভিয়াল ফ্যান) ভরা",
+            "en": "Easternmost; about 720 km from eastern Assam to west of Dhubri, 60–70 km wide; mostly in Assam; rich in alluvial fans"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "dhubri",
+          "level": 2,
+          "label": {
+            "bn": "ধুবড়িতে ব্রহ্মপুত্রের বাঁক",
+            "en": "The Brahmaputra's turn at Dhubri"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্ব থেকে দক্ষিণ-পশ্চিমে বয়ে ধুবড়িতে প্রায় ৯০° দক্ষিণে বাঁক নিয়ে বাংলাদেশে ঢোকে",
+            "en": "Flows north-east to south-west, then turns almost 90° south at Dhubri into Bangladesh"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "title": {
+        "bn": "নদী, বদ্বীপ ও জীবন",
+        "en": "Rivers, deltas and life"
+      },
+      "items": [
+        {
+          "id": "deltas",
+          "level": 1,
+          "label": {
+            "bn": "বদ্বীপ",
+            "en": "Deltas"
+          },
+          "value": {
+            "bn": "এই নদীগুলির মোহনায় পৃথিবীর বৃহত্তম কয়েকটি বদ্বীপ, যেমন বিখ্যাত সুন্দরবন বদ্বীপ",
+            "en": "Some of the world's largest deltas, e.g. the Sunderbans delta"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "meanders",
+          "level": 2,
+          "label": {
+            "bn": "সমভূমিতে নদীর আচরণ",
+            "en": "Rivers on the plain"
+          },
+          "value": {
+            "bn": "পাহাড়ে আঁকাবাঁকা, সমভূমিতে প্রবল বাঁক নেয় আর ঘন ঘন খাত বদলায়; গতিপথ বারবার বদলানোর জন্য কোশিকে বলে 'বিহারের দুঃখ'",
+            "en": "Tortuous in the hills, strongly meandering and shifting on the plains; the Kosi, 'sorrow of Bihar', keeps changing course"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "farming",
+          "level": 1,
+          "label": {
+            "bn": "কৃষি ও জনবসতি",
+            "en": "Farming and people"
+          },
+          "value": {
+            "bn": "উর্বর পলিমাটিতে গম, ধান, আখ ও পাট; তাই বিপুল জনসংখ্যা; পলিমাটির অঞ্চল নিবিড়ভাবে চাষ হয়, ঘনবসতিপূর্ণ",
+            "en": "Fertile alluvium grows wheat, rice, sugarcane and jute and supports a large population; intensively farmed and densely peopled"
+          },
+          "claims": [
+            "c06",
+            "c22"
+          ]
+        },
+        {
+          "id": "why_farming",
+          "level": 2,
+          "label": {
+            "bn": "কৃষির উপযোগী কেন",
+            "en": "Why good for farming"
+          },
+          "value": {
+            "bn": "উর্বর মাটি, যথেষ্ট জল, অনুকূল জলবায়ু ও সমতল ভূমি",
+            "en": "Fertile soil, enough water, a favourable climate and flat land"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "railways",
+          "level": 3,
+          "label": {
+            "bn": "রেলপথের বিস্তার",
+            "en": "Railways"
+          },
+          "value": {
+            "bn": "বিস্তীর্ণ সমতল, ঘন জনবসতি আর কৃষিসম্পদে রেলপথ গড়ার সবচেয়ে অনুকূল অবস্থা; তবে চওড়া নদীখাতে সেতু বানানো ছিল বাধা",
+            "en": "Flat land, dense population and farm wealth favoured railways; wide river beds needing bridges were the obstacle"
+          },
+          "claims": [
+            "c23"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "উত্তর থেকে দক্ষিণে ক্রম: ভাবর → তরাই → ভাঙর/খাদার। নদী ভাবরে হারায়, তরাইয়ে আবার ভেসে ওঠে।"
+      },
+      {
+        "bn": "ভাঙর = পুরনো পলি (কঙ্কর বেশি); খাদার = নতুন পলি, বেশি উর্বর। উল্টো লিখো না।"
+      },
+      {
+        "bn": "৩,২০০ কিমি গোটা সমভূমির দৈর্ঘ্য; ভারতে প্রায় ২,৪০০ কিমি।"
+      },
+      {
+        "bn": "সিন্ধু-গঙ্গার জলবিভাজিকা হরিয়ানা ও দিল্লি; বাংলাদেশে ঢোকার আগে ব্রহ্মপুত্রের ৯০° বাঁক ধুবড়িতে।"
+      }
+    ],
+    "memory": {
+      "bn": "ভাবর ৮–১০, তরাই ১০–২০ (কিমি): 'আট-দশ, দশ-বিশ'। দোয়াব পশ্চিম থেকে মনে রাখো: সিন্ধ-সাগর, চজ, রচনা, বারি, বিস্ত।"
+    },
+    "quick": [
+      {
+        "bn": "উত্তরের সমভূমি: ~৩,২০০ কিমি × ১৫০–৩০০ কিমি; ৫০–১৫০ মি উঁচু"
+      },
+      {
+        "bn": "পলির গভীরতা ১,০০০–২,০০০ মি"
+      },
+      {
+        "bn": "চার ভাগ: রাজস্থান, পাঞ্জাব-হরিয়ানা, গঙ্গা, ব্রহ্মপুত্র"
+      },
+      {
+        "bn": "ব্রহ্মপুত্র সমভূমি ~৭২০ কিমি × ৬০–৭০ কিমি"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plains"
+      }
+    ],
+    "facts": [
+      "GK-GEO-003"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "physical_india"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The northern plains are formed by the alluvial deposits brought by the rivers – the Indus, the Ganga and the Brahmaputra."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 30",
+      "quote": "The sediments are deposited in a vast depression at the south of the Himalayas which was formed as a result of the formation of the Himalayas. The sediments, transported by rivers originating from both the Himalayas and Peninsular India, were deposited in this expansive depression, which led to the formation of the plain."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "Since then, it has been gradually filled by the sediments brought by the Himalayan and Peninsular rivers. Average depth of alluvial deposits in these plains ranges from 1,000-2,000 m."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "These plains extend approximately 3,200 km from the east to the west. The average width of these plains varies between 150-300 km. The maximum depth of alluvium deposits varies between 1,000-2,000 m. From the north to the south, these can be divided into three major zones: the Bhabar, the Tarai and the alluvial plains. The alluvial plains can be further divided into the Khadar and the Bhangar."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 31",
+      "quote": "The Indo-Gangetic-Brahmaputra Plain, extending approximately over 3200 km from the mouth of River Indus to the mouth of River Ganga, is one of the largest alluvial plain in the world. It spreads over around 2400 km in India. The plain widens from east to west, with the width varying between 150 km and 300 km. This plain is bordered by the Shiwalik ranges in the north and the irregular edges of the Peninsular Plateau in the south. The plain covers an area of approximately 7 lakh sq.km. Features such as fertile soil, adequate water supply, favourable climate and flat topography make this region suitable for agriculture."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "The mouths of these mighty rivers also form some of the largest deltas of the world, for example, the famous Sunderbans delta. Otherwise, this is a featureless plain with a general elevation of 50-150 m above the mean sea level. The states of Haryana and Delhi form a water divide between the Indus and the Ganga river systems. As opposed to this, the Brahmaputra river flows from the northeast to the southwest direction before it takes an almost 90° southward turn at Dhubri before it enters into Bangladesh. These river valley plains have a fertile alluvial soil cover which supports a variety of crops like wheat, rice, sugarcane and jute, and hence, supports a large population."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "Bhabar is a narrow belt ranging between 8-10 km parallel to the Shiwalik foothills at the break-up of the slope. As a result of this, the streams and rivers coming from the mountains deposit heavy materials of rocks and boulders, and at times, disappear in this zone. South of the Bhabar is the Tarai belt, with an approximate width of 10-20 km where most of the streams and rivers re-emerge without having any properly demarcated channel, thereby, creating marshy and swampy conditions known as the Tarai. This has a luxurious growth of natural vegetation and houses a varied wildlife."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The south of Tarai is a belt consisting of old and new alluvial deposits known as the Bhangar and Khadar respectively. These plains have characteristic features of mature stage of fluvial erosional and depositional landforms such as sand bars, meanders, ox-bow lakes and braided channels. The Brahmaputra plains are known for their riverine islands and sand bars."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 7",
+      "quote": "According to their age alluvial soils can be classified as old alluvial (Bangar) and new alluvial (Khadar). The bangar soil has higher concentration of kanker"
+    },
+    {
+      "id": "c10",
+      "source": "s3",
+      "page": "p. 7",
+      "quote": "nodules than the Khadar. It has more fine particles and is more fertile than the bangar."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "page": "p. 7",
+      "quote": "In the upper reaches of the river valley i.e. near the place of the break of slope, the soils are coarse. Such soils are more common in piedmont plains such as Duars, Chos and Terai."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "page": "p. 31",
+      "quote": "Geographically, this plain can be considered as a single physiographic unit. However, based on the river system, direction of flow of rivers and topographical features, the plain can be divided into four regional divisions."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "page": "p. 32",
+      "quote": "The Rajasthan Plain, which includes the Thar Desert, marks the westernmost end of the North Indian Plain."
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "page": "p. 33",
+      "quote": "A significant river in this plain is the Luni, which is non-perennial in nature. There are numerous salt lakes in Rajasthan Plain, and some of the major salt lakes are Sambhar, Didwana, and Sargol."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "page": "p. 33",
+      "quote": "The Punjab-Haryana plain is situated to the east and northeast of the Rajasthan Plain. This plain is the western part of the North Indian Plain and extends upto the Yamuna River. The eastern border of this plain is defined by River Yamuna."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "page": "p. 33",
+      "quote": "It gently slopes towards the west. The Punjab Plain, a significant part of this region, is primarily formed by the deposition of sediments carried by rivers such as Satluj, Jhelum, Chenab, Ravi and Beas. Punjab is etymologically known as the Land of Five Rivers. The Punjab-Haryana Plain is divided into five major doabs. Do you know what a doab is? A doab is a land lying between two rivers that join together later."
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Bist-Jalandhar Doab - between the rivers Beas and Satluj."
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Bari Doab - between the rivers Beas and Ravi."
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Rachna Doab - between the rivers Ravi and Chenab."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Chaj Doab - between the rivers Chenab and Jhelum."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Sindh-Sagar Doab - between the rivers Indus and Jhelum-Chenab."
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "The Ganga Plain stretches from Bangladesh in the east to the Yamuna River in the west."
+    },
+    {
+      "id": "c29",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "an area of approximately 3.75 lakh sq.km. This expansive plain was formed through the depositional processes by River Ganga and its tributaries. The average elevation of the Ganga Plain is around 200 metres above mean sea level, and it exhibits a general slope towards the east and the southeast."
+    },
+    {
+      "id": "c30",
+      "source": "s2",
+      "page": "p. 34",
+      "quote": "Based on geographical features, the Ganga Plain has been further divided into three regions."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "page": "p. 22",
+      "quote": "This can be further divided into three subparts: Plain of Upper Ganga (the region between Delhi and Allahabad), Plain of Central Ganga (the region between Allahabad and Farakka) and Plain of lower Ganga (delta region and West Bengal)."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "page": "p. 35",
+      "quote": "The Brahmaputra Plain, known by various names such as Brahmaputra Valley, Assam Valley, and Assam Plain, constitutes the easternmost part of the North Indian Plain. Stretching from the easternmost edge of Assam to the west of Dubri, near the border of Bangladesh, it spans approximately 720 km in length, with the width ranging from 60 to 70 km. The major portion of the Brahmaputra Plain is located in the state of Assam."
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "page": "p. 35",
+      "quote": "This plain is rich in alluvial fans."
+    },
+    {
+      "id": "c21",
+      "source": "s5",
+      "page": "p. 20",
+      "quote": "In the Himalayan reaches, the course of these rivers is highly tortous, but over the plains they display a strong meandering tendency and shift their courses frequently. River Kosi, also know as the ‘sorrow of Bihar’, has been notorious for frequently changing its course."
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "page": "p. 7",
+      "quote": "Due to its high fertility, regions of alluvial soils are intensively cultivated and densely populated."
+    },
+    {
+      "id": "c23",
+      "source": "s6",
+      "page": "p. 74",
+      "quote": "The northern plains with their vast level land, high population density and rich agricultural resources provided the most favourable condition for their growth. However, a large number of rivers requiring construction of bridges across their wide beds posed some obstacles."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 2: In the Expansive Plain",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Land and People (Class IX Geography), Chapter 2: Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT state lists for the Punjab-Haryana and Ganga plains left out."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "sundarbans",
+  "section": "wildlife",
+  "kind": "national_park",
+  "order": 12,
+  "status": "PUBLISHED",
+  "name": { "bn": "সুন্দরবন", "en": "Sundarbans" },
+  "summary": {
+    "bn": "গঙ্গার বদ্বীপে পৃথিবীর বৃহত্তম ম্যানগ্রোভ অরণ্য: একসঙ্গে বিশ্ব ঐতিহ্যস্থল, বায়োস্ফিয়ার রিজার্ভ, ভারতের বৃহত্তম রামসার সাইট ও ব্যাঘ্র প্রকল্প। বাঘের সংখ্যা, ম্যানগ্রোভ আচ্ছাদন, ঘূর্ণিঝড়ের ঢাল হিসেবে ভূমিকা ও সংরক্ষণ উদ্যোগ।",
+    "en": "The world's largest mangrove forest in the Ganges delta: a World Heritage site, biosphere reserve, India's largest Ramsar site and a tiger reserve, with its tigers, mangrove cover, role against cyclones and conservation."
+  },
+  "tags": ["sundarbans", "mangroves", "west_bengal", "royal_bengal_tiger"],
+  "groups": [
+    {
+      "id": "identity",
+      "title": { "bn": "পরিচয়", "en": "Identity" },
+      "items": [
+        {
+          "id": "where", "level": 1,
+          "label": { "bn": "অবস্থান ও আয়তন", "en": "Location and size" },
+          "value": {
+            "bn": "গঙ্গার বদ্বীপে প্রায় ১০,০০০ বর্গ কিমি জল ও স্থল; ভারত ও বাংলাদেশে ছড়ানো সীমান্তপারের অরণ্য",
+            "en": "About 10,000 sq km of land and water in the Ganges delta, a transboundary forest shared with Bangladesh"
+          },
+          "claims": ["c01", "c19", "c18"]
+        },
+        {
+          "id": "largest_mangrove", "level": 1,
+          "label": { "bn": "বৃহত্তম ম্যানগ্রোভ", "en": "Largest mangrove forest" },
+          "value": { "bn": "পৃথিবীর বৃহত্তম ম্যানগ্রোভ অরণ্য-এলাকা এখানে", "en": "It contains the world's largest area of mangrove forests" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "wildlife", "level": 1,
+          "label": { "bn": "বন্যপ্রাণ", "en": "Wildlife" },
+          "value": {
+            "bn": "বাঘ, জলজ স্তন্যপায়ী, পাখি ও সরীসৃপের মতো বহু বিরল ও বিপন্ন প্রজাতি; এখানকার রয়্যাল বেঙ্গল টাইগার জলে শিকারে অনন্য দক্ষ",
+            "en": "Many rare or endangered species including tigers, aquatic mammals, birds and reptiles; its Royal Bengal tigers have unique aquatic hunting skills"
+          },
+          "claims": ["c19", "c04", "c06"]
+        },
+        {
+          "id": "mangrove_nature", "level": 2,
+          "label": { "bn": "ম্যানগ্রোভ বন কেমন", "en": "What mangroves are like" },
+          "value": {
+            "bn": "উপকূলের লবণাক্ত জলা, জোয়ারের খাঁড়ি, কাদা-চর ও মোহনায় জন্মায়; লবণ-সহিষ্ণু উদ্ভিদ; খাঁড়ি ও জোয়ার-ভাটায় কাটাকুটি, বহু পাখির আশ্রয়",
+            "en": "Grow in salt marshes, tidal creeks, mud flats and estuaries; salt-tolerant plants criss-crossed by creeks and tides, sheltering many birds"
+          },
+          "claims": ["c09", "c10"]
+        },
+        {
+          "id": "best_developed", "level": 2,
+          "label": { "bn": "ভারতে ম্যানগ্রোভ সবচেয়ে উন্নত", "en": "Where India's mangroves are best developed" },
+          "value": { "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ এবং পশ্চিমবঙ্গের সুন্দরবন", "en": "The Andaman and Nicobar Islands and the Sundarbans of West Bengal" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "wb_mangrove", "level": 2,
+          "label": { "bn": "পশ্চিমবঙ্গের ম্যানগ্রোভ আচ্ছাদন", "en": "West Bengal's mangrove cover" },
+          "value": {
+            "bn": "সুন্দরবন-সহ পশ্চিমবঙ্গে ISFR ২০১৩-য় ২,০৯৭ বর্গ কিমি, ISFR ২০২৩-এ ২,১১৯.১৬ বর্গ কিমি; এক দশকে ২২.১৬ বর্গ কিমি বৃদ্ধি, মূলত MISHTI ও CAMPA–MGNREGS-এর বনায়নে",
+            "en": "2,097 sq km (ISFR 2013) and 2,119.16 sq km (ISFR 2023) including the Sundarbans, a gain of 22.16 sq km, largely from MISHTI and CAMPA–MGNREGS work"
+          },
+          "claims": ["c12"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "title": { "bn": "এক জঙ্গল, চার মর্যাদা", "en": "One forest, four designations" },
+      "items": [
+        {
+          "id": "world_heritage", "level": 1,
+          "label": { "bn": "বিশ্ব ঐতিহ্যস্থল", "en": "World Heritage site" },
+          "value": { "bn": "সুন্দরবন জাতীয় উদ্যান, ১৯৮৭ সালে প্রাকৃতিক বিশ্ব ঐতিহ্যস্থল (পশ্চিমবঙ্গ)", "en": "Sundarbans National Park, a natural World Heritage site since 1987 (West Bengal)" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "biosphere", "level": 1,
+          "label": { "bn": "বায়োস্ফিয়ার রিজার্ভ", "en": "Biosphere reserve" },
+          "value": { "bn": "১৯৮৯-এ ঘোষিত; ২০০১-এ ইউনেস্কোর বিশ্ব নেটওয়ার্কে; ৯,৬৩০ বর্গ কিমি", "en": "Designated 1989; in UNESCO's world network since 2001; 9,630 sq km" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "ramsar", "level": 1,
+          "label": { "bn": "রামসার সাইট", "en": "Ramsar site" },
+          "value": {
+            "bn": "সুন্দরবন জলাভূমি, ৩০ জানুয়ারি ২০১৯ ঘোষিত; ৪,২৩,০০০ হেক্টর, ভারতের বৃহত্তম রামসার সাইট; ভারতের ম্যানগ্রোভ এলাকার ৬০%-এর বেশি",
+            "en": "Sundarban Wetland, designated 30 January 2019; 4,23,000 ha, India's largest Ramsar site, with over 60% of India's mangrove area"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "tiger_reserve", "level": 1,
+          "label": { "bn": "ব্যাঘ্র প্রকল্প", "en": "Tiger reserve" },
+          "value": { "bn": "সুন্দরবন জাতীয় উদ্যান ভারতের ব্যাঘ্র প্রকল্পগুলির একটি", "en": "Sundarbans National Park is one of India's tiger reserves" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "tigers_2022", "level": 2,
+          "label": { "bn": "বাঘের সংখ্যা", "en": "Tiger numbers" },
+          "value": { "bn": "২০২২-এর গণনায় সুন্দরবন ব্যাঘ্র প্রকল্পে ১০০টি বাঘ", "en": "100 tigers in the Sundarbans reserve in the 2022 estimate" },
+          "claims": ["c08"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "project_tiger_work", "level": 3,
+          "label": { "bn": "প্রজেক্ট টাইগারের কাজ", "en": "Project Tiger work" },
+          "value": { "bn": "সুন্দরবন ব্যাঘ্র প্রকল্পে চোরাশিকার-বিরোধী ক্যাম্প, বাসস্থানের উন্নতি, ক্যামেরা-ট্র্যাপ ও স্যাটেলাইট টেলিমেট্রিতে নজরদারি", "en": "Anti-poaching camps, habitat improvement, and camera-trap and satellite-telemetry monitoring in the Sundarban Tiger Reserve" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "ntca_meeting", "level": 3,
+          "label": { "bn": "NTCA-র ২৮তম বৈঠক", "en": "28th NTCA meeting" },
+          "value": {
+            "bn": "২১ ডিসেম্বর ২০২৫ সুন্দরবন ব্যাঘ্র প্রকল্পে NTCA-র ২৮তম বৈঠক ও প্রজেক্ট এলিফ্যান্টের স্টিয়ারিং কমিটির ২২তম বৈঠক, সভাপতি কেন্দ্রীয় পরিবেশমন্ত্রী",
+            "en": "The 28th NTCA meeting and 22nd Project Elephant Steering Committee met at the Sundarbans Tiger Reserve on 21 December 2025, chaired by the Union Environment Minister"
+          },
+          "claims": ["c17"]
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "title": { "bn": "প্রাকৃতিক ঢাল ও সংরক্ষণ", "en": "Natural shield and conservation" },
+      "items": [
+        {
+          "id": "shield", "level": 2,
+          "label": { "bn": "ঘূর্ণিঝড়ের ঢাল", "en": "Shield against cyclones" },
+          "value": {
+            "bn": "ঝড়, ঘূর্ণিঝড়, জলোচ্ছ্বাস ও লবণজলের অনুপ্রবেশ থেকে ভেতরের এলাকা বাঁচায়; মাছ ও খোলসযুক্ত প্রাণীর নার্সারি হিসেবে সমগ্র পূর্ব উপকূলের মৎস্যক্ষেত্র টিকিয়ে রাখে",
+            "en": "Shields inland areas from storms, cyclones, tidal surges and saltwater intrusion, and as a fish nursery sustains fisheries along India's entire east coast"
+          },
+          "claims": ["c05"]
+        },
+        {
+          "id": "threats_iczm", "level": 3,
+          "label": { "bn": "বিপদ ও ICZM", "en": "Threats and ICZM" },
+          "value": {
+            "bn": "লবণাক্ততা ও ভাঙন বড় বিপদ; রাজ্যের সঙ্গে মিলে কেন্দ্রের সমন্বিত উপকূল অঞ্চল ব্যবস্থাপনা (ICZM) প্রকল্প: ম্যানগ্রোভ রোপণ, লবণ-বাঁধ মজবুত করা ও বিকল্প জীবিকা",
+            "en": "Salinisation and erosion are key threats; Integrated Coastal Zone Management projects plant mangroves, strengthen saline embankments and promote alternative livelihoods"
+          },
+          "claims": ["c14"]
+        },
+        {
+          "id": "management_plan", "level": 3,
+          "label": { "bn": "পরিচালন পরিকল্পনা ও JFMC", "en": "Management plan and JFMCs" },
+          "value": {
+            "bn": "সুন্দরবন বায়োস্ফিয়ারের দীর্ঘমেয়াদি সংরক্ষণে বিস্তারিত পরিচালন পরিকল্পনা (জীববৈচিত্র্য, দুর্যোগ-সহনশীলতা, জনগণের অংশগ্রহণ); যৌথ বন পরিচালন কমিটির (JFMC) মাধ্যমে স্থানীয় মানুষকে ম্যানগ্রোভ রক্ষায় যুক্ত করা",
+            "en": "A comprehensive management plan for the Sundarbans biosphere, and local people engaged in mangrove stewardship through Joint Forest Management Committees"
+          },
+          "claims": ["c15", "c16"]
+        },
+        {
+          "id": "bangladesh", "level": 3,
+          "label": { "bn": "বাংলাদেশের সঙ্গে আলোচনা", "en": "Talks with Bangladesh" },
+          "value": { "bn": "সুন্দরবনে সীমান্তপারের সংরক্ষণ নিয়ে বাংলাদেশের সঙ্গে দ্বিপাক্ষিক আলোচনা হয়েছে", "en": "India held bilateral talks with Bangladesh on transboundary conservation in the Sundarbans" },
+          "claims": ["c18"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "বছরগুলো আলাদা: বিশ্ব ঐতিহ্য ১৯৮৭, বায়োস্ফিয়ার রিজার্ভ ১৯৮৯ (ইউনেস্কো নেটওয়ার্কে ২০০১), রামসার ২০১৯।" },
+      { "bn": "বায়োস্ফিয়ার রিজার্ভ ৯,৬৩০ বর্গ কিমি আর রামসার সাইট ৪,২৩,০০০ হেক্টর (৪,২৩০ বর্গ কিমি); দুটো সংখ্যা এক নয়।" },
+      { "bn": "১০,০০০ বর্গ কিমি পুরো সুন্দরবনের (ভারত ও বাংলাদেশ মিলিয়ে) মাপ, শুধু ভারতের অংশ নয়।" },
+      { "bn": "দেশের ম্যানগ্রোভ এলাকার ৬০%-এর বেশি সুন্দরবন জলাভূমিতে; কিন্তু পৃথিবীর বৃহত্তম ম্যানগ্রোভের ১০,০০০ বর্গ কিমি হিসাবটি ভারত-বাংলাদেশ মিলিয়ে।" }
+    ],
+    "memory": { "bn": "'৮৭-৮৯-২০০১-২০১৯': ঐতিহ্য, বায়োস্ফিয়ার, ইউনেস্কো নেটওয়ার্ক, রামসার।" },
+    "quick": [
+      { "bn": "বিশ্ব ঐতিহ্যস্থল: ১৯৮৭" },
+      { "bn": "বায়োস্ফিয়ার রিজার্ভ: ১৯৮৯, ৯,৬৩০ বর্গ কিমি" },
+      { "bn": "রামসার: ৩০ জানুয়ারি ২০১৯, দেশের বৃহত্তম" },
+      { "bn": "বাঘ (২০২২): ১০০" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-13", "section": "sundarbans" },
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" }
+    ],
+    "facts": ["GK-WBG-191", "GK-WBG-192", "GK-WBG-193", "GK-WBG-194", "GK-CA-102"]
+  },
+  "practice": { "topic": "geography", "subtopic": "west_bengal_geography" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 9", "quote": "The Sundarbans covers 10,000 km2 of land and water" },
+    { "id": "c19", "source": "s1", "page": "p. 9", "quote": "in the Ganges delta. It contains the world's largest area of mangrove forests. A number of rare or endangered species live in the park, including tigers, aquatic mammals, birds and reptiles." },
+    { "id": "c02", "source": "s2", "page": "p. 6", "quote": "1987 Sundarbans National Park West Bengal Natural" },
+    { "id": "c03", "source": "s3", "page": "p. 4", "quote": "5 Sundarbans* 1989 2001 West Bengal 9,630" },
+    { "id": "c04", "source": "s4", "quote": "Sundarban Wetland in West Bengal, designated on 30 January 2019, is India’s largest Ramsar Site at 4,23,000 hectares. It holds over 60 per cent of India’s mangrove area and a tiger population with unique aquatic hunting skills." },
+    { "id": "c05", "source": "s4", "quote": "The Sundarban mangroves shield inland areas from storms, cyclones, tidal surges and saltwater intrusion. They also serve as nurseries for fish and shellfish, sustaining fisheries along India’s entire eastern coast." },
+    { "id": "c06", "source": "s4", "quote": "Sundarban Wetland Mangroves; Royal Bengal tiger" },
+    { "id": "c07", "source": "s5", "page": "p. 15", "quote": "Corbett National Park in Uttarakhand, Sunderbans National Park in West Bengal, Bandhavgarh National Park in Madhya Pradesh, Sariska Wildlife Sanctuary in Rajasthan, Manas Tiger Reserve in Assam and Periyar Tiger Reserve in Kerala are some of the tiger reserves of India." },
+    { "id": "c08", "source": "s6", "quote": "The tiger abundance within the Tiger Reserve is highest in Corbett (260), followed by Bandipur (150), Nagarhole (141), Bandhavgarh (135), Dudhwa (135), Mudumalai(114), Kanha (105), Kaziranga (104), Sundarbans (100), Tadoba (97), Sathyamangalam (85), and Pench-MP (77)." },
+    { "id": "c09", "source": "s7", "page": "p. 45", "quote": "Mangroves grow along the coasts in the salt marshes, tidal creeks, mud flats and estuaries." },
+    { "id": "c10", "source": "s7", "page": "p. 46", "quote": "They consist of a number of salt-tolerant species of plants. Crisscrossed by creeks of stagnant water and tidal flows, these forests give shelter to a wide variety of birds." },
+    { "id": "c11", "source": "s7", "page": "p. 46", "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal." },
+    { "id": "c12", "source": "s8", "quote": "The total mangrove cover in West Bengal, including the Sundarbans, as per the Indian State of Forest Report (ISFR) 2013 and ISFR 2023 is 2,097 sq. km. and 2,119.16 sq. km. respectively, thus reflecting a gain of 22.16 sq. km over the last decade. This growth is largely attributed to afforestation and eco-restoration efforts under State and Central schemes such as MISHTI and CAMPA–MGNREGS convergence." },
+    { "id": "c13", "source": "s8", "quote": "conservation efforts for the Royal Bengal Tiger under Project Tiger in the Sundarban Tiger Reserve, which include anti-poaching camps, habitat improvement, and monitoring using camera traps and satellite telemetry." },
+    { "id": "c14", "source": "s8", "quote": "To address salinization, erosion, and other threats to the mangrove ecosystem including the Royal Bengal Tiger habitat, the Government, in coordination with the State Government of West Bengal, has implemented Integrated Coastal Zone Management (ICZM) projects involving mangrove afforestation, strengthening saline embankments, and promoting alternative livelihoods." },
+    { "id": "c15", "source": "s8", "quote": "key initiatives taken include preparation of a comprehensive management plan for the long-term conservation of the Sundarbans biosphere, with integrated attention to biodiversity, disaster resilience, and community participation." },
+    { "id": "c16", "source": "s8", "quote": "actively engage local communities in eco-development and mangrove stewardship through Joint Forest Management Committees (JFMCs)." },
+    { "id": "c17", "source": "s10", "quote": "The 28th Meeting of the National Tiger Conservation Authority (NTCA) and the 22nd Steering Committee Meeting of Project Elephant were held on 21 December 2025 at the Sundarbans Tiger Reserve, West Bengal, under the chairmanship of the Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav." },
+    { "id": "c18", "source": "s9", "page": "p. 6", "quote": "India signed MoUs with Cambodia for tiger reintroduction and held bilateral discussions with Bangladesh for transboundary conservation in the Sundarbans." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "UNESCO World Heritage Sites: Preserving Legacy and Cultural Treasures (PIB explainer, Ministry of Culture, 18 July 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jul/doc2024718350501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Turning the Wheel of Heritage: Sarnath's Path to the World Heritage List (PIB backgrounder, 26 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9701_20260826_11583001.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Biosphere Reserves in India: Celebrating the International Day for Biosphere Reserves (PIB backgrounder, 2 November 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10354_20261102_19022401.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance (PIB backgrounder, 25 October 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "All India Tiger Estimation 2022: Release of the detailed Report (Ministry of Environment, Forest and Climate Change, 29 July 2023)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1943922",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "Parliamentary Question: Conservation of the Sundarbans Mangrove Ecosystem (Ministry of Environment, Forest and Climate Change, Lok Sabha reply, 11 August 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155126",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "Union Environment Minister chairs NTCA and Project Elephant Meetings at Sundarbans (Ministry of Environment, Forest and Climate Change, 21 December 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207157",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: 'more than half of the Sundarbans in India' (doubtful)."},
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,856 @@
+{
+  "id": "chandrayaan_2",
+  "section": "space",
+  "kind": "mission",
+  "order": 31,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "চন্দ্রযান-২",
+    "en": "Chandrayaan-2"
+  },
+  "summary": {
+    "bn": "অরবিটার, বিক্রম ল্যান্ডার ও প্রজ্ঞান রোভার নিয়ে চাঁদের দক্ষিণ মেরু অঞ্চলের অভিযান: ২২ জুলাই ২০১৯ জিএসএলভি মার্ক-III-এ উৎক্ষেপণ; ল্যান্ডারের সঙ্গে ২.১ কিমি উচ্চতায় যোগাযোগ বিচ্ছিন্ন, অরবিটার চাঁদের কক্ষপথে।",
+    "en": "Orbiter, Vikram lander and Pragyan rover for the lunar south pole: launched by GSLV Mk III on 22 July 2019; contact with the lander was lost at 2.1 km, the orbiter reached lunar orbit."
+  },
+  "tags": [
+    "moon",
+    "lunar_mission",
+    "gslv_mk3",
+    "south_pole"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it was"
+          },
+          "value": {
+            "bn": "অরবিটার, ল্যান্ডার ও রোভার নিয়ে চাঁদের অনাবিষ্কৃত দক্ষিণ মেরু অঞ্চল অনুসন্ধানের অভিযান",
+            "en": "An orbiter, lander and rover to explore the unexplored south pole of the Moon"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "follow_on",
+          "level": 2,
+          "label": {
+            "bn": "আগের অভিযানের সঙ্গে সম্পর্ক",
+            "en": "Link to the earlier mission"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-১-এর পরবর্তী (follow-on) অভিযান; পার্থক্য হল, এতে চাঁদে নরম অবতরণ ও রোভার নামানোর চেষ্টা",
+            "en": "A follow-on to Chandrayaan-1; unlike it, Chandrayaan-2 attempted a soft landing and a rover"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "launch_date",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণের তারিখ",
+            "en": "Launch date"
+          },
+          "value": {
+            "bn": "২২ জুলাই ২০১৯",
+            "en": "22 July 2019"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "launch_vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "জিএসএলভি মার্ক-III-এম১ (GSLV MkIII-M1)",
+            "en": "GSLV MkIII-M1"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "launch_pad",
+          "level": 2,
+          "label": {
+            "bn": "উৎক্ষেপণ মঞ্চ",
+            "en": "Launch pad"
+          },
+          "value": {
+            "bn": "দ্বিতীয় উৎক্ষেপণ মঞ্চ, সতীশ ধাওয়ান মহাকাশ কেন্দ্র (SHAR), শ্রীহরিকোটা",
+            "en": "Second Launch Pad, Satish Dhawan Space Centre SHAR, Sriharikota"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "earth_orbit",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কক্ষপথ (পৃথিবীর চারদিকে)",
+            "en": "First orbit (around the Earth)"
+          },
+          "value": {
+            "bn": "অনুসূর (পেরিজি) ১৬৯.৭ কিমি, অপসূর (অ্যাপোজি) ৪৫,৪৭৫ কিমি",
+            "en": "Perigee 169.7 km, apogee 45,475 km"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "mass",
+          "level": 2,
+          "label": {
+            "bn": "মোট ভর",
+            "en": "Total mass"
+          },
+          "value": {
+            "bn": "৩৮৫০ কেজি (চন্দ্রযান-১ ছিল ১৩৮০ কেজি)",
+            "en": "3850 kg (Chandrayaan-1: 1380 kg)"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "unique",
+          "level": 3,
+          "label": {
+            "bn": "অভিযানের বিশেষত্ব",
+            "en": "What made it unique"
+          },
+          "value": {
+            "bn": "একটিমাত্র অভিযানে চাঁদের এক্সোস্ফিয়ার, পৃষ্ঠ ও ভূগর্ভ, সব স্তর একসঙ্গে অধ্যয়নের লক্ষ্য",
+            "en": "Aimed to study the exosphere, the surface and the sub-surface together in a single mission"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "title": {
+        "bn": "লক্ষ্য: কেন দক্ষিণ মেরু",
+        "en": "Goals: why the south pole"
+      },
+      "items": [
+        {
+          "id": "science_goals",
+          "level": 2,
+          "label": {
+            "bn": "বৈজ্ঞানিক লক্ষ্য",
+            "en": "Science goals"
+          },
+          "value": {
+            "bn": "ভূপ্রকৃতি (টোপোগ্রাফি), চন্দ্রকম্পন, খনিজ শনাক্তকরণ ও বণ্টন, পৃষ্ঠের রাসায়নিক গঠন, উপরের মাটির তাপীয় বৈশিষ্ট্য ও চাঁদের ক্ষীণ বায়ুমণ্ডলের গঠন অধ্যয়ন; চাঁদের উৎপত্তি ও বিবর্তন নতুনভাবে বোঝা",
+            "en": "Study topography, seismography, minerals, surface chemistry, thermo-physical properties of the top soil and the tenuous atmosphere, for a new understanding of the Moon's origin and evolution"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "why_south_pole",
+          "level": 2,
+          "label": {
+            "bn": "দক্ষিণ মেরু কেন",
+            "en": "Why the south pole"
+          },
+          "value": {
+            "bn": "উত্তর মেরুর চেয়ে এখানে ছায়ায় থাকা এলাকা অনেক বড়; চিরছায়া এলাকায় জল থাকার সম্ভাবনা; এখানকার গর্তগুলি 'কোল্ড ট্র্যাপ', যাতে প্রাচীন সৌরজগতের জীবাশ্ম-নথি রয়ে গেছে",
+            "en": "Far more surface stays in shadow than at the north pole; water may exist in permanently shadowed areas; its craters are cold traps holding a fossil record of the early Solar System"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "water_followup",
+          "level": 3,
+          "label": {
+            "bn": "চন্দ্রযান-১-এর জল আবিষ্কারের পরের ধাপ",
+            "en": "Following up Chandrayaan-1's water find"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-১-এর পাওয়া জলের অণু পৃষ্ঠে, পৃষ্ঠের নিচে ও এক্সোস্ফিয়ারে কতটা ছড়িয়ে আছে তা খোঁজা",
+            "en": "To find how far the water molecules found by Chandrayaan-1 extend on, below the surface and in the exosphere"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spacecraft",
+      "title": {
+        "bn": "অরবিটার, বিক্রম ও প্রজ্ঞান",
+        "en": "Orbiter, Vikram and Pragyan"
+      },
+      "items": [
+        {
+          "id": "orbiter",
+          "level": 3,
+          "label": {
+            "bn": "অরবিটার: ভর ও শক্তি",
+            "en": "Orbiter: mass and power"
+          },
+          "value": {
+            "bn": "২,৩৭৯ কেজি; ১,০০০ ওয়াট",
+            "en": "2,379 kg; 1,000 W"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "orbiter_role",
+          "level": 2,
+          "label": {
+            "bn": "অরবিটারের কাজ",
+            "en": "Orbiter's role"
+          },
+          "value": {
+            "bn": "চাঁদের পৃষ্ঠ পর্যবেক্ষণ এবং পৃথিবী ও বিক্রম ল্যান্ডারের মধ্যে যোগাযোগ রিলে করা; বায়ালালুর ভারতীয় ডিপ স্পেস নেটওয়ার্কের (IDSN) সঙ্গে যোগাযোগ",
+            "en": "Observe the surface and relay communication between Earth and the Vikram lander; talks to the IDSN at Byalalu"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "vikram_name",
+          "level": 1,
+          "label": {
+            "bn": "ল্যান্ডারের নাম",
+            "en": "Name of the lander"
+          },
+          "value": {
+            "bn": "বিক্রম, ভারতের মহাকাশ কর্মসূচির জনক ডঃ বিক্রম এ. সারাভাইয়ের নামে",
+            "en": "Vikram, after Dr Vikram A Sarabhai, Father of the Indian Space Programme"
+          },
+          "claims": [
+            "c13",
+            "c29"
+          ],
+          "note": {
+            "bn": "বিক্রম ল্যান্ডার তৈরি হয়েছিল চাঁদে ভারতের প্রথম নরম অবতরণের জন্য।",
+            "en": "Vikram was designed to execute India's first soft landing on the Moon."
+          }
+        },
+        {
+          "id": "vikram_mass",
+          "level": 3,
+          "label": {
+            "bn": "বিক্রম ল্যান্ডার: ভর ও শক্তি",
+            "en": "Vikram lander: mass and power"
+          },
+          "value": {
+            "bn": "১,৪৭১ কেজি; ৬৫০ ওয়াট",
+            "en": "1,471 kg; 650 W"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "pragyan_name",
+          "level": 1,
+          "label": {
+            "bn": "রোভারের নাম ও অর্থ",
+            "en": "Name of the rover"
+          },
+          "value": {
+            "bn": "প্রজ্ঞান, সংস্কৃতে অর্থ 'জ্ঞান' (wisdom); ছয় চাকার রোবট-যান",
+            "en": "Pragyan, Sanskrit for 'wisdom'; a six-wheeled robotic vehicle"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "pragyan_mass",
+          "level": 3,
+          "label": {
+            "bn": "প্রজ্ঞান রোভার: ভর ও শক্তি",
+            "en": "Pragyan rover: mass and power"
+          },
+          "value": {
+            "bn": "২৭ কেজি; ৫০ ওয়াট",
+            "en": "27 kg; 50 W"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "planned_life",
+          "level": 2,
+          "label": {
+            "bn": "পরিকল্পিত আয়ু",
+            "en": "Planned mission life"
+          },
+          "value": {
+            "bn": "অরবিটার ১ বছর; বিক্রম ও প্রজ্ঞান ১ চান্দ্র দিন (= পৃথিবীর ১৪ দিন)",
+            "en": "Orbiter one year; Vikram and Pragyan one lunar day (= 14 Earth days)"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "payload_count",
+          "level": 2,
+          "label": {
+            "bn": "বৈজ্ঞানিক যন্ত্রের সংখ্যা",
+            "en": "Number of instruments"
+          },
+          "value": {
+            "bn": "অরবিটারে ৮টি, ল্যান্ডারে ৩টি, রোভারে ২টি; সঙ্গে নাসার একটি নিষ্ক্রিয় (passive) পরীক্ষা",
+            "en": "Orbiter 8, lander 3, rover 2, plus a passive experiment from NASA"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "ohrc",
+          "level": 3,
+          "label": {
+            "bn": "অরবিটার হাই রেজোলিউশন ক্যামেরা (OHRC)",
+            "en": "Orbiter High Resolution Camera (OHRC)"
+          },
+          "value": {
+            "bn": "অবতরণস্থলের খুঁটিনাটি ছবি তুলে গর্ত বা বড় পাথর শনাক্ত করে, যাতে ল্যান্ডার নিরাপদে নামতে পারে",
+            "en": "Images the landing site to spot craters or boulders so the lander can touch down safely"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "class",
+          "level": 3,
+          "label": {
+            "bn": "CLASS যন্ত্র",
+            "en": "CLASS instrument"
+          },
+          "value": {
+            "bn": "এক্স-রে ফ্লুরেসেন্স দিয়ে চাঁদে ম্যাগনেশিয়াম, অ্যালুমিনিয়াম, সিলিকন, ক্যালসিয়াম, টাইটানিয়াম, লোহা ও সোডিয়াম খোঁজে",
+            "en": "Uses X-ray fluorescence to look for magnesium, aluminium, silicon, calcium, titanium, iron and sodium"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "dfsar",
+          "level": 3,
+          "label": {
+            "bn": "দ্বৈত কম্পাঙ্কের SAR (DFSAR)",
+            "en": "Dual Frequency SAR (DFSAR)"
+          },
+          "value": {
+            "bn": "L-ব্যান্ডে পূর্ণ-পোলারিমেট্রিক মোডে ও সর্বোচ্চ রেজোলিউশনে (২৫ মিটার/পিক্সেল) চাঁদের মানচিত্র তৈরি করা প্রথম যন্ত্র",
+            "en": "The first instrument to map the Moon in L-band full-polarimetric mode at the highest resolution (25 m/pixel)"
+          },
+          "claims": [
+            "c21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "title": {
+        "bn": "যাত্রা ও অবতরণের চেষ্টা",
+        "en": "Journey and landing attempt"
+      },
+      "items": [
+        {
+          "id": "tli",
+          "level": 2,
+          "label": {
+            "bn": "পৃথিবীর কক্ষপথ ছাড়া (TLI)",
+            "en": "Leaving Earth orbit (TLI)"
+          },
+          "value": {
+            "bn": "১৪ আগস্ট ২০১৯, ট্রান্স লুনার ইনসারশন কৌশলের পর",
+            "en": "14 August 2019, after the Trans Lunar Insertion manoeuvre"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "loi",
+          "level": 2,
+          "label": {
+            "bn": "চাঁদের কক্ষপথে প্রবেশ",
+            "en": "Entering lunar orbit"
+          },
+          "value": {
+            "bn": "২০ আগস্ট ২০১৯",
+            "en": "20 August 2019"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "separation",
+          "level": 2,
+          "label": {
+            "bn": "বিক্রম অরবিটার থেকে আলাদা",
+            "en": "Vikram separated from the orbiter"
+          },
+          "value": {
+            "bn": "২ সেপ্টেম্বর ২০১৯, ১০০ কিমি চান্দ্র মেরু-কক্ষপথে থাকার সময়",
+            "en": "2 September 2019, from a 100 km lunar polar orbit"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "deorbit",
+          "level": 3,
+          "label": {
+            "bn": "ডি-অরবিট কৌশল",
+            "en": "De-orbit manoeuvres"
+          },
+          "value": {
+            "bn": "বিক্রমের দুটি ডি-অরবিট কৌশলে কক্ষপথ হয় ১০০ কিমি × ৩৫ কিমি; দ্বিতীয়টি ৪ সেপ্টেম্বর ২০১৯, ৯ সেকেন্ডের",
+            "en": "Two de-orbit manoeuvres put Vikram into a 100 km × 35 km orbit; the second, on 4 September 2019, lasted 9 seconds"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "contact_lost",
+          "level": 1,
+          "label": {
+            "bn": "অবতরণের সময় কী হয়েছিল",
+            "en": "What happened during landing"
+          },
+          "value": {
+            "bn": "২.১ কিমি উচ্চতা পর্যন্ত অবতরণ স্বাভাবিক ছিল; তারপর ল্যান্ডারের সঙ্গে গ্রাউন্ড স্টেশনের যোগাযোগ বিচ্ছিন্ন হয়",
+            "en": "The descent was normal down to 2.1 km; then communication from the lander was lost"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "why_failed",
+          "level": 3,
+          "label": {
+            "bn": "অবতরণ ব্যর্থ হওয়ার কারণ (সরকারি ব্যাখ্যা)",
+            "en": "Why the landing failed (official explanation)"
+          },
+          "value": {
+            "bn": "ল্যান্ডার মডিউলের শেষ পর্যায়ের কার্যক্ষমতায় কিছু অপ্রত্যাশিত তারতম্যে চাঁদ ছোঁয়ার মুহূর্তে গতিবেগ বেশি ছিল; তবু অভিযানের ৯৮% সাফল্য, বেশিরভাগ উদ্দেশ্য পূর্ণ",
+            "en": "Unexpected variations in the last phase of the lander module's performance led to higher touchdown velocities; the mission still achieved 98% success"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "vikram_located",
+          "level": 3,
+          "label": {
+            "bn": "বিক্রমের খোঁজ",
+            "en": "Locating Vikram"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-২-এর অরবিটার বিক্রমকে খুঁজে পায়, কিন্তু যোগাযোগ স্থাপন হয়নি",
+            "en": "The orbiter located Vikram, but no communication could be made"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "tiranga",
+          "level": 1,
+          "label": {
+            "bn": "চন্দ্রযান-২-এর ছাপের জায়গার নাম",
+            "en": "Name of the Chandrayaan-2 spot"
+          },
+          "value": {
+            "bn": "তিরঙ্গা পয়েন্ট; ২৬ আগস্ট ২০২৩ বেঙ্গালুরুর ISTRAC-এ প্রধানমন্ত্রী এই নাম ঘোষণা করেন",
+            "en": "Tiranga point, announced by the Prime Minister at ISTRAC, Bengaluru, on 26 August 2023"
+          },
+          "note": {
+            "bn": "প্রধানমন্ত্রীর কথায়, এই জায়গা মনে করিয়ে দেবে যে ব্যর্থতাই শেষ নয়।",
+            "en": "In the Prime Minister's words, it will remind us that failure is not the end."
+          },
+          "claims": [
+            "c26",
+            "c27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orbiter_results",
+      "title": {
+        "bn": "অরবিটারের সাফল্য",
+        "en": "What the orbiter achieved"
+      },
+      "items": [
+        {
+          "id": "orbiter_camera",
+          "level": 2,
+          "label": {
+            "bn": "অরবিটারের ক্যামেরা",
+            "en": "Orbiter camera"
+          },
+          "value": {
+            "bn": "০.৩ মিটার রেজোলিউশনের ক্যামেরা; এর ছবি বিশ্বের বিজ্ঞানীদের কাজে লাগবে বলে জানানো হয়",
+            "en": "A 0.3 m resolution camera whose images were expected to serve the global scientific community"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "long_life",
+          "level": 2,
+          "label": {
+            "bn": "অরবিটারের আয়ু",
+            "en": "Orbiter's life"
+          },
+          "value": {
+            "bn": "নিখুঁত উৎক্ষেপণ ও মিশন পরিচালনায় পরিকল্পিত ১ বছরের জায়গায় প্রায় ৭ বছরের আয়ু নিশ্চিত হয়",
+            "en": "Precise launch and mission management ensured a life of almost seven years instead of the planned one year"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "orbiter_mission",
+          "level": 2,
+          "label": {
+            "bn": "অরবিটার কী খুঁজছে",
+            "en": "What the orbiter studies"
+          },
+          "value": {
+            "bn": "আটটি যন্ত্রে চাঁদের বিবর্তন এবং মেরু অঞ্চলে খনিজ ও জলের অণুর মানচিত্র",
+            "en": "With eight instruments: the Moon's evolution and maps of minerals and water molecules in the polar regions"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "still_orbiting",
+          "level": 3,
+          "label": {
+            "bn": "অরবিটার এখনও কক্ষপথে",
+            "en": "Orbiter still in orbit"
+          },
+          "value": {
+            "bn": "২০১৯ থেকে চাঁদের কক্ষপথে থেকে উন্নত মানের তথ্য পাঠাচ্ছে (৮ নভেম্বর ২০২৫-এর হিসাবে)",
+            "en": "In lunar orbit since 2019 and sending high-quality data (as of 8 November 2025)"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2025-11-08",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "চন্দ্রযান-২ উৎক্ষেপণ করে জিএসএলভি মার্ক-III-এম১, পিএসএলভি নয় (চন্দ্রযান-১ ছিল PSLV-C11-এ)।"
+      },
+      {
+        "bn": "অভিযান পুরো ব্যর্থ নয়: ল্যান্ডারের সঙ্গে যোগাযোগ বিচ্ছিন্ন হয় ২.১ কিমি উচ্চতায়, কিন্তু অরবিটার চাঁদের কক্ষপথে কাজ করে চলেছে; সরকারি হিসাবে ৯৮% সাফল্য।"
+      },
+      {
+        "bn": "'তিরঙ্গা' চন্দ্রযান-২-এর ছাপের জায়গা; 'শিবশক্তি' চন্দ্রযান-৩-এর অবতরণস্থল। দুটি নামই ঘোষণা হয় ২৬ আগস্ট ২০২৩।"
+      },
+      {
+        "bn": "ল্যান্ডারের নাম বিক্রম (বিক্রম সারাভাইয়ের নামে), রোভারের নাম প্রজ্ঞান (অর্থ 'জ্ঞান'); উল্টে যেও না।"
+      }
+    ],
+    "memory": {
+      "bn": "২২ জুলাই → ১৪ আগস্ট (TLI) → ২০ আগস্ট (চাঁদের কক্ষপথ) → ২ সেপ্টেম্বর (বিক্রম আলাদা)। যন্ত্র ৮ + ৩ + ২।"
+    },
+    "quick": [
+      {
+        "bn": "উৎক্ষেপণ: ২২ জুলাই ২০১৯, জিএসএলভি মার্ক-III-এম১, দ্বিতীয় উৎক্ষেপণ মঞ্চ"
+      },
+      {
+        "bn": "তিন অংশ: অরবিটার, বিক্রম ল্যান্ডার, প্রজ্ঞান রোভার"
+      },
+      {
+        "bn": "মোট ভর ৩৮৫০ কেজি"
+      },
+      {
+        "bn": "চান্দ্র মেরু-কক্ষপথ ১০০ কিমি; ল্যান্ডারের যোগাযোগ বিচ্ছিন্ন ২.১ কিমিতে"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s2",
+      "quote": "It comprised an Orbiter, Lander and Rover to explore the unexplored South Pole of the Moon."
+    },
+    {
+      "id": "c02",
+      "source": "s5",
+      "quote": "Chandrayaan-2 is a follow-on mission to the Chandrayaan-1 Mission. Chandryaan-2 comprises of an Orbiter, Lander (Vikram) and Rover (Pragyaan) 13. In what way is Chandrayaan-2 different from Chandrayaan-1 ? Unlike Chandrayaan-1, Chandrayaan-2 will attempt to soft land its Vikram module on the lunar surface and deploy a six-wheeled Rover, Pragyaan on the Moon to carry out several scientific experiments."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "India’s Geosynchronous Satellite Launch Vehicle, GSLV MkIII-M1, successfully launched Chandrayaan-2 spacecraft on July 22, 2019 into its planned orbit with a perigee (nearest point to Earth) of 169.7 km and an apogee (farthest point to Earth) of 45,475 km."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "The launch took place from the Second Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota."
+    },
+    {
+      "id": "c05",
+      "source": "s5",
+      "quote": "The lift-off mass of Chandrayaan-1 was 1380 kg while Chandrayaan-2 weighs 3850 kg."
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "quote": "This is a unique mission which aims at studying not just one area of the Moon but all the areas combining the exosphere, the surface as well as the sub-surface of the moon in a single mission."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "The mission is designed to expand the lunar scientific knowledge through detailed study of topography, seismography, mineral identification and distribution, surface chemical composition, thermo-physical characteristics of top soil and composition of the tenuous lunar atmosphere, leading to a new understanding of the origin and evolution of the Moon."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "The Lunar South pole is especially interesting because of the lunar surface area that remains in shadow is much larger than that at the North Pole. There could be a possibility of presence of water in permanently shadowed areas around it. In addition, South Pole region has craters that are cold traps and contain a fossil record of the early Solar System."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "Evidence for water molecules discovered by Chandrayaan-1, required further studies on the extent of water molecule distribution on the surface, below the surface and in the tenous lunar exosphere to address the origin of water on Moon."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "Orbiter weight 2,379 kg Electric Power Generation Capability 1,000 W"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "The Orbiter will observe the lunar surface and relay communication between Earth and Chandrayaan 2's Lander — Vikram."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "Chandrayaan 2 Orbiter is capable of communicating with Indian Deep Space Network (IDSN) at Byalalu as well as the Vikram Lander."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "The Lander of Chandrayaan-2 was named Vikram after Dr Vikram A Sarabhai, the Father of the Indian Space Programme."
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "Lander — Vikram weight 1,471 kg Electric Power Generation Capability 650 W"
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "Chandrayaan-2’s Rover was a 6-wheeled robotic vehicle named as Pragyan, which translates to 'wisdom' in Sanskrit."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "Rover — Pragyan weight 27 kg Electric Power Generation Capability 50 W"
+    },
+    {
+      "id": "c17",
+      "source": "s5",
+      "quote": "The mission life of Orbiter will be one year whereas the mission life of lander (Vikram) and rover (Pragyan) will be one Lunar day which is equal to fourteen earth days."
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "The Orbiter carries eight scientific payloads for mapping the lunar surface and study the exosphere (outer atmosphere) of the Moon. The Lander carries three scientific payloads to conduct surface and subsurface science experiments. The Rover carries two payloads to enhance our understanding of the lunar surface. A passive experiment from NASA will also be carried onboard Chandrayaan-2."
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "OHRC provides high-resolution images of the landing site — ensuring the Lander's safe touchdown by detecting any craters or boulders prior to separation."
+    },
+    {
+      "id": "c20",
+      "source": "s6",
+      "quote": "CLASS measures the Moon's X-ray Fluorescence (XRF) spectra to examine the presence of major elements such as Magnesium, Aluminium, Silicon, Calcium, Titanium, Iron, and Sodium."
+    },
+    {
+      "id": "c21",
+      "source": "s9",
+      "quote": "November 08, 2025 The Chandrayaan-2 Orbiter is in orbit around the Moon since 2019 and has been providing high quality data. One of the payloads, the Dual Frequency Synthetic Aperture Radar (DFSAR) is the first instrument that has mapped the Moon using L-band in full-polarimetric mode and in highest resolution (25m/pixel)."
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "After the injection of Chandrayaan-2, a series of maneuvers were carried out to raise its orbit and on August 14, 2019, following Trans Lunar Insertion (TLI) maneuver, the spacecraft escaped from orbiting the earth and followed a path that took it to the vicinity of the Moon. On August 20, 2019, Chandrayaan-2 was successfully inserted into lunar orbit. While orbiting the moon in a 100 km lunar polar orbit, on September 02, 2019, Vikram Lander was separated from the Orbiter in preparation for landing. Subsequently, two de-orbit maneuvers were performed on Vikram Lander so as to change its orbit and begin circling the moon in a 100 km x 35 km orbit. Vikram Lander descent was as planned and normal performance was observed upto an altitude of 2.1 km. Subsequently communication from lander to the ground stations was lost."
+    },
+    {
+      "id": "c23",
+      "source": "s7",
+      "quote": "The second de-orbiting maneuver for Chandrayaan-2 spacecraft was performed successfully today (September 04, 2019) beginning at 0342 hrs IST as planned, using the onboard propulsion system. The duration of the maneuver was 9 seconds."
+    },
+    {
+      "id": "c24",
+      "source": "s10",
+      "quote": "India’s earlier effort Chandrayan-2 also achieved 98% success, fulfilling most of the mission’s objectives though certain unexpected variations in performances of the last phase of the Lander Module led to higher velocities at touchdown of Chandrayaan-2."
+    },
+    {
+      "id": "c25",
+      "source": "s7",
+      "quote": "Vikram lander has been located by the orbiter of Chandrayaan-2, but no communication with it yet."
+    },
+    {
+      "id": "c26",
+      "source": "s8",
+      "quote": "The Prime Minister stated that the point where Chandrayaan 2 left its footprints will now be called ‘Tiranga’. This point, the Prime Minister said, will serve as an inspiration for every effort that India makes and remind us that failure is not the end."
+    },
+    {
+      "id": "c27",
+      "source": "s8",
+      "quote": "Posted On: 26 AUG 2023 9:34AM by PIB Delhi The Prime Minister, Shri Narendra Modi visited the ISRO Telemetry Tracking and Command Network (ISTRAC) in Bengaluru after his arrival from Greece and addressed Team ISRO on the success of Chandrayaan-3."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "The Orbiter placed in its intended orbit around the Moon will enrich our understanding of the moon’s evolution and mapping of the minerals and water molecules in Polar regions, using its eight state-of-the-art scientific instruments. The Orbiter camera is the highest resolution camera (0.3 m) in any lunar mission so far and will provide high resolution images which will be immensely useful to the global scientific community. The precise launch and mission management has ensured a long life of almost seven years instead of the planned one year."
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "The lander was designed to execute India's first soft landing on the lunar surface."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s2",
+      "title": "GSLV-Mk III - M1 / Chandrayaan-2 Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_GSLVMkIIIM1.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Chandrayaan-2 (mission home: why the Moon, why the south pole)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayan_2.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Chandrayaan-2 spacecraft",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/chandrayan_spacecraft.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Frequently Asked Questions: Chandrayaan-1 and Chandrayaan-2",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/FAQ_chandrayan2.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Chandrayaan2 Complete Project Payloads",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/chandrayaan2-payloads.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Chandrayaan-2: Latest Updates",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/latest_updates.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "PM addresses Team ISRO on success of Chandrayaan-3 (26 August 2023)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1952360",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "ISRO Offers Advanced Data Products for Deeper Understanding of the Lunar Polar Region (8 November 2025)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Lunar_Polar_Region.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "Vice President greets ISRO on successful landing of Chandrayaan-3 (23 August 2023)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1951522",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: 'highest-resolution camera so far' and 'most powerful launcher to date' (undated records); orbiter 'operational' status except the dated item (as_of 2025-11-08); current officials."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

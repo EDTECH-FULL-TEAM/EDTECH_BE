@@ -1,0 +1,564 @@
+{
+  "id": "project_tiger",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": { "bn": "প্রজেক্ট টাইগার ও ভারতের বাঘ", "en": "Project Tiger and India's tigers" },
+  "summary": {
+    "bn": "১৯৭৩-এ কেন প্রজেক্ট টাইগার শুরু হল, NTCA ও ব্যাঘ্র প্রকল্পের কোর-বাফার কাঠামো, সর্বভারতীয় বাঘ গণনা ২০২২-এর সংখ্যা, রাজ্য ও প্রকল্পভিত্তিক তালিকা এবং বাঘ সংরক্ষণে আন্তর্জাতিক সহযোগিতা।",
+    "en": "Why Project Tiger began in 1973, the NTCA and the core-buffer design of tiger reserves, the 2022 tiger estimate with state and reserve rankings, and international cooperation on tigers."
+  },
+  "tags": ["project_tiger", "ntca", "tiger_reserves", "tiger_estimation"],
+  "groups": [
+    {
+      "id": "origin",
+      "title": { "bn": "পটভূমি ও সূচনা", "en": "Background and launch" },
+      "items": [
+        {
+          "id": "decline", "level": 1,
+          "label": { "bn": "বাঘ কতটা কমে গিয়েছিল", "en": "How far tigers had fallen" },
+          "value": {
+            "bn": "১৯৭৩-এ দেখা গেল, শতাব্দীর শুরুতে আনুমানিক ৫৫,০০০ থেকে বাঘ কমে মাত্র ১,৮২৭-এ দাঁড়িয়েছে",
+            "en": "In 1973 the tiger population was found to have fallen to 1,827 from about 55,000 at the turn of the century"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "threats", "level": 2,
+          "label": { "bn": "বাঘের প্রধান বিপদ", "en": "Main threats" },
+          "value": {
+            "bn": "ব্যবসার জন্য চোরাশিকার, বাসস্থান সংকোচন, শিকার-প্রাণী কমে যাওয়া, জনসংখ্যা বৃদ্ধি; বিশেষত এশীয় দেশগুলিতে বাঘের চামড়ার ব্যবসা ও প্রথাগত ওষুধে হাড়ের ব্যবহার বাঘকে বিলুপ্তির কিনারায় নিয়ে যায়",
+            "en": "Poaching for trade, shrinking habitat, depletion of prey and growing human population; trade in skins and the use of bones in traditional medicine pushed tigers to the brink"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "india_nepal", "level": 2,
+          "label": { "bn": "ভারত ও নেপাল কেন লক্ষ্য", "en": "Why India and Nepal were targeted" },
+          "value": {
+            "bn": "পৃথিবীর টিকে থাকা বাঘের প্রায় দুই-তৃতীয়াংশের বাসস্থান ভারত ও নেপালে, তাই এই দুই দেশ চোরাশিকার ও অবৈধ ব্যবসার প্রধান লক্ষ্য হয়ে ওঠে",
+            "en": "India and Nepal held about two-thirds of the world's surviving tigers, so they became prime targets for poaching and illegal trade"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "launch", "level": 1,
+          "label": { "bn": "প্রজেক্ট টাইগার শুরু", "en": "Launch of Project Tiger" },
+          "value": {
+            "bn": "১৯৭৩ সালে; বিশ্বের সবচেয়ে বেশি প্রচারিত বন্যপ্রাণ অভিযানগুলির একটি; লক্ষ্য শুধু একটি বিপন্ন প্রজাতি বাঁচানো নয়, সমান গুরুত্বে বড় মাপের বায়োটাইপ (বাস্তু-এলাকা) রক্ষা",
+            "en": "In 1973; one of the world's best-publicised wildlife campaigns, aimed as much at preserving large biotypes as at saving one species"
+          },
+          "claims": ["c04", "c05"]
+        },
+        {
+          "id": "objective", "level": 2,
+          "label": { "bn": "প্রকল্পের মূল উদ্দেশ্য", "en": "Main objective" },
+          "value": {
+            "bn": "বৈজ্ঞানিক, নান্দনিক, সাংস্কৃতিক ও পরিবেশগত মূল্যের জন্য ভারতে বাঘের টেকসই (viable) সংখ্যা বজায় রাখা, আর জৈবিক গুরুত্বের এলাকাগুলিকে মানুষের উপকার, শিক্ষা ও উপভোগের জন্য প্রাকৃতিক ঐতিহ্য হিসেবে রক্ষা",
+            "en": "To maintain a viable tiger population for scientific, aesthetic, cultural and ecological values, and to preserve biologically important areas as natural heritage"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "nine_reserves", "level": 2,
+          "label": { "bn": "শুরুতে কয়টি ব্যাঘ্র প্রকল্প", "en": "Tiger reserves at the start" },
+          "value": { "bn": "নয়টি", "en": "Nine" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "phases", "level": 3,
+          "label": { "bn": "বাঘ সংরক্ষণের দুই পর্ব", "en": "Two phases of tiger conservation" },
+          "value": {
+            "bn": "প্রথম পর্ব (১৯৭০-এর দশক): বন্যপ্রাণ সুরক্ষা আইন ও বাঘের জন্য সুরক্ষিত এলাকা; ১৯৮০-র দশকে ব্যাপক চোরাশিকারে আবার পতন; দ্বিতীয় পর্ব ২০০৫ থেকে: ভূদৃশ্য-স্তরের দৃষ্টিভঙ্গি, সম্প্রদায়ের অংশগ্রহণ, কড়া আইন প্রয়োগ ও আধুনিক প্রযুক্তিতে বৈজ্ঞানিক নজরদারি",
+            "en": "Phase one (1970s): the Wildlife Protection Act and protected areas; a decline in the 1980s from poaching; phase two from 2005: landscape approach, community support, strict enforcement and scientific monitoring"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "fifty_years", "level": 2,
+          "label": { "bn": "প্রজেক্ট টাইগারের ৫০ বছর", "en": "50 years of Project Tiger" },
+          "value": {
+            "bn": "২০২৩ সালে ৫০ বছর পূর্ণ; ৯ এপ্রিল ২০২৩ কর্ণাটকের মাইসুরুতে প্রধানমন্ত্রী স্মারক অনুষ্ঠানের উদ্বোধন করেন; 'অমৃত কাল কা ভিশন ফর টাইগার কনজারভেশন' প্রকাশ ও স্মারক মুদ্রা",
+            "en": "Completed 50 years in 2023; the Prime Minister opened the commemorative event at Mysuru, Karnataka, on 9 April 2023; the 'Amrit Kaal Ka Vision for Tiger Conservation' was released and a coin issued"
+          },
+          "claims": ["c08", "c09"]
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": { "bn": "পরিচালনা: NTCA ও আইন", "en": "Governance: NTCA and the law" },
+      "items": [
+        {
+          "id": "css", "level": 2,
+          "label": { "bn": "প্রকল্পের ধরন", "en": "Type of scheme" },
+          "value": {
+            "bn": "ভারত সরকারের ফ্ল্যাগশিপ কেন্দ্র-প্রযোজিত প্রকল্প (Centrally Sponsored Scheme); রূপায়ণ করে পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক (MoEFCC); বাঘ-থাকা রাজ্যগুলিকে আর্থিক ও কারিগরি সাহায্য দেয়",
+            "en": "A flagship Centrally Sponsored Scheme run by the MoEFCC, giving financial and technical help to tiger range states"
+          },
+          "claims": ["c10"]
+        },
+        {
+          "id": "merged_scheme", "level": 3,
+          "label": { "bn": "'প্রজেক্ট টাইগার অ্যান্ড এলিফ্যান্ট'", "en": "'Project Tiger and Elephant'" },
+          "value": {
+            "bn": "কেন্দ্র রাজ্য ও কেন্দ্রশাসিত অঞ্চলগুলিকে 'ডেভেলপমেন্ট অফ ওয়াইল্ডলাইফ হ্যাবিট্যাটস' এবং 'প্রজেক্ট টাইগার অ্যান্ড এলিফ্যান্ট' নামের কেন্দ্র-প্রযোজিত প্রকল্পে আর্থিক সাহায্য দেয়",
+            "en": "The Centre funds states and UTs through the centrally sponsored schemes 'Development of Wildlife Habitats' and 'Project Tiger and Elephant'"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "task_force", "level": 2,
+          "label": { "bn": "টাইগার টাস্ক ফোর্স ও ২০০৬", "en": "Tiger Task Force and 2006" },
+          "value": {
+            "bn": "সংরক্ষণ-নীতি নতুন করে খতিয়ে দেখতে কেন্দ্র টাইগার টাস্ক ফোর্স গঠন করে; তার সুপারিশে ২০০৬-এ বন্যপ্রাণ (সুরক্ষা) আইন সংশোধন হয় এবং NTCA ও বন্যপ্রাণ অপরাধ নিয়ন্ত্রণ ব্যুরো (WCCB) বিধিবদ্ধ সংস্থা হয়",
+            "en": "The Tiger Task Force re-examined policy; its recommendations led to the 2006 amendment of the Wildlife (Protection) Act, which made the NTCA and WCCB statutory bodies"
+          },
+          "claims": ["c12", "c13"]
+        },
+        {
+          "id": "ntca_role", "level": 2,
+          "label": { "bn": "NTCA-র কাজ", "en": "Role of the NTCA" },
+          "value": {
+            "bn": "জাতীয় ব্যাঘ্র সংরক্ষণ কর্তৃপক্ষ প্রজেক্ট টাইগারের রূপায়ণ তদারকি করে; রাজ্যগুলিকে বৈজ্ঞানিক, কারিগরি ও আর্থিক নির্দেশনা দেয়; টাইগার কনজারভেশন প্ল্যান অনুমোদন করে ও প্রকল্প পরিচালনার SOP জারি করে",
+            "en": "The NTCA oversees Project Tiger, guides states, approves Tiger Conservation Plans and issues SOPs for reserve management"
+          },
+          "claims": ["c14"]
+        },
+        {
+          "id": "ntca_chair", "level": 2,
+          "label": { "bn": "NTCA-র সভাপতি", "en": "Chair of the NTCA" },
+          "value": { "bn": "কেন্দ্রীয় পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রী", "en": "The Union Minister for Environment, Forest and Climate Change" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "tcp", "level": 3,
+          "label": { "bn": "টাইগার কনজারভেশন প্ল্যান", "en": "Tiger Conservation Plan" },
+          "value": {
+            "bn": "বন্যপ্রাণ সুরক্ষা আইন ১৯৭২-এর ধারা ৩৮V(৩) অনুযায়ী প্রতিটি রাজ্য সরকারকে প্রত্যেক ব্যাঘ্র প্রকল্পের জন্য টাইগার কনজারভেশন প্ল্যান তৈরি করতে হয়",
+            "en": "Section 38V(3) of the Wildlife Protection Act, 1972 requires each state to prepare a Tiger Conservation Plan for every tiger reserve"
+          },
+          "claims": ["c16"]
+        },
+        {
+          "id": "core_buffer", "level": 2,
+          "label": { "bn": "কোর ও বাফার এলাকা", "en": "Core and buffer" },
+          "value": {
+            "bn": "প্রতিটি ব্যাঘ্র প্রকল্পে একটি কোর এলাকা (ক্রিটিক্যাল টাইগার হ্যাবিট্যাট) ও একটি বাফার এলাকা; কোরে সর্বোচ্চ সুরক্ষা, বাফারে সংরক্ষণের সঙ্গে টেকসই জীবিকার ভারসাম্য; করিডর প্রকল্পগুলিকে জুড়ে রাখে",
+            "en": "Each reserve has a core (critical tiger habitat) with the highest protection and a buffer that balances conservation with livelihoods; corridors link reserves"
+          },
+          "claims": ["c17"]
+        },
+        {
+          "id": "outside_reserves", "level": 3,
+          "label": { "bn": "ব্যাঘ্র প্রকল্পের বাইরের বাঘ", "en": "Tigers outside reserves" },
+          "value": {
+            "bn": "প্রথাগত ব্যাঘ্র প্রকল্পের বাইরে বাঘ ও সহ-শিকারি প্রাণী রক্ষার জন্য একটি টাইগার কনজারভেশন স্কিম ঘোষিত হয়েছে",
+            "en": "A Tiger Conservation Scheme has been announced for tigers and co-predators outside traditional reserves"
+          },
+          "claims": ["c18"]
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": { "bn": "বাঘ গণনা ও সংখ্যা", "en": "Tiger estimation and numbers" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: সবচেয়ে বেশি বাঘ যে রাজ্যে (২০২২): মধ্যপ্রদেশ ৭৮৫, কর্ণাটক ৫৬৩, উত্তরাখণ্ড ৫৬০, মহারাষ্ট্র ৪৪৪।", "en": "Picture: States with the most tigers (2022): Madhya Pradesh 785, Karnataka 563, Uttarakhand 560, Maharashtra 444." },
+        "caption": { "bn": "সবচেয়ে বেশি বাঘ যে রাজ্যে (২০২২); দণ্ডের মাপ অনুপাতে।", "en": "States with the most tigers (2022); bars in proportion." },
+        "claims": ["c26"],
+        "data": {
+          "unit": { "bn": "বাঘের সংখ্যা", "en": "tigers" },
+          "rows": [
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 785, "value_text": {"bn": "৭৮৫", "en": "785"}, "mark": true },
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 563, "value_text": {"bn": "৫৬৩", "en": "563"} },
+            { "label": {"bn": "উত্তরাখণ্ড", "en": "Uttarakhand"}, "value": 560, "value_text": {"bn": "৫৬০", "en": "560"} },
+            { "label": {"bn": "মহারাষ্ট্র", "en": "Maharashtra"}, "value": 444, "value_text": {"bn": "৪৪৪", "en": "444"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "aite", "level": 2,
+          "label": { "bn": "সর্বভারতীয় বাঘ গণনা (AITE)", "en": "All India Tiger Estimation" },
+          "value": {
+            "bn": "প্রতি চার বছর অন্তর; NTCA ও ভারতীয় বন্যপ্রাণ সংস্থা (WII) মিলে করে; বিশ্বের বৃহত্তম জীববৈচিত্র্য সমীক্ষা; বাঘ, সহ-শিকারি, শিকার-প্রাণী ও বাসস্থানের মান মাপে; ২০২২-এ প্রথম দেশজোড়া খুরওয়ালা প্রাণী (ungulate) সমীক্ষাও হয়",
+            "en": "Every four years by the NTCA with the WII; the world's largest biodiversity survey; the 2022 round included India's first nationwide ungulate survey"
+          },
+          "claims": ["c19"]
+        },
+        {
+          "id": "guinness", "level": 3,
+          "label": { "bn": "গিনেস রেকর্ড", "en": "Guinness record" },
+          "value": { "bn": "NTCA-র ক্যামেরা-ট্র্যাপ সমীক্ষা বিশ্বের বৃহত্তম ক্যামেরা-ট্র্যাপ বন্যপ্রাণ সমীক্ষা হিসেবে গিনেস রেকর্ডে", "en": "The NTCA camera-trap survey holds the Guinness record as the largest camera-trap wildlife survey" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "aite_2022", "level": 1,
+          "label": { "bn": "বাঘ গণনা ২০২২-এর ফল", "en": "Result of the 2022 estimate" },
+          "value": {
+            "bn": "গড়ে ৩,৬৮২টি বাঘ (সর্বনিম্ন ৩,১৬৭, ঊর্ধ্বসীমা ৩,৯২৫); এটি AITE-র পঞ্চম চক্র; ভারতে পৃথিবীর বুনো বাঘের ৭০%-এর বেশি",
+            "en": "An average of 3,682 tigers (range 3,167–3,925) in the 5th cycle; India has over 70% of the world's wild tigers"
+          },
+          "claims": ["c09", "c21"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "trend", "level": 2,
+          "label": { "bn": "আগের গণনাগুলি", "en": "Earlier estimates" },
+          "value": {
+            "bn": "২০০৬-এ ১,৪১১ → ২০১৪-য় ২,২২৬ → ২০১৮-য় ২,৯৬৭ → ২০২২-এ ৩,৬৮২; ধারাবাহিকভাবে নমুনা নেওয়া এলাকায় বছরে ৬.১% বৃদ্ধি",
+            "en": "1,411 (2006), 2,226 (2014), 2,967 (2018), 3,682 (2022); growth of 6.1% a year in consistently sampled areas"
+          },
+          "claims": ["c22", "c21", "c23"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "survey_scale", "level": 3,
+          "label": { "bn": "২০২২-এর সমীক্ষার ব্যাপ্তি", "en": "Scale of the 2022 survey" },
+          "value": { "bn": "২০টি রাজ্য জুড়ে; পায়ে হেঁটে ৬.৪১ লক্ষ কিলোমিটারের বেশি পথ সমীক্ষা", "en": "20 states; over 6.41 lakh km surveyed on foot" },
+          "claims": ["c24"],
+          "as_of": "2022", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "inside_pa", "level": 3,
+          "label": { "bn": "সুরক্ষিত এলাকার ভেতরে", "en": "Inside protected areas" },
+          "value": {
+            "bn": "আলাদা করে চেনা বাঘের সংখ্যা ২০১৮-র ২৪৬১ থেকে ২০২২-এ ৩০৮০; এখন বাঘের তিন-চতুর্থাংশের বেশি সুরক্ষিত এলাকার ভেতরে",
+            "en": "Unique tigers photographed rose from 2,461 (2018) to 3,080 (2022); over three-quarters of tigers now live inside protected areas"
+          },
+          "claims": ["c25"],
+          "as_of": "2022", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_states", "level": 2,
+          "label": { "bn": "সবচেয়ে বেশি বাঘ কোন রাজ্যে", "en": "States with most tigers" },
+          "value": {
+            "bn": "মধ্যপ্রদেশ ৭৮৫, কর্ণাটক ৫৬৩, উত্তরাখণ্ড ৫৬০, মহারাষ্ট্র ৪৪৪",
+            "en": "Madhya Pradesh 785, Karnataka 563, Uttarakhand 560, Maharashtra 444"
+          },
+          "claims": ["c26"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_reserves", "level": 3,
+          "label": { "bn": "সবচেয়ে বেশি বাঘ কোন প্রকল্পে", "en": "Reserves with most tigers" },
+          "value": {
+            "bn": "করবেট ২৬০, বান্দিপুর ১৫০, নাগারহোল ১৪১, বান্ধবগড় ১৩৫, দুধওয়া ১৩৫, মুদুমালাই ১১৪, কানহা ১০৫, কাজিরাঙ্গা ১০৪, সুন্দরবন ১০০",
+            "en": "Corbett 260, Bandipur 150, Nagarhole 141, Bandhavgarh 135, Dudhwa 135, Mudumalai 114, Kanha 105, Kaziranga 104, Sundarbans 100"
+          },
+          "claims": ["c27"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "regional_trend", "level": 3,
+          "label": { "bn": "কোথায় বাড়ল, কোথায় কমল", "en": "Where numbers rose or fell" },
+          "value": {
+            "bn": "মধ্য ভারত এবং শিবালিক পাহাড় ও গাঙ্গেয় সমভূমিতে উল্লেখযোগ্য বৃদ্ধি; পশ্চিমঘাটের কিছু এলাকায় স্থানীয় হ্রাস; মিজোরাম, নাগাল্যান্ড, ঝাড়খণ্ড, গোয়া, ছত্তিশগড় ও অরুণাচলপ্রদেশে বাঘ কম, প্রবণতা উদ্বেগজনক",
+            "en": "Notable rises in Central India, the Shivaliks and Gangetic plains; local declines in the Western Ghats; worrying trends with small populations in Mizoram, Nagaland, Jharkhand, Goa, Chhattisgarh and Arunachal Pradesh"
+          },
+          "claims": ["c28", "c29", "c30"],
+          "as_of": "2022", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "landscapes", "level": 3,
+          "label": { "bn": "পাঁচটি বাঘ-ভূদৃশ্য", "en": "Five tiger landscapes" },
+          "value": { "bn": "জৈবভৌগোলিক অবস্থান ও পারস্পরিক সংযোগের ভিত্তিতে বাঘের বাসস্থান পাঁচটি প্রধান ভূদৃশ্যে (landscape) ভাগ করা হয়েছে", "en": "Tiger habitats are grouped into five major landscapes by biogeography and connectivity" },
+          "claims": ["c31"]
+        },
+        {
+          "id": "global_count", "level": 3,
+          "label": { "bn": "বিশ্বে বুনো বাঘ", "en": "Wild tigers worldwide" },
+          "value": { "bn": "২০১০-এ মাত্র প্রায় ৩,২০০; ২০২২-এ আনুমানিক প্রায় ৪,৫০০ (সম্ভাব্য সীমা ৩,৭০০–৫,৬০০)", "en": "About 3,200 in 2010; about 4,500 in 2022 (range 3,700–5,600)" },
+          "claims": ["c32"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "reserves",
+      "title": { "bn": "ব্যাঘ্র প্রকল্প (টাইগার রিজার্ভ)", "en": "Tiger reserves" },
+      "items": [
+        {
+          "id": "examples", "level": 1,
+          "label": { "bn": "কয়েকটি ব্যাঘ্র প্রকল্প", "en": "Some tiger reserves" },
+          "value": {
+            "bn": "করবেট জাতীয় উদ্যান (উত্তরাখণ্ড), সুন্দরবন জাতীয় উদ্যান (পশ্চিমবঙ্গ), বান্ধবগড় জাতীয় উদ্যান (মধ্যপ্রদেশ), সারিস্কা বন্যপ্রাণ অভয়ারণ্য (রাজস্থান), মানস ব্যাঘ্র প্রকল্প (অসম), পেরিয়ার ব্যাঘ্র প্রকল্প (কেরল)",
+            "en": "Corbett (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (Madhya Pradesh), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala)"
+          },
+          "claims": ["c05"]
+        },
+        {
+          "id": "count_2025", "level": 2,
+          "label": { "bn": "ব্যাঘ্র প্রকল্পের সংখ্যা", "en": "Number of tiger reserves" },
+          "value": { "bn": "২০২০-তে ৫০ থেকে বেড়ে ২০২৫-এ ৫৮", "en": "From 50 in 2020 to 58 in 2025" },
+          "claims": ["c33"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "area", "level": 2,
+          "label": { "bn": "আয়তন ও বিস্তার", "en": "Area and spread" },
+          "value": {
+            "bn": "৫৮টি ব্যাঘ্র প্রকল্প ১৮টি রাজ্যে; মোট প্রায় ৮৪,৫০০ বর্গ কিমি, দেশের ভৌগোলিক আয়তনের প্রায় ২.৫৬%",
+            "en": "58 reserves in 18 states, about 84,500 sq km or about 2.56% of India's area"
+          },
+          "note": { "bn": "জুলাই ২০২৬-এর সরকারি বিবরণী অনুযায়ী।", "en": "As given in a July 2026 government backgrounder." },
+          "claims": ["c34"],
+          "as_of": "2026-07-28", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reintroduction", "level": 3,
+          "label": { "bn": "যেখানে বাঘ ফিরিয়ে আনা হয়েছে", "en": "Where tigers were reintroduced" },
+          "value": {
+            "bn": "রাজাজি (উত্তরাখণ্ড), মাধব (মধ্যপ্রদেশ), মুকুন্দরা হিলস (রাজস্থান) ও রামগড় বিষধারী (রাজস্থান) ব্যাঘ্র প্রকল্পে; এর পরের পরিকল্পনা পশ্চিমবঙ্গের বক্সা ব্যাঘ্র প্রকল্প",
+            "en": "Rajaji (Uttarakhand), Madhav (Madhya Pradesh), Mukundra Hills and Ramgarh Vishdhari (Rajasthan); Buxa Tiger Reserve was planned next"
+          },
+          "claims": ["c36"]
+        },
+        {
+          "id": "sariska_people", "level": 3,
+          "label": { "bn": "সারিস্কার গ্রামবাসী", "en": "Villagers of Sariska" },
+          "value": { "bn": "রাজস্থানের সারিস্কা ব্যাঘ্র প্রকল্পে গ্রামবাসীরা বন্যপ্রাণ সুরক্ষা আইনের দোহাই দিয়ে খনির বিরুদ্ধে লড়েছেন", "en": "Villagers in Sariska Tiger Reserve fought mining by citing the Wildlife Protection Act" },
+          "claims": ["c37"]
+        },
+        {
+          "id": "mee", "level": 3,
+          "label": { "bn": "পরিচালন-দক্ষতা মূল্যায়ন (MEE)", "en": "Management Effectiveness Evaluation" },
+          "value": {
+            "bn": "MEE ২০২২-এ ৫১টি ব্যাঘ্র প্রকল্প মূল্যায়িত: ১২টি 'এক্সেলেন্ট', ২১টি 'ভেরি গুড', ১৩টি 'গুড', ৫টি 'ফেয়ার'; গড় পরিচালন-স্কোর ৭৮%",
+            "en": "MEE 2022 rated 51 reserves: 12 Excellent, 21 Very Good, 13 Good, 5 Fair; average score 78%"
+          },
+          "claims": ["c38", "c39"],
+          "as_of": "2022", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cats", "level": 3,
+          "label": { "bn": "CA|TS স্বীকৃতি", "en": "CA|TS accreditation" },
+          "value": {
+            "bn": "কনজারভেশন অ্যাশিওর্ড টাইগার স্ট্যান্ডার্ডস (CA|TS): বাঘ-সংরক্ষণ এলাকার পরিচালনার বিশ্বব্যাপী শংসাপত্র ব্যবস্থা, ২০১৩-তে জাপানে প্রথম এশিয়ান পার্কস কংগ্রেসে চালু; ভারতের ২৩টি ব্যাঘ্র প্রকল্প স্বীকৃতিপ্রাপ্ত",
+            "en": "Conservation Assured Tiger Standards, a global certification launched at the 1st Asian Parks Congress in Japan in 2013; 23 Indian tiger reserves are accredited"
+          },
+          "note": { "bn": "২৩টির হিসাব জুলাই ২০২৬-এর সরকারি বিবরণী অনুযায়ী।", "en": "The count of 23 is from a July 2026 government backgrounder." },
+          "claims": ["c40", "c41"],
+          "as_of": "2026-07-28", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "tx2_award", "level": 3,
+          "label": { "bn": "Tx2 পুরস্কার", "en": "Tx2 Award" },
+          "value": { "bn": "বাঘের সংখ্যা দ্বিগুণ করার জন্য পেঞ্চ ও সাতপুরা ব্যাঘ্র প্রকল্প Tx2 পুরস্কার পেয়েছে", "en": "Pench and Satpura Tiger Reserves won the Tx2 Award for doubling their tigers" },
+          "claims": ["c42"]
+        },
+        {
+          "id": "tech", "level": 3,
+          "label": { "bn": "নজরদারির প্রযুক্তি", "en": "Monitoring technology" },
+          "value": {
+            "bn": "M-STrIPES: GPS, GPRS ও রিমোট সেন্সিং দিয়ে মাঠের নজরদারি; CaTRAT: ক্যামেরা-ট্র্যাপের ছবি নিজে থেকে প্রজাতি অনুযায়ী ভাগ করে; ExtractCompare: ডোরার নকশা দেখে আলাদা আলাদা বাঘ চেনে",
+            "en": "M-STrIPES uses GPS, GPRS and remote sensing; CaTRAT sorts camera-trap images by species; ExtractCompare identifies tigers by their stripes"
+          },
+          "claims": ["c43", "c44"]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "title": { "bn": "জাতীয় প্রতীক ও আন্তর্জাতিক সহযোগিতা", "en": "National symbol and global cooperation" },
+      "items": [
+        {
+          "id": "national_animal", "level": 1,
+          "label": { "bn": "জাতীয় প্রাণী", "en": "National animal" },
+          "value": { "bn": "রয়্যাল বেঙ্গল টাইগার ভারতের জাতীয় প্রাণী", "en": "The Royal Bengal tiger is India's national animal" },
+          "claims": ["c45"]
+        },
+        {
+          "id": "umbrella", "level": 2,
+          "label": { "bn": "শীর্ষ শিকারি ও 'আমব্রেলা' প্রজাতি", "en": "Apex predator and umbrella species" },
+          "value": {
+            "bn": "বাঘ শীর্ষ শিকারি ও 'আমব্রেলা' প্রজাতি; বাঘের বাসস্থান রক্ষা করলে বন, নদী ও অসংখ্য অন্য প্রজাতিও রক্ষা পায়",
+            "en": "The tiger is an apex predator and umbrella species; protecting its habitat protects forests, rivers and countless other species"
+          },
+          "claims": ["c46"]
+        },
+        {
+          "id": "tiger_day", "level": 1,
+          "label": { "bn": "আন্তর্জাতিক ব্যাঘ্র দিবস", "en": "International Tiger Day" },
+          "value": {
+            "bn": "প্রতি বছর ২৯ জুলাই; সূচনা নভেম্বর ২০১০-এর সেন্ট পিটার্সবার্গ টাইগার সামিট থেকে, যেখানে ভারত-সহ ১৩টি বাঘ-থাকা দেশ ২০২২-এর মধ্যে বুনো বাঘ দ্বিগুণ করার 'Tx2' লক্ষ্য নেয়",
+            "en": "29 July every year; it began with the Saint Petersburg Tiger Summit of November 2010, where 13 tiger-range countries adopted the Tx2 goal of doubling wild tigers by 2022"
+          },
+          "claims": ["c47", "c48"]
+        },
+        {
+          "id": "gtf", "level": 3,
+          "label": { "bn": "গ্লোবাল টাইগার ফোরাম (GTF)", "en": "Global Tiger Forum" },
+          "value": {
+            "bn": "শুধু বাঘ সংরক্ষণের জন্য বিশ্বের একমাত্র আন্তঃসরকারি সংস্থা; সদর দপ্তর নয়াদিল্লি; ১৩টি দেশ: বাংলাদেশ, ভুটান, কম্বোডিয়া, চিন, ভারত, ইন্দোনেশিয়া, লাওস, মালয়েশিয়া, মায়ানমার, নেপাল, রাশিয়া, থাইল্যান্ড ও ভিয়েতনাম",
+            "en": "The only intergovernmental body solely for tigers; HQ New Delhi; 13 tiger range countries"
+          },
+          "claims": ["c49"]
+        },
+        {
+          "id": "ibca", "level": 2,
+          "label": { "bn": "ইন্টারন্যাশনাল বিগ ক্যাট অ্যালায়েন্স (IBCA)", "en": "International Big Cat Alliance" },
+          "value": {
+            "bn": "৯ এপ্রিল ২০২৩ প্রজেক্ট টাইগারের ৫০ বছরের অনুষ্ঠানে প্রধানমন্ত্রী চালু করেন; সাতটি বড় বিড়াল: বাঘ, সিংহ, চিতাবাঘ (লেপার্ড), তুষার চিতা, চিতা, জাগুয়ার ও পুমা; সচিবালয় ভারতে; ২৩ জানুয়ারি ২০২৫ চুক্তিভিত্তিক আন্তঃসরকারি সংস্থা হয়",
+            "en": "Launched by the Prime Minister on 9 April 2023 at the Project Tiger 50-year event; seven big cats; secretariat in India; became a treaty-based intergovernmental body on 23 January 2025"
+          },
+          "claims": ["c50", "c51", "c52", "c53"]
+        },
+        {
+          "id": "ithcp", "level": 3,
+          "label": { "bn": "সমন্বিত বাঘ-বাসস্থান সংরক্ষণ কর্মসূচি (ITHCP)", "en": "ITHCP" },
+          "value": {
+            "bn": "ইন্টিগ্রেটেড টাইগার হ্যাবিট্যাট কনজারভেশন প্রোগ্রাম: IUCN-এর ফ্ল্যাগশিপ বাঘ-সংরক্ষণ উদ্যোগ; অর্থ দেয় জার্মান সরকার, KfW ডেভেলপমেন্ট ব্যাংকের মাধ্যমে",
+            "en": "Integrated Tiger Habitat Conservation Programme: IUCN's flagship tiger initiative, funded by Germany through KfW Development Bank"
+          },
+          "claims": ["c54"]
+        },
+        {
+          "id": "neighbours", "level": 3,
+          "label": { "bn": "প্রতিবেশীদের সঙ্গে চুক্তি", "en": "Pacts with other countries" },
+          "value": {
+            "bn": "বাঘ ফিরিয়ে আনতে কম্বোডিয়ার সঙ্গে সমঝোতাপত্র (MoU); সুন্দরবনে সীমান্তপারের সংরক্ষণ নিয়ে বাংলাদেশের সঙ্গে দ্বিপাক্ষিক আলোচনা",
+            "en": "MoU with Cambodia for tiger reintroduction; bilateral talks with Bangladesh on transboundary conservation in the Sundarbans"
+          },
+          "claims": ["c55"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "প্রজেক্ট টাইগার ১৯৭৩, বন্যপ্রাণ (সুরক্ষা) আইন ১৯৭২; আর NTCA বিধিবদ্ধ সংস্থা হয় ২০০৬-এর সংশোধনে, ১৯৭৩-এ নয়।" },
+      { "bn": "৩,৬৮২ হল ২০২২-এর গণনার (পঞ্চম চক্র) গড় সংখ্যা; ৩,১৬৭ সর্বনিম্ন আর ৩,৯২৫ ঊর্ধ্বসীমা, এগুলো আলাদা সংখ্যা নয়, একই গণনার সীমা।" },
+      { "bn": "রাজ্যে প্রথম মধ্যপ্রদেশ (৭৮৫), কিন্তু একক ব্যাঘ্র প্রকল্পে প্রথম করবেট (২৬০, উত্তরাখণ্ড)।" },
+      { "bn": "Tx2 লক্ষ্য নেওয়া হয় ২০১০-এর সেন্ট পিটার্সবার্গ সামিটে; Tx2 পুরস্কার পেয়েছে পেঞ্চ ও সাতপুরা, দুটো এক জিনিস নয়।" },
+      { "bn": "GTF-এর সদর দপ্তর নয়াদিল্লি; IBCA সাতটি বড় বিড়ালের জন্য, শুধু বাঘের জন্য নয়।" },
+      { "bn": "ব্যাঘ্র প্রকল্পের সংখ্যা প্রশ্নে বছর দেখো: শুরুতে (১৯৭৩) ৯টি, ২০২০-তে ৫০টি, ২০২৫-এ ৫৮টি।" }
+    ],
+    "memory": { "bn": "'৭৩-এ ৯, আজ ৫৮': ১৯৭৩-এ নয়টি প্রকল্পে শুরু, এখন ৫৮টি; গণনায় '১৪১১ → ৩৬৮২' (২০০৬ → ২০২২)।" },
+    "quick": [
+      { "bn": "১৯৭৩-এ বাঘ: ১,৮২৭" },
+      { "bn": "আন্তর্জাতিক ব্যাঘ্র দিবস: ২৯ জুলাই" },
+      { "bn": "NTCA-র সভাপতি: কেন্দ্রীয় পরিবেশমন্ত্রী" },
+      { "bn": "টাইগার কনজারভেশন প্ল্যান: ধারা ৩৮V(৩)" },
+      { "bn": "বাঘ গণনা: প্রতি চার বছরে, NTCA ও WII" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "wildlife_projects" }
+    ],
+    "facts": ["GK-ENV-013", "GK-IGK-001", "GK-CA-014", "GK-WBG-194"]
+  },
+  "practice": { "topic": "geography", "subtopic": "parks_sanctuaries" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 14", "quote": "In 1973, the authorities realised that the tiger population had dwindled to 1,827 from an estimated 55,000 at the turn of the century." },
+    { "id": "c02", "source": "s1", "page": "p. 14", "quote": "The major threats to tiger population are numerous, such as poaching for trade, shrinking habitat, depletion of prey base species, growing human population, etc. The trade of tiger skins and the use of their bones in traditional medicines, especially in the Asian countries left the tiger population on the verge of extinction." },
+    { "id": "c03", "source": "s1", "page": "p. 14", "quote": "Since India and Nepal provide habitat to about two-thirds of the surviving tiger population in the world, these two nations became prime targets for poaching and illegal trading." },
+    { "id": "c04", "source": "s1", "page": "p. 14", "quote": "“Project Tiger”, one of the well-publicised wildlife campaigns in the world, was launched in 1973. Tiger conservation has been viewed not only as an effort to save an endangered species, but with" },
+    { "id": "c05", "source": "s1", "page": "p. 15", "quote": "equal importance as a means of preserving biotypes of sizeable magnitude. Corbett National Park in Uttarakhand, Sunderbans National Park in West Bengal, Bandhavgarh National Park in Madhya Pradesh, Sariska Wildlife Sanctuary in Rajasthan, Manas Tiger Reserve in Assam and Periyar Tiger Reserve in Kerala are some of the tiger reserves of India." },
+    { "id": "c06", "source": "s2", "page": "p. 50", "quote": "Project Tiger has been implemented since 1973. The main objective of the scheme is to ensure maintenance of viable population of tigers in India for scientific, aesthetic, cultural and ecological values, and to preserve areas of biological importance as natural heritage for the benefit, education and enjoyment of the people. Initially, the Project Tiger was launched in nine tiger reserves," },
+    { "id": "c07", "source": "s4", "quote": "The first phase of tiger conservation in the 1970s focused on enacting the Wildlife Protection Act and establishing protected areas for tigers and tropical forests. However, the 1980s saw a decline due to extensive poaching. In response, the government initiated the second phase in 2005, adopting a landscape-level approach, community involvement & support, implementing strict law enforcement, and using modern technology for scientific monitoring to ensure tiger conservation." },
+    { "id": "c08", "source": "s5", "page": "p. 6", "quote": "To commemorate 50 years of Project Tiger, the Prime Minister released key reports, including the ‘Amrit Kaal Ka Vision for Tiger Conservation’, the 5th cycle of Management Effectiveness Evaluation (MEE) of Tiger Reserves, and the official summary of All India Tiger Estimation 2022. A commemorative coin was also issued." },
+    { "id": "c09", "source": "s5", "page": "p. 5", "quote": "Project Tiger, initiated in 1973, has been India's flagship conservation initiative, successfully completing 50 years in 2023. Focused on tiger conservation through dedicated reserves and strict protection measures, it has played a crucial role in reviving tiger populations. Marking this milestone, the Prime Minister inaugurated a commemorative event in Mysuru, Karnataka, on April 9, 2023. As per the 5th cycle of All India Tiger Estimation 2022, India now hosts over 70% of the world's wild tiger population, reaffirming its leadership in global tiger conservation." },
+    { "id": "c10", "source": "s3", "quote": "Project Tiger is a flagship Centrally Sponsored Scheme of the Government of India. It is implemented by the Ministry of Environment, Forest and Climate Change (MoEFCC). The scheme aims to secure viable tiger populations in their natural habitats. It provides financial and technical assistance to tiger range States for conservation efforts." },
+    { "id": "c11", "source": "s6", "quote": "The Ministry provides the financial assistance to States and Union Territories under the Centrally Sponsored Schemes, of ‘Development of Wildlife Habitats’ and ‘Project Tiger and Elephant’ which aims at conservation and protection of wildlife and improvement of its habitats." },
+    { "id": "c12", "source": "s3", "quote": "The Government of India constituted the Tiger Task Force to re-examine conservation policies and recommend reforms." },
+    { "id": "c13", "source": "s3", "quote": "Its recommendations shaped a more robust conservation framework. They led to significant amendments to the Wildlife (Protection) Act in 2006. The amendments established the National Tiger Conservation Authority (NTCA) and the Wildlife Crime Control Bureau (WCCB) as statutory bodies." },
+    { "id": "c14", "source": "s3", "quote": "NTCA oversees the implementation of Project Tiger and related conservation initiatives. NTCA provides scientific, technical and financial guidance to tiger range States. It approves Tiger Conservation Plans and issues standard operating procedures for reserve management." },
+    { "id": "c15", "source": "s3", "quote": "NTCA is chaired by the Union Minister for Environment, Forest and Climate Change." },
+    { "id": "c16", "source": "s3", "quote": "Section 38 V (3) of the Wildlife Protection Act, (WPA), 1972 requires every State Government to prepare a Tiger Conservation Plan for each tiger reserve." },
+    { "id": "c17", "source": "s3", "quote": "Each reserve includes a Core Area (also known as Critical Tiger Habitat) and a Buffer Area. Core Areas receive the highest level of protection. Buffer Areas balance conservation with sustainable livelihoods. Also, Wildlife corridors connect tiger reserves, enabling safe movement and maintaining healthy tiger populations across landscapes." },
+    { "id": "c18", "source": "s5", "page": "p. 11", "quote": "Announcement of a Tiger Conservation Scheme focused on protecting tigers and co-predators outside traditional tiger reserves." },
+    { "id": "c19", "source": "s3", "quote": "AITE is the world's largest biodiversity survey. Conducted every four years, it is led by the NTCA in collaboration with the Wildlife Institute of India (WII). It estimates tiger populations, co-predators, prey species and habitat quality across all tiger bearing States. The 2022 assessment also included India's first nationwide survey of ungulates." },
+    { "id": "c20", "source": "s3", "quote": "The NTCA's camera trap survey also holds a Guinness World Record as the world's largest camera trap wildlife survey." },
+    { "id": "c21", "source": "s5", "page": "p. 5", "quote": "India has reaffirmed its position as a global leader in tiger conservation, with the tiger population rising to 3,682 (range 3,167-3,925) as per the All India Tiger Estimation 2022, marking a steady increase from 2,967" },
+    { "id": "c22", "source": "s2", "page": "p. 50", "quote": "The tiger population in the country has registered an increase from 1,411 in 2006 to" },
+    { "id": "c23", "source": "s5", "page": "p. 6", "quote": "in 2018 and 2,226 in 2014. The population is growing at 6.1% per annum in consistently sampled areas." },
+    { "id": "c24", "source": "s3", "quote": "The 2022 All India Tiger Estimation covered 20 States and surveyed over 6.41 lakh kilometres on foot." },
+    { "id": "c25", "source": "s4", "quote": "With significant changes in the spatial patterns of tiger occurrence and an increase in unique tiger sightings from 2461 in 2018 to 3080 in 2022, now more than 3/4 th of the tiger population is found within protected areas." },
+    { "id": "c26", "source": "s4", "quote": "The largest tiger population of 785 is in Madhya Pradesh, followed by Karnataka (563) & Uttarakhand (560), and Maharashtra (444)." },
+    { "id": "c27", "source": "s4", "quote": "The tiger abundance within the Tiger Reserve is highest in Corbett (260), followed by Bandipur (150), Nagarhole (141), Bandhavgarh (135), Dudhwa (135), Mudumalai(114), Kanha (105), Kaziranga (104), Sundarbans (100), Tadoba (97), Sathyamangalam (85), and Pench-MP (77)." },
+    { "id": "c28", "source": "s4", "quote": "Central India and the Shivalik Hills and Gangetic Plains witnessed a notable increases in tiger population, particularly in the states of Madhya Pradesh, Uttarakhand, and Maharashtra." },
+    { "id": "c29", "source": "s4", "quote": "However, certain regions, such as the Western Ghats, experienced localized declines, necessitating targeted monitoring and conservation efforts." },
+    { "id": "c30", "source": "s4", "quote": "Some states, including Mizoram, Nagaland, Jharkhand, Goa, Chhattisgarh, and Arunachal Pradesh, have reported disquieting trends with small tiger populations." },
+    { "id": "c31", "source": "s4", "quote": "India categorized tiger habitats into five major landscapes based on biogeography and interconnectivity, enabling effective ecological and management-based strategies." },
+    { "id": "c32", "source": "s3", "quote": "In 2010, only about 3,200 wild tigers were estimated to remain globally. By 2022, improved conservation and scientific monitoring increased the estimate to around 4,500, with a plausible range of 3,700–5,600 tigers." },
+    { "id": "c33", "source": "s6", "quote": "The number of Protected Areas have increased from 981 in 2020 to 1134 in 2025. Similarly, the Tiger Reserves have increased from 50 to 58 and Elephant Reserves have increased from 30 to 33 during the same period." },
+    { "id": "c34", "source": "s3", "quote": "Project Tiger has established a network of 58 tiger reserves across 18 tiger-range States. These reserves cover around 84,500 square kilometres, which is about 2.56% of India's geographical area." },
+    { "id": "c36", "source": "s5", "page": "p. 6", "quote": "Tigers have been reintroduced in Rajaji (Uttarakhand), Madhav (Madhya Pradesh), Mukundra Hills (Rajasthan), and Ramgarh Vishdhari (Rajasthan) Tiger Reserves, with plans for Buxa Tiger Reserve next." },
+    { "id": "c37", "source": "s1", "page": "p. 16", "quote": "In Sariska Tiger Reserve, Rajasthan, villagers have fought against mining by citing the Wildlife Protection Act." },
+    { "id": "c38", "source": "s5", "page": "p. 6", "quote": "MEE 2022 assessed 51 reserves, ranking 12 as ‘Excellent’, 21 as ‘Very Good’, 13 as ‘Good’, and 5 as ‘Fair’." },
+    { "id": "c39", "source": "s3", "quote": "By 2022, 51 tiger reserves had been evaluated under the framework. Twelve reserves received \"Excellent\" ratings, while the average management score reached 78%." },
+    { "id": "c40", "source": "s3", "quote": "Conservation Assured Tiger Standards CA|TS is a global certification system that ensures effective management specifically of tiger conservation areas. Launched at the 1st Asian Parks Congress in Japan in 2013." },
+    { "id": "c41", "source": "s3", "quote": "CA|TS has accredited 23 Indian tiger reserves ensuring global best practices in conservation." },
+    { "id": "c42", "source": "s5", "page": "p. 6", "quote": "Pench and Satpura Tiger Reserves received the prestigious Tx2 Award for doubling their tiger populations." },
+    { "id": "c43", "source": "s3", "quote": "The Monitoring System for Tigers – Intensive Protection and Ecological Status (M-STrIPES) uses GPS, GPRS and remote sensing technologies for field monitoring." },
+    { "id": "c44", "source": "s3", "quote": "The Camera Trap Data Repository and Analysis Tool (CaTRAT) automatically classify camera trap images by species. ExtractCompare identifies individual tigers using their unique stripe patterns." },
+    { "id": "c45", "source": "s3", "quote": "Recognising this enduring legacy, the Government declared the Royal Bengal Tiger as the National Animal" },
+    { "id": "c46", "source": "s3", "quote": "As an apex predator and umbrella species, it helps maintain healthy forest ecosystems. Conserving tiger habitats protects forests, rivers and countless other species." },
+    { "id": "c47", "source": "s3", "quote": "International Tiger Day, observed every year on 29 July, highlights the global importance of tiger conservation." },
+    { "id": "c48", "source": "s3", "quote": "International Tiger Day traces its origins to the Saint Petersburg Tiger Summit held in November 2010. Leaders from 13 tiger-range countries, including India, adopted the ambitious Tx2 goal to double the global wild tiger population by 2022." },
+    { "id": "c49", "source": "s3", "quote": "GTF is the world's only intergovernmental organisation dedicated exclusively to tiger conservation. Headquartered in New Delhi, it brings together 13 tiger range countries -Bangladesh, Bhutan, Cambodia, China, India, Indonesia, Lao PDR, Malaysia, Myanmar, Nepal, Russia, Thailand and Vietnam." },
+    { "id": "c50", "source": "s5", "page": "p. 6", "quote": "Launched by PM Narendra Modi on April 9, 2023, during the 50 Years of Project Tiger event." },
+    { "id": "c51", "source": "s3", "quote": "The Alliance promotes cooperation for conserving seven big cats —tiger, lion, leopard, snow leopard, cheetah, jaguar and puma." },
+    { "id": "c52", "source": "s3", "quote": "with its Secretariat headquartered in India." },
+    { "id": "c53", "source": "s5", "page": "p. 6", "quote": "The International Big Cat Alliance (IBCA) officially became a treaty-based intergovernmental organization on January 23, 2025, with Nicaragua, Eswatini, India, Somalia, and Liberia ratifying the agreement." },
+    { "id": "c54", "source": "s3", "quote": "ITHCP is the International Union for Conservation of Nature's (IUCN) flagship tiger conservation initiative. It is funded by the German Government through KfW Development Bank." },
+    { "id": "c55", "source": "s5", "page": "p. 6", "quote": "India signed MoUs with Cambodia for tiger reintroduction and held bilateral discussions with Bangladesh for transboundary conservation in the Sundarbans." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India Leads the Wilderness in Tiger Conservation (PIB backgrounder, 28 July 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290233",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "All India Tiger Estimation 2022: Release of the detailed Report (Ministry of Environment, Forest and Climate Change, 29 July 2023)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1943922",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Parliament Question: Wildlife and Animal Conservation Initiatives (Ministry of Environment, Forest and Climate Change, Rajya Sabha reply, 5 February 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223756",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: initial Project Tiger area (16,339 vs 18,278 sq km in two sources), 'Rani Durgavati the latest reserve' (outdated), the 1972 national-animal year, and the IBCA Cabinet date (sources differ). The 58 reserves are dated to the 2026 PIB page because its 'NTCA Report (2023)' label predates the 58th reserve."},
+  "bengali_review": { "status": "PENDING" }
+}

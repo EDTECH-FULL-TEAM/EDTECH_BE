@@ -1,0 +1,409 @@
+{
+  "id": "wildlife_conservation",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": { "bn": "বন্যপ্রাণ সংরক্ষণ: আইন, সুরক্ষিত এলাকা ও প্রকল্প", "en": "Wildlife conservation: law, protected areas and projects" },
+  "summary": {
+    "bn": "বন্যপ্রাণ কেন কমছে, ১৯৭২-এর বন্যপ্রাণ (সুরক্ষা) আইন ও তার সংশোধন, চার রকম সুরক্ষিত এলাকা ও তাদের সংখ্যা, আর বাঘ, গন্ডার, হাঙ্গুল, কুমির, ডলফিনের মতো প্রজাতি-প্রকল্প।",
+    "en": "Why wildlife declined, the Wild Life (Protection) Act 1972 and its amendments, the four kinds of protected areas and their numbers, and species projects from tiger and rhino to hangul, crocodiles and dolphins."
+  },
+  "tags": ["wildlife_act", "protected_areas", "species_projects"],
+  "groups": [
+    {
+      "id": "decline",
+      "title": { "bn": "বন্যপ্রাণ কেন কমছে", "en": "Why wildlife is declining" },
+      "items": [
+        {
+          "id": "heritage", "level": 1,
+          "label": { "bn": "বন্যপ্রাণ: জাতীয় ঐতিহ্য", "en": "Wildlife as heritage" },
+          "value": {
+            "bn": "ভারতের বন্যপ্রাণ এক বিরাট প্রাকৃতিক ঐতিহ্য; এত বৈচিত্র্যের মূল কারণ দেশের বাস্তুতন্ত্রের বিপুল বৈচিত্র্য",
+            "en": "India's wildlife is a great natural heritage; its variety comes from the great diversity of ecosystems"
+          },
+          "claims": ["c01", "c34"]
+        },
+        {
+          "id": "land_pressure", "level": 1,
+          "label": { "bn": "জমি ও বনের ওপর চাপ", "en": "Pressure on land and forest" },
+          "value": {
+            "bn": "শিল্প ও প্রযুক্তির প্রসারে বনসম্পদের দ্রুত শোষণ; কৃষি, বসতি, রাস্তা, খনি ও জলাধারের জন্য জমি সাফ; পশুখাদ্য ও জ্বালানির জন্য ডাল কাটা; গবাদি পশুর চারণ",
+            "en": "Rapid exploitation of forests with industry and technology; land cleared for farming, settlements, roads, mines and reservoirs; lopping for fodder and fuelwood; grazing by cattle"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "hunting_fire", "level": 2,
+          "label": { "bn": "শিকার ও দাবানল", "en": "Hunting and fire" },
+          "value": {
+            "bn": "অভিজাতদের শখের শিকারে এক-একবারে শত শত প্রাণী মারা পড়ত; এখন বাণিজ্যিক চোরাশিকার ব্যাপক; সঙ্গে বনের আগুন",
+            "en": "Sport hunting by the elite killed hundreds of animals in one hunt; commercial poaching is now rampant; forest fires add to it"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "why_conserve", "level": 2,
+          "label": { "bn": "সংরক্ষণ কেন দরকার", "en": "Why conserve" },
+          "value": {
+            "bn": "বাস্তুতন্ত্রের বৈচিত্র্য ও জীবনধারণের ভিত্তি (জল, বায়ু, মাটি) রক্ষা; প্রজাতির উন্নতি ও প্রজননের জন্য উদ্ভিদ ও প্রাণীর জিনগত বৈচিত্র্য রক্ষা",
+            "en": "It preserves ecological diversity and life-support systems (water, air, soil) and the genetic diversity needed for breeding"
+          },
+          "claims": ["c03"]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": { "bn": "বন্যপ্রাণ (সুরক্ষা) আইন, ১৯৭২", "en": "The Wild Life (Protection) Act, 1972" },
+      "items": [
+        {
+          "id": "wpa_year", "level": 1,
+          "label": { "bn": "কবে, কেন", "en": "When and why" },
+          "value": {
+            "bn": "১৯৭২ সালে; ১৯৬০ ও ৭০-এর দশকে সংরক্ষণবিদরা জাতীয় বন্যপ্রাণ সুরক্ষা কর্মসূচি দাবি করেন; এই আইনই ভারতে বন্যপ্রাণ সংরক্ষণের মূল আইনি কাঠামো",
+            "en": "In 1972, after conservationists in the 1960s and 1970s demanded a national programme; it is the main legal framework for wildlife protection"
+          },
+          "claims": ["c04", "c05"]
+        },
+        {
+          "id": "wpa_objectives", "level": 2,
+          "label": { "bn": "দুই মূল উদ্দেশ্য", "en": "Two main objectives" },
+          "value": {
+            "bn": "আইনের তফসিলভুক্ত বিপন্ন প্রজাতির সুরক্ষা; জাতীয় উদ্যান, অভয়ারণ্য ও বন্ধ এলাকা (closed area) হিসেবে চিহ্নিত সংরক্ষণ-এলাকার আইনি সহায়তা",
+            "en": "Protecting endangered species listed in its schedules, and legal support to national parks, sanctuaries and closed areas"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "wpa_thrust", "level": 2,
+          "label": { "bn": "আইনের জোর কোথায়", "en": "Thrust of the law" },
+          "value": {
+            "bn": "সর্বভারতীয় সুরক্ষিত প্রজাতির তালিকা প্রকাশ; শিকার নিষিদ্ধ করে, বাসস্থানের আইনি সুরক্ষা দিয়ে ও বন্যপ্রাণের ব্যবসা নিয়ন্ত্রণ করে বিপন্ন প্রজাতির বাকি সংখ্যা রক্ষা",
+            "en": "An all-India list of protected species; saving endangered species by banning hunting, protecting habitats and restricting wildlife trade"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "wpa_provides", "level": 2,
+          "label": { "bn": "আইন কী কী করে", "en": "What the Act provides" },
+          "value": {
+            "bn": "বন্য প্রাণী শিকার নিয়ন্ত্রণ; অভয়ারণ্য, জাতীয় উদ্যান, কনজারভেশন রিজার্ভ ও কমিউনিটি রিজার্ভ ঘোষণা; আইন ভাঙলে শাস্তি",
+            "en": "Regulates hunting, provides for declaring sanctuaries, national parks, conservation reserves and community reserves, and penalties"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "amend_1991", "level": 2,
+          "label": { "bn": "১৯৯১-এর সংশোধন", "en": "1991 amendment" },
+          "value": {
+            "bn": "ব্যাপক সংশোধন: শাস্তি আরও কড়া; নির্দিষ্ট উদ্ভিদ প্রজাতি ও বিপন্ন বন্য প্রাণীর সুরক্ষার বিধান",
+            "en": "Comprehensive amendment: stiffer punishments, protection for specified plant species and endangered wild animals"
+          },
+          "claims": ["c08"]
+        },
+        {
+          "id": "plants_1991", "level": 3,
+          "label": { "bn": "উদ্ভিদ প্রথম তালিকায়", "en": "Plants first listed" },
+          "value": { "bn": "১৯৯১ সালে, ছয়টি প্রজাতি দিয়ে শুরু", "en": "In 1991, starting with six species" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "insects", "level": 3,
+          "label": { "bn": "পতঙ্গও সুরক্ষিত", "en": "Insects protected too" },
+          "value": {
+            "bn": "১৯৮০ ও ১৯৮৬-র বিজ্ঞপ্তিতে কয়েকশো প্রজাপতি, মথ, গুবরে পোকা এবং একটি ফড়িং সুরক্ষিত প্রজাতির তালিকায় যুক্ত হয়",
+            "en": "Notifications of 1980 and 1986 added several hundred butterflies, moths, beetles and one dragonfly to the protected list"
+          },
+          "claims": ["c10"]
+        },
+        {
+          "id": "amend_2006", "level": 2,
+          "label": { "bn": "২০০৬-এর সংশোধন", "en": "2006 amendment" },
+          "value": {
+            "bn": "টাইগার টাস্ক ফোর্সের সুপারিশে; জাতীয় ব্যাঘ্র সংরক্ষণ কর্তৃপক্ষ (NTCA) ও বন্যপ্রাণ অপরাধ নিয়ন্ত্রণ ব্যুরো (WCCB) বিধিবদ্ধ সংস্থা হিসেবে গঠিত",
+            "en": "Following the Tiger Task Force; it set up the NTCA and the Wildlife Crime Control Bureau as statutory bodies"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "amend_2022", "level": 2,
+          "label": { "bn": "ডিসেম্বর ২০২২-এর সংশোধন", "en": "December 2022 amendment" },
+          "value": {
+            "bn": "ভারতীয় উপকূলরক্ষী বাহিনীকে আইন প্রয়োগের ক্ষমতা; গাঙ্গেয় ও সিন্ধু নদীর ডলফিনকে আলাদা প্রজাতি হিসেবে তফসিল I-এ স্বীকৃতি",
+            "en": "Enforcement powers for the Indian Coast Guard; Gangetic and Indus river dolphins recognised as distinct species under Schedule I"
+          },
+          "claims": ["c12"]
+        },
+        {
+          "id": "wccb", "level": 3,
+          "label": { "bn": "WCCB-র কাজ", "en": "What the WCCB does" },
+          "value": {
+            "bn": "সংগঠিত বন্যপ্রাণ অপরাধ দমন: প্রয়োগে সমন্বয়, গোয়েন্দা তথ্য সংগ্রহ, অবৈধ বন্যপ্রাণ ব্যবসা রোধে আন্তর্জাতিক সহায়তা",
+            "en": "Fights organised wildlife crime: coordinates enforcement, gathers intelligence and helps curb illegal trade internationally"
+          },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "protected_areas",
+      "title": { "bn": "সুরক্ষিত এলাকা", "en": "Protected areas" },
+      "items": [
+        {
+          "id": "pa_kinds", "level": 1,
+          "label": { "bn": "চার রকম সুরক্ষিত এলাকা", "en": "Four kinds of protected area" },
+          "value": { "bn": "জাতীয় উদ্যান, বন্যপ্রাণ অভয়ারণ্য, কনজারভেশন রিজার্ভ ও কমিউনিটি রিজার্ভ", "en": "National parks, wildlife sanctuaries, conservation reserves and community reserves" },
+          "claims": ["c07", "c14"]
+        },
+        {
+          "id": "pa_2023", "level": 2,
+          "label": { "bn": "সুরক্ষিত এলাকার হিসাব", "en": "Protected-area count" },
+          "value": {
+            "bn": "মোট ১০১৪টি: ১০৬টি জাতীয় উদ্যান, ৫৭৩টি বন্যপ্রাণ অভয়ারণ্য, ১১৫টি কনজারভেশন রিজার্ভ ও ২২০টি কমিউনিটি রিজার্ভ; আয়তন ১,৭৫,১৬৯.৪২ বর্গ কিমি, দেশের প্রায় ৫.৩২%",
+            "en": "1,014 in all: 106 national parks, 573 wildlife sanctuaries, 115 conservation reserves and 220 community reserves; 1,75,169.42 sq km, about 5.32% of the country"
+          },
+          "note": { "bn": "হিসাবটি ২৭ নভেম্বর ২০২৩ তারিখের।", "en": "The count is as of 27 November 2023." },
+          "claims": ["c14"],
+          "as_of": "2023-11-27", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "pa_2025", "level": 2,
+          "label": { "bn": "২০২০ থেকে ২০২৫", "en": "2020 to 2025" },
+          "value": {
+            "bn": "সুরক্ষিত এলাকা ৯৮১ থেকে ১১৩৪; ব্যাঘ্র প্রকল্প ৫০ থেকে ৫৮; এলিফ্যান্ট রিজার্ভ ৩০ থেকে ৩৩",
+            "en": "Protected areas 981 to 1,134; tiger reserves 50 to 58; elephant reserves 30 to 33"
+          },
+          "claims": ["c15"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "corridors", "level": 3,
+          "label": { "bn": "করিডর", "en": "Corridors" },
+          "value": { "bn": "বাস্তুসংযোগ রাখতে ৩২টি বাঘ-করিডর ও ১৫০টি হাতি-করিডর চিহ্নিত", "en": "32 tiger corridors and 150 elephant corridors identified for connectivity" },
+          "claims": ["c16"],
+          "as_of": "2026-02-05", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "nwdc", "level": 3,
+          "label": { "bn": "সুরক্ষিত এলাকার তথ্যভান্ডার", "en": "Protected-area database" },
+          "value": {
+            "bn": "ভারতীয় বন্যপ্রাণ সংস্থার (WII) ন্যাশনাল ওয়াইল্ডলাইফ ডেটাবেস সেন্টার ন্যাশনাল ওয়াইল্ডলাইফ ইনফরমেশন সিস্টেম (NWIS) তৈরি করছে",
+            "en": "The National Wildlife Database Centre of the Wildlife Institute of India is building the National Wildlife Information System"
+          },
+          "claims": ["c17"]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": { "bn": "প্রজাতি-ভিত্তিক প্রকল্প", "en": "Species projects" },
+      "items": [
+        {
+          "id": "early_projects", "level": 1,
+          "label": { "bn": "যাদের জন্য কেন্দ্রের প্রকল্প", "en": "Animals with central projects" },
+          "value": {
+            "bn": "গুরুতর বিপন্ন বাঘ, এক-শৃঙ্গ গন্ডার, কাশ্মীরি হরিণ বা হাঙ্গুল, তিন রকম কুমির (মিঠাজলের কুমির, নোনাজলের কুমির ও ঘড়িয়াল) এবং এশীয় সিংহ",
+            "en": "The gravely threatened tiger, one-horned rhinoceros, Kashmir stag or hangul, three crocodiles (freshwater, saltwater and gharial) and the Asiatic lion"
+          },
+          "claims": ["c18"]
+        },
+        {
+          "id": "later_protection", "level": 2,
+          "label": { "bn": "পরে সুরক্ষা পেয়েছে", "en": "Protected later" },
+          "value": {
+            "bn": "ভারতীয় হাতি, কৃষ্ণসার, গ্রেট ইন্ডিয়ান বাস্টার্ড (গোদাওয়ান) ও তুষার চিতা সারা দেশে শিকার ও ব্যবসার বিরুদ্ধে পূর্ণ বা আংশিক আইনি সুরক্ষা পেয়েছে",
+            "en": "The Indian elephant, blackbuck, great Indian bustard (godawan) and snow leopard got full or partial legal protection across India"
+          },
+          "claims": ["c19"]
+        },
+        {
+          "id": "tiger_elephant", "level": 1,
+          "label": { "bn": "প্রজেক্ট টাইগার ও প্রজেক্ট এলিফ্যান্ট", "en": "Project Tiger and Project Elephant" },
+          "value": { "bn": "প্রজেক্ট টাইগার ১৯৭৩, প্রজেক্ট এলিফ্যান্ট ১৯৯২", "en": "Project Tiger 1973, Project Elephant 1992" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "other_projects", "level": 2,
+          "label": { "bn": "আরও কয়েকটি প্রকল্প", "en": "Some other projects" },
+          "value": { "bn": "কুমির প্রজনন প্রকল্প, প্রজেক্ট হাঙ্গুল ও হিমালয়ের কস্তুরী মৃগ সংরক্ষণ", "en": "Crocodile Breeding Project, Project Hangul and conservation of the Himalayan musk deer" },
+          "claims": ["c20", "c21"]
+        },
+        {
+          "id": "project_mode", "level": 2,
+          "label": { "bn": "ফ্ল্যাগশিপ প্রজাতির প্রকল্প", "en": "Flagship-species projects" },
+          "value": {
+            "bn": "প্রজেক্ট টাইগার, প্রজেক্ট এলিফ্যান্ট, প্রজেক্ট লায়ন, প্রজেক্ট স্নো লেপার্ড ও প্রজেক্ট ডলফিন; আর ২৪টি চিহ্নিত অতি-বিপন্ন (critically endangered) প্রজাতির জন্য 'রিকভারি প্রোগ্রাম'",
+            "en": "Projects Tiger, Elephant, Lion, Snow Leopard and Dolphin; and a recovery programme for 24 identified critically endangered species"
+          },
+          "claims": ["c23"]
+        },
+        {
+          "id": "project_dolphin", "level": 2,
+          "label": { "bn": "প্রজেক্ট ডলফিন", "en": "Project Dolphin" },
+          "value": {
+            "bn": "১৫ আগস্ট ২০২০ চালু; সামুদ্রিক ও নদীর ডলফিন এবং সংশ্লিষ্ট তিমি-জাতীয় প্রাণী রক্ষা",
+            "en": "Launched on 15 August 2020 for marine and river dolphins and related cetaceans"
+          },
+          "claims": ["c24"]
+        },
+        {
+          "id": "dolphin_tag", "level": 3,
+          "label": { "bn": "গাঙ্গেয় ডলফিন", "en": "Ganges river dolphin" },
+          "value": {
+            "bn": "বিশ্বের ৯০% গাঙ্গেয় ডলফিন ভারতে; ১৮ ডিসেম্বর ২০২৪ আসামে প্রথমবার একটি গাঙ্গেয় ডলফিনকে স্যাটেলাইট ট্যাগ পরানো হয়",
+            "en": "90% of the global population is in India; the first Ganges river dolphin was satellite-tagged in Assam on 18 December 2024"
+          },
+          "claims": ["c25", "c26"]
+        },
+        {
+          "id": "first_counts", "level": 3,
+          "label": { "bn": "প্রথম জাতীয় গণনা", "en": "First national counts" },
+          "value": {
+            "bn": "প্রথম বৈজ্ঞানিক হিসাবে দেশে ৭১৮টি তুষার চিতা ও ৬৩২৭টি নদীর ডলফিন",
+            "en": "The first scientific assessments found 718 snow leopards and 6,327 river dolphins"
+          },
+          "claims": ["c27"],
+          "as_of": "2026-02-05", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "leopards", "level": 3,
+          "label": { "bn": "চিতাবাঘ (লেপার্ড)", "en": "Leopards" },
+          "value": { "bn": "২০২২-এ আনুমানিক ১৩,৮৭৪ (২০১৮-তে ১২,৮৫২)", "en": "About 13,874 in 2022 (12,852 in 2018)" },
+          "claims": ["c28"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "gharial_gib", "level": 3,
+          "label": { "bn": "২০২৫-এর নতুন ঘোষণা", "en": "New announcements of 2025" },
+          "value": {
+            "bn": "ঘড়িয়ালের জন্য আলাদা প্রকল্প এবং গ্রেট ইন্ডিয়ান বাস্টার্ড সংরক্ষণের জাতীয় কর্মপরিকল্পনা",
+            "en": "A dedicated project on gharials and a national conservation action plan for the great Indian bustard"
+          },
+          "claims": ["c29", "c30"]
+        },
+        {
+          "id": "nwap", "level": 3,
+          "label": { "bn": "জাতীয় বন্যপ্রাণ কর্মপরিকল্পনা", "en": "National Wildlife Action Plan" },
+          "value": {
+            "bn": "২০১৭–২০৩১; ভূদৃশ্য-স্তরের সংরক্ষণ, সম্প্রদায়ের অংশগ্রহণ ও জলবায়ু পরিবর্তনকে বন্যপ্রাণ ব্যবস্থাপনায় যুক্ত করায় জোর",
+            "en": "2017–2031; stresses landscape-level conservation, community involvement and climate change in wildlife management"
+          },
+          "claims": ["c31"]
+        },
+        {
+          "id": "nbwl_gir", "level": 3,
+          "label": { "bn": "জাতীয় বন্যপ্রাণ পর্ষদ, গির", "en": "National Board for Wildlife at Gir" },
+          "value": {
+            "bn": "বিশ্ব বন্যপ্রাণ দিবসে (৩ মার্চ) ২০২৫ সালে প্রধানমন্ত্রী গুজরাতের গির জাতীয় উদ্যানে জাতীয় বন্যপ্রাণ পর্ষদের ৭ম বৈঠকে সভাপতিত্ব করেন",
+            "en": "On World Wildlife Day (3 March) 2025 the Prime Minister chaired the 7th meeting of the National Board for Wildlife at Gir National Park, Gujarat"
+          },
+          "claims": ["c32", "c33"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "বন্যপ্রাণ (সুরক্ষা) আইন ১৯৭২, প্রজেক্ট টাইগার ১৯৭৩; পাশাপাশি দুই বছর, উল্টে দিলে ভুল।" },
+      { "bn": "NTCA ও WCCB বিধিবদ্ধ সংস্থা হয় ২০০৬-এর সংশোধনে, মূল ১৯৭২-এর আইনে নয়।" },
+      { "bn": "উদ্ভিদ প্রথম সুরক্ষিত তালিকায় আসে ১৯৯১ সালে, ছয়টি প্রজাতি দিয়ে; পতঙ্গ আসে ১৯৮০ ও ১৯৮৬-র বিজ্ঞপ্তিতে।" },
+      { "bn": "সুরক্ষিত এলাকা শুধু জাতীয় উদ্যান আর অভয়ারণ্য নয়; কনজারভেশন রিজার্ভ ও কমিউনিটি রিজার্ভও এর মধ্যে পড়ে।" },
+      { "bn": "সংখ্যা প্রশ্নে তারিখ দেখো: ২০২৩-এর নভেম্বরে ১০১৪টি সুরক্ষিত এলাকা (১০৬ জাতীয় উদ্যান, ৫৭৩ অভয়ারণ্য), ২০২৫-এ ১১৩৪টি।" }
+    ],
+    "memory": { "bn": "'৭২–৯১–০৬–২২': আইন (১৯৭২), কড়া শাস্তি ও উদ্ভিদ (১৯৯১), NTCA-WCCB (২০০৬), ডলফিন ও উপকূলরক্ষী (২০২২)।" },
+    "quick": [
+      { "bn": "তিন রকম কুমির: মিঠাজলের, নোনাজলের ও ঘড়িয়াল" },
+      { "bn": "প্রজেক্ট ডলফিন: ১৫ আগস্ট ২০২০" },
+      { "bn": "জাতীয় বন্যপ্রাণ কর্মপরিকল্পনা: ২০১৭–২০৩১" },
+      { "bn": "বিশ্ব বন্যপ্রাণ দিবস: ৩ মার্চ" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "wildlife_projects" }
+    ],
+    "facts": ["GK-ENV-013", "GK-IGK-007"]
+  },
+  "practice": { "topic": "environment", "subtopic": "protected_areas" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 47", "quote": "Wildlife of India is a great natural heritage." },
+    { "id": "c34", "source": "s1", "page": "p. 47", "quote": "The main reason for this remarkable diversity of life forms is the great diversity of the ecosystem which this country has preserved and supported through the ages." },
+    { "id": "c02", "source": "s1", "page": "p. 47", "quote": "(i) Industrial and technological advancement brought about a rapid increase in the exploitation of forest resources. (ii) More and more lands were cleared for agriculture, human settlement, roads, mining, reservoirs, etc. (iii) Pressure on forests mounted due to lopping for fodder and fuelwood and removal of small timber by the local people. (iv) Grazing by domestic cattle caused an adverse effect on wildlife and its habitat. (v) Hunting was taken up as a sport by the elite and hundreds of wild animals were killed in a single hunt. Now commercial poaching is rampant. (vi) Incidence of forest fire." },
+    { "id": "c03", "source": "s2", "page": "p. 13", "quote": "Conservation preserves the ecological diversity and our life support systems – water, air and soil. It also preserves the genetic diversity of plants and animals for better growth of species and breeding." },
+    { "id": "c04", "source": "s1", "page": "p. 47", "quote": "In 1972, a comprehensive Wildlife Act was enacted, which provides the main legal framework for conservation and protection of wildlife in India. The two main objectives of the Act are; to provide protection to the endangered species listed in the schedule of the Act and to provide legal support to the conservation areas of the country classified as National parks, sanctuaries and closed areas." },
+    { "id": "c05", "source": "s2", "page": "p. 13", "quote": "In the 1960s and 1970s, conservationists demanded a national wildlife protection programme." },
+    { "id": "c06", "source": "s2", "page": "p. 14", "quote": "An all-India list of protected species was also published. The thrust of the programme was towards protecting the remaining population of certain endangered species by banning hunting, giving legal protection to their habitats, and restricting trade in wildlife." },
+    { "id": "c07", "source": "s3", "quote": "The Wild Life (Protection) Act, 1972 provides for conservation, protection and management of wildlife. The Act regulates hunting of wild animals, provides for declaration of Sanctuaries, National Parks, Conservation Reserves and Community Reserves and also for penalties for violation of the provisions of the Act." },
+    { "id": "c08", "source": "s1", "page": "p. 48", "quote": "comprehensively amended in 1991, making punishments more stringent and has also made provisions for the protection of specified plant species and conservation of endangered species of wild animals." },
+    { "id": "c09", "source": "s2", "page": "p. 15", "quote": "In 1991, for the first time plants were also added to the list, starting with six species." },
+    { "id": "c10", "source": "s2", "page": "p. 15", "quote": "Increasingly, even insects are beginning to find a place in conservation planning. In the notification under Wildlife Act of 1980 and 1986, several hundred butterflies, moths, beetles, and one dragonfly have been added to the list of protected species." },
+    { "id": "c11", "source": "s5", "quote": "Its recommendations shaped a more robust conservation framework. They led to significant amendments to the Wildlife (Protection) Act in 2006 . The amendments established the National Tiger Conservation Authority (NTCA) and the Wildlife Crime Control Bureau (WCCB) as statutory bodies." },
+    { "id": "c12", "source": "s4", "page": "p. 4", "quote": "The Wild Life (Protection) Act, 1972 was amended in December 2022, empowering the Indian Coast Guard with enforcement powers and recognizing Gangetic & Indus River Dolphins as distinct species under Schedule I." },
+    { "id": "c13", "source": "s4", "page": "p. 11", "quote": "Wildlife Crime Control Bureau (WCCB): Established to combat organized wildlife crime, the WCCB coordinates enforcement actions, gathers intelligence, and assists in international efforts to curb illegal wildlife trade." },
+    { "id": "c14", "source": "s4", "page": "p. 3", "quote": "As of 27th November, 2023 India has a network of 1014 Protected Areas including 106 National Parks, 573 Wildlife Sanctuaries, 115 Conservation Reserves and 220 Community Reserves covering a total of 1,75,169.42 km2 of geographical area of the country which is approximately 5.32%." },
+    { "id": "c15", "source": "s3", "quote": "The number of Protected Areas have increased from 981 in 2020 to 1134 in 2025. Similarly, the Tiger Reserves have increased from 50 to 58 and Elephant Reserves have increased from 30 to 33 during the same period." },
+    { "id": "c16", "source": "s3", "quote": "In addition, for maintaining the ecological connectivity, 32 tiger corridors and 150 Elephant corridors have been identified." },
+    { "id": "c17", "source": "s4", "page": "p. 3", "quote": "The National Wildlife Database Centre of Wildlife Institute of India (WII) has been developing a National Wildlife Information System (NWIS) on the Protected Areas of the country." },
+    { "id": "c18", "source": "s2", "page": "p. 14", "quote": "The central government also announced several projects for protecting specific animals, which were gravely threatened, including the tiger, the one-horned rhinoceros, the Kashmir stag or hangul, three types of crocodiles – fresh water crocodile, saltwater crocodile and the Gharial, the Asiatic lion, and others." },
+    { "id": "c19", "source": "s2", "page": "p. 14", "quote": "Most recently, the Indian elephant, black buck (chinkara), the great Indian bustard (godawan) and the snow leopard, etc. have been given full or partial legal protection against hunting and trade throughout India." },
+    { "id": "c20", "source": "s1", "page": "p. 50", "quote": "Apart from this, some other projects such as Crocodile Breeding Project, Project Hangul" },
+    { "id": "c21", "source": "s1", "page": "p. 50", "quote": "and conservation of Himalayan Musk deer have also been launched by the Government of India." },
+    { "id": "c22", "source": "s1", "page": "p. 50", "quote": "Special schemes like Project Tiger (1973) and Project Elephant (1992) have been launched to conserve these species and their habitat in a sustainable manner." },
+    { "id": "c23", "source": "s3", "quote": "Conservation of flagship species such as Tiger, Elephant, Dolphin etc are implemented in project mode like Project Tiger, Project Elephant, Project Lion, Project Snow Leopard, Project Dolphin . Under a species specific component ‘Recovery programme for saving critically endangered species and habitats’, States and Union Territories are assisted for focused conservation action on identified 24 critically endangered species." },
+    { "id": "c24", "source": "s4", "page": "p. 4", "quote": "Launched on 15th August 2020, Project Dolphin aims to conserve both marine and riverine dolphins, along with associated cetaceans, through habitat protection, scientific research, and community awareness." },
+    { "id": "c25", "source": "s4", "page": "p. 5", "quote": "On 18th December 2024, India achieved a groundbreaking milestone by successfully satellite-tagging the first-ever Ganges River Dolphin (Platanista gangetica) in Assam under Project Dolphin." },
+    { "id": "c26", "source": "s4", "page": "p. 5", "quote": "With 90% of the global population found in India, knowledge gaps on their movement and ecology have hindered conservation efforts." },
+    { "id": "c27", "source": "s3", "quote": "The first ever scientific assessment of the snow leopards and river dolphin have indicated a population of 718 snow leopards and 6327 river dolphins in the country." },
+    { "id": "c28", "source": "s3", "quote": "Further, as per ‘Status of Leopards in India- 2022’ report, leopard population in country is estimated at 13,874 (Range: 12,616 – 15,132) individuals, in comparison to 12852 (12,172-13,535) individuals as per 2018 report." },
+    { "id": "c29", "source": "s4", "page": "p. 11", "quote": "Launch of a dedicated Project on Gharials to address their dwindling population." },
+    { "id": "c30", "source": "s4", "page": "p. 11", "quote": "Announcement of a National Great Indian Bustard Conservation Action Plan to upscale conservation efforts." },
+    { "id": "c31", "source": "s4", "page": "p. 4", "quote": "National Wildlife Action Plan (2017-2031): This strategic plan emphasizes landscape-level conservation, community involvement, and the integration of climate change considerations into wildlife management." },
+    { "id": "c32", "source": "s4", "page": "p. 1", "quote": "Prime Minister Shri Narendra Modi visited Gir National Park in Gujarat today to chair the 7th meeting of the National Board for Wildlife." },
+    { "id": "c33", "source": "s4", "page": "p. 1", "quote": "Every year on March 3rd, the world celebrates United Nations World Wildlife Day (WWD) to honour the vital role of wild animals and plants in our lives and the planet’s health." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Parliament Question: Wildlife and Animal Conservation Initiatives (Ministry of Environment, Forest and Climate Change, Rajya Sabha reply, 5 February 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223756",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India Leads the Wilderness in Tiger Conservation (PIB backgrounder, 28 July 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290233",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '4-5 per cent of species' (conflicts with 7-8 per cent) and 'black buck (chinkara)' (two different species)."},
+  "bengali_review": { "status": "PENDING" }
+}

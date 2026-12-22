@@ -1,0 +1,229 @@
+{
+  "id": "sac",
+  "section": "space",
+  "kind": "centre",
+  "order": 13,
+  "status": "PUBLISHED",
+  "name": { "bn": "মহাকাশ প্রয়োগ কেন্দ্র (SAC), আমেদাবাদ", "en": "Space Applications Centre (SAC), Ahmedabad" },
+  "summary": {
+    "bn": "আমেদাবাদের মহাকাশ প্রয়োগ কেন্দ্র ইসরোর উপগ্রহ-যন্ত্র (পেলোড) ও তার প্রয়োগের কেন্দ্র: যোগাযোগ ট্রান্সপন্ডার, ক্যামেরা ও সেন্সর, নেভিগেশন পেলোড। ১৯৬৬-র ESCES থেকে শুরু, ১৯৭২-এ গঠন; SITE, অ্যাপল, মঙ্গলযানের যন্ত্র।",
+    "en": "SAC, Ahmedabad builds ISRO's satellite payloads and their applications: transponders, cameras and sensors, navigation payloads. Began with ESCES (1966), formed in 1972; SITE, APPLE and the Mars Orbiter Mission's instruments."
+  },
+  "tags": ["isro_centre", "payloads", "ahmedabad", "gujarat"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "The basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "কী কাজ করে", "en": "What it does" },
+          "value": { "bn": "ইসরোর প্রধান কেন্দ্রগুলির একটি: অভিযানের জন্য মহাকাশ-যন্ত্র (পেলোড) নকশা এবং সমাজের কাজে মহাকাশ প্রযুক্তির প্রয়োগ", "en": "A major ISRO centre that designs space-borne instruments (payloads) and develops applications of space technology" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "location", "level": 1,
+          "label": { "bn": "অবস্থান", "en": "Location" },
+          "value": { "bn": "আমেদাবাদ, গুজরাত (জোধপুর টেকরা); দুটি ক্যাম্পাস", "en": "Ahmedabad, Gujarat (Jodhpur Tekra); two campuses" },
+          "claims": ["c02", "c03"]
+        },
+        {
+          "id": "core", "level": 2,
+          "label": { "bn": "মূল দক্ষতা", "en": "Core competence" },
+          "value": { "bn": "মহাকাশে ও বিমানে বসানোর যন্ত্র/পেলোড এবং তাদের প্রয়োগ; মূলত দেশের যোগাযোগ, নেভিগেশন ও দূর-অনুধাবনের প্রয়োজন মেটায়", "en": "Space-borne and air-borne instruments and payloads and their applications, mainly for communication, navigation and remote sensing" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "applications", "level": 2,
+          "label": { "bn": "প্রয়োগের ক্ষেত্র", "en": "Fields of application" },
+          "value": { "bn": "যোগাযোগ, সম্প্রচার, নেভিগেশন, দুর্যোগ পর্যবেক্ষণ, আবহাওয়া, সমুদ্রবিজ্ঞান, পরিবেশ পর্যবেক্ষণ ও প্রাকৃতিক সম্পদ সমীক্ষা", "en": "Communication, broadcasting, navigation, disaster monitoring, meteorology, oceanography, environment monitoring and natural resources survey" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "profile_line", "level": 2,
+          "label": { "bn": "ইসরোর কাজের ভাগে SAC", "en": "SAC's share of ISRO's work" },
+          "value": { "bn": "যোগাযোগ ও দূর-অনুধাবন উপগ্রহের সেন্সর এবং মহাকাশ প্রযুক্তির প্রয়োগ", "en": "Sensors for communication and remote sensing satellites, and applications of space technology" },
+          "claims": ["c04"]
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "title": { "bn": "পেলোড ও যন্ত্র", "en": "Payloads and instruments" },
+      "items": [
+        {
+          "id": "transponders", "level": 2,
+          "label": { "bn": "যোগাযোগ ট্রান্সপন্ডার", "en": "Communication transponders" },
+          "value": { "bn": "INSAT ও GSAT সিরিজের জন্য; সরকারি-বেসরকারি ক্ষেত্রে VSAT, DTH, ইন্টারনেট, সম্প্রচার, টেলিফোনে ব্যবহার", "en": "For the INSAT and GSAT series; used for VSAT, DTH, internet, broadcasting and telephones" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "navigation", "level": 2,
+          "label": { "bn": "নেভিগেশন পেলোড", "en": "Navigation payloads" },
+          "value": { "bn": "দেশের দুই প্রধান নেভিগেশন ব্যবস্থা IRNSS (ভারতীয় আঞ্চলিক নেভিগেশন উপগ্রহ ব্যবস্থা) ও GAGAN-এর পেলোড", "en": "Payloads for IRNSS and GAGAN, the country's major navigation systems" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "sensors", "level": 2,
+          "label": { "bn": "সেন্সর ও সফটওয়্যার", "en": "Sensors and software" },
+          "value": { "bn": "উপগ্রহের আলোক (অপটিক্যাল) ও মাইক্রোওয়েভ সেন্সর, ছবি-প্রক্রিয়াকরণ ও GIS সফটওয়্যার; পৃথিবী পর্যবেক্ষণ কর্মসূচির প্রয়োগ", "en": "Optical and microwave sensors, signal and image processing and GIS software, Earth observation applications" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "planetary", "level": 2,
+          "label": { "bn": "গ্রহ-অভিযানে অবদান", "en": "Planetary missions" },
+          "value": { "bn": "চন্দ্রযান-১ ও মঙ্গলযানের মতো বৈজ্ঞানিক ও গ্রহ-অভিযানে বড় অবদান; চন্দ্রযান ও মঙ্গলযানের বৈজ্ঞানিক যন্ত্র এখানে তৈরি", "en": "Significant contribution to Chandrayaan-1 and the Mars Orbiter Mission; scientific instruments for both developed here" },
+          "claims": ["c03", "c06"]
+        },
+        {
+          "id": "mom_payloads", "level": 3,
+          "label": { "bn": "মঙ্গলযানের কোন যন্ত্র SAC-র", "en": "Mars Orbiter Mission instruments from SAC" },
+          "value": { "bn": "মার্স কালার ক্যামেরা (MCC), মঙ্গলের মিথেন সেন্সর (MSM), থার্মাল ইনফ্রারেড ইমেজিং স্পেকট্রোমিটার (TIS)", "en": "Mars Colour Camera (MCC), Methane Sensor for Mars (MSM), Thermal Infrared Imaging Spectrometer (TIS)" },
+          "claims": ["c07", "c08", "c09"]
+        },
+        {
+          "id": "mars_atlas", "level": 3,
+          "label": { "bn": "মার্স অ্যাটলাস", "en": "Mars Atlas" },
+          "value": { "bn": "মঙ্গলের কক্ষপথে মঙ্গলযানের এক বছর পূর্তিতে SAC প্রকাশ করে; মার্স কালার ক্যামেরার ছবি ও অন্য যন্ত্রের ফল নিয়ে বৈজ্ঞানিক অ্যাটলাস", "en": "Released by SAC to mark the Mars Orbiter Mission's first year around Mars: a scientific atlas of MCC images and other payload results" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "ch2_polar", "level": 3,
+          "label": { "bn": "চাঁদের মেরু অঞ্চলের তথ্য", "en": "Lunar polar data products" },
+          "value": { "bn": "চন্দ্রযান-২-এর রাডারের (DFSAR) তথ্য থেকে SAC-র বিজ্ঞানীরা জল-বরফের সম্ভাব্য উপস্থিতি, পৃষ্ঠের অমসৃণতা ও ডাই-ইলেকট্রিক ধ্রুবকের ডেটা-প্রোডাক্ট তৈরি করেছেন", "en": "From Chandrayaan-2 radar (DFSAR) data, SAC scientists made products on possible water-ice, surface roughness and dielectric constant" },
+          "claims": ["c11"]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস ও প্রথম সাফল্য", "en": "History and firsts" },
+      "items": [
+        {
+          "id": "esces", "level": 2,
+          "label": { "bn": "সূচনা: ESCES", "en": "Origin: ESCES" },
+          "value": { "bn": "১৯৬৬ সালে ড. বিক্রম সারাভাই আমেদাবাদে পরীক্ষামূলক উপগ্রহ যোগাযোগ ভূ-কেন্দ্র (ESCES) প্রতিষ্ঠা করেন; ইসরোর 'জেনেসিস' পাতায় এটি চালু হওয়ার সাল ১৯৬৭", "en": "Dr Vikram Sarabhai set up the Experimental Satellite Communication Earth Station (ESCES) in Ahmedabad in 1966; ISRO's Genesis page gives 1967 as the year it became operational" },
+          "claims": ["c12", "c13"]
+        },
+        {
+          "id": "formed_1972", "level": 1,
+          "label": { "bn": "SAC গঠন", "en": "SAC formed" },
+          "value": { "bn": "১৯৭২: আমেদাবাদের ESCES ও ইসরোর অন্যান্য একক মিলিয়ে", "en": "1972, by merging ESCES and other ISRO units in Ahmedabad" },
+          "claims": ["c12", "c14"]
+        },
+        {
+          "id": "site", "level": 2,
+          "label": { "bn": "SITE (১৯৭৫-৭৬)", "en": "SITE (1975-76)" },
+          "value": { "bn": "SAC/ইসরো মার্কিন ATS-6 উপগ্রহ দিয়ে গ্রামীণ ভারতের জন্য শিক্ষামূলক টিভি অনুষ্ঠান সম্প্রচার করে; ছয় রাজ্যের ২৪০০ গ্রাম", "en": "SAC/ISRO telecast educational programmes for rural India via the American ATS-6, covering 2400 villages in six states" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "step", "level": 3,
+          "label": { "bn": "স্টেপ (STEP)", "en": "STEP" },
+          "value": { "bn": "SITE-এর পরে যোগাযোগ প্রযুক্তির প্রকল্প, ফরাসি-জার্মান 'সিমফোনি' উপগ্রহ দিয়ে", "en": "The communication project after SITE, using the Franco-German Symphonie satellite" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "apple", "level": 2,
+          "label": { "bn": "অ্যাপল (APPLE)", "en": "APPLE" },
+          "value": { "bn": "ভারতের প্রথম পরীক্ষামূলক যোগাযোগ উপগ্রহ; পেলোড নকশা, তৈরি ও যোগ্যতা-পরীক্ষা SAC-তে; উৎক্ষেপণ এরিয়ান রকেটের প্রথম পরীক্ষামূলক উড়ানে", "en": "India's first experimental communication satellite; payload designed, built and qualified at SAC; launched on the first experimental flight of Ariane" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "insat2", "level": 3,
+          "label": { "bn": "INSAT-1 বনাম INSAT-2", "en": "INSAT-1 vs INSAT-2" },
+          "value": { "bn": "INSAT-1 সিরিজ এক মার্কিন সংস্থার তৈরি; INSAT 2A-2E (১৯৯২, ১৯৯৩, ১৯৯৫, ১৯৯৭, ১৯৯৯) দেশেই SAC-তে নকশা ও তৈরি", "en": "INSAT-1 series made by a US company; INSAT 2A-2E (1992, 1993, 1995, 1997, 1999) designed and built indigenously at SAC" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "bhaskara", "level": 3,
+          "label": { "bn": "ভাস্কর-১ ও ২", "en": "Bhaskara I and II" },
+          "value": { "bn": "'স্যাটেলাইট ফর আর্থ অবজারভেশন' কর্মসূচির দুই উপগ্রহ, রুশ রকেটে উৎক্ষেপণ; ভারতের প্রথম আবহাওয়া উপগ্রহ, সঙ্গে SAMIR মাইক্রোওয়েভ রেডিওমিটার (সমুদ্রের অবস্থা ও জলীয় বাষ্প মাপতে); যন্ত্রগুলি কেন্দ্রেই তৈরি", "en": "Two satellites of the Satellite for Earth Observation programme, launched on Russian rockets; India's first meteorological satellites, carrying the SAMIR microwave radiometer; instruments built in house" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "irs1a", "level": 3,
+          "label": { "bn": "আইআরএস-১এ (IRS-1A)", "en": "IRS-1A" },
+          "value": { "bn": "১৯৮০-র দশকের দ্বিতীয় পর্বে সফল উৎক্ষেপণ; ব্যবহারকারীরা ৩৬ মিটার রেজোলিউশনের বহু-বর্ণালি ছবি পেতে শুরু করেন", "en": "Launched in the second phase in the 1980s; users began receiving 36 m multispectral imagery" },
+          "claims": ["c12"]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": { "bn": "শিক্ষা ও আমেদাবাদের মহাকাশ-পরিবেশ", "en": "Training and Ahmedabad's space ecosystem" },
+      "items": [
+        {
+          "id": "csstep_courses", "level": 3,
+          "label": { "bn": "এশিয়া-প্রশান্ত অঞ্চলের ছাত্রদের পাঠ্যক্রম", "en": "Courses for the Asia-Pacific region" },
+          "value": { "bn": "CSSTE-AP-এর অধীনে উপগ্রহ আবহবিদ্যা ও যোগাযোগে নয় মাসের স্নাতকোত্তর ডিপ্লোমা", "en": "Nine-month postgraduate diplomas in satellite meteorology and communication under CSSTE-AP" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "nspd_2026", "level": 3,
+          "label": { "bn": "তৃতীয় জাতীয় মহাকাশ দিবস (২০২৬)", "en": "3rd National Space Day (2026)" },
+          "value": { "bn": "২৩ আগস্ট ২০২৬ আমেদাবাদে; SAC আর দ্রুত বাড়তে থাকা স্টার্ট-আপ পরিবেশের জন্যই শহরটি বাছা হয়", "en": "Held in Ahmedabad on 23 August 2026, chosen for SAC and the growing start-up ecosystem" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "neighbours", "level": 3,
+          "label": { "bn": "আমেদাবাদে আর কোন মহাকাশ প্রতিষ্ঠান", "en": "Other space bodies in Ahmedabad" },
+          "value": { "bn": "ফিজিক্যাল রিসার্চ ল্যাবরেটরি (PRL; বিক্রম সারাভাই প্রতিষ্ঠা করেন ১১ নভেম্বর ১৯৪৭) এবং ইন-স্পেস (IN-SPACe)", "en": "Physical Research Laboratory (founded by Vikram Sarabhai on 11 November 1947) and IN-SPACe" },
+          "claims": ["c17", "c18", "c19"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "SAC (আমেদাবাদ) পেলোড ও প্রয়োগের কেন্দ্র; উপগ্রহের মূল কাঠামো বানায় URSC (বেঙ্গালুরু), রকেট বানায় VSSC (তিরুবনন্তপুরম)।" },
+      { "bn": "ESCES-এর সাল: SAC-র পাতায় প্রতিষ্ঠা ১৯৬৬, ইসরোর 'জেনেসিস'-এ চালু ১৯৬৭; আর SAC গঠিত হয় ১৯৭২-এ।" },
+      { "bn": "INSAT-1 বিদেশে (মার্কিন সংস্থা) তৈরি, INSAT-2 সিরিজ দেশে, SAC-তে।" },
+      { "bn": "ভারতের প্রথম আবহাওয়া উপগ্রহ ভাস্কর-১ ও ২ (SAMIR রেডিওমিটারসহ); প্রথম পরীক্ষামূলক যোগাযোগ উপগ্রহ অ্যাপল।" }
+    ],
+    "memory": { "bn": "আমেদাবাদের পথ: ESCES (১৯৬৬) → SAC (১৯৭২) → SITE (১৯৭৫-৭৬) → অ্যাপল পেলোড → INSAT-2।" },
+    "quick": [
+      { "bn": "SAC: আমেদাবাদ, পেলোড ও প্রয়োগের কেন্দ্র" },
+      { "bn": "গঠন ১৯৭২ (ESCES ও অন্যান্য একক মিলিয়ে)" },
+      { "bn": "IRNSS ও GAGAN-এর পেলোড; INSAT/GSAT-এর ট্রান্সপন্ডার" },
+      { "bn": "মঙ্গলযানের MCC, MSM, TIS: SAC-র তৈরি" }
+    ]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "Space Applications Centre (SAC) is one of the major centres of the Indian Space Research Organisation (ISRO). SAC focuses on the design of space-borne instruments for ISRO missions and development and operationalisation of applications of space technology for societal benefits. The applications cover communication, broadcasting, navigation, disaster monitoring, meteorology, oceanography, environment monitoring and natural resources survey." },
+    { "id": "c02", "source": "s2", "quote": "Space Applications Centre Jodhpur Tekra, Ambawadi Vistar P.O. Ahmedabad - 380015" },
+    { "id": "c03", "source": "s2", "quote": "Space Applications Centre (SAC) at Ahmedabad is spread across two campuses having multi-disciplinary activities. The core competence of the Centre lies in development of space borne and air borne instruments / payloads and their applications for national development and societal benefits. These applications are in diverse areas and primarily meet the communication, navigation and remote sensing needs of the country. Besides these, the Centre also contributed significantly in scientific and planetary missions of ISRO like Chandrayaan-1, Mars Orbiter Mission, etc. The communication transponders developed at this Centre for Indian National Satellite (INSAT) and Geo Synchronous Satellite (GSAT) series of satellites are used by government and private sector for VSAT, DTH, Internet, broadcasting, telephones etc. This centre also designs and develops the optical and microwave sensors for the satellites, signal and image processing software, GIS software and many applications for Earth Observation (EO) programme of ISRO." },
+    { "id": "c04", "source": "s4", "quote": "Sensors for Communication and Remote Sensing satellites and application aspects of the space technology are taken up at Space Applications Centre (SAC), Ahmedabad" },
+    { "id": "c05", "source": "s3", "quote": "The payloads for major navigation systems of the country - Indian Regional Navigation Satellite System (IRNSS) and GPS Aided Geo Augmented Navigation (GAGAN) are being developed by this centre." },
+    { "id": "c06", "source": "s5", "page": "p. 25", "quote": "Transponders for communication satellites and various cameras for remote sensing satellites are delivered from this centre. Scientific payload instruments for Chandrayaan and Mangalyaan satellites have also been developed at this centre." },
+    { "id": "c07", "source": "s6", "quote": "Besides providing context information for other payloads, MCC is also expected to observe and help in furthering our understanding of events like dust storms, dust devils etc. that are known to occur in Mars. The highly elliptical orbit of the current mission allows imaging of localized scenes at high spatial resolution as well as provides a synoptic view of the full globe. This payload is developed by Space Application Centre Ahmedabad." },
+    { "id": "c08", "source": "s6", "quote": "By scanning the scene from apoareion, MSM can map the spatial distribution of methane. The temporal and spatial variation of methane derived from MSM data may provide some insight regarding its origin; whether it is biogenic or abiogenic.This payload is developed by Space Application Centre Ahmedabad." },
+    { "id": "c09", "source": "s6", "quote": "TIS has been configured with an un-cooled micro-bolometer array that saves significantly in terms of weight and power when compared to a cooled IR detector. This payload is developed by Space Applications Centre, Ahmedabad." },
+    { "id": "c10", "source": "s7", "quote": "Mars Orbiter spacecraft marks one year of its life around the red planet today. After successfully completing one year of the mission life around Mars, now a large data set has been acquired by all five payloads of MOM. On this occasion Space Applications Centre, (ISRO), Ahmedabad has brought out a Mar Atlas which contains a compilation of images acquired by Mars Colour Camera (MCC) and results obtained by other payload results in a form of scientific atlas." },
+    { "id": "c11", "source": "s8", "quote": "Using the datasets, the scientists from Space Applications Centre (SAC), Ahmedabad have developed advanced data products, on potential presence of water-ice, surface roughness, as well as an important electrical property, namely dielectric constant which describes features like density and porosity of the Moon’s surface." },
+    { "id": "c12", "source": "s3", "quote": "The genesis of the centre dates back to 1966, with establishment of the Experimental Satellite Communication Earth Station (ESCES), by late Dr. Vikram Sarabhai in Ahmedabad. It was an experimental Earth Station and training centre where scientists and engineers of India and other developing countries could receive training and firsthand experience in the design, development and operations of an earth station for communications and broadcasting. Later in 1972, the different units of ISRO in Ahmedabad pursuing research in applications of space technology were merged to form SAC. During 1975-76 a unique experiment called the Satellite Instructional Television Experiment (SITE) was conducted by SAC/ISRO utilizing the American ATS-6 satellite. This involved telecasting educational programmes aimed at socio-economic development of rural India, which covered 2400 villages - spread over six states - through experimental Direct Reception Sets. SITE was followed by communication techniques developmental project called Satellite Telecommunications Experiments Projects (STEP), carried out with the Frenco-German satellite, Symphony. The payload for first experimental communication satellite of India, ‘APPLE’ was designed, fabricated and qualified at SAC. It was launched onboard the first experimental flight of the Arian. An exhaustive communication applications programme called the APPLE Utilization Programme (AUP) was also conceived and carried out. The INSAT-1 series of satellite was custom designed and made as per the unique requirements of the country by a US company. The INSAT 2A, 2B, 2C, 2D and 2E, launched in the years 1992, 1993, 1995, 1997 and 1999 respectively, were designed, fabricated and qualified / indigenously at SAC. The second phase in 1980s witnessed the results of earlier efforts of experimental satellites. The IRS 1A programme was successfully launched and the users started receiving multispectral imagery with 36m resolution." },
+    { "id": "c13", "source": "s9", "quote": "In 1967, the first ‘Experimental Satellite Communication Earth Station (ESCES)’ located in Ahmedabad was operationalized, which also doubled as a training centre for the Indian as well as International scientists and engineers." },
+    { "id": "c14", "source": "s5", "page": "p. 24", "quote": "In order to design and develop various types of Payloads for the satellites, Space Application Centre was formed in 1972 by merging Experimental Satellite Communication Earth Station and other ISRO units at Ahmedabad." },
+    { "id": "c15", "source": "s3", "quote": "Under the programme 'Satellite for Earth Observation (SEO)', two satellites were launched and called Bhaskara satellites after their Launch onboard Russian launch Vehicle. Bhaskara carried a 1 km resolution 2 Band TV camera systems and a three channel microwave radiometer. These were designed, developed and successfully qualified in house. Bhaskara I and II were the first Indian Meteorological satellites which carried microwave radiometer called SAMIR to provide information on sea state and atmospheric water vapour content for use in meteorological studies." },
+    { "id": "c16", "source": "s10", "quote": "To celebrate this landmark achievement in India’s space journey the 3rd National Space Day was celebrated on 23 August 2026, in Ahmedabad, which was aptly chosen considering the presence of Space Applications Centre and start-up ecosystem growing rapidly in and around Ahmedabad." },
+    { "id": "c17", "source": "s11", "quote": "4 Physical Research Laboratory (PRL) Ahmedabad" },
+    { "id": "c18", "source": "s11", "quote": "1 IN-SPACe Ahmedabad" },
+    { "id": "c19", "source": "s12", "quote": "Thus, Vikram Sarabhai founded the Physical Research Laboratory (PRL) in Ahmedabad on November 11, 1947." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Space Applications Centre (home page)", "publisher": "Space Applications Centre (SAC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.sac.gov.in/", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Space Applications Centre (SAC)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SAC.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "Overview, Genesis and History | Space Applications Centre", "publisher": "Space Applications Centre (SAC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.sac.gov.in/overview?lang=en", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "About ISRO (Profile)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/profile.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "Mars Orbiter Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "Celebrating one year of Mars Orbiter Mission in Orbit; Release of Mars Atlas", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "ISRO Offers Advanced Data Products for Deeper Understanding of the Lunar Polar Region", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Lunar_Polar_Region.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "Genesis", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/genesis.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "3rd National Space Day 2026 celebrated at Ahmedabad", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/3rd_National_Space_Day_2026.html", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "DoS Centers/ Units", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/isro_centre.html", "accessed_at": "2026-12-22" },
+    { "id": "s12", "title": "Dr. Vikram Ambalal Sarabhai (1963-1971)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/sarabhaiformer.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: the director's name; the IRS-1C/1D Pan camera line (the page prints 'IRC 1C & 1D'); awards and visits."},
+  "bengali_review": { "status": "PENDING" }
+}

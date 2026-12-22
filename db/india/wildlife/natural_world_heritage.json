@@ -1,0 +1,211 @@
+{
+  "id": "natural_world_heritage",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 11,
+  "status": "PUBLISHED",
+  "name": { "bn": "ভারতের প্রাকৃতিক বিশ্ব ঐতিহ্যস্থল", "en": "India's natural World Heritage sites" },
+  "summary": {
+    "bn": "ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় ভারতের সাতটি প্রাকৃতিক ও একটি মিশ্র স্থান: কাজিরাঙ্গা, কেওলাদেও, মানস, সুন্দরবন, নন্দাদেবী ও ভ্যালি অফ ফ্লাওয়ার্স, পশ্চিমঘাট, গ্রেট হিমালয়ান ন্যাশনাল পার্ক এবং খাংচেনজোংগা: বছর, রাজ্য ও বৈশিষ্ট্য।",
+    "en": "India's seven natural and one mixed World Heritage sites, from Kaziranga, Keoladeo and Manas to the Sundarbans, Nanda Devi, the Western Ghats, the Great Himalayan National Park and Khangchendzonga."
+  },
+  "tags": ["world_heritage", "unesco", "national_parks"],
+  "groups": [
+    {
+      "id": "overview",
+      "title": { "bn": "বিশ্ব ঐতিহ্য তালিকা ও ভারত", "en": "The World Heritage List and India" },
+      "items": [
+        {
+          "id": "convention", "level": 1,
+          "label": { "bn": "বিশ্ব ঐতিহ্য কনভেনশন", "en": "World Heritage Convention" },
+          "value": { "bn": "বিশ্বের সাংস্কৃতিক ও প্রাকৃতিক ঐতিহ্য রক্ষার কনভেনশন, ইউনেস্কো গ্রহণ করে ১৯৭২-এ", "en": "The Convention concerning the Protection of the World Cultural and Natural Heritage, adopted by UNESCO in 1972" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "world_list", "level": 3,
+          "label": { "bn": "বিশ্ব তালিকার আকার", "en": "Size of the world list" },
+          "value": { "bn": "১৭৩টি দেশে ১,২৭৩টি সম্পত্তি: ৯৯১টি সাংস্কৃতিক, ২৪০টি প্রাকৃতিক, ৪২টি মিশ্র", "en": "1,273 properties in 173 countries: 991 cultural, 240 natural and 42 mixed" },
+          "claims": ["c02"],
+          "as_of": "2026-07-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "india_count", "level": 1,
+          "label": { "bn": "ভারতের বিশ্ব ঐতিহ্যস্থল", "en": "India's World Heritage sites" },
+          "value": { "bn": "মোট ৪৫টি: ৩৭টি সাংস্কৃতিক, ৭টি প্রাকৃতিক, ১টি মিশ্র; বিশ্বে ষষ্ঠ, এশিয়া-প্রশান্ত অঞ্চলে দ্বিতীয়", "en": "45 in all: 37 cultural, 7 natural and 1 mixed; sixth in the world and second in the Asia-Pacific" },
+          "claims": ["c03"],
+          "as_of": "2026-07-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "latest", "level": 3,
+          "label": { "bn": "সর্বশেষ সংযোজন", "en": "Latest addition" },
+          "value": { "bn": "২৫ জুলাই ২০২৬ দক্ষিণ কোরিয়ার বুসানে বিশ্ব ঐতিহ্য কমিটির ৪৮তম অধিবেশনে সারনাথ (সাংস্কৃতিক) যুক্ত হয়ে ভারতের সংখ্যা ৪৫", "en": "Sarnath (cultural) was inscribed at the 48th session in Busan, South Korea, on 25 July 2026, taking India to 45" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "tentative", "level": 3,
+          "label": { "bn": "সম্ভাব্য (টেন্টেটিভ) তালিকা", "en": "Tentative List" },
+          "value": { "bn": "ভারতের টেন্টেটিভ তালিকায় ৬৯টি সম্পত্তি; বিশ্ব ঐতিহ্য মনোনয়নের এটিই বাধ্যতামূলক প্রথম ধাপ", "en": "India's Tentative List has 69 properties, the mandatory first step for any nomination" },
+          "claims": ["c05"],
+          "as_of": "2026-08-26", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "delhi_2024", "level": 3,
+          "label": { "bn": "২০২৪-এ নয়াদিল্লিতে অধিবেশন", "en": "2024 session in New Delhi" },
+          "value": { "bn": "বিশ্ব ঐতিহ্য কমিটির ৪৬তম অধিবেশন হয় নয়াদিল্লিতে, ২০২৪-এ", "en": "India hosted the 46th session of the World Heritage Committee in New Delhi in 2024" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "first_natural", "level": 1,
+          "label": { "bn": "প্রথম প্রাকৃতিক ঐতিহ্যস্থল", "en": "First natural sites" },
+          "value": { "bn": "১৯৮৫-তে একসঙ্গে তিনটি: কাজিরাঙ্গা জাতীয় উদ্যান (অসম), কেওলাদেও জাতীয় উদ্যান (রাজস্থান) ও মানস বন্যপ্রাণ অভয়ারণ্য (অসম)", "en": "Three together in 1985: Kaziranga (Assam), Keoladeo (Rajasthan) and Manas (Assam)" },
+          "claims": ["c07"]
+        }
+      ]
+    },
+    {
+      "id": "sites",
+      "title": { "bn": "আটটি স্থান: বছর, রাজ্য, বৈশিষ্ট্য", "en": "The eight sites: year, state, features" },
+      "items": [
+        {
+          "id": "kaziranga", "level": 1,
+          "label": { "bn": "কাজিরাঙ্গা জাতীয় উদ্যান", "en": "Kaziranga National Park" },
+          "value": {
+            "bn": "১৯৮৫, অসম, প্রাকৃতিক; পূর্ব ভারতে মানুষের ছোঁয়া না-লাগা শেষ এলাকাগুলির একটি; পৃথিবীর সবচেয়ে বেশি একশৃঙ্গ গন্ডার; বাঘ, হাতি, চিতাবাঘ, ভালুক ও হাজার হাজার পাখি",
+            "en": "1985, Assam, natural; one of the last areas in eastern India undisturbed by people; the world's largest population of one-horned rhinoceros, with tigers, elephants, panthers, bears and thousands of birds"
+          },
+          "claims": ["c07", "c08"]
+        },
+        {
+          "id": "keoladeo", "level": 1,
+          "label": { "bn": "কেওলাদেও জাতীয় উদ্যান", "en": "Keoladeo National Park" },
+          "value": {
+            "bn": "১৯৮৫, রাজস্থান, প্রাকৃতিক; মহারাজাদের পুরোনো হাঁস-শিকারের সংরক্ষিত এলাকা; আফগানিস্তান, তুর্কমেনিস্তান, চিন ও সাইবেরিয়ার জলচর পাখির প্রধান শীতকালীন আবাস; প্রায় ৩৬৪ প্রজাতির পাখি, বিরল সাইবেরীয় সারস-সহ",
+            "en": "1985, Rajasthan, natural; a former duck-hunting reserve of the Maharajas and a major wintering area for birds from Afghanistan, Turkmenistan, China and Siberia; some 364 bird species including the rare Siberian crane"
+          },
+          "claims": ["c07", "c09"]
+        },
+        {
+          "id": "manas", "level": 1,
+          "label": { "bn": "মানস বন্যপ্রাণ অভয়ারণ্য", "en": "Manas Wildlife Sanctuary" },
+          "value": {
+            "bn": "১৯৮৫, অসম, প্রাকৃতিক; হিমালয়ের পাদদেশে, বনাবৃত পাহাড় থেকে পলিগঠিত তৃণভূমি ও ক্রান্তীয় বন; বাঘ, পিগমি হগ (বামন শূকর), ভারতীয় গন্ডার ও ভারতীয় হাতির মতো বিপন্ন প্রাণী",
+            "en": "1985, Assam, natural; in the Himalayan foothills where wooded hills meet alluvial grassland and tropical forest; home to tigers, pygmy hogs, Indian rhinoceros and Indian elephants"
+          },
+          "claims": ["c07", "c10"]
+        },
+        {
+          "id": "sundarbans", "level": 1,
+          "label": { "bn": "সুন্দরবন জাতীয় উদ্যান", "en": "Sundarbans National Park" },
+          "value": {
+            "bn": "১৯৮৭, পশ্চিমবঙ্গ, প্রাকৃতিক; গঙ্গার বদ্বীপে ১০,০০০ বর্গ কিমি জল-স্থল; পৃথিবীর বৃহত্তম ম্যানগ্রোভ অরণ্য; বাঘ, জলজ স্তন্যপায়ী, পাখি ও সরীসৃপ",
+            "en": "1987, West Bengal, natural; 10,000 sq km of land and water in the Ganges delta; the world's largest mangrove forest area, with tigers, aquatic mammals, birds and reptiles"
+          },
+          "claims": ["c11", "c12", "c22"]
+        },
+        {
+          "id": "nanda_devi", "level": 2,
+          "label": { "bn": "নন্দাদেবী ও ভ্যালি অফ ফ্লাওয়ার্স জাতীয় উদ্যান", "en": "Nanda Devi and Valley of Flowers National Parks" },
+          "value": {
+            "bn": "১৯৮৮ ও ২০০৫ (দুই দফায়), উত্তরাখণ্ড, প্রাকৃতিক; পশ্চিম হিমালয়ে স্থানীয় আলপাইন ফুলের তৃণভূমি; এশীয় কালো ভালুক, তুষার চিতা, বাদামি ভালুক ও ব্লু শিপ; জাঁসকর ও গ্রেট হিমালয় শ্রেণির মাঝের অনন্য সংক্রমণ অঞ্চল",
+            "en": "1988 and 2005, Uttarakhand, natural; meadows of endemic alpine flowers in the West Himalaya; Asiatic black bear, snow leopard, brown bear and blue sheep; a transition zone between the Zanskar and Great Himalaya"
+          },
+          "claims": ["c13", "c14", "c15"]
+        },
+        {
+          "id": "western_ghats", "level": 1,
+          "label": { "bn": "পশ্চিমঘাট", "en": "Western Ghats" },
+          "value": {
+            "bn": "২০১২; কর্ণাটক, কেরল, মহারাষ্ট্র ও তামিলনাড়ু; প্রাকৃতিক; হিমালয়ের চেয়েও পুরোনো পর্বতশ্রেণি; ভারতীয় মৌসুমি বায়ুকে প্রভাবিত করে; বিশ্বের আটটি 'হটেস্ট হটস্পট'-এর একটি; অন্তত ৩২৫টি বিশ্বব্যাপী বিপন্ন প্রজাতি",
+            "en": "2012; Karnataka, Kerala, Maharashtra and Tamil Nadu; natural; older than the Himalaya; influences the Indian monsoon; one of the world's eight 'hottest hotspots'; at least 325 globally threatened species"
+          },
+          "claims": ["c16", "c17"]
+        },
+        {
+          "id": "ghnp", "level": 2,
+          "label": { "bn": "গ্রেট হিমালয়ান ন্যাশনাল পার্ক কনজারভেশন এরিয়া", "en": "Great Himalayan National Park Conservation Area" },
+          "value": {
+            "bn": "২০১৪, হিমাচলপ্রদেশ, প্রাকৃতিক; ৯০,৫৪০ হেক্টর; উঁচু আলপাইন শৃঙ্গ, তৃণভূমি ও নদীতীরের বন; কয়েকটি নদীর হিমবাহ ও বরফগলা জলের উৎস; হিমালয় জীববৈচিত্র্য হটস্পটের অংশ; ২৫ রকম বন",
+            "en": "2014, Himachal Pradesh, natural; 90,540 ha of alpine peaks, meadows and riverine forest; source waters of several rivers; part of the Himalaya biodiversity hotspot with 25 forest types"
+          },
+          "claims": ["c18", "c19"]
+        },
+        {
+          "id": "khangchendzonga", "level": 1,
+          "label": { "bn": "খাংচেনজোংগা জাতীয় উদ্যান", "en": "Khangchendzonga National Park" },
+          "value": {
+            "bn": "২০১৬, সিকিম, ভারতের একমাত্র 'মিশ্র' (প্রাকৃতিক ও সাংস্কৃতিক) ঐতিহ্যস্থল; বিশ্বের তৃতীয় উচ্চতম শৃঙ্গ মাউন্ট খাংচেনজোংগা; পাহাড়, গুহা, নদী, হ্রদ সিকিমের আদিবাসীদের কাছে পূজ্য, বৌদ্ধ বিশ্বাসের সঙ্গে মিশে সিকিমি পরিচয়ের ভিত্তি",
+            "en": "2016, Sikkim, India's only mixed site; includes Mount Khangchendzonga, the world's third highest peak; its mountain, caves, rivers and lakes are worshipped by the indigenous people, blended with Buddhist belief"
+          },
+          "claims": ["c03", "c21", "c20"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "খাংচেনজোংগা 'প্রাকৃতিক' নয়, 'মিশ্র' শ্রেণিতে; তাই প্রাকৃতিক ৭টি, মিশ্র ১টি।" },
+      { "bn": "নন্দাদেবী ১৯৮৮-তে, ভ্যালি অফ ফ্লাওয়ার্স যুক্ত হয় ২০০৫-এ; একটিই সম্পত্তি, দুটি বছর।" },
+      { "bn": "পশ্চিমঘাট চার রাজ্যে: কর্ণাটক, কেরল, মহারাষ্ট্র, তামিলনাড়ু; গোয়া এই তালিকার রাজ্য-কলামে নেই।" },
+      { "bn": "অসমের দুটি প্রাকৃতিক ঐতিহ্যস্থল (কাজিরাঙ্গা ও মানস), দুটিই ১৯৮৫-তে; পশ্চিমবঙ্গের সুন্দরবন ১৯৮৭-তে।" },
+      { "bn": "কেওলাদেও রাজস্থানে; একসময় মহারাজাদের হাঁস-শিকারের জায়গা, এখন জলচর পাখির শীতের আবাস।" }
+    ],
+    "memory": { "bn": "'৮৫-তে তিন, ৮৭-তে সুন্দর, ৮৮-তে নন্দা, ২০১২ ঘাট, ২০১৪ হিমালয়, ২০১৬ খাংচেন (মিশ্র)'।" },
+    "quick": [
+      { "bn": "ভারতের বিশ্ব ঐতিহ্যস্থল: ৪৫ (৩৭ সাংস্কৃতিক, ৭ প্রাকৃতিক, ১ মিশ্র)" },
+      { "bn": "একমাত্র মিশ্র: খাংচেনজোংগা জাতীয় উদ্যান, সিকিম" },
+      { "bn": "বিশ্ব ঐতিহ্য কনভেনশন: ১৯৭২" },
+      { "bn": "পৃথিবীর বৃহত্তম ম্যানগ্রোভ এলাকা: সুন্দরবন" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" }
+    ],
+    "facts": ["GK-ART-012", "GK-GEO-013", "GK-WBG-013", "GK-WBG-192"]
+  },
+  "practice": { "topic": "art_culture", "subtopic": "unesco_sites" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 2", "quote": "This commitment is rooted in the Convention concerning the Protection of the World Cultural and Natural Heritage, adopted by UNESCO in 1972." },
+    { "id": "c02", "source": "s1", "page": "p. 2", "quote": "As of July 2026, UNESCO's World Heritage List carried 1,273 properties across 173 countries, comprising 991 cultural, 240 natural and 42 mixed sites." },
+    { "id": "c03", "source": "s1", "page": "p. 5", "quote": "Today, India is home to 45 UNESCO World Heritage properties, comprising 37 cultural, 7 natural and 1 mixed site. This places the country sixth globally and second in the Asia Pacific region." },
+    { "id": "c04", "source": "s1", "page": "p. 1", "quote": "On the evening of 25 July 2026, at the 48th Session of the World Heritage Committee in Busan, South Korea, the Ancient Buddhist Site of Sarnath was inscribed on the UNESCO World Heritage List. With this inscription, India now has 45 World Heritage properties recognised by UNESCO." },
+    { "id": "c05", "source": "s1", "page": "p. 5", "quote": "India's Tentative List has also grown, now standing at 69 properties, the mandatory first step for any future World Heritage nomination." },
+    { "id": "c06", "source": "s2", "page": "p. 1", "quote": "India is hosting the 46th session of the World Heritage Committee Meeting in New Delhi this year." },
+    { "id": "c07", "source": "s1", "page": "p. 5", "quote": "1985 Kaziranga National Park Assam Natural 1985 Keoladeo National Park Rajasthan Natural 1985 Manas Wildlife Sanctuary Assam Natural" },
+    { "id": "c08", "source": "s2", "page": "p. 6", "quote": "In the heart of Assam, this park is one of the last areas in eastern India undisturbed by a human presence. It is inhabited by the world's largest population of one-horned rhinoceroses, as well as many mammals, including tigers, elephants, panthers and bears, and thousands of birds." },
+    { "id": "c09", "source": "s2", "page": "p. 6", "quote": "This former duck-hunting reserve of the Maharajas is one of the major wintering areas for large numbers of aquatic birds from Afghanistan, Turkmenistan, China and Siberia. Some 364 species of birds, including the rare Siberian crane, have been recorded in the park." },
+    { "id": "c10", "source": "s2", "page": "p. 7", "quote": "On a gentle slope in the foothills of the Himalayas, where wooded hills give way to alluvial grasslands and tropical forests, the Manas sanctuary is home to a great variety of wildlife, including many endangered species, such as the tiger, pygmy hog, Indian rhinoceros and Indian elephant." },
+    { "id": "c11", "source": "s1", "page": "p. 6", "quote": "1987 Sundarbans National Park West Bengal Natural" },
+    { "id": "c12", "source": "s2", "page": "p. 9", "quote": "The Sundarbans covers 10,000 km2 of land and water" },
+    { "id": "c22", "source": "s2", "page": "p. 9", "quote": "in the Ganges delta. It contains the world's largest area of mangrove forests. A number of rare or endangered species live in the park, including tigers, aquatic mammals, birds and reptiles." },
+    { "id": "c13", "source": "s1", "page": "p. 6", "quote": "1988, 2005 Nanda Devi and Valley of Flowers National Parks Uttarakhand Natural" },
+    { "id": "c14", "source": "s2", "page": "p. 11", "quote": "Nestled high in West Himalaya, India’s Valley of Flowers National Park is renowned for its meadows of endemic alpine flowers and outstanding natural beauty. This richly diverse area is also home to rare and endangered animals, including the Asiatic black bear, snow leopard," },
+    { "id": "c15", "source": "s2", "page": "p. 12", "quote": "brown bear and blue sheep. The gentle landscape of the Valley of Flowers National Park complements the rugged mountain wilderness of Nanda Devi National Park. Together they encompass a unique transition zone between the mountain ranges of the Zanskar and Great Himalaya" },
+    { "id": "c16", "source": "s1", "page": "p. 6", "quote": "2012 Western Ghats Karnataka, Kerala, Maharashtra, Tamil Nadu Natural" },
+    { "id": "c17", "source": "s2", "page": "p. 18", "quote": "Older than the Himalaya mountains, the mountain chain of the Western Ghats represents geomorphic features of immense importance with unique biophysical and ecological processes. The site’s high montane forest ecosystems influence the Indian monsoon weather pattern. Moderating the tropical climate of the region, the site presents one of the best examples of the monsoon system on the planet. It also has an exceptionally high level of biological diversity and endemism and is recognized as one of the world’s eight ‘hottest hotspots’ of biological diversity. The forests of the site include some of the best representatives of non-equatorial tropical evergreen forests anywhere and are home to at least 325 globally threatened flora, fauna, bird, amphibian, reptile and fish species." },
+    { "id": "c18", "source": "s1", "page": "p. 6", "quote": "2014 Great Himalayan National Park Conservation Area Himachal Pradesh Natural" },
+    { "id": "c19", "source": "s2", "page": "p. 19", "quote": "This National Park in the western part of the Himalayan Mountains in the northern Indian state of Himachal Pradesh is characterized by high alpine peaks, alpine meadows and riverine forests. The 90,540 ha property includes the upper mountain glacial and snow meltwater sources of several rivers, and the catchments of water supplies that are vital to millions of downstream users. The GHNPCA protects the monsoon-affected forests and alpine meadows of the Himalayan front ranges. It is part of the Himalaya biodiversity hotspot and includes twenty-five forest types along with a rich assemblage of fauna species, several of which are threatened." },
+    { "id": "c21", "source": "s1", "page": "p. 6", "quote": "2016 Khangchendzonga National Park Sikkim Mixed" },
+    { "id": "c20", "source": "s2", "page": "p. 21", "quote": "Located at the heart of the Himalayan range in northern India (State of Sikkim), the Khangchendzonga National Park includes a unique diversity of plains, valleys, lakes, glaciers and spectacular, snow-capped mountains covered with ancient forests, including the world’s third highest peak, Mount Khangchendzonga. Mythological stories are associated with this mountain and with a great number of natural elements (caves, rivers, lakes, etc.) that are the object of worship by the indigenous people of Sikkim. The sacred meanings of these stories and practices have been integrated with Buddhist beliefs and constitute the basis for Sikkimese identity." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Turning the Wheel of Heritage: Sarnath's Path to the World Heritage List (PIB backgrounder, 26 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9701_20260826_11583001.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Sites: Preserving Legacy and Cultural Treasures (PIB explainer, Ministry of Culture, 18 July 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jul/doc2024718350501.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: 'more than half of the Sundarbans in India' (doubtful)."},
+  "bengali_review": { "status": "PENDING" }
+}

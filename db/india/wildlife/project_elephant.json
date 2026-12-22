@@ -1,0 +1,359 @@
+{
+  "id": "project_elephant",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": { "bn": "প্রজেক্ট এলিফ্যান্ট ও ভারতের হাতি", "en": "Project Elephant and India's elephants" },
+  "summary": {
+    "bn": "১৯৯২-এর প্রজেক্ট এলিফ্যান্ট, এলিফ্যান্ট রিজার্ভ ও হাতি-করিডর (পশ্চিমবঙ্গে সবচেয়ে বেশি), DNA-ভিত্তিক হাতি গণনা, রেলপথে হাতির মৃত্যু রোধ এবং পোষা হাতি ও মানুষ-হাতি সংঘাত নিয়ে সরকারি ব্যবস্থা।",
+    "en": "Project Elephant (1992), elephant reserves and corridors (West Bengal has the most), the DNA-based elephant count, railway safety, captive elephants and human-elephant conflict."
+  },
+  "tags": ["project_elephant", "elephant_reserves", "elephant_corridors"],
+  "groups": [
+    {
+      "id": "project",
+      "title": { "bn": "প্রকল্পের কথা", "en": "The project" },
+      "items": [
+        {
+          "id": "launch", "level": 1,
+          "label": { "bn": "কবে, কেন", "en": "When and why" },
+          "value": {
+            "bn": "১৯৯২ সালে; যে রাজ্যগুলিতে বুনো হাতি অবাধে বিচরণ করে তাদের সাহায্য করতে; লক্ষ্য চিহ্নিত টেকসই (viable) হাতির দলগুলির প্রাকৃতিক বাসস্থানে দীর্ঘমেয়াদি টিকে থাকা নিশ্চিত করা",
+            "en": "In 1992, to help states with free-ranging wild elephants and ensure the long-term survival of viable populations in their natural habitat"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "what_it_does", "level": 2,
+          "label": { "bn": "প্রকল্প কী করে", "en": "What it does" },
+          "value": {
+            "bn": "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক (MoEFCC) রূপায়ণ করে; হাতির বাসস্থান রক্ষা, পোষা হাতির সংরক্ষণ ও মানুষ-হাতি সংঘাত কমাতে রাজ্যগুলিকে আর্থিক ও কারিগরি সাহায্য; AI-নজরদারি, রেডিও-কলার, জিনগত তথ্যভান্ডার ও আগাম সতর্কতা ব্যবস্থা",
+            "en": "Run by the MoEFCC; funds and guides states on habitat protection, captive elephants and human-elephant conflict; uses AI monitoring, radio-collars, genetic databases and early warning"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "merged_scheme", "level": 3,
+          "label": { "bn": "'প্রজেক্ট টাইগার অ্যান্ড এলিফ্যান্ট'", "en": "'Project Tiger and Elephant'" },
+          "value": {
+            "bn": "কেন্দ্রীয় সাহায্য আসে 'ডেভেলপমেন্ট অফ ওয়াইল্ডলাইফ হ্যাবিট্যাটস' এবং 'প্রজেক্ট টাইগার অ্যান্ড এলিফ্যান্ট' নামের কেন্দ্র-প্রযোজিত প্রকল্পে",
+            "en": "Central help comes through the centrally sponsored schemes 'Development of Wildlife Habitats' and 'Project Tiger and Elephant'"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "elephant_day", "level": 1,
+          "label": { "bn": "বিশ্ব হাতি দিবস", "en": "World Elephant Day" },
+          "value": { "bn": "প্রতি বছর ১২ আগস্ট", "en": "12 August every year" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "india_share", "level": 1,
+          "label": { "bn": "এশীয় হাতির কত ভাগ ভারতে", "en": "India's share of Asian elephants" },
+          "value": { "bn": "পৃথিবীর বুনো এশীয় হাতির প্রায় ৬০%", "en": "Nearly 60% of the world's wild Asian elephants" },
+          "claims": ["c05"],
+          "as_of": "2026-08-12", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "keystone", "level": 2,
+          "label": { "bn": "কি-স্টোন প্রজাতি", "en": "Keystone species" },
+          "value": {
+            "bn": "হাতি 'কি-স্টোন' প্রজাতি: বন টিকিয়ে রাখে, জীববৈচিত্র্য ও বাস্তু-ভারসাম্য বজায় রাখে",
+            "en": "Elephants are a keystone species that sustain forests, biodiversity and ecological balance"
+          },
+          "claims": ["c05"]
+        },
+        {
+          "id": "home_range", "level": 3,
+          "label": { "bn": "বিচরণ-এলাকা", "en": "Home range" },
+          "value": {
+            "bn": "হাতি পরিযায়ী; একটি দলের বিচরণ-এলাকা ১০০ থেকে ৩,০০০ বর্গ কিমি; চলার পথে রাস্তা ও জলাশয় তৈরি করে, যা অন্য প্রাণীর কাজে লাগে; বীজ ছড়িয়ে বনের পুনর্জন্মে সাহায্য করে",
+            "en": "Elephants are migratory with home ranges of 100–3,000 sq km; they make paths and water holes used by other wildlife and disperse seeds"
+          },
+          "claims": ["c06"]
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": { "bn": "হাতি গণনা ও এলিফ্যান্ট রিজার্ভ", "en": "Elephant count and reserves" },
+      "items": [
+        {
+          "id": "saiee", "level": 1,
+          "label": { "bn": "সর্বশেষ হাতি গণনা", "en": "Latest elephant estimate" },
+          "value": {
+            "bn": "সিঙ্ক্রোনাস অল ইন্ডিয়া পপুলেশন এস্টিমেশন অফ এলিফ্যান্টস (SAIEE) ২০২১–২৫ অনুযায়ী ভারতে বুনো হাতি ২২,৪৪৬",
+            "en": "SAIEE 2021–25 puts India's wild elephants at 22,446"
+          },
+          "claims": ["c05"],
+          "as_of": "2025", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "dna_census", "level": 2,
+          "label": { "bn": "প্রথম DNA-ভিত্তিক গণনা", "en": "First DNA-based census" },
+          "value": {
+            "bn": "SAIEE ২০২১–২৫ ছিল ভারতের প্রথম DNA-ভিত্তিক সমলয় (synchronised) হাতি গণনা; হাতির মলের নমুনা থেকে জিনগত 'আঙুলের ছাপ' দেখে আলাদা আলাদা হাতি চেনা হয়; সঙ্গে ব্লক কাউন্ট ও লাইন-ট্রানসেক্ট সমীক্ষা",
+            "en": "SAIEE 2021–25 was India's first DNA-based synchronised census, identifying elephants from dung samples and combining DNA profiling with block counts and line transects"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "reserves_2025", "level": 2,
+          "label": { "bn": "এলিফ্যান্ট রিজার্ভ", "en": "Elephant reserves" },
+          "value": {
+            "bn": "১৪টি রাজ্যে ৩৩টি এলিফ্যান্ট রিজার্ভ, মোট ৮০,৭৭৭ বর্গ কিমি",
+            "en": "33 elephant reserves in 14 states, covering 80,777 sq km"
+          },
+          "claims": ["c08"],
+          "as_of": "2025-03-03", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reserves_growth", "level": 3,
+          "label": { "bn": "রিজার্ভের বৃদ্ধি", "en": "Growth of reserves" },
+          "value": {
+            "bn": "২০২০-তে ৩০ থেকে ২০২৫-এ ৩৩টি; ২০১৪ থেকে আরও ৮,৬১০ বর্গ কিমি এলাকা সুরক্ষার আওতায় এসেছে",
+            "en": "From 30 in 2020 to 33 in 2025; 8,610 sq km more has come under protection since 2014"
+          },
+          "claims": ["c09", "c10"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "overlap", "level": 3,
+          "label": { "bn": "অন্য সুরক্ষিত এলাকার সঙ্গে মিল", "en": "Overlap with other areas" },
+          "value": {
+            "bn": "এলিফ্যান্ট রিজার্ভ প্রায়ই ব্যাঘ্র প্রকল্প, বন্যপ্রাণ অভয়ারণ্য ও সংরক্ষিত বনের সঙ্গে মিলে যায়, ফলে একাধিক বন ও বন্যপ্রাণ আইনে সুরক্ষা পায়",
+            "en": "Elephant reserves often overlap tiger reserves, sanctuaries and reserved forests, so several laws protect them"
+          },
+          "claims": ["c11"]
+        }
+      ]
+    },
+    {
+      "id": "corridors",
+      "title": { "bn": "হাতি-করিডর", "en": "Elephant corridors" },
+      "items": [
+        {
+          "id": "what_corridor", "level": 2,
+          "label": { "bn": "করিডর কী", "en": "What a corridor is" },
+          "value": {
+            "bn": "মানুষের উন্নয়ন বা অন্য কারণে টুকরো হয়ে যাওয়া পুরোনো প্রাকৃতিক বাসস্থানগুলিকে জোড়ে; হাতির নিরাপদ যাতায়াত, জিনগত বৈচিত্র্য রক্ষা ও মানুষ-হাতি সংঘাত কমাতে জরুরি",
+            "en": "Links habitats fragmented by development; vital for safe movement, genetic diversity and reducing conflict"
+          },
+          "claims": ["c12"]
+        },
+        {
+          "id": "corridor_count", "level": 2,
+          "label": { "bn": "করিডরের সংখ্যা", "en": "Number of corridors" },
+          "value": {
+            "bn": "প্রজেক্ট এলিফ্যান্টে ১৪টি হাতি-থাকা রাজ্যে করিডর চিহ্নিত ও যাচাই করা হয়েছে; এখন ১৫০টি করিডর দিয়ে হাতি চলাচল করে",
+            "en": "Corridors have been identified and validated in 14 elephant-range states; 150 corridors now support elephant movement"
+          },
+          "claims": ["c13", "c14"],
+          "as_of": "2026-08-12", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "regions", "level": 3,
+          "label": { "bn": "অঞ্চলভিত্তিক করিডর", "en": "Corridors by region" },
+          "value": {
+            "bn": "'এলিফ্যান্ট করিডরস অফ ইন্ডিয়া, ২০২৩' (WII-র কারিগরি সহায়তায়): পূর্ব-মধ্য অঞ্চলে ৫২, উত্তর-পূর্বে ৪৮, দক্ষিণে ৩২, উত্তরে ১৮",
+            "en": "Elephant Corridors of India, 2023 (with WII support): East-Central 52, North-East 48, Southern 32, Northern 18"
+          },
+          "claims": ["c15"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "west_bengal", "level": 2,
+          "label": { "bn": "সবচেয়ে বেশি করিডর পশ্চিমবঙ্গে", "en": "West Bengal has the most" },
+          "value": {
+            "bn": "পশ্চিমবঙ্গে ২৬টি হাতি-করিডর, দেশে সর্বাধিক; জাতীয় মোটের ১৭%-এর বেশি",
+            "en": "West Bengal has 26 elephant corridors, the most of any state and over 17% of the national total"
+          },
+          "claims": ["c15"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "interstate", "level": 3,
+          "label": { "bn": "আন্তঃরাজ্য ও আন্তর্জাতিক করিডর", "en": "Inter-state and cross-border corridors" },
+          "value": {
+            "bn": "১৯টি আন্তঃরাজ্য করিডর এবং ভারত-নেপাল সংযোগকারী ৬টি সীমান্তপার (transboundary) করিডর",
+            "en": "19 inter-state corridors and six transboundary corridors linking India and Nepal"
+          },
+          "claims": ["c15"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "corridor_use", "level": 3,
+          "label": { "bn": "করিডরের ব্যবহার কেমন", "en": "How corridors are used" },
+          "value": {
+            "bn": "নজরদারিতে ৫৯টি করিডরে (৪০%) হাতির ব্যবহার বেড়েছে, ২৯টিতে স্থির, ২৯টিতে কমেছে, ১৫টি ক্ষতিগ্রস্ত অবস্থায়",
+            "en": "Use has increased in 59 corridors (40%), is stable in 29, declining in 29, and 15 are impaired"
+          },
+          "claims": ["c16"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "title": { "bn": "সংঘাত, রেলপথ ও পোষা হাতি", "en": "Conflict, railways and captive elephants" },
+      "items": [
+        {
+          "id": "mee_er", "level": 3,
+          "label": { "bn": "এলিফ্যান্ট রিজার্ভের MEE", "en": "MEE for elephant reserves" },
+          "value": {
+            "bn": "এলিফ্যান্ট রিজার্ভের পরিচালন-দক্ষতা মূল্যায়নের কাঠামো ২০২৩-এ চালু; প্রথমে চারটি রিজার্ভে পরীক্ষা: শিবালিক, কাজিরাঙ্গা–কার্বি আংলং, ময়ূরভঞ্জ ও নীলগিরি",
+            "en": "The MEE framework for elephant reserves began in 2023 and was piloted in Shivalik, Kaziranga–Karbi Anglong, Mayurbhanj and Nilgiri"
+          },
+          "claims": ["c17"]
+        },
+        {
+          "id": "regional_plans", "level": 3,
+          "label": { "bn": "আঞ্চলিক কর্মপরিকল্পনা", "en": "Regional Action Plans" },
+          "value": {
+            "bn": "হাতি রাজ্যের সীমা মানে না, তাই দেশের সব হাতি-অঞ্চলের জন্য আঞ্চলিক কর্মপরিকল্পনা তৈরি হয়েছে",
+            "en": "Because elephants cross state lines, Regional Action Plans have been prepared for all elephant regions"
+          },
+          "claims": ["c18"]
+        },
+        {
+          "id": "railway", "level": 3,
+          "label": { "bn": "রেলপথে সুরক্ষা", "en": "Railway safety" },
+          "value": {
+            "bn": "৩,৪৫২.৪ কিমি জুড়ে ১২৭টি স্পর্শকাতর রেলপথ সমীক্ষা; ১৪টি রাজ্যে ১,৯৬৫.২ কিমির ৭৭টি অংশে আন্ডারপাস, ওভারপাস, র‍্যাম্প ইত্যাদি ৭০৫টি কাঠামোর সুপারিশ",
+            "en": "127 sensitive stretches over 3,452.4 km surveyed; 77 stretches (1,965.2 km) in 14 states recommended for 705 structures such as underpasses and overpasses"
+          },
+          "claims": ["c19"]
+        },
+        {
+          "id": "train_deaths", "level": 2,
+          "label": { "bn": "ট্রেনের ধাক্কায় হাতির মৃত্যু", "en": "Elephants killed by trains" },
+          "value": { "bn": "২০১৩-য় ২৬ থেকে কমে ২০২৪-এ ১২, ৫০%-এর বেশি হ্রাস", "en": "Down from 26 in 2013 to 12 in 2024, a fall of over 50%" },
+          "claims": ["c20"],
+          "as_of": "2024", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "gajah_suchana", "level": 3,
+          "label": { "bn": "গজ সূচনা অ্যাপ", "en": "Gajah Suchana app" },
+          "value": {
+            "bn": "প্রতিটি নথিভুক্ত পোষা হাতির DNA প্রোফাইল, দেহগত বৈশিষ্ট্য ও মালিকানার তথ্য নিয়ে জাতীয় জিনগত তথ্যভান্ডার তৈরি করেছে",
+            "en": "It built a national genetic database with the DNA profile, features and ownership of every registered captive elephant"
+          },
+          "claims": ["c21"]
+        },
+        {
+          "id": "captive_rules", "level": 3,
+          "label": { "bn": "পোষা হাতি স্থানান্তরের নিয়ম", "en": "Captive elephant transfer rules" },
+          "value": {
+            "bn": "ক্যাপটিভ এলিফ্যান্ট (ট্রান্সফার অর ট্রান্সপোর্ট) রুলস, ২০২৪; আন্তঃরাজ্য স্থানান্তর পরীক্ষা করে সুপ্রিম কোর্টের ৩ মার্চ ২০২৩-এর আদেশে গঠিত উচ্চক্ষমতাসম্পন্ন কমিটি",
+            "en": "The Captive Elephant (Transfer or Transport) Rules, 2024; a High-Powered Committee set up under a Supreme Court order of 3 March 2023 examines inter-state transfers"
+          },
+          "claims": ["c22"]
+        },
+        {
+          "id": "ex_gratia", "level": 3,
+          "label": { "bn": "ক্ষতিপূরণ", "en": "Ex-gratia relief" },
+          "value": {
+            "bn": "মৃত্যু বা স্থায়ী অক্ষমতায় ₹১০ লক্ষ, গুরুতর আঘাতে ₹২ লক্ষ, ছোট আঘাতে চিকিৎসার খরচ ₹২৫,০০০ পর্যন্ত; ফসল ও সম্পত্তির ক্ষতিপূরণ রাজ্যের নিয়মে",
+            "en": "₹10 lakh for death or permanent incapacity, ₹2 lakh for grievous injury, up to ₹25,000 for minor injuries; crop and property losses per state norms"
+          },
+          "claims": ["c23"]
+        },
+        {
+          "id": "conflict_guidelines", "level": 3,
+          "label": { "bn": "সংঘাত মোকাবিলার নির্দেশিকা", "en": "Conflict guidelines" },
+          "value": {
+            "bn": "মানুষ-বন্যপ্রাণ সংঘাত অ্যাডভাইজরি: হটস্পট ম্যাপিং, দ্রুত সাড়াদানকারী দল, রাজ্য ও জেলা পর্যালোচনা কমিটি, দ্রুত ক্ষতিপূরণ; হাতির জন্য আলাদা নির্দেশিকা ২০২৩-এ",
+            "en": "The Human-Wildlife Conflict Advisory recommends hotspot mapping, rapid response teams, review committees and faster compensation; elephant-specific guidelines came in 2023"
+          },
+          "claims": ["c24"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "প্রজেক্ট টাইগার ১৯৭৩, প্রজেক্ট এলিফ্যান্ট ১৯৯২; দুটির সাল গুলিয়ে ফেলো না।" },
+      { "bn": "সবচেয়ে বেশি হাতি-করিডর পশ্চিমবঙ্গে (২৬টি); কিন্তু অঞ্চল হিসেবে সবচেয়ে বেশি পূর্ব-মধ্য অঞ্চলে (৫২টি)।" },
+      { "bn": "SAIEE ২০২১–২৫ ভারতের প্রথম DNA-ভিত্তিক হাতি গণনা; ২২,৪৪৬ সংখ্যাটি এই নতুন পদ্ধতির ফল।" },
+      { "bn": "এলিফ্যান্ট রিজার্ভ ৩৩টি, হাতি-করিডর ১৫০টি; দুটো সংখ্যা গুলিয়ে ফেলো না।" },
+      { "bn": "সীমান্তপার হাতি-করিডর ৬টি, সবই ভারত-নেপাল সংযোগে।" }
+    ],
+    "memory": { "bn": "'৯২-এ হাতি, ৩৩ রিজার্ভ, ১৫০ করিডর, বাংলায় ২৬'।" },
+    "quick": [
+      { "bn": "প্রজেক্ট এলিফ্যান্ট: ১৯৯২" },
+      { "bn": "বুনো এশীয় হাতির প্রায় ৬০% ভারতে" },
+      { "bn": "এলিফ্যান্ট রিজার্ভ: ৩৩টি, ১৪টি রাজ্যে" },
+      { "bn": "পোষা হাতির DNA তথ্যভান্ডার: গজ সূচনা অ্যাপ" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "wildlife_projects" }
+    ],
+    "facts": ["GK-ENV-013"]
+  },
+  "practice": { "topic": "environment", "subtopic": "protected_areas" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 50", "quote": "Project Elephant was launched in 1992 to assist states having free ranging population of wild elephants. It was aimed at ensuring long-term survival of identified viable population of elephants in their natural habitat." },
+    { "id": "c02", "source": "s2", "page": "p. 3", "quote": "Project Elephant is the Government of India's flagship initiative for elephant conservation. Implemented by the Ministry of Environment, Forest and Climate Change (MoEFCC), the programme provides financial and technical support to States for protecting elephant habitats, conserving captive elephants and mitigating human-elephant conflict. It also promotes science-driven conservation through AI-enabled monitoring, radio-collaring, genetic databases and early warning systems." },
+    { "id": "c03", "source": "s4", "quote": "The Ministry provides the financial assistance to States and Union Territories under the Centrally Sponsored Schemes, of ‘Development of Wildlife Habitats’ and ‘Project Tiger and Elephant’ which aims at conservation and protection of wildlife and improvement of its habitats." },
+    { "id": "c04", "source": "s2", "page": "p. 1", "quote": "World Elephant Day, observed annually on 12 August, highlights the need for sustained global action." },
+    { "id": "c05", "source": "s2", "page": "p. 1", "quote": "India is home to nearly 60% of the world’s wild Asian elephants, highlighting its vital role in global elephant conservation. Elephants hold deep cultural significance and play a vital role in healthy ecosystems. As a keystone species, they sustain forests, support biodiversity and maintain ecological balance. The Synchronous All India Population Estimation of Elephants (SAIEE) 2021–25 estimates India’s wild elephant population at 22,446." },
+    { "id": "c06", "source": "s2", "page": "p. 2", "quote": "They are migratory in nature, with home ranges spanning 100–3,000 km². As they move long distances, they create pathways and water holes that benefit other wildlife. Their feeding habits support nutrient cycling, and bring about seed dispersal that aids forest regeneration." },
+    { "id": "c07", "source": "s2", "page": "p. 3", "quote": "SAIEE 2021–25 used India’s first DNA-based synchronised elephant census. Scientists analysed dung samples to identify individual elephants through unique genetic fingerprints. This helped detect repeat samples across landscapes and improve population estimates. SAIEE combined DNA profiling, block counts and line-transect surveys, strengthening the scientific rigour of elephant population assessment." },
+    { "id": "c08", "source": "s3", "page": "p. 8", "quote": "India has 33 Elephant Reserves across 14 states, covering a vast 80,777 km², ensuring elephants have safe migratory corridors and protected habitats." },
+    { "id": "c09", "source": "s4", "quote": "The number of Protected Areas have increased from 981 in 2020 to 1134 in 2025. Similarly, the Tiger Reserves have increased from 50 to 58 and Elephant Reserves have increased from 30 to 33 during the same period." },
+    { "id": "c10", "source": "s2", "page": "p. 4", "quote": "Elephant Reserves have expanded steadily since 2014, now covering 80,777 km across 14 major elephant-range states. The expansion has brought an additional 8,610 km² under protection," },
+    { "id": "c11", "source": "s3", "page": "p. 8", "quote": "Elephant Reserves are often overlapping with Tiger Reserves, Wildlife Sanctuaries, and Reserved Forests, ensuring comprehensive protection under multiple forest and wildlife laws." },
+    { "id": "c12", "source": "s2", "page": "p. 3", "quote": "They connect erstwhile natural habitats that have got fragmented due to human development or other reasons. The elephant corridors are habitats that have been developed to connect fragmented habitats. They are essential for maintaining healthy and genetically diverse elephant populations by enabling safe movement between fragmented habitats and helping reduce human-elephant conflict." },
+    { "id": "c13", "source": "s2", "page": "p. 3", "quote": "Under Project Elephant, the Government has identified and validated elephant corridors across 14 elephant-range states." },
+    { "id": "c14", "source": "s2", "page": "p. 4", "quote": "Currently, 150 corridors support elephant movement." },
+    { "id": "c15", "source": "s2", "page": "p. 4", "quote": "According to Elephant Corridors of India, 2023, prepared with technical support from the Wildlife Institute of India, these corridors span across four regions. The East-Central region has 52 corridors, followed by the North-East (48), Southern (32) and Northern (18) regions. West Bengal has the highest number, with 26 corridors. This accounts for more than 17% of the national total. The network includes 19 inter-state corridors and six transboundary corridors connecting India and Nepal." },
+    { "id": "c16", "source": "s2", "page": "p. 4", "quote": "Monitoring shows increased elephant use in 59 corridors (40%), stable use in 29 (19%), declining use in 29 (19%), and impaired conditions in 15 corridors." },
+    { "id": "c17", "source": "s2", "page": "p. 5", "quote": "The Management Effectiveness Evaluation framework for Elephant Reserves was launched in 2023 and tested in four representative reserves—Shivalik, Kaziranga–Karbi Anglong, Mayurbhanj and Nilgiri." },
+    { "id": "c18", "source": "s2", "page": "p. 5", "quote": "More recently, the Ministry has taken this landscape-based approach a step further by developing Regional Action Plans for all elephant-bearing regions of the country. These plans recognise that elephants range across State boundaries" },
+    { "id": "c19", "source": "s2", "page": "p. 5", "quote": "Joint surveys covered 127 sensitive railway stretches spanning 3,452.4 km. Further, Seventy-seven stretches across 14 States, covering 1,965.2 km, have been recommended for mitigation measures involving 705 structures, including underpasses, overpasses, ramps, level crossings and bridge modifications." },
+    { "id": "c20", "source": "s2", "page": "p. 6", "quote": "These sustained interventions reduced train-hit elephant deaths from 26 in 2013 to 12 in 2024, a decline of more than 50 percent." },
+    { "id": "c21", "source": "s2", "page": "p. 6", "quote": "The Gajah Suchana mobile application has created a national genetic database containing DNA profiles, morphological characteristics and ownership details of every registered captive elephant." },
+    { "id": "c22", "source": "s2", "page": "p. 6", "quote": "To regulate the movement of captive elephants, the Government notified the Captive Elephant (Transfer or Transport) Rules, 2024. A High-Powered Committee examines interstate transfers of captive elephants. It was constituted under the Supreme Court's order dated March 3, 2023." },
+    { "id": "c23", "source": "s2", "page": "p. 6", "quote": "Assistance includes ₹10 lakh for death or permanent incapacitation, ₹2 lakh for grievous injury, treatment costs up to ₹25,000 for minor injuries, and compensation for crop and property losses as per State and UT norms." },
+    { "id": "c24", "source": "s2", "page": "p. 6", "quote": "The Government has further strengthened conflict management through the Human-Wildlife Conflict Advisory. It recommends hotspot mapping, rapid response teams, State and district-level review committees and faster compensation. Elephant-specific conflict mitigation guidelines, issued in 2023, further improve coordination among stakeholders." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "World Elephant Day: Celebrating Elephants, Ecosystems and Coexistence (PIB backgrounder, 12 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812951201.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Parliament Question: Wildlife and Animal Conservation Initiatives (Ministry of Environment, Forest and Climate Change, Rajya Sabha reply, 5 February 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223756",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '18 states' (dated) and a PIB population series (26,786 to 29,964) that conflicts with the 22,446 figure used here."},
+  "bengali_review": { "status": "PENDING" }
+}

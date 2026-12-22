@@ -1,0 +1,403 @@
+{
+  "id": "iron_ore",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": { "bn": "লোহা আকরিক", "en": "Iron ore" },
+  "summary": {
+    "bn": "শিল্পোন্নয়নের মেরুদণ্ড লোহা আকরিক: ম্যাগনেটাইট ও হেমাটাইট, চারটি প্রধান বলয় ও বিখ্যাত খনি, রপ্তানির বন্দর, লৌহ-ইস্পাত শিল্পের সঙ্গে যোগ, আর সাল-উল্লেখসহ মজুত, উৎপাদন ও রপ্তানির হিসাব।",
+    "en": "Iron ore, the backbone of industry: magnetite and haematite, the four main belts and famous mines, export ports, the link with iron and steel, and dated reserve, production and export figures."
+  },
+  "tags": ["ferrous", "metallic", "iron_steel", "odisha", "jharkhand", "chhattisgarh", "karnataka", "goa"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "backbone", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "মৌলিক খনিজ, শিল্পোন্নয়নের মেরুদণ্ড", "en": "The basic mineral and the backbone of industrial development" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "endowment", "level": 1,
+          "label": { "bn": "ভারতে ভান্ডার কেমন", "en": "India's endowment" },
+          "value": { "bn": "যথেষ্ট প্রাচুর্য; ভালো মানের লোহা আকরিকে ভারত সমৃদ্ধ", "en": "Fairly abundant; India is rich in good quality iron ores" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "ferrous", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "লৌহঘটিত ধাতব খনিজ (ম্যাঙ্গানিজ, ক্রোমাইটের মতো); ধাতুশিল্পের মজবুত ভিত", "en": "A ferrous metallic mineral (like manganese and chromite); a strong base for metallurgical industries" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "two_ores", "level": 1,
+          "label": { "bn": "দুটি প্রধান আকরিক", "en": "Two main ores" },
+          "value": { "bn": "হেমাটাইট ও ম্যাগনেটাইট", "en": "Haematite and magnetite" },
+          "note": { "bn": "উন্নত মানের জন্য আন্তর্জাতিক বাজারে এর চাহিদা বেশি।", "en": "Its superior quality gives it great demand in the international market." },
+          "claims": ["c05"]
+        },
+        {
+          "id": "uses", "level": 2,
+          "label": { "bn": "কী তৈরিতে লাগে", "en": "What it is used for" },
+          "value": { "bn": "পিগ আয়রন, স্পঞ্জ আয়রন ও তৈরি ইস্পাত; ব্যবহার হয় ব্লাস্ট ফার্নেস, মিনি-ব্লাস্ট ফার্নেস, DRI, সিন্টারিং ও পেলেট কারখানায়", "en": "Pig iron, sponge iron and finished steel; used in blast furnaces, mini-blast furnaces, DRI, sintering and pelletisation plants" },
+          "claims": ["c26"]
+        },
+        {
+          "id": "opencast", "level": 3,
+          "label": { "bn": "খননের পদ্ধতি", "en": "Mining method" },
+          "value": { "bn": "খোলামুখ (opencast) খনন: হাতে, আধা-যান্ত্রিক ও যান্ত্রিক উপায়ে", "en": "Opencast mining: manual, semi-mechanised and mechanised" },
+          "claims": ["c23"]
+        }
+      ]
+    },
+    {
+      "id": "ores",
+      "title": { "bn": "আকরিকের প্রকার ও মান", "en": "Ores and grades" },
+      "items": [
+        {
+          "id": "magnetite", "level": 2,
+          "label": { "bn": "ম্যাগনেটাইট", "en": "Magnetite" },
+          "value": { "bn": "লোহার পরিমাণ ৭০% পর্যন্ত, তাই লোহার হিসাবে সেরা আকরিক; চৌম্বক গুণ খুব ভালো, বৈদ্যুতিক শিল্পে বিশেষ মূল্যবান", "en": "Up to 70% iron, the finest ore by iron content; excellent magnetic qualities, especially valuable in the electrical industry" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "hematite", "level": 2,
+          "label": { "bn": "হেমাটাইট", "en": "Haematite" },
+          "value": { "bn": "লোহা ৫০-৬০%, ম্যাগনেটাইটের চেয়ে একটু কম; কিন্তু ব্যবহারের পরিমাণে শিল্পে সবচেয়ে গুরুত্বপূর্ণ আকরিক", "en": "50–60% iron, slightly less than magnetite; but the most important industrial ore by quantity used" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "formulas", "level": 3,
+          "label": { "bn": "রাসায়নিক সংকেত", "en": "Chemical formulae" },
+          "value": { "bn": "হেমাটাইট Fe₂O₃, ম্যাগনেটাইট Fe₃O₄", "en": "Haematite Fe2O3, magnetite Fe3O4" },
+          "claims": ["c31"]
+        },
+        {
+          "id": "which_is_better", "level": 3,
+          "label": { "bn": "কোন আকরিক 'উৎকৃষ্ট'", "en": "Which ore is 'superior'" },
+          "value": { "bn": "লোহার পরিমাণের হিসাবে ম্যাগনেটাইট সেরা; কিন্তু ভারতের ভান্ডারের মানের হিসাবে হেমাটাইটকে উৎকৃষ্ট ধরা হয়, কারণ তার গ্রেড বেশি", "en": "By iron content magnetite is the finest; but among India's deposits haematite is considered superior because of its higher grade" },
+          "note": { "bn": "ভারতের হেমাটাইট প্রাক-ক্যামব্রিয়ান লৌহ আকরিক সিরিজের, ব্যান্ডেড আয়রন ফর্মেশনে পাওয়া যায়।", "en": "India's haematite belongs to the Precambrian Iron Ore Series, in banded iron formations." },
+          "claims": ["c02", "c16"]
+        },
+        {
+          "id": "sectors", "level": 3,
+          "label": { "bn": "কোন আকরিক কোন অঞ্চলে বেশি", "en": "Where each ore is concentrated" },
+          "value": { "bn": "হেমাটাইটের বেশিরভাগ পূর্বাঞ্চলে (অসম, বিহার, ছত্তিশগড়, ঝাড়খণ্ড, ওড়িশা, উত্তরপ্রদেশ); ম্যাগনেটাইটের বেশিরভাগ দক্ষিণাঞ্চলে (অন্ধ্রপ্রদেশ, গোয়া, কর্ণাটক, কেরল, তামিলনাড়ু)", "en": "Most haematite in the Eastern Sector; most magnetite in the Southern Sector" },
+          "claims": ["c15"]
+        }
+      ]
+    },
+    {
+      "id": "belts",
+      "title": { "bn": "প্রধান বলয় ও খনি", "en": "Main belts and mines" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — ওড়িশা-ঝাড়খণ্ড বলয়: ওড়িশা, ঝাড়খণ্ড; দুর্গ-বস্তার-চন্দ্রপুর বলয়: ছত্তিশগড়, মহারাষ্ট্র; কর্ণাটক বলয় ও গোয়া-রত্নগিরি বলয়: কর্ণাটক, গোয়া।", "en": "Picture: map of India with states coloured — Odisha–Jharkhand belt: Odisha, Jharkhand; Durg–Bastar–Chandrapur belt: Chhattisgarh, Maharashtra; Karnataka belt and Goa–Ratnagiri belt: Karnataka, Goa." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c06", "c09", "c11", "c13"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "ওড়িশা-ঝাড়খণ্ড বলয়", "en": "Odisha–Jharkhand belt"}, "states": ["odisha", "jharkhand"], "tone": "rose" },
+            { "label": {"bn": "দুর্গ-বস্তার-চন্দ্রপুর বলয়", "en": "Durg–Bastar–Chandrapur belt"}, "states": ["chhattisgarh", "maharashtra"], "tone": "amber" },
+            { "label": {"bn": "কর্ণাটক বলয় ও গোয়া-রত্নগিরি বলয়", "en": "Karnataka belt and Goa–Ratnagiri belt"}, "states": ["karnataka", "goa"], "tone": "violet" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "odisha_jharkhand", "level": 2,
+          "label": { "bn": "ওড়িশা-ঝাড়খণ্ড বলয়", "en": "Odisha–Jharkhand belt" },
+          "value": { "bn": "ওড়িশার ময়ূরভঞ্জ ও কেন্দুঝর জেলার বাদামপাহাড় খনিতে উচ্চমানের হেমাটাইট; পাশের ঝাড়খণ্ডের সিংভূম জেলায় গুয়া ও নোয়ামুন্ডি খনি", "en": "High-grade haematite at Badampahar (Mayurbhanj and Kendujhar, Odisha); Gua and Noamundi in Singhbhum, Jharkhand" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "odisha_mines", "level": 3,
+          "label": { "bn": "ওড়িশার গুরুত্বপূর্ণ খনি", "en": "Important mines of Odisha" },
+          "value": { "bn": "গুরুমহিষানি, সুলাইপেট, বাদামপাহাড় (ময়ূরভঞ্জ), কিরিবুরু (কেন্দুঝর), বোনাই (সুন্দরগড়)", "en": "Gurumahisani, Sulaipet, Badampahar (Mayurbhanj), Kiriburu (Kendujhar), Bonai (Sundergarh)" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "jharkhand_old", "level": 2,
+          "label": { "bn": "ঝাড়খণ্ডের খনি", "en": "Jharkhand's mines" },
+          "value": { "bn": "দেশের প্রাচীনতম কয়েকটি লোহার খনি এখানে, তাদের ঘিরেই বেশিরভাগ লৌহ-ইস্পাত কারখানা; নোয়ামুন্ডি ও গুয়া পূর্ব ও পশ্চিম সিংভূম জেলায়", "en": "Some of the oldest iron ore mines, with most iron and steel plants around them; Noamundi and Gua in Purbi and Pashchimi Singhbhum" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "durg_bastar", "level": 2,
+          "label": { "bn": "দুর্গ-বস্তার-চন্দ্রপুর বলয়", "en": "Durg–Bastar–Chandrapur belt" },
+          "value": { "bn": "ছত্তিশগড় ও মহারাষ্ট্রে; বস্তার জেলার বাইলাডিলা পাহাড়শ্রেণিতে অতি উচ্চমানের হেমাটাইটের ১৪টি সঞ্চয়, ইস্পাত তৈরির জন্য ভৌত গুণ সবচেয়ে ভালো", "en": "In Chhattisgarh and Maharashtra; 14 deposits of super high grade haematite in the Bailadila hills of Bastar, with the best physical properties for steel making" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "bailadila_export", "level": 2,
+          "label": { "bn": "বাইলাডিলার আকরিক কোথায় যায়", "en": "Where Bailadila ore goes" },
+          "value": { "bn": "বিশাখাপত্তনম বন্দর দিয়ে জাপান ও দক্ষিণ কোরিয়ায় রপ্তানি", "en": "Exported to Japan and South Korea via Visakhapatnam port" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "dalli_rajhara", "level": 2,
+          "label": { "bn": "দাল্লি-রাজহারা", "en": "Dalli–Rajhara" },
+          "value": { "bn": "দুর্গ জেলার (ছত্তিশগড়) গুরুত্বপূর্ণ লোহার খনি; বলয়টি দুর্গ, দান্তেওয়াড়া ও বাইলাডিলা পর্যন্ত ছড়ানো", "en": "Important mines in Durg district, Chhattisgarh; the belt extends to Durg, Dantewara and Bailadila" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "karnataka_belt", "level": 2,
+          "label": { "bn": "কর্ণাটকের বলয়", "en": "Karnataka belt" },
+          "value": { "bn": "বল্লারি-চিত্রদুর্গ-চিক্কামাগালুরু-তুমকুরু বলয়ে বিপুল মজুত", "en": "Large reserves in the Ballari–Chitradurga–Chikkamagaluru–Tumakuru belt" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "karnataka_areas", "level": 3,
+          "label": { "bn": "কর্ণাটকের খনি এলাকা", "en": "Mining areas of Karnataka" },
+          "value": { "bn": "বল্লারি জেলার সান্দুর-হসপেট, চিক্কামাগালুরু জেলার বাবা বুদান পাহাড় ও কুদ্রেমুখ, আর শিবমোগ্গা, চিত্রদুর্গ ও তুমকুরুর অংশ", "en": "Sandur–Hospet (Ballari), Baba Budan hills and Kudremukh (Chikkamagaluru), parts of Shivamogga, Chitradurga and Tumakuru" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "goa_belt", "level": 2,
+          "label": { "bn": "মহারাষ্ট্র-গোয়া বলয়", "en": "Maharashtra–Goa belt" },
+          "value": { "bn": "গোয়া ও মহারাষ্ট্রের রত্নগিরি জেলা; আকরিকের মান খুব উঁচু নয়, তবু দক্ষভাবে কাজে লাগানো হয়; রপ্তানি মারমাগাও বন্দর দিয়ে", "en": "Goa and Ratnagiri district; ores not very high quality but efficiently exploited; exported through Marmagao port" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "other_regions", "level": 3,
+          "label": { "bn": "অন্যান্য খনি অঞ্চল", "en": "Other mining regions" },
+          "value": { "bn": "মহারাষ্ট্রের চন্দ্রপুর, ভান্ডারা, রত্নগিরি; তেলঙ্গানার করিমনগর, ওয়ারাঙ্গল; অন্ধ্রপ্রদেশের কুর্নুল, কুডাপ্পা, অনন্তপুর; তামিলনাড়ুর সালেম ও নীলগিরি", "en": "Chandrapur, Bhandara, Ratnagiri (Maharashtra); Karimnagar, Warangal (Telangana); Kurnool, Cuddapah, Anantapur (Andhra Pradesh); Salem, Nilgiris (Tamil Nadu)" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "near_coal", "level": 2,
+          "label": { "bn": "অবস্থানের সুবিধা", "en": "Locational advantage" },
+          "value": { "bn": "উত্তর-পূর্ব মালভূমি অঞ্চলে লোহার খনিগুলি কয়লাক্ষেত্রের খুব কাছে", "en": "In the north-eastern plateau the iron ore mines lie close to the coalfields" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "mechanised", "level": 3,
+          "label": { "bn": "সম্পূর্ণ যান্ত্রিক সরকারি খনি", "en": "Fully mechanised public sector mines" },
+          "value": { "bn": "কিরিবুরু, বারসুয়া, গুয়া, বাইলাডিলা, দোনিমালাই, দৈতারি ও দাল্লি-রাজহারা (SAIL, NMDC ও OMC পরিচালিত)", "en": "Kiriburu, Barsua, Gua, Bailadila, Donimalai, Daitari and Dalli–Rajhara (run by SAIL, NMDC and OMC)" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "goa_ban", "level": 3,
+          "label": { "bn": "গোয়ার খনি-লিজ বাতিল", "en": "Goa leases quashed" },
+          "value": { "bn": "২০১৮-র গোড়ায় সুপ্রিম কোর্ট নিয়ম ভাঙার জন্য গোয়ার ৮৮টি খনি-লিজ বাতিল করে নতুন লিজ দিতে বলে", "en": "In early 2018 the Supreme Court quashed 88 Goa mining leases and asked for fresh leases" },
+          "claims": ["c25"]
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "title": { "bn": "নামের পেছনের গল্প", "en": "Behind the names" },
+      "items": [
+        {
+          "id": "bailadila_name", "level": 3,
+          "label": { "bn": "বাইলাডিলা নাম কেন", "en": "Why 'Bailadila'" },
+          "value": { "bn": "পাহাড়গুলি দেখতে ষাঁড়ের কুঁজের মতো", "en": "The hills look like the hump of an ox" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "kudremukh_name", "level": 3,
+          "label": { "bn": "কুদ্রেমুখ নাম কেন", "en": "Why 'Kudremukh'" },
+          "value": { "bn": "কন্নড় ভাষায় 'কুদ্রে' মানে ঘোড়া; কর্ণাটকের পশ্চিমঘাটের এই সর্বোচ্চ শৃঙ্গ ঘোড়ার মুখের মতো", "en": "'Kudre' means horse in Kannada; this highest peak of the Western Ghats in Karnataka resembles a horse's face" },
+          "claims": ["c10"]
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "মজুত, উৎপাদন ও রপ্তানি (সালসহ)", "en": "Reserves, production and exports (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: লোহা আকরিক উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪): ওড়িশা ৫৩.৭১%, ছত্তিশগড় ১৬.৬%, কর্ণাটক ১৪.৭৮%।", "en": "Picture: State shares of iron ore output (2023-24): Odisha 53.71%, Chhattisgarh 16.6%, Karnataka 14.78%." },
+        "caption": { "bn": "লোহা আকরিক উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪); দণ্ডের মাপ অনুপাতে।", "en": "State shares of iron ore output (2023-24); bars in proportion." },
+        "claims": ["c22"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "ওড়িশা", "en": "Odisha"}, "value": 53.71, "value_text": {"bn": "৫৩.৭১%", "en": "53.71%"}, "mark": true },
+            { "label": {"bn": "ছত্তিশগড়", "en": "Chhattisgarh"}, "value": 16.6, "value_text": {"bn": "১৬.৬%", "en": "16.6%"} },
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 14.78, "value_text": {"bn": "১৪.৭৮%", "en": "14.78%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "haematite_reserves", "level": 2,
+          "label": { "bn": "হেমাটাইটের মোট মজুত/সম্পদ", "en": "Haematite reserves/resources" },
+          "value": { "bn": "২৪,০৫৭ মিলিয়ন টন (১.৪.২০২০ অনুযায়ী)", "en": "24,057 million tonnes (as on 1.4.2020)" },
+          "claims": ["c17"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "haematite_states", "level": 2,
+          "label": { "bn": "হেমাটাইট মজুতে প্রধান রাজ্য", "en": "Leading states for haematite resources" },
+          "value": { "bn": "ওড়িশা (৩৯%), ঝাড়খণ্ড (২০%), ছত্তিশগড় (১৯%), কর্ণাটক (১২%), গোয়া (৫%)", "en": "Odisha 39%, Jharkhand 20%, Chhattisgarh 19%, Karnataka 12%, Goa 5%" },
+          "claims": ["c18"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "magnetite_reserves", "level": 3,
+          "label": { "bn": "ম্যাগনেটাইটের মোট মজুত/সম্পদ", "en": "Magnetite reserves/resources" },
+          "value": { "bn": "১১,২২৭ মিলিয়ন টন (০১.০৪.২০২০ অনুযায়ী)", "en": "11,227 million tonnes (as on 01.04.2020)" },
+          "claims": ["c19"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "magnetite_states", "level": 2,
+          "label": { "bn": "ম্যাগনেটাইট মজুতে প্রধান রাজ্য", "en": "Leading states for magnetite resources" },
+          "value": { "bn": "কর্ণাটক (৬৯.৫০%), অন্ধ্রপ্রদেশ (১৩.১০%), রাজস্থান (৭.১০%), তামিলনাড়ু (৪.৭০%), গোয়া (২.৩০%)", "en": "Karnataka 69.50%, Andhra Pradesh 13.10%, Rajasthan 7.10%, Tamil Nadu 4.70%, Goa 2.30%" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production", "level": 2,
+          "label": { "bn": "মোট উৎপাদন", "en": "Total production" },
+          "value": { "bn": "২৭৭.৩৩২ মিলিয়ন টন (২০২৩-২৪)", "en": "277.332 million tonnes (2023-24)" },
+          "claims": ["c21"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_producers", "level": 2,
+          "label": { "bn": "উৎপাদনে প্রথম তিন রাজ্য", "en": "Top three producing states" },
+          "value": { "bn": "ওড়িশা (প্রায় ৫৩.৭১%), ছত্তিশগড় (১৬.৬০%), কর্ণাটক (১৪.৭৮%) — ২০২৩-২৪", "en": "Odisha (about 53.71%), Chhattisgarh (16.60%), Karnataka (14.78%) in 2023-24" },
+          "claims": ["c22"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "world_rank", "level": 3,
+          "label": { "bn": "বিশ্বে ভারতের স্থান", "en": "India in world production" },
+          "value": { "bn": "২০২৩-এ অস্ট্রেলিয়া (৩৮%) ও ব্রাজিলের (১৭%) পরে ভারত (২৭৭ মিলিয়ন টন, ১১%)", "en": "In 2023 India (277 million tonnes, 11%) came after Australia (38%) and Brazil (17%)" },
+          "claims": ["c27"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "exports", "level": 3,
+          "label": { "bn": "রপ্তানি", "en": "Exports" },
+          "value": { "bn": "২০২৩-২৪-এ ৪৬.৩৭ মিলিয়ন টন; প্রধানত চিনে (৯৪%) ও ইন্দোনেশিয়ায় (৩%)", "en": "46.37 million tonnes in 2023-24, mainly to China (94%) and Indonesia (3%)" },
+          "claims": ["c28"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": { "bn": "লৌহ-ইস্পাত শিল্পের সঙ্গে যোগ", "en": "Link with the iron and steel industry" },
+      "items": [
+        {
+          "id": "ratio", "level": 2,
+          "label": { "bn": "কাঁচামালের অনুপাত", "en": "Raw material ratio" },
+          "value": { "bn": "লোহা আকরিক : কোকিং কয়লা : চুনাপাথর ≈ ৪ : ২ : ১; ইস্পাত শক্ত করতে কিছু ম্যাঙ্গানিজও লাগে", "en": "Iron ore : coking coal : limestone ≈ 4 : 2 : 1; some manganese hardens the steel" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "heavy_industry", "level": 2,
+          "label": { "bn": "ভারী শিল্প কেন", "en": "Why a heavy industry" },
+          "value": { "bn": "কাঁচামাল ও তৈরি পণ্য দুটিই ভারী ও বিশাল, তাই পরিবহণের খরচ বেশি", "en": "Raw materials and finished goods are heavy and bulky, so transport costs are high" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "chhotanagpur", "level": 2,
+          "label": { "bn": "লৌহ-ইস্পাত শিল্পের সবচেয়ে বেশি কেন্দ্রীভবন", "en": "Greatest concentration of iron and steel" },
+          "value": { "bn": "ছোটনাগপুর মালভূমি অঞ্চল: সস্তা লোহা আকরিক, কাছেই উচ্চমানের কাঁচামাল, সস্তা শ্রমিক ও বড় দেশীয় বাজার", "en": "The Chhotanagpur plateau: cheap iron ore, high-grade raw materials nearby, cheap labour and a large home market" },
+          "claims": ["c30"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "'সেরা আকরিক' প্রশ্নে সাবধান: লোহার পরিমাণে (৭০% পর্যন্ত) ম্যাগনেটাইট সেরা, কিন্তু শিল্পে সবচেয়ে বেশি ব্যবহৃত হেমাটাইট (৫০-৬০%)।" },
+      { "bn": "বন্দর গুলিয়ে ফেলো না: বাইলাডিলার আকরিক যায় বিশাখাপত্তনম দিয়ে, গোয়া-রত্নগিরির আকরিক মারমাগাও দিয়ে।" },
+      { "bn": "বাদামপাহাড় ওড়িশায় (ময়ূরভঞ্জ), কিন্তু গুয়া ও নোয়ামুন্ডি ঝাড়খণ্ডে (সিংভূম)।" },
+      { "bn": "বাইলাডিলা ও দাল্লি-রাজহারা দুটিই ছত্তিশগড়ে (বস্তার ও দুর্গ); কুদ্রেমুখ কর্ণাটকে, কেরলে নয়।" },
+      { "bn": "হেমাটাইটের মজুতে ওড়িশা প্রথম, কিন্তু ম্যাগনেটাইটের মজুতে কর্ণাটক অনেক এগিয়ে (১.৪.২০২০)।" }
+    ],
+    "memory": { "bn": "চার বলয় = 'ওঝা-দুব-কর-মগো': ওড়িশা-ঝাড়খণ্ড, দুর্গ-বস্তার-চন্দ্রপুর, কর্ণাটক (বল্লারি-চিত্রদুর্গ-চিক্কামাগালুরু-তুমকুরু), মহারাষ্ট্র-গোয়া। ইস্পাতের কাঁচামাল ৪ : ২ : ১ = লোহা : কয়লা : চুনাপাথর।" },
+    "quick": [
+      { "bn": "ম্যাগনেটাইট ৭০% পর্যন্ত লোহা; হেমাটাইট ৫০-৬০%" },
+      { "bn": "বাইলাডিলা (বস্তার, ছত্তিশগড়) → বিশাখাপত্তনম → জাপান ও দক্ষিণ কোরিয়া" },
+      { "bn": "উৎপাদন ২০২৩-২৪: ২৭৭.৩৩২ মিলিয়ন টন; ওড়িশা প্রায় ৫৩.৭১%" },
+      { "bn": "লৌহ-ইস্পাত শিল্পের সবচেয়ে বেশি কেন্দ্রীভবন: ছোটনাগপুর মালভূমি" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "ferrous" },
+      { "book": "geography", "chapter": "GEO-09" }
+    ],
+    "facts": ["GK-GEO-011"]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 44", "quote": "Iron ore is the basic mineral and the backbone of industrial development. India is endowed with fairly abundant resources of iron ore. India is rich in good quality iron ores." },
+    { "id": "c02", "source": "s1", "page": "p. 44", "quote": "Magnetite is the finest iron ore with a very high content of iron up to 70 per cent. It has excellent magnetic qualities, especially valuable in the electrical industry." },
+    { "id": "c03", "source": "s1", "page": "p. 44", "quote": "Hematite ore is the most important industrial iron ore in terms of the quantity used, but has a slightly lower iron content than magnetite. (50-60 per cent)." },
+    { "id": "c04", "source": "s2", "page": "p. 55", "quote": "Ferrous minerals such as iron ore, manganese, chromite, etc., provide a strong base for the development of metallurgical industries." },
+    { "id": "c05", "source": "s2", "page": "p. 55", "quote": "The two main types of ore found in our country are haematite and magnetite. It has great demand in international market due to its superior quality. The iron ore mines occur in close proximity to the coal fields in the north-eastern plateau region of the country which adds to their advantage." },
+    { "id": "c06", "source": "s1", "page": "p. 45", "quote": "Odisha-Jharkhand belt: In Odisha high grade hematite ore is found in Badampahar mines in the Mayurbhanj and Kendujhar districts. In the adjoining Singbhum district of Jharkhand haematite iron ore is mined in Gua and Noamundi." },
+    { "id": "c07", "source": "s2", "page": "p. 55", "quote": "The important mines are Gurumahisani, Sulaipet, Badampahar (Mayurbhaj), Kiruburu (Kendujhar) and Bonai (Sundergarh)." },
+    { "id": "c08", "source": "s2", "page": "p. 55", "quote": "Jharkhand has some of the oldest iron ore mines and most of the iron and steel plants are located around them. Most of the important mines such as Noamundi and Gua are located in Poorbi and Pashchimi Singhbhum districts. This belt further extends to Durg, Dantewara and Bailadila. Dalli, and Rajhara in Durg are the important mines of iron ore in the country." },
+    { "id": "c09", "source": "s1", "page": "p. 45", "quote": "Durg-Bastar-Chandrapur belt lies in Chhattisgarh and Maharashtra. Very high grade hematites are found in the famous Bailadila range of hills in the Bastar district of Chhattisgarh. The range of hills comprise of 14 deposits of super high grade hematite iron ore. It has the best physical properties needed for steel making. Iron ore from these mines is exported to Japan and South Korea via Vishakhapatnam port." },
+    { "id": "c10", "source": "s1", "page": "p. 44", "quote": "Kudre in Kannada means horse. The highest peak in the western ghats of Karnataka resembles the face of a horse. The Bailadila hills look like the hump of an ox, and hence its name." },
+    { "id": "c11", "source": "s1", "page": "p. 45", "quote": "Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt in Karnataka has large reserves of iron ore." },
+    { "id": "c12", "source": "s2", "page": "p. 55", "quote": "In Karnataka, iron ore deposits occur in Sandur-Hospet area of Ballari district, Baba Budan hills and Kudremukh in Chikkamagaluru district and parts of Shivamogga, Chitradurg and Tumakuru districts." },
+    { "id": "c13", "source": "s1", "page": "p. 45", "quote": "Maharashtra-Goa belt includes the state of Goa and Ratnagiri district of Maharashtra. Though, the ores are not of very high quality, yet they are efficiently exploited. Iron ore is exported through Marmagao port." },
+    { "id": "c14", "source": "s2", "page": "p. 55", "quote": "The districts of Chandrapur, Bhandara and Ratnagiri in Maharashtra, Karimnagar and Warangal district of Telangana, Kurnool, Cuddapah and Anantapur districts of Andhra Pradesh, Salem and Nilgiris districts of Tamil Nadu are other iron mining regions." },
+    { "id": "c15", "source": "s3", "page": "p. 532", "quote": "Haematite and magnetite are the most important iron ores in India. About 79% haematite ore deposits are found in the Eastern Sector (Assam, Bihar, Chhattisgarh, Jharkhand, Odisha & Uttar Pradesh) while about 93% magnetite ore deposits occur in Southern Sector (Andhra Pradesh, Goa, Karnataka, Kerala & Tamil Nadu)." },
+    { "id": "c16", "source": "s3", "page": "p. 532", "quote": "Of these, haematite is considered to be superior because of its higher grade. Indian deposits of haematite belong to the Precambrian Iron Ore Series and the ore is within banded iron ore formations occurring as massive, laminated, friable and also in powdery form." },
+    { "id": "c17", "source": "s3", "page": "p. 532", "quote": "As per NMI database based on UNFC system, the total reserves/resources of haematite as on 1.4.2020 have been estimated at 24,057 million tonnes" },
+    { "id": "c18", "source": "s3", "page": "p. 532", "quote": "Major reserves/resources of haematite are located in Odisha (9,409 million tonnes or 39%), Jharkhand (4,710 million tonnes or 20%), Chhattisgarh (4,592 million tonnes or 19%), Karnataka (2,835 million tonnes or 12%) and Goa (1,197 million tonnes or 5%)." },
+    { "id": "c19", "source": "s3", "page": "p. 533", "quote": "As per NMI database based on UNFC system, the total reserves/resources of magnetite as on 01.04.2020 have been estimated at 11,227 million tonnes" },
+    { "id": "c20", "source": "s3", "page": "p. 533", "quote": "India's 96.70% magnetite reserves/resources are located in five States, namely Karnataka (7,802 million tonnes or 69.50%) followed by Andhra Pradesh (1,472 million tonnes or 13.10%), Rajasthan (794 million tonnes or 7.10%), Tamil Nadu (528 million tonnes or 4.70%) and Goa (266 million tonnes or 2.30%)." },
+    { "id": "c21", "source": "s3", "page": "p. 534", "quote": "The production of iron ore constituting lumps, fines, calibrated lump ore (CLO) and concentrates was at 277.332 million tonnes in the year 2023-24" },
+    { "id": "c22", "source": "s3", "page": "p. 534", "quote": "Among the States, Odisha recorded the highest production of 148.959 million tonnes, i.e., about 53.71% of the country’s production in 2023-24. Chhattisgarh was at the second place with a production of 46.043 million tonnes, i.e., about 16.60% of the total production followed by Karnataka with 40.996 million tonnes, i.e., about 14.78 % of the country’s production." },
+    { "id": "c23", "source": "s3", "page": "p. 543", "quote": "Iron ore mining is carried out by opencast method through manual, semi-mechanised and mechanised operations." },
+    { "id": "c24", "source": "s3", "page": "p. 543", "quote": "Almost all the Public Sector mines including Kiriburu, Barsua, Gua, Bailadila, Donimalai, Daitari and Dalli−Rajhara operated by SAIL, NMDC and OMC are fully mechanised." },
+    { "id": "c25", "source": "s3", "page": "p. 543", "quote": "But, in early 2018, the apex court had quashed 88 mining leases for violation of mining procedures and asked the State Government of Goa to issue fresh leases instead of renewing existing ones." },
+    { "id": "c26", "source": "s3", "page": "p. 544", "quote": "Iron ore is the basic raw material used for making pig iron, sponge iron and finished steel. The iron ore is used mainly in blast furnaces, mini-blast furnaces (MBF), DRI & sintering and pelletisation plants." },
+    { "id": "c27", "source": "s3", "page": "p. 550", "quote": "In 2023, the world production of iron ore was 2,507 million tonnes as against 2,436 million tonnes in the previous year. Australia 952 million tonnes (38%), Brazil 436 million tonnes (17%), India 277 million tonnes (11%), China 250 million tonnes (10%)" },
+    { "id": "c28", "source": "s3", "page": "p. 551", "quote": "Exports of iron ore increased by 119 % to 46.37 million tonnes in 2023-24 from 21.16 million tonnes in the previous year. Exports were mainly to China (94%) and Indonesia (3 %)." },
+    { "id": "c29", "source": "s4", "page": "p. 62", "quote": "Iron and steel is a heavy industry because all the raw materials as well as finished goods are heavy and bulky entailing heavy transportation costs. Iron ore, coking coal and lime stone are required in the ratio of approximately 4 : 2 : 1. Some quantities of manganese, are also required to harden the steel." },
+    { "id": "c30", "source": "s4", "page": "p. 64", "quote": "Chhotanagpur plateau region has the maximum concentration of iron and steel industries. It is largely, because of the relative advantages this region has for the development of this industry. These include, low cost of iron ore, high grade raw materials in proximity, cheap labour and vast growth potential in the home market." },
+    { "id": "c31", "source": "s3", "page": "p. 532", "quote": "With the total resources of over 35.29 billion tonnes of haematite (Fe2O3) and magnetite (Fe3O4), India is one of the leading producers of iron ore in the world." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapter 43: Iron Ore (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 6: Manufacturing Industries (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

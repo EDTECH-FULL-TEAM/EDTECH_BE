@@ -1,0 +1,352 @@
+{
+  "id": "asiatic_lion",
+  "section": "wildlife",
+  "kind": "species",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": { "bn": "এশীয় সিংহ ও প্রজেক্ট লায়ন", "en": "Asiatic lion and Project Lion" },
+  "summary": {
+    "bn": "পৃথিবীতে বুনো এশীয় সিংহ টিকে আছে শুধু গুজরাতের গির ও সৌরাষ্ট্রে। সংখ্যা বৃদ্ধির ইতিহাস, বৃহত্তর গির ও বরদা অভয়ারণ্য, আইনি সুরক্ষা, ২০২০-র প্রজেক্ট লায়ন ও বিশ্ব সিংহ দিবস।",
+    "en": "Wild Asiatic lions survive only in Gir and Saurashtra, Gujarat: their recovery, the Greater Gir landscape and Barda, legal protection, Project Lion (2020) and World Lion Day."
+  },
+  "tags": ["asiatic_lion", "gir", "project_lion", "gujarat"],
+  "groups": [
+    {
+      "id": "identity",
+      "title": { "bn": "পরিচয় ও বাসস্থান", "en": "Identity and range" },
+      "items": [
+        {
+          "id": "sci_name", "level": 2,
+          "label": { "bn": "বিজ্ঞানসম্মত নাম", "en": "Scientific name" },
+          "value": { "bn": "প্যান্থেরা লিও পার্সিকা (Panthera leo persica)", "en": "Panthera leo persica" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "only_gir", "level": 1,
+          "label": { "bn": "কোথায় পাওয়া যায়", "en": "Where it lives" },
+          "value": {
+            "bn": "শুধু ভারতে, গুজরাতের গির অরণ্যে; গুজরাতে এরা কেবল সৌরাষ্ট্র অঞ্চলে; এশীয় সিংহ টিকে আছে গির ভূদৃশ্যের একটিমাত্র বুনো জনগোষ্ঠী হিসেবে",
+            "en": "Only in India, in Gir forest; within Gujarat only in Saurashtra; the Asiatic lion survives as a single wild population in the Gir landscape"
+          },
+          "claims": ["c03", "c30", "c04"]
+        },
+        {
+          "id": "range", "level": 2,
+          "label": { "bn": "বিচরণ-এলাকা", "en": "Range" },
+          "value": {
+            "bn": "সৌরাষ্ট্রের ১১টি জেলায় প্রায় ৩৫,০০০ বর্গ কিমি; ২০২০-তে ছিল প্রায় ৩০,০০০ বর্গ কিমি",
+            "en": "About 35,000 sq km across 11 districts of Saurashtra, up from about 30,000 sq km in 2020"
+          },
+          "claims": ["c05", "c06"],
+          "as_of": "2025", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "new_areas", "level": 3,
+          "label": { "bn": "নতুন এলাকায় সিংহ", "en": "Lions in new areas" },
+          "value": {
+            "bn": "সিংহ এখন বিজ্ঞাপিত বনাঞ্চলের পাশাপাশি নদী-করিডর ও রাজস্ব বিভাগের পতিত জমিতেও ছড়িয়েছে",
+            "en": "Lions have spread into notified forests, river corridors and revenue wastelands"
+          },
+          "claims": ["c08"]
+        },
+        {
+          "id": "greater_gir", "level": 3,
+          "label": { "bn": "বৃহত্তর গির ধারণা", "en": "Greater Gir concept" },
+          "value": {
+            "bn": "প্রথাগত গির জাতীয় উদ্যান ও অভয়ারণ্যের বাইরে সিংহের জন্য বাড়তি বাসস্থান তৈরি; গিরনার, পানিয়া ও মিতিয়ালা অভয়ারণ্য বিজ্ঞাপিত",
+            "en": "Extra habitat beyond Gir National Park and Sanctuary; Girnar, Pania and Mitiyala sanctuaries were notified"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "barda", "level": 2,
+          "label": { "bn": "বরদা: সিংহের দ্বিতীয় ঘর", "en": "Barda: the second home" },
+          "value": {
+            "bn": "বরদা বন্যপ্রাণ অভয়ারণ্য (পোরবন্দর ও দেবভূমি দ্বারকা জেলা, ১৯২.৩১ বর্গ কিমি) সিংহের দ্বিতীয় ঘর হিসেবে গড়ে তোলা হয়েছে; ২০২৩-এ সিংহ নিজে থেকে সেখানে যায়",
+            "en": "Barda Wildlife Sanctuary (Porbandar and Devbhumi Dwarka, 192.31 sq km) has been developed as a second home; lions migrated there naturally in 2023"
+          },
+          "claims": ["c10", "c11"]
+        },
+        {
+          "id": "barda_count", "level": 3,
+          "label": { "bn": "বরদায় কত সিংহ", "en": "Lions at Barda" },
+          "value": {
+            "bn": "১৭টি: ৬টি প্রাপ্তবয়স্ক ও ১১টি শাবক; রাজ্যের মুখ্যমন্ত্রীর কথায় ১৪৩ বছর পর বরদা অঞ্চলে সিংহ ফিরল",
+            "en": "17: six adults and 11 cubs; the Chief Minister said lions returned to Barda after 143 years"
+          },
+          "claims": ["c10", "c12"],
+          "as_of": "2025-08-10", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "apex", "level": 2,
+          "label": { "bn": "বাস্তুতন্ত্রে ভূমিকা", "en": "Role in the ecosystem" },
+          "value": {
+            "bn": "সিংহ শীর্ষ শিকারি; তৃণভোজীর সংখ্যা নিয়ন্ত্রণ করে বাস্তুতন্ত্রের ভারসাম্য বজায় রাখে",
+            "en": "Lions are apex predators that regulate herbivores and keep the ecosystem in balance"
+          },
+          "claims": ["c13"]
+        },
+        {
+          "id": "emblem", "level": 1,
+          "label": { "bn": "জাতীয় প্রতীকে সিংহ", "en": "Lion in the national emblem" },
+          "value": { "bn": "সিংহ ভারতের রাষ্ট্রীয় প্রতীকের অবিচ্ছেদ্য অংশ, শক্তি ও ক্ষমতার প্রতীক", "en": "The lion is an integral part of India's national emblem, symbolising strength and power" },
+          "claims": ["c14"]
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": { "bn": "সংখ্যার ইতিহাস", "en": "Population over time" },
+      "items": [
+        {
+          "id": "count_2025", "level": 1,
+          "label": { "bn": "সর্বশেষ গণনা", "en": "Latest count" },
+          "value": { "bn": "মে ২০২৫-এর গণনায় ৮৯১টি সিংহ (২০২০-তে ৬৭৪), অর্থাৎ ২০২০-র তুলনায় ৩২% বেশি", "en": "891 lions in the May 2025 estimation (674 in 2020), up 32% since 2020" },
+          "claims": ["c05", "c18"],
+          "as_of": "2025", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "series", "level": 2,
+          "label": { "bn": "আগের গণনাগুলি", "en": "Earlier counts" },
+          "value": {
+            "bn": "১৯৯০-এ মাত্র ২৮৪ → ২০১০-এ ৪১১ → ২০১৫-য় ৫২৩ → ২০২০-তে ৬৭৪ → ২০২৫-এ ৮৯১",
+            "en": "284 (1990), 411 (2010), 523 (2015), 674 (2020), 891 (2025)"
+          },
+          "claims": ["c15", "c19", "c16", "c17", "c18"],
+          "as_of": "2025", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "decade_growth", "level": 3,
+          "label": { "bn": "এক দশকে বৃদ্ধি", "en": "Growth in a decade" },
+          "value": { "bn": "গত দশকে ৭০%-এর বেশি বৃদ্ধি", "en": "Over 70% growth in the past decade" },
+          "claims": ["c15"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "global_decline", "level": 3,
+          "label": { "bn": "বিশ্বে সিংহের অবস্থা", "en": "Lions worldwide" },
+          "value": { "bn": "বাসস্থান হারানো ও অবক্ষয়ের জন্য বিশ্বে সিংহের সংখ্যা ৩০%-এর বেশি কমেছে", "en": "Lion populations worldwide have fallen by over 30% from habitat loss and degradation" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "gujarat_funds", "level": 3,
+          "label": { "bn": "গুজরাতের খরচ", "en": "Gujarat's spending" },
+          "value": { "bn": "২০২৩-২৪-এ সিংহ সংরক্ষণে গুজরাত সরকারের বরাদ্দ ₹১৫৫.৫৩ কোটি", "en": "₹155.53 crore by the Gujarat Government in 2023-24" },
+          "claims": ["c20"],
+          "as_of": "FY2023-24", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "title": { "bn": "সুরক্ষা ও প্রজেক্ট লায়ন", "en": "Protection and Project Lion" },
+      "items": [
+        {
+          "id": "threatened", "level": 1,
+          "label": { "bn": "কেন্দ্রের বিশেষ প্রকল্প", "en": "A central project species" },
+          "value": { "bn": "বাঘ, গন্ডার, হাঙ্গুল ও কুমিরের সঙ্গে গুরুতর বিপন্ন এশীয় সিংহের জন্যও কেন্দ্র বিশেষ প্রকল্প ঘোষণা করে", "en": "The Centre announced projects for gravely threatened animals including the Asiatic lion" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "iucn", "level": 2,
+          "label": { "bn": "IUCN-এর শ্রেণি", "en": "IUCN status" },
+          "value": { "bn": "২০০৮-এ IUCN এশীয় সিংহকে 'গুরুতর বিপন্ন' (Critically Endangered) থেকে 'বিপন্ন' (Endangered) শ্রেণিতে নামিয়ে আনে", "en": "In 2008 the IUCN moved the Asiatic lion from Critically Endangered to Endangered" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "legal", "level": 2,
+          "label": { "bn": "আইনি সুরক্ষা", "en": "Legal protection" },
+          "value": { "bn": "সর্বোচ্চ সুরক্ষা: CITES-এর পরিশিষ্ট I ও বন্যপ্রাণ (সুরক্ষা) আইন ১৯৭২-এর তফসিল I", "en": "Highest protection under CITES Appendix I and Schedule I of the Wildlife (Protection) Act, 1972" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "project_lion", "level": 1,
+          "label": { "bn": "প্রজেক্ট লায়ন", "en": "Project Lion" },
+          "value": {
+            "bn": "১৫ আগস্ট ২০২০, ৭৪তম স্বাধীনতা দিবসে লালকেল্লা থেকে প্রধানমন্ত্রী ঘোষণা করেন; কেন্দ্রীয় পরিবেশ মন্ত্রক ₹২,৯২৭.৭১ কোটির ১০ বছরের প্রকল্প অনুমোদন করেছে",
+            "en": "Announced by the Prime Minister from the Red Fort on 15 August 2020 (74th Independence Day); a 10-year project of ₹2,927.71 crore was approved"
+          },
+          "claims": ["c23"]
+        },
+        {
+          "id": "approach", "level": 2,
+          "label": { "bn": "প্রকল্পের দৃষ্টিভঙ্গি", "en": "Approach of the project" },
+          "value": {
+            "bn": "ভূদৃশ্য-স্তরের সামগ্রিক দৃষ্টিভঙ্গি: বাসস্থানের উন্নতি, রোগ-নজরদারি ও পশুচিকিৎসা, বৈজ্ঞানিক গণনা, প্রযুক্তি, সুফল ভাগ ও সম্প্রদায়ের অংশগ্রহণ; লক্ষ্য ভারতকে বড় বিড়ালের স্বাস্থ্য-গবেষণা ও চিকিৎসার বিশ্বকেন্দ্র করা",
+            "en": "Landscape-level and holistic: habitat, disease monitoring and veterinary care, scientific tracking, technology, benefit sharing and community involvement; aims to make India a global hub for big-cat health"
+          },
+          "claims": ["c07", "c24"]
+        },
+        {
+          "id": "referral_centre", "level": 3,
+          "label": { "bn": "জাতীয় বন্যপ্রাণ রেফারাল কেন্দ্র", "en": "National referral centre" },
+          "value": { "bn": "বন্যপ্রাণ-স্বাস্থ্যসেবার জাতীয় রেফারাল কেন্দ্র অনুমোদিত; জুনাগড় জেলার নিউ পিপলিয়ায় ২০.২৪ হেক্টর জমি", "en": "A National Referral Centre for wildlife healthcare approved on 20.24 ha at New Pipliya, Junagadh district" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "hitech_unit", "level": 3,
+          "label": { "bn": "সাসান-গিরে হাই-টেক ইউনিট", "en": "Hi-tech unit at Sasan-Gir" },
+          "value": { "bn": "২০১৯-এ সাসান-গিরে হাই-টেক মনিটরিং ইউনিট; রেডিও টেলিমেট্রিতে সিংহের তাৎক্ষণিক অবস্থান জানা যায়", "en": "A Hi-Tech Monitoring Unit set up at Sasan-Gir in 2019 tracks lions in real time by radio telemetry" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "steps", "level": 3,
+          "label": { "bn": "সংঘাত কমাতে পদক্ষেপ", "en": "Steps to reduce conflict" },
+          "value": {
+            "bn": "স্যাটেলাইট টেলিমেট্রি সমীক্ষা; 'বন্যপ্রাণী মিত্র' ও ট্র্যাকার দিয়ে গ্রামবাসীকে সতর্ক করা; রাতে ফসল পাহারায় কৃষকদের মাচান; রেললাইনের ধারে সিংহ রক্ষায় SOP ও হটস্পটে ট্রেনের গতি নিয়ন্ত্রণ",
+            "en": "Satellite telemetry; Vanya PraniMitras and trackers to alert villagers; machans for farmers; an SOP and train speed limits near railway tracks"
+          },
+          "claims": ["c26", "c27", "c28", "c29"]
+        },
+        {
+          "id": "ggr_protection", "level": 3,
+          "label": { "bn": "বৃহত্তর গিরে সুরক্ষা", "en": "Protection in Greater Gir" },
+          "value": {
+            "bn": "রাজ্য স্তরে ওয়াইল্ডলাইফ ক্রাইম সেল ও বৃহত্তর গির অঞ্চলের (GGR) টাস্ক ফোর্স; দুর্ঘটনা ঠেকাতে খোলা কুয়োয় প্যারাপেট দেওয়াল",
+            "en": "A state Wildlife Crime Cell and a Task Force for the Greater Gir Region; parapet walls round open wells"
+          },
+          "claims": ["c31", "c32"]
+        }
+      ]
+    },
+    {
+      "id": "days",
+      "title": { "bn": "দিবস ও আন্তর্জাতিক মঞ্চ", "en": "Days and global platforms" },
+      "items": [
+        {
+          "id": "lion_day", "level": 1,
+          "label": { "bn": "বিশ্ব সিংহ দিবস", "en": "World Lion Day" },
+          "value": { "bn": "প্রতি বছর ১০ আগস্ট; শুরু করে 'বিগ ক্যাট রেসকিউ' নামের বড় বিড়ালদের অভয়াশ্রম", "en": "10 August every year; started by Big Cat Rescue, a big-cat sanctuary" },
+          "claims": ["c30", "c33"]
+        },
+        {
+          "id": "ibca_spotlight", "level": 3,
+          "label": { "bn": "IBCA-র 'লায়ন' অনুষ্ঠান", "en": "IBCA lion spotlight" },
+          "value": {
+            "bn": "মে ২০২৬-এ সাসান গিরে IBCA সামিট ২০২৬-এর আগের প্রজাতি-অনুষ্ঠান হিসেবে 'লায়ন' স্পিসিজ স্পটলাইট; তখন জানানো হয় প্রথম IBCA সামিট ১–২ জুন ২০২৬ নয়াদিল্লিতে হবে",
+            "en": "A 'Lion' Species Spotlight at Sasan Gir in May 2026 as a pre-summit event; the first IBCA Summit was set for New Delhi on 1–2 June 2026"
+          },
+          "claims": ["c34", "c35"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "IUCN ২০০৮-এ এশীয় সিংহকে 'গুরুতর বিপন্ন' থেকে 'বিপন্ন' করেছে; উল্টো দিকে নয়, অবস্থার উন্নতি হয়েছে।" },
+      { "bn": "প্রজেক্ট লায়ন ঘোষণা ১৫ আগস্ট ২০২০ (স্বাধীনতা দিবস); বিশ্ব সিংহ দিবস ১০ আগস্ট, দুটো তারিখ আলাদা।" },
+      { "bn": "বরদা অভয়ারণ্য পোরবন্দর ও দেবভূমি দ্বারকায়; গির জাতীয় উদ্যান নয়, সিংহের 'দ্বিতীয় ঘর'।" },
+      { "bn": "গণনার সাল মনে রাখো: ২০১৫-য় ৫২৩, ২০২০-তে ৬৭৪, ২০২৫-এ ৮৯১।" }
+    ],
+    "memory": { "bn": "'২৮৪ থেকে ৮৯১': ১৯৯০-এ ২৮৪, তারপর ৪১১ (২০১০), ৫২৩ (২০১৫), ৬৭৪ (২০২০), ৮৯১ (২০২৫)।" },
+    "quick": [
+      { "bn": "এশীয় সিংহ: শুধু গির, গুজরাত" },
+      { "bn": "প্রজেক্ট লায়ন: ১৫ আগস্ট ২০২০" },
+      { "bn": "বিশ্ব সিংহ দিবস: ১০ আগস্ট" },
+      { "bn": "সিংহের দ্বিতীয় ঘর: বরদা অভয়ারণ্য" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "wildlife_projects" }
+    ],
+    "facts": ["GK-GEO-019", "GK-IGK-107"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 14", "quote": "The central government also announced several projects for protecting specific animals, which were gravely threatened, including the tiger, the one-horned rhinoceros, the Kashmir stag or hangul, three types of crocodiles – fresh water crocodile, saltwater crocodile and the Gharial, the Asiatic lion, and others." },
+    { "id": "c02", "source": "s5", "quote": "The Asiatic Lion (Panthera leo persica) is a global symbol of successful wildlife conservation" },
+    { "id": "c03", "source": "s7", "quote": "India is home to the Asiatic lion, found only in the Gir Forest." },
+    { "id": "c04", "source": "s6", "quote": "He noted that lion populations globally have declined by more than 30 per cent due to habitat loss and degradation, while the Asiatic lion survives as a single wild population in India’s Gir landscape." },
+    { "id": "c05", "source": "s5", "quote": "These majestic animals roam freely in their natural habitat across approximately 35,000 sq. km in 11 districts of Saurashtra. The lion population in Gujarat has increased by 32% since 2020, rising from 674 in 2020 to 891 as per the May 2025 lion population estimation." },
+    { "id": "c06", "source": "s4", "quote": "Currently, the lion range has expanded from around 30,000 sq. km. in 2020 to nearly 35,000 sq. km." },
+    { "id": "c07", "source": "s4", "quote": "The project adopts a landscape-level, holistic approach to biodiversity conservation, emphasising habitat enhancement, disease monitoring and veterinary support, scientific population tracking, technology-aided interventions, biodiversity protection, benefit sharing and community involvement." },
+    { "id": "c08", "source": "s3", "quote": "As per the information received from the State of Gujarat, Lion population has inhabited new areas like notified forest areas, river corridors as well as revenue wastelands." },
+    { "id": "c09", "source": "s7", "quote": "Greater Gir Concept: This concept involves developing additional suitable habitats for lions beyond the traditional Gir National Park & Sanctuary. Sanctuaries like Girnar, Pania, and Mitiyala have been notified to expand the protected area network." },
+    { "id": "c10", "source": "s5", "quote": "The Barda Wildlife Sanctuary spans 192.31 sq. km across Porbandar and Devbhumi Dwarka districts. Barda is emerging as a second home for Asiatic Lions. After the natural migration of lion to the area in 2023, the lion population has grown to 17, including 6 adults and 11 cubs." },
+    { "id": "c11", "source": "s3", "quote": "Barda Wildlife Sanctuary has been developed as a second home for lion population and corridor management initiatives have facilitated safe movement between sub-populations, for natural expansion into new habitats." },
+    { "id": "c12", "source": "s5", "quote": "He said that, after 143 years, lions have returned to the Barda region—restoring ecological balance and adding to the state’s natural heritage." },
+    { "id": "c13", "source": "s6", "quote": "Describing lions as one of the world’s most iconic and social Big Cat species, Shri Yadav said lions are apex predators that play a vital ecological role by regulating herbivore populations, maintaining ecosystem balance and shaping biodiversity and inter-species dynamics." },
+    { "id": "c14", "source": "s7", "quote": "The lion is an integral part of India’s national emblem, symbolizing strength and power." },
+    { "id": "c15", "source": "s5", "quote": "From just 284 lions in 1990, the population has now risen to 891 in 2025 — a 32% increase since 2020 and over 70% growth in the past decade." },
+    { "id": "c16", "source": "s2", "page": "p. 9", "quote": "2010: 411 lions" },
+    { "id": "c17", "source": "s4", "quote": "In a post on social media, the Minister noted that the Asiatic Lion population has steadily increased from 523 in 2015 to 891 in 2025." },
+    { "id": "c18", "source": "s3", "quote": "The population of Asiatic Lion in the country has increased from 674 in 2020 to 891 in 2025." },
+    { "id": "c19", "source": "s2", "page": "p. 9", "quote": "Through rigorous conservation efforts, the Asiatic lion population has shown a consistent upward trend:" },
+    { "id": "c20", "source": "s2", "page": "p. 9", "quote": "The Gujarat Government has steadily increased its financial commitment to lion conservation, ₹155.53 crore in 2023-24." },
+    { "id": "c21", "source": "s2", "page": "p. 9", "quote": "Due to India's conservation initiatives, the International Union for Conservation of Nature (IUCN) reclassified the Asiatic lion from “Critically Endangered” to ‘Endangered’ in 2008, acknowledging the success of India’s efforts." },
+    { "id": "c22", "source": "s6", "quote": "The Minister noted that the Asiatic lion receives the highest level of legal protection under Appendix-I of CITES and Schedule-I of the Wildlife (Protection) Act, 1972." },
+    { "id": "c23", "source": "s5", "quote": "On August 15, 2020, during the 74th Independence Day address from the Red Fort, Prime Minister Shri Narendra Modi announced Project Lion to ensure the long-term conservation of Asiatic Lions. The Ministry of Environment, Forest and Climate Change, Government of India, has approved a 10-year project with a total budget of ₹2,927.71 crore for lion conservation. A National Referral Centre for wildlife healthcare has been approved by the Ministry of Environment, Forest and Climate Chage, with 20.24 hectares of land allocated by the state government at New Pipliya in Junagadh District for this purpose." },
+    { "id": "c24", "source": "s2", "page": "p. 8", "quote": "Disease management, establishing India as a global hub for big cat health research and treatment." },
+    { "id": "c25", "source": "s3", "quote": "A Hi-Tech Monitoring Unit has been established at Sasan-Gir in 2019 for real-time tracking of lions using radio telemetry." },
+    { "id": "c26", "source": "s3", "quote": "A comprehensive satellite telemetry study carried out to generate scientific data on lion ecology, spatial distribution, corridor use, movement of satellite populations, seasonal patterns, land-use preferences, and key management zones." },
+    { "id": "c27", "source": "s3", "quote": "Vanya PraniMitras and trackers are engaged to sensitize the nearby population regarding wild animal movement in the area." },
+    { "id": "c28", "source": "s3", "quote": "Provision for Machans (elevated platforms) to farmers for guarding crops at night." },
+    { "id": "c29", "source": "s3", "quote": "SOP for protection of lions around railway tracks developed, speed restrictions of trains in hotspot areas and monitoring and patrolling of the area around railway tracks." },
+    { "id": "c30", "source": "s5", "quote": "World Lion Day, celebrated annually on August 10, aims to raise awareness about the conservation and protection of lions worldwide. In Gujarat, the Asiatic Lion is a unique ecological and cultural treasure, found only in the Saurashtra region." },
+    { "id": "c31", "source": "s7", "quote": "The creation of a Wildlife Crime Cell at the state level and a Task Force for the Greater Gir Region (GGR) enhances protection against poaching and other threats." },
+    { "id": "c32", "source": "s7", "quote": "Open wells are being covered with parapet walls to prevent the accidental deaths of wild animals." },
+    { "id": "c33", "source": "s7", "quote": "World Lion Day was initiated by Big Cat Rescue, the world’s largest accredited sanctuary dedicated to big cats." },
+    { "id": "c34", "source": "s6", "quote": "Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav, today inaugurated the ‘Lion’ Species Spotlight Event at Sasan Gir, Gujarat. The programme was organised as part of the series of Pre-Summit Species Events under the International Big Cat Alliance (IBCA) Summit 2026." },
+    { "id": "c35", "source": "s6", "quote": "Shri Bhupender Yadav informed that India will host the first-ever IBCA Summit 2026 in New Delhi on June 1–2, 2026, under the chairmanship of Prime Minister Shri Narendra Modi" }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Parliament Question: Population of Asiatic Lions in Gir Forests (Ministry of Environment, Forest and Climate Change, Rajya Sabha reply, 5 February 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223755",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Asiatic Lion population rises from 523 in 2015 to 891 in 2025 (Ministry of Environment, Forest and Climate Change, 10 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296978",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "World Lion Day 2025 at Barda Wildlife Sanctuary (Ministry of Environment, Forest and Climate Change, 10 August 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154818",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "'Lion' Species Spotlight Programme at Sasan Gir, a pre-IBCA Summit event (Ministry of Environment, Forest and Climate Change, 14 May 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260908",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "World Lion Day (PIB explainer, 9 August 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=152002&ModuleId=3",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: IBCA Cabinet-approval date and member-country count (sources differ)."},
+  "bengali_review": { "status": "PENDING" }
+}

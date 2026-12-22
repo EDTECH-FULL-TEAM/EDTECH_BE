@@ -1,0 +1,356 @@
+{
+  "id": "pslv",
+  "section": "space",
+  "kind": "vehicle",
+  "order": 20,
+  "status": "PUBLISHED",
+  "name": { "bn": "পিএসএলভি (পোলার স্যাটেলাইট লঞ্চ ভেহিকল)", "en": "PSLV (Polar Satellite Launch Vehicle)" },
+  "summary": {
+    "bn": "ইসরোর 'ওয়ার্কহর্স' পিএসএলভি: চার পর্যায়ের উৎক্ষেপণ যান, কঠিন ও তরল পর্যায় পালাক্রমে। প্রথম সফল উড়ান ১৯৯৪; চন্দ্রযান-১, মঙ্গলযান, অ্যাস্ট্রোস্যাট, আদিত্য-এল১ আর এক উড়ানে ১০৪টি উপগ্রহ এর কৃতিত্ব।",
+    "en": "ISRO's 'workhorse': a four-stage launcher with solid and liquid stages in turn. First success in 1994; it launched Chandrayaan-1, the Mars Orbiter, AstroSat, Aditya-L1 and 104 satellites in one flight."
+  },
+  "tags": ["launch_vehicle", "pslv", "sriharikota"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "full_form", "level": 1,
+          "label": { "bn": "পুরো নাম", "en": "Full form" },
+          "value": { "bn": "পোলার স্যাটেলাইট লঞ্চ ভেহিকল (মেরু উপগ্রহ উৎক্ষেপণ যান)", "en": "Polar Satellite Launch Vehicle" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "generation", "level": 2,
+          "label": { "bn": "কোন প্রজন্মের যান", "en": "Generation" },
+          "value": { "bn": "ভারতের তৃতীয় প্রজন্মের উৎক্ষেপণ যান", "en": "India's third-generation launch vehicle" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "first_liquid", "level": 2,
+          "label": { "bn": "কোন দিক থেকে প্রথম", "en": "Its first" },
+          "value": { "bn": "প্রথম ভারতীয় উৎক্ষেপণ যান যাতে তরল জ্বালানির পর্যায় (liquid stage) আছে", "en": "The first Indian launch vehicle with liquid stages" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "workhorse", "level": 1,
+          "label": { "bn": "ডাকনাম", "en": "Nickname" },
+          "value": { "bn": "'ইসরোর ওয়ার্কহর্স' (Workhorse of ISRO)", "en": "'The workhorse of ISRO'" },
+          "note": { "bn": "নিম্ন ভূ-কক্ষপথে, বিশেষ করে IRS সিরিজের উপগ্রহ নিয়মিত পৌঁছে দিয়ে এই খেতাব পেয়েছে।", "en": "Earned by consistently delivering satellites to low Earth orbits, particularly the IRS series." },
+          "claims": ["c03", "c04"]
+        },
+        {
+          "id": "designer", "level": 2,
+          "label": { "bn": "কে নকশা করে", "en": "Who designs it" },
+          "value": { "bn": "বিক্রম সারাভাই মহাকাশ কেন্দ্র (VSSC), তিরুবনন্তপুরম: উৎক্ষেপণ যানের নকশা ও উন্নয়নের দায়িত্ব এই কেন্দ্রের", "en": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, responsible for the design and development of launch vehicles" },
+          "claims": ["c46"]
+        },
+        {
+          "id": "c11_team", "level": 3,
+          "label": { "bn": "এক উড়ানে কোন কেন্দ্রের কী কাজ (PSLV-C11)", "en": "Who did what for one flight (PSLV-C11)" },
+          "value": {
+            "bn": "নকশা ও উন্নয়ন VSSC; জড়তাভিত্তিক দিকনির্ণয় ব্যবস্থা (inertial systems) IISU, তিরুবনন্তপুরম; দ্বিতীয় ও চতুর্থ তরল পর্যায় LPSC; কঠিন মোটর প্রস্তুতি ও উৎক্ষেপণ SDSC SHAR",
+            "en": "Design and development by VSSC; inertial systems by IISU, Thiruvananthapuram; second and fourth liquid stages by LPSC; solid motors and launch by SDSC SHAR"
+          },
+          "claims": ["c31"]
+        },
+        {
+          "id": "launch_pads", "level": 2,
+          "label": { "bn": "কোন লঞ্চ প্যাড", "en": "Launch pads" },
+          "value": {
+            "bn": "শ্রীহরিকোটার প্রথম লঞ্চ প্যাড (FLP) তৈরি হয়েছিল পিএসএলভি-র জন্য; দ্বিতীয় লঞ্চ প্যাড (SLP) মূলত জিএসএলভি ও এলভিএম৩-এর, তবে পিএসএলভি-র বিকল্প (স্ট্যান্ডবাই) হিসেবেও কাজ করে",
+            "en": "The First Launch Pad (FLP) at Sriharikota was built for PSLV; the Second Launch Pad (SLP), mainly for GSLV and LVM3, is also PSLV's standby"
+          },
+          "claims": ["c41"]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস ও মাইলফলক", "en": "History and milestones" },
+      "items": [
+        {
+          "id": "first_flight", "level": 2,
+          "label": { "bn": "প্রথম উড়ান", "en": "First flight" },
+          "value": { "bn": "২০ সেপ্টেম্বর ১৯৯৩, PSLV-D1, শ্রীহরিকোটা থেকে; IRS-1E উপগ্রহ কক্ষপথে পৌঁছায়নি", "en": "20 September 1993, PSLV-D1 from Sriharikota; IRS-1E could not be placed in orbit" },
+          "claims": ["c06", "c25"]
+        },
+        {
+          "id": "first_success", "level": 1,
+          "label": { "bn": "প্রথম সফল উৎক্ষেপণ", "en": "First successful launch" },
+          "value": { "bn": "অক্টোবর ১৯৯৪: PSLV-D2, ১৫ অক্টোবর ১৯৯৪ (উপগ্রহ IRS-P2)", "en": "October 1994: PSLV-D2 on 15 October 1994 (IRS-P2)" },
+          "note": { "bn": "এর পর থেকেই পিএসএলভি ভারতের নির্ভরযোগ্য ও বহুমুখী উৎক্ষেপণ যান হয়ে ওঠে; দেশি-বিদেশি বহু উপগ্রহ উৎক্ষেপণ করেছে।", "en": "From then on PSLV became India's reliable, versatile launcher, carrying many Indian and foreign satellites." },
+          "claims": ["c02", "c24"]
+        },
+        {
+          "id": "original_design", "level": 3,
+          "label": { "bn": "শুরুর নকশা ও ক্ষমতা বৃদ্ধি", "en": "Original design and growth" },
+          "value": {
+            "bn": "শুরুতে লক্ষ্য ছিল ১,০০০ কেজি শ্রেণির IRS উপগ্রহকে ৯০০ কিমি মেরু সূর্য-সমলয় কক্ষপথে পাঠানো; ১৯৯৪-এর প্রথম সফল উড়ানের পর ক্ষমতা ধাপে ধাপে ৮৫০ কেজি থেকে ১,৬০০ কেজি হয়",
+            "en": "Designed to put 1,000 kg class IRS satellites into 900 km polar Sun-synchronous orbits; capability grew from 850 kg to 1,600 kg after the first success in 1994"
+          },
+          "claims": ["c26"]
+        },
+        {
+          "id": "pslv_c1", "level": 3,
+          "label": { "bn": "উড়ান PSLV-C1", "en": "PSLV-C1" },
+          "value": { "bn": "২৯ সেপ্টেম্বর ১৯৯৭ সফলভাবে IRS-1D উৎক্ষেপণ", "en": "Launched IRS-1D on 29 September 1997" },
+          "claims": ["c45"]
+        },
+        {
+          "id": "ninth_flight", "level": 3,
+          "label": { "bn": "নবম উড়ান (দ্বিতীয় লঞ্চ প্যাড থেকে)", "en": "Ninth flight (from the Second Launch Pad)" },
+          "value": {
+            "bn": "৫ মে ২০০৫: ১,৫৬০ কেজির CARTOSAT-1 ও ৪২ কেজির অপেশাদার রেডিও উপগ্রহ HAMSAT, ৬২০ কিমি মেরু সূর্য-সমলয় কক্ষপথে",
+            "en": "5 May 2005: the 1,560 kg CARTOSAT-1 and the 42 kg amateur radio satellite HAMSAT into a 620 km polar Sun-synchronous orbit"
+          },
+          "claims": ["c27"]
+        },
+        {
+          "id": "fiftieth_launch", "level": 2,
+          "label": { "bn": "৫০তম উৎক্ষেপণ", "en": "50th launch" },
+          "value": { "bn": "PSLV-C48, ১১ ডিসেম্বর ২০১৯ (QL সংস্করণ; উপগ্রহ RISAT-2BR1)", "en": "PSLV-C48 on 11 December 2019 (QL variant; RISAT-2BR1)" },
+          "claims": ["c22", "c23"]
+        },
+        {
+          "id": "failures", "level": 3,
+          "label": { "bn": "যে উড়ানগুলি সফল হয়নি (উদাহরণ)", "en": "Flights that failed (examples)" },
+          "value": {
+            "bn": "PSLV-D1 (২০ সেপ্টেম্বর ১৯৯৩), PSLV-C39/IRNSS-1H (৩১ আগস্ট ২০১৭), PSLV-C61/EOS-09 (১৮ মে ২০২৫)",
+            "en": "PSLV-D1 (20 September 1993), PSLV-C39/IRNSS-1H (31 August 2017), PSLV-C61/EOS-09 (18 May 2025)"
+          },
+          "claims": ["c25", "c42", "c43"]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": { "bn": "গঠন ও পর্যায়", "en": "Structure and stages" },
+      "items": [
+        {
+          "id": "stages", "level": 1,
+          "label": { "bn": "পর্যায় সংখ্যা", "en": "Number of stages" },
+          "value": { "bn": "৪টি; কঠিন ও তরল জ্বালানির পর্যায় পালাক্রমে", "en": "Four, using solid and liquid propulsion alternately" },
+          "claims": ["c05", "c48"]
+        },
+        {
+          "id": "dimensions", "level": 2,
+          "label": { "bn": "উচ্চতা, ব্যাস ও ভর", "en": "Height, diameter and mass" },
+          "value": { "bn": "উচ্চতা ৪৪ মি (XL সংস্করণ ৪৪.৪ মি), ব্যাস ২.৮ মি, উৎক্ষেপণ-ভর ৩২০ টন (XL)", "en": "44 m tall (XL: 44.4 m), 2.8 m wide, 320 tonnes at lift-off (XL)" },
+          "claims": ["c05", "c07"]
+        },
+        {
+          "id": "ps1", "level": 2,
+          "label": { "bn": "প্রথম পর্যায় (PS1)", "en": "First stage (PS1)" },
+          "value": { "bn": "S139 কঠিন রকেট বুস্টার, ১৩৯ টন HTPB জ্বালানি; উড্ডয়নের জন্য প্রয়োজনীয় বিপুল থ্রাস্ট দেয়", "en": "The S139 solid booster with 139 tonnes of HTPB; gives the high thrust for lift-off" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "ps2", "level": 2,
+          "label": { "bn": "দ্বিতীয় পর্যায় (PS2)", "en": "Second stage (PS2)" },
+          "value": { "bn": "তরল জ্বালানির বিকাস ইঞ্জিন (তৈরি করেছে LPSC, নব্বইয়ের দশকের গোড়ায়); জ্বালানি UDMH + N2O4", "en": "The liquid Vikas engine (by LPSC, early 1990s); UDMH + N2O4" },
+          "claims": ["c09", "c10"]
+        },
+        {
+          "id": "ps3", "level": 3,
+          "label": { "bn": "তৃতীয় পর্যায় (PS3)", "en": "Third stage (PS3)" },
+          "value": { "bn": "কঠিন রকেট মোটর (HTPB-ভিত্তিক জ্বালানি); বায়ুমণ্ডল পেরোনোর পর উপরের পর্যায়গুলিকে থ্রাস্ট দেয়", "en": "A solid motor (HTPB-based) that gives the upper stages thrust after the atmospheric phase" },
+          "claims": ["c11", "c12"]
+        },
+        {
+          "id": "ps4", "level": 2,
+          "label": { "bn": "চতুর্থ পর্যায় (PS4)", "en": "Fourth stage (PS4)" },
+          "value": { "bn": "দুটি তরল ইঞ্জিন (জ্বালানি MMH + MON); উপগ্রহকে নির্দিষ্ট কক্ষপথে ঠিকঠাক স্থাপনের দায়িত্ব এর", "en": "Two liquid engines (MMH + MON); responsible for injecting the satellites into their orbits" },
+          "claims": ["c13", "c14"]
+        },
+        {
+          "id": "strap_ons", "level": 2,
+          "label": { "bn": "স্ট্র্যাপ-অন বুস্টার", "en": "Strap-on boosters" },
+          "value": {
+            "bn": "XL-এ ৬টি (প্রতিটি ১২ টনের), QL-এ ৪টি, DL-এ ২টি; CA (কোর অ্যালোন) সংস্করণে কোনো স্ট্র্যাপ-অন নেই। মোটর S12, জ্বালানি HTPB",
+            "en": "Six on XL (12 tonnes each), four on QL, two on DL, none on CA (core alone); S12 motors burning HTPB"
+          },
+          "claims": ["c15", "c47"]
+        },
+        {
+          "id": "variants", "level": 2,
+          "label": { "bn": "সংস্করণ", "en": "Variants" },
+          "value": { "bn": "চারটি: ৬, ৪ বা ২টি কঠিন স্ট্র্যাপ-অনযুক্ত সংস্করণ আর কোর অ্যালোন; উপগ্রহের ভর ও কক্ষপথ দেখে সংস্করণ বাছা হয়", "en": "Four: with 6, 4 or 2 solid strap-ons, and core alone; chosen by payload mass and orbit" },
+          "claims": ["c16"]
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "title": { "bn": "বহনক্ষমতা ও কক্ষপথ", "en": "Payload and orbits" },
+      "items": [
+        {
+          "id": "sspo", "level": 1,
+          "label": { "bn": "সূর্য-সমলয় মেরু কক্ষপথে (SSPO)", "en": "To Sun-synchronous polar orbit" },
+          "value": { "bn": "৬০০ কিমি উচ্চতায় ১,৭৫০ কেজি পর্যন্ত", "en": "Up to 1,750 kg at 600 km" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "sub_gto", "level": 2,
+          "label": { "bn": "সাব-জিটিও-তে", "en": "To sub-GTO" },
+          "value": { "bn": "১,৪২৫ কেজি", "en": "1,425 kg" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "geo_orbits", "level": 2,
+          "label": { "bn": "উঁচু কক্ষপথেও", "en": "Higher orbits too" },
+          "value": {
+            "bn": "জিওসিনক্রোনাস ও জিওস্টেশনারি কক্ষপথেও উপগ্রহ পাঠিয়েছে, যেমন IRNSS নক্ষত্রপুঞ্জের উপগ্রহ; আবহাওয়া উপগ্রহ KALPANA-1-কে জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)",
+            "en": "Has also launched satellites to geosynchronous and geostationary orbits, such as the IRNSS satellites, and the weather satellite KALPANA-1 into GTO"
+          },
+          "claims": ["c19", "c30"]
+        },
+        {
+          "id": "three_types", "level": 2,
+          "label": { "bn": "কোন তিন ধরনের উপগ্রহ", "en": "Three kinds of satellites" },
+          "value": { "bn": "ভূ-পর্যবেক্ষণ, জিওস্টেশনারি ও নেভিগেশন: তিন ধরনের উপগ্রহই পাঠিয়েছে", "en": "Earth observation, geostationary and navigation" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "multi_satellite", "level": 2,
+          "label": { "bn": "এক উড়ানে বহু উপগ্রহ", "en": "Many satellites in one flight" },
+          "value": { "bn": "মাল্টি-পেলোড অ্যাডাপ্টার দিয়ে একসঙ্গে একাধিক উপগ্রহ, একাধিক কক্ষপথে পাঠাতে পারে", "en": "Multi-payload adaptors let it place several satellites, in several orbits, in one flight" },
+          "claims": ["c20", "c07"]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": { "bn": "উল্লেখযোগ্য অভিযান", "en": "Notable missions" },
+      "items": [
+        {
+          "id": "moon_mars", "level": 1,
+          "label": { "bn": "চাঁদ ও মঙ্গলে পাঠানো যান", "en": "Craft sent to the Moon and Mars" },
+          "value": { "bn": "চন্দ্রযান-১ (২০০৮) ও মঙ্গলযান বা মার্স অরবিটার মহাকাশযান (২০১৩)", "en": "Chandrayaan-1 (2008) and the Mars Orbiter Spacecraft (2013)" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "chandrayaan_1", "level": 2,
+          "label": { "bn": "চন্দ্রযান-১ (PSLV-C11)", "en": "Chandrayaan-1 (PSLV-C11)" },
+          "value": { "bn": "২২ অক্টোবর ২০০৮, পিএসএলভি-র চতুর্দশ উড়ান; বড় স্ট্র্যাপ-অন (PSOM-XL) লাগানো হালনাগাদ সংস্করণ, উৎক্ষেপণ-ভর ৩২০ টন", "en": "22 October 2008, PSLV's 14th flight; an updated version with larger strap-ons (PSOM-XL), 320 tonnes at lift-off" },
+          "claims": ["c28", "c29"]
+        },
+        {
+          "id": "mars_orbiter", "level": 2,
+          "label": { "bn": "মঙ্গলযান (PSLV-C25)", "en": "Mars Orbiter Mission (PSLV-C25)" },
+          "value": { "bn": "৫ নভেম্বর ২০১৩, পিএসএলভি-র পঁচিশতম উড়ান, XL সংস্করণ; শ্রীহরিকোটার প্রথম লঞ্চ প্যাড থেকে", "en": "5 November 2013, PSLV's 25th flight, XL variant, from the First Launch Pad" },
+          "claims": ["c33", "c34"]
+        },
+        {
+          "id": "pslv_c37", "level": 2,
+          "label": { "bn": "এক উড়ানে ১০৪টি উপগ্রহ (PSLV-C37)", "en": "104 satellites in one flight (PSLV-C37)" },
+          "value": {
+            "bn": "১৫ ফেব্রুয়ারি ২০১৭, পিএসএলভি-র ঊনচল্লিশতম উড়ান: ৭১৪ কেজির Cartosat-2 সিরিজ উপগ্রহ ও ১০৩টি সহযাত্রী উপগ্রহ (মোট ১০৪টি), ৫০৫ কিমি মেরু সূর্য-সমলয় কক্ষপথে",
+            "en": "15 February 2017, PSLV's 39th flight: the 714 kg Cartosat-2 series satellite and 103 co-passengers (104 in all) into a 505 km polar Sun-synchronous orbit"
+          },
+          "note": { "bn": "সহযাত্রীদের মধ্যে ১০১টি বিদেশি ন্যানো উপগ্রহ (৯৬টি আমেরিকার; কাজাখস্তান, ইজরায়েল, নেদারল্যান্ডস, সুইজারল্যান্ড ও সংযুক্ত আরব আমিরশাহির একটি করে) আর ভারতের ২টি ন্যানো উপগ্রহ।", "en": "The co-passengers: 101 foreign nano satellites (96 from the USA; one each from Kazakhstan, Israel, the Netherlands, Switzerland and the UAE) and two Indian nano satellites." },
+          "claims": ["c35", "c36", "c37"]
+        },
+        {
+          "id": "astrosat", "level": 3,
+          "label": { "bn": "অ্যাস্ট্রোস্যাট (PSLV-C30)", "en": "AstroSat (PSLV-C30)" },
+          "value": { "bn": "পিএসএলভি-র একত্রিশতম উড়ান, ৬৫০ কিমি কক্ষপথে (বিষুবরেখার সঙ্গে ৬° নতি); প্রথম লঞ্চ প্যাড থেকে, XL সংস্করণের দশম উড়ান", "en": "PSLV's 31st flight, into a 650 km orbit inclined 6°; from the First Launch Pad, the tenth XL flight" },
+          "claims": ["c39", "c40"]
+        },
+        {
+          "id": "aditya_l1", "level": 2,
+          "label": { "bn": "আদিত্য-এল১ (PSLV-C57)", "en": "Aditya-L1 (PSLV-C57)" },
+          "value": { "bn": "২ সেপ্টেম্বর ২০২৩, বেলা ১১টা ৫০; শ্রীহরিকোটার দ্বিতীয় লঞ্চ প্যাড থেকে", "en": "2 September 2023 at 11:50, from the Second Launch Pad at Sriharikota" },
+          "claims": ["c38"]
+        },
+        {
+          "id": "spadex", "level": 3,
+          "label": { "bn": "স্পেডেক্স (PSLV-C60)", "en": "SpaDeX (PSLV-C60)" },
+          "value": { "bn": "৩০ ডিসেম্বর ২০২৪: SPADEX-A, SPADEX-B ও POEM-4", "en": "30 December 2024: SPADEX-A, SPADEX-B and POEM-4" },
+          "claims": ["c44"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "'প্রথম উড়ান' আর 'প্রথম সফল উড়ান' আলাদা: PSLV-D1 (২০ সেপ্টেম্বর ১৯৯৩) সফল হয়নি; প্রথম সফল PSLV-D2 (১৫ অক্টোবর ১৯৯৪)।" },
+      { "bn": "পিএসএলভি তৃতীয় প্রজন্মের যান, আর প্রথম ভারতীয় যান যাতে তরল পর্যায় আছে; প্রথম ও তৃতীয় পর্যায় কঠিন, দ্বিতীয় ও চতুর্থ তরল।" },
+      { "bn": "চন্দ্রযান-১ (PSLV-C11) ও মঙ্গলযান (PSLV-C25) দুটিই পিএসএলভি-তে; মঙ্গলযান প্রথম লঞ্চ প্যাড থেকে, আদিত্য-এল১ (PSLV-C57) দ্বিতীয় লঞ্চ প্যাড থেকে।" },
+      { "bn": "PSLV-C37-এ মোট ১০৪টি উপগ্রহ: Cartosat-2 সিরিজের ১টি + ১০৩টি সহযাত্রী। '১০৩' আর '১০৪' গুলিয়ো না।" }
+    ],
+    "memory": { "bn": "পর্যায়: কঠিন-তরল-কঠিন-তরল (S139 → বিকাস → কঠিন PS3 → দুই তরল ইঞ্জিনের PS4)। স্ট্র্যাপ-অন ৬-৪-২-০ = XL-QL-DL-CA।" },
+    "quick": [
+      { "bn": "৪ পর্যায়, উচ্চতা ৪৪ মি, ভর ৩২০ টন (XL)" },
+      { "bn": "১,৭৫০ কেজি → ৬০০ কিমি সূর্য-সমলয় মেরু কক্ষপথ; ১,৪২৫ কেজি → সাব-জিটিও" },
+      { "bn": "৫০তম উৎক্ষেপণ: PSLV-C48 (১১ ডিসেম্বর ২০১৯)" },
+      { "bn": "PSLV-C37 (১৫ ফেব্রুয়ারি ২০১৭): এক উড়ানে ১০৪টি উপগ্রহ" }
+    ]
+  },
+  "links": { "facts": ["GK-CA-175"] },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "Polar Satellite Launch Vehicle (PSLV) is the third generation launch vehicle of India. It is the first Indian launch vehicle to be equipped with liquid stages." },
+    { "id": "c02", "source": "s1", "quote": "After its first successful launch in October 1994, PSLV emerged as a reliable and versatile workhorse launch vehicle of India. The vehicle has launched numerous Indian and foreign customer satellites." },
+    { "id": "c03", "source": "s1", "quote": "PSLV earned its title 'the Workhorse of ISRO' through consistently delivering various satellites to Low Earth Orbits. It can take up to 1,750 kg of payload to Sun-Synchronous Polar Orbits of 600 km altitude." },
+    { "id": "c04", "source": "s1", "quote": "PSLV earned its title 'the workhorse of ISRO' through consistently delivering various satellites into low earth orbits, particularly the IRS Series of satellites" },
+    { "id": "c05", "source": "s1", "quote": "Height : 44 m Diameter : 2.8 m Number of Stages : 4 Lift Off Mass : 320 tonnes (XL)" },
+    { "id": "c06", "source": "s1", "quote": "First Flight : September 20, 1993" },
+    { "id": "c07", "source": "s1", "quote": "PSLV-XL Configuration Gross Weight : 320t Overall height : 44.4 m Diameter : 2.8m Features : 04 stage vehicle, multiple satellite launch capability and multiple orbit capability" },
+    { "id": "c08", "source": "s1", "quote": "PS1 is the first stage of PSLV and it provides the launcher the high thrust that is required for lift off. It uses the S139 solid rocket booster that contains 139 tonnes of HTPB." },
+    { "id": "c09", "source": "s1", "quote": "PSLV uses an Earth storable liquid rocket engine for its second stage, know as the Vikas engine, developed by Liquid Propulsion Systems Centre. Engine : Vikas Fuel : UDMH + N2O4 Max. Thrust : 799 kN" },
+    { "id": "c10", "source": "s1", "quote": "PS2 IS THE SECOND STAGE OF PSLV AND IS POWERED BY THE VIKAS LIQUID ENGINE, DEVELOPED IN THE EARLY 90S." },
+    { "id": "c11", "source": "s1", "quote": "PS3 is the third and penultimate stage of PSLV, and it uses a HTPB based propellant" },
+    { "id": "c12", "source": "s1", "quote": "The third stage of PSLV is a solid rocket motor that provides the upper stages high thrust after the atmospheric phase of the launch." },
+    { "id": "c13", "source": "s1", "quote": "PS4 is the fourth and final stage of pslv and it uses two liquid engines for propulsion. PS4 is responsible for the correct injection of PSLV's payloads into their respective desired orbits." },
+    { "id": "c14", "source": "s1", "quote": "The PS4 is the uppermost stage of PSLV, comprising of two Earth storable liquid engines. Engine : 2 x PS-4 Fuel : MMH + MON" },
+    { "id": "c15", "source": "s1", "quote": "PSLV-XL uses 6 extended strap-ons of 12 tonnes each, the PSLV-CA (core alone version) does not use any strap-on motors, PSLV-DL uses 2 and PSLV QL uses 4." },
+    { "id": "c16", "source": "s2", "quote": "PSLV is configured with four variants like 6,4,2 solid rocket strap-on motors& core alone versions. Variants will be chosen based on the payload weights & orbit to be accomplished." },
+    { "id": "c17", "source": "s2", "quote": "PSLV has been a versatile launch vehicle deployed for launching all the three types of payloads viz. Earth Observation, Geo-stationary and Navigation." },
+    { "id": "c18", "source": "s1", "quote": "Payload to Sub GTO: 1,425 kg" },
+    { "id": "c19", "source": "s1", "quote": "Due to its unmatched reliability, PSLV has also been used to launch various satellites into Geosynchronous and Geostationary orbits, like satellites from the IRNSS constellation." },
+    { "id": "c20", "source": "s1", "quote": "The PSLV is capable of placing multiple payloads into orbit, thus multi-payload adaptors are used in the payload fairing." },
+    { "id": "c21", "source": "s1", "quote": "Besides, the vehicle successfully launched two spacecraft \"Chandrayaan-1 in 2008 and Mars Orbiter Spacecraft in 2013\"that later travelled to Moon and Mars respectively." },
+    { "id": "c22", "source": "s1", "quote": "The launch of PSLV-C48 marks the 50th Launch of PSLV." },
+    { "id": "c23", "source": "s4", "quote": "PSLV-C48/RISAT-2BR1 Dec 11, 2019 PSLV-QL RISAT-2BR1" },
+    { "id": "c24", "source": "s4", "quote": "PSLV-D2 Oct 15, 1994 PSLV-G IRS-P2" },
+    { "id": "c25", "source": "s5", "quote": "PSLV-D1 was launched from Satish Dhawan Space Centre SHAR, Sriharikota on Sep 20, 1993. IRS-1E Satellite could not be placed in orbit" },
+    { "id": "c26", "source": "s3", "quote": "PSLV was initially designed by ISRO to place 1,000 kg class Indian Remote Sensing (IRS) satellites into 900 km polar SunSynchronous Orbits. Since the first successful flight in October 1994, the capability of PSLV was successively enhanced from 850 kg to 1,600 kg." },
+    { "id": "c27", "source": "s3", "quote": "In its ninth flight on May 5, 2005 from the Second Launch Pad (SLP), PSLV launched ISRO's remote sensing satellite,1,560 kg CARTOSAT-1 and the 42 kg Amateur Radio satellite, HAMSAT, into a 620 km polar Sun Synchronous Orbit." },
+    { "id": "c28", "source": "s3", "quote": "PSLV-C11, chosen to launch Chandrayaan-1 spacecraft, was an updated version of ISRO's Polar Satellite Launch Vehicle standard configuration. Weighing 320 tonne at lift-off, the vehicle used larger strap-on motors (PSOM-XL) to achieve higher payload capability." },
+    { "id": "c29", "source": "s3", "quote": "On October 22, 2008, its fourteenth flight launched Chandrayaan-1 spacecraft." },
+    { "id": "c30", "source": "s3", "quote": "This apart, PSLV has launched KALPANA-1, a weather satellite of India, into Geosynchronous Transfer Orbit (GTO)." },
+    { "id": "c31", "source": "s3", "quote": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, designed and developed PSLV-C11. ISRO Inertial Systems Unit (IISU) at Thiruvananthapuram developed the inertial systems for the vehicle. Liquid Propulsion Systems Centre (LPSC), also at Thiruvananthapuram, developed the liquid propulsion stages for the second and fourth stages of PSLV-C11 as well as reaction control systems. SDSC SHAR processed the solid motors and carries out launch operations." },
+    { "id": "c33", "source": "s6", "quote": "PSLV-C25, twenty fifth flight of PSLV launched Mars Orbiter Mission Spacecraft from the First Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota." },
+    { "id": "c34", "source": "s4", "quote": "PSLV-C25 Nov 05, 2013 PSLV-XL Mars Orbiter" },
+    { "id": "c35", "source": "s7", "quote": "India's Polar Satellite Launch Vehicle, in its thirty ninth flight (PSLV-C37), launches the 714 kg Cartosat-2 series satellite for earth observation and 103 co-passenger satellites together weighing about 663 kg at lift-off into a 505 km polar Sun Synchronous Orbit (SSO)." },
+    { "id": "c36", "source": "s7", "quote": "was successfully launched on Wednesday, February 15, 2017 at 9:28 Hrs IST from SDSC SHAR, Sriharikota." },
+    { "id": "c37", "source": "s7", "quote": "The co-passenger satellites comprised of 101 nano satellites, one each from Kazakhstan, Israel, The Netherlands, Switzerland, United Arab Emirates (UAE) and 96 from United States of America (USA), as well as two Nano satellites from India." },
+    { "id": "c38", "source": "s8", "quote": "Today, on September 02, 2023, at 11.50 hrs, the Polar Satellite Launch Vehicle (PSLV-C57) successfully launched the Aditya-L1 spacecraft, from the Second Launch Pad of Satish Dhawan Space Centre (SDSC), Sriharikota." },
+    { "id": "c39", "source": "s9", "quote": "India’s Polar Satellite Launch Vehicle, in its thirty first flight (PSLV-C30), launches 1513 kg AstroSat into a 650 km orbit of 6 deg inclination to the equator." },
+    { "id": "c40", "source": "s9", "quote": "PSLV-C30 successfully launched from First Launch Pad (FLP) of Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota. PSLV-C30 is the tenth flight of PSLV in its 'XL' Configuration." },
+    { "id": "c41", "source": "s10", "quote": "FLP was realized 30 years ago for PSLV and continues to provide launch support for PSLV & SSLV. SLP was established primarily for GSLV & LVM3 and also functions as standby for PSLV." },
+    { "id": "c42", "source": "s4", "quote": "PSLV-C39/IRNSS-1H Mission Aug 31, 2017 PSLV-XL IRNSS-1H Mission Unsuccessful" },
+    { "id": "c43", "source": "s4", "quote": "PSLV-C61/EOS-09 Mission May 18, 2025 PSLV-XL EOS-09 Not accomplished" },
+    { "id": "c44", "source": "s4", "quote": "PSLV C60/SPADEX Mission Dec 30, 2024 SPADEX-A, SPADEX-B, POEM-4" },
+    { "id": "c45", "source": "s11", "quote": "PSLV-C1 successfully launched IRS-1D on Sep 29, 1997." },
+    { "id": "c46", "source": "s2", "quote": "Vikram Sarabhai Space Centre, located in Thiruvananthapuram, is responsible for the design and development of launch vehicles." },
+    { "id": "c47", "source": "s1", "quote": "PSLV uses 6,4,2 solid rocket strap-on motors to augment the thrust provided by the first stage in PSLV-XL, QL & DL variants respectively. However, strap-ons are not used in the core alone version (PSLV-CA). Motor : S12 Fuel : HTPB Max. Thrust : 719 kN" },
+    { "id": "c48", "source": "s3", "quote": "PSLV-C11 is 44.4 metre tall and has four stages using solid and liquid propulsion systems alternately." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "PSLV", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/PSLV_CON.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Launchers", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "PSLV-C11", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C11.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "List of PSLV Launches", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/PSLV_Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "PSLV-D1", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_D1.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "PSLV-C25", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C25.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "PSLV-C37 / Cartosat-2 Series Satellite", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C37.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "PSLV-C57/ADITYA-L1 Mission - Press Release", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/PSLVC57_AdityaL1_PressRelease.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "PSLV-C30/AstroSat Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C30_AstroSat.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "PSLV-C1 / IRS-1D", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C1.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the spec line 'Variants : 4 (PSLV,CA,DL,QL,XL)' (names five), PSLV-C11's '138 tonne' first stage (the PSLV page says the S139 holds 139 t), the '10 satellites in 2008' line, the AstroSat mass (1513 kg here, 1515 kg on the AstroSat page; not used in any value), the undated 'three active operational launch vehicles' and running launch totals." },
+  "bengali_review": { "status": "PENDING" }
+}

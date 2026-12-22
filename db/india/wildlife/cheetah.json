@@ -1,0 +1,331 @@
+{
+  "id": "cheetah",
+  "section": "wildlife",
+  "kind": "species",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": { "bn": "চিতা ও প্রজেক্ট চিতা", "en": "Cheetah and Project Cheetah" },
+  "summary": {
+    "bn": "১৯৫২-তে ভারত থেকে বিলুপ্ত চিতাকে ফেরাতে ২০২২-এ কুনো জাতীয় উদ্যানে প্রজেক্ট চিতা: নামিবিয়া, দক্ষিণ আফ্রিকা ও বতসোয়ানা থেকে চিতা, ভারতে জন্মানো শাবক, গান্ধীসাগর ও নতুন আবাস এবং ২০৩২-এর লক্ষ্য।",
+    "en": "Extinct in India in 1952, the cheetah returned with Project Cheetah at Kuno in 2022: animals from Namibia, South Africa and Botswana, India-born cubs, Gandhi Sagar and new sites, and the 2032 goal."
+  },
+  "tags": ["project_cheetah", "kuno", "reintroduction"],
+  "groups": [
+    {
+      "id": "history",
+      "title": { "bn": "ভারত থেকে চিতা কীভাবে হারাল", "en": "How India lost the cheetah" },
+      "items": [
+        {
+          "id": "extinct", "level": 1,
+          "label": { "bn": "বিলুপ্ত ঘোষণা", "en": "Declared extinct" },
+          "value": { "bn": "১৯৫২ সালে ভারতে চিতা সরকারিভাবে বিলুপ্ত", "en": "Officially extinct in India in 1952" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "last_three", "level": 2,
+          "label": { "bn": "শেষ তিনটি চিতা", "en": "The last three" },
+          "value": {
+            "bn": "ডিসেম্বর ১৯৪৭-এ বর্তমান ছত্তিশগড়ের কোরিয়া জেলার শাল বনে শেষ তিনটি বুনো এশীয় চিতাকে গুলি করে মারা হয়",
+            "en": "The last three wild Asiatic cheetahs were shot in the sal forests of present-day Koriya district, Chhattisgarh, in December 1947"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "old_range", "level": 2,
+          "label": { "bn": "একসময় কোথায় ছিল", "en": "Former range" },
+          "value": {
+            "bn": "উত্তরে পাঞ্জাব থেকে দক্ষিণে তামিলনাড়ুর তিরুনেলভেলি, পশ্চিমে গুজরাত-রাজস্থান থেকে পূর্বে বাংলা পর্যন্ত; ঝোপবন, শুকনো তৃণভূমি, সাভানা ও শুষ্ক-আধাশুষ্ক খোলা অঞ্চলে",
+            "en": "From Punjab to Tirunelveli in Tamil Nadu and from Gujarat and Rajasthan to Bengal, in scrub, dry grassland, savanna and semi-arid open country"
+          },
+          "claims": ["c18"]
+        },
+        {
+          "id": "why_lost", "level": 2,
+          "label": { "bn": "বিলুপ্তির কারণ", "en": "Why it vanished" },
+          "value": {
+            "bn": "অতিরিক্ত শিকার, চোরাশিকার ও শিকারে (coursing) চিতার ব্যবহার; কৃষির জন্য বাসস্থান ধ্বংস, শিকার-প্রাণী কমা, জলবায়ুর চাপ, কম প্রজনন-হার ও সংকীর্ণ জিনগত ভিত্তি",
+            "en": "Excessive hunting, poaching and use in coursing; habitat loss to farming, fewer prey, climate pressure, a low breeding rate and a narrow genetic base"
+          },
+          "claims": ["c02"]
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "title": { "bn": "প্রজেক্ট চিতা", "en": "Project Cheetah" },
+      "items": [
+        {
+          "id": "launch", "level": 1,
+          "label": { "bn": "সূচনা", "en": "Launch" },
+          "value": {
+            "bn": "১৭ সেপ্টেম্বর ২০২২, কুনো জাতীয় উদ্যানে; সেদিন প্রধানমন্ত্রী নামিবিয়া থেকে আনা ৮টি চিতাকে কোয়ারান্টাইন ঘেরাটোপে ছাড়েন",
+            "en": "17 September 2022 at Kuno National Park, when the Prime Minister released eight cheetahs from Namibia into quarantine enclosures"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "founders", "level": 1,
+          "label": { "bn": "প্রথম দফার চিতা", "en": "Founder stock" },
+          "value": {
+            "bn": "সেপ্টেম্বর ২০২২-এ নামিবিয়া থেকে ৮টি (৫ স্ত্রী, ৩ পুরুষ), ফেব্রুয়ারি ২০২৩-এ দক্ষিণ আফ্রিকা থেকে ১২টি (৫ স্ত্রী, ৭ পুরুষ); মোট ২০টি; ভারতীয় বায়ুসেনার C-17 গ্লোবমাস্টারে ৭৯০০ কিমির বেশি পথ",
+            "en": "8 from Namibia (5 females, 3 males) in September 2022 and 12 from South Africa (5 females, 7 males) in February 2023: 20 in all, flown over 7,900 km by IAF C-17s"
+          },
+          "claims": ["c03", "c24"]
+        },
+        {
+          "id": "first_of_kind", "level": 1,
+          "label": { "bn": "বিশ্বে প্রথম", "en": "A world first" },
+          "value": { "bn": "বিশ্বে প্রথমবার কোনো বড় বুনো মাংসাশী প্রাণীকে এক মহাদেশ থেকে আরেক মহাদেশে সরানো হল", "en": "The world's first intercontinental translocation of a large wild carnivore" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "who_runs", "level": 2,
+          "label": { "bn": "কে চালায়", "en": "Who runs it" },
+          "value": {
+            "bn": "কেন্দ্রীয় পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক, জাতীয় ব্যাঘ্র সংরক্ষণ কর্তৃপক্ষের (NTCA) মাধ্যমে; প্রকল্পটি প্রজেক্ট টাইগারের ছাতার তলায়",
+            "en": "The MoEFCC through the NTCA; it runs under the umbrella of Project Tiger"
+          },
+          "claims": ["c03", "c25"]
+        },
+        {
+          "id": "budget", "level": 3,
+          "label": { "bn": "প্রথম পর্যায়ের বরাদ্দ", "en": "Phase 1 funding" },
+          "value": { "bn": "প্রথম পর্যায়ে ₹৩৯ কোটি (৫০ লক্ষ মার্কিন ডলার), কেন্দ্র-প্রযোজিত প্রজেক্ট টাইগার প্রকল্পের অন্তর্ভুক্ত", "en": "₹39 crore (USD 5 million) for Phase 1, within the centrally sponsored Project Tiger" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "mous", "level": 3,
+          "label": { "bn": "সমঝোতাপত্র", "en": "MoUs" },
+          "value": { "bn": "নামিবিয়ার সঙ্গে জুলাই ২০২২ এবং দক্ষিণ আফ্রিকার সঙ্গে জানুয়ারি ২০২৩", "en": "With Namibia (July 2022) and South Africa (January 2023)" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "botswana", "level": 2,
+          "label": { "bn": "বতসোয়ানা থেকে চিতা", "en": "Cheetahs from Botswana" },
+          "value": {
+            "bn": "২৮ ফেব্রুয়ারি ২০২৬ বতসোয়ানা থেকে ৯টি চিতা (৬ স্ত্রী, ৩ পুরুষ) কুনোয় পৌঁছায়; নতুন উৎস-দেশ জিনগত ভিত্তি চওড়া করে",
+            "en": "Nine cheetahs (6 females, 3 males) arrived from Botswana on 28 February 2026, widening the genetic base"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "flagship", "level": 2,
+          "label": { "bn": "ফ্ল্যাগশিপ ও আমব্রেলা প্রজাতি", "en": "Flagship and umbrella species" },
+          "value": {
+            "bn": "লক্ষ্য খোলা বন ও তৃণভূমির ফ্ল্যাগশিপ প্রজাতি হিসেবে চিতাকে ফেরানো; চিতাকে বাঁচাতে খোলা বন, তৃণভূমি ও আধাশুষ্ক বাসস্থান পুনরুদ্ধার জরুরি",
+            "en": "The aim is to restore the cheetah as a flagship of open forests and grasslands; protecting it needs restored grassland and semi-arid habitat"
+          },
+          "claims": ["c03", "c09"]
+        },
+        {
+          "id": "action_plan", "level": 3,
+          "label": { "bn": "কর্মপরিকল্পনা ও পদ্ধতি", "en": "Action plan and method" },
+          "value": {
+            "bn": "IUCN-এর সংরক্ষণমূলক স্থানান্তর নির্দেশিকা মেনে; 'অ্যাকশন প্ল্যান ফর ইন্ট্রোডাকশন অফ চিতা ইন ইন্ডিয়া' তৈরি করে WII, NTCA ও মধ্যপ্রদেশ বন দপ্তর একসঙ্গে",
+            "en": "Follows IUCN translocation guidelines; the Action Plan was prepared by the WII, NTCA and Madhya Pradesh Forest Department"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "soft_release", "level": 3,
+          "label": { "bn": "ধাপে ধাপে মুক্তি", "en": "Soft release" },
+          "value": {
+            "bn": "প্রথমে বেড়া-ঘেরা 'ক্লোজড ন্যাচারাল এরিয়া'-তে রাখা, তারপর খোলা প্রান্তরে; এতে প্রতিটি চিতা নিজের গতিতে ভূমি, শিকার ও জলবায়ুর সঙ্গে মানিয়ে নেয়",
+            "en": "Animals are kept first in Closed Natural Areas and then released into open country, adjusting at their own pace"
+          },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "kuno",
+      "title": { "bn": "কুনো জাতীয় উদ্যান", "en": "Kuno National Park" },
+      "items": [
+        {
+          "id": "location", "level": 1,
+          "label": { "bn": "অবস্থান", "en": "Location" },
+          "value": { "bn": "মধ্যপ্রদেশের শেওপুর জেলায়, বিন্ধ্যাচল পর্বতশ্রেণির উত্তরাংশে; চিতা ফেরানোর প্রধান কেন্দ্র", "en": "Sheopur district, Madhya Pradesh, in the northern Vindhyachal range; the main site of the programme" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "area", "level": 3,
+          "label": { "bn": "এলাকা", "en": "Area" },
+          "value": { "bn": "কুনোর ৭৪৮ বর্গ কিমি কোর এলাকা, যা ৩,২০০ বর্গ কিমি ভূদৃশ্যে বিস্তৃত হবে", "en": "A 748 sq km core, expanding to a 3,200 sq km landscape" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "villages", "level": 3,
+          "label": { "bn": "গ্রাম সরানো", "en": "Village relocation" },
+          "value": { "bn": "২৪টি গ্রামের ১,৫৪৫টি পরিবারকে সরিয়ে প্রায় ৬,২৫৮ হেক্টর জমি বন্যপ্রাণ সংরক্ষণের জন্য পাওয়া যায়", "en": "Relocating 24 villages (1,545 families) freed about 6,258 ha for wildlife" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "prey", "level": 3,
+          "label": { "bn": "চিতার খাদ্য", "en": "Prey" },
+          "value": {
+            "bn": "কুনোয় চিতল, সম্বর, নীলগাই, চিংকারা, চৌশিঙ্গা, কৃষ্ণসার; চিতার শিকারের প্রায় তিন-চতুর্থাংশই চিতল",
+            "en": "Chital, sambar, nilgai, chinkara, chousingha and blackbuck; chital make up about three-quarters of kills"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "cheetah_mitras", "level": 2,
+          "label": { "bn": "চিতা মিত্র ও স্থানীয় মানুষ", "en": "Cheetah Mitras and local people" },
+          "value": {
+            "bn": "৮০টি গ্রামে ৪৫০-এর বেশি 'চিতা মিত্র'; প্রায় ৩৮০টি সরাসরি কাজ; কুনোর আশপাশের গ্রামগুলি ইকো-ট্যুরিজম আয়ের ৫% পায়",
+            "en": "Over 450 Cheetah Mitras across 80 villages; about 380 direct jobs; villages get a 5% share of eco-tourism revenue"
+          },
+          "claims": ["c10"],
+          "as_of": "2026-11-26", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "population",
+      "title": { "bn": "ভারতে জন্মানো চিতা ও সংখ্যা", "en": "India-born cheetahs and numbers" },
+      "items": [
+        {
+          "id": "first_litter", "level": 2,
+          "label": { "bn": "ভারতের মাটিতে প্রথম শাবক", "en": "First cubs on Indian soil" },
+          "value": { "bn": "মার্চ ২০২৩-এ নামিবীয় স্ত্রী-চিতা জ্বালার প্রথম শাবক; ৭০ বছরেরও বেশি পরে ভারতে চিতার জন্ম", "en": "Namibian female Jwala's litter of March 2023 was the first born in India, the first cheetah births in over 70 years" },
+          "claims": ["c20", "c27"]
+        },
+        {
+          "id": "mukhi", "level": 2,
+          "label": { "bn": "মুখী", "en": "Mukhi" },
+          "value": { "bn": "প্রজেক্ট চিতায় ভারতে জন্মানো প্রথম চিতা; নভেম্বর ২০২৫-এ নিজে পাঁচটি শাবকের জন্ম দেয়", "en": "The first India-born cheetah of the project; she gave birth to five cubs in November 2025" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "litters_2026", "level": 3,
+          "label": { "bn": "২০২৬-এর দুই প্রসব", "en": "Two litters of 2026" },
+          "value": {
+            "bn": "৫ অক্টোবর ২০২৬ ভারতে জন্মানো KJP21-এর ৫টি শাবক (মুখী ও KGP12-এর পর তৃতীয় ভারতজাত মা); ২০ নভেম্বর ২০২৬ বতসোয়ানা থেকে আনা KOMG 3-এর ৪টি শাবক, বতসোয়ানার প্রথম স্ত্রী-চিতা যে ভারতে প্রসব করল",
+            "en": "KJP21 (India-born) had five cubs on 5 October 2026, the third India-born mother after Mukhi and KGP12; KOMG 3 had four on 20 November 2026, the first Botswana female to give birth in India"
+          },
+          "claims": ["c12", "c13"]
+        },
+        {
+          "id": "count", "level": 1,
+          "label": { "bn": "এখন কত চিতা", "en": "How many now" },
+          "value": { "bn": "৬২টি, এর মধ্যে ৪৩টি ভারতে জন্মানো (প্রায় ৭০%)", "en": "62, of which 43 were born in India (nearly 70%)" },
+          "note": { "bn": "নভেম্বর ২০২৬-এর হিসাব।", "en": "Count as of November 2026." },
+          "claims": ["c14"],
+          "as_of": "2026-11-20", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "title": { "bn": "নতুন আবাস ও লক্ষ্য", "en": "New sites and goals" },
+      "items": [
+        {
+          "id": "goal_2032", "level": 2,
+          "label": { "bn": "২০৩২-এর লক্ষ্য", "en": "Goal for 2032" },
+          "value": { "bn": "কুনো–গান্ধীসাগর ভূদৃশ্যে প্রায় ১৭,০০০ বর্গ কিমি জুড়ে ৬০–৭০টি চিতার স্বনির্ভর মেটাপপুলেশন", "en": "A self-sustaining metapopulation of 60–70 cheetahs over about 17,000 sq km of the Kuno–Gandhi Sagar landscape" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "gandhi_sagar", "level": 2,
+          "label": { "bn": "দ্বিতীয় আবাস: গান্ধীসাগর", "en": "Second site: Gandhi Sagar" },
+          "value": {
+            "bn": "মধ্যপ্রদেশের গান্ধীসাগর বন্যপ্রাণ অভয়ারণ্য (৩৬৮ বর্গ কিমি, কুনো থেকে প্রায় ৩০০ কিমি); এপ্রিল ২০২৫-এ প্রথম দুটি চিতা প্রভাস ও পাবক সেখানে যায়",
+            "en": "Gandhi Sagar Wildlife Sanctuary, Madhya Pradesh (368 sq km, about 300 km from Kuno); the first two cheetahs, Prabash and Paavak, moved there in April 2025"
+          },
+          "claims": ["c15", "c22"]
+        },
+        {
+          "id": "third_site", "level": 2,
+          "label": { "bn": "তৃতীয় আবাস", "en": "Third site" },
+          "value": { "bn": "অক্টোবর ২০২৬-এ সাগর জেলার বীরাঙ্গনা দুর্গাবতী ব্যাঘ্র প্রকল্প মধ্যপ্রদেশে চিতার তৃতীয় আবাস হয়; কুনো থেকে দুটি চিতা ছাড়া হয়", "en": "In October 2026 Veerangana Durgavati Tiger Reserve in Sagar district became the third cheetah site in Madhya Pradesh" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "banni", "level": 3,
+          "label": { "bn": "বান্নি তৃণভূমি", "en": "Banni grasslands" },
+          "value": { "bn": "চিতা ফেরানোর নতুন জায়গা হিসেবে গান্ধীসাগর (মধ্যপ্রদেশ) ও গুজরাতের বান্নি তৃণভূমি চিহ্নিত", "en": "Gandhi Sagar (Madhya Pradesh) and the Banni grasslands (Gujarat) were identified as new sites" },
+          "claims": ["c26"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "ভারতের মাটিতে প্রথম শাবক মার্চ ২০২৩-এ (নামিবীয় জ্বালার); কিন্তু ভারতে জন্মানো চিতার প্রথম প্রসব নভেম্বর ২০২৫-এ (মুখী)।" },
+      { "bn": "শেষ চিতা মারা পড়ে ১৯৪৭-এ, কিন্তু সরকারিভাবে বিলুপ্ত ঘোষণা ১৯৫২-তে।" },
+      { "bn": "প্রথম দফা নামিবিয়া থেকে (২০২২), দ্বিতীয় দক্ষিণ আফ্রিকা থেকে (২০২৩), পরে বতসোয়ানা (২০২৬)।" },
+      { "bn": "কুনো মধ্যপ্রদেশের শেওপুরে, রাজস্থানে নয়; দ্বিতীয় আবাস গান্ধীসাগরও মধ্যপ্রদেশে।" },
+      { "bn": "প্রজেক্ট চিতা চালায় NTCA, প্রজেক্ট টাইগারের ছাতার তলায়; আলাদা কোনো কর্তৃপক্ষ নয়।" }
+    ],
+    "memory": { "bn": "'১৭-৯-২২, ৮ + ১২ = ২০': ১৭ সেপ্টেম্বর ২০২২-এ ৮টি নামিবিয়ার, পরে ১২টি দক্ষিণ আফ্রিকার; প্রথম দফায় মোট ২০।" },
+    "quick": [
+      { "bn": "চিতা বিলুপ্ত ঘোষণা: ১৯৫২" },
+      { "bn": "প্রজেক্ট চিতা: ১৭ সেপ্টেম্বর ২০২২, কুনো" },
+      { "bn": "দ্বিতীয় আবাস: গান্ধীসাগর অভয়ারণ্য" },
+      { "bn": "লক্ষ্য: ২০৩২-এর মধ্যে ৬০–৭০টি চিতা" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "wildlife_projects" }
+    ],
+    "facts": ["GK-ENV-013"]
+  },
+  "practice": { "topic": "environment", "subtopic": "biodiversity" },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "The cheetah officially went extinct in India in 1952. The last confirmed sighting of wild cheetahs was recorded in 1947 in the Sal forests of present-day Koriya district, Chhattisgarh. The last three recorded wild Asiatic cheetahs in India were shot and killed in the Sal forests in December 1947." },
+    { "id": "c02", "source": "s1", "quote": "India’s native Asiatic cheetah vanished due to a combination of excessive hunting, poaching, and the use of cheetahs for coursing. Large-scale habitat loss from agriculture, decline of prey, climate pressures, and the species’ low reproductive rate and narrow genetic base further accelerated their extinction." },
+    { "id": "c03", "source": "s1", "quote": "India’s cheetah story restarted with Project Cheetah on 17 September 2022 with a landmark release at Kuno National Park. On that day, the Prime Minister released eight cheetahs brought from Namibia into quarantine enclosures. Twelve more cheetahs arrived from South Africa in February 2023, completing a founder stock of twenty animals. The exercise remains the world’s first intercontinental translocation of a large wild carnivore anywhere. Project Cheetah is run by the Ministry of Environment, Forest and Climate Change through the National Tiger Conservation Authority. Its stated aim is to restore the cheetah as a flagship species of open forests and grasslands." },
+    { "id": "c04", "source": "s1", "quote": "The programme widened further on 28 February 2026, when nine cheetahs arrived from Botswana. Six females and three males were released into quarantine enclosures at Kuno on that date. Each new source country adds genetic depth to a population that must sustain itself over many decades." },
+    { "id": "c05", "source": "s1", "quote": "Kuno National Park, located in Sheopur district of Madhya Pradesh, lies in the northern part of the Vindhyachal mountain range. It has emerged as the principal site for India's cheetah reintroduction programme." },
+    { "id": "c06", "source": "s1", "quote": "Earlier relocation of 24 villages, involving 1,545 families, made nearly 6,258 hectares available for wildlife conservation." },
+    { "id": "c07", "source": "s1", "quote": "Project Cheetah follows a scientific framework informed by the International Union for Conservation of Nature (IUCN) guidelines on conservation translocations. The Action Plan for Introduction of Cheetah in India was prepared jointly by the Wildlife Institute of India (WII), the National Tiger Conservation Authority (NTCA) and the Madhya Pradesh Forest Department." },
+    { "id": "c08", "source": "s1", "quote": "Animals are first held in Closed Natural Areas before moving into the wider open landscape. This staged (soft-release) method allows each cheetah to adjust to terrain, prey and climate at its own pace." },
+    { "id": "c09", "source": "s1", "quote": "Under Project Cheetah, the cheetah has been designated a flagship and umbrella species for conservation. Protecting it requires the restoration of open forests, grasslands and semi-arid habitats. Kuno supports chital, sambar, nilgai, chinkara, chousingha, blackbuck and other wild ungulates. Chital is the most abundant wild prey and accounts for about three-quarters of recorded cheetah kills." },
+    { "id": "c10", "source": "s1", "quote": "More than 450 Cheetah Mitras work as local ambassadors across 80 villages near the park. The programme has created about 380 direct jobs, including trackers, patrol workers and trained guides. Villages around Kuno also receive a five per cent share of eco-tourism revenue." },
+    { "id": "c11", "source": "s1", "quote": "This trend began in November 2025, when Mukhi, the first India-born cheetah under Project Cheetah, gave birth to five cubs." },
+    { "id": "c12", "source": "s1", "quote": "The first litter arrived in 5 October 2026, when KJP21, a 32-month-old Indian-born female, gave birth to five healthy cubs. She became the third India-born female cheetah to reproduce, following Mukhi and KGP12." },
+    { "id": "c13", "source": "s1", "quote": "A second litter followed on 20 November 2026, when KOMG 3, a 30-month-old female brought from Botswana, gave birth to four healthy cubs. Significantly, KOMG 3 became the first female cheetah brought from Botswana to give birth in India." },
+    { "id": "c14", "source": "s1", "quote": "With the arrival of the November litter, India's cheetah population reached 62, including 43 cheetahs born cubs within the country. India-born cheetahs now account for nearly 70% of the total population." },
+    { "id": "c15", "source": "s1", "quote": "The long-term objective is a self-sustaining metapopulation of 60 to 70 cheetahs by 2032. This population is planned across about 17,000 square kilometres in the Kuno and Gandhi Sagar landscape. Gandhi Sagar Wildlife Sanctuary in Madhya Pradesh has been developed as the second site under the programme. The first two cheetahs, named Prabash and Paavak, were moved there from Kuno National Park in April 2025." },
+    { "id": "c16", "source": "s1", "quote": "In October 2026, Veerangana Durgavati Tiger Reserve in Sagar district became the third cheetah habitat in the State. Two cheetahs from Kuno National Park were released there by the Chief Minister of Madhya Pradesh." },
+    { "id": "c18", "source": "s2", "quote": "Historically, the Asiatic cheetah ranged widely across India, from Punjab in the north to Tirunelveli in Tamil Nadu, and from Gujarat and Rajasthan in the west to Bengal in the east, occupying diverse open habitats, including scrub forests, dry grasslands, savannas, and other arid to semi-arid landscapes." },
+    { "id": "c19", "source": "s2", "quote": "He facilitated high-level MoUs with Namibia (July 2022) and South Africa (January 2023)" },
+    { "id": "c20", "source": "s2", "quote": "Jwala (Namibian female): 8 cubs across two litters (March 2023 - First born litter in India and January 2024)" },
+    { "id": "c27", "source": "s2", "quote": "First births on Indian soil: cubs born to imported cheetahs, first cheetah births in India in over 70 years." },
+    { "id": "c21", "source": "s2", "quote": "Founder stock introduction into Kuno National park's 748 km² core area, expanding to 3,200 km² landscape." },
+    { "id": "c22", "source": "s2", "quote": "Metapopulation linkage with Gandhi Sagar Wildlife Sanctuary (368 km² sanctuary, 2,500 km² potential habitat) located about 300 km from Kuno." },
+    { "id": "c23", "source": "s2", "quote": "Budgetary support underscores resolve: INR 39 crore (USD 5 million) for Phase 1, integrated into the Centrally Sponsored Scheme-Project Tiger" },
+    { "id": "c24", "source": "s2", "quote": "By February 2023, 20 cheetahs (8 from Namibia: 5 females, 3 males; 12 from South Africa: 5 females, 7 males) were translocated via Indian Air Force C-17 Globemasters, a logistical marvel spanning more than 7900 kms without morbidity." },
+    { "id": "c25", "source": "s3", "page": "p. 7", "quote": "As the world's first intercontinental large wild carnivore translocation project, it operates under the umbrella of Project Tiger and aligns with the Cheetah Action Plan to restore and conserve the species." },
+    { "id": "c26", "source": "s3", "page": "p. 11", "quote": "New sites identified for cheetah reintroduction, including Gandhisagar Sanctuary (Madhya Pradesh) and Banni Grasslands (Gujarat)." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Return of the Spotted Sprint: India's Cheetah Population on the Rise (PIB backgrounder, 26 November 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341719",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "A Sprinting Revival: The Return of the Cheetah (PIB backgrounder, 12 December 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202894",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: a PIB label 'Asiatic cheetah' for the African animals and '8 cheetahs from Botswana' (a later PIB release gives 9 arriving on 28 February 2026)."},
+  "bengali_review": { "status": "PENDING" }
+}

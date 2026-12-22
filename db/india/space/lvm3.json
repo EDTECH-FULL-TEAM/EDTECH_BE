@@ -1,0 +1,320 @@
+{
+  "id": "lvm3",
+  "section": "space",
+  "kind": "vehicle",
+  "order": 22,
+  "status": "PUBLISHED",
+  "name": { "bn": "এলভিএম৩ (জিএসএলভি মার্ক-III)", "en": "LVM3 (GSLV Mk III)" },
+  "summary": {
+    "bn": "ইসরোর ভারী উৎক্ষেপণ যান: দুটি S200 কঠিন বুস্টার, L110 তরল কোর আর CE-20 ইঞ্জিনের C25 ক্রায়োজেনিক পর্যায়। GTO-তে ৪ টন; চন্দ্রযান-২ ও চন্দ্রযান-৩ এতেই উড়েছে, গগনযানের জন্য এর মানুষ-বহনযোগ্য সংস্করণ।",
+    "en": "ISRO's heavy-lift launcher: two S200 solid boosters, the L110 liquid core and the C25 cryogenic stage with the CE-20 engine. 4 tonnes to GTO; it flew Chandrayaan-2 and -3, and a human-rated version is for Gaganyaan."
+  },
+  "tags": ["launch_vehicle", "lvm3", "cryogenic", "gaganyaan"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "other_name", "level": 1,
+          "label": { "bn": "আরেক নাম", "en": "Other name" },
+          "value": { "bn": "জিওসিনক্রোনাস স্যাটেলাইট লঞ্চ ভেহিকল মার্ক III (GSLV Mk III)", "en": "Geosynchronous Satellite Launch Vehicle Mark III" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "heavy_lift", "level": 1,
+          "label": { "bn": "কী ধরনের যান", "en": "What it is" },
+          "value": { "bn": "ইসরোর নতুন ভারী (হেভি-লিফট) উৎক্ষেপণ যান; লক্ষ্য কম খরচে জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO) ৪,০০০ কেজির মহাকাশযান পাঠানো", "en": "ISRO's new heavy-lift launcher, built to put 4,000 kg spacecraft into GTO cost-effectively" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "indigenous", "level": 2,
+          "label": { "bn": "প্রযুক্তি", "en": "Technology" },
+          "value": { "bn": "পুরোপুরি দেশীয় প্রযুক্তিতে তৈরি, C25 ক্রায়োজেনিক পর্যায়-সহ", "en": "Built entirely with Indian technology, including the C25 cryogenic stage" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "self_reliance", "level": 2,
+          "label": { "bn": "গুরুত্ব", "en": "Why it matters" },
+          "value": { "bn": "৪,০০০ কেজি পর্যন্ত ভারী যোগাযোগ উপগ্রহ GTO-তে পাঠাতে ইসরোকে পূর্ণ স্বনির্ভরতা দিয়েছে", "en": "Gave ISRO full self-reliance in launching communication satellites of up to 4,000 kg to GTO" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "launch_pad", "level": 2,
+          "label": { "bn": "লঞ্চ প্যাড", "en": "Launch pad" },
+          "value": { "bn": "শ্রীহরিকোটার দ্বিতীয় লঞ্চ প্যাড (SLP), যা মূলত জিএসএলভি ও এলভিএম৩-এর জন্য তৈরি", "en": "The Second Launch Pad at Sriharikota, built mainly for GSLV and LVM3" },
+          "claims": ["c38"]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": { "bn": "গঠন ও পর্যায়", "en": "Structure and stages" },
+      "items": [
+        {
+          "id": "stages", "level": 1,
+          "label": { "bn": "পর্যায়", "en": "Stages" },
+          "value": { "bn": "৩টি পর্যায়: দুটি কঠিন স্ট্র্যাপ-অন মোটর (S200), একটি তরল কোর পর্যায় (L110) ও উচ্চ থ্রাস্টের ক্রায়োজেনিক ঊর্ধ্ব পর্যায় (C25)", "en": "Three stages: two solid strap-ons (S200), a liquid core stage (L110) and a high-thrust cryogenic upper stage (C25)" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "size", "level": 2,
+          "label": { "bn": "উচ্চতা, ভর ও ফেয়ারিং", "en": "Height, mass and fairing" },
+          "value": { "bn": "উচ্চতা ৪৩.৫ মি, উৎক্ষেপণ-ভর ৬৪০ টন, পেলোড ফেয়ারিং-এর ব্যাস ৫ মি", "en": "43.5 m tall, 640 tonnes at lift-off, 5 m payload fairing" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "s200", "level": 2,
+          "label": { "bn": "S200 কঠিন বুস্টার", "en": "S200 solid boosters" },
+          "value": { "bn": "দুটি; বিশ্বের বৃহত্তম কঠিন বুস্টারগুলির একটি; তৈরি বিক্রম সারাভাই মহাকাশ কেন্দ্রে (VSSC); প্রতিটি ২৫ মি উঁচু, ব্যাস ৩.২ মি", "en": "Two of them, among the largest solid boosters in the world, developed at VSSC; each 25 m tall and 3.2 m wide" },
+          "claims": ["c09", "c10"]
+        },
+        {
+          "id": "l110", "level": 2,
+          "label": { "bn": "L110 তরল কোর পর্যায়", "en": "L110 liquid core stage" },
+          "value": { "bn": "দুটি বিকাস ইঞ্জিন (নকশা ও নির্মাণ লিকুইড প্রপালশন সিস্টেমস সেন্টার, LPSC); ১১৫ টন তরল জ্বালানি", "en": "Two Vikas engines designed and built by LPSC; 115 tonnes of liquid propellant" },
+          "claims": ["c11", "c12"]
+        },
+        {
+          "id": "c25_ce20", "level": 2,
+          "label": { "bn": "C25 ক্রায়োজেনিক পর্যায় ও CE-20", "en": "C25 cryogenic stage and CE-20" },
+          "value": { "bn": "C25-এর ইঞ্জিন CE-20: ভারতের বৃহত্তম ক্রায়োজেনিক ইঞ্জিন, পুরোপুরি দেশীয়, তৈরি LPSC-তে; জ্বালানি ২৮ টন", "en": "C25 is powered by CE-20, India's largest cryogenic engine, fully Indian, built by LPSC; 28 tonnes of propellant" },
+          "claims": ["c13", "c14"]
+        },
+        {
+          "id": "ce20_detail", "level": 3,
+          "label": { "bn": "CE-20-এর খুঁটিনাটি", "en": "CE-20 details" },
+          "value": { "bn": "২০০ কিলোনিউটন থ্রাস্ট (নমিনাল), গ্যাস জেনারেটর চক্রে চলে; L110 আলাদা হওয়ার পরেই C25 জ্বলে ওঠে, চলে প্রায় ৬৪৬ সেকেন্ড", "en": "200 kN nominal thrust on a gas-generator cycle; C25 ignites just after L110 separates and burns about 646 s" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "flight_sequence", "level": 3,
+          "label": { "bn": "উড্ডয়নের ক্রম", "en": "Flight sequence" },
+          "value": {
+            "bn": "উড্ডয়ন হয় দুটি S200 একসঙ্গে জ্বলে; কোর পর্যায় L110 জ্বলে উড়ানের প্রায় ১১৩ সেকেন্ডে, S200 তখনও জ্বলছে; S200 প্রায় ১৩৪ সেকেন্ড জ্বলে, আলাদা হয় ১৩৭ সেকেন্ডে",
+            "en": "Lift-off on the two S200s together; L110 ignites about 113 s into flight while the S200s still burn; they burn about 134 s and separate at 137 s"
+          },
+          "claims": ["c16"]
+        },
+        {
+          "id": "gto_injection", "level": 3,
+          "label": { "bn": "কক্ষপথে স্থাপন", "en": "Injection" },
+          "value": { "bn": "উড্ডয়নের প্রায় ৯৭৪ সেকেন্ডে মহাকাশযানকে ১৮০ × ৩৬,০০০ কিমি GTO-তে স্থাপন", "en": "Spacecraft injected into a 180 x 36,000 km GTO at about 974 s" },
+          "claims": ["c17"]
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
+      "items": [
+        {
+          "id": "gto", "level": 1,
+          "label": { "bn": "জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)", "en": "To GTO" },
+          "value": { "bn": "৪,০০০ কেজি (৪ টন শ্রেণি), যেমন GSAT সিরিজের উপগ্রহ", "en": "4,000 kg (4-tonne class), such as GSAT-series satellites" },
+          "claims": ["c01", "c05"]
+        },
+        {
+          "id": "leo", "level": 3,
+          "label": { "bn": "নিম্ন ভূ-কক্ষপথে (LEO)", "en": "To low Earth orbit" },
+          "value": { "bn": "যানের বিবরণ-পাতায়: ৬০০ কিমি উচ্চতায় ৮,০০০ কেজি; লঞ্চার-পাতায়: '১০ টন শ্রেণির পেলোড'", "en": "Vehicle page: 8,000 kg to 600 km; launchers page: '10 tonne class of payloads'" },
+          "note": { "bn": "ইসরোর দুই পাতায় দুই রকম সংখ্যা; প্রশ্নের বিকল্পে যেটি আছে সেটি মিলিয়ে নাও।", "en": "Two ISRO pages give different figures; match whichever appears in the options." },
+          "claims": ["c06", "c03"]
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "title": { "bn": "উল্লেখযোগ্য উড়ান", "en": "Notable flights" },
+      "items": [
+        {
+          "id": "moon_missions", "level": 1,
+          "label": { "bn": "চাঁদের দুই অভিযান", "en": "Two Moon missions" },
+          "value": { "bn": "চন্দ্রযান-২ (২০১৯) ও চন্দ্রযান-৩ (২০২৩)", "en": "Chandrayaan-2 (2019) and Chandrayaan-3 (2023)" },
+          "claims": ["c25", "c31"]
+        },
+        {
+          "id": "care", "level": 2,
+          "label": { "bn": "প্রথম (পরীক্ষামূলক) উড়ান", "en": "First (experimental) flight" },
+          "value": { "bn": "LVM3-X/CARE, ১৮ ডিসেম্বর ২০১৪; পেলোড ক্রু মডিউল অ্যাটমস্ফেরিক রি-এন্ট্রি এক্সপেরিমেন্ট (CARE)", "en": "LVM3-X/CARE on 18 December 2014, carrying the Crew module Atmospheric Re-entry Experiment" },
+          "claims": ["c18", "c19"]
+        },
+        {
+          "id": "care_detail", "level": 3,
+          "label": { "bn": "CARE উড়ানের খুঁটিনাটি", "en": "About the CARE flight" },
+          "value": {
+            "bn": "S200 ও L110 সক্রিয়, কিন্তু C25 নিষ্ক্রিয় (ডামি ইঞ্জিন); ৩,৭৭৫ কেজির ক্রু মডিউলকে ১২৬ কিমি উপকক্ষীয় (suborbital) উচ্চতায় তোলে; লক্ষ্য ছিল বায়ুমণ্ডলে যানের উড়ান যাচাই আর পূর্ণ মাপের ক্রু মডিউলের পুনঃপ্রবেশ দেখানো",
+            "en": "Active S200 and L110, passive C25 with a dummy engine; lifted a 3,775 kg crew module to a suborbital 126 km; aimed to validate flight through the atmosphere and show a full-scale crew module's re-entry"
+          },
+          "note": { "bn": "সেদিনই ভারতীয় উপকূলরক্ষী বাহিনী বঙ্গোপসাগর থেকে ক্রু মডিউলটি উদ্ধার করে।", "en": "The Indian Coast Guard recovered the crew module from the Bay of Bengal the same day." },
+          "claims": ["c19", "c20", "c44", "c21"]
+        },
+        {
+          "id": "d1", "level": 2,
+          "label": { "bn": "প্রথম উন্নয়নমূলক উড়ান", "en": "First developmental flight" },
+          "value": { "bn": "GSLV Mk III-D1, ৫ জুন ২০১৭: ৩,১৩৬ কেজির GSAT-19 উপগ্রহ, GTO-তে; দ্বিতীয় লঞ্চ প্যাড থেকে", "en": "GSLV Mk III-D1 on 5 June 2017: the 3,136 kg GSAT-19 to GTO, from the Second Launch Pad" },
+          "claims": ["c22", "c23"]
+        },
+        {
+          "id": "d2", "level": 3,
+          "label": { "bn": "দ্বিতীয় উন্নয়নমূলক উড়ান", "en": "Second developmental flight" },
+          "value": { "bn": "LVM3-D2, ১৪ নভেম্বর ২০১৮: GSAT-29", "en": "LVM3-D2 on 14 November 2018: GSAT-29" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "chandrayaan_2", "level": 2,
+          "label": { "bn": "চন্দ্রযান-২ (M1)", "en": "Chandrayaan-2 (M1)" },
+          "value": { "bn": "GSLV MkIII-M1, ২২ জুলাই ২০১৯, দ্বিতীয় লঞ্চ প্যাড থেকে; কক্ষপথের অনুভূ (পেরিজি) ১৬৯.৭ কিমি, অপভূ (অ্যাপোজি) ৪৫,৪৭৫ কিমি", "en": "GSLV MkIII-M1 on 22 July 2019 from the Second Launch Pad; orbit perigee 169.7 km, apogee 45,475 km" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "oneweb_1", "level": 2,
+          "label": { "bn": "OneWeb-এর জন্য বাণিজ্যিক উড়ান (M2)", "en": "Commercial flight for OneWeb (M2)" },
+          "value": {
+            "bn": "LVM3-M2, ২৩ অক্টোবর ২০২২: OneWeb-এর ৩৬টি উপগ্রহ; LVM3-এর পঞ্চম উড়ান ও দ্বিতীয় কার্যকরী (operational) উড়ান; NSIL-এর মাধ্যমে বিদেশি গ্রাহকের জন্য পুরোপুরি বাণিজ্যিক অভিযান",
+            "en": "LVM3-M2 on 23 October 2022: 36 OneWeb satellites; LVM3's fifth flight and second operational flight; a dedicated commercial mission for a foreign customer through NSIL"
+          },
+          "note": { "bn": "ইসরোর অন্যতম বড় বাণিজ্যিক অর্ডার; এর মাধ্যমেই LVM3 বিশ্ববাজারে ঢুকল।", "en": "One of ISRO's biggest commercial orders; LVM3's entry into the global market." },
+          "claims": ["c26", "c27", "c28"]
+        },
+        {
+          "id": "oneweb_2", "level": 3,
+          "label": { "bn": "OneWeb-এর দ্বিতীয় উড়ান (M3)", "en": "Second OneWeb flight (M3)" },
+          "value": { "bn": "LVM3-M3, ২৬ মার্চ ২০২৩: আরও ৩৬টি OneWeb উপগ্রহ, ৪৫০ কিমি বৃত্তাকার কক্ষপথে (৮৭.৪° নতি); LVM3-এর টানা ষষ্ঠ সফল উড়ান", "en": "LVM3-M3 on 26 March 2023: 36 more OneWeb satellites into a 450 km circular orbit at 87.4°; LVM3's sixth consecutive success" },
+          "claims": ["c29", "c30"]
+        },
+        {
+          "id": "chandrayaan_3", "level": 2,
+          "label": { "bn": "চন্দ্রযান-৩ (M4)", "en": "Chandrayaan-3 (M4)" },
+          "value": { "bn": "LVM3-M4, ১৪ জুলাই ২০২৩, দুপুর ২টো ৩৫ (ভারতীয় সময়), দ্বিতীয় লঞ্চ প্যাড থেকে; এই মিশনে ভারত চাঁদের দক্ষিণ মেরুর কাছে সফলভাবে নামা প্রথম দেশ হয়", "en": "LVM3-M4 on 14 July 2023 at 14:35 IST from the Second Launch Pad; with this mission India became the first country to land near the lunar south pole" },
+          "claims": ["c31", "c32", "c34"]
+        },
+        {
+          "id": "cms_03", "level": 3,
+          "label": { "bn": "যোগাযোগ উপগ্রহ CMS-03 (M5)", "en": "CMS-03 (M5)" },
+          "value": { "bn": "LVM3-M5 (পঞ্চম কার্যকরী উড়ান), ২ নভেম্বর ২০২৫: বহু-ব্যান্ড যোগাযোগ উপগ্রহ CMS-03, ভর প্রায় ৪,৪০০ কেজি", "en": "LVM3-M5 (fifth operational flight) on 2 November 2025: the multi-band communication satellite CMS-03, about 4,400 kg" },
+          "claims": ["c33"]
+        },
+        {
+          "id": "bluebird", "level": 3,
+          "label": { "bn": "মার্কিন উপগ্রহ BlueBird Block-2 (M6)", "en": "BlueBird Block-2 (M6)" },
+          "value": { "bn": "LVM3-M6, ২৪ ডিসেম্বর ২০২৫: মার্কিন সংস্থা AST SpaceMobile-এর যোগাযোগ উপগ্রহ BlueBird Block-2, নিম্ন ভূ-কক্ষপথে; পুরোপুরি বাণিজ্যিক অভিযান", "en": "LVM3-M6 on 24 December 2025: AST SpaceMobile's (USA) BlueBird Block-2 to low Earth orbit; a dedicated commercial mission" },
+          "claims": ["c39", "c40"]
+        },
+        {
+          "id": "records", "level": 3,
+          "label": { "bn": "ভারী পেলোডের রেকর্ড", "en": "Heavy-payload records" },
+          "value": {
+            "bn": "ভারত থেকে GTO-তে পাঠানো সবচেয়ে ভারী যোগাযোগ উপগ্রহ CMS-03 (প্রায় ৪,৪০০ কেজি, LVM3-M5); ভারত থেকে LVM3-এর সবচেয়ে ভারী পেলোড BlueBird Block-2 (LVM3-M6)",
+            "en": "Heaviest communication satellite sent to GTO from India: CMS-03 (about 4,400 kg, LVM3-M5); heaviest LVM3 payload from India: BlueBird Block-2 (LVM3-M6)"
+          },
+          "claims": ["c33", "c41"],
+          "as_of": "2025-12-24", "figure_status": "final", "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "gaganyaan",
+      "title": { "bn": "গগনযান: মানুষ-বহনযোগ্য এলভিএম৩", "en": "Gaganyaan: the human-rated LVM3" },
+      "items": [
+        {
+          "id": "hrlv", "level": 2,
+          "label": { "bn": "গগনযানের উৎক্ষেপণ যান", "en": "Launcher for Gaganyaan" },
+          "value": { "bn": "মানুষ-বহনযোগ্য (হিউম্যান রেটেড) LVM3, নাম HRLV বা HLVM3; LVM3 থেকে তৈরি, মানুষের নিরাপত্তার জন্য বেশি নির্ভরযোগ্য করে নকশা", "en": "The human-rated LVM3, named HRLV or HLVM3, derived from LVM3 with enhanced reliability for human safety" },
+          "claims": ["c35", "c42"]
+        },
+        {
+          "id": "hlvm3_spec", "level": 3,
+          "label": { "bn": "HLVM3-এর মাপ", "en": "HLVM3 size" },
+          "value": { "bn": "৩ পর্যায়; নিম্ন ভূ-কক্ষপথে প্রায় ১০ টন বহনক্ষমতা; উচ্চতা ৫৩ মি, ভর ৬৪০ টন", "en": "Three stages; about 10 tonnes to LEO; 53 m tall, 640 tonnes" },
+          "claims": ["c36"]
+        },
+        {
+          "id": "crew_escape", "level": 3,
+          "label": { "bn": "ক্রু এস্কেপ সিস্টেম (CES)", "en": "Crew Escape System (CES)" },
+          "value": { "bn": "বিপদের আশঙ্কায় ক্রু মডিউলকে নিরাপদে ছিটকে বের করে নভোচারীদের রক্ষা করে", "en": "Ejects the crew module safely to protect the crew if something goes wrong" },
+          "claims": ["c37"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "এলভিএম৩ আর জিএসএলভি মার্ক III একই যান; সাধারণ জিএসএলভি (মার্ক II) আলাদা।" },
+      { "bn": "উড্ডয়নের মুহূর্তে জ্বলে শুধু দুটি S200; কোর পর্যায় L110 জ্বলে আকাশে, প্রায় ১১৩ সেকেন্ডে।" },
+      { "bn": "প্রথম উড়ান LVM3-X/CARE (১৮ ডিসেম্বর ২০১৪) ছিল উপকক্ষীয়, ক্রায়ো পর্যায় নিষ্ক্রিয়; প্রথম উন্নয়নমূলক উড়ান GSLV Mk III-D1/GSAT-19 (৫ জুন ২০১৭)।" },
+      { "bn": "চন্দ্রযান-২ (M1, ২০১৯) ও চন্দ্রযান-৩ (M4, ২০২৩) দুটিই এই যানে, দুটিই দ্বিতীয় লঞ্চ প্যাড থেকে।" },
+      { "bn": "CE-20 ভারতের বৃহত্তম ক্রায়োজেনিক ইঞ্জিন, চলে গ্যাস জেনারেটর চক্রে।" }
+    ],
+    "memory": { "bn": "২ + ১ + ১: দুটি S200, একটি L110, একটি C25 (CE-20)। '৪৩.৫ মি, ৬৪০ টন, GTO-তে ৪ টন'।" },
+    "quick": [
+      { "bn": "উচ্চতা ৪৩.৫ মি, ভর ৬৪০ টন, ফেয়ারিং ৫ মি" },
+      { "bn": "GTO-তে ৪,০০০ কেজি" },
+      { "bn": "চন্দ্রযান-২: ২২ জুলাই ২০১৯ (M1); চন্দ্রযান-৩: ১৪ জুলাই ২০২৩ (M4)" },
+      { "bn": "গগনযানের জন্য মানুষ-বহনযোগ্য সংস্করণ: HLVM3 / HRLV" }
+    ]
+  },
+  "links": { "facts": ["GK-CA-177"] },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "LVM3 is the new heavy lift launch vehicle of ISRO for achieving a 4000 kg spacecraft launching capability to GTO (Geosynchronous Transfer Orbit) in a cost effective manner." },
+    { "id": "c02", "source": "s2", "quote": "Geosynchronous Satellite Launch Vehicle Mark III (LVM3)" },
+    { "id": "c03", "source": "s2", "quote": "The LVM3 is the next generation launch vehicle capable of launching 4 tonne class of communication satellites and 10 tonne class of payloads to LEOs. The vehicle was developed with completely indigenized technologies including the C25 cryo stage." },
+    { "id": "c04", "source": "s1", "quote": "With a lift-off mass of 640 tons, this 43.5 m tall three-stage launch vehicle gives ISRO full self-reliance in launching heavier communication satellites that weigh up to 4000 kg in GTO." },
+    { "id": "c05", "source": "s1", "quote": "LVM3 will be capable of placing the 4 tonne class satellites of the GSAT series into Geosynchronous Transfer Orbits." },
+    { "id": "c06", "source": "s1", "quote": "Payload to LEO (Low Earth Orbit) : 8,000 kg The powerful cryogenic stage of LVM3 enables it to place heavy payloads into Low Earth Orbits of 600 km altitude." },
+    { "id": "c07", "source": "s1", "quote": "LVM3 is configured as a three stage vehicle with two solid strap-on motors (S200), one liquid core stage (L110) and a high thrust cryogenic upper stage (C25)." },
+    { "id": "c08", "source": "s1", "quote": "The overall length of the vehicle is 43.5 m with a gross lift-off weight of 640 tonnes and a 5m-diameter payload fairing." },
+    { "id": "c09", "source": "s1", "quote": "LVM3 uses two S200 solid rocket boosters to provide the huge amount of thrust required for lift off. The S200 was developed at Vikram Sarabhai Space Centre. Booster Height : 25 m Booster Diameter : 3.2 m" },
+    { "id": "c10", "source": "s1", "quote": "The S200 solid motor is among the largest solid boosters in the world" },
+    { "id": "c11", "source": "s1", "quote": "The L110 liquid stage is powered by two Vikas engines designed and developed at the Liquid Propulsion Systems Centre." },
+    { "id": "c12", "source": "s1", "quote": "The liquid L110 stage uses a twin liquid engine configuration with 115 tonnes of liquid propellant." },
+    { "id": "c13", "source": "s1", "quote": "The C25 is powered by CE-20, India's largest cryogenic engine, designed and developed by the Liquid Propulsion Systems Centre." },
+    { "id": "c14", "source": "s1", "quote": "the C25 Cryogenic upper stage is configured with the fully indigenous high thrust cryogenic engine (CE20) with a propellant loading of 28 tons." },
+    { "id": "c15", "source": "s1", "quote": "The C25 Stage is powered with a 200 kN thrust (nominal) engine working on gas generator (GG) cycle. The command for C25 ignition is issued soon after the separation command for L110 stage and the stage burns for about 646s." },
+    { "id": "c16", "source": "s1", "quote": "The vehicle takes off with the simultaneous ignition of the two S200 boosters. The core stage (L110) is ignited at about 113s through the flight, during the firing of the S200 stages. Both S200 motors burn for about 134s and the separation occur at 137s." },
+    { "id": "c17", "source": "s1", "quote": "The spacecraft is injected into a GTO (Geosynchronous Transfer Orbit) orbit of 180x36000 km at a nominal time of 974s." },
+    { "id": "c18", "source": "s3", "quote": "LVM-3/CARE Mission Dec 18, 2014 LVM3 Crew module Atmospheric Re-entry Experiment (CARE)" },
+    { "id": "c19", "source": "s4", "quote": "The experimental flight of GSLV MK-III designated as GSLV MK-III X, carried Crew module Atmospheric Reentry Experiment (CARE) as its payload. In the GSLV MK-III-X flight active S200 and L110 propulsive stages, and a passive C25 stage with dummy engine are used." },
+    { "id": "c20", "source": "s11", "quote": "LVM3-X in its maiden flight had lifted a Crew Module of mass of 3775 kg (LVM3-X/CARE mission) into a suborbital altitude of 126 km from where it was controlled using thrusters to orient it for a favourable re-entry." },
+    { "id": "c21", "source": "s11", "quote": "It was on December 18. 2014, that the Indian Coast Guard recovered the Crew Module from the turbulent seas of Bay of Bengal" },
+    { "id": "c22", "source": "s5", "quote": "GSLV-Mk III-D1 is the first developmental flight, carrying 3136 kg GSAT-19 satellite to a Geosynchronous Transfer Orbit (GTO)." },
+    { "id": "c23", "source": "s5", "quote": "GSLV Mk III-D1 launched GSAT-19 on Monday, June 05, 2017 from the Second Launch Pad (SLP) at Satish Dhawan Space Centre SHAR (SDSC SHAR), Sriharikota." },
+    { "id": "c24", "source": "s3", "quote": "LVM3 -D2 / GSAT-29 Mission Nov 14, 2018 LVM3 GSAT-29" },
+    { "id": "c25", "source": "s6", "quote": "India’s Geosynchronous Satellite Launch Vehicle, GSLV MkIII-M1, successfully launched Chandrayaan-2 spacecraft on July 22, 2019 into its planned orbit with a perigee (nearest point to Earth) of 169.7 km and an apogee (farthest point to Earth) of 45,475 km. The launch took place from the Second Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota." },
+    { "id": "c26", "source": "s8", "quote": "In its second operational flight, LVM3 launch vehicle placed 36 satellites of OneWeb to their intended orbits taking off at 0007 Hrs. on October 23, 2022, from the second launch pad at Satish Dhawan Space Centre, Sriharikota, Andhra Pradesh." },
+    { "id": "c27", "source": "s8", "quote": "This was the fifth flight of LVM3. This was a dedicated commercial mission for a foreign customer through NSIL." },
+    { "id": "c28", "source": "s8", "quote": "This was one of the biggest commercial orders executed by ISRO. With this launch, the LVM3 enters into global market in a grand manner." },
+    { "id": "c29", "source": "s9", "quote": "In its sixth consecutive successful flight of LVM3, the vehicle placed 36 satellites belonging to the OneWeb Group Company in their intended 450 km circular orbit with an inclination of 87.4 degrees." },
+    { "id": "c30", "source": "s3", "quote": "LVM3 M3 / OneWeb India-2 Mission Mar 26, 2023 LVM3 OneWeb Gen-1" },
+    { "id": "c31", "source": "s7", "quote": "July 14, 2023 LVM3 M4 vehicle successfully launched Chandrayaan-3 into orbit." },
+    { "id": "c32", "source": "s7", "quote": "The launch is scheduled for July 14, 2023, at 14:35 Hrs. IST from the Second Launch Pad, SDSC-SHAR, Sriharikota." },
+    { "id": "c33", "source": "s10", "quote": "India's LVM3 launch vehicle has successfully launched the CMS-03 communication satellite in its 5th operational flight (LVM3-M5) on November 02, 2025. CMS-03 is a multi-band communication satellite that will provide services over a wide oceanic region including the Indian landmass. CMS-03, weighing about 4400kg, will be the heaviest communication satellite to be launched to Geosynchronous Transfer Orbit (GTO) from Indian soil." },
+    { "id": "c34", "source": "s10", "quote": "The previous mission of LVM3 launched the Chandrayaan-3 mission, where in, India became the first country to land successfully near the lunar south pole." },
+    { "id": "c35", "source": "s2", "quote": "The Human rated LVM3 is identified as the launch vehicle for Gaganyaan mission, which is named as HRLV." },
+    { "id": "c36", "source": "s11", "quote": "HLVM3 is a three-stage vehicle with a payload capacity of about 10 tonnes to LEO. The vehicle is 53 meters tall and weighs 640 tonnes." },
+    { "id": "c37", "source": "s11", "quote": "Additionally, a Crew Escape System (CES) is implemented to ensure crew safety by safe ejection of Crew Module (CM) in a potentially adverse situation." },
+    { "id": "c38", "source": "s12", "quote": "SLP was established primarily for GSLV & LVM3 and also functions as standby for PSLV." },
+    { "id": "c39", "source": "s13", "quote": "The LVM3-M6 / BlueBird Block-2 Mission is a dedicated commercial mission onboard the LVM3 launch vehicle, which will launch the BlueBird Block-2 communication satellite of AST SpaceMobile, USA." },
+    { "id": "c40", "source": "s3", "quote": "LVM3-M6 Blue Bird 2 Mission Dec 24 ,2025 LVM3 Blue Bird 2" },
+    { "id": "c41", "source": "s13", "quote": "In this mission, LVM3-M6 will place the BlueBird Block-2 satellite, into the Low Earth Orbit and is the largest commercial communications satellite to be deployed in Low Earth Orbit. It will also be the heaviest payload to be launched by LVM3 from Indian soil." },
+    { "id": "c42", "source": "s11", "quote": "The human rated launch vehicle, HLVM3, is derived from LVM3 and designed with enhanced reliability to meet human safety considerations." },
+    { "id": "c44", "source": "s11", "quote": "The primary objective of the LVM3-X/CARE mission was to validate the vehicle's flight through the atmospheric regime and demonstrate the re-entry of a full-scale Crew Module into Earth's atmosphere." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "LVM3 (Geosynchronous Satellite Launch Vehicle Mk III)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLVmk3_CON.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Launchers", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "List of LVM3 Launches", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3_Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "LVM-3/CARE Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLVMkIIILVM3.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "GSLV Mk III-D1/GSAT-19 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLVMkIIID1.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "GSLV-Mk III - M1 / Chandrayaan-2 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLVMkIIIM1.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "Chandrayaan-3", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Chandrayaan3.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "LVM3 M2 / OneWeb India-1 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3M2MissionLandingPage.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "LVM3-M3 / OneWeb India-2 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3M3MissionLandingPage.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "LVM3-M5/CMS-03 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3_M5_CMS_03_MISSION.html", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "Gaganyaan-G1 Launch campaign commences: Human Rated LVM3 assembly starts at SDSC for the first un-crewed flight", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3_first_uncrewed_flight_Gaganyaan.html", "accessed_at": "2026-12-22" },
+    { "id": "s12", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" },
+    { "id": "s13", "title": "LVM3-M6 / BlueBird Block-2 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3_M6_BlueBird_Block2_Mission.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: S200 propellant (205 t in the spec, 204 t in the text), the L110 fuel line ('UDMH + H2O', a page typo), the M6 page's 4,200 kg GTO figure (other pages: 4,000 kg), and running counts ('all successful launches', 'seven successive successful launches'). LEO capacity shows both official figures (8,000 kg; '10 tonne class'). The records item is dated 2025-12-24." },
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,318 @@
+{
+  "id": "renewable_energy",
+  "section": "minerals",
+  "kind": "energy",
+  "order": 13,
+  "status": "PUBLISHED",
+  "name": { "bn": "অপ্রচলিত ও পুনর্নবীকরণযোগ্য শক্তি", "en": "Non-conventional and renewable energy" },
+  "summary": {
+    "bn": "সৌর, বায়ু, জোয়ার-ভাটা, ভূতাপ, বায়োগ্যাস ও জৈবশক্তি: কোথায় সম্ভাবনা, নাগেরকোয়েল-জয়সলমের, খাম্ভাত-কচ্ছ-সুন্দরবন, মণিকরণ-পুগা, ওখলা, এবং ইথানল মিশ্রণ ও অ-জীবাশ্ম বিদ্যুৎ-ক্ষমতার সাল-উল্লেখসহ তথ্য।",
+    "en": "Solar, wind, tidal, geothermal, biogas and bio-energy: where the potential lies, key sites, and dated facts on ethanol blending and non-fossil power capacity."
+  },
+  "tags": ["renewable", "solar", "wind", "tidal", "geothermal", "biogas", "energy"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "অপ্রচলিত শক্তি কাকে বলে", "en": "What counts as non-conventional" },
+          "value": { "bn": "সৌর, বায়ু, জোয়ার, জৈবভর ও বর্জ্য থেকে পাওয়া পুনর্নবীকরণযোগ্য শক্তি", "en": "Renewable energy from sun, wind, tides, biomass and waste" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "abundance", "level": 1,
+          "label": { "bn": "ভারতের সম্পদ", "en": "India's endowment" },
+          "value": { "bn": "প্রচুর সূর্যালোক, জল, বায়ু ও জৈবভর", "en": "Abundant sunlight, water, wind and biomass" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "advantages", "level": 2,
+          "label": { "bn": "সুবিধা", "en": "Advantages" },
+          "value": { "bn": "বেশি সমভাবে ছড়ানো ও পরিবেশবান্ধব; প্রাথমিক খরচের পর দীর্ঘস্থায়ী ও সস্তা শক্তি", "en": "More evenly spread and eco-friendly; sustained, cheaper energy after initial cost" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "non_fossil_capacity", "level": 2,
+          "label": { "bn": "অ-জীবাশ্ম বিদ্যুৎ-ক্ষমতা", "en": "Non-fossil power capacity" },
+          "value": { "bn": "জুলাই ২০২৫-এ বিদ্যুৎ উৎপাদন ক্ষমতার ৫১%-এর বেশি", "en": "Over 51% of generation capacity in July 2025" },
+          "claims": ["c04"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "schemes", "level": 3,
+          "label": { "bn": "অগ্রাধিকারের প্রকল্প", "en": "Priority schemes" },
+          "value": { "bn": "ছাদে সৌরবিদ্যুতের জন্য পিএম সূর্য ঘর মুফত বিজলি যোজনা; সেচ-পাম্পের জন্য পিএম কুসুম যোজনা; ক্ষুদ্র জলবিদ্যুতে নতুন অর্থ", "en": "PM Surya Ghar Muft Bijli Yojana (rooftop solar), PM KUSUM (pump sets), new funds for small hydro" },
+          "claims": ["c05"]
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "title": { "bn": "সৌরশক্তি", "en": "Solar energy" },
+      "items": [
+        {
+          "id": "tropical", "level": 1,
+          "label": { "bn": "সম্ভাবনা কেন বেশি", "en": "Why the potential is large" },
+          "value": { "bn": "ভারত ক্রান্তীয় দেশ; ফটোভোলটাইক প্রযুক্তি সূর্যালোককে সরাসরি বিদ্যুতে রূপান্তর করে", "en": "India is tropical; photovoltaic technology turns sunlight directly into electricity" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "rural_solar", "level": 2,
+          "label": { "bn": "গ্রামে সৌরশক্তি", "en": "Solar in rural areas" },
+          "value": { "bn": "গ্রাম ও প্রত্যন্ত এলাকায় দ্রুত জনপ্রিয়; কাঠ ও ঘুঁটের ওপর নির্ভরতা কমিয়ে পরিবেশ রক্ষা ও কৃষিতে সারের জোগান বাড়ায়", "en": "Spreading fast in rural areas; cuts dependence on firewood and dung, helping environment and manure supply" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "two_processes", "level": 2,
+          "label": { "bn": "দুই পদ্ধতি", "en": "Two processes" },
+          "value": { "bn": "ফটোভোলটাইক ও সৌর-তাপ (solar thermal) প্রযুক্তি", "en": "Photovoltaics and solar thermal technology" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "solar_thermal", "level": 3,
+          "label": { "bn": "সৌর-তাপ প্রযুক্তির গুণ ও ব্যবহার", "en": "Solar thermal: merits and uses" },
+          "value": { "bn": "খরচে প্রতিযোগিতামূলক, পরিবেশবান্ধব, সহজে তৈরি; হিটার, ফসল শুকানোর যন্ত্র, কুকারে বেশি ব্যবহৃত", "en": "Cost-competitive, eco-friendly, easy to build; used in heaters, crop dryers, cookers" },
+          "claims": ["c08", "c09"]
+        },
+        {
+          "id": "solar_west", "level": 1,
+          "label": { "bn": "সবচেয়ে সম্ভাবনাময় অঞ্চল", "en": "Highest-potential region" },
+          "value": { "bn": "পশ্চিম ভারত — গুজরাত ও রাজস্থান", "en": "Western India — Gujarat and Rajasthan" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "title": { "bn": "বায়ুশক্তি", "en": "Wind energy" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — বায়ুশক্তির বড় প্রকল্প: অন্ধ্রপ্রদেশ, কর্ণাটক, গুজরাত, কেরল, মহারাষ্ট্র, লাক্ষাদ্বীপ; বায়ুশক্তির অনুকূল অবস্থা: রাজস্থান, গুজরাত, মহারাষ্ট্র, কর্ণাটক।", "en": "Picture: map of India with states coloured — Large wind projects: Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra, Lakshadweep; Favourable for wind power: Rajasthan, Gujarat, Maharashtra, Karnataka." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c12", "c13"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "বায়ুশক্তির বড় প্রকল্প", "en": "Large wind projects"}, "states": ["andhra_pradesh", "karnataka", "gujarat", "kerala", "maharashtra", "lakshadweep"], "tone": "sky" },
+            { "label": {"bn": "বায়ুশক্তির অনুকূল অবস্থা", "en": "Favourable for wind power"}, "states": ["rajasthan", "gujarat", "maharashtra", "karnataka"], "tone": "emerald" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "wind_nature", "level": 2,
+          "label": { "bn": "বায়ুশক্তির প্রকৃতি", "en": "Nature of wind energy" },
+          "value": { "bn": "সম্পূর্ণ দূষণমুক্ত ও অফুরান; টারবাইনে বায়ুর গতিশক্তি বিদ্যুৎশক্তিতে রূপান্তরিত হয়", "en": "Pollution-free and inexhaustible; turbines turn wind's kinetic energy into electricity" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "wind_systems", "level": 3,
+          "label": { "bn": "কোন বায়ু কাজে লাগে", "en": "Which winds are used" },
+          "value": { "bn": "আয়ন বায়ু, পশ্চিমা বায়ু, মৌসুমি বায়ু; এছাড়া স্থানীয় বায়ু এবং স্থলবায়ু-সমুদ্রবায়ু", "en": "Trade winds, westerlies, monsoon; also local winds and land and sea breezes" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "tn_cluster", "level": 1,
+          "label": { "bn": "তামিলনাড়ুর বায়ুখামার গুচ্ছ", "en": "Tamil Nadu wind cluster" },
+          "value": { "bn": "নাগেরকোয়েল থেকে মাদুরাই পর্যন্ত", "en": "From Nagercoil to Madurai" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "nagercoil_jaisalmer", "level": 1,
+          "label": { "bn": "বায়ুশক্তির সফল ব্যবহারে খ্যাত", "en": "Known for effective use of wind" },
+          "value": { "bn": "নাগেরকোয়েল (তামিলনাড়ু) ও জয়সলমের (রাজস্থান)", "en": "Nagercoil (Tamil Nadu) and Jaisalmer (Rajasthan)" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "wind_states", "level": 2,
+          "label": { "bn": "অন্যান্য বায়ুখামার", "en": "Other wind farms" },
+          "value": { "bn": "অন্ধ্রপ্রদেশ, কর্ণাটক, গুজরাত, কেরল, মহারাষ্ট্র ও লাক্ষাদ্বীপ", "en": "Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "wind_favourable", "level": 2,
+          "label": { "bn": "অনুকূল পরিবেশের রাজ্য", "en": "States with favourable conditions" },
+          "value": { "bn": "রাজস্থান, গুজরাত, মহারাষ্ট্র ও কর্ণাটক", "en": "Rajasthan, Gujarat, Maharashtra and Karnataka" },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "tidal_geo",
+      "title": { "bn": "জোয়ার-ভাটা ও ভূতাপ শক্তি", "en": "Tidal and geothermal energy" },
+      "items": [
+        {
+          "id": "tidal_how", "level": 2,
+          "label": { "bn": "জোয়ার-বিদ্যুৎ কীভাবে", "en": "How tidal power works" },
+          "value": { "bn": "খাঁড়ির মুখে ফ্লাডগেট বাঁধ; জোয়ারে জল ঢুকে আটকে থাকে, ভাটায় সেই জল পাইপ দিয়ে টারবাইন ঘুরিয়ে সমুদ্রে ফেরে", "en": "Floodgate dams across inlets trap high-tide water, which returns to sea through a turbine" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "tidal_sites", "level": 1,
+          "label": { "bn": "জোয়ার-শক্তির আদর্শ স্থান", "en": "Ideal tidal sites" },
+          "value": { "bn": "গুজরাতের খাম্ভাত উপসাগর ও কচ্ছ উপসাগর (পশ্চিম উপকূল) এবং পশ্চিমবঙ্গের সুন্দরবনের গাঙ্গেয় বদ্বীপ", "en": "Gulfs of Khambhat and Kachchh (Gujarat) and the Gangetic delta in the Sundarbans (West Bengal)" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "tidal_untapped", "level": 3,
+          "label": { "bn": "জোয়ার-শক্তির বর্তমান অবস্থা", "en": "Status of tidal energy" },
+          "value": { "bn": "পশ্চিম উপকূলে বড় জোয়ার-তরঙ্গ হয়, বিপুল সম্ভাবনা; কিন্তু এখনও কাজে লাগানো হয়নি", "en": "Large tidal waves on the west coast give great potential, still untapped" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "geo_what", "level": 2,
+          "label": { "bn": "ভূতাপ শক্তি কী", "en": "What geothermal energy is" },
+          "value": { "bn": "পৃথিবীর অভ্যন্তরের তাপ থেকে তাপ ও বিদ্যুৎ; গভীরতা বাড়লে পৃথিবী ক্রমশ উষ্ণ হয়", "en": "Heat and power from Earth's interior heat; Earth gets hotter with depth" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "geo_steam", "level": 3,
+          "label": { "bn": "উষ্ণ প্রস্রবণ থেকে বিদ্যুৎ", "en": "Power from hot springs" },
+          "value": { "bn": "যেখানে অল্প গভীরতায় উচ্চ তাপ, সেখানে ভূগর্ভের জল গরম হয়ে বাষ্প হয়ে ওঠে; সেই বাষ্পে টারবাইন ঘোরে", "en": "Where heat is shallow, groundwater turns to steam that drives turbines" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "geo_sites", "level": 1,
+          "label": { "bn": "ভূতাপ পরীক্ষামূলক প্রকল্প", "en": "Experimental geothermal projects" },
+          "value": { "bn": "দুটি: হিমাচলপ্রদেশে মণিকরণের কাছে পার্বতী উপত্যকা এবং লাদাখের পুগা উপত্যকা; দেশে কয়েকশো উষ্ণ প্রস্রবণ আছে", "en": "Two: Parvati valley near Manikaran (Himachal) and Puga valley (Ladakh); India has several hundred hot springs" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "manikaran", "level": 2,
+          "label": { "bn": "মণিকরণ", "en": "Manikaran" },
+          "value": { "bn": "হিমাচলপ্রদেশের মণিকরণে একটি ভূতাপ বিদ্যুৎকেন্দ্র চালু করা হয়েছে", "en": "A geothermal plant has been commissioned at Manikaran, Himachal Pradesh" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "boise", "level": 3,
+          "label": { "bn": "বিশ্বে প্রথম সফল প্রয়াস", "en": "First successful attempt in the world" },
+          "value": { "bn": "১৮৯০, বয়সি শহর, আইডাহো (মার্কিন যুক্তরাষ্ট্র) — গরম জলের পাইপে আশপাশের বাড়ি গরম রাখা হয়", "en": "1890, Boise, Idaho (USA) — a hot-water pipe network heated nearby buildings" },
+          "claims": ["c21"]
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "title": { "bn": "বায়োগ্যাস ও জৈবশক্তি", "en": "Biogas and bio-energy" },
+      "items": [
+        {
+          "id": "biogas", "level": 1,
+          "label": { "bn": "বায়োগ্যাস", "en": "Biogas" },
+          "value": { "bn": "ঝোপঝাড়, খামারের বর্জ্য, প্রাণী ও মানুষের বর্জ্য পচে তৈরি; কেরোসিন, ঘুঁটে ও কাঠকয়লার চেয়ে তাপদক্ষতা বেশি", "en": "From shrubs, farm, animal and human waste; more thermally efficient than kerosene, dung cake and charcoal" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "gobar_gas", "level": 1,
+          "label": { "bn": "গোবর গ্যাস প্ল্যান্ট", "en": "Gobar gas plants" },
+          "value": { "bn": "গোবর দিয়ে চলা প্ল্যান্ট; পৌর, সমবায় ও ব্যক্তিগত স্তরে বসানো হয়", "en": "Plants running on cattle dung, set up at municipal, cooperative and individual levels" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "biogas_benefit", "level": 2,
+          "label": { "bn": "বায়োগ্যাসের সুবিধা", "en": "Benefits of biogas" },
+          "value": { "bn": "গোবরের সবচেয়ে দক্ষ ব্যবহার; সারের মান বাড়ায়, কাঠ ও ঘুঁটে পোড়ানো কমিয়ে গাছ ও সার বাঁচায়", "en": "The most efficient use of dung; better manure, and saves trees and manure from burning" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "bio_energy", "level": 2,
+          "label": { "bn": "জৈবশক্তি", "en": "Bio-energy" },
+          "value": { "bn": "কৃষি-অবশেষ, পৌর, শিল্প ও অন্যান্য বর্জ্য থেকে; বিদ্যুৎ, তাপ বা রান্নার গ্যাসে রূপান্তর করা যায়", "en": "From crop residue and municipal, industrial and other waste; converted to power, heat or cooking gas" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "okhla", "level": 1,
+          "label": { "bn": "বর্জ্য থেকে বিদ্যুৎ", "en": "Waste to energy" },
+          "value": { "bn": "দিল্লির ওখলা — পৌর বর্জ্য থেকে শক্তি উৎপাদনের প্রকল্প", "en": "Okhla, Delhi — a municipal waste-to-energy project" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "ethanol", "level": 3,
+          "label": { "bn": "ইথানল মিশ্রণ", "en": "Ethanol blending" },
+          "value": { "bn": "ইথানল সরবরাহ বর্ষ ২০২৫-২৬ (নভেম্বর ২০২৫-জুন ২০২৬)-এ গড়ে ২০.০% মিশ্রণ — ২০% লক্ষ্য পূরণ; বিদেশি মুদ্রায় ₹৪৭,১৫৬ কোটির বেশি সাশ্রয়", "en": "20.0% average blending in ESY 2025-26 (Nov 2025–Jun 2026), meeting the 20% target and saving over ₹47,156 crore in foreign exchange" },
+          "claims": ["c26"],
+          "as_of": "2026", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "জোয়ার-শক্তির তিন আদর্শ স্থান: খাম্ভাত, কচ্ছ (গুজরাত) ও সুন্দরবন (পশ্চিমবঙ্গ)।" },
+      { "bn": "ভূতাপের দুই পরীক্ষামূলক প্রকল্প: পার্বতী উপত্যকা (মণিকরণ, হিমাচল) ও পুগা উপত্যকা (লাদাখ); পুগা জম্মু-কাশ্মীরে নয়, লাদাখে।" },
+      { "bn": "বায়ুশক্তির জন্য বিখ্যাত নাগেরকোয়েল তামিলনাড়ুতে, জয়সলমের রাজস্থানে।" },
+      { "bn": "বর্জ্য থেকে বিদ্যুতের উদাহরণ ওখলা (দিল্লি)।" },
+      { "bn": "সৌর সম্ভাবনা সবচেয়ে বেশি পশ্চিম ভারতে — গুজরাত ও রাজস্থান।" }
+    ],
+    "memory": { "bn": "জোয়ার 'খা-ক-সু' (খাম্ভাত, কচ্ছ, সুন্দরবন); ভূতাপ 'পা-পু' (পার্বতী, পুগা); বায়ু 'না-জ' (নাগেরকোয়েল, জয়সলমের)।" },
+    "quick": [
+      { "bn": "ফটোভোলটাইক: সূর্যালোক → সরাসরি বিদ্যুৎ" },
+      { "bn": "বায়ুখামার গুচ্ছ: নাগেরকোয়েল-মাদুরাই (তামিলনাড়ু)" },
+      { "bn": "ভূতাপ বিদ্যুৎকেন্দ্র চালু: মণিকরণ (হিমাচলপ্রদেশ)" },
+      { "bn": "ইথানল মিশ্রণ ২০% (ESY ২০২৫-২৬)" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "nonconventional" }
+    ],
+    "facts": ["GK-ENV-015", "GK-ENV-016"]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 54", "quote": "Hence, there is a pressing need to use renewable energy sources like solar energy, wind, tide, biomass and energy from waste material. These are called non-conventional energy sources." },
+    { "id": "c02", "source": "s1", "page": "p. 54", "quote": "India is blessed with an abundance of sunlight, water, wind and biomass." },
+    { "id": "c03", "source": "s2", "page": "p. 61", "quote": "These energy sources are more equitably distributed and environment-friendly. The non-conventional energy sources will provide more sustained, eco-friendly cheaper energy after the initial cost is taken care of." },
+    { "id": "c04", "source": "s3", "page": "p. IV", "quote": "In July 2025, non-fossil sources met over 51% of electricity generation capacity." },
+    { "id": "c05", "source": "s3", "page": "p. IV", "quote": "There is a focus on renewable energy with prioritising for rooftop solar (PM Surya Ghar Muft Bijli Yojana), PM Kusum Yojana for pump sets and new funding for small hydropower development." },
+    { "id": "c06", "source": "s1", "page": "p. 54", "quote": "India is a tropical country. It has enormous possibilities of tapping solar energy. Photovoltaic technology converts sunlight directly into electricity. Solar energy is fast becoming popular in rural and remote areas. Some big solar power plants are being established in different parts of India which will minimise the dependence of rural households on firewood and dung cakes, which in turn will contribute to environmental conservation and adequate supply of manure in agriculture." },
+    { "id": "c07", "source": "s2", "page": "p. 61", "quote": "Sun rays tapped in photovoltaic cells can be converted into energy,  known as solar energy. The two effective processes considered to be very effective to tap solar energy are photovoltaics and solar thermal technology." },
+    { "id": "c08", "source": "s2", "page": "p. 61", "quote": "Solar thermal technology has some relative advantages over all other non-renewable energy sources. It is cost competitive, environment friendly and easy to construct." },
+    { "id": "c09", "source": "s2", "page": "p. 61", "quote": "It is generally used more in appliances like heaters, crop dryers, cookers, etc.  The western part of India has greater potential for the development of solar energy in Gujarat and Rajasthan." },
+    { "id": "c10", "source": "s2", "page": "p. 61", "quote": "Wind energy is absolutely pollution free, inexhaustible source of energy.  The mechanism of energy conversion from blowing wind is simple. The kinetic energy of wind, through turbines is converted into electrical energy." },
+    { "id": "c11", "source": "s2", "page": "p. 63", "quote": "permanent wind systems such the trade winds, westerlies and seasonal wind like monsoon have been used as source of energy.  Besides these, local winds, land and sea breezes can also be used to produce electricity." },
+    { "id": "c12", "source": "s1", "page": "p. 54", "quote": "India has great potential of wind power. The largest wind farm cluster is located in Tamil Nadu from Nagarcoil to Madurai. Apart from these, Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep have important wind farms. Nagarcoil and Jaisalmer are well known for effective use of wind energy in the country." },
+    { "id": "c13", "source": "s2", "page": "p. 63", "quote": "India, already has started generating wind energy. In Rajasthan, Gujarat, Maharashtra and Karnataka, favourable conditions for wind energy exist." },
+    { "id": "c14", "source": "s1", "page": "p. 55", "quote": "Oceanic tides can be used to generate electricity. Floodgate dams are built across inlets. During high tide water flows into the inlet and gets trapped when the gate is closed. After the tide falls outside the flood gate, the water retained by the floodgate flows back to the sea via a pipe that carries it through a power-generating turbine." },
+    { "id": "c15", "source": "s1", "page": "p. 55", "quote": "In India the Gulf of Khambhat, the Gulf of Kuchchh in Gujarat on the western coast and Gangetic delta in Sunderban regions of West Bengal provide ideal conditions for utilising tidal energy." },
+    { "id": "c16", "source": "s2", "page": "p. 63", "quote": "Large tidal waves are known to occur along the west coast of India. Hence, India has great potential for the development of tidal energy along the coasts but so far these have not yet been utilised." },
+    { "id": "c17", "source": "s1", "page": "p. 55", "quote": "Geo thermal energy refers to the heat and electricity produced by using the heat from the interior of the Earth. Geothermal energy exists because, the Earth grows progressively hotter with increasing depth." },
+    { "id": "c18", "source": "s1", "page": "p. 55", "quote": "high temperatures are found at shallow depths. Groundwater in such areas absorbs heat from the rocks and becomes hot. It is so hot that when it rises to the earth’s surface, it turns into steam. This steam is used to drive turbines and generate electricity." },
+    { "id": "c19", "source": "s1", "page": "p. 55", "quote": "There are several hundred hot springs in India, which could be used to generate electricity. Two experimental projects have been set up in India to harness geothermal energy. One is located in the Parvati valley near Manikaran in Himachal Pradesh and the other is located in the Puga Valley, Ladakh." },
+    { "id": "c20", "source": "s2", "page": "p. 63", "quote": "In India, a geothermal energy plant has been commissioned at Manikaran in Himachal Pradesh." },
+    { "id": "c21", "source": "s2", "page": "p. 64", "quote": "The first successful (1890) attempt to tap the underground heat was made in the city of Boise, Idaho (U.S.A.), where a hot water pipe network was built to give heat to the surrounding buildings." },
+    { "id": "c22", "source": "s1", "page": "p. 54", "quote": "Shrubs, farm waste, animal and human waste are used to produce biogas for domestic consumption in rural areas. Decomposition of organic matter yields gas, which has higher thermal efficiency in comparison to kerosene, dung cake and charcoal. Biogas plants are set up at municipal, cooperative and individual levels. The plants using cattle dung are known as ‘Gobar gas plants’ in rural India." },
+    { "id": "c23", "source": "s1", "page": "p. 55", "quote": "Biogas is by far the most efficient use of cattle dung. It improves the quality of manure and also prevents the loss of trees and manure due to burning of fuel wood and cow dung cakes." },
+    { "id": "c24", "source": "s2", "page": "p. 64", "quote": "Bio-energy refers to energy derived from biological products which includes agricultural residues, municipal, industrial and other wastes. Bio-energy is a potential source of energy conversion. It can be converted into electrical energy, heat energy or gas for cooking." },
+    { "id": "c25", "source": "s2", "page": "p. 64", "quote": "One such project converting municipal waste into energy is Okhla in Delhi." },
+    { "id": "c26", "source": "s3", "page": "p. IV", "quote": "India achieved a 20.0% average Ethanol Blending rate in ESY 2025-26(Nov’25- Jun’26), achieving the 20% target and saving over ₹47,156 crore in foreign exchange." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "PPAC Ready Reckoner FY 2025-26 (final version, July 2026), Preface",
+      "publisher": "Petroleum Planning & Analysis Cell, Ministry of Petroleum and Natural Gas",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ppac.gov.in/download.php?file=rep_studies/1784899305_The_PPAC_Ready_Reckoner_FY_2025%E2%80%9326_Final.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

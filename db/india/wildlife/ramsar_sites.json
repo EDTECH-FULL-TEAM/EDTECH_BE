@@ -1,0 +1,397 @@
+{
+  "id": "ramsar_sites",
+  "section": "wildlife",
+  "kind": "ramsar",
+  "order": 10,
+  "status": "PUBLISHED",
+  "name": { "bn": "রামসার কনভেনশন ও ভারতের রামসার সাইট", "en": "The Ramsar Convention and India's Ramsar sites" },
+  "summary": {
+    "bn": "জলাভূমি কী, ১৯৭১-এর রামসার কনভেনশন ও তার মানদণ্ড, ভারতের ১০৩টি রামসার সাইট (প্রথম চিল্কা ও কেওলাদেও, বৃহত্তম সুন্দরবন), রাজ্যভিত্তিক বিশেষ জলাভূমি, মন্ট্রো রেকর্ড এবং জলাভূমি রক্ষায় সরকারি উদ্যোগ।",
+    "en": "What wetlands are, the 1971 Ramsar Convention and its criteria, India's 103 Ramsar sites (first Chilika and Keoladeo, largest Sundarban), notable wetlands, the Montreux Record and government initiatives."
+  },
+  "tags": ["ramsar", "wetlands", "montreux_record"],
+  "groups": [
+    {
+      "id": "convention",
+      "title": { "bn": "রামসার কনভেনশন", "en": "The Ramsar Convention" },
+      "items": [
+        {
+          "id": "wetland_def", "level": 2,
+          "label": { "bn": "জলাভূমির সংজ্ঞা", "en": "Definition of wetland" },
+          "value": {
+            "bn": "জলা, ফেন, পিটভূমি বা জল, প্রাকৃতিক বা কৃত্রিম, স্থায়ী বা অস্থায়ী, স্থির বা প্রবহমান, মিঠা, ঈষৎ লবণাক্ত বা লবণাক্ত; ভাটার সময় যে সামুদ্রিক জলের গভীরতা ছয় মিটারের বেশি নয় তাও জলাভূমি",
+            "en": "Marsh, fen, peatland or water, natural or artificial, permanent or temporary, fresh, brackish or salt, including marine water no deeper than six metres at low tide"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "adopted", "level": 1,
+          "label": { "bn": "কবে, কোথায় গৃহীত", "en": "When and where adopted" },
+          "value": { "bn": "২ ফেব্রুয়ারি ১৯৭১, ইরানের রামসার শহরে; কার্যকর ১৯৭৫ থেকে; এটি একটি আন্তঃসরকারি চুক্তি", "en": "At Ramsar, Iran, on 2 February 1971; in force from 1975; an intergovernmental treaty" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "parties", "level": 3,
+          "label": { "bn": "সদস্য ও সাইট", "en": "Parties and sites" },
+          "value": { "bn": "১৭২টি চুক্তিবদ্ধ পক্ষ; বিশ্বে ২,৫৩৬-এর বেশি রামসার সাইট", "en": "172 Contracting Parties and over 2,536 Ramsar Sites worldwide" },
+          "claims": ["c02"],
+          "as_of": "2026-10-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "india_party", "level": 1,
+          "label": { "bn": "ভারত কবে সদস্য", "en": "When India joined" },
+          "value": { "bn": "১ ফেব্রুয়ারি ১৯৮২", "en": "1 February 1982" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "pillars", "level": 2,
+          "label": { "bn": "রামসার সাইট ও তিন স্তম্ভ", "en": "Ramsar site and three pillars" },
+          "value": {
+            "bn": "রামসার সাইট মানে কনভেনশনের অধীনে 'আন্তর্জাতিক গুরুত্বের জলাভূমি' হিসেবে চিহ্নিত জলাভূমি; তিন স্তম্ভ: সব জলাভূমির বিচক্ষণ ব্যবহার (wise use), রামসার সাইট চিহ্নিতকরণ ও কার্যকর পরিচালনা, আন্তর্জাতিক সহযোগিতা",
+            "en": "A wetland designated as a Wetland of International Importance; three pillars: wise use, designation and management of sites, and international cooperation"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "process", "level": 3,
+          "label": { "bn": "ভারতে কীভাবে চিহ্নিত হয়", "en": "How India designates" },
+          "value": { "bn": "রাজ্য বা কেন্দ্রশাসিত অঞ্চল জলাভূমি চিহ্নিত করে; কেন্দ্রীয় পরিবেশ মন্ত্রক অনুমোদন সমন্বয় করে রামসার সচিবালয়ে প্রস্তাব পাঠায়", "en": "The state or UT identifies the wetland; the MoEFCC coordinates and forwards the proposal to the Ramsar Secretariat" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "criteria", "level": 3,
+          "label": { "bn": "নয়টি মানদণ্ড", "en": "Nine criteria" },
+          "value": {
+            "bn": "অন্তত একটি পূরণ করতে হয়; মানদণ্ড ৫: নিয়মিত ২০,০০০ বা তার বেশি জলচর পাখি; মানদণ্ড ৬: কোনো জলচর পাখি প্রজাতি বা উপপ্রজাতির জনসংখ্যার ১%",
+            "en": "At least one of nine; Criterion 5: 20,000 or more waterbirds; Criterion 6: 1% of a waterbird population"
+          },
+          "claims": ["c06", "c07"]
+        },
+        {
+          "id": "after_designation", "level": 3,
+          "label": { "bn": "চিহ্নিত হওয়ার পর দায়িত্ব", "en": "Duties after designation" },
+          "value": { "bn": "জলাভূমি নিয়ম ২০১৭-এ বিজ্ঞাপিত বলে গণ্য; রামসার ইনফরমেশন শিট প্রতি ছয় বছরে হালনাগাদ করতে হয়", "en": "Deemed notified under the Wetlands Rules, 2017; the Ramsar Information Sheet is updated every six years" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "montreux", "level": 2,
+          "label": { "bn": "মন্ট্রো রেকর্ড", "en": "Montreux Record" },
+          "value": {
+            "bn": "যেসব রামসার সাইটের বাস্তুগত চরিত্রে বদল ঘটেছে, ঘটছে বা ঘটতে পারে তাদের তালিকা; অগ্রাধিকার দিয়ে সংরক্ষণের দরকার এমন জলাভূমি চিহ্নিত করে",
+            "en": "A register of Ramsar sites whose ecological character has changed, is changing or may change; flags wetlands needing priority attention"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "cop15", "level": 3,
+          "label": { "bn": "COP15-এ ভারতের প্রস্তাব", "en": "India's resolution at COP15" },
+          "value": {
+            "bn": "জিম্বাবোয়ের ভিক্টোরিয়া ফলসে রামসারের ১৫তম COP-এ ভারতের প্রস্তাব 'প্রোমোটিং সাসটেইনেবল লাইফস্টাইলস ফর দ্য ওয়াইজ ইউজ অফ ওয়েটল্যান্ডস' গৃহীত হয়",
+            "en": "At COP15 at Victoria Falls, Zimbabwe, India's resolution 'Promoting Sustainable Lifestyles for the Wise Use of Wetlands' was adopted"
+          },
+          "claims": ["c10"]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": { "bn": "ভারতের রামসার নেটওয়ার্ক", "en": "India's Ramsar network" },
+      "items": [
+        {
+          "id": "count", "level": 1,
+          "label": { "bn": "কয়টি রামসার সাইট", "en": "How many sites" },
+          "value": {
+            "bn": "১০৩টি, ২৮টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলে, মোট ১৩.৮৭ লক্ষ হেক্টরের বেশি; ২০১৪-য় ছিল ২৬টি; সংখ্যায় এশিয়ায় প্রথম, বিশ্বে তৃতীয়",
+            "en": "103 across 28 states and UTs, over 13.87 lakh ha; 26 in 2014; first in Asia and third in the world by number"
+          },
+          "claims": ["c03"],
+          "as_of": "2026-10-15", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "first_sites", "level": 1,
+          "label": { "bn": "প্রথম রামসার সাইট", "en": "First Ramsar sites" },
+          "value": { "bn": "ওড়িশার চিল্কা হ্রদ ও রাজস্থানের কেওলাদেও জাতীয় উদ্যান, ১ অক্টোবর ১৯৮১", "en": "Chilika Lake (Odisha) and Keoladeo National Park (Rajasthan), 1 October 1981" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "chilika_montreux", "level": 2,
+          "label": { "bn": "চিল্কা ও মন্ট্রো রেকর্ড", "en": "Chilika and the Montreux Record" },
+          "value": { "bn": "সফল পুনরুদ্ধারের পর ২০০২-এ চিল্কাকে মন্ট্রো রেকর্ড থেকে সরানো হয়; চিল্কা ডেভেলপমেন্ট অথরিটি রামসার ওয়েটল্যান্ড কনজারভেশন অ্যাওয়ার্ড পায়", "en": "After restoration Chilika was removed from the Montreux Record in 2002; the Chilika Development Authority won the Ramsar Wetland Conservation Award" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "top_states", "level": 2,
+          "label": { "bn": "সবচেয়ে বেশি কোন রাজ্যে", "en": "States with most sites" },
+          "value": { "bn": "তামিলনাড়ু ২০টি, তারপর উত্তরপ্রদেশ ১৪টি", "en": "Tamil Nadu 20, then Uttar Pradesh 14" },
+          "claims": ["c12"],
+          "as_of": "2026-10-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "milestones", "level": 2,
+          "label": { "bn": "৯৬ থেকে ১০৩", "en": "From 96 to 103" },
+          "value": {
+            "bn": "২০২৫-এ একাই ১১টি যুক্ত হয়ে মোট ৯৬; জুন ২০২৬-এ উত্তরপ্রদেশের সুরহা তাল ১০০তম; আগস্টে গ্লাও হ্রদ ১০১তম; ১৫ অক্টোবর ২০২৬ চণ্ডীগড়ের সুখনা জলাভূমি ও উত্তরপ্রদেশের সৌজ ঝিল যুক্ত হয়ে ১০৩",
+            "en": "11 added in 2025 alone (total 96); Surha Tal (UP) the 100th in June 2026; Glaw Lake the 101st in August; Sukhna Wetland (Chandigarh) and Sauj Jheel (UP) took it to 103 on 15 October 2026"
+          },
+          "claims": ["c12"]
+        },
+        {
+          "id": "latest_two", "level": 3,
+          "label": { "bn": "সর্বশেষ দুটি সাইট", "en": "The latest two" },
+          "value": {
+            "bn": "সুখনা: শিবালিকের পাদদেশে ১৯৫৮-তে তৈরি মানুষের গড়া জলাধার, প্যালাসের মাছমুরাল ঈগল ও কালো পুকুর-কচ্ছপের আশ্রয়; সৌজ ঝিল: মৈনপুরী জেলার অগভীর প্লাবনভূমির হ্রদ, নিয়মিত ৩০,০০০-এর বেশি জলচর পাখি, সারস ক্রেন",
+            "en": "Sukhna: a 1958 human-made reservoir at the Shivalik foothills; Sauj Jheel: a shallow floodplain lake in Mainpuri hosting over 30,000 waterbirds and sarus cranes"
+          },
+          "claims": ["c13", "c14"]
+        },
+        {
+          "id": "bihar_2025", "level": 3,
+          "label": { "bn": "বিহারের দুটি (২০২৫)", "en": "Two from Bihar (2025)" },
+          "value": { "bn": "সেপ্টেম্বর ২০২৫-এ বক্সার জেলার গোকুল জলাশয় (৪৪৮ হেক্টর) ও পশ্চিম চম্পারণের উদয়পুর ঝিল (৩১৯ হেক্টর) যুক্ত হয়ে সংখ্যা ৯৩", "en": "In September 2025 Gokul Jalashay (Buxar, 448 ha) and Udaipur Jheel (West Champaran, 319 ha) took the total to 93" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "largest", "level": 1,
+          "label": { "bn": "বৃহত্তম রামসার সাইট", "en": "Largest Ramsar site" },
+          "value": {
+            "bn": "পশ্চিমবঙ্গের সুন্দরবন জলাভূমি: ৩০ জানুয়ারি ২০১৯ ঘোষিত, ৪,২৩,০০০ হেক্টর; ভারতের ম্যানগ্রোভ এলাকার ৬০%-এর বেশি",
+            "en": "Sundarban Wetland, West Bengal: designated 30 January 2019, 4,23,000 ha, over 60% of India's mangrove area"
+          },
+          "claims": ["c16"]
+        },
+        {
+          "id": "west_bengal", "level": 1,
+          "label": { "bn": "পশ্চিমবঙ্গের রামসার সাইট", "en": "Ramsar sites of West Bengal" },
+          "value": { "bn": "দুটি: পূর্ব কলকাতা জলাভূমি (বর্জ্যজলে পুষ্ট মাছচাষ ও কৃষি) এবং সুন্দরবন জলাভূমি (ম্যানগ্রোভ; রয়্যাল বেঙ্গল টাইগার)", "en": "Two: East Kolkata Wetlands (wastewater-fed fisheries and farming) and Sundarban Wetland (mangroves; Royal Bengal tiger)" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "ekw", "level": 2,
+          "label": { "bn": "পূর্ব কলকাতা জলাভূমি", "en": "East Kolkata Wetlands" },
+          "value": { "bn": "প্রায় ৪,০০০ হেক্টর মাছের ভেড়িতে শহরের বর্জ্যজল প্রাকৃতিকভাবে শোধিত হয়; বছরে প্রায় ১০,৫০০ টন মাছ; প্রায় ৫০,০০০ মানুষের সরাসরি জীবিকা", "en": "About 4,000 ha of fish ponds treat the city's wastewater naturally, yielding about 10,500 tonnes of fish a year and supporting about 50,000 people" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "sundarban_shield", "level": 2,
+          "label": { "bn": "সুন্দরবন: প্রাকৃতিক ঢাল", "en": "Sundarban as a shield" },
+          "value": { "bn": "ঝড়, ঘূর্ণিঝড়, জলোচ্ছ্বাস ও লবণজলের অনুপ্রবেশ থেকে ভেতরের এলাকা রক্ষা করে; মাছ ও খোলসযুক্ত প্রাণীর নার্সারি", "en": "Shields inland areas from storms, cyclones, tidal surges and saltwater intrusion and serves as a fish nursery" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "categories", "level": 3,
+          "label": { "bn": "জলাভূমির আট শ্রেণি", "en": "Eight categories of wetland" },
+          "value": {
+            "bn": "দাক্ষিণাত্যের জলাধার ও দক্ষিণ-পশ্চিম উপকূলের উপহ্রদ; রাজস্থান-গুজরাত-কচ্ছ উপসাগরের লবণাক্ত বিস্তার; গুজরাত থেকে পূর্বে রাজস্থান (কেওলাদেও) ও মধ্যপ্রদেশের মিঠা জলের হ্রদ; পূর্ব উপকূলের বদ্বীপ-জলাভূমি ও উপহ্রদ (চিল্কা); গাঙ্গেয় সমভূমির মিঠা জলের জলা; ব্রহ্মপুত্রের প্লাবনভূমি ও উত্তর-পূর্বের জলা; কাশ্মীর-লাদাখের হ্রদ ও নদী; আন্দামান-নিকোবরের ম্যানগ্রোভ ও জলাভূমি",
+            "en": "Eight groups from Deccan reservoirs and saline Rajasthan-Gujarat to east-coast deltas (Chilika), Gangetic marshes, Brahmaputra floodplains, Kashmir-Ladakh lakes and Andaman-Nicobar mangroves"
+          },
+          "claims": ["c20"]
+        }
+      ]
+    },
+    {
+      "id": "notable",
+      "title": { "bn": "বিশেষ বিশেষ রামসার সাইট", "en": "Notable Ramsar sites" },
+      "items": [
+        {
+          "id": "loktak", "level": 2,
+          "label": { "bn": "লোকটাক হ্রদ (মণিপুর)", "en": "Loktak Lake (Manipur)" },
+          "value": { "bn": "ভাসমান 'ফুমদি'; সাঙ্গাই হরিণের বাসস্থান", "en": "Floating phumdis; habitat of the Sangai deer" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "chilika", "level": 2,
+          "label": { "bn": "চিল্কা হ্রদ (ওড়িশা)", "en": "Chilika Lake (Odisha)" },
+          "value": { "bn": "ঈষৎ লবণাক্ত উপহ্রদ (লেগুন); ইরাবতী ডলফিন, জলচর পাখি ও ১১৮ প্রজাতির মাছ", "en": "Brackish lagoon; Irrawaddy dolphin, waterbirds and 118 fish species" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "bhitarkanika", "level": 2,
+          "label": { "bn": "ভিতরকণিকা (ওড়িশা)", "en": "Bhitarkanika (Odisha)" },
+          "value": { "bn": "ম্যানগ্রোভ; নোনাজলের কুমির ও অলিভ রিডলে কচ্ছপ", "en": "Mangroves; saltwater crocodile and olive ridley turtle" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "keoladeo_sambhar", "level": 2,
+          "label": { "bn": "কেওলাদেও ও সম্বর (রাজস্থান)", "en": "Keoladeo and Sambhar (Rajasthan)" },
+          "value": { "bn": "কেওলাদেও: জলচর পাখি, সাইবেরীয় সারসের ঐতিহাসিক শীতকালীন আবাস; সম্বর: বৃহৎ অন্তর্দেশীয় লবণাক্ত হ্রদ, ফ্লেমিঙ্গো", "en": "Keoladeo: historic wintering ground of the Siberian crane; Sambhar: large inland saline lake with flamingos" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "tsomoriri", "level": 2,
+          "label": { "bn": "সোমোরিরি (লাদাখ)", "en": "Tsomoriri (Ladakh)" },
+          "value": { "bn": "উচ্চ পার্বত্য হ্রদ; কালোগলা সারস (black-necked crane) ও দাগি-মাথা হাঁস (bar-headed goose)", "en": "High-altitude lake; black-necked crane and bar-headed goose" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "lonar_vembanad", "level": 2,
+          "label": { "bn": "লোনার ও ভেম্বানাদ-কোল", "en": "Lonar and Vembanad-Kol" },
+          "value": { "bn": "লোনার (মহারাষ্ট্র): উল্কাপাতে তৈরি গর্তের হ্রদ, লবণাক্ত-ক্ষারীয়; ভেম্বানাদ-কোল (কেরল): দক্ষিণ-পশ্চিম উপকূলের বৃহত্তম ঈষৎ লবণাক্ত জলাভূমি", "en": "Lonar (Maharashtra): meteorite impact crater lake; Vembanad-Kol (Kerala): largest brackish wetland on the south-west coast" },
+          "claims": ["c25", "c26"]
+        },
+        {
+          "id": "beas", "level": 3,
+          "label": { "bn": "বিপাশা (বিয়াস) কনজারভেশন রিজার্ভ", "en": "Beas Conservation Reserve" },
+          "value": { "bn": "পাঞ্জাবে; বিপন্ন সিন্ধু নদীর ডলফিনের ভারতে একমাত্র জানা জনগোষ্ঠী; ২০১৭ থেকে পুনঃপ্রবর্তনে ৪৭টি ঘড়িয়াল ছাড়া হয়েছে", "en": "In Punjab; India's only known population of the Indus river dolphin; 47 gharials released since 2017" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "khichan", "level": 3,
+          "label": { "bn": "খিচান (রাজস্থান)", "en": "Khichan (Rajasthan)" },
+          "value": { "bn": "মাত্র ৫৪ হেক্টরে প্রতি শীতে ২২,০০০-এর বেশি ডেমোইজেল সারস; গ্রামবাসী নিজেরাই পাখি রক্ষা করেন", "en": "Over 22,000 wintering demoiselle cranes on just 54 ha, protected by villagers" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "species_spots", "level": 3,
+          "label": { "bn": "আরও কয়েকটি প্রজাতি-ঠিকানা", "en": "More species addresses" },
+          "value": {
+            "bn": "পালা জলাভূমি (মিজোরামের বৃহত্তম প্রাকৃতিক জলাভূমি): হুলক গিবন; রুদ্রসাগর (ত্রিপুরা): তিন-ডোরা ছাদ-কচ্ছপ; হোকেরা (জম্মু ও কাশ্মীর): সাদা-চোখ ভুতিহাঁস; মান্নার উপসাগর: প্রবাল ও ডুগং; চন্দ্রতাল (হিমাচল): তুষার চিতার বাসস্থান",
+            "en": "Pala (Mizoram): hoolock gibbon; Rudrasagar (Tripura): three-striped roof turtle; Hokera (J&K): white-eyed pochard; Gulf of Mannar: coral reefs and dugong; Chandertal (HP): snow leopard habitat"
+          },
+          "claims": ["c29", "c30", "c31", "c32", "c33"]
+        }
+      ]
+    },
+    {
+      "id": "initiatives",
+      "title": { "bn": "জলাভূমি রক্ষায় সরকারি উদ্যোগ", "en": "Government initiatives" },
+      "items": [
+        {
+          "id": "rules_2017", "level": 2,
+          "label": { "bn": "জলাভূমি নিয়ম, ২০১৭", "en": "Wetlands Rules, 2017" },
+          "value": { "bn": "পরিবেশ (সুরক্ষা) আইন ১৯৮৬-এর অধীনে বিজ্ঞাপিত; রাজ্য/কেন্দ্রশাসিত অঞ্চলের জলাভূমি কর্তৃপক্ষ গঠন; দখল, বর্জ্য ফেলা ও অশোধিত বর্জ্যজল নিষিদ্ধ", "en": "Notified under the Environment (Protection) Act, 1986; set up State/UT Wetlands Authorities and ban encroachment, dumping and untreated effluents" },
+          "claims": ["c34"]
+        },
+        {
+          "id": "npca", "level": 3,
+          "label": { "bn": "জলজ বাস্তুতন্ত্র সংরক্ষণের জাতীয় পরিকল্পনা (NPCA)", "en": "NPCA" },
+          "value": { "bn": "ন্যাশনাল প্ল্যান ফর কনজারভেশন অফ অ্যাকোয়াটিক ইকোসিস্টেমস: হ্রদ ও জলাভূমি সংরক্ষণের জাতীয় কর্মসূচি মিলিয়ে একটি প্রকল্প; নতুন নির্দেশিকা ২০২৪", "en": "National Plan for Conservation of Aquatic Ecosystems merged the lake and wetland programmes; updated guidelines in 2024" },
+          "claims": ["c35"]
+        },
+        {
+          "id": "amrit_dharohar", "level": 3,
+          "label": { "bn": "অমৃত ধরোহর", "en": "Amrit Dharohar" },
+          "value": { "bn": "রামসার সাইটের সংরক্ষণ-মূল্য প্রচার: প্রজাতি ও বাসস্থান সংরক্ষণ, প্রকৃতি-পর্যটন, জলাভূমি-জীবিকা ও কার্বন মূল্যায়ন", "en": "Promotes the values of Ramsar sites: species and habitat conservation, nature tourism, livelihoods and carbon assessment" },
+          "claims": ["c36"]
+        },
+        {
+          "id": "sahbhagita", "level": 3,
+          "label": { "bn": "মিশন সহভাগিতা", "en": "Mission Sahbhagita" },
+          "value": { "bn": "অংশগ্রহণমূলক সংরক্ষণ; এর 'সেভ ওয়েটল্যান্ডস ক্যাম্পেন' শুরু ৪ ফেব্রুয়ারি ২০২৩, গোয়ায়", "en": "Participatory conservation; its Save Wetlands Campaign began in Goa on 4 February 2023" },
+          "claims": ["c37"]
+        },
+        {
+          "id": "mishti", "level": 3,
+          "label": { "bn": "মিষ্টি (MISHTI)", "en": "MISHTI" },
+          "value": { "bn": "ম্যানগ্রোভ ইনিশিয়েটিভ ফর শোরলাইন হ্যাবিট্যাটস অ্যান্ড ট্যাঞ্জিবল ইনকামস: নয়টি রাজ্য ও চারটি কেন্দ্রশাসিত অঞ্চলে ৫৪০ বর্গ কিমি ম্যানগ্রোভ পুনরুদ্ধারের লক্ষ্য", "en": "Mangrove Initiative for Shoreline Habitats and Tangible Incomes: 540 sq km of mangrove restoration in nine states and four UTs" },
+          "claims": ["c38"]
+        },
+        {
+          "id": "portal", "level": 3,
+          "label": { "bn": "ওয়েটল্যান্ডস অফ ইন্ডিয়া পোর্টাল", "en": "Wetlands of India Portal" },
+          "value": { "bn": "২ অক্টোবর ২০২১-এ উদ্বোধন; জলাভূমি নিয়ে তথ্যভান্ডার", "en": "Launched on 2 October 2021 as a knowledge repository on wetlands" },
+          "claims": ["c39"]
+        },
+        {
+          "id": "wetland_cities", "level": 2,
+          "label": { "bn": "রামসার-স্বীকৃত 'ওয়েটল্যান্ড সিটি'", "en": "Ramsar Wetland Cities" },
+          "value": { "bn": "জানুয়ারি ২০২৫-এ ইন্দোর ও উদয়পুর ভারতের প্রথম রামসার-স্বীকৃত ওয়েটল্যান্ড সিটি", "en": "Indore and Udaipur became India's first Ramsar-accredited Wetland Cities in January 2025" },
+          "claims": ["c40"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "কনভেনশন গৃহীত ১৯৭১-এ (রামসার, ইরান), কিন্তু কার্যকর ১৯৭৫-এ; ভারত সদস্য হয় ১৯৮২-তে, আর প্রথম দুটি সাইটের তারিখ ১ অক্টোবর ১৯৮১।" },
+      { "bn": "সংখ্যায় সবচেয়ে বেশি সাইট তামিলনাড়ুতে (২০), কিন্তু আয়তনে বৃহত্তম একক সাইট পশ্চিমবঙ্গের সুন্দরবন জলাভূমি।" },
+      { "bn": "চিল্কা মন্ট্রো রেকর্ড থেকে সরানো হয়েছে ২০০২-এ; মন্ট্রো রেকর্ড মানে বিপন্ন রামসার সাইটের তালিকা, সম্মানের তালিকা নয়।" },
+      { "bn": "লোকটাকের 'ফুমদি' ও সাঙ্গাই হরিণ, চিল্কার ইরাবতী ডলফিন, ভিতরকণিকার নোনাজলের কুমির: জোড়গুলো গুলিয়ো না।" },
+      { "bn": "জলাভূমি নিয়ম ২০১৭ পরিবেশ (সুরক্ষা) আইন ১৯৮৬-এর অধীনে, বন্যপ্রাণ (সুরক্ষা) আইনের অধীনে নয়।" }
+    ],
+    "memory": { "bn": "'৭১-৭৫-৮১-৮২': গৃহীত ১৯৭১, কার্যকর ১৯৭৫, প্রথম ভারতীয় সাইট ১৯৮১ (চিল্কা, কেওলাদেও), ভারত সদস্য ১৯৮২।" },
+    "quick": [
+      { "bn": "ভারতের রামসার সাইট: ১০৩ (১৫ অক্টোবর ২০২৬)" },
+      { "bn": "বৃহত্তম: সুন্দরবন জলাভূমি, ৪,২৩,০০০ হেক্টর" },
+      { "bn": "পশ্চিমবঙ্গে: পূর্ব কলকাতা জলাভূমি ও সুন্দরবন জলাভূমি" },
+      { "bn": "প্রথম ওয়েটল্যান্ড সিটি: ইন্দোর ও উদয়পুর" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" },
+      { "book": "geography", "chapter": "GEO-13", "section": "sundarbans" }
+    ],
+    "facts": ["GK-GEO-013", "GK-WBG-193"]
+  },
+  "practice": { "topic": "environment", "subtopic": "conventions" },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "As per the Ramsar Convention, \"Wetlands are the areas of marsh, fen, peatland or water, whether natural or artificial, permanent or temporary, with water that is static or flowing, fresh, brackish or salt, including areas of marine water the depth of which at low tide does not exceed six metres”." },
+    { "id": "c02", "source": "s1", "quote": "It was adopted at Ramsar, Iran, on 2 February 1971 and entered into force in 1975. As on October 2026, it now includes 172 Contracting Parties and over 2,536 designated \" Ramsar Sites \" worldwide." },
+    { "id": "c03", "source": "s1", "quote": "India, home to a large number of wetlands, became a Party to the Convention on 1 February 1982. It has steadily expanded its network since then. The country now has 103 Ramsar Sites, a nearly fourfold rise from just 26 sites in 2014. India’s network ranks first in Asia and third in the world in terms of number of sites. Collectively, these sites cover more than 13.87 lakh hectares across 28 States and Union Territories." },
+    { "id": "c04", "source": "s1", "quote": "A Ramsar Site is a wetland designated as a Wetland of International Importance under the Ramsar Convention. These sites are recognised for their ecological, botanical, zoological, limnological or hydrological significance. The Ramsar Convention rests on three pillars. These are the wise use of all wetlands, the designation and effective management of Ramsar Sites, and international cooperation on wetland conservation." },
+    { "id": "c05", "source": "s1", "quote": "In India, the process begins with the State Government or Union Territory Administration identifying a suitable wetland. The Ministry of Environment, Forest and Climate Change then coordinates approval and forwards the proposal to the Ramsar Secretariat." },
+    { "id": "c06", "source": "s1", "quote": "A wetland must meet at least one of nine criteria to qualify as a Wetland of International Importance." },
+    { "id": "c07", "source": "s1", "quote": "Criterion5 If it regularly supports 20,000 or more waterbirds. Criterion6 If it regularly supports 1% of the individuals in a population of one species or subspecies of waterbird." },
+    { "id": "c08", "source": "s1", "quote": "The site is deemed notified under the Wetlands (Conservation and Management) Rules, 2017, and also the guidelines recommend to be formally notified under these rules with an Integrated Management Plan. The Ramsar Information Sheet must be updated every six years" },
+    { "id": "c09", "source": "s1", "quote": "What is Montreux Record: It is a register of Ramsar Sites where changes in ecological character have occurred, are occurring or are likely to occur. It identifies wetlands requiring priority conservation attention and guides monitoring, remedial action and resource allocation." },
+    { "id": "c10", "source": "s1", "quote": "At the Ramsar 15th Conference of Parties held at Victoria Falls, Zimbabwe, India introduced a Resolution on ‘ Promoting Sustainable Lifestyles for the Wise Use of Wetlands’. The resolution was adopted at the Conference." },
+    { "id": "c11", "source": "s1", "quote": "Chilika Lake in Odisha and Keoladeo National Park in Rajasthan became India’s first Ramsar Sites on 1 October 1981. After successful ecological restoration, Chilika was removed from the Montreux Record in 2002. Chilika Development Authority later won the Ramsar Wetland Conservation Award." },
+    { "id": "c12", "source": "s1", "quote": "Tamil Nadu has the highest number with 20 sites, followed by Uttar Pradesh with 14 sites. Growth has been rapid, and in 2025 alone, 11 wetlands were added, taking the national total to 96. Surha Tal in Uttar Pradesh became the 100th site in June 2026, and Glaw Lake the 101st in August. India’s Ramsar site tally has reached 103 on October 15, 2026, with the designation of Sukhna Wetland in Chandigarh and Sauj Jheel in Uttar Pradesh as the latest additions to the list" },
+    { "id": "c13", "source": "s1", "quote": "Sukhna Wetland (Chandigarh) is a human-made reservoir created in 1958 at the foothills of the Shivalik hills. It shelters threatened species such as Pallas's fish eagle, the common pochard and the black pond turtle." },
+    { "id": "c14", "source": "s1", "quote": "Sauj Jheel (UP) is a shallow floodplain lake in Mainpuri district that regularly hosts more than 30,000 waterbirds. It provides nesting and foraging grounds for threatened birds such as the sarus crane and the greater spotted eagle." },
+    { "id": "c15", "source": "s2", "quote": "The Minister further mentioned that the news comes just a day after India added two new Ramsar sites from Bihar (Gokul Jalashay (448 ha) in Buxar district and Udaipur Jheel (319 ha) in West Champaran district). Shri Yadav, in an earlier post on ‘X’, had informed that India has strengthened its commitment to wetlands conservation with the addition of these two new Ramsar Sites and with this addition, the total number of Ramsar Sites in the country has reached 93" },
+    { "id": "c16", "source": "s1", "quote": "Sundarban Wetland in West Bengal, designated on 30 January 2019, is India’s largest Ramsar Site at 4,23,000 hectares. It holds over 60 per cent of India’s mangrove area" },
+    { "id": "c17", "source": "s1", "quote": "West Bengal East Kolkata Wetlands Wastewater-fed fisheries and agriculture Sundarban Wetland Mangroves; Royal Bengal tiger" },
+    { "id": "c18", "source": "s1", "quote": "The East Kolkata Wetlands treat the city’s wastewater naturally through about 4,000 hectares of fish ponds. They yield about 10,500 tonnes of fish a year and directly support about 50,000 people." },
+    { "id": "c19", "source": "s1", "quote": "The Sundarban mangroves shield inland areas from storms, cyclones, tidal surges and saltwater intrusion. They also serve as nurseries for fish and shellfish" },
+    { "id": "c20", "source": "s3", "page": "p. 45", "quote": "The country’s wetlands have been grouped into eight categories, viz. (i) the reservoirs of the Deccan Plateau in the south together with the lagoons and other wetlands of the southern west coast; (ii) the vast saline expanses of Rajasthan, Gujarat and the Gulf of Kachchh; (iii) freshwater lakes and reservoirs from Gujarat eastwards through Rajasthan (Keoladeo National Park) and Madhya Pradesh; (iv) the delta wetlands and lagoons of India’s east coast (Chilika Lake); (v) the freshwater marshes of the Gangetic Plain; (vi) the floodplains of the Brahmaputra; the marshes and swamps in the hills of northeast India and the Himalayan foothills; (vii) the lakes and rivers of the montane region of Kashmir and Ladakh; and (viii) the mangrove forest and other wetlands of the island arcs of the Andaman and Nicobar Islands." },
+    { "id": "c21", "source": "s1", "quote": "Manipur Loktak Lake Floating phumdis; habitat of the Sangai deer" },
+    { "id": "c22", "source": "s1", "quote": "Odisha Chilika Lake Brackish lagoon; Irrawaddy dolphin, waterbirds and 118 fish species Bhitarkanika Mangroves Mangroves; saltwater crocodile and olive ridley turtle" },
+    { "id": "c23", "source": "s1", "quote": "Rajasthan Keoladeo National Park Waterbirds; historic wintering ground of Siberian crane Sambhar Lake Large inland saline lake; flamingos" },
+    { "id": "c24", "source": "s1", "quote": "Ladakh (UT) Tsomoriri High-altitude lake; black-necked crane and bar-headed goose" },
+    { "id": "c25", "source": "s1", "quote": "Lonar Lake Meteorite impact crater lake; saline-alkaline ecosystem" },
+    { "id": "c26", "source": "s1", "quote": "Vembanad-Kol Wetland Largest brackish wetland on the southwest coast" },
+    { "id": "c27", "source": "s1", "quote": "The Beas Conservation Reserve in Punjab holds India's only known population of the endangered Indus River dolphin. A reintroduction programme launched in 2017 released 47 gharials, nearly three decades after they vanished from the river." },
+    { "id": "c28", "source": "s1", "quote": "Khichan Wetland in Rajasthan hosts more than 22,000 wintering demoiselle cranes each year on just 54 hectares. Residents of the adjoining village actively protect the birds" },
+    { "id": "c29", "source": "s1", "quote": "Mizoram Pala Wetland Largest natural wetland of Mizoram; hoolock gibbon" },
+    { "id": "c30", "source": "s1", "quote": "Tripura Rudrasagar Lake Reservoir lake; fish and three-striped roof turtle" },
+    { "id": "c31", "source": "s1", "quote": "Hokera Wetland Reedbeds; white-eyed pochard" },
+    { "id": "c32", "source": "s1", "quote": "Gulf of Mannar Marine Biosphere Reserve Coral reefs and dugong" },
+    { "id": "c33", "source": "s1", "quote": "Chandertal Wetland High-altitude lake; snow leopard habitat" },
+    { "id": "c34", "source": "s1", "quote": "Notified under the Environment (Protection) Act, 1986, these Rules provide the regulatory framework for wetland conservation. They establish State/UT Wetlands Authorities and prohibit activities such as encroachment, waste dumping and untreated effluent discharge." },
+    { "id": "c35", "source": "s1", "quote": "NPCA merged the national programmes for lake and wetland conservation into one scheme. Updated NPCA Guidelines issued in 2024 give States an integrated and scientific framework for managing wetlands." },
+    { "id": "c36", "source": "s1", "quote": "Amrit Dharohar promotes the unique conservation values of India’s Ramsar Sites. It covers species and habitat conservation, nature tourism, wetland livelihoods and wetland carbon assessment." },
+    { "id": "c37", "source": "s1", "quote": "Mission Sahbhagita promotes participatory conservation; its Save Wetlands Campaign began in Goa on 4 February 2023." },
+    { "id": "c38", "source": "s1", "quote": "MISHTI targets mangrove restoration over 540 square kilometres in nine States and four UTs." },
+    { "id": "c39", "source": "s1", "quote": "Inaugurated on 2 October 2021, the portal serves as a dynamic knowledge repository on India’s wetlands." },
+    { "id": "c40", "source": "s1", "quote": "Indore and Udaipur became India’s first Ramsar-accredited Wetland Cities in January 2025" }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance (PIB backgrounder, 25 October 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India's Cold Desert Biosphere Reserve included in UNESCO's World Network; two new Ramsar Sites from Bihar (Ministry of Environment, Forest and Climate Change, 27 September 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2172428",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Site counts are dated to the October 2026 PIB backgrounder."},
+  "bengali_review": { "status": "PENDING" }
+}

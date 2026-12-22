@@ -1,0 +1,1124 @@
+{
+  "id": "himalayas",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "হিমালয়: এক নজরে",
+    "en": "The Himalayas at a glance"
+  },
+  "summary": {
+    "bn": "ভারতের উত্তরে নবীন ভঙ্গিল পর্বতের প্রাচীর। কীভাবে তৈরি, কত লম্বা, কোন দিকে বিস্তৃত, নদী দিয়ে আঞ্চলিক ভাগ, জলবায়ুতে প্রভাব, হিমবাহ ও নদীর উৎস, ভূমিকম্প-ধস আর উচ্চতা অনুযায়ী উদ্ভিদ।",
+    "en": "The young fold-mountain wall in the north: origin, length, orientation, river-based regional divisions, effect on climate, glaciers and river sources, earthquakes and landslides, and vegetation by altitude."
+  },
+  "tags": [
+    "himalaya",
+    "fold_mountains",
+    "regional_divisions",
+    "climate",
+    "glaciers"
+  ],
+  "groups": [
+    {
+      "id": "extent",
+      "title": {
+        "bn": "বিস্তার ও দিক",
+        "en": "Extent and orientation"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "হিমালয় কী",
+            "en": "What the Himalayas are"
+          },
+          "value": {
+            "bn": "একটি নয়, সমান্তরাল অনেকগুলি পর্বতশ্রেণির সারি; উত্তর ও উত্তর-পূর্বের পর্বতমালা = হিমালয় + উত্তর-পূর্বের পাহাড়",
+            "en": "A series of parallel ranges; the northern and north-eastern mountains = the Himalayas + the north-eastern hills"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "wall",
+          "level": 1,
+          "label": {
+            "bn": "উত্তরের প্রাচীর",
+            "en": "A wall in the north"
+          },
+          "value": {
+            "bn": "ভারতীয় উপমহাদেশ আর মধ্য ও পূর্ব এশিয়ার দেশগুলির মাঝে মজবুত ও লম্বা দেওয়ালের মতো দাঁড়িয়ে",
+            "en": "Stands like a strong, long wall between the subcontinent and Central and East Asia"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "great_himalaya_size",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য ও প্রস্থ",
+            "en": "Length and width"
+          },
+          "value": {
+            "bn": "মহা হিমালয় শ্রেণি পূর্ব-পশ্চিমে প্রায় ২,৫০০ কিমি লম্বা; প্রস্থ উত্তর-দক্ষিণে ১৬০–৪০০ কিমি",
+            "en": "The Great Himalayan range runs about 2,500 km east–west; the width is 160–400 km north–south"
+          },
+          "note": {
+            "bn": "মহা হিমালয় শ্রেণিকে 'কেন্দ্রীয় অক্ষীয় শ্রেণি'ও বলে। ১৬০–৪০০ কিমি গোটা পর্বতমালার প্রস্থ; হিমাদ্রি শ্রেণি একা অনেক সরু ('হিমালয়ের শ্রেণি' পাতায়)।",
+            "en": "Also called the central axial range. 160–400 km is the width of the whole system; the Himadri alone is far narrower (see the ranges page)."
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "orientation",
+          "level": 2,
+          "label": {
+            "bn": "কোথায় কোন দিকে বিস্তৃত",
+            "en": "Direction in different parts"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম ভারতে উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে; দার্জিলিং ও সিকিমে পূর্ব-পশ্চিমে; নাগাল্যান্ড, মণিপুর ও মিজোরামে উত্তর-দক্ষিণে",
+            "en": "NW–SE in north-western India; east–west in Darjiling and Sikkim; north–south in Nagaland, Manipur and Mizoram"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "divide",
+          "level": 2,
+          "label": {
+            "bn": "শুধু প্রাকৃতিক বাধা নয়",
+            "en": "More than a physical barrier"
+          },
+          "value": {
+            "bn": "জলবায়ু, নিষ্কাশন (নদী-ব্যবস্থা) ও সংস্কৃতিরও বিভাজক",
+            "en": "Also a climatic, drainage and cultural divide"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "subcontinent",
+          "level": 2,
+          "label": {
+            "bn": "উপমহাদেশের সীমা",
+            "en": "Bounds of the subcontinent"
+          },
+          "value": {
+            "bn": "উত্তরে হিমালয়, উত্তর-পশ্চিমে হিন্দুকুশ ও সুলেমান, উত্তর-পূর্বে পূর্বাচল পাহাড়, দক্ষিণে ভারত মহাসাগর",
+            "en": "Himalayas north, Hindukush and Sulaiman north-west, Purvachal hills north-east, Indian Ocean south"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "barrier_passes",
+          "level": 3,
+          "label": {
+            "bn": "অতীতে পার হওয়ার উপায়",
+            "en": "Crossing it in the past"
+          },
+          "value": {
+            "bn": "অন্য শ্রেণিগুলির সঙ্গে মিলে দুর্লঙ্ঘ্য বাধা; খাইবার, বোলান, শিপকি লা, নাথুলা, বমডিলার মতো কয়েকটি গিরিপথ ছাড়া পার হওয়া কঠিন ছিল",
+            "en": "With other ranges, a formidable barrier; hard to cross except by a few passes such as the Khyber, Bolan, Shipkila, Nathula and Bomdila"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "title": {
+        "bn": "উৎপত্তি ও গঠন",
+        "en": "Origin and structure"
+      },
+      "items": [
+        {
+          "id": "fold",
+          "level": 1,
+          "label": {
+            "bn": "কী ধরনের পর্বত",
+            "en": "Type of mountain"
+          },
+          "value": {
+            "bn": "ভঙ্গিল পর্বত: পাললিক শিলাস্তর চাপে ভাঁজ খেয়ে তৈরি; হিমালয় ও আল্পস এভাবেই গড়ে উঠেছে",
+            "en": "Fold mountains: sedimentary strata folded under compression, like the Himalayas and the Alps"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "young",
+          "level": 1,
+          "label": {
+            "bn": "নবীন ও নমনীয়",
+            "en": "Young and flexible"
+          },
+          "value": {
+            "bn": "উপদ্বীপের কঠিন, স্থির ভূখণ্ডের উল্টো: নবীন, দুর্বল ও নমনীয় গঠন; তাই এখনও চ্যুতি, ভাঁজ ও ঠেলা-তল তৈরি হচ্ছে",
+            "en": "Unlike the rigid Peninsular Block: young, weak and flexible, still forming faults, folds and thrust planes"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "youthful_rivers",
+          "level": 2,
+          "label": {
+            "bn": "যৌবন অবস্থার চিহ্ন",
+            "en": "Signs of youth"
+          },
+          "value": {
+            "bn": "দ্রুতগামী নদীতে কাটা; গিরিখাত, V-আকৃতির উপত্যকা, খরস্রোত ও জলপ্রপাত এই অবস্থার পরিচয়",
+            "en": "Cut by fast rivers; gorges, V-shaped valleys, rapids and waterfalls show this stage"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "tethys",
+          "level": 2,
+          "label": {
+            "bn": "টেথিস সাগর ও ভারতের যাত্রা",
+            "en": "The Tethys and India's journey"
+          },
+          "value": {
+            "bn": "প্রায় ২২.৫ কোটি বছর আগে পর্যন্ত টেথিস সাগর ভারতকে এশিয়া থেকে আলাদা রেখেছিল; প্রায় ২০ কোটি বছর আগে প্যানজিয়া ভাঙার সময় ভারতের উত্তরমুখী যাত্রা শুরু; ৪–৫ কোটি বছর আগে এশিয়ার সঙ্গে ধাক্কায় হিমালয় দ্রুত উঠে আসে",
+            "en": "The Tethys separated India from Asia till about 225 million years ago; India moved north from about 200 million years ago; it hit Asia 40–50 million years ago, rapidly uplifting the Himalayas"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "still_rising",
+          "level": 2,
+          "label": {
+            "bn": "হিমালয় কি এখনও বাড়ছে",
+            "en": "Still rising?"
+          },
+          "value": {
+            "bn": "হ্যাঁ; বিজ্ঞানীদের মতে গঠনপ্রক্রিয়া চলছে, উচ্চতা আজও বাড়ছে; ভারতীয় পাতের উত্তরমুখী সরণও থামেনি",
+            "en": "Yes: scientists believe the process continues and the height is still rising; the Indian plate is still moving north"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "plate_boundary",
+          "level": 3,
+          "label": {
+            "bn": "পাত-সীমানার ধরন",
+            "en": "Type of plate boundary"
+          },
+          "value": {
+            "bn": "হিমালয় বরাবর অধোগমন অঞ্চল ভারতীয় পাতের উত্তর সীমা: মহাদেশ–মহাদেশ অভিসারী সীমানা",
+            "en": "The subduction zone along the Himalayas is the Indian plate's northern boundary: continent–continent convergence"
+          },
+          "claims": [
+            "c14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regions",
+      "title": {
+        "bn": "নদী দিয়ে আঞ্চলিক ভাগ",
+        "en": "Regional divisions by rivers"
+      },
+      "items": [
+        {
+          "id": "basis",
+          "level": 2,
+          "label": {
+            "bn": "ভাগের ভিত্তি",
+            "en": "Basis of division"
+          },
+          "value": {
+            "bn": "হিমালয় কেটে বয়ে যাওয়া নদী; তিন ভাগ: পশ্চিম, মধ্য ও পূর্ব হিমালয়",
+            "en": "The rivers cutting across it; three parts: Western, Central and Eastern Himalayas"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "western",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম হিমালয়",
+            "en": "Western Himalayas"
+          },
+          "value": {
+            "bn": "সিন্ধু উপত্যকা থেকে উত্তরাখণ্ডের পূর্বে কালী নদীর উপত্যকা পর্যন্ত; তিন ভাগ: কাশ্মীর, হিমাচল ও উত্তরাখণ্ড হিমালয়",
+            "en": "Indus valley to the Kali valley in eastern Uttarakhand; three parts: Kashmir, Himachal and Uttarakhand Himalaya"
+          },
+          "note": {
+            "bn": "কালী নদী ঘাঘরার উপনদী।",
+            "en": "The Kali is a tributary of the Ghaghara."
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "kashmir",
+          "level": 2,
+          "label": {
+            "bn": "কাশ্মীর হিমালয়ের শ্রেণি",
+            "en": "Ranges of the Kashmir Himalaya"
+          },
+          "value": {
+            "bn": "কারাকোরাম, জাস্কর, লাদাখ ও পীর পাঞ্জাল",
+            "en": "Karakoram, Zaskar, Ladakh and Pir Panjal"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "kashmir_lakes_margs",
+          "level": 3,
+          "label": {
+            "bn": "ডাল হ্রদ ও 'মার্গ'",
+            "en": "Dal Lake and margs"
+          },
+          "value": {
+            "bn": "কাশ্মীর হিমালয়ের মিঠা জলের হ্রদের মধ্যে ডাল হ্রদ প্রধান, তার তীরে শ্রীনগর; গ্রীষ্মে পাহাড়ের ঢালের তৃণভূমি 'মার্গ', যেমন সোনমার্গ ও গুলমার্গ, শীতে বরফে স্কি খেলা হয়",
+            "en": "Dal Lake, with Srinagar on its banks, is the chief freshwater lake; summer meadows called margs, e.g. Sonmarg and Gulmarg, draw skiers in winter"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ]
+        },
+        {
+          "id": "himachal_region",
+          "level": 2,
+          "label": {
+            "bn": "হিমাচল হিমালয়",
+            "en": "Himachal Himalaya"
+          },
+          "value": {
+            "bn": "বেশিরভাগ হিমাচলপ্রদেশে; নদী চেনাব, রাভি ও বিয়াস; শ্রেণি ধৌলাধর ও পীর পাঞ্জাল; চন্দ্রতাল ও সূরজতাল হ্রদ",
+            "en": "Mostly Himachal Pradesh; rivers Chenab, Ravi and Beas; ranges Dhauladhar and Pir Panjal; Chandratal and Surajtal lakes"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "himachal_valleys",
+          "level": 3,
+          "label": {
+            "bn": "হিমাচলের উপত্যকা ও শৈলশহর",
+            "en": "Valleys and hill towns of Himachal"
+          },
+          "value": {
+            "bn": "কুলু, কাংড়া ও লাহুল উপত্যকা; শিমলা ও মানালি পর্যটনকেন্দ্র",
+            "en": "Kulu, Kangra and Lahul valleys; Shimla and Manali"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "uttarakhand",
+          "level": 2,
+          "label": {
+            "bn": "উত্তরাখণ্ড হিমালয়",
+            "en": "Uttarakhand Himalaya"
+          },
+          "value": {
+            "bn": "সতলুজ থেকে কালী নদী পর্যন্ত; পশ্চিম অংশ গাড়োয়াল, পূর্ব অংশ কুমায়ুন হিমালয়; নন্দাদেবী, কামেট, বদ্রীনাথ, কেদারনাথ শৃঙ্গ; গঙ্গোত্রী ও যমুনোত্রী হিমবাহ; নৈনিতাল ও ভীমতাল হ্রদ",
+            "en": "Satluj to Kali; west Garhwal, east Kumaon Himalaya; Nanda Devi, Kamet, Badrinath, Kedarnath; Gangotri and Yamunotri glaciers; Nainital and Bhimtal lakes"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "central",
+          "level": 2,
+          "label": {
+            "bn": "মধ্য (নেপাল) হিমালয়",
+            "en": "Central (Nepal) Himalaya"
+          },
+          "value": {
+            "bn": "কালী থেকে তিস্তা; বেশিরভাগ নেপালে, ভারতে শুধু পশ্চিম সিকিম ও দার্জিলিং অঞ্চল; মাউন্ট এভারেস্ট (নেপালে), কাঞ্চনজঙ্ঘা ও ভারত-চিন সীমান্তের নাথুলা এই অংশে",
+            "en": "Kali to Teesta; mostly in Nepal, in India only western Sikkim and Darjeeling; Everest (Nepal), Kanchenjunga and the Nathula pass lie here"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "sikkim_darjeeling",
+          "level": 3,
+          "label": {
+            "bn": "সিকিম-দার্জিলিং হিমালয়",
+            "en": "Sikkim–Darjeeling Himalaya"
+          },
+          "value": {
+            "bn": "খরস্রোতা তিস্তা ও তার নদী-ধাপ (টেরাস) বৈশিষ্ট্য; ঔপনিবেশিক আমলে ব্রিটিশরা এখানে চা-চাষ শুরু করে, দার্জিলিং চা আন্তর্জাতিকভাবে বিখ্যাত",
+            "en": "The swift Teesta and its terraces; the British began tea here in colonial times, and Darjeeling tea is world famous"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "eastern",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব (আসাম) হিমালয়",
+            "en": "Eastern (Assam) Himalaya"
+          },
+          "value": {
+            "bn": "তিস্তা থেকে পূর্বে ব্রহ্মপুত্র পর্যন্ত; পশ্চিম হিমালয়ের তুলনায় নিচু; প্রধান নদী ব্রহ্মপুত্র, কামেং, লোহিত ও সুবনসিরি",
+            "en": "Teesta to the Brahmaputra; lower than the Western Himalayas; rivers Brahmaputra, Kameng, Lohit and Subansiri"
+          },
+          "claims": [
+            "c25",
+            "c26"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate_rivers",
+      "title": {
+        "bn": "জলবায়ু, হিমবাহ ও নদীর উৎস",
+        "en": "Climate, glaciers and river sources"
+      },
+      "items": [
+        {
+          "id": "climatic_divide",
+          "level": 1,
+          "label": {
+            "bn": "জলবায়ুর বিভাজক",
+            "en": "A climatic divide"
+          },
+          "value": {
+            "bn": "সুমেরু বৃত্তের কাছ থেকে আসা ঠান্ডা উত্তুরে বাতাস আটকায়; মৌসুমি বায়ুকেও আটকে উপমহাদেশের ভেতরেই বৃষ্টি ঝরাতে বাধ্য করে",
+            "en": "Shields the subcontinent from cold northern winds born near the Arctic circle, and traps the monsoon so it rains within the subcontinent"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "snowfall",
+          "level": 1,
+          "label": {
+            "bn": "তুষারপাত",
+            "en": "Snowfall"
+          },
+          "value": {
+            "bn": "ভারতে তুষারপাত শুধু হিমালয় অঞ্চলে",
+            "en": "Snowfall is restricted to the Himalayan region"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "altitude",
+          "level": 3,
+          "label": {
+            "bn": "উচ্চতার প্রভাব: আগ্রা বনাম দার্জিলিং",
+            "en": "Altitude: Agra vs Darjiling"
+          },
+          "value": {
+            "bn": "একই অক্ষাংশে, তবু জানুয়ারিতে আগ্রা ১৬° সে., দার্জিলিং মাত্র ৪° সে.",
+            "en": "Same latitude, yet January: Agra 16°C, Darjiling only 4°C"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "perennial",
+          "level": 1,
+          "label": {
+            "bn": "হিমালয়ের নদী সারা বছর জল পায় কেন",
+            "en": "Why Himalayan rivers are perennial"
+          },
+          "value": {
+            "bn": "বরফগলা জল ও বৃষ্টি দুই থেকেই জল পায়; হিমালয় ওঠার সঙ্গে সঙ্গে ক্ষয় করে বিশাল গিরিখাত কেটেছে",
+            "en": "Fed by snowmelt and rain; they carved giant gorges as the Himalayas rose"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "ganga_source",
+          "level": 2,
+          "label": {
+            "bn": "গঙ্গার উৎস",
+            "en": "Source of the Ganga"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ডের উত্তরকাশী জেলায় গোমুখের কাছে গঙ্গোত্রী হিমবাহ (৩,৯০০ মি); এখানে নাম ভাগীরথী; মধ্য ও লঘু হিমালয় কেটে সরু গিরিখাতে বয়ে চলে",
+            "en": "Gangotri glacier near Gaumukh (3,900 m), Uttarkashi; called the Bhagirathi; cuts the Central and Lesser Himalayas in narrow gorges"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "alaknanda_yamuna",
+          "level": 2,
+          "label": {
+            "bn": "অলকানন্দা ও যমুনার উৎস",
+            "en": "Sources of the Alaknanda and Yamuna"
+          },
+          "value": {
+            "bn": "অলকানন্দা: বদ্রীনাথের ওপরে সতোপন্থ হিমবাহ। যমুনা: বান্দরপুঞ্ছ শ্রেণির (৬,৩১৬ মি) পশ্চিম ঢালে যমুনোত্রী হিমবাহ",
+            "en": "Alaknanda: Satopanth glacier above Badrinath. Yamuna: Yamunotri glacier on the western slopes of the Banderpunch range (6,316 m)"
+          },
+          "claims": [
+            "c32",
+            "c33"
+          ]
+        },
+        {
+          "id": "indus_brahmaputra",
+          "level": 3,
+          "label": {
+            "bn": "সিন্ধু ও ব্রহ্মপুত্রের উৎস",
+            "en": "Sources of the Indus and Brahmaputra"
+          },
+          "value": {
+            "bn": "দুটিই তিব্বতের কৈলাস শ্রেণিতে: সিন্ধু বোখার চু-র কাছে এক হিমবাহ থেকে (৪,১৬৪ মি); ব্রহ্মপুত্র মানস সরোবরের কাছে চেমায়ুংদুং হিমবাহ থেকে",
+            "en": "Both in the Kailash range, Tibet: the Indus from a glacier near Bokhar Chu (4,164 m); the Brahmaputra from the Chemayungdung glacier near Mansarovar"
+          },
+          "claims": [
+            "c34",
+            "c35"
+          ]
+        },
+        {
+          "id": "namcha_barwa",
+          "level": 3,
+          "label": {
+            "bn": "নামচা বারওয়ার গিরিখাত",
+            "en": "The Namcha Barwa gorge"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র মধ্য হিমালয়ে নামচা বারওয়ার (৭,৭৫৫ মি) কাছে গভীর গিরিখাত কেটে পাদদেশে সিয়াং বা ডিহাং নামে বেরিয়ে সাদিয়ার পশ্চিমে অরুণাচলপ্রদেশে ভারতে ঢোকে",
+            "en": "The Brahmaputra cuts a deep gorge near Namcha Barwa (7,755 m) and emerges as the Siang or Dihang, entering India west of Sadiya, Arunachal Pradesh"
+          },
+          "claims": [
+            "c36",
+            "c37"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hazards_vegetation",
+      "title": {
+        "bn": "ভূমিকম্প, ধস, উদ্ভিদ ও খনিজ",
+        "en": "Earthquakes, landslides, vegetation and minerals"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সবচেয়ে ভূমিকম্পপ্রবণ: জম্মু ও কাশ্মীর, লাদাখ, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, অরুণাচলপ্রদেশ, অসম, মেঘালয়, মণিপুর, মিজোরাম, নাগাল্যান্ড, ত্রিপুরা।", "en": "Picture: map of India with states coloured — Most earthquake-prone: Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Assam, Meghalaya, Manipur, Mizoram, Nagaland, Tripura." },
+        "caption": { "bn": "পশ্চিমবঙ্গের কেবল দার্জিলিং মহকুমা এই তালিকায়, তাই পশ্চিমবঙ্গ রং করা হয়নি। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Only the Darjeeling subdivision of West Bengal is in this list, so West Bengal is not coloured. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c38"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "সবচেয়ে ভূমিকম্পপ্রবণ", "en": "Most earthquake-prone"}, "states": ["jammu_kashmir", "ladakh", "himachal_pradesh", "uttarakhand", "sikkim", "arunachal_pradesh", "assam", "meghalaya", "manipur", "mizoram", "nagaland", "tripura"], "tone": "rose" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "earthquakes",
+          "level": 2,
+          "label": {
+            "bn": "ভূমিকম্প কেন",
+            "en": "Why earthquakes"
+          },
+          "value": {
+            "bn": "পাতের আটকে থাকা অংশে শক্তি জমে চাপ বাড়ে, হঠাৎ মুক্তি পেলে হিমালয়-চাপ বরাবর ভূমিকম্প। সবচেয়ে বিপন্ন: জম্মু ও কাশ্মীর, লাদাখ, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, পশ্চিমবঙ্গের দার্জিলিং মহকুমা ও উত্তর-পূর্বের সাতটি রাজ্য",
+            "en": "Energy builds where plates are locked and is released along the Himalayan arch. Most vulnerable: J&K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Darjeeling subdivision and all seven north-eastern states"
+          },
+          "claims": [
+            "c38"
+          ]
+        },
+        {
+          "id": "quake_zones",
+          "level": 3,
+          "label": {
+            "bn": "সবচেয়ে বিধ্বংসী ভূমিকম্পের এলাকা",
+            "en": "Areas of the most devastating quakes"
+          },
+          "value": {
+            "bn": "ভূমিকম্পের পাঁচ অঞ্চলের প্রথম দুটিতে (অতি উচ্চ ও উচ্চ ক্ষতির ঝুঁকি) সবচেয়ে বিধ্বংসী ভূমিকম্প হয়েছে; এমন এলাকা: উত্তর-পূর্বের রাজ্য, বিহারে ভারত-নেপাল সীমান্তে দ্বারভাঙ্গা ও আরারিয়ার উত্তর, উত্তরাখণ্ড, পশ্চিম হিমাচলপ্রদেশ (ধরমশালার আশপাশ), কাশ্মীর উপত্যকা এবং কচ্ছ (গুজরাত)",
+            "en": "The first two of five zones saw the most devastating quakes: the north-east, north of Darbhanga and Araria in Bihar, Uttarakhand, western Himachal (around Dharamshala), the Kashmir valley and Kuchchh"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "landslides",
+          "level": 2,
+          "label": {
+            "bn": "ধসের ঝুঁকি",
+            "en": "Landslide risk"
+          },
+          "value": {
+            "bn": "হিমালয়ের অস্থির, নবীন পার্বত্য অঞ্চল ধসের 'অতি উচ্চ' ঝুঁকিতে; অসমের সমভূমি বাদে সব হিমালয়ী ও উত্তর-পূর্বের রাজ্য 'উচ্চ' ঝুঁকিতে",
+            "en": "Unstable young Himalayan areas are in the very high zone; all Himalayan and north-eastern states except the Assam plains are in the high zone"
+          },
+          "claims": [
+            "c40",
+            "c41"
+          ]
+        },
+        {
+          "id": "vegetation_zones",
+          "level": 2,
+          "label": {
+            "bn": "উচ্চতা অনুযায়ী উদ্ভিদ",
+            "en": "Vegetation by altitude"
+          },
+          "value": {
+            "bn": "পাদদেশে পর্ণমোচী বন, ১,০০০–২,০০০ মিটারে আর্দ্র নাতিশীতোষ্ণ বন; ক্রান্তীয় থেকে তুন্দ্রা পর্যন্ত পরপর বদল",
+            "en": "Deciduous forest in the foothills, wet temperate forest at 1,000–2,000 m; a succession from tropical to tundra"
+          },
+          "claims": [
+            "c42"
+          ]
+        },
+        {
+          "id": "chir_deodar",
+          "level": 3,
+          "label": {
+            "bn": "চির পাইন ও দেওদার",
+            "en": "Chir pine and deodar"
+          },
+          "value": {
+            "bn": "১,৫০০–১,৭৫০ মিটারে পাইন বন, চির পাইন বাণিজ্যিকভাবে কাজের গাছ; দেওদার মূলত হিমালয়ের পশ্চিম অংশে জন্মায়, টেকসই কাঠ, নির্মাণে লাগে",
+            "en": "Pine forests at 1,500–1,750 m with the useful chir pine; deodar, mainly in the western Himalayas, a durable building timber"
+          },
+          "claims": [
+            "c43",
+            "c44"
+          ]
+        },
+        {
+          "id": "alpine",
+          "level": 3,
+          "label": {
+            "bn": "আল্পীয় তৃণভূমি ও ঋতুভিত্তিক পশুচারণ",
+            "en": "Alpine pastures and transhumance"
+          },
+          "value": {
+            "bn": "৩,০০০–৪,০০০ মিটারে সিলভার ফার, জুনিপার, বার্চ, রডোডেনড্রন; এই চারণভূমিতে গুজ্জর, বকরওয়াল, ভোটিয়া ও গদ্দিরা ঋতু বদলে পশু চরায়। গাড়োয়ালে ৩,০০০–৪,৫০০ মিটারের তৃণভূমির নাম 'বুগিয়াল'",
+            "en": "Silver fir, juniper, birch, rhododendron at 3,000–4,000 m; Gujjars, Bakarwals, Bhotiyas and Gaddis practise transhumance; in Garhwal the 3,000–4,500 m meadows are bugyals"
+          },
+          "claims": [
+            "c45",
+            "c46"
+          ]
+        },
+        {
+          "id": "south_slopes",
+          "level": 3,
+          "label": {
+            "bn": "দক্ষিণ ঢাল বেশি সবুজ কেন",
+            "en": "Why the southern slopes are greener"
+          },
+          "value": {
+            "bn": "দক্ষিণ ঢালে বৃষ্টি বেশি, তাই উদ্ভিদ ঘন; উত্তরমুখী ঢাল শুকনো। আরও উঁচুতে শ্যাওলা ও লাইকেন (তুন্দ্রা)",
+            "en": "More rain on the southern slopes; north-facing slopes are drier; mosses and lichens higher up"
+          },
+          "claims": [
+            "c45"
+          ]
+        },
+        {
+          "id": "hot_springs",
+          "level": 3,
+          "label": {
+            "bn": "উষ্ণ প্রস্রবণ",
+            "en": "Hot springs"
+          },
+          "value": {
+            "bn": "হিমালয়ে অনেক উষ্ণ প্রস্রবণ, যেমন নুব্রা উপত্যকা, মণিকরণ, ক্ষীরগঙ্গা",
+            "en": "Many hot springs, e.g. Nubra valley, Manikaran, Kheerganga"
+          },
+          "claims": [
+            "c47"
+          ]
+        },
+        {
+          "id": "minerals",
+          "level": 3,
+          "label": {
+            "bn": "হিমালয়ের খনিজ বলয়",
+            "en": "The Himalayan mineral belt"
+          },
+          "value": {
+            "bn": "তামা, সিসা, দস্তা, কোবাল্ট ও টাংস্টেন; পূর্ব ও পশ্চিম দুই অংশেই",
+            "en": "Copper, lead, zinc, cobalt and tungsten, in both the east and west"
+          },
+          "claims": [
+            "c48"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "২,৫০০ কিমি মহা হিমালয় (কেন্দ্রীয় অক্ষীয়) শ্রেণির পূর্ব-পশ্চিম দৈর্ঘ্য; ১৬০–৪০০ কিমি উত্তর-দক্ষিণে প্রস্থ। দুটি সংখ্যা গুলিয়ে ফেলো না।"
+      },
+      {
+        "bn": "দার্জিলিং-সিকিমে হিমালয় পূর্ব-পশ্চিমে, কিন্তু নাগাল্যান্ড-মণিপুর-মিজোরামে উত্তর-দক্ষিণে বিস্তৃত।"
+      },
+      {
+        "bn": "মধ্য হিমালয়ের সীমা কালী থেকে তিস্তা; পূর্ব হিমালয় তিস্তা থেকে ব্রহ্মপুত্র। উত্তরাখণ্ড হিমালয় সতলুজ থেকে কালী।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিম থেকে পূর্বে নদীর সীমা: সিন্ধু – কালী – তিস্তা – ব্রহ্মপুত্র = পশ্চিম | মধ্য (নেপাল) | পূর্ব (আসাম) হিমালয়। উত্তরাখণ্ডে পশ্চিমে গাড়োয়াল, পূর্বে কুমায়ুন।"
+    },
+    "quick": [
+      {
+        "bn": "মহা হিমালয় শ্রেণি ~২,৫০০ কিমি লম্বা; প্রস্থ ১৬০–৪০০ কিমি"
+      },
+      {
+        "bn": "ভারত-এশিয়া সংঘর্ষ: ৪–৫ কোটি বছর আগে; হিমালয় আজও উঠছে"
+      },
+      {
+        "bn": "গঙ্গোত্রী (গোমুখ, ৩,৯০০ মি) → ভাগীরথী; সতোপন্থ → অলকানন্দা; যমুনোত্রী (বান্দরপুঞ্ছ) → যমুনা"
+      },
+      {
+        "bn": "উদ্ভিদ: ১,০০০–২,০০০ মি আর্দ্র নাতিশীতোষ্ণ; ১,৫০০–১,৭৫০ মি চির পাইন; ৩,০০০–৪,০০০ মি আল্পীয়"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "himalaya"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "divisions"
+      }
+    ],
+    "facts": [
+      "GK-GEO-021",
+      "GK-ENV-003"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The North and Northeastern Mountains consist of the Himalayas and the Northeastern hills. The Himalayas consist of a series of parallel mountain ranges."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The general orientation of these ranges is from northwest to the southeast direction in the northwestern part of India. Himalayas in the Darjiling and Sikkim regions lie in an eastwest direction,"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "In Nagaland, Manipur and Mizoram, they are in the northsouth direction."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The approximate length of the Great Himalayan range, also known as the central axial range, is 2,500 km from east to west, and their width varies between 160-400 km from north to south. It is also evident from the map that the Himalayas stand almost like a strong and long wall between the Indian subcontinent and the Central and East Asian countries."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "Himalayas are not only the physical barrier, they are also a climatic, drainage and cultural divide."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "page": "p. 5",
+      "quote": "bounded by the Himalayas in the north, Hindukush and Sulaiman ranges in the north-west, Purvachal hills in the north-east and by the large expanse of the Indian ocean in the south, it forms a great geographic entity known as the Indian subcontinent."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "page": "p. 5",
+      "quote": "The Himalayas, together with other ranges, have acted as a formidable physical barrier in the past. Except for a few mountain passes such as the Khyber, the Bolan, the Shipkila, the Nathula, the Bomdila, etc. it was difficult to cross it."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "page": "p. 9",
+      "quote": "The relatively young and lofty northern mountain ranges have been formed by the folding of rock layers."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 9",
+      "quote": "Fold mountains are formed due to the compression of sedimentary rock strata of the earth's crust. This process is known as folding. The Himalayas and the Alps were formed through this process."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "The Himalayas along with other Peninsular mountains are young, weak and flexible in their geological structure unlike the rigid and stable Peninsular Block. Consequently, they are still subjected to the interplay of exogenic and endogenic forces, resulting in the development of faults, folds and thrust plains. These mountains are tectonic in origin, dissected by fast-flowing rivers which are in their youthful stage. Various landforms like gorges, V-shaped valleys, rapids, waterfalls, etc. are indicative of this stage."
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "page": "p. 34",
+      "quote": "India was a large island situated off the Australian coast, in a vast ocean. The Tethys Sea separated it from the Asian continent till about 225 million years ago. India is supposed to have started her northward journey about 200 million years ago at the time when Pangaea broke. India collided with Asia about 40-50 million years ago causing rapid uplift of the Himalayas."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "page": "p. 34",
+      "quote": "From 40 million years ago and thereafter, the event of formation of the Himalayas took place. Scientists believe that the process is still continuing and the height of the Himalayas is rising even to this date."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 8",
+      "quote": "This northward movement of the Indian plate is still continuing and it has significant consequences on the physical environment of the Indian subcontinent."
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "page": "p. 34",
+      "quote": "The subduction zone along the Himalayas forms the northern plate boundary in the form of continent— continent convergence."
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "page": "p. 13",
+      "quote": "The rivers that originate from the Himalayas create deep gorges in their course. The regional divisions of the Himalayas have been made on the basis of these cross-cutting rivers. The regional divisions of the Himalayas are: 1. Western Himalayas 2. Central Himalayas 3. Eastern Himalayas"
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "page": "p. 14",
+      "quote": "The Western Himalayas which stretches from the Indus river valley to the north of Jammu and Kashmir upto the Kali river valley (River Ghaghara's tributary) in the eastern part of Uttarakhand can be classified into three: Kashmir Himalaya, Himachal Himalaya, Uttarakhand Himalaya."
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "page": "p. 14",
+      "quote": "The important mountain ranges of Kashmir Himalaya containing snow covered peaks, valley and hill ranges are Karakoram, Zaskar, Ladakh and Pir Panjal."
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "page": "p. 15",
+      "quote": "There are numerous fresh water lakes in the Kashmir Himalaya and Dal Lake is important among them. Srinagar is situated on the banks of this lake."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "page": "p. 16",
+      "quote": "‘Margs’ are meadows formed along the mountain slopes during the summer season. As these margs get covered under snow during winter, the region attracts tourists for winter games such as skiing. Sonmarg and Gulmarg are examples."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "page": "p. 16",
+      "quote": "The major share of Himachal Himalaya is the state of Himachal Pradesh. Chenab, Ravi and Beas are the important rivers in this mountainous region. Dhowladhar and Pir Panjal are the mountain ranges in this region. Several freshwater lakes like Chandratal and Surajtal are found in these mountain ranges."
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "page": "p. 17",
+      "quote": "Beautiful valleys such as Kulu, Kangra and Lahul and tourist centres such as Shimla and Manali attract numerous tourists."
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "page": "p. 17",
+      "quote": "The Uttarakhand Himalaya is part of the Himalayas which extends from River Satluj to River Kali. Its western side is known as Gadwal Himalaya and the eastern side is known as Kumaon Himalayas. Several high peaks such as Nandadevi, Kamet, Badrinath, Kedarnath etc. are situated in the Uttarakhand Himalaya. The Gangotri and Yamunotri glaciers from where the rivers Ganga and Yamuna originate and freshwater lakes such as Nainital and Bhimtal are also situated in this region."
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "page": "p. 18",
+      "quote": "The part of Himalayas from River Kali to River Teesta is the Central Himalayas. It is also known as the Nepal Himalaya, since the majority of this region falls in Nepal. Only the Western Sikkim and Darjeeling region of the Central Himalayas are in India. The world’s highest peak – Mount Everest-is in Nepal. Mount Kanchenjunga and the Nathula Pass along the India-China border are located in this region."
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "page": "p. 19",
+      "quote": "The swift flowing Teesta River and its stream terraces are the features of the Sikkim Himalaya. The British, having identified the favourable conditions, started tea cultivation here during the colonial era. The Darjeeling tea produced here is internationally famous."
+    },
+    {
+      "id": "c25",
+      "source": "s3",
+      "page": "p. 19",
+      "quote": "These are low hills as compared to the Western Himalayas, extending from River Teesta to River Brahmaputra in the east. This is also known as Assam Himalayas."
+    },
+    {
+      "id": "c26",
+      "source": "s3",
+      "page": "p. 19",
+      "quote": "Brahmaputra, Kameng, Lohit and Subansiri are the important rivers in the Eastern Himalayas region."
+    },
+    {
+      "id": "c27",
+      "source": "s5",
+      "page": "p. 29",
+      "quote": "The lofty Himalayas in the north along with its extensions act as an effective climatic divide. The towering mountain chain provides an invincible shield to protect the subcontinent from the cold northern winds. These cold and chilly winds originate near the Arctic circle and blow across central and eastern Asia. The Himalayas also trap the monsoon winds, forcing them to shed their moisture within the subcontinent."
+    },
+    {
+      "id": "c28",
+      "source": "s5",
+      "page": "p. 38",
+      "quote": "Snowfall is restricted to the Himalayan region."
+    },
+    {
+      "id": "c29",
+      "source": "s5",
+      "page": "p. 29",
+      "quote": "Agra and Darjiling are located on the same latitude, but temperature of January in Agra is 16°°C whereas it is only 4°°C in Darjiling."
+    },
+    {
+      "id": "c30",
+      "source": "s6",
+      "page": "p. 19",
+      "quote": "Since these are fed both by melting of snow and precipitation, rivers of this system are perennial. These rivers pass through the giant gorges carved out by the erosional activity carried on simultaneously with the uplift of the Himalayas."
+    },
+    {
+      "id": "c31",
+      "source": "s6",
+      "page": "p. 21",
+      "quote": "It rises in the Gangotri glacier near Gaumukh (3,900 m) in the Uttarkashi district of Uttarakhand. Here, it is known as the Bhagirathi. It cuts through the Central and the Lesser Himalayas in narrow gorges."
+    },
+    {
+      "id": "c32",
+      "source": "s6",
+      "page": "p. 21",
+      "quote": "The Alaknanda has its source in the Satopanth glacier above Badrinath."
+    },
+    {
+      "id": "c33",
+      "source": "s6",
+      "page": "p. 22",
+      "quote": "The Yamuna, the western most and the longest tributary of the Ganga, has its source in the Yamunotri glacier on the western slopes of Banderpunch range (6,316 m)."
+    },
+    {
+      "id": "c34",
+      "source": "s6",
+      "page": "p. 20",
+      "quote": "It originates from a glacier near Bokhar Chu (31°°15' N latitude and 81°°40' E longitude) in the Tibetan region at an altitude of 4,164 m in the Kailash Mountain range."
+    },
+    {
+      "id": "c35",
+      "source": "s6",
+      "page": "p. 22",
+      "quote": "The Brahmaputra, one of the largest rivers of the world, has its origin in the Chemayungdung glacier of the Kailash range near the Mansarovar lake."
+    },
+    {
+      "id": "c36",
+      "source": "s6",
+      "page": "p. 22",
+      "quote": "It emerges as a turbulent and dynamic river after carving out a deep gorge in the Central"
+    },
+    {
+      "id": "c37",
+      "source": "s6",
+      "page": "p. 23",
+      "quote": "Himalayas near Namcha Barwa (7,755 m). The river emerges from the foothills under the name of Siang or Dihang. It enters India west of Sadiya town in Arunachal Pradesh."
+    },
+    {
+      "id": "c38",
+      "source": "s7",
+      "page": "p. 56",
+      "quote": "Excessive accumulation of energy results in building up of stress, which ultimately leads to the breaking up of the lock and the sudden release of energy causes earthquakes along the Himalayan arch. Some of the most vulnerable union territories/states are Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and the Darjeeling subdivision of West Bengal, and all the seven states of the northeast."
+    },
+    {
+      "id": "c39",
+      "source": "s7",
+      "page": "p. 56",
+      "quote": "Out of these, the first two zones had experienced some of the most devastating earthquakes in India. As shown in the Figure 6.2, areas vulnerable to these earthquakes are the North-east states, areas to the north of Darbhanga and Araria along the Indo-Nepal border in Bihar, Uttarakhand, Western Himachal Pradesh (around Dharamshala) and Kashmir Valley in the Himalayan region and the Kuchchh (Gujarat)."
+    },
+    {
+      "id": "c40",
+      "source": "s7",
+      "page": "p. 66",
+      "quote": "Very High Vulnerability Zone : Highly unstable, relatively young mountainous areas in the Himalayas and Andaman and Nicobar, high rainfall regions with steep slopes in the Western Ghats and Nilgiris, the north-eastern regions,"
+    },
+    {
+      "id": "c41",
+      "source": "s7",
+      "page": "p. 67",
+      "quote": "All the Himalayan states and the states from the north-eastern regions except the plains of Assam are included in the high vulnerability zones."
+    },
+    {
+      "id": "c42",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous forests are found in the foothills of the Himalayas. It is succeeded by the wet temperate type of forests between an altitude of 1,000-2,000 m."
+    },
+    {
+      "id": "c43",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "Between 1,500-1,750 m, pine forests are also well-developed in this zone, with Chir Pine as a very useful commercial tree."
+    },
+    {
+      "id": "c44",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "Deodar, a highly valued endemic species grows mainly in the western part of the Himalayan range. Deodar is a durable wood mainly used in construction activity."
+    },
+    {
+      "id": "c45",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "Silver firs, junipers, pines, birch and rhododendrons, etc. occur between 3,000-4,000 m. However, these pastures are used extensively for transhumance by tribes like the Gujjars, the Bakarwals, the Bhotiyas and the Gaddis. The southern slopes of the Himalayas carry a thicker vegetation cover because of relatively higher precipitation than the drier north-facing slopes. At higher altitudes, mosses and lichens form part of the tundra vegetation."
+    },
+    {
+      "id": "c46",
+      "source": "s3",
+      "page": "p. 18",
+      "quote": "The meadows in the Himalayas found between 3000 to 4500 metres (between the tree line and the snow line) are called bugyals in the Gadwal region."
+    },
+    {
+      "id": "c47",
+      "source": "s3",
+      "page": "p. 17",
+      "quote": "Numerous hot springs can be seen in the Himalayan terrain, for eg., Nubra Valley, Manikaran, Kheerganga."
+    },
+    {
+      "id": "c48",
+      "source": "s9",
+      "page": "p. 54",
+      "quote": "The Himalayan belt is another mineral belt where copper, lead, zinc, cobalt and tungsten are known to occur. They occur on both the eastern and western parts."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 1: India — Location (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 1: On the Roof of the World",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Fundamentals of Physical Geography (Class XI), Chapter 4: Distribution of Oceans and Continents (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy204.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: kegy102 'southwest to the northwest' alignment for Arunachal (should be northeast), the garbled 'Greater Himalayan range ... includes the Shiwalik' line, and the 64-million-year plains date (conflicts with the 40–50 Ma collision in kegy204)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

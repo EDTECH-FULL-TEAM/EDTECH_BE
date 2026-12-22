@@ -14,6 +14,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { validateChapter, validateFigures, publisherOf } = require('./books.validate');
+const contentFiles = require('./contentFiles');
 
 // BOOKS_DIR lets tests point at a fixture folder.
 const ROOT = process.env.BOOKS_DIR || path.join(__dirname, '../../db/books');
@@ -40,6 +41,8 @@ const sectionTag = (chapterCode, sectionId) => `book:${chapterCode}:${sectionId}
 const chapterTag = (chapterCode) => `book:${chapterCode}`;
 
 const cache = new Map();
+/** The files of a book folder that change what students see (drafts/ never loads). */
+const BOOK_FILE = (rel) => !rel.startsWith('drafts/') && /^(ch\d{2}-[a-z0-9-]+\.json|toc\.js|pyq_map\.json|figures\.json)$/.test(rel);
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -61,10 +64,14 @@ function loadBook(book, { dir = ROOT, fresh = false } = {}) {
   const meta = BOOKS[book];
   if (!meta) return null;
   const key = `${dir}:${book}`;
-  if (!fresh && cache.has(key)) return cache.get(key);
   const bookDir = path.join(dir, meta.dir);
+  // A pulled or edited chapter file shows without a server restart (contentFiles.js).
+  const changed = contentFiles.changedSince(`books:${key}`, bookDir, BOOK_FILE);
+  if (!fresh && !changed && cache.has(key)) return cache.get(key);
+  if (changed && onFilesChanged) setImmediate(onFilesChanged);
   const tocFile = path.join(bookDir, 'toc.js');
   if (!fs.existsSync(tocFile)) return null;
+  delete require.cache[require.resolve(tocFile)];
   const toc = require(tocFile);
   const chapters = new Map();
   const errors = [];
@@ -127,6 +134,11 @@ function loadBook(book, { dir = ROOT, fresh = false } = {}) {
  * file's `status`; they are loaded by bookAdmin.service (at start-up, after each change and at most a minute old).
  */
 let overrides = new Map();
+/** Called (once per detected change) when a book folder changed on disk, so the practice questions follow. */
+let onFilesChanged = null;
+function setOnFilesChanged(fn) {
+  onFilesChanged = fn;
+}
 function setOverrides(map) {
   overrides = map;
 }
@@ -287,6 +299,7 @@ function planChapters(topic, { n, of }) {
 }
 
 module.exports = {
+  setOnFilesChanged,
   BOOKS,
   BOOK_FOR_TOPIC,
   planChapters,

@@ -1,0 +1,904 @@
+{
+  "id": "chandrayaan_1",
+  "section": "space",
+  "kind": "mission",
+  "order": 30,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "চন্দ্রযান-১",
+    "en": "Chandrayaan-1"
+  },
+  "summary": {
+    "bn": "ভারতের প্রথম চন্দ্র অভিযান: ২২ অক্টোবর ২০০৮ শ্রীহরিকোটা থেকে PSLV-C11-এ উৎক্ষেপণ, ১১টি যন্ত্র, চাঁদে জলের চিহ্ন আবিষ্কার, ৩১২ দিন সক্রিয়।",
+    "en": "India's first mission to the Moon: launched by PSLV-C11 from Sriharikota on 22 October 2008, 11 instruments, found traces of water, operated for 312 days."
+  },
+  "tags": [
+    "moon",
+    "lunar_mission",
+    "pslv",
+    "water_on_moon"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it was"
+          },
+          "value": {
+            "bn": "ভারতের প্রথম চন্দ্র অভিযান",
+            "en": "India's first mission to the Moon"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "name_meaning",
+          "level": 1,
+          "label": {
+            "bn": "নামের অর্থ",
+            "en": "Meaning of the name"
+          },
+          "value": {
+            "bn": "চন্দ্র = চাঁদ, যান = বাহন; অর্থাৎ চাঁদের মহাকাশযান",
+            "en": "Chandra = Moon, Yaan = vehicle: the lunar spacecraft"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "launch_date",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণের তারিখ",
+            "en": "Launch date"
+          },
+          "value": {
+            "bn": "২২ অক্টোবর ২০০৮",
+            "en": "22 October 2008"
+          },
+          "claims": [
+            "c01",
+            "c03"
+          ]
+        },
+        {
+          "id": "launch_site",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ কেন্দ্র",
+            "en": "Launch site"
+          },
+          "value": {
+            "bn": "সতীশ ধাওয়ান মহাকাশ কেন্দ্র (SDSC SHAR), শ্রীহরিকোটা",
+            "en": "Satish Dhawan Space Centre SHAR, Sriharikota"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "launch_vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "পিএসএলভি-সি১১ (PSLV-C11)",
+            "en": "PSLV-C11"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "beyond_earth",
+          "level": 2,
+          "label": {
+            "bn": "কোন দিক থেকে প্রথম",
+            "en": "A first in what sense"
+          },
+          "value": {
+            "bn": "পৃথিবীর কক্ষপথ ছাড়িয়ে ভারতের প্রথম মহাকাশযান অভিযান",
+            "en": "India's first spacecraft mission beyond Earth's orbit"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "approval",
+          "level": 3,
+          "label": {
+            "bn": "সরকারি অনুমোদন",
+            "en": "Government approval"
+          },
+          "value": {
+            "bn": "নভেম্বর ২০০৩-এ ভারত সরকার ইসরোর প্রস্তাব অনুমোদন করে",
+            "en": "The Government of India approved ISRO's proposal in November 2003"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "idea",
+          "level": 3,
+          "label": {
+            "bn": "ভাবনার সূত্রপাত",
+            "en": "Where the idea began"
+          },
+          "value": {
+            "bn": "১৯৯৯ সালে ইন্ডিয়ান অ্যাকাডেমি অব সায়েন্সেস-এর এক সভায় প্রথম প্রস্তাব, ২০০০ সালে অ্যাস্ট্রোনটিক্যাল সোসাইটি অব ইন্ডিয়ায় আলোচনা; তারপর ইসরো 'ন্যাশনাল লুনার মিশন টাস্ক ফোর্স' গঠন করে",
+            "en": "First mooted at a meeting of the Indian Academy of Sciences in 1999, discussed in the Astronautical Society of India in 2000; ISRO then set up a National Lunar Mission Task Force"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "launch_orbit",
+      "title": {
+        "bn": "উৎক্ষেপণ ও কক্ষপথ",
+        "en": "Launch and orbit"
+      },
+      "items": [
+        {
+          "id": "pslv_xl",
+          "level": 2,
+          "label": {
+            "bn": "পিএসএলভি-র কোন সংস্করণ",
+            "en": "Which PSLV version"
+          },
+          "value": {
+            "bn": "XL সংস্করণ (বড় স্ট্র্যাপ-অন মোটর PSOM-XL)",
+            "en": "The XL variant (larger PSOM-XL strap-on motors)"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "pslv_flight",
+          "level": 3,
+          "label": {
+            "bn": "পিএসএলভি-র কততম উড্ডয়ন",
+            "en": "Which PSLV flight"
+          },
+          "value": {
+            "bn": "চতুর্দশ (১৪তম) উড্ডয়ন",
+            "en": "The fourteenth flight"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "launch_pad",
+          "level": 3,
+          "label": {
+            "bn": "উৎক্ষেপণ মঞ্চ ও সময়",
+            "en": "Launch pad and time"
+          },
+          "value": {
+            "bn": "দ্বিতীয় উৎক্ষেপণ মঞ্চ (Second Launch Pad), সকাল ০৬:২২ (ভারতীয় সময়), ৫২ ঘণ্টার কাউন্টডাউনের পর",
+            "en": "Second Launch Pad, 06:22 IST, after a 52-hour countdown"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "launch_mass",
+          "level": 2,
+          "label": {
+            "bn": "উৎক্ষেপণ-ভর",
+            "en": "Lift-off mass"
+          },
+          "value": {
+            "bn": "১৩৮০ কেজি",
+            "en": "1380 kg"
+          },
+          "note": {
+            "bn": "তুলনায় চন্দ্রযান-২-এর ভর ৩৮৫০ কেজি।",
+            "en": "Chandrayaan-2, by comparison, weighs 3850 kg."
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "transfer_orbit",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কক্ষপথ (পৃথিবীর চারদিকে)",
+            "en": "First orbit (around the Earth)"
+          },
+          "value": {
+            "bn": "ট্রান্সফার অরবিট: অনুসূর (পেরিজি) ২৫৫ কিমি, অপসূর (অ্যাপোজি) ২২,৮৬০ কিমি, বিষুবরেখার সঙ্গে ১৭.৯° কোণে",
+            "en": "Transfer orbit: perigee 255 km, apogee 22,860 km, inclined 17.9° to the equator"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "lunar_orbit",
+          "level": 2,
+          "label": {
+            "bn": "চাঁদের কক্ষপথ",
+            "en": "Lunar orbit"
+          },
+          "value": {
+            "bn": "চাঁদের পৃষ্ঠ থেকে ১০০ কিমি উঁচুতে (১০০ কিমি × ১০০ কিমি চন্দ্র-কক্ষপথ)",
+            "en": "100 km above the lunar surface (100 km × 100 km lunar orbit)"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "orbit_raised",
+          "level": 3,
+          "label": {
+            "bn": "কক্ষপথ উঁচু করা",
+            "en": "Orbit raised"
+          },
+          "value": {
+            "bn": "মূল লক্ষ্যগুলি পূরণের পর মে ২০০৯-এ কক্ষপথ ২০০ কিমিতে তোলা হয়",
+            "en": "Raised to 200 km in May 2009, after the main objectives were met"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "spacecraft_bus",
+          "level": 3,
+          "label": {
+            "bn": "মহাকাশযানের গঠন",
+            "en": "Spacecraft build"
+          },
+          "value": {
+            "bn": "১.৫ মিটার বাহুর ঘনক; IRS উপগ্রহে ব্যবহৃত I-1-K বাসের উপর তৈরি",
+            "en": "A cube of side 1.5 m, based on the I-1-K bus used in the IRS satellites"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "power_life",
+          "level": 2,
+          "label": {
+            "bn": "শক্তি ও পরিকল্পিত আয়ু",
+            "en": "Power and planned life"
+          },
+          "value": {
+            "bn": "৭০০ ওয়াট; পরিকল্পিত মিশন-আয়ু ২ বছর",
+            "en": "700 W; planned mission life 2 years"
+          },
+          "claims": [
+            "c16",
+            "c13"
+          ]
+        },
+        {
+          "id": "idsn",
+          "level": 3,
+          "label": {
+            "bn": "ভারতীয় ডিপ স্পেস নেটওয়ার্ক (IDSN)",
+            "en": "Indian Deep Space Network (IDSN)"
+          },
+          "value": {
+            "bn": "এই অভিযানের প্রয়োজনে উৎক্ষেপণের আগে তৈরি; বায়ালালুতে ৩২ মিটার ও ১৮ মিটার ব্যাসের দুটি অ্যান্টেনা",
+            "en": "Built before the launch as a mission requirement; 32 m and 18 m antennas at Byalalu"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "title": {
+        "bn": "বৈজ্ঞানিক যন্ত্র",
+        "en": "Scientific instruments"
+      },
+      "items": [
+        {
+          "id": "eleven",
+          "level": 1,
+          "label": {
+            "bn": "মোট যন্ত্র",
+            "en": "Total instruments"
+          },
+          "value": {
+            "bn": "১১টি; ভারত, আমেরিকা, ব্রিটেন, জার্মানি, সুইডেন ও বুলগেরিয়ায় তৈরি",
+            "en": "11, built in India, USA, UK, Germany, Sweden and Bulgaria"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "split",
+          "level": 2,
+          "label": {
+            "bn": "দেশি-বিদেশি ভাগ",
+            "en": "Indian and foreign"
+          },
+          "value": {
+            "bn": "৫টি ভারতীয়; বাকি ৬টি বিদেশি: ইউরোপীয় মহাকাশ সংস্থা (ESA) ৩, নাসা ২, বুলগেরিয়ান অ্যাকাডেমি অব সায়েন্সেস ১",
+            "en": "5 Indian; 6 foreign: ESA 3, NASA 2, Bulgarian Academy of Sciences 1"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "indian_payloads",
+          "level": 3,
+          "label": {
+            "bn": "ভারতীয় ৫টি যন্ত্র",
+            "en": "The five Indian instruments"
+          },
+          "value": {
+            "bn": "TMC (টেরেন ম্যাপিং ক্যামেরা), HySI (হাইপার স্পেকট্রাল ইমেজার), LLRI (লুনার লেজার রেঞ্জিং), HEX (হাই এনার্জি এক্স-রে স্পেকট্রোমিটার), MIP (মুন ইমপ্যাক্ট প্রোব)",
+            "en": "TMC, HySI, LLRI, HEX and the Moon Impact Probe (MIP)"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "foreign_payloads",
+          "level": 3,
+          "label": {
+            "bn": "বিদেশি ৬টি যন্ত্র",
+            "en": "The six foreign instruments"
+          },
+          "value": {
+            "bn": "C1XS, SIR-2, SARA, Mini SAR, M3 (মুন মিনারেলজি ম্যাপার), RADOM",
+            "en": "C1XS, SIR-2, SARA, Mini SAR, M3 (Moon Mineralogy Mapper), RADOM"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "tmc",
+          "level": 3,
+          "label": {
+            "bn": "টেরেন ম্যাপিং ক্যামেরা (TMC)",
+            "en": "Terrain Mapping Camera (TMC)"
+          },
+          "value": {
+            "bn": "চাঁদের কাছের ও দূরের দুই দিকের ভূমিরূপ মেপে ত্রিমাত্রিক অ্যাটলাস তৈরি; যন্ত্রটি বানিয়েছে আমেদাবাদের SAC",
+            "en": "Mapped the near and far side to prepare a 3-D atlas; built by SAC, Ahmedabad"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "mini_sar",
+          "level": 3,
+          "label": {
+            "bn": "মিনি-SAR-এর কাজ",
+            "en": "What Mini-SAR did"
+          },
+          "value": {
+            "bn": "চাঁদের মেরু অঞ্চলের চিরছায়া এলাকায় কয়েক মিটার গভীর পর্যন্ত জলবরফ খোঁজা",
+            "en": "Looked for water ice up to a few metres deep in permanently shadowed areas at the lunar poles"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "objectives",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান উদ্দেশ্য",
+            "en": "Primary objectives"
+          },
+          "value": {
+            "bn": "চাঁদের চারপাশে মানুষবিহীন মহাকাশযান স্থাপন; চাঁদের পৃষ্ঠের খনিজ ও রাসায়নিক মানচিত্র; দেশের প্রযুক্তিগত ভিত্তি উন্নত করা",
+            "en": "Place an unmanned spacecraft in lunar orbit; mineralogical and chemical mapping of the surface; upgrade the country's technological base"
+          },
+          "claims": [
+            "c25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "findings",
+      "title": {
+        "bn": "আবিষ্কার ও সাফল্য",
+        "en": "Findings and achievements"
+      },
+      "items": [
+        {
+          "id": "water",
+          "level": 1,
+          "label": {
+            "bn": "সবচেয়ে বড় আবিষ্কার",
+            "en": "The biggest discovery"
+          },
+          "value": {
+            "bn": "চাঁদে জলের চিহ্ন নিশ্চিতভাবে আবিষ্কার; একে পথপ্রদর্শক আবিষ্কার বলা হয়েছে",
+            "en": "Conclusively discovered traces of water on the Moon, a pathbreaking discovery"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "water_ice_north",
+          "level": 2,
+          "label": {
+            "bn": "জলবরফ কোথায়",
+            "en": "Where water ice was found"
+          },
+          "value": {
+            "bn": "চাঁদের উত্তর মেরু অঞ্চলে",
+            "en": "In the north polar region of the Moon"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "elements",
+          "level": 2,
+          "label": {
+            "bn": "আর কী পাওয়া গেছে",
+            "en": "What else it found"
+          },
+          "value": {
+            "bn": "চাঁদের পৃষ্ঠে ম্যাগনেশিয়াম, অ্যালুমিনিয়াম ও সিলিকন; পুরো চাঁদের ছবি (গ্লোবাল ইমেজিং)",
+            "en": "Magnesium, aluminium and silicon on the surface; global imaging of the Moon"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "which_instrument",
+          "level": 3,
+          "label": {
+            "bn": "কোন যন্ত্রে কোথায় জল",
+            "en": "Which instrument found water where"
+          },
+          "value": {
+            "bn": "পৃষ্ঠে হাইড্রক্সিল ও জলের অণু: M3; চাঁদের এক্সোস্ফিয়ারে: MIP-এর ChACE; চিরছায়া গর্তের তলায় ভূগর্ভস্থ জলবরফ: Mini-SAR",
+            "en": "Hydroxyl and water molecules on the surface: M3; in the exosphere: ChACE on MIP; sub-surface water ice in permanently shadowed craters: Mini-SAR"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "direct_evidence",
+          "level": 3,
+          "label": {
+            "bn": "জলের 'সরাসরি' প্রমাণ",
+            "en": "'Direct' evidence of water"
+          },
+          "value": {
+            "bn": "MIP-এর CHACE যন্ত্র সূর্যালোকিত পরিবেশে জলের (H₂O) সরাসরি প্রমাণ দেয়",
+            "en": "CHACE on the MIP gave direct evidence of water (H₂O) in the sunlit ambience"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "lava_tube",
+          "level": 3,
+          "label": {
+            "bn": "ভবিষ্যৎ বসতির সম্ভাব্য জায়গা",
+            "en": "A possible site for future habitation"
+          },
+          "value": {
+            "bn": "চাপা পড়া লাভা-সুড়ঙ্গ (buried lava tube) শনাক্ত (TMC ও HySI)",
+            "en": "A buried lava tube detected (TMC and HySI)"
+          },
+          "claims": [
+            "c31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": {
+        "bn": "অভিযানের সমাপ্তি",
+        "en": "End of the mission"
+      },
+      "items": [
+        {
+          "id": "orbits",
+          "level": 2,
+          "label": {
+            "bn": "চাঁদকে প্রদক্ষিণ",
+            "en": "Orbits of the Moon"
+          },
+          "value": {
+            "bn": "৩৪০০-র বেশি বার",
+            "en": "More than 3400"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "end_date",
+          "level": 1,
+          "label": {
+            "bn": "অভিযান শেষ",
+            "en": "Mission ended"
+          },
+          "value": {
+            "bn": "২৯ আগস্ট ২০০৯, মহাকাশযানের সঙ্গে যোগাযোগ বিচ্ছিন্ন হওয়ায়",
+            "en": "29 August 2009, when communication with the spacecraft was lost"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "days",
+          "level": 2,
+          "label": {
+            "bn": "কত দিন সক্রিয়",
+            "en": "Days in operation"
+          },
+          "value": {
+            "bn": "৩১২ দিন (পরিকল্পনা ছিল ২ বছর)",
+            "en": "312 days (2 years were planned)"
+          },
+          "claims": [
+            "c33",
+            "c13"
+          ]
+        },
+        {
+          "id": "legacy",
+          "level": 3,
+          "label": {
+            "bn": "পরের অভিযানে প্রভাব",
+            "en": "Legacy for later missions"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-১-এর আবিষ্কৃত জলের অণু নিয়ে আরও গবেষণার প্রয়োজন চন্দ্রযান-২-এর লক্ষ্য ঠিক করতে সাহায্য করে",
+            "en": "Further study of the water molecules found by Chandrayaan-1 shaped the goals of Chandrayaan-2"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "vs_ch2",
+          "level": 2,
+          "label": {
+            "bn": "চন্দ্রযান-২-এর সঙ্গে পার্থক্য",
+            "en": "How Chandrayaan-2 differed"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-১ চাঁদে নামার চেষ্টা করেনি; চন্দ্রযান-২-এ বিক্রম মডিউলের নরম অবতরণ ও ছয় চাকার রোভার নামানোর চেষ্টা হয়, তার ল্যান্ডার তৈরি হয়েছিল ভারতের প্রথম নরম অবতরণের জন্য",
+            "en": "Chandrayaan-1 did not attempt a landing; Chandrayaan-2 attempted a soft landing of its Vikram module and a six-wheeled rover, its lander being designed for India's first soft landing"
+          },
+          "claims": [
+            "c35",
+            "c36"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "উৎক্ষেপণ যান PSLV-C11 (XL সংস্করণ), GSLV নয়।"
+      },
+      {
+        "bn": "পরিকল্পিত আয়ু ২ বছর, কিন্তু সক্রিয় ছিল ৩১২ দিন (২৯ আগস্ট ২০০৯ পর্যন্ত)।"
+      },
+      {
+        "bn": "১১টি যন্ত্রের মধ্যে ভারতীয় ৫টি, বিদেশি ৬টি (ESA ৩, নাসা ২, বুলগেরিয়া ১)।"
+      },
+      {
+        "bn": "চন্দ্রযান-১ চাঁদে অবতরণের চেষ্টা করেনি; নরম অবতরণ ও রোভারের চেষ্টা প্রথম চন্দ্রযান-২-এ।"
+      },
+      {
+        "bn": "কক্ষপথ ১০০ কিমি; মে ২০০৯-এ তোলা হয় ২০০ কিমিতে।"
+      }
+    ],
+    "memory": {
+      "bn": "২২-১০-০৮ উৎক্ষেপণ → ২৯-০৮-০৯ শেষ; ১১ যন্ত্র = ৫ দেশি + ৬ বিদেশি; ৩৪০০+ প্রদক্ষিণ; ৩১২ দিন।"
+    },
+    "quick": [
+      {
+        "bn": "উৎক্ষেপণ: ২২ অক্টোবর ২০০৮, PSLV-C11, শ্রীহরিকোটা"
+      },
+      {
+        "bn": "ভর: ১৩৮০ কেজি; কক্ষপথ: চাঁদ থেকে ১০০ কিমি"
+      },
+      {
+        "bn": "বড় সাফল্য: চাঁদে জলের চিহ্ন আবিষ্কার"
+      },
+      {
+        "bn": "অনুমোদন: নভেম্বর ২০০৩"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Chandrayaan-1, India's first mission to Moon, was launched successfully on October 22, 2008 from SDSC SHAR, Sriharikota."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Chandrayaan-1 was India’s first mission to the moon.The name Chandrayaan means “Chandra- Moon, Yaan-vehicle”, –in Indian languages (Sanskrit and Hindi), – the lunar spacecraft."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Chandrayaan-1 was launched by India’s Polar Satellite launch Vehicle, PSLV-C11 on October 22, 2008 from Satish Dhawan Space Centre SHAR, Sriharikota, India."
+    },
+    {
+      "id": "c04",
+      "source": "s6",
+      "quote": "Chandrayaan-1 is India ’s first spacecraft mission beyond Earth’s orbit."
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "Subsequently, Government of India approved ISRO's proposal for the first Indian Moon Mission, called Chandrayaan-1 in November 2003."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "The idea of undertaking an Indian scientific mission to Moon was initially mooted in a meeting of the Indian Academy of Sciences in 1999 that was followed up by discussions in the Astronautical Society of India in 2000. Based on the recommendations made by the learned members of these forums, a National Lunar Mission Task Force was constituted by the Indian Space Research Organisation (ISRO)."
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "quote": "Chandrayaan was launched aboard PSLV C-11 on October 22, 2008, which was an XL variant of ISRO's PSLV, one of world's most reliable launchers."
+    },
+    {
+      "id": "c08",
+      "source": "s5",
+      "quote": "PSLV-C11, chosen to launch Chandrayaan-1 spacecraft, was an updated version of ISRO's Polar Satellite Launch Vehicle standard configuration. Weighing 320 tonne at lift-off, the vehicle used larger strap-on motors (PSOM-XL) to achieve higher payload capability. PSLV is the trusted workhorse launch Vehicle of ISRO. During September 1993- April 2008 period, PSLV had twelve consecutively successful launches carrying satellites to Sun Synchronous, Low Earth and Geosynchronous Transfer Orbits. On October 22, 2008, its fourteenth flight launched Chandrayaan-1 spacecraft."
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "After a 52 hour count down, PSLV-C11 lifted off from the Second Launch Pad at SDSC SHAR at 06:22 Hrs Indian Standard Time (IST) with the ignition of the core first stage."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The lift-off mass of Chandrayaan-1 was 1380 kg while Chandrayaan-2 weighs 3850 kg."
+    },
+    {
+      "id": "c11",
+      "source": "s6",
+      "quote": "successfully launched the 1380 kg Chandrayaan-1 spacecraft into a transfer orbit with a perigee (nearest point to Earth) of 255 km and an apogee (farthest point to Earth) of 22,860 km, inclined at an angle of 17.9 deg to the equator."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The spacecraft was orbiting around the Moon at a height of 100 km from the lunar surface for chemical, mineralogical and photo-geologic mapping of the Moon."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Orbit 100 km x 100 km : Lunar Orbit Mission life 2 years"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "After the successful completion of all the major mission objectives, the orbit has been raised to 200 km during May 2009."
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "Chandrayaan spacecraft was a cube of side 1.5 m and was based on the I-1-K bus which was used in the IRS series of satellites."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Onboard power 700 Watts"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "Prior to Chandrayaan's launch, the Indian Deep Space Network (IDSN) was developed, which was a mission requirement. IDSN comprises of a 32 m and an 18 m diameter antennas located at Byalalu."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "The spacecraft carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "There were eleven scientific instruments onboard Chandrayaan-1 spacecraft. Five of them were Indian and other six were from ESA (3), NASA (2) and Bulgarian Academy of Sciences (1) selected through ISRO Announcement of Opportunity (AO)."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "Scientific Payloads from India a) Terrain Mapping Camera (TMC) b) Hyper Spectral Imager (HySI) c) Lunar Laser Ranging Instrument (LLRI) d) High Energy X - ray Spectrometer (HEX) e) Moon Impact Probe(MIP)"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Scientific Payloads from abroad f) Chandrayaan-I X-ray Spectrometer (CIXS) g) Near Infrared Spectrometer (SIR - 2) h) Sub keV Atom Reflecting Analyzer (SARA) i) Miniature Synthetic Aperature Radar (Mini SAR) j) Moon Mineralogy Mapper (M3) k) Radiation Dose Monitor (RADOM)"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "The aim of TMC was to map topography of both near and far side of the Moon and prepare a 3-dimensional atlas with a high spatial and elevation resolution."
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "TMC payload is developed by SAC, Ahmedabad, ISRO."
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "quote": "The objective of Mini-SAR was to detect water ice in the permanently shadowed regions on the Lunar poles, upto a depth of a few meters."
+    },
+    {
+      "id": "c25",
+      "source": "s6",
+      "quote": "The primary objectives of Chandrayaan-1 are: To place an unmanned spacecraft in an orbit around the moon To conduct mineralogical and chemical mapping of the lunar surface To upgrade the technological base in the country"
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "quote": "Chandrayaan-1 conclusively discovered traces of water on the moon. This was a pathbreaking discovery."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "Chandrayaan-1 also discovered water ice in the North polar region of the Moon."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "It also detected Magnesium, Aluminium and Silicon on the lunar surface. Global imaging of the moon is another achievement of this mission."
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "Discovered the presence of Hydroxyl & water molecules on the lunar surface (M3), lunar exosphere (ChACE on MIP) and sub surface water-ice deposits in the base of the craters of permanent sun shadow region (Mini-SAR)"
+    },
+    {
+      "id": "c30",
+      "source": "s3",
+      "quote": "Direct’ evidence for water (H2O) in the sunlit ambience from CHACE on MIP of Chandrayaan-I."
+    },
+    {
+      "id": "c31",
+      "source": "s3",
+      "quote": "Detection of potential site (buried lava tube) for future human habitability on the Moon (TMC and HySI)."
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "The satellite made more than 3400 orbits around the moon and the mission was concluded when the communication with the spacecraft was lost on August 29, 2009."
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "quote": "The spacecraft made more than 3400 orbits around the moon. Chandrayaan-1 was operational for 312 days till August 29, 2009."
+    },
+    {
+      "id": "c34",
+      "source": "s7",
+      "quote": "Evidence for water molecules discovered by Chandrayaan-1, required further studies on the extent of water molecule distribution on the surface, below the surface and in the tenous lunar exosphere to address the origin of water on Moon."
+    },
+    {
+      "id": "c35",
+      "source": "s2",
+      "quote": "Unlike Chandrayaan-1, Chandrayaan-2 will attempt to soft land its Vikram module on the lunar surface and deploy a six-wheeled Rover, Pragyaan on the Moon to carry out several scientific experiments."
+    },
+    {
+      "id": "c36",
+      "source": "s7",
+      "quote": "The lander was designed to execute India's first soft landing on the lunar surface."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chandrayaan-1 (Missions accomplished)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan_1.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Frequently Asked Questions: Chandrayaan-1 and Chandrayaan-2",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/FAQ_chandrayan2.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Chandrayaan-1 Science",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan-1_science.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India's First Lunar Exploration Mission: PSLV-C11/Chandrayaan-1",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/PSLV_C11_chandrayaan_1.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "PSLV-C11",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_PSLV_C11.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "PSLV-C11 Successfully Launches Chandrayaan-1 (22 October 2008)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=44429",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Chandrayaan-2 (mission home: why the Moon, why the south pole)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayan_2.html",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: MIP impact date (ISRO page says 'November 14, 2009', an apparent typo for 2008); current officials; undated 'first'/record claims not stated on the pages."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

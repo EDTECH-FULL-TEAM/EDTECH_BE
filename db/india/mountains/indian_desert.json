@@ -1,0 +1,648 @@
+{
+  "id": "indian_desert",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 11,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় মরুভূমি (থর)",
+    "en": "The Indian Desert (Thar)"
+  },
+  "summary": {
+    "bn": "আরাবল্লীর উত্তর-পশ্চিমের মরুস্থলী: অবস্থান ও রাজ্য, বারখান ও বালিয়াড়ি, মেসোজোয়িক সাগরের প্রমাণ, ঢাল ও অন্তর্বাহী নদী, লবণ হ্রদ, চরম তাপ ও খরা, কাঁটা ঝোপ, আর ইন্দিরা গান্ধী খাল ও টাঁকা।",
+    "en": "The Marusthali north-west of the Aravali: location and states, barchans, evidence of a Mesozoic sea, slope and inland drainage, salt lakes, extreme heat and drought, thorn scrub, the Indira Gandhi Canal and tankas."
+  },
+  "tags": [
+    "thar",
+    "desert",
+    "marusthali",
+    "barchan",
+    "rajasthan"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "অবস্থান ও ভাগ",
+        "en": "Location and parts"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — মরুভূমির দুই-তৃতীয়াংশ: রাজস্থান; বাকি অংশ: হরিয়ানা, পাঞ্জাব, গুজরাত।", "en": "Picture: map of India with states coloured — Two-thirds of the desert: Rajasthan; The rest: Haryana, Punjab, Gujarat." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "মরুভূমির দুই-তৃতীয়াংশ", "en": "Two-thirds of the desert"}, "states": ["rajasthan"], "tone": "amber" },
+            { "label": {"bn": "বাকি অংশ", "en": "The rest"}, "states": ["haryana", "punjab", "gujarat"], "tone": "rose" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "where",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Location"
+          },
+          "value": {
+            "bn": "আরাবল্লী পাহাড়ের উত্তর-পশ্চিমে বিশাল ভারতীয় মরুভূমি",
+            "en": "The Great Indian Desert lies north-west of the Aravali hills"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "states",
+          "level": 1,
+          "label": {
+            "bn": "কোন কোন রাজ্যে",
+            "en": "Which states"
+          },
+          "value": {
+            "bn": "থর মরুভূমির দুই-তৃতীয়াংশ রাজস্থানে; বাকি অংশ হরিয়ানা, পাঞ্জাব ও গুজরাতে",
+            "en": "Two-thirds in Rajasthan; the rest in Haryana, Punjab and Gujarat"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "marusthali_bagar",
+          "level": 2,
+          "label": {
+            "bn": "মরুস্থলী ও বাগর",
+            "en": "Marusthali and Bagar"
+          },
+          "value": {
+            "bn": "আসল মরুভূমি মরুস্থলী; আধা-শুষ্ক সমভূমি রাজস্থান বাগর",
+            "en": "The desert proper is Marusthali; the semi-arid plain is the Rajasthan Bagar"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "plain_end",
+          "level": 2,
+          "label": {
+            "bn": "সমভূমির পশ্চিম প্রান্ত",
+            "en": "Western end of the plain"
+          },
+          "value": {
+            "bn": "থর-সহ রাজস্থান সমভূমি উত্তর ভারতের সমভূমির পশ্চিমতম প্রান্ত, আরাবল্লীর পশ্চিমে",
+            "en": "The Rajasthan Plain, including the Thar, is the westernmost end of the North Indian Plain, west of the Aravali"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "rain_name",
+          "level": 1,
+          "label": {
+            "bn": "নাম 'মরুস্থলী' কেন",
+            "en": "Why 'Marusthali'"
+          },
+          "value": {
+            "bn": "বছরে ১৫০ মিমির কম বৃষ্টি, শুষ্ক জলবায়ু, গাছপালা কম; এই বৈশিষ্ট্যের জন্য নাম মরুস্থলী",
+            "en": "Under 150 mm of rain a year, arid, little vegetation; hence the name Marusthali"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landforms",
+      "title": {
+        "bn": "ভূমিরূপ ও ভূতত্ত্ব",
+        "en": "Landforms and geology"
+      },
+      "items": [
+        {
+          "id": "dunes",
+          "level": 1,
+          "label": {
+            "bn": "বালিয়াড়ি",
+            "en": "Dunes"
+          },
+          "value": {
+            "bn": "ঢেউখেলানো ভূমি, লম্বা বালিয়াড়ি ও বারখান (অর্ধচন্দ্রাকার বালিয়াড়ি)",
+            "en": "Undulating land with longitudinal dunes and barchans (crescent dunes)"
+          },
+          "claims": [
+            "c01",
+            "c03"
+          ]
+        },
+        {
+          "id": "features",
+          "level": 2,
+          "label": {
+            "bn": "মরু ভূমিরূপ",
+            "en": "Desert landforms"
+          },
+          "value": {
+            "bn": "যান্ত্রিক আবহবিকার ও বায়ুর কাজে তৈরি: ব্যাঙের ছাতা শিলা, চলমান বালিয়াড়ি, মরূদ্যান (বেশিরভাগ দক্ষিণ অংশে)",
+            "en": "Carved by weathering and wind: mushroom rocks, shifting dunes, oases (mostly in the south)"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "mesozoic_sea",
+          "level": 2,
+          "label": {
+            "bn": "একসময় সমুদ্র ছিল",
+            "en": "Once under the sea"
+          },
+          "value": {
+            "bn": "মেসোজোয়িক যুগে অঞ্চলটি সমুদ্রের নীচে ছিল; প্রমাণ আকালের কাঠ-জীবাশ্ম উদ্যান (জীবাশ্মের বয়স আনুমানিক ১৮ কোটি বছর) ও জয়সলমেরের কাছে ব্রহ্মসরের সামুদ্রিক অবক্ষেপ",
+            "en": "Under the sea in the Mesozoic: wood-fossil park at Aakal (about 180 million years) and marine deposits at Brahmsar near Jaisalmer"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "base_rock",
+          "level": 3,
+          "label": {
+            "bn": "নিচের শিলা",
+            "en": "Underlying rock"
+          },
+          "value": {
+            "bn": "নিচের শিলাস্তর উপদ্বীপীয় মালভূমিরই প্রসার; জয়সলমেরে মার্বেল, স্লেট, নাইসের মতো রূপান্তরিত শিলা",
+            "en": "The underlying rock extends the Peninsular plateau; metamorphic marble, slate and gneiss at Jaisalmer"
+          },
+          "claims": [
+            "c01",
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drainage",
+      "title": {
+        "bn": "ঢাল, নদী ও হ্রদ",
+        "en": "Slope, rivers and lakes"
+      },
+      "items": [
+        {
+          "id": "slope",
+          "level": 2,
+          "label": {
+            "bn": "ঢাল অনুযায়ী দুই ভাগ",
+            "en": "Two parts by slope"
+          },
+          "value": {
+            "bn": "উত্তর অংশ সিন্ধের দিকে ঢালু, দক্ষিণ অংশ কচ্ছের রানের দিকে",
+            "en": "The north slopes towards Sindh, the south towards the Rann of Kachchh"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "ephemeral",
+          "level": 2,
+          "label": {
+            "bn": "নদী",
+            "en": "Rivers"
+          },
+          "value": {
+            "bn": "বেশিরভাগ নদী অনিত্যবহ; দক্ষিণ অংশে লুনি কিছুটা গুরুত্বপূর্ণ",
+            "en": "Most rivers are ephemeral; the Luni in the south matters somewhat"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "luni",
+          "level": 2,
+          "label": {
+            "bn": "লুনি",
+            "en": "Luni"
+          },
+          "value": {
+            "bn": "আরাবল্লীর পশ্চিমে রাজস্থানের সবচেয়ে বড় নদী-ব্যবস্থা; পুষ্করের কাছে উৎস, কচ্ছের রানে মেশে; পুরোটাই অনিত্যবহ",
+            "en": "Rajasthan's largest river system west of the Aravali; rises near Pushkar, ends in the Rann of Kachchh; wholly ephemeral"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "inland",
+          "level": 3,
+          "label": {
+            "bn": "অন্তর্বাহী নদী ও প্লায়া",
+            "en": "Inland drainage and playas"
+          },
+          "value": {
+            "bn": "বৃষ্টি কম, বাষ্পীভবন বেশি: জল-ঘাটতির অঞ্চল। কিছু ঝোরা খানিক বয়ে হ্রদ বা প্লায়ায় মিশে হারিয়ে যায় (অন্তর্বাহী নদী); হ্রদ ও প্লায়ার নোনা জল লবণের প্রধান উৎস",
+            "en": "Low rain and high evaporation make it water-deficit; some streams vanish into lakes or playas (inland drainage), whose brackish water yields salt"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "salt_lakes",
+          "level": 1,
+          "label": {
+            "bn": "লবণ হ্রদ",
+            "en": "Salt lakes"
+          },
+          "value": {
+            "bn": "রাজস্থান সমভূমিতে বহু লবণ হ্রদ: সম্বর, দিদওয়ানা, সারগোল",
+            "en": "Many salt lakes: Sambhar, Didwana, Sargol"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate_life",
+      "title": {
+        "bn": "জলবায়ু, মাটি ও জীবন",
+        "en": "Climate, soil and life"
+      },
+      "items": [
+        {
+          "id": "heat",
+          "level": 2,
+          "label": {
+            "bn": "চরম তাপ",
+            "en": "Extreme heat"
+          },
+          "value": {
+            "bn": "জুনের দিনে রাজস্থানের চুরুতে ৫০°সে বা বেশি; থরে দিনে ৫০°সে হলে রাতে নেমে যায় ১৫–২০°সে পর্যন্ত",
+            "en": "Churu can record 50°C or more on a June day; in the Thar a 50°C day can drop to 15–20°C at night"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "jaisalmer_rain",
+          "level": 1,
+          "label": {
+            "bn": "জয়সলমেরের বৃষ্টি",
+            "en": "Jaisalmer's rain"
+          },
+          "value": {
+            "bn": "বছরে কদাচিৎ ৯ সেমির বেশি; অথচ মেঘালয়ের তুরায় এক দিনে জয়সলমেরের ১০ বছরের সমান বৃষ্টি হতে পারে",
+            "en": "Rarely over 9 cm a year; Tura can get Jaisalmer's 10 years of rain in a day"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "drought",
+          "level": 2,
+          "label": {
+            "bn": "চরম খরা অঞ্চল",
+            "en": "Extreme drought zone"
+          },
+          "value": {
+            "bn": "আরাবল্লীর পশ্চিমে মরুস্থলী ও গুজরাতের কচ্ছ চরম খরাপ্রবণ; জয়সলমের ও বাড়মেরের গড় বার্ষিক বৃষ্টি ৯০ মিমির কম",
+            "en": "Marusthali west of the Aravali and Kachchh are extreme-drought areas; Jaisalmer and Barmer get under 90 mm a year"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "loo",
+          "level": 2,
+          "label": {
+            "bn": "লু",
+            "en": "Loo"
+          },
+          "value": {
+            "bn": "মে-জুনে রাজস্থানের মরু অঞ্চল থেকে গঙ্গা সমভূমির দিকে বয়ে যাওয়া গরম, শুকনো, অস্বস্তিকর বাতাস",
+            "en": "The hot, dry, oppressive wind blowing from the Rajasthan desert to the Ganga plain in May–June"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "arid_soil",
+          "level": 2,
+          "label": {
+            "bn": "শুষ্ক মাটি",
+            "en": "Arid soil"
+          },
+          "value": {
+            "bn": "লাল থেকে বাদামি, বালুময় ও লবণাক্ত; হিউমাস ও আর্দ্রতা কম; নিচের স্তরে ক্যালসিয়াম বাড়ায় কাঁকর",
+            "en": "Red to brown, sandy and saline, poor in humus and moisture; kankar in the lower layers"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "thorn",
+          "level": 2,
+          "label": {
+            "bn": "কাঁটা ঝোপের অরণ্য",
+            "en": "Thorn forests"
+          },
+          "value": {
+            "bn": "৫০ সেমির কম বৃষ্টির এলাকায়; প্রধান গাছ বাবলা, কুল, বুনো খেজুর, খয়ের, নিম, খেজরি, পলাশ",
+            "en": "Under 50 cm rain; babool, ber, wild date palm, khair, neem, khejri, palas"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "shelter_belts",
+          "level": 3,
+          "label": {
+            "bn": "আশ্রয় বলয়",
+            "en": "Shelter belts"
+          },
+          "value": {
+            "bn": "সারি সারি গাছ লাগানো আশ্রয় বলয় পশ্চিম ভারতে বালিয়াড়ি ও মরুভূমিকে স্থির করতে বড় ভূমিকা নিয়েছে",
+            "en": "Rows of trees (shelter belts) have helped stabilise dunes and the desert in western India"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "igc",
+          "level": 2,
+          "label": {
+            "bn": "ইন্দিরা গান্ধী খাল",
+            "en": "Indira Gandhi Canal"
+          },
+          "value": {
+            "bn": "আগে নাম রাজস্থান খাল; ভারতের বৃহত্তম খাল-ব্যবস্থাগুলির একটি। ১৯৫৮-র ৩১ মার্চ কাজ শুরু; পাঞ্জাবের হরিকে ব্যারেজ থেকে বেরিয়ে থর মরুভূমিতে (মরুস্থলী) পাকিস্তান সীমান্তের সমান্তরালে গড়ে ৪০ কিমি দূরত্বে চলে",
+            "en": "Formerly the Rajasthan Canal, one of India's largest; launched 31 March 1958; starts at Harike barrage (Punjab) and runs parallel to the Pakistan border about 40 km away in the Thar"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "tanka",
+          "level": 3,
+          "label": {
+            "bn": "খাদিন, জোহাড় ও টাঁকা",
+            "en": "Khadins, johads and tankas"
+          },
+          "value": {
+            "bn": "জয়সলমেরে 'খাদিন', রাজস্থানের অন্যত্র 'জোহাড়': চাষের জমিতেই বৃষ্টির জল ধরে রাখা। বিকানের, ফালোদি ও বাড়মেরে প্রায় প্রতি বাড়িতে পানীয় জল রাখার মাটির নীচের ট্যাঙ্ক বা 'টাঁকা'",
+            "en": "Khadins in Jaisalmer and johads elsewhere hold rain on fields; in Bikaner, Phalodi and Barmer nearly every house had an underground tanka"
+          },
+          "claims": [
+            "c16"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "থরের সবটা রাজস্থানে নয়: দুই-তৃতীয়াংশ রাজস্থানে, বাকি হরিয়ানা, পাঞ্জাব ও গুজরাতে।"
+      },
+      {
+        "bn": "মরুস্থলী = আসল মরুভূমি; বাগর = আধা-শুষ্ক সমভূমি। দুটো গুলিয়ে ফেলো না।"
+      },
+      {
+        "bn": "লুনি সমুদ্রে পড়ে না, কচ্ছের রানে মেশে; আর পুরো নদী-ব্যবস্থাই অনিত্যবহ।"
+      },
+      {
+        "bn": "আকালের কাঠ-জীবাশ্ম (~১৮ কোটি বছর) প্রমাণ করে মেসোজোয়িক যুগে এখানে সমুদ্র ছিল।"
+      }
+    ],
+    "memory": {
+      "bn": "\"সম্বর-দিদওয়ানা-সারগোল\": থরের তিন লবণ হ্রদ; জল জমে 'খাদিন' (জয়সলমের), ঘরে 'টাঁকা'।"
+    },
+    "quick": [
+      {
+        "bn": "বৃষ্টি ১৫০ মিমির কম; জয়সলমের কদাচিৎ ৯ সেমির বেশি"
+      },
+      {
+        "bn": "উত্তর অংশ সিন্ধের দিকে, দক্ষিণ অংশ কচ্ছের রানের দিকে ঢালু"
+      },
+      {
+        "bn": "ইন্দিরা গান্ধী খাল: হরিকে ব্যারেজ (পাঞ্জাব) থেকে; আগে রাজস্থান খাল"
+      },
+      {
+        "bn": "লু: মে-জুনের গরম শুকনো বাতাস"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "desert"
+      }
+    ],
+    "facts": []
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "To the northwest of the Aravali hills lies the Great Indian desert. It is a land of undulating topography dotted with longitudinal dunes and barchans. This region receives low rainfall below 150 mm per year; hence, it has arid climate with low vegetation cover. It is because of these characteristic features that this is also known as Marusthali. It is believed that during the Mesozoic era, this region was under the sea. This can be corroborated by the evidence available at wood fossils park at Aakal and marine deposits around Brahmsar, near Jaisalmer (The approximate age of the wood-fossils is estimated to be 180 million years). Though the underlying rock structure of the desert is an extension of the Peninsular plateau"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 32",
+      "quote": "The Rajasthan Plain, which includes the Thar Desert, marks the westernmost end of the North Indian Plain. Two-thirds of the Thar Desert is situated in Rajasthan, while the remaining portion extends into the neighbouring states of Haryana, Punjab, and Gujarat. The Thar Desert is further divided into two significant regions: the actual desert area called Marusthali (the desert proper) and the semi-arid plain (semi desert region) known as Rajasthan Bagar."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "The extension of the Peninsular plateau can be seen as far as Jaisalmer in the West, where it has been covered by the longitudinal sand ridges and crescent-shaped sand dunes called barchans. This region has undergone metamorphic processes in its geological history, which can be corroborated by the presence of metamorphic rocks such as marble, slate, gneiss, etc."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "features have been carved by physical weathering and wind actions. Some of the well pronounced desert land features present here are mushroom rocks, shifting dunes and oasis (mostly in its southern part). On the basis of the orientation, the desert can be divided into two parts: the northern part is sloping towards Sindh and the southern towards the Rann of Kachchh. Most of the rivers in this region are ephemeral. The Luni river flowing in the southern part of the desert is of some significance. Low precipitation and high evaporation makes it a water deficit region. There are some streams which disappear after flowing for some distance and present a typical case of inland drainage by joining a lake or playa. The lakes and the playas have brackish water which is the main source of obtaining salt."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "page": "p. 24",
+      "quote": "Luni is the largest river system of Rajasthan, west of Aravali. It originates near Pushkar in two branches, i.e. the Saraswati and the Sabarmati, which join with each other at Govindgarh. From here, the river comes out of Aravali and is known as Luni. It flows towards the west till Telwara and then takes a southwest direction to join the Rann of Kuchchh. The entire river system is ephemeral."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "page": "p. 33",
+      "quote": "There are numerous salt lakes in Rajasthan Plain, and some of the major salt lakes are Sambhar, Didwana, and Sargol."
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "page": "p. 28",
+      "quote": "Churu in Rajasthan may record a temperature of 50°°C or more on a June day"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "page": "p. 28",
+      "quote": "But in the Thar desert, if the day temperature is around 50°°C, at night, it may drop down considerably upto 15°°-20°°C."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "page": "p. 29",
+      "quote": "Jaisalmer in Rajasthan rarely gets more than 9 cm of rainfall during the same period. Tura situated in the Garo Hills of Meghalaya may receive an amount of rainfall in a single day which is equal to 10 years of rainfall at Jaisalmer."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "page": "p. 64",
+      "quote": "most parts of Rajasthan, particularly areas to the west of the Aravali hills, i.e. Marusthali and Kachchh regions of Gujarat fall in this category. Included here are also the districts like Jaisalmer and Barmer from the Indian desert that receive less that 90 mm average annual rainfall."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "page": "p. 41",
+      "quote": "Hot, dry and oppressive wind blows from the desert region of Rajasthan to the Ganga Plain in the months of May and June. This wind, called ‛Loo’, increases the temperature considerably in the North Indian Plain."
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "page": "p. 9",
+      "quote": "Arid soils range from red to brown in colour. They are generally sandy in texture and saline in nature. In some areas the salt content is very high and common salt is obtained by evaporating the water. Due to the dry climate, high temperature, evaporation is faster and the soil lacks humus and moisture. The lower horizons of the soil are occupied by Kankar because of the increasing calcium content"
+    },
+    {
+      "id": "c13",
+      "source": "s7",
+      "page": "p. 44",
+      "quote": "Tropical thorn forests occur in the areas which receive rainfall less than 50 cm. These consist of a variety of grasses and shrubs. It includes semi-arid areas of south west Punjab, Haryana, Rajasthan, Gujarat, Madhya Pradesh and Uttar Pradesh. In these forests, plants remain leafless for most part of the year and give an expression of scrub vegetation. Important species found are babool, ber, and wild date palm, khair, neem, khejri, palas, etc."
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "page": "p. 10",
+      "quote": "Rows of such trees are called shelter belts. These shelter belts have contributed significantly to the stabilisation of sand dunes and in stabilising the desert in western India."
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "page": "p. 72",
+      "quote": "Indira Gandhi Canal, previously known as the Rajasthan Canal, is one of the largest canal systems in India. Conceived by Kanwar Sain in 1948, the canal project was launched on 31 March, 1958. The canal originates at Harike barrage in Punjab and runs parallel to Pakistan border at an average distance of 40 km in Thar Desert (Marusthali) of Rajasthan."
+    },
+    {
+      "id": "c16",
+      "source": "s9",
+      "page": "p. 25",
+      "quote": "In arid and semi-arid regions, agricultural fields were converted into rain fed storage structures that allowed the water to stand and moisten the soil like the ‘khadins’ in Jaisalmer and ‘Johads’ in other parts of Rajasthan. In the semi-arid and arid regions of Rajasthan, particularly in Bikaner, Phalodi and Barmer, almost all the houses traditionally had underground tanks or tankas for storing drinking water."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 2: In the Expansive Plain",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: People and Economy (Class XII), Chapter 6: Planning and Sustainable Development in Indian Context (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

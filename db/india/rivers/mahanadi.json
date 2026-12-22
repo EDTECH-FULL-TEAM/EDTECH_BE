@@ -1,0 +1,220 @@
+{
+  "id": "mahanadi",
+  "section": "rivers",
+  "kind": "river",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": { "bn": "মহানদী", "en": "The Mahanadi" },
+  "summary": {
+    "bn": "ছত্তিশগড়ের সিহাওয়ার কাছে উৎপত্তি, ওড়িশা হয়ে বঙ্গোপসাগরে; ৮৫১ কিমি। দুই তীরের উপনদী, হিরাকুদ ও অন্যান্য প্রকল্প, বদ্বীপের বন্যা, জাতীয় জলপথ ৫, অববাহিকার শিল্প ও খনিজ।",
+    "en": "From near Sihawa in Chhattisgarh through Odisha to the Bay of Bengal, 851 km: tributaries, Hirakud and other projects, delta floods, National Waterway 5, industry and minerals."
+  },
+  "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "odisha", "chhattisgarh"],
+  "groups": [
+    {
+      "id": "course",
+      "title": { "bn": "উৎস, দৈর্ঘ্য ও পথ", "en": "Source, length and course" },
+      "items": [
+        { "id": "source", "level": 1,
+          "label": { "bn": "উৎস ও মোহনা", "en": "Source and mouth" },
+          "value": { "bn": "ছত্তিশগড়ের সিহাওয়ার কাছে উৎপত্তি; ওড়িশার মধ্য দিয়ে বয়ে বঙ্গোপসাগরে পড়ে", "en": "Rises near Sihawa in Chhattisgarh and runs through Odisha into the Bay of Bengal" },
+          "claims": ["c01"] },
+        { "id": "source_detail", "level": 2,
+          "label": { "bn": "উৎসের জেলা", "en": "District of the source" },
+          "value": { "bn": "ছত্তিশগড়ের ধমতরী জেলার ফারসিয়া গ্রাম থেকে ৬ কিমি দূরের একটি জলাশয় থেকে", "en": "A pool 6 km from Farsiya village, Dhamtari district, Chhattisgarh" },
+          "claims": ["c02"] },
+        { "id": "length", "level": 1,
+          "label": { "bn": "দৈর্ঘ্য", "en": "Length" },
+          "value": { "bn": "৮৫১ কিমি (উৎস থেকে বঙ্গোপসাগরে পড়া পর্যন্ত)", "en": "851 km, source to the Bay of Bengal" },
+          "claims": ["c01", "c02"] },
+        { "id": "navigation", "level": 2,
+          "label": { "bn": "নৌচলাচল", "en": "Navigation" },
+          "value": { "bn": "নিম্নপ্রবাহে কিছু নৌচলাচল হয়", "en": "Some navigation in the lower course" },
+          "claims": ["c01"] },
+        { "id": "rift", "level": 3,
+          "label": { "bn": "ফাটল উপত্যকা", "en": "Rift valley" },
+          "value": { "bn": "উপদ্বীপের খণ্ড-চ্যুতির উদাহরণ হিসেবে নর্মদা ও তাপ্তীর সঙ্গে মহানদীর ফাটল উপত্যকার নাম আসে", "en": "The Mahanadi's rift valley is cited, with the Narmada and Tapi, as an example of block faulting in the Peninsula" },
+          "claims": ["c03"] }
+      ]
+    },
+    {
+      "id": "basin",
+      "title": { "bn": "অববাহিকা ও উপনদী", "en": "Basin and tributaries" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: মহানদী অববাহিকার ভাগ: মধ্যপ্রদেশ ও ছত্তিশগড় ৫৩%, ওড়িশা ৪৭%।", "en": "Picture: Share of the Mahanadi basin: Madhya Pradesh & Chhattisgarh 53%, Odisha 47%." },
+        "caption": { "bn": "মহানদী অববাহিকার ভাগ; দণ্ডের মাপ অনুপাতে।", "en": "Share of the Mahanadi basin; bars in proportion." },
+        "claims": ["c01"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "মধ্যপ্রদেশ ও ছত্তিশগড়", "en": "Madhya Pradesh & Chhattisgarh"}, "value": 53, "value_text": {"bn": "৫৩%", "en": "53%"}, "mark": true },
+            { "label": {"bn": "ওড়িশা", "en": "Odisha"}, "value": 47, "value_text": {"bn": "৪৭%", "en": "47%"} }
+          ]
+        }
+      },
+      "items": [
+        { "id": "basin_area", "level": 1,
+          "label": { "bn": "অববাহিকা", "en": "Basin" },
+          "value": { "bn": "প্রায় ১.৪২ লক্ষ বর্গ কিমি (১,৪১,৫৮৯ বর্গ কিমি), দেশের আয়তনের প্রায় ৪.৩%", "en": "About 1.42 lakh sq km (1,41,589 sq km), nearly 4.3% of the country" },
+          "claims": ["c01", "c04"] },
+        { "id": "basin_split", "level": 2,
+          "label": { "bn": "অববাহিকার ভাগ", "en": "Split of the basin" },
+          "value": { "bn": "৫৩% মধ্যপ্রদেশ ও ছত্তিশগড়ে, ৪৭% ওড়িশায়", "en": "53% in Madhya Pradesh and Chhattisgarh, 47% in Odisha" },
+          "claims": ["c01"] },
+        { "id": "basin_states", "level": 2,
+          "label": { "bn": "অববাহিকার রাজ্য", "en": "States in the basin" },
+          "value": { "bn": "মূলত ছত্তিশগড় ও ওড়িশা; ছোট অংশ ঝাড়খণ্ড, মহারাষ্ট্র ও মধ্যপ্রদেশে", "en": "Mainly Chhattisgarh and Odisha; smaller parts in Jharkhand, Maharashtra and MP" },
+          "claims": ["c04"] },
+        { "id": "bounds", "level": 3,
+          "label": { "bn": "অববাহিকার সীমা", "en": "Bounds of the basin" },
+          "value": { "bn": "উত্তরে মধ্য ভারতের পাহাড়, দক্ষিণ ও পূর্বে পূর্বঘাট, পশ্চিমে মাইকাল পর্বতশ্রেণি", "en": "Central India hills (north), Eastern Ghats (south and east), Maikala range (west)" },
+          "claims": ["c04"] },
+        { "id": "rank", "level": 2,
+          "label": { "bn": "উপদ্বীপের নদীর মধ্যে স্থান", "en": "Rank among Peninsular rivers" },
+          "value": { "bn": "জলসম্পদের সম্ভাবনা ও বন্যা ঘটানোর ক্ষমতায় উপদ্বীপের নদীগুলির মধ্যে গোদাবরীর পরেই দ্বিতীয়", "en": "Second only to the Godavari among Peninsular rivers in water potential and flood-producing capacity" },
+          "claims": ["c04"] },
+        { "id": "tributaries", "level": 1,
+          "label": { "bn": "উপনদী", "en": "Tributaries" },
+          "value": { "bn": "বাঁ তীরে শিবনাথ, হাসদেও, মান্দ ও ইব; ডান তীরে ওং, তেল ও জোঙ্ক", "en": "Left: Seonath, Hasdeo, Mand and Ib; right: Ong, Tel and Jonk" },
+          "claims": ["c05"] },
+        { "id": "chilka_streams", "level": 3,
+          "label": { "bn": "চিল্কায় পড়া ছোট নদী", "en": "Streams draining into Chilka" },
+          "value": { "bn": "মহানদী ও ঋষিকুল্যার মাঝের ছয়টি ছোট নদী সরাসরি চিল্কা হ্রদে পড়ে; এরাও মহানদী অববাহিকার অংশ ধরা হয়", "en": "Six small streams between the Mahanadi and the Rushikulya that drain straight into Chilka Lake are counted in the basin" },
+          "claims": ["c05"] }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": { "bn": "হিরাকুদ ও অন্যান্য প্রকল্প", "en": "Hirakud and other projects" },
+      "items": [
+        { "id": "hirakud", "level": 1,
+          "label": { "bn": "হিরাকুদ প্রকল্প", "en": "Hirakud project" },
+          "value": { "bn": "মহানদী অববাহিকায়; জল সংরক্ষণের সঙ্গে বন্যা নিয়ন্ত্রণ জুড়েছে, তাই বহুমুখী প্রকল্পের উদাহরণ", "en": "In the Mahanadi basin; combines water conservation with flood control, an example of a multipurpose project" },
+          "claims": ["c06"] },
+        { "id": "plan_projects", "level": 2,
+          "label": { "bn": "পরিকল্পনা-যুগের বহুমুখী প্রকল্প", "en": "Plan-era multipurpose projects" },
+          "value": { "bn": "ভাকরা-নাঙ্গাল, হিরাকুদ, দামোদর ভ্যালি, নাগার্জুন সাগর ও ইন্দিরা গান্ধী খাল প্রকল্প: পঞ্চবার্ষিক পরিকল্পনায় সেচকে অগ্রাধিকার দিয়ে নেওয়া", "en": "Bhakra-Nangal, Hirakud, Damodar Valley, Nagarjuna Sagar and the Indira Gandhi Canal, taken up in the Five Year Plans to expand irrigation" },
+          "claims": ["c07"] },
+        { "id": "basin_projects", "level": 2,
+          "label": { "bn": "অববাহিকার প্রকল্প", "en": "Projects in the basin" },
+          "value": { "bn": "প্রাক-পরিকল্পনা যুগে ছত্তিশগড়ে মহানদী মেন ক্যানাল ও তান্দুলা জলাধার; পরিকল্পনা যুগে হিরাকুদ বাঁধ, মহানদী বদ্বীপ প্রকল্প, হাসদেও বাঙ্গো ও মহানদী জলাধার প্রকল্প", "en": "Pre-plan: Mahanadi main canal and Tandula reservoir (Chhattisgarh); plan era: Hirakud dam, Mahanadi delta project, Hasdeo Bango, Mahanadi Reservoir Project" },
+          "claims": ["c08"] },
+        { "id": "hasdeo_bango", "level": 3,
+          "label": { "bn": "হাসদেও বাঙ্গো (মিনিমাতা) বাঁধ", "en": "Hasdeo Bango (Minimata) dam" },
+          "value": { "bn": "হাসদেও নদীর ওপর, ছত্তিশগড়ের কোরবা জেলায়; জলবিদ্যুৎ ও সেচ; ১৯৯০ সালে সম্পূর্ণ", "en": "On the Hasdeo in Korba district, Chhattisgarh; hydro power and irrigation; completed 1990" },
+          "claims": ["c09"] },
+        { "id": "delta_floods", "level": 2,
+          "label": { "bn": "বদ্বীপে বন্যা", "en": "Floods in the delta" },
+          "value": { "bn": "খাতের বহনক্ষমতা কম বলে বদ্বীপ অঞ্চলে মাঝে মাঝে ভয়াবহ বন্যা; বহুমুখী হিরাকুদ বাঁধ বন্যার জলের কিছুটা ধরে রেখে কিছু স্বস্তি দেয়, সমস্যা পুরো মেটেনি", "en": "Occasional severe floods in the delta because the channels carry too little; Hirakud gives some relief by storing flood water, but the problem persists" },
+          "claims": ["c10"] }
+      ]
+    },
+    {
+      "id": "delta_coast",
+      "title": { "bn": "বদ্বীপ, উপকূল ও জলপথ", "en": "Delta, coast and waterway" },
+      "items": [
+        { "id": "delta", "level": 1,
+          "label": { "bn": "বদ্বীপ", "en": "Delta" },
+          "value": { "bn": "পূর্ববাহী নদীগুলির বেশিরভাগ বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে; মহানদী, কৃষ্ণা, কাবেরী ও গোদাবরীর বদ্বীপ গুরুত্বপূর্ণ উদাহরণ", "en": "Most east-flowing rivers build deltas before the Bay of Bengal; the Mahanadi, Krishna, Kaveri and Godavari deltas are key examples" },
+          "claims": ["c11"] },
+        { "id": "east_coast", "level": 2,
+          "label": { "bn": "পূর্ব উপকূলীয় সমভূমি", "en": "Eastern coastal plain" },
+          "value": { "bn": "পশ্চিমের তুলনায় পূর্ব উপকূলীয় সমভূমি চওড়া, উত্থিত (এমার্জেন্ট) উপকূলের উদাহরণ; এখানে মহানদী, গোদাবরী, কৃষ্ণা ও কাবেরীর সুগঠিত বদ্বীপ", "en": "The broader eastern coastal plain, an emergent coast, has the well-developed deltas of the Mahanadi, Godavari, Krishna and Kaveri" },
+          "claims": ["c12"] },
+        { "id": "eastern_ghats", "level": 3,
+          "label": { "bn": "পূর্বঘাট ক্ষয়", "en": "Erosion of the Eastern Ghats" },
+          "value": { "bn": "বিচ্ছিন্ন ও নিচু পূর্বঘাট মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী প্রভৃতি নদীতে ব্যাপকভাবে ক্ষয়প্রাপ্ত", "en": "The discontinuous, low Eastern Ghats are highly eroded by the Mahanadi, Godavari, Krishna, Kaveri and others" },
+          "claims": ["c13"] },
+        { "id": "mangroves", "level": 3,
+          "label": { "bn": "ম্যানগ্রোভ", "en": "Mangroves" },
+          "value": { "bn": "আন্দামান-নিকোবর ও সুন্দরবনের পর ম্যানগ্রোভের উল্লেখযোগ্য এলাকা মহানদী, গোদাবরী ও কৃষ্ণা বদ্বীপ", "en": "Besides the Andamans and the Sunderbans, mangroves are significant in the Mahanadi, Godavari and Krishna deltas" },
+          "claims": ["c14"] },
+        { "id": "nw5", "level": 2,
+          "label": { "bn": "জাতীয় জলপথ ৫", "en": "National Waterway 5" },
+          "value": { "bn": "ব্রাহ্মণী নদীর নির্দিষ্ট অংশ ও মাতাই নদী, মহানদী ও ব্রাহ্মণীর বদ্বীপ-শাখা এবং ইস্ট কোস্ট ক্যানাল: মোট ৫৮৮ কিমি", "en": "Stretches of the Brahmani with the Matai, the delta channels of the Mahanadi and Brahmani, and the East Coast Canal: 588 km" },
+          "claims": ["c15", "c16"] }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": { "bn": "শহর, শিল্প ও খনিজ", "en": "Towns, industry and minerals" },
+      "items": [
+        { "id": "towns_industry", "level": 2,
+          "label": { "bn": "শহর ও শিল্প", "en": "Towns and industry" },
+          "value": { "bn": "প্রধান শহর রায়পুর, দুর্গ ও কটক; ভিলাইয়ের লৌহ-ইস্পাত কারখানা, হিরাকুদ ও কোরবায় অ্যালুমিনিয়াম কারখানা, কটকের কাছে কাগজকল, সুন্দরগড়ে সিমেন্ট কারখানা", "en": "Raipur, Durg and Cuttack; the Bhilai steel plant, aluminium at Hirakud and Korba, a paper mill near Cuttack, cement at Sundargarh" },
+          "claims": ["c17"] },
+        { "id": "coal", "level": 2,
+          "label": { "bn": "কয়লা", "en": "Coal" },
+          "value": { "bn": "গোদাবরী, মহানদী, শোন ও ওয়ার্ধা উপত্যকাতেও কয়লা আছে; দামোদরের পর কয়লার সঙ্গে যুক্ত অন্য নদী-উপত্যকা গোদাবরী, মহানদী ও শোন", "en": "The Godavari, Mahanadi, Son and Wardha valleys also hold coal; after the Damodar, the other coal-bearing valleys are the Godavari, Mahanadi and Sone" },
+          "claims": ["c18", "c19"] },
+        { "id": "monazite", "level": 3,
+          "label": { "bn": "মোনাজাইট", "en": "Monazite" },
+          "value": { "bn": "থোরিয়ামের উৎস মোনাজাইটের সঞ্চয় ওড়িশার মহানদী বদ্বীপেও (কেরলের পালাক্কাড় ও কোল্লাম এবং বিশাখাপত্তনমের কাছের সঙ্গে)", "en": "Monazite (a thorium source) occurs in the Mahanadi delta in Odisha, along with Palakkad and Kollam in Kerala and near Visakhapatnam" },
+          "claims": ["c20"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "উৎস ছত্তিশগড়ে (সিহাওয়া, ধমতরী জেলা), ওড়িশায় নয়; ওড়িশা দিয়ে বয়ে বঙ্গোপসাগরে পড়ে।" },
+      { "bn": "জলসম্পদ ও বন্যা-ক্ষমতায় উপদ্বীপে প্রথম গোদাবরী, দ্বিতীয় মহানদী।" },
+      { "bn": "অববাহিকার বেশি অংশ (৫৩%) মধ্যপ্রদেশ-ছত্তিশগড়ে, ওড়িশায় ৪৭%।" },
+      { "bn": "জাতীয় জলপথ ৫ শুধু মহানদী নয়: ব্রাহ্মণী-মাতাই, মহানদী-ব্রাহ্মণীর বদ্বীপ-শাখা ও ইস্ট কোস্ট ক্যানাল মিলিয়ে (৫৮৮ কিমি)।" },
+      { "bn": "তেল, ওং, জোঙ্ক ডান তীরে; শিবনাথ, হাসদেও, মান্দ, ইব বাঁ তীরে।" }
+    ],
+    "memory": { "bn": "বাঁ তীর 'শি-হা-মা-ই' (শিবনাথ, হাসদেও, মান্দ, ইব); ডান তীর 'ও-তে-জো' (ওং, তেল, জোঙ্ক)। দৈর্ঘ্য ৮৫১: '৮৫১-এ মহানদী'।" },
+    "quick": [
+      { "bn": "উৎস: সিহাওয়ার কাছে, ছত্তিশগড়" },
+      { "bn": "দৈর্ঘ্য ৮৫১ কিমি; অববাহিকা ~১.৪২ লক্ষ বর্গ কিমি (~৪.৩%)" },
+      { "bn": "হিরাকুদ: সংরক্ষণ + বন্যা নিয়ন্ত্রণ" },
+      { "bn": "জাতীয় জলপথ ৫: ৫৮৮ কিমি" },
+      { "bn": "শহর: রায়পুর, দুর্গ, কটক" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-03", "section": "east_flowing" },
+      { "book": "geography", "chapter": "GEO-06", "section": "multipurpose" },
+      { "book": "geography", "chapter": "GEO-10", "section": "waterways_pipelines" }
+    ],
+    "facts": ["GK-GEO-014", "GK-GEO-018"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 23", "quote": "The Mahanadi rises near Sihawa in Raipur district of Chhattisgarh and runs through Odisha to discharge its water into the Bay of Bengal. It is 851 km long and its catchment area spreads over 1.42 lakh sq. km. Some navigation is carried on in the lower course of this river. Fifty three per cent of the drainage basin of this river lies in Madhya Pradesh and Chhattisgarh, while 47 per cent lies in Odisha." },
+    { "id": "c02", "source": "s2", "quote": "It originates from a pool, 6 km from Farsiya village of Dhamtari district of Chhattisgarh. The total length of the river from origin to its outfall into the Bay of Bengal is 851 km." },
+    { "id": "c03", "source": "s3", "page": "p. 8", "quote": "As a part of the Indo-Australian Plate, it has been subjected to various vertical movements and block faulting. The rift valleys of the Narmada, the Tapi and the Mahanadi and the Satpura block" },
+    { "id": "c04", "source": "s2", "quote": "The Mahanadi basin extends over states of Chhattisgarh and Odisha and comparatively smaller portions of Jharkhand, Maharashtra and Madhya Pradesh, draining an area of 1,41,589 Sq.km which is nearly 4.3% of the total geographical area of the country. The geographical extent of the basin lies between 80°28’ and 86°43’ east longitudes and 19°8’ and 23°32’ north latitudes. The basin has maximum length and width of 587 km and 400 km. It is bounded by the Central India hills on the north, by the Eastern Ghats on the south and east and by the Maikala range on the west. The Mahanadi is one of the major rivers of the country and among the peninsular rivers, in water potential and flood producing capacity, it ranks second to the Godavari." },
+    { "id": "c05", "source": "s2", "quote": "The Seonath, the Hasdeo, the Mand and the Ib joins Mahanadi from left whereas the Ong, the Tel and the Jonk joins it from right. Six other small streams between the Mahanadi and the Rushikulya draining directly into the Chilka Lake also forms the part of the basin." },
+    { "id": "c06", "source": "s4", "page": "p. 22", "quote": "Similarly, the Hirakud project in the Mahanadi basin integrates conservation of water with flood control." },
+    { "id": "c07", "source": "s5", "page": "p. 42", "quote": "development of irrigation to increase agricultural production has been assigned a very high priority in the Five Year Plans, and multipurpose river valleys projects, like the Bhakra-Nangal, Hirakud, Damodar Valley, Nagarjuna Sagar, Indira Gandhi Canal Project, etc., have been taken up." },
+    { "id": "c08", "source": "s2", "quote": "Two important projects completed during pre-plan period in the basin are the Mahanadi main canal and Tandula reservoir in Chhattisgarh. During the plan period many projects were taken up and completed. Important among them are the Hirakud dam, Mahanadi delta project, Hasdeo Bango, Mahanadi Reservoir Project." },
+    { "id": "c09", "source": "s6", "quote": "Hasdeo Bango (Minimata) Dam Hydroelectric,Irrigation Hasdeo Katghora Korba Chhattisgarh Mahanadi Completed 1990" },
+    { "id": "c10", "source": "s2", "quote": "The basin is subject to severe flooding occasionally in the delta area due to inadequate carrying capacity of the channels. The multi-purpose Hirakud dam provides some amount of flood relief by storing part of flood water. However, the problem still persists and a lasting solution need to be evolved." },
+    { "id": "c11", "source": "s3", "page": "p. 9", "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples." },
+    { "id": "c12", "source": "s3", "page": "p. 14", "quote": "As compared to the western coastal plain, the eastern coastal plain is broader and is an example of an emergent coast. There are well- developed deltas here, formed by the rivers flowing eastward in to the Bay of Bengal. These include the deltas of the Mahanadi, the Godavari, the Krishna and the Kaveri." },
+    { "id": "c13", "source": "s3", "page": "p. 13", "quote": "Eastern Ghats comprising the discontinuous and low hills are highly eroded by the rivers such as the Mahanadi, the Godavari, the Krishna, the Kaveri, etc." },
+    { "id": "c14", "source": "s7", "page": "p. 46", "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal. Other areas of significance are the Mahanadi, the Godavari and the Krishna deltas." },
+    { "id": "c15", "source": "s8", "page": "p. 77", "quote": "Specified stretches of river Brahmani along with Matai river, delta channels of Mahanadi and Brahmani rivers and East Coast Canal (588 km) – N.W. No.5" },
+    { "id": "c16", "source": "s9", "page": "p. 81", "quote": "Specified stretches of river Brahmani along with Matai river, delta channels of Mahanadi and Brahmani rivers and East Coast canals (588km)." },
+    { "id": "c17", "source": "s2", "quote": "Three important urban centes in the basin are Raipur, Durg and Cuttack.Mahanadi basin, because of its rich mineral resource and adequate power resource, has a favourable industrial climate. The Important industries presently existing in the basin are the Iron and Steel plant at Bhilai, aluminium factories at Hirakud and Korba, paper mill near Cuttack and cement factory at Sundargarh." },
+    { "id": "c18", "source": "s10", "page": "p. 52", "quote": "The Godavari, Mahanadi, Son and Wardha valleys also contain coal deposits." },
+    { "id": "c19", "source": "s11", "page": "p. 59", "quote": "The other river valleys associated with coal are Godavari, Mahanadi and Sone." },
+    { "id": "c20", "source": "s11", "page": "p. 61", "quote": "Thorium is mainly obtained from monazite and ilmenite in the beach sands along the coast of Kerala and Tamil Nadu. World’s richest monazite deposits occur in Palakkad and Kollam districts of Kerala, near Vishakhapatnam in Andhra Pradesh and Mahanadi river delta in Odisha." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India-WRIS Wiki: Mahanadi Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=mahanadi", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "India: People and Economy (Class XII), Chapter 4: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "India-WRIS Wiki: Large Dams in India", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: NCERT's 'Raipur district' for the source (WRIS Dhamtari used), the coal-reserve percentage and WRIS hydropower/storage figures." },
+  "bengali_review": { "status": "PENDING" }
+}

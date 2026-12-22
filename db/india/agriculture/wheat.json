@@ -1,0 +1,178 @@
+{
+  "id": "wheat",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": { "bn": "গম", "en": "Wheat" },
+  "summary": {
+    "bn": "ধানের পরে ভারতের দ্বিতীয় গুরুত্বপূর্ণ দানাশস্য, উত্তর ও উত্তর-পশ্চিমের প্রধান খাদ্য। শীতল ঋতু, বৃষ্টি, দুই গম-অঞ্চল, সেচ ও সবুজ বিপ্লবে মেক্সিকোর উচ্চফলনশীল বীজ।",
+    "en": "India's second cereal after rice and the main food of the north and north-west: cool season, rainfall, the two wheat zones, irrigation and the Mexican HYV seeds of the Green Revolution."
+  },
+  "tags": ["rabi", "foodgrain", "cereal", "green_revolution"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "পরিচয়", "en": "Basics" },
+      "items": [
+        { "id": "importance", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "ধানের পরে দ্বিতীয় গুরুত্বপূর্ণ দানাশস্য; উত্তর ও উত্তর-পশ্চিম ভারতের প্রধান খাদ্যশস্য", "en": "Second most important cereal after rice; the main food crop of the north and north-west" },
+          "claims": ["c01", "c03"] },
+        { "id": "season", "level": 1,
+          "label": { "bn": "ফসল-ঋতু", "en": "Season" },
+          "value": { "bn": "রবি: শীতে অক্টোবর-ডিসেম্বরে বোনা, গ্রীষ্মে এপ্রিল-জুনে কাটা", "en": "Rabi: sown October–December, harvested April–June" },
+          "claims": ["c08"] },
+        { "id": "temperate", "level": 2,
+          "label": { "bn": "শীতে চাষ কেন", "en": "Why a winter crop" },
+          "value": { "bn": "মূলত নাতিশীতোষ্ণ মণ্ডলের ফসল, তাই ভারতে শীতে অর্থাৎ রবি ঋতুতে চাষ হয়", "en": "Primarily a temperate crop, so grown in India's winter (rabi)" },
+          "claims": ["c03"] },
+        { "id": "fine_grain", "level": 2,
+          "label": { "bn": "দানাশস্যের কোন ভাগে", "en": "Which class of cereal" },
+          "value": { "bn": "সূক্ষ্ম দানাশস্য (fine grain), ধানের সঙ্গে", "en": "A fine grain, with rice" },
+          "claims": ["c13"] }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": { "bn": "চাষের শর্ত", "en": "Growing conditions" },
+      "items": [
+        { "id": "cool_sunshine", "level": 1,
+          "label": { "bn": "আবহাওয়া", "en": "Weather" },
+          "value": { "bn": "শীতল বৃদ্ধির ঋতু, আর পাকার সময় উজ্জ্বল রোদ", "en": "A cool growing season and bright sunshine at ripening" },
+          "claims": ["c01"] },
+        { "id": "rainfall", "level": 1,
+          "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
+          "value": { "bn": "বছরে ৫০ থেকে ৭৫ সেমি, বৃদ্ধির ঋতু জুড়ে সমানভাবে ছড়ানো", "en": "50 to 75 cm a year, evenly spread over the growing season" },
+          "claims": ["c01"] },
+        { "id": "irrigated", "level": 2,
+          "label": { "bn": "সেচ না বৃষ্টি", "en": "Irrigated or rainfed" },
+          "value": { "bn": "রবি ফসল বলে বেশিরভাগই সেচে চাষ হয়", "en": "Being a rabi crop, mostly irrigated" },
+          "claims": ["c05"] },
+        { "id": "rainfed_areas", "level": 3,
+          "label": { "bn": "যেখানে বৃষ্টিনির্ভর", "en": "Where it is rainfed" },
+          "value": { "bn": "হিমালয়ের উচ্চভূমি ও মধ্যপ্রদেশের মালব মালভূমির কিছু অংশে", "en": "Himalayan highlands and parts of the Malwa plateau in Madhya Pradesh" },
+          "claims": ["c05"] },
+        { "id": "winter_rain", "level": 2,
+          "label": { "bn": "শীতের বৃষ্টির ভূমিকা", "en": "Role of winter rain" },
+          "value": { "bn": "শীতে পশ্চিমি নাতিশীতোষ্ণ ঘূর্ণিবাতের বৃষ্টি রবি ফসলের সাফল্যে সাহায্য করে; পাঞ্জাব, হরিয়ানা, দিল্লি ও পশ্চিম উত্তরপ্রদেশে এই বৃষ্টি সামান্য হলেও খুব উপকারী", "en": "Winter rain from western temperate cyclones helps rabi crops; meagre in Punjab, Haryana, Delhi and western UP but highly beneficial" },
+          "claims": ["c10", "c11"] },
+        { "id": "alluvial_soil", "level": 2,
+          "label": { "bn": "পলি মৃত্তিকা ও গম", "en": "Alluvial soil and wheat" },
+          "value": { "bn": "পলি মৃত্তিকায় পটাশ, ফসফরিক অ্যাসিড ও চুন যথেষ্ট থাকে, যা আখ, ধান, গম ও অন্যান্য দানাশস্যের পক্ষে আদর্শ", "en": "Alluvial soils have enough potash, phosphoric acid and lime, ideal for sugarcane, paddy, wheat and other cereals" },
+          "claims": ["c14"] }
+      ]
+    },
+    {
+      "id": "regions",
+      "title": { "bn": "কোথায় হয়", "en": "Where it grows" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান গম রাজ্য: পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, বিহার, রাজস্থান।", "en": "Picture: map of India with states coloured — Main wheat states: Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar, Rajasthan." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান গম রাজ্য", "en": "Main wheat states"}, "states": ["punjab", "haryana", "uttar_pradesh", "madhya_pradesh", "bihar", "rajasthan"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "two_zones", "level": 1,
+          "label": { "bn": "দুটি প্রধান গম-অঞ্চল", "en": "Two main wheat zones" },
+          "value": { "bn": "উত্তর-পশ্চিমের গঙ্গা-শতদ্রু সমভূমি এবং দাক্ষিণাত্যের কৃষ্ণমৃত্তিকা অঞ্চল", "en": "The Ganga-Satluj plains in the north-west and the black soil region of the Deccan" },
+          "claims": ["c02"] },
+        { "id": "major_states", "level": 2,
+          "label": { "bn": "প্রধান গম উৎপাদক রাজ্য", "en": "Major wheat-producing states" },
+          "value": { "bn": "পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, বিহার ও রাজস্থান", "en": "Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan" },
+          "claims": ["c02"] },
+        { "id": "rabi_states", "level": 2,
+          "label": { "bn": "গম ও রবি ফসলে গুরুত্বপূর্ণ উত্তরের রাজ্য", "en": "Northern states important for wheat and rabi" },
+          "value": { "bn": "পাঞ্জাব, হরিয়ানা, হিমাচলপ্রদেশ, জম্মু ও কাশ্মীর, উত্তরাখণ্ড ও উত্তরপ্রদেশ", "en": "Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir, Uttarakhand and Uttar Pradesh" },
+          "claims": ["c09"] },
+        { "id": "concentration", "level": 3,
+          "label": { "bn": "গম-এলাকা কোথায় কেন্দ্রীভূত", "en": "Where the wheat area is concentrated" },
+          "value": { "bn": "উত্তর ও মধ্য ভারতে: সিন্ধু-গঙ্গা সমভূমি, মালব মালভূমি এবং ২,৭০০ মিটার উচ্চতা পর্যন্ত হিমালয়", "en": "North and central India: the Indo-Gangetic plain, Malwa plateau and the Himalayas up to 2,700 m" },
+          "claims": ["c04"] }
+      ]
+    },
+    {
+      "id": "green_revolution",
+      "title": { "bn": "সবুজ বিপ্লব ও ফলন", "en": "Green Revolution and yields" },
+      "items": [
+        { "id": "hyv_mexico", "level": 2,
+          "label": { "bn": "উচ্চফলনশীল (HYV) গম কোথা থেকে", "en": "Where HYV wheat came from" },
+          "value": { "bn": "মেক্সিকো; ১৯৬০-এর দশকের মাঝামাঝি চাষের জন্য পাওয়া যায়", "en": "Mexico; available by the mid-1960s" },
+          "claims": ["c07"] },
+        { "id": "package_areas", "level": 3,
+          "label": { "bn": "প্যাকেজ প্রযুক্তি প্রথম কোথায়", "en": "Where package technology began" },
+          "value": { "bn": "HYV বীজ ও রাসায়নিক সারের প্যাকেজ চালু হয় পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ, অন্ধ্রপ্রদেশ ও গুজরাতের সেচসেবিত এলাকায়", "en": "Irrigated areas of Punjab, Haryana, western UP, Andhra Pradesh and Gujarat" },
+          "claims": ["c07"] },
+        { "id": "gr_rabi", "level": 2,
+          "label": { "bn": "রবি ফসল বাড়ার কারণ", "en": "Why rabi output grew" },
+          "value": { "bn": "পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও রাজস্থানের কিছু অংশে সবুজ বিপ্লবের সাফল্য", "en": "Green Revolution success in Punjab, Haryana, western UP and parts of Rajasthan" },
+          "claims": ["c10"] },
+        { "id": "gram_displaced", "level": 3,
+          "label": { "bn": "গম কোন ফসলকে সরিয়েছে", "en": "Which crop wheat displaced" },
+          "value": { "bn": "সবুজ বিপ্লবের পরে হরিয়ানা, পাঞ্জাব ও উত্তর রাজস্থানে ছোলাকে", "en": "Gram, in Haryana, Punjab and northern Rajasthan after the Green Revolution" },
+          "claims": ["c12"] },
+        { "id": "yield_pattern", "level": 3,
+          "label": { "bn": "ফলনের ছবি", "en": "Yield pattern" },
+          "value": { "bn": "পাঞ্জাব ও হরিয়ানায় খুব বেশি; উত্তরপ্রদেশ, রাজস্থান ও বিহারে মাঝারি; বৃষ্টিনির্ভর মধ্যপ্রদেশ, হিমাচলপ্রদেশ, জম্মু ও কাশ্মীরে কম", "en": "Very high in Punjab and Haryana; moderate in UP, Rajasthan and Bihar; low in rainfed MP, HP and J&K" },
+          "claims": ["c06"] },
+        { "id": "world_2017", "level": 3,
+          "label": { "bn": "বিশ্ব উৎপাদনে ভারতের ভাগ (২০১৭)", "en": "India's share of world output (2017)" },
+          "value": { "bn": "প্রায় ১২.৮%", "en": "About 12.8 per cent" },
+          "claims": ["c03"],
+          "as_of": "2017", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "গমের বৃষ্টি বছরে ৫০-৭৫ সেমি, সমানভাবে ছড়ানো; ১০০ সেমির বেশি ধানের শর্ত।" },
+      { "bn": "গমের দ্বিতীয় অঞ্চল দাক্ষিণাত্যের কৃষ্ণমৃত্তিকা অঞ্চল; গম শুধু উত্তরের পলি সমভূমিতে হয় ভাবলে ভুল হবে।" },
+      { "bn": "উচ্চফলনশীল গমের বীজ মেক্সিকোর, ধানের ফিলিপিনসের।" },
+      { "bn": "রবি ফসল হলেও গম বেশিরভাগ সেচে হয়; হিমালয়ের উচ্চভূমি ও মালব মালভূমির কিছু অংশে বৃষ্টিনির্ভর।" }
+    ],
+    "memory": { "bn": "গম = শীতল ঋতু + পাকার সময় রোদ + ৫০-৭৫ সেমি বৃষ্টি; দুই অঞ্চল: গঙ্গা-শতদ্রু সমভূমি আর দাক্ষিণাত্যের কালো মাটি।" },
+    "quick": [
+      { "bn": "গম: রবি ফসল, ধানের পরে দ্বিতীয় দানাশস্য" },
+      { "bn": "বৃষ্টি: বছরে ৫০-৭৫ সেমি" },
+      { "bn": "দুই অঞ্চল: গঙ্গা-শতদ্রু সমভূমি ও দাক্ষিণাত্যের কৃষ্ণমৃত্তিকা অঞ্চল" },
+      { "bn": "উচ্চফলনশীল গম: মেক্সিকো থেকে, ১৯৬০-এর দশকের মাঝামাঝি" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "foodgrains" },
+      { "book": "geography", "chapter": "GEO-07", "section": "reforms" }
+    ],
+    "facts": ["GK-GEO-010", "GK-GEO-022", "GK-ECO-011"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 34", "quote": "Wheat: This is the second most important cereal crop. It is the main food crop, in north and north-western part of the country. This rabi crop requires a cool growing season and a bright sunshine at the time of ripening. It requires 50 to 75 cm of annual rainfall evenly- distributed over the growing season." },
+    { "id": "c02", "source": "s1", "page": "p. 34", "quote": "There are two important wheat-growing zones in the country – the Ganga-Satluj plains in the north-west and black soil region of the Deccan. The major wheat-producing states are Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan." },
+    { "id": "c03", "source": "s2", "page": "p. 28", "quote": "Wheat is the second most important cereal crop in India after rice. India produces about 12.8 per cent of total wheat production of world (2017). It is primarily a crop of temperate zone. Hence, its cultivation in India is done during winter i.e. rabi season." },
+    { "id": "c04", "source": "s2", "page": "p. 28", "quote": "About 85 per cent of total area under this crop is concentrated in north and central regions of the country i.e. Indo- Gangetic Plain, Malwa Plateau and Himalayas up to 2,700 m altitude." },
+    { "id": "c05", "source": "s2", "page": "p. 28", "quote": "Being a rabi crop, it is mostly grown under irrigated conditions. But it is a rainfed crop in Himalayan highlands and parts of Malwa plateau in Madhya Pradesh." },
+    { "id": "c06", "source": "s2", "page": "p. 28", "quote": "The yield level of wheat is very high (above 4,000 k.g. per ha) in Punjab and Haryana whereas, Uttar Pradesh, Rajasthan and Bihar have moderate yields. The states like Madhya Pradesh, Himachal Pradesh and Jammu and Kashmir growing wheat under rainfed conditions have low yield." },
+    { "id": "c07", "source": "s2", "page": "p. 36", "quote": "New seed varieties of wheat (Mexico) and rice (Philippines) known as high yielding varieties (HYVs) were available for cultivation by mid-1960s. India took advantage of this and introduced package technology comprising HYVs, along with chemical fertilisers in irrigated areas of Punjab, Haryana, Western Uttar Pradesh, Andhra Pradesh and Gujarat." },
+    { "id": "c08", "source": "s1", "page": "p. 32", "quote": "Rabi crops are sown in winter from October to December and harvested in summer from April to June. Some of the important rabi crops are wheat, barley, peas, gram and mustard." },
+    { "id": "c09", "source": "s1", "page": "p. 32", "quote": "Though, these crops are grown in large parts of India, states from the north and north-western parts such as Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir, Uttarakhand and Uttar Pradesh are important for the production of wheat and other rabi crops." },
+    { "id": "c10", "source": "s1", "page": "p. 32", "quote": "Availability of precipitation during winter months due to the western temperate cyclones helps in the success of these crops. However, the success of the green revolution in Punjab, Haryana, western Uttar Pradesh and parts of Rajasthan has also been an important factor in the growth of the above-mentioned rabi crops." },
+    { "id": "c11", "source": "s3", "page": "p. 33", "quote": "In northwestern India, some weak temperate cyclones from the Mediterranean sea cause rainfall in Punjab, Haryana, Delhi and western Uttar Pradesh. Although the amount is meagre, it is highly beneficial for rabi crops." },
+    { "id": "c12", "source": "s2", "page": "p. 30", "quote": "It has been displaced from the cropping pattern by wheat in Haryana, Punjab and northern Rajasthan following the green revolution." },
+    { "id": "c13", "source": "s2", "page": "p. 26", "quote": "India produces a variety of cereals, which are classified as fine grains (rice, wheat) and coarse grains (jowar, bajra, maize, ragi), etc." },
+    { "id": "c14", "source": "s4", "page": "p. 7", "quote": "Mostly these soils contain adequate proportion of potash, phosphoric acid and lime which are ideal for the growth of sugarcane, paddy, wheat and other cereal and pulse crops." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2017)." },
+  "bengali_review": { "status": "PENDING" }
+}

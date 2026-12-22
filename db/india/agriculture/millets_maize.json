@@ -1,0 +1,243 @@
+{
+  "id": "millets_maize",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": { "bn": "মিলেট (জোয়ার, বাজরা, রাগি) ও ভুট্টা", "en": "Millets (jowar, bajra, ragi) and maize" },
+  "summary": {
+    "bn": "মোটা দানাশস্য কিন্তু পুষ্টিতে ভরপুর: জোয়ার, বাজরা, রাগি আর ভুট্টা কোন জলবায়ু ও মাটিতে হয়, কোন ঋতুতে, কোন রাজ্যে, আর শুষ্ক অঞ্চলে এদের গুরুত্ব কেন।",
+    "en": "Coarse grains rich in nutrition: the climate, soils, seasons and states of jowar, bajra, ragi and maize, and why they matter in dry regions."
+  },
+  "tags": ["millets", "coarse_grains", "kharif", "dryland"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মোটা দানাশস্য: পরিচয়", "en": "Coarse grains: basics" },
+      "items": [
+        { "id": "millets_list", "level": 1,
+          "label": { "bn": "ভারতের প্রধান মিলেট", "en": "Main millets of India" },
+          "value": { "bn": "জোয়ার, বাজরা ও রাগি", "en": "Jowar, bajra and ragi" },
+          "claims": ["c01"] },
+        { "id": "nutrition", "level": 1,
+          "label": { "bn": "পুষ্টিমূল্য", "en": "Nutritional value" },
+          "value": { "bn": "মোটা দানাশস্য বলা হয়, কিন্তু পুষ্টিমূল্য খুব বেশি", "en": "Called coarse grains, but very high in nutritional value" },
+          "claims": ["c01"] },
+        { "id": "coarse_list", "level": 2,
+          "label": { "bn": "মোটা ও সূক্ষ্ম দানাশস্য", "en": "Coarse and fine grains" },
+          "value": { "bn": "মোটা: জোয়ার, বাজরা, ভুট্টা, রাগি; সূক্ষ্ম: ধান, গম", "en": "Coarse: jowar, bajra, maize, ragi; fine: rice, wheat" },
+          "claims": ["c06"] },
+        { "id": "kharif_tropical", "level": 2,
+          "label": { "bn": "ঋতু", "en": "Season" },
+          "value": { "bn": "জোয়ার ও বাজরা খরিফের ক্রান্তীয় ফসল; খরিফ ঋতু দক্ষিণ-পশ্চিম মৌসুমির সঙ্গে মেলে", "en": "Jowar and bajra are tropical kharif crops; kharif coincides with the south-west monsoon" },
+          "claims": ["c15"] },
+        { "id": "dryland_crops", "level": 2,
+          "label": { "bn": "শুষ্ক চাষে", "en": "In dryland farming" },
+          "value": { "bn": "বছরে ৭৫ সেমির কম বৃষ্টির অঞ্চলে রাগি ও বাজরার মতো খরা-সহনশীল ফসল হয়", "en": "Hardy crops such as ragi and bajra grow where rainfall is under 75 cm" },
+          "claims": ["c14"] },
+        { "id": "low_yield_drylands", "level": 3,
+          "label": { "bn": "শুষ্ক অঞ্চলে ফলন", "en": "Yields in drylands" },
+          "value": { "bn": "মোটা দানাশস্য, ডাল ও তৈলবীজের শুষ্ক বৃষ্টিনির্ভর এলাকায় ফলন কম", "en": "Rainfed drylands growing coarse cereals, pulses and oilseeds have low yields" },
+          "claims": ["c16"] }
+      ]
+    },
+    {
+      "id": "jowar",
+      "title": { "bn": "জোয়ার", "en": "Jowar" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান জোয়ার রাজ্য: মহারাষ্ট্র, কর্ণাটক, অন্ধ্রপ্রদেশ, মধ্যপ্রদেশ।", "en": "Picture: map of India with states coloured — Main jowar states: Maharashtra, Karnataka, Andhra Pradesh, Madhya Pradesh." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান জোয়ার রাজ্য", "en": "Main jowar states"}, "states": ["maharashtra", "karnataka", "andhra_pradesh", "madhya_pradesh"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "jowar_rainfed", "level": 2,
+          "label": { "bn": "জল কতটা লাগে", "en": "Water needs" },
+          "value": { "bn": "বৃষ্টিনির্ভর ফসল, মূলত আর্দ্র এলাকায় হয়; সেচ প্রায় লাগে না", "en": "Rain-fed, mostly in moist areas; hardly needs irrigation" },
+          "claims": ["c02"] },
+        { "id": "jowar_sorghum", "level": 2,
+          "label": { "bn": "অন্য নাম ও গুরুত্ব", "en": "Other name and role" },
+          "value": { "bn": "সর্গাম (sorghum); মধ্য ও দক্ষিণ ভারতের আধা-শুষ্ক অঞ্চলের প্রধান খাদ্যশস্য", "en": "Sorghum; the main food crop of semi-arid central and southern India" },
+          "claims": ["c07"] },
+        { "id": "jowar_states", "level": 2,
+          "label": { "bn": "প্রধান উৎপাদক রাজ্য", "en": "Major producing states" },
+          "value": { "bn": "মহারাষ্ট্র, কর্ণাটক, অন্ধ্রপ্রদেশ ও মধ্যপ্রদেশ", "en": "Maharashtra, Karnataka, Andhra Pradesh and Madhya Pradesh" },
+          "claims": ["c02"] },
+        { "id": "jowar_seasons", "level": 3,
+          "label": { "bn": "উত্তর ও দক্ষিণে ঋতু", "en": "Seasons, north and south" },
+          "value": { "bn": "দক্ষিণের রাজ্যে খরিফ ও রবি দুই ঋতুতে; উত্তর ভারতে খরিফ, মূলত পশুখাদ্য হিসেবে", "en": "Both kharif and rabi in the south; kharif in the north, mostly as fodder" },
+          "claims": ["c08"] },
+        { "id": "jowar_vindhya", "level": 3,
+          "label": { "bn": "বিন্ধ্যের দক্ষিণে", "en": "South of the Vindhyas" },
+          "value": { "bn": "বৃষ্টিনির্ভর ফসল, ফলন খুব কম", "en": "Rainfed, with very low yields" },
+          "claims": ["c08"] }
+      ]
+    },
+    {
+      "id": "bajra",
+      "title": { "bn": "বাজরা", "en": "Bajra" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান বাজরা রাজ্য: রাজস্থান, উত্তরপ্রদেশ, মহারাষ্ট্র, গুজরাত, হরিয়ানা।", "en": "Picture: map of India with states coloured — Main bajra states: Rajasthan, Uttar Pradesh, Maharashtra, Gujarat, Haryana." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c03"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান বাজরা রাজ্য", "en": "Main bajra states"}, "states": ["rajasthan", "uttar_pradesh", "maharashtra", "gujarat", "haryana"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "bajra_climate", "level": 2,
+          "label": { "bn": "জলবায়ু", "en": "Climate" },
+          "value": { "bn": "উত্তর-পশ্চিম ও পশ্চিম ভারতের গরম ও শুষ্ক জলবায়ুতে বোনা হয়; শক্তপোক্ত ফসল, বারবার শুকনো সময় আর খরা সহ্য করে", "en": "Sown in the hot, dry north-west and west; a hardy crop that withstands dry spells and drought" },
+          "claims": ["c09"] },
+        { "id": "bajra_soil", "level": 2,
+          "label": { "bn": "মাটি", "en": "Soil" },
+          "value": { "bn": "বালি মাটি ও অগভীর কৃষ্ণমৃত্তিকা", "en": "Sandy soils and shallow black soil" },
+          "claims": ["c03"] },
+        { "id": "bajra_states", "level": 2,
+          "label": { "bn": "প্রধান উৎপাদক রাজ্য", "en": "Major producing states" },
+          "value": { "bn": "রাজস্থান, উত্তরপ্রদেশ, মহারাষ্ট্র, গুজরাত ও হরিয়ানা", "en": "Rajasthan, Uttar Pradesh, Maharashtra, Gujarat and Haryana" },
+          "claims": ["c03"] },
+        { "id": "bajra_mixed", "level": 3,
+          "label": { "bn": "চাষের ধরন", "en": "How it is grown" },
+          "value": { "bn": "একা, আবার মিশ্র চাষের অংশ হিসেবেও", "en": "Alone and as part of mixed cropping" },
+          "claims": ["c09"] },
+        { "id": "bajra_yield", "level": 3,
+          "label": { "bn": "ফলন বেড়েছে কোথায়, কেন", "en": "Where yields rose and why" },
+          "value": { "bn": "রাজস্থান, হরিয়ানা ও গুজরাতে; খরা-সহনশীল জাত আর সেচ বাড়ায়", "en": "Rajasthan, Haryana and Gujarat, thanks to drought-resistant varieties and more irrigation" },
+          "claims": ["c10"] }
+      ]
+    },
+    {
+      "id": "ragi",
+      "title": { "bn": "রাগি", "en": "Ragi" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান রাগি রাজ্য: কর্ণাটক, তামিলনাড়ু, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, ঝাড়খণ্ড, অরুণাচলপ্রদেশ।", "en": "Picture: map of India with states coloured — Main ragi states: Karnataka, Tamil Nadu, Himachal Pradesh, Uttarakhand, Sikkim, Jharkhand, Arunachal Pradesh." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c04"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান রাগি রাজ্য", "en": "Main ragi states"}, "states": ["karnataka", "tamil_nadu", "himachal_pradesh", "uttarakhand", "sikkim", "jharkhand", "arunachal_pradesh"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "ragi_nutrition", "level": 1,
+          "label": { "bn": "কীসে সমৃদ্ধ", "en": "Rich in" },
+          "value": { "bn": "লোহা, ক্যালসিয়াম, অন্যান্য অণুপুষ্টি ও আঁশ", "en": "Iron, calcium, other micronutrients and roughage" },
+          "claims": ["c01"] },
+        { "id": "ragi_dry", "level": 2,
+          "label": { "bn": "জলবায়ু ও মাটি", "en": "Climate and soil" },
+          "value": { "bn": "শুষ্ক অঞ্চলের ফসল; লাল, কালো, বালি, দোআঁশ ও অগভীর কৃষ্ণমৃত্তিকায় ভালো হয়", "en": "A crop of dry regions; grows on red, black, sandy, loamy and shallow black soils" },
+          "claims": ["c04"] },
+        { "id": "ragi_states", "level": 2,
+          "label": { "bn": "প্রধান উৎপাদক রাজ্য", "en": "Major producing states" },
+          "value": { "bn": "কর্ণাটক, তামিলনাড়ু, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, ঝাড়খণ্ড ও অরুণাচলপ্রদেশ", "en": "Karnataka, Tamil Nadu, Himachal Pradesh, Uttarakhand, Sikkim, Jharkhand and Arunachal Pradesh" },
+          "claims": ["c04"] }
+      ]
+    },
+    {
+      "id": "maize",
+      "title": { "bn": "ভুট্টা", "en": "Maize" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান ভুট্টা রাজ্য: কর্ণাটক, মধ্যপ্রদেশ, উত্তরপ্রদেশ, বিহার, অন্ধ্রপ্রদেশ, তেলঙ্গানা।", "en": "Picture: map of India with states coloured — Main maize states: Karnataka, Madhya Pradesh, Uttar Pradesh, Bihar, Andhra Pradesh, Telangana." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c05"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান ভুট্টা রাজ্য", "en": "Main maize states"}, "states": ["karnataka", "madhya_pradesh", "uttar_pradesh", "bihar", "andhra_pradesh", "telangana"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "maize_use", "level": 1,
+          "label": { "bn": "ব্যবহার", "en": "Use" },
+          "value": { "bn": "খাদ্য ও পশুখাদ্য দুইয়েই", "en": "Both food and fodder" },
+          "claims": ["c05", "c11"] },
+        { "id": "maize_conditions", "level": 2,
+          "label": { "bn": "চাষের শর্ত", "en": "Growing conditions" },
+          "value": { "bn": "খরিফ ফসল; তাপমাত্রা ২১° থেকে ২৭° সেলসিয়াস; পুরোনো পলি মাটিতে ভালো হয়", "en": "Kharif; 21°C to 27°C; grows well in old alluvial soil" },
+          "claims": ["c05"] },
+        { "id": "maize_rabi_bihar", "level": 3,
+          "label": { "bn": "রবিতে ভুট্টা", "en": "Maize in rabi" },
+          "value": { "bn": "বিহারের মতো কিছু রাজ্যে রবি ঋতুতেও হয়", "en": "Also a rabi crop in states like Bihar" },
+          "claims": ["c05"] },
+        { "id": "maize_semiarid", "level": 3,
+          "label": { "bn": "কঠিন পরিবেশেও", "en": "Even in harsh conditions" },
+          "value": { "bn": "আধা-শুষ্ক জলবায়ু ও নিকৃষ্ট মাটিতেও চাষ হয়", "en": "Grown under semi-arid conditions and on inferior soils" },
+          "claims": ["c11"] },
+        { "id": "maize_inputs", "level": 2,
+          "label": { "bn": "উৎপাদন বাড়ার কারণ", "en": "Why output is rising" },
+          "value": { "bn": "HYV বীজ, সার ও সেচের মতো আধুনিক উপকরণ", "en": "Modern inputs: HYV seeds, fertilisers and irrigation" },
+          "claims": ["c05"] },
+        { "id": "maize_spread", "level": 3,
+          "label": { "bn": "বিস্তার", "en": "Spread" },
+          "value": { "bn": "কোনো নির্দিষ্ট অঞ্চলে কেন্দ্রীভূত নয়; পাঞ্জাব এবং পূর্ব ও উত্তর-পূর্ব অঞ্চল ছাড়া সারা ভারতে বোনা হয়", "en": "Not concentrated anywhere; sown all over India except Punjab and the east and north-east" },
+          "claims": ["c12"] },
+        { "id": "maize_states", "level": 2,
+          "label": { "bn": "প্রধান উৎপাদক রাজ্য", "en": "Major producing states" },
+          "value": { "bn": "কর্ণাটক, মধ্যপ্রদেশ, উত্তরপ্রদেশ, বিহার, অন্ধ্রপ্রদেশ ও তেলঙ্গানা", "en": "Karnataka, Madhya Pradesh, Uttar Pradesh, Bihar, Andhra Pradesh and Telangana" },
+          "claims": ["c05"] },
+        { "id": "maize_yield", "level": 3,
+          "label": { "bn": "ফলন", "en": "Yield" },
+          "value": { "bn": "অন্য মোটা দানাশস্যের চেয়ে বেশি; দক্ষিণের রাজ্যে বেশি, মধ্য ভারতের দিকে কমে", "en": "Higher than other coarse cereals; high in the south, falling towards central India" },
+          "claims": ["c13"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "রাগি লোহা ও ক্যালসিয়ামে সমৃদ্ধ: 'মোটা দানা' মানে পুষ্টি কম নয়।" },
+      { "bn": "মিলেট বলতে এখানে জোয়ার, বাজরা ও রাগি; ভুট্টা মোটা দানাশস্যের তালিকায় আছে, মিলেটের তালিকায় নেই।" },
+      { "bn": "বাজরা বালি ও অগভীর কালো মাটিতে; রাগি লাল, কালো, বালি, দোআঁশ মাটিতে; ভুট্টা পুরোনো পলিতে।" },
+      { "bn": "জোয়ার উত্তরে খরিফে পশুখাদ্য হিসেবে, দক্ষিণে খরিফ ও রবি দুইয়েই।" }
+    ],
+    "memory": { "bn": "জো-বা-রা = জোয়ার, বাজরা, রাগি: তিন মিলেট। বাজরা = বালি আর খরা; রাগি = লোহা আর ক্যালসিয়াম।" },
+    "quick": [
+      { "bn": "মিলেট: জোয়ার, বাজরা, রাগি (মোটা দানা, পুষ্টিমূল্য বেশি)" },
+      { "bn": "বাজরা: উত্তর-পশ্চিম ও পশ্চিমের গরম, শুষ্ক অঞ্চল; বালি মাটি" },
+      { "bn": "রাগি: শুষ্ক অঞ্চলের ফসল; কর্ণাটক, তামিলনাড়ু-সহ" },
+      { "bn": "ভুট্টা: খরিফ, ২১-২৭° সে., পুরোনো পলি মাটি; খাদ্য ও পশুখাদ্য" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "foodgrains" }
+    ],
+    "facts": ["GK-GEO-010"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 34", "quote": "Millets: Jowar, bajra and ragi are the important millets grown in India. Though, these are known as coarse grains, they have very high nutritional value. For example, ragi is very rich in iron, calcium, other micro nutrients and roughage." },
+    { "id": "c02", "source": "s1", "page": "p. 34", "quote": "Jowar is the third most important food crop with respect to area and production. It is a rain-fed crop mostly grown in the moist areas which hardly needs irrigation. Major Jowar producing States are Maharashtra, Karnataka, Andhra Pradesh and Madhya Pradesh." },
+    { "id": "c03", "source": "s1", "page": "p. 34", "quote": "Bajra grows well on sandy soils and shallow black soil. Major Bajra producing States are Rajasthan, Uttar Pradesh, Maharashtra, Gujarat and Haryana." },
+    { "id": "c04", "source": "s1", "page": "p. 34", "quote": "Ragi is a crop of dry regions and grows well on red, black, sandy, loamy and shallow black soils. Major ragi producing states are: Karnataka, Tamil Nadu, Himachal Pradesh, Uttarakhand, Sikkim, Jharkhand and Arunachal Pradesh." },
+    { "id": "c05", "source": "s1", "page": "p. 34", "quote": "Maize: It is a crop which is used both as food and fodder. It is a kharif crop which requires temperature between 21°C to 27°C and grows well in old alluvial soil. In some states like Bihar maize is grown in rabi season also. Use of modern inputs such as HYV seeds, fertilisers and irrigation have contributed to the increasing production of maize. Major maize-producing states are Karnataka, Madhya Pradesh, Uttar Pradesh, Bihar, Andhra Pradesh and Telangana." },
+    { "id": "c06", "source": "s2", "page": "p. 26", "quote": "India produces a variety of cereals, which are classified as fine grains (rice, wheat) and coarse grains (jowar, bajra, maize, ragi), etc." },
+    { "id": "c07", "source": "s2", "page": "p. 28", "quote": "Among these, jowar or sorghum alone accounts for about 5.3 per cent of total cropped area. It is main food crop in semi-arid areas of central and southern India." },
+    { "id": "c08", "source": "s2", "page": "p. 28", "quote": "Other leading producer states of jowar are Karnataka, Madhya Pradesh, Andhra Pradesh and Telangana. It is sown in both kharif and rabi seasons in southern states. But it is a kharif crop in northern India where it is mostly grown as a fodder crop. South of Vindhyachal it is a rainfed crop and its yield level is very low in this region." },
+    { "id": "c09", "source": "s2", "page": "p. 28", "quote": "Bajra is sown in hot and dry climatic conditions in northwestern and western parts of the country. It is a hardy crop which resists frequent dry spells and drought in this region. It is cultivated alone as well as part of mixed cropping." },
+    { "id": "c10", "source": "s2", "page": "p. 28", "quote": "Yield of this crop has increased during recent years in Rajasthan, Haryana and Gujarat due to introduction of drought resistant varieties and expansion of irrigation under it." },
+    { "id": "c11", "source": "s2", "page": "p. 28", "quote": "Maize is a food as well as fodder crop grown under semi-arid climatic conditions and over inferior soils." },
+    { "id": "c12", "source": "s2", "page": "p. 28", "quote": "Maize cultivation is not concentrated in any specific region. It is sown all over India except Punjab and eastern and north-eastern regions." },
+    { "id": "c13", "source": "s2", "page": "p. 28", "quote": "Yield level of maize is higher than other coarse cereals. It is high in southern states and declines towards central parts." },
+    { "id": "c14", "source": "s2", "page": "p. 26", "quote": "In India, the dryland farming is largely confined to the regions having annual rainfall less than 75 cm. These regions grow hardy and drought resistant crops such as ragi, bajra, moong, gram and guar (fodder crops)" },
+    { "id": "c15", "source": "s2", "page": "p. 25", "quote": "The kharif season largely coincides with Southwest Monsoon under which the cultivation of tropical crops, such as rice, cotton, jute, jowar, bajra and tur is possible." },
+    { "id": "c16", "source": "s2", "page": "p. 37", "quote": "The vast rainfed areas of the country, particularly drylands which mostly grow coarse cereals, pulses and oilseeds have low yields." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings (e.g. jowar as third most important food crop) and changing shares." },
+  "bengali_review": { "status": "PENDING" }
+}

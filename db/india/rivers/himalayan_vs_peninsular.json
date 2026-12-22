@@ -1,0 +1,209 @@
+{
+  "id": "himalayan_vs_peninsular",
+  "section": "rivers",
+  "kind": "topic",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": { "bn": "হিমালয়ের নদী বনাম উপদ্বীপের নদী", "en": "Himalayan versus Peninsular rivers" },
+  "summary": {
+    "bn": "ভারতের নদীর দুই বড় দল: হিমালয়ের বারোমাসি, গিরিখাত-কাটা, বাঁক-বদলানো নদী আর উপদ্বীপের পুরোনো, স্থির খাতের নদী। কীভাবে তৈরি হলো, কোথায় আলাদা।",
+    "en": "The two great groups of Indian rivers: perennial, gorge-cutting, course-shifting Himalayan rivers and the older, fixed-course Peninsular rivers. How each formed and how they differ."
+  },
+  "tags": ["himalayan_rivers", "peninsular_rivers", "comparison", "evolution"],
+  "groups": [
+    {
+      "id": "himalayan",
+      "title": { "bn": "হিমালয়ের নদী", "en": "Himalayan rivers" },
+      "items": [
+        { "id": "h_basins", "level": 1,
+          "label": { "bn": "প্রধান তিন অববাহিকা", "en": "The three main basins" },
+          "value": { "bn": "গঙ্গা, সিন্ধু ও ব্রহ্মপুত্র", "en": "The Ganga, Indus and Brahmaputra" },
+          "claims": ["c01"] },
+        { "id": "h_perennial", "level": 1,
+          "label": { "bn": "বারোমাসি কেন", "en": "Why perennial" },
+          "value": { "bn": "বরফগলা জল আর বৃষ্টি, দুটো থেকেই জল পায়; তাই সারা বছর জল থাকে", "en": "Fed by both melting snow and rain, so they flow all year" },
+          "claims": ["c01"] },
+        { "id": "h_gorges", "level": 2,
+          "label": { "bn": "গভীর গিরিখাত", "en": "Deep gorges" },
+          "value": { "bn": "হিমালয় যত উঠেছে, নদী তত ক্ষয় করে বিশাল গিরিখাত কেটেছে; গিরিখাত ছাড়াও V-আকৃতির উপত্যকা গড়ে", "en": "Erosion kept pace with the Himalayan uplift, cutting giant gorges; they also form V-shaped valleys" },
+          "claims": ["c01"] },
+        { "id": "h_plains", "level": 2,
+          "label": { "bn": "সমভূমিতে নামার পর", "en": "On reaching the plains" },
+          "value": { "bn": "সঞ্চয়ের ভূমিরূপ: সমতল উপত্যকা, অশ্বক্ষুরাকৃতি হ্রদ, প্লাবনভূমি, বিনুনি খাত, মোহনার কাছে বদ্বীপ", "en": "Depositional features: flat valleys, ox-bow lakes, flood plains, braided channels, deltas near the mouth" },
+          "claims": ["c02"] },
+        { "id": "h_meanders", "level": 2,
+          "label": { "bn": "আঁকাবাঁকা পথ ও খাত বদল", "en": "Winding courses and shifting channels" },
+          "value": { "bn": "পাহাড়ে খুব আঁকাবাঁকা; সমভূমিতে প্রবল নদীবাঁক (meander) আর ঘন ঘন খাত বদল", "en": "Highly tortuous in the hills; strongly meandering on the plains, often shifting course" },
+          "claims": ["c02"] },
+        { "id": "h_kosi", "level": 2,
+          "label": { "bn": "খাত বদলের সেরা উদাহরণ", "en": "The classic course-shifter" },
+          "value": { "bn": "কোশী, 'বিহারের দুঃখ': ওপর থেকে প্রচুর পলি এনে সমভূমিতে ফেলে, খাত বুজে যায়, নদী পথ বদলায়", "en": "The Kosi, 'sorrow of Bihar': heavy sediment chokes its bed and the river changes course" },
+          "claims": ["c03"] },
+        { "id": "h_antecedent", "level": 3,
+          "label": { "bn": "অ্যান্টিসিডেন্ট নদীর উদাহরণ", "en": "Examples of antecedent rivers" },
+          "value": { "bn": "শতদ্রু, কোশী ও সুবনসিরি; কোশী ও সুবনসিরির উৎস তিব্বতে", "en": "The Satluj, Kosi and Subansiri; the Kosi and Subansiri rise in Tibet" },
+          "claims": ["c04", "c05", "c06"] },
+        { "id": "h_bhabar_tarai", "level": 3,
+          "label": { "bn": "ভাবর ও তরাই", "en": "Bhabar and Tarai" },
+          "value": { "bn": "ভাবর: শিবালিকের পাদদেশে ৮–১০ কিমি চওড়া বেল্ট, পাহাড় থেকে নামা নদী এখানে নুড়ি-পাথর ফেলে, কখনো মাটির নিচে হারিয়ে যায়। তরাই: তার দক্ষিণে ১০–২০ কিমি চওড়া, নদী আবার বেরিয়ে এসে নির্দিষ্ট খাত ছাড়াই জলা তৈরি করে", "en": "Bhabar: 8–10 km belt at the Shiwalik foot where streams drop boulders and may vanish. Tarai: 10–20 km belt to its south where they re-emerge and make marshes" },
+          "claims": ["c07", "c08"] },
+        { "id": "h_deltas", "level": 2,
+          "label": { "bn": "বিশ্বের বৃহত্তম বদ্বীপগুলির একটি", "en": "Among the world's largest deltas" },
+          "value": { "bn": "এই বড় নদীগুলির মোহনায় বিশ্বের বৃহত্তম কয়েকটি বদ্বীপ, যেমন সুন্দরবন বদ্বীপ", "en": "Their mouths form some of the largest deltas of the world, such as the Sundarbans delta" },
+          "claims": ["c09"] }
+      ]
+    },
+    {
+      "id": "himalayan_evolution",
+      "title": { "bn": "হিমালয়ের নদীর বিবর্তন", "en": "How the Himalayan rivers evolved" },
+      "items": [
+        { "id": "indo_brahma", "level": 3,
+          "label": { "bn": "শিবালিক বা ইন্দো-ব্রহ্ম নদী", "en": "The Shiwalik or Indo-Brahma river" },
+          "value": { "bn": "ভূতত্ত্ববিদদের মতে মায়োসিন যুগে (প্রায় ৫০ লক্ষ থেকে ২ কোটি ৪০ লক্ষ বছর আগে) এক বিশাল নদী অসম থেকে পাঞ্জাব হয়ে সিন্ধ পর্যন্ত হিমালয়ের পুরো দৈর্ঘ্য জুড়ে বয়ে নিম্ন পাঞ্জাবের কাছে সিন্ধ উপসাগরে পড়ত", "en": "In the Miocene, 5–24 million years ago, a mighty river ran the length of the Himalaya from Assam to Punjab and Sind, into the Gulf of Sind" },
+          "claims": ["c10"] },
+        { "id": "evidence", "level": 3,
+          "label": { "bn": "এই মতের প্রমাণ", "en": "Evidence for it" },
+          "value": { "bn": "শিবালিকের লক্ষণীয় ধারাবাহিকতা, তার হ্রদজ উৎপত্তি, আর বালি, পলি, কাদা, নুড়ি ও কংগ্লোমারেটের সঞ্চয়", "en": "The continuity of the Shiwalik, its lake origin and its alluvial deposits of sand, silt, clay, boulders and conglomerates" },
+          "claims": ["c11"] },
+        { "id": "dismembered", "level": 3,
+          "label": { "bn": "ভেঙে তিন প্রণালী", "en": "Broken into three systems" },
+          "value": { "bn": "(১) পশ্চিমে সিন্ধু ও তার পাঁচ উপনদী, (২) মাঝে গঙ্গা ও তার হিমালয়ের উপনদী, (৩) পূর্বে অসমে ব্রহ্মপুত্র ও তার হিমালয়ের উপনদী", "en": "(1) the Indus and its five tributaries in the west, (2) the Ganga and its Himalayan tributaries in the centre, (3) the Brahmaputra in Assam in the east" },
+          "claims": ["c12"] },
+        { "id": "malda_gap", "level": 3,
+          "label": { "bn": "গঙ্গা-ব্রহ্মপুত্র বঙ্গোপসাগরমুখী হলো কেন", "en": "Why the Ganga and Brahmaputra turned to the Bay" },
+          "value": { "bn": "মধ্য-প্লাইস্টোসিন যুগে রাজমহল পাহাড় ও মেঘালয় মালভূমির মাঝের মালদা ফাঁক অঞ্চল বসে যাওয়ায়", "en": "The down-thrusting of the Malda gap between the Rajmahal hills and the Meghalaya plateau in the mid-Pleistocene" },
+          "claims": ["c13"] }
+      ]
+    },
+    {
+      "id": "peninsular",
+      "title": { "bn": "উপদ্বীপের নদী", "en": "Peninsular rivers" },
+      "items": [
+        { "id": "p_older", "level": 1,
+          "label": { "bn": "বয়সে বড়", "en": "Older" },
+          "value": { "bn": "উপদ্বীপের জলনির্গম হিমালয়েরটির চেয়ে পুরোনো; প্রমাণ চওড়া, প্রায় সমঢাল অগভীর উপত্যকা আর নদীর পরিণত দশা", "en": "Older than the Himalayan system: broad, largely graded shallow valleys and mature rivers" },
+          "claims": ["c14"] },
+        { "id": "p_divide", "level": 2,
+          "label": { "bn": "প্রধান জলবিভাজিকা", "en": "The main water divide" },
+          "value": { "bn": "পশ্চিম উপকূলের কাছ ঘেঁষে চলা পশ্চিমঘাট: বড় নদীগুলি পূর্বে বঙ্গোপসাগরে, ছোট স্রোতগুলি পশ্চিমে আরব সাগরে", "en": "The Western Ghats, close to the west coast: major rivers go east to the Bay, small streams west to the Arabian Sea" },
+          "claims": ["c15", "c16"] },
+        { "id": "p_direction", "level": 1,
+          "label": { "bn": "প্রবাহের দিক", "en": "Direction of flow" },
+          "value": { "bn": "নর্মদা ও তাপ্তী ছাড়া উপদ্বীপের প্রায় সব বড় নদী পশ্চিম থেকে পূর্বে বয়", "en": "Most major Peninsular rivers except the Narmada and Tapi flow west to east" },
+          "claims": ["c17"] },
+        { "id": "p_ganga_members", "level": 2,
+          "label": { "bn": "উপদ্বীপে জন্ম, কিন্তু গঙ্গা প্রণালীর", "en": "Born in the Peninsula, part of the Ganga system" },
+          "value": { "bn": "চম্বল, সিন্ধ, বেতোয়া, কেন ও শোন: উপদ্বীপের উত্তর অংশে উৎপত্তি", "en": "The Chambal, Sind, Betwa, Ken and Son rise in the northern Peninsula" },
+          "claims": ["c17"] },
+        { "id": "p_systems", "level": 1,
+          "label": { "bn": "অন্য প্রধান নদীপ্রণালী", "en": "Other major systems" },
+          "value": { "bn": "মহানদী, গোদাবরী, কৃষ্ণা ও কাবেরী", "en": "The Mahanadi, Godavari, Krishna and Kaveri" },
+          "claims": ["c17"] },
+        { "id": "p_traits", "level": 2,
+          "label": { "bn": "তিন বৈশিষ্ট্য", "en": "Three traits" },
+          "value": { "bn": "নির্দিষ্ট (স্থির) খাত, নদীবাঁকের অভাব, অবারোমাসি প্রবাহ; ফাটল উপত্যকায় বয়ে চলা নর্মদা ও তাপ্তী ব্যতিক্রম", "en": "Fixed course, no meanders, non-perennial flow; the rift-valley Narmada and Tapi are exceptions" },
+          "claims": ["c18"] },
+        { "id": "p_deltas", "level": 2,
+          "label": { "bn": "বদ্বীপ", "en": "Deltas" },
+          "value": { "bn": "বেশিরভাগ পূর্ববাহিনী নদী বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে: মহানদী, কৃষ্ণা, কাবেরী, গোদাবরী", "en": "Most east-flowing rivers form deltas: the Mahanadi, Krishna, Kaveri, Godavari" },
+          "claims": ["c19"] },
+        { "id": "p_eastern_ghats", "level": 3,
+          "label": { "bn": "পূর্বঘাট কেন ভাঙাচোরা", "en": "Why the Eastern Ghats are broken" },
+          "value": { "bn": "উপদ্বীপের বেশিরভাগ নদীর উৎস পশ্চিমঘাটে; বিচ্ছিন্ন, নিচু পূর্বঘাটকে মহানদী, গোদাবরী, কৃষ্ণা, কাবেরীর মতো নদী ব্যাপকভাবে ক্ষয় করেছে", "en": "Most Peninsular rivers rise in the Western Ghats; the low, discontinuous Eastern Ghats are heavily eroded by the Mahanadi, Godavari, Krishna, Kaveri" },
+          "claims": ["c20"] }
+      ]
+    },
+    {
+      "id": "peninsular_evolution",
+      "title": { "bn": "উপদ্বীপের নদীর বিবর্তন: তিন ঘটনা", "en": "How the Peninsular drainage evolved: three events" },
+      "items": [
+        { "id": "event_west_sinks", "level": 3,
+          "label": { "bn": "১. পশ্চিম অংশ সাগরে ডুবে যাওয়া", "en": "1. The western flank sank" },
+          "value": { "bn": "আদি টার্শিয়ারি যুগে উপদ্বীপের পশ্চিম অংশ বসে গিয়ে সাগরে ডুবে যায়; মূল জলবিভাজিকার দুই দিকের নদীর প্রতিসম নকশা ভেঙে যায়", "en": "In the early Tertiary the western flank subsided below the sea, upsetting the symmetry of rivers on either side of the old watershed" },
+          "claims": ["c21"] },
+        { "id": "event_trough", "level": 3,
+          "label": { "bn": "২. উত্তরে অবনমন ও গ্রস্ত চ্যুতি", "en": "2. Subsidence and trough faults in the north" },
+          "value": { "bn": "হিমালয়ের উত্থানের সময় উপদ্বীপের উত্তর অংশ বসে গিয়ে গ্রস্ত চ্যুতি তৈরি হয়; নর্মদা ও তাপ্তী এই খাঁজে বয়, তাই এদের পলি ও বদ্বীপ-সঞ্চয় কম", "en": "During the Himalayan uplift the northern flank subsided into trough faults; the Narmada and Tapi flow in them, hence little alluvium and no deltas" },
+          "claims": ["c22"] },
+        { "id": "event_tilt", "level": 3,
+          "label": { "bn": "৩. দক্ষিণ-পূর্বে হেলে যাওয়া", "en": "3. Tilt to the south-east" },
+          "value": { "bn": "একই সময়ে উপদ্বীপের ভূখণ্ড উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে সামান্য হেলে যায়; ফলে গোটা জলনির্গম বঙ্গোপসাগরমুখী", "en": "A slight north-west to south-east tilt turned the whole drainage towards the Bay of Bengal" },
+          "claims": ["c23"] }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": { "bn": "এক নজরে তুলনা", "en": "Side by side" },
+      "items": [
+        { "id": "cmp_source", "level": 1,
+          "label": { "bn": "উৎস", "en": "Where they rise" },
+          "value": { "bn": "উত্তর ভারতের বহু নদী হিমালয়ে জন্মে বঙ্গোপসাগর বা আরব সাগরে যায়; উপদ্বীপের বড় নদীগুলির উৎস পশ্চিমঘাটে, মোহনা বঙ্গোপসাগরে", "en": "Many northern rivers rise in the Himalayas and reach either sea; large Peninsular rivers rise in the Western Ghats and reach the Bay of Bengal" },
+          "claims": ["c24"] },
+        { "id": "cmp_flow", "level": 1,
+          "label": { "bn": "জলপ্রবাহ", "en": "Flow" },
+          "value": { "bn": "হিমালয়ের নদী বারোমাসি (বরফ + বৃষ্টি); উপদ্বীপের নদী সাধারণত অবারোমাসি", "en": "Himalayan: perennial (snow and rain); Peninsular: generally non-perennial" },
+          "claims": ["c01", "c18"] },
+        { "id": "cmp_course", "level": 2,
+          "label": { "bn": "খাত", "en": "Course" },
+          "value": { "bn": "হিমালয়ের নদী সমভূমিতে বাঁক নেয় ও খাত বদলায়; উপদ্বীপের নদীর খাত স্থির, বাঁক নেই", "en": "Himalayan rivers meander and shift on the plains; Peninsular rivers keep a fixed course without meanders" },
+          "claims": ["c02", "c18"] },
+        { "id": "cmp_age", "level": 2,
+          "label": { "bn": "বয়স ও উপত্যকা", "en": "Age and valleys" },
+          "value": { "bn": "হিমালয়ের নদী উত্থানের সঙ্গে গভীর গিরিখাত ও V-উপত্যকা কেটেছে; উপদ্বীপের নদী পুরোনো, উপত্যকা চওড়া ও অগভীর", "en": "Himalayan rivers cut deep gorges and V-valleys during the uplift; Peninsular rivers are older, with broad shallow valleys" },
+          "claims": ["c01", "c14"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "নর্মদা ও তাপ্তী উপদ্বীপের নদী হয়েও পশ্চিমে বয়, ফাটল উপত্যকায় চলে, বদ্বীপ গড়ে না। 'উপদ্বীপের সব নদী পূর্ববাহিনী' বললে ভুল।" },
+      { "bn": "চম্বল, বেতোয়া, শোন উপদ্বীপে জন্মানো পুরোনো নদী, কিন্তু গঙ্গা প্রণালীর অংশ; তাই এরা 'হিমালয়ের জলনির্গম' দলে গোনা হয়। এটাই এই ভাগের দুর্বলতা।" },
+      { "bn": "মালদা ফাঁক = রাজমহল পাহাড় আর মেঘালয় মালভূমির মাঝের অংশ; এটি বসে যাওয়াতেই গঙ্গা-ব্রহ্মপুত্র বঙ্গোপসাগরমুখী।" },
+      { "bn": "অ্যান্টিসিডেন্ট নদী মানে পাহাড় ওঠার আগে থেকেই ছিল; উদাহরণ শতদ্রু, কোশী, সুবনসিরি।" }
+    ],
+    "memory": { "bn": "উপদ্বীপের তিন ঘটনা: 'পশ্চিম ডুবল, উত্তর ফাটল, পুবে হেলল'। শেষটার ফলে নদী বঙ্গোপসাগরমুখী।" },
+    "quick": [
+      { "bn": "ইন্দো-ব্রহ্ম নদী: মায়োসিন যুগ, অসম থেকে সিন্ধ উপসাগর" },
+      { "bn": "উপদ্বীপের নদী: স্থির খাত, বাঁক নেই, অবারোমাসি" },
+      { "bn": "ভাবর ৮–১০ কিমি, তরাই ১০–২০ কিমি চওড়া" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-03", "section": "two_systems" },
+      { "book": "geography", "chapter": "GEO-02", "section": "plains" }
+    ]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 19", "quote": "It mainly includes the Ganga, the Indus and the Brahmaputra river basins. Since these are fed both by melting of snow and precipitation, rivers of this system are perennial. These rivers pass through the giant gorges carved out by the erosional activity carried on simultaneously with the uplift of the Himalayas. Besides deep gorges, these rivers also form V-shaped valleys" },
+    { "id": "c02", "source": "s1", "page": "p. 20", "quote": "While entering the plains, they form depositional features like flat valleys, ox-bow lakes, flood plains, braided channels, and deltas near the river mouth. In the Himalayan reaches, the course of these rivers is highly tortous, but over the plains they display a strong meandering tendency and shift their courses frequently." },
+    { "id": "c03", "source": "s1", "page": "p. 20", "quote": "River Kosi, also know as the ‘sorrow of Bihar’, has been notorious for frequently changing its course. The Kosi brings huge quantity of sediments from its upper reaches and deposits it in the plains. The course gets blocked, and consequently, the river changes its course." },
+    { "id": "c04", "source": "s1", "page": "p. 21", "quote": "It passes through the Shipki La on the Himalayan ranges and enters the Punjab plains. It is an antecedent river." },
+    { "id": "c05", "source": "s1", "page": "p. 22", "quote": "The Kosi is an antecedent river with its source to the north of Mount Everest in Tibet, where its main stream Arun rises." },
+    { "id": "c06", "source": "s1", "page": "p. 23", "quote": "The Subansiri which has its origin in Tibet, is an antecedent river." },
+    { "id": "c07", "source": "s2", "page": "p. 11", "quote": "Bhabar is a narrow belt ranging between 8-10 km parallel to the Shiwalik foothills at the break-up of the slope. As a result of this, the streams and rivers coming from the mountains deposit heavy materials of rocks and boulders, and at times, disappear in this zone." },
+    { "id": "c08", "source": "s2", "page": "p. 11", "quote": "South of the Bhabar is the Tarai belt, with an approximate width of 10-20 km where most of the streams and rivers re-emerge without having any properly demarcated channel, thereby, creating marshy and swampy conditions known as the Tarai." },
+    { "id": "c09", "source": "s2", "page": "p. 12", "quote": "The mouths of these mighty rivers also form some of the largest deltas of the world, for example, the famous Sunderbans delta." },
+    { "id": "c10", "source": "s1", "page": "p. 20", "quote": "geologists believe that a mighty river called Shiwalik or Indo-Brahma traversed the entire longitudinal extent of the Himalaya from Assam to Punjab and onwards to Sind, and finally discharged into the Gulf of Sind near lower Punjab during the Miocene period some 5-24 million years ago" },
+    { "id": "c11", "source": "s1", "page": "p. 20", "quote": "The remarkable continuity of the Shiwalik and its lacustrine origin and alluvial deposits consisting of sands, silt, clay, boulders and conglomerates support this viewpoint." },
+    { "id": "c12", "source": "s1", "page": "p. 20", "quote": "It is opined that in due course of time Indo– Brahma river was dismembered into three main drainage systems: (i) the Indus and its five tributaries in the western part; (ii) the Ganga and its Himalayan tributaries in the central part; and (iii) the stretch of the Brahmaputra in Assam and its Himalayan tributaries in the eastern part." },
+    { "id": "c13", "source": "s1", "page": "p. 20", "quote": "Likewise, the down- thrusting of the Malda gap area between the Rajmahal hills and the Meghalaya plateau during the mid-pleistocene period, diverted the Ganga and the Brahmaputra systems to flow towards the Bay of Bengal." },
+    { "id": "c14", "source": "s1", "page": "p. 23", "quote": "The Peninsular drainage system is older than the Himalayan one. This is evident from the broad, largely-graded shallow valleys, and the maturity of the rivers." },
+    { "id": "c15", "source": "s1", "page": "p. 23", "quote": "The Western Ghats running close to the western coast act as the water divide between the major Peninsular rivers, discharging their water in the Bay of Bengal and as small rivulets joining the Arabian Sea." },
+    { "id": "c16", "source": "s1", "page": "p. 19", "quote": "Large rivers flowing on the Peninsular plateau have their origin in the Western Ghats and discharge their waters in the Bay of Bengal." },
+    { "id": "c17", "source": "s1", "page": "p. 23", "quote": "Most of the major Peninsular rivers except Narmada and Tapi flow from west to east. The Chambal, the Sind, the Betwa, the Ken, the Son, originating in the northern part of the Peninsula belong to the Ganga river system. The other major river systems of the Peninsular drainage are – the Mahanadi the Godavari, the Krishna and the Kaveri." },
+    { "id": "c18", "source": "s1", "page": "p. 23", "quote": "Peninsular rivers are characterised by fixed course, absence of meanders and non- perennial flow of water. The Narmada and the Tapi which flow through the rift valley are, however, exceptions." },
+    { "id": "c19", "source": "s2", "page": "p. 9", "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples." },
+    { "id": "c20", "source": "s2", "page": "p. 13", "quote": "Most of the Peninsular rivers have their origin in the Western Ghats. Eastern Ghats comprising the discontinuous and low hills are highly eroded by the rivers such as the Mahanadi, the Godavari, the Krishna, the Kaveri, etc." },
+    { "id": "c21", "source": "s1", "page": "p. 23", "quote": "(i) Subsidence of the western flank of the Peninsula leading to its submergence below the sea during the early tertiary period. Generally, it has disturbed the symmetrical plan of the river on either side of the original watershed." },
+    { "id": "c22", "source": "s1", "page": "p. 23", "quote": "(ii) Upheaval of the Himalayas when the northern flank of the Peninsular block was subjected to subsidence and the consequent trough faulting. The Narmada and The Tapi flow in trough faults and fill the original cracks with their detritus materials. Hence, there is a lack of alluvial and deltaic deposits in these rivers." },
+    { "id": "c23", "source": "s1", "page": "p. 23", "quote": "(iii) Slight tilting of the Peninsular block from northwest to the southeastern direction gave orientation to the entire drainage system towards the Bay of Bengal during the same period." },
+    { "id": "c24", "source": "s1", "page": "p. 19", "quote": "If you look at the Figure 3.2 you can see that many rivers have their sources in the Himalayas and discharge their waters either in the Bay of Bengal or in the Arabian Sea." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: the textbook line equating the Potwar Plateau with the Delhi Ridge (an error)." },
+  "bengali_review": { "status": "PENDING" }
+}

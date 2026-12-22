@@ -1,0 +1,647 @@
+{
+  "id": "himalayan_passes",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "গিরিপথ ও পার্বত্য পথ",
+    "en": "Mountain passes and mountain roads"
+  },
+  "summary": {
+    "bn": "গিরিপথ কী, আর হিমালয়ের কোন গিরিপথ কোন দুই জায়গা জোড়ে: বানিহাল, রোহতাং, বারালাচা লা, শিপকি লা, নাথুলা, বমডিলা প্রভৃতি; পশ্চিমঘাটের ঘাট, সীমান্ত সড়ক ও অটল টানেল।",
+    "en": "What a pass is and what each Himalayan pass connects: Banihal, Rohtang, Baralacha La, Shipki La, Nathula, Bomdila and more; the Western Ghats passes, border roads and the Atal Tunnel."
+  },
+  "tags": [
+    "passes",
+    "himalaya",
+    "western_ghats",
+    "roads"
+  ],
+  "groups": [
+    {
+      "id": "what",
+      "title": {
+        "bn": "গিরিপথ কী",
+        "en": "What a pass is"
+      },
+      "items": [
+        {
+          "id": "definition",
+          "level": 1,
+          "label": {
+            "bn": "সংজ্ঞা",
+            "en": "Definition"
+          },
+          "value": {
+            "bn": "পর্বতশ্রেণির ভেতর দিয়ে খাঁজ (কল) বা ফাঁক ধরে যাওয়া পথ; পাহাড়ি অঞ্চলে তুলনায় সহজ প্রাকৃতিক যাতায়াতপথ",
+            "en": "A route through a range along a col or gap; a comparatively easy natural passage in mountains"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "why",
+          "level": 1,
+          "label": {
+            "bn": "গুরুত্ব",
+            "en": "Why they matter"
+          },
+          "value": {
+            "bn": "পাহাড়ের দুই পাশে মালপত্র ও যাত্রী চলাচল গিরিপথ দিয়েই সম্ভব",
+            "en": "Goods and passengers cross the mountains through passes"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "barrier",
+          "level": 2,
+          "label": {
+            "bn": "অতীতে হিমালয় পার হওয়া",
+            "en": "Crossing the Himalayas in the past"
+          },
+          "value": {
+            "bn": "হিমালয় ও অন্য শ্রেণি মিলে দুর্লঙ্ঘ্য বাধা; খাইবার, বোলান, শিপকি লা, নাথুলা, বমডিলার মতো কয়েকটি গিরিপথ ছাড়া পার হওয়া কঠিন ছিল; এতে উপমহাদেশের নিজস্ব আঞ্চলিক পরিচয় গড়ে উঠেছে",
+            "en": "A formidable barrier crossed only by a few passes such as the Khyber, Bolan, Shipkila, Nathula and Bomdila; it helped give the subcontinent its own identity"
+          },
+          "claims": [
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "western_himalaya",
+      "title": {
+        "bn": "কাশ্মীর, লাদাখ ও হিমাচলের গিরিপথ",
+        "en": "Passes of Kashmir, Ladakh and Himachal"
+      },
+      "items": [
+        {
+          "id": "banihal",
+          "level": 1,
+          "label": {
+            "bn": "বানিহাল",
+            "en": "Banihal"
+          },
+          "value": {
+            "bn": "পীর পাঞ্জাল শ্রেণি পেরিয়ে জম্মু ↔ কাশ্মীর উপত্যকা",
+            "en": "Across the Pir Panjal: Jammu ↔ Kashmir valley"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "zoji_burzil",
+          "level": 2,
+          "label": {
+            "bn": "জোজিলা ও বুর্জিল",
+            "en": "Zoji La and Burzil"
+          },
+          "value": {
+            "bn": "জম্মু ও কাশ্মীর অঞ্চলের গিরিপথ",
+            "en": "Passes of the Jammu and Kashmir region"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "khardung_la",
+          "level": 2,
+          "label": {
+            "bn": "খারদুং লা",
+            "en": "Khardung La"
+          },
+          "value": {
+            "bn": "লাদাখের গিরিপথ",
+            "en": "A pass in Ladakh"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "rohtang",
+          "level": 1,
+          "label": {
+            "bn": "রোহতাং",
+            "en": "Rohtang"
+          },
+          "value": {
+            "bn": "হিমাচলপ্রদেশ: কুলু উপত্যকা ↔ লাহুল ও স্পিতি উপত্যকা",
+            "en": "Himachal Pradesh: Kulu valley ↔ Lahul and Spiti valleys"
+          },
+          "note": {
+            "bn": "রোহতাংয়ের কাছে বিয়াস কুণ্ডে বিয়াস নদীর জন্ম (৪,০০০ মি), আর রোহতাংয়ের পশ্চিমে কুলু পাহাড়ে রাভির জন্ম।",
+            "en": "The Beas rises at Beas Kund near Rohtang (4,000 m); the Ravi rises west of Rohtang in the Kullu hills."
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c19"
+          ]
+        },
+        {
+          "id": "baralacha",
+          "level": 2,
+          "label": {
+            "bn": "বারালাচা লা",
+            "en": "Baralacha La"
+          },
+          "value": {
+            "bn": "হিমাচলপ্রদেশ ↔ লাদাখ",
+            "en": "Himachal Pradesh ↔ Ladakh"
+          },
+          "claims": [
+            "c06",
+            "c04"
+          ]
+        },
+        {
+          "id": "shipki",
+          "level": 1,
+          "label": {
+            "bn": "শিপকি লা",
+            "en": "Shipki La"
+          },
+          "value": {
+            "bn": "হিমাচলপ্রদেশের গিরিপথ; সতলুজ নদী শিপকি লা দিয়ে হিমালয় পেরিয়ে পাঞ্জাবের সমভূমিতে নামে; ভারত-তিব্বত সড়ক এই পথ দিয়ে গেছে",
+            "en": "In Himachal Pradesh; the Satluj passes through it into the Punjab plains; the Indo-Tibetan highway runs through it"
+          },
+          "claims": [
+            "c04",
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "satluj_antecedent",
+          "level": 3,
+          "label": {
+            "bn": "শিপকি লা দিয়ে আসা নদীর বৈশিষ্ট্য",
+            "en": "The river through Shipki La"
+          },
+          "value": {
+            "bn": "সতলুজ: তিব্বতে মানস সরোবরের কাছে রাক্ষসতালে (৪,৫৫৫ মি) জন্ম, সেখানে নাম লাংচেন খাম্বাব; সিন্ধুর প্রায় সমান্তরালে প্রায় ৪০০ কিমি বয়ে ভারতে ঢোকে, রূপারে গিরিখাত থেকে বেরোয়; এটি পূর্ববর্তী (অ্যান্টিসিডেন্ট) নদী",
+            "en": "Satluj: rises in Raksas Tal near Mansarovar (4,555 m) as the Langchen Khambab, runs about 400 km parallel to the Indus, leaves a gorge at Rupar; an antecedent river"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "atal_tunnel",
+          "level": 2,
+          "label": {
+            "bn": "অটল টানেল (পীর পাঞ্জাল)",
+            "en": "Atal Tunnel (Pir Panjal)"
+          },
+          "value": {
+            "bn": "৯.০২ কিমি, ৩,০০০ মিটার উচ্চতায়; সীমান্ত সড়ক সংস্থার তৈরি; মানালি ↔ লাহুল-স্পিতি সারা বছর খোলা, আগে তুষারপাতে বছরে প্রায় ৬ মাস বন্ধ থাকত",
+            "en": "9.02 km at 3,000 m, built by the BRO; Manali ↔ Lahaul-Spiti all year, earlier cut off about six months by snow"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "manali_leh_road",
+          "level": 3,
+          "label": {
+            "bn": "চণ্ডীগড়–মানালি–লেহ সড়ক",
+            "en": "Chandigarh–Manali–Leh road"
+          },
+          "value": {
+            "bn": "সীমান্ত সড়ক সংস্থার তৈরি উচ্চ পার্বত্য সড়ক; গড় উচ্চতা ৪,২৭০ মিটার",
+            "en": "A high-altitude BRO road; average altitude 4,270 m"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "bro",
+          "level": 3,
+          "label": {
+            "bn": "সীমান্ত সড়ক সংস্থা (BRO)",
+            "en": "Border Roads Organisation"
+          },
+          "value": {
+            "bn": "১৯৬০ সালের মে মাসে প্রতিষ্ঠিত; উত্তর ও উত্তর-পূর্ব সীমান্তের কৌশলগত সড়ক বানায়, উঁচু এলাকায় বরফও সরায়",
+            "en": "Set up in May 1960; builds strategic roads along the northern and north-eastern border and clears snow at high altitudes"
+          },
+          "claims": [
+            "c12",
+            "c11",
+            "c15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "central_eastern",
+      "title": {
+        "bn": "উত্তরাখণ্ড, সিকিম ও অরুণাচলের গিরিপথ",
+        "en": "Passes of Uttarakhand, Sikkim and Arunachal"
+      },
+      "items": [
+        {
+          "id": "thag_la",
+          "level": 3,
+          "label": {
+            "bn": "থাগ লা",
+            "en": "Thag La"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ডের গিরিপথ",
+            "en": "A pass in Uttarakhand"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "nathula",
+          "level": 1,
+          "label": {
+            "bn": "নাথুলা",
+            "en": "Nathula"
+          },
+          "value": {
+            "bn": "সিকিমে, ভারত-চিন সীমান্তে; মধ্য হিমালয়ের অংশে, কাঞ্চনজঙ্ঘার অঞ্চলে",
+            "en": "In Sikkim on the India–China border, in the Central Himalaya near Kanchenjunga"
+          },
+          "claims": [
+            "c13",
+            "c04"
+          ]
+        },
+        {
+          "id": "jelep_la",
+          "level": 2,
+          "label": {
+            "bn": "জেলেপ লা",
+            "en": "Jelep La"
+          },
+          "value": {
+            "bn": "সিকিমের গিরিপথ (নাথুলার সঙ্গে)",
+            "en": "A pass in Sikkim (with Nathula)"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "bomdila",
+          "level": 1,
+          "label": {
+            "bn": "বমডিলা",
+            "en": "Bomdila"
+          },
+          "value": {
+            "bn": "অরুণাচলপ্রদেশ ↔ তিব্বতের রাজধানী লাসা; পূর্ব হিমালয়ের প্রধান গিরিপথ",
+            "en": "Arunachal Pradesh ↔ Lhasa; a main pass of the Eastern Himalaya"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "diphu",
+          "level": 2,
+          "label": {
+            "bn": "দিফু",
+            "en": "Diphu"
+          },
+          "value": {
+            "bn": "পূর্ব হিমালয় থেকে মায়ানমারের সঙ্গে সংযোগ",
+            "en": "Links the Eastern Himalaya with Myanmar"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "sikkim_highway",
+          "level": 3,
+          "label": {
+            "bn": "তিনটি পার্বত্য মহাসড়ক",
+            "en": "Three mountain highways"
+          },
+          "value": {
+            "bn": "শিপকি লা দিয়ে ভারত-তিব্বত মহাসড়ক; খুব উঁচু শ্রেণি পেরিয়ে কাশ্মীর-লেহ মহাসড়ক; সিকিমের এক গিরিপথ দিয়ে তৃতীয় প্রধান মহাসড়ক",
+            "en": "Indo-Tibetan highway via Shipki La; Kashmir–Leh highway over very high ranges; a third through a pass in Sikkim"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": {
+        "bn": "উত্তর-পশ্চিমের পথ ও পশ্চিমঘাটের ঘাট",
+        "en": "North-western routes and Western Ghats passes"
+      },
+      "items": [
+        {
+          "id": "khyber_bolan",
+          "level": 2,
+          "label": {
+            "bn": "খাইবার ও বোলান",
+            "en": "Khyber and Bolan"
+          },
+          "value": {
+            "bn": "অতীতে উপমহাদেশে ঢোকার হাতে-গোনা পথের তালিকায় শিপকি লা, নাথুলা, বমডিলার সঙ্গে খাইবার ও বোলানের নাম আসে",
+            "en": "Named with Shipkila, Nathula and Bomdila among the few old routes into the subcontinent"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "ghats_passes",
+          "level": 1,
+          "label": {
+            "bn": "পশ্চিমঘাটের তিন গিরিপথ",
+            "en": "Three passes of the Western Ghats"
+          },
+          "value": {
+            "bn": "থালঘাট, ভোরঘাট ও পালঘাট; পশ্চিমঘাটের আর এক নাম সহ্যাদ্রি",
+            "en": "Thalghat, Bhorghat and Palghat; the Western Ghats are also called Sahyadri"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "sahyadri_rail",
+          "level": 2,
+          "label": {
+            "bn": "সহ্যাদ্রি ও রেলপথ",
+            "en": "The Sahyadri and the railways"
+          },
+          "value": {
+            "bn": "অবিচ্ছিন্ন সহ্যাদ্রি রেলপথে পার হওয়া যেত শুধু ফাঁক বা গিরিপথ (ঘাট) দিয়ে; সম্প্রতি পশ্চিম উপকূল বরাবর কোঙ্কণ রেলপথ যাতায়াত সহজ করেছে",
+            "en": "The continuous Sahyadri could be crossed by rail only through gaps or ghats; the Konkan railway along the west coast now eases movement"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "himalaya_rail",
+          "level": 3,
+          "label": {
+            "bn": "হিমালয়ে রেলপথ কম কেন",
+            "en": "Why few railways in the Himalayas"
+          },
+          "value": {
+            "bn": "উঁচু-নিচু ভূমি, কম জনবসতি আর অর্থনৈতিক সুযোগের অভাব; উপদ্বীপের পাহাড়ি এলাকায় রেলপথ নিচু পাহাড়, ফাঁক বা সুড়ঙ্গ দিয়ে",
+            "en": "High relief, sparse population and few economic opportunities; in the Peninsula rails go through low hills, gaps or tunnels"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "রোহতাং জোড়ে কুলু আর লাহুল-স্পিতি; বারালাচা লা জোড়ে হিমাচলপ্রদেশ আর লাদাখ; বানিহাল জোড়ে জম্মু আর কাশ্মীর উপত্যকা।"
+      },
+      {
+        "bn": "নাথুলা ও জেলেপ লা দুটিই সিকিমে; বমডিলা অরুণাচলে (লাসার পথ); দিফু মায়ানমারের দিকে।"
+      },
+      {
+        "bn": "অটল টানেল পীর পাঞ্জালে, মানালি থেকে লাহুল-স্পিতি; জম্মু-কাশ্মীরের বানিহালের সঙ্গে গুলিয়ো না।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিম থেকে পূর্বে: বানিহাল (জম্মু-কাশ্মীর) – রোহতাং, বারালাচা, শিপকি (হিমাচল) – থাগ লা (উত্তরাখণ্ড) – নাথু, জেলেপ (সিকিম) – বমডিলা, দিফু (অরুণাচল)।"
+    },
+    "quick": [
+      {
+        "bn": "শিপকি লা: সতলুজ ঢোকে; ভারত-তিব্বত সড়ক"
+      },
+      {
+        "bn": "বমডিলা: অরুণাচল ↔ লাসা"
+      },
+      {
+        "bn": "পশ্চিমঘাট: থালঘাট, ভোরঘাট, পালঘাট"
+      },
+      {
+        "bn": "অটল টানেল: ৯.০২ কিমি, ৩,০০০ মি, পীর পাঞ্জাল"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "himalaya"
+      }
+    ],
+    "facts": [
+      "GK-GEO-021"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 71",
+      "quote": "Pass : A route through a mountain range which follows the line of a col or a gap."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 15",
+      "quote": "The freight and passenger movement on either side of the mountains is made possible through the mountain passes. Passes are the comparatively easier natural passages in the mountainous terrains. Banihal Pass across the Pir-Panjal Range that connects Jammu with the Kashmir Valley is an example."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "page": "p. 5",
+      "quote": "The Himalayas, together with other ranges, have acted as a formidable physical barrier in the past. Except for a few mountain passes such as the Khyber, the Bolan, the Shipkila, the Nathula, the Bomdila, etc. it was difficult to cross it. It has contributed towards the evolving of a unique regional identity of the Indian subcontinent."
+    },
+    {
+      "id": "c04",
+      "source": "s4",
+      "page": "p. 16",
+      "quote": "There are also several passes here, such as Zoji la and Burzil in Jammu and Kashmir, Bara-Lach la and Shipki la in Himachal Pradesh, Thag la in Uttarakhand, Nathu la and Jalep la in Sikkim."
+    },
+    {
+      "id": "c05",
+      "source": "s5",
+      "page": "p. 78",
+      "quote": "Khardung La Pass in Ladakh"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "page": "p. 16",
+      "quote": "The Baralacha La Pass that connects Himachal Pradesh with Ladakh and Rohtang Pass that connects Kulu Valley with Lahul and Spiti Valleys are the important passes in Himachal Himalaya."
+    },
+    {
+      "id": "c07",
+      "source": "s6",
+      "page": "p. 21",
+      "quote": "It rises west of the Rohtang pass in the Kullu hills of Himachal Pradesh"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "page": "p. 21",
+      "quote": "The Beas is another important tributary of the Indus, originating from the Beas Kund near the Rohtang Pass at an elevation of 4,000 m above the mean sea level."
+    },
+    {
+      "id": "c08",
+      "source": "s6",
+      "page": "p. 21",
+      "quote": "The Satluj originates in the ‘Raksas tal’ near Mansarovar at an altitude of 4,555 m in Tibet where it is known as Langchen Khambab. It flows almost parallel to the Indus for about 400 km before entering India, and comes out of a gorge at Rupar. It passes through the Shipki La on the Himalayan ranges and enters the Punjab plains. It is an antecedent river."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "page": "p. 9",
+      "quote": "It has been possible to develop Indo-Tibetan Highway due to modern means of transportation. This highway passes through Shipki la pass. Another mountain way is Kashmir-Leh highway, which passes through very high mountain ranges. Third prominent highway passes through a pass in Sikkim."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "page": "p. 78",
+      "quote": "Atal Tunnel (9.02 Km) has been built by Border Road Organisation. This tunnel connects Manali to Lahaul-Spiti valley throughout the year. Earlier the valley was cut off for about 6 months each year owing to heavy snowfall. The Tunnel is built with ultra-modern specifications in the Pir Panjal range of Himalayas at an altitude of 3000 metres from the Mean Sea Level (MSL)."
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "page": "p. 78",
+      "quote": "northern and north-eastern boundary of the country. It is a premier multifaceted construction agency. It has constructed roads in high altitude mountainous terrain joining Chandigarh with Manali (Himachal Pradesh) and Leh (Ladakh). This road runs at an average altitude of 4,270 metres above the mean sea level."
+    },
+    {
+      "id": "c12",
+      "source": "s5",
+      "page": "p. 77",
+      "quote": "The Border Road Organisation (BRO) was established in May 1960 for accelerating economic development and strengthening defence preparedness through rapid and coordinated improvement of strategically important roads along the"
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "page": "p. 78",
+      "quote": "Apart from the construction and maintenance of roads in strategically sensitive areas, the BRO also undertakes snow clearance in high altitude areas."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "page": "p. 18",
+      "quote": "Mount Kanchenjunga and the Nathula Pass along the India-China border are located in this region."
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "page": "p. 19",
+      "quote": "The Bomdila which connects Arunachal Pradesh with Lhasa, the capital city of Tibet and Diphu, which connects with Myanmar, are the important passes in this region."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "page": "p. 16",
+      "quote": "There is Western Ghat in the west which is also known as Sahyadri. Three major passes are here which are known as Thalghat, Bhorghat and Palghat."
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "page": "p. 74",
+      "quote": "In the hilly terrains of the peninsular region, railway tracts are laid through low hills, gaps or tunnels. The Himalayan mountainous regions too are unfavourable for the construction of railway lines due to high relief, sparse population and lack of economic opportunities. Likewise, it was difficult to lay railway lines on the sandy plain of western Rajasthan, swamps of Gujarat, forested tracks of Madhya Pradesh, Chhattisgarh, Odisha and Jharkhand. The contiguous stretch of Sahyadri could be crossed"
+    },
+    {
+      "id": "c18",
+      "source": "s7",
+      "page": "p. 75",
+      "quote": "only through gaps or passes (Ghats). In recent times, the development of the Konkan railway along the west coast has facilitated the movement of passengers and goods in this most important economic region of India."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters — Glossary (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 1: On the Roof of the World",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 1: India — Location (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Land and People (Class IX Geography), Chapters 1–2: Location and Extent; Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. kegy106 glossary page is unnumbered; p. 71 by page sequence. The 'world's longest highway tunnel' wording for Atal Tunnel left out."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

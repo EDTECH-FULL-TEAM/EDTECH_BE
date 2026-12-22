@@ -1,0 +1,393 @@
+{
+  "id": "eastern_ghats",
+  "section": "mountains",
+  "kind": "range",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পূর্বঘাট",
+    "en": "The Eastern Ghats"
+  },
+  "summary": {
+    "bn": "দাক্ষিণাত্যের পূর্ব প্রান্তের নিচু, ছাড়া-ছাড়া পাহাড়: বিস্তার, প্রধান পাহাড় (জাভাদি, পালকোন্ডা, নল্লামালা, মহেন্দ্রগিরি), নদীর কাটা, পশ্চিমঘাটের সঙ্গে তুলনা, মাটি ও ধস।",
+    "en": "The low, broken hills on the Deccan's eastern edge: extent, main hills, how rivers cut them, comparison with the Western Ghats, soils and landslides."
+  },
+  "tags": [
+    "eastern_ghats",
+    "deccan",
+    "hills",
+    "relict_mountains"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "পরিচয় ও বিস্তার",
+        "en": "Identity and extent"
+      },
+      "items": [
+        {
+          "id": "position",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Position"
+          },
+          "value": {
+            "bn": "দাক্ষিণাত্য মালভূমির পূর্ব সীমা",
+            "en": "The eastern border of the Deccan Plateau"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "extent",
+          "level": 1,
+          "label": {
+            "bn": "বিস্তার",
+            "en": "Extent"
+          },
+          "value": {
+            "bn": "ওড়িশায় মহানদীর তীর থেকে তামিলনাড়ুর নীলগিরি পর্যন্ত",
+            "en": "From the banks of the Mahanadi in Odisha to the Nilgiri ranges in Tamil Nadu"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "character",
+          "level": 1,
+          "label": {
+            "bn": "চরিত্র",
+            "en": "Character"
+          },
+          "value": {
+            "bn": "ছাড়া-ছাড়া (অবিচ্ছিন্ন নয়), নিচু পাহাড়; মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী ইত্যাদি নদীর দ্বারা খুব বেশি ক্ষয়প্রাপ্ত",
+            "en": "Discontinuous low hills, highly eroded by the Mahanadi, Godavari, Krishna, Kaveri and others"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "vs_western",
+          "level": 1,
+          "label": {
+            "bn": "পশ্চিমঘাটের সঙ্গে তুলনা",
+            "en": "Compared with the Western Ghats"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাটের চেয়ে তুলনায় নিচু",
+            "en": "Comparatively lower than the Western Ghats"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "meet",
+          "level": 1,
+          "label": {
+            "bn": "দুই ঘাটের মিলন",
+            "en": "Where the Ghats meet"
+          },
+          "value": {
+            "bn": "নীলগিরি পাহাড়ে পূর্বঘাট ও পশ্চিমঘাট মিলেছে",
+            "en": "The Eastern and Western Ghats meet at the Nilgiri hills"
+          },
+          "claims": [
+            "c01",
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hills",
+      "title": {
+        "bn": "প্রধান পাহাড়",
+        "en": "Main hills"
+      },
+      "items": [
+        {
+          "id": "ranges",
+          "level": 1,
+          "label": {
+            "bn": "গুরুত্বপূর্ণ শ্রেণি",
+            "en": "Important ranges"
+          },
+          "value": {
+            "bn": "জাভাদি পাহাড়, পালকোন্ডা শ্রেণি, নল্লামালা পাহাড়, মহেন্দ্রগিরি পাহাড়",
+            "en": "Javadi hills, Palkonda range, Nallamala hills, Mahendragiri hills"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "by_state",
+          "level": 2,
+          "label": {
+            "bn": "কোন পাহাড় কোন রাজ্যে",
+            "en": "Which hill, which state"
+          },
+          "value": {
+            "bn": "মহেন্দ্রগিরি ওড়িশায়, নল্লামালা অন্ধ্রপ্রদেশে",
+            "en": "Mahendragiri in Odisha, Nallamala in Andhra Pradesh"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "relict",
+          "level": 2,
+          "label": {
+            "bn": "ক্ষয়ে যাওয়া অবশিষ্ট পাহাড়",
+            "en": "Relict and residual hills"
+          },
+          "value": {
+            "bn": "নল্লামালা, জাভাদি, ভেলিকোন্ডা, পালকোন্ডা ও মহেন্দ্রগিরি উপদ্বীপের ক্ষয়ে যাওয়া অবশিষ্ট পাহাড়গুলির মধ্যে পড়ে",
+            "en": "Nallamala, Javadi, Veliconda, Palkonda and Mahendragiri are among the Peninsula's relict and residual mountains"
+          },
+          "claims": [
+            "c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivers_land",
+      "title": {
+        "bn": "নদী, মাটি ও ধস",
+        "en": "Rivers, soil and landslides"
+      },
+      "items": [
+        {
+          "id": "rivers_cut",
+          "level": 2,
+          "label": {
+            "bn": "নদী কেটে বেরিয়েছে",
+            "en": "Cut by rivers"
+          },
+          "value": {
+            "bn": "পূর্ববাহিনী নদীগুলি পূর্বঘাট কেটে এর ধারাবাহিকতা ভেঙেছে, তারপর পূর্ব উপকূলীয় সমভূমির উপর দিয়ে বয়ে গেছে",
+            "en": "East-flowing rivers cut across the Eastern Ghats, breaking their continuity, then cross the eastern coastal plain"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "deltas",
+          "level": 2,
+          "label": {
+            "bn": "বঙ্গোপসাগরে পড়ার আগে বদ্বীপ",
+            "en": "Deltas before the Bay"
+          },
+          "value": {
+            "bn": "পূর্ববাহিনী বেশিরভাগ নদী বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে: মহানদী, কৃষ্ণা, কাবেরী, গোদাবরী",
+            "en": "Most east-flowing rivers build deltas before the Bay of Bengal: Mahanadi, Krishna, Kaveri, Godavari"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "laterite",
+          "level": 2,
+          "label": {
+            "bn": "ল্যাটেরাইট মাটি",
+            "en": "Laterite soil"
+          },
+          "value": {
+            "bn": "উপদ্বীপে ল্যাটেরাইট মাটি মূলত পশ্চিমঘাট, পূর্বঘাট, রাজমহল পাহাড়, বিন্ধ্য-সাতপুরা ও মালব মালভূমিতে",
+            "en": "In the Peninsula, laterite is mainly along the Western and Eastern Ghats, Rajmahal hills, Vindhya–Satpura and the Malwa plateau"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "mountain_soil",
+          "level": 2,
+          "label": {
+            "bn": "পার্বত্য মাটি",
+            "en": "Mountain soil"
+          },
+          "value": {
+            "bn": "দক্ষিণ ভারতে পশ্চিম ও পূর্বঘাট বরাবর পার্বত্য মাটি; চা, কফি, মশলা চাষের উপযোগী",
+            "en": "Mountain soil along the Western and Eastern Ghats suits tea, coffee and spices"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "landslide",
+          "level": 3,
+          "label": {
+            "bn": "ধসের ঝুঁকি",
+            "en": "Landslide risk"
+          },
+          "value": {
+            "bn": "পূর্ব ও পশ্চিমঘাটের বৃষ্টিচ্ছায়া অঞ্চল মাঝারি থেকে কম ঝুঁকির অঞ্চলে; মাঝে মাঝে ধস নামে",
+            "en": "Rain-shadow parts of the Eastern and Western Ghats are a moderate-to-low zone with occasional landslides"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পূর্বঘাট ছাড়া-ছাড়া ও নিচু; পশ্চিমঘাট টানা ও উঁচু। কারণ পূর্বঘাট বড় বড় পূর্ববাহিনী নদীতে কাটা পড়েছে।"
+      },
+      {
+        "bn": "দুই ঘাট মেলে নীলগিরিতে, আনাইমালাইতে নয়।"
+      },
+      {
+        "bn": "মহেন্দ্রগিরি ওড়িশায়, নল্লামালা অন্ধ্রপ্রদেশে; দুটোই পূর্বঘাট।"
+      }
+    ],
+    "memory": {
+      "bn": "চার নাম এক সুরে: \"জাভা-পাল-নল্লা-মহেন্দ্র\" (জাভাদি, পালকোন্ডা, নল্লামালা, মহেন্দ্রগিরি); দুই ঘাটের গিঁট নীলগিরিতে।"
+    },
+    "quick": [
+      {
+        "bn": "বিস্তার: মহানদী (ওড়িশা) থেকে নীলগিরি (তামিলনাড়ু)"
+      },
+      {
+        "bn": "কেটে বেরিয়েছে মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী"
+      },
+      {
+        "bn": "পাহাড়: জাভাদি, পালকোন্ডা, নল্লামালা, মহেন্দ্রগিরি"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plateau"
+      }
+    ],
+    "facts": []
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "Eastern Ghats comprising the discontinuous and low hills are highly eroded by the rivers such as the Mahanadi, the Godavari, the Krishna, the Kaveri, etc. Some of the important ranges include the Javadi hills, the Palconda range, the Nallamala hills, the Mahendragiri hills, etc. The Eastern and the Western Ghats meet each other at the Nilgiri hills."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 58",
+      "quote": "Haven't you noticed the mountains like Javadi Hills, Palkondamalai, Nallamalai and Mahendragiri marked in this? These hill ranges which are comparatively lower in height than the Western Ghats form the Eastern Ghats."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "page": "p. 58",
+      "quote": "from the Mahanadi banks in Odisha to the Nilgiri ranges in Tamil Nadu. The east-flowing peninsular rivers cut across the Eastern Ghats, breaking the continuity of these ranges and flow over the eastern coastal plains. The Western Ghats and the Eastern Ghats join at the Nilgiri Hills."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "page": "p. 16",
+      "quote": "The major hills of Eastern Ghat are Mahendragiri in Odisha, Nallamala in Andhra Pradesh"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "The Peninsula mostly consists of relict and residual mountains like the Aravali hills, the Nallamala hills, the Javadi hills, the Veliconda hills, the Palkonda range and the Mahendragiri hills, etc."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "This is bordered by the Western Ghats in the west, Eastern Ghats in the east and the Satpura, Maikal range and Mahadeo hills in the north."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples."
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "page": "p. 67",
+      "quote": "rain shadow areas in the Western and Eastern Ghats and Deccan plateau also experience occasional landslides."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "page": "p. 69",
+      "quote": "In the Peninsular Plateau, laterite soil is mainly found along the Western Ghats, the Eastern Ghats, Rajmahal Hills, Vindhya and Satpura mountains and Malwa Plateau."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "page": "p. 70",
+      "quote": "In South India, mountain soil is seen along the Western and the Eastern Ghats. This soil is suitable for the plantation crops, especially tea, coffee, spices and tropical fruits in Karnataka, Tamil Nadu and Kerala."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 3: Plateau where the earth's history slumbers",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Land and People (Class IX Geography), Chapters 1–2: Location and Extent; Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Length left out (Kerala SCERT ~800 km vs Bihar SCERT 1,800 km); highest peak left out (no official source, figures conflict)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

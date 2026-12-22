@@ -1,0 +1,298 @@
+{
+  "id": "manganese",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": { "bn": "ম্যাঙ্গানিজ", "en": "Manganese" },
+  "summary": {
+    "bn": "ইস্পাত শক্ত করার অপরিহার্য লৌহঘটিত খনিজ ম্যাঙ্গানিজ: আকরিক, ভূতাত্ত্বিক শিলাক্রম, রাজ্য ও জেলাভিত্তিক বলয়, ব্যবহার, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
+    "en": "Manganese, the ferrous mineral steel cannot do without: ores, rock series, state and district belts, uses, and dated reserve and production figures."
+  },
+  "tags": ["ferrous", "metallic", "steel", "madhya_pradesh", "maharashtra", "odisha", "karnataka"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয় ও ব্যবহার", "en": "Basics and uses" },
+      "items": [
+        {
+          "id": "class", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "লৌহঘটিত ধাতব খনিজ (লোহা আকরিক ও ক্রোমাইটের মতো)", "en": "A ferrous metallic mineral (like iron ore and chromite)" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "main_use", "level": 1,
+          "label": { "bn": "প্রধান ব্যবহার", "en": "Main use" },
+          "value": { "bn": "ইস্পাত ও ফেরো-ম্যাঙ্গানিজ সংকর তৈরি", "en": "Making steel and ferro-manganese alloy" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "per_tonne", "level": 1,
+          "label": { "bn": "এক টন ইস্পাতে কত ম্যাঙ্গানিজ", "en": "Manganese per tonne of steel" },
+          "value": { "bn": "প্রায় ১০ কেজি", "en": "Nearly 10 kg" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "other_uses", "level": 2,
+          "label": { "bn": "অন্য ব্যবহার", "en": "Other uses" },
+          "value": { "bn": "ব্লিচিং পাউডার, কীটনাশক ও রং তৈরি", "en": "Bleaching powder, insecticides and paints" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "smelting", "level": 2,
+          "label": { "bn": "লোহা গলানোয় ভূমিকা", "en": "Role in smelting" },
+          "value": { "bn": "লোহা আকরিক গলানোর গুরুত্বপূর্ণ কাঁচামাল; ফেরো-সংকর তৈরিতেও লাগে", "en": "An important raw material for smelting iron ore; also used for ferro alloys" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "harden_steel", "level": 2,
+          "label": { "bn": "ইস্পাত কারখানায় কেন লাগে", "en": "Why steel plants need it" },
+          "value": { "bn": "ইস্পাত শক্ত করতে কিছু পরিমাণ ম্যাঙ্গানিজ লাগে", "en": "Some manganese is required to harden the steel" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "steel_properties", "level": 3,
+          "label": { "bn": "ইস্পাতে কী করে", "en": "What it does in steel" },
+          "value": { "bn": "ইস্পাতের শক্তি, দৃঢ়তা, কাঠিন্য ও কাজের উপযোগিতা বাড়ায়; অক্সিজেন ও সালফার সরায় (ডিঅক্সিডাইজার ও ডিসালফারাইজার); ইনগটকে বায়ু-ফাঁপা থেকে মুক্ত রাখে", "en": "Improves strength, toughness, hardness and workability; acts as a deoxidiser and desulphuriser; keeps ingots free from blowholes" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "steel_share", "level": 3,
+          "label": { "bn": "বিশ্বে কোথায় বেশি খরচ", "en": "Where the world uses it" },
+          "value": { "bn": "বিশ্বের ম্যাঙ্গানিজ আকরিকের ৯০-৯৫% লোহা-ইস্পাত ধাতুবিদ্যায়; প্রধান ব্যবহারে সন্তোষজনক বিকল্প নেই", "en": "90–95% of world output goes into iron and steel metallurgy; no satisfactory substitute in its major uses" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "dry_cell", "level": 2,
+          "label": { "bn": "ড্রাই সেল ব্যাটারি", "en": "Dry cell batteries" },
+          "value": { "bn": "ম্যাঙ্গানিজ ডাই-অক্সাইড দিয়ে ড্রাই সেল তৈরি হয়; সেখানে এটি হাইড্রোজেনের ডিপোলারাইজার", "en": "Manganese dioxide is used in dry cells as a depolariser of hydrogen" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "ferromanganese_input", "level": 3,
+          "label": { "bn": "এক টন ফেরো-ম্যাঙ্গানিজ তৈরিতে", "en": "Inputs for one tonne of ferromanganese" },
+          "value": { "bn": "প্রায় ২.৬ টন ম্যাঙ্গানিজ আকরিক, ০.৫ টন রিডাক্ট্যান্ট ও ৩ মেগাওয়াট-ঘণ্টা বিদ্যুৎ", "en": "About 2.6 tonnes of ore, 0.5 tonne of reductant and 3 MWh of electricity" },
+          "claims": ["c07"]
+        }
+      ]
+    },
+    {
+      "id": "ores",
+      "title": { "bn": "আকরিক ও ভূতত্ত্ব", "en": "Ores and geology" },
+      "items": [
+        {
+          "id": "appearance", "level": 2,
+          "label": { "bn": "দেখতে কেমন", "en": "Appearance" },
+          "value": { "bn": "রুপালি-ধূসর, খুব শক্ত ও ভঙ্গুর; সবসময় লোহা, ল্যাটেরাইট ও অন্য খনিজের সঙ্গে মিশে থাকে", "en": "Silvery grey, very hard and brittle; always found with iron, laterite and other minerals" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "ores_list", "level": 3,
+          "label": { "bn": "বাণিজ্যিক আকরিক", "en": "Commercial ores" },
+          "value": { "bn": "পাইরোলুসাইট (MnO₂, ম্যাঙ্গানিজ প্রায় ৬৩.২%), সিলোমেলেন (৪৫-৬০%), ম্যাঙ্গানাইট (প্রায় ৬২.৪%) ও ব্রাউনাইট", "en": "Pyrolusite (MnO2, about 63.2% Mn), psilomelane (45–60%), manganite (about 62.4%) and braunite" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "dharwar", "level": 2,
+          "label": { "bn": "কোন শিলাক্রমে বেশি", "en": "Main rock system" },
+          "value": { "bn": "প্রায় সব ভূতাত্ত্বিক স্তরে মেলে, তবে প্রধানত ধারওয়ার শিলাক্রমের সঙ্গে যুক্ত", "en": "Found in almost all formations, but mainly associated with the Dharwar system" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "gondite_kodurite", "level": 3,
+          "label": { "bn": "গন্ডাইট ও কোডুরাইট সিরিজ", "en": "Gondite and Kodurite series" },
+          "value": { "bn": "রূপান্তরিত স্তরীভূত পাললিক সঞ্চয়; গন্ডাইট সিরিজ: মধ্যপ্রদেশ (বালাঘাট, ছিন্দওয়াড়া, ঝাবুয়া), মহারাষ্ট্র (ভান্ডারা, নাগপুর), গুজরাত (পাঁচমহল), ওড়িশা (সুন্দরগড়); কোডুরাইট সিরিজ: ওড়িশা (গঞ্জাম, কোরাপুট) ও অন্ধ্রপ্রদেশ (শ্রীকাকুলাম, বিশাখাপত্তনম)", "en": "Metamorphosed bedded sedimentary deposits: Gondite Series in MP, Maharashtra, Gujarat and Odisha (Sundargarh); Kodurite Series in Odisha (Ganjam, Koraput) and Andhra Pradesh (Srikakulam, Visakhapatnam)" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "nodules", "level": 3,
+          "label": { "bn": "সমুদ্রতলের ম্যাঙ্গানিজ", "en": "Manganese on the sea floor" },
+          "value": { "bn": "সমুদ্রতল ম্যাঙ্গানিজ পিণ্ডে (নডিউল) সমৃদ্ধ; গভীর সমুদ্রের নডিউল আগামী দশকগুলিতে সম্ভাব্য উৎস", "en": "Ocean beds are rich in manganese nodules, a potential resource in coming decades" },
+          "claims": ["c12", "c13"]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": { "bn": "কোথায় পাওয়া যায়", "en": "Where it is found" },
+      "items": [
+        {
+          "id": "odisha", "level": 2,
+          "label": { "bn": "ওড়িশা", "en": "Odisha" },
+          "value": { "bn": "খনিগুলি দেশের লোহা আকরিক বলয়ের মধ্যভাগে: বোনাই, কেন্দুঝর, সুন্দরগড়, গাংপুর, কোরাপুট, কালাহান্ডি ও বলাঙ্গির", "en": "Mines lie in the central part of the iron ore belt: Bonai, Kendujhar, Sundergarh, Gangpur, Koraput, Kalahandi and Bolangir" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "madhya_pradesh", "level": 2,
+          "label": { "bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh" },
+          "value": { "bn": "বালাঘাট-ছিন্দওয়াড়া-নিমার-মান্ডলা ও ঝাবুয়া জেলাজুড়ে বলয়", "en": "A belt across Balaghat–Chhindwara–Nimar–Mandla and Jhabua districts" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "maharashtra", "level": 2,
+          "label": { "bn": "মহারাষ্ট্র", "en": "Maharashtra" },
+          "value": { "bn": "নাগপুর, ভান্ডারা ও রত্নগিরি জেলা; অসুবিধা: খনিগুলি ইস্পাত কারখানা থেকে দূরে", "en": "Nagpur, Bhandara and Ratnagiri; drawback: far from steel plants" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "karnataka", "level": 3,
+          "label": { "bn": "কর্ণাটক", "en": "Karnataka" },
+          "value": { "bn": "ধারওয়াড়, বল্লারি, বেলগাভি, উত্তর কানাড়া, চিক্কামাগালুরু, শিবমোগ্গা, চিত্রদুর্গ ও তুমকুরু", "en": "Dharwar, Ballari, Belagavi, North Canara, Chikkamagaluru, Shivamogga, Chitradurga and Tumakuru" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "minor", "level": 3,
+          "label": { "bn": "ছোট উৎপাদক", "en": "Minor producers" },
+          "value": { "bn": "তেলঙ্গানা, গোয়া ও ঝাড়খণ্ড", "en": "Telangana, Goa and Jharkhand" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "underground", "level": 3,
+          "label": { "bn": "ভূগর্ভস্থ খনি", "en": "Underground mines" },
+          "value": { "bn": "খোলামুখ ও ভূগর্ভ, দুই পদ্ধতিই চলে; ২০২৩-২৪-এ ১৩৮টি খনির মধ্যে ৮টি ভূগর্ভস্থ (মধ্যপ্রদেশে ৩, মহারাষ্ট্রে ৫), যার ৭টি চালায় সরকারি সংস্থা ম্যাঙ্গানিজ ওর (ইন্ডিয়া) লিমিটেড (MOIL)", "en": "Both opencast and underground; of 138 mines in 2023-24, 8 underground (3 MP, 5 Maharashtra), 7 run by MOIL" },
+          "claims": ["c19"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "মজুত ও উৎপাদন (সালসহ)", "en": "Reserves and production (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: ম্যাঙ্গানিজ উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪): মধ্যপ্রদেশ ৩০.৫৫%, মহারাষ্ট্র ৩০.৫৫%, ওড়িশা ১৯.২৫%, কর্ণাটক ১০.৫%, অন্ধ্রপ্রদেশ ৮.৮১%।", "en": "Picture: State shares of manganese output (2023-24): Madhya Pradesh 30.55%, Maharashtra 30.55%, Odisha 19.25%, Karnataka 10.5%, Andhra Pradesh 8.81%." },
+        "caption": { "bn": "ম্যাঙ্গানিজ উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪); দণ্ডের মাপ অনুপাতে।", "en": "State shares of manganese output (2023-24); bars in proportion." },
+        "claims": ["c23"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 30.55, "value_text": {"bn": "৩০.৫৫%", "en": "30.55%"}, "mark": true },
+            { "label": {"bn": "মহারাষ্ট্র", "en": "Maharashtra"}, "value": 30.55, "value_text": {"bn": "৩০.৫৫%", "en": "30.55%"}, "mark": true },
+            { "label": {"bn": "ওড়িশা", "en": "Odisha"}, "value": 19.25, "value_text": {"bn": "১৯.২৫%", "en": "19.25%"} },
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 10.5, "value_text": {"bn": "১০.৫%", "en": "10.5%"} },
+            { "label": {"bn": "অন্ধ্রপ্রদেশ", "en": "Andhra Pradesh"}, "value": 8.81, "value_text": {"bn": "৮.৮১%", "en": "8.81%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "reserves", "level": 2,
+          "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
+          "value": { "bn": "৫০৩.৬২ মিলিয়ন টন (১.০৪.২০২০ অনুযায়ী)", "en": "503.62 million tonnes (as on 1.04.2020)" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reserve_states", "level": 2,
+          "label": { "bn": "মজুতে প্রধান রাজ্য", "en": "Leading states by resources" },
+          "value": { "bn": "ওড়িশা (৩৪%), কর্ণাটক (২৫%), মধ্যপ্রদেশ ও মহারাষ্ট্র (১২% করে), গোয়া (৭%), অন্ধ্রপ্রদেশ (৬%), ঝাড়খণ্ড (৩%)", "en": "Odisha 34%, Karnataka 25%, MP and Maharashtra 12% each, Goa 7%, Andhra Pradesh 6%, Jharkhand 3%" },
+          "claims": ["c21"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production", "level": 2,
+          "label": { "bn": "উৎপাদন", "en": "Production" },
+          "value": { "bn": "৩,৩৮১ হাজার টন (২০২৩-২৪)", "en": "3,381 thousand tonnes (2023-24)" },
+          "claims": ["c22"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "producing_states", "level": 2,
+          "label": { "bn": "উৎপাদনে প্রধান রাজ্য", "en": "Leading producing states" },
+          "value": { "bn": "মধ্যপ্রদেশ ও মহারাষ্ট্র (৩০.৫৫% করে, মোট ৬১.১০%), তারপর ওড়িশা (১৯.২৫%), কর্ণাটক (১০.৫০%), অন্ধ্রপ্রদেশ (৮.৮১%) — ২০২৩-২৪", "en": "MP and Maharashtra (30.55% each, 61.10% together), then Odisha 19.25%, Karnataka 10.50%, Andhra Pradesh 8.81% (2023-24)" },
+          "claims": ["c23"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "grades", "level": 3,
+          "label": { "bn": "উৎপাদনের মান", "en": "Grades produced" },
+          "value": { "bn": "প্রায় ৬৯% নিম্নমানের (৩৫%-এর কম ম্যাঙ্গানিজ), ২৩% মাঝারি, মাত্র ৭% উচ্চমানের (৪৬%-এর বেশি) — ২০২৩-২৪", "en": "About 69% low grade (below 35% Mn), 23% medium, only 7% high grade (above 46%) in 2023-24" },
+          "claims": ["c24"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "মজুতে প্রথম ওড়িশা (১.৪.২০২০), কিন্তু ২০২৩-২৪-এর উৎপাদনে প্রথম মধ্যপ্রদেশ ও মহারাষ্ট্র (সমান সমান)। 'মজুত' না 'উৎপাদন', প্রশ্নটা আগে দেখো।" },
+      { "bn": "ম্যাঙ্গানিজ লৌহঘটিত খনিজ, যদিও নিজে লোহা নয়: শ্রেণিবিভাগে লোহা আকরিক ও ক্রোমাইটের সঙ্গে একই দলে।" },
+      { "bn": "ড্রাই সেল ব্যাটারিতে লাগে ম্যাঙ্গানিজ ডাই-অক্সাইড; ব্লিচিং পাউডার, কীটনাশক ও রঙেও ম্যাঙ্গানিজ।" },
+      { "bn": "মহারাষ্ট্রের ম্যাঙ্গানিজ খনির অসুবিধা: ইস্পাত কারখানা থেকে দূরত্ব।" }
+    ],
+    "memory": { "bn": "'১০ কেজিতে এক টন': এক টন ইস্পাতে প্রায় ১০ কেজি ম্যাঙ্গানিজ। মধ্যপ্রদেশের বলয় = 'বা-ছি-নি-মা-ঝা' (বালাঘাট, ছিন্দওয়াড়া, নিমার, মান্ডলা, ঝাবুয়া)।" },
+    "quick": [
+      { "bn": "প্রধানত ধারওয়ার শিলাক্রমে; গন্ডাইট ও কোডুরাইট সিরিজ" },
+      { "bn": "মজুত ৫০৩.৬২ মিলিয়ন টন (১.৪.২০২০); ওড়িশা ৩৪%" },
+      { "bn": "উৎপাদন ২০২৩-২৪: ৩,৩৮১ হাজার টন; মধ্যপ্রদেশ ও মহারাষ্ট্র ৩০.৫৫% করে" },
+      { "bn": "সরকারি সংস্থা: MOIL (ম্যাঙ্গানিজ ওর ইন্ডিয়া লিমিটেড)" }
+    ]
+  },
+  "links": {
+    "book": [{ "book": "geography", "chapter": "GEO-08", "section": "ferrous" }]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 55", "quote": "Ferrous minerals such as iron ore, manganese, chromite, etc., provide a strong base for the development of metallurgical industries." },
+    { "id": "c02", "source": "s1", "page": "p. 45", "quote": "Manganese is mainly used in the manufacturing of steel and ferro-manganese alloy. Nearly 10 kg of manganese is required to manufacture one tonne of steel. It is also used in manufacturing bleaching powder, insecticides and paints." },
+    { "id": "c03", "source": "s2", "page": "p. 55", "quote": "Manganese is an important raw material for smelting of iron ore and also used for manufacturing ferro alloys." },
+    { "id": "c04", "source": "s4", "page": "p. 62", "quote": "Some quantities of manganese, are also required to harden the steel." },
+    { "id": "c05", "source": "s3", "page": "p. 599", "quote": "Manganese improves strength, toughness, hardness and workability of steel, acts as a deoxidiser and desulphuriser, and also helps in getting ingots free from blowholes. About 90 to 95% world production of manganese ore is used in metallurgy of iron and steel." },
+    { "id": "c06", "source": "s3", "page": "p. 599", "quote": "Manganese dioxide is used for manufacturing dry cell batteries in which it functions as a depolariser of hydrogen." },
+    { "id": "c07", "source": "s3", "page": "p. 599", "quote": "For production of one tonne of ferromanganese, about 2.6 tonnes of manganese ore, 0.5 tonne of reductant and 3 MWh of electricity inputs are required." },
+    { "id": "c08", "source": "s3", "page": "p. 592", "quote": "occurs as silvery grey in colour and is very hard and brittle in nature. It is always available in combination with iron, laterite and other minerals." },
+    { "id": "c09", "source": "s3", "page": "p. 592", "quote": "Manganese ores of major commercial importance are: (i) Pyrolusite (MnO2, Mn about 63.2%); (ii) Psilomelane (manganese oxide, containing water and varying amounts of oxides of Ba, K and Na as impurities; Mn commonly 45–60%); (iii) Manganite (Mn2O3.H2O, Mn about 62.4%); and (iv) Braunite" },
+    { "id": "c10", "source": "s2", "page": "p. 55", "quote": "Manganese deposits are found in almost all geological formations, however, it is mainly associated with Dharwar system." },
+    { "id": "c11", "source": "s3", "page": "p. 592", "quote": "Indian manganese ore deposits occur mainly as metamorphosed bedded sedimentary deposits associated with Gondite Series (Archaeans) of Madhya Pradesh (Balaghat, Chhindwara & Jhabua districts), Maharashtra (Bhandara & Nagpur districts), Gujarat (Panchmahal district), Odisha (Sundargarh district) and with Kodurite Series (Archaeans) of Odisha (Ganjam & Koraput districts) and Andhra Pradesh (Srikakulam & Visakhapatnam districts)." },
+    { "id": "c12", "source": "s1", "page": "p. 44", "quote": "The ocean beds, too, are rich in manganese nodules." },
+    { "id": "c13", "source": "s3", "page": "p. 599", "quote": "The deep-sea nodules can be a potential resource of manganese in the next decades to come." },
+    { "id": "c14", "source": "s2", "page": "p. 55", "quote": "Major mines in Odisha are located in the central part of the iron ore belt of India, particularly in Bonai, Kendujhar, Sundergarh, Gangpur, Koraput, Kalahandi and Bolangir." },
+    { "id": "c15", "source": "s2", "page": "p. 57", "quote": "The manganese belt of Madhya Pradesh extends in a belt in Balaghat-Chhindwara-Nimar-Mandla and Jhabua districts." },
+    { "id": "c16", "source": "s2", "page": "p. 57", "quote": "Maharashtra is also an important producer of manganese, which is mined in Nagpur, Bhandara and Ratnagiri districts. The disadvantage to these mines is that they are located far from steel plants." },
+    { "id": "c17", "source": "s2", "page": "p. 57", "quote": "Karnataka is another major producer and here the mines are located in Dharwar, Ballari, Belagavi, North Canara, Chikkmagaluru, Shivamogga, Chitradurg and Tumakuru." },
+    { "id": "c18", "source": "s2", "page": "p. 57", "quote": "Telangana, Goa, and Jharkhand are other minor producers of manganese." },
+    { "id": "c19", "source": "s3", "page": "p. 598", "quote": "Manganese ore mining in the country is carried out by opencast as well as by underground methods of the 138 reporting mines, 8 are underground (3 in Madhya Pradesh and 5 in Maharashtra). Seven underground mines were operated by Manganese Ore (India) Limited a Public Sector company" },
+    { "id": "c20", "source": "s3", "page": "p. 592", "quote": "The total reserves/resources of manganese ore in the country as on 1.04.2020 has been placed at 503.62 million tonnes as per NMI database, based on UNFC system." },
+    { "id": "c21", "source": "s3", "page": "p. 592", "quote": "State-wise, Odisha tops the total reserves/resources with 34% share followed by Karnataka (25%), Madhya Pradesh & Maharashtra (12% each), Goa (7%), Andhra Pradesh (6%) and Jharkhand (3%)." },
+    { "id": "c22", "source": "s3", "page": "p. 593", "quote": "The production of manganese ore at 3,381 thousand tonnes during 2023-24 increased by 20% as compared to 2,827 thousand tonnes in the previous year." },
+    { "id": "c23", "source": "s3", "page": "p. 593", "quote": "Madhya Pradesh and Maharashtra were the leading producing States of manganese ore which accounted for a total production of 61.10% (30.55% each) in 2023-24, followed by Odisha (19.25%), Karnataka (10.50%) and Andhra Pradesh (8.81%)" },
+    { "id": "c24", "source": "s3", "page": "p. 593", "quote": "As regards grade-wise composition of production in 2023-24, around 69% of the total production was of lower grade (Below 35% Mn), around 23% of medium grade (35% - below 46% Mn) and about 7% was of higher grade (Above 46% Mn)." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapter 47: Manganese Ore (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 6: Manufacturing Industries (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

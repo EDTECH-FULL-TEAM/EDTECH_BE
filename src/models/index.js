@@ -28,6 +28,7 @@ module.exports = {
   ContentRevision: require('./ContentRevision'),
   LearnProgress: require('./LearnProgress'),
   EnglishProgress: require('./EnglishProgress'),
+  IndiaHubProgress: require('./IndiaHubProgress'),
   EnglishAttempt: require('./EnglishAttempt'),
   EnglishConceptState: require('./EnglishConceptState'),
   EnglishMistake: require('./EnglishMistake'),
