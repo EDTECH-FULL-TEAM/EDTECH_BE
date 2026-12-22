@@ -1,0 +1,462 @@
+{
+  "id": "goa",
+  "section": "states",
+  "kind": "state",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "গোয়া",
+    "en": "Goa"
+  },
+  "summary": {
+    "bn": "গোয়া ভারতের পশ্চিম উপকূল অঞ্চলের একটি রাজ্য। পশ্চিমঘাট ও আরব সাগরীয় উপকূল।"
+  },
+  "tags": [
+    "goa",
+    "state"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে গোয়া",
+      "en": "Map highlighting Goa"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে গোয়া চিহ্নিত",
+      "en": "Goa highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "গোয়া",
+            "en": "Goa"
+          },
+          "states": [
+            "goa"
+          ],
+          "tone": "sky"
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "goa_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
+        "en": "Which state is highlighted?"
+      },
+      "answer": {
+        "bn": "গোয়া",
+        "en": "Goa"
+      },
+      "explanation": {
+        "bn": "গোয়া-এর রাজধানী পণজি; এটি ভারতের পশ্চিম উপকূল অঞ্চলে অবস্থিত।",
+        "en": "Goa's capital is পণজি; it is in the পশ্চিম উপকূল region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "গোয়া — পশ্চিম উপকূল অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "Goa — region: পশ্চিম উপকূল."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "goa_capital",
+      "prompt": {
+        "bn": "গোয়া-এর রাজধানী কোনটি?",
+        "en": "What is the capital of Goa?"
+      },
+      "answer": {
+        "bn": "পণজি",
+        "en": "পণজি"
+      },
+      "explanation": {
+        "bn": "গোয়া-এর রাজধানী পণজি।",
+        "en": "The capital of Goa is পণজি."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "গোয়া → পণজি",
+        "en": "Goa → পণজি"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "goa_famous_spot",
+      "prompt": {
+        "bn": "গোয়া-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in Goa?"
+      },
+      "answer": {
+        "bn": "বাসিলিকা অব বোম জেসুস",
+        "en": "বাসিলিকা অব বোম জেসুস"
+      },
+      "explanation": {
+        "bn": "বাসিলিকা অব বোম জেসুস: পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য।",
+        "en": "বাসিলিকা অব বোম জেসুস: পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "goa_national_parks",
+      "prompt": {
+        "bn": "গোয়া-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of Goa?"
+      },
+      "answer": {
+        "bn": "মোল্লেম জাতীয় উদ্যান",
+        "en": "মোল্লেম জাতীয় উদ্যান"
+      },
+      "explanation": {
+        "bn": "মোল্লেম জাতীয় উদ্যান গোয়া-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "মোল্লেম জাতীয় উদ্যান are national parks or protected landscapes of Goa."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "goa_unesco",
+      "prompt": {
+        "bn": "গোয়া-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in Goa?"
+      },
+      "answer": {
+        "bn": "গোয়া এবং দমন-দিউয়ের Church and Convents",
+        "en": "গোয়া এবং দমন-দিউয়ের Church and Convents"
+      },
+      "explanation": {
+        "bn": "গোয়া-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of Goa."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "রাজ্য",
+            "en": "State"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "পণজি",
+            "en": "পণজি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "পশ্চিম উপকূল",
+            "en": "পশ্চিম উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
+            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও অবস্থান",
+        "en": "Administration and location"
+      },
+      "items": [
+        {
+          "id": "state_type_detail",
+          "level": 2,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "ভারতের রাজ্য",
+            "en": "State of India"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "state_region_detail",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চলভিত্তিক অবস্থান",
+            "en": "Regional location"
+          },
+          "value": {
+            "bn": "পশ্চিম উপকূল",
+            "en": "পশ্চিম উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "state_geography_detail",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি সংক্ষেপ",
+            "en": "Terrain summary"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
+            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "মোল্লেম জাতীয় উদ্যান",
+            "en": "মোল্লেম জাতীয় উদ্যান"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "বাসিলিকা অব বোম জেসুস",
+            "en": "বাসিলিকা অব বোম জেসুস"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য",
+            "en": "পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "গোয়া এবং দমন-দিউয়ের Church and Convents",
+            "en": "গোয়া এবং দমন-দিউয়ের Church and Convents"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "রাজধানী: পণজি",
+            "en": "Capital: পণজি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "গোয়া — পশ্চিম উপকূল অঞ্চলে অবস্থিত",
+            "en": "Goa — located in the পশ্চিম উপকূল region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
+            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "গোয়া-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+      },
+      {
+        "bn": "রাজধানী পণজি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      }
+    ],
+    "memory": {
+      "bn": "গোয়া = পণজি (পশ্চিম উপকূল অঞ্চল)।"
+    },
+    "quick": [
+      {
+        "bn": "গোয়া-এর রাজধানী পণজি।"
+      },
+      {
+        "bn": "গোয়া: পশ্চিমঘাট ও আরব সাগরীয় উপকূল।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

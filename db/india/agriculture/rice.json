@@ -10,6 +10,36 @@
     "en": "The staple food of most Indians: temperature and rainfall needs, where it grows, Aus-Aman-Boro, and how irrigation and the Green Revolution brought rice to Punjab and Haryana."
   },
   "tags": ["kharif", "foodgrain", "cereal"],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে ধানের প্রধান চাষ অঞ্চল",
+      "en": "Picture: major rice-growing regions of India on the map"
+    },
+    "caption": {
+      "bn": "ধান প্রধানত উষ্ণ ও আর্দ্র রাজ্য ও বদ্বীপ অঞ্চলে চাষ হয়",
+      "en": "Rice is mainly grown in warm, humid states and delta regions"
+    },
+    "claims": ["c02", "c07"],
+    "data": {
+      "highlight": [
+        {
+          "label": { "bn": "ধানের প্রধান চাষ অঞ্চল", "en": "Major rice-growing regions" },
+          "states": ["west_bengal", "odisha", "andhra_pradesh", "telangana", "bihar", "uttar_pradesh", "punjab", "haryana", "assam", "chhattisgarh"],
+          "tone": "emerald"
+        }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rice_Paddy_Field.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rice_Paddy_Field.jpg",
+      "alt": { "bn": "ধানের সবুজ খেত", "en": "Green rice paddy field" },
+      "caption": { "bn": "ভারতে ধানচাষ ও ধানের খেত", "en": "Rice cultivation and paddy fields in India" },
+      "credit": "Prathvi Acharya",
+      "license": "CC BY 4.0"
+    }
+  ],
   "groups": [
     {
       "id": "basic",

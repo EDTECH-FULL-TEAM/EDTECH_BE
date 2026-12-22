@@ -10,6 +10,22 @@
     "en": "Tsangpo in Tibet, Siang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh: source, length, basin, tributaries on both banks, North Bengal rivers, floods, Majuli and National Waterway 2."
   },
   "tags": ["himalayan_rivers", "brahmaputra", "assam", "north_bengal", "national_waterway"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে তিব্বতের চেমায়ুংদুং হিমবাহ থেকে অসম ও বাংলাদেশ হয়ে পদ্মা-বঙ্গোপসাগর পর্যন্ত ব্রহ্মপুত্রের পথ।",
+      "en": "Map of the Brahmaputra from the Chemayungdung glacier in Tibet through Assam and Bangladesh to the Padma and Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: কৈলাসশ্রেণির চেমায়ুংদুং হিমবাহ; শেষপ্রান্ত: পদ্মা হয়ে বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Chemayungdung glacier in the Kailash range; outlet: via the Padma to the Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c01", "c07"],
+    "data": {
+      "rivers": [
+        { "id": "brahmaputra", "label": { "bn": "ব্রহ্মপুত্র", "en": "Brahmaputra" }, "source_label": { "bn": "চেমায়ুংদুং হিমবাহ", "en": "Chemayungdung glacier" }, "mouth_label": { "bn": "পদ্মা হয়ে বঙ্গোপসাগর", "en": "Via the Padma to the Bay of Bengal" }, "tone": "sky" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "course",

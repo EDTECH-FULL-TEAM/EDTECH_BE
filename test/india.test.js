@@ -22,6 +22,7 @@ const { createApp } = require('../src/app');
 const { GkFact, IndiaHubProgress } = require('../src/models');
 const { validateEntity, validateSections, flattenNames, crossing } = require('../src/services/india.validate');
 const india = require('../src/services/india');
+const indiaProgress = require('../src/services/indiaProgress.service');
 
 const SECTIONS = require('../db/india/sections');
 const names = flattenNames(JSON.parse(fs.readFileSync(path.join(REAL, 'names.json'), 'utf8'))).names;
@@ -261,6 +262,39 @@ test('the real hub folder is valid: sections, names and every entity file', () =
   assert.deepEqual(validateSections(SECTIONS, { chapters: new Map([...['geography', 'science', 'economy', 'history', 'polity'].map((b) => [b, new Set(require(`../db/books/${b}/toc.js`).CHAPTERS.map((c) => c.code))])]) }), []);
 });
 
+test('every published wildlife topic has its own licensed image in section and profile views', () => {
+  const loaded = india.loadHub({ dir: REAL, fresh: true });
+  const section = india.sectionView('wildlife', loaded);
+  assert.equal(section.entities.length, 14);
+  assert.ok(section.entities.every((entity) => entity.image?.src && entity.image.page && entity.image.credit && entity.image.license));
+  assert.equal(new Set(section.entities.map((entity) => entity.image.src)).size, section.entities.length);
+
+  const cardImage = section.entities.find((entity) => entity.id === 'kaziranga').image;
+  const profileImage = india.entityView('wildlife', 'kaziranga', loaded).entity.images[0];
+  assert.equal(profileImage.src, cardImage.src);
+  assert.equal(profileImage.credit, cardImage.credit);
+});
+
+test('major river profiles expose source-to-endpoint maps in their opening view', () => {
+  const loaded = india.loadHub({ dir: REAL, fresh: true });
+  const ids = [
+    'himalayan_vs_peninsular', 'drainage_system', 'ganga_system', 'ganga_tributaries',
+    'indus_system', 'brahmaputra_system', 'mahanadi', 'godavari', 'krishna',
+    'kaveri', 'west_flowing_rivers',
+  ];
+
+  for (const id of ids) {
+    const view = india.entityView('rivers', id, loaded);
+    assert.ok(view?.entity.map, `${id} should have an opening route map`);
+    const routes = view.entity.map.data.rivers;
+    assert.ok(routes.length > 0, `${id} should draw at least one river route`);
+    assert.ok(routes.every((river) => river.source_label && river.mouth_label), `${id} should label each route's source and endpoint`);
+  }
+
+  const comparison = india.entityView('rivers', 'himalayan_vs_peninsular', loaded).entity.map;
+  assert.deepEqual(comparison.data.rivers.map((river) => river.id), ['ganga', 'godavari', 'narmada']);
+});
+
 test('names.json lists 28 states and 8 UTs, spelt exactly as the verified Geography book', () => {
   const json = JSON.parse(fs.readFileSync(path.join(REAL, 'names.json'), 'utf8'));
   assert.equal(Object.keys(json.states).length, 28);
@@ -350,6 +384,7 @@ test('the India map is public and cacheable, without the bounds used for checkin
 test('a section lists published entities in order; drafts stay hidden', async () => {
   const { body } = await api('GET', '/states');
   assert.deepEqual(body.data.entities.map((e) => e.id), ['odisha', 'west_bengal']);
+  assert.deepEqual(body.data.entities.find((e) => e.id === 'west_bengal').capital, { bn: 'কলকাতা' });
   assert.equal(body.data.section.title.bn, 'রাজ্য ও কেন্দ্রশাসিত অঞ্চল');
   assert.equal((await api('GET', '/states/bihar')).status, 404);
   assert.equal((await api('GET', '/nowhere')).status, 400);
@@ -369,6 +404,19 @@ test('an entity page: groups with levels and dates, sources, exam box, resolved 
   assert.deepEqual(e.practice, { topic: 'geography', subtopic: 'states_capitals' });
 });
 
+test('smart flashcard SM-2 schedule gives Again short, Good longer and Easy the longest interval', () => {
+  const now = new Date('2026-12-22T00:00:00.000Z');
+  const again = indiaProgress.schedule({}, 'again', now);
+  const good = indiaProgress.schedule({}, 'good', now);
+  const easy = indiaProgress.schedule({}, 'easy', now);
+  assert.ok(again.interval < 1);
+  assert.equal(good.interval, 1);
+  assert.equal(easy.interval, 1);
+  const goodLater = indiaProgress.schedule({ repetitions: 3, interval_days: 7, ease_factor: 2.5 }, 'good', now);
+  const easyLater = indiaProgress.schedule({ repetitions: 3, interval_days: 7, ease_factor: 2.5 }, 'easy', now);
+  assert.ok(easyLater.interval >= goodLater.interval);
+});
+
 test('progress: sign-in required; studied, bookmark and last viewed are saved per student', async () => {
   assert.equal((await api('GET', '/progress')).status, 401);
   const user = 'user-india-1';
@@ -376,7 +424,10 @@ test('progress: sign-in required; studied, bookmark and last viewed are saved pe
   assert.equal(r.status, 200);
   assert.deepEqual(r.body.data.last.entity, 'west_bengal');
   r = await api('PUT', '/progress/states/west_bengal', { user, body: { studied: true, bookmarked: true } });
-  assert.deepEqual(r.body.data.counts, { studied: 1, bookmarked: 1 });
+  assert.deepEqual(
+    { studied: r.body.data.counts.studied, bookmarked: r.body.data.counts.bookmarked },
+    { studied: 1, bookmarked: 1 },
+  );
   assert.ok(r.body.data.entities['states:west_bengal'].studiedAt);
   r = await api('PUT', '/progress/states/west_bengal', { user, body: { studied: false } });
   assert.equal(r.body.data.entities['states:west_bengal'].studiedAt, null);

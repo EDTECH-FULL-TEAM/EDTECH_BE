@@ -10,6 +10,22 @@
     "en": "The second largest east-flowing Peninsular river, from near Mahabaleshwar to the Bay of Bengal, 1,401 km: tributaries, projects, the Tungabhadra Board, the Krishna-Godavari dispute and NW 4."
   },
   "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "maharashtra", "karnataka"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে মহাবালেশ্বরের কাছে কৃষ্ণা নদীর উৎস থেকে অন্ধ্রপ্রদেশের হংসলদীবিতে বঙ্গোপসাগর পর্যন্ত পথ।",
+      "en": "Map of the Krishna from near Mahabaleshwar to the Bay of Bengal at Hamasaladeevi in Andhra Pradesh."
+    },
+    "caption": {
+      "bn": "উৎস: মহাবালেশ্বর; মোহনা: অন্ধ্রপ্রদেশের হংসলদীবি, বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Mahabaleshwar; mouth: Hamasaladeevi, Andhra Pradesh, on the Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c03", "c05"],
+    "data": {
+      "rivers": [
+        { "id": "krishna", "label": { "bn": "কৃষ্ণা", "en": "Krishna" }, "source_label": { "bn": "মহাবালেশ্বর", "en": "Mahabaleshwar" }, "mouth_label": { "bn": "হংসলদীবি, বঙ্গোপসাগর", "en": "Hamasaladeevi, Bay of Bengal" }, "tone": "rose" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "course",

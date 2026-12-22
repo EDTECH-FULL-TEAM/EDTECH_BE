@@ -72,6 +72,7 @@ function loadHub({ dir = ROOT, fresh = false } = {}) {
     }
   }
   const mapStates = map ? new Map(map.states.map((s) => [s.id, s.bounds || []])) : null;
+  const mapLayers = map ? Object.fromEntries(['rivers', 'ranges', 'peaks'].map((k) => [k, new Set((map[k] || []).map((x) => x.id))])) : null;
 
   const entities = new Map();
   for (const section of SECTIONS) {
@@ -88,7 +89,7 @@ function loadHub({ dir = ROOT, fresh = false } = {}) {
         errors.push({ file: rel, errors: [{ field: '', code: 'JSON', message: e.message }] });
         continue;
       }
-      const fileErrors = validateEntity(entity, { section, fileId: file.replace(/\.json$/, ''), names, chapters, mapStates });
+      const fileErrors = validateEntity(entity, { section, fileId: file.replace(/\.json$/, ''), names, chapters, mapStates, mapLayers });
       if (fileErrors.length) errors.push({ file: rel, errors: fileErrors });
       else byId.set(entity.id, entity);
     }
@@ -128,7 +129,20 @@ function hubView(loaded = loadHub()) {
   };
 }
 
-const card = (e) => ({ id: e.id, kind: e.kind, name: e.name, summary: e.summary, tags: e.tags || [], map: e.map || null });
+const card = (e) => {
+  const capital = e.groups.flatMap((group) => group.items)
+    .find((item) => item.id === 'capital' || item.id === 'ut_capital_detail')?.value;
+  return {
+    id: e.id,
+    kind: e.kind,
+    name: e.name,
+    summary: e.summary,
+    tags: e.tags || [],
+    ...(e.images?.[0] ? { image: imageView(e.images[0]) } : {}),
+    ...(capital ? { capital } : {}),
+  };
+};
+const visualView = (v) => ({ type: v.type || 'india_map', data: v.data, claims: v.claims, alt: text(v.alt), caption: text(v.caption) });
 
 /** One section: its meta and the published entities as cards. Null for an unknown section. */
 function sectionView(sectionId, loaded = loadHub()) {
@@ -139,6 +153,14 @@ function sectionView(sectionId, loaded = loadHub()) {
 }
 
 const text = (t) => (t ? { bn: t.bn, ...(t.en && { en: t.en }) } : null);
+const imageView = (img) => ({
+  src: img.src,
+  page: img.page,
+  alt: text(img.alt),
+  caption: text(img.caption),
+  credit: img.credit,
+  license: img.license,
+});
 
 /** The source shown for MAP claims (facts measured on the hub's own map, not quoted). */
 const MAP_SOURCE = Object.freeze({
@@ -182,10 +204,25 @@ function entityView(sectionId, id, loaded = loadHub()) {
     section: { id: section.id, emoji: section.emoji, title: section.title },
     entity: {
       ...card(e),
+      map: e.map ? visualView(e.map) : null,
+      images: (e.images || []).map(imageView),
+      flashcards: (e.flashcards || []).map((card) => ({
+        id: card.id,
+        prompt: text(card.prompt),
+        answer: text(card.answer),
+        explanation: text(card.explanation),
+        hint: text(card.hint),
+        memory: text(card.memory),
+        difficulty: card.difficulty || 'basic',
+        topic: card.topic || null,
+        source: card.source || null,
+        image: card.image ? imageView(card.image) : null,
+        claims: card.claims || [],
+      })),
       groups: e.groups.map((g) => ({
         id: g.id,
         title: text(g.title),
-        visual: g.visual ? { type: g.visual.type, data: g.visual.data, claims: g.visual.claims, alt: text(g.visual.alt), caption: text(g.visual.caption) } : null,
+        visual: g.visual ? visualView(g.visual) : null,
         items: g.items.map((it) => ({
           id: it.id,
           level: it.level,

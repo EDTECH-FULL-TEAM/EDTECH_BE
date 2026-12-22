@@ -1,0 +1,576 @@
+{
+  "id": "gujarat",
+  "section": "states",
+  "kind": "state",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "গুজরাত",
+    "en": "Gujarat"
+  },
+  "summary": {
+    "bn": "গুজরাত ভারতের পশ্চিম অঞ্চলের একটি রাজ্য। কচ্ছ ও আরব সাগরীয় উপকূল।"
+  },
+  "tags": [
+    "gujarat",
+    "state"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে গুজরাত",
+      "en": "Map highlighting Gujarat"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে গুজরাত চিহ্নিত",
+      "en": "Gujarat highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "গুজরাত",
+            "en": "Gujarat"
+          },
+          "states": [
+            "gujarat"
+          ],
+          "tone": "sky"
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gujarat_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
+        "en": "Which state is highlighted?"
+      },
+      "answer": {
+        "bn": "গুজরাত",
+        "en": "Gujarat"
+      },
+      "explanation": {
+        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর; এটি ভারতের পশ্চিম অঞ্চলে অবস্থিত।",
+        "en": "Gujarat's capital is গান্ধীনগর; it is in the পশ্চিম region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "গুজরাত — পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "Gujarat — region: পশ্চিম."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "gujarat_capital",
+      "prompt": {
+        "bn": "গুজরাত-এর রাজধানী কোনটি?",
+        "en": "What is the capital of Gujarat?"
+      },
+      "answer": {
+        "bn": "গান্ধীনগর",
+        "en": "গান্ধীনগর"
+      },
+      "explanation": {
+        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর।",
+        "en": "The capital of Gujarat is গান্ধীনগর."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "গুজরাত → গান্ধীনগর",
+        "en": "Gujarat → গান্ধীনগর"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "gujarat_famous_spot",
+      "prompt": {
+        "bn": "গুজরাত-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in Gujarat?"
+      },
+      "answer": {
+        "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি",
+        "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি"
+      },
+      "explanation": {
+        "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি: জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক।",
+        "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি: জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "gujarat_national_parks",
+      "prompt": {
+        "bn": "গুজরাত-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of Gujarat?"
+      },
+      "answer": {
+        "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান",
+        "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান"
+      },
+      "explanation": {
+        "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান গুজরাত-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান are national parks or protected landscapes of Gujarat."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "gujarat_unesco",
+      "prompt": {
+        "bn": "গুজরাত-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in Gujarat?"
+      },
+      "answer": {
+        "bn": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা",
+        "en": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা"
+      },
+      "explanation": {
+        "bn": "গুজরাত-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of Gujarat."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "রাজ্য",
+            "en": "State"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "গান্ধীনগর",
+            "en": "গান্ধীনগর"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "পশ্চিম",
+            "en": "পশ্চিম"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল",
+            "en": "কচ্ছ ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও গঠন",
+        "en": "Administration and formation"
+      },
+      "items": [
+        {
+          "id": "formation",
+          "level": 1,
+          "label": {
+            "bn": "গঠনের দিন বা স্তর",
+            "en": "Formation"
+          },
+          "value": {
+            "bn": "১ মে ১৯৬০-তে বোম্বাই রাজ্য থেকে পৃথক"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "districts",
+          "level": 1,
+          "label": {
+            "bn": "জেলা",
+            "en": "Districts"
+          },
+          "value": {
+            "bn": "৩৩ জেলা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "legislature",
+          "level": 2,
+          "label": {
+            "bn": "বিধানসভা",
+            "en": "Legislature"
+          },
+          "value": {
+            "bn": "এককক্ষীয় বিধানসভা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "সরকারি ভাষা",
+            "en": "Official language"
+          },
+          "value": {
+            "bn": "গুজরাটি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography_exam",
+      "title": {
+        "bn": "ভূপ্রকৃতি ও সীমান্ত",
+        "en": "Geography and boundaries"
+      },
+      "items": [
+        {
+          "id": "neighbours",
+          "level": 1,
+          "label": {
+            "bn": "সীমানা",
+            "en": "Neighbours"
+          },
+          "value": {
+            "bn": "রাজস্থান, মধ্যপ্রদেশ, মহারাষ্ট্র; আন্তর্জাতিক সীমায় পাকিস্তান"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "rivers",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান নদী",
+            "en": "Main rivers"
+          },
+          "value": {
+            "bn": "নর্মদা, তাপি, সাবরমতি, মহি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "terrain",
+          "level": 2,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Terrain"
+          },
+          "value": {
+            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "special",
+          "level": 2,
+          "label": {
+            "bn": "খাস বৈশিষ্ট্য",
+            "en": "Special feature"
+          },
+          "value": {
+            "bn": "কচ্ছের রান, Gir, Statue of Unity"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": {
+        "bn": "কৃষি, শিল্প ও অর্থনীতি",
+        "en": "Agriculture, industry and economy"
+      },
+      "items": [
+        {
+          "id": "economy",
+          "level": 1,
+          "label": {
+            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
+            "en": "Economic feature"
+          },
+          "value": {
+            "bn": "বস্ত্র, রসায়ন, পেট্রোকেমিক্যাল, বন্দর ও পশুচাষ"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান",
+            "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি",
+            "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক",
+            "en": "জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা",
+            "en": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "রাজধানী: গান্ধীনগর",
+            "en": "Capital: গান্ধীনগর"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "গুজরাত — পশ্চিম অঞ্চলে অবস্থিত",
+            "en": "Gujarat — located in the পশ্চিম region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল",
+            "en": "কচ্ছ ও আরব সাগরীয় উপকূল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "গুজরাত-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+      },
+      {
+        "bn": "রাজধানী গান্ধীনগর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      },
+      {
+        "bn": "গুজরাত-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+      },
+      {
+        "bn": "গুজরাত-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+      }
+    ],
+    "memory": {
+      "bn": "গুজরাত: গান্ধীনগর | গুজরাটি | ৩৩ জেলা | নর্মদা, তাপি, সাবরমতি, মহি"
+    },
+    "quick": [
+      {
+        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর।"
+      },
+      {
+        "bn": "গঠন: ১ মে ১৯৬০-তে বোম্বাই রাজ্য থেকে পৃথক।"
+      },
+      {
+        "bn": "প্রধান নদী: নর্মদা, তাপি, সাবরমতি, মহি।"
+      },
+      {
+        "bn": "সীমানা: রাজস্থান, মধ্যপ্রদেশ, মহারাষ্ট্র; আন্তর্জাতিক সীমায় পাকিস্তান।"
+      },
+      {
+        "bn": "জেলা ও ভাষা: ৩৩ জেলা; গুজরাটি।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

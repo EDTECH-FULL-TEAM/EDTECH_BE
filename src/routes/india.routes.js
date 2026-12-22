@@ -67,6 +67,23 @@ router.put('/progress/:section/:id', requireAuth, validate({
   res.json({ success: true, data: await progress.update(req.user.id, section, id, req.valid.body) });
 });
 
+router.put('/flashcards/:section/:id/:cardId', requireAuth, validate({
+  params: z.object({
+    section: sectionParam,
+    id: entityParam,
+    cardId: z.string().regex(/^[a-z][a-z0-9_]{1,60}$/),
+  }),
+  body: z.object({ rating: z.enum(['again', 'hard', 'good', 'easy']) }).strict(),
+}), async (req, res) => {
+  const { section, id, cardId } = req.valid.params;
+  const entity = india.entityView(section, id);
+  if (!entity || !entity.entity.flashcards?.some((card) => card.id === cardId)) {
+    throw AppError.notFound('INDIA_FLASHCARD_NOT_FOUND', 'Flashcard not found');
+  }
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await progress.updateFlashcard(req.user.id, section, id, cardId, req.valid.body.rating) });
+});
+
 router.get('/:section', validate({ params: z.object({ section: sectionParam }) }), (req, res) => {
   publicCache(res);
   res.json({ success: true, data: india.sectionView(req.valid.params.section) });

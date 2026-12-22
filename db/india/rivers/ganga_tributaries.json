@@ -10,6 +10,22 @@
     "en": "The Yamuna and its Peninsular tributaries, the Son and the Damodar in the south, and the Himalayan left-bank rivers: sources, confluences, dams and projects."
   },
   "tags": ["ganga", "yamuna", "chambal", "kosi", "damodar", "dvc", "tributaries"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে যমুনার যমুনোত্রী হিমবাহ থেকে প্রয়াগরাজে গঙ্গার সঙ্গে মিলনস্থল পর্যন্ত পথ।",
+      "en": "Map of the Yamuna from the Yamunotri glacier to its confluence with the Ganga at Prayagraj."
+    },
+    "caption": {
+      "bn": "যমুনার উৎস হিমালয়ে; এটি প্রয়াগরাজে গঙ্গায় মেশে। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "The Yamuna rises in the Himalaya and joins the Ganga at Prayagraj. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c01", "c03"],
+    "data": {
+      "rivers": [
+        { "id": "yamuna", "label": { "bn": "যমুনা", "en": "Yamuna" }, "source_label": { "bn": "যমুনোত্রী হিমবাহ", "en": "Yamunotri glacier" }, "mouth_label": { "bn": "প্রয়াগরাজে গঙ্গার সঙ্গে মিলন", "en": "Joins the Ganga at Prayagraj" }, "tone": "emerald" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "yamuna",

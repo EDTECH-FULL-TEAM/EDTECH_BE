@@ -20,6 +20,38 @@
     "trans_himalaya",
     "karakoram"
   ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ট্রান্স-হিমালয়, কারাকোরাম, মূল হিমালয়, সিয়ালিক এবং K2 ও কাঞ্চনজঙ্ঘা",
+      "en": "Picture: Trans-Himalaya, Karakoram, main Himalayas, Siwalik, K2 and Kanchenjunga"
+    },
+    "caption": {
+      "bn": "উত্তর থেকে দক্ষিণে হিমালয়ের প্রধান শ্রেণিগুলি ও উচ্চ শৃঙ্গ",
+      "en": "Main Himalayan ranges from north to south and major peaks"
+    },
+    "claims": ["c03", "c06"],
+    "data": {
+      "ranges": [
+        { "id": "karakoram", "label": { "bn": "কারাকোরাম / ট্রান্স-হিমালয়", "en": "Karakoram / Trans-Himalaya" }, "tone": "violet" },
+        { "id": "himalayas", "label": { "bn": "হিমাদ্রি / মূল হিমালয়", "en": "Himadri / Main Himalaya" }, "tone": "amber" },
+        { "id": "siwalik", "label": { "bn": "সিয়ালিক", "en": "Siwalik" }, "tone": "emerald" }
+      ],
+      "peaks": [
+        { "id": "k2", "label": { "bn": "K2", "en": "K2" } },
+        { "id": "kanchenjunga", "label": { "bn": "কাঞ্চনজঙ্ঘা", "en": "Kanchenjunga" } }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kangchenjunga.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga.JPG",
+      "alt": { "bn": "কাঞ্চনজঙ্ঘা পর্বতশৃঙ্গ", "en": "Kangchenjunga peak" },
+      "caption": { "bn": "ভারতের সিকিমে কাঞ্চনজঙ্ঘা শৃঙ্গের ছবি", "en": "View of Kangchenjunga in Sikkim, India" },
+      "credit": "Siegmund Stiehler",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "groups": [
     {
       "id": "overview",

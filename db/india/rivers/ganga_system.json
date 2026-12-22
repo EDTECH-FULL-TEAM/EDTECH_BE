@@ -10,6 +10,32 @@
     "en": "India's most important river by basin and culture, from Gaumukh to Sagar Island: the prayags, 2,525 km, the four states, tributaries on both banks, National Waterway 1 and Namami Gange."
   },
   "tags": ["himalayan_rivers", "ganga", "bay_of_bengal", "national_waterway"],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে গঙ্গা নদীর উৎস গোমুখের আশপাশ, উত্তরাখণ্ড থেকে পশ্চিমবঙ্গ ও বাংলাদেশ, এবং সাগরদ্বীপের মোহনা",
+      "en": "Picture: Ganga on the map from its Gangotri/Gaumukh source through Uttarakhand and West Bengal to the Sagar Island mouth"
+    },
+    "caption": {
+      "bn": "গঙ্গা: গোমুখ/গঙ্গোত্রী থেকে সমভূমি হয়ে বঙ্গোপসাগর পর্যন্ত",
+      "en": "Ganga: from Gaumukh/Gangotri through the plains to the Bay of Bengal"
+    },
+    "claims": ["c01", "c03", "c11"],
+    "data": {
+      "rivers": [
+        { "id": "ganga", "label": { "bn": "গঙ্গা", "en": "Ganga" }, "source_label": { "bn": "গঙ্গোত্রী / গোমুখ", "en": "Gangotri / Gaumukh" }, "mouth_label": { "bn": "সাগরদ্বীপ / বঙ্গোপসাগর", "en": "Sagar Island / Bay of Bengal" }, "tone": "sky" }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ganges_River.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ganges_River.jpg",
+      "alt": { "bn": "গঙ্গা নদী", "en": "The Ganges River" },
+      "caption": { "bn": "ভারতের গঙ্গা নদীর প্রবাহ", "en": "Flow of the Ganges River in India" },
+      "credit": "Dan Ruth",
+      "license": "CC BY 2.0"
+    }
+  ],
   "groups": [
     {
       "id": "source",

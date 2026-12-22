@@ -20,6 +20,50 @@
     "malwa",
     "chotanagpur"
   ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে আরাবল্লী, বিন্ধ্য, সাতপুরা, ছোটনাগপুর, নর্মদা ও শোন",
+      "en": "Map of the Aravali, Vindhya, Satpura, Chotanagpur, Narmada and Son"
+    },
+    "caption": {
+      "bn": "মধ্য উচ্চভূমির প্রধান শ্রেণি, নদী ও মালভূমি",
+      "en": "Main ranges, rivers and plateaus of the Central Highlands"
+    },
+    "claims": ["c01", "c03", "c14", "c15", "c17", "c21"],
+    "data": {
+      "ranges": [
+        { "id": "aravalli", "label": { "bn": "আরাবল্লী", "en": "Aravali" }, "tone": "amber" },
+        { "id": "vindhya", "label": { "bn": "বিন্ধ্য", "en": "Vindhya" }, "tone": "rose" },
+        { "id": "satpura", "label": { "bn": "সাতপুরা", "en": "Satpura" }, "tone": "violet" },
+        { "id": "chota_nagpur", "label": { "bn": "ছোটনাগপুর মালভূমি", "en": "Chotanagpur plateau" }, "tone": "emerald" }
+      ],
+      "rivers": [
+        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "খাম্বাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "sky" },
+        { "id": "son", "label": { "bn": "শোন", "en": "Son" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "গঙ্গা", "en": "Ganga" }, "tone": "emerald" }
+      ],
+      "peaks": [
+        { "id": "guru_shikhar", "label": { "bn": "মাউন্ট আবু / গুরু শিখর", "en": "Mount Abu / Guru Shikhar" } }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aravalli_Range.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aravalli_Range.jpg",
+      "alt": { "bn": "আরাবল্লী পর্বতশ্রেণির দৃশ্য", "en": "View of the Aravali Range" },
+      "caption": { "bn": "পশ্চিম সীমার পুরোনো ভঙ্গিল পর্বত আরাবল্লী", "en": "The old fold-mountain Aravali on the western margin" },
+      "credit": "Vibhijain",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Narmada_River.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Narmada_River.jpg",
+      "alt": { "bn": "নর্মদা নদীর দৃশ্য", "en": "View of the Narmada River" },
+      "caption": { "bn": "বিন্ধ্য ও সাতপুরার মাঝে প্রবাহিত নর্মদা", "en": "The Narmada flowing between Vindhya and Satpura" },
+      "credit": "Csheik",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "groups": [
     {
       "id": "basic",

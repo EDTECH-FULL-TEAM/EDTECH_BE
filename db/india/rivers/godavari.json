@@ -10,6 +10,22 @@
     "en": "The largest Peninsular river system, the 'Dakshin Ganga': Trimbakeshwar to the Bay of Bengal, 1,465 km; tributaries, the delta below Rajahmundry, projects, the tribunal, NW 4 and K-G basin gas."
   },
   "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "maharashtra", "delta"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে নাসিকের ত্র্যম্বকেশ্বর থেকে গোদাবরী বদ্বীপ হয়ে বঙ্গোপসাগর পর্যন্ত গোদাবরী নদীর পথ।",
+      "en": "Map of the Godavari from Trimbakeshwar in Nashik through its delta to the Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: নাসিক জেলার ত্র্যম্বকেশ্বর; মোহনা: বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Trimbakeshwar in Nashik district; mouth: Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c03"],
+    "data": {
+      "rivers": [
+        { "id": "godavari", "label": { "bn": "গোদাবরী", "en": "Godavari" }, "source_label": { "bn": "ত্র্যম্বকেশ্বর, নাসিক", "en": "Trimbakeshwar, Nashik" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "emerald" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "course",

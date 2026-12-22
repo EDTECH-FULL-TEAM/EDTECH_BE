@@ -10,6 +10,22 @@
     "en": "From near Sihawa in Chhattisgarh through Odisha to the Bay of Bengal, 851 km: tributaries, Hirakud and other projects, delta floods, National Waterway 5, industry and minerals."
   },
   "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "odisha", "chhattisgarh"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে ছত্তিশগড়ের সিহাওয়ার কাছে মহানদীর উৎস থেকে ওড়িশা হয়ে বঙ্গোপসাগর পর্যন্ত পথ।",
+      "en": "Map of the Mahanadi from near Sihawa in Chhattisgarh through Odisha to the Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: সিহাওয়া অঞ্চল, ছত্তিশগড়; মোহনা: বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Sihawa area, Chhattisgarh; mouth: Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c01", "c02"],
+    "data": {
+      "rivers": [
+        { "id": "mahanadi", "label": { "bn": "মহানদী", "en": "Mahanadi" }, "source_label": { "bn": "সিহাওয়া, ছত্তিশগড়", "en": "Sihawa, Chhattisgarh" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "amber" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "course",

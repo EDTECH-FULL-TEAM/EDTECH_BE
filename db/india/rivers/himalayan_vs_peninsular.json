@@ -10,6 +10,24 @@
     "en": "The two great groups of Indian rivers: perennial, gorge-cutting, course-shifting Himalayan rivers and the older, fixed-course Peninsular rivers. How each formed and how they differ."
   },
   "tags": ["himalayan_rivers", "peninsular_rivers", "comparison", "evolution"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে গঙ্গা, গোদাবরী ও নর্মদার পথ দেখানো হয়েছে; প্রতিটি নদীর উৎসবিন্দু ও সমুদ্রমুখী শেষপ্রান্ত চিহ্নিত, পথ সরলীকৃত।",
+      "en": "Map of India showing the Ganga, Godavari and Narmada routes, with source points and sea outlets marked; routes are simplified."
+    },
+    "caption": {
+      "bn": "তুলনার জন্য তিনটি উদাহরণ: হিমালয় থেকে গঙ্গা, পশ্চিমঘাট থেকে গোদাবরী, উপদ্বীপের মালভূমি থেকে নর্মদা। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Three examples for comparison: the Ganga from the Himalaya, Godavari from the Western Ghats and Narmada from the Peninsular plateau. Educational map based on Natural Earth geography; river paths are simplified."
+    },
+    "claims": ["c15", "c16", "c17", "c19", "c24"],
+    "data": {
+      "rivers": [
+        { "id": "ganga", "label": { "bn": "গঙ্গা", "en": "Ganga" }, "source_label": { "bn": "হিমালয়", "en": "Himalaya" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "sky" },
+        { "id": "godavari", "label": { "bn": "গোদাবরী", "en": "Godavari" }, "source_label": { "bn": "পশ্চিমঘাট", "en": "Western Ghats" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "emerald" },
+        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "উপদ্বীপের মালভূমি", "en": "Peninsular plateau" }, "mouth_label": { "bn": "আরব সাগর", "en": "Arabian Sea" }, "tone": "amber" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "himalayan",

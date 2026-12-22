@@ -18,6 +18,22 @@
     "punjab_rivers",
     "arabian_sea"
   ],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে তিব্বতের কৈলাস পর্বতশ্রেণি থেকে পাকিস্তান হয়ে আরব সাগর পর্যন্ত সিন্ধু নদীর পথ।",
+      "en": "Map of the Indus from the Kailash range in Tibet through Pakistan to the Arabian Sea."
+    },
+    "caption": {
+      "bn": "উৎস: কৈলাস পর্বতশ্রেণির কাছে তিব্বত; শেষপ্রান্ত: করাচির পূর্বে আরব সাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Tibet near the Kailash range; outlet: Arabian Sea east of Karachi. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c02", "c03", "c06"],
+    "data": {
+      "rivers": [
+        { "id": "indus", "label": { "bn": "সিন্ধু", "en": "Indus" }, "source_label": { "bn": "বোখার ছু, কৈলাসশ্রেণি", "en": "Bokhar Chu, Kailash range" }, "mouth_label": { "bn": "করাচির পূর্বে আরব সাগর", "en": "Arabian Sea east of Karachi" }, "tone": "violet" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "basic",

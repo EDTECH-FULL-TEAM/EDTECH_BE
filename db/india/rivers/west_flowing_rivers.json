@@ -10,6 +10,23 @@
     "en": "Most big Peninsular rivers flow east; the Narmada and Tapi follow rift valleys to the Arabian Sea and build no deltas. The Narmada, Sardar Sarovar, the Tapi, Ukai-Kakrapar, and the Luni of Rajasthan."
   },
   "tags": ["peninsular_rivers", "west_flowing", "arabian_sea", "rift_valley", "narmada", "tapi"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে অমরকণ্টক থেকে নর্মদা এবং মুলতাই থেকে তাপ্তীর পশ্চিমমুখী পথ, আরব সাগর ও খাম্ভাত উপসাগর পর্যন্ত।",
+      "en": "Map of the west-flowing Narmada from Amarkantak and Tapi from Multai to the Arabian Sea and Gulf of Khambhat."
+    },
+    "caption": {
+      "bn": "নর্মদা ও তাপ্তী—দুই নদীর উৎস, পশ্চিমমুখী গতিপথ ও আরব সাগরমুখী মোহনা। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; পথ সরলীকৃত।",
+      "en": "The sources, westward courses and Arabian Sea outlets of the Narmada and Tapi. Educational map based on Natural Earth geography; routes are simplified."
+    },
+    "claims": ["c08", "c09", "c19", "c20"],
+    "data": {
+      "rivers": [
+        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "খাম্ভাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "amber" },
+        { "id": "tapi", "label": { "bn": "তাপ্তী", "en": "Tapi" }, "source_label": { "bn": "মুলতাই", "en": "Multai" }, "mouth_label": { "bn": "খাম্ভাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "violet" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "why_west",

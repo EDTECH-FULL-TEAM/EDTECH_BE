@@ -20,6 +20,29 @@
     "tropic_of_cancer",
     "coordinates"
   ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে কর্কটক্রান্তির রেখা এবং যে আটটি রাজ্যের ওপর দিয়ে যায়",
+      "en": "Picture: a map of India showing the Tropic of Cancer and the eight states it crosses"
+    },
+    "caption": {
+      "bn": "শেখার জন্য ভারতের মানচিত্র; কর্কটক্রান্তি ২৩°৩০´ উত্তর অক্ষাংশে",
+      "en": "Learning map of India; the Tropic of Cancer is at 23°30' North"
+    },
+    "claims": ["c15"],
+    "data": {
+      "highlight": [
+        {
+          "label": { "bn": "কর্কটক্রান্তি অতিক্রমকারী রাজ্য", "en": "States crossed by the Tropic of Cancer" },
+          "states": ["gujarat", "rajasthan", "madhya_pradesh", "chhattisgarh", "jharkhand", "west_bengal", "tripura", "mizoram"],
+          "tone": "amber"
+        }
+      ],
+      "lines": [
+        { "lat": 23.5, "label": { "bn": "কর্কটক্রান্তি", "en": "Tropic of Cancer" }, "short": { "bn": "২৩°৩০´ উ", "en": "23°30' N" }, "tone": "amber" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "location",

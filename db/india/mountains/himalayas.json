@@ -19,6 +19,39 @@
     "climate",
     "glaciers"
   ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে হিমালয়, কারাকোরাম ও সিয়ালিক শ্রেণি এবং K2, কাঞ্চনজঙ্ঘা ও এভারেস্ট",
+      "en": "Picture: Himalayan, Karakoram and Siwalik ranges, with K2, Kangchenjunga and Everest"
+    },
+    "caption": {
+      "bn": "মানচিত্রে হিমালয়ের প্রধান শ্রেণি ও তিনটি উচ্চ শৃঙ্গ দেখানো হয়েছে",
+      "en": "Main Himalayan ranges and three major peaks shown on the map"
+    },
+    "claims": ["c02", "c03"],
+    "data": {
+      "ranges": [
+        { "id": "karakoram", "label": { "bn": "কারাকোরাম", "en": "Karakoram" }, "tone": "violet" },
+        { "id": "himalayas", "label": { "bn": "হিমালয়", "en": "Himalayas" }, "tone": "amber" },
+        { "id": "siwalik", "label": { "bn": "সিয়ালিক", "en": "Siwalik" }, "tone": "emerald" }
+      ],
+      "peaks": [
+        { "id": "k2", "label": { "bn": "K2", "en": "K2" } },
+        { "id": "kanchenjunga", "label": { "bn": "কাঞ্চনজঙ্ঘা", "en": "Kanchenjunga" } },
+        { "id": "everest", "label": { "bn": "এভারেস্ট", "en": "Everest" } }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Himalayas.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Himalayas.jpg",
+      "alt": { "bn": "হিমালয়ের উপগ্রহচিত্র", "en": "Satellite view of the Himalayas" },
+      "caption": { "bn": "উপগ্রহ থেকে দেখা হিমালয়ের বিশাল পর্বতভূমি", "en": "The vast Himalayan mountain system seen from satellite" },
+      "credit": "NASA",
+      "license": "Public domain"
+    }
+  ],
   "groups": [
     {
       "id": "extent",

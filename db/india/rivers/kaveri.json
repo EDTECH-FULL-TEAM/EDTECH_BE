@@ -10,6 +10,22 @@
     "en": "From Talakaveri in the Brahmagiri hills to the Bay of Bengal, 800 km: fed by both monsoons, with Shivanasamudram falls, Mekedatu, Hogenakkal, Mettur, Srirangam, the Grand Anicut, tributaries and projects."
   },
   "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "karnataka", "tamil_nadu"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে কর্ণাটকের তালাকাবেরী থেকে তামিলনাড়ু হয়ে বঙ্গোপসাগর পর্যন্ত কাবেরী নদীর পথ।",
+      "en": "Map of the Kaveri from Talakaveri in Karnataka through Tamil Nadu to the Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: ব্রহ্মগিরির তালাকাবেরী; মোহনা: বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Talakaveri in the Brahmagiri hills; mouth: Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c02", "c04"],
+    "data": {
+      "rivers": [
+        { "id": "kaveri", "label": { "bn": "কাবেরী", "en": "Kaveri" }, "source_label": { "bn": "তালাকাবেরী, ব্রহ্মগিরি", "en": "Talakaveri, Brahmagiri hills" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "violet" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "course",

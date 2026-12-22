@@ -7,7 +7,7 @@
  */
 
 const { CARDS } = require('./gkTaxonomy');
-const { publisherOf } = require('./books.validate');
+const { publisherOf, FIGURE_SRC, FIGURE_PAGE, FIGURE_LICENSES } = require('./books.validate');
 
 const SLUG = /^[a-z][a-z0-9_]{1,40}$/;
 const CLAIM_ID = /^c\d{2,3}$/;
@@ -45,12 +45,16 @@ const VISUALS = Object.freeze({
     optText: ['unit', 'now_label', 'before_label'],
     lists: { rows: { min: 2, max: 16, text: ['label', 'value_text'], optText: ['before_text', 'note'], num: ['value'], optNum: ['before'], bool: ['mark'] } },
   },
-  // The hub's India map (db/india/maps/india.json): coloured sets of states/UTs, latitude or longitude lines, points.
+  // The hub's India map (db/india/maps/india.json): coloured sets of states/UTs, latitude or longitude lines, points,
+  // and the map's own physical layers by id: river courses (with source and mouth markers), ranges/plateaus, peaks.
   india_map: {
     lists: {
       highlight: { min: 0, max: 3, text: ['label'], ids: ['states'], tone: ['tone'] },
       lines: { min: 0, max: 8, text: ['label'], optText: ['short'], optNum: ['lat', 'lon'], tone: ['tone'], oneOf: ['lat', 'lon'] },
       points: { min: 0, max: 12, text: ['label'], num: ['lat', 'lon'] },
+      rivers: { min: 0, max: 16, ref: ['id', 'rivers'], optText: ['label', 'source_label', 'mouth_label'], tone: ['tone'], bool: ['faint'] },
+      ranges: { min: 0, max: 12, ref: ['id', 'ranges'], optText: ['label'], tone: ['tone'] },
+      peaks: { min: 0, max: 16, ref: ['id', 'peaks'], optText: ['label'] },
     },
   },
 });
@@ -132,7 +136,7 @@ function checkPractice(add, field, practice) {
  *   names     names.json, flattened to Map(id -> { bn, en })
  *   chapters  Map(book -> Set(chapter codes)) from the books' tables of contents
  */
-function validateEntity(entity, { section, fileId, names = new Map(), chapters = new Map(), mapStates = null } = {}) {
+function validateEntity(entity, { section, fileId, names = new Map(), chapters = new Map(), mapStates = null, mapLayers = null } = {}) {
   const { errors, add } = collector();
   if (!isObj(entity)) {
     add('', 'SHAPE', 'entity must be a JSON object');
@@ -158,7 +162,6 @@ function validateEntity(entity, { section, fileId, names = new Map(), chapters =
   checkText(add, 'summary', e.summary, { max: MAX_SUMMARY });
   if (isObj(e.summary) && SOURCE_IN_SUMMARY.test(`${e.summary.bn} ${e.summary.en || ''}`)) add('summary', 'SOURCE_IN_SUMMARY', 'name the source in `sources` (shown at the bottom), not in the summary');
   if (e.tags != null && (!Array.isArray(e.tags) || e.tags.some((t) => !SLUG.test(t)))) add('tags', 'TAGS', 'tags must be slugs');
-  if (e.map != null && (!isObj(e.map) || !SLUG.test(e.map.layer || '') || !SLUG.test(e.map.feature || ''))) add('map', 'MAP', 'map must be { layer, feature } slugs');
 
   // Sources and claims first, so items can be checked against them.
   const sourceIds = new Set();
@@ -195,6 +198,42 @@ function validateEntity(entity, { section, fileId, names = new Map(), chapters =
 
   const usedClaims = new Set();
   const itemIds = new Set();
+  // The page's opening map: an india_map without `type`.
+  if (e.map != null) {
+    if (!isObj(e.map)) add('map', 'SHAPE', 'map must be an object { alt, caption?, claims, data }');
+    else if (e.map.type != null) add('map.type', 'UNKNOWN_KEY', 'the page map is always an india_map; leave type out');
+    else checkVisual(add, 'map', { type: 'india_map', ...e.map }, claimIds, usedClaims, names, mapLayers);
+  }
+  checkImages(add, e.images);
+  if (e.flashcards != null) {
+    if (!Array.isArray(e.flashcards)) add('flashcards', 'SHAPE', 'flashcards must be a list');
+    else if (e.flashcards.length > 8) add('flashcards', 'LIST_SIZE', 'at most 8 flashcards');
+    const flashcardIds = new Set();
+    (e.flashcards || []).forEach((card, i) => {
+      const f = `flashcards[${i}]`;
+      if (!isObj(card)) return add(f, 'SHAPE', 'flashcard must be an object');
+      if (!SLUG.test(card.id || '')) add(`${f}.id`, 'SLUG', 'flashcard id must be a slug');
+      if (flashcardIds.has(card.id)) add(`${f}.id`, 'DUPLICATE', 'duplicate flashcard id');
+      flashcardIds.add(card.id);
+      checkText(add, `${f}.prompt`, card.prompt, { max: 160 });
+      checkText(add, `${f}.answer`, card.answer, { max: 240 });
+      checkText(add, `${f}.explanation`, card.explanation, { max: 500 });
+      checkText(add, `${f}.hint`, card.hint, { max: 300, required: false });
+      checkText(add, `${f}.memory`, card.memory, { max: 300, required: false });
+      if (card.difficulty != null && !['basic', 'moderate', 'advanced'].includes(card.difficulty)) {
+        add(`${f}.difficulty`, 'DIFFICULTY', 'difficulty must be basic, moderate or advanced');
+      }
+      if (!Array.isArray(card.claims) || !card.claims.length) add(`${f}.claims`, 'NO_CLAIM', 'every flashcard needs a source-backed claim');
+      for (const claim of card.claims || []) {
+        if (!claimIds.has(claim)) add(`${f}.claims`, 'UNKNOWN_CLAIM', `no claim ${claim}`);
+        usedClaims.add(claim);
+      }
+      if (card.image != null) {
+        if (!isObj(card.image)) add(`${f}.image`, 'SHAPE', 'flashcard image must be an object');
+        else checkImages(add, [card.image]);
+      }
+    });
+  }
   if (!Array.isArray(e.groups) || !e.groups.length) add('groups', 'REQUIRED', 'at least one group of facts is required');
   const groupIds = new Set();
   (e.groups || []).forEach((g, gi) => {
@@ -204,7 +243,7 @@ function validateEntity(entity, { section, fileId, names = new Map(), chapters =
     if (groupIds.has(g.id)) add(`${gf}.id`, 'DUPLICATE', `duplicate group ${g.id}`);
     groupIds.add(g.id);
     checkText(add, `${gf}.title`, g.title, { max: 80 });
-    if (g.visual != null) checkVisual(add, `${gf}.visual`, g.visual, claimIds, usedClaims, names);
+    if (g.visual != null) checkVisual(add, `${gf}.visual`, g.visual, claimIds, usedClaims, names, mapLayers);
     if (!Array.isArray(g.items) || !g.items.length) add(`${gf}.items`, 'REQUIRED', 'a group needs at least one item');
     (g.items || []).forEach((it, ii) => {
       const f = `${gf}.items[${ii}]`;
@@ -268,7 +307,7 @@ function validateEntity(entity, { section, fileId, names = new Map(), chapters =
 }
 
 /** One group visual: a known type, its data keys, alt text for screen readers, and claims behind it. */
-function checkVisual(add, f, v, claimIds, usedClaims, names = new Map()) {
+function checkVisual(add, f, v, claimIds, usedClaims, names = new Map(), mapLayers = null) {
   if (!isObj(v)) return add(f, 'SHAPE', 'visual must be an object');
   const spec = VISUALS[v.type];
   if (!spec) return add(`${f}.type`, 'VISUAL_TYPE', `visual type must be one of ${Object.keys(VISUALS).join(', ')}`);
@@ -283,22 +322,43 @@ function checkVisual(add, f, v, claimIds, usedClaims, names = new Map()) {
   if (!isObj(v.data)) add(`${f}.data`, 'SHAPE', 'data must be an object');
   const known = new Set([...(spec.text || []), ...(spec.optText || []), ...(spec.num || []), ...(spec.time || []), ...Object.keys(spec.lists || {})]);
   for (const k of Object.keys(data)) if (!known.has(k)) add(`${f}.data.${k}`, 'UNKNOWN_KEY', `not used by a ${v.type} visual`);
-  for (const [k, ls] of Object.entries(spec.lists || {})) checkList(add, `${f}.data.${k}`, data[k], ls, names);
+  for (const [k, ls] of Object.entries(spec.lists || {})) checkList(add, `${f}.data.${k}`, data[k], ls, names, mapLayers);
   for (const k of spec.text || []) checkText(add, `${f}.data.${k}`, data[k], { max: 120, allowPlain: true });
   for (const k of spec.optText || []) checkText(add, `${f}.data.${k}`, data[k], { max: 120, allowPlain: true, required: false });
   for (const k of spec.num || []) if (!(typeof data[k] === 'number' && data[k] > 0)) add(`${f}.data.${k}`, 'NUMBER', 'must be a positive number');
   for (const k of spec.time || []) if (!CLOCK.test(data[k] || '')) add(`${f}.data.${k}`, 'TIME', 'must be a clock time HH:MM');
 }
 
+/** Page photos: Wikimedia Commons files with credit and an allowed licence (as for book figures), 0–4 of them. */
+function checkImages(add, images) {
+  if (images == null) return;
+  if (!Array.isArray(images)) return add('images', 'SHAPE', 'images must be a list');
+  if (images.length > 4) add('images', 'LIST_SIZE', 'at most 4 images');
+  const seen = new Set();
+  images.forEach((img, i) => {
+    const f = `images[${i}]`;
+    if (!isObj(img)) return add(f, 'SHAPE', 'image must be an object');
+    for (const k of Object.keys(img)) if (!['src', 'page', 'alt', 'caption', 'credit', 'license'].includes(k)) add(`${f}.${k}`, 'UNKNOWN_KEY', 'not an image key');
+    if (!FIGURE_SRC.test(img.src || '')) add(`${f}.src`, 'SRC_NOT_ALLOWED', 'src must be a Wikimedia Commons file (upload.wikimedia.org, no query string)');
+    if (seen.has(img.src)) add(`${f}.src`, 'DUPLICATE', 'same image twice');
+    seen.add(img.src);
+    if (!FIGURE_PAGE.test(img.page || '')) add(`${f}.page`, 'PAGE_REQUIRED', 'page must be the https://commons.wikimedia.org/wiki/File:… page');
+    if (!FIGURE_LICENSES.includes(img.license)) add(`${f}.license`, 'LICENSE_NOT_ALLOWED', `license must be one of ${FIGURE_LICENSES.join(', ')}`);
+    if (typeof img.credit !== 'string' || !img.credit.trim() || img.credit.length > 200) add(`${f}.credit`, 'REQUIRED', 'credit (author) is required, at most 200 characters');
+    checkText(add, `${f}.alt`, img.alt, { max: 300 });
+    checkText(add, `${f}.caption`, img.caption, { max: 300 });
+  });
+}
+
 const isPlace = (names, id) => ['states', 'union_territories'].includes(names.get(id)?.group);
 const inFrame = (key, v) => typeof v === 'number' && v >= MAP_FRAME[key][0] && v <= MAP_FRAME[key][1];
 
 /** A list inside visual data (bars rows, map lines…): each row's keys by type, state ids from names.json. */
-function checkList(add, f, list, spec, names) {
+function checkList(add, f, list, spec, names, mapLayers = null) {
   if (list == null && !spec.min) return;
   if (!Array.isArray(list)) return add(f, 'SHAPE', 'must be a list');
   if (list.length < (spec.min ?? 1) || list.length > spec.max) add(f, 'LIST_SIZE', `needs ${spec.min ?? 1}–${spec.max} rows`);
-  const known = new Set(['text', 'optText', 'num', 'optNum', 'bool', 'ids', 'tone'].flatMap((t) => spec[t] || []));
+  const known = new Set([...['text', 'optText', 'num', 'optNum', 'bool', 'ids', 'tone'].flatMap((t) => spec[t] || []), ...(spec.ref ? [spec.ref[0]] : [])]);
   list.forEach((row, i) => {
     const rf = `${f}[${i}]`;
     if (!isObj(row)) return add(rf, 'SHAPE', 'row must be an object');
@@ -315,6 +375,11 @@ function checkList(add, f, list, spec, names) {
       else for (const id of row[k]) if (!isPlace(names, id)) add(`${rf}.${k}`, 'UNKNOWN_PLACE', `${id} is not a state or union territory in names.json`);
     }
     if (spec.oneOf && spec.oneOf.filter((k) => row[k] != null).length !== 1) add(rf, 'ONE_OF', `give exactly one of ${spec.oneOf.join(', ')}`);
+    if (spec.ref) {
+      const [key, layer] = spec.ref;
+      if (!mapLayers) add(rf, 'NO_MAP', `${layer} need the hub map (db/india/maps/india.json)`);
+      else if (!mapLayers[layer]?.has(row[key])) add(`${rf}.${key}`, 'UNKNOWN_FEATURE', `${row[key]} is not one of the map's ${layer} (scripts/content/buildIndiaMap.js)`);
+    }
   });
 }
 

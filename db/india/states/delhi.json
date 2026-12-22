@@ -1,0 +1,462 @@
+{
+  "id": "delhi",
+  "section": "states",
+  "kind": "union_territory",
+  "order": 36,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "দিল্লি",
+    "en": "Delhi"
+  },
+  "summary": {
+    "bn": "দিল্লি ভারতের উত্তর অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। যমুনার তীরের রাজধানী অঞ্চল।"
+  },
+  "tags": [
+    "delhi",
+    "union_territory"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে দিল্লি",
+      "en": "Map highlighting Delhi"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে দিল্লি চিহ্নিত",
+      "en": "Delhi highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "দিল্লি",
+            "en": "Delhi"
+          },
+          "states": [
+            "delhi"
+          ],
+          "tone": "violet"
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "delhi_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
+        "en": "Which union territory is highlighted?"
+      },
+      "answer": {
+        "bn": "দিল্লি",
+        "en": "Delhi"
+      },
+      "explanation": {
+        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
+        "en": "Delhi's capital is নয়াদিল্লি; it is in the উত্তর region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "দিল্লি — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "Delhi — region: উত্তর."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "delhi_capital",
+      "prompt": {
+        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী কোনটি?",
+        "en": "What is the capital of Delhi?"
+      },
+      "answer": {
+        "bn": "নয়াদিল্লি",
+        "en": "নয়াদিল্লি"
+      },
+      "explanation": {
+        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি।",
+        "en": "The capital of Delhi is নয়াদিল্লি."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "দিল্লি → নয়াদিল্লি",
+        "en": "Delhi → নয়াদিল্লি"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "delhi_famous_spot",
+      "prompt": {
+        "bn": "দিল্লি-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in Delhi?"
+      },
+      "answer": {
+        "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার",
+        "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার"
+      },
+      "explanation": {
+        "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার: ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র।",
+        "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার: ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "delhi_national_parks",
+      "prompt": {
+        "bn": "দিল্লি-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of Delhi?"
+      },
+      "answer": {
+        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
+        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+      },
+      "explanation": {
+        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই দিল্লি-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Delhi."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "delhi_unesco",
+      "prompt": {
+        "bn": "দিল্লি-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in Delhi?"
+      },
+      "answer": {
+        "bn": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি",
+        "en": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি"
+      },
+      "explanation": {
+        "bn": "দিল্লি-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of Delhi."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "কেন্দ্রশাসিত অঞ্চল",
+            "en": "Union Territory"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান শহর / রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "নয়াদিল্লি",
+            "en": "নয়াদিল্লি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "উত্তর",
+            "en": "উত্তর"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
+            "en": "যমুনার তীরের রাজধানী অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও অবস্থান",
+        "en": "Administration and location"
+      },
+      "items": [
+        {
+          "id": "ut_type_detail",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "কেন্দ্রশাসিত অঞ্চল",
+            "en": "Union Territory"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ut_capital_detail",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান শহর / রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "নয়াদিল্লি",
+            "en": "নয়াদিল্লি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ut_geography_detail",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
+            "en": "যমুনার তীরের রাজধানী অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
+            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার",
+            "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র",
+            "en": "ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি",
+            "en": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "প্রধান শহর / রাজধানী: নয়াদিল্লি",
+            "en": "Capital: নয়াদিল্লি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "দিল্লি — উত্তর অঞ্চলে অবস্থিত",
+            "en": "Delhi — located in the উত্তর region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
+            "en": "যমুনার তীরের রাজধানী অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "দিল্লি-কে রাজ্য মনে করবেন না।"
+      },
+      {
+        "bn": "প্রধান শহর / রাজধানী নয়াদিল্লি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      }
+    ],
+    "memory": {
+      "bn": "দিল্লি = নয়াদিল্লি (উত্তর অঞ্চল)।"
+    },
+    "quick": [
+      {
+        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি।"
+      },
+      {
+        "bn": "দিল্লি: যমুনার তীরের রাজধানী অঞ্চল।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

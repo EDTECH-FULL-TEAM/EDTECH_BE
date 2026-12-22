@@ -10,6 +10,24 @@
     "en": "Basins, watersheds, drainage patterns, which sea gets how much drainage and how basins are classed: the terms and numbers to know before the rivers."
   },
   "tags": ["drainage", "basins", "patterns", "classification"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে গঙ্গা, মহানদী ও নর্মদার প্রবাহপথ; উৎসবিন্দু এবং বঙ্গোপসাগর বা আরব সাগরে শেষপ্রান্ত দেখানো হয়েছে।",
+      "en": "Map of India showing the Ganga, Mahanadi and Narmada routes, their source points and outlets to the Bay of Bengal or Arabian Sea."
+    },
+    "caption": {
+      "bn": "পূর্বমুখী ও পশ্চিমমুখী জলনির্গমের উদাহরণ। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Examples of east- and west-draining rivers. Educational map based on Natural Earth geography; river paths are simplified."
+    },
+    "claims": ["c14", "c24", "c25"],
+    "data": {
+      "rivers": [
+        { "id": "ganga", "label": { "bn": "গঙ্গা", "en": "Ganga" }, "source_label": { "bn": "হিমালয়", "en": "Himalaya" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "sky" },
+        { "id": "mahanadi", "label": { "bn": "মহানদী", "en": "Mahanadi" }, "source_label": { "bn": "ছত্তিশগড়", "en": "Chhattisgarh" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "emerald" },
+        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "মধ্য ভারতের মালভূমি", "en": "Central Indian plateau" }, "mouth_label": { "bn": "আরব সাগর", "en": "Arabian Sea" }, "tone": "amber" }
+      ]
+    }
+  },
   "groups": [
     {
       "id": "basics",
