@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S2-03',
+  titleBn: 'অফিসে',
+  minutes: 18,
+  goal: 'অফিসে সহকর্মীর সঙ্গে পরিচিত হতে, কাজের অগ্রগতি জানাতে, কোনো বিষয় পরিষ্কার করতে এবং ভদ্রভাবে সাহায্য চাইতে শিখবে।',
+  situation: 'নতুন কাজে যোগ দেওয়ার পর নীলা তার সহকর্মী অরুণের কাছে দলের কাজের সময়সূচি ও ফাইল কোথায় রাখা হয় তা জানতে চাইছে।',
+  speakers: {
+    A: { name: 'Nila', role_bn: 'নতুন কর্মী' },
+    B: { name: 'Arun', role_bn: 'অভিজ্ঞ সহকর্মী' },
+  },
+  dialogue: [
+    ['A', 'Good morning, Arun. Could I ask you about today\'s schedule?', 'সুপ্রভাত, অরুণ। আজকের কাজের সময়সূচি সম্পর্কে তোমাকে জিজ্ঞেস করতে পারি?'],
+    ['B', 'Good morning, Nila. Of course. What would you like to know?', 'সুপ্রভাত, নীলা। অবশ্যই। তুমি কী জানতে চাও?'],
+    ['A', 'I have finished the first draft of the client summary.', 'আমি গ্রাহকের সারাংশের প্রথম খসড়াটি শেষ করেছি।'],
+    ['B', 'That is a good start. The team meeting begins at eleven.', 'এটা ভালো শুরু। দলের মিটিং এগারোটায় শুরু হবে।'],
+    ['A', 'Thank you. Where should I save the draft?', 'ধন্যবাদ। খসড়াটি কোথায় সংরক্ষণ করব?'],
+    ['B', 'Please put it in the shared folder under Current Projects.', 'দয়া করে Current Projects নামের শেয়ার করা ফোল্ডারে রাখো।'],
+    ['A', 'Let me make sure I understood: the team folder, then Current Projects?', 'আমি ঠিক বুঝেছি কি না বলি: দলের ফোল্ডার, তারপর Current Projects?'],
+    ['B', 'Exactly. You can also add the date to the file name.', 'ঠিক তাই। ফাইলের নামের সঙ্গে তারিখও যোগ করতে পারো।'],
+    ['A', 'Would you mind showing me the naming format once?', 'ফাইলের নাম লেখার নিয়মটা একবার দেখিয়ে দিলে অসুবিধা হবে?'],
+    ['B', 'Not at all. I will send you a sample after the meeting.', 'একদম না। মিটিংয়ের পরে তোমাকে একটি নমুনা পাঠাব।'],
+    ['A', 'That will help a lot. I will review the notes before lunch.', 'তাহলে খুব সুবিধা হবে। দুপুরের খাবারের আগে নোটগুলো দেখে নেব।'],
+    ['B', 'Great. Please message me if you have any questions.', 'দারুণ। কোনো প্রশ্ন থাকলে আমাকে বার্তা দিও।'],
+  ],
+  vocabulary: [
+    ['schedule', 'সময়সূচি', 'I checked the schedule before the meeting.', 'স্কেডিউল', 'শুরুতে "sk" একসঙ্গে বলো; জোর প্রথম অংশে।'],
+    ['colleague', 'সহকর্মী', 'My colleague shared the meeting notes.', 'কলিগ', 'জোর প্রথম অংশে: COL-league; শেষের g নরম।'],
+    ['draft', 'খসড়া', 'I sent the first draft for review.', 'ড্রাফ্‌ট', 'শেষে f ও t দুটোই স্পষ্ট বলো, মাঝখানে স্বরধ্বনি যোগ কোরো না।'],
+    ['deadline', 'শেষ সময়সীমা', 'The deadline is next Thursday.', 'ডেড্‌লাইন', 'দুটি অংশে বলো: DEAD-line; প্রথম অংশে জোর।'],
+    ['meeting', 'মিটিং / বৈঠক', 'Our meeting starts at eleven.', 'মিটিং', 'প্রথম অংশে জোর; শেষে ing-এ ng নাক দিয়ে বলো।'],
+    ['project', 'প্রকল্প', 'We are working on a new project.', 'প্রজেক্ট', 'প্রথম অংশে জোর; শেষে ct-তে t স্পষ্ট রাখো।'],
+    ['shared folder', 'সবার ব্যবহারযোগ্য ফোল্ডার', 'Save the document in the shared folder.', 'শেয়ার্ড ফোল্ডার', 'shared-এর d হালকা; folder-এ প্রথম অংশে জোর।'],
+    ['update', 'নতুন তথ্য / হালনাগাদ', 'Please send me an update this afternoon.', 'আপডেট', 'জোর দ্বিতীয় অংশে: up-DATE।'],
+  ],
+  mistakes: [
+    ['I am agree with you.', 'I agree with you.', 'Agree নিজেই ক্রিয়া; এর আগে am বসে না।'],
+    ['Could you explain me the plan?', 'Could you explain the plan to me?', 'Explain-এর পরে বিষয়টি, তারপর to me বসে।'],
+    ['I have sent it yesterday.', 'I sent it yesterday.', 'Yesterday-র মতো নির্দিষ্ট অতীত সময়ের সঙ্গে সাধারণত past simple: sent।'],
+    ['Please discuss about the deadline.', 'Please discuss the deadline.', 'Discuss-এর পরে সরাসরি বিষয় বসে; about লাগে না।'],
+    ['I will revert you tomorrow.', 'I will get back to you tomorrow.', 'কথা বা উত্তর পরে দেওয়ার অর্থে get back to you বলো।'],
+  ],
+  roleplay: [
+    ['Good morning. How is your first week going?', 'সুপ্রভাত। প্রথম সপ্তাহ কেমন চলছে?', 'It is going well. I am learning the team process.', 'I am go well.', 'Going well বলতে It is going well বলো; go-কে এখানে এভাবে ব্যবহার করা হয় না।'],
+    ['Do you need anything for the report?', 'রিপোর্টের জন্য তোমার কিছু দরকার?', 'Could you share the latest figures, please?', 'Give figures me.', 'ভদ্রভাবে Could you share the figures, please? বলো; figures-এর পরে me নয়।'],
+    ['Where would you like me to save them?', 'সেগুলো কোথায় রাখব?', 'Please save them in the shared project folder.', 'Save in shared folder it.', 'ফাইলের অবস্থান জানাতে save them in the folder বলো; it-কে শেষে এভাবে বসিও না।'],
+    ['When do you need the report?', 'রিপোর্টটা কখন দরকার?', 'I can send you the first draft by Thursday.', 'I send Thursday first draft.', 'ভবিষ্যতের পরিকল্পনায় I can send বা I will send বলো, এবং by Thursday মানে বৃহস্পতিবারের মধ্যে।'],
+    ['All right. Let me know if you need a review.', 'ঠিক আছে। পর্যালোচনা দরকার হলে জানিও।', 'Thank you. I will send it before the deadline.', 'Thank you for you help me.', 'কৃতজ্ঞতা জানাতে Thank you for your help বলো; for-এর পরে your বসে।'],
+  ],
+  practice: [
+    ['সহকর্মীকে জিজ্ঞেস করো আজকের মিটিং কখন শুরু হবে।', ['What time does today\'s meeting start?', 'When does today\'s meeting start?', 'Could you tell me what time the meeting starts?']],
+    ['বলো যে তুমি প্রথম খসড়াটি শেষ করেছ।', ['I have finished the first draft.', 'I finished the first draft.', 'I have completed the first draft.']],
+    ['ফাইলটি কোথায় সংরক্ষণ করবে তা ভদ্রভাবে জিজ্ঞেস করো।', ['Where should I save the file?', 'Where would you like me to save the file?', 'Could you tell me where to save the file?']],
+    ['শোনা নির্দেশটি ঠিক বুঝেছ কি না নিশ্চিত করো।', ['Let me make sure I understood.', 'Let me check that I understood correctly.', 'So I should save it in the shared folder, right?']],
+    ['বৃহস্পতিবারের মধ্যে খসড়া পাঠাতে পারবে বলে জানাও।', ['I can send the draft by Thursday.', 'I will send the draft by Thursday.', 'I can share the first draft by Thursday.']],
+    ['সহায়তার জন্য সহকর্মীকে ধন্যবাদ দাও।', ['Thank you for your help.', 'Thanks for taking the time to help me.', 'I appreciate your help.']],
+  ],
+});

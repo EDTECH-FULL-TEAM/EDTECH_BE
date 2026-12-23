@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S2-05',
+  titleBn: 'যাতায়াত',
+  minutes: 18,
+  goal: 'স্টেশন বা বাস টার্মিনালে টিকিট চাইতে, যাত্রার সময় ও প্ল্যাটফর্ম জানতে, দেরির খবর বুঝতে এবং সহযাত্রীর কাছে সাহায্য চাইতে শিখবে।',
+  situation: 'শিয়ালদহ স্টেশনে মিতা কৃষ্ণনগর যাওয়ার ট্রেন ধরবে। সে টিকিট, প্ল্যাটফর্ম এবং ট্রেনের সময় সম্পর্কে জানতে চাইছে।',
+  speakers: {
+    A: { name: 'Mita', role_bn: 'যাত্রী' },
+    B: { name: 'Railway clerk', role_bn: 'টিকিট কাউন্টারের কর্মী' },
+  },
+  dialogue: [
+    ['A', 'Good morning. I would like one ticket to Krishnanagar, please.', 'সুপ্রভাত। কৃষ্ণনগরের একটি টিকিট চাই, দয়া করে।'],
+    ['B', 'Certainly. Are you travelling today?', 'নিশ্চয়ই। আপনি কি আজই যাবেন?'],
+    ['A', 'Yes. What time is the next local train?', 'হ্যাঁ। পরের লোকাল ট্রেনটা কখন?'],
+    ['B', 'The next train leaves at ten fifteen from platform three.', 'পরের ট্রেনটি দশটা পনেরোয় তিন নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।'],
+    ['A', 'Is platform three on the left or the right?', 'তিন নম্বর প্ল্যাটফর্ম বাঁ দিকে, না ডান দিকে?'],
+    ['B', 'Go up the stairs and follow the sign on your right.', 'সিঁড়ি দিয়ে উঠে ডান পাশের সাইনটি অনুসরণ করুন।'],
+    ['A', 'Thank you. Is the train running on time?', 'ধন্যবাদ। ট্রেনটি কি সময়মতো চলছে?'],
+    ['B', 'There is a ten-minute delay. Please check the display board.', 'দশ মিনিট দেরি হচ্ছে। দয়া করে ডিসপ্লে বোর্ডটি দেখে নিন।'],
+    ['A', 'Could you tell me which coach is less crowded?', 'কোন কামরায় ভিড় কম, বলতে পারবেন?'],
+    ['B', 'The middle coaches are usually quieter, but check before boarding.', 'মাঝের কামরাগুলোতে সাধারণত ভিড় কম থাকে, তবে ওঠার আগে দেখে নেবেন।'],
+    ['A', 'I will. Is this ticket valid for any local train today?', 'দেখে নেব। এই টিকিট কি আজকের যেকোনো লোকাল ট্রেনে চলবে?'],
+    ['B', 'Yes, it is valid today. Keep it with you during the journey.', 'হ্যাঁ, আজ এর মেয়াদ আছে। যাত্রার সময় টিকিটটি সঙ্গে রাখবেন।'],
+  ],
+  vocabulary: [
+    ['ticket', 'টিকিট', 'I need one ticket to Krishnanagar.', 'টিকিট', 'প্রথম syllable-এ জোর; শেষে t ধ্বনি রাখো।'],
+    ['platform', 'প্ল্যাটফর্ম', 'The train leaves from platform three.', 'প্ল্যাটফর্ম', 'প্রথম অংশে জোর; শুরুতে pl একসঙ্গে বলো।'],
+    ['departure', 'ছাড়ার সময়', 'What is the departure time?', 'ডিপার্চার', 'জোর দ্বিতীয় অংশে: de-PAR-ture।'],
+    ['delay', 'দেরি', 'The train has a ten-minute delay.', 'ডিলে', 'জোর দ্বিতীয় অংশে; শেষে y দীর্ঘ "ই"।'],
+    ['coach', 'ট্রেনের কামরা', 'Our coach is near the middle.', 'কোচ', 'একটি দীর্ঘ স্বর; শেষে ch স্পষ্ট।'],
+    ['fare', 'ভাড়া', 'How much is the fare?', 'ফেয়ার', 'এক syllable-এ বলো; r হালকা।'],
+    ['journey', 'যাত্রা', 'Have a safe journey.', 'জার্নি', 'জোর প্রথম অংশে; r ধ্বনি হালকা।'],
+    ['display board', 'তথ্য দেখানোর বোর্ড', 'Check the display board for updates.', 'ডিসপ্লে বোর্ড', 'display-তে জোর দ্বিতীয় অংশে; board এক syllable।'],
+  ],
+  mistakes: [
+    ['When the train will leave?', 'When will the train leave?', 'প্রশ্নে will কর্তার আগে বসে: When will the train leave?'],
+    ['I want one ticket for Krishnanagar.', 'I would like one ticket to Krishnanagar.', 'গন্তব্যের আগে to স্বাভাবিক; কাউন্টারে I would like ভদ্র অনুরোধ।'],
+    ['The train is late by ten minutes delay.', 'The train is delayed by ten minutes.', 'Delay-কে আবার delay দিয়ে পুনরাবৃত্তি কোরো না; is delayed বলো।'],
+    ['Which platform train goes?', 'Which platform does the train leave from?', 'প্রশ্নে does দরকার, আর leave from শেষে গন্তব্য/প্ল্যাটফর্মের সম্পর্ক বোঝায়।'],
+    ['Where I should wait?', 'Where should I wait?', 'প্রশ্নে should কর্তার আগে বসে: Where should I wait?'],
+  ],
+  roleplay: [
+    ['Hello. Where are you travelling today?', 'নমস্কার। আজ কোথায় যাচ্ছেন?', 'I am travelling to Krishnanagar.', 'I travel Krishnanagar today.', 'আজকের পরিকল্পনায় I am travelling to বলো; গন্তব্যের আগে to বসে।'],
+    ['Would you like a single or return ticket?', 'একদিকের, না আসা-যাওয়ার টিকিট লাগবে?', 'A single ticket, please. How much is it?', 'One single ticket how much?', 'ভদ্রভাবে A single ticket, please বলো; দাম জানতে How much is it?'],
+    ['It is forty rupees. The train leaves from platform two.', 'চল্লিশ টাকা। ট্রেনটি দুই নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।', 'Thank you. How do I get to platform two?', 'How go platform two?', 'পথ জানতে How do I get to …? ব্যবহার করো।'],
+    ['Go straight and take the stairs on your left.', 'সোজা যান, তারপর বাঁ দিকের সিঁড়ি নিন।', 'Is there a display board near the stairs?', 'Display board is where?', 'সম্পূর্ণ প্রশ্নে is there দিয়ে জিজ্ঞেস করো; near the stairs মানে সিঁড়ির কাছে।'],
+    ['Yes. Check it for the latest platform information.', 'হ্যাঁ। প্ল্যাটফর্মের সর্বশেষ তথ্যের জন্য ওটা দেখুন।', 'I will. Thank you for your help.', 'I do it thank you help.', 'ভবিষ্যৎ সিদ্ধান্তে I will বলো; ধন্যবাদে Thank you for your help স্বাভাবিক।'],
+  ],
+  practice: [
+    ['কৃষ্ণনগরের একটি টিকিট ভদ্রভাবে চাও।', ['I would like one ticket to Krishnanagar, please.', 'One ticket to Krishnanagar, please.', 'Could I have a ticket to Krishnanagar?']],
+    ['পরের ট্রেন কখন ছাড়বে জিজ্ঞেস করো।', ['What time does the next train leave?', 'When does the next train leave?', 'Could you tell me when the next train leaves?']],
+    ['ট্রেন কোন প্ল্যাটফর্ম থেকে ছাড়বে জানতে চাও।', ['Which platform does the train leave from?', 'What platform does the train leave from?', 'Could you tell me the platform number?']],
+    ['ট্রেন সময়মতো চলছে কি না জিজ্ঞেস করো।', ['Is the train running on time?', 'Is the train on time?', 'Has the train been delayed?']],
+    ['তথ্য বোর্ড কোথায় আছে জানতে চাও।', ['Where is the display board?', 'Could you tell me where the display board is?', 'Where can I check the train information?']],
+    ['কর্মীকে সাহায্যের জন্য ধন্যবাদ দাও।', ['Thank you for your help.', 'Thanks for the information.', 'I appreciate your help.']],
+  ],
+});

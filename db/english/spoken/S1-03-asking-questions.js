@@ -4,7 +4,8 @@
 module.exports = {
   id: 'S1-03',
   level: 'S1',
-  status: 'DRAFT',
+  status: 'PUBLISHED',
+  review: { by: 'Owner', at: '2026-12-18', notes: 'Published at owner request.' },
   title: { en: 'Asking basic questions', bn: 'সহজ প্রশ্ন করা' },
   minutes: 15,
   goal_bn: 'What, where, when, who, how দিয়ে আর Do / Is / Can দিয়ে সঠিক ক্রমে প্রশ্ন করতে শিখবে।',

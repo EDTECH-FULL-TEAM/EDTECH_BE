@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-03',
+  titleBn: 'আনুষ্ঠানিক কথোপকথন',
+  minutes: 22,
+  goal: 'অপরিচিত বা আনুষ্ঠানিক পরিবেশে সম্মানজনক সম্বোধন করতে, পরিষ্কার উদ্দেশ্য জানাতে, তথ্য নিশ্চিত করতে এবং ভদ্রভাবে আলাপ শেষ করতে শিখবে।',
+  situation: 'একজন শিক্ষার্থী কলেজের প্রশাসনিক দপ্তরে গিয়ে পরিচয়পত্র সংশোধনের পদ্ধতি জানতে চাইছে। দপ্তরের কর্মী তাকে প্রয়োজনীয় ধাপগুলো বুঝিয়ে দিচ্ছেন।',
+  speakers: {
+    A: { name: 'Ananya', role_bn: 'কলেজের ছাত্রী' },
+    B: { name: 'Office clerk', role_bn: 'কলেজের দপ্তরের কর্মী' },
+  },
+  dialogue: [
+    ['A', 'Good morning. I would like to ask about correcting a name on my student card.', 'সুপ্রভাত। আমার ছাত্র-পরিচয়পত্রে নাম সংশোধনের বিষয়ে জানতে চাই।'],
+    ['B', 'Good morning. Certainly. May I see the card and your application?', 'সুপ্রভাত। নিশ্চয়ই। পরিচয়পত্র ও আবেদনটি দেখতে পারি?'],
+    ['A', 'Of course. I noticed that one letter in my surname is incorrect.', 'অবশ্যই। আমার পদবির একটি অক্ষর ভুল আছে বলে দেখেছি।'],
+    ['B', 'Thank you. You will need to complete this correction form.', 'ধন্যবাদ। এই সংশোধনের ফর্মটি পূরণ করতে হবে।'],
+    ['A', 'Could you please clarify which documents I should attach?', 'কোন নথিগুলো সঙ্গে দিতে হবে, দয়া করে স্পষ্ট করবেন?'],
+    ['B', 'Please attach a copy of your admission receipt and one identity document.', 'ভর্তির রসিদের একটি কপি এবং পরিচয়পত্রের একটি কপি দিন।'],
+    ['A', 'Let me confirm: I should submit both copies with the form.', 'একবার নিশ্চিত হই: ফর্মের সঙ্গে দুটি কপিই জমা দিতে হবে।'],
+    ['B', 'That is correct. Please write your phone number clearly as well.', 'ঠিক তাই। ফোন নম্বরটিও স্পষ্ট করে লিখবেন।'],
+    ['A', 'How long does the correction usually take?', 'সংশোধন হতে সাধারণত কত দিন লাগে?'],
+    ['B', 'It normally takes three working days. You may collect the card here.', 'সাধারণত তিন কর্মদিবস লাগে। এখান থেকেই কার্ডটি নিতে পারবেন।'],
+    ['A', 'I understand. Thank you for explaining the process.', 'বুঝতে পেরেছি। পদ্ধতিটি বুঝিয়ে বলার জন্য ধন্যবাদ।'],
+    ['B', 'You are welcome. Please keep this acknowledgement slip.', 'স্বাগতম। এই জমার রসিদটি যত্ন করে রাখবেন।'],
+  ],
+  vocabulary: [
+    ['application', 'আবেদনপত্র', 'I submitted my application this morning.', 'অ্যাপ্লিকেশন', 'জোর তৃতীয় অংশে; ধীরে ভাগ করে বলো।'],
+    ['correction', 'সংশোধন', 'The correction will take three days.', 'কারেকশন', 'জোর দ্বিতীয় অংশে; শেষে shən শোনায়।'],
+    ['attach', 'সঙ্গে জুড়ে দেওয়া', 'Please attach a copy of your receipt.', 'অ্যাটাচ', 'জোর দ্বিতীয় অংশে: at-TACH।'],
+    ['document', 'নথি', 'Please bring one identity document.', 'ডকুমেন্ট', 'জোর প্রথম অংশে; শেষে ment স্পষ্ট।'],
+    ['confirm', 'নিশ্চিত করা', 'Could you confirm the collection date?', 'কনফার্ম', 'জোর দ্বিতীয় অংশে; r হালকা।'],
+    ['process', 'পদ্ধতি', 'The process usually takes three days.', 'প্রসেস', 'জোর প্রথম অংশে; শেষে ss স্পষ্ট।'],
+    ['acknowledgement', 'জমার স্বীকৃতিপত্র', 'Keep the acknowledgement slip safely.', 'অ্যাকনলেজমেন্ট', 'শুরুতে k নীরব; জোর দ্বিতীয় অংশে।'],
+    ['working day', 'কর্মদিবস', 'The office is closed on non-working days.', 'ওয়ার্কিং ডে', 'working-এর ng নাক দিয়ে; day দীর্ঘ "এ"।'],
+  ],
+  mistakes: [
+    ['I want to know name correction.', 'I would like to ask about correcting my name.', 'আনুষ্ঠানিকভাবে উদ্দেশ্য বলতে I would like to ask about… বলো।'],
+    ['Please explain me the process.', 'Please explain the process to me.', 'Explain-এর পরে বিষয়টি, তারপর to me বসে।'],
+    ['What documents I need to attach?', 'Which documents do I need to attach?', 'প্রশ্নে do কর্তার আগে বসে; কোন নথি জানতে which documents বলো।'],
+    ['I will come after three days working.', 'I will come back in three working days.', 'কত সময় পরে বোঝাতে in three days বলো; working days একসঙ্গে ব্যবহার করো।'],
+    ['Give my card back.', 'Could you tell me when I can collect my card?', 'দপ্তরের আনুষ্ঠানিক কথায় আদেশ না করে ভদ্রভাবে তথ্য জানতে চাও।'],
+  ],
+  roleplay: [
+    ['Good morning. How may I assist you?', 'সুপ্রভাত। কীভাবে সাহায্য করতে পারি?', 'Good morning. I would like to ask about correcting my student card.', 'I want new card now.', 'সমস্যাটি পরিষ্কার করে ও ভদ্রভাবে জানাও: I would like to ask about…'],
+    ['What information needs correction?', 'কোন তথ্যটি সংশোধন করতে হবে?', 'One letter in my surname is incorrect.', 'My surname one letter wrong is.', 'ইংরেজিতে কর্তা আগে: One letter is incorrect।'],
+    ['Please complete this form and attach an identity document.', 'এই ফর্মটি পূরণ করে একটি পরিচয়পত্রের কপি দিন।', 'Could you clarify whether I need to attach a photocopy?', 'I attach which paper?', 'বিস্তারিত জানতে Could you clarify whether…? সম্পূর্ণ প্রশ্ন।'],
+    ['A photocopy is sufficient. Please include your admission receipt.', 'ফটোকপি যথেষ্ট। ভর্তির রসিদটিও দিন।', 'Let me confirm: I should submit both documents with the form.', 'I give two paper with form?', 'নির্দেশটি নিজের ভাষায় নিশ্চিত করতে Let me confirm… বলো।'],
+    ['That is correct. The card will be ready in three working days.', 'ঠিক তাই। তিন কর্মদিবসে কার্ডটি তৈরি হবে।', 'Thank you for explaining the process. I will keep the receipt.', 'Thanks. I go now.', 'আনুষ্ঠানিক আলাপ শেষ করতে ধন্যবাদ ও পরবর্তী পদক্ষেপ একসঙ্গে জানাও।'],
+  ],
+  practice: [
+    ['দপ্তরে ভদ্রভাবে বলো, পরিচয়পত্রের নাম সংশোধন সম্পর্কে জানতে চাও।', ['I would like to ask about correcting the name on my student card.', 'Could you tell me how to correct my student card?', 'I am here to ask about a correction to my student card.']],
+    ['কোন নথি দিতে হবে তা স্পষ্ট করে জিজ্ঞেস করো।', ['Could you please clarify which documents I should attach?', 'Which documents do I need to submit?', 'Would you tell me what documents are required?']],
+    ['ফর্মের সঙ্গে দুটি কপি জমা দিতে হবে কি না নিশ্চিত করো।', ['Let me confirm: I should submit both copies with the form.', 'So I need to attach both copies, is that correct?', 'I should submit the two copies along with the form, correct?']],
+    ['সংশোধনে কত কর্মদিবস লাগবে জানতে চাও।', ['How many working days does the correction take?', 'How long does the correction usually take?', 'Could you tell me when the corrected card will be ready?']],
+    ['জমার স্বীকৃতিপত্রটি যত্ন করে রাখবে—এ কথা বলো।', ['I will keep the acknowledgement slip safely.', 'I will make sure to keep the receipt.', 'I will keep this slip for collection.']],
+    ['পদ্ধতিটি বুঝিয়ে দেওয়ার জন্য ধন্যবাদ জানিয়ে আলাপ শেষ করো।', ['Thank you for explaining the process.', 'I understand. Thank you for your help.', 'Thank you for your time and assistance.']],
+  ],
+});

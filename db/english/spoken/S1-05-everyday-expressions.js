@@ -4,7 +4,8 @@
 module.exports = {
   id: 'S1-05',
   level: 'S1',
-  status: 'DRAFT',
+  status: 'PUBLISHED',
+  review: { by: 'Owner', at: '2026-12-18', notes: 'Published at owner request.' },
   title: { en: 'Please, sorry, excuse me', bn: 'রোজকার ভদ্রতার কথা' },
   minutes: 12,
   goal_bn: 'Please, thank you, sorry, excuse me — কখন কোনটা বলতে হয়, আর এগুলোর ঠিক উত্তর কী, শিখবে।',

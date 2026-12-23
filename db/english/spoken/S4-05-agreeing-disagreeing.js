@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-05',
+  titleBn: 'একমত ও দ্বিমত',
+  minutes: 22,
+  goal: 'সম্পূর্ণ বা আংশিক একমত হতে, মতভেদ ভদ্রভাবে জানাতে, অন্যের যুক্তি স্বীকার করতে এবং ব্যক্তিগত আক্রমণ না করে বিকল্প প্রস্তাব দিতে শিখবে।',
+  situation: 'একটি পাঠচক্রে সপ্তাহে একদিন অনলাইন বৈঠক রাখা উচিত কি না তা নিয়ে রিয়া ও আদিলের মত আলাদা। তারা কারণ শুনে একটি মিশ্র পরিকল্পনা খুঁজছে।',
+  speakers: {
+    A: { name: 'Riya', role_bn: 'পাঠচক্রের সদস্য' },
+    B: { name: 'Adil', role_bn: 'পাঠচক্রের সদস্য' },
+  },
+  dialogue: [
+    ['A', 'I think our reading group should meet online every week.', 'আমার মনে হয় আমাদের পাঠচক্রের প্রতি সপ্তাহে অনলাইনে দেখা করা উচিত।'],
+    ['B', 'I understand the convenience, but I am not sure every week is necessary.', 'সুবিধার বিষয়টি বুঝছি, তবে প্রতি সপ্তাহে দরকার কি না নিশ্চিত নই।'],
+    ['A', 'That is fair. Some members do travel a long way to attend.', 'সেটা ঠিক। কয়েকজন সদস্যকে আসতে অনেকটা পথ পেরোতে হয়।'],
+    ['B', 'Exactly. On the other hand, an in-person meeting helps us discuss books more naturally.', 'ঠিক তাই। অন্যদিকে, সামনাসামনি বৈঠকে বই নিয়ে স্বাভাবিকভাবে আলোচনা করা যায়।'],
+    ['A', 'I agree with that. Perhaps we could meet in person once a month.', 'এতে আমি একমত। হয়তো মাসে একবার সামনাসামনি দেখা করতে পারি।'],
+    ['B', 'That could work. We could use a short online call in the other weeks.', 'তা হতে পারে। অন্য সপ্তাহগুলোতে ছোট অনলাইন কল করা যায়।'],
+    ['A', 'I see your point, although I would prefer a longer call before exams.', 'তোমার যুক্তি বুঝছি, যদিও পরীক্ষার আগে একটু দীর্ঘ কল পছন্দ করব।'],
+    ['B', 'I agree partly. We can make that call longer only when everyone is available.', 'আমি আংশিক একমত। সবাই সময় পেলে শুধু সেই কলটি দীর্ঘ করতে পারি।'],
+    ['A', 'That sounds like a reasonable compromise.', 'এটাকে যুক্তিসংগত সমঝোতা মনে হচ্ছে।'],
+    ['B', 'Let us try the plan for two months and ask the members what they think.', 'দুই মাস পরিকল্পনাটি চেষ্টা করে সদস্যদের মতামত নিই।'],
+    ['A', 'Agreed. We should share the dates in the group today.', 'একমত। আজই দলের মধ্যে তারিখগুলো জানানো উচিত।'],
+    ['B', 'Good idea. I will prepare a simple schedule.', 'ভালো ভাবনা। আমি একটি সহজ সময়সূচি তৈরি করব।'],
+  ],
+  vocabulary: [
+    ['agree', 'একমত হওয়া', 'I agree with the main idea.', 'এগ্রি', 'জোর দ্বিতীয় অংশে; শেষে gree দীর্ঘ "ঈ"।'],
+    ['disagree', 'দ্বিমত হওয়া', 'I respectfully disagree with that point.', 'ডিসএগ্রি', 'জোর তৃতীয় অংশে; dis-এর s স্পষ্ট।'],
+    ['partly', 'আংশিকভাবে', 'I partly agree with your suggestion.', 'পার্টলি', 'জোর প্রথম অংশে; t স্পষ্ট।'],
+    ['although', 'যদিও', 'Although I agree, I have one concern.', 'অলধো', 'জোর দ্বিতীয় অংশে; th-তে জিভ দাঁতের কাছে।'],
+    ['compromise', 'সমঝোতা', 'We found a compromise that works for everyone.', 'কম্প্রোমাইজ', 'জোর প্রথম অংশে; শেষে size-এর মতো z।'],
+    ['viewpoint', 'দৃষ্টিভঙ্গি', 'I understand your viewpoint.', 'ভিউপয়েন্ট', 'দুটি অংশে বলো; প্রথম অংশে জোর।'],
+    ['whereas', 'অন্যদিকে / যেখানে', 'I prefer mornings, whereas she prefers evenings.', 'ওয়েয়ারঅ্যাজ', 'একসঙ্গে দুই অংশে বলো; শেষে z ধ্বনি।'],
+    ['reasonable', 'যুক্তিসংগত', 'That sounds like a reasonable plan.', 'রিজনেবল', 'জোর প্রথম অংশে; ধীরে syllable ভাগ করো।'],
+  ],
+  mistakes: [
+    ['I am disagree with you.', 'I disagree with you.', 'Disagree নিজেই verb; এর আগে am বসে না।'],
+    ['I agree you.', 'I agree with you.', 'কারও সঙ্গে একমত হতে agree with someone বলো।'],
+    ['You are wrong and I am right.', 'I see your point, but I have a different view.', 'ব্যক্তিকে আক্রমণ না করে নিজের মতের পার্থক্য বোঝাও।'],
+    ['Although I agree, but we need more time.', 'Although I agree, we need more time.', 'Although ও but একই বাক্যে একসঙ্গে ব্যবহার কোরো না।'],
+    ['I am partly agree.', 'I partly agree.', 'Partly ক্রিয়াকে বর্ণনা করে; am দরকার নেই।'],
+  ],
+  roleplay: [
+    ['We should meet online every week.', 'আমাদের প্রতি সপ্তাহে অনলাইনে দেখা করা উচিত।', 'I understand the convenience, but I am not sure every week is necessary.', 'No, that is bad idea.', 'সরাসরি “খারাপ” না বলে সুবিধা স্বীকার করে নিজের দ্বিমত জানাও।'],
+    ['Why do you think weekly meetings are not necessary?', 'তোমার কেন মনে হয় প্রতি সপ্তাহে দরকার নেই?', 'Some members have a long journey and busy schedules.', 'Members not come every week.', 'কারণটি পূর্ণ বাক্যে বলো: members have…; শুধু খণ্ড বাক্য নয়।'],
+    ['That is true. What would you suggest instead?', 'সেটা ঠিক। তার বদলে কী প্রস্তাব দেবে?', 'We could meet in person once a month and call online in between.', 'We should only meet online never.', 'সব-না-কিছু-না না বলে দুটো উপায় মিলিয়ে প্রস্তাব দাও।'],
+    ['Would that work before the exams too?', 'পরীক্ষার আগেও তা চলবে?', 'I agree partly. We could have a longer call when everyone is free.', 'No, I am disagree.', 'আংশিক একমত হতে I agree partly বলো; am disagree নয়।'],
+    ['Shall we try the plan and review it later?', 'পরিকল্পনাটি চেষ্টা করে পরে পর্যালোচনা করব?', 'Yes. Let us try it for two months and ask the group for feedback.', 'Yes, you are right always.', 'সবার মতামত নিয়ে পরীক্ষামূলক সময় ও পর্যালোচনার ধাপ প্রস্তাব করো।'],
+  ],
+  practice: [
+    ['বলো যে তুমি মূল প্রস্তাবের সঙ্গে একমত।', ['I agree with the main proposal.', 'I think that is a good idea.', 'I agree that the plan could work.']],
+    ['অন্যের সুবিধার কথা মেনে নিয়ে ভদ্রভাবে দ্বিমত করো।', ['I understand the convenience, but I am not sure it is necessary every week.', 'I see your point, although I have a different view.', 'That is a fair point. However, I would suggest a monthly meeting.']],
+    ['আংশিক একমত হয়ে একটি সংরক্ষণ জানাও।', ['I partly agree, but I have one concern.', 'I agree with the idea, although the timing may be difficult.', 'I agree in principle, but we should check everyone\'s schedule.']],
+    ['সামনাসামনি ও অনলাইন বৈঠক মিলিয়ে সমঝোতা দাও।', ['We could meet in person once a month and online in between.', 'Perhaps we can alternate between online and in-person meetings.', 'Let us try one in-person meeting and shorter calls.']],
+    ['অন্যের যুক্তি বুঝেছ বলে জানিয়ে নিজের মত দাও।', ['I see your point. I would still prefer a longer call before exams.', 'I understand your concern, but I think a trial could help.', 'That makes sense. Another option would be a monthly meeting.']],
+    ['দুই মাসের জন্য পরিকল্পনা পরীক্ষা করে মতামত নিতে প্রস্তাব দাও।', ['Let us try the plan for two months and ask the members for feedback.', 'We could test it for a short period and review the results.', 'Why do we not try it for two months and then decide?']],
+  ],
+});

@@ -4,7 +4,8 @@
 module.exports = {
   id: 'S1-01',
   level: 'S1',
-  status: 'DRAFT',
+  status: 'PUBLISHED',
+  review: { by: 'Owner', at: '2026-12-18', notes: 'Published at owner request.' },
   title: { en: 'Greetings and goodbyes', bn: 'শুভেচ্ছা ও বিদায়' },
   minutes: 15,
   goal_bn: 'দিনের সময় বুঝে শুভেচ্ছা জানাতে, "কেমন আছ" জিজ্ঞেস করতে ও উত্তর দিতে, আর ভদ্রভাবে বিদায় নিতে শিখবে।',

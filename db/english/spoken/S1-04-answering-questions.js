@@ -4,7 +4,8 @@
 module.exports = {
   id: 'S1-04',
   level: 'S1',
-  status: 'DRAFT',
+  status: 'PUBLISHED',
+  review: { by: 'Owner', at: '2026-12-18', notes: 'Published at owner request.' },
   title: { en: 'Answering simple questions', bn: 'সহজ প্রশ্নের উত্তর দেওয়া' },
   minutes: 15,
   goal_bn: 'শুধু "yes / no" নয় — ছোট কিন্তু পুরো বাক্যে উত্তর দিতে, আর না বুঝলে আবার জিজ্ঞেস করতে শিখবে।',

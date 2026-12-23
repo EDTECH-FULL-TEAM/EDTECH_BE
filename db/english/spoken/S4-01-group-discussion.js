@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-01',
+  titleBn: 'দলগত আলোচনা',
+  minutes: 22,
+  goal: 'আলোচনায় নিজের বক্তব্য সাজিয়ে বলতে, অন্যের কথা না কেটে যোগ দিতে, উদাহরণ ও কারণ দিতে, মতের পার্থক্য সামলাতে এবং শেষে সিদ্ধান্তের সারাংশ করতে শিখবে।',
+  situation: 'একটি কলেজের দল কীভাবে ক্যাম্পাসে বর্জ্য কমানো যায় তা নিয়ে আলোচনা করছে। সদস্যরা বাস্তবসম্মত একটি ছোট পরিকল্পনা বেছে নিতে চায়।',
+  speakers: {
+    A: { name: 'Maya', role_bn: 'আলোচনার সমন্বয়কারী' },
+    B: { name: 'Adil', role_bn: 'দলের সদস্য' },
+  },
+  dialogue: [
+    ['A', 'Let us begin by identifying the main waste problem on campus.', 'ক্যাম্পাসের বর্জ্যের প্রধান সমস্যাটি চিহ্নিত করে শুরু করি।'],
+    ['B', 'In my view, disposable cups create a lot of avoidable waste.', 'আমার মতে, একবার ব্যবহারযোগ্য কাপ থেকে অনেক এড়ানো যায় এমন বর্জ্য তৈরি হয়।'],
+    ['A', 'Could you give an example from the canteen?', 'ক্যান্টিনের একটি উদাহরণ দিতে পারবে?'],
+    ['B', 'Students often take a new cup even when they are staying to drink tea.', 'ছাত্রছাত্রীরা চা খেতে বসে থাকলেও প্রায়ই নতুন কাপ নেয়।'],
+    ['A', 'I see your point. Another issue is that recycling bins are not clearly labelled.', 'তোমার কথাটা বুঝলাম। আরেকটি সমস্যা হলো, পুনর্ব্যবহারের বিনে স্পষ্ট লেবেল নেই।'],
+    ['B', 'That is true. Perhaps we should consider both habits and the available facilities.', 'সেটা ঠিক। আমাদের অভ্যাস ও যে সুবিধা আছে—দুটিই বিবেচনা করা উচিত।'],
+    ['A', 'One practical step would be to label the bins and explain them in each class.', 'একটি বাস্তব পদক্ষেপ হতে পারে বিনগুলোতে লেবেল লাগানো এবং প্রতিটি ক্লাসে তা বুঝিয়ে বলা।'],
+    ['B', 'I would add a reusable-cup option at the canteen.', 'আমি ক্যান্টিনে পুনর্ব্যবহারযোগ্য কাপের ব্যবস্থাও যোগ করব।'],
+    ['A', 'Could we start with the labels first and review the cup option next month?', 'আমরা কি আগে লেবেল দিয়ে শুরু করে পরের মাসে কাপের ব্যবস্থাটি পর্যালোচনা করতে পারি?'],
+    ['B', 'That seems manageable. We should decide who will prepare the signs.', 'এটা সামলানো সম্ভব মনে হচ্ছে। সাইনগুলো কে তৈরি করবে তা ঠিক করা উচিত।'],
+    ['A', 'I can draft the signs, and two volunteers can check whether they are easy to understand.', 'আমি সাইনগুলোর খসড়া করতে পারি, আর দুজন স্বেচ্ছাসেবক দেখতে পারে সেগুলো সহজে বোঝা যায় কি না।'],
+    ['B', 'To summarise, we will label the bins this week and review the results in a month.', 'সারাংশে, আমরা এই সপ্তাহে বিনে লেবেল লাগাব এবং এক মাস পরে ফল পর্যালোচনা করব।'],
+  ],
+  vocabulary: [
+    ['agenda', 'আলোচনার বিষয়তালিকা', 'Let us agree on the agenda first.', 'অ্যাজেন্ডা', 'জোর দ্বিতীয় অংশে: a-GEN-da।'],
+    ['contribute', 'অবদান রাখা', 'Everyone can contribute an idea.', 'কনট্রিবিউট', 'জোর দ্বিতীয় অংশে; শেষে but স্পষ্ট।'],
+    ['viewpoint', 'দৃষ্টিভঙ্গি', 'I understand your viewpoint.', 'ভিউপয়েন্ট', 'দুটি অংশে বলো; viewpoint-এ প্রথম অংশে জোর।'],
+    ['interrupt', 'কথার মাঝে বাধা দেওয়া', 'Please do not interrupt the speaker.', 'ইন্টারাপ্ট', 'জোর তৃতীয় অংশে; p শেষে স্পষ্ট।'],
+    ['consensus', 'সম্মত সিদ্ধান্ত', 'The group reached a consensus.', 'কনসেনসাস', 'জোর দ্বিতীয় অংশে; ধীরে চার ভাগে বলো।'],
+    ['proposal', 'প্রস্তাব', 'Her proposal is easy to test.', 'প্রোপোজাল', 'জোর দ্বিতীয় অংশে: pro-PO-sal।'],
+    ['summarise', 'সারাংশ বলা', 'Could you summarise the main points?', 'সামারাইজ', 'জোর প্রথম অংশে; শেষে z ধ্বনি।'],
+    ['manageable', 'সামলানো সম্ভব', 'The first step is small and manageable.', 'ম্যানেজেবল', 'জোর প্রথম অংশে; ধীরে ভাগ করে বলো।'],
+  ],
+  mistakes: [
+    ['I want to say my point.', 'I would like to make a point.', 'দলগত আলোচনায় বক্তব্য যোগ করতে make a point স্বাভাবিক।'],
+    ['You are wrong about the bins.', 'I see your point, but the labels may also be unclear.', 'ব্যক্তিকে ভুল না বলে তার বক্তব্যের সঙ্গে ভদ্রভাবে দ্বিমত করো।'],
+    ['We should discuss about the problem.', 'We should discuss the problem.', 'Discuss-এর পরে সরাসরি বিষয় বসে; about লাগে না।'],
+    ['Everyone have an idea.', 'Everyone has an idea.', 'Everyone একবচন, তাই has বসে।'],
+    ['In the end we reached to a decision.', 'In the end, we reached a decision.', 'Reach-এর পরে decision সরাসরি বসে; to দরকার নেই।'],
+  ],
+  roleplay: [
+    ['What should our group discuss first?', 'আমাদের দলের আগে কোন বিষয় আলোচনা করা উচিত?', 'Let us first identify where most of the waste comes from.', 'First waste where come?', 'সম্পূর্ণ প্রস্তাব দাও: Let us identify…; প্রশ্ন হলে Where does it come from?'],
+    ['The canteen uses many disposable cups.', 'ক্যান্টিনে অনেক একবার ব্যবহারযোগ্য কাপ লাগে।', 'Could we offer a reusable-cup option?', 'We offer cup use again?', 'প্রস্তাব নরম করতে Could we offer…? ব্যবহার করো; reusable cup বলে।'],
+    ['How would we encourage students to use it?', 'ছাত্রছাত্রীদের এটি ব্যবহারে কীভাবে উৎসাহ দেব?', 'We could put up signs and explain the plan in class.', 'We put sign, students understand.', 'পরিকল্পনা হিসেবে We could put up signs বলো; explain the plan in class-এ কারণ যোগ করো।'],
+    ['That may take time. Can we start with a smaller step?', 'এতে সময় লাগতে পারে। ছোট পদক্ষেপ দিয়ে শুরু করা যায়?', 'Yes. Let us label the existing bins this week.', 'No, you are not right.', 'দ্বিমত না করে ছোট বিকল্পে সম্মতি দাও: Let us label…'],
+    ['Who will check whether the labels help?', 'লেবেলগুলো কাজে লাগছে কি না কে দেখবে?', 'I can ask two class representatives to collect feedback.', 'I ask two students feedback.', 'দায়িত্ব নিতে I can ask বলো; feedback-এর আগে collect ব্যবহার করো।'],
+  ],
+  practice: [
+    ['আলোচনায় নিজের মত যোগ করতে ভদ্রভাবে বলো।', ['I would like to make a point.', 'Could I add something?', 'May I share my view?']],
+    ['তোমার মতে, একবার ব্যবহারযোগ্য কাপ বর্জ্য বাড়ায়—বলো।', ['In my view, disposable cups create unnecessary waste.', 'I think disposable cups add to the waste problem.', 'In my opinion, we use too many disposable cups.']],
+    ['তোমার বক্তব্যের সমর্থনে একটি ক্যান্টিনের উদাহরণ দাও।', ['For example, students often take a new cup for every drink.', 'At the canteen, many cups are used only once.', 'One example is the number of disposable cups used each day.']],
+    ['অন্যের বক্তব্য বুঝেছ বলে জানিয়ে নিজের যোগ করা বিষয় বলো।', ['I see your point. Another issue is the unclear labels.', 'That is true. I would also consider the recycling bins.', 'I agree, and I would add one more concern.']],
+    ['ছোট পদক্ষেপ দিয়ে শুরু করার প্রস্তাব দাও।', ['Could we start by labelling the existing bins?', 'Perhaps we could begin with a small trial.', 'Let us test the idea for one month.']],
+    ['দলের সিদ্ধান্তের সারাংশ বলো।', ['To summarise, we will label the bins this week and review the results next month.', 'We agreed to begin with clear signs and collect feedback.', 'Our first step is to label the bins and check the results in a month.']],
+  ],
+});

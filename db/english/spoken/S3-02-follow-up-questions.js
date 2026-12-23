@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S3-02',
+  titleBn: 'কথা এগিয়ে নেওয়ার প্রশ্ন',
+  minutes: 20,
+  goal: 'শুধু হ্যাঁ-না প্রশ্নে থেমে না থেকে খোলা প্রশ্ন করতে, আগের উত্তরের একটি তথ্য ধরে আরও জানতে এবং পালা করে কথা বলতে শিখবে।',
+  situation: 'একটি পাঠচক্রে রিয়া নতুন সদস্য সোহেলের সঙ্গে বই পড়ার অভ্যাস নিয়ে কথা বলছে এবং তার উত্তরের সূত্র ধরে আলাপ এগিয়ে নিচ্ছে।',
+  speakers: {
+    A: { name: 'Riya', role_bn: 'পাঠচক্রের সদস্য' },
+    B: { name: 'Sohel', role_bn: 'নতুন সদস্য' },
+  },
+  dialogue: [
+    ['A', 'What kind of books do you enjoy reading?', 'কী ধরনের বই পড়তে তোমার ভালো লাগে?'],
+    ['B', 'I enjoy travel stories and biographies.', 'ভ্রমণের গল্প আর জীবনী পড়তে ভালো লাগে।'],
+    ['A', 'That sounds interesting. Is there a writer you especially like?', 'শুনে ভালো লাগছে। বিশেষভাবে পছন্দের কোনো লেখক আছেন?'],
+    ['B', 'I like reading about explorers, especially people who travelled across the Himalayas.', 'অভিযাত্রীদের সম্পর্কে পড়তে ভালো লাগে, বিশেষ করে যারা হিমালয় পেরিয়ে ভ্রমণ করেছেন।'],
+    ['A', 'What do you find most interesting about those journeys?', 'ওই যাত্রাগুলোর কোন বিষয়টা তোমার সবচেয়ে ভালো লাগে?'],
+    ['B', 'The small decisions they made when the weather changed.', 'আবহাওয়া বদলে গেলে তারা যে ছোট ছোট সিদ্ধান্ত নিতেন।'],
+    ['A', 'How did you become interested in that topic?', 'এই বিষয়টিতে তোমার আগ্রহ কীভাবে তৈরি হলো?'],
+    ['B', 'My grandfather told me stories about his trips when I was young.', 'আমি ছোটবেলায় দাদু তাঁর ভ্রমণের গল্প বলতেন।'],
+    ['A', 'Do you still talk with him about travelling?', 'তুমি কি এখনও তাঁর সঙ্গে ভ্রমণ নিয়ে কথা বলো?'],
+    ['B', 'Yes. We often look at his old maps together.', 'হ্যাঁ। আমরা প্রায়ই একসঙ্গে তাঁর পুরোনো মানচিত্র দেখি।'],
+    ['A', 'Which place would you like to visit next?', 'এর পরে কোন জায়গায় যেতে চাও?'],
+    ['B', 'I would love to visit Sikkim and see the mountains for myself.', 'সিকিমে গিয়ে নিজের চোখে পাহাড় দেখতে খুব ইচ্ছে করে।'],
+  ],
+  vocabulary: [
+    ['follow-up', 'আগের উত্তরের সূত্র ধরে করা', 'A follow-up question keeps a conversation going.', 'ফলো-আপ', 'দুটি অংশে বলো; follow-এর জোর প্রথমে, up-এ স্বর ছোট।'],
+    ['biography', 'জীবনী', 'I am reading a biography of a scientist.', 'বায়োগ্রাফি', 'জোর দ্বিতীয় অংশে: bi-OG-ra-phy।'],
+    ['explorer', 'অভিযাত্রী', 'The explorer crossed the mountain pass.', 'এক্সপ্লোরার', 'জোর দ্বিতীয় অংশে: ex-PLOR-er।'],
+    ['especially', 'বিশেষ করে', 'I especially enjoy historical stories.', 'এসপেশালি', 'জোর দ্বিতীয় অংশে; ধীরে syllable ভাগ করো।'],
+    ['journey', 'যাত্রা', 'The journey took three days.', 'জার্নি', 'প্রথম অংশে জোর; শেষে y দীর্ঘ "ই"।'],
+    ['topic', 'বিষয়', 'That is an interesting topic.', 'টপিক', 'প্রথম অংশে জোর; দুইটি ছোট syllable।'],
+    ['detail', 'বিস্তারিত তথ্য', 'Tell me one detail about the story.', 'ডিটেইল', 'জোর de-তে: DE-tail।'],
+    ['curious', 'কৌতূহলী', 'I am curious about your trip.', 'কিউরিয়াস', 'জোর প্রথম অংশে; say: KYOOR-ee-us।'],
+  ],
+  mistakes: [
+    ['Why you like this book?', 'Why do you like this book?', 'বর্তমানকালের প্রশ্নে do কর্তার আগে বসে।'],
+    ['What you did after that?', 'What did you do after that?', 'অতীতের প্রশ্নে did-এর পরে মূল verb do বসে; did you did নয়।'],
+    ['Tell me more about.', 'Could you tell me a little more about it?', 'About-এর পরে বিষয়টি বলো; ভদ্রভাবে Could you tell me…? ব্যবহার করো।'],
+    ['You like travel? Why?', 'Do you enjoy travelling? What do you like about it?', 'সঠিক auxiliary দিয়ে সম্পূর্ণ প্রশ্ন করো; একের পর এক ছোট প্রশ্নের বদলে আগের উত্তরের সূত্র ধরো।'],
+    ['I am agree. What you think?', 'I agree. What do you think?', 'Agree নিজেই ক্রিয়া; পরের প্রশ্নে do ব্যবহার করো।'],
+  ],
+  roleplay: [
+    ['What do you enjoy doing on weekends?', 'সপ্তাহান্তে কী করতে ভালো লাগে?', 'I enjoy cycling and visiting new places.', 'Weekend I cycling do.', 'অভ্যাস বলতে I enjoy cycling বলো; enjoy-এর পরে কাজের ing-রূপ আসে।'],
+    ['Where do you usually go cycling?', 'সাধারণত কোথায় সাইকেল চালাতে যাও?', 'I usually ride along the river. Have you been there?', 'I ride river. You go?', 'সম্পূর্ণ প্রশ্ন করো: Have you been there? কথার সূত্র ধরে একই জায়গা নিয়ে জানতে চাও।'],
+    ['Yes, I have. What is the route like?', 'হ্যাঁ, গেছি। পথটা কেমন?', 'It is quiet in the morning. What time do you usually go?', 'It quiet morning. You when?', 'বর্তমান বর্ণনায় It is quiet বলো; সময় জানতে What time do you go? ব্যবহার করো।'],
+    ['I go around seven. Do you go alone?', 'আমি প্রায় সাতটায় যাই। একা যাও?', 'Sometimes. Is there a safe place to stop for tea?', 'Sometimes alone. Tea place where?', 'খোলা প্রশ্নে Is there a place…? বলো এবং আগের উত্তরের morning ride-тай সূত্র ধরো।'],
+    ['There is a tea stall near the bridge.', 'সেতুর কাছে একটি চায়ের দোকান আছে।', 'That sounds nice. Which bridge is it?', 'Nice. Bridge name?', 'আলাপ এগোতে That sounds nice বলো, তারপর Which bridge? দিয়ে বিস্তারিত জানতে চাও।'],
+  ],
+  practice: [
+    ['কেউ বলে সে গল্পের বই পড়ে। তার পছন্দের লেখক কে জিজ্ঞেস করো।', ['Who is your favourite writer?', 'Is there a writer you especially like?', 'Which writer do you enjoy reading?']],
+    ['কেউ বলে সে ছবি আঁকে। ছবি আঁকার কোন দিকটা ভালো লাগে জানতে চাও।', ['What do you enjoy most about painting?', 'Which part of painting do you like best?', 'What do you like about painting?']],
+    ['কেউ বলে সে দার্জিলিং গেছে। ভ্রমণের কোন স্মৃতিটা মনে আছে জানতে চাও।', ['What do you remember most about the trip?', 'Which part of your trip do you remember best?', 'What was your favourite memory from the trip?']],
+    ['কেউ বলে সে সকালে হাঁটে। সাধারণত কোথায় হাঁটে জানতে চাও।', ['Where do you usually go for a walk?', 'Where do you usually walk?', 'Is there a place where you like to walk?']],
+    ['কথা এগিয়ে নিতে আগের উত্তরের একটি বিষয় ধরে “আরেকটু বলবে?” জিজ্ঞেস করো।', ['Could you tell me a little more about that?', 'Would you tell me more about it?', 'Can you explain a little more?']],
+    ['নিজের আগ্রহের কথা বলে অন্যজনকে একই প্রশ্ন ফেরত করো।', ['I enjoy reading. What about you?', 'I like travelling. How about you?', 'I enjoy music. What do you like?']],
+  ],
+});

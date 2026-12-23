@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-04',
+  titleBn: 'একটি ভাবনা বুঝিয়ে বলা',
+  minutes: 22,
+  goal: 'একটি ভাবনা উদ্দেশ্য দিয়ে শুরু করে, ধাপে ধাপে ব্যাখ্যা করতে, উদাহরণ দিতে, শ্রোতা বুঝেছে কি না যাচাই করতে এবং প্রশ্নের উত্তরে মূল কথায় ফিরতে শিখবে।',
+  situation: 'একটি কলেজের সভায় অনন্যা নতুন শিক্ষার্থীদের জন্য সহপাঠী-সহায়তা দল গঠনের প্রস্তাব বোঝাচ্ছে।',
+  speakers: {
+    A: { name: 'Ananya', role_bn: 'প্রস্তাব উপস্থাপনকারী ছাত্রী' },
+    B: { name: 'Professor Das', role_bn: 'আলোচনার সঞ্চালক' },
+  },
+  dialogue: [
+    ['A', 'I would like to explain an idea for helping new students settle in.', 'নতুন ছাত্রছাত্রীদের মানিয়ে নিতে সাহায্য করার একটি ভাবনা ব্যাখ্যা করতে চাই।'],
+    ['B', 'Please go ahead. What is the main idea?', 'বলুন। মূল ভাবনাটি কী?'],
+    ['A', 'We could create a small peer-support group for each first-year class.', 'প্রথম বর্ষের প্রতিটি ক্লাসের জন্য একটি ছোট সহপাঠী-সহায়তা দল তৈরি করতে পারি।'],
+    ['B', 'What would the group do in practice?', 'বাস্তবে দলটি কী করবে?'],
+    ['A', 'First, two senior volunteers would answer common questions about classes and campus services.', 'প্রথমে দুজন সিনিয়র স্বেচ্ছাসেবক ক্লাস ও ক্যাম্পাসের পরিষেবা নিয়ে সাধারণ প্রশ্নের উত্তর দেবেন।'],
+    ['B', 'Could you give an example of a question they might answer?', 'তাঁরা উত্তর দিতে পারেন এমন একটি প্রশ্নের উদাহরণ দেবেন?'],
+    ['A', 'For example, they could show a new student where to find the library and timetable.', 'যেমন, একজন নতুন ছাত্রকে লাইব্রেরি ও সময়সূচি কোথায় পাবে তা দেখাতে পারেন।'],
+    ['B', 'How would you make sure that volunteers are available?', 'স্বেচ্ছাসেবকেরা সময় দিতে পারবেন তা কীভাবে নিশ্চিত করবেন?'],
+    ['A', 'We would publish a weekly schedule and let students book a short meeting.', 'আমরা সাপ্তাহিক সময়সূচি প্রকাশ করব এবং ছাত্রছাত্রীদের ছোট সাক্ষাতের সময় নিতে দেব।'],
+    ['B', 'That sounds practical. How would you know whether the idea is working?', 'এটা বাস্তবসম্মত। ভাবনাটি কাজ করছে কি না কীভাবে জানবেন?'],
+    ['A', 'After one month, we could ask new students for feedback and improve the plan.', 'এক মাস পরে নতুন ছাত্রছাত্রীদের মতামত নিয়ে পরিকল্পনাটি উন্নত করতে পারি।'],
+    ['B', 'Thank you. Your steps and example made the idea clear.', 'ধন্যবাদ। তোমার ধাপগুলো ও উদাহরণে ভাবনাটি পরিষ্কার হয়েছে।'],
+  ],
+  vocabulary: [
+    ['proposal', 'প্রস্তাব', 'The proposal offers support to new students.', 'প্রোপোজাল', 'জোর দ্বিতীয় অংশে: pro-PO-sal।'],
+    ['peer support', 'সমবয়সীদের পারস্পরিক সহায়তা', 'Peer support can help students feel welcome.', 'পিয়ার সাপোর্ট', 'দুটি শব্দ আলাদা করে স্পষ্ট বলো; support-এ দ্বিতীয় অংশে জোর।'],
+    ['volunteer', 'স্বেচ্ছাসেবক', 'A volunteer will guide the new students.', 'ভলান্টিয়ার', 'জোর তৃতীয় অংশে; ধীরে বলো।'],
+    ['in practice', 'বাস্তবে / কাজে', 'How would the idea work in practice?', 'ইন প্র্যাকটিস', 'practice-এর প্রথম অংশে জোর; c-তে s ধ্বনি।'],
+    ['schedule', 'সময়সূচি', 'We will publish a weekly schedule.', 'স্কেডিউল', 'শুরুতে sk একসঙ্গে; accent অনুযায়ী উচ্চারণ ভিন্ন হতে পারে।'],
+    ['feedback', 'মতামত / প্রতিক্রিয়া', 'We will collect feedback after a month.', 'ফিডব্যাক', 'দুটি অংশে জোর: FEED-back।'],
+    ['step', 'ধাপ', 'The first step is to find volunteers.', 'স্টেপ', 'শুরুতে st একসঙ্গে; শেষে p স্পষ্ট।'],
+    ['improve', 'উন্নত করা', 'We can improve the plan after the trial.', 'ইমপ্রুভ', 'জোর দ্বিতীয় অংশে; শেষে v স্পষ্ট।'],
+  ],
+  mistakes: [
+    ['My idea is students help.', 'My idea is to help students settle in.', 'ভাবনার লক্ষ্য বোঝাতে is to + verb ব্যবহার করো।'],
+    ['First we make group, after we find volunteer.', 'First, we form a group; then we find volunteers.', 'ধাপ বোঝাতে first…then ব্যবহার করো; একাধিক স্বেচ্ছাসেবকে plural volunteers বলো।'],
+    ['For example, library where is.', 'For example, they could show students where the library is.', 'উদাহরণে সম্পূর্ণ বাক্য দাও; পরোক্ষ প্রশ্নে where-এর পরে কর্তা ও ক্রিয়া বসে।'],
+    ['We will discuss about the feedback.', 'We will discuss the feedback.', 'Discuss-এর পরে সরাসরি বিষয় বসে।'],
+    ['Do you understand my idea?', 'Would you like me to clarify any part of the idea?', 'শ্রোতাকে পরীক্ষা না করে ভদ্রভাবে ব্যাখ্যা আরও পরিষ্কার করার সুযোগ দাও।'],
+  ],
+  roleplay: [
+    ['Could you explain your idea in one sentence?', 'একটি বাক্যে ভাবনাটি ব্যাখ্যা করতে পারবে?', 'We could create a peer-support group for new students.', 'Students need help group.', 'একটি পূর্ণ বাক্যে কী করবে ও কাদের জন্য তা বলো।'],
+    ['What would the volunteers do?', 'স্বেচ্ছাসেবকেরা কী করবেন?', 'They would answer questions about classes and campus services.', 'They answer question campus.', 'পরিকল্পিত কাজ বোঝাতে would; questions ও services plural।'],
+    ['Could you give us a practical example?', 'একটি বাস্তব উদাহরণ দিতে পারবে?', 'For example, they could show a new student where the library is.', 'Library this place new student.', 'উদাহরণটি পূর্ণ বাক্যে বলো; পরোক্ষ প্রশ্নে where the library is।'],
+    ['How would students contact the volunteers?', 'ছাত্রছাত্রীরা স্বেচ্ছাসেবকদের সঙ্গে যোগাযোগ করবে কীভাবে?', 'We would publish a weekly schedule with a contact time.', 'We publish every week time.', 'পরিকল্পনার প্রস্তাব বোঝাতে would publish বলো; schedule-এর সঙ্গে যোগাযোগের সময়ও জানাও।'],
+    ['How will you evaluate the idea?', 'ভাবনাটির কার্যকারিতা কীভাবে দেখবে?', 'We will collect feedback after a one-month trial.', 'We ask they idea good?', 'ফল মাপতে collect feedback after a trial বলো; মানুষকে জিজ্ঞেস করলেও প্রশ্নটি সম্মানজনক রাখো।'],
+  ],
+  practice: [
+    ['নতুন ছাত্রছাত্রীদের জন্য সহায়তা দল তৈরির ভাবনাটি বলো।', ['We could create a peer-support group for new students.', 'I would like to suggest a support group for first-year students.', 'The idea is to help new students settle in through a peer group.']],
+    ['দলের কাজ কী হবে তা দুটি ধাপে বোঝাও।', ['First, volunteers will answer questions. Then, they will guide students around campus.', 'The group will answer common questions and share useful information.', 'Volunteers can explain classes and show students the campus services.']],
+    ['লাইব্রেরির অবস্থান দেখানোর একটি উদাহরণ দাও।', ['For example, a volunteer could show a new student where the library is.', 'They could help students find the library and the timetable.', 'One example is guiding a student to the library.']],
+    ['স্বেচ্ছাসেবকেরা কখন সময় দেবেন তা জানানোর পরিকল্পনা বলো।', ['We will publish a weekly schedule.', 'Students can book a short meeting using the weekly schedule.', 'We will share the volunteers\' available times each week.']],
+    ['এক মাস পরে মতামত নিয়ে পরিকল্পনা উন্নত করবে—বলো।', ['After one month, we will collect feedback and improve the plan.', 'We could review the idea after a one-month trial.', 'We will ask new students what was helpful.']],
+    ['শ্রোতাকে জিজ্ঞেস করো, ভাবনার কোনো অংশ আরও স্পষ্ট করে বলা দরকার কি না।', ['Would you like me to clarify any part of the idea?', 'Is there any part you would like me to explain further?', 'I would be happy to answer any questions.']],
+  ],
+});

@@ -12,7 +12,7 @@ const path = require('node:path');
 const REAL = path.join(__dirname, '../db/english/spoken');
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'english-spoken-'));
 fs.writeFileSync(path.join(dir, 'S1-01-greetings.js'), `module.exports = { ...require(${JSON.stringify(path.join(REAL, 'S1-01-greetings.js'))}), status: 'PUBLISHED', review: { by: 'test', at: '2026-12-16' } };`);
-fs.writeFileSync(path.join(dir, 'S1-02-introducing-yourself.js'), `module.exports = require(${JSON.stringify(path.join(REAL, 'S1-02-introducing-yourself.js'))});`);
+fs.writeFileSync(path.join(dir, 'S1-02-introducing-yourself.js'), `module.exports = { ...require(${JSON.stringify(path.join(REAL, 'S1-02-introducing-yourself.js'))}), status: 'DRAFT', review: undefined };`);
 process.env.ENGLISH_SPOKEN_DIR = dir;
 
 const test = require('node:test');
@@ -22,9 +22,11 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 const { createApp } = require('../src/app');
 const { EnglishSpokenProgress } = require('../src/models');
 const statsBuffer = require('../src/services/questionStats.buffer');
-const { validateSpokenModule, validateAllSpoken, SPOKEN_MODULES } = require('../db/english/spoken');
+const { validateSpokenModule, validateAllSpoken, loadSpokenFiles, SPOKEN_MODULES } = require('../db/english/spoken');
 
 const S101 = require('../db/english/spoken/S1-01-greetings');
+const S204 = require('../db/english/spoken/S2-04-shopping');
+const S206 = require('../db/english/spoken/S2-06-directions');
 
 let mongod;
 let server;
@@ -61,6 +63,32 @@ test('spoken content: the outline has 23 modules in 4 levels and every written m
   assert.deepEqual(validateAllSpoken(), []);
 });
 
+test('remaining S2-S4 chapters are substantial and published', () => {
+  const ids = new Set(
+    SPOKEN_MODULES
+      .filter((module) => (module.level === 'S2' && module.number >= 3) || module.level === 'S3' || module.level === 'S4')
+      .map((module) => module.id),
+  );
+  const modules = loadSpokenFiles().map(({ mod }) => mod).filter((mod) => ids.has(mod.id));
+  assert.equal(modules.length, 16);
+  for (const mod of modules) {
+    assert.equal(mod.status, 'PUBLISHED', `${mod.id} should be published`);
+    assert.ok(mod.dialogue.length >= 12, `${mod.id} should have a full dialogue`);
+    assert.ok(mod.expressions.length >= 10, `${mod.id} should teach useful expressions`);
+    assert.ok(mod.vocabulary.length >= 8, `${mod.id} should have a vocabulary list`);
+    assert.ok(mod.pronunciation.length >= 4, `${mod.id} should include pronunciation guidance`);
+    assert.ok(mod.mistakes.length >= 5, `${mod.id} should address common mistakes`);
+    assert.ok(Object.keys(mod.roleplay.nodes).length >= 6, `${mod.id} should include a complete role-play`);
+    assert.ok(mod.practice.length >= 6, `${mod.id} should include written practice`);
+  }
+});
+
+test('generated expression notes teach the function of useful phrases', () => {
+  const use = (module, phrase) => module.expressions.find((item) => item.en === phrase)?.use_bn;
+  assert.equal(use(S204, 'Could I see the medium one, please?'), 'অনুমতি চাইতে বা কোনো কাজ করা যাবে কি না জানতে।');
+  assert.equal(use(S206, 'Should I turn left at the crossing?'), 'পরের কাজ বা কোনো তথ্য ঠিক কি না নিশ্চিত হতে।');
+});
+
 test('spoken validator: catches broken modules', () => {
   const clone = () => JSON.parse(JSON.stringify(S101));
   const errs = (mod) => validateSpokenModule(mod, path.join(REAL, 'S1-01-greetings.js'));
@@ -85,6 +113,7 @@ test('spoken validator: catches broken modules', () => {
   d.practice[1].id = 'S1-01-t09';
   d.mistakes[0].right = d.mistakes[0].wrong;
   d.status = 'PUBLISHED';
+  delete d.review;
   d.speak = d.speak.slice(0, 2);
   const de = errs(d);
   assert.ok(de.some((e) => /practice\[1\]: id must be S1-01-t02/.test(e)));

@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S3-03',
+  titleBn: 'মানুষ ও জায়গার বর্ণনা',
+  minutes: 20,
+  goal: 'মানুষের চেহারা ও স্বভাব সম্মান রেখে বর্ণনা করতে, জায়গার অবস্থান ও পরিবেশ জানাতে এবং তুলনা বোঝাতে adjective ও সঠিক বাক্যক্রম ব্যবহার করতে শিখবে।',
+  situation: 'একজন নতুন বন্ধু জানতে চায় মিতুর পাড়াটা কেমন। মিতু কাছের বাজার, লাইব্রেরি, রাস্তা ও পাড়ার মানুষের কথা বলছে।',
+  speakers: {
+    A: { name: 'Mitu', role_bn: 'নিজের পাড়া বর্ণনা করছে' },
+    B: { name: 'Ayan', role_bn: 'নতুন পরিচিত বন্ধু' },
+  },
+  dialogue: [
+    ['A', 'I live in a quiet neighbourhood near the river.', 'আমি নদীর কাছে একটি শান্ত পাড়ায় থাকি।'],
+    ['B', 'That sounds lovely. What is the area like?', 'শুনে সুন্দর লাগছে। এলাকাটা কেমন?'],
+    ['A', 'It is fairly green, with a small park and several old trees.', 'জায়গাটি বেশ সবুজ; সেখানে একটি ছোট পার্ক আর কয়েকটি পুরোনো গাছ আছে।'],
+    ['B', 'Is there a market within walking distance?', 'হেঁটে যাওয়ার মতো দূরত্বে কোনো বাজার আছে?'],
+    ['A', 'Yes. The market is behind the post office, about ten minutes away.', 'হ্যাঁ। বাজারটি ডাকঘরের পিছনে, প্রায় দশ মিনিটের পথ।'],
+    ['B', 'Do you have a favourite place there?', 'সেখানে তোমার পছন্দের কোনো জায়গা আছে?'],
+    ['A', 'I like the public library because it is bright and peaceful.', 'আমি পাবলিক লাইব্রেরি পছন্দ করি, কারণ সেটি আলো-হাওয়ায় ভরা ও শান্ত।'],
+    ['B', 'What is the librarian like?', 'লাইব্রেরিয়ান কেমন?'],
+    ['A', 'She is patient and helpful. She often recommends books to students.', 'তিনি ধৈর্যশীল ও সাহায্যপরায়ণ। তিনি প্রায়ই ছাত্রছাত্রীদের বইয়ের পরামর্শ দেন।'],
+    ['B', 'Would you recommend the library to a new visitor?', 'নতুন কাউকে লাইব্রেরিটা দেখতে যেতে বলবে?'],
+    ['A', 'Definitely. It is smaller than the city library but much quieter.', 'নিশ্চয়ই। শহরের লাইব্রেরির চেয়ে এটি ছোট, কিন্তু অনেক শান্ত।'],
+    ['B', 'I would like to visit it sometime. Thank you for describing the area.', 'কোনো একদিন দেখতে যাব। জায়গাটার বর্ণনা দেওয়ার জন্য ধন্যবাদ।'],
+  ],
+  vocabulary: [
+    ['neighbourhood', 'পাড়া / আশপাশের এলাকা', 'My neighbourhood is quiet in the morning.', 'নেইবারহুড', 'জোর প্রথম অংশে; ধীরে চারটি অংশে বলো।'],
+    ['peaceful', 'শান্তিপূর্ণ', 'The garden is a peaceful place to read.', 'পিসফুল', 'জোর প্রথম অংশে; শেষে ful ছোট করে বলো।'],
+    ['librarian', 'লাইব্রেরির দায়িত্বে থাকা ব্যক্তি', 'The librarian helped me find a book.', 'লাইব্রেরিয়ান', 'প্রথম অংশে জোর; ধীরে ভাগ করে বলো।'],
+    ['helpful', 'সাহায্যপরায়ণ', 'Our neighbour is very helpful.', 'হেল্পফুল', 'প্রথম অংশে জোর; শেষে p ও f স্পষ্ট।'],
+    ['crowded', 'ভিড়ভাট্টার', 'The market is crowded on Sunday.', 'ক্রাউডেড', 'প্রথম অংশে জোর; crowd-এর শেষে d শোনাও।'],
+    ['nearby', 'কাছাকাছি', 'There is a pharmacy nearby.', 'নিয়ারবাই', 'প্রথম অংশে জোর; শেষে by দীর্ঘ "আই"।'],
+    ['spacious', 'প্রশস্ত', 'The reading room is spacious and bright.', 'স্পেশাস', 'জোর প্রথম অংশে; শেষে cious "শাস" শোনায়।'],
+    ['landmark', 'চেনা নিদর্শন', 'The clock tower is a local landmark.', 'ল্যান্ডমার্ক', 'প্রথম অংশে জোর; land ও mark আলাদা করে অনুশীলন করো।'],
+  ],
+  mistakes: [
+    ['My area is very silence.', 'My area is very quiet.', 'Silence বিশেষ্য; কোনো জায়গার স্বভাব বোঝাতে quiet adjective ব্যবহার করো।'],
+    ['The market is backside of the post office.', 'The market is behind the post office.', 'কোনো কিছুর পিছনের অবস্থান বোঝাতে behind ব্যবহার করো।'],
+    ['She is a help person.', 'She is a helpful person.', 'ব্যক্তির স্বভাব বর্ণনা করতে help-এর adjective helpful ব্যবহার করো।'],
+    ['This park more quiet than that one.', 'This park is quieter than that one.', 'তুলনায় be verb ও quieter than ব্যবহার করো।'],
+    ['He has long hairs.', 'He has long hair.', 'চুলের সামগ্রিক বর্ণনায় hair সাধারণত uncountable; long hair বলো।'],
+  ],
+  roleplay: [
+    ['What is your neighbourhood like?', 'তোমার পাড়াটা কেমন?', 'It is quiet and green, with a small park.', 'My neighbourhood green quiet is.', 'ইংরেজিতে কর্তা ও be verb আগে: It is quiet and green।'],
+    ['Is there a place to buy vegetables nearby?', 'কাছাকাছি সবজি কেনার জায়গা আছে?', 'Yes, there is a market behind the post office.', 'Yes market behind post office.', 'পূর্ণ বাক্যে there is ব্যবহার করো; নির্দিষ্ট ডাকঘরের আগে the বসাও।'],
+    ['What do you like about the park?', 'পার্কটির কোন দিকটা তোমার ভালো লাগে?', 'It has old trees and a quiet walking path.', 'It is many old tree.', 'বর্ণনায় has ব্যবহার করো; একাধিক গাছ হলে trees।'],
+    ['Who usually looks after the garden?', 'সাধারণত বাগানটির দেখাশোনা কে করেন?', 'A friendly caretaker looks after it.', 'One friendly person care it.', 'দেখাশোনা বোঝাতে look after বলো; কর্তার সঙ্গে looks বসে।'],
+    ['Would you recommend this area to a visitor?', 'কোনো দর্শনার্থীকে এই এলাকা দেখতে বলবে?', 'Yes. It is peaceful and easy to reach by bus.', 'Yes, it peaceful easy bus reach.', 'সম্পূর্ণ বর্ণনা দাও: It is peaceful and easy to reach by bus।'],
+  ],
+  practice: [
+    ['বলো তোমার পাড়াটি শান্ত ও সবুজ।', ['My neighbourhood is quiet and green.', 'I live in a quiet, green neighbourhood.', 'The area where I live is peaceful and green.']],
+    ['বাজারটি ডাকঘরের পিছনে আছে—এ কথা বলো।', ['The market is behind the post office.', 'You will find the market behind the post office.', 'There is a market behind the post office.']],
+    ['লাইব্রেরিয়ান ধৈর্যশীল ও সাহায্যপরায়ণ—বর্ণনা করো।', ['The librarian is patient and helpful.', 'She is a patient, helpful librarian.', 'Our librarian is very helpful and patient.']],
+    ['একটি পার্ক আর কয়েকটি পুরোনো গাছ আছে—এ কথা বলো।', ['There is a park and there are several old trees.', 'The area has a small park and several old trees.', 'There are some old trees beside the park.']],
+    ['তুলনা করে বলো, তোমার লাইব্রেরি শহরের লাইব্রেরির চেয়ে শান্ত।', ['My library is quieter than the city library.', 'The library near my home is quieter than the city library.', 'It is much quieter than the city library.']],
+    ['কোনো দর্শনার্থীকে পাড়ার লাইব্রেরি দেখতে যাওয়ার পরামর্শ দাও।', ['I would recommend the local library.', 'You should visit the library in my neighbourhood.', 'The local library is worth visiting.']],
+  ],
+});

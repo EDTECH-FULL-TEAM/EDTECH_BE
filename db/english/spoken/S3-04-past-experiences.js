@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S3-04',
+  titleBn: 'অতীতের অভিজ্ঞতা বলা',
+  minutes: 20,
+  goal: 'অতীতের ঘটনা ধারাবাহিকভাবে বলতে, past simple ও past continuous আলাদা করতে, সময়ের সূত্র দিতে এবং অভিজ্ঞতা থেকে কী শিখেছ তা জানাতে শিখবে।',
+  situation: 'সোহেল ও মায়া একটি স্কুলের স্বেচ্ছাসেবী অনুষ্ঠানের কথা বলছে। সেদিন বৃষ্টি হয়েছিল, তাই পরিকল্পনায় পরিবর্তন আনতে হয়েছিল।',
+  speakers: {
+    A: { name: 'Sohel', role_bn: 'স্বেচ্ছাসেবী ছাত্র' },
+    B: { name: 'Maya', role_bn: 'অনুষ্ঠানের সহায়ক' },
+  },
+  dialogue: [
+    ['A', 'Did you enjoy the community reading day last Saturday?', 'গত শনিবারের পাড়ার পাঠের দিনটি তোমার ভালো লেগেছিল?'],
+    ['B', 'Yes, I did. We welcomed many children to the school hall.', 'হ্যাঁ, লেগেছিল। আমরা অনেক শিশুকে স্কুলের হলে স্বাগত জানিয়েছিলাম।'],
+    ['A', 'What happened when the rain started?', 'বৃষ্টি শুরু হলে কী হয়েছিল?'],
+    ['B', 'We were arranging the books when the lights suddenly went out.', 'আমরা বইগুলো সাজাচ্ছিলাম, এমন সময় হঠাৎ আলো চলে গেল।'],
+    ['A', 'That must have been difficult. What did you do next?', 'নিশ্চয়ই অসুবিধা হয়েছিল। তার পরে কী করলে?'],
+    ['B', 'Our teacher found some lamps, and we moved the reading tables near the windows.', 'আমাদের শিক্ষক কয়েকটি বাতি খুঁজে পেলেন, আর আমরা পড়ার টেবিলগুলো জানালার কাছে সরালাম।'],
+    ['A', 'How did the children respond?', 'শিশুরা কেমন সাড়া দিয়েছিল?'],
+    ['B', 'They stayed cheerful and took turns reading short stories aloud.', 'তারা আনন্দে ছিল এবং পালা করে ছোট গল্প জোরে পড়েছিল।'],
+    ['A', 'What was your favourite moment?', 'তোমার সবচেয়ে ভালো লাগা মুহূর্ত কোনটি ছিল?'],
+    ['B', 'A shy boy read his first story to the whole group.', 'একজন লাজুক ছেলে পুরো দলের সামনে তার প্রথম গল্পটি পড়েছিল।'],
+    ['A', 'What did you learn from the day?', 'সেদিন থেকে তুমি কী শিখলে?'],
+    ['B', 'A simple backup plan can help when something unexpected happens.', 'অপ্রত্যাশিত কিছু ঘটলে একটি সহজ বিকল্প পরিকল্পনা কাজে আসে।'],
+  ],
+  vocabulary: [
+    ['experience', 'অভিজ্ঞতা', 'It was a useful experience for our team.', 'এক্সপিরিয়েন্স', 'জোর দ্বিতীয় অংশে; ধীরে চারটি ভাগে বলো।'],
+    ['suddenly', 'হঠাৎ', 'The lights suddenly went out.', 'সাডেনলি', 'জোর প্রথম অংশে; মাঝের d আলাদা syllable নয়।'],
+    ['arrange', 'গুছিয়ে সাজানো', 'We arranged the chairs in a circle.', 'অ্যারেঞ্জ', 'জোর দ্বিতীয় অংশে: ar-RANGE।'],
+    ['respond', 'সাড়া দেওয়া', 'The children responded with a smile.', 'রিসপন্ড', 'জোর দ্বিতীয় অংশে; শেষে d স্পষ্ট।'],
+    ['unexpected', 'অপ্রত্যাশিত', 'The rain was unexpected.', 'আনএক্সপেক্টেড', 'জোর তৃতীয় অংশে; ধীরে ভাগ করে বলো।'],
+    ['backup plan', 'বিকল্প পরিকল্পনা', 'We made a backup plan for the event.', 'ব্যাকআপ প্ল্যান', 'দুটি শব্দে আলাদা জোর; backup-এর k স্পষ্ট।'],
+    ['take turns', 'পালা করে করা', 'We took turns reading the story.', 'টেক টার্নস', 'turns-এ r-এর পরে n; শেষে z ধ্বনি।'],
+    ['at first', 'প্রথমে', 'At first, we felt worried.', 'অ্যাট ফার্স্ট', 'at ছোট করে বলো, first-এ r ও st স্পষ্ট রাখো।'],
+  ],
+  mistakes: [
+    ['Yesterday I go to the event.', 'Yesterday I went to the event.', 'Yesterday-র মতো অতীত সময়ে go-এর past form went বসে।'],
+    ['We was arranging the books.', 'We were arranging the books.', 'We-এর সঙ্গে were; past continuous-এ was/were + verb-ing।'],
+    ['When the lights went out, we read a story.', 'When the lights went out, we were reading a story.', 'ঘটনার সময় চলছিল এমন কাজ বোঝাতে were reading; হঠাৎ ঘটনায় went out।'],
+    ['I did not went there.', 'I did not go there.', 'Did-এর পরে মূল verb: did not go, went নয়।'],
+    ['After we moved the tables, then we started.', 'After we moved the tables, we started.', 'After-ই ক্রম বোঝায়; একই বাক্যে আবার then যোগ করার দরকার নেই।'],
+  ],
+  roleplay: [
+    ['What did you do during the school event?', 'স্কুলের অনুষ্ঠানে তুমি কী করেছিলে?', 'I helped arrange the books and welcome visitors.', 'I help books yesterday.', 'অতীতের কাজ বোঝাতে helped বলো; arrange-এর আগে helped বসে।'],
+    ['What happened when it started raining?', 'বৃষ্টি শুরু হলে কী হয়েছিল?', 'We were reading when the rain started.', 'We read when rain start.', 'চলমান কাজের জন্য were reading; হঠাৎ অতীত ঘটনার জন্য started।'],
+    ['How did you keep the books dry?', 'বইগুলো কীভাবে শুকনো রেখেছিলে?', 'We moved them away from the open windows.', 'We move books not wet.', 'অতীতের কাজ moved বলো এবং away from দিয়ে দূরত্ব বোঝাও।'],
+    ['Did the visitors stay?', 'দর্শনার্থীরা কি থেকে গিয়েছিলেন?', 'Yes, they stayed and read together in the hall.', 'Yes, they stay and reading.', 'অতীতের উত্তর stayed; এরপর parallel verb read ব্যবহার করো।'],
+    ['What did you learn from the experience?', 'অভিজ্ঞতা থেকে কী শিখলে?', 'I learned to prepare a simple backup plan.', 'I learn prepare another plan.', 'অতীতে learned; শেখা বিষয় জানাতে learned to prepare বলো।'],
+  ],
+  practice: [
+    ['গত শনিবার তুমি একটি অনুষ্ঠানে গিয়েছিলে—এ কথা বলো।', ['I went to an event last Saturday.', 'I attended an event last Saturday.', 'I visited the programme last Saturday.']],
+    ['বৃষ্টি শুরু হওয়ার সময় তোমরা বই সাজাচ্ছিলে—বলো।', ['We were arranging the books when the rain started.', 'We were putting the books in order when it began to rain.', 'The rain started while we were arranging the books.']],
+    ['শিক্ষক কয়েকটি বাতি খুঁজে পেলেন—অতীতে বলো।', ['The teacher found some lamps.', 'Our teacher found a few lights.', 'The teacher managed to find some lamps.']],
+    ['শিশুরা পালা করে গল্প পড়েছিল—এ কথা বলো।', ['The children took turns reading stories.', 'The children read stories one by one.', 'They took turns reading aloud.']],
+    ['তুমি কী শিখেছিলে তা বলো: বিকল্প পরিকল্পনা কাজে আসে।', ['I learned that a backup plan is useful.', 'I learned to prepare a backup plan.', 'I learned that it helps to have another plan.']],
+    ['একটি ঘটনা শুরু থেকে শেষ পর্যন্ত জুড়ে বলো।', ['First, we arranged the books. Then the lights went out, so we moved the tables.', 'We were reading when the rain started, but everyone stayed.', 'After the event, we talked about what we had learned.']],
+  ],
+});

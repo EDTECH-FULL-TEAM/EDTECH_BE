@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S3-05',
+  titleBn: 'মতামত দেওয়া',
+  minutes: 20,
+  goal: 'নিজের মতামত ভদ্রভাবে জানাতে, কারণ ও উদাহরণ দিতে, অন্য মত মন দিয়ে শুনতে এবং একমত বা দ্বিমত হলেও সম্মান রেখে কথা বলতে শিখবে।',
+  situation: 'একটি পাঠচক্রে মায়া ও রাহুল আলোচনা করছে, স্কুলের শিক্ষার্থীদের জন্য সপ্তাহে একদিন বই পড়ার সময় রাখা উচিত কি না।',
+  speakers: {
+    A: { name: 'Maya', role_bn: 'পাঠচক্রের সদস্য' },
+    B: { name: 'Rahul', role_bn: 'পাঠচক্রের সদস্য' },
+  },
+  dialogue: [
+    ['A', 'What do you think about having a weekly reading hour at school?', 'স্কুলে সপ্তাহে এক ঘণ্টা বই পড়ার সময় রাখার বিষয়ে তোমার কী মত?'],
+    ['B', 'In my opinion, it is a useful idea because students need quiet time to read.', 'আমার মতে, এটি উপযোগী ভাবনা, কারণ ছাত্রছাত্রীদের শান্ত হয়ে পড়ার সময় দরকার।'],
+    ['A', 'I agree that reading matters. Some students may prefer different books, though.', 'পড়া জরুরি—এতে আমি একমত। তবে কেউ কেউ আলাদা ধরনের বই পছন্দ করতে পারে।'],
+    ['B', 'That is a fair point. The library could offer stories, science books, and magazines.', 'এটা যুক্তিসংগত কথা। লাইব্রেরিতে গল্প, বিজ্ঞানের বই আর পত্রিকা রাখা যেতে পারে।'],
+    ['A', 'For example, students could choose what interests them instead of reading one book.', 'যেমন, একটি নির্দিষ্ট বই পড়ার বদলে ছাত্রছাত্রীরা নিজেদের পছন্দের বই বেছে নিতে পারে।'],
+    ['B', 'Exactly. That might help more students take part.', 'ঠিক তাই। এতে আরও বেশি ছাত্রছাত্রী অংশ নিতে পারে।'],
+    ['A', 'I am not sure one hour is possible every week because the timetable is full.', 'সময়সূচি ভর্তি বলে প্রতি সপ্তাহে এক ঘণ্টা রাখা সম্ভব কি না নিশ্চিত নই।'],
+    ['B', 'Perhaps we could begin with twenty minutes every Friday.', 'হয়তো প্রতি শুক্রবার কুড়ি মিনিট দিয়ে শুরু করা যায়।'],
+    ['A', 'That sounds more realistic. We could try it for one month.', 'এটা বেশি বাস্তবসম্মত মনে হচ্ছে। এক মাসের জন্য চেষ্টা করে দেখা যায়।'],
+    ['B', 'Then we can ask students whether they found it helpful.', 'তার পরে ছাত্রছাত্রীদের জিজ্ঞেস করা যাবে, সময়টা তাদের কাজে লেগেছে কি না।'],
+    ['A', 'So we agree on a short trial, with a choice of books.', 'তাহলে বই বেছে নেওয়ার সুযোগ রেখে ছোট করে পরীক্ষা করে দেখতে আমরা একমত।'],
+    ['B', 'Yes. We can share that suggestion with the teacher.', 'হ্যাঁ। প্রস্তাবটি শিক্ষকের সঙ্গে ভাগ করে নিতে পারি।'],
+  ],
+  vocabulary: [
+    ['opinion', 'মতামত', 'In my opinion, the plan is practical.', 'অপিনিয়ন', 'জোর দ্বিতীয় অংশে; শেষে nyən একসঙ্গে শোনাও।'],
+    ['reason', 'কারণ', 'One reason is that students need more practice.', 'রিজন', 'জোর প্রথম অংশে; শেষে n ধ্বনি।'],
+    ['example', 'উদাহরণ', 'For example, the library can stay open longer.', 'ইগজ্যাম্পল', 'জোর দ্বিতীয় অংশে; example-এর শুরুতে হালকা vowel।'],
+    ['point', 'যুক্তি / বক্তব্য', 'That is a fair point.', 'পয়েন্ট', 'এক syllable-এ বলো; শেষে nt স্পষ্ট।'],
+    ['realistic', 'বাস্তবসম্মত', 'A twenty-minute trial is realistic.', 'রিয়ালিস্টিক', 'জোর তৃতীয় অংশে; ধীরে বলো।'],
+    ['suggestion', 'প্রস্তাব', 'I have a suggestion for the group.', 'সাজেশন', 'জোর দ্বিতীয় অংশে; g এখানে জ ধ্বনি।'],
+    ['benefit', 'সুবিধা', 'One benefit is that everyone can join.', 'বেনিফিট', 'জোর প্রথম অংশে; শেষের t বলো।'],
+    ['concern', 'উদ্বেগ / চিন্তার বিষয়', 'My main concern is the time.', 'কনসার্ন', 'জোর দ্বিতীয় অংশে; r মৃদু।'],
+  ],
+  mistakes: [
+    ['According to me, this is a good idea.', 'In my opinion, this is a good idea.', 'নিজের মত বোঝাতে In my opinion স্বাভাবিক; According to সাধারণত সূত্র বা অন্যের মত উদ্ধৃত করতে।'],
+    ['I am agree with your opinion.', 'I agree with your opinion.', 'Agree-র আগে am বসে না; agree নিজেই verb।'],
+    ['I think this because students need time.', 'I think this is useful because students need time.', 'Think-এর পরে সম্পূর্ণ বাক্য দাও: this is useful।'],
+    ['I have a different opinion with you.', 'I have a different opinion from yours.', 'তুলনা বোঝাতে different from ব্যবহার করো।'],
+    ['You are wrong, but I think…', 'I see your point, but I think…', 'ব্যক্তিকে ভুল বলা এড়িয়ে যুক্তির সঙ্গে ভদ্রভাবে দ্বিমত করো।'],
+  ],
+  roleplay: [
+    ['Should the library open for an extra hour?', 'লাইব্রেরি কি আরও এক ঘণ্টা খোলা রাখা উচিত?', 'In my opinion, it would help students who study after class.', 'It should because good.', 'মতামতের পরে নির্দিষ্ট কারণ যোগ করো: it would help students who…'],
+    ['Some students may not be able to stay late.', 'কেউ কেউ দেরি পর্যন্ত থাকতে পারবে না।', 'That is a fair point. Could we try a shorter reading hour?', 'No, you wrong.', 'দ্বিমত হলেও ব্যক্তিকে ভুল বলো না; আগে তার যুক্তি স্বীকার করে বিকল্প দাও।'],
+    ['What would a shorter session look like?', 'ছোট সময়ের সেশনটি কেমন হতে পারে?', 'We could begin with twenty minutes on Friday.', 'We can twenty minutes begin Friday.', 'প্রস্তাব দিতে We could begin … ব্যবহার করো; সময়ের আগে for বসাতে পারো।'],
+    ['How would we know if students find it useful?', 'ছাত্রছাত্রীরা উপকারী মনে করছে কি না কীভাবে জানব?', 'We could ask them for feedback after one month.', 'We ask they useful?', 'পরিকল্পিত কাজ বোঝাতে could; মতামত চাইতে ask them for feedback বলো।'],
+    ['That sounds reasonable. Shall we share the idea?', 'এটা যুক্তিসংগত মনে হচ্ছে। ভাবনাটি ভাগ করে নেব?', 'Yes. Let us explain the reasons and suggest a short trial.', 'Yes share idea teacher.', 'শুধু হ্যাঁ না বলে পরবর্তী পদক্ষেপ বলো: explain the reasons and suggest a trial।'],
+  ],
+  practice: [
+    ['“আমার মতে, পড়ার সময় উপকারী”—নিজের মত বলো।', ['In my opinion, a reading hour is useful.', 'I think a reading hour would be helpful.', 'I believe a regular reading time is useful.']],
+    ['তোমার মতের একটি কারণ যোগ করো: এতে মনোযোগ দিয়ে পড়া যায়।', ['It gives students time to read quietly.', 'Students can focus on a book without distractions.', 'This is useful because students get quiet reading time.']],
+    ['একটি উদাহরণ দিয়ে মতটি বোঝাও।', ['For example, students could choose a story they enjoy.', 'For instance, the library could offer different kinds of books.', 'One example is a weekly reading session.']],
+    ['“এটা যুক্তিসংগত কথা” বলে অন্যজনের মত স্বীকার করো।', ['That is a fair point.', 'I see what you mean.', 'You make a good point.']],
+    ['সময় কম—এ কথা ভদ্রভাবে তুলে ধরো।', ['I am not sure we have enough time every week.', 'My only concern is the timetable.', 'The schedule may make a full hour difficult.']],
+    ['একটি ছোট পরীক্ষামূলক পরিকল্পনার প্রস্তাব দাও।', ['We could try it for one month.', 'Perhaps we could begin with twenty minutes each Friday.', 'Let us test the idea for a few weeks.']],
+  ],
+});

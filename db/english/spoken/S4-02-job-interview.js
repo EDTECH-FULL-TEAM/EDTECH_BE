@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-02',
+  titleBn: 'চাকরির ইন্টারভিউ',
+  minutes: 22,
+  goal: 'ইন্টারভিউতে সংক্ষিপ্ত পরিচয় দিতে, নিজের দক্ষতার সত্য উদাহরণ দিতে, অভিজ্ঞতা না থাকলে শেখার প্রস্তুতি জানাতে এবং পরিষ্কারভাবে প্রশ্ন করতে শিখবে।',
+  situation: 'একটি স্থানীয় শিক্ষা প্রতিষ্ঠানের অফিস সহকারী পদের জন্য রাহুলের ইন্টারভিউ নিচ্ছেন নিয়োগকারী মিসেস সেন।',
+  speakers: {
+    A: { name: 'Rahul', role_bn: 'চাকরিপ্রার্থী' },
+    B: { name: 'Ms Sen', role_bn: 'ইন্টারভিউ গ্রহণকারী' },
+  },
+  dialogue: [
+    ['A', 'Good morning, ma\'am. Thank you for inviting me.', 'সুপ্রভাত, ম্যাডাম। আমাকে আমন্ত্রণ জানানোর জন্য ধন্যবাদ।'],
+    ['B', 'Good morning, Rahul. Please take a seat. Could you tell me about yourself?', 'সুপ্রভাত, রাহুল। বসুন। নিজের সম্পর্কে বলবেন?'],
+    ['A', 'I recently completed my degree and I am interested in office administration.', 'আমি সম্প্রতি ডিগ্রি শেষ করেছি এবং অফিস পরিচালনার কাজে আগ্রহী।'],
+    ['B', 'What skills would help you in this role?', 'এই কাজে কোন দক্ষতাগুলো তোমাকে সাহায্য করবে?'],
+    ['A', 'I am organised, comfortable with basic computer work, and careful with records.', 'আমি গোছানোভাবে কাজ করি, কম্পিউটারের প্রাথমিক কাজে স্বচ্ছন্দ এবং নথি সামলে কাজ করি।'],
+    ['B', 'Can you give me an example of a time you worked with a team?', 'দলের সঙ্গে কাজ করার একটি উদাহরণ দিতে পারবে?'],
+    ['A', 'For a college event, I coordinated the volunteer list and shared schedule updates.', 'কলেজের একটি অনুষ্ঠানে আমি স্বেচ্ছাসেবকদের তালিকা সমন্বয় করেছিলাম এবং সময়সূচির খবর জানিয়েছিলাম।'],
+    ['B', 'What did you do when a change came at the last minute?', 'শেষ মুহূর্তে পরিবর্তন এলে তুমি কী করেছিলে?'],
+    ['A', 'I checked the new instructions, informed the team, and updated the list.', 'আমি নতুন নির্দেশ দেখে দলকে জানিয়েছিলাম এবং তালিকাটি হালনাগাদ করেছিলাম।'],
+    ['B', 'What would you like to learn in this position?', 'এই পদে তুমি কী শিখতে চাও?'],
+    ['A', 'I would like to improve my record-keeping and learn your office process.', 'নথি রাখার কাজ আরও ভালো করতে এবং আপনাদের অফিসের পদ্ধতি শিখতে চাই।'],
+    ['B', 'Thank you. Do you have any questions for us?', 'ধন্যবাদ। আমাদের জন্য তোমার কোনো প্রশ্ন আছে?'],
+  ],
+  vocabulary: [
+    ['position', 'পদ', 'I am applying for the office assistant position.', 'পজিশন', 'জোর দ্বিতীয় অংশে; position-এর tʃən স্পষ্ট।'],
+    ['organised', 'গোছানো / সুশৃঙ্খল', 'I keep my notes organised.', 'অর্গানাইজড', 'জোর প্রথম অংশে; শেষে d ধ্বনি রাখো।'],
+    ['strength', 'দক্ষতার ভালো দিক', 'One strength is that I plan my work carefully.', 'স্ট্রেংথ', 'শুরুতে str একসঙ্গে; শেষে ngth ধীরে বলো।'],
+    ['experience', 'অভিজ্ঞতা', 'I gained experience by helping with a college event.', 'এক্সপিরিয়েন্স', 'জোর দ্বিতীয় অংশে; syllable ভাগ করে বলো।'],
+    ['responsibility', 'দায়িত্ব', 'I understand the responsibilities of the role.', 'রেসপনসিবিলিটি', 'জোর চতুর্থ অংশে; ধীরে বলো।'],
+    ['coordinate', 'সমন্বয় করা', 'I coordinated the volunteer schedule.', 'কোঅর্ডিনেট', 'জোর প্রথম অংশে; শেষে nate-এ জোর পড়ে।'],
+    ['reliable', 'নির্ভরযোগ্য', 'My teammates find me reliable.', 'রিলায়েবল', 'জোর দ্বিতীয় অংশে: re-LI-able।'],
+    ['improve', 'উন্নত করা', 'I want to improve my communication skills.', 'ইমপ্রুভ', 'জোর দ্বিতীয় অংশে; শেষে v স্পষ্ট।'],
+  ],
+  mistakes: [
+    ['Myself Rahul. I am passed graduation.', 'I am Rahul. I recently completed my degree.', 'নিজের পরিচয়ে Myself নয়; ডিগ্রি শেষ করলে completed my degree বলো।'],
+    ['I have no experience but I can do all work.', 'I am new to this role, but I am ready to learn and take responsibility.', 'অতিরঞ্জিত দাবি না করে শেখার প্রস্তুতি ও বাস্তব দক্ষতা বলো।'],
+    ['My weakness is I am too perfect.', 'I am working on improving my presentation skills.', 'সত্যিকারের উন্নতির ক্ষেত্র ও কীভাবে কাজ করছ তা নির্দিষ্ট করে বলো।'],
+    ['I did a team work in college.', 'I worked with a team at college.', 'Teamwork সাধারণত এক শব্দ; worked with a team স্বাভাবিক গঠন।'],
+    ['When you give result?', 'When can I expect to hear from you?', 'ইন্টারভিউ শেষে ফল জানার সময় ভদ্রভাবে জানতে When can I expect…? বলো।'],
+  ],
+  roleplay: [
+    ['Please introduce yourself briefly.', 'সংক্ষেপে নিজের পরিচয় দিন।', 'I recently completed my degree and I am interested in office administration.', 'Myself Rahul and I am passed.', 'Myself নয়, I am বলো; ডিগ্রি শেষ করতে completed my degree ব্যবহার করো।'],
+    ['What is one strength you would bring to this role?', 'এই কাজে তোমার একটি শক্তিশালী দিক কী?', 'I am organised and careful when I manage records.', 'I am very best in everything.', 'সাধারণ বড় দাবি না করে কাজের সঙ্গে সম্পর্কিত নির্দিষ্ট দক্ষতা বলো।'],
+    ['Tell me about a time you worked with others.', 'অন্যদের সঙ্গে কাজ করার একটি অভিজ্ঞতা বলো।', 'I coordinated the volunteer list for a college event.', 'I coordinate volunteer yesterday.', 'অতীতের উদাহরণে coordinated বলো এবং কোন কাজে তা স্পষ্ট করো।'],
+    ['What did you do when the schedule changed?', 'সময়সূচি বদলে গেলে তুমি কী করেছিলে?', 'I checked the update and informed the team.', 'I check update and tell team.', 'অতীতের কাজগুলো checked ও informed; the team বলো।'],
+    ['Do you have any questions for us?', 'আমাদের জন্য তোমার কোনো প্রশ্ন আছে?', 'Could you tell me what training is provided for new staff?', 'How much salary now?', 'প্রথমে কাজ শেখা বা দায়িত্বের বিষয়ে প্রাসঙ্গিক প্রশ্ন করো; বেতনও জিজ্ঞেস করা যায়, তবে ভদ্র গঠন ব্যবহার করো।'],
+  ],
+  practice: [
+    ['ইন্টারভিউতে সংক্ষেপে নিজের পরিচয় দাও: ডিগ্রি শেষ করেছ এবং অফিসের কাজে আগ্রহী।', ['I recently completed my degree and I am interested in office work.', 'I have recently graduated and I would like to work in office administration.', 'I completed my degree recently, and I am interested in this role.']],
+    ['নথি গোছানোভাবে রাখতে পারো—এটি দক্ষতা হিসেবে বলো।', ['I am organised and careful with records.', 'I keep records organised and accurate.', 'One of my strengths is keeping information organised.']],
+    ['কলেজের অনুষ্ঠানে দলের কাজ সমন্বয় করেছিলে—উদাহরণ দাও।', ['I coordinated the volunteer list for a college event.', 'I helped organise volunteers for an event at college.', 'For a college event, I worked with a team to manage the schedule.']],
+    ['অভিজ্ঞতা কম হলেও শেখার আগ্রহ আছে—সৎভাবে বলো।', ['I am new to this role, but I am ready to learn.', 'Although I have limited experience, I am eager to learn.', 'I would like to build my skills and take responsibility.']],
+    ['এই পদে কী প্রশিক্ষণ দেওয়া হবে তা জিজ্ঞেস করো।', ['Could you tell me what training is provided for this role?', 'What training do new staff receive?', 'Would you mind explaining the training process?']],
+    ['ইন্টারভিউর শেষে সময় দেওয়ার জন্য ধন্যবাদ জানাও।', ['Thank you for taking the time to meet with me.', 'Thank you for the opportunity to interview.', 'I appreciate your time and consideration.']],
+  ],
+});

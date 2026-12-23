@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S2-04',
+  titleBn: 'কেনাকাটা',
+  minutes: 18,
+  goal: 'দোকানে জিনিসের দাম ও মাপ জানতে, পছন্দের রং বা মাপ চাইতে, বিকল্প দেখতে এবং বিল সম্পর্কে প্রশ্ন করতে শিখবে।',
+  situation: 'কলকাতার একটি পোশাকের দোকানে মিতা একটি নীল কুর্তা কিনতে এসেছে। তার মাপটি নেই, তাই বিক্রয়কর্মীর সাহায্য নিচ্ছে।',
+  speakers: {
+    A: { name: 'Mita', role_bn: 'ক্রেতা' },
+    B: { name: 'Sales assistant', role_bn: 'দোকানের কর্মী' },
+  },
+  dialogue: [
+    ['A', 'Excuse me, how much is this blue kurta?', 'শুনুন, এই নীল কুর্তাটার দাম কত?'],
+    ['B', 'It is twelve hundred rupees. Would you like to try it on?', 'এটার দাম বারোশো টাকা। আপনি কি পরে দেখতে চান?'],
+    ['A', 'Yes, please. Do you have it in a medium size?', 'হ্যাঁ, দয়া করে। এটা কি মিডিয়াম মাপে আছে?'],
+    ['B', 'Let me check. We have one in medium and another in large.', 'দেখে নিচ্ছি। মিডিয়ামে একটি আর লার্জে আরেকটি আছে।'],
+    ['A', 'Could I see the medium one, please?', 'মিডিয়াম মাপেরটা কি দেখতে পারি?'],
+    ['B', 'Certainly. The changing room is just over there.', 'নিশ্চয়ই। পোশাক বদলানোর ঘরটা ওইখানে।'],
+    ['A', 'The fit is good, but do you have a darker shade?', 'মাপটা ঠিক আছে, কিন্তু এর চেয়ে গাঢ় রং আছে?'],
+    ['B', 'Yes, this navy one is the same price.', 'হ্যাঁ, এই নেভি নীলটার দাম একই।'],
+    ['A', 'I will take it. Can I pay by card?', 'আমি এটা নেব। কার্ডে টাকা দিতে পারি?'],
+    ['B', 'Yes. Please tap your card here. Would you like a bag?', 'হ্যাঁ। এখানে কার্ড ছোঁয়ান। ব্যাগ লাগবে?'],
+    ['A', 'No, thank you. Could I have the receipt, please?', 'না, ধন্যবাদ। রসিদটা দেবেন, দয়া করে?'],
+    ['B', 'Of course. Here is your receipt. Have a nice day!', 'অবশ্যই। এই নিন আপনার রসিদ। দিনটি ভালো কাটুক!'],
+  ],
+  vocabulary: [
+    ['price', 'দাম', 'Could you tell me the price?', 'প্রাইস', 'একটি syllable-এ বলো; শেষে s স্পষ্ট।'],
+    ['size', 'মাপ', 'Do you have this in my size?', 'সাইজ', 'প্রথমে s-এর পরে স্বরধ্বনি যোগ কোরো না; জোর একমাত্র অংশে।'],
+    ['medium', 'মাঝারি মাপ', 'I would like to try a medium size.', 'মিডিয়াম', 'তিনটি অংশে বলো: MEE-dee-um; প্রথম অংশে জোর।'],
+    ['fit', 'মাপমতো হওয়া', 'The jacket fits me well.', 'ফিট', 'ছোট স্বরধ্বনি; শেষে t স্পষ্ট করে বলো।'],
+    ['shade', 'রঙের আভা', 'Do you have a darker shade?', 'শেইড', 'শুরুতে sh, শেষে d; একটানা বলো।'],
+    ['receipt', 'রসিদ', 'Please keep the receipt.', 'রিসিট', 'p লেখা থাকলেও শোনা যায় না: re-CEIPT।'],
+    ['exchange', 'বদলে নেওয়া', 'Can I exchange this shirt?', 'এক্সচেঞ্জ', 'জোর দ্বিতীয় অংশে: ex-CHANGE।'],
+    ['discount', 'ছাড়', 'Is there a discount today?', 'ডিসকাউন্ট', 'জোর প্রথম অংশে; শেষে t ধ্বনি রাখো।'],
+  ],
+  mistakes: [
+    ['How much this kurta?', 'How much is this kurta?', 'ইংরেজি প্রশ্নে is বসাতে হবে: How much is this?'],
+    ['Do you have this in medium?', 'Do you have this in a medium size?', 'মাপ বোঝাতে a medium size বা size medium বলো।'],
+    ['I want to try this.', 'Could I try this on?', 'পোশাক পরে দেখা বোঝাতে try on ব্যবহার করো।'],
+    ['I will take this one in card.', 'I will pay for this by card.', 'কার্ড দিয়ে টাকা দেওয়া বোঝাতে pay by card বলো।'],
+    ['Give me bill.', 'Could I have the bill, please?', 'দোকানে জিনিস চাইলে Could I have …, please? ভদ্র শোনায়; bill-এর আগে the বসে।'],
+  ],
+  roleplay: [
+    ['Hello. Can I help you find anything?', 'নমস্কার। কিছু খুঁজতে সাহায্য করব?', 'Yes, I am looking for a black shirt.', 'I am look black shirt.', 'চলমান কাজ বোঝাতে I am looking বলো; look-এর সঙ্গে ing লাগবে।'],
+    ['What size do you need?', 'আপনার কোন মাপ লাগবে?', 'I usually wear a medium. Do you have one?', 'I wearing medium usually.', 'অভ্যাস বোঝাতে I usually wear বলো; wearing এখানে ঠিক নয়।'],
+    ['Here is a medium. Would you like to try it on?', 'এই নিন মিডিয়াম। পরে দেখতে চান?', 'Yes, please. Where is the changing room?', 'Yes, where changing room?', 'প্রশ্নে is যোগ করো: Where is the changing room?'],
+    ['How does it fit?', 'মাপটা কেমন হয়েছে?', 'It fits well. How much is it?', 'It fit me good. How much?', 'বর্তমানকালে it-এর সঙ্গে fits; ভালোভাবে বোঝাতে well ব্যবহার করো।'],
+    ['It is nine hundred rupees. Would you like a bag?', 'নয়শো টাকা। ব্যাগ লাগবে?', 'No, thank you. Could I have the receipt?', 'No, give receipt.', 'ভদ্রভাবে Could I have the receipt, please? বলো।'],
+  ],
+  practice: [
+    ['এই জুতোর দাম কত জিজ্ঞেস করো।', ['How much are these shoes?', 'Could you tell me how much these shoes are?', 'What is the price of these shoes?']],
+    ['জিজ্ঞেস করো জুতোটির সাত নম্বর মাপ আছে কি না।', ['Do you have this in size seven?', 'Do you have a size seven?', 'Is this available in size seven?']],
+    ['জামাটি পরে দেখতে অনুমতি চাও।', ['Could I try this shirt on?', 'May I try this shirt on?', 'Can I try this shirt on, please?']],
+    ['আরও গাঢ় রঙ আছে কি না জিজ্ঞেস করো।', ['Do you have a darker colour?', 'Is this available in a darker shade?', 'Could I see a darker colour?']],
+    ['কার্ডে টাকা দিতে পারবে কি না জিজ্ঞেস করো।', ['Can I pay by card?', 'Could I pay by card?', 'Do you accept card payments?']],
+    ['দোকান থেকে রসিদ চাও।', ['Could I have the receipt, please?', 'May I have the receipt, please?', 'Can I have my receipt?']],
+  ],
+});

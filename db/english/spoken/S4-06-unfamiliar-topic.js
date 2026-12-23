@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S4-06',
+  titleBn: 'অচেনা বিষয়ে বলা',
+  minutes: 22,
+  goal: 'অপরিচিত বিষয়ে সঙ্গে সঙ্গে উত্তর না জানলেও সময় চাইতে, জানা অংশ থেকে শুরু করতে, নিজের অনুমানকে সত্য বলে না চালাতে, প্রাসঙ্গিক প্রশ্ন করতে এবং যুক্তি দিয়ে সংক্ষিপ্ত বক্তব্য গড়তে শিখবে।',
+  situation: 'একটি আলোচনায় সঞ্চালক রাহুলকে শহরের ছাদে বাগান তৈরির উপকারিতা নিয়ে বলতে বলেছেন। বিষয়টি তার নতুন, তাই সে পরিচিত উদাহরণ ও যুক্তি দিয়ে উত্তর সাজাচ্ছে।',
+  speakers: {
+    A: { name: 'Rahul', role_bn: 'আলোচনায় অংশগ্রহণকারী' },
+    B: { name: 'Moderator', role_bn: 'আলোচনার সঞ্চালক' },
+  },
+  dialogue: [
+    ['A', 'What do you think about rooftop gardens in cities?', 'শহরে ছাদের বাগান সম্পর্কে তোমার কী মনে হয়?'],
+    ['B', 'I have not studied the topic in detail, so let me think for a moment.', 'বিষয়টি বিস্তারিত পড়িনি, তাই একটু ভেবে নিই।'],
+    ['A', 'Of course. You can start with what you already know.', 'অবশ্যই। তুমি যা জানো তা দিয়ে শুরু করতে পারো।'],
+    ['B', 'I know that plants need sunlight, water, and suitable containers.', 'আমি জানি গাছের রোদ, জল এবং উপযুক্ত পাত্র দরকার।'],
+    ['A', 'How might that work on a building roof?', 'বাড়ির ছাদে সেটা কীভাবে করা যেতে পারে?'],
+    ['B', 'A small garden could use pots or raised boxes, if the roof is safe for them.', 'ছাদটি নিরাপদ হলে ছোট বাগানে টব বা উঁচু বাক্স ব্যবহার করা যেতে পারে।'],
+    ['A', 'What possible benefit can you think of?', 'কী কী উপকার হতে পারে বলে মনে করো?'],
+    ['B', 'It may provide a pleasant green space. Plants might also give people a chance to learn gardening.', 'এতে মনোরম সবুজ জায়গা হতে পারে। গাছ মানুষকে বাগান শেখার সুযোগও দিতে পারে।'],
+    ['A', 'Are there any challenges?', 'কোনো অসুবিধা আছে?'],
+    ['B', 'Yes. People would need to check water access, drainage, and the building rules.', 'হ্যাঁ। জল পাওয়া, জল বেরোনোর ব্যবস্থা এবং ভবনের নিয়ম দেখে নিতে হবে।'],
+    ['A', 'So would you recommend that every building make a garden?', 'তাহলে কি প্রতিটি ভবনে বাগান করার পরামর্শ দেবে?'],
+    ['B', 'Not necessarily. I would first ask an expert to check whether the roof is suitable.', 'অবশ্যই নয়। আগে বিশেষজ্ঞকে দিয়ে দেখতে বলব ছাদটি উপযুক্ত কি না।'],
+  ],
+  vocabulary: [
+    ['unfamiliar', 'অপরিচিত', 'The topic was unfamiliar, so I asked a question.', 'আনফ্যামিলিয়ার', 'জোর দ্বিতীয় অংশে; প্রথমে un ছোট করে বলো।'],
+    ['in detail', 'বিস্তারিতভাবে', 'I have not studied the subject in detail.', 'ইন ডিটেইল', 'detail-এ প্রথম অংশে জোর; পরিষ্কারভাবে syllable ভাগ করো।'],
+    ['suitable', 'উপযুক্ত', 'Choose a suitable container for the plant.', 'সুটেবল', 'জোর প্রথম অংশে; শেষে table-এর মতো ছোট sound।'],
+    ['possible', 'সম্ভাব্য', 'One possible benefit is a green space.', 'পসিবল', 'জোর প্রথম অংশে; শেষে ble ছোট করে বলো।'],
+    ['challenge', 'চ্যালেঞ্জ / অসুবিধা', 'Water access can be a challenge.', 'চ্যালেঞ্জ', 'জোর প্রথম অংশে; শুরুতে ch স্পষ্ট।'],
+    ['drainage', 'জল বেরোনোর ব্যবস্থা', 'Good drainage helps protect the roof.', 'ড্রেনেজ', 'জোর প্রথম অংশে; শেষে ge জ ধ্বনি।'],
+    ['assumption', 'অনুমান', 'That is an assumption, not a confirmed fact.', 'অ্যাসাম্পশন', 'জোর দ্বিতীয় অংশে; p ও sh পরিষ্কার।'],
+    ['evidence', 'প্রমাণ', 'We need evidence before making a strong claim.', 'এভিডেন্স', 'জোর প্রথম অংশে; শেষে dʒ ধ্বনি।'],
+  ],
+  mistakes: [
+    ['I don\'t know anything about this topic.', 'I have not studied the topic in detail, but I can share one thought.', 'সব জানি না বলে কথা থামিও না; সততার সঙ্গে যা জানো তা থেকে শুরু করো।'],
+    ['Rooftop gardens always make buildings cooler.', 'Rooftop gardens may help create shade, but the result depends on the building.', 'প্রমাণ ছাড়া always-এর মতো নিশ্চিত দাবি কোরো না; শর্ত ও সীমা বোঝাও।'],
+    ['I think maybe it is good because good.', 'One possible benefit is that it creates a green space for residents.', 'অস্পষ্ট good-এর বদলে নির্দিষ্ট উপকার ও কারণ বলো।'],
+    ['The roof is safe, I think.', 'An expert should check whether the roof is safe.', 'নিরাপত্তা অনুমান করে নিশ্চিত কোরো না; যোগ্য ব্যক্তির পরীক্ষা দরকার বোঝাও।'],
+    ['I don\'t know, you tell me.', 'Could you clarify whether you mean the cost or the environmental impact?', 'উত্তর না জানলে প্রাসঙ্গিক প্রশ্ন করে বিষয়টির দিক পরিষ্কার করো।'],
+  ],
+  roleplay: [
+    ['What is your first thought about rooftop gardens?', 'ছাদের বাগান নিয়ে তোমার প্রথম ভাবনা কী?', 'I have not studied it in detail, but I can share one thought.', 'I do not know this.', 'বিষয় নতুন হলেও যা জানো তা ভাগ করবে বলে জানাও; উত্তর পুরোপুরি বন্ধ কোরো না।'],
+    ['What does a plant need to grow?', 'গাছ বড় হতে কী দরকার?', 'Plants need sunlight, water, and a suitable place to grow.', 'Plant needs many things.', 'পরিচিত তথ্য থেকে নির্দিষ্ট তিনটি বিষয় বলো; plant plural হলে need ব্যবহার করো।'],
+    ['How could that idea work on a roof?', 'ছাদে ভাবনাটি কীভাবে কাজে লাগতে পারে?', 'People could use pots, if the roof is suitable and safe.', 'We put all plants roof.', 'নিরাপত্তার শর্তটি উল্লেখ করো; সব ছাদ উপযুক্ত ধরে নিও না।'],
+    ['What might be one benefit and one challenge?', 'একটি উপকার ও একটি অসুবিধা কী হতে পারে?', 'It may create a green space, but water and drainage need planning.', 'It is good and no problem.', 'সম্ভাব্যতার ভাষা may ব্যবহার করো; উপকারের সঙ্গে বাস্তব চ্যালেঞ্জও বলো।'],
+    ['Would you recommend every building to do this?', 'প্রতিটি ভবনে এটি করার পরামর্শ দেবে?', 'Not necessarily. An expert should first check the roof.', 'Yes every roof is safe.', 'যাচাই না করে সার্বিক দাবি কোরো না; সতর্কভাবে Not necessarily বলো।'],
+  ],
+  practice: [
+    ['বিষয়টি নতুন, তবে একটি ভাবনা ভাগ করবে—এভাবে শুরু করো।', ['I have not studied the topic in detail, but I can share one thought.', 'I am not an expert, but I know a little about the subject.', 'This is a new topic for me. Let me think for a moment.']],
+    ['গাছের জন্য রোদ ও জল দরকার—পরিচিত তথ্য দিয়ে বলো।', ['Plants need sunlight and water.', 'Most plants need light and water to grow.', 'A plant needs sunlight, water, and a suitable place.']],
+    ['ছাদের বাগানের একটি সম্ভাব্য উপকার বলো, নিশ্চিত দাবি নয়।', ['A rooftop garden may create a pleasant green space.', 'It could give residents a place to grow plants.', 'One possible benefit is a chance to learn gardening.']],
+    ['একটি চ্যালেঞ্জ উল্লেখ করো: জল বেরোনোর ব্যবস্থা।', ['Good drainage would need to be planned.', 'Drainage could be one challenge.', 'People would need to check how water drains from the roof.']],
+    ['নিরাপত্তার বিষয়ে অনুমান না করে বিশেষজ্ঞের পরামর্শ চাও।', ['An expert should check whether the roof is safe.', 'We should ask a qualified person to assess the roof.', 'I would not assume every roof can support a garden.']],
+    ['প্রশ্নটি খরচ, না পরিবেশের প্রভাব—তা পরিষ্কার করতে জিজ্ঞেস করো।', ['Could you clarify whether you mean the cost or the environmental impact?', 'Are you asking about the cost or the effect on the environment?', 'Which aspect would you like me to discuss: cost or environmental impact?']],
+  ],
+});

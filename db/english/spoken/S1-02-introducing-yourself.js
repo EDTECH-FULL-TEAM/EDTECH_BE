@@ -4,7 +4,8 @@
 module.exports = {
   id: 'S1-02',
   level: 'S1',
-  status: 'DRAFT',
+  status: 'PUBLISHED',
+  review: { by: 'Owner', at: '2026-12-18', notes: 'Published at owner request.' },
   title: { en: 'Introducing yourself', bn: 'নিজের পরিচয় দেওয়া' },
   minutes: 15,
   goal_bn: 'নাম, কোথা থেকে এসেছ, কী পড়ো বা কী করো, শখ কী — এগুলো ছোট ছোট সঠিক বাক্যে বলতে শিখবে।',

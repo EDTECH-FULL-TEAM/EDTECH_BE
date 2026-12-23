@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S3-01',
+  titleBn: 'ইংরেজিতে ভাবা',
+  minutes: 20,
+  goal: 'বাংলা থেকে প্রতিটি শব্দ অনুবাদ না করে ছোট, পরিষ্কার ইংরেজি বাক্যে ভাবতে, পরিচিত শব্দ দিয়ে কথা চালাতে এবং নিজের দৈনন্দিন কাজ বর্ণনা করতে শিখবে।',
+  situation: 'মিতু প্রতিদিনের কাজ ইংরেজিতে বলতে চায়, কিন্তু নিখুঁত শব্দ খুঁজতে গিয়ে থেমে যায়। রোহন তাকে ছোট বাক্যে ভাবার অনুশীলন শেখাচ্ছে।',
+  speakers: {
+    A: { name: 'Mitu', role_bn: 'ইংরেজি শিখছে এমন ছাত্রী' },
+    B: { name: 'Rohan', role_bn: 'তার অনুশীলনের সঙ্গী' },
+  },
+  dialogue: [
+    ['A', 'I want to describe my day in English, but I translate every sentence first.', 'আমি আমার দিনটা ইংরেজিতে বলতে চাই, কিন্তু আগে প্রতিটি বাক্য অনুবাদ করি।'],
+    ['B', 'That is common. Start with one short sentence about what you are doing now.', 'এটা অনেকেরই হয়। এখন তুমি কী করছ, তা নিয়ে একটি ছোট বাক্য দিয়ে শুরু করো।'],
+    ['A', 'I am sitting by the window and reviewing my notes.', 'আমি জানালার পাশে বসে নোটগুলো দেখছি।'],
+    ['B', 'Good. You pictured the action and used words you already know.', 'ভালো। তুমি কাজটা কল্পনা করে পরিচিত শব্দ ব্যবহার করেছ।'],
+    ['A', 'What if I cannot remember the exact word for something?', 'কোনো কিছুর ঠিক শব্দ মনে না পড়লে কী করব?'],
+    ['B', 'Describe it simply. You can say, "the tool we use to open a bottle."', 'সহজ করে সেটার বর্ণনা দাও। বলতে পারো, "বোতল খোলার কাজে যে জিনিস ব্যবহার করি।"'],
+    ['A', 'So I do not have to stop and search for a perfect word?', 'তাহলে নিখুঁত শব্দ খুঁজতে গিয়ে থেমে যেতে হবে না?'],
+    ['B', 'Exactly. Use a simple word, an example, or a short explanation.', 'ঠিক তাই। সহজ শব্দ, উদাহরণ বা ছোট ব্যাখ্যা ব্যবহার করো।'],
+    ['A', 'I can connect my ideas with then, after that, and because.', 'Then, after that এবং because দিয়ে ভাবনাগুলো জুড়তে পারি।'],
+    ['B', 'Yes. Make three short sentences about your morning routine.', 'হ্যাঁ। সকালের কাজ নিয়ে তিনটি ছোট বাক্য বলো।'],
+    ['A', 'I get up at seven. Then I make tea. After that, I read for twenty minutes.', 'আমি সাতটায় উঠি। তারপর চা বানাই। তার পরে কুড়ি মিনিট পড়ি।'],
+    ['B', 'That is clear and easy to follow. Practise a little every day.', 'কথাগুলো পরিষ্কার এবং সহজে বোঝা যায়। প্রতিদিন অল্প করে অনুশীলন করো।'],
+  ],
+  vocabulary: [
+    ['routine', 'দৈনন্দিন কাজের ধারা', 'My morning routine is quite simple.', 'রুটিন', 'জোর দ্বিতীয় অংশে: rou-TINE।'],
+    ['describe', 'বর্ণনা করা', 'Can you describe your neighbourhood?', 'ডিসক্রাইব', 'জোর দ্বিতীয় অংশে; শুরুতে d-এর পরে consonant cluster আছে।'],
+    ['translate', 'অনুবাদ করা', 'Try not to translate every word.', 'ট্রান্সলেট', 'জোর দ্বিতীয় অংশে: trans-LATE।'],
+    ['detail', 'বিস্তারিত তথ্য', 'Add one detail to your answer.', 'ডিটেইল', 'জোর প্রথম অংশে: DE-tail।'],
+    ['connect', 'জুড়ে দেওয়া', 'Use then to connect two ideas.', 'কানেক্ট', 'জোর দ্বিতীয় অংশে: con-NECT।'],
+    ['pause', 'বিরতি', 'A short pause can help you think.', 'পজ', 'এক syllable; শেষে z ধ্বনি।'],
+    ['phrase', 'শব্দগুচ্ছ / বাক্যাংশ', 'Learn one useful phrase each day.', 'ফ্রেইজ', 'শুরুতে fr একসঙ্গে বলো; শেষে z।'],
+    ['simple', 'সহজ', 'Use a simple word if you forget one.', 'সিম্পল', 'জোর প্রথম অংশে; শেষে consonant-টি স্পষ্ট।'],
+  ],
+  mistakes: [
+    ['I daily wake up in seven.', 'I wake up at seven every day.', 'নির্দিষ্ট সময়ের আগে at; everyday নয়, বাক্যে every day দুই শব্দে।'],
+    ['I am go to class now.', 'I am going to class now.', 'এখন চলমান কাজের জন্য am-এর পরে verb-ing বসে।'],
+    ['I have a confusion.', 'I am confused. / I have a question.', 'Confusion-কে “have” দিয়ে বলার চেয়ে I am confused বা I have a question স্বাভাবিক।'],
+    ['I cannot remember the word, so I am stop.', 'I cannot remember the word, so I will describe it.', 'কথা চালাতে পরিচিত শব্দ দিয়ে বর্ণনা করো; ভবিষ্যৎ সিদ্ধান্তে will ব্যবহার করো।'],
+    ['I went to market and after I eat.', 'I went to the market, and after that I ate.', 'নির্দিষ্ট বাজারের আগে the এবং অতীত ঘটনার জন্য ate; ধারাবাহিকতা বোঝাতে after that।'],
+  ],
+  roleplay: [
+    ['Tell me what you are doing right now.', 'এখন তুমি কী করছ বলো।', 'I am sitting by the window and reading.', 'I sitting window read.', 'চলমান কাজের জন্য I am sitting; জায়গা বোঝাতে by the window বলো।'],
+    ['What do you do after breakfast?', 'জলখাবারের পরে কী করো?', 'After breakfast, I review my notes.', 'After breakfast notes review I.', 'ইংরেজিতে কর্তা আগে: I review my notes।'],
+    ['What if you forget a word while speaking?', 'কথা বলার সময় শব্দ ভুলে গেলে কী করবে?', 'I will describe it with a simple example.', 'I stop until word remember.', 'শব্দ ভুললে থেমে না থেকে সহজ উদাহরণে বর্ণনা করার চেষ্টা করো।'],
+    ['How can you connect the next idea?', 'পরের ভাবনাটা কীভাবে জুড়বে?', 'I can say then, after that, or because.', 'I say then after that because all.', 'একটি উপযুক্ত linking word বেছে নাও; সবগুলো একসঙ্গে বলার দরকার নেই।'],
+    ['Can you tell me your morning routine in three sentences?', 'তিনটি বাক্যে সকালের কাজ বলতে পারো?', 'I get up at seven. Then I make tea. After that, I read.', 'I wake seven tea make book reading.', 'ছোট পূর্ণ বাক্য বলো; at seven, then এবং after that দিয়ে ক্রম সাজাও।'],
+  ],
+  practice: [
+    ['বলো যে তুমি এখন নোটগুলো দেখছ।', ['I am reviewing my notes now.', 'I am looking at my notes now.', 'I am going through my notes now.']],
+    ['বলো তুমি প্রতিদিন সাতটায় ওঠো।', ['I get up at seven every day.', 'I wake up at seven every day.', 'I usually get up at seven.']],
+    ['শব্দ মনে না পড়লে সহজ করে বর্ণনা করবে বলে জানাও।', ['If I forget a word, I will describe it simply.', 'I will explain it with simple words if I forget the word.', 'If I cannot remember a word, I will give an example.']],
+    ['Then দিয়ে পরের কাজটি জুড়ো: চা বানানোর পরে পড়ো।', ['Then I study.', 'After that, I study.', 'I make tea, and then I study.']],
+    ['তুমি নিখুঁত শব্দ খুঁজতে গিয়ে থেমে যাও না—এ কথা বলো।', ['I do not stop to look for a perfect word.', 'I try not to stop when I forget a word.', 'I keep speaking with simple words.']],
+    ['তোমার সকাল নিয়ে একটি সংক্ষিপ্ত বর্ণনা দাও।', ['I get up early, make tea, and read my notes.', 'I have tea and study before class.', 'My morning routine is simple: I get up, have tea, and read.']],
+  ],
+});

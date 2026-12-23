@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S2-06',
+  titleBn: 'রাস্তা জিজ্ঞেস করা',
+  minutes: 18,
+  goal: 'অপরিচিত জায়গায় ভদ্রভাবে রাস্তা জানতে, বাঁ-ডান ও সোজা যাওয়ার নির্দেশ বুঝতে, দূরত্ব জানতে এবং পথ নিশ্চিত করতে শিখবে।',
+  situation: 'একজন পরীক্ষার্থী কলকাতার কলেজ স্ট্রিটে বইয়ের দোকান খুঁজছে। সে কাছের চায়ের দোকানের কর্মীর কাছে পথ জিজ্ঞেস করছে।',
+  speakers: {
+    A: { name: 'Sumit', role_bn: 'পথ খুঁজছেন এমন পথচারী' },
+    B: { name: 'Shopkeeper', role_bn: 'স্থানীয় দোকানি' },
+  },
+  dialogue: [
+    ['A', 'Excuse me, could you help me find College Street?', 'শুনুন, কলেজ স্ট্রিট খুঁজে পেতে একটু সাহায্য করবেন?'],
+    ['B', 'Of course. Are you looking for the bookshops?', 'অবশ্যই। আপনি কি বইয়ের দোকানগুলো খুঁজছেন?'],
+    ['A', 'Yes. Is it far from here?', 'হ্যাঁ। এখান থেকে কি অনেক দূর?'],
+    ['B', 'Not really. Walk straight for about five minutes.', 'তেমন নয়। প্রায় পাঁচ মিনিট সোজা হাঁটুন।'],
+    ['A', 'Should I turn left at the crossing?', 'মোড়ে কি বাঁ দিকে ঘুরব?'],
+    ['B', 'No, turn right at the crossing and pass the bank.', 'না, মোড়ে ডান দিকে ঘুরে ব্যাঙ্কটি পেরিয়ে যান।'],
+    ['A', 'Will I see the university gate on the way?', 'পথে কি বিশ্ববিদ্যালয়ের গেট দেখতে পাব?'],
+    ['B', 'Yes. The bookshops are opposite the main gate.', 'হ্যাঁ। বইয়ের দোকানগুলো মূল গেটের উল্টো দিকে।'],
+    ['A', 'Let me check: right at the crossing, then opposite the gate?', 'একবার মিলিয়ে নিই: মোড়ে ডান দিকে, তারপর গেটের উল্টো দিকে?'],
+    ['B', 'That is right. You can ask at the gate if you need more help.', 'ঠিক তাই। আরও সাহায্য দরকার হলে গেটে জিজ্ঞেস করতে পারেন।'],
+    ['A', 'Thank you. Is there a bus stop nearby for the return trip?', 'ধন্যবাদ। ফেরার জন্য কাছাকাছি বাসস্টপ আছে?'],
+    ['B', 'Yes, there is one beside the bank. Have a good day!', 'হ্যাঁ, ব্যাঙ্কের পাশে একটি আছে। দিনটি ভালো কাটুক!'],
+  ],
+  vocabulary: [
+    ['crossing', 'রাস্তার মোড় / পারাপার', 'Turn right at the next crossing.', 'ক্রসিং', 'প্রথম অংশে জোর; শেষে ing-এর ng নাক দিয়ে।'],
+    ['straight', 'সোজা', 'Walk straight for two minutes.', 'স্ট্রেইট', 'শুরুতে str একসঙ্গে বলো; শেষে t শোনা যায়।'],
+    ['turn', 'মোড় নেওয়া', 'Turn left after the bridge.', 'টার্ন', 'এক syllable-এ বলো; r হালকা।'],
+    ['opposite', 'উল্টো দিকে / বিপরীতে', 'The bank is opposite the post office.', 'অপোজিট', 'জোর প্রথম অংশে: OP-po-site।'],
+    ['nearby', 'কাছাকাছি', 'Is there a bus stop nearby?', 'নিয়ারবাই', 'দুটি অংশে বলো; জোর প্রথম অংশে।'],
+    ['landmark', 'চেনা নিদর্শন / পরিচিত জায়গা', 'The clock tower is an easy landmark.', 'ল্যান্ডমার্ক', 'প্রথম অংশে জোর; land ও mark স্পষ্ট বলো।'],
+    ['intersection', 'একাধিক রাস্তার সংযোগস্থল', 'Wait at the intersection.', 'ইন্টারসেকশন', 'জোর তৃতীয় অংশে; ধীরে syllable ভাগ করে বলো।'],
+    ['block', 'রাস্তার এক অংশ', 'The clinic is one block away.', 'ব্লক', 'এক syllable; শুরুতে bl একসঙ্গে বলো।'],
+  ],
+  mistakes: [
+    ['Where is go to the post office?', 'How do I get to the post office?', 'রাস্তা জানতে How do I get to …? বলো; is go একসঙ্গে ব্যবহার হয় না।'],
+    ['Turn to left.', 'Turn left.', 'দিক নির্দেশে সাধারণত turn left বা turn right বলো; to লাগে না।'],
+    ['Go straight five minutes.', 'Go straight for five minutes.', 'কতক্ষণ হাঁটতে হবে বোঝাতে for five minutes বলো।'],
+    ['The bank is in front of the school.', 'The bank is opposite the school.', 'দুই জায়গা রাস্তার দুই পাশে মুখোমুখি হলে opposite ব্যবহার করো; in front of মানে সামনে।'],
+    ['How far is the market from here to?', 'How far is the market from here?', 'How far প্রশ্নে গন্তব্যের পরে to লাগে না।'],
+  ],
+  roleplay: [
+    ['Hello. Can I help you?', 'নমস্কার। সাহায্য করতে পারি?', 'Could you tell me how to get to the bus station?', 'How bus station go?', 'রাস্তা জানতে Could you tell me how to get to …? বলো।'],
+    ['Walk straight until you reach the post office.', 'ডাকঘর পর্যন্ত সোজা হাঁটুন।', 'Is the post office far from here?', 'Post office far how?', 'How far is … from here? সম্পূর্ণ প্রশ্নের স্বাভাবিক গঠন।'],
+    ['It is about three minutes away.', 'প্রায় তিন মিনিটের পথ।', 'Should I turn left after the post office?', 'I turn left after post office?', 'নিশ্চিত হতে Should I turn left …? বলে প্রশ্ন করো; post office-র আগে the বসাও।'],
+    ['Yes, then cross the road at the lights.', 'হ্যাঁ, তারপর সিগন্যালের কাছে রাস্তা পার হন।', 'Will I see the bus station from there?', 'I see bus station there?', 'ভবিষ্যতে দেখতে পাবে কি না জানতে Will I see …? ব্যবহার করো।'],
+    ['You will see it beside the pharmacy.', 'ওটা ফার্মেসির পাশে দেখতে পাবেন।', 'Thank you. I will follow those directions.', 'Thank you, I follow direction.', 'সিদ্ধান্ত জানাতে I will follow বলো; direction গুনে বললে directions হবে।'],
+  ],
+  practice: [
+    ['ভদ্রভাবে জিজ্ঞেস করো, কীভাবে বাসস্টপে পৌঁছবে।', ['Could you tell me how to get to the bus stop?', 'How do I get to the bus stop?', 'Could you show me the way to the bus stop?']],
+    ['সোজা পাঁচ মিনিট হাঁটতে বলো।', ['Walk straight for five minutes.', 'Go straight for about five minutes.', 'Continue straight for five minutes.']],
+    ['পরের মোড়ে বাঁ দিকে ঘুরতে হবে কি না জিজ্ঞেস করো।', ['Should I turn left at the next crossing?', 'Do I turn left at the next crossing?', 'Is the next turn on the left?']],
+    ['জায়গাটি এখান থেকে কত দূরে জানতে চাও।', ['How far is it from here?', 'How far is the station from here?', 'Is it far from here?']],
+    ['ব্যাঙ্কের উল্টো দিকে বইয়ের দোকান আছে বলে জানাও।', ['The bookshop is opposite the bank.', 'The bookshops are opposite the bank.', 'You will find the bookshop across from the bank.']],
+    ['পথ দেখানোর জন্য ধন্যবাদ দাও।', ['Thank you for the directions.', 'Thanks for your help.', 'I appreciate your help.']],
+  ],
+});

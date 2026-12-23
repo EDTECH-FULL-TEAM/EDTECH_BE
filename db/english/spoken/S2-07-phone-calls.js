@@ -1,0 +1,60 @@
+'use strict';
+const { createBookModule } = require('./bookModule');
+
+module.exports = createBookModule({
+  id: 'S2-07',
+  titleBn: 'ফোনে কথা',
+  minutes: 18,
+  goal: 'ফোনে নিজের পরিচয় দিতে, কার সঙ্গে কথা বলতে চাও জানাতে, অপর পক্ষ ব্যস্ত থাকলে বার্তা রাখতে এবং শোনা তথ্য নিশ্চিত করতে শিখবে।',
+  situation: 'রাহুল একটি কোচিং সেন্টারে ফোন করে পরের ক্লাসের সময় জানতে চাইছে। রিসেপশনের কর্মী তাকে সাহায্য করছেন।',
+  speakers: {
+    A: { name: 'Rahul', role_bn: 'ফোন করা ছাত্র' },
+    B: { name: 'Receptionist', role_bn: 'রিসেপশনের কর্মী' },
+  },
+  dialogue: [
+    ['A', 'Hello, this is Rahul Das. May I speak to Ms Roy, please?', 'হ্যালো, আমি রাহুল দাস বলছি। মিস রায়ের সঙ্গে কথা বলতে পারি?'],
+    ['B', 'I am sorry, she is in a class right now.', 'দুঃখিত, তিনি এখন ক্লাসে আছেন।'],
+    ['A', 'No problem. Could you tell me when she will be free?', 'কোনো অসুবিধা নেই। তিনি কখন ফাঁকা হবেন বলতে পারবেন?'],
+    ['B', 'She should be available after three thirty.', 'সাড়ে তিনটের পরে তিনি সময় দিতে পারবেন।'],
+    ['A', 'Would you mind taking a message for her?', 'তার জন্য একটি বার্তা নিলে অসুবিধা হবে?'],
+    ['B', 'Not at all. What would you like me to tell her?', 'একদম না। তাঁকে কী বলব?'],
+    ['A', 'Please tell her I called about the Saturday class schedule.', 'শনিবারের ক্লাসের সময়সূচি নিয়ে আমি ফোন করেছিলাম, এটা তাঁকে বলবেন।'],
+    ['B', 'Certainly. May I have your phone number in case she needs to call back?', 'অবশ্যই। তিনি ফেরত ফোন করলে কাজে লাগবে, আপনার নম্বরটি দেবেন?'],
+    ['A', 'Yes, it is 98310 24680. Let me repeat it: 98310 24680.', 'হ্যাঁ, ৯৮৩১০ ২৪৬৮০। আবার বলছি: ৯৮৩১০ ২৪৬৮০।'],
+    ['B', 'Thank you. I have written it down correctly.', 'ধন্যবাদ। আমি নম্বরটি ঠিক করে লিখে নিয়েছি।'],
+    ['A', 'Could you ask her to call me after class, please?', 'ক্লাসের পরে আমাকে ফোন করতে তাঁকে বলবেন, দয়া করে?'],
+    ['B', 'Of course. I will pass on your message. Goodbye.', 'অবশ্যই। আপনার বার্তাটি তাঁকে জানিয়ে দেব। বিদায়।'],
+  ],
+  vocabulary: [
+    ['available', 'সময় দিতে পারবেন / ফাঁকা', 'The teacher is available after three.', 'অ্যাভেইলেবল', 'জোর দ্বিতীয় অংশে: a-VAIL-able।'],
+    ['message', 'বার্তা', 'Can I leave a message?', 'মেসেজ', 'জোর প্রথম অংশে; শেষে জ ধ্বনি স্পষ্ট।'],
+    ['call back', 'ফেরত ফোন করা', 'I will call you back this evening.', 'কল ব্যাক', 'দুটি শব্দ আলাদা শোনাও; call-এ aw ধ্বনি।'],
+    ['repeat', 'আবার বলা', 'Could you repeat the number?', 'রিপিট', 'জোর দ্বিতীয় অংশে: re-PEAT।'],
+    ['number', 'নম্বর', 'Let me check the phone number.', 'নাম্বার', 'প্রথম অংশে জোর; শেষে r হালকা।'],
+    ['hold', 'অপেক্ষা করা', 'Please hold for a moment.', 'হোল্ড', 'এক syllable-এ বলো; l ও d দুটোই হালকা শোনাও।'],
+    ['line', 'ফোন সংযোগ', 'The line is busy right now.', 'লাইন', 'এক syllable; শেষের n স্পষ্ট।'],
+    ['appointment', 'আগে থেকে ঠিক করা সময়', 'I would like to make an appointment.', 'অ্যাপয়েন্টমেন্ট', 'জোর দ্বিতীয় অংশে; ধীরে চারটি অংশে বলো।'],
+  ],
+  mistakes: [
+    ['I am Rahul speaking.', 'This is Rahul speaking. / I am Rahul.', 'ফোনে নিজের পরিচয়ে This is … speaking স্বাভাবিক; দুটো গঠন মিশিও না।'],
+    ['Can I talk with Ms Roy?', 'May I speak to Ms Roy, please?', 'ফোনে কারও সঙ্গে কথা চাইতে May I speak to …? ভদ্র ও প্রচলিত।'],
+    ['Tell her I am called.', 'Please tell her I called.', 'আগে ফোন করেছিলে বোঝাতে I called বলো; passive am called মানে নামকরণ।'],
+    ['I will call back you.', 'I will call you back.', 'Call back phrasal verb-এর object মাঝখানে বসে: call you back।'],
+    ['Can you repeat again the number?', 'Could you repeat the number, please?', 'Repeat মানেই আবার বলা; আবার বোঝাতে again দরকার নেই।'],
+  ],
+  roleplay: [
+    ['Good afternoon. How can I help you?', 'শুভ অপরাহ্ন। কীভাবে সাহায্য করতে পারি?', 'Hello, this is Rahul Das. May I speak to Ms Roy?', 'Hello, Rahul. Give Ms Roy.', 'ফোনে পরিচয় ও অনুরোধ একসঙ্গে ভদ্রভাবে বলো: This is … May I speak to …?'],
+    ['I am afraid she is teaching right now.', 'দুঃখিত, তিনি এখন পড়াচ্ছেন।', 'No problem. When will she be available?', 'When she free?', 'সঠিক প্রশ্ন: When will she be available? will কর্তার আগে বসে।'],
+    ['She should be free at four.', 'চারটের সময় তিনি ফাঁকা হতে পারেন।', 'Could I leave a message for her?', 'I leave message her.', 'ভদ্রভাবে অনুমতি চাইতে Could I leave a message? বলো; for her ব্যবহার করো।'],
+    ['Certainly. What would you like me to tell her?', 'অবশ্যই। তাঁকে কী বলব?', 'Please tell her I called about the class schedule.', 'Tell her I call class schedule.', 'আগে ফোন করেছিলে, তাই I called; বিষয়ের আগে about বসে।'],
+    ['Would you like her to call you back?', 'তিনি কি আপনাকে ফেরত ফোন করবেন?', 'Yes, please. Thank you for your help.', 'Yes call me back her.', 'অনুরোধে Yes, please বলো; তিনি ফেরত ফোন করবেন বোঝাতে ask her to call me back।'],
+  ],
+  practice: [
+    ['ফোনে নিজের নাম বলে মিস রায়ের সঙ্গে কথা চাই।', ['Hello, this is Rahul Das. May I speak to Ms Roy, please?', 'This is Rahul. Could I speak to Ms Roy?', 'May I speak to Ms Roy, please?']],
+    ['বলো যে তিনি এখন ক্লাসে আছেন।', ['She is in a class right now.', 'She is teaching at the moment.', 'She is not available right now.']],
+    ['তাঁর জন্য একটি বার্তা রাখতে পারো কি না জিজ্ঞেস করো।', ['Could I leave a message for her?', 'May I leave her a message?', 'Would it be possible to leave a message?']],
+    ['শনিবারের সময়সূচি নিয়ে ফোন করেছিলে—এই বার্তাটি দিতে বলো।', ['Please tell her I called about the Saturday schedule.', 'Could you tell her that I called about Saturday\'s class schedule?', 'Please let her know I called about the Saturday class.']],
+    ['তোমাকে ফেরত ফোন করতে তাঁকে অনুরোধ করো।', ['Could you ask her to call me back?', 'Please ask her to call me after class.', 'Would you tell her to call me back, please?']],
+    ['নম্বরটি আবার বলে কর্মীকে নিশ্চিত করো।', ['Let me repeat my number.', 'The number is 98310 24680.', 'I will say the number once more.']],
+  ],
+});
