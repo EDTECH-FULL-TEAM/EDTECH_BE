@@ -1,0 +1,304 @@
+{
+  "id": "plantation_crops",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": { "bn": "চা, কফি, রবার, আখ ও উদ্যান ফসল", "en": "Tea, coffee, rubber, sugarcane and horticulture" },
+  "summary": {
+    "bn": "বাগিচা ও অর্থকরী ফসল: চা-কফি-রবারের জলবায়ু, মাটি ও অঞ্চল, ভারতে চা-বাগানের শুরু, অ্যারাবিকা কফির ইতিহাস, আখের শর্ত ও অঞ্চল, আর কোন রাজ্যের কোন ফল বিখ্যাত।",
+    "en": "Plantation and cash crops: climate, soil and regions of tea, coffee and rubber, the start of tea estates, Arabica coffee, sugarcane needs and regions, and famous fruits by state."
+  },
+  "tags": ["plantation", "tea", "coffee", "rubber", "sugarcane", "horticulture"],
+  "groups": [
+    {
+      "id": "tea",
+      "title": { "bn": "চা", "en": "Tea" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান চা অঞ্চল: অসম, পশ্চিমবঙ্গ, তামিলনাড়ু, কেরল; অন্য চা রাজ্য: হিমাচলপ্রদেশ, উত্তরাখণ্ড, মেঘালয়, অন্ধ্রপ্রদেশ, ত্রিপুরা।", "en": "Picture: map of India with states coloured — Main tea areas: Assam, West Bengal, Tamil Nadu, Kerala; Other tea states: Himachal Pradesh, Uttarakhand, Meghalaya, Andhra Pradesh, Tripura." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c12"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান চা অঞ্চল", "en": "Main tea areas"}, "states": ["assam", "west_bengal", "tamil_nadu", "kerala"], "tone": "emerald" },
+            { "label": {"bn": "অন্য চা রাজ্য", "en": "Other tea states"}, "states": ["himachal_pradesh", "uttarakhand", "meghalaya", "andhra_pradesh", "tripura"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "plantation_list", "level": 1,
+          "label": { "bn": "ভারতের বাগিচা ফসল", "en": "Plantation crops of India" },
+          "value": { "bn": "চা, কফি, রবার, আখ, কলা ইত্যাদি", "en": "Tea, coffee, rubber, sugarcane, banana, etc." },
+          "claims": ["c31"] },
+        { "id": "tea_plantation", "level": 1,
+          "label": { "bn": "চা: পরিচয়", "en": "Tea: basics" },
+          "value": { "bn": "বাগিচা কৃষির উদাহরণ ও পানীয় ফসল; ভারতে প্রথম আনে ব্রিটিশরা, এখন বেশিরভাগ বাগান ভারতীয়দের মালিকানায়", "en": "A plantation and beverage crop, introduced by the British; most estates are now Indian-owned" },
+          "claims": ["c10"] },
+        { "id": "tea_climate", "level": 1,
+          "label": { "bn": "জলবায়ু", "en": "Climate" },
+          "value": { "bn": "ক্রান্তীয় ও উপক্রান্তীয়; সারা বছর উষ্ণ, আর্দ্র ও তুষারমুক্ত (frost-free)", "en": "Tropical and sub-tropical; warm, moist and frost-free all year" },
+          "claims": ["c10", "c11"] },
+        { "id": "tea_soil", "level": 2,
+          "label": { "bn": "মাটি ও ভূমি", "en": "Soil and land" },
+          "value": { "bn": "গভীর, উর্বর, জল-নিকাশি ভালো মাটি, হিউমাস ও জৈব পদার্থে সমৃদ্ধ; ঢেউখেলানো পাহাড়ি ঢাল", "en": "Deep, fertile, well-drained soil rich in humus and organic matter; undulating hill slopes" },
+          "claims": ["c10", "c13"] },
+        { "id": "tea_rain", "level": 2,
+          "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
+          "value": { "bn": "সারা বছর সমানভাবে ছড়ানো ঘনঘন বৃষ্টি, যাতে কচি পাতা টানা বাড়ে", "en": "Frequent showers spread over the year keep tender leaves growing" },
+          "claims": ["c11"] },
+        { "id": "tea_labour", "level": 2,
+          "label": { "bn": "শ্রম ও প্রক্রিয়াকরণ", "en": "Labour and processing" },
+          "value": { "bn": "শ্রমনিবিড় শিল্প: প্রচুর, সস্তা ও দক্ষ শ্রমিক লাগে; তাজা রাখতে বাগানের ভেতরেই প্রক্রিয়াকরণ", "en": "Labour-intensive (abundant, cheap, skilled labour); processed within the garden to keep it fresh" },
+          "claims": ["c11"] },
+        { "id": "tea_states", "level": 2,
+          "label": { "bn": "চা-উৎপাদক রাজ্য", "en": "Tea-producing states" },
+          "value": { "bn": "প্রধান: অসম, পশ্চিমবঙ্গের দার্জিলিং ও জলপাইগুড়ি জেলার পাহাড়, তামিলনাড়ু ও কেরল; এছাড়া হিমাচলপ্রদেশ, উত্তরাখণ্ড, মেঘালয়, অন্ধ্রপ্রদেশ ও ত্রিপুরা", "en": "Mainly Assam, the Darjeeling and Jalpaiguri hills (West Bengal), Tamil Nadu and Kerala; also HP, Uttarakhand, Meghalaya, AP and Tripura" },
+          "claims": ["c12"] },
+        { "id": "tea_history", "level": 3,
+          "label": { "bn": "ভারতে চা-বাগানের শুরু", "en": "Start of tea estates in India" },
+          "value": { "bn": "১৮৪০-এর দশকে অসমের ব্রহ্মপুত্র উপত্যকায়; পরে পশ্চিমবঙ্গের উপ-হিমালয় অঞ্চলে (দার্জিলিং, জলপাইগুড়ি ও কোচবিহার জেলা)", "en": "1840s in the Brahmaputra valley of Assam; later the sub-Himalayan West Bengal districts of Darjeeling, Jalpaiguri and Cooch Behar" },
+          "claims": ["c14"] },
+        { "id": "tea_south", "level": 3,
+          "label": { "bn": "দক্ষিণ ভারতে চা", "en": "Tea in the south" },
+          "value": { "bn": "পশ্চিমঘাটের নীলগিরি ও কার্ডামম পাহাড়ের নিচু ঢালে", "en": "Lower slopes of the Nilgiri and Cardamom hills in the Western Ghats" },
+          "claims": ["c14", "c15"] },
+        { "id": "tea_origin", "level": 3,
+          "label": { "bn": "চায়ের আদি নিবাস", "en": "Original home of tea" },
+          "value": { "bn": "উত্তর চিনের পাহাড়", "en": "The hills of northern China" },
+          "claims": ["c13"] },
+        { "id": "tea_black_green", "level": 3,
+          "label": { "bn": "কালো ও সবুজ চা", "en": "Black and green tea" },
+          "value": { "bn": "কালো চায়ের পাতা গাঁজানো (fermented), সবুজ চায়ের পাতা নয়; চা-পাতায় ক্যাফেইন ও ট্যানিন বেশি", "en": "Black tea leaves are fermented, green tea leaves are not; tea is rich in caffeine and tannin" },
+          "claims": ["c13"] },
+        { "id": "tea_norwester", "level": 3,
+          "label": { "bn": "কালবৈশাখী ও চা", "en": "Nor'westers and tea" },
+          "value": { "bn": "বাংলা ও অসমের কালবৈশাখীর বৃষ্টি চা, পাট ও ধান চাষে উপকারী", "en": "Nor'wester showers help tea, jute and rice in Bengal and Assam" },
+          "claims": ["c16"] },
+        { "id": "tea_world_2020", "level": 3,
+          "label": { "bn": "বিশ্বে স্থান (২০২০)", "en": "World rank (2020)" },
+          "value": { "bn": "চিনের পরে দ্বিতীয়", "en": "Second after China" },
+          "claims": ["c12"],
+          "as_of": "2020", "figure_status": "final", "review_by": "2027-12-31" },
+        { "id": "tea_share_2018", "level": 3,
+          "label": { "bn": "বিশ্ব উৎপাদনে ভাগ (২০১৮)", "en": "Share of world output (2018)" },
+          "value": { "bn": "প্রায় ২১.২২%", "en": "About 21.22 per cent" },
+          "claims": ["c15"],
+          "as_of": "2018", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": { "bn": "কফি", "en": "Coffee" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — কফি (পশ্চিমঘাটের উচ্চভূমি): কর্ণাটক, কেরল, তামিলনাড়ু।", "en": "Picture: map of India with states coloured — Coffee (Western Ghats highlands): Karnataka, Kerala, Tamil Nadu." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c22", "c20"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "কফি (পশ্চিমঘাটের উচ্চভূমি)", "en": "Coffee (Western Ghats highlands)"}, "states": ["karnataka", "kerala", "tamil_nadu"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "coffee_quality", "level": 1,
+          "label": { "bn": "ভারতীয় কফির পরিচয়", "en": "Indian coffee" },
+          "value": { "bn": "গুণমানের জন্য বিশ্বে পরিচিত; মূলত উৎকৃষ্ট অ্যারাবিকা জাত, আন্তর্জাতিক বাজারে খুব চাহিদা", "en": "Known for quality; mostly superior Arabica, in great international demand" },
+          "claims": ["c20", "c21"] },
+        { "id": "coffee_yemen", "level": 2,
+          "label": { "bn": "অ্যারাবিকা এল কোথা থেকে", "en": "Where Arabica came from" },
+          "value": { "bn": "ইয়েমেন থেকে; ভারতে চাষ প্রথম শুরু বাবা বুদান পাহাড়ে", "en": "From Yemen; first grown in India on the Baba Budan Hills" },
+          "claims": ["c20"] },
+        { "id": "coffee_where", "level": 2,
+          "label": { "bn": "কোথায় হয়", "en": "Where it grows" },
+          "value": { "bn": "পশ্চিমঘাটের উচ্চভূমিতে: কর্ণাটক, কেরল ও তামিলনাড়ু", "en": "Highlands of the Western Ghats in Karnataka, Kerala and Tamil Nadu" },
+          "claims": ["c22", "c20"] },
+        { "id": "coffee_varieties", "level": 3,
+          "label": { "bn": "কফির জাত", "en": "Varieties" },
+          "value": { "bn": "তিনটি: অ্যারাবিকা, রোবাস্টা ও লাইবেরিকা; কফি ক্রান্তীয় বাগিচা ফসল", "en": "Three: arabica, robusta and liberica; a tropical plantation crop" },
+          "claims": ["c21"] },
+        { "id": "coffee_blossom", "level": 3,
+          "label": { "bn": "ব্লসম শাওয়ার", "en": "Blossom shower" },
+          "value": { "bn": "গ্রীষ্মের এক স্থানীয় বৃষ্টি, যাতে কেরল ও আশপাশে কফির ফুল ফোটে", "en": "A hot-season local shower that makes coffee flowers blossom in Kerala and nearby" },
+          "claims": ["c30"] },
+        { "id": "laterite_tea_coffee", "level": 3,
+          "label": { "bn": "ল্যাটেরাইট মাটি ও চা-কফি", "en": "Laterite soil, tea and coffee" },
+          "value": { "bn": "কর্ণাটক, কেরল ও তামিলনাড়ুর পাহাড়ে মাটি সংরক্ষণের ব্যবস্থা নিলে ল্যাটেরাইট মাটি চা ও কফির পক্ষে খুব উপযোগী", "en": "With soil conservation, laterite in the hills of Karnataka, Kerala and Tamil Nadu suits tea and coffee" },
+          "claims": ["c17"] },
+        { "id": "coffee_world_2018", "level": 3,
+          "label": { "bn": "বিশ্বে স্থান (২০১৮)", "en": "World rank (2018)" },
+          "value": { "bn": "অষ্টম; বিশ্ব উৎপাদনের প্রায় ৩.১৭%", "en": "Eighth; about 3.17 per cent of world output" },
+          "claims": ["c22"],
+          "as_of": "2018", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    },
+    {
+      "id": "rubber",
+      "title": { "bn": "রবার", "en": "Rubber" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — রবার: কেরল, তামিলনাড়ু, কর্ণাটক, আন্দামান ও নিকোবর দ্বীপপুঞ্জ, মেঘালয়।", "en": "Picture: map of India with states coloured — Rubber: Kerala, Tamil Nadu, Karnataka, Andaman and Nicobar Islands, Meghalaya." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c25"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "রবার", "en": "Rubber"}, "states": ["kerala", "tamil_nadu", "karnataka", "andaman_nicobar", "meghalaya"], "tone": "emerald" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "rubber_use", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "গুরুত্বপূর্ণ শিল্প-কাঁচামাল", "en": "An important industrial raw material" },
+          "claims": ["c25"] },
+        { "id": "rubber_climate", "level": 2,
+          "label": { "bn": "জলবায়ু", "en": "Climate" },
+          "value": { "bn": "নিরক্ষীয় ফসল, বিশেষ অবস্থায় ক্রান্তীয় ও উপক্রান্তীয় অঞ্চলেও; আর্দ্র জলবায়ু, বছরে ২০০ সেমির বেশি বৃষ্টি, ২৫° সে.-এর বেশি তাপমাত্রা", "en": "An equatorial crop, also tropical and sub-tropical under special conditions; humid, rainfall over 200 cm, temperature above 25°C" },
+          "claims": ["c25"] },
+        { "id": "rubber_where", "level": 2,
+          "label": { "bn": "কোথায় হয়", "en": "Where it grows" },
+          "value": { "bn": "কেরল, তামিলনাড়ু, কর্ণাটক, আন্দামান ও নিকোবর দ্বীপপুঞ্জ এবং মেঘালয়ের গারো পাহাড়", "en": "Kerala, Tamil Nadu, Karnataka, the Andaman and Nicobar Islands and the Garo hills of Meghalaya" },
+          "claims": ["c25"] }
+      ]
+    },
+    {
+      "id": "sugarcane",
+      "title": { "bn": "আখ", "en": "Sugarcane" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান আখ রাজ্য: উত্তরপ্রদেশ, মহারাষ্ট্র, কর্ণাটক, তামিলনাড়ু, অন্ধ্রপ্রদেশ, তেলঙ্গানা, বিহার, পাঞ্জাব, হরিয়ানা।", "en": "Picture: map of India with states coloured — Main sugarcane states: Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab, Haryana." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান আখ রাজ্য", "en": "Main sugarcane states"}, "states": ["uttar_pradesh", "maharashtra", "karnataka", "tamil_nadu", "andhra_pradesh", "telangana", "bihar", "punjab", "haryana"], "tone": "emerald" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "sc_climate", "level": 1,
+          "label": { "bn": "জলবায়ু", "en": "Climate" },
+          "value": { "bn": "ক্রান্তীয় ও উপক্রান্তীয় ফসল; গরম ও আর্দ্র জলবায়ু, ২১° থেকে ২৭° সে. তাপমাত্রা, বছরে ৭৫ থেকে ১০০ সেমি বৃষ্টি", "en": "Tropical and subtropical; hot and humid, 21°C to 27°C, 75 to 100 cm of rain" },
+          "claims": ["c01"] },
+        { "id": "sc_irrigation", "level": 2,
+          "label": { "bn": "সেচ", "en": "Irrigation" },
+          "value": { "bn": "কম বৃষ্টির অঞ্চলে সেচ লাগে; ভারতে আখ মূলত সেচের ফসল (বৃষ্টিনির্ভর হলে আধা-আর্দ্র ও আর্দ্র জলবায়ুতে)", "en": "Needs irrigation where rain is low; largely irrigated in India (rainfed only in sub-humid and humid climates)" },
+          "claims": ["c01", "c04"] },
+        { "id": "sc_soil_labour", "level": 2,
+          "label": { "bn": "মাটি ও শ্রম", "en": "Soil and labour" },
+          "value": { "bn": "নানা ধরনের মাটিতে হয়; বোনা থেকে কাটা পর্যন্ত হাতের শ্রম লাগে", "en": "Grows on a variety of soils; needs manual labour from sowing to harvest" },
+          "claims": ["c01", "c02"] },
+        { "id": "sc_duration", "level": 2,
+          "label": { "bn": "পাকতে সময়", "en": "Time to grow" },
+          "value": { "bn": "প্রায় এক বছর", "en": "Almost a year" },
+          "claims": ["c03"] },
+        { "id": "sc_products", "level": 1,
+          "label": { "bn": "কী তৈরি হয়", "en": "Products" },
+          "value": { "bn": "চিনি, গুড়, খান্ডসারি ও চিটেগুড় (মোলাসেস)", "en": "Sugar, gur (jaggery), khandsari and molasses" },
+          "claims": ["c02"] },
+        { "id": "sc_regions", "level": 2,
+          "label": { "bn": "আখের অঞ্চল", "en": "Sugarcane regions" },
+          "value": { "bn": "সিন্ধু-গঙ্গা সমভূমিতে মূলত উত্তরপ্রদেশ; পশ্চিমে মহারাষ্ট্র ও গুজরাত; দক্ষিণে কর্ণাটক, তামিলনাড়ু, তেলঙ্গানা ও অন্ধ্রপ্রদেশের সেচসেবিত এলাকা", "en": "Uttar Pradesh in the Indo-Gangetic plain; Maharashtra and Gujarat in the west; irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh in the south" },
+          "claims": ["c04", "c05"] },
+        { "id": "sc_states", "level": 2,
+          "label": { "bn": "প্রধান আখ-উৎপাদক রাজ্য", "en": "Major sugarcane states" },
+          "value": { "bn": "উত্তরপ্রদেশ, মহারাষ্ট্র, কর্ণাটক, তামিলনাড়ু, অন্ধ্রপ্রদেশ, তেলঙ্গানা, বিহার, পাঞ্জাব ও হরিয়ানা", "en": "Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana" },
+          "claims": ["c02"] },
+        { "id": "sc_yield", "level": 3,
+          "label": { "bn": "ফলন", "en": "Yield" },
+          "value": { "bn": "মহারাষ্ট্র, কর্ণাটক, তামিলনাড়ু ও অন্ধ্রপ্রদেশে বেশি; উত্তর ভারতে কম", "en": "High in Maharashtra, Karnataka, Tamil Nadu and Andhra Pradesh; low in the north" },
+          "claims": ["c06"] },
+        { "id": "sc_world_2018", "level": 3,
+          "label": { "bn": "বিশ্বে স্থান (২০১৮)", "en": "World rank (2018)" },
+          "value": { "bn": "ব্রাজিলের পরে দ্বিতীয়; বিশ্ব উৎপাদনের প্রায় ১৯.৭%", "en": "Second after Brazil; about 19.7 per cent of world output" },
+          "claims": ["c05"],
+          "as_of": "2018", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    },
+    {
+      "id": "horticulture",
+      "title": { "bn": "ফল ও সবজি", "en": "Fruits and vegetables" },
+      "items": [
+        { "id": "fruit_types", "level": 2,
+          "label": { "bn": "কী ধরনের ফল", "en": "Kinds of fruit" },
+          "value": { "bn": "ক্রান্তীয় ও নাতিশীতোষ্ণ দুই রকম ফলই হয়", "en": "Both tropical and temperate fruits" },
+          "claims": ["c27"] },
+        { "id": "fruit_places", "level": 2,
+          "label": { "bn": "কোথাকার কোন ফল", "en": "Which fruit, where" },
+          "value": { "bn": "আম: মহারাষ্ট্র, অন্ধ্রপ্রদেশ, তেলঙ্গানা, উত্তরপ্রদেশ, পশ্চিমবঙ্গ; কমলালেবু: নাগপুর ও চেরাপুঞ্জি (মেঘালয়); কলা: কেরল, মিজোরাম, মহারাষ্ট্র, তামিলনাড়ু; লিচু ও পেয়ারা: উত্তরপ্রদেশ, বিহার; আনারস: মেঘালয়; আঙুর: অন্ধ্রপ্রদেশ, তেলঙ্গানা, মহারাষ্ট্র; আপেল, নাশপাতি, খুবানি ও আখরোট: জম্মু ও কাশ্মীর, হিমাচলপ্রদেশ", "en": "Mangoes (Maharashtra, AP, Telangana, UP, WB); oranges (Nagpur, Cherrapunjee); bananas (Kerala, Mizoram, Maharashtra, TN); lichi and guava (UP, Bihar); pineapples (Meghalaya); grapes (AP, Telangana, Maharashtra); apples, pears, apricots, walnuts (J&K, HP)" },
+          "claims": ["c28"] },
+        { "id": "vegetables", "level": 2,
+          "label": { "bn": "সবজি", "en": "Vegetables" },
+          "value": { "bn": "মটর, ফুলকপি, পেঁয়াজ, বাঁধাকপি, টমেটো, বেগুন ও আলুর গুরুত্বপূর্ণ উৎপাদক", "en": "An important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato" },
+          "claims": ["c29"] },
+        { "id": "mango_shower", "level": 3,
+          "label": { "bn": "আমের বৃষ্টি (Mango shower)", "en": "Mango shower" },
+          "value": { "bn": "গ্রীষ্মের শেষে কেরল ও কর্ণাটক উপকূলের মৌসুমি-পূর্ব বৃষ্টি; আম তাড়াতাড়ি পাকতে সাহায্য করে", "en": "Pre-monsoon showers in Kerala and coastal Karnataka at the end of summer that help mangoes ripen early" },
+          "claims": ["c30"] },
+        { "id": "fruits_veg_2020", "level": 3,
+          "label": { "bn": "ফল ও সবজিতে বিশ্বে স্থান (২০২০)", "en": "World rank in fruits and vegetables (2020)" },
+          "value": { "bn": "চিনের পরে দ্বিতীয়", "en": "Second after China" },
+          "claims": ["c27"],
+          "as_of": "2020", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "চা গাছ তুষারপাত (frost) সয় না: সারা বছর উষ্ণ, আর্দ্র ও তুষারমুক্ত জলবায়ু চাই।" },
+      { "bn": "ভারতে চা-বাগানের শুরু অসমের ব্রহ্মপুত্র উপত্যকায় (১৮৪০-এর দশক), দার্জিলিঙে নয়; দার্জিলিং-জলপাইগুড়ি-কোচবিহার এসেছে পরে।" },
+      { "bn": "অ্যারাবিকা কফি এসেছিল ইয়েমেন থেকে, প্রথম চাষ বাবা বুদান পাহাড়ে।" },
+      { "bn": "রবারের বৃষ্টি ২০০ সেমির বেশি, আখের ৭৫-১০০ সেমি; সংখ্যা দুটো গুলিয়ো না।" },
+      { "bn": "ব্লসম শাওয়ারে কফির ফুল ফোটে, আমের বৃষ্টিতে আম পাকে; দুটোই গ্রীষ্মের স্থানীয় বৃষ্টি।" }
+    ],
+    "memory": { "bn": "চা = উষ্ণ + আর্দ্র + তুষারমুক্ত + ঢালু জমি; কফি = অ্যারাবিকা (ইয়েমেন থেকে বাবা বুদান); রবার = ২০০ সেমির বেশি বৃষ্টি, ২৫°-এর বেশি তাপ; আখ = ২১-২৭°, ৭৫-১০০ সেমি।" },
+    "quick": [
+      { "bn": "চা-বাগানের শুরু: ১৮৪০-এর দশক, অসমের ব্রহ্মপুত্র উপত্যকা" },
+      { "bn": "কফি: কর্ণাটক, কেরল, তামিলনাড়ু (পশ্চিমঘাটের উচ্চভূমি)" },
+      { "bn": "রবার: কেরল, তামিলনাড়ু, কর্ণাটক, আন্দামান-নিকোবর, গারো পাহাড়" },
+      { "bn": "আখ: চিনি, গুড়, খান্ডসারি, মোলাসেস; ২০১৮ সালে ব্রাজিলের পরে দ্বিতীয়" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "cash_crops" },
+      { "book": "geography", "chapter": "GEO-07", "section": "types" }
+    ],
+    "facts": ["GK-GEO-022", "GK-IND-011"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 36", "quote": "It is a tropical as well as a subtropical crop. It grows well in hot and humid climate with a temperature of 21°C to 27°C and an annual rainfall between 75cm. and 100cm. Irrigation is required in the regions of low rainfall. It can be grown on a" },
+    { "id": "c02", "source": "s1", "page": "p. 36", "quote": "variety of soils and needs manual labour from sowing to harvesting. India is the second largest producer of sugarcane only after Brazil. It is the main source of sugar, gur (jaggary), khandsari and molasses. The major sugarcane-producing states are Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana." },
+    { "id": "c03", "source": "s1", "page": "p. 32", "quote": "Sugarcane takes almost a year to grow." },
+    { "id": "c04", "source": "s2", "page": "p. 32", "quote": "Sugarcane is a crop of tropical areas. Under rainfed conditions, it is cultivated in sub-humid and humid climates. But it is largely an irrigated crop in India. In Indo-Gangetic plain, its cultivation is largely concentrated in Uttar Pradesh. Sugarcane growing area in western India is spread over Maharashtra and Gujarat." },
+    { "id": "c05", "source": "s2", "page": "p. 34", "quote": "In southern India, it is cultivated in irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh. India was the second largest producer of sugarcane after Brazil in 2018. It accounts for about 19.7 per cent of the world production of sugarcane." },
+    { "id": "c06", "source": "s2", "page": "p. 34", "quote": "Maharashtra, Karnataka, Tamil Nadu, and Andhra Pradesh are other leading producers of this crop where yield level of sugarcane is high. Its yield is low in northern India." },
+    { "id": "c10", "source": "s1", "page": "p. 36", "quote": "Tea cultivation is an example of plantation agriculture. It is also an important beverage crop introduced in India initially by the British. Today, most of the tea plantations are owned by Indians. The tea plant grows well in tropical and sub-tropical climates endowed with deep and fertile well-drained soil, rich in humus and organic matter. Tea bushes require warm and moist frost-free" },
+    { "id": "c11", "source": "s1", "page": "p. 37", "quote": "climate all through the year. Frequent showers evenly distributed over the year ensure continuous growth of tender leaves. Tea is a labour-intensive industry. It requires abundant, cheap and skilled labour. Tea is processed within the tea garden to restore its freshness." },
+    { "id": "c12", "source": "s1", "page": "p. 37", "quote": "Major tea- producing states are Assam, hills of Darjeeling and Jalpaiguri districts, West Bengal, Tamil Nadu and Kerala. Apart from these, Himachal Pradesh, Uttarakhand, Meghalaya, Andhra Pradesh and Tripura are also tea-producing states in the country. In 2020 India was the second largest producer of tea after China." },
+    { "id": "c13", "source": "s2", "page": "p. 34", "quote": "Tea is a plantation crop used as beverage. Black tea leaves are fermented whereas green tea leaves are unfermented. Tea leaves have rich content of caffeine and tannin. It is an indigenous crop of hills in northern China. It is grown over undulating topography of hilly areas and well- drained soils in humid and sub-humid tropics and sub-tropics." },
+    { "id": "c14", "source": "s2", "page": "p. 34", "quote": "In India, tea plantation started in 1840s in Brahmaputra valley of Assam which still is a major tea growing area in the country. Later on, its plantation was introduced in the sub-Himalayan region of West Bengal (Darjeeling, Jalpaiguri and Cooch Behar districts). Tea is also cultivated on the lower slopes of Nilgiri and" },
+    { "id": "c15", "source": "s2", "page": "p. 34", "quote": "Cardamom hills in Western Ghats. India is a leading producer of tea and accounts for about 21.22 per cent of total production in the world 2018." },
+    { "id": "c16", "source": "s3", "page": "p. 35", "quote": "Nor Westers : These are dreaded evening thunderstorms in Bengal and Assam. Their notorious nature can be understood from the local nomenclature of ‘Kalbaisakhi’, a calamity of the month of Baisakh. These showers are useful for tea, jute and rice cultivation." },
+    { "id": "c17", "source": "s4", "page": "p. 9", "quote": "After adopting appropriate soil conservation techniques particularly in the hilly areas of Karnataka, Kerala and Tamil Nadu, this soil is very useful for growing tea and coffee." },
+    { "id": "c20", "source": "s1", "page": "p. 37", "quote": "Indian coffee is known in the world for its good quality. The Arabica variety initially brought from Yemen is produced in the country. This variety is in great demand all over the world. Initially its cultivation was introduced on the Baba Budan Hills and even today its cultivation is confined to the Nilgiri in Karnataka, Kerala and Tamil Nadu." },
+    { "id": "c21", "source": "s2", "page": "p. 34", "quote": "Coffee is a tropical plantation crop. Its seeds are roasted, ground and are used for preparing a beverage. There are three varieties of coffee i.e. arabica, robusta and liberica. India mostly grows superior quality coffee, arabica, which is in great demand in International market." },
+    { "id": "c22", "source": "s2", "page": "p. 34", "quote": "But India produces only about 3.17 per cent coffee of the world and ranks eighth after Brazil, Vietnam, Indonesia, Colombia, Honduras, Ethiopia and Peru in 2018. Coffee is cultivated in the highlands of Western Ghats in Karnataka, Kerala and Tamil Nadu." },
+    { "id": "c25", "source": "s1", "page": "p. 38", "quote": "It is an equatorial crop, but under special conditions, it is also grown in tropical and sub-tropical areas. It requires moist and humid climate with rainfall of more than 200 cm. and temperature above 25°C. Rubber is an important industrial raw material. It is mainly grown in Kerala, Tamil Nadu, Karnataka and Andaman and Nicobar islands and Garo hills of Meghalaya." },
+    { "id": "c27", "source": "s1", "page": "p. 37", "quote": "In 2020, India was the second largest producer of fruits and vegetables in the world after China. India is a producer of tropical as well as temperate fruits." },
+    { "id": "c28", "source": "s1", "page": "p. 37", "quote": "Mangoes of Maharashtra, Andhra Pradesh, Telangana, Uttar Pradesh and West Bengal, oranges of Nagpur and Cherrapunjee (Meghalaya), bananas of Kerala, Mizoram, Maharashtra and Tamil Nadu, lichi and guava of Uttar Pradesh and Bihar, pineapples of Meghalaya, grapes of Andhra Pradesh, Telangana and Maharashtra, apples, pears, apricots and walnuts of Jammu and Kashmir and Himachal Pradesh are in great demand the world over." },
+    { "id": "c29", "source": "s1", "page": "p. 38", "quote": "India is an important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato." },
+    { "id": "c30", "source": "s3", "page": "p. 35", "quote": "Some Famous Local Storms of Hot Weather Season (i) Mango Shower : Towards the end of summer, there are pre-monsoon showers which are a common phenomena in Kerala and coastal areas of Karnataka. Locally, they are known as mango showers since they help in the early ripening of mangoes. (ii) Blossom Shower : With this shower, coffee flowers blossom in Kerala and nearby areas." },
+    { "id": "c31", "source": "s1", "page": "p. 31", "quote": "In India, tea, coffee, rubber, sugarcane, banana, etc., are important plantation crops. Tea in Assam and North Bengal coffee in Karnataka are some of the important plantation crops grown in these states." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: Assam 53.2 per cent of 'total cropped area' (legy203 p. 34, should be tea area) and India's tea-export rank (doubtful); jess104 p. 37 places the Nilgiri in Karnataka, so only the state names were used. Dated items keep as_of." },
+  "bengali_review": { "status": "PENDING" }
+}

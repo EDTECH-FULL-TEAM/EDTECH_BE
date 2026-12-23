@@ -1,0 +1,792 @@
+{
+  "id": "mars_orbiter_mission",
+  "section": "space",
+  "kind": "mission",
+  "order": 33,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "মঙ্গলযান (মার্স অরবিটার মিশন)",
+    "en": "Mars Orbiter Mission (Mangalyaan)"
+  },
+  "summary": {
+    "bn": "ভারতের প্রথম আন্তঃগ্রহ অভিযান: ৫ নভেম্বর ২০১৩ PSLV-C25-এ উৎক্ষেপণ, ২৪ সেপ্টেম্বর ২০১৪ মঙ্গলের কক্ষপথে; প্রথম চেষ্টাতেই সাফল্য, খরচ ৪৫০ কোটি টাকা; ৬ মাসের নকশা, কাজ করেছে প্রায় ৮ বছর।",
+    "en": "India's first interplanetary mission: launched by PSLV-C25 on 5 November 2013, entered Mars orbit on 24 September 2014; succeeded at the first attempt for Rs 450 crore; designed for 6 months, it lasted about 8 years."
+  },
+  "tags": [
+    "mars",
+    "interplanetary",
+    "pslv"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it was"
+          },
+          "value": {
+            "bn": "মঙ্গল গ্রহে ভারতের প্রথম আন্তঃগ্রহ (interplanetary) অভিযান",
+            "en": "India's first interplanetary mission, to Mars"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "popular_name",
+          "level": 1,
+          "label": {
+            "bn": "প্রচলিত নাম",
+            "en": "Popular name"
+          },
+          "value": {
+            "bn": "মঙ্গলযান; সংক্ষেপে MOM",
+            "en": "Mangalyaan; MOM for short"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "launch_date",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণের তারিখ",
+            "en": "Launch date"
+          },
+          "value": {
+            "bn": "৫ নভেম্বর ২০১৩",
+            "en": "5 November 2013"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "launch_vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "পিএসএলভি-সি২৫ (PSLV-C25), পিএসএলভি-র XL সংস্করণ",
+            "en": "PSLV-C25, an XL variant of the PSLV"
+          },
+          "claims": [
+            "c01",
+            "c04"
+          ]
+        },
+        {
+          "id": "launch_pad",
+          "level": 2,
+          "label": {
+            "bn": "উৎক্ষেপণ মঞ্চ",
+            "en": "Launch pad"
+          },
+          "value": {
+            "bn": "প্রথম উৎক্ষেপণ মঞ্চ (First Launch Pad), সতীশ ধাওয়ান মহাকাশ কেন্দ্র, শ্রীহরিকোটা; পিএসএলভি-র ২৫তম উড্ডয়ন",
+            "en": "First Launch Pad, Satish Dhawan Space Centre, Sriharikota; the 25th flight of PSLV"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "mars_orbit_date",
+          "level": 1,
+          "label": {
+            "bn": "মঙ্গলের কক্ষপথে প্রবেশ",
+            "en": "Entered Mars orbit"
+          },
+          "value": {
+            "bn": "২৪ সেপ্টেম্বর ২০১৪",
+            "en": "24 September 2014"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "fourth_agency",
+          "level": 1,
+          "label": {
+            "bn": "বিশ্বে ইসরোর স্থান",
+            "en": "ISRO's place in the world"
+          },
+          "value": {
+            "bn": "মঙ্গলের কক্ষপথে সফলভাবে মহাকাশযান পাঠানো চতুর্থ মহাকাশ সংস্থা",
+            "en": "The fourth space agency to send a spacecraft into Mars orbit"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "first_attempt",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম চেষ্টাতেই সাফল্য ও খরচ",
+            "en": "First-attempt success and cost"
+          },
+          "value": {
+            "bn": "প্রথম চেষ্টাতেই সফল; খরচ ৪৫০ কোটি টাকা",
+            "en": "Succeeded at the first attempt; cost Rs 450 crore"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "record_build",
+          "level": 2,
+          "label": {
+            "bn": "তৈরির সময়",
+            "en": "Time to build"
+          },
+          "value": {
+            "bn": "দুই বছরেরও কম সময়ে নকশা, নির্মাণ ও উৎক্ষেপণ",
+            "en": "Designed, built and launched in less than two years"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "title": {
+        "bn": "পৃথিবী থেকে মঙ্গল",
+        "en": "Earth to Mars"
+      },
+      "items": [
+        {
+          "id": "earth_orbit",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কক্ষপথ (পৃথিবীর চারদিকে)",
+            "en": "First orbit (around the Earth)"
+          },
+          "value": {
+            "bn": "উচ্চ উপবৃত্তাকার: অনুসূর ২৫০ কিমি, অপসূর ২৩,৫০০ কিমি, বিষুবরেখার সঙ্গে ১৯.২° কোণে",
+            "en": "Highly elliptical: perigee 250 km, apogee 23,500 km, inclination 19.2°"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "tmi",
+          "level": 2,
+          "label": {
+            "bn": "পৃথিবী ছেড়ে মঙ্গলের পথে (TMI)",
+            "en": "Leaving Earth for Mars (TMI)"
+          },
+          "value": {
+            "bn": "১ ডিসেম্বর ২০১৩, ট্রান্স মার্স ইনজেকশন কৌশলের পর",
+            "en": "1 December 2013, after the Trans Mars Injection manoeuvre"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "cruise",
+          "level": 2,
+          "label": {
+            "bn": "আন্তঃগ্রহ যাত্রার সময়",
+            "en": "Interplanetary cruise"
+          },
+          "value": {
+            "bn": "প্রায় ৩০০ দিন",
+            "en": "About 300 days"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "hohmann",
+          "level": 3,
+          "label": {
+            "bn": "কোন পথে গেল",
+            "en": "Which path it took"
+          },
+          "value": {
+            "bn": "হোম্যান ট্রান্সফার অরবিট বা ন্যূনতম শক্তির পথ, যাতে সবচেয়ে কম জ্বালানিতে মঙ্গলে পৌঁছানো যায়",
+            "en": "A Hohmann (minimum energy) transfer orbit, to reach Mars with the least fuel"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "window",
+          "level": 3,
+          "label": {
+            "bn": "উৎক্ষেপণের সুযোগ (লঞ্চ উইন্ডো)",
+            "en": "Launch window"
+          },
+          "value": {
+            "bn": "এমন সুযোগ আসে প্রায় ৭৮০ দিন পরপর: নভেম্বর ২০১৩, জানুয়ারি ২০১৬, মে ২০১৮ ইত্যাদি",
+            "en": "Such opportunities recur about every 780 days: November 2013, January 2016, May 2018 and so on"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "moi_burn",
+          "level": 3,
+          "label": {
+            "bn": "মঙ্গলের কক্ষপথে ঢোকার কৌশল (MOI)",
+            "en": "Mars Orbit Insertion burn"
+          },
+          "value": {
+            "bn": "৪৪০ নিউটনের লিকুইড অ্যাপোজি মোটর (LAM) ও আটটি ছোট তরল ইঞ্জিন একসঙ্গে ১৩৮৮.৬৭ সেকেন্ড চালানো হয়; তাতে মহাকাশযানের বেগ বদলায় ১০৯৯ মিটার/সেকেন্ড",
+            "en": "The 440 N Liquid Apogee Motor and eight small liquid engines fired for 1388.67 s, changing velocity by 1099 m/s"
+          },
+          "claims": [
+            "c08",
+            "c15"
+          ]
+        },
+        {
+          "id": "mars_orbit",
+          "level": 3,
+          "label": {
+            "bn": "মঙ্গলের চারপাশে কক্ষপথ",
+            "en": "Orbit around Mars"
+          },
+          "value": {
+            "bn": "নিকটতম বিন্দু ৪২১.৭ কিমি, দূরতম ৭৬,৯৯৩.৬ কিমি; মঙ্গলের বিষুবতলের সঙ্গে ১৫০° কোণ; একবার ঘুরতে ৭২ ঘণ্টা ৫১ মিনিট ৫১ সেকেন্ড",
+            "en": "Periapsis 421.7 km, apoapsis 76,993.6 km; inclination 150°; one orbit takes 72 h 51 min 51 s"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "pm_istrac",
+          "level": 3,
+          "label": {
+            "bn": "কোথা থেকে দেখা হয়",
+            "en": "Watched from"
+          },
+          "value": {
+            "bn": "প্রধানমন্ত্রী নরেন্দ্র মোদী বেঙ্গালুরুর ইসরো টেলিমেট্রি ট্র্যাকিং অ্যান্ড কমান্ড নেটওয়ার্ক (ISTRAC) থেকে মঙ্গলের কক্ষপথে প্রবেশ প্রত্যক্ষ করেন",
+            "en": "Prime Minister Narendra Modi watched the orbit insertion at ISTRAC, Bangalore"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objectives_payloads",
+      "title": {
+        "bn": "উদ্দেশ্য ও যন্ত্র",
+        "en": "Objectives and instruments"
+      },
+      "items": [
+        {
+          "id": "tech_objective",
+          "level": 2,
+          "label": {
+            "bn": "মূল উদ্দেশ্য",
+            "en": "Main objective"
+          },
+          "value": {
+            "bn": "মূলত প্রযুক্তিগত: যাত্রাপথে যথেষ্ট স্বয়ংক্রিয়ভাবে চলতে সক্ষম মঙ্গল-অরবিটার তৈরি ও উৎক্ষেপণ, মঙ্গলের কক্ষপথে প্রবেশ ও সেখানে কাজ",
+            "en": "Primarily technological: build and launch a Mars orbiter able to work with enough autonomy, achieve Mars orbit insertion and operate in orbit"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "tech_list",
+          "level": 3,
+          "label": {
+            "bn": "প্রযুক্তিগত লক্ষ্যের তালিকা",
+            "en": "Technological goals"
+          },
+          "value": {
+            "bn": "৩০০ দিনের ক্রুজ পর্ব সামলানো, গভীর মহাকাশে যোগাযোগ ও দিকনির্ণয়, জরুরি অবস্থা নিজে সামলানোর স্বয়ংক্রিয় ব্যবস্থা",
+            "en": "Survive a 300-day cruise, deep-space communication and navigation, autonomous handling of contingencies"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "science_objective",
+          "level": 2,
+          "label": {
+            "bn": "বৈজ্ঞানিক উদ্দেশ্য",
+            "en": "Science objective"
+          },
+          "value": {
+            "bn": "দেশীয় যন্ত্রে মঙ্গলের পৃষ্ঠের গঠন, ভূরূপ, খনিজ ও বায়ুমণ্ডল অনুসন্ধান",
+            "en": "Explore Mars' surface features, morphology, mineralogy and atmosphere with indigenous instruments"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "bus_fuel",
+          "level": 3,
+          "label": {
+            "bn": "মহাকাশযানের ভিত্তি",
+            "en": "Spacecraft basis"
+          },
+          "value": {
+            "bn": "ইসরোর I-1-K উপগ্রহ-বাস (চন্দ্রযান-১, IRS ও INSAT-এ পরীক্ষিত); ৮৫০ কেজি জ্বালানি ও ৫টি বৈজ্ঞানিক যন্ত্র",
+            "en": "ISRO's I-1-K bus (proven on Chandrayaan-1, IRS and INSAT); 850 kg of fuel and 5 science payloads"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "five_payloads",
+          "level": 2,
+          "label": {
+            "bn": "পাঁচটি যন্ত্র",
+            "en": "The five instruments"
+          },
+          "value": {
+            "bn": "মার্স কালার ক্যামেরা (MCC), থার্মাল ইনফ্রারেড ইমেজিং স্পেকট্রোমিটার (TIS), মিথেন সেন্সর ফর মার্স (MSM), মার্স এক্সোস্ফেরিক নিউট্রাল কম্পোজিশন অ্যানালাইজার (MENCA), লাইম্যান আলফা ফোটোমিটার (LAP)",
+            "en": "MCC, TIS, MSM, MENCA and LAP"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "methane",
+          "level": 2,
+          "label": {
+            "bn": "মিথেন সেন্সর (MSM)",
+            "en": "Methane Sensor for Mars (MSM)"
+          },
+          "value": {
+            "bn": "মঙ্গলের বায়ুমণ্ডলে মিথেন (যদি থাকে) শনাক্ত ও পরিমাপ; এর উৎস জৈব না অজৈব, সে বিষয়ে ইঙ্গিত দিতে পারে",
+            "en": "Detect and measure methane (if present); may hint whether its origin is biogenic or abiogenic"
+          },
+          "claims": [
+            "c23",
+            "c24"
+          ]
+        },
+        {
+          "id": "sac_payloads",
+          "level": 3,
+          "label": {
+            "bn": "কোন কেন্দ্রে তৈরি",
+            "en": "Where the instruments were built"
+          },
+          "value": {
+            "bn": "MCC, MSM ও TIS তৈরি আমেদাবাদের স্পেস অ্যাপ্লিকেশনস সেন্টারে (SAC)",
+            "en": "MCC, MSM and TIS were built at the Space Applications Centre, Ahmedabad"
+          },
+          "claims": [
+            "c25",
+            "c24",
+            "c26"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": {
+        "bn": "সাফল্য ও সমাপ্তি",
+        "en": "Results and end"
+      },
+      "items": [
+        {
+          "id": "deimos",
+          "level": 2,
+          "label": {
+            "bn": "প্রথমবার কী দেখা গেল",
+            "en": "A first observation"
+          },
+          "value": {
+            "bn": "মঙ্গলের উপগ্রহ ডিমোসের দূরের দিকের প্রথম ছবি",
+            "en": "The far side of Deimos, one of Mars' moons, seen for the first time"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "full_disc",
+          "level": 3,
+          "label": {
+            "bn": "উপবৃত্তাকার কক্ষপথের সুবিধা",
+            "en": "Benefit of the elliptical orbit"
+          },
+          "value": {
+            "bn": "দূরতম বিন্দু থেকে মঙ্গলের পুরো চাকতির ছবি, নিকটতম বিন্দু থেকে খুঁটিনাটি ছবি; MCC-র ছবি দিয়ে মঙ্গলের অ্যাটলাস",
+            "en": "Full-disc images from the farthest point and fine detail from the closest; MCC images made a Mars Atlas"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "argon",
+          "level": 3,
+          "label": {
+            "bn": "MENCA-র আবিষ্কার",
+            "en": "MENCA's finding"
+          },
+          "value": {
+            "bn": "মঙ্গলের এক্সোস্ফিয়ারে 'গরম' (সুপ্রাথার্মাল) আর্গন; বায়ুমণ্ডল মহাকাশে হারিয়ে যাওয়ার একটি সম্ভাব্য প্রক্রিয়ার ইঙ্গিত",
+            "en": "'Hot' (suprathermal) argon in the Martian exosphere, a clue to how the atmosphere escapes"
+          },
+          "claims": [
+            "c30",
+            "c31"
+          ]
+        },
+        {
+          "id": "design_vs_actual",
+          "level": 1,
+          "label": {
+            "bn": "নকশার আয়ু বনাম আসল আয়ু",
+            "en": "Design life vs actual life"
+          },
+          "value": {
+            "bn": "নকশা ছিল ৬ মাসের প্রযুক্তি-প্রদর্শক হিসেবে; মঙ্গলের কক্ষপথে কাটিয়েছে প্রায় ৮ বছর",
+            "en": "Designed as a six-month technology demonstrator; lived about eight years in Mars orbit"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "end",
+          "level": 2,
+          "label": {
+            "bn": "অভিযানের সমাপ্তি",
+            "en": "End of the mission"
+          },
+          "value": {
+            "bn": "এপ্রিল ২০২২-এ দীর্ঘ গ্রহণের ফলে গ্রাউন্ড স্টেশনের সঙ্গে যোগাযোগ বিচ্ছিন্ন; ২৭ সেপ্টেম্বর ২০২২-এর জাতীয় সভায় মহাকাশযানটিকে আর উদ্ধারযোগ্য নয় ও আয়ুশেষ বলে ঘোষণা",
+            "en": "Lost contact after a long eclipse in April 2022; declared non-recoverable and at end-of-life at the national meet of 27 September 2022"
+          },
+          "claims": [
+            "c32",
+            "c33",
+            "c34"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "উৎক্ষেপণ ৫ নভেম্বর ২০১৩, কিন্তু মঙ্গলের কক্ষপথে প্রবেশ ২৪ সেপ্টেম্বর ২০১৪; দুটি তারিখ গুলিয়ো না।"
+      },
+      {
+        "bn": "উৎক্ষেপণ যান PSLV-C25 (XL), GSLV নয়; উৎক্ষেপণ প্রথম উৎক্ষেপণ মঞ্চ থেকে।"
+      },
+      {
+        "bn": "ইসরো মঙ্গলের কক্ষপথে পৌঁছানো চতুর্থ মহাকাশ সংস্থা; আর ভারত সফল হয় প্রথম চেষ্টাতেই।"
+      },
+      {
+        "bn": "নকশার আয়ু ৬ মাস, কিন্তু কাজ করেছে প্রায় ৮ বছর (যোগাযোগ বিচ্ছিন্ন এপ্রিল ২০২২)।"
+      }
+    ],
+    "memory": {
+      "bn": "৫-১১-১৩ উড়ান → ১-১২-১৩ পৃথিবী ছাড়া → ৩০০ দিন → ২৪-৯-১৪ মঙ্গল। ৫টি যন্ত্র: MCC, TIS, MSM, MENCA, LAP; খরচ ৪৫০ কোটি।"
+    },
+    "quick": [
+      {
+        "bn": "ভারতের প্রথম আন্তঃগ্রহ অভিযান; প্রচলিত নাম মঙ্গলযান"
+      },
+      {
+        "bn": "PSLV-C25, শ্রীহরিকোটা, ৫ নভেম্বর ২০১৩"
+      },
+      {
+        "bn": "মঙ্গলের কক্ষপথে: ২৪ সেপ্টেম্বর ২০১৪"
+      },
+      {
+        "bn": "প্রথম ছবি: ডিমোসের দূরের দিক"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Mars Orbiter Mission (MOM), India's first interplanetary mission to planet Mars was launchedonboard PSLV-C25 on November 05, 2013."
+    },
+    {
+      "id": "c02",
+      "source": "s8",
+      "quote": "Mangalyaan / Mars Orbiter Mission is a space probe orbiting Mars and is India’s first interplanetary mission to the planet Mars"
+    },
+    {
+      "id": "c03",
+      "source": "s6",
+      "quote": "India has joined the club of space faring nations to explore Mars by sending its first planetary mission called, Mars Orbiter Mission or popularly known as MOM."
+    },
+    {
+      "id": "c04",
+      "source": "s4",
+      "quote": "MOM was launched aboard PSLV C-25, which was an XL variant of the PSLV,"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "PSLV-C25, twenty fifth flight of PSLV launched Mars Orbiter Mission Spacecraft from the First Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota."
+    },
+    {
+      "id": "c06",
+      "source": "s9",
+      "quote": "the Mars Orbiter Mission was launched on 5th Nov, 2013, and after completing 300 days of interplanetary journey, it was inserted to the Martian orbit on September, 24, 2014."
+    },
+    {
+      "id": "c07",
+      "source": "s7",
+      "quote": "On December 01, 2013, following Trans Mars Injection (TMI) manoeuvre, the spacecraft escaped from orbiting the earth and followed a path that would allow it to encounter Mars on September 24, 2014."
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "India’s Mars Orbiter Spacecraft successfully entered into an orbit around planet Mars today morning (September 24, 2014) by firing its 440 Newton Liquid Apogee Motor (LAM) along with eight smaller liquid engines."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "ISRO has become the fourth space agency to successfully send a spacecraft to Mars orbit."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "India’s ability to successfully realize the complex mission to Mars in its first attempt, in a cost-effective (Rupees 450 Cr) has captured the world attention"
+    },
+    {
+      "id": "c11",
+      "source": "s6",
+      "quote": "The MOM spacecraft was designed, built and launched in record period of less than two years."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "The challenging PSLV-C25 mission was optimised for the launch of Mars Orbiter Mission spacecraft into a highly elliptical Earth orbit with a perigee (nearest point to Earth) of 250 km and an apogee (farthest point to Earth) of 23,500 km with an inclination of 19.2 degree with respect to the equator."
+    },
+    {
+      "id": "c13",
+      "source": "s5",
+      "quote": "ISRO uses a method of travel called a Hohmann Transfer Orbit – or a Minimum Energy Transfer Orbit – to send a spacecraft from Earth to Mars with the least amount of fuel possible."
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "Such an arrangement recur periodically at intervals of about 780 days. Minimum energy opportunities for Earth-Mars occur in November 2013, January 2016, May2018 etc."
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "This Liquid Engines firing operation which began at 07:17:32 Hrs IST lasted for 1388.67 seconds which changed the velocity of the spacecraft by 1099 metre/sec."
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "quote": "The Spacecraft is now circling Mars in an orbit whose nearest point to Mars (periapsis) is at 421.7 km and farthest point (apoapsis) at 76,993.6 km. The inclination of orbit with respect to the equatorial plane of Mars is 150 degree, as intended. In this orbit, the spacecraft takes 72 hours 51 minutes 51 seconds to go round the Mars once."
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "Honourable Prime Minister of India, Mr Narendra Modi, was present at ISRO’s Telemetry, Tracking and Command Network (ISTRAC) in Bangalore to witness this important event."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "The objectives of this mission are primarily technological and include design, realisation and launch of a Mars Orbiter spacecraft capable of operating with sufficient autonomy during the journey phase; Mars orbit insertion / capture and in-orbit phase around Mars."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "Design and realisation of a Mars orbiter with a capability to survive and perform Earth bound manoeuvres, cruise phase of 300 days, Mars orbit insertion / capture, and on-orbit phase around Mars. Deep space communication, navigation, mission planning and management. Incorporate autonomous features to handle contingency situations."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "Exploration of Mars surface features, morphology, mineralogy and Martian atmosphere by indigenous scientific instruments."
+    },
+    {
+      "id": "c21",
+      "source": "s4",
+      "quote": "Based on the I-1-K satellite bus of ISRO that has proved its reliability over the years in Chandrayaan-1 and the IRS and INSAT series of satellites, the MOM spacecraft carries 850 kg of fuel and 5 science payloads."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "Mars Color Camera (MCC) Thermal Infrared Imaging Spectrometer (TIS) Methane Sensor for Mars (MSM) Mars Exospheric Neutral Composition Analyser (MENCA) Lyman Alpha Photometer (LAP)"
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "The Primary science objective of this payload is to detect and measure methane concentration in Martian atmosphere (if it does exist) under clear sky conditions."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "The temporal and spatial variation of methane derived from MSM data may provide some insight regarding its origin; whether it is biogenic or abiogenic.This payload is developed by Space Application Centre Ahmedabad."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "The highly elliptical orbit of the current mission allows imaging of localized scenes at high spatial resolution as well as provides a synoptic view of the full globe. This payload is developed by Space Application Centre Ahmedabad."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "TIS has been configured with an un-cooled micro-bolometer array that saves significantly in terms of weight and power when compared to a cooled IR detector. This payload is developed by Space Applications Centre, Ahmedabad."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "First time observation of the far side of Deimos, one of the moons of Mars."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "Highly elliptical orbit geometry of MOM enables its Camera (MCC) to take snap shots of Full disc of Mars at its farthest point and finer details from closest point."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "The Mars Colour Camera, one of the scientific payloads onboard MOM, has produced 1100+ images so far and published a Mars Atlas."
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "MENCA detected 'hot' (suprathermal – more energetic compared to thermal) Argon in the exosphere of Mars (GRL, 2017)."
+    },
+    {
+      "id": "c31",
+      "source": "s9",
+      "quote": "The mission is also credited with the discovery of ‘suprathermal’ Argon-40 atoms in the Martian exosphere, which gave some clue on one of the potential mechanisms for the escape of atmosphere from Mars."
+    },
+    {
+      "id": "c32",
+      "source": "s9",
+      "quote": "It was also discussed that despite being designed for a life-span of six months as a technology demonstrator, the Mars Orbiter Mission has lived for about eight years in the Martian orbit with a gamut of significant scientific results on Mars as well as on the Solar corona, before losing communication with the ground station, as a result of a long eclipse in April 2022."
+    },
+    {
+      "id": "c33",
+      "source": "s9",
+      "quote": "It was declared that the spacecraft is non-recoverable, and attained its end-of-life."
+    },
+    {
+      "id": "c34",
+      "source": "s9",
+      "quote": "On September, 27, 2022, ISRO had organized a one day National meeting to commemorate the Mars Orbiter Mission, on the event of completion of its eight years in the Martian orbit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mars Orbiter Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "PSLV-C25 / Mars Orbiter Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_PSLV_C25.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Mars Orbiter Mission: Mission Objectives",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_objective_C25.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Mars Orbiter Mission (archive page)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/MOM.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Mars Orbiter Mission Profile",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_mars_orbiter_mission_profile.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Celebrating one year of Mars Orbiter Mission in Orbit; Release of Mars Atlas",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Mars Orbiter Spacecraft Successfully Inserted Into Mars Orbit (24 September 2014)",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=109972",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "FAQ - Mars Orbiter Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/FAQ_MarsOrbiterMission.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "Update on the Mars Orbiter Mission (MOM) and the National Meet organised on 27 September 2022",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/MOM_NationalMeet_2022SEP.html",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: launch date '11-05-2013' on SpacecraftMissions page (month/day swapped; 5 Nov 2013 used from mission pages); current officials; undated records."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

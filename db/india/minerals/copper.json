@@ -1,0 +1,275 @@
+{
+  "id": "copper",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": { "bn": "তামা", "en": "Copper" },
+  "summary": {
+    "bn": "বিদ্যুৎ শিল্পের অপরিহার্য অলৌহঘটিত ধাতু তামা: গুণ ও ব্যবহার, খেতড়ি-বালাঘাট-সিংভূমের মতো খনি অঞ্চল, হিন্দুস্তান কপারের কারখানা, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
+    "en": "Copper, the non-ferrous metal the electrical industry needs: properties and uses, mining areas such as Khetri, Balaghat and Singhbhum, Hindustan Copper's units, and dated reserve and production figures."
+  },
+  "tags": ["non_ferrous", "metallic", "electrical", "rajasthan", "madhya_pradesh", "jharkhand"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয় ও ব্যবহার", "en": "Basics and uses" },
+      "items": [
+        {
+          "id": "class", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "অলৌহঘটিত ধাতব খনিজ (লোহা নেই)", "en": "A non-ferrous metallic mineral" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "properties", "level": 1,
+          "label": { "bn": "গুণ", "en": "Properties" },
+          "value": { "bn": "নরম, নমনীয়, তার হিসেবে টানা যায়; তাপ ও বিদ্যুতের খুব ভালো পরিবাহী; প্রকৃতিতে সরাসরি ব্যবহারযোগ্য ধাতু রূপে (native metal) পাওয়া যায় এমন অল্প কয়েকটি ধাতুর একটি", "en": "Soft, malleable and ductile, with very high thermal and electrical conductivity; one of the few metals found in nature in directly usable metallic form" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "uses_electrical", "level": 1,
+          "label": { "bn": "প্রধান ব্যবহার", "en": "Main uses" },
+          "value": { "bn": "বৈদ্যুতিক শিল্পে অপরিহার্য: তার, বৈদ্যুতিক মোটর, ট্রান্সফর্মার ও জেনারেটর", "en": "Indispensable in the electrical industry: wires, electric motors, transformers and generators" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "jewellery", "level": 2,
+          "label": { "bn": "গয়নায় তামা কেন", "en": "Copper in jewellery" },
+          "value": { "bn": "সোনার সঙ্গে মিশিয়ে গয়না মজবুত করা হয়", "en": "Mixed with gold to give jewellery strength" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "best_conductor", "level": 2,
+          "label": { "bn": "সবচেয়ে বড় ক্রেতা", "en": "Largest consumer" },
+          "value": { "bn": "বৈদ্যুতিক/ইলেকট্রনিক শিল্প; অ-মূল্যবান ধাতুর মধ্যে তামা বিদ্যুতের সেরা পরিবাহী, তাই কেব্‌ল ও ওয়াইন্ডিং তারে লাগে", "en": "The electrical/electronic industry; copper is the best non-precious conductor, used in cables and winding wires" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "veins", "level": 2,
+          "label": { "bn": "কোন ধরনের সঞ্চয়ে", "en": "Type of deposit" },
+          "value": { "bn": "আগ্নেয় ও রূপান্তরিত শিলার শিরা ও লোড থেকে (টিন, দস্তা, সিসার মতো)", "en": "From veins and lodes in igneous and metamorphic rocks (like tin, zinc and lead)" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "deficient", "level": 1,
+          "label": { "bn": "ভারতের অবস্থা", "en": "India's position" },
+          "value": { "bn": "মজুত ও উৎপাদনে ভারতের গুরুতর ঘাটতি; আকরিকে স্বয়ংসম্পূর্ণ নয়, স্মেল্টারের জন্য তামার ঘনীভূত আকরিক আমদানি হয়", "en": "India is critically deficient in copper; not self-sufficient in ore, it imports concentrates for its smelters" },
+          "claims": ["c06", "c07"]
+        },
+        {
+          "id": "critical", "level": 3,
+          "label": { "bn": "জটিল খনিজের (critical mineral) তালিকায়", "en": "Listed as a critical mineral" },
+          "value": { "bn": "জুন ২০২৩-এ খনি মন্ত্রক তামাকে জটিল খনিজ হিসেবে স্বীকৃতি দেয়", "en": "The Ministry of Mines recognised copper as a critical mineral in June 2023" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "scrap", "level": 3,
+          "label": { "bn": "সংরক্ষণে স্ক্র্যাপ", "en": "Scrap in conservation" },
+          "value": { "bn": "তামা, সিসা ও দস্তার মজুত কম বলে এই ধাতুগুলিতে স্ক্র্যাপের ব্যবহার বিশেষ গুরুত্বপূর্ণ", "en": "Scrap matters especially for copper, lead and zinc, in which India's reserves are meagre" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": { "bn": "কোথায় পাওয়া যায়", "en": "Where it is found" },
+      "items": [
+        {
+          "id": "leading_mines", "level": 2,
+          "label": { "bn": "প্রধান উৎপাদক খনি", "en": "Leading producing mines" },
+          "value": { "bn": "মধ্যপ্রদেশের বালাঘাট, রাজস্থানের খেতড়ি ও ঝাড়খণ্ডের সিংভূম জেলা", "en": "Balaghat (Madhya Pradesh), Khetri (Rajasthan) and Singhbhum district (Jharkhand)" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "deposits", "level": 2,
+          "label": { "bn": "প্রধান সঞ্চয়", "en": "Main deposits" },
+          "value": { "bn": "ঝাড়খণ্ডের সিংভূম, মধ্যপ্রদেশের বালাঘাট এবং রাজস্থানের ঝুনঝুনু ও আলোয়ার জেলা", "en": "Singhbhum (Jharkhand), Balaghat (MP), and Jhunjhunu and Alwar (Rajasthan)" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "minor", "level": 3,
+          "label": { "bn": "ছোট উৎপাদক", "en": "Minor producers" },
+          "value": { "bn": "অন্ধ্রপ্রদেশের গুন্টুর জেলার অগ্নিগুন্ডলা, কর্ণাটকের চিত্রদুর্গ ও হাসান, তামিলনাড়ুর দক্ষিণ আর্কট", "en": "Agnigundala (Guntur, AP), Chitradurga and Hassan (Karnataka), South Arcot (Tamil Nadu)" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "aravalli", "level": 3,
+          "label": { "bn": "উত্তর-পশ্চিম বলয়", "en": "North-western belt" },
+          "value": { "bn": "রাজস্থানের আরাবল্লি ও গুজরাতের অংশে, ধারওয়ার শিলাক্রমে; তামা ও দস্তা প্রধান খনিজ", "en": "Along the Aravali in Rajasthan and part of Gujarat, in Dharwar rocks; copper and zinc are the major minerals" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "himalaya", "level": 3,
+          "label": { "bn": "হিমালয় বলয়", "en": "Himalayan belt" },
+          "value": { "bn": "পূর্ব ও পশ্চিম দুই অংশেই তামা, সিসা, দস্তা, কোবাল্ট ও টাংস্টেন পাওয়া যায়", "en": "Copper, lead, zinc, cobalt and tungsten occur in both its eastern and western parts" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "singhbhum_uranium", "level": 3,
+          "label": { "bn": "সিংভূম তামা বলয়ে আর কী", "en": "What else lies in the Singhbhum copper belt" },
+          "value": { "bn": "এই বলয়ের বহু জায়গায় ইউরেনিয়াম আকরিকও আছে", "en": "Uranium ores occur at several places along it" },
+          "claims": ["c15"]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": { "bn": "তামা শিল্প", "en": "The copper industry" },
+      "items": [
+        {
+          "id": "hcl", "level": 2,
+          "label": { "bn": "হিন্দুস্তান কপার লিমিটেড (HCL)", "en": "Hindustan Copper Limited (HCL)" },
+          "value": { "bn": "সরকারি সংস্থা; দেশের একমাত্র সংহত কোম্পানি যে খনন, আকরিক ঘনীকরণ, গলানো, শোধন ও ঢালাই সবই করে", "en": "A public sector undertaking; the only integrated company that mines, beneficiates, smelts, refines and casts copper" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "hcl_units", "level": 2,
+          "label": { "bn": "HCL-এর পাঁচটি ইউনিট", "en": "HCL's five units" },
+          "value": { "bn": "ঘাটশিলায় ইন্ডিয়ান কপার কমপ্লেক্স (ঝাড়খণ্ড), খেতড়িনগরে খেতড়ি কপার কমপ্লেক্স (রাজস্থান), মালাঞ্জখন্ড কপার প্রজেক্ট (মধ্যপ্রদেশ), তালোজা কপার প্রজেক্ট (মহারাষ্ট্র) ও ঝাগাড়িয়ায় গুজরাত কপার প্রজেক্ট", "en": "Indian Copper Complex at Ghatsila (Jharkhand), Khetri Copper Complex (Rajasthan), Malanjkhand Copper Project (MP), Taloja Copper Project (Maharashtra) and Gujarat Copper Project at Jhagadia" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "kcc_suspended", "level": 3,
+          "label": { "bn": "খেতড়ির স্মেল্টার", "en": "Khetri smelter" },
+          "value": { "bn": "অর্থনৈতিক কারণে ডিসেম্বর ২০০৮ থেকে খেতড়ির (KCC) গলানো ও শোধন বন্ধ", "en": "Smelting and refining at Khetri (KCC) suspended since December 2008 for economic reasons" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "port_smelters", "level": 3,
+          "label": { "bn": "বন্দরভিত্তিক বেসরকারি স্মেল্টার", "en": "Port-based private smelters" },
+          "value": { "bn": "গুজরাতের দাহেজে হিন্দালকো ও তামিলনাড়ুর থুথুকুড়িতে স্টারলাইট (মে ২০১৮ থেকে বন্ধ); দুটিই আমদানি করা ঘনীভূত আকরিকের ওপর নির্ভরশীল", "en": "Hindalco at Dahej (Gujarat) and Sterlite at Thoothukudi (closed since May 2018); both rely on imported concentrates" },
+          "claims": ["c19"]
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "মজুত ও উৎপাদন (সালসহ)", "en": "Reserves and production (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: তামা সম্পদে রাজ্যের ভাগ (১.৪.২০২০): রাজস্থান ৫২.২৫%, মধ্যপ্রদেশ ২৩.২৮%, ঝাড়খণ্ড ১৫.১৪%।", "en": "Picture: State shares of copper resources (1.4.2020): Rajasthan 52.25%, Madhya Pradesh 23.28%, Jharkhand 15.14%." },
+        "caption": { "bn": "তামা সম্পদে রাজ্যের ভাগ (১.৪.২০২০); দণ্ডের মাপ অনুপাতে।", "en": "State shares of copper resources (1.4.2020); bars in proportion." },
+        "claims": ["c22"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "রাজস্থান", "en": "Rajasthan"}, "value": 52.25, "value_text": {"bn": "৫২.২৫%", "en": "52.25%"}, "mark": true },
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 23.28, "value_text": {"bn": "২৩.২৮%", "en": "23.28%"} },
+            { "label": {"bn": "ঝাড়খণ্ড", "en": "Jharkhand"}, "value": 15.14, "value_text": {"bn": "১৫.১৪%", "en": "15.14%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "ore_reserves", "level": 2,
+          "label": { "bn": "তামার আকরিকের মোট মজুত/সম্পদ", "en": "Copper ore reserves/resources" },
+          "value": { "bn": "প্রায় ১.৬৬ বিলিয়ন টন (০১.০৪.২০২০ অনুযায়ী)", "en": "About 1.66 billion tonnes (as on 01.04.2020)" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "metal_reserves", "level": 3,
+          "label": { "bn": "ধাতু হিসেবে মজুত/সম্পদ", "en": "Reserves/resources as metal" },
+          "value": { "bn": "প্রায় ১২.২০ মিলিয়ন টন তামা (০১.০৪.২০২০)", "en": "About 12.20 million tonnes of copper metal (01.04.2020)" },
+          "claims": ["c21"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reserve_states", "level": 2,
+          "label": { "bn": "আকরিক মজুতে প্রধান রাজ্য", "en": "Leading states by ore resources" },
+          "value": { "bn": "রাজস্থান (৫২.২৫%), মধ্যপ্রদেশ (২৩.২৮%), ঝাড়খণ্ড (১৫.১৪%)", "en": "Rajasthan 52.25%, Madhya Pradesh 23.28%, Jharkhand 15.14%" },
+          "claims": ["c22"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "ore_production", "level": 2,
+          "label": { "bn": "আকরিক উৎপাদন", "en": "Ore production" },
+          "value": { "bn": "৩.৭৮ মিলিয়ন টন (২০২৩-২৪)", "en": "3.78 million tonnes (2023-24)" },
+          "claims": ["c23"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "concentrate_states", "level": 2,
+          "label": { "bn": "ঘনীভূত আকরিক উৎপাদনে রাজ্য", "en": "States producing concentrates" },
+          "value": { "bn": "মধ্যপ্রদেশ প্রায় ৫৬%, রাজস্থান ৪৪% (২০২৩-২৪)", "en": "Madhya Pradesh about 56%, Rajasthan 44% (2023-24)" },
+          "claims": ["c24"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "মজুতে প্রথম রাজস্থান (৫২.২৫%, ১.৪.২০২০), কিন্তু ২০২৩-২৪-এ ঘনীভূত আকরিক উৎপাদনে এগিয়ে মধ্যপ্রদেশ (প্রায় ৫৬%)।" },
+      { "bn": "খেতড়ি রাজস্থানে, মালাঞ্জখন্ড মধ্যপ্রদেশের বালাঘাটে, ঘাটশিলা ঝাড়খণ্ডে: তিন রাজ্য গুলিয়ো না।" },
+      { "bn": "তামা অলৌহঘটিত খনিজ; অভ্র ও চুনাপাথর অধাতব, ধাতুই নয়।" },
+      { "bn": "দাহেজ (গুজরাত) ও থুথুকুড়ির স্মেল্টার বন্দরভিত্তিক, আমদানি করা আকরিকে চলে; দেশি খনির ওপর নয়।" }
+    ],
+    "memory": { "bn": "'খে-বা-সিং': খেতড়ি (রাজস্থান), বালাঘাট (মধ্যপ্রদেশ), সিংভূম (ঝাড়খণ্ড) = তামার তিন প্রধান কেন্দ্র।" },
+    "quick": [
+      { "bn": "তামা: বিদ্যুতের সেরা অ-মূল্যবান পরিবাহী" },
+      { "bn": "HCL: দেশের একমাত্র সংহত তামা কোম্পানি" },
+      { "bn": "আকরিকের মজুত প্রায় ১.৬৬ বিলিয়ন টন (১.৪.২০২০); রাজস্থান ৫২.২৫%" },
+      { "bn": "জুন ২০২৩: তামা জটিল খনিজের তালিকায়" }
+    ]
+  },
+  "links": {
+    "book": [{ "book": "geography", "chapter": "GEO-08", "section": "nonferrous" }]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 54", "quote": "All those minerals which have iron content are ferrous such as iron ore itself and those which do not have iron content are non-ferrous such as copper, bauxite, etc." },
+    { "id": "c02", "source": "s3", "page": "p. 281", "quote": "is a soft, malleable, and ductile metal with very high thermal and electrical conductivity. It is one of the few metals that occurs in nature in directly usable metallic form (native metals)" },
+    { "id": "c03", "source": "s2", "page": "p. 57", "quote": "Copper is an indispensable metal in the electrical industry for making wires, electric motors, transformers and generators. It is alloyable, malleable and ductile. It is also mixed with gold to provide strength to jewellery." },
+    { "id": "c04", "source": "s3", "page": "p. 288", "quote": "Electrical/Electronic Industry is by far the largest consumer of copper. Copper is used in the form of cables and winding wires because it is the best non-precious metal conductor of electricity." },
+    { "id": "c05", "source": "s1", "page": "p. 43", "quote": "Major metallic minerals like tin, copper, zinc and lead etc. are obtained from veins and lodes." },
+    { "id": "c06", "source": "s1", "page": "p. 47", "quote": "India is critically deficient in the reserve and production of copper. Being malleable, ductile and a good conductor, copper is mainly used in electrical cables, electronics and chemical" },
+    { "id": "c07", "source": "s3", "page": "p. 281", "quote": "India is not self-sufficient in the production of copper ore. In addition to domestic production of ore and concentrates, India imports copper concentrates for its smelters." },
+    { "id": "c08", "source": "s3", "page": "p. 281", "quote": "In June 2023, the Ministry of Mines, Government of India recognized copper as one of the critical minerals, highlighting its strategic importance and supply-chain risks." },
+    { "id": "c09", "source": "s2", "page": "p. 64", "quote": "Use of scrap is specially significant in metals like copper, lead and zinc in which India’s reserves are meagre." },
+    { "id": "c10", "source": "s1", "page": "p. 47", "quote": "industries. The Balaghat mines in Madhya Pradesh, Khetri mines in Rajasthan and Singhbhum district of Jharkhand are leading producers of copper." },
+    { "id": "c11", "source": "s2", "page": "p. 57", "quote": "The Copper deposits mainly occur in Singhbhum district in Jharkhand, Balaghat district in Madhya Pradesh and Jhunjhunu and Alwar districts in Rajasthan." },
+    { "id": "c12", "source": "s2", "page": "p. 57", "quote": "Minor producers of Copper are Agnigundala in Guntur District (Andhra Pradesh), Chitradurg and Hasan districts (Karnataka) and South Arcot district (Tamil Nadu)." },
+    { "id": "c13", "source": "s2", "page": "p. 54", "quote": "This belt extends along Aravali in Rajasthan and part of Gujarat and minerals are associated with Dharwar system of rocks. Copper, zinc have been major minerals." },
+    { "id": "c14", "source": "s2", "page": "p. 54", "quote": "The Himalayan belt is another mineral belt where copper, lead, zinc, cobalt and tungsten are known to occur. They occur on both the eastern and western parts." },
+    { "id": "c15", "source": "s2", "page": "p. 61", "quote": "Geographically, uranium ores are known to occur in several locations along the Singbhum Copper belt." },
+    { "id": "c16", "source": "s3", "page": "p. 281", "quote": "Hindustan Copper Limited (HCL), a Public Sector Undertaking, is the only integrated Company in the country that is involved in mining & beneficiation of ore and is engaged in smelting, refining and casting of refined copper." },
+    { "id": "c17", "source": "s3", "page": "p. 286", "quote": "HCL's mines and plants are spread across five operating units, namely, the Indian Copper Complex (ICC) at Ghatsila in Jharkhand, the Khetri Copper Complex (KCC) at Khetrinagar in Rajasthan, Malanjkhand Copper Project (MCP) at Malanjkhand in Madhya Pradesh, Taloja Copper Project (TCP) at Taloja in Maharashtra and Gujarat Copper Project (GCP) at Jhagadia in Gujarat." },
+    { "id": "c18", "source": "s3", "page": "p. 288", "quote": "However, due to economic considerations the Company suspended KCC's smelting and refinery operation from December, 2008." },
+    { "id": "c19", "source": "s3", "page": "p. 288", "quote": "Hindalco at Dahej in Gujarat and Sterlite Industries in Thoothukudi (plant at Tuticorin in Tamil Nadu – which is closed since May 2018) have set up port-based smelting and refining plants which depend on imported copper concentrates" },
+    { "id": "c20", "source": "s3", "page": "p. 281", "quote": "As per NMI database based on UNFC system as on 01.04.2020, all India total reserves/resources of copper ore have been placed at about 1.66 billion tonnes." },
+    { "id": "c21", "source": "s3", "page": "p. 281", "quote": "All India total reserves/resources of copper metal have been placed at about 12.20 million tonnes." },
+    { "id": "c22", "source": "s3", "page": "p. 281", "quote": "By states, largest reserves/resources of total copper ore are in Rajasthan (52.25%) followed by Madhya Pradesh (23.28%) and Jharkhand (15.14%)." },
+    { "id": "c23", "source": "s3", "page": "p. 283", "quote": "The production of copper ore at 3.78 million tonnes in 2023-24 increased by 13.7% as compared with the previous year." },
+    { "id": "c24", "source": "s3", "page": "p. 283", "quote": "Madhya Pradesh was the leading producer of copper concentrates, accounting for about 56% of the total production during 2023-24, followed by Rajasthan (44%)." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapter 15: Copper (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

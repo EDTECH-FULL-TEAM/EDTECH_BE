@@ -1,0 +1,279 @@
+{
+  "id": "kaziranga",
+  "section": "wildlife",
+  "kind": "national_park",
+  "order": 13,
+  "status": "PUBLISHED",
+  "name": { "bn": "কাজিরাঙ্গা জাতীয় উদ্যান", "en": "Kaziranga National Park" },
+  "summary": {
+    "bn": "অসমের ব্রহ্মপুত্র তীরে কাজিরাঙ্গা: পৃথিবীর সবচেয়ে বেশি একশৃঙ্গ গন্ডারের বাস, ১৯৮৫-র বিশ্ব ঐতিহ্যস্থল ও ব্যাঘ্র প্রকল্প। ১৯০৫ থেকে জাতীয় উদ্যান হওয়ার ইতিহাস, 'বিগ ফাইভ'-এর সংখ্যা, গন্ডার সংরক্ষণ ও চোরাশিকার রোধের ব্যবস্থা।",
+    "en": "Kaziranga on the Brahmaputra in Assam: the largest population of one-horned rhinos, a 1985 World Heritage site and tiger reserve; its history since 1905, the 'Big Five', rhino conservation and anti-poaching measures."
+  },
+  "tags": ["kaziranga", "assam", "one_horned_rhino", "world_heritage"],
+  "images": [{
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/960px-Beauty_of_Kaziranga_National_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg",
+    "alt": { "bn": "কাজিরাঙ্গা জাতীয় উদ্যানে বন্যার সময় উঁচু জমিতে আশ্রয় নেওয়া একশৃঙ্গ গন্ডার" },
+    "caption": { "bn": "অসমের কাজিরাঙ্গা জাতীয় উদ্যানে একশৃঙ্গ গন্ডার।" },
+    "credit": "Diganta Talukdar",
+    "license": "CC BY-SA 4.0"
+  }],
+  "groups": [
+    {
+      "id": "identity",
+      "title": { "bn": "পরিচয়", "en": "Identity" },
+      "items": [
+        {
+          "id": "world_heritage", "level": 1,
+          "label": { "bn": "বিশ্ব ঐতিহ্যস্থল", "en": "World Heritage site" },
+          "value": { "bn": "১৯৮৫ সালে, অসম, প্রাকৃতিক শ্রেণিতে", "en": "Inscribed in 1985, Assam, natural category" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "ouv", "level": 1,
+          "label": { "bn": "কেন বিশ্ব ঐতিহ্য", "en": "Why it is World Heritage" },
+          "value": {
+            "bn": "অসমের কেন্দ্রে, পূর্ব ভারতে মানুষের ছোঁয়া না-লাগা শেষ এলাকাগুলির একটি; পৃথিবীর সবচেয়ে বেশি একশৃঙ্গ গন্ডার; সঙ্গে বাঘ, হাতি, চিতাবাঘ, ভালুক ও হাজার হাজার পাখি",
+            "en": "One of the last areas in eastern India undisturbed by people; the world's largest population of one-horned rhinoceros, with tigers, elephants, panthers, bears and thousands of birds"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "brahmaputra", "level": 2,
+          "label": { "bn": "ব্রহ্মপুত্রের পাশে", "en": "Beside the Brahmaputra" },
+          "value": {
+            "bn": "উদ্যানের উত্তরে ব্রহ্মপুত্র; বার্ষিক বন্যার জল উর্বরতা ও বিপুল জৈবভর আনে, আবার ভাঙনে মূল্যবান বাসস্থানও হারায়",
+            "en": "The Brahmaputra lies to its north; annual floods bring nourishment and high biomass, but erosion takes away prime habitat"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "ibas", "level": 3,
+          "label": { "bn": "দুটি গুরুত্বপূর্ণ পাখি-এলাকা", "en": "Two Important Bird Areas" },
+          "value": { "bn": "বহু জলাভূমি; জলচর পাখির জন্য দুটি IBA: কাজিরাঙ্গা জাতীয় উদ্যান এবং লাওখোয়া ও বুড়াচাপরি বন্যপ্রাণ অভয়ারণ্য", "en": "Many wetlands and two Important Bird Areas: Kaziranga National Park and Laokhowa and Burhachapori Wildlife Sanctuaries" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "karbi_anglong", "level": 3,
+          "label": { "bn": "কাজিরাঙ্গা–কার্বি আংলং এলিফ্যান্ট রিজার্ভ", "en": "Kaziranga–Karbi Anglong Elephant Reserve" },
+          "value": { "bn": "২০২৩-এ চালু এলিফ্যান্ট রিজার্ভের পরিচালন-দক্ষতা মূল্যায়ন প্রথমে যে চারটি রিজার্ভে পরীক্ষা হয়, তার একটি", "en": "One of four reserves where the 2023 MEE framework for elephant reserves was first tested" },
+          "claims": ["c05"]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস: ১৯০৫ থেকে", "en": "History since 1905" },
+      "items": [
+        {
+          "id": "origin", "level": 2,
+          "label": { "bn": "শুরু", "en": "Beginning" },
+          "value": {
+            "bn": "১৯০৫-এ প্রথম বিজ্ঞাপিত; ১৯০৮-এ ২২৮.৮২৫ বর্গ কিমির সংরক্ষিত বন, বিশেষভাবে একশৃঙ্গ গন্ডার রক্ষার জন্য; তখন গন্ডার ছিল আনুমানিক কুড়ি জোড়া",
+            "en": "First notified in 1905; a 228.825 sq km Reserved Forest in 1908 for the greater one-horned rhinoceros, then about twenty pairs"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "milestones", "level": 2,
+          "label": { "bn": "ধাপে ধাপে মর্যাদা", "en": "Step by step" },
+          "value": {
+            "bn": "১৯১৬ গেম স্যাংচুয়ারি; ১৯৩৮-এ দর্শকদের জন্য খোলা; ১৯৫০ বন্যপ্রাণ অভয়ারণ্য; ১৯৭৪-এ বন্যপ্রাণ (সুরক্ষা) আইন ১৯৭২-এর অধীনে জাতীয় উদ্যান (৪২৯.৯৩ বর্গ কিমি, পরে বেড়ে ৮৯৯ বর্গ কিমি)",
+            "en": "Game Sanctuary 1916; opened to visitors 1938; Wildlife Sanctuary 1950; National Park in 1974 under the 1972 Act (429.93 sq km, later 899 sq km)"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "tiger_reserve", "level": 2,
+          "label": { "bn": "ব্যাঘ্র প্রকল্প", "en": "Tiger reserve" },
+          "value": { "bn": "২০০৭ সালে ব্যাঘ্র প্রকল্প ঘোষিত; তখন থেকে NTCA-র 'প্রজেক্ট টাইগার' প্রকল্পে অর্থসাহায্য পায়", "en": "Declared a tiger reserve in 2007, funded since under Project Tiger through the NTCA" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "rhino_project", "level": 2,
+          "label": { "bn": "গন্ডারের জন্য কেন্দ্রীয় প্রকল্প", "en": "Central project for the rhino" },
+          "value": { "bn": "গুরুতর বিপন্ন প্রাণীদের মধ্যে একশৃঙ্গ গন্ডারের জন্যও কেন্দ্র বিশেষ প্রকল্প ঘোষণা করে", "en": "The one-horned rhinoceros was among the gravely threatened animals for which the Centre announced projects" },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "big_five",
+      "title": { "bn": "'বিগ ফাইভ' ও সংখ্যা", "en": "The Big Five and their numbers" },
+      "items": [
+        {
+          "id": "big_five_list", "level": 1,
+          "label": { "bn": "বিগ ফাইভ কারা", "en": "Who are the Big Five" },
+          "value": { "bn": "একশৃঙ্গ গন্ডার, বাঘ, হাতি, বুনো মহিষ ও পূর্বাঞ্চলীয় বারাশিঙ্গা (ইস্টার্ন সোয়াম্প ডিয়ার)", "en": "Greater one-horned rhinoceros, tiger, elephant, wild water buffalo and eastern swamp deer" },
+          "claims": ["c04", "c09"]
+        },
+        {
+          "id": "rhinos", "level": 1,
+          "label": { "bn": "গন্ডারের সংখ্যা", "en": "Rhino numbers" },
+          "value": { "bn": "২০২২-এর গণনায় ২,৬১৩টি বৃহত্তর একশৃঙ্গ গন্ডার", "en": "2,613 greater one-horned rhinoceroses in the 2022 census" },
+          "claims": ["c04", "c10"],
+          "as_of": "2022", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "assam_share", "level": 2,
+          "label": { "bn": "বিশ্বের গন্ডারের কত ভাগ অসমে", "en": "Assam's share of world rhinos" },
+          "value": { "bn": "পৃথিবীর বৃহত্তর একশৃঙ্গ গন্ডারের প্রায় ৬৮% অসমে", "en": "About 68% of the world's greater one-horned rhinoceroses are in Assam" },
+          "claims": ["c11"],
+          "as_of": "2025-03-03", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "tigers", "level": 2,
+          "label": { "bn": "বাঘ", "en": "Tigers" },
+          "value": { "bn": "২০২২-এ ১০৪টি বেঙ্গল টাইগার; পৃথিবীতে বুনো বাঘের ঘনত্ব সবচেয়ে বেশি এমন জায়গাগুলির একটি", "en": "104 Bengal tigers in 2022; one of the highest densities of wild tigers in the world" },
+          "claims": ["c04", "c09"],
+          "as_of": "2022", "figure_status": "estimate", "review_by": "2027-12-31"
+        },
+        {
+          "id": "others", "level": 3,
+          "label": { "bn": "হাতি, মহিষ, বারাশিঙ্গা", "en": "Elephants, buffalo, swamp deer" },
+          "value": {
+            "bn": "২০২৪-এর অনুমানে ১,২০০-র বেশি এশীয় হাতি; ২০২২-এ ২,৫৬৫টি বুনো মহিষ ও ১,১২৯টি পূর্বাঞ্চলীয় বারাশিঙ্গা; পূর্বাঞ্চলীয় বারাশিঙ্গার প্রায় পুরো জনসংখ্যাই কাজিরাঙ্গায়",
+            "en": "Over 1,200 Asian elephants projected for 2024; 2,565 wild water buffalo and 1,129 eastern swamp deer in 2022; almost the entire population of the eastern swamp deer lives here"
+          },
+          "claims": ["c04", "c09"],
+          "as_of": "2024", "figure_status": "estimate", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "title": { "bn": "গন্ডার সংরক্ষণ ও চোরাশিকার রোধ", "en": "Rhino conservation and anti-poaching" },
+      "items": [
+        {
+          "id": "ncs_rhino", "level": 2,
+          "label": { "bn": "গন্ডার সংরক্ষণের জাতীয় কৌশল", "en": "National rhino strategy" },
+          "value": { "bn": "২০১৯-এ কেন্দ্রীয় পরিবেশ মন্ত্রক 'ভারতীয় একশৃঙ্গ গন্ডার সংরক্ষণের জাতীয় কৌশল' চালু করে; লক্ষ্য আগে যেখানে গন্ডার ছিল সেখানে আবার গন্ডার ফেরানো", "en": "The National Conservation Strategy for the Indian One-Horned Rhinoceros (2019) aims to repopulate areas where rhinos once lived" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "irv_2020", "level": 2,
+          "label": { "bn": "ইন্ডিয়ান রাইনো ভিশন ২০২০", "en": "Indian Rhino Vision 2020" },
+          "value": { "bn": "গন্ডারের সংখ্যা বাড়ানো ও উপযুক্ত বাসস্থানে স্থানান্তর করে বিস্তার বাড়ানো, যাতে জিনগত বৈচিত্র্য বাড়ে ও স্থানীয় বিপদের ঝুঁকি কমে", "en": "Increase rhino numbers and spread them by translocation to suitable habitats, widening genetic diversity" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "electronic_eye", "level": 3,
+          "label": { "bn": "'ইলেকট্রনিক আই'", "en": "Electronic Eye" },
+          "value": { "bn": "প্রজেক্ট টাইগারের অর্থে বসানো নজরদারি: সাতটি উঁচু টাওয়ারে দৃশ্য ও তাপ-চিত্র ক্যামেরা, কন্ট্রোল রুমে ২৪ ঘণ্টা সরাসরি ভিডিও", "en": "A surveillance system funded under Project Tiger: seven tall towers with visual and thermal cameras and 24x7 live video" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "assam_act", "level": 3,
+          "label": { "bn": "অসমের কড়া আইন", "en": "Assam's tougher law" },
+          "value": { "bn": "বন্যপ্রাণ (সুরক্ষা) (অসম সংশোধনী) আইন, ২০০৯: গন্ডার শিকারের মতো অপরাধে ন্যূনতম সাত বছর কারাদণ্ড ও অন্তত পঞ্চাশ হাজার টাকা জরিমানা", "en": "The Wildlife (Protection) (Assam Amendment) Act, 2009 set a minimum of seven years and a fine of at least ₹50,000" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "itec_course", "level": 3,
+          "label": { "bn": "জাতীয় উদ্যানে প্রথম ITEC কোর্স", "en": "First ITEC course in a national park" },
+          "value": { "bn": "১০–১৬ ফেব্রুয়ারি ২০২৫ IBCA ও কাজিরাঙ্গার উদ্যোগে বিদেশ মন্ত্রকের ITEC এক্সিকিউটিভ কোর্স; ভারতে কোনো জাতীয় উদ্যানে এই প্রথম; ২৭টি দেশের ৪৪ জন আধিকারিক", "en": "An ITEC executive course with the IBCA at Kaziranga, 10–16 February 2025, the first ITEC course held in an Indian national park; 44 officials from 27 countries" },
+          "claims": ["c16"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "১৯০৫ প্রথম বিজ্ঞপ্তি, ১৯৭৪ জাতীয় উদ্যান, ১৯৮৫ বিশ্ব ঐতিহ্য, ২০০৭ ব্যাঘ্র প্রকল্প; বছরগুলো আলাদা মর্যাদার।" },
+      { "bn": "কাজিরাঙ্গার গন্ডার 'বৃহত্তর একশৃঙ্গ গন্ডার' (Rhinoceros unicornis); 'বিগ ফাইভ'-এ সিংহ নেই, আছে বুনো মহিষ ও বারাশিঙ্গা।" },
+      { "bn": "বিশ্বের গন্ডারের প্রায় ৬৮% অসমে; কাজিরাঙ্গায় ২০২২-এ ২,৬১৩টি।" },
+      { "bn": "কাজিরাঙ্গা ও মানস দুটিই অসমের এবং দুটিই ১৯৮৫-র প্রাকৃতিক বিশ্ব ঐতিহ্য; গুলিয়ে ফেলো না।" }
+    ],
+    "memory": { "bn": "'০৫-৭৪-৮৫-০৭': বিজ্ঞপ্তি, জাতীয় উদ্যান, বিশ্ব ঐতিহ্য, ব্যাঘ্র প্রকল্প।" },
+    "quick": [
+      { "bn": "রাজ্য: অসম, ব্রহ্মপুত্রের দক্ষিণ তীরে" },
+      { "bn": "বিশ্ব ঐতিহ্যস্থল: ১৯৮৫" },
+      { "bn": "গন্ডার (২০২২): ২,৬১৩" },
+      { "bn": "বাঘ (২০২২): ১০৪" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" }
+    ],
+    "facts": ["GK-GEO-019", "GK-ART-012"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 5", "quote": "1985 Kaziranga National Park Assam Natural" },
+    { "id": "c02", "source": "s1", "page": "p. 6", "quote": "In the heart of Assam, this park is one of the last areas in eastern India undisturbed by a human presence. It is inhabited by the world's largest population of one-horned rhinoceroses, as well as many mammals, including tigers, elephants, panthers and bears, and thousands of birds." },
+    { "id": "c03", "source": "s3", "quote": "The Kaziranga National Park has on its North the river Brahmaputra, entire stretch of which from Golaghat district boundary on the east to the Kaliabhomora bridge on Brahmaputra in the west. On one hand the annual flood waters of the river bring nourishment, leading to a very high productive biomass, but on the other hand, the phenomenon of erosion takes away lot of valuable and prime habitat." },
+    { "id": "c04", "source": "s4", "quote": "Kaziranga boasts several wetlands and comprises of two Important Bird Areas (IBAs) recognized for their importance to waterbirds - Kaziranga National Park and Laokhowa and Burhachapori Wildlife Sanctuaries. Home to a remarkable population of the \"Big Five,\" it comprises of 2,613 Greater One-horned Rhinoceroses as of 2022 census, 104 Bengal Tigers in 2022, over 1,200 Asian Elephants projected for 2024, 2,565 Wild Water Buffalos in 2022, and 1,129 Eastern Swamp Deer also recorded in 2022." },
+    { "id": "c05", "source": "s6", "page": "p. 5", "quote": "The Management Effectiveness Evaluation framework for Elephant Reserves was launched in 2023 and tested in four representative reserves—Shivalik, Kaziranga–Karbi Anglong, Mayurbhanj and Nilgiri." },
+    { "id": "c06", "source": "s3", "quote": "The Kaziranga National Park is one of the oldest wildlife conservancy reserves of India, first notified in 1905 and constituted as Reserved Forest in 1908 with an area of 228.825 Sq. Km specially established for conservation and protection of the Greater One Horned Rhinoceros (Rhinoceros Unicornis) whose number was estimated at twenty pairs then. Kaziranga was declared a Game Sanctuary in 1916 and opened to visitors in 1938. It was declared a Wildlife Sanctuary in 1950, and notified as Kaziranga National Park in 1974 under the Wildlife (Protection) Act, 1972, with an area of 429.93 Sq. Km. which has now extended to 899 Sq. Km. subsequently." },
+    { "id": "c07", "source": "s3", "quote": "The Kaziranga National park was declared a Tiger Reserve in the year 2007 and since then it is getting sufficient financial support under “ CSS Project Tiger ” which is under the National Tiger Conservation Authority (NTCA), Govt. of India." },
+    { "id": "c08", "source": "s7", "page": "p. 14", "quote": "The central government also announced several projects for protecting specific animals, which were gravely threatened, including the tiger, the one-horned rhinoceros, the Kashmir stag or hangul" },
+    { "id": "c09", "source": "s3", "quote": "It also has one of the highest densities of tigers in the wild in the world. It also houses almost entire population of the Eastern Swamp Deer." },
+    { "id": "c10", "source": "s5", "page": "p. 9", "quote": "Population Growth: As of 2022, Kaziranga National Park, a UNESCO World Heritage Site, is home to 2,613 greater one-horned rhinoceroses, reflecting effective conservation efforts." },
+    { "id": "c11", "source": "s5", "page": "p. 9", "quote": "Global Significance: Assam's rhino population accounts for approximately 68% of the world's greater one-horned rhinoceroses, underscoring the state's pivotal role in global conservation." },
+    { "id": "c12", "source": "s5", "page": "p. 9", "quote": "National Conservation Strategy for the Indian One-Horned Rhinoceros (2019): Launched by the Ministry of Environment, Forest and Climate Change in 2019, this strategy aims to repopulate rhinoceros populations in areas where they previously existed by augmenting existing conservation efforts through scientific and administrative measures." },
+    { "id": "c13", "source": "s5", "page": "p. 9", "quote": "Indian Rhino Vision (IRV) 2020: This program focuses on increasing the rhino population and expanding their distribution by translocating individuals to suitable habitats, thereby enhancing genetic diversity and reducing the risk of localized threats." },
+    { "id": "c14", "source": "s3", "quote": "An electronic surveillance system, called the Electronic Eye has been installed in Kaziranga from the fund provided by the NTCA under “Project Tiger”. Under the scheme, seven tall towers have been erected at different locations, fitted with visual and thermal imaging cameras with 24x7 real time video access from the control room." },
+    { "id": "c15", "source": "s3", "quote": "The State Government of Assam has brought about policy and legislative changes, bringing Wildlife (Protection) (Assam Amendment) Act, 2009 for strict enforcement in handling wildlife crime including poaching of Rhinos. The penalty for the offence committed under Wildlife (Protection) Act has been raised to minimum seven years and fine not less than fifty thousand rupees." },
+    { "id": "c16", "source": "s4", "quote": "With an aim to enhance capacity building, International Big Cat Alliance (IBCA) in collaboration with Kaziranga National Park and Tiger Reserve, is organizing the ITEC-Executive Course on Capacity Building for Wildlife and Conservation Practitioners from February 10 to 16, 2025 in Kaziranga, which is sponsored by the Ministry of External Affairs. This marks the first time that an Indian Technical and Economic Cooperation (ITEC) course is being held at a national park in India. This initiative brings together 44 officials from 27 countries" }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "UNESCO World Heritage Sites: Preserving Legacy and Cultural Treasures (PIB explainer, Ministry of Culture, 18 July 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jul/doc2024718350501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Turning the Wheel of Heritage: Sarnath's Path to the World Heritage List (PIB backgrounder, 26 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9701_20260826_11583001.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Kaziranga National Park: Protection measures considerably increase population of one-horned rhino (PIB feature, 6 February 2017)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=158080",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "IBCA and Kaziranga National Park and Tiger Reserve organise ITEC Executive Course (PIB Guwahati, 12 February 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102196",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India's Wildlife Conservation Milestones: Policies, Achievements and Global Commitments (PIB backgrounder, Ministry of Environment, Forest and Climate Change, 3 March 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc202533511501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "World Elephant Day: Celebrating Elephants, Ecosystems and Coexistence (PIB backgrounder, 12 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812951201.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the 2017 counts (2,401 rhinos, 116 tigers), superseded by the 2022 counts."},
+  "bengali_review": { "status": "PENDING" }
+}

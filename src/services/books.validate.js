@@ -352,4 +352,4 @@ function validateFigures(map, chapters) {
   return errors;
 }
 
-module.exports = { validateChapter, validateFigures, FIGURE_LICENSES, publisherOf, SOURCE_PUBLISHERS, PROFILES, MIN_QUESTIONS, LEVELS };
+module.exports = { validateChapter, validateFigures, FIGURE_LICENSES, FIGURE_SRC, FIGURE_PAGE, publisherOf, SOURCE_PUBLISHERS, PROFILES, MIN_QUESTIONS, LEVELS };

@@ -1,0 +1,239 @@
+{
+  "id": "pulses_oilseeds",
+  "section": "agriculture",
+  "kind": "crop",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": { "bn": "ডাল ও তৈলবীজ", "en": "Pulses and oilseeds" },
+  "summary": {
+    "bn": "নিরামিষ খাবারের প্রোটিন আর রান্নার তেল: ছোলা, তুর-সহ ডাল কেন মাটির উর্বরতা বাড়ায়, চিনাবাদাম, সরিষা, সয়াবিন, সূর্যমুখী কোন ঋতুতে ও কোন শুষ্ক অঞ্চলে হয়।",
+    "en": "Protein and cooking oil: why pulses such as gram and tur enrich soil, and the seasons and dryland regions of groundnut, mustard, soyabean and sunflower."
+  },
+  "tags": ["pulses", "oilseeds", "legumes", "dryland"],
+  "groups": [
+    {
+      "id": "pulses",
+      "title": { "bn": "ডাল: পরিচয়", "en": "Pulses: basics" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান ডাল রাজ্য: মধ্যপ্রদেশ, রাজস্থান, মহারাষ্ট্র, উত্তরপ্রদেশ, কর্ণাটক।", "en": "Picture: map of India with states coloured — Main pulse states: Madhya Pradesh, Rajasthan, Maharashtra, Uttar Pradesh, Karnataka." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান ডাল রাজ্য", "en": "Main pulse states"}, "states": ["madhya_pradesh", "rajasthan", "maharashtra", "uttar_pradesh", "karnataka"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        { "id": "protein", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "নিরামিষ খাবারে প্রোটিনের প্রধান উৎস", "en": "The main source of protein in a vegetarian diet" },
+          "claims": ["c01", "c03"] },
+        { "id": "main_pulses", "level": 1,
+          "label": { "bn": "প্রধান ডাল", "en": "Main pulses" },
+          "value": { "bn": "অড়হর (তুর), উরদ, মুগ, মসুর, মটর ও ছোলা", "en": "Tur (arhar), urad, moong, masur, peas and gram" },
+          "claims": ["c01"] },
+        { "id": "dry_tolerant", "level": 2,
+          "label": { "bn": "জল কতটা লাগে", "en": "Water needs" },
+          "value": { "bn": "কম আর্দ্রতা লাগে, শুষ্ক অবস্থাতেও টিকে থাকে", "en": "Need little moisture and survive dry conditions" },
+          "claims": ["c02"] },
+        { "id": "nitrogen", "level": 2,
+          "label": { "bn": "মাটির উর্বরতায় ভূমিকা", "en": "Role in soil fertility" },
+          "value": { "bn": "শিম্বজাতীয় (leguminous) ফসল: বাতাসের নাইট্রোজেন বেঁধে মাটির উর্বরতা ফেরায়; ব্যতিক্রম অড়হর", "en": "Leguminous: fix nitrogen from the air and restore fertility, except arhar" },
+          "claims": ["c02", "c03"] },
+        { "id": "rotation", "level": 2,
+          "label": { "bn": "কীভাবে চাষ হয়", "en": "How they are grown" },
+          "value": { "bn": "বেশিরভাগই অন্য ফসলের সঙ্গে পালা করে (ফসল-আবর্তনে)", "en": "Mostly in rotation with other crops" },
+          "claims": ["c02"] },
+        { "id": "pulse_regions", "level": 2,
+          "label": { "bn": "কোথায় কেন্দ্রীভূত", "en": "Where concentrated" },
+          "value": { "bn": "দাক্ষিণাত্য ও মধ্য মালভূমির শুষ্ক অঞ্চল এবং উত্তর-পশ্চিম ভারত", "en": "Drylands of the Deccan and central plateaus and the north-west" },
+          "claims": ["c03"] },
+        { "id": "pulse_states", "level": 2,
+          "label": { "bn": "প্রধান ডাল উৎপাদক রাজ্য", "en": "Major pulse-producing states" },
+          "value": { "bn": "মধ্যপ্রদেশ, রাজস্থান, মহারাষ্ট্র, উত্তরপ্রদেশ ও কর্ণাটক", "en": "Madhya Pradesh, Rajasthan, Maharashtra, Uttar Pradesh and Karnataka" },
+          "claims": ["c02"] },
+        { "id": "pulse_yield", "level": 3,
+          "label": { "bn": "ফলন", "en": "Yield" },
+          "value": { "bn": "শুষ্ক অঞ্চলের বৃষ্টিনির্ভর ফসল, তাই ফলন কম এবং বছর বছর ওঠানামা করে", "en": "Rainfed dryland crops, so yields are low and fluctuate" },
+          "claims": ["c04"] },
+        { "id": "legume_displaced", "level": 3,
+          "label": { "bn": "সেচ-এলাকায় ডাল কমার ফল", "en": "Effect of losing legumes in irrigated areas" },
+          "value": { "bn": "সেচসেবিত এলাকায় শিম্বজাতীয় ফসল সরে গেছে, বহুফসলি চাষে পতিত রাখার সময়ও কমেছে; ফলে নাইট্রোজেন বাঁধার মতো স্বাভাবিক উর্বরতা-প্রক্রিয়া নষ্ট হয়েছে", "en": "Legumes have been displaced and fallows shortened, ending natural fertilisation such as nitrogen fixation" },
+          "claims": ["c20"] }
+      ]
+    },
+    {
+      "id": "gram_tur",
+      "title": { "bn": "ছোলা ও তুর", "en": "Gram and tur" },
+      "items": [
+        { "id": "main_two", "level": 2,
+          "label": { "bn": "প্রধান দুই ডাল", "en": "The two main pulses" },
+          "value": { "bn": "ছোলা ও তুর", "en": "Gram and tur" },
+          "claims": ["c04"] },
+        { "id": "gram_climate", "level": 2,
+          "label": { "bn": "ছোলা: ঋতু ও অঞ্চল", "en": "Gram: season and region" },
+          "value": { "bn": "উপক্রান্তীয় অঞ্চলের, মূলত বৃষ্টিনির্ভর রবি ফসল; মধ্য, পশ্চিম ও উত্তর-পশ্চিম ভারতে", "en": "Subtropical, mostly rainfed rabi crop of central, western and north-western India" },
+          "claims": ["c05"] },
+        { "id": "gram_water", "level": 3,
+          "label": { "bn": "ছোলায় জল", "en": "Water for gram" },
+          "value": { "bn": "এক-দুবার হালকা বৃষ্টি বা সেচেই ভালো ফলন", "en": "One or two light showers or irrigations suffice" },
+          "claims": ["c05"] },
+        { "id": "gram_displaced", "level": 3,
+          "label": { "bn": "ছোলা কোথায় কমেছে", "en": "Where gram has declined" },
+          "value": { "bn": "সবুজ বিপ্লবের পরে হরিয়ানা, পাঞ্জাব ও উত্তর রাজস্থানে গম তার জায়গা নিয়েছে", "en": "Displaced by wheat in Haryana, Punjab and northern Rajasthan after the Green Revolution" },
+          "claims": ["c05"] },
+        { "id": "gram_states", "level": 2,
+          "label": { "bn": "ছোলার প্রধান উৎপাদক", "en": "Main gram producers" },
+          "value": { "bn": "মধ্যপ্রদেশ, উত্তরপ্রদেশ, মহারাষ্ট্র, অন্ধ্রপ্রদেশ, তেলঙ্গানা ও রাজস্থান", "en": "Madhya Pradesh, Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana and Rajasthan" },
+          "claims": ["c06"] },
+        { "id": "tur_names", "level": 2,
+          "label": { "bn": "তুরের অন্য নাম", "en": "Other names of tur" },
+          "value": { "bn": "অড়হর; রেড গ্রাম বা পিজিয়ন পি। দেশের দ্বিতীয় গুরুত্বপূর্ণ ডাল", "en": "Arhar; red gram or pigeon pea. The second important pulse" },
+          "claims": ["c07"] },
+        { "id": "tur_where", "level": 3,
+          "label": { "bn": "তুর কোথায় হয়", "en": "Where tur grows" },
+          "value": { "bn": "মধ্য ও দক্ষিণের রাজ্যের শুষ্ক এলাকায়, প্রান্তিক জমিতে, বৃষ্টিনির্ভর অবস্থায়", "en": "Marginal, rainfed land in dry areas of central and southern states" },
+          "claims": ["c07"] },
+        { "id": "tur_yield", "level": 3,
+          "label": { "bn": "তুরের ফলন", "en": "Tur yield" },
+          "value": { "bn": "হেক্টরপ্রতি খুব কম, আর অনিয়মিত", "en": "Very low per hectare and inconsistent" },
+          "claims": ["c08"] }
+      ]
+    },
+    {
+      "id": "oilseeds",
+      "title": { "bn": "তৈলবীজ: পরিচয়", "en": "Oilseeds: basics" },
+      "items": [
+        { "id": "oilseeds_list", "level": 1,
+          "label": { "bn": "ভারতের তৈলবীজ", "en": "Oilseeds of India" },
+          "value": { "bn": "চিনাবাদাম, সরিষা, নারকেল, তিল, সয়াবিন, রেড়ি, তুলাবীজ, তিসি ও সূর্যমুখী", "en": "Groundnut, mustard, coconut, sesamum, soyabean, castor, cotton seed, linseed and sunflower" },
+          "claims": ["c09"] },
+        { "id": "oil_uses", "level": 2,
+          "label": { "bn": "ব্যবহার", "en": "Uses" },
+          "value": { "bn": "বেশিরভাগ ভোজ্য, রান্নার মাধ্যম; কিছু সাবান, প্রসাধনী ও মলম তৈরির কাঁচামাল", "en": "Mostly edible cooking oils; some used for soap, cosmetics and ointments" },
+          "claims": ["c09"] },
+        { "id": "oil_regions", "level": 2,
+          "label": { "bn": "তৈলবীজের অঞ্চল", "en": "Oilseed regions" },
+          "value": { "bn": "মালব মালভূমি, মারাঠওয়াড়া, গুজরাত, রাজস্থান, তেলঙ্গানা, অন্ধ্রপ্রদেশের রায়লসীমা ও কর্ণাটক মালভূমির শুষ্ক অঞ্চল", "en": "Drylands of Malwa, Marathwada, Gujarat, Rajasthan, Telangana, Rayalseema and the Karnataka plateau" },
+          "claims": ["c13"] },
+        { "id": "main_four", "level": 2,
+          "label": { "bn": "প্রধান তৈলবীজ ফসল", "en": "Main oilseed crops" },
+          "value": { "bn": "চিনাবাদাম, রেপসিড ও সরিষা, সয়াবিন ও সূর্যমুখী", "en": "Groundnut, rapeseed and mustard, soyabean and sunflower" },
+          "claims": ["c14"] },
+        { "id": "oil_seasons", "level": 2,
+          "label": { "bn": "কোনটি কোন ঋতুতে", "en": "Which season" },
+          "value": { "bn": "তিসি ও সরিষা রবি; তিল উত্তরে খরিফ, দক্ষিণে রবি; রেড়ি রবি ও খরিফ দুইয়েই", "en": "Linseed and mustard rabi; sesamum kharif in the north, rabi in the south; castor both" },
+          "claims": ["c11"] }
+      ]
+    },
+    {
+      "id": "groundnut",
+      "title": { "bn": "চিনাবাদাম", "en": "Groundnut" },
+      "items": [
+        { "id": "gn_season", "level": 1,
+          "label": { "bn": "ঋতু", "en": "Season" },
+          "value": { "bn": "খরিফ ফসল, মূলত শুষ্ক অঞ্চলের বৃষ্টিনির্ভর; দক্ষিণ ভারতে রবিতেও", "en": "Kharif, largely rainfed in drylands; also rabi in the south" },
+          "claims": ["c10", "c15"] },
+        { "id": "gn_yield", "level": 3,
+          "label": { "bn": "ফলন", "en": "Yield" },
+          "value": { "bn": "তামিলনাড়ুতে আংশিক সেচ থাকায় তুলনায় বেশি; তেলঙ্গানা, অন্ধ্রপ্রদেশ ও কর্ণাটকে কম", "en": "Higher in partly irrigated Tamil Nadu; low in Telangana, Andhra Pradesh and Karnataka" },
+          "claims": ["c16"] },
+        { "id": "gn_states_2019", "level": 3,
+          "label": { "bn": "শীর্ষ উৎপাদক রাজ্য (২০১৯-২০)", "en": "Leading states (2019-20)" },
+          "value": { "bn": "গুজরাত প্রথম, তারপর রাজস্থান ও তামিলনাড়ু", "en": "Gujarat, followed by Rajasthan and Tamil Nadu" },
+          "claims": ["c10"],
+          "as_of": "FY2019-20", "figure_status": "final", "review_by": "2027-12-31" },
+        { "id": "gn_world_2020", "level": 3,
+          "label": { "bn": "বিশ্বে স্থান (২০২০)", "en": "World rank (2020)" },
+          "value": { "bn": "চিনের পরে দ্বিতীয়", "en": "Second after China" },
+          "claims": ["c12"],
+          "as_of": "2020", "figure_status": "final", "review_by": "2027-12-31" },
+        { "id": "gn_share_2018", "level": 3,
+          "label": { "bn": "বিশ্ব উৎপাদনে ভাগ (২০১৮)", "en": "Share of world output (2018)" },
+          "value": { "bn": "প্রায় ১৮.৮%", "en": "About 18.8 per cent" },
+          "claims": ["c15"],
+          "as_of": "2018", "figure_status": "final", "review_by": "2027-12-31" }
+      ]
+    },
+    {
+      "id": "other_oilseeds",
+      "title": { "bn": "সরিষা, সয়াবিন ও সূর্যমুখী", "en": "Mustard, soyabean and sunflower" },
+      "items": [
+        { "id": "mustard_types", "level": 2,
+          "label": { "bn": "রেপসিড ও সরিষা গোষ্ঠী", "en": "Rapeseed and mustard group" },
+          "value": { "bn": "রাই, সরষে, তোরিয়া ও তারামিরা", "en": "Rai, sarson, toria and taramira" },
+          "claims": ["c17"] },
+        { "id": "mustard_climate", "level": 2,
+          "label": { "bn": "সরিষার ঋতু ও অঞ্চল", "en": "Mustard: season and region" },
+          "value": { "bn": "উপক্রান্তীয় রবি ফসল, উত্তর-পশ্চিম ও মধ্য ভারতে; হিমে (frost) সহজে ক্ষতিগ্রস্ত, তাই ফলন বছর বছর ওঠানামা করে", "en": "Subtropical rabi crops of the north-west and centre; frost-sensitive, so yields fluctuate" },
+          "claims": ["c17"] },
+        { "id": "mustard_improved", "level": 3,
+          "label": { "bn": "ফলন স্থির হল কীভাবে", "en": "How yields stabilised" },
+          "value": { "bn": "সেচ বাড়ায় ও উন্নত বীজে ফলন কিছুটা বেড়েছে ও স্থির হয়েছে", "en": "More irrigation and better seed improved and steadied yields" },
+          "claims": ["c17"] },
+        { "id": "soyabean", "level": 2,
+          "label": { "bn": "সয়াবিন", "en": "Soyabean" },
+          "value": { "bn": "মূলত মধ্যপ্রদেশ ও মহারাষ্ট্রে; খরিফ ফসল", "en": "Mostly Madhya Pradesh and Maharashtra; a kharif crop" },
+          "claims": ["c18", "c21"] },
+        { "id": "sunflower", "level": 3,
+          "label": { "bn": "সূর্যমুখী", "en": "Sunflower" },
+          "value": { "bn": "কর্ণাটক, অন্ধ্রপ্রদেশ, তেলঙ্গানা ও মহারাষ্ট্রের লাগোয়া এলাকায় কেন্দ্রীভূত; উত্তর ভারতে ছোট ফসল, তবে সেচে ফলন বেশি", "en": "Concentrated in Karnataka, Andhra Pradesh, Telangana and adjoining Maharashtra; minor in the north, where irrigation gives high yields" },
+          "claims": ["c19"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "সব ডাল নাইট্রোজেন বাঁধে না: অড়হর ব্যতিক্রম।" },
+      { "bn": "তুর, অড়হর, রেড গ্রাম, পিজিয়ন পি: একই ডালের নাম।" },
+      { "bn": "চিনাবাদাম খরিফ (দক্ষিণে রবিতেও); সরিষা ও তিসি রবি; তিল উত্তরে খরিফ, দক্ষিণে রবি।" },
+      { "bn": "চিনাবাদামের তথ্যের বছর আলাদা: শীর্ষ রাজ্য গুজরাত ২০১৯-২০, বিশ্বে দ্বিতীয় ২০২০। প্রশ্নে বছর দেখে নাও।" }
+    ],
+    "memory": { "bn": "ডাল = প্রোটিন + নাইট্রোজেন (অড়হর বাদে)। তৈলবীজের বড় চার: চিনাবাদাম, সরিষা, সয়াবিন, সূর্যমুখী।" },
+    "quick": [
+      { "bn": "প্রধান দুই ডাল: ছোলা (রবি) ও তুর" },
+      { "bn": "রাই, সরষে, তোরিয়া, তারামিরা = রেপসিড ও সরিষা" },
+      { "bn": "সয়াবিন: মধ্যপ্রদেশ ও মহারাষ্ট্র" },
+      { "bn": "চিনাবাদাম ২০১৯-২০: গুজরাত, রাজস্থান, তামিলনাড়ু" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-07", "section": "foodgrains" },
+      { "book": "geography", "chapter": "GEO-07", "section": "cash_crops" }
+    ],
+    "facts": ["GK-GEO-010"]
+  },
+  "practice": { "topic": "geography", "subtopic": "agriculture" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 36", "quote": "These are the major source of protein in a vegetarian diet. Major pulses that are grown in India are tur (arhar), urad, moong, masur, peas and gram." },
+    { "id": "c02", "source": "s1", "page": "p. 36", "quote": "Pulses need less moisture and survive even in dry conditions. Being leguminous crops, all these crops except arhar help in restoring soil fertility by fixing nitrogen from the air. Therefore, these are mostly grown in rotation with other crops. Major pulse producing states in India are Madhya Pradesh, Rajasthan, Maharashtra, Uttar Pradesh and Karnataka." },
+    { "id": "c03", "source": "s2", "page": "p. 28", "quote": "Pulses are a very important ingredient of vegetarian food as these are rich sources of proteins. These are legume crops which increase the natural fertility of soils through nitrogen fixation. India is a leading producer of pulses in the world. The cultivation of pulses in the country is largely concentrated in the drylands of Deccan and central plateaus and northwestern parts of the country." },
+    { "id": "c04", "source": "s2", "page": "p. 28", "quote": "Being the rainfed crops of drylands, the yields of pulses are low and fluctuate from year to year. Gram and tur are the main pulses cultivated in India." },
+    { "id": "c05", "source": "s2", "page": "p. 30", "quote": "Gram is cultivated in subtropical areas. It is mostly a rainfed crop cultivated during rabi season in central, western and northwestern parts of the country. Just one or two light showers or irrigations are required to grow this crop successfully. It has been displaced from the cropping pattern by wheat in Haryana, Punjab and northern Rajasthan following the green revolution." },
+    { "id": "c06", "source": "s2", "page": "p. 30", "quote": "Madhya Pradesh, Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana and Rajasthan are the main producers of this pulse crop." },
+    { "id": "c07", "source": "s2", "page": "p. 30", "quote": "Tur is the second important pulse crop in the country. It is also known as red gram or pigeon pea. It is cultivated over marginal lands and under rainfed conditions in the dry areas of central and southern states of the country." },
+    { "id": "c08", "source": "s2", "page": "p. 30", "quote": "Other leading producer states are Uttar Pradesh, Karnataka, Gujarat and Madhya Pradesh. Per hectare output of this crop is very low and its performance is inconsistent." },
+    { "id": "c09", "source": "s1", "page": "p. 36", "quote": "Main oil-seeds produced in India are groundnut, mustard, coconut, sesamum (til), soyabean, castor seeds, cotton seeds, linseed and sunflower. Most of these are edible and used as cooking mediums. However, some of these are also used as raw material in the production of soap, cosmetics and ointments." },
+    { "id": "c10", "source": "s1", "page": "p. 36", "quote": "Groundnut is a kharif crop and accounts for about half of the major oilseeds produced in the country. Gujarat was the largest producer of groundnut followed by Rajasthan and Tamil Nadu in 2019–20." },
+    { "id": "c11", "source": "s1", "page": "p. 36", "quote": "Linseed and mustard are rabi crops. Sesamum is a kharif crop in north and rabi crop in south India. Castor seed is grown both as rabi and kharif crop." },
+    { "id": "c12", "source": "s1", "page": "p. 36", "quote": "In 2020 India was the second largest producer of groundnut in the world after China." },
+    { "id": "c13", "source": "s2", "page": "p. 30", "quote": "The oilseeds are produced for extracting edible oils. Drylands of Malwa plateau, Marathwada, Gujarat, Rajasthan, Telangana, Rayalseema region of Andhra Pradesh and Karnataka plateau are oilseeds growing regions of India." },
+    { "id": "c14", "source": "s2", "page": "p. 30", "quote": "Groundnut, rapeseed and mustard, soyabean and sunflower are the main oilseed crops grown in India." },
+    { "id": "c15", "source": "s2", "page": "p. 30", "quote": "India produces about 18.8 per cent of the total groundnut production in the world (2018). It is largely a rainfed kharif crop of drylands. But in southern India, it is cultivated during rabi season as well." },
+    { "id": "c16", "source": "s2", "page": "p. 30", "quote": "Yield of groundnut is comparatively high in Tamil Nadu where it is partly irrigated. But its yield is low in Telangana, Andhra Pradesh and Karnataka." },
+    { "id": "c17", "source": "s2", "page": "p. 30", "quote": "Rapeseed and mustard comprise several oilseeds as rai, sarson, toria and taramira. These are subtropical crops cultivated during rabi season in north-western and central parts of India. These are frost sensitive crops and their yields fluctuate from year to year. But with the expansion of irrigation and improvement in seed technology, their yields have improved and stabilised to some extent." },
+    { "id": "c18", "source": "s2", "page": "p. 30", "quote": "Soyabean and sunflower are other important oilseeds grown in India. Soyabean is mostly grown in Madhya Pradesh and Maharashtra." },
+    { "id": "c19", "source": "s2", "page": "p. 32", "quote": "Sunflower cultivation is concentrated in Karnataka, Andhra Pradesh, Telangana and adjoining areas of Maharashtra. It is a minor crop in northern parts of the country where its yield is high due to irrigation." },
+    { "id": "c20", "source": "s2", "page": "p. 39", "quote": "Leguminous crops have been displaced from the cropping pattern in the irrigated areas and duration of fallow has substantially reduced owing to multiple cropping. This has obliterated the process of natural fertilization such as nitrogen fixation." },
+    { "id": "c21", "source": "s1", "page": "p. 32", "quote": "Kharif crops are grown with the onset of monsoon in different parts of the country and these are harvested in September-October. Important crops grown during this season are paddy, maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut and soyabean." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings and shares (largest producer of pulses, groundnut about half of oilseeds, oilseed area share); dated items keep as_of." },
+  "bengali_review": { "status": "PENDING" }
+}

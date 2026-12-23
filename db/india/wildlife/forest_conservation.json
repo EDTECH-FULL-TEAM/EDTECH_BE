@@ -1,0 +1,389 @@
+{
+  "id": "forest_conservation",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": { "bn": "বন সংরক্ষণ: বননীতি, বনের শ্রেণি ও জনগণের উদ্যোগ", "en": "Forest conservation: policy, forest classes and people's action" },
+  "summary": {
+    "bn": "১৯৫২-র বননীতি ও ১৯৮৮-র সংশোধন, ৩৩ শতাংশ বনের লক্ষ্য, সংরক্ষিত-সুরক্ষিত-অশ্রেণিভুক্ত বন, সামাজিক বনায়ন, যৌথ বন ব্যবস্থাপনা, চিপকো ও পবিত্র বনের কথা।",
+    "en": "The 1952 forest policy and its 1988 revision, the 33 per cent target, reserved, protected and unclassed forests, social forestry, joint forest management, Chipko and sacred groves."
+  },
+  "tags": ["forests", "forest_policy", "social_forestry", "community_conservation"],
+  "images": [{
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tree_Plantation_Drive_by_Maharashtra_Forest_Department.jpg/960px-Tree_Plantation_Drive_by_Maharashtra_Forest_Department.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_Plantation_Drive_by_Maharashtra_Forest_Department.jpg",
+    "alt": { "bn": "মহারাষ্ট্রের ২০১৯ সালের বৃক্ষরোপণ অভিযানের মানচিত্র ও হিসাব" },
+    "caption": { "bn": "মহারাষ্ট্রের ৩৩ কোটি বৃক্ষরোপণ অভিযানের ফলাফল।" },
+    "credit": "Sanket Oswal",
+    "license": "CC BY-SA 4.0"
+  }],
+  "groups": [
+    {
+      "id": "policy",
+      "title": { "bn": "জাতীয় বননীতি", "en": "National forest policy" },
+      "items": [
+        {
+          "id": "policy_years", "level": 1,
+          "label": { "bn": "বননীতি কবে", "en": "When the policy came" },
+          "value": { "bn": "১৯৫২ সালে গৃহীত, ১৯৮৮ সালে সংশোধিত", "en": "Adopted in 1952, modified in 1988" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "policy_aim", "level": 2,
+          "label": { "bn": "নতুন নীতির মূল কথা", "en": "Thrust of the new policy" },
+          "value": {
+            "bn": "টেকসই বন ব্যবস্থাপনা: একদিকে বন রক্ষা ও বাড়ানো, অন্যদিকে স্থানীয় মানুষের প্রয়োজন মেটানো",
+            "en": "Sustainable forest management: conserve and expand forests while meeting local people's needs"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "target_33", "level": 1,
+          "label": { "bn": "বনের লক্ষ্যমাত্রা", "en": "Forest target" },
+          "value": { "bn": "দেশের ভৌগোলিক এলাকার ৩৩ শতাংশ বনের আওতায় আনা", "en": "33 per cent of the geographical area under forest cover" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "other_aims", "level": 2,
+          "label": { "bn": "আরও লক্ষ্য", "en": "Other aims" },
+          "value": {
+            "bn": "পরিবেশের স্থিতি রক্ষা ও ভারসাম্য নষ্ট হওয়া এলাকায় বন ফেরানো; দেশের প্রাকৃতিক ঐতিহ্য, জীববৈচিত্র্য ও জিনভান্ডার রক্ষা; মাটিক্ষয়, মরুভূমির বিস্তার, বন্যা ও খরা রোধ",
+            "en": "Environmental stability and restoring forests where the balance is disturbed; conserving natural heritage, biodiversity and the genetic pool; checking soil erosion, desert spread, floods and droughts"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "people_aims", "level": 3,
+          "label": { "bn": "মানুষকে যুক্ত করার লক্ষ্য", "en": "Aims that involve people" },
+          "value": {
+            "bn": "সামাজিক বনায়ন ও অবক্ষয়িত জমিতে বনসৃজন; বননির্ভর গ্রামীণ মানুষের জন্য কাঠ, জ্বালানি, পশুখাদ্য ও খাদ্য; নারীদের যুক্ত করে গাছ লাগানো ও গাছ কাটা বন্ধের বিশাল গণআন্দোলন",
+            "en": "Social forestry and afforestation of degraded land; timber, fuel, fodder and food for forest-dependent rural people; a mass movement involving women to plant trees and stop felling"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "tribals_home", "level": 2,
+          "label": { "bn": "জনজাতির কাছে বন", "en": "Forests and tribal people" },
+          "value": { "bn": "বিপুল সংখ্যক জনজাতির কাছে বন তাদের ঘর, জীবিকা, অস্তিত্ব", "en": "For a vast number of tribal people the forest is home, livelihood and existence" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "tribals_growers", "level": 3,
+          "label": { "bn": "জনজাতি: সংগ্রাহক নয়, উৎপাদক", "en": "Tribal people as growers" },
+          "value": {
+            "bn": "তাদের শুধু ক্ষুদ্র বনজ সম্পদের সংগ্রাহক না ভেবে উৎপাদক করে তোলা ও সংরক্ষণে যুক্ত করা উচিত",
+            "en": "They should be made growers, not just collectors, of minor forest produce and drawn into conservation"
+          },
+          "claims": ["c05"]
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": { "bn": "বনের শ্রেণি (মালিকানা ও ব্যবস্থাপনা)", "en": "Forest classes (ownership and management)" },
+      "items": [
+        {
+          "id": "reserved", "level": 1,
+          "label": { "bn": "সংরক্ষিত বন (Reserved)", "en": "Reserved forests" },
+          "value": {
+            "bn": "মোট বনভূমির অর্ধেকের বেশি; বন ও বন্যপ্রাণ সংরক্ষণের দিক থেকে সবচেয়ে মূল্যবান",
+            "en": "More than half of all forest land; the most valuable for conserving forests and wildlife"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "protected", "level": 1,
+          "label": { "bn": "সুরক্ষিত বন (Protected)", "en": "Protected forests" },
+          "value": {
+            "bn": "মোট বনের প্রায় এক-তৃতীয়াংশ, বন দপ্তর ঘোষিত; আরও ক্ষয় থেকে রক্ষিত",
+            "en": "About one-third of forest area, declared by the Forest Department; protected from further depletion"
+          },
+          "claims": ["c07"]
+        },
+        {
+          "id": "unclassed", "level": 1,
+          "label": { "bn": "অশ্রেণিভুক্ত বন (Unclassed)", "en": "Unclassed forests" },
+          "value": {
+            "bn": "সরকার, ব্যক্তি ও সম্প্রদায়ের মালিকানার অন্যান্য বন ও পতিত জমি",
+            "en": "Other forests and wastelands owned by government, individuals and communities"
+          },
+          "claims": ["c08"]
+        },
+        {
+          "id": "permanent_estate", "level": 2,
+          "label": { "bn": "স্থায়ী বনভূমি (Permanent forest estate)", "en": "Permanent forest estates" },
+          "value": {
+            "bn": "সংরক্ষিত ও সুরক্ষিত বন মিলিয়ে; কাঠ ও অন্য বনজ দ্রব্য উৎপাদন এবং সুরক্ষার জন্য রাখা",
+            "en": "Reserved and protected forests together, kept for timber, other produce and protection"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "mp_permanent", "level": 2,
+          "label": { "bn": "স্থায়ী বনে শীর্ষ রাজ্য", "en": "Top state for permanent forests" },
+          "value": { "bn": "মধ্যপ্রদেশ; তার মোট বনের ৭৫ শতাংশ স্থায়ী বন", "en": "Madhya Pradesh; 75 per cent of its forest area" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "reserved_states", "level": 3,
+          "label": { "bn": "সংরক্ষিত বনের ভাগ বেশি যেখানে", "en": "States with a high share of reserved forest" },
+          "value": { "bn": "জম্মু ও কাশ্মীর, অন্ধ্রপ্রদেশ, উত্তরাখণ্ড, কেরল, তামিলনাড়ু, পশ্চিমবঙ্গ ও মহারাষ্ট্র", "en": "Jammu and Kashmir, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal and Maharashtra" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "protected_states", "level": 3,
+          "label": { "bn": "সুরক্ষিত বনের ভাগ বেশি যেখানে", "en": "States with most forest protected" },
+          "value": { "bn": "বিহার, হরিয়ানা, পাঞ্জাব, হিমাচলপ্রদেশ, ওড়িশা ও রাজস্থান", "en": "Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "unclassed_ne", "level": 3,
+          "label": { "bn": "অশ্রেণিভুক্ত বন বেশি যেখানে", "en": "Where unclassed forest dominates" },
+          "value": { "bn": "উত্তর-পূর্বের রাজ্যগুলি ও গুজরাতের কিছু অংশ; স্থানীয় সম্প্রদায় এই বন পরিচালনা করে", "en": "The north-eastern states and parts of Gujarat; managed by local communities" },
+          "claims": ["c11"]
+        }
+      ]
+    },
+    {
+      "id": "social_forestry",
+      "title": { "bn": "সামাজিক বনায়ন", "en": "Social forestry" },
+      "items": [
+        {
+          "id": "sf_meaning", "level": 1,
+          "label": { "bn": "সামাজিক বনায়ন কী", "en": "What social forestry is" },
+          "value": {
+            "bn": "পরিবেশ, সমাজ ও গ্রামোন্নয়নের লক্ষ্যে বন রক্ষা ও ব্যবস্থাপনা এবং পতিত জমিতে বনসৃজন",
+            "en": "Managing and protecting forests and afforesting barren land for environmental, social and rural development"
+          },
+          "claims": ["c12"]
+        },
+        {
+          "id": "sf_three", "level": 2,
+          "label": { "bn": "তিন ভাগ", "en": "Three categories" },
+          "value": {
+            "bn": "জাতীয় কৃষি কমিশনের (১৯৭৬) ভাগ: নগর বনায়ন, গ্রামীণ বনায়ন ও খামার বনায়ন",
+            "en": "As classified by the National Commission on Agriculture (1976): urban, rural and farm forestry"
+          },
+          "claims": ["c13", "c14"]
+        },
+        {
+          "id": "urban", "level": 2,
+          "label": { "bn": "নগর বনায়ন", "en": "Urban forestry" },
+          "value": {
+            "bn": "শহরে ও শহরের আশেপাশে সরকারি-বেসরকারি জমিতে গাছ: সবুজ বলয়, পার্ক, রাস্তার ধারের সারি, শিল্প ও বাণিজ্যিক সবুজ বলয়",
+            "en": "Trees on public and private land in and around towns: green belts, parks, roadside avenues, industrial and commercial green belts"
+          },
+          "claims": ["c14"]
+        },
+        {
+          "id": "rural", "level": 2,
+          "label": { "bn": "গ্রামীণ বনায়ন", "en": "Rural forestry" },
+          "value": { "bn": "কৃষি-বনায়ন ও সম্প্রদায় বনায়নে জোর", "en": "Promotes agro-forestry and community forestry" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "agro", "level": 2,
+          "label": { "bn": "কৃষি-বনায়ন", "en": "Agro-forestry" },
+          "value": {
+            "bn": "একই জমিতে (পতিত টুকরো সমেত) গাছ ও ফসল একসঙ্গে; খাদ্য, পশুখাদ্য, জ্বালানি, কাঠ ও ফল একসঙ্গে মেলে",
+            "en": "Trees and crops on the same land, waste patches included, yielding food, fodder, fuel, timber and fruit together"
+          },
+          "claims": ["c15"]
+        },
+        {
+          "id": "community", "level": 3,
+          "label": { "bn": "সম্প্রদায় বনায়ন", "en": "Community forestry" },
+          "value": {
+            "bn": "গ্রামের চারণভূমি, মন্দিরের জমি, রাস্তার ধার, খালপাড়, রেললাইনের ধারের ফালি ও স্কুলের মতো সরকারি বা সম্প্রদায়ের জমিতে গাছ; গোটা সম্প্রদায় উপকৃত হয়, ভূমিহীনরাও সুফলের ভাগ পান",
+            "en": "Trees on public or community land such as village pastures, temple land, roadsides, canal banks, railway strips and schools; the whole community benefits, landless people included"
+          },
+          "claims": ["c16"]
+        },
+        {
+          "id": "farm", "level": 2,
+          "label": { "bn": "খামার বনায়ন", "en": "Farm forestry" },
+          "value": {
+            "bn": "কৃষক নিজের জমিতে বাণিজ্যিক বা অবাণিজ্যিক কারণে গাছ লাগান; রাজ্যের বন দপ্তর ছোট ও মাঝারি চাষিকে বিনামূল্যে চারা দেয়",
+            "en": "Farmers grow trees on their own land for commercial or non-commercial use; state forest departments give free seedlings to small and medium farmers"
+          },
+          "claims": ["c17"]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": { "bn": "সম্প্রদায়ের উদ্যোগ ও ঐতিহ্য", "en": "Community action and tradition" },
+      "items": [
+        {
+          "id": "chipko", "level": 1,
+          "label": { "bn": "চিপকো আন্দোলন", "en": "Chipko movement" },
+          "value": {
+            "bn": "হিমালয়ে; বহু এলাকায় সফলভাবে বন কাটা রুখেছে, আর দেখিয়েছে দেশি প্রজাতি দিয়ে সম্প্রদায়-বনায়ন খুবই সফল হতে পারে",
+            "en": "In the Himalayas; it resisted deforestation in several areas and showed that community afforestation with native species can succeed"
+          },
+          "claims": ["c20"]
+        },
+        {
+          "id": "jfm_start", "level": 1,
+          "label": { "bn": "যৌথ বন ব্যবস্থাপনা (JFM)", "en": "Joint forest management (JFM)" },
+          "value": { "bn": "১৯৮৮ থেকে আনুষ্ঠানিকভাবে চালু; প্রথম প্রস্তাব পাস করে ওড়িশা", "en": "Formally since 1988, when Odisha passed the first resolution" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "jfm_how", "level": 2,
+          "label": { "bn": "JFM কীভাবে চলে", "en": "How JFM works" },
+          "value": {
+            "bn": "গ্রাম-স্তরের প্রতিষ্ঠান বন দপ্তরের অবক্ষয়িত বনভূমি রক্ষা করে; বিনিময়ে সদস্যরা অ-কাঠ বনজ দ্রব্য এবং 'সফল সুরক্ষা'র ফলে কাটা কাঠের ভাগ পান",
+            "en": "Village institutions protect degraded forest land managed by the forest department; in return members get non-timber forest produce and a share of timber from successful protection"
+          },
+          "claims": ["c22"]
+        },
+        {
+          "id": "sariska_villagers", "level": 2,
+          "label": { "bn": "সরিস্কার গ্রামবাসী", "en": "Villagers of Sariska" },
+          "value": { "bn": "রাজস্থানের সরিস্কা ব্যাঘ্র প্রকল্পে বন্যপ্রাণ সুরক্ষা আইন দেখিয়ে খনির বিরুদ্ধে লড়েছেন", "en": "In Sariska Tiger Reserve, Rajasthan, they fought mining by citing the Wildlife Protection Act" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "sonchuri", "level": 3,
+          "label": { "bn": "ভৈরোদেব ডাকভ 'সোনচুরি'", "en": "Bhairodev Dakav 'Sonchuri'" },
+          "value": {
+            "bn": "রাজস্থানের আলওয়ার জেলার পাঁচ গ্রামের মানুষ ১,২০০ হেক্টর বনকে নিজেদের নিয়মে রক্ষিত এলাকা ঘোষণা করেছেন; শিকার নিষিদ্ধ, বাইরের দখল থেকে বন্যপ্রাণ রক্ষা",
+            "en": "Five villages of Alwar district, Rajasthan, declared 1,200 hectares of forest a protected area under their own rules; no hunting, and wildlife guarded from outside encroachment"
+          },
+          "claims": ["c19"]
+        },
+        {
+          "id": "beej_bachao", "level": 2,
+          "label": { "bn": "বীজ বাঁচাও আন্দোলন ও নবধান্য", "en": "Beej Bachao Andolan and Navdanya" },
+          "value": {
+            "bn": "তেহরির বীজ বাঁচাও আন্দোলন ও নবধান্য দেখিয়েছে, কৃত্রিম রাসায়নিক ছাড়াই পর্যাপ্ত ও বৈচিত্র্যময় ফসল সম্ভব ও লাভজনক",
+            "en": "The Beej Bachao Andolan in Tehri and Navdanya showed that diverse crops without synthetic chemicals are possible and viable"
+          },
+          "claims": ["c21"]
+        },
+        {
+          "id": "sacred_groves", "level": 2,
+          "label": { "bn": "পবিত্র বন (Sacred groves)", "en": "Sacred groves" },
+          "value": {
+            "bn": "প্রকৃতি-পূজার বিশ্বাসে স্থানীয় মানুষ যে বন অক্ষত রেখেছেন ('দেবদেবীর বন'); সেখানে যে কোনো হস্তক্ষেপ নিষিদ্ধ",
+            "en": "Forests left untouched by local people out of nature worship ('forests of gods and goddesses'); any interference is banned"
+          },
+          "claims": ["c23"]
+        },
+        {
+          "id": "sacred_grove_places", "level": 2,
+          "label": { "bn": "পবিত্র বন কোথায়", "en": "Where sacred groves are" },
+          "value": {
+            "bn": "মেঘালয়ের খাসি ও জয়ন্তিয়া পাহাড়, রাজস্থানের আরাবল্লি পাহাড়, কর্ণাটক ও মহারাষ্ট্রের পশ্চিমঘাট অঞ্চল",
+            "en": "The Khasi and Jaintia Hills of Meghalaya, the Aravalli Hills of Rajasthan and the Western Ghats of Karnataka and Maharashtra"
+          },
+          "claims": ["c26"]
+        },
+        {
+          "id": "meghalaya_refuge", "level": 3,
+          "label": { "bn": "মেঘালয়ের পবিত্র বন", "en": "Sacred groves of Meghalaya" },
+          "value": { "bn": "বহু বিরল ও বিপন্ন উদ্ভিদের শেষ আশ্রয়", "en": "The last refuge of many rare and threatened plants" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "sacred_trees", "level": 3,
+          "label": { "bn": "পূজিত গাছ", "en": "Trees that are worshipped" },
+          "value": {
+            "bn": "ছোটনাগপুরের মুন্ডা ও সাঁওতালরা মহুয়া ও কদম গাছ পূজা করেন; ওড়িশা ও বিহারের জনজাতিরা বিয়ের সময় তেঁতুল ও আম গাছ পূজা করেন",
+            "en": "The Mundas and Santhals of Chota Nagpur worship mahua and kadamba; tribal people of Odisha and Bihar worship tamarind and mango trees at weddings"
+          },
+          "claims": ["c24"]
+        },
+        {
+          "id": "bishnoi", "level": 2,
+          "label": { "bn": "বিষ্ণোই গ্রাম", "en": "Bishnoi villages" },
+          "value": {
+            "bn": "রাজস্থানের বিষ্ণোই গ্রামে ও আশেপাশে কৃষ্ণসার, নীলগাই ও ময়ূরের দল সম্প্রদায়ের অংশ; কেউ তাদের ক্ষতি করে না",
+            "en": "In and around Bishnoi villages of Rajasthan, herds of blackbuck, nilgai and peacocks are part of the community and nobody harms them"
+          },
+          "claims": ["c25"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "সংরক্ষিত বন (Reserved) মোট বনের অর্ধেকের বেশি ও সবচেয়ে মূল্যবান; সুরক্ষিত বন (Protected) প্রায় এক-তৃতীয়াংশ। নাম দুটো উল্টে প্রশ্ন আসে।" },
+      { "bn": "যৌথ বন ব্যবস্থাপনার প্রথম প্রস্তাব ওড়িশার, ১৯৮৮ সালে; একই বছরে বননীতিও সংশোধিত হয়।" },
+      { "bn": "কৃষি-বনায়ন আর সম্প্রদায় বনায়ন আলাদা ভাগ নয়, দুটিই গ্রামীণ বনায়নের অংশ; তিন ভাগ হল নগর, গ্রামীণ ও খামার বনায়ন।" },
+      { "bn": "স্থায়ী বনভূমি = সংরক্ষিত + সুরক্ষিত; অশ্রেণিভুক্ত বন এর মধ্যে পড়ে না।" }
+    ],
+    "memory": { "bn": "'৫২–৮৮–৩৩': বননীতি ১৯৫২, সংশোধন ১৯৮৮, লক্ষ্য ৩৩ শতাংশ বন।" },
+    "quick": [
+      { "bn": "স্থায়ী বনে শীর্ষ মধ্যপ্রদেশ (তার বনের ৭৫%)" },
+      { "bn": "অশ্রেণিভুক্ত বন বেশি: উত্তর-পূর্বের রাজ্য ও গুজরাতের কিছু অংশ" },
+      { "bn": "সামাজিক বনায়নের ভাগ: জাতীয় কৃষি কমিশন, ১৯৭৬" },
+      { "bn": "পবিত্র বন: খাসি-জয়ন্তিয়া পাহাড়, আরাবল্লি, পশ্চিমঘাট" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "forest_conservation" }
+    ],
+    "facts": ["GK-ENV-004"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 46", "quote": "Accordingly, the Government of India proposed to have a nation-wide forest conservation policy, and adopted a forest policy in 1952, which was further modified in 1988. According to the new forest policy, the Government will emphasise sustainable forest management in order to conserve and expand forest reserve on the one hand, and to meet the needs of local people on the other." },
+    { "id": "c02", "source": "s1", "page": "p. 46", "quote": "The forest policy aimed at : (i) bringing 33 per cent of the geographical areas under forest cover; (ii) maintaining environmental stability and to restore forests where ecological balance was disturbed; (iii) conserving the natural heritage of the country, its biological diversity and genetic pool; (iv) checks soil erosion, extension of the desert lands and reduction of floods and droughts;" },
+    { "id": "c03", "source": "s1", "page": "p. 46", "quote": "(v) increasing the forest cover through social forestry and afforestation on degraded land; (vi) increasing the productivity of forests to make timber, fuel, fodder and food available to rural population dependant on forests, and encourage the substitution of wood; (vii) creating of a massive peoples movement involving women to encourage planting of trees, stop felling of trees and thus, reduce pressure on the existing forest." },
+    { "id": "c04", "source": "s1", "page": "p. 46", "quote": "To a vast number of tribal people, the forest is a home, a livelihood, their very existence." },
+    { "id": "c05", "source": "s1", "page": "p. 46", "quote": "Rather than treating tribals as minor forest produce collectors they should be made growers of minor forest produce and encouraged to participate in conservation." },
+    { "id": "c06", "source": "s2", "page": "p. 15", "quote": "(i) Reserved Forests: More than half of the total forest land has been declared reserved forests. Reserved forests are regarded as the most valuable as far as the conservation of forest and wildlife resources are concerned." },
+    { "id": "c07", "source": "s2", "page": "p. 15", "quote": "(ii) Protected Forests: Almost one-third of the total forest area is protected forest, as declared by the Forest Department. This forest land are protected from any further depletion." },
+    { "id": "c08", "source": "s2", "page": "p. 15", "quote": "(iii) Unclassed Forests: These are other forests and wastelands belonging to both government and private individuals and communities." },
+    { "id": "c09", "source": "s2", "page": "p. 15", "quote": "Reserved and protected forests are also referred to as permanent forest estates maintained for the purpose of producing timber and other forest produce, and for protective reasons. Madhya Pradesh has the largest area under permanent forests, constituting 75 per cent of its total forest area." },
+    { "id": "c10", "source": "s2", "page": "p. 15", "quote": "Jammu and Kashmir, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, and Maharashtra have large percentages of reserved forests of its total forest area whereas Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan have a bulk of it under protected forests." },
+    { "id": "c11", "source": "s2", "page": "p. 16", "quote": "eastern states and parts of Gujarat have a very high percentage of their forests as unclassed forests managed by local communities." },
+    { "id": "c12", "source": "s1", "page": "p. 46", "quote": "Social forestry means the management and protection of forests and afforestation on barren lands with the purpose of helping in the environmental, social and rural development." },
+    { "id": "c13", "source": "s1", "page": "p. 46", "quote": "The National Commission on Agriculture (1976) has classified social forestry into three" },
+    { "id": "c14", "source": "s1", "page": "p. 47", "quote": "categories. These are Urban forestry, Rural forestry and Farm forestry. Urban forestry pertains to the raising and management of trees on public and privately owned lands in and around urban centres such as green belts, parks, roadside avenues, industrial and commercial green belts, etc." },
+    { "id": "c15", "source": "s1", "page": "p. 47", "quote": "Rural forestry lays emphasis on promotion of agro-forestry and community-forestry. Agro-forestry is the raising of trees and agriculture crops on the same land inclusive of the waste patches. It combines forestry with agriculture, thus, altering the simultaneous production of food, fodder, fuel, timber and fruit." },
+    { "id": "c16", "source": "s1", "page": "p. 47", "quote": "Community forestry involves the raising of trees on public or community land such as the village pasture and temple land, roadside, canal bank, strips along railway lines, and schools etc. Community forestry programme aims at providing benefits to the community as a whole. Community forestry provides a means under which the people of landless classes can associate themselves in tree-raising and thus, get those benefits which otherwise are restricted for landowners." },
+    { "id": "c17", "source": "s1", "page": "p. 47", "quote": "Farm forestry is a term applied to the process under which farmers grow trees for commercial and non-commercial purposes on their farm lands. Forest departments of various states distribute seedlings of trees free of cost to small and medium farmers." },
+    { "id": "c18", "source": "s2", "page": "p. 16", "quote": "In Sariska Tiger Reserve, Rajasthan, villagers have fought against mining by citing the Wildlife Protection Act." },
+    { "id": "c19", "source": "s2", "page": "p. 16", "quote": "The inhabitants of five villages in the Alwar district of Rajasthan have declared 1,200 hectares of forest as the Bhairodev Dakav ‘Sonchuri’, declaring their own set of rules and regulations which do not allow hunting, and are protecting the wildlife against any outside encroachments." },
+    { "id": "c20", "source": "s2", "page": "p. 16", "quote": "The famous Chipko movement in the Himalayas has not only successfully resisted deforestation in several areas but has also shown that community afforestation with indigenous species can be enormously successful." },
+    { "id": "c21", "source": "s2", "page": "p. 16", "quote": "Farmers and citizen’s groups like the Beej Bachao Andolan in Tehri and Navdanya have shown that adequate levels of diversified crop production without the use of synthetic chemicals are possible and economically viable." },
+    { "id": "c22", "source": "s2", "page": "p. 17", "quote": "The programme has been in formal existence since 1988 when the state of Odisha passed the first resolution for joint forest management. JFM depends on the formation of local (village) institutions that undertake protection activities mostly on degraded forest land managed by the forest department. In return, the members of these communities are entitled to intermediary benefits like non-timber forest produces and share in the timber harvested by ‘successful protection’." },
+    { "id": "c23", "source": "s2", "page": "p. 17", "quote": "Such beliefs have preserved several virgin forests in pristine form called Sacred Groves (the forests of God and Goddesses). These patches of forest or parts of large forests have been left untouched by the local people and any interference with them is banned." },
+    { "id": "c24", "source": "s2", "page": "p. 17", "quote": "The Mundas and the Santhal of Chota Nagpur region worship mahua (Bassia latifolia) and kadamba (Anthocaphalus cadamba) trees, and the tribals of Odisha and Bihar worship the tamarind (Tamarindus indica) and mango (Mangifera indica) trees during weddings." },
+    { "id": "c25", "source": "s2", "page": "p. 17", "quote": "In and around Bishnoi villages in Rajasthan, herds of blackbuck, (chinkara), nilgai and peacocks can be seen as an integral part of the community and nobody harms them." },
+    { "id": "c26", "source": "s3", "page": "p. 225", "quote": "Such sacred groves are found in Khasi and Jaintia Hills in Meghalaya, Aravalli Hills of Rajasthan, Western Ghat regions of Karnataka and Maharashtra" },
+    { "id": "c27", "source": "s3", "page": "p. 225", "quote": "In Meghalaya, the sacred groves are the last refuges for a large number of rare and threatened plants." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Contemporary India II (Class X), Chapter 2: Forest and Wildlife Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Biology (Class XII), Chapter 13: Biodiversity and Conservation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: dated textbook counts and old place names."},
+  "bengali_review": { "status": "PENDING" }
+}

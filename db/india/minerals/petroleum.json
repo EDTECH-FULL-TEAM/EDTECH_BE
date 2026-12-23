@@ -1,0 +1,406 @@
+{
+  "id": "petroleum",
+  "section": "minerals",
+  "kind": "energy",
+  "order": 10,
+  "status": "PUBLISHED",
+  "name": { "bn": "খনিজ তেল ও প্রাকৃতিক গ্যাস", "en": "Petroleum and natural gas" },
+  "summary": {
+    "bn": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস: অ্যান্টিক্লাইন ফাঁদ, অসম-গুজরাত-মুম্বই হাই তৈলক্ষেত্র, ডিগবয় থেকে জামনগর পর্যন্ত শোধনাগার, HVJ পাইপলাইন, LNG টার্মিনাল, CBM এবং সাল-উল্লেখসহ উৎপাদন ও আমদানির হিসাব।",
+    "en": "Petroleum and natural gas: anticline traps, the Assam–Gujarat–Mumbai High fields, refineries from Digboi to Jamnagar, the HVJ pipeline, LNG terminals, CBM and dated production and import figures."
+  },
+  "tags": ["fossil_fuel", "energy", "oil", "natural_gas", "refinery", "mumbai_high", "digboi"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "rank_after_coal", "level": 1,
+          "label": { "bn": "শক্তি-উৎস হিসেবে স্থান", "en": "Place as an energy source" },
+          "value": { "bn": "কয়লার পরেই ভারতের পরবর্তী প্রধান শক্তি-উৎস", "en": "India's next major energy source after coal" },
+          "note": { "bn": "তাপ ও আলোর জ্বালানি, যন্ত্রের লুব্রিকেন্ট এবং বহু শিল্পের কাঁচামাল জোগায়", "en": "Fuel for heat and light, lubricants, and raw material for many industries" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "nodal", "level": 2,
+          "label": { "bn": "'নোডাল শিল্প'", "en": "'Nodal industry'" },
+          "value": { "bn": "তেল শোধনাগার কৃত্রিম বস্ত্র, সার ও নানা রাসায়নিক শিল্পের নোডাল শিল্প", "en": "Refineries are the nodal industry for synthetic textiles, fertiliser and chemicals" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "composition", "level": 2,
+          "label": { "bn": "অপরিশোধিত তেল কী", "en": "What crude oil is" },
+          "value": { "bn": "তরল ও গ্যাসীয় হাইড্রোকার্বন; রাসায়নিক গঠন, রং ও আপেক্ষিক গুরুত্বে ভিন্ন ভিন্ন", "en": "Liquid and gaseous hydrocarbons, varying in composition, colour and specific gravity" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "ic_engine", "level": 1,
+          "label": { "bn": "প্রধান ব্যবহার", "en": "Main use" },
+          "value": { "bn": "মোটরগাড়ি, রেল ও বিমানের অন্তর্দহন ইঞ্জিনের অপরিহার্য শক্তি-উৎস", "en": "Essential energy for internal combustion engines in vehicles, railways and aircraft" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "liquid_gold", "level": 1,
+          "label": { "bn": "'তরল সোনা' কেন", "en": "Why 'liquid gold'" },
+          "value": { "bn": "দুষ্প্রাপ্যতা ও বহুমুখী ব্যবহারের জন্য", "en": "Because of its scarcity and diversified uses" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "refining", "level": 2,
+          "label": { "bn": "শোধন কেন দরকার", "en": "Why refining is needed" },
+          "value": { "bn": "কূপ থেকে তোলা অপরিশোধিত তেলে অনেক অশুদ্ধি থাকে, সরাসরি ব্যবহার করা যায় না", "en": "Crude from wells has many impurities and cannot be used directly" },
+          "claims": ["c04"]
+        }
+      ]
+    },
+    {
+      "id": "geology",
+      "title": { "bn": "কোথায় ও কীভাবে জমে", "en": "Where and how it is trapped" },
+      "items": [
+        {
+          "id": "tertiary", "level": 1,
+          "label": { "bn": "কোন যুগের শিলায়", "en": "Rocks of which age" },
+          "value": { "bn": "টার্শিয়ারি যুগের পাললিক শিলায়", "en": "Sedimentary rocks of the Tertiary period" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "anticline", "level": 2,
+          "label": { "bn": "তেলের ফাঁদ", "en": "Oil traps" },
+          "value": { "bn": "প্রধানত অ্যান্টিক্লাইন (ঊর্ধ্বভঙ্গ) ও চ্যুতি ফাঁদ; ভাঁজ অঞ্চলে ঊর্ধ্বভঙ্গের শীর্ষে তেল আটকে থাকে", "en": "Mostly anticlines and fault traps; in folds, oil is trapped at the crest of the upfold" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "reservoir", "level": 3,
+          "label": { "bn": "তেলবাহী স্তর", "en": "The oil-bearing layer" },
+          "value": { "bn": "সছিদ্র চুনাপাথর বা বেলেপাথর; মাঝের অভেদ্য স্তর তেলকে ওঠা-নামা করতে দেয় না; গ্যাস হালকা বলে সাধারণত তেলের ওপরে থাকে", "en": "Porous limestone or sandstone, sealed by non-porous layers; lighter gas usually sits above the oil" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "basins", "level": 3,
+          "label": { "bn": "প্রথম আবিষ্কার ও অববাহিকা", "en": "First discovery and basins" },
+          "value": { "bn": "প্রথম তেল আবিষ্কার ১৮৮৯-এ অসমের ডিগবয় শহরের কাছে; এখন ২৬টি পাললিক অববাহিকা, মোট ৩৪ লক্ষ বর্গ কিমি", "en": "First oil found in 1889 near Digboi, Assam; now 26 sedimentary basins over 3.4 million sq km" },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "fields",
+      "title": { "bn": "তৈলক্ষেত্র ও উৎপাদন অঞ্চল", "en": "Oil fields and producing areas" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: অপরিশোধিত তেল উৎপাদনের ভাগ (২০২৫-২৬): পশ্চিম অফশোর (সমুদ্রে) ৪৩%, গুজরাত স্থলভাগ ১৯%, অসম স্থলভাগ ১৬%, রাজস্থান স্থলভাগ ১১%, পূর্ব অফশোর (সমুদ্রে) ১০%।", "en": "Picture: Shares of crude oil output (2025-26): Western offshore 43%, Gujarat onshore 19%, Assam onshore 16%, Rajasthan onshore 11%, Eastern offshore 10%." },
+        "caption": { "bn": "অপরিশোধিত তেল উৎপাদনের ভাগ (২০২৫-২৬); দণ্ডের মাপ অনুপাতে।", "en": "Shares of crude oil output (2025-26); bars in proportion." },
+        "claims": ["c16", "c17"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "পশ্চিম অফশোর (সমুদ্রে)", "en": "Western offshore"}, "value": 43, "value_text": {"bn": "৪৩%", "en": "43%"}, "mark": true },
+            { "label": {"bn": "গুজরাত স্থলভাগ", "en": "Gujarat onshore"}, "value": 19, "value_text": {"bn": "১৯%", "en": "19%"} },
+            { "label": {"bn": "অসম স্থলভাগ", "en": "Assam onshore"}, "value": 16, "value_text": {"bn": "১৬%", "en": "16%"} },
+            { "label": {"bn": "রাজস্থান স্থলভাগ", "en": "Rajasthan onshore"}, "value": 11, "value_text": {"bn": "১১%", "en": "11%"} },
+            { "label": {"bn": "পূর্ব অফশোর (সমুদ্রে)", "en": "Eastern offshore"}, "value": 10, "value_text": {"bn": "১০%", "en": "10%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "major_areas", "level": 1,
+          "label": { "bn": "প্রধান উৎপাদন অঞ্চল", "en": "Major producing areas" },
+          "value": { "bn": "মুম্বই হাই, গুজরাত ও অসম", "en": "Mumbai High, Gujarat and Assam" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "ongc_1956", "level": 2,
+          "label": { "bn": "১৯৫৬-র আগে ও পরে", "en": "Before and after 1956" },
+          "value": { "bn": "১৯৫৬-তে তেল ও প্রাকৃতিক গ্যাস কমিশন (ONGC) গঠনের পর পরিকল্পিত অনুসন্ধান শুরু; তার আগে অসমের ডিগবয়ই ছিল একমাত্র তেল উৎপাদক অঞ্চল", "en": "Systematic work began after ONGC was set up in 1956; until then Digboi was the only producing region" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "assam", "level": 2,
+          "label": { "bn": "অসমের তৈলক্ষেত্র", "en": "Oil fields of Assam" },
+          "value": { "bn": "অসম ভারতের প্রাচীনতম তেল উৎপাদক রাজ্য; ডিগবয়, নাহারকাটিয়া ও মোরান-হুগরিজান", "en": "Assam is the oldest oil-producing state: Digboi, Naharkatiya, Moran-Hugrijan" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "gujarat", "level": 2,
+          "label": { "bn": "গুজরাতের তৈলক্ষেত্র", "en": "Oil fields of Gujarat" },
+          "value": { "bn": "আঙ্কলেশ্বর, কালোল, মেহসানা, নাওয়াগাম, কোসাম্বা ও লুনেজ", "en": "Ankaleshwar, Kalol, Mehsana, Nawagam, Kosamba and Lunej" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "gujarat_cambay", "level": 3,
+          "label": { "bn": "গুজরাতের অববাহিকা", "en": "Gujarat's basin" },
+          "value": { "bn": "আঙ্কলেশ্বর, কালোল, নাওয়াগাম, বালোল ও ক্যাম্বে তৈলক্ষেত্র — ক্যাম্বে স্থলভাগ ও উপকূল-অদূরবর্তী অববাহিকায়", "en": "Ankaleshwar, Kalol, Navgam, Balol and Cambay fields in the Cambay onshore and offshore basins" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "mumbai_high", "level": 1,
+          "label": { "bn": "মুম্বই হাই", "en": "Mumbai High" },
+          "value": { "bn": "মুম্বই থেকে ১৬০ কিমি দূরে সমুদ্রে; আবিষ্কার ১৯৭৩, উৎপাদন শুরু ১৯৭৬", "en": "160 km off Mumbai; discovered 1973, production from 1976" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "east_coast", "level": 2,
+          "label": { "bn": "পূর্ব উপকূল", "en": "East coast" },
+          "value": { "bn": "কৃষ্ণা-গোদাবরী ও কাবেরী অববাহিকার অনুসন্ধান-কূপে তেল ও প্রাকৃতিক গ্যাস মিলেছে", "en": "Oil and gas found in exploratory wells of the Krishna-Godavari and Kaveri basins" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "rajasthan", "level": 3,
+          "label": { "bn": "রাজস্থানের তেল ও গ্যাস", "en": "Oil and gas in Rajasthan" },
+          "value": { "bn": "পেট্রোলিয়াম বিকানের-নাগৌর ও বারমের-সাঁচোর অববাহিকায়; প্রাকৃতিক গ্যাস যোধপুর ও জয়সলমের অববাহিকায়", "en": "Petroleum in the Bikaner–Nagaur and Barmer–Sanchore basins; gas in the Jodhpur and Jaisalmer basins" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "arunachal", "level": 3,
+          "label": { "bn": "অরুণাচলপ্রদেশ", "en": "Arunachal Pradesh" },
+          "value": { "bn": "রাজ্যের সবচেয়ে গুরুত্বপূর্ণ খনিজ সম্পদ পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস; প্রধানত নিংরু ও ডামডুমা অঞ্চলে", "en": "Its most important mineral resource; chiefly in the Ningru and Dam Duma areas" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "tamil_nadu", "level": 3,
+          "label": { "bn": "তামিলনাড়ু", "en": "Tamil Nadu" },
+          "value": { "bn": "কাবেরী অববাহিকায় পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস", "en": "Petroleum and gas in the Cauvery basin" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "crude_output", "level": 2,
+          "label": { "bn": "দেশীয় অপরিশোধিত তেল উৎপাদন", "en": "Domestic crude output" },
+          "value": { "bn": "২৭.৯ মিলিয়ন মেট্রিক টন (২০২৫-২৬, কনডেনসেট সহ); পশ্চিম উপকূল-অদূরবর্তী (offshore) ৪৩%, গুজরাত স্থলভাগ ১৯%, অসম স্থলভাগ ১৬%, রাজস্থান স্থলভাগ ১১%, পূর্ব offshore ১০%", "en": "27.9 MMT in FY2025-26 (with condensate): Western Offshore 43%, Gujarat onshore 19%, Assam onshore 16%, Rajasthan onshore 11%, Eastern Offshore 10%" },
+          "claims": ["c16", "c17"],
+          "as_of": "FY2025-26", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "refineries",
+      "title": { "bn": "শোধনাগার", "en": "Refineries" },
+      "items": [
+        {
+          "id": "two_types", "level": 2,
+          "label": { "bn": "দুই ধরনের শোধনাগার", "en": "Two types of refinery" },
+          "value": { "bn": "তৈলক্ষেত্রভিত্তিক (উদাহরণ ডিগবয়) ও বাজারভিত্তিক (উদাহরণ বারাউনি)", "en": "Field-based (e.g. Digboi) and market-based (e.g. Barauni)" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "capacity", "level": 2,
+          "label": { "bn": "মোট শোধন ক্ষমতা", "en": "Total refining capacity" },
+          "value": { "bn": "২৫৮.১ MMTPA (এপ্রিল ২০২৬); চালু শোধনাগার ২২টি; বেসরকারি অংশ প্রায় ৩৪.৩%", "en": "258.1 MMTPA (April 2026); 22 operating refineries; private share about 34.3%" },
+          "claims": ["c18"],
+          "as_of": "2026", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "refiner_rank", "level": 3,
+          "label": { "bn": "শোধনে ভারতের স্থান", "en": "India's rank in refining" },
+          "value": { "bn": "এশিয়ায় দ্বিতীয়, বিশ্বে চতুর্থ (এপ্রিল ২০২৬)", "en": "Second in Asia, fourth in the world (April 2026)" },
+          "claims": ["c18"],
+          "as_of": "2026", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "iocl_list", "level": 3,
+          "label": { "bn": "IOCL-এর শোধনাগার ও ক্ষমতা", "en": "IOCL refineries and capacity" },
+          "value": { "bn": "বারাউনি ৬.০, কোয়ালি ১৩.৭, হলদিয়া ৮.০, মথুরা ৮.০, পানিপত ১৫.০, গুয়াহাটি ১.২, ডিগবয় ০.৬৫, বঙ্গাইগাঁও ২.৭, পারাদীপ ১৫.০ MMTPA; মোট ৭০.৩ (১.৪.২০২৬)", "en": "Barauni 6.0, Koyali 13.7, Haldia 8.0, Mathura 8.0, Panipat 15.0, Guwahati 1.2, Digboi 0.65, Bongaigaon 2.7, Paradip 15.0 MMTPA; total 70.3 (1.4.2026)" },
+          "claims": ["c19", "c20"],
+          "as_of": "2026-04-01", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "jamnagar", "level": 3,
+          "label": { "bn": "জামনগর (রিলায়েন্স)", "en": "Jamnagar (Reliance)" },
+          "value": { "bn": "দুটি শোধনাগার: DTA ৩৩.০ ও SEZ ৩৫.২ MMTPA (১.৪.২০২৬)", "en": "Two refineries: DTA 33.0 and SEZ 35.2 MMTPA (1.4.2026)" },
+          "claims": ["c19", "c21"],
+          "as_of": "2026-04-01", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "import_share", "level": 2,
+          "label": { "bn": "আমদানি-নির্ভরতা", "en": "Import dependence" },
+          "value": { "bn": "শোধিত অপরিশোধিত তেলের ৯০.৫% আমদানি করা (২০২৫-২৬: আমদানি ২৪৬.২, দেশীয় ২৫.৮ MMT)", "en": "90.5% of crude processed was imported (2025-26: imported 246.2, domestic 25.8 MMT)" },
+          "claims": ["c22"],
+          "as_of": "FY2025-26", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "title": { "bn": "প্রাকৃতিক গ্যাস", "en": "Natural gas" },
+      "items": [
+        {
+          "id": "gas_occurrence", "level": 1,
+          "label": { "bn": "কোথায় পাওয়া যায়", "en": "How it occurs" },
+          "value": { "bn": "পেট্রোলিয়ামের সঙ্গে; অপরিশোধিত তেল ওপরে তোলার সময় বেরিয়ে আসে", "en": "With petroleum; released when crude is brought up" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "gas_uses", "level": 2,
+          "label": { "bn": "ব্যবহার", "en": "Uses" },
+          "value": { "bn": "গৃহস্থালি ও শিল্পের জ্বালানি; বিদ্যুৎ উৎপাদন, শিল্পে তাপ, রাসায়নিক-পেট্রোকেমিক্যাল-সার শিল্পের কাঁচামাল, পরিবহণ ও রান্নার জ্বালানি", "en": "Domestic and industrial fuel; power, industrial heat, raw material for chemicals, petrochemicals and fertiliser, transport and cooking" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "cng_png", "level": 2,
+          "label": { "bn": "CNG ও PNG", "en": "CNG and PNG" },
+          "value": { "bn": "সিটি গ্যাস বিতরণ নেটওয়ার্কের বিস্তারে CNG পরিবহণের ও PNG বাড়ির রান্নার পছন্দের জ্বালানি হয়ে উঠছে", "en": "With city gas networks, CNG is becoming a preferred transport fuel and PNG a cooking fuel" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "gas_reserves", "level": 2,
+          "label": { "bn": "প্রধান গ্যাস ভান্ডার", "en": "Main gas reserves" },
+          "value": { "bn": "পশ্চিম উপকূলে মুম্বই হাই ও সংলগ্ন ক্ষেত্র, সঙ্গে ক্যাম্বে অববাহিকা; পূর্ব উপকূলে নতুন ভান্ডার কৃষ্ণা-গোদাবরী অববাহিকায়", "en": "Mumbai High and allied fields, plus the Cambay basin; new east-coast finds in the Krishna-Godavari basin" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "hvj", "level": 2,
+          "label": { "bn": "প্রথম আন্তঃরাজ্য গ্যাস পাইপলাইন", "en": "First cross-country gas pipeline" },
+          "value": { "bn": "১,৭০০ কিমি হাজিরা-বিজয়পুর-জগদীশপুর (HVJ), নির্মাতা GAIL; মুম্বই হাই ও বাসেইন গ্যাসক্ষেত্রকে পশ্চিম ও উত্তর ভারতের সার, বিদ্যুৎ ও শিল্পকেন্দ্রের সঙ্গে যুক্ত করে", "en": "The 1,700 km Hazira-Vijaipur-Jagdishpur (HVJ) line by GAIL, linking Mumbai High and Bassein to fertiliser, power and industry in western and northern India" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "gas_output", "level": 2,
+          "label": { "bn": "গ্যাস উৎপাদন", "en": "Gas production" },
+          "value": { "bn": "৩৪,৭৭৬ MMSCM (২০২৫-২৬, অস্থায়ী); ২০২৪-২৫-এর ৩৬,১১৩ থেকে ৩.৭% কম", "en": "34,776 MMSCM in FY2025-26 (P), down 3.7% from 36,113 in 2024-25" },
+          "claims": ["c26"],
+          "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "gas_use_sectors", "level": 3,
+          "label": { "bn": "কোন খাতে গ্যাস বেশি লাগে", "en": "Main gas-using sectors" },
+          "value": { "bn": "সার ২৮%, সিটি গ্যাস (CGD) ২৪%, বিদ্যুৎ ১১.৫%, শোধনাগার ৮%, পেট্রোকেমিক্যাল ৬% (এপ্রিল ২০২৫-মার্চ ২০২৬)", "en": "Fertiliser 28%, CGD 24%, power 11.5%, refinery 8%, petrochemicals 6% (Apr 2025–Mar 2026)" },
+          "claims": ["c27"],
+          "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cng_stations", "level": 3,
+          "label": { "bn": "CNG স্টেশন ও PNG সংযোগ", "en": "CNG stations and PNG connections" },
+          "value": { "bn": "৮,৯১৬টি CNG স্টেশন ও ১,৭০,২১,২০২টি PNG সংযোগ (১.৪.২০২৬)", "en": "8,916 CNG stations and 17,021,202 PNG connections (1.4.2026)" },
+          "claims": ["c28"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "lng_terminals", "level": 3,
+          "label": { "bn": "চালু LNG টার্মিনাল", "en": "Operating LNG terminals" },
+          "value": { "bn": "দাহেজ (১৭.৫ MMTPA), হাজিরা (৬.০), দাভোল, কোচি, এন্নোর, মুন্দ্রা, ধামরা ও ছারা (৫.০ করে); মোট ৫৩.৫ MMTPA (১.৪.২০২৬)", "en": "Dahej (17.5 MMTPA), Hazira (6.0), Dabhol, Kochi, Ennore, Mundra, Dhamra and Chhara (5.0 each); total 53.5 (1.4.2026)" },
+          "note": { "bn": "২০২৫-২৬-এ ক্ষমতা ব্যবহার সবচেয়ে বেশি দাহেজে (৯১.৯%)", "en": "Dahej had the highest utilisation in 2025-26 (91.9%)" },
+          "claims": ["c29"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "lng_import", "level": 3,
+          "label": { "bn": "LNG আমদানি ও মোট ব্যবহার", "en": "LNG imports and total use" },
+          "value": { "bn": "LNG আমদানি ৩৪,৪২৭ MMSCM; মোট ব্যবহার ৬৮,৭৫৩ MMSCM (২০২৫-২৬, অস্থায়ী)", "en": "LNG imports 34,427 MMSCM; total consumption 68,753 MMSCM (FY2025-26, P)" },
+          "claims": ["c30", "c31"],
+          "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cbm", "level": 3,
+          "label": { "bn": "কোল বেড মিথেন (CBM)", "en": "Coal bed methane (CBM)" },
+          "value": { "bn": "সম্ভাব্য সম্পদ ৯১.৮০ TCF, প্রতিষ্ঠিত ১২.১০ TCF (১.৪.২০২৬); রানিগঞ্জ দক্ষিণে CBM ব্লক আছে", "en": "Prognosticated 91.80 TCF, established 12.10 TCF (1.4.2026); CBM blocks in Raniganj South" },
+          "claims": ["c32", "c33"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "shale", "level": 3,
+          "label": { "bn": "শেল গ্যাস নীতি", "en": "Shale gas policy" },
+          "value": { "bn": "শেল গ্যাস ও তেল অনুসন্ধান নীতি ঘোষিত হয় অক্টোবর ২০১৩-তে", "en": "Shale gas and oil exploration policy announced in October 2013" },
+          "claims": ["c34"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "প্রথম তেল আবিষ্কার ১৮৮৯-এ ডিগবয়ের কাছে (অসম); মুম্বই হাই আবিষ্কার ১৯৭৩, উৎপাদন ১৯৭৬ — দুটি সাল গুলিয়ো না।" },
+      { "bn": "ডিগবয় তৈলক্ষেত্রভিত্তিক শোধনাগার, বারাউনি বাজারভিত্তিক — উল্টো লিখলে ভুল।" },
+      { "bn": "HVJ পাইপলাইন: হাজিরা-বিজয়পুর-জগদীশপুর, নির্মাতা GAIL, দৈর্ঘ্য ১,৭০০ কিমি; ONGC নয়।" },
+      { "bn": "দেশীয় তেলের সবচেয়ে বড় অংশ পশ্চিম উপকূল-অদূরবর্তী অঞ্চল থেকে (৪৩%, ২০২৫-২৬), অসম থেকে নয়।" },
+      { "bn": "প্রাকৃতিক গ্যাস সবচেয়ে বেশি লাগে সার শিল্পে (২৮%), বিদ্যুতে নয় (২০২৫-২৬)।" },
+      { "bn": "পেট্রোলিয়াম টার্শিয়ারি যুগের পাললিক শিলায় মেলে, গন্ডোয়ানা শিলায় নয়।" }
+    ],
+    "memory": { "bn": "অসমের তিন ক্ষেত্র 'ডি-না-মো': ডিগবয়, নাহারকাটিয়া, মোরান। গুজরাতের ছয় ক্ষেত্র 'আ-কা-মে-না-কো-লু': আঙ্কলেশ্বর, কালোল, মেহসানা, নাওয়াগাম, কোসাম্বা, লুনেজ।" },
+    "quick": [
+      { "bn": "ONGC গঠন: ১৯৫৬" },
+      { "bn": "মুম্বই হাই: মুম্বই থেকে ১৬০ কিমি, আবিষ্কার ১৯৭৩" },
+      { "bn": "শোধন ক্ষমতা ২৫৮.১ MMTPA, ২২টি শোধনাগার (এপ্রিল ২০২৬)" },
+      { "bn": "শোধিত তেলের ৯০.৫% আমদানি (২০২৫-২৬)" },
+      { "bn": "সবচেয়ে বড় LNG টার্মিনাল: দাহেজ, ১৭.৫ MMTPA (১.৪.২০২৬)" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "petroleum" }
+    ],
+    "facts": ["GK-IND-007", "GK-CA-105"]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 52", "quote": "Petroleum or mineral oil is the next major energy source in India after coal. It provides fuel for heat and lighting, lubricants for machinery and raw materials for a number of manufacturing industries. Petroleum refineries act as a “nodal industry” for synthetic textile, fertiliser and numerous chemical industries." },
+    { "id": "c02", "source": "s2", "page": "p. 59", "quote": "Crude petroleum consists of hydrocarbons of liquid and gaseous states varying in chemical composition, colour and specific gravity. It is an essential source of energy for all internal combustion engines in automobiles, railways and aircraft." },
+    { "id": "c03", "source": "s2", "page": "p. 59", "quote": "Petroleum is referred to as liquid gold because of its scarcity and diversified uses." },
+    { "id": "c04", "source": "s2", "page": "p. 59", "quote": "Oil extracted from the wells is crude oil and contains many impurities. It cannot be used directly. It needs to be refined. There are two types of refineries in India: (a) field-based and (b) market-based. Digboi is an example of field-based and Barauni is an example of market-based refinery." },
+    { "id": "c05", "source": "s2", "page": "p. 59", "quote": "Crude petroleum occurs in sedimentary rocks of the tertiary period. Oil exploration and production was systematically taken up after the Oil and Natural Gas Commission was set up in 1956. Till then, Digboi in Assam was the only oil producing region but the scenario changed after 1956." },
+    { "id": "c06", "source": "s1", "page": "p. 52", "quote": "Most of the petroleum occurrences in India are associated with anticlines and fault traps in the rock formations of the tertiary age. In regions of folding, anticlines or domes, it occurs where oil is trapped in the crest of the upfold." },
+    { "id": "c07", "source": "s1", "page": "p. 52", "quote": "The oil bearing layer is a porous limestone or sandstone through which oil may flow. The oil is prevented from rising or sinking by intervening non-porous layers. Petroleum is also found in fault traps between porous and non-porous rocks. Gas, being lighter  usually occurs above the oil." },
+    { "id": "c08", "source": "s3", "page": "p. 9", "quote": "Exploration & Production industry has come a long way in India from the first oil discovery in 1889 near the town of Digboi in the state of Assam to current 26 sedimentary basins in India, covering a total area of 3.4 million square kilometer." },
+    { "id": "c09", "source": "s1", "page": "p. 52", "quote": "Mumbai High, Gujarat and Assam are major petroleum production areas in India." },
+    { "id": "c10", "source": "s1", "page": "p. 52", "quote": "Assam is the oldest oil producing state of India. Digboi, Naharkatiya and Moran-Hugrijan are the important oil fields in the state." },
+    { "id": "c11", "source": "s2", "page": "p. 59", "quote": "In Assam, Digboi, Naharkatiya and Moran are important oil producing areas. The major oilfields of Gujarat are Ankaleshwar, Kalol, Mehsana, Nawagam, Kosamba and Lunej. Mumbai High which lies 160 km off Mumbai was discovered in 1973 and production commenced in 1976. Oil and natural gas have been found in exploratory wells in Krishna-Godavari and Kaveri basin on the east coast." },
+    { "id": "c12", "source": "s4", "page": "p. 162", "quote": "Petroleum and Natural Gas in oil fields of Ankaleshwar, Kalol, Navgam, Balol & Cambay in Cambay onshore and offshore basins" },
+    { "id": "c13", "source": "s4", "page": "p. 208", "quote": "Deposits of petroleum are located in the Bikaner– Nagaur and Barmer–Sanchore basin and those of natural gas in Jodhpur and Jaisalmer basins" },
+    { "id": "c14", "source": "s4", "page": "p. 147", "quote": "The most important mineral resource of the State is petroleum & natural gas and its chief occurrence is reported in Ningru and Dam Duma areas." },
+    { "id": "c15", "source": "s4", "page": "p. 216", "quote": "In addition to the above, petroleum and natural gas deposits are found to be located in Cauvery basin area." },
+    { "id": "c16", "source": "s3", "page": "p. 9", "quote": "During FY 2025-26, Indigenous Crude Oil production, including condensate, reached 27.9 million metric tons." },
+    { "id": "c17", "source": "s3", "page": "p. 9", "quote": "Around 43% of Crude Oil(including condensate ) is produced in Western Offshore, followed by Gujarat Onshore 19%,Assam Onshore 16 % ,Rajasthan Onshore 11%and Eastern Offshore 10%." },
+    { "id": "c18", "source": "s3", "page": "p. 53", "quote": "As per April 2026 the Nameplate Refining Capacity of India is 258.1 MMTPA. India stands as the second-largest refiner in Asia and the fourth largest globally. The country is equipped with 22 operational Refineries, with private companies holding approximately 34.3% of the total refining capacity." },
+    { "id": "c19", "source": "s3", "page": "p. 55", "quote": "Table 4.1 : Refineries: Installed Capacity and Crude Oil Processing Sr. No. Refinery (year of establishment to be added) Installed Capacity (MMTPA)-1st April Crude Oil Processing (MMT) 2026 (P)" },
+    { "id": "c20", "source": "s3", "page": "p. 55", "quote": "1 Barauni 6.0 5.5 5.6 6.8 6.6 6.5 6.4 6.4 2 Koyali 13.7 11.6 13.5 15.6 15.2 15.3 13.2 13.2 3 Haldia 8.0 6.8 7.3 8.5 8.1 6.9 8.5 8.5 4 Mathura 8.0 8.9 9.1 9.6 9.2 8.1 10.0 10.0 5 Panipat 15.0 13.2 14.8 13.8 14.3 15.4 15.9 15.9 6 Guwahati 1.2 0.8 0.7 1.1 1.0 1.2 1.3 1.3 7 Digboi 0.65 0.6 0.7 0.7 0.7 0.8 0.7 0.7 8 Bongaigaon 2.7 2.5 2.6 2.8 3.0 2.8 3.0 3.0 9 Paradip 15.0 12.5 13.2 13.6 15.2 14.7 16.3 16.3 IOCL total 70.3" },
+    { "id": "c21", "source": "s3", "page": "p. 55", "quote": "21 RIL-Jamnagar (DTA) 33.0 34.1 34.8 34.4 34.4 35.0 33.6 33.6 22 RIL-Jamnagar (SEZ) 35.2 26.8 28.3 27.9 28.3 31.2 33.7 33.7" },
+    { "id": "c22", "source": "s3", "page": "p. 55", "quote": "Table 4.3 : Imported crude & Indigenous crude oil processing (MMT) Sr. No. Indigenous/ Imported crude 2020-21 2021-22 2022-23 2023-24 2024-25 2025-26 1 Imported crude 193.8 214.7 228.8 234.7 242.1 246.2 2 Indigenous crude 28.0 27.0 26.5 26.8 26.5 25.8 Total crude 221.8 241.7 255.2 261.5 268.6 272.0 Share of imported crude in total crude processing 87.4% 88.8% 89.6% 89.7% 90.1% 90.5%" },
+    { "id": "c23", "source": "s1", "page": "p. 52", "quote": "Natural Gas is found with petroleum deposits and is released when crude oil is brought to the surface. It can be used as a domestic and industrial fuel. It is used as fuel in power sector to generate electricity, for heating purpose in industries, as raw material in chemical, petrochemical and fertilizer industries, as transport fuel and as cooking fuel." },
+    { "id": "c24", "source": "s1", "page": "p. 52", "quote": "With the expansion of gas infrastructure and local city gas distribution (COD) networks, natural gas is also emerging as a preferred transport fuel (CNG) and cooking fuel (PNG) at homes. India’s major gas reserves are found in the Mumbai High and allied fields along the west coast which are supplemented by finds in the Cambay basin. Along the East Coast, new reserves of natural gas have been discovered in the Krishna-Godavari basin." },
+    { "id": "c25", "source": "s1", "page": "p. 52", "quote": "The first 1,700 km long Hazira-Vijaipur-Jagdishpur (HVJ) cross country gas pipeline, constructed by GAIL (India), linked Mumbai High and Bassein gas fields with various fertilizer, power and industrial complexes in western and northen India. This artery provided impetus to Indian gas market development." },
+    { "id": "c26", "source": "s3", "page": "p. 19", "quote": "The domestic Gross Production of natural gas for the FY 2025-26 period has shown a decrease of 3.7% when compared with FY 2024-25 i.e. a decrease of 1338 MMSCM from 36113 MMSCM in FY 2024-25 to 34776 MMSCM in FY 2025-26 (P)." },
+    { "id": "c27", "source": "s3", "page": "p. 19", "quote": "Sectoral Consumption: Major Sectors for NG Consumption during April 2025 - March 2026 are Fertilizer (28%), CGD (24%), Power (11.5%), Refinery (8%) and Petrochem (6%)." },
+    { "id": "c28", "source": "s3", "page": "p. 19", "quote": "In terms of infrastructure, as on 01.04.2026, there are 8916 CNG stations and 17021202 PNG connections" },
+    { "id": "c29", "source": "s3", "page": "p. 43", "quote": "Table 3.9 : LNG Terminals (Operational) (MMSCM) Location Promoters Capacity as on 01.04.2026 (In MMTPA) Capacity utilisation - Apr-Mar 2026 (Cumulative) in % Dahej Petronet LNG Ltd (PLL) 17.5 91.9 Hazira Shell Energy India Pvt. Ltd. 6.0 27.2 Dabhol Konkan LNG Limited 5.0 34.5 Kochi Petronet LNG Ltd (PLL) 5.0 26.3 Ennore Indian Oil LNG Pvt Ltd 5.0 25.1 Mundra GSPC LNG Limited 5.0 17.4 Dhamra Adani Total Private Limited 5.0 34.1 Chhara HPCL LNG Limited 5.0 6.2 Total Capacity 53.5" },
+    { "id": "c30", "source": "s3", "page": "p. 19", "quote": "The LNG Imports in volume terms decreased by 3.6% i.e. to 34427 MMSCM in FY 2025-26 (P) from 35720 MMSCM in FY 2024-25." },
+    { "id": "c31", "source": "s3", "page": "p. 19", "quote": "Total Yearly Consumption for FY 2025-26 (including internal use i.e Net Production + LNG import) stood at 68753 MMSCM" },
+    { "id": "c32", "source": "s3", "page": "p. 16", "quote": "Table 2.9 : Coal Bed Methane (CBM) Gas development in India as on 01.04.2026 Parameter Value Unit Prognosticated CBM resources 91.80 TCF Established CBM resources 12.10 TCF" },
+    { "id": "c33", "source": "s3", "page": "p. 16", "quote": "GEECL has carried out initial assessment of shale gas potential and planning to drill core holes in their CBM blocks in Raniganj south." },
+    { "id": "c34", "source": "s3", "page": "p. 16", "quote": "Shale gas and oil exploration policy was announced in October, 2013." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "PPAC Ready Reckoner FY 2025-26 (final version, July 2026)",
+      "publisher": "Petroleum Planning & Analysis Cell, Ministry of Petroleum and Natural Gas",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ppac.gov.in/download.php?file=rep_studies/1784899305_The_PPAC_Ready_Reckoner_FY_2025%E2%80%9326_Final.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Indian Minerals Yearbook 2024, Chapter 10: State Reviews (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

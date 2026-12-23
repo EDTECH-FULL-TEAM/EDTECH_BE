@@ -1,0 +1,984 @@
+{
+  "id": "indus_system",
+  "section": "rivers",
+  "kind": "river_system",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সিন্ধু নদীপ্রণালী",
+    "en": "The Indus system"
+  },
+  "summary": {
+    "bn": "হিমালয়ের নদীগুলির মধ্যে ভারতে পশ্চিমতম সিন্ধু: তিব্বতের কৈলাস থেকে করাচির কাছে আরব সাগর। পঞ্জনদের পাঁচ নদী ঝিলম, চেনাব, ইরাবতী, বিপাশা, শতদ্রু; ভাকরা-নাঙ্গাল ও ১৯৬০-এর জলচুক্তি।",
+    "en": "The westernmost Himalayan river in India, from the Kailash range in Tibet to the Arabian Sea near Karachi; the five rivers of the Panjnad, Bhakra-Nangal and the 1960 treaty."
+  },
+  "tags": [
+    "himalayan_rivers",
+    "indus",
+    "punjab_rivers",
+    "arabian_sea"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে তিব্বতের কৈলাস পর্বতশ্রেণি থেকে পাকিস্তান হয়ে আরব সাগর পর্যন্ত সিন্ধু নদীর পথ।",
+      "en": "Map of the Indus from the Kailash range in Tibet through Pakistan to the Arabian Sea."
+    },
+    "caption": {
+      "bn": "উৎস: কৈলাস পর্বতশ্রেণির কাছে তিব্বত; শেষপ্রান্ত: করাচির পূর্বে আরব সাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Tibet near the Kailash range; outlet: Arabian Sea east of Karachi. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c02", "c03", "c06"],
+    "data": {
+      "rivers": [
+        { "id": "indus", "label": { "bn": "সিন্ধু", "en": "Indus" }, "source_label": { "bn": "বোখার ছু, কৈলাসশ্রেণি", "en": "Bokhar Chu, Kailash range" }, "mouth_label": { "bn": "করাচির পূর্বে আরব সাগর", "en": "Arabian Sea east of Karachi" }, "tone": "violet" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মূল তথ্য",
+        "en": "Key facts"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সিন্ধু নদ বয়ে যায়: লাদাখ, জম্মু ও কাশ্মীর; অববাহিকার অন্য অংশ: হিমাচলপ্রদেশ, পাঞ্জাব, রাজস্থান, হরিয়ানা, চণ্ডীগড়।", "en": "Picture: map of India with states coloured — The Indus flows through: Ladakh, Jammu and Kashmir; Rest of the basin: Himachal Pradesh, Punjab, Rajasthan, Haryana, Chandigarh." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c05", "c06"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "সিন্ধু নদ বয়ে যায়", "en": "The Indus flows through"}, "states": ["ladakh", "jammu_kashmir"], "tone": "sky" },
+            { "label": {"bn": "অববাহিকার অন্য অংশ", "en": "Rest of the basin"}, "states": ["himachal_pradesh", "punjab", "rajasthan", "haryana", "chandigarh"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "westernmost",
+          "level": 1,
+          "label": {
+            "bn": "পরিচয়",
+            "en": "What it is"
+          },
+          "value": {
+            "bn": "সিন্ধু (Indus) ভারতে হিমালয়ের নদীগুলির মধ্যে পশ্চিমতম",
+            "en": "The Indus, or Sindhu, is the westernmost Himalayan river in India"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "source",
+          "level": 1,
+          "label": {
+            "bn": "উৎস",
+            "en": "Source"
+          },
+          "value": {
+            "bn": "তিব্বতে কৈলাস পর্বতমালায় বোখার চু-র কাছের এক হিমবাহ, ৪,১৬৪ মিটার উচ্চতায়",
+            "en": "A glacier near Bokhar Chu in the Kailash range, Tibet, at 4,164 m"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "tibet_name",
+          "level": 2,
+          "label": {
+            "bn": "তিব্বতে নাম",
+            "en": "Name in Tibet"
+          },
+          "value": {
+            "bn": "সিংগি খাম্বান, অর্থাৎ সিংহমুখ",
+            "en": "Singi Khamban, the Lion's mouth"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "length",
+          "level": 1,
+          "label": {
+            "bn": "দৈর্ঘ্য",
+            "en": "Length"
+          },
+          "value": {
+            "bn": "মোট ২,৮৮০ কিমি; ভারতে ১,১১৪ কিমি",
+            "en": "2,880 km in all; 1,114 km in India"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "basin",
+          "level": 2,
+          "label": {
+            "bn": "অববাহিকা",
+            "en": "Basin"
+          },
+          "value": {
+            "bn": "বিশ্বের বৃহত্তম অববাহিকাগুলির একটি: মোট প্রায় ১১,৬৫,০০০ বর্গ কিমি; ভারতে ৩,২১,২৮৯ বর্গ কিমি, দেশের প্রায় ৯.৮%",
+            "en": "One of the world's largest: about 11,65,000 sq km; 3,21,289 sq km in India, nearly 9.8% of the country"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "basin_countries",
+          "level": 2,
+          "label": {
+            "bn": "অববাহিকা কোন কোন দেশে",
+            "en": "Countries in the basin"
+          },
+          "value": {
+            "bn": "চীন (তিব্বত), ভারত, আফগানিস্তান ও পাকিস্তান",
+            "en": "China (Tibet), India, Afghanistan and Pakistan"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "basin_states",
+          "level": 2,
+          "label": {
+            "bn": "ভারতে অববাহিকার অংশ",
+            "en": "Basin within India"
+          },
+          "value": {
+            "bn": "জম্মু ও কাশ্মীর, হিমাচলপ্রদেশ, পাঞ্জাব, রাজস্থান, হরিয়ানা ও চণ্ডীগড়",
+            "en": "Jammu and Kashmir, Himachal Pradesh, Punjab, Rajasthan, Haryana and Chandigarh"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "india_uts",
+          "level": 1,
+          "label": {
+            "bn": "ভারতে কোথা দিয়ে বয়",
+            "en": "Where it flows in India"
+          },
+          "value": {
+            "bn": "লাদাখ এবং জম্মু ও কাশ্মীর কেন্দ্রশাসিত অঞ্চল দিয়ে",
+            "en": "Through the Union Territories of Ladakh and Jammu and Kashmir"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "mouth",
+          "level": 1,
+          "label": {
+            "bn": "মোহনা",
+            "en": "Mouth"
+          },
+          "value": {
+            "bn": "করাচির পূর্বে আরব সাগরে",
+            "en": "The Arabian Sea, east of Karachi"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "basin_bounds",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার সীমা",
+            "en": "Bounds of the basin"
+          },
+          "value": {
+            "bn": "উত্তরে কারাকোরাম ও হারামোশ পর্বত, পূর্বে হিমালয়, পশ্চিমে সুলেমান ও কিরথার পর্বত, দক্ষিণে আরব সাগর",
+            "en": "Karakoram and Haramosh to the north, the Himalayas to the east, Sulaiman and Kirthar to the west, the Arabian Sea to the south"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course",
+      "title": {
+        "bn": "গতিপথ ও উপনদী",
+        "en": "Course and tributaries"
+      },
+      "items": [
+        {
+          "id": "ladakh_zaskar",
+          "level": 2,
+          "label": {
+            "bn": "উজানের পথ",
+            "en": "Upper course"
+          },
+          "value": {
+            "bn": "লাদাখ ও জাস্কর পর্বতশ্রেণির মাঝ দিয়ে উত্তর-পশ্চিমে বয়ে লাদাখ ও বালতিস্তান পেরোয়",
+            "en": "Flows north-west between the Ladakh and Zaskar ranges, through Ladakh and Baltistan"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "gilgit_gorge",
+          "level": 3,
+          "label": {
+            "bn": "গিলগিটের কাছে গিরিখাত",
+            "en": "Gorge near Gilgit"
+          },
+          "value": {
+            "bn": "লাদাখ পর্বতশ্রেণি কেটে গিলগিটের কাছে দর্শনীয় গিরিখাত গড়ে",
+            "en": "Cuts across the Ladakh range in a spectacular gorge near Gilgit"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "chilas",
+          "level": 3,
+          "label": {
+            "bn": "পাকিস্তানে প্রবেশ",
+            "en": "Entry into Pakistan"
+          },
+          "value": {
+            "bn": "দারদিস্তান অঞ্চলে চিলাসের কাছে",
+            "en": "Near Chilas in the Dardistan region"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "himalayan_tribs",
+          "level": 2,
+          "label": {
+            "bn": "হিমালয়ের উপনদী",
+            "en": "Himalayan tributaries"
+          },
+          "value": {
+            "bn": "শ্যোক, গিলগিট, জাস্কর, হুনজা, নুব্রা, শিগার, গাস্টিং ও দ্রাস",
+            "en": "Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Gasting and Dras"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "attock_kabul",
+          "level": 2,
+          "label": {
+            "bn": "আটক ও কাবুল নদী",
+            "en": "Attock and the Kabul river"
+          },
+          "value": {
+            "bn": "আটকের কাছে পাহাড় ছেড়ে বেরোয়; সেখানে ডান তীরে কাবুল নদী মেশে",
+            "en": "Leaves the hills near Attock, where the Kabul river joins on the right bank"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "right_bank",
+          "level": 2,
+          "label": {
+            "bn": "ডান তীরের অন্য উপনদী",
+            "en": "Other right-bank tributaries"
+          },
+          "value": {
+            "bn": "খুররম, টোচি, গোমাল, ভিবোয়া ও সাংগর; সবার উৎস সুলেমান পর্বতশ্রেণি",
+            "en": "Khurram, Tochi, Gomal, Viboa and Sangar, all from the Sulaiman ranges"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "panjnad",
+          "level": 1,
+          "label": {
+            "bn": "পঞ্জনদ",
+            "en": "The Panjnad"
+          },
+          "value": {
+            "bn": "পাঞ্জাবের পাঁচ নদী (শতদ্রু, বিপাশা, ইরাবতী, চেনাব, ঝিলম) মিলে পঞ্জনদ; মিঠানকোটের একটু ওপরে সিন্ধুতে মেশে",
+            "en": "The five rivers of Punjab (Satluj, Beas, Ravi, Chenab, Jhelum) join the Indus as the Panjnad a little above Mithankot"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "all_left",
+          "level": 2,
+          "label": {
+            "bn": "ভারতে প্রধান উপনদী কোন তীরে",
+            "en": "Bank of the main Indian tributaries"
+          },
+          "value": {
+            "bn": "ঝিলম, চেনাব, ইরাবতী, বিপাশা, শতদ্রু: পাঁচটিই বাঁ দিক থেকে মেশে",
+            "en": "Jhelum, Chenab, Ravi, Beas, Satluj all join from the left"
+          },
+          "claims": [
+            "c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five_rivers",
+      "title": {
+        "bn": "পঞ্জনদের পাঁচ নদী",
+        "en": "The five rivers of the Panjnad"
+      },
+      "items": [
+        {
+          "id": "jhelum_source",
+          "level": 1,
+          "label": {
+            "bn": "ঝিলমের উৎস",
+            "en": "Source of the Jhelum"
+          },
+          "value": {
+            "bn": "কাশ্মীর উপত্যকার দক্ষিণ-পূর্বে পীর পঞ্জালের পাদদেশে ভেরিনাগের ঝরনা",
+            "en": "A spring at Verinag at the foot of the Pir Panjal, south-east Kashmir valley"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "jhelum_course",
+          "level": 2,
+          "label": {
+            "bn": "ঝিলমের পথ",
+            "en": "Course of the Jhelum"
+          },
+          "value": {
+            "bn": "শ্রীনগর ও উলার হ্রদের মধ্য দিয়ে বয়ে গভীর সংকীর্ণ গিরিখাতে পাকিস্তানে ঢোকে; পাকিস্তানের ঝাং-এর কাছে চেনাবে মেশে",
+            "en": "Through Srinagar and the Wular lake, into Pakistan through a deep narrow gorge; joins the Chenab near Jhang"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "jhelum_names",
+          "level": 3,
+          "label": {
+            "bn": "ঝিলমের অন্য নাম",
+            "en": "Other names of the Jhelum"
+          },
+          "value": {
+            "bn": "কাশ্মীরিতে ভ্যেথ, সংস্কৃতে বিতস্তা, গ্রিকে হাইডাসপিস; কাশ্মীর উপত্যকার প্রধান জলপথ",
+            "en": "Vyeth in Kashmiri, Vetesta in Sanskrit, Hydaspes in Greek; the main waterway of the Kashmir valley"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "jhelum_baramulla",
+          "level": 3,
+          "label": {
+            "bn": "বারামুলা",
+            "en": "Baramulla"
+          },
+          "value": {
+            "bn": "উলার হ্রদ থেকে বেরিয়ে বারামুলায় পাহাড়ের গিরিখাতে ঢোকে",
+            "en": "After the Wular lake it enters a gorge in the hills at Baramulla"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "chenab",
+          "level": 1,
+          "label": {
+            "bn": "চেনাব",
+            "en": "The Chenab"
+          },
+          "value": {
+            "bn": "সিন্ধুর বৃহত্তম উপনদী; চন্দ্র ও ভাগা হিমাচলপ্রদেশে কেলং-এর কাছে তান্দিতে মিলে তৈরি, তাই নাম চন্দ্রভাগা",
+            "en": "The largest tributary of the Indus; the Chandra and Bhaga meet at Tandi near Keylong, Himachal Pradesh, hence Chandrabhaga"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "chandra_bhaga_source",
+          "level": 3,
+          "label": {
+            "bn": "চন্দ্র ও ভাগার উৎস",
+            "en": "Sources of the Chandra and Bhaga"
+          },
+          "value": {
+            "bn": "হিমাচলপ্রদেশের লাহুল ও স্পিতিতে বারালাচা গিরিপথের যথাক্রমে দক্ষিণ-পশ্চিম ও উত্তর-পশ্চিম ঢাল",
+            "en": "The south-west and north-west faces of the Baralacha pass, Lahul and Spiti"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "chenab_akhnoor",
+          "level": 3,
+          "label": {
+            "bn": "ভারতে চেনাবের শেষ অংশ",
+            "en": "The Chenab's last reach in India"
+          },
+          "value": {
+            "bn": "চন্দ্র-ভাগা সংগম থেকে আখনুর পর্যন্ত প্রায় ৫০৪ কিমি; আখনুরের পর পাকিস্তানের শিয়ালকোট জেলায় ঢোকে",
+            "en": "About 504 km from the Chandra-Bhaga confluence to Akhnoor, after which it enters Sialkot district, Pakistan"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "chenab_tribs",
+          "level": 3,
+          "label": {
+            "bn": "চেনাবের উপনদী",
+            "en": "Tributaries of the Chenab"
+          },
+          "value": {
+            "bn": "বৃহত্তম উপনদী মারুসুদার, ভাণ্ডালকোটে মেশে; তাওয়ি বড় বাঁ-তীরের উপনদী, আন্তর্জাতিক সীমান্তের একটু পরে পাকিস্তানে চেনাবে মেশে",
+            "en": "The Marusudar, its biggest tributary, joins at Bhandalkot; the Tawi, a major left-bank tributary, joins just across the border in Pakistan"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "ravi",
+          "level": 2,
+          "label": {
+            "bn": "ইরাবতী (রাভি)",
+            "en": "The Ravi"
+          },
+          "value": {
+            "bn": "হিমাচলপ্রদেশের কুলু পাহাড়ে রোটাং গিরিপথের পশ্চিমে উৎপত্তি; চাম্বা উপত্যকা দিয়ে বয়; পীর পঞ্জাল ও ধৌলাধারের মাঝের এলাকার জল নিয়ে সরাই সিধুর কাছে চেনাবে মেশে",
+            "en": "Rises west of the Rohtang pass in the Kullu hills, flows through the Chamba valley, joins the Chenab near Sarai Sidhu"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "beas",
+          "level": 2,
+          "label": {
+            "bn": "বিপাশা (বিয়াস)",
+            "en": "The Beas"
+          },
+          "value": {
+            "bn": "রোটাং গিরিপথের কাছে বিয়াস কুণ্ড (৪,০০০ মি) থেকে উৎপত্তি; কুলু উপত্যকা; ধৌলাধারে কাটি ও লারগিতে গিরিখাত; পাঞ্জাবের সমভূমিতে হরিকের কাছে শতদ্রুতে মেশে",
+            "en": "Rises at Beas Kund near the Rohtang Pass (4,000 m), flows through the Kullu valley, gorges at Kati and Largi, meets the Satluj near Harike"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "satluj_source",
+          "level": 1,
+          "label": {
+            "bn": "শতদ্রুর উৎস",
+            "en": "Source of the Satluj"
+          },
+          "value": {
+            "bn": "তিব্বতে মানস সরোবরের কাছে রাক্ষসতাল, ৪,৫৫৫ মি; তিব্বতে নাম লাংচেন খাম্বাব",
+            "en": "Raksas Tal near Mansarovar, Tibet, at 4,555 m; called Langchen Khambab in Tibet"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "satluj_course",
+          "level": 2,
+          "label": {
+            "bn": "শতদ্রুর পথ",
+            "en": "Course of the Satluj"
+          },
+          "value": {
+            "bn": "ভারতে ঢোকার আগে প্রায় ৪০০ কিমি সিন্ধুর প্রায় সমান্তরালে বয়; হিমালয়ের শিপকি লা দিয়ে আসে, রূপারে গিরিখাত থেকে বেরিয়ে পাঞ্জাবের সমভূমিতে নামে",
+            "en": "Runs nearly parallel to the Indus for about 400 km before India; passes Shipki La, leaves a gorge at Rupar into the Punjab plains"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "satluj_antecedent",
+          "level": 2,
+          "label": {
+            "bn": "শতদ্রুর গুরুত্ব",
+            "en": "Why the Satluj matters"
+          },
+          "value": {
+            "bn": "অ্যান্টিসিডেন্ট নদী; ভাকরা-নাঙ্গাল প্রকল্পের খালগুলিতে জল জোগায়",
+            "en": "An antecedent river; it feeds the canals of the Bhakra-Nangal project"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects_treaty",
+      "title": {
+        "bn": "প্রকল্প ও জলচুক্তি",
+        "en": "Projects and the treaty"
+      },
+      "items": [
+        {
+          "id": "bhakra_nangal",
+          "level": 1,
+          "label": {
+            "bn": "ভাকরা-নাঙ্গাল",
+            "en": "Bhakra-Nangal"
+          },
+          "value": {
+            "bn": "শতদ্রু-বিপাশা অববাহিকায়; এর জল জলবিদ্যুৎ ও সেচ দুই কাজেই লাগে",
+            "en": "In the Satluj-Beas basin; its water serves both hydel power and irrigation"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "plan_projects",
+          "level": 3,
+          "label": {
+            "bn": "পরিকল্পনা যুগের প্রকল্প",
+            "en": "Projects of the plan period"
+          },
+          "value": {
+            "bn": "ভাকরা-নাঙ্গাল, বিপাশা (বিয়াস) প্রকল্প ও হরিকে ব্যারাজ",
+            "en": "Bhakra-Nangal, the Beas project and the Harike barrage"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "hydro_stations",
+          "level": 3,
+          "label": {
+            "bn": "প্রধান জলবিদ্যুৎকেন্দ্র",
+            "en": "Main hydro power stations"
+          },
+          "value": {
+            "bn": "ভাকরা, পং, দেহার, রঞ্জিত সাগর, চামেরা (১, ২, ৩), নাথপা ঝাকরি, উরি, সালাল, বাগলিহার",
+            "en": "Bhakra, Pong, Dehar, Ranjit Sagar, Chamera I–III, Nathpa Jhakri, Uri, Salal, Baglihar"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "ignp_harike",
+          "level": 2,
+          "label": {
+            "bn": "হরিকে থেকে ইন্দিরা গান্ধী খাল",
+            "en": "The Indira Gandhi Canal from Harike"
+          },
+          "value": {
+            "bn": "ইন্দিরা গান্ধী খাল (আগে রাজস্থান খাল) পাঞ্জাবের হরিকে ব্যারাজ থেকে শুরু হয়ে থর মরুভূমিতে পাকিস্তান সীমান্তের সমান্তরালে চলে",
+            "en": "The Indira Gandhi (formerly Rajasthan) Canal starts at the Harike barrage, Punjab, and runs parallel to the Pakistan border through the Thar"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "bbmb",
+          "level": 3,
+          "label": {
+            "bn": "ভাকরা-বিয়াস ম্যানেজমেন্ট বোর্ড",
+            "en": "Bhakra-Beas Management Board"
+          },
+          "value": {
+            "bn": "আন্তঃরাজ্য ভাকরা-বিয়াস প্রকল্পের প্রশাসন ও পরিচালনার জন্য গঠিত; পাঞ্জাব, হরিয়ানা, রাজস্থান, চণ্ডীগড় ও দিল্লিতে জল ও বিদ্যুৎ সরবরাহ নিয়ন্ত্রণ করে",
+            "en": "Set up to run the inter-state Bhakra-Beas projects; regulates water and power to Punjab, Haryana, Rajasthan, Chandigarh and Delhi"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "treaty_1960",
+          "level": 2,
+          "label": {
+            "bn": "সিন্ধু জলচুক্তি, ১৯৬০",
+            "en": "Indus Waters Treaty, 1960"
+          },
+          "value": {
+            "bn": "চুক্তির বিধানে পূর্বের নদী ইরাবতী, বিপাশা ও শতদ্রুর জল ভারতের অবাধ ব্যবহারের জন্য; পশ্চিমের নদী সিন্ধু, ঝিলম ও চেনাব থেকে ভারত গার্হস্থ্য ও অ-ভোগমূলক ব্যবহার, নদীপ্রবাহী (run-of-the-river) জলবিদ্যুৎ ও নির্দিষ্ট কৃষিকাজে জল নিতে পারে",
+            "en": "Under the treaty, the eastern rivers (Ravi, Beas, Satluj) are for India's unrestricted use; from the western rivers (Indus, Jhelum, Chenab) India may make domestic, non-consumptive, run-of-the-river hydel and specified agricultural use"
+          },
+          "note": {
+            "bn": "এখানে ১৯৬০ সালের চুক্তির বিধান বলা হয়েছে; ২০২৫ থেকে ভারত চুক্তিটি স্থগিত রেখেছে (পরের তথ্য)।",
+            "en": "These are the provisions of the 1960 treaty; since 2025 India holds it in abeyance (next fact)."
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "treaty_abeyance",
+          "level": 1,
+          "label": {
+            "bn": "সিন্ধু জলচুক্তির বর্তমান অবস্থা",
+            "en": "Indus Waters Treaty: current status"
+          },
+          "value": {
+            "bn": "২৩ এপ্রিল ২০২৫ থেকে ভারত চুক্তিটি স্থগিত (abeyance) রেখেছে, যতদিন না পাকিস্তান বিশ্বাসযোগ্যভাবে ও চিরতরে সীমান্তপারের সন্ত্রাসে মদত দেওয়া বন্ধ করে",
+            "en": "Held in abeyance by India since 23 April 2025, until Pakistan credibly and irrevocably abjures its support for cross-border terrorism"
+          },
+          "note": {
+            "bn": "পহেলগাঁওয়ে ২২ এপ্রিল ২০২৫-এর সন্ত্রাসী হামলার পর নিরাপত্তা বিষয়ক মন্ত্রিসভা কমিটির (CCS) সিদ্ধান্ত। ৩ জুলাই ২০২৬-এও কেন্দ্র জানিয়েছে, চুক্তি স্থগিতই আছে।",
+            "en": "A decision of the Cabinet Committee on Security after the Pahalgam terrorist attack of 22 April 2025. On 3 July 2026 the government said the treaty remains in abeyance."
+          },
+          "claims": [
+            "c29",
+            "c30",
+            "c31"
+          ],
+          "as_of": "2026-07-03",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পঞ্জনদে পাঁচ নদী: শতদ্রু, বিপাশা, ইরাবতী, চেনাব, ঝিলম। সিন্ধু নিজে পঞ্জনদের অংশ নয়; পঞ্জনদ মিঠানকোটের ওপরে সিন্ধুতে মেশে।"
+      },
+      {
+        "bn": "সিন্ধুর বৃহত্তম উপনদী চেনাব (চন্দ্রভাগা), ঝিলম নয়।"
+      },
+      {
+        "bn": "শতদ্রুর উৎস রাক্ষসতাল, সিন্ধুর উৎস বোখার চু-র কাছের হিমবাহ; দুটোই তিব্বতে, দুটোকে গুলিয়ো না।"
+      },
+      {
+        "bn": "ঝিলম চেনাবে মেশে ঝাং-এর কাছে, ইরাবতী চেনাবে মেশে সরাই সিধুর কাছে, বিপাশা শতদ্রুতে মেশে হরিকের কাছে।"
+      },
+      {
+        "bn": "চুক্তিতে 'পূর্বের নদী' = ইরাবতী, বিপাশা, শতদ্রু; 'পশ্চিমের নদী' = সিন্ধু, ঝিলম, চেনাব।"
+      },
+      {
+        "bn": "সিন্ধু জলচুক্তি (১৯৬০) বাতিল হয়নি: ২৩ এপ্রিল ২০২৫ থেকে ভারত চুক্তিটি 'স্থগিত' (abeyance) রেখেছে।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিম থেকে পূর্বে পাঁচ নদী: ঝি-চে-ই-বি-শ (ঝিলম, চেনাব, ইরাবতী, বিপাশা, শতদ্রু)।"
+    },
+    "quick": [
+      {
+        "bn": "সিন্ধু: মোট ২,৮৮০ কিমি, ভারতে ১,১১৪ কিমি"
+      },
+      {
+        "bn": "উৎস: বোখার চু (৪,১৬৪ মি), কৈলাস পর্বতমালা; তিব্বতে সিংগি খাম্বান"
+      },
+      {
+        "bn": "ঝিলম: ভেরিনাগ → শ্রীনগর → উলার"
+      },
+      {
+        "bn": "চেনাব: চন্দ্র + ভাগা, তান্দি (কেলং)"
+      },
+      {
+        "bn": "শতদ্রু: রাক্ষসতাল → শিপকি লা → রূপার; ভাকরা-নাঙ্গাল"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "indus"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-06",
+        "section": "projects"
+      }
+    ],
+    "facts": [
+      "GK-GEO-014"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "The Indus also known as the Sindhu, is the westernmost of the Himalayan rivers in India."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "It originates from a glacier near Bokhar Chu"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "in the Tibetan region at an altitude of 4,164 m in the Kailash Mountain range. In Tibet, it is known as ‘Singi Khamban; or Lion’s mouth."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "It is one of the largest river basins of the world, covering an area of 11,65,000 sq. km (in India it is 321, 289 sq. km and a total length of 2,880 km (in India 1,114 km)."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "The Indus basin extends over China (Tibet), India, Afghanistan and Pakistan draining an area of 11,65,500 Sq.km. In India, the basin spreads over states of Jammu & Kashmir, Himachal Pradesh, Punjab, Rajasthan, Haryana and Union Territory of Chandigarh having an area of 3,21,289 Sq.km which is nearly 9.8% of the total geographical area."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "discharges into the Arabian Sea, east of Karachi. The Indus flows in India through Union Territories of Ladakh and Jammu and Kashmir."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "The basin is bounded by the Himalayas on the east, by the Karakoram and Haramosh ranges on the north, by the Sulaiman and Kirthar ranges on the west, and by the Arabian Sea on the south."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "After flowing in the northwest direction between the Ladakh and Zaskar ranges, it passes through Ladakh and Baltistan. It cuts across the Ladakh range, forming a spectacular gorge near Gilgit in Ladakh. It enters into Pakistan near Chilas in the Dardistan region."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "The Indus receives a number of Himalayan tributaries such as the Shyok, the Gilgit, the Zaskar, the Hunza, the Nubra, the Shigar, the Gasting and the Dras. It finally emerges out of the hills near Attock where it receives the Kabul river on its right bank."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "The other important tributaries joining the right bank of the Indus are the Khurram, the Tochi, the Gomal, the Viboa and the Sangar. They all originate in the Sulaiman ranges. The river flows southward and receives ‘Panjnad’ a little above Mithankot. The Panjnad is the name given to the five rivers of Punjab, namely the Satluj, the Beas, the Ravi, the Chenab and the Jhelum."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Jhelum, an important tributary of the Indus, rises from a spring at Verinag situated at the foot of the Pir Panjal in the south-eastern part of the valley of Kashmir. It flows through Srinagar and the Wular lake before entering Pakistan through a deep narrow gorge. It joins the Chenab near Jhang in Pakistan."
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "The Jhelum (Vyeth in Kashmiri, Vetesta in Sanskrit and Hydaspes in Greek) is the main waterway of the Kashmir valley."
+    },
+    {
+      "id": "c13",
+      "source": "s3",
+      "quote": "At Banyari 20 kms. downstream the river joins with the water of Wullar Lakes and takes off from the lake at its south west corner and flows to the west south west direction through the alluvial plain for a length of 21 kms. upto the bridge at Baramulla. At Baramulla the river enters a gorge in the hills."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Chenab is the largest tributary of the Indus. It is formed by two streams, the Chandra and the Bhaga, which join at Tandi near Keylong in Himachal Pradesh. Hence, it is also known as Chandrabhaga."
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "The Chandra and the Bhaga originate from the south-west and north-west faces of Barelacha pass respectively in the Himalayan canton of Lahul and Spiti valley in Himachal Pradesh."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "Downstream of Ans river confluence the river changes its direction and flows in southerly course for about 45 kms. upto Akhnoor where-after it enters into Sialkot district of Pakistan. Total length of the river from confluence of Chandra & Bhaga to Akhnoor is about 504 km."
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "The Marusudar is the biggest tributary of the Chenab and meets the Chenab at Bhandalkot."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "The Tawi river is a major left bank tributary of the Chenab."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Ravi is another important tributary of the Indus. It rises west of the Rohtang pass in the Kullu hills of Himachal Pradesh and flows through the Chamba valley of the state. Before entering Pakistan and joining the Chenab near Sarai Sidhu, it drains the area lying between the southeastern part of the Pir Panjal and the Dhauladhar ranges."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Beas is another important tributary of the Indus, originating from the Beas Kund near the Rohtang Pass at an elevation of 4,000 m above the mean sea level. The river flows through the Kullu valley and forms gorges at Kati and Largi in the Dhaoladhar range. It enters the Punjab plains where it meets the Satluj near Harike."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Satluj originates in the ‘Raksas tal’ near Mansarovar at an altitude of 4,555 m in Tibet where it is known as Langchen Khambab."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "It flows almost parallel to the Indus for about 400 km before entering India, and comes out of a gorge at Rupar. It passes through the Shipki La on the Himalayan ranges and enters the Punjab plains. It is an antecedent river. It is a very important tributary as it feeds the canal system of the Bhakra Nangal project."
+    },
+    {
+      "id": "c23",
+      "source": "s5",
+      "page": "p. 22",
+      "quote": "For example, in the Sutluj-Beas river basin, the Bhakra – Nangal project water is being used both for hydel power production and irrigation."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "Important projects taken up and completed in the plan period include Bhakra-Nangal, Beas project, and Harike barrage."
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "The major important hydro power stations are Bhakra, Pong, Dehar, Ranjit Sagar, Chamera Stage - I,II,III, Nathpa Jhakri, Uri, Salal, Baghliar."
+    },
+    {
+      "id": "c26",
+      "source": "s6",
+      "page": "p. 72",
+      "quote": "Indira Gandhi Canal, previously known as the Rajasthan Canal, is one of the largest canal systems in India. Conceived by Kanwar Sain in 1948, the canal project was launched on 31 March, 1958. The canal originates at Harike barrage in Punjab and runs parallel to Pakistan border at an average distance of 40 km in Thar Desert (Marusthali) of Rajasthan."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "The Bhakra-Beas Management Board was constituted for the administration and management of the inter-state Bhakra-Beas projects. It regulates the supply of water and power to the basin States of Punjab Haryana and Rajasthan and U.T of Chandigarh & delhi."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "The water resource development in the Indus basin is governed by the various provision of the Indus water treaty, 1960 . According to this treaty the water of the Ravi, the Beas and the Satluj shall be available for the unrestricted use by India. India has also been permitted to make domestic use, non-consumptive use, uses for runoff the river Hydroelectric plants and specified agricultural use from the Indus, the Jhelum and the Chenab."
+    },
+    {
+      "id": "c29",
+      "source": "s7",
+      "page": "web page",
+      "quote": "The Indus Waters Treaty of 1960 will be held in abeyance with immediate effect, until Pakistan credibly and irrevocably abjures its support for cross-border terrorism."
+    },
+    {
+      "id": "c30",
+      "source": "s7",
+      "page": "web page",
+      "quote": "The CCS was briefed in detail on the terrorist attack on 22 April 2025 in Pahalgam"
+    },
+    {
+      "id": "c31",
+      "source": "s8",
+      "page": "web page",
+      "quote": "New Delhi today reiterated that the Indus Waters Treaty IWT remains in abeyance in response to Islamabad’s continued sponsorship of cross-border terrorism."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India-WRIS Wiki: Indus Basin (up to border)",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=indus_up_to_border",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India-WRIS Wiki: Jhelum",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=jhelum",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India-WRIS Wiki: Chenab",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=chenab",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: People and Economy (Class XII), Chapter 6: Planning and Sustainable Development in Indian Context (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Transcript of Special briefing by MEA (April 23, 2025)",
+      "publisher": "Ministry of External Affairs, Government of India (via Embassy of India, Hanoi)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.indembassyhanoi.gov.in/page/transcript-of-special-briefing-by-mea/",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "Government says Indus Waters Treaty remains suspended (3 July 2026)",
+      "publisher": "News On AIR (Prasar Bharati)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://newsonair.gov.in/mea-spokesperson-randhir-jaiswal-says-indus-waters-treaty-remains-in-abeyance/",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: NCERT's 1,180 km Chenab figure (conflicts with WRIS), WRIS's 5,182 m source height and 800.75 km Indian length, and the Bhakra height; the Indus Waters Treaty is given only as its 1960 provisions. Added 2026-12-22 (main session): the treaty's abeyance since 23 April 2025 (MEA briefing transcript, Embassy of India Hanoi page) and its status on 3 July 2026 (News On AIR); quotes checked with checkIndiaQuotes.py on the saved pages."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

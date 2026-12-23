@@ -1,0 +1,190 @@
+{
+  "id": "mica",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": { "bn": "অভ্র", "en": "Mica" },
+  "summary": {
+    "bn": "পাতলা পাতে ভাগ হওয়া অধাতব খনিজ অভ্র: কেন বৈদ্যুতিক ও ইলেকট্রনিক শিল্পে অপরিহার্য, আর ঝাড়খণ্ড, অন্ধ্রপ্রদেশ ও রাজস্থানের কোন বলয়ে মেলে।",
+    "en": "Mica, the non-metallic mineral that splits into thin sheets: why the electrical and electronic industries depend on it, and the belts of Jharkhand, Andhra Pradesh and Rajasthan where it occurs."
+  },
+  "tags": ["non_metallic", "electrical", "jharkhand", "andhra_pradesh", "rajasthan", "west_bengal"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "class", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "অজৈব উৎসের অধাতব খনিজ (চুনাপাথর ও গ্রাফাইটের মতো)", "en": "A non-metallic mineral of inorganic origin (like limestone and graphite)" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "structure", "level": 1,
+          "label": { "bn": "গঠন", "en": "Structure" },
+          "value": { "bn": "একের পর এক পাত বা পাতার মতো স্তরে তৈরি; সহজে পাতলা চাদরে ভাগ হয়", "en": "Made of a series of plates or leaves; splits easily into thin sheets" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "thinness", "level": 2,
+          "label": { "bn": "কত পাতলা", "en": "How thin" },
+          "value": { "bn": "এক হাজার পাত জুড়েও মাত্র কয়েক সেন্টিমিটার উঁচু হয়", "en": "A thousand sheets can be layered into a sheet only a few centimetres high" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "colours", "level": 2,
+          "label": { "bn": "রং", "en": "Colours" },
+          "value": { "bn": "স্বচ্ছ, কালো, সবুজ, লাল, হলুদ বা বাদামি", "en": "Clear, black, green, red, yellow or brown" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "tough", "level": 2,
+          "label": { "bn": "পাতের গুণ", "en": "Quality of the sheets" },
+          "value": { "bn": "খুব পাতলা পাতে ভাগ করা যায়, পাতগুলি শক্ত ও নমনীয়", "en": "Splits into very thin sheets that are tough and flexible" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "why_electrical", "level": 1,
+          "label": { "bn": "বৈদ্যুতিক শিল্পে অপরিহার্য কেন", "en": "Why the electrical industry needs it" },
+          "value": { "bn": "উচ্চ ডাই-ইলেকট্রিক শক্তি, কম শক্তিক্ষয়, বিদ্যুৎ-অন্তরক গুণ ও উচ্চ ভোল্টেজ সহ্য করার ক্ষমতা", "en": "Excellent di-electric strength, low power loss, insulating properties and resistance to high voltage" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "most_important", "level": 2,
+          "label": { "bn": "অধাতব খনিজে স্থান", "en": "Among non-metallic minerals" },
+          "value": { "bn": "ভারতে উৎপাদিত অধাতব খনিজের মধ্যে অভ্রই গুরুত্বপূর্ণ; অন্যগুলি (চুনাপাথর, ডলোমাইট, ফসফেট) প্রধানত দেশের ভেতরের ব্যবহারের জন্য তোলা হয়", "en": "Mica is the important one; limestone, dolomite and phosphate are extracted mainly for local consumption" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "major_mineral", "level": 3,
+          "label": { "bn": "আইনি শ্রেণি", "en": "Legal class" },
+          "value": { "bn": "২০-০২-২০২৫ তারিখের বিজ্ঞপ্তিতে (S.O. 924 (E)) বেরাইটস, ফেল্‌সপার ও কোয়ার্টজের সঙ্গে অভ্রকে 'প্রধান খনিজ' (major mineral) ঘোষণা করা হয়", "en": "Declared a major mineral, with barytes, felspar and quartz, by S.O. 924 (E) of 20-02-2025" },
+          "claims": ["c04"]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": { "bn": "কোথায় পাওয়া যায়", "en": "Where it is found" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — প্রধান অভ্র রাজ্য: ঝাড়খণ্ড, অন্ধ্রপ্রদেশ, তেলঙ্গানা, রাজস্থান; এর পরে: তামিলনাড়ু, পশ্চিমবঙ্গ, মধ্যপ্রদেশ।", "en": "Picture: map of India with states coloured — Main mica states: Jharkhand, Andhra Pradesh, Telangana, Rajasthan; Next: Tamil Nadu, West Bengal, Madhya Pradesh." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c03"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "প্রধান অভ্র রাজ্য", "en": "Main mica states"}, "states": ["jharkhand", "andhra_pradesh", "telangana", "rajasthan"], "tone": "rose" },
+            { "label": {"bn": "এর পরে", "en": "Next"}, "states": ["tamil_nadu", "west_bengal", "madhya_pradesh"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "peninsular", "level": 2,
+          "label": { "bn": "কোন শিলায়", "en": "In which rocks" },
+          "value": { "bn": "উপদ্বীপের প্রাচীন শিলায়, কয়লা ও ধাতব খনিজের সঙ্গে", "en": "In the peninsular rocks, with coal and metallic minerals" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "chota_nagpur", "level": 2,
+          "label": { "bn": "ছোটনাগপুর মালভূমি", "en": "Chota Nagpur plateau" },
+          "value": { "bn": "মালভূমির উত্তর প্রান্তে অভ্রের সঞ্চয়; কোডারমা-গয়া-হাজারিবাগ বলয়", "en": "Deposits on the northern edge of the plateau; the Koderma–Gaya–Hazaribagh belt" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "hazaribagh", "level": 3,
+          "label": { "bn": "ঝাড়খণ্ডের উচ্চমানের অভ্র", "en": "High-quality mica of Jharkhand" },
+          "value": { "bn": "নিম্ন হাজারিবাগ মালভূমিতে প্রায় ১৫০ কিমি লম্বা ও ২২ কিমি চওড়া বলয়", "en": "A belt about 150 km long and 22 km wide in the lower Hazaribagh plateau" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "nellore", "level": 2,
+          "label": { "bn": "নেলোর (অন্ধ্রপ্রদেশ)", "en": "Nellore (Andhra Pradesh)" },
+          "value": { "bn": "নেলোর অভ্র বলয় দেশের গুরুত্বপূর্ণ উৎপাদক; অন্ধ্রপ্রদেশে নেলোর জেলার অভ্র সবচেয়ে ভালো মানের", "en": "The Nellore mica belt is an important producer; Nellore district gives Andhra Pradesh's best quality mica" },
+          "claims": ["c07", "c03"]
+        },
+        {
+          "id": "ajmer", "level": 2,
+          "label": { "bn": "রাজস্থান", "en": "Rajasthan" },
+          "value": { "bn": "প্রধান অঞ্চল আজমেরের আশপাশ; বলয়টি জয়পুর থেকে ভিলওয়াড়া পর্যন্ত প্রায় ৩২০ কিমি, আর উদয়পুরের চারপাশে", "en": "Mainly around Ajmer; the belt runs about 320 km from Jaipur to Bhilwara and around Udaipur" },
+          "claims": ["c07", "c03"]
+        },
+        {
+          "id": "states", "level": 2,
+          "label": { "bn": "উৎপাদক রাজ্য", "en": "Producing states" },
+          "value": { "bn": "ঝাড়খণ্ড, অন্ধ্রপ্রদেশ, তেলঙ্গানা ও রাজস্থান; তারপর তামিলনাড়ু, পশ্চিমবঙ্গ ও মধ্যপ্রদেশ", "en": "Jharkhand, Andhra Pradesh, Telangana and Rajasthan, followed by Tamil Nadu, West Bengal and Madhya Pradesh" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "other_deposits", "level": 3,
+          "label": { "bn": "অন্যান্য সঞ্চয়", "en": "Other deposits" },
+          "value": { "bn": "কর্ণাটকের মাইসুরু ও হাসান; তামিলনাড়ুর কোয়েম্বাটুর, তিরুচিরাপল্লি, মাদুরাই ও কন্যাকুমারী; কেরলের আলেপ্পি; মহারাষ্ট্রের রত্নগিরি", "en": "Mysuru and Hassan (Karnataka); Coimbatore, Tiruchirapalli, Madurai and Kanniyakumari (Tamil Nadu); Alleppey (Kerala); Ratnagiri (Maharashtra)" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "west_bengal", "level": 2,
+          "label": { "bn": "পশ্চিমবঙ্গে অভ্র", "en": "Mica in West Bengal" },
+          "value": { "bn": "পুরুলিয়া ও বাঁকুড়া জেলা", "en": "Purulia and Bankura districts" },
+          "claims": ["c03"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "অভ্র অধাতব খনিজ, ধাতু নয়; তবু বৈদ্যুতিক শিল্পে অপরিহার্য, কারণ এটি বিদ্যুৎ অন্তরক (insulator), পরিবাহী নয়।" },
+      { "bn": "কোডারমা ঝাড়খণ্ডে, নেলোর অন্ধ্রপ্রদেশে, আজমের রাজস্থানে: অভ্রের তিন বলয়ের রাজ্য মিলিয়ে নাও।" },
+      { "bn": "পশ্চিমবঙ্গেও অভ্র আছে: পুরুলিয়া ও বাঁকুড়ায়।" }
+    ],
+    "memory": { "bn": "'কো-নে-আ': কোডারমা, নেলোর, আজমের = অভ্রের তিন নাম। অভ্র = পাতলা পাত + বিদ্যুৎ আটকায়।" },
+    "quick": [
+      { "bn": "ছোটনাগপুর মালভূমির উত্তর প্রান্ত: কোডারমা-গয়া-হাজারিবাগ বলয়" },
+      { "bn": "নেলোর জেলার অভ্র অন্ধ্রপ্রদেশে সবচেয়ে ভালো মানের" },
+      { "bn": "২০২৫-এ অভ্র 'প্রধান খনিজ' ঘোষিত" }
+    ]
+  },
+  "links": {
+    "book": [{ "book": "geography", "chapter": "GEO-08", "section": "nonferrous" }]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 54", "quote": "Non-metallic minerals are either organic in origin such as fossil fuels also known as mineral fuels which are derived from the buried animal and plant life such as coal and petroleum. Other type of non-metallic minerals are inorganic in origin such as mica, limestone and graphite, etc." },
+    { "id": "c02", "source": "s1", "page": "p. 48", "quote": "Mica is a mineral made up of a series of plates or leaves. It splits easily into thin sheets. These sheets can be so thin that a thousand can be layered into a mica sheet of a few centimeters high. Mica can be clear, black, green, red yellow or brown. Due to its excellent di-electric strength, low power loss factor, insulating properties and resistance to high voltage, mica is one of the most indispensable minerals used in electric and electronic industries." },
+    { "id": "c03", "source": "s2", "page": "p. 57", "quote": "Mica is mainly used in the electrical and electronic industries. It can be split into very thin sheets which are tough and flexible. Mica in India is produced in Jharkhand, Andhra Pradesh, Telanganga and Rajasthan followed by Tamil Nadu, West Bengal and Madhya Pradesh. In Jharkhand, high quality mica is obtained in a belt extending over a distance of about 150 km, in length and about 22 km, in width in lower Hazaribagh plateau. In Andhra Pradesh, Nellore district produces the best quality mica. In Rajasthan, mica belt extends for about 320 kms from Jaipur to Bhilwara and around Udaipur. Mica deposits also occur in Mysuru and Hasan districts of Karanataka, Coimbatore, Tiruchirapalli, Madurai and Kanniyakumari in Tamil Nadu, Alleppey in Kerala, Ratnagiri in Maharashtra, Purulia and Bankura in West Bengal." },
+    { "id": "c04", "source": "s3", "page": "p. iii", "quote": "Recently the Government of India classified Barytes, Felspar, Mica and Quartz as Major Minerals vide S.O. 924 (E) dated 20-02-2025" },
+    { "id": "c05", "source": "s1", "page": "p. 44", "quote": "peninsular rocks contain most of the reserves of coal, metallic minerals, mica and many other non-metallic minerals." },
+    { "id": "c06", "source": "s1", "page": "p. 48", "quote": "Mica deposits are found in the northern edge of the Chota Nagpur plateau. Koderma Gaya – Hazaribagh belt of Jharkhand is the leading producer." },
+    { "id": "c07", "source": "s1", "page": "p. 48", "quote": "In Rajasthan, the major mica producing area is around Ajmer. Nellore mica belt of Andhra Pradesh is also an important producer in the country." },
+    { "id": "c08", "source": "s2", "page": "p. 57", "quote": "Among the non-metallic minerals produced in India, mica is the important one. The other minerals extracted for local consumption are limestone, dolomite and phosphate." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Preface (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

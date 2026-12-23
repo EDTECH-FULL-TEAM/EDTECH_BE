@@ -1,0 +1,526 @@
+{
+  "id": "coal",
+  "section": "minerals",
+  "kind": "energy",
+  "order": 9,
+  "status": "PUBLISHED",
+  "name": { "bn": "কয়লা", "en": "Coal" },
+  "summary": {
+    "bn": "ভারতের প্রধান জীবাশ্ম জ্বালানি কয়লা: পিট থেকে অ্যানথ্রাসাইট, গন্ডোয়ানা ও টার্শিয়ারি কয়লা, দামোদর উপত্যকার কয়লাক্ষেত্র, রাজ্যভিত্তিক মজুত, লিগনাইট, জাতীয়করণের ইতিহাস ও সাল-উল্লেখসহ উৎপাদন।",
+    "en": "Coal, India's main fossil fuel: peat to anthracite, Gondwana and Tertiary coal, the Damodar valley fields, state-wise resources, lignite, nationalisation history and dated production."
+  },
+  "tags": ["fossil_fuel", "energy", "gondwana", "tertiary", "lignite", "damodar", "raniganj", "jharia"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "ভারতে কয়লার স্থান", "en": "Place of coal in India" },
+          "value": { "bn": "সবচেয়ে সহজলভ্য জীবাশ্ম জ্বালানি; বাণিজ্যিক শক্তির চাহিদা মেটাতে দেশ কয়লার ওপর বিশেষভাবে নির্ভরশীল", "en": "The most abundantly available fossil fuel; India depends heavily on it for commercial energy" },
+          "note": { "bn": "বিদ্যুৎ উৎপাদন, শিল্পে শক্তি জোগান ও গৃহস্থালির কাজে লাগে", "en": "Used for power, industry and domestic needs" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "formation", "level": 1,
+          "label": { "bn": "কীভাবে তৈরি", "en": "How it forms" },
+          "value": { "bn": "লক্ষ লক্ষ বছর ধরে উদ্ভিজ্জ পদার্থ চাপে সংকুচিত হয়ে", "en": "By compression of plant material over millions of years" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "sedimentary", "level": 2,
+          "label": { "bn": "কোন শিলায় থাকে", "en": "Rock it occurs in" },
+          "value": { "bn": "পাললিক শিলার স্তরে; দীর্ঘ সময় প্রচণ্ড তাপ ও চাপে ঘনীভূত", "en": "In beds of sedimentary rock, concentrated by long heat and pressure" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "uses", "level": 1,
+          "label": { "bn": "প্রধান দুই ব্যবহার", "en": "Two main uses" },
+          "value": { "bn": "তাপবিদ্যুৎ উৎপাদন ও লোহা আকরিক গলানো", "en": "Thermal power generation and smelting of iron ore" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "conventional", "level": 2,
+          "label": { "bn": "শক্তি-উৎসের শ্রেণি", "en": "Class of energy source" },
+          "value": { "bn": "জীবাশ্ম জ্বালানি; প্রচলিত (conventional) ও নিঃশেষযোগ্য শক্তি-উৎস", "en": "A fossil fuel; a conventional, exhaustible energy source" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "bulky", "level": 2,
+          "label": { "bn": "শিল্প কেন কয়লাক্ষেত্রের কাছে", "en": "Why industry sits near coalfields" },
+          "value": { "bn": "কয়লা ভারী ও বিশাল; পুড়ে ছাই হয়ে ওজন কমে যায়, তাই ভারী শিল্প ও তাপবিদ্যুৎকেন্দ্র কয়লাক্ষেত্রের ওপর বা কাছে", "en": "Coal is bulky and loses weight as ash, so heavy industry and thermal plants sit on or near coalfields" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "hazards", "level": 2,
+          "label": { "bn": "কয়লাখনির বিপদ", "en": "Hazards in coal mines" },
+          "value": { "bn": "খনির ছাদ ধসে পড়া, জলে প্লাবিত হওয়া ও কয়লাখনিতে আগুন — খনিশ্রমিকদের নিত্য বিপদ", "en": "Roof collapse, inundation and fires are constant threats to miners" },
+          "claims": ["c07"]
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "title": { "bn": "কয়লার প্রকারভেদ", "en": "Types of coal" },
+      "items": [
+        {
+          "id": "forms", "level": 2,
+          "label": { "bn": "রূপ কীসে নির্ভর করে", "en": "What decides the form" },
+          "value": { "bn": "চাপের মাত্রা এবং মাটির নিচে চাপা পড়ার গভীরতা ও সময়", "en": "Degree of compression and the depth and time of burial" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "peat", "level": 2,
+          "label": { "bn": "পিট", "en": "Peat" },
+          "value": { "bn": "জলাভূমিতে পচা উদ্ভিদ থেকে; কার্বন কম, আর্দ্রতা বেশি, তাপ দেওয়ার ক্ষমতা কম", "en": "From decaying swamp plants; low carbon, high moisture, low heating capacity" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "lignite", "level": 1,
+          "label": { "bn": "লিগনাইট", "en": "Lignite" },
+          "value": { "bn": "নিম্নমানের বাদামি কয়লা, নরম, আর্দ্রতা বেশি; প্রধান মজুত তামিলনাড়ুর নেইভেলিতে, বিদ্যুৎ উৎপাদনে ব্যবহৃত", "en": "Low-grade soft brown coal with high moisture; main reserves at Neyveli (Tamil Nadu), used for power" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "bituminous", "level": 2,
+          "label": { "bn": "বিটুমিনাস", "en": "Bituminous" },
+          "value": { "bn": "গভীরে চাপা পড়ে বেশি তাপে তৈরি; বাণিজ্যে সবচেয়ে প্রচলিত কয়লা", "en": "Formed deep at higher temperature; the most popular coal in commercial use" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "metallurgical", "level": 2,
+          "label": { "bn": "ধাতুবিদ্যার কয়লা", "en": "Metallurgical coal" },
+          "value": { "bn": "উচ্চমানের বিটুমিনাস কয়লা; ব্লাস্ট ফার্নেসে লোহা গলাতে বিশেষ মূল্যবান", "en": "High-grade bituminous coal, valued for smelting iron in blast furnaces" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "anthracite", "level": 1,
+          "label": { "bn": "অ্যানথ্রাসাইট", "en": "Anthracite" },
+          "value": { "bn": "সর্বোচ্চ মানের কঠিন কয়লা", "en": "The highest quality hard coal" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "coking_import", "level": 3,
+          "label": { "bn": "কোকিং কয়লা আমদানি কেন", "en": "Why coking coal is imported" },
+          "value": { "bn": "ইস্পাত শিল্প চাহিদা ও দেশীয় জোগানের ফারাক মেটাতে এবং মান উন্নত করতে আমদানি করে", "en": "The steel sector imports it to bridge demand and domestic supply and to improve quality" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "imports", "level": 3,
+          "label": { "bn": "কয়লা আমদানি", "en": "Coal imports" },
+          "value": { "bn": "২০২৫-২৬: মোট ২৪৬.৩৭ মিলিয়ন টন (কোকিং ৬৬.৩৩, নন-কোকিং ১৮০.০৪)", "en": "2025-26: 246.37 million tonnes in all (coking 66.33, non-coking 180.04)" },
+          "claims": ["c13"],
+          "as_of": "FY2025-26", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "fields",
+      "title": { "bn": "যুগ, বলয় ও কয়লাক্ষেত্র", "en": "Ages, belts and coalfields" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — গন্ডোয়ানা কয়লা: ঝাড়খণ্ড, পশ্চিমবঙ্গ, মধ্যপ্রদেশ, উত্তরপ্রদেশ, ছত্তিশগড়, ওড়িশা, মহারাষ্ট্র, তেলঙ্গানা; টার্শিয়ারি কয়লা: মেঘালয়, অসম, অরুণাচলপ্রদেশ, নাগাল্যান্ড; লিগনাইট: তামিলনাড়ু, পুদুচেরি, গুজরাত, রাজস্থান, জম্মু ও কাশ্মীর।", "en": "Picture: map of India with states coloured — Gondwana coal: Jharkhand, West Bengal, Madhya Pradesh, Uttar Pradesh, Chhattisgarh, Odisha, Maharashtra, Telangana; Tertiary coal: Meghalaya, Assam, Arunachal Pradesh, Nagaland; Lignite: Tamil Nadu, Puducherry, Gujarat, Rajasthan, Jammu and Kashmir." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c15", "c17", "c18", "c22", "c23", "c24"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "গন্ডোয়ানা কয়লা", "en": "Gondwana coal"}, "states": ["jharkhand", "west_bengal", "madhya_pradesh", "uttar_pradesh", "chhattisgarh", "odisha", "maharashtra", "telangana"], "tone": "rose" },
+            { "label": {"bn": "টার্শিয়ারি কয়লা", "en": "Tertiary coal"}, "states": ["meghalaya", "assam", "arunachal_pradesh", "nagaland"], "tone": "amber" },
+            { "label": {"bn": "লিগনাইট", "en": "Lignite"}, "states": ["tamil_nadu", "puducherry", "gujarat", "rajasthan", "jammu_kashmir"], "tone": "violet" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "two_ages", "level": 1,
+          "label": { "bn": "দুই ভূতাত্ত্বিক যুগ", "en": "Two geological ages" },
+          "value": { "bn": "গন্ডোয়ানা (২০ কোটি বছরের কিছু বেশি পুরোনো) ও টার্শিয়ারি (মাত্র প্রায় ৫.৫ কোটি বছর)", "en": "Gondwana (a little over 200 million years) and Tertiary (only about 55 million years)" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "gondwana_damodar", "level": 2,
+          "label": { "bn": "গন্ডোয়ানা কয়লার প্রধান ভান্ডার", "en": "Main store of Gondwana coal" },
+          "value": { "bn": "দামোদর উপত্যকা; এই কয়লা ধাতুবিদ্যার (metallurgical) কয়লা", "en": "The Damodar valley; this is metallurgical coal" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "jh_wb_belt", "level": 2,
+          "label": { "bn": "ঝাড়খণ্ড-বাংলা কয়লা বলয়", "en": "Jharkhand–Bengal coal belt" },
+          "value": { "bn": "রানিগঞ্জ, ঝরিয়া, বোকারো, গিরিডি, করণপুরা", "en": "Raniganj, Jharia, Bokaro, Giridih, Karanpura" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "other_valleys", "level": 2,
+          "label": { "bn": "অন্যান্য কয়লা-উপত্যকা", "en": "Other coal valleys" },
+          "value": { "bn": "গোদাবরী, মহানদী, শোন ও ওয়ার্ধা", "en": "Godavari, Mahanadi, Son and Wardha" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "mining_centres", "level": 3,
+          "label": { "bn": "গুরুত্বপূর্ণ খনন কেন্দ্র", "en": "Important mining centres" },
+          "value": { "bn": "সিংরৌলি (মধ্যপ্রদেশ; ক্ষেত্রের অংশ উত্তরপ্রদেশে), কোরবা (ছত্তিশগড়), তালচের ও রামপুর (ওড়িশা), চান্দা-ওয়ার্ধা, কামটি ও বান্দের (মহারাষ্ট্র), সিংগারেনি (তেলঙ্গানা)", "en": "Singrauli (MP; part in UP), Korba (Chhattisgarh), Talcher and Rampur (Odisha), Chanda–Wardha, Kamptee and Bander (Maharashtra), Singareni (Telangana)" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "tertiary_states", "level": 2,
+          "label": { "bn": "টার্শিয়ারি কয়লার রাজ্য", "en": "States with Tertiary coal" },
+          "value": { "bn": "উত্তর-পূর্বের মেঘালয়, অসম, অরুণাচলপ্রদেশ ও নাগাল্যান্ড", "en": "North-eastern Meghalaya, Assam, Arunachal Pradesh and Nagaland" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "tertiary_mines", "level": 3,
+          "label": { "bn": "টার্শিয়ারি কয়লার খনি", "en": "Tertiary coal mines" },
+          "value": { "bn": "দারাংগিরি, চেরাপুঞ্জি, মেওলং ও লাংগ্রিন (মেঘালয়); মাকুম, জয়পুর ও নাজিরা (উচ্চ অসম); নামচিক-নামফুক (অরুণাচলপ্রদেশ); কালাকোট (জম্মু ও কাশ্মীর)", "en": "Darangiri, Cherrapunji, Mewlong, Langrin (Meghalaya); Makum, Jaipur, Nazira (upper Assam); Namchik–Namphuk (Arunachal); Kalakot (J&K)" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "assam_coal", "level": 3,
+          "label": { "bn": "অসমের কয়লার বৈশিষ্ট্য", "en": "Nature of Assam coal" },
+          "value": { "bn": "ভঙ্গুর (friable) ও উচ্চ গন্ধকযুক্ত; কয়লাক্ষেত্র: মিকির পাহাড়, দিল্লি-জয়পুর, মাকুম ও সিংরিমারি", "en": "Friable and high in sulphur; fields: Mikir Hills, Dilli-Jeypore, Makum, Singrimari" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "rat_hole", "level": 2,
+          "label": { "bn": "র‍্যাট-হোল খনন", "en": "Rat-hole mining" },
+          "value": { "bn": "মেঘালয়ের জোয়াই ও চেরাপুঞ্জিতে পরিবারের লোকেরা লম্বা সরু সুড়ঙ্গ কেটে কয়লা তোলে; জাতীয় সবুজ ট্রাইব্যুনাল (NGT) একে অবৈধ ঘোষণা করেছে", "en": "Families dig long narrow tunnels at Jowai and Cherrapunji; the National Green Tribunal declared it illegal" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "lignite_where", "level": 2,
+          "label": { "bn": "লিগনাইট কোথায়", "en": "Where lignite occurs" },
+          "value": { "bn": "তামিলনাড়ু, পুদুচেরি, গুজরাত এবং জম্মু ও কাশ্মীর", "en": "Tamil Nadu, Puducherry, Gujarat and Jammu & Kashmir" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "lignite_west", "level": 3,
+          "label": { "bn": "রাজস্থান ও গুজরাতের লিগনাইট জেলা", "en": "Lignite districts of Rajasthan and Gujarat" },
+          "value": { "bn": "রাজস্থান: বারমের, বিকানের, জয়সলমের, জালোর, নাগৌর, পালি; গুজরাত: ভারুচ, ভাবনগর, কচ্ছ, সুরাট", "en": "Rajasthan: Barmer, Bikaner, Jaisalmer, Jalore, Nagaur, Pali; Gujarat: Bharuch, Bhavnagar, Kachchh, Surat" },
+          "claims": ["c23", "c24"]
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": { "bn": "রাজ্যভিত্তিক কয়লাক্ষেত্র ও মজুত", "en": "Coalfields and resources by state" },
+      "items": [
+        {
+          "id": "wb_districts", "level": 2,
+          "label": { "bn": "পশ্চিমবঙ্গে কয়লার জেলা", "en": "Coal districts of West Bengal" },
+          "value": { "bn": "বর্ধমান, বাঁকুড়া, বীরভূম, দার্জিলিং, জলপাইগুড়ি ও পুরুলিয়া", "en": "Bardhaman, Bankura, Birbhum, Darjeeling, Jalpaiguri and Purulia" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "wb_fields", "level": 3,
+          "label": { "bn": "পশ্চিমবঙ্গের কয়লাক্ষেত্র", "en": "Coalfields of West Bengal" },
+          "value": { "bn": "মোট ৩৩,৯৫৮ মিলিয়ন টন; রানিগঞ্জ ২৬,৪১৯, বীরভূম ৭,৩২৩, বারজোড়া ২০১, দার্জিলিং ১৫ মিলিয়ন টন (১.৪.২০২৪)", "en": "Total 33,958 Mt: Raniganj 26,419, Birbhum 7,323, Barjora 201, Darjeeling 15 (1.4.2024)" },
+          "claims": ["c26"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "jh_districts", "level": 3,
+          "label": { "bn": "ঝাড়খণ্ডে কয়লার জেলা", "en": "Coal districts of Jharkhand" },
+          "value": { "bn": "বোকারো, দেওঘর, ধানবাদ, গিরিডি, গোড্ডা, হাজারিবাগ, পালামৌ, পাকুড় ও রাঁচি; রাজ্যের প্রধান উৎপাদিত খনিজ কয়লা", "en": "Bokaro, Deoghar, Dhanbad, Giridih, Godda, Hazaribagh, Palamau, Pakur, Ranchi; coal is the state's principal mineral" },
+          "claims": ["c27", "c28"]
+        },
+        {
+          "id": "jh_fields", "level": 3,
+          "label": { "bn": "ঝাড়খণ্ডের বড় কয়লাক্ষেত্র", "en": "Large coalfields of Jharkhand" },
+          "value": { "bn": "মোট ৯১,৮১২ মিলিয়ন টন; উত্তর করণপুরা ২১,১৯৪, ঝরিয়া ১৯,৮৩০, দক্ষিণ করণপুরা ৮,৩৯৪, পূর্ব বোকারো ৮,২৯২, পশ্চিম বোকারো ৫,২১৮ মিলিয়ন টন (১.৪.২০২৪)", "en": "Total 91,812 Mt: North Karanpura 21,194, Jharia 19,830, South Karanpura 8,394, East Bokaro 8,292, West Bokaro 5,218 (1.4.2024)" },
+          "claims": ["c29"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "odisha_fields", "level": 3,
+          "label": { "bn": "ওড়িশার কয়লাক্ষেত্র", "en": "Coalfields of Odisha" },
+          "value": { "bn": "দুটি: তালচের (৫৫,৯৮৬ মিলিয়ন টন) ও ইব নদী উপত্যকা (৪৩,২১৮); মোট ৯৯,২০৪ মিলিয়ন টন (১.৪.২০২৪)", "en": "Two: Talcher (55,986 Mt) and Ib River (43,218); total 99,204 Mt (1.4.2024)" },
+          "claims": ["c30", "c31"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "singrauli", "level": 3,
+          "label": { "bn": "সিংরৌলি কয়লাক্ষেত্র", "en": "Singrauli coalfield" },
+          "value": { "bn": "দুই রাজ্যে: মধ্যপ্রদেশ অংশে ১৭,৭০৯ মিলিয়ন টন (রাজ্যের মোট ৩২,৮১৮-এর বৃহত্তম ক্ষেত্র, ১.৪.২০২৪); উত্তরপ্রদেশ অংশ সোনভদ্র জেলায়", "en": "In two states: MP part 17,709 Mt, the largest of MP's 32,818 (1.4.2024); UP part in Sonbhadra district" },
+          "claims": ["c32", "c33"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "chhattisgarh", "level": 3,
+          "label": { "bn": "ছত্তিশগড়ে কয়লার জেলা", "en": "Coal districts of Chhattisgarh" },
+          "value": { "bn": "কোরবা, রায়গড় ও সরগুজা; রাজ্যটি কয়লার অন্যতম প্রধান উৎপাদক", "en": "Korba, Raigarh and Sarguja; one of the leading coal producers" },
+          "claims": ["c34", "c35"]
+        },
+        {
+          "id": "telangana", "level": 3,
+          "label": { "bn": "তেলঙ্গানার কয়লা", "en": "Coal of Telangana" },
+          "value": { "bn": "সবটাই গোদাবরী উপত্যকা কয়লাক্ষেত্রে: ২৩,২০৬ মিলিয়ন টন (১.৪.২০২৪)", "en": "All in the Godavari Valley coalfield: 23,206 Mt (1.4.2024)" },
+          "claims": ["c36"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "tn_lignite", "level": 3,
+          "label": { "bn": "তামিলনাড়ুর লিগনাইট ক্ষেত্র", "en": "Lignite fields of Tamil Nadu" },
+          "value": { "bn": "মোট ৩৭,৫২৪ মিলিয়ন টন; মান্নারগুড়ি ২৪,৬৯৪, নেইভেলি ৮,৪৯৬, রামনাথপুরম ৪,৩৩৩ মিলিয়ন টন (১.৪.২০২৪)", "en": "Total 37,524 Mt: Mannargudi 24,694, Neyveli 8,496, Ramanathapuram 4,333 (1.4.2024)" },
+          "claims": ["c37"],
+          "as_of": "2024-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "জাতীয় মজুত ও উৎপাদন (সালসহ)", "en": "National resources and production (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: কয়লা সম্পদে রাজ্যের ভাগ (১.৪.২০২৬): ওড়িশা ২৫.৯৪%, ঝাড়খণ্ড ২২.৭৬%, ছত্তিশগড় ২১%, পশ্চিমবঙ্গ ৮.৪৯%, মধ্যপ্রদেশ ৮.৪৮%, তেলঙ্গানা ৫.৬৬%।", "en": "Picture: State shares of coal resources (1.4.2026): Odisha 25.94%, Jharkhand 22.76%, Chhattisgarh 21%, West Bengal 8.49%, Madhya Pradesh 8.48%, Telangana 5.66%." },
+        "caption": { "bn": "কয়লা সম্পদে রাজ্যের ভাগ (১.৪.২০২৬); দণ্ডের মাপ অনুপাতে।", "en": "State shares of coal resources (1.4.2026); bars in proportion." },
+        "claims": ["c38", "c40"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "ওড়িশা", "en": "Odisha"}, "value": 25.94, "value_text": {"bn": "২৫.৯৪%", "en": "25.94%"}, "mark": true },
+            { "label": {"bn": "ঝাড়খণ্ড", "en": "Jharkhand"}, "value": 22.76, "value_text": {"bn": "২২.৭৬%", "en": "22.76%"} },
+            { "label": {"bn": "ছত্তিশগড়", "en": "Chhattisgarh"}, "value": 21, "value_text": {"bn": "২১%", "en": "21%"} },
+            { "label": {"bn": "পশ্চিমবঙ্গ", "en": "West Bengal"}, "value": 8.49, "value_text": {"bn": "৮.৪৯%", "en": "8.49%"} },
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 8.48, "value_text": {"bn": "৮.৪৮%", "en": "8.48%"} },
+            { "label": {"bn": "তেলঙ্গানা", "en": "Telangana"}, "value": 5.66, "value_text": {"bn": "৫.৬৬%", "en": "5.66%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "resources", "level": 2,
+          "label": { "bn": "মোট সম্পদ", "en": "Total resources" },
+          "value": { "bn": "কয়লা ৪১১.৫৩ বিলিয়ন টন, লিগনাইট ৪৮.১৯ বিলিয়ন টন (১.৪.২০২৬)", "en": "Coal 411.53 billion tonnes, lignite 48.19 billion tonnes (1.4.2026)" },
+          "claims": ["c38"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "coalfields_count", "level": 3,
+          "label": { "bn": "অনুসন্ধানাধীন কয়লাক্ষেত্র", "en": "Coalfields explored" },
+          "value": { "bn": "৬৫টি (৪৫টি গন্ডোয়ানা ও ২০টি টার্শিয়ারি)", "en": "65 (45 Gondwana and 20 Tertiary)" },
+          "claims": ["c39"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "state_share", "level": 2,
+          "label": { "bn": "কয়লা সম্পদে প্রধান রাজ্য", "en": "Leading states by coal resources" },
+          "value": { "bn": "ওড়িশা ২৫.৯৪%, ঝাড়খণ্ড ২২.৭৬%, ছত্তিশগড় ২১.০০%, পশ্চিমবঙ্গ ৮.৪৯%, মধ্যপ্রদেশ ৮.৪৮%, তেলঙ্গানা ৫.৬৬% (১.৪.২০২৬)", "en": "Odisha 25.94%, Jharkhand 22.76%, Chhattisgarh 21.00%, West Bengal 8.49%, MP 8.48%, Telangana 5.66% (1.4.2026)" },
+          "claims": ["c38", "c40"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "lignite_share", "level": 2,
+          "label": { "bn": "লিগনাইট সম্পদে প্রধান রাজ্য", "en": "Leading states by lignite" },
+          "value": { "bn": "তামিলনাড়ু ৭৯.৫%, রাজস্থান ১৩.৯%, গুজরাত ৫.৬%, পুদুচেরি ০.৯% (১.৪.২০২৬)", "en": "Tamil Nadu 79.5%, Rajasthan 13.9%, Gujarat 5.6%, Puducherry 0.9% (1.4.2026)" },
+          "claims": ["c41", "c42"],
+          "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production", "level": 2,
+          "label": { "bn": "সর্বভারতীয় উৎপাদন", "en": "All-India production" },
+          "value": { "bn": "২০২৩-২৪: ৯৯৭.৮৩ মিলিয়ন টন; ২০২৪-২৫: ১০৪৭.৫২৩ মিলিয়ন টন (৪.৯৮% বৃদ্ধি)", "en": "2023-24: 997.83 Mt; 2024-25: 1047.523 Mt (growth 4.98%)" },
+          "claims": ["c43"],
+          "as_of": "FY2024-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cil", "level": 3,
+          "label": { "bn": "কোল ইন্ডিয়া (CIL)-র উৎপাদন", "en": "Coal India (CIL) output" },
+          "value": { "bn": "২০২৩-২৪: ৭৭৩.৮১ মিলিয়ন টন; ২০২৪-২৫: ৭৮১.০৫৬ মিলিয়ন টন", "en": "2023-24: 773.81 Mt; 2024-25: 781.056 Mt" },
+          "claims": ["c44", "c45"],
+          "as_of": "FY2024-25", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "sccl", "level": 3,
+          "label": { "bn": "সিংগারেনি (SCCL)", "en": "Singareni (SCCL)" },
+          "value": { "bn": "দক্ষিণাঞ্চলে কয়লা জোগানের প্রধান উৎস; ২০২৩-২৪-এ ৭০.০২, ২০২৪-২৫-এ ৬৯.০১ মিলিয়ন টন", "en": "Main coal supplier to the south; 70.02 Mt in 2023-24, 69.01 Mt in 2024-25" },
+          "claims": ["c46", "c47"],
+          "as_of": "FY2024-25", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস ও জাতীয়করণ", "en": "History and nationalisation" },
+      "items": [
+        {
+          "id": "start_1774", "level": 2,
+          "label": { "bn": "বাণিজ্যিক খননের শুরু", "en": "Start of commercial mining" },
+          "value": { "bn": "১৭৭৪, রানিগঞ্জ কয়লাক্ষেত্রে, দামোদরের পশ্চিম তীরে; ইস্ট ইন্ডিয়া কোম্পানির সুমনার ও হিটলি (M/s Sumner and Heatly)", "en": "1774, Raniganj coalfield on the western bank of the Damodar, by Sumner and Heatly of the East India Company" },
+          "claims": ["c48"]
+        },
+        {
+          "id": "steam_1853", "level": 3,
+          "label": { "bn": "প্রথম বড় চাহিদা", "en": "First big demand" },
+          "value": { "bn": "প্রায় এক শতাব্দী মন্থর থাকার পর ১৮৫৩-তে বাষ্পচালিত রেলইঞ্জিন চালু হওয়ায় খনন গতি পায়", "en": "After a sluggish century, steam locomotives from 1853 gave mining a boost" },
+          "claims": ["c49"]
+        },
+        {
+          "id": "ncdc_sccl", "level": 3,
+          "label": { "bn": "প্রথম দুই সরকারি কয়লা সংস্থা", "en": "First two government coal companies" },
+          "value": { "bn": "ন্যাশনাল কোল ডেভেলপমেন্ট কর্পোরেশন (NCDC), ১৯৫৬ — রেলের কয়লাখনি নিয়ে; আর ১৯৪৫ থেকে চালু সিংগারেনি কোলিয়ারিজ (SCCL), যা ১৯৫৬-তে অন্ধ্রপ্রদেশ সরকারের সংস্থা হয়", "en": "NCDC (1956), built on railway collieries, and SCCL, working since 1945, a state government company from 1956" },
+          "claims": ["c50", "c51"]
+        },
+        {
+          "id": "jharia_coking", "level": 3,
+          "label": { "bn": "জাতীয়করণের এক কারণ", "en": "One reason for nationalisation" },
+          "value": { "bn": "ইস্পাত শিল্পের প্রয়োজনে ঝরিয়া কয়লাক্ষেত্রের কোকিং কয়লার পরিকল্পিত উত্তোলন দরকার ছিল", "en": "Steel needed systematic mining of Jharia's coking coal" },
+          "claims": ["c52"]
+        },
+        {
+          "id": "nationalisation", "level": 2,
+          "label": { "bn": "জাতীয়করণের দুই ধাপ", "en": "Two phases of nationalisation" },
+          "value": { "bn": "প্রথমে কোকিং কয়লাখনি (১৯৭১-৭২), পরে নন-কোকিং কয়লাখনি (১৯৭৩)", "en": "Coking coal mines in 1971-72, then non-coking mines in 1973" },
+          "claims": ["c53"]
+        },
+        {
+          "id": "bccl", "level": 3,
+          "label": { "bn": "কোকিং কয়লাখনির জাতীয়করণ", "en": "Nationalising coking coal mines" },
+          "value": { "bn": "১.৫.১৯৭২, কোকিং কোল মাইনস (ন্যাশনালাইজেশন) আইন, ১৯৭২; খনিগুলি নতুন সংস্থা ভারত কোকিং কোল লিমিটেড (BCCL)-এর অধীনে (টাটা ও IISCO-র খনি বাদে)", "en": "1.5.1972 under the Coking Coal Mines (Nationalisation) Act, 1972, placed under BCCL (except TISCO and IISCO mines)" },
+          "claims": ["c54"]
+        },
+        {
+          "id": "all_mines", "level": 2,
+          "label": { "bn": "সব কয়লাখনির জাতীয়করণ", "en": "All coal mines nationalised" },
+          "value": { "bn": "১.৫.১৯৭৩, কোল মাইনস (ন্যাশনালাইজেশন) আইন, ১৯৭৩ — কয়লা খননের যোগ্যতা নির্ধারণের কেন্দ্রীয় আইন", "en": "1.5.1973, Coal Mines (Nationalisation) Act, 1973 — the central law on who may mine coal" },
+          "claims": ["c55"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "বাণিজ্যিক কয়লা খননের শুরু ১৭৭৪-এ রানিগঞ্জে (দামোদরের পশ্চিম তীর), ঝরিয়ায় নয়।" },
+      { "bn": "জাতীয়করণ দুই ধাপে: কোকিং কয়লাখনি ১.৫.১৯৭২ (BCCL), সব কয়লাখনি ১.৫.১৯৭৩। ১৯৭১ হল জরুরি আইনে পরিচালনভার নেওয়ার বছর।" },
+      { "bn": "নেইভেলি লিগনাইটের জন্য বিখ্যাত, কিন্তু তামিলনাড়ুর সবচেয়ে বড় লিগনাইট সম্পদ মান্নারগুড়ি ক্ষেত্রে (১.৪.২০২৪)।" },
+      { "bn": "ঝাড়খণ্ডে মোট সম্পদে উত্তর করণপুরা ঝরিয়াকেও ছাড়িয়ে (১.৪.২০২৪); ঝরিয়ার গুরুত্ব কোকিং কয়লার জন্য।" },
+      { "bn": "কয়লা সম্পদে প্রথম ওড়িশা, তারপর ঝাড়খণ্ড ও ছত্তিশগড় (১.৪.২০২৬); পশ্চিমবঙ্গ চতুর্থ।" },
+      { "bn": "সিংরৌলি কয়লাক্ষেত্র দুই রাজ্যে: মধ্যপ্রদেশ ও উত্তরপ্রদেশ (সোনভদ্র)।" },
+      { "bn": "উত্তর-পূর্বের কয়লা টার্শিয়ারি (নবীন); গন্ডোয়ানা কয়লা পুরোনো ও ধাতুবিদ্যার কাজের।" }
+    ],
+    "memory": { "bn": "মান বাড়ার ক্রম 'পি-লি-বি-অ্যা': পিট → লিগনাইট → বিটুমিনাস → অ্যানথ্রাসাইট। গন্ডোয়ানার চার নদী 'দা-শো-ম-গো': দামোদর, শোন, মহানদী, গোদাবরী।" },
+    "quick": [
+      { "bn": "১৭৭৪: রানিগঞ্জে বাণিজ্যিক খননের শুরু" },
+      { "bn": "NCDC: ১৯৫৬; SCCL চালু ১৯৪৫ থেকে" },
+      { "bn": "সব কয়লাখনির জাতীয়করণ: ১.৫.১৯৭৩" },
+      { "bn": "কয়লা সম্পদ ৪১১.৫৩ বিলিয়ন টন (১.৪.২০২৬)" },
+      { "bn": "উৎপাদন ২০২৪-২৫: ১০৪৭.৫২৩ মিলিয়ন টন" },
+      { "bn": "লিগনাইট: তামিলনাড়ু ৭৯.৫% (১.৪.২০২৬)" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "coal" }
+    ],
+    "facts": ["GK-WBG-019"]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 50", "quote": "Coal: In India, coal is the most abundantly available fossil fuel. It provides a substantial part of the nation’s energy needs. It is used for power generation, to supply energy to industry as well as for domestic needs. India is highly dependent on coal for meeting its commercial energy requirements." },
+    { "id": "c02", "source": "s1", "page": "p. 50", "quote": "As you are already aware that coal is formed due the compression of plant material over millions of years." },
+    { "id": "c03", "source": "s1", "page": "p. 43", "quote": "Coal and some forms of iron ore have been concentrated as a result of long periods under great heat and pressure." },
+    { "id": "c04", "source": "s2", "page": "p. 59", "quote": "Coal is a one of the important minerals which is mainly used in the generation of thermal power and smelting of iron ore. Coal occurs in rock sequences mainly of two geological ages, namely Gondwana and tertiary deposits." },
+    { "id": "c05", "source": "s2", "page": "p. 57", "quote": "Mineral fuels like coal, petroleum and natural gas (known as fossil fuels), nuclear energy minerals, are the conventional sources of energy. These conventional sources are exhaustible resources." },
+    { "id": "c06", "source": "s1", "page": "p. 52", "quote": "Remember coal is a bulky material, which loses weight on use as it is reduced to ash. Hence, heavy industries and thermal power stations are located on or near the coalfields." },
+    { "id": "c07", "source": "s1", "page": "p. 48", "quote": "The risk of collapsing mine roofs, inundation and fires in coalmines are a constant threat to miners." },
+    { "id": "c08", "source": "s1", "page": "p. 50", "quote": "Coal, therefore, is found in a variety of forms depending on the degrees of compression and the depth and time of burial." },
+    { "id": "c09", "source": "s1", "page": "p. 50", "quote": "Decaying plants in swamps produce peat. Which has a low carbon and high moisture contents and low heating capacity." },
+    { "id": "c10", "source": "s1", "page": "p. 50", "quote": "Lignite is a low grade brown coal, which is soft with high moisture content. The principal lignite reserves are in Neyveli in Tamil Nadu and are used for generation of electricity." },
+    { "id": "c11", "source": "s1", "page": "p. 50", "quote": "Coal that has been buried deep and subjected to increased temperatures is bituminous coal. It is the most popular coal in commercial use. Metallurgical coal is high grade bituminous coal which has a special value for smelting iron in blast furnaces. Anthracite is the highest quality hard coal." },
+    { "id": "c12", "source": "s5", "quote": "Coking Coal is being imported by Steel sector mainly to bridge the gap between the requirement and indigenous availability and to improve the quality." },
+    { "id": "c13", "source": "s5", "quote": "Coal 2021-22 2022-23 2023-24 2024-25 2025-26 2026-27* Coking Coal 57.16 56.05 58.81 57.58 66.33 31.77 Non-Coking Coal 151.77 181.62 205.72 186.05 180.04 90.61 Total Coal Import 208.93 237.67 264.53 243.63 246.37" },
+    { "id": "c14", "source": "s1", "page": "p. 50", "quote": "In India coal occurs in rock series of two main geological ages, namely Gondwana, a little over 200 million years in age and in tertiary deposits which are only about 55 million years old. The major resources of Gondwana coal, which are metallurgical coal, are located in Damodar valley" },
+    { "id": "c15", "source": "s2", "page": "p. 59", "quote": "The most important Gondwana coal fields of India are located in Damodar Valley. They lie in Jharkhand-Bengal coal belt and the important coal fields in this region are Raniganj, Jharia, Bokaro, Giridih, Karanpura." },
+    { "id": "c16", "source": "s1", "page": "p. 52", "quote": "Jharia, Raniganj, Bokaro are important coalfields. The Godavari, Mahanadi, Son and Wardha valleys also contain coal deposits." },
+    { "id": "c17", "source": "s2", "page": "p. 59", "quote": "The most important coal mining centres are Singrauli in Madhya Pradesh (part of Singrauli coal field lies in Uttar Pradesh), Korba in Chhattisgarh, Talcher and Rampur in Odisha, Chanda–Wardha, Kamptee and Bander in Maharashtra and Singareni in Telangana" },
+    { "id": "c18", "source": "s1", "page": "p. 52", "quote": "Tertiary coals occur in the north eastern states of Meghalaya, Assam, Arunachal Pradesh and Nagaland." },
+    { "id": "c19", "source": "s2", "page": "p. 59", "quote": "Tertiary coals occur in Assam, Arunachal Pradesh, Meghalaya and Nagaland.  It is extracted from Darangiri, Cherrapunji, Mewlong and Langrin (Meghalaya); Makum, Jaipur and Nazira in upper Assam, Namchik – Namphuk (Arunachal Pradesh) and Kalakot (Jammu and Kashmir)." },
+    { "id": "c20", "source": "s6", "page": "p. 149", "quote": "Coal occurs in Mikirs Hills, Dilli-Jeypore, Makum and Singrimari coalfields. Coal extracted from the State is friable and contains high sulphur." },
+    { "id": "c21", "source": "s1", "page": "p. 44", "quote": "Coal mining in Jowai and Cherapunjee is done by family member in the form of a long narrow tunnel, known as ‘Rat hole’ mining. The National Green Tribunal has declared such activities illegal and recommended that these should be stopped forthwith." },
+    { "id": "c22", "source": "s2", "page": "p. 59", "quote": "Besides, the brown coal or lignite occur in the coastal areas of Tamil Nadu, Puducherry, Gujarat and Jammu and Kashmir." },
+    { "id": "c23", "source": "s6", "page": "p. 208", "quote": "Lignite deposits are found to occur in Barmer, Bikaner, Jaisalmer, Jalore, Nagaur and Pali districts." },
+    { "id": "c24", "source": "s6", "page": "p. 162", "quote": "The Lignite resources are located in Bharuch, Bhavnagar, Kachchh and Surat districts" },
+    { "id": "c25", "source": "s6", "page": "p. 229", "quote": "Important minerals that occur in West Bengal are: apatite in Purulia district; coal in Bardhaman, Bankura, Birbhum, Darjeeling, Jalpaiguri & Purulia districts;" },
+    { "id": "c26", "source": "s6", "page": "p. 230", "quote": "Table – 2: Reserves/Resources of  Coal as on 01.04.2024: West Bengal Table – 3: Reserves/Resources of Lignite as on 01.04.2024: West Bengal (In million tonnes) Coalfield Proved Indicated Inferred Total Total (All Coalfields) 18752.19 11432.59 3773.29 33958.07 Raniganj 17093.34 6468.82 2856.95 26419.11 Barjora 200.79 – – 200.79 Birbhum 1458.06 4963.77 901.34 7323.17 Darjeeling – – 15 15" },
+    { "id": "c27", "source": "s6", "page": "p. 175", "quote": "coal in Bokaro, Deoghar, Dhanbad, Giridih, Godda, Hazaribagh, Palamau, Pakur & Ranchi districts" },
+    { "id": "c28", "source": "s6", "page": "p. 176", "quote": "Coal is the principal mineral item for which production is reported in the State." },
+    { "id": "c29", "source": "s6", "page": "p. 176", "quote": "Table – 2: Reserves/Resources of Coal as on 01.04.2024 ( In million tonnes) Coalfield Proved Indicated Inferred Total Total 59876.88 27135.39 4799.3 91811.57 Raniganj 1594.21 444.64 0 2038.85 Jharia 17735.43 2059 35.25 19829.68 East Bokara 3977.19 3552.66 761.88 8291.73 West Bokara 3922.75 1278.59 17.05 5218.39 Ramgarh 936.65 911.77 58.05 1906.47 North Karanpura 13372.85 5955.93 1864.96 21193.74 South Karanpura 6044.83 1266.6 1082.78 8394.21" },
+    { "id": "c30", "source": "s6", "page": "p. 202", "quote": "Besides, coal occurs in Ib river valley and Talcher coalfield" },
+    { "id": "c31", "source": "s6", "page": "p. 203", "quote": "Table – 2: Reserves/Resources of Coal as on 01.04.2024: Odisha (In million tonnes) Coalfield Proved Indicated Inferred Total Total 53799.43 39053.01 6351.39 99203.83 Ib-River 19259.25 21612.98 2345.66 43217.89 Talcher 34540.18 17440.03 4005.73 55985.94" },
+    { "id": "c32", "source": "s6", "page": "p. 187", "quote": "Table – 2: Reserves/Resources of Coal as on 01.04.2024: Madhya Pradesh (In million tonnes) Coalfield Proved Indicated Inferred Total Total 15425.17 12378.97 5010.99 32818.13 Johilla 185.08 262.59 32.83 480.5 Umaria 177.7 3.59 - 181.29 Pench-Kanhan 2112.46 922.85 1903.13 4938.44 Pathakhera 290.8 88.13 68 446.93 Gurgunda - 84.92 53.39 138.31 Mohpani 7.83 - - 7.83 Sohagpur 3630.13 4992.59 289.78 8912.5 Singrauli 9021.17 6024.3 2663.86 17709.33" },
+    { "id": "c33", "source": "s6", "page": "p. 224", "quote": "Important minerals occurring in Uttar Pradesh are–coal in Singrauli coalfields, Sonbhadra district;" },
+    { "id": "c34", "source": "s6", "page": "p. 154", "quote": "It is one of the leading producers of coal, dolomite, bauxite and iron ore." },
+    { "id": "c35", "source": "s6", "page": "p. 154", "quote": "coal in Korba, Raigarh & Sarguja districts" },
+    { "id": "c36", "source": "s6", "page": "p. 221", "quote": "Table – 2: Reserves/Resources of Coal as on 01.04.2024: Telangana  (In million tonnes) Coalfield Proved Indicated Inferred Total Total/Godavari Valley 11256.78 8496.57 3452.17 23205.52" },
+    { "id": "c37", "source": "s6", "page": "p. 217", "quote": "Table – 2: Reserves/Resources of Lignite as on 1.4.2024: Tamil Nadu (Qty. in MT) Coalfield Proved Indicated Inferred Total Area/Field Proved Indicated Inferred Total Total 5476 21412.16 10635.49 37523.65 Neyveli lignite field 5405.39 1182.36 1908.63 8496.38 Mannargudi lignite field 0 19913.44 4780.46 24693.90 Ramanthapuram lignite field 70.61 316.36 3946.40 4333.37" },
+    { "id": "c38", "source": "s4", "quote": "the total estimated coal and lignite resource of India is 411.53 billion tonnes and 48.19 billion tonnes respectively as on 01.04.2026." },
+    { "id": "c39", "source": "s4", "quote": "With Continuous exploration efforts in 65 coal fields (45 Gondwana & 20 Tertiary Coalfields)" },
+    { "id": "c40", "source": "s4", "quote": "Details of State-wise and category-wise coal resources are given as under: (Billion tonnes) State Measured(331) Indicated(332) Inferred(333) Total Resource Percentage share Odisha 55.01 38.78 7.19 100.99 25.94 % Jharkhand 60.29 27.12 5.84 93.25 22.76 % Chhattisgarh 45.46 38.34 1.46 85.26 21.00 % West Bengal 18.75 11.42 4.21 34.39 8.49 % Madhya Pradesh 16.41 11.80 5.35 33.56 8.48 % Telangana 11.26 8.63 3.40 23.29 5.66 %" },
+    { "id": "c41", "source": "s4", "quote": "As of 1st April 2026, the total geological resource of lignite in the country stands at 48.19 billion tonnes ." },
+    { "id": "c42", "source": "s4", "quote": "Details of State-wise and category-wise Lignite resources are given as under: (Billion tonnes) State Measured (331) Indicated (332) Inferred (333) Total Resource Percentage Share Tamil Nadu 5.476 22.211 10.636 38.323 79.5% Rajasthan 1.254 3.175 2.250 6.679 13.9% Gujarat 1.279 0.284 1.160 2.722 5.6% Puducherry 0.000 0.406 0.011 0.417 0.9%" },
+    { "id": "c43", "source": "s5", "quote": "it has been possible to raise the All India production of coal at 997.83  million tonnes in 2023-24 . The all India Production of coal during 2024-25  was 1047.523 MT   with a positive growth of 4.98%." },
+    { "id": "c44", "source": "s5", "quote": "Coal India Limited (CIL) and its subsidiaries accounted for 773.81   MT  during 2023-24" },
+    { "id": "c45", "source": "s5", "quote": "Coal production of CIL during 2024-25  was  781.056 MT" },
+    { "id": "c46", "source": "s5", "quote": "Singareni Collieries Company Limited (SCCL) is the main source for supply of coal to the southern region. The company produced 70.02  million tonnes of coal during 2023-24" },
+    { "id": "c47", "source": "s5", "quote": "SCCL production of coal during 2024-25  was 69.01 MT" },
+    { "id": "c48", "source": "s3", "quote": "India has a long history of commercial coal mining covering nearly 220 years starting from 1774 by M/s Sumner and Heatly of East India Company in the Raniganj Coalfield along the Western bank of river Damodar." },
+    { "id": "c49", "source": "s3", "quote": "However, for about a century the growth of Indian coal mining remained sluggish for want of demand but the introduction of steam locomotives in 1853 gave a fillip to it." },
+    { "id": "c50", "source": "s3", "quote": "Setting up of the National Coal Development Corporation (NCDC), a Government of India Undertaking in 1956 with the collieries owned by the railways as its nucleus was the first major step towards planned development of Indian Coal Industry." },
+    { "id": "c51", "source": "s3", "quote": "Along with the Singareni Collieries Company Ltd. (SCCL) which was already in operation since 1945 and which became a Government company under the control of Government of Andhra Pradesh in 1956, India thus had two Government coal companies in the fifties." },
+    { "id": "c52", "source": "s3", "quote": "On account of the growing needs of the steel industry, a thrust had to be given on systematic exploitation of coking coal reserves in Jharia Coalfield." },
+    { "id": "c53", "source": "s3", "quote": "The nationalisation was done in two phases, the first with the coking coal mines in 1971-72 and then with the non-coking coal mines in 1973." },
+    { "id": "c54", "source": "s3", "quote": "This was followed by the Coking Coal Mines (Nationalisation) Act, 1972 under which the coking coal mines and the coke oven plants other than those with the Tata Iron & Steel Company Limited and Indian Iron & Steel Company Limited, were nationalised on 1.5.1972 and brought under the Bharat Coking Coal Limited (BCCL), a new Central Government Undertaking." },
+    { "id": "c55", "source": "s3", "quote": "This was followed by the nationalisation of all these mines on 1.5.1973 with the enactment of the Coal Mines (Nationalisation) Act, 1973 which now is the piece of Central legislation determining the eligibility of coal mining in India." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "History/Background: Coal Mining in India",
+      "publisher": "Ministry of Coal, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://coal.gov.in/about-us/history-background",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Coal & Lignite Resource (National Coal Inventory, as on 01.04.2026)",
+      "publisher": "Ministry of Coal, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://coal.gov.in/major-statistics/coal-lignite-resource",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Production and Supplies",
+      "publisher": "Ministry of Coal, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://coal.gov.in/major-statistics/production-and-supplies",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Indian Minerals Yearbook 2024, Chapter 10: State Reviews (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

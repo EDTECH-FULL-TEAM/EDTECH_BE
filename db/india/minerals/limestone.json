@@ -1,0 +1,294 @@
+{
+  "id": "limestone",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": { "bn": "চুনাপাথর", "en": "Limestone" },
+  "summary": {
+    "bn": "সিমেন্ট শিল্পের মূল কাঁচামাল চুনাপাথর: কী দিয়ে তৈরি, ব্লাস্ট ফার্নেসে কেন লাগে, কোন বলয়ে মেলে, সিমেন্ট শিল্পের অবস্থান, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
+    "en": "Limestone, the basic raw material of cement: what it is made of, why blast furnaces need it, where it occurs, the cement industry, and dated reserve and production figures."
+  },
+  "tags": ["non_metallic", "cement", "sedimentary", "rajasthan", "karnataka"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "চুনাপাথর কী", "en": "What limestone is" },
+          "value": { "bn": "চুনময় (calcareous) পাললিক শিলা, প্রধানত ক্যালসাইট (CaCO₃) খনিজে তৈরি", "en": "A calcareous sedimentary rock made mainly of the mineral calcite (CaCO3)" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "occurrence", "level": 1,
+          "label": { "bn": "কোথায় জমে", "en": "Where it forms" },
+          "value": { "bn": "ক্যালসিয়াম কার্বোনেট বা ক্যালসিয়াম-ম্যাগনেসিয়াম কার্বোনেটের শিলার সঙ্গে; প্রায় সব ভূতাত্ত্বিক যুগের পাললিক শিলায়", "en": "With rocks of calcium or calcium–magnesium carbonates, in sedimentary rocks of most geological formations" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "class", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "অজৈব উৎসের অধাতব খনিজ (অভ্র ও গ্রাফাইটের মতো)", "en": "A non-metallic mineral of inorganic origin (like mica and graphite)" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "single_mineral", "level": 2,
+          "label": { "bn": "একটিমাত্র খনিজের শিলা", "en": "A one-mineral rock" },
+          "value": { "bn": "বেশিরভাগ শিলায় নানা খনিজ মেশানো থাকে, কিন্তু চুনাপাথরের মতো কিছু শিলা একটিমাত্র খনিজে তৈরি", "en": "Most rocks mix several minerals, but some, such as limestone, consist of a single mineral" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "components", "level": 3,
+          "label": { "bn": "প্রধান দুই উপাদান", "en": "Two main components" },
+          "value": { "bn": "ডলোমাইট ও ক্যালসাইট", "en": "Dolomite and calcite" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "marble", "level": 3,
+          "label": { "bn": "রূপান্তরিত চুনাপাথর", "en": "Metamorphosed limestone" },
+          "value": { "bn": "রূপান্তরে কেলাসিত হয়ে 'ক্রিস্টালাইন চুনাপাথর' ও 'মার্বেল' হয়", "en": "Metamorphism makes it crystalline: 'crystalline limestone' and 'marble'" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "limeshell", "level": 3,
+          "label": { "bn": "লাইমশেল", "en": "Limeshell" },
+          "value": { "bn": "অগভীর সমুদ্র ও প্রাচীন হ্রদে স্তরে জমা শামুক-ঝিনুকের পুরু চুনময় খোলস, শিল্পে ব্যবহৃত হয়", "en": "Thick calcareous mollusc shells deposited in beds in shallow seas and ancient lakes, used in industry" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "legal", "level": 3,
+          "label": { "bn": "প্রধান না অপ্রধান খনিজ", "en": "Major or minor mineral" },
+          "value": { "bn": "MMDR আইন, ১৯৫৭ অনুযায়ী শিল্পে ব্যবহৃত চুনাপাথর 'প্রধান খনিজ'; চুনভাটা ও নির্মাণে ব্যবহৃত হলে 'অপ্রধান খনিজ'", "en": "Under the MMDR Act, 1957, industrial limestone is a 'major mineral'; for lime kilns and building it is a 'minor mineral'" },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "uses",
+      "title": { "bn": "ব্যবহার ও শিল্প", "en": "Uses and industries" },
+      "items": [
+        {
+          "id": "cement", "level": 1,
+          "label": { "bn": "প্রধান ব্যবহার", "en": "Main use" },
+          "value": { "bn": "সিমেন্ট শিল্পের মূল কাঁচামাল", "en": "The basic raw material of the cement industry" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "blast_furnace", "level": 1,
+          "label": { "bn": "লোহা গলানোয়", "en": "In smelting iron" },
+          "value": { "bn": "ব্লাস্ট ফার্নেসে লোহা আকরিক গলাতে অপরিহার্য", "en": "Essential for smelting iron ore in the blast furnace" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "steel_ratio", "level": 2,
+          "label": { "bn": "লৌহ-ইস্পাত শিল্পে অনুপাত", "en": "Ratio in iron and steel" },
+          "value": { "bn": "লোহা আকরিক : কোকিং কয়লা : চুনাপাথর ≈ ৪ : ২ : ১", "en": "Iron ore : coking coal : limestone ≈ 4 : 2 : 1" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "uses_list", "level": 2,
+          "label": { "bn": "ভারতে কোথায় লাগে", "en": "Uses in India" },
+          "value": { "bn": "প্রধানত সিমেন্ট, লোহা-ইস্পাতের ফ্লাক্স ও রাসায়নিক শিল্পে; এছাড়া সার, কাগজ, চিনি ও কৃষিতে", "en": "Mostly cement, iron and steel flux and chemicals; also fertilizers, paper, sugar and agriculture" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "lime", "level": 3,
+          "label": { "bn": "চুন ও মাটি সংশোধন", "en": "Lime and soil" },
+          "value": { "bn": "পোড়া চুন (ক্যালসিয়াম অক্সাইড), কলিচুন (ক্যালসিয়াম হাইড্রক্সাইড) ও মর্টার তৈরির কাঁচামাল; গুঁড়ো চুনাপাথর অম্লীয় মাটি প্রশমিত করে (কৃষি-চুন)", "en": "Quicklime, slaked lime and mortar; powdered limestone neutralises acidic soils (agricultural lime)" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "toothpaste", "level": 3,
+          "label": { "bn": "টুথপেস্টে চুনাপাথর", "en": "Limestone in toothpaste" },
+          "value": { "bn": "সিলিকা, অ্যালুমিনিয়াম অক্সাইড ও ফসফেট খনিজের সঙ্গে ঘষে পরিষ্কার করার (abrasive) খনিজ হিসেবে", "en": "As an abrasive mineral, with silica, aluminium oxide and phosphates" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "cement_inputs", "level": 2,
+          "label": { "bn": "সিমেন্ট শিল্পের কাঁচামাল", "en": "Cement industry inputs" },
+          "value": { "bn": "ভারী ও বিশাল কাঁচামাল: চুনাপাথর, সিলিকা ও জিপসাম; সঙ্গে কয়লা, বিদ্যুৎ ও রেলপথ", "en": "Bulky raw materials: limestone, silica and gypsum, plus coal, power and rail transport" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "first_cement", "level": 2,
+          "label": { "bn": "প্রথম সিমেন্ট কারখানা", "en": "First cement plant" },
+          "value": { "bn": "চেন্নাই, ১৯০৪; স্বাধীনতার পর শিল্পের প্রসার", "en": "Chennai, 1904; the industry expanded after Independence" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "gujarat_plants", "level": 3,
+          "label": { "bn": "গুজরাতের সিমেন্ট কারখানা", "en": "Cement plants in Gujarat" },
+          "value": { "bn": "উপসাগরীয় (Gulf) দেশের বাজারে সহজে পৌঁছানোর মতো জায়গায় বসানো", "en": "Located for easy access to markets in the Gulf countries" },
+          "claims": ["c15"]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": { "bn": "কোথায় পাওয়া যায়", "en": "Where it is found" },
+      "items": [
+        {
+          "id": "north_west", "level": 2,
+          "label": { "bn": "উত্তর-পশ্চিম বলয় (রাজস্থান-গুজরাত)", "en": "North-western belt (Rajasthan–Gujarat)" },
+          "value": { "bn": "ডলোমাইট ও চুনাপাথর এখানে সিমেন্ট শিল্পের কাঁচামাল জোগায়", "en": "Dolomite and limestone supply the cement industry" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "south_west", "level": 3,
+          "label": { "bn": "দক্ষিণ-পশ্চিম মালভূমি বলয়", "en": "South-western plateau belt" },
+          "value": { "bn": "উচ্চমানের লোহা আকরিক ও ম্যাঙ্গানিজের সঙ্গে চুনাপাথরও আছে", "en": "Has limestone along with high-grade iron ore and manganese" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "meghalaya", "level": 3,
+          "label": { "bn": "মেঘালয়", "en": "Meghalaya" },
+          "value": { "bn": "কয়লা, লোহা আকরিক ও ডলোমাইটের সঙ্গে চুনাপাথরের বড় সঞ্চয়", "en": "Large deposits of limestone, with coal, iron ore and dolomite" },
+          "claims": ["c18"]
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "মজুত ও উৎপাদন (সালসহ)", "en": "Reserves and production (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: চুনাপাথর উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪): রাজস্থান ২২.৯%, মধ্যপ্রদেশ ১৩.৮%, অন্ধ্রপ্রদেশ ১৩.৫%, ছত্তিশগড় ১০.৯%, কর্ণাটক ৯%, তামিলনাড়ু ৫.৯%।", "en": "Picture: State shares of limestone output (2023-24): Rajasthan 22.9%, Madhya Pradesh 13.8%, Andhra Pradesh 13.5%, Chhattisgarh 10.9%, Karnataka 9%, Tamil Nadu 5.9%." },
+        "caption": { "bn": "চুনাপাথর উৎপাদনে রাজ্যের ভাগ (২০২৩-২৪); দণ্ডের মাপ অনুপাতে।", "en": "State shares of limestone output (2023-24); bars in proportion." },
+        "claims": ["c22"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "রাজস্থান", "en": "Rajasthan"}, "value": 22.9, "value_text": {"bn": "২২.৯%", "en": "22.9%"}, "mark": true },
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 13.8, "value_text": {"bn": "১৩.৮%", "en": "13.8%"} },
+            { "label": {"bn": "অন্ধ্রপ্রদেশ", "en": "Andhra Pradesh"}, "value": 13.5, "value_text": {"bn": "১৩.৫%", "en": "13.5%"} },
+            { "label": {"bn": "ছত্তিশগড়", "en": "Chhattisgarh"}, "value": 10.9, "value_text": {"bn": "১০.৯%", "en": "10.9%"} },
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 9, "value_text": {"bn": "৯%", "en": "9%"} },
+            { "label": {"bn": "তামিলনাড়ু", "en": "Tamil Nadu"}, "value": 5.9, "value_text": {"bn": "৫.৯%", "en": "5.9%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "reserves", "level": 2,
+          "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
+          "value": { "bn": "২,২৭,৫৮৯ মিলিয়ন টন (০১.০৪.২০২০ অনুযায়ী)", "en": "2,27,589 million tonnes (as on 01.04.2020)" },
+          "claims": ["c19"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reserve_states", "level": 2,
+          "label": { "bn": "মজুতে প্রধান রাজ্য", "en": "Leading states by resources" },
+          "value": { "bn": "কর্ণাটক (২৪%), অন্ধ্রপ্রদেশ (১৩%), রাজস্থান (১২%), গুজরাত ও মেঘালয় (১০% করে), তেলঙ্গানা (৭%), ছত্তিশগড় (৫%), মধ্যপ্রদেশ (৪%)", "en": "Karnataka 24%, Andhra Pradesh 13%, Rajasthan 12%, Gujarat and Meghalaya 10% each, Telangana 7%, Chhattisgarh 5%, MP 4%" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cement_grade", "level": 3,
+          "label": { "bn": "কোন গ্রেড বেশি", "en": "Main grade" },
+          "value": { "bn": "পোর্টল্যান্ড সিমেন্ট গ্রেড, প্রায় ৬৮%", "en": "Portland cement grade, roughly 68%" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production", "level": 2,
+          "label": { "bn": "উৎপাদন", "en": "Production" },
+          "value": { "bn": "৪৫২ মিলিয়ন টন (২০২৩-২৪); এর ৯৭.৪৭% সিমেন্ট গ্রেড", "en": "452 million tonnes (2023-24), 97.47% of it cement grade" },
+          "claims": ["c21", "c23"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "producing_states", "level": 2,
+          "label": { "bn": "উৎপাদনে প্রধান রাজ্য", "en": "Leading producing states" },
+          "value": { "bn": "রাজস্থান (২২.৯%), মধ্যপ্রদেশ (১৩.৮%), অন্ধ্রপ্রদেশ (১৩.৫%), ছত্তিশগড় (১০.৯%), কর্ণাটক (৯%), তামিলনাড়ু (৫.৯%) — ২০২৩-২৪", "en": "Rajasthan 22.9%, MP 13.8%, Andhra Pradesh 13.5%, Chhattisgarh 10.9%, Karnataka 9%, Tamil Nadu 5.9% (2023-24)" },
+          "claims": ["c22"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "মজুতে প্রথম কর্ণাটক (২৪%, ১.৪.২০২০), কিন্তু ২০২৩-২৪-এর উৎপাদনে প্রথম রাজস্থান (২২.৯%)।" },
+      { "bn": "চুনাপাথর পাললিক শিলা; রূপান্তরিত হলে মার্বেল। মার্বেল আর চুনাপাথর এক জিনিস নয়।" },
+      { "bn": "চুনাপাথর লাগে দুই বড় শিল্পে: সিমেন্ট (মূল কাঁচামাল) আর লৌহ-ইস্পাত (ব্লাস্ট ফার্নেসের ফ্লাক্স)।" },
+      { "bn": "ভারতের প্রথম সিমেন্ট কারখানা চেন্নাইয়ে (১৯০৪), মুম্বই বা কলকাতায় নয়।" }
+    ],
+    "memory": { "bn": "সিমেন্টের তিন কাঁচামাল 'চু-সি-জি': চুনাপাথর, সিলিকা, জিপসাম। ইস্পাতে ৪ : ২ : ১-এর শেষ '১' হল চুনাপাথর।" },
+    "quick": [
+      { "bn": "চুনাপাথর = প্রধানত ক্যালসাইট (CaCO₃)" },
+      { "bn": "মজুত ২,২৭,৫৮৯ মিলিয়ন টন (১.৪.২০২০); কর্ণাটক ২৪%" },
+      { "bn": "উৎপাদন ২০২৩-২৪: ৪৫২ মিলিয়ন টন; রাজস্থান ২২.৯%" },
+      { "bn": "প্রথম সিমেন্ট কারখানা: চেন্নাই, ১৯০৪" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "nonferrous" },
+      { "book": "geography", "chapter": "GEO-09" }
+    ]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s3", "page": "p. 566", "quote": "is a calcareous sedimentary rock primarily composed of the mineral calcite (CaCO3)." },
+    { "id": "c02", "source": "s1", "page": "p. 48", "quote": "Limestone is found in association with rocks composed of calcium carbonates or calcium and magnesium carbonates. It is found in sedimentary rocks of most geological formations. Limestone is the basic raw material for the cement industry and essential for smelting iron ore in the blast furnace." },
+    { "id": "c03", "source": "s2", "page": "p. 54", "quote": "Other type of non-metallic minerals are inorganic in origin such as mica, limestone and graphite, etc." },
+    { "id": "c04", "source": "s1", "page": "p. 43", "quote": "Some rocks, for instance limestone, consist of a single mineral only, but majority of the rock consist of several minerals in varying proportions." },
+    { "id": "c05", "source": "s3", "page": "p. 566", "quote": "Dolomite and calcite are the two main components of limestone." },
+    { "id": "c06", "source": "s3", "page": "p. 566", "quote": "Stones transformed by dynamic or contact metamorphism become crystalline and are called \"crystalline limestone\" and \"marble.\"" },
+    { "id": "c07", "source": "s3", "page": "p. 566", "quote": "The thick calcareous shells of molluscs that are deposited as beds and found in shallow oceans and ancient lakes are another type of calcareous material utilized in the industry. This material is known as \"limeshell.\"" },
+    { "id": "c08", "source": "s3", "page": "p. 579", "quote": "As per Mines and Minerals (Development and Regulation) Act, 1957, limestone used for industrial purpose falls under 'major mineral', while the use of limestone in lime kilns and for building purposes comes under 'minor mineral' category." },
+    { "id": "c09", "source": "s4", "page": "p. 62", "quote": "Iron ore, coking coal and lime stone are required in the ratio of approximately 4 : 2 : 1." },
+    { "id": "c10", "source": "s3", "page": "p. 579", "quote": "In India, limestone is mostly used in the cement industry, iron and steel flux, and chemicals. It is also used in fertilizers, paper, sugar and agriculture." },
+    { "id": "c11", "source": "s3", "page": "p. 579", "quote": "Other important uses are as raw material in the manufacture of quicklime (calcium oxide), slaked lime (calcium hydroxide) and mortar. Pulverised limestone is used as a soil conditioner to neutralize acidic soils (agricultural lime)." },
+    { "id": "c12", "source": "s1", "page": "p. 42", "quote": "Abrasive minerals like silica, limestone, aluminium oxide and various phosphate minerals do the cleaning." },
+    { "id": "c13", "source": "s4", "page": "p. 65", "quote": "This industry requires bulky and heavy raw materials like limestone, silica and gypsum. Coal and electric power are needed apart from rail transportation." },
+    { "id": "c14", "source": "s4", "page": "p. 65", "quote": "The first cement plant was set-up in Chennai in 1904. After Independence the industry expanded." },
+    { "id": "c15", "source": "s4", "page": "p. 65", "quote": "The industry has strategically located plants in Gujarat that have suitable access to the market in the Gulf countries." },
+    { "id": "c16", "source": "s2", "page": "p. 54", "quote": "Dolomite and limestone provide raw materials for cement industry." },
+    { "id": "c17", "source": "s2", "page": "p. 54", "quote": "This belt is rich in ferrous metals and bauxite. It also contains high grade iron ore, manganese and limestone. This belt lacks in coal deposits except Neyveli lignite." },
+    { "id": "c18", "source": "s1", "page": "p. 44", "quote": "In Meghalaya, there are large deposits of coal, iron ore, limestone and dolomite etc." },
+    { "id": "c19", "source": "s3", "page": "p. 566", "quote": "As on 01.04.2020, the total Reserves/Resources of limestone of all grades and categories according to the NMI database, based on the UNFC system have been estimated at 2,27,589 million tonnes" },
+    { "id": "c20", "source": "s3", "page": "p. 566", "quote": "With 24% of the total resources, Karnataka leads all other states, including Andhra Pradesh (13%), Rajasthan (12%), Gujarat & Meghalaya (10% each), Telangana (7%), Chhattisgarh (5%) and Madhya Pradesh (4%). Other states shared the remaining 15 percent. Regarding grades, Portland's Cement grade has the largest proportion at roughly 68%" },
+    { "id": "c21", "source": "s3", "page": "p. 568", "quote": "The production of limestone at 452 million tonnes in 2023-24 increased by about 11.42% as compared to that of the previous year." },
+    { "id": "c22", "source": "s3", "page": "p. 568", "quote": "Rajasthan was the leading producing state accounting for 22.9% of the total production of limestone, followed by Madhya Pradesh (13.8%), Andhra Pradesh (13.5%), Chhattisgarh (10.9%), Karnataka (9%), Tamil Nadu (5.9%)" },
+    { "id": "c23", "source": "s3", "page": "p. 568", "quote": "About 97.47% of the total production of limestone during 2023-24 was of cement grade and remaining 2.52% by other grades." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapter 45: Limestone (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 6: Manufacturing Industries (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

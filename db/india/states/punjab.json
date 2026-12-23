@@ -1,0 +1,462 @@
+{
+  "id": "punjab",
+  "section": "states",
+  "kind": "state",
+  "order": 20,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পাঞ্জাব",
+    "en": "Punjab"
+  },
+  "summary": {
+    "bn": "পাঞ্জাব ভারতের উত্তর-পশ্চিম অঞ্চলের একটি রাজ্য। ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি।"
+  },
+  "tags": [
+    "punjab",
+    "state"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে পাঞ্জাব",
+      "en": "Map highlighting Punjab"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে পাঞ্জাব চিহ্নিত",
+      "en": "Punjab highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "পাঞ্জাব",
+            "en": "Punjab"
+          },
+          "states": [
+            "punjab"
+          ],
+          "tone": "sky"
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "punjab_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
+        "en": "Which state is highlighted?"
+      },
+      "answer": {
+        "bn": "পাঞ্জাব",
+        "en": "Punjab"
+      },
+      "explanation": {
+        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়; এটি ভারতের উত্তর-পশ্চিম অঞ্চলে অবস্থিত।",
+        "en": "Punjab's capital is চণ্ডীগড়; it is in the উত্তর-পশ্চিম region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "পাঞ্জাব — উত্তর-পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "Punjab — region: উত্তর-পশ্চিম."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "punjab_capital",
+      "prompt": {
+        "bn": "পাঞ্জাব-এর রাজধানী কোনটি?",
+        "en": "What is the capital of Punjab?"
+      },
+      "answer": {
+        "bn": "চণ্ডীগড়",
+        "en": "চণ্ডীগড়"
+      },
+      "explanation": {
+        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়।",
+        "en": "The capital of Punjab is চণ্ডীগড়."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "পাঞ্জাব → চণ্ডীগড়",
+        "en": "Punjab → চণ্ডীগড়"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "punjab_famous_spot",
+      "prompt": {
+        "bn": "পাঞ্জাব-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in Punjab?"
+      },
+      "answer": {
+        "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ",
+        "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ"
+      },
+      "explanation": {
+        "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ: শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক।",
+        "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ: শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "punjab_national_parks",
+      "prompt": {
+        "bn": "পাঞ্জাব-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of Punjab?"
+      },
+      "answer": {
+        "bn": "কোনো জাতীয় উদ্যান নেই",
+        "en": "কোনো জাতীয় উদ্যান নেই"
+      },
+      "explanation": {
+        "bn": "কোনো জাতীয় উদ্যান নেই পাঞ্জাব-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "কোনো জাতীয় উদ্যান নেই are national parks or protected landscapes of Punjab."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "punjab_unesco",
+      "prompt": {
+        "bn": "পাঞ্জাব-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in Punjab?"
+      },
+      "answer": {
+        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
+        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+      },
+      "explanation": {
+        "bn": "পাঞ্জাব-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of Punjab."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "রাজ্য",
+            "en": "State"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "চণ্ডীগড়",
+            "en": "চণ্ডীগড়"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম",
+            "en": "উত্তর-পশ্চিম"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
+            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও অবস্থান",
+        "en": "Administration and location"
+      },
+      "items": [
+        {
+          "id": "state_type_detail",
+          "level": 2,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "ভারতের রাজ্য",
+            "en": "State of India"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "state_region_detail",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চলভিত্তিক অবস্থান",
+            "en": "Regional location"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম",
+            "en": "উত্তর-পশ্চিম"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "state_geography_detail",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি সংক্ষেপ",
+            "en": "Terrain summary"
+          },
+          "value": {
+            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
+            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "কোনো জাতীয় উদ্যান নেই",
+            "en": "কোনো জাতীয় উদ্যান নেই"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ",
+            "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক",
+            "en": "শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
+            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "রাজধানী: চণ্ডীগড়",
+            "en": "Capital: চণ্ডীগড়"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "পাঞ্জাব — উত্তর-পশ্চিম অঞ্চলে অবস্থিত",
+            "en": "Punjab — located in the উত্তর-পশ্চিম region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
+            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পাঞ্জাব-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+      },
+      {
+        "bn": "রাজধানী চণ্ডীগড়—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      }
+    ],
+    "memory": {
+      "bn": "পাঞ্জাব = চণ্ডীগড় (উত্তর-পশ্চিম অঞ্চল)।"
+    },
+    "quick": [
+      {
+        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়।"
+      },
+      {
+        "bn": "পাঞ্জাব: ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

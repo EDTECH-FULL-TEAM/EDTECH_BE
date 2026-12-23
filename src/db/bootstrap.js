@@ -277,6 +277,21 @@ async function applyContentCorrections() {
 }
 
 /**
+ * A chapter file pulled or edited while the server runs is shown at once (books.js reloads it); this re-runs the
+ * book seeding then, so its practice questions follow without a restart. One run at a time.
+ */
+let booksSeeding = null;
+function watchBookFiles() {
+  require('../services/books').setOnFilesChanged(() => {
+    booksSeeding ||= seedBooks()
+      .catch((e) => warn(`study books not reloaded: ${e.message}`))
+      .finally(() => {
+        booksSeeding = null;
+      });
+  });
+}
+
+/**
  * Loads the study-book chapters' practice questions (scripts/seedBooks.js) when a chapter file or a PYQ map
  * changed since the last run. Invalid chapter files are reported and skipped.
  */
@@ -352,6 +367,7 @@ async function runSyncChain({ force = false } = {}) {
   noteQuestionBankState({ status: 'initializing' });
   await seedGkLibrary().catch((e) => warn(`GK library not loaded: ${e.message}`));
   await seedBooks().catch((e) => warn(`study books not loaded: ${e.message}`));
+  watchBookFiles();
   await applyContentCorrections().catch((e) => warn(`content corrections not applied: ${e.message}`));
   await tagCategoryTargets().catch((e) => warn(`exam category tagging failed: ${e.message}`));
   await tagGsSubtopics().catch((e) => warn(`GS subcategory tagging failed: ${e.message}`));

@@ -1,0 +1,1183 @@
+{
+  "id": "borders_coast",
+  "section": "at_a_glance",
+  "kind": "topic",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতের স্থলসীমান্ত ও উপকূলরেখা",
+    "en": "India's land borders and coastline"
+  },
+  "summary": {
+    "bn": "সাতটি দেশের সঙ্গে ভারতের স্থলসীমান্ত, কোন রাজ্য কোন দেশের পাশে, আর নতুন হিসেবে ১১,০৯৮.৮১ কিমি উপকূলরেখা: রাজ্যভিত্তিক তুলনা ছবিতে।",
+    "en": "India's land borders with seven countries, which state touches which country, and the newly measured 11,098.81 km coastline, state by state."
+  },
+  "tags": [
+    "borders",
+    "neighbours",
+    "coastline"
+  ],
+  "groups": [
+    {
+      "id": "land_borders",
+      "title": {
+        "bn": "সাত প্রতিবেশীর সঙ্গে স্থলসীমান্ত",
+        "en": "Land borders with seven neighbours"
+      },
+      "visual": {
+        "type": "bars",
+        "alt": {
+          "bn": "ছবি: সীমান্তের দৈর্ঘ্য বড় থেকে ছোট: বাংলাদেশ ৪,০৯৬.৭, চীন ৩,৪৮৮, পাকিস্তান ৩,৩২৩, নেপাল ১,৭৫১, মায়ানমার ১,৬৪৩, ভুটান ৬৯৯, আফগানিস্তান ১০৬ কিমি।",
+          "en": "Picture: border lengths, longest first: Bangladesh 4,096.7, China 3,488, Pakistan 3,323, Nepal 1,751, Myanmar 1,643, Bhutan 699, Afghanistan 106 km."
+        },
+        "caption": {
+          "bn": "স্বরাষ্ট্র মন্ত্রকের দেওয়া দৈর্ঘ্য; দণ্ডের মাপ দৈর্ঘ্যের অনুপাতে।",
+          "en": "Lengths as given by the Ministry of Home Affairs; bars in proportion."
+        },
+        "claims": [
+          "c01",
+          "c03",
+          "c02",
+          "c04",
+          "c05",
+          "c06",
+          "c07"
+        ],
+        "data": {
+          "unit": {
+            "bn": "কিলোমিটার",
+            "en": "kilometres"
+          },
+          "rows": [
+            {
+              "label": {
+                "bn": "বাংলাদেশ",
+                "en": "Bangladesh"
+              },
+              "value": 4096.7,
+              "value_text": {
+                "bn": "৪,০৯৬.৭ কিমি",
+                "en": "4,096.7 km"
+              },
+              "mark": true
+            },
+            {
+              "label": {
+                "bn": "চীন",
+                "en": "China"
+              },
+              "value": 3488,
+              "value_text": {
+                "bn": "৩,৪৮৮ কিমি",
+                "en": "3,488 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "পাকিস্তান",
+                "en": "Pakistan"
+              },
+              "value": 3323,
+              "value_text": {
+                "bn": "৩,৩২৩ কিমি",
+                "en": "3,323 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "নেপাল",
+                "en": "Nepal"
+              },
+              "value": 1751,
+              "value_text": {
+                "bn": "১,৭৫১ কিমি",
+                "en": "1,751 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "মায়ানমার",
+                "en": "Myanmar"
+              },
+              "value": 1643,
+              "value_text": {
+                "bn": "১,৬৪৩ কিমি",
+                "en": "1,643 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "ভুটান",
+                "en": "Bhutan"
+              },
+              "value": 699,
+              "value_text": {
+                "bn": "৬৯৯ কিমি",
+                "en": "699 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "আফগানিস্তান",
+                "en": "Afghanistan"
+              },
+              "value": 106,
+              "value_text": {
+                "bn": "১০৬ কিমি",
+                "en": "106 km"
+              },
+              "mark": true
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "neighbour_count",
+          "level": 1,
+          "label": {
+            "bn": "স্থলসীমান্ত কটি দেশের সঙ্গে",
+            "en": "Countries sharing a land border"
+          },
+          "value": {
+            "bn": "৭টি: বাংলাদেশ, চীন, পাকিস্তান, নেপাল, মায়ানমার, ভুটান, আফগানিস্তান",
+            "en": "Seven: Bangladesh, China, Pakistan, Nepal, Myanmar, Bhutan, Afghanistan"
+          },
+          "claims": [
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "total_land_border",
+          "level": 2,
+          "label": {
+            "bn": "মোট স্থলসীমান্ত",
+            "en": "Total land border"
+          },
+          "value": {
+            "bn": "প্রায় ১৫,২০০ কিমি",
+            "en": "About 15,200 km"
+          },
+          "note": {
+            "bn": "সাত দেশের সরকারি দৈর্ঘ্য যোগ করলে হয় ১৫,১০৬.৭ কিমি।",
+            "en": "The seven official lengths add up to 15,106.7 km."
+          },
+          "claims": [
+            "c09",
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "border_bangladesh",
+          "level": 1,
+          "label": {
+            "bn": "বাংলাদেশ (সবচেয়ে দীর্ঘ)",
+            "en": "Bangladesh (longest)"
+          },
+          "value": {
+            "bn": "৪,০৯৬.৭ কিমি",
+            "en": "4,096.7 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: পশ্চিমবঙ্গ, অসম, মেঘালয়, ত্রিপুরা ও মিজোরাম",
+            "en": "Along: West Bengal, Assam, Meghalaya, Tripura and Mizoram"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "border_china",
+          "level": 1,
+          "label": {
+            "bn": "চীন",
+            "en": "China"
+          },
+          "value": {
+            "bn": "৩,৪৮৮ কিমি",
+            "en": "3,488 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: অরুণাচলপ্রদেশ, সিকিম, উত্তরাখণ্ড, হিমাচলপ্রদেশ ও লাদাখ",
+            "en": "Along: Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "border_pakistan",
+          "level": 1,
+          "label": {
+            "bn": "পাকিস্তান",
+            "en": "Pakistan"
+          },
+          "value": {
+            "bn": "৩,৩২৩ কিমি",
+            "en": "3,323 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: গুজরাত, রাজস্থান, পাঞ্জাব, জম্মু ও কাশ্মীর এবং লাদাখ",
+            "en": "Along: Gujarat, Rajasthan, Punjab, Jammu & Kashmir and Ladakh"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "border_nepal",
+          "level": 2,
+          "label": {
+            "bn": "নেপাল",
+            "en": "Nepal"
+          },
+          "value": {
+            "bn": "১,৭৫১ কিমি",
+            "en": "1,751 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: উত্তরাখণ্ড, উত্তরপ্রদেশ, বিহার, পশ্চিমবঙ্গ ও সিকিম",
+            "en": "Along: Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "border_myanmar",
+          "level": 2,
+          "label": {
+            "bn": "মায়ানমার",
+            "en": "Myanmar"
+          },
+          "value": {
+            "bn": "১,৬৪৩ কিমি",
+            "en": "1,643 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর ও মিজোরাম",
+            "en": "Along: Arunachal Pradesh, Nagaland, Manipur and Mizoram"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "border_bhutan",
+          "level": 2,
+          "label": {
+            "bn": "ভুটান",
+            "en": "Bhutan"
+          },
+          "value": {
+            "bn": "৬৯৯ কিমি",
+            "en": "699 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: সিকিম, পশ্চিমবঙ্গ, অসম ও অরুণাচলপ্রদেশ",
+            "en": "Along: Sikkim, West Bengal, Assam and Arunachal Pradesh"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "border_afghanistan",
+          "level": 1,
+          "label": {
+            "bn": "আফগানিস্তান (সবচেয়ে ছোট)",
+            "en": "Afghanistan (shortest)"
+          },
+          "value": {
+            "bn": "১০৬ কিমি",
+            "en": "106 km"
+          },
+          "note": {
+            "bn": "যে রাজ্য/কেন্দ্রশাসিত অঞ্চল বরাবর: শুধু লাদাখ",
+            "en": "Along: Ladakh only"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "border_states",
+      "title": {
+        "bn": "কোন রাজ্য কোন দেশের পাশে",
+        "en": "Which state borders which country"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে আন্তর্জাতিক স্থলসীমান্ত থাকা ১৮টি রাজ্য ও কেন্দ্রশাসিত অঞ্চল রঙ করা; তিনটি দেশের সঙ্গে সীমান্ত থাকা পশ্চিমবঙ্গ, সিকিম, অরুণাচলপ্রদেশ ও লাদাখ আলাদা রঙে।",
+          "en": "Picture: map of India with the 18 states and UTs that have an international land border coloured; West Bengal, Sikkim, Arunachal Pradesh and Ladakh, which touch three countries each, in a second colour."
+        },
+        "caption": {
+          "bn": "ভারতের সীমানা ভারত সরকারের দাবি অনুযায়ী আঁকা; শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়।",
+          "en": "India's boundary is drawn as India claims it; a learning map, not an official map."
+        },
+        "claims": [
+          "c01",
+          "c03",
+          "c02",
+          "c04",
+          "c05",
+          "c06",
+          "c07"
+        ],
+        "data": {
+          "highlight": [
+            {
+              "label": {
+                "bn": "তিনটি দেশের সঙ্গে সীমান্ত",
+                "en": "Border with three countries"
+              },
+              "states": [
+                "west_bengal",
+                "sikkim",
+                "arunachal_pradesh",
+                "ladakh"
+              ],
+              "tone": "rose"
+            },
+            {
+              "label": {
+                "bn": "অন্য সীমান্তবর্তী রাজ্য",
+                "en": "Other border states"
+              },
+              "states": [
+                "assam",
+                "meghalaya",
+                "tripura",
+                "mizoram",
+                "gujarat",
+                "rajasthan",
+                "punjab",
+                "jammu_kashmir",
+                "uttarakhand",
+                "himachal_pradesh",
+                "uttar_pradesh",
+                "bihar",
+                "nagaland",
+                "manipur"
+              ],
+              "tone": "amber"
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "border_state_count",
+          "level": 2,
+          "label": {
+            "bn": "আন্তর্জাতিক স্থলসীমান্ত আছে",
+            "en": "States/UTs with an international land border"
+          },
+          "value": {
+            "bn": "১৮টির: ১৬টি রাজ্য আর ২টি কেন্দ্রশাসিত অঞ্চল (জম্মু ও কাশ্মীর, লাদাখ)",
+            "en": "18: 16 states and 2 union territories (Jammu & Kashmir, Ladakh)"
+          },
+          "claims": [
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "three_west_bengal",
+          "level": 1,
+          "label": {
+            "bn": "পশ্চিমবঙ্গ",
+            "en": "West Bengal"
+          },
+          "value": {
+            "bn": "তিনটি দেশ: বাংলাদেশ, নেপাল, ভুটান",
+            "en": "Three countries: Bangladesh, Nepal, Bhutan"
+          },
+          "claims": [
+            "c01",
+            "c04",
+            "c06"
+          ]
+        },
+        {
+          "id": "three_sikkim",
+          "level": 1,
+          "label": {
+            "bn": "সিকিম",
+            "en": "Sikkim"
+          },
+          "value": {
+            "bn": "তিনটি দেশ: চীন, নেপাল, ভুটান",
+            "en": "Three countries: China, Nepal, Bhutan"
+          },
+          "claims": [
+            "c03",
+            "c04",
+            "c06"
+          ]
+        },
+        {
+          "id": "three_arunachal",
+          "level": 1,
+          "label": {
+            "bn": "অরুণাচলপ্রদেশ",
+            "en": "Arunachal Pradesh"
+          },
+          "value": {
+            "bn": "তিনটি দেশ: চীন, ভুটান, মায়ানমার",
+            "en": "Three countries: China, Bhutan, Myanmar"
+          },
+          "claims": [
+            "c03",
+            "c06",
+            "c05"
+          ]
+        },
+        {
+          "id": "three_ladakh",
+          "level": 1,
+          "label": {
+            "bn": "লাদাখ",
+            "en": "Ladakh"
+          },
+          "value": {
+            "bn": "তিনটি দেশ: পাকিস্তান, চীন, আফগানিস্তান",
+            "en": "Three countries: Pakistan, China, Afghanistan"
+          },
+          "claims": [
+            "c02",
+            "c03",
+            "c07"
+          ]
+        },
+        {
+          "id": "two_countries",
+          "level": 2,
+          "label": {
+            "bn": "দুটি দেশের সঙ্গে",
+            "en": "Two countries"
+          },
+          "value": {
+            "bn": "অসম (বাংলাদেশ, ভুটান); মিজোরাম (বাংলাদেশ, মায়ানমার); উত্তরাখণ্ড (চীন, নেপাল)",
+            "en": "Assam (Bangladesh, Bhutan); Mizoram (Bangladesh, Myanmar); Uttarakhand (China, Nepal)"
+          },
+          "claims": [
+            "c01",
+            "c06",
+            "c05",
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "nepal_only",
+          "level": 3,
+          "label": {
+            "bn": "শুধু নেপালের সঙ্গে সীমান্ত",
+            "en": "Border with Nepal only"
+          },
+          "value": {
+            "bn": "উত্তরপ্রদেশ ও বিহার",
+            "en": "Uttar Pradesh and Bihar"
+          },
+          "claims": [
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "myanmar_only",
+          "level": 3,
+          "label": {
+            "bn": "শুধু মায়ানমারের সঙ্গে সীমান্ত",
+            "en": "Border with Myanmar only"
+          },
+          "value": {
+            "bn": "নাগাল্যান্ড ও মণিপুর",
+            "en": "Nagaland and Manipur"
+          },
+          "claims": [
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "pakistan_only",
+          "level": 3,
+          "label": {
+            "bn": "শুধু পাকিস্তানের সঙ্গে সীমান্ত",
+            "en": "Border with Pakistan only"
+          },
+          "value": {
+            "bn": "গুজরাত, রাজস্থান, পাঞ্জাব, জম্মু ও কাশ্মীর",
+            "en": "Gujarat, Rajasthan, Punjab, Jammu & Kashmir"
+          },
+          "claims": [
+            "c01",
+            "c03",
+            "c02",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coastline",
+      "title": {
+        "bn": "উপকূলরেখা: নতুন মাপ",
+        "en": "Coastline: the new measurement"
+      },
+      "visual": {
+        "type": "bars",
+        "alt": {
+          "bn": "ছবি: রাজ্য ও কেন্দ্রশাসিত অঞ্চলভিত্তিক উপকূলরেখা, নতুন আর পুরোনো হিসেব পাশাপাশি; সবচেয়ে দীর্ঘ আন্দামান ও নিকোবর (৩,০৮৩.৫ কিমি), রাজ্যের মধ্যে গুজরাত (২,৩৪০.৬২ কিমি); পশ্চিমবঙ্গ ১৫৭.৫ থেকে বেড়ে ৭২১.০২ কিমি।",
+          "en": "Picture: coastline by state and UT, new and old figures side by side; longest Andaman & Nicobar (3,083.5 km), among states Gujarat (2,340.62 km); West Bengal up from 157.5 to 721.02 km."
+        },
+        "caption": {
+          "bn": "ভূ-বিজ্ঞান মন্ত্রকের তথ্য, ৪ ডিসেম্বর ২০২৫।",
+          "en": "Ministry of Earth Sciences figures, 4 December 2025."
+        },
+        "claims": [
+          "c13"
+        ],
+        "data": {
+          "unit": {
+            "bn": "কিলোমিটার",
+            "en": "kilometres"
+          },
+          "now_label": {
+            "bn": "নতুন হিসেব",
+            "en": "New figure"
+          },
+          "before_label": {
+            "bn": "পুরোনো হিসেব",
+            "en": "Old figure"
+          },
+          "rows": [
+            {
+              "label": {
+                "bn": "আন্দামান ও নিকোবর",
+                "en": "Andaman & Nicobar"
+              },
+              "value": 3083.5,
+              "value_text": {
+                "bn": "৩,০৮৩.৫ কিমি",
+                "en": "3,083.5 km"
+              },
+              "before": 1962.0,
+              "before_text": {
+                "bn": "আগে ১,৯৬২",
+                "en": "was 1,962.0"
+              },
+              "mark": true
+            },
+            {
+              "label": {
+                "bn": "গুজরাত",
+                "en": "Gujarat"
+              },
+              "value": 2340.62,
+              "value_text": {
+                "bn": "২,৩৪০.৬২ কিমি",
+                "en": "2,340.62 km"
+              },
+              "before": 1214.7,
+              "before_text": {
+                "bn": "আগে ১,২১৪.৭",
+                "en": "was 1,214.7"
+              },
+              "mark": true
+            },
+            {
+              "label": {
+                "bn": "তামিলনাড়ু",
+                "en": "Tamil Nadu"
+              },
+              "value": 1068.69,
+              "value_text": {
+                "bn": "১,০৬৮.৬৯ কিমি",
+                "en": "1,068.69 km"
+              },
+              "before": 906.9,
+              "before_text": {
+                "bn": "আগে ৯০৬.৯",
+                "en": "was 906.9"
+              }
+            },
+            {
+              "label": {
+                "bn": "অন্ধ্রপ্রদেশ",
+                "en": "Andhra Pradesh"
+              },
+              "value": 1053.07,
+              "value_text": {
+                "bn": "১,০৫৩.০৭ কিমি",
+                "en": "1,053.07 km"
+              },
+              "before": 973.7,
+              "before_text": {
+                "bn": "আগে ৯৭৩.৭",
+                "en": "was 973.7"
+              }
+            },
+            {
+              "label": {
+                "bn": "মহারাষ্ট্র",
+                "en": "Maharashtra"
+              },
+              "value": 877.97,
+              "value_text": {
+                "bn": "৮৭৭.৯৭ কিমি",
+                "en": "877.97 km"
+              },
+              "before": 652.6,
+              "before_text": {
+                "bn": "আগে ৬৫২.৬",
+                "en": "was 652.6"
+              }
+            },
+            {
+              "label": {
+                "bn": "পশ্চিমবঙ্গ",
+                "en": "West Bengal"
+              },
+              "value": 721.02,
+              "value_text": {
+                "bn": "৭২১.০২ কিমি",
+                "en": "721.02 km"
+              },
+              "before": 157.5,
+              "before_text": {
+                "bn": "আগে ১৫৭.৫",
+                "en": "was 157.5"
+              },
+              "mark": true
+            },
+            {
+              "label": {
+                "bn": "কেরল",
+                "en": "Kerala"
+              },
+              "value": 600.15,
+              "value_text": {
+                "bn": "৬০০.১৫ কিমি",
+                "en": "600.15 km"
+              },
+              "before": 569.7,
+              "before_text": {
+                "bn": "আগে ৫৬৯.৭",
+                "en": "was 569.7"
+              }
+            },
+            {
+              "label": {
+                "bn": "ওড়িশা",
+                "en": "Odisha"
+              },
+              "value": 574.71,
+              "value_text": {
+                "bn": "৫৭৪.৭১ কিমি",
+                "en": "574.71 km"
+              },
+              "before": 476.4,
+              "before_text": {
+                "bn": "আগে ৪৭৬.৪",
+                "en": "was 476.4"
+              }
+            },
+            {
+              "label": {
+                "bn": "কর্ণাটক",
+                "en": "Karnataka"
+              },
+              "value": 343.3,
+              "value_text": {
+                "bn": "৩৪৩.৩ কিমি",
+                "en": "343.3 km"
+              },
+              "before": 280,
+              "before_text": {
+                "bn": "আগে ২৮০",
+                "en": "was 280"
+              }
+            },
+            {
+              "label": {
+                "bn": "গোয়া",
+                "en": "Goa"
+              },
+              "value": 193.95,
+              "value_text": {
+                "bn": "১৯৩.৯৫ কিমি",
+                "en": "193.95 km"
+              },
+              "before": 160.5,
+              "before_text": {
+                "bn": "আগে ১৬০.৫",
+                "en": "was 160.5"
+              }
+            },
+            {
+              "label": {
+                "bn": "লাক্ষাদ্বীপ",
+                "en": "Lakshadweep"
+              },
+              "value": 144.8,
+              "value_text": {
+                "bn": "১৪৪.৮ কিমি",
+                "en": "144.8 km"
+              },
+              "before": 132,
+              "before_text": {
+                "bn": "আগে ১৩২",
+                "en": "was 132"
+              }
+            },
+            {
+              "label": {
+                "bn": "দমন ও দিউ",
+                "en": "Daman & Diu"
+              },
+              "value": 54.38,
+              "value_text": {
+                "bn": "৫৪.৩৮ কিমি",
+                "en": "54.38 km"
+              }
+            },
+            {
+              "label": {
+                "bn": "পুদুচেরি",
+                "en": "Puducherry"
+              },
+              "value": 42.65,
+              "value_text": {
+                "bn": "৪২.৬৫ কিমি",
+                "en": "42.65 km"
+              },
+              "before": 30.6,
+              "before_text": {
+                "bn": "আগে ৩০.৬",
+                "en": "was 30.6"
+              }
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "coastline_total",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের মোট উপকূলরেখা (নতুন হিসেব)",
+            "en": "India's coastline (new figure)"
+          },
+          "value": {
+            "bn": "১১,০৯৮.৮১ কিমি",
+            "en": "11,098.81 km"
+          },
+          "note": {
+            "bn": "আগের হিসেব ছিল ৭,৫১৬.৬ কিমি।",
+            "en": "The earlier figure was 7,516.6 km."
+          },
+          "claims": [
+            "c10"
+          ],
+          "as_of": "2025-12-04",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "coastline_who",
+          "level": 2,
+          "label": {
+            "bn": "কে নতুন করে মেপেছে",
+            "en": "Who re-measured it"
+          },
+          "value": {
+            "bn": "ন্যাশনাল হাইড্রোগ্রাফিক অফিস (NHO), সার্ভে অব ইন্ডিয়ার সঙ্গে মিলে; জাতীয় নিরাপত্তা পরিষদ সচিবালয়ের (NSCS) নতুন নির্দেশিকা অনুযায়ী",
+            "en": "The National Hydrographic Office (NHO) with the Survey of India, under new terms of reference from the National Security Council Secretariat (NSCS)"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "coastline_why",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য বাড়ল কেন",
+            "en": "Why the figure grew"
+          },
+          "value": {
+            "bn": "আধুনিক GIS সফটওয়্যার আর সাম্প্রতিক জরিপের উচ্চ-রেজোলিউশন হাই-ওয়াটার লাইন (HWL) তথ্যে মাপা হয়েছে, তাই উপকূলের খুঁটিনাটি বাঁকও ধরা পড়েছে",
+            "en": "Measured with modern GIS software and high-resolution High-Water Line (HWL) data from recent surveys, capturing more intricate detail"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "coastline_accepted",
+          "level": 3,
+          "label": {
+            "bn": "কীভাবে গৃহীত হল",
+            "en": "How it was adopted"
+          },
+          "value": {
+            "bn": "সব উপকূলীয় রাজ্য/কেন্দ্রশাসিত অঞ্চলের সম্মতি নিয়ে উপকূল সুরক্ষা ও উন্নয়ন উপদেষ্টা কমিটি (CPDAC) গ্রহণ করে; বন্দর, জাহাজ ও জলপথ মন্ত্রকের ২৯ এপ্রিল ২০২৫-এর সার্কুলারে ঘোষিত",
+            "en": "Accepted by the Coastal Protection and Development Advisory Committee (CPDAC) with the consent of all coastal States/UTs; promulgated by a Ministry of Ports, Shipping and Waterways circular of 29 April 2025"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "coastline_longest_state",
+          "level": 1,
+          "label": {
+            "bn": "সবচেয়ে দীর্ঘ উপকূল (রাজ্য)",
+            "en": "Longest coastline (state)"
+          },
+          "value": {
+            "bn": "গুজরাত: ২,৩৪০.৬২ কিমি (আগে ১,২১৪.৭ কিমি)",
+            "en": "Gujarat: 2,340.62 km (was 1,214.7 km)"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2025-12-04",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "coastline_longest_unit",
+          "level": 1,
+          "label": {
+            "bn": "সবচেয়ে দীর্ঘ উপকূল (সব মিলিয়ে)",
+            "en": "Longest coastline (all States/UTs)"
+          },
+          "value": {
+            "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ: ৩,০৮৩.৫ কিমি",
+            "en": "Andaman & Nicobar Islands: 3,083.5 km"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2025-12-04",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "coastline_second_third",
+          "level": 1,
+          "label": {
+            "bn": "রাজ্যের মধ্যে দ্বিতীয় ও তৃতীয়",
+            "en": "Second and third among states"
+          },
+          "value": {
+            "bn": "দ্বিতীয় তামিলনাড়ু (১,০৬৮.৬৯ কিমি), তৃতীয় অন্ধ্রপ্রদেশ (১,০৫৩.০৭ কিমি)",
+            "en": "Second Tamil Nadu (1,068.69 km), third Andhra Pradesh (1,053.07 km)"
+          },
+          "note": {
+            "bn": "পুরোনো হিসেবে অন্ধ্রপ্রদেশ ছিল দ্বিতীয় (৯৭৩.৭ কিমি), তামিলনাড়ু তৃতীয় (৯০৬.৯ কিমি)।",
+            "en": "In the old figures Andhra Pradesh was second (973.7 km) and Tamil Nadu third (906.9 km)."
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ],
+          "as_of": "2025-12-04",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "coastline_west_bengal",
+          "level": 1,
+          "label": {
+            "bn": "পশ্চিমবঙ্গের উপকূলরেখা",
+            "en": "West Bengal's coastline"
+          },
+          "value": {
+            "bn": "৭২১.০২ কিমি (আগে ১৫৭.৫ কিমি)",
+            "en": "721.02 km (was 157.5 km)"
+          },
+          "note": {
+            "bn": "প্রায় সাড়ে চার গুণ: অনুপাতে সবচেয়ে বেশি বেড়েছে।",
+            "en": "About four and a half times: the largest rise in proportion."
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2025-12-04",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "coastal_units",
+          "level": 2,
+          "label": {
+            "bn": "উপকূলবর্তী রাজ্য ও কেন্দ্রশাসিত অঞ্চল",
+            "en": "Coastal States and UTs"
+          },
+          "value": {
+            "bn": "৯টি রাজ্য (গুজরাত, মহারাষ্ট্র, গোয়া, কর্ণাটক, কেরল, তামিলনাড়ু, অন্ধ্রপ্রদেশ, ওড়িশা, পশ্চিমবঙ্গ) আর ৪টি কেন্দ্রশাসিত অঞ্চল (দাদরা ও নগর হাভেলি এবং দমন ও দিউ, পুদুচেরি, আন্দামান ও নিকোবর, লাক্ষাদ্বীপ)",
+            "en": "9 states (Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Odisha, West Bengal) and 4 UTs (Dadra & Nagar Haveli and Daman & Diu, Puducherry, Andaman & Nicobar, Lakshadweep)"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "old_textbook_figure",
+          "level": 2,
+          "label": {
+            "bn": "পুরোনো বইয়ের হিসেব",
+            "en": "The older textbook figure"
+          },
+          "value": {
+            "bn": "মূল ভূখণ্ডে ৬,১০০ কিমি; দ্বীপপুঞ্জসহ ৭,৫১৭ কিমি",
+            "en": "6,100 km on the mainland; 7,517 km with the islands"
+          },
+          "note": {
+            "bn": "নতুন হিসেব আসার আগের সংখ্যা; পুরোনো প্রশ্নের উত্তরে এটাই থাকে।",
+            "en": "The figure before the new measurement; older question papers use it."
+          },
+          "claims": [
+            "c16",
+            "c09"
+          ]
+        },
+        {
+          "id": "crz_unchanged",
+          "level": 3,
+          "label": {
+            "bn": "উপকূল নিয়ন্ত্রণ অঞ্চলে (CRZ) প্রভাব",
+            "en": "Effect on the Coastal Regulation Zone (CRZ)"
+          },
+          "value": {
+            "bn": "নেই: CRZ-এর সীমা ঠিক হয় হাই টাইড লাইন (HTL) ধরে, যা চিহ্নিত করে চেন্নাইয়ের ন্যাশনাল সেন্টার ফর সাসটেনেবল কোস্টাল ম্যানেজমেন্ট (NCSCM)",
+            "en": "None: CRZ limits follow the High Tide Line (HTL) demarcated by the National Centre for Sustainable Coastal Management (NCSCM), Chennai"
+          },
+          "claims": [
+            "c15"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "সবচেয়ে দীর্ঘ স্থলসীমান্ত বাংলাদেশের সঙ্গে (৪,০৯৬.৭ কিমি), দ্বিতীয় চীন; সবচেয়ে ছোট আফগানিস্তানের সঙ্গে (১০৬ কিমি, শুধু লাদাখ বরাবর)।"
+      },
+      {
+        "bn": "পশ্চিমবঙ্গ, সিকিম, অরুণাচলপ্রদেশ আর লাদাখ, এই চারটির প্রত্যেকটির সীমান্ত তিনটি দেশের সঙ্গে।"
+      },
+      {
+        "bn": "উপকূলরেখার প্রশ্নে কোন হিসেব চাইছে দেখো: পুরোনো ৭,৫১৬.৬ কিমি, নতুন ১১,০৯৮.৮১ কিমি।"
+      },
+      {
+        "bn": "রাজ্যের মধ্যে সবচেয়ে দীর্ঘ উপকূল গুজরাতের; সব রাজ্য ও কেন্দ্রশাসিত অঞ্চল ধরলে আন্দামান ও নিকোবর দ্বীপপুঞ্জের।"
+      },
+      {
+        "bn": "নতুন হিসেবে দ্বিতীয় তামিলনাড়ু, অন্ধ্রপ্রদেশ তৃতীয়; পুরোনো হিসেবে অন্ধ্রপ্রদেশ ছিল দ্বিতীয়।"
+      }
+    ],
+    "memory": {
+      "bn": "সীমান্ত বড় থেকে ছোট: বা-চী-পা-নে-মা-ভু-আ (বাংলাদেশ, চীন, পাকিস্তান, নেপাল, মায়ানমার, ভুটান, আফগানিস্তান)।"
+    },
+    "quick": [
+      {
+        "bn": "স্থলসীমান্ত: ৭টি দেশ, প্রায় ১৫,২০০ কিমি"
+      },
+      {
+        "bn": "উপকূলরেখা (নতুন): ১১,০৯৮.৮১ কিমি; গুজরাত ২,৩৪০.৬২ কিমি"
+      },
+      {
+        "bn": "পশ্চিমবঙ্গ: উপকূল ৭২১.০২ কিমি; সীমান্ত বাংলাদেশ, নেপাল, ভুটানের সঙ্গে"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "neighbours"
+      }
+    ],
+    "facts": []
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "physical_india"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Bangladesh - 4096.70 kms running along West Bengal, Assam, Meghalaya, Tripura and Mizoram."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Pakistan - 3323 kms running along Gujarat, Rajasthan, Punjab, Union Territory of Jammu & Kashmir and Union Territory of Ladakh."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "web page",
+      "quote": "China - 3488 kms running along Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Union Territory of Ladakh."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Nepal - 1751 kms running along Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Myanmar - 1643 kms running along Arunachal Pradesh, Nagaland, Manipur and Mizoram."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Bhutan - 699 kms running along Sikkim, West Bengal, Assam and Arunachal Pradesh."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "web page",
+      "quote": "Afghanistan - 106 kms running along Union Territory of Ladakh"
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 197",
+      "quote": "India is the seventh largest country in the world. It has land boundaries of 15,200 km and 6100km long coast line."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "page": "web page",
+      "quote": "The length of India’s coastline of 7516.6 km has been re-assessed to 11098.81 km by National Hydrographic Office (NHO) in coordination with Survey of India (SoI) as per the latest terms of references provided by National Security Council Secretariat (NSCS)."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "page": "web page",
+      "quote": "The updated measurements were carried out using modern GIS software and high-resolution data of High-Water Line (HWL) based on latest surveys thereby capturing more intricate details."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "page": "web page",
+      "quote": "Coastal Protection and Development Advisory Committee (CPDAC) accepted the revised coastline length of India after obtaining concurrence from all coastal States/UTs. Based on the report published by Survey of India, the revised length of coastline was promulgated by Ministry of Ports Shipping and Waterways (MoPSW) circular dated 29 th April 2025."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "page": "web page (table)",
+      "quote": "State / UT Old Coastline (km) Revised Coastline (km) Gujarat 1,214.70 2,340.62 Tamil Nadu 906.9 1,068.69 Andhra Pradesh 973.7 1,053.07 Maharashtra 652.6 877.97 West Bengal 157.5 721.02 Kerala 569.7 600.15 Odisha 476.4 574.71 Karnataka 280 343.3 Goa 160.50 193.95 Daman & Diu 54.38 Andaman & Nicobar Islands 1,962.00 3,083.50 Lakshadweep 132 144.8 Puducherry 30.60 42.65 Total (India) 7,516.6 11,098.81"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "page": "web page",
+      "quote": "In view of the revision of the length of coastline across the country, the length of Andhra Pradesh’s coastline has become third in position."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "page": "web page",
+      "quote": "The revised coastline length of 11,098.81 km does not affect areas covered under the CRZ regulations, as CRZ boundaries are determined solely on the basis of the actual High Tide Line (HTL) demarcated by the National Centre for Sustainable Coastal Management (NCSCM), Chennai"
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "page": "p. 5",
+      "quote": "This has provided the country with a coastline of 6,100 km in the mainland and 7,517 km in the entire geographical coast of the mainland plus the island groups Andaman and Nicobar located in the Bay of Bengal and the Lakshadweep in the Arabian Sea."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Border Management-I Division: India's land borders",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.mha.gov.in/border-management-i-division",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Parliament Question: Coastline of the Country (Ministry of Earth Sciences, 4 December 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198800",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Social Science (213), Lesson 9: Physiography of India",
+      "publisher": "National Institute of Open Schooling (NIOS)",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://digital.nios.ac.in/content/213en/Lesson-09.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 1: India — Location (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote found word for word (scripts/content/checkIndiaQuotes.py) in the MHA page and PIB release saved on 2026-12-22, the NIOS lesson PDF and the NCERT PDF; NIOS page numbers are the printed ones. Derived, not quoted: the 15,106.7 km sum of the seven MHA lengths, the states touching two or three countries, the 18 border states/UTs, the coastal States/UTs list and West Bengal's ~4.6× rise (all from the quoted lists and table). The Daman & Diu row has one figure, 54.38 km: the revised total only adds up with it, so it is the new figure and no old one is given."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

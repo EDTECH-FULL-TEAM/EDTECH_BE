@@ -45,7 +45,7 @@ async function previewOf(req) {
 }
 
 function noStoreIfPreview(res, preview) {
-  res.set('Cache-Control', preview ? 'private, no-store' : 'public, max-age=300, stale-while-revalidate=900');
+  res.set('Cache-Control', preview ? 'private, no-store' : 'public, max-age=60, stale-while-revalidate=60');
 }
 
 router.get('/:book', validate({ params: z.object({ book: bookParam }), query: previewQuery }), async (req, res) => {

@@ -1,0 +1,547 @@
+{
+  "id": "forest_types",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": { "bn": "ভারতের স্বাভাবিক উদ্ভিদ ও বনের প্রকার", "en": "Natural vegetation and forest types of India" },
+  "summary": {
+    "bn": "বৃষ্টি, উষ্ণতা আর উচ্চতা অনুযায়ী ভারতের বন পাঁচ ভাগে: চিরসবুজ, পর্ণমোচী, কাঁটাবন, পার্বত্য বন ও ম্যানগ্রোভ। কোন বন কোথায়, কত বৃষ্টিতে, কোন গাছ, আর বনাচ্ছাদনের সাম্প্রতিক হিসাব।",
+    "en": "India's forests fall into five groups by rainfall, temperature and altitude: evergreen, deciduous, thorn, montane and mangrove. Where each grows, at what rainfall, with which trees, and the latest forest-cover figures."
+  },
+  "tags": ["forests", "vegetation", "mangroves", "forest_cover"],
+  "images": [{
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Inside_Pichavaram_Mangrove_Forest.jpg/960px-Inside_Pichavaram_Mangrove_Forest.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inside_Pichavaram_Mangrove_Forest.jpg",
+    "alt": { "bn": "তামিলনাড়ুর পিচাভরম ম্যানগ্রোভ অরণ্যের ভিতরের দৃশ্য" },
+    "caption": { "bn": "পিচাভরমের ম্যানগ্রোভ বন ভারতের উপকূলীয় অরণ্যের উদাহরণ।" },
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0"
+  }],
+  "groups": [
+    {
+      "id": "overview",
+      "title": { "bn": "মূল ধারণা", "en": "Basics" },
+      "items": [
+        {
+          "id": "natural_vegetation", "level": 1,
+          "label": { "bn": "স্বাভাবিক উদ্ভিদ কাকে বলে", "en": "What natural vegetation is" },
+          "value": {
+            "bn": "যে উদ্ভিদ-সমাজ দীর্ঘকাল অবিচলিত থেকে জলবায়ু ও মাটির সঙ্গে যতটা সম্ভব মানিয়ে নিয়েছে",
+            "en": "A plant community left undisturbed for a long time, so that its species adjust to climate and soil as fully as possible"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "variety", "level": 1,
+          "label": { "bn": "অঞ্চলভেদে উদ্ভিদ", "en": "Vegetation by region" },
+          "value": {
+            "bn": "হিমালয়ের উঁচু অংশে নাতিশীতোষ্ণ উদ্ভিদ; পশ্চিমঘাট ও আন্দামান-নিকোবরে ক্রান্তীয় বৃষ্টি-অরণ্য; বদ্বীপ অঞ্চলে ক্রান্তীয় বন ও ম্যানগ্রোভ; রাজস্থানের মরু ও অর্ধ-মরু অঞ্চলে ক্যাকটাস, ঝোপঝাড় ও কাঁটাগাছ",
+            "en": "Temperate vegetation on the Himalayan heights; tropical rain forests in the Western Ghats and the Andaman and Nicobar Islands; tropical forests and mangroves in the deltas; cacti, bushes and thorny plants in the deserts of Rajasthan"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "five_types", "level": 1,
+          "label": { "bn": "বনের পাঁচ প্রকার", "en": "Five forest types" },
+          "value": {
+            "bn": "১. ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ, ২. ক্রান্তীয় পর্ণমোচী, ৩. ক্রান্তীয় কাঁটাবন, ৪. পার্বত্য বন, ৫. উপকূলীয় ও জলাভূমির বন",
+            "en": "1. Tropical evergreen and semi-evergreen, 2. tropical deciduous, 3. tropical thorn, 4. montane, 5. littoral and swamp"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "basis", "level": 2,
+          "label": { "bn": "ভাগ করার ভিত্তি", "en": "Basis of the division" },
+          "value": { "bn": "প্রধান উদ্ভিদের ধরন ও জলবায়ু অঞ্চল", "en": "Predominant vegetation type and climatic region" },
+          "claims": ["c03"]
+        }
+      ]
+    },
+    {
+      "id": "evergreen",
+      "title": { "bn": "ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ বন", "en": "Tropical evergreen and semi-evergreen forests" },
+      "items": [
+        {
+          "id": "evergreen_where", "level": 1,
+          "label": { "bn": "কোথায়", "en": "Where" },
+          "value": {
+            "bn": "পশ্চিমঘাটের পশ্চিম ঢাল, উত্তর-পূর্বের পাহাড় এবং আন্দামান ও নিকোবর দ্বীপপুঞ্জ",
+            "en": "The western slope of the Western Ghats, the hills of the north-east and the Andaman and Nicobar Islands"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "evergreen_climate", "level": 1,
+          "label": { "bn": "বৃষ্টি ও উষ্ণতা", "en": "Rainfall and temperature" },
+          "value": {
+            "bn": "উষ্ণ ও আর্দ্র অঞ্চল; বার্ষিক বৃষ্টি ২০০ সেমির বেশি, গড় বার্ষিক উষ্ণতা ২২° সে.-এর বেশি",
+            "en": "Warm and humid areas; annual rainfall over 200 cm, mean annual temperature above 22 °C"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "evergreen_layers", "level": 2,
+          "label": { "bn": "গঠন", "en": "Structure" },
+          "value": {
+            "bn": "স্তরে স্তরে সাজানো: মাটির কাছে ঝোপ ও লতা, তারপর খাটো গাছ, ওপরে লম্বা গাছ; গাছ ৬০ মিটার বা তারও বেশি উঁচু হয়",
+            "en": "Well stratified: shrubs and creepers near the ground, then short trees, then tall trees; trees reach 60 m or more"
+          },
+          "claims": ["c05"]
+        },
+        {
+          "id": "evergreen_green", "level": 2,
+          "label": { "bn": "সারা বছর সবুজ কেন", "en": "Why green all year" },
+          "value": {
+            "bn": "পাতা ঝরা, ফুল ফোটা ও ফল ধরার কোনো নির্দিষ্ট সময় নেই",
+            "en": "There is no fixed time for shedding leaves, flowering and fruiting"
+          },
+          "claims": ["c06"]
+        },
+        {
+          "id": "evergreen_trees", "level": 2,
+          "label": { "bn": "প্রধান গাছ", "en": "Main trees" },
+          "value": { "bn": "রোজউড, মেহগনি, আইনি, আবলুস", "en": "Rosewood, mahogany, aini, ebony" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "semi_evergreen", "level": 2,
+          "label": { "bn": "আধা-চিরসবুজ বন", "en": "Semi-evergreen forests" },
+          "value": {
+            "bn": "একই অঞ্চলের কম বৃষ্টির অংশে; চিরসবুজ ও আর্দ্র পর্ণমোচী গাছের মিশ্রণ, নিচের লতা চিরসবুজ ভাব দেয়; প্রধান গাছ হোয়াইট সিডার, হোলক ও কাইল",
+            "en": "In the less rainy parts of the same regions; a mix of evergreen and moist deciduous trees, with climbers giving an evergreen look; white cedar, hollock and kail"
+          },
+          "claims": ["c07"]
+        }
+      ]
+    },
+    {
+      "id": "deciduous",
+      "title": { "bn": "ক্রান্তীয় পর্ণমোচী (মৌসুমি) বন", "en": "Tropical deciduous (monsoon) forests" },
+      "items": [
+        {
+          "id": "deciduous_widespread", "level": 1,
+          "label": { "bn": "বিস্তার", "en": "Extent" },
+          "value": {
+            "bn": "ভারতের সবচেয়ে বিস্তৃত বন; এর আরেক নাম মৌসুমি বন; বার্ষিক বৃষ্টি ৭০–২০০ সেমি",
+            "en": "The most widespread forests of India, also called monsoon forests; rainfall 70–200 cm"
+          },
+          "claims": ["c09"]
+        },
+        {
+          "id": "deciduous_two", "level": 1,
+          "label": { "bn": "দুই ভাগ", "en": "Two kinds" },
+          "value": { "bn": "জলের প্রাপ্যতা অনুযায়ী আর্দ্র পর্ণমোচী ও শুষ্ক পর্ণমোচী", "en": "Moist and dry deciduous, by availability of water" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "moist_where", "level": 2,
+          "label": { "bn": "আর্দ্র পর্ণমোচী: কোথায়", "en": "Moist deciduous: where" },
+          "value": {
+            "bn": "বৃষ্টি ১০০–২০০ সেমি; উত্তর-পূর্বের রাজ্যে হিমালয়ের পাদদেশ বরাবর, পশ্চিমঘাটের পূর্ব ঢাল ও ওড়িশা",
+            "en": "Rainfall 100–200 cm; the north-eastern states along the Himalayan foothills, the eastern slopes of the Western Ghats and Odisha"
+          },
+          "claims": ["c10"]
+        },
+        {
+          "id": "moist_trees", "level": 2,
+          "label": { "bn": "আর্দ্র পর্ণমোচী: প্রধান গাছ", "en": "Moist deciduous: main trees" },
+          "value": { "bn": "সেগুন, শাল, শিশু, হুরা, মহুয়া, আমলকী, শিমুল, কুসুম ও চন্দন", "en": "Teak, sal, shisham, hurra, mahua, amla, semul, kusum and sandalwood" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "dry_where", "level": 2,
+          "label": { "bn": "শুষ্ক পর্ণমোচী: কোথায়", "en": "Dry deciduous: where" },
+          "value": {
+            "bn": "বৃষ্টি ৭০–১০০ সেমি; দেশের বিস্তীর্ণ এলাকা: উপদ্বীপের বেশি বৃষ্টির অংশ এবং উত্তরপ্রদেশ ও বিহারের সমভূমি",
+            "en": "Rainfall 70–100 cm; vast areas: the rainier parts of the Peninsula and the plains of Uttar Pradesh and Bihar"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "dry_transition", "level": 3,
+          "label": { "bn": "শুষ্ক পর্ণমোচীর দুই প্রান্ত", "en": "Margins of the dry deciduous belt" },
+          "value": {
+            "bn": "আর্দ্র প্রান্তে আর্দ্র পর্ণমোচীতে আর শুষ্ক প্রান্তে কাঁটাবনে মিশে যায়",
+            "en": "It grades into moist deciduous forest on the wetter side and into thorn forest on the drier side"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "parkland", "level": 3,
+          "label": { "bn": "পার্কল্যান্ড দৃশ্য", "en": "Parkland landscape" },
+          "value": {
+            "bn": "উপদ্বীপীয় মালভূমি ও উত্তর ভারতের সমভূমির বেশি বৃষ্টির অংশে খোলা জমিতে ঘাসের মাঝে সেগুন ও অন্য গাছ; শুষ্ক ঋতুতে সব পাতা ঝরে, বন তখন নগ্ন গাছে ভরা বিস্তীর্ণ তৃণভূমির মতো",
+            "en": "In the wetter parts of the Peninsular plateau and the northern plain, teak and other trees stand in open grassy stretches; in the dry season all leaves fall and the forest looks like a vast grassland with naked trees"
+          },
+          "claims": ["c12"]
+        },
+        {
+          "id": "dry_trees", "level": 2,
+          "label": { "bn": "শুষ্ক পর্ণমোচী: প্রধান গাছ", "en": "Dry deciduous: main trees" },
+          "value": { "bn": "তেন্দু, পলাশ, অমলতাস, বেল, খয়ের, অ্যাক্সেলউড", "en": "Tendu, palas, amaltas, bel, khair, axlewood" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "rajasthan_scanty", "level": 3,
+          "label": { "bn": "পশ্চিম ও দক্ষিণ রাজস্থান", "en": "Western and southern Rajasthan" },
+          "value": { "bn": "কম বৃষ্টি ও অতিরিক্ত পশুচারণে উদ্ভিদ খুবই কম", "en": "Very scanty vegetation because of low rainfall and overgrazing" },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "thorn",
+      "title": { "bn": "ক্রান্তীয় কাঁটাবন", "en": "Tropical thorn forests" },
+      "items": [
+        {
+          "id": "thorn_rain", "level": 1,
+          "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
+          "value": { "bn": "৫০ সেমির কম; নানা রকম ঘাস ও ঝোপ", "en": "Less than 50 cm; a variety of grasses and shrubs" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "thorn_where", "level": 2,
+          "label": { "bn": "কোথায়", "en": "Where" },
+          "value": {
+            "bn": "দক্ষিণ-পশ্চিম পাঞ্জাব, হরিয়ানা, রাজস্থান, গুজরাত, মধ্যপ্রদেশ ও উত্তরপ্রদেশের আধা-শুষ্ক অঞ্চল",
+            "en": "Semi-arid parts of south-west Punjab, Haryana, Rajasthan, Gujarat, Madhya Pradesh and Uttar Pradesh"
+          },
+          "claims": ["c14"]
+        },
+        {
+          "id": "thorn_look", "level": 2,
+          "label": { "bn": "চেহারা ও গাছ", "en": "Look and trees" },
+          "value": {
+            "bn": "বছরের বেশিরভাগ সময় গাছ পাতাহীন, দেখতে ঝোপঝাড়ের মতো; বাবলা, কুল, বুনো খেজুর, খয়ের, নিম, খেজরি, পলাশ; নিচে ২ মিটার পর্যন্ত গুচ্ছ ঘাস",
+            "en": "Leafless most of the year, looking like scrub; babool, ber, wild date palm, khair, neem, khejri, palas; tussocky grass up to 2 m as undergrowth"
+          },
+          "claims": ["c15"]
+        }
+      ]
+    },
+    {
+      "id": "montane",
+      "title": { "bn": "পার্বত্য বন", "en": "Montane forests" },
+      "items": [
+        {
+          "id": "altitude_rule", "level": 1,
+          "label": { "bn": "উচ্চতার নিয়ম", "en": "The altitude rule" },
+          "value": {
+            "bn": "উচ্চতা বাড়লে উষ্ণতা কমে, তাই উদ্ভিদও বদলায়; পার্বত্য বন দুই ধরনের: উত্তরের ও দক্ষিণের",
+            "en": "Temperature falls with altitude, so vegetation changes; montane forests are northern or southern"
+          },
+          "claims": ["c16"]
+        },
+        {
+          "id": "himalaya_belts", "level": 2,
+          "label": { "bn": "হিমালয়ের স্তর", "en": "Himalayan belts" },
+          "value": {
+            "bn": "উচ্চতা অনুযায়ী ক্রান্তীয় থেকে তুন্দ্রা পর্যন্ত: পাদদেশে পর্ণমোচী বন, ১,০০০–২,০০০ মিটারে আর্দ্র নাতিশীতোষ্ণ বন",
+            "en": "From tropical to tundra with altitude: deciduous forest in the foothills, wet temperate forest at 1,000–2,000 m"
+          },
+          "claims": ["c17"]
+        },
+        {
+          "id": "oak_chestnut", "level": 2,
+          "label": { "bn": "ওক ও চেস্টনাট", "en": "Oak and chestnut" },
+          "value": {
+            "bn": "উত্তর-পূর্ব ভারতের উঁচু পাহাড়, পশ্চিমবঙ্গের পাহাড়ি অঞ্চল ও উত্তরাঞ্চলে চওড়াপাতার চিরসবুজ গাছ, যেমন ওক ও চেস্টনাট",
+            "en": "Evergreen broad-leaved trees such as oak and chestnut dominate the higher hills of north-east India, the hills of West Bengal and Uttaranchal"
+          },
+          "claims": ["c18"]
+        },
+        {
+          "id": "chir_pine", "level": 2,
+          "label": { "bn": "পাইন বন", "en": "Pine forests" },
+          "value": { "bn": "১,৫০০–১,৭৫০ মিটারে; চির পাইন বাণিজ্যিকভাবে খুব দরকারি গাছ", "en": "At 1,500–1,750 m; chir pine is a very useful commercial tree" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "deodar", "level": 2,
+          "label": { "bn": "দেওদার", "en": "Deodar" },
+          "value": {
+            "bn": "অত্যন্ত মূল্যবান স্থানীয় (endemic) প্রজাতি, মূলত হিমালয়ের পশ্চিম অংশে; টেকসই কাঠ, প্রধানত নির্মাণকাজে লাগে",
+            "en": "A highly valued endemic species, mainly in the western Himalaya; a durable wood used mainly in construction"
+          },
+          "claims": ["c19"]
+        },
+        {
+          "id": "chinar_walnut", "level": 3,
+          "label": { "bn": "চিনার ও আখরোট", "en": "Chinar and walnut" },
+          "value": { "bn": "কাশ্মীরের বিখ্যাত হস্তশিল্পের কাঠ এই অঞ্চলের গাছ থেকেই", "en": "They sustain the famous Kashmir handicrafts and belong to this zone" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "blue_pine", "level": 3,
+          "label": { "bn": "ব্লু পাইন ও স্প্রুস", "en": "Blue pine and spruce" },
+          "value": { "bn": "২,২২৫–৩,০৪৮ মিটার উচ্চতায়", "en": "At 2,225–3,048 m" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "alpine", "level": 2,
+          "label": { "bn": "আল্পাইন বন ও তৃণভূমি", "en": "Alpine forests and pastures" },
+          "value": {
+            "bn": "আরও ওপরে আল্পাইন বন ও তৃণভূমি; ৩,০০০–৪,০০০ মিটারে সিলভার ফার, জুনিপার, পাইন, বার্চ ও রডোডেনড্রন",
+            "en": "Higher up, alpine forests and pastures; silver fir, juniper, pine, birch and rhododendron at 3,000–4,000 m"
+          },
+          "claims": ["c21"]
+        },
+        {
+          "id": "transhumance", "level": 3,
+          "label": { "bn": "ঋতুভিত্তিক পশুচারণ (transhumance)", "en": "Transhumance" },
+          "value": { "bn": "গুজ্জর, বকরওয়াল, ভোটিয়া ও গদ্দি জনজাতি এই তৃণভূমি ব্যাপকভাবে ব্যবহার করে", "en": "The Gujjars, Bakarwals, Bhotiyas and Gaddis use these pastures extensively" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "slopes_tundra", "level": 3,
+          "label": { "bn": "দক্ষিণ ঢাল বনাম উত্তর ঢাল", "en": "South slope versus north slope" },
+          "value": {
+            "bn": "হিমালয়ের দক্ষিণ ঢালে বৃষ্টি বেশি বলে উদ্ভিদ ঘন, উত্তরমুখী ঢাল শুষ্ক; সবচেয়ে উঁচুতে মস ও লাইকেন, অর্থাৎ তুন্দ্রা উদ্ভিদ",
+            "en": "The southern slopes are more densely vegetated because they get more precipitation than the drier north-facing slopes; at the top, mosses and lichens form tundra vegetation"
+          },
+          "claims": ["c22"]
+        },
+        {
+          "id": "southern_montane", "level": 2,
+          "label": { "bn": "দক্ষিণের পার্বত্য বন", "en": "Southern montane forests" },
+          "value": {
+            "bn": "পশ্চিমঘাট, বিন্ধ্য ও নীলগিরিতে; ক্রান্তীয় অঞ্চলের কাছে ও মাত্র ১,৫০০ মিটার উঁচু বলে ওপরে নাতিশীতোষ্ণ, নিচে উপক্রান্তীয় উদ্ভিদ (বিশেষত কেরল, তামিলনাড়ু ও কর্ণাটকের পশ্চিমঘাটে)",
+            "en": "In the Western Ghats, the Vindhyas and the Nilgiris; being near the tropics and only 1,500 m high, temperate above and subtropical below (especially in the Western Ghats of Kerala, Tamil Nadu and Karnataka)"
+          },
+          "claims": ["c23"]
+        },
+        {
+          "id": "sholas", "level": 2,
+          "label": { "bn": "শোলা বন", "en": "Sholas" },
+          "value": {
+            "bn": "নীলগিরি, আনাইমালাই ও পালনি পাহাড়ের নাতিশীতোষ্ণ বন; অর্থকরী গাছ ম্যাগনোলিয়া, লরেল, সিঙ্কোনা ও ওয়াটল; এমন বন সাতপুরা ও মাইকাল পর্বতেও আছে",
+            "en": "The temperate forests of the Nilgiri, Anaimalai and Palani hills; useful trees include magnolia, laurel, cinchona and wattle; similar forests occur in the Satpura and Maikal ranges"
+          },
+          "claims": ["c24"]
+        },
+        {
+          "id": "oak_to_pine", "level": 3,
+          "label": { "bn": "ব্রিটিশ আমলে বনের বদল", "en": "Forests changed under British rule" },
+          "value": {
+            "bn": "গাড়োয়াল ও কুমায়ুনের ওক বনের জায়গায় রেলপথের প্রয়োজনে চির পাইন লাগানো হয়; চা, রবার ও কফি বাগানের জন্যও বন সাফ হয়",
+            "en": "Oak forests in Garhwal and Kumaon were replaced by chir pine needed for railway lines; forests were also cleared for tea, rubber and coffee plantations"
+          },
+          "claims": ["c08"]
+        }
+      ]
+    },
+    {
+      "id": "littoral",
+      "title": { "bn": "উপকূলীয় ও জলাভূমির বন", "en": "Littoral and swamp forests" },
+      "items": [
+        {
+          "id": "mangrove_habitat", "level": 1,
+          "label": { "bn": "ম্যানগ্রোভ কোথায় জন্মায়", "en": "Where mangroves grow" },
+          "value": {
+            "bn": "উপকূলের লবণাক্ত জলাভূমি, জোয়ারের খাঁড়ি, কাদাচর ও মোহনায়; গাছগুলি লবণ সহ্য করতে পারে, বহু পাখির আশ্রয়",
+            "en": "In coastal salt marshes, tidal creeks, mud flats and estuaries; salt-tolerant plants that shelter many birds"
+          },
+          "claims": ["c25", "c26"]
+        },
+        {
+          "id": "mangrove_best", "level": 1,
+          "label": { "bn": "ম্যানগ্রোভ সবচেয়ে উন্নত", "en": "Best-developed mangroves" },
+          "value": {
+            "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ এবং পশ্চিমবঙ্গের সুন্দরবন; এ ছাড়া মহানদী, গোদাবরী ও কৃষ্ণার বদ্বীপ",
+            "en": "The Andaman and Nicobar Islands and the Sundarbans of West Bengal; also the Mahanadi, Godavari and Krishna deltas"
+          },
+          "claims": ["c38"]
+        },
+        {
+          "id": "mangrove_area", "level": 2,
+          "label": { "bn": "ম্যানগ্রোভের আয়তন", "en": "Mangrove area" },
+          "value": { "bn": "৪,৯৯২ বর্গ কিমি", "en": "4,992 sq km" },
+          "note": { "bn": "দখলের চাপে এই বনও সংকটে, তাই সংরক্ষণ দরকার।", "en": "These forests too are being encroached upon and need conservation." },
+          "claims": ["c27", "c33", "c38"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "ramsar_first", "level": 2,
+          "label": { "bn": "রামসার কনভেনশনে সুরক্ষিত দুই স্থান", "en": "Two Ramsar-protected sites" },
+          "value": {
+            "bn": "চিল্কা হ্রদ (ওড়িশা) ও কেওলাদেও জাতীয় উদ্যান (ভরতপুর), জলচর পাখির আবাস হিসেবে",
+            "en": "Chilika Lake (Odisha) and Keoladeo National Park (Bharatpur), as water-fowl habitats"
+          },
+          "claims": ["c28"]
+        },
+        {
+          "id": "wetland_groups", "level": 3,
+          "label": { "bn": "জলাভূমির আট শ্রেণি (কয়েকটি)", "en": "Eight groups of wetlands (some)" },
+          "value": {
+            "bn": "দাক্ষিণাত্য মালভূমির জলাধার; রাজস্থান, গুজরাত ও কচ্ছ উপসাগরের লবণাক্ত বিস্তার; পূর্ব উপকূলের বদ্বীপ-জলাভূমি ও উপহ্রদ (চিল্কা); গাঙ্গেয় সমভূমির মিঠাজলের জলা; ব্রহ্মপুত্রের প্লাবনভূমি; কাশ্মীর ও লাদাখের হ্রদ; আন্দামান-নিকোবরের ম্যানগ্রোভ",
+            "en": "Deccan reservoirs; the saline expanses of Rajasthan, Gujarat and the Gulf of Kachchh; east-coast delta wetlands and lagoons (Chilika); Gangetic freshwater marshes; Brahmaputra floodplains; lakes of Kashmir and Ladakh; mangroves of the Andaman and Nicobar Islands"
+          },
+          "claims": ["c29"]
+        }
+      ]
+    },
+    {
+      "id": "forest_cover",
+      "title": { "bn": "বনাচ্ছাদনের হিসাব (ISFR ২০২৩)", "en": "Forest cover figures (ISFR 2023)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: বনাচ্ছাদন সবচেয়ে বেশি (আয়তনে, ২০২৩): মধ্যপ্রদেশ ৭৭,০৭৩ বর্গ কিমি, অরুণাচলপ্রদেশ ৬৫,৮৮২ বর্গ কিমি, ছত্তিশগড় ৫৫,৮১২ বর্গ কিমি।", "en": "Picture: Largest forest cover by area (2023): Madhya Pradesh 77,073 sq km, Arunachal Pradesh 65,882 sq km, Chhattisgarh 55,812 sq km." },
+        "caption": { "bn": "বনাচ্ছাদন সবচেয়ে বেশি (আয়তনে, ২০২৩); দণ্ডের মাপ অনুপাতে।", "en": "Largest forest cover by area (2023); bars in proportion." },
+        "claims": ["c34"],
+        "data": {
+          "unit": { "bn": "বর্গ কিলোমিটার", "en": "square kilometres" },
+          "rows": [
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 77073, "value_text": {"bn": "৭৭,০৭৩ বর্গ কিমি", "en": "77,073 sq km"}, "mark": true },
+            { "label": {"bn": "অরুণাচলপ্রদেশ", "en": "Arunachal Pradesh"}, "value": 65882, "value_text": {"bn": "৬৫,৮৮২ বর্গ কিমি", "en": "65,882 sq km"} },
+            { "label": {"bn": "ছত্তিশগড়", "en": "Chhattisgarh"}, "value": 55812, "value_text": {"bn": "৫৫,৮১২ বর্গ কিমি", "en": "55,812 sq km"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "isfr", "level": 2,
+          "label": { "bn": "কে মাপে, কত দিন পরপর", "en": "Who measures it, how often" },
+          "value": {
+            "bn": "ভারতীয় বন সমীক্ষা (FSI) ১৯৮৭ থেকে প্রতি দুই বছরে 'ইন্ডিয়া স্টেট অফ ফরেস্ট রিপোর্ট' (ISFR) প্রকাশ করে; ISFR ২০২৩ এই ধারার ১৮তম রিপোর্ট",
+            "en": "The Forest Survey of India has published the India State of Forest Report every two years since 1987; ISFR 2023 is the 18th"
+          },
+          "claims": ["c30", "c31"]
+        },
+        {
+          "id": "cover_total", "level": 2,
+          "label": { "bn": "বন ও বৃক্ষাচ্ছাদন", "en": "Forest and tree cover" },
+          "value": {
+            "bn": "মোট ৮,২৭,৩৫৭ বর্গ কিমি, দেশের ভৌগোলিক এলাকার ২৫.১৭%; এর মধ্যে বনাচ্ছাদন ৭,১৫,৩৪৩ বর্গ কিমি (২১.৭৬%), বৃক্ষাচ্ছাদন ১,১২,০১৪ বর্গ কিমি (৩.৪১%)",
+            "en": "8,27,357 sq km, 25.17% of the geographical area: forest cover 7,15,343 sq km (21.76%), tree cover 1,12,014 sq km (3.41%)"
+          },
+          "claims": ["c32"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_area", "level": 2,
+          "label": { "bn": "আয়তনে সবচেয়ে বেশি বনাচ্ছাদন", "en": "Largest forest cover by area" },
+          "value": {
+            "bn": "মধ্যপ্রদেশ (৭৭,০৭৩ বর্গ কিমি), তারপর অরুণাচলপ্রদেশ (৬৫,৮৮২) ও ছত্তিশগড় (৫৫,৮১২)",
+            "en": "Madhya Pradesh (77,073 sq km), then Arunachal Pradesh (65,882) and Chhattisgarh (55,812)"
+          },
+          "claims": ["c34"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_area_with_trees", "level": 3,
+          "label": { "bn": "বন ও বৃক্ষাচ্ছাদন মিলিয়ে শীর্ষ তিন", "en": "Top three for forest and tree cover together" },
+          "value": {
+            "bn": "মধ্যপ্রদেশ (৮৫,৭২৪ বর্গ কিমি), অরুণাচলপ্রদেশ (৬৭,০৮৩) ও মহারাষ্ট্র (৬৫,৩৮৩)",
+            "en": "Madhya Pradesh (85,724 sq km), Arunachal Pradesh (67,083) and Maharashtra (65,383)"
+          },
+          "claims": ["c35"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "top_percent", "level": 2,
+          "label": { "bn": "এলাকার শতাংশে সবচেয়ে বেশি বনাচ্ছাদন", "en": "Highest forest cover as a share of area" },
+          "value": {
+            "bn": "লাক্ষাদ্বীপ (৯১.৩৩%), তারপর মিজোরাম (৮৫.৩৪%) ও আন্দামান ও নিকোবর দ্বীপপুঞ্জ (৮১.৬২%)",
+            "en": "Lakshadweep (91.33%), then Mizoram (85.34%) and the Andaman and Nicobar Islands (81.62%)"
+          },
+          "claims": ["c36"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "above_33", "level": 3,
+          "label": { "bn": "৩৩%-এর বেশি বনাচ্ছাদন", "en": "Above 33% forest cover" },
+          "value": {
+            "bn": "১৯টি রাজ্য/কেন্দ্রশাসিত অঞ্চলে; এর মধ্যে মিজোরাম, লাক্ষাদ্বীপ, আন্দামান ও নিকোবর, অরুণাচলপ্রদেশ, নাগাল্যান্ড, মেঘালয়, ত্রিপুরা ও মণিপুর, এই ৮টিতে ৭৫%-এর বেশি",
+            "en": "19 states/UTs; eight of them (Mizoram, Lakshadweep, Andaman and Nicobar, Arunachal Pradesh, Nagaland, Meghalaya, Tripura, Manipur) above 75%"
+          },
+          "claims": ["c37"],
+          "as_of": "2023", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "ভারতে সবচেয়ে বিস্তৃত বন ক্রান্তীয় পর্ণমোচী (মৌসুমি) বন, চিরসবুজ বন নয়।" },
+      { "bn": "চন্দন আর্দ্র পর্ণমোচী বনের গাছ, চিরসবুজ বনের নয়।" },
+      { "bn": "শোলা দক্ষিণের পার্বত্য বন (নীলগিরি, আনাইমালাই, পালনি), হিমালয়ের নয়।" },
+      { "bn": "পশ্চিমঘাটের পশ্চিম ঢালে চিরসবুজ, পূর্ব ঢালে আর্দ্র পর্ণমোচী বন।" },
+      { "bn": "আয়তনে বনাচ্ছাদনে তৃতীয় ছত্তিশগড়, কিন্তু বন ও বৃক্ষাচ্ছাদন মিলিয়ে তৃতীয় মহারাষ্ট্র; শতাংশে প্রথম লাক্ষাদ্বীপ, রাজ্যের মধ্যে মিজোরাম।" }
+    ],
+    "memory": { "bn": "বৃষ্টির সিঁড়ি: ২০০-র বেশি চিরসবুজ, ১০০–২০০ আর্দ্র পর্ণমোচী, ৭০–১০০ শুষ্ক পর্ণমোচী, ৫০-এর কম কাঁটাবন।" },
+    "quick": [
+      { "bn": "চিরসবুজ: পশ্চিমঘাটের পশ্চিম ঢাল, উত্তর-পূর্ব, আন্দামান-নিকোবর" },
+      { "bn": "দেওদার: পশ্চিম হিমালয়; চির পাইন: ১,৫০০–১,৭৫০ মিটার" },
+      { "bn": "ম্যানগ্রোভ: ৪,৯৯২ বর্গ কিমি (ISFR ২০২৩)" },
+      { "bn": "ISFR ২০২৩: বন ও বৃক্ষাচ্ছাদন ২৫.১৭%, বনাচ্ছাদন ২১.৭৬%" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "forests" },
+      { "book": "geography", "chapter": "GEO-13", "section": "forests" }
+    ]
+  },
+  "practice": { "topic": "geography", "subtopic": "climate_soil" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 42", "quote": "Natural vegetation refers to a plant community that has been left undisturbed over a long time, so as to allow its individual species to adjust themselves to climate and soil conditions as fully as possible." },
+    { "id": "c02", "source": "s1", "page": "p. 42", "quote": "Himalayan heights are marked with temperate vegetation; the Western Ghats and the Andaman Nicobar Islands have tropical rain forests, the deltaic regions have tropical forests and mangroves; the desert and semi desert areas of Rajasthan are known for cactii, a wide variety of bushes and thorny vegetation." },
+    { "id": "c03", "source": "s1", "page": "p. 42", "quote": "On the basis of certain common features such as predominant vegetation type and climatic regions, Indian forests can be divided into the following groups: TYPES OF FORESTS (i) Tropical Evergreen and Semi Evergreen forests (ii) Tropical Deciduous forests (iii) Tropical Thorn forests (iv) Montane forests (v) Littoral and Swamp forests." },
+    { "id": "c04", "source": "s1", "page": "p. 42", "quote": "These forests are found in the western slope of the Western Ghats, hills of the northeastern region and the Andaman and Nicobar Islands. They are found in warm and humid areas with an annual precipitation of over 200 cm and mean annual temperature above 22oC." },
+    { "id": "c05", "source": "s1", "page": "p. 42", "quote": "Tropical evergreen forests are well stratified, with layers closer to the ground and are covered with shrubs and creepers, with short structured trees followed by tall variety of trees. In these forests, trees reach great heights up to 60 m or above." },
+    { "id": "c06", "source": "s1", "page": "p. 42", "quote": "There is no definite time for trees to shed their leaves, flowering and fruition. As such these forests appear green all the year round. Species found in these forests include rosewood, mahogony, aini, ebony, etc." },
+    { "id": "c07", "source": "s1", "page": "p. 42", "quote": "The semi evergreen forests are found in the less rainy parts of these regions. Such forests have a mixture of evergreen and moist deciduous trees. The undergrowing climbers provide an evergreen character to these forests. Main species are white cedar, hollock and kail." },
+    { "id": "c08", "source": "s1", "page": "p. 44", "quote": "The oak forests in Garhwal and Kumaon were replaced by pine (chirs) which was needed to lay railway lines. Forests were also cleared for introducing plantations of tea, rubber and coffee." },
+    { "id": "c09", "source": "s1", "page": "p. 44", "quote": "These are the most widespread forests in India. They are also called the monsoon forests. They spread over regions which receive rainfall between 70-200 cm. On the basis of the availability of water, these forests are further divided into moist and dry deciduous." },
+    { "id": "c10", "source": "s1", "page": "p. 44", "quote": "The Moist deciduous forests are more pronounced in the regions which record rainfall between 100-200 cm. These forests are found in the northeastern states along the foothills of Himalayas, eastern slopes of the Western Ghats and Odisha. Teak, sal, shisham, hurra, mahua, amla, semul, kusum, and sandalwood etc. are the main species of these forests." },
+    { "id": "c11", "source": "s1", "page": "p. 44", "quote": "Dry deciduous forest covers vast areas of the country, where rainfall ranges between 70 -100 cm. On the wetter margins, it has a transition to the moist deciduous, while on the drier margins to thorn forests. These forests are found in rainier areas of the Peninsula and the plains of Uttar Pradesh and Bihar." },
+    { "id": "c12", "source": "s1", "page": "p. 44", "quote": "In the higher rainfall regions of the Peninsular plateau and the northern Indian plain, these forests have a parkland landscape with open stretches in which teak and other trees interspersed with patches of grass are common. As the dry season begins, the trees shed their leaves completely and the forest appears like a vast grassland with naked trees all around." },
+    { "id": "c13", "source": "s1", "page": "p. 44", "quote": "Tendu, palas, amaltas, bel, khair, axlewood, etc. are the common trees of these forests. In the western and southern part of Rajasthan, vegetation cover is very scanty due to low rainfall and overgrazing." },
+    { "id": "c14", "source": "s1", "page": "p. 44", "quote": "Tropical thorn forests occur in the areas which receive rainfall less than 50 cm. These consist of a variety of grasses and shrubs. It includes semi-arid areas of south west Punjab, Haryana, Rajasthan, Gujarat, Madhya Pradesh and Uttar Pradesh." },
+    { "id": "c15", "source": "s1", "page": "p. 44", "quote": "In these forests, plants remain leafless for most part of the year and give an expression of scrub vegetation. Important species found are babool, ber, and wild date palm, khair, neem, khejri, palas, etc. Tussocky grass grows upto a height of 2 m as the under growth." },
+    { "id": "c16", "source": "s1", "page": "p. 44", "quote": "In mountainous areas, the decrease in temperature with increasing altitude leads to a corresponding change in natural vegetation. Mountain forests can be classified into two types, the northern mountain forests and the southern mountain forests." },
+    { "id": "c17", "source": "s1", "page": "p. 45", "quote": "The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous forests are found in the foothills of the Himalayas. It is succeeded by the wet temperate type of forests between an altitude of 1,000-2,000 m." },
+    { "id": "c18", "source": "s1", "page": "p. 45", "quote": "In the higher hill ranges of northeastern India, hilly areas of West Bengal and Uttaranchal, evergreen broad leaf trees such as oak and chestnut are predominant." },
+    { "id": "c19", "source": "s1", "page": "p. 45", "quote": "Between 1,500-1,750 m, pine forests are also well-developed in this zone, with Chir Pine as a very useful commercial tree. Deodar, a highly valued endemic species grows mainly in the western part of the Himalayan range. Deodar is a durable wood mainly used in construction activity." },
+    { "id": "c20", "source": "s1", "page": "p. 45", "quote": "Similarly, the chinar and the walnut, which sustain the famous Kashmir handicrafts, belong to this zone. Blue pine and spruce appear at altitudes of 2,225-3,048 m." },
+    { "id": "c21", "source": "s1", "page": "p. 45", "quote": "At many places in this zone, temperate grasslands are also found. But in the higher reaches there is a transition to Alpine forests and pastures. Silver firs, junipers, pines, birch and rhododendrons, etc. occur between 3,000-4,000 m. However, these pastures are used extensively for transhumance by tribes like the Gujjars, the Bakarwals, the Bhotiyas and the Gaddis." },
+    { "id": "c22", "source": "s1", "page": "p. 45", "quote": "The southern slopes of the Himalayas carry a thicker vegetation cover because of relatively higher precipitation than the drier north-facing slopes. At higher altitudes, mosses and lichens form part of the tundra vegetation." },
+    { "id": "c23", "source": "s1", "page": "p. 45", "quote": "The southern mountain forests include the forests found in three distinct areas of Peninsular India viz; the Western Ghats, the Vindhyas and the Nilgiris. As they are closer to the tropics, and only 1,500 m above the sea level, vegetation is temperate in the higher regions, and subtropical on the lower regions of the Western Ghats, especially in Kerala, Tamil Nadu and Karnataka." },
+    { "id": "c24", "source": "s1", "page": "p. 45", "quote": "The temperate forests are called Sholas in the Nilgiris, Anaimalai and Palani hills. Some of the other trees of this forest of economic significance include, magnolia, laurel, cinchona and wattle. Such forests are also found in the Satpura and the Maikal ranges." },
+    { "id": "c25", "source": "s1", "page": "p. 45", "quote": "Mangroves grow along the coasts in the salt marshes, tidal creeks, mud flats and estuaries." },
+    { "id": "c26", "source": "s1", "page": "p. 46", "quote": "They consist of a number of salt-tolerant species of plants. Crisscrossed by creeks of stagnant water and tidal flows, these forests give shelter to a wide variety of birds." },
+    { "id": "c27", "source": "s1", "page": "p. 46", "quote": "In India, the mangrove forests spread over 4,992 sq. km" },
+    { "id": "c38", "source": "s1", "page": "p. 46", "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal. Other areas of significance are the Mahanadi, the Godavari and the Krishna deltas. These forests too, are being encroached upon, and hence, need conservation." },
+    { "id": "c28", "source": "s1", "page": "p. 45", "quote": "Two sites — Chilika Lake (Odisha) and Keoladeo National Park (Bharatpur) are protected as water-fowl habitats under the Convention of Wetlands of International Importance (Ramsar Convention)." },
+    { "id": "c29", "source": "s1", "page": "p. 45", "quote": "The country’s wetlands have been grouped into eight categories, viz. (i) the reservoirs of the Deccan Plateau in the south together with the lagoons and other wetlands of the southern west coast; (ii) the vast saline expanses of Rajasthan, Gujarat and the Gulf of Kachchh; (iii) freshwater lakes and reservoirs from Gujarat eastwards through Rajasthan (Keoladeo National Park) and Madhya Pradesh; (iv) the delta wetlands and lagoons of India’s east coast (Chilika Lake); (v) the freshwater marshes of the Gangetic Plain; (vi) the floodplains of the Brahmaputra; the marshes and swamps in the hills of northeast India and the Himalayan foothills; (vii) the lakes and rivers of the montane region of Kashmir and Ladakh; and (viii) the mangrove forest and other wetlands of the island arcs of the Andaman and Nicobar Islands." },
+    { "id": "c30", "source": "s2", "quote": "The ISFR is brought out by the Forest Survey of India (FSI) on a biennial basis since 1987." },
+    { "id": "c31", "source": "s2", "quote": "The India State of Forest Report 2023 is 18 th such report in the series." },
+    { "id": "c32", "source": "s2", "quote": "The Forest and Tree cover of the country is 8,27,357 sq km which is 25.17 percent of the geographical area of the country, consisting of 7,15,343 sq km (21.76%) as forest cover and 1,12,014 sq km (3.41%) as tree cover." },
+    { "id": "c33", "source": "s2", "quote": "The total mangrove cover is 4,992 sq km in the country." },
+    { "id": "c34", "source": "s2", "quote": "Area wise top three states having largest forest cover are Madhya Pradesh (77,073 sq km) followed by Arunachal Pradesh (65,882 sq km) and Chhattisgarh (55,812 sq km)." },
+    { "id": "c35", "source": "s2", "quote": "Area wise top three states having largest forest and tree cover are Madhya Pradesh (85,724 sq km) followed by Arunachal Pradesh (67,083 sq km) and Maharashtra (65,383 sq km)." },
+    { "id": "c36", "source": "s2", "quote": "In terms of percentage of forest cover with respect to total geographical area, Lakshadweep (91.33 percent) has the highest forest cover followed by Mizoram (85.34 percent) and Andaman & Nicobar Island (81.62 percent)." },
+    { "id": "c37", "source": "s2", "quote": "The present assessment also reveals that 19 states/UTs have above 33 percent of the geographical area under forest cover. Out of these, eight states/UTs namely Mizoram, Lakshadweep, A & N Island, Arunachal Pradesh, Nagaland, Meghalaya, Tripura, and Manipur have forest cover above 75 percent." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Union Minister Bhupender Yadav Releases India State of Forest Report 2023 (Ministry of Environment, Forest and Climate Change, 21 December 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '7 per cent of world's mangroves' (does not fit 4,992 sq km)."},
+  "bengali_review": { "status": "PENDING" }
+}

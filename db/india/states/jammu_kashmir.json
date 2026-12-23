@@ -1,0 +1,462 @@
+{
+  "id": "jammu_kashmir",
+  "section": "states",
+  "kind": "union_territory",
+  "order": 32,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "জম্মু ও কাশ্মীর",
+    "en": "Jammu and Kashmir"
+  },
+  "summary": {
+    "bn": "জম্মু ও কাশ্মীর ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। উত্তর ভারতের পার্বত্য অঞ্চল।"
+  },
+  "tags": [
+    "jammu_kashmir",
+    "union_territory"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে জম্মু ও কাশ্মীর",
+      "en": "Map highlighting Jammu and Kashmir"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে জম্মু ও কাশ্মীর চিহ্নিত",
+      "en": "Jammu and Kashmir highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "জম্মু ও কাশ্মীর",
+            "en": "Jammu and Kashmir"
+          },
+          "states": [
+            "jammu_kashmir"
+          ],
+          "tone": "violet"
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "jammu_kashmir_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
+        "en": "Which union territory is highlighted?"
+      },
+      "answer": {
+        "bn": "জম্মু ও কাশ্মীর",
+        "en": "Jammu and Kashmir"
+      },
+      "explanation": {
+        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত); এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
+        "en": "Jammu and Kashmir's capital is শ্রীনগর (গ্রীষ্ম), জম্মু (শীত); it is in the ভারত region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "জম্মু ও কাশ্মীর — ভারত অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "Jammu and Kashmir — region: ভারত."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "jammu_kashmir_capital",
+      "prompt": {
+        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী কোনটি?",
+        "en": "What is the capital of Jammu and Kashmir?"
+      },
+      "answer": {
+        "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
+        "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+      },
+      "explanation": {
+        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)।",
+        "en": "The capital of Jammu and Kashmir is শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "জম্মু ও কাশ্মীর → শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
+        "en": "Jammu and Kashmir → শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "jammu_kashmir_famous_spot",
+      "prompt": {
+        "bn": "জম্মু ও কাশ্মীর-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in Jammu and Kashmir?"
+      },
+      "answer": {
+        "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ",
+        "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ"
+      },
+      "explanation": {
+        "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ: কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ।",
+        "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ: কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "jammu_kashmir_national_parks",
+      "prompt": {
+        "bn": "জম্মু ও কাশ্মীর-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of Jammu and Kashmir?"
+      },
+      "answer": {
+        "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান",
+        "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান"
+      },
+      "explanation": {
+        "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান জম্মু ও কাশ্মীর-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান are national parks or protected landscapes of Jammu and Kashmir."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "jammu_kashmir_unesco",
+      "prompt": {
+        "bn": "জম্মু ও কাশ্মীর-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in Jammu and Kashmir?"
+      },
+      "answer": {
+        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
+        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+      },
+      "explanation": {
+        "bn": "জম্মু ও কাশ্মীর-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of Jammu and Kashmir."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "কেন্দ্রশাসিত অঞ্চল",
+            "en": "Union Territory"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান শহর / রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
+            "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "ভারত",
+            "en": "ভারত"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
+            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও অবস্থান",
+        "en": "Administration and location"
+      },
+      "items": [
+        {
+          "id": "ut_type_detail",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "কেন্দ্রশাসিত অঞ্চল",
+            "en": "Union Territory"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ut_capital_detail",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান শহর / রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
+            "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ut_geography_detail",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
+            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান",
+            "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ",
+            "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ",
+            "en": "কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
+            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "প্রধান শহর / রাজধানী: শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
+            "en": "Capital: শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "জম্মু ও কাশ্মীর — ভারত অঞ্চলে অবস্থিত",
+            "en": "Jammu and Kashmir — located in the ভারত region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
+            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "জম্মু ও কাশ্মীর-কে রাজ্য মনে করবেন না।"
+      },
+      {
+        "bn": "প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      }
+    ],
+    "memory": {
+      "bn": "জম্মু ও কাশ্মীর = শ্রীনগর (গ্রীষ্ম), জম্মু (শীত) (ভারত অঞ্চল)।"
+    },
+    "quick": [
+      {
+        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)।"
+      },
+      {
+        "bn": "জম্মু ও কাশ্মীর: উত্তর ভারতের পার্বত্য অঞ্চল।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

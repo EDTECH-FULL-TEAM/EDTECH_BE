@@ -1,0 +1,1028 @@
+{
+  "id": "himalayan_ranges",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "হিমালয়ের শ্রেণি: ট্রান্স-হিমালয়, হিমাদ্রি, হিমাচল, শিবালিক",
+    "en": "Himalayan ranges: Trans-Himalaya, Himadri, Himachal, Shiwalik"
+  },
+  "summary": {
+    "bn": "উত্তর থেকে দক্ষিণে হিমালয়ের সমান্তরাল শ্রেণিগুলি: প্রতিটির উচ্চতা, প্রস্থ, প্রধান শ্রেণি ও শৃঙ্গ, হিমবাহ, উপত্যকা ও দুন, আর কোন নদী কোথায় জন্মেছে।",
+    "en": "The parallel Himalayan ranges from north to south: height, width, main ranges and peaks, glaciers, valleys and duns, and the rivers born there."
+  },
+  "tags": [
+    "himalaya",
+    "himadri",
+    "himachal",
+    "shiwalik",
+    "trans_himalaya",
+    "karakoram"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ট্রান্স-হিমালয়, কারাকোরাম, মূল হিমালয়, সিয়ালিক এবং K2 ও কাঞ্চনজঙ্ঘা",
+      "en": "Picture: Trans-Himalaya, Karakoram, main Himalayas, Siwalik, K2 and Kanchenjunga"
+    },
+    "caption": {
+      "bn": "উত্তর থেকে দক্ষিণে হিমালয়ের প্রধান শ্রেণিগুলি ও উচ্চ শৃঙ্গ",
+      "en": "Main Himalayan ranges from north to south and major peaks"
+    },
+    "claims": ["c03", "c06"],
+    "data": {
+      "ranges": [
+        { "id": "karakoram", "label": { "bn": "কারাকোরাম / ট্রান্স-হিমালয়", "en": "Karakoram / Trans-Himalaya" }, "tone": "violet" },
+        { "id": "himalayas", "label": { "bn": "হিমাদ্রি / মূল হিমালয়", "en": "Himadri / Main Himalaya" }, "tone": "amber" },
+        { "id": "siwalik", "label": { "bn": "সিয়ালিক", "en": "Siwalik" }, "tone": "emerald" }
+      ],
+      "peaks": [
+        { "id": "k2", "label": { "bn": "K2", "en": "K2" } },
+        { "id": "kanchenjunga", "label": { "bn": "কাঞ্চনজঙ্ঘা", "en": "Kanchenjunga" } }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kangchenjunga.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga.JPG",
+      "alt": { "bn": "কাঞ্চনজঙ্ঘা পর্বতশৃঙ্গ", "en": "Kangchenjunga peak" },
+      "caption": { "bn": "ভারতের সিকিমে কাঞ্চনজঙ্ঘা শৃঙ্গের ছবি", "en": "View of Kangchenjunga in Sikkim, India" },
+      "credit": "Siegmund Stiehler",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "groups": [
+    {
+      "id": "overview",
+      "title": {
+        "bn": "উত্তরের পর্বতের ভাগ",
+        "en": "Divisions of the northern mountains"
+      },
+      "items": [
+        {
+          "id": "pamir",
+          "level": 2,
+          "label": {
+            "bn": "কোথা থেকে শুরু",
+            "en": "Where they start"
+          },
+          "value": {
+            "bn": "উপমহাদেশের উত্তর ও উত্তর-পূর্ব সীমার পর্বতশ্রেণিগুলি 'পৃথিবীর ছাদ' পামির গ্রন্থি থেকে বেরিয়ে পূর্বে পূর্বাচল পর্যন্ত গেছে",
+            "en": "The ranges on the northern and north-eastern edge start at the Pamir Knot, 'the Roof of the World', and run east to Purvachal"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "three_divisions",
+          "level": 1,
+          "label": {
+            "bn": "উত্তরের পর্বতের তিন ভাগ",
+            "en": "Three divisions"
+          },
+          "value": {
+            "bn": "ট্রান্স-হিমালয়, হিমালয় আর পূর্বের পাহাড় (পূর্বাচল)",
+            "en": "Trans-Himalaya, the Himalayas and the eastern hills"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "three_ranges",
+          "level": 1,
+          "label": {
+            "bn": "হিমালয়ের তিন সমান্তরাল শ্রেণি",
+            "en": "Three parallel ranges"
+          },
+          "value": {
+            "bn": "হিমাদ্রি, হিমাচল ও শিবালিক; তিনটি মিলেই হিমালয়, ট্রান্স-হিমালয়ের দক্ষিণে পূর্ব দিকে বিস্তৃত",
+            "en": "Himadri, Himachal and Shiwalik together form the Himalayas, south of the Trans-Himalaya"
+          },
+          "claims": [
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trans_himalaya",
+      "title": {
+        "bn": "ট্রান্স-হিমালয় ও কারাকোরাম",
+        "en": "Trans-Himalaya and Karakoram"
+      },
+      "items": [
+        {
+          "id": "trans_size",
+          "level": 2,
+          "label": {
+            "bn": "ট্রান্স-হিমালয়ের মাপ",
+            "en": "Size of the Trans-Himalaya"
+          },
+          "value": {
+            "bn": "সবচেয়ে উত্তরের ভাগ, 'তিব্বতীয় হিমালয়' নামেও পরিচিত; গড় উচ্চতা ৩,০০০ মিটার, প্রস্থ প্রায় ৪০ কিমি, দৈর্ঘ্য প্রায় ৯৬৫ কিমি",
+            "en": "Northernmost division, also called the Tibetan Himalaya; average height 3,000 m, about 40 km wide and 965 km long"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "karakoram",
+          "level": 2,
+          "label": {
+            "bn": "কারাকোরাম শ্রেণি",
+            "en": "The Karakoram"
+          },
+          "value": {
+            "bn": "হিমালয়ের উত্তরে, একে ট্রান্স-হিমালয় বলা হয়; কারাকোরাম হিমালয়কে পামির গ্রন্থির সঙ্গে জুড়েছে",
+            "en": "North of the Himalaya and called Trans-Himalaya; it links the Himalayas with the Pamir Knot"
+          },
+          "claims": [
+            "c05",
+            "c04"
+          ]
+        },
+        {
+          "id": "k2",
+          "level": 1,
+          "label": {
+            "bn": "K2 (গডউইন অস্টেন)",
+            "en": "K2 (Godwin Austen)"
+          },
+          "value": {
+            "bn": "৮,৬১১ মিটার; পৃথিবীর দ্বিতীয় উচ্চতম শৃঙ্গ; কারাকোরাম শ্রেণিতে",
+            "en": "8,611 m; second highest peak in the world; in the Karakoram"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "glaciers",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান হিমবাহ",
+            "en": "Main glaciers"
+          },
+          "value": {
+            "bn": "সিয়াচেন ও বাল্টোরো; সিয়াচেন হিমবাহকে বলে পৃথিবীর উচ্চতম যুদ্ধক্ষেত্র",
+            "en": "Siachen and Baltoro; Siachen is called the world's highest battlefield"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "indus_between",
+          "level": 2,
+          "label": {
+            "bn": "সিন্ধু কোন দুই শ্রেণির মাঝে",
+            "en": "The Indus between two ranges"
+          },
+          "value": {
+            "bn": "লাদাখ ও জাস্কর শ্রেণির মাঝ দিয়ে উত্তর-পশ্চিমে বয়ে লাদাখ ও বাল্টিস্তান পেরোয়",
+            "en": "Flows north-west between the Ladakh and Zaskar ranges through Ladakh and Baltistan"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "cold",
+          "level": 2,
+          "label": {
+            "bn": "চরম ঠান্ডা",
+            "en": "Extreme cold"
+          },
+          "value": {
+            "bn": "শীতে লেহের আশপাশে তাপমাত্রা –৪৫° সে. পর্যন্ত নামে; ডিসেম্বরের রাতে দ্রাসে (লাদাখ) –৪৫° সে. হতে পারে",
+            "en": "Down to –45°C around Leh in winter; Drass (Ladakh) can reach –45°C on a December night"
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "dry",
+          "level": 3,
+          "label": {
+            "bn": "বৃষ্টি কত কম",
+            "en": "How dry"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম হিমালয়ে বছরে বৃষ্টি ১০ সেমির কম; লাদাখ ৫০ সেমির কম বৃষ্টির অঞ্চলে",
+            "en": "Under 10 cm a year in the north-west Himalayas; Ladakh gets under 50 cm"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "landslide_low",
+          "level": 3,
+          "label": {
+            "bn": "ধসের ঝুঁকি কম কেন",
+            "en": "Why fewer landslides"
+          },
+          "value": {
+            "bn": "লাদাখ ও স্পিতির (হিমাচলপ্রদেশ) ট্রান্স-হিমালয় অঞ্চলে বৃষ্টি কম, তাই ধসের ঝুঁকি 'মাঝারি থেকে কম'",
+            "en": "Low rainfall puts the Trans-Himalayan areas of Ladakh and Spiti in the moderate-to-low landslide zone"
+          },
+          "claims": [
+            "c14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "himadri",
+      "title": {
+        "bn": "হিমাদ্রি (মহা হিমালয়)",
+        "en": "Himadri (Greater Himalaya)"
+      },
+      "items": [
+        {
+          "id": "himadri_names",
+          "level": 1,
+          "label": {
+            "bn": "অন্য নাম",
+            "en": "Other names"
+          },
+          "value": {
+            "bn": "মহা হিমালয় বা অন্তঃ হিমালয়; কেন্দ্রীয় অক্ষীয় শ্রেণি",
+            "en": "Greater or Inner Himalaya; the central axial range"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "himadri_height",
+          "level": 1,
+          "label": {
+            "bn": "গড় উচ্চতা ও প্রস্থ",
+            "en": "Average height and width"
+          },
+          "value": {
+            "bn": "গড় উচ্চতা প্রায় ৬,১০০ মিটার; প্রস্থ প্রায় ২৫ কিমি; বরফে ঢাকা",
+            "en": "About 6,100 m on average; about 25 km wide; snow-clad"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "himadri_length",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য",
+            "en": "Length"
+          },
+          "value": {
+            "bn": "পূর্ব-পশ্চিমে প্রায় ২,৫০০ কিমি",
+            "en": "About 2,500 km east–west"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "highest_peaks",
+          "level": 1,
+          "label": {
+            "bn": "উচ্চতম শৃঙ্গগুলি কোথায়",
+            "en": "Where the highest peaks are"
+          },
+          "value": {
+            "bn": "পৃথিবীর বেশিরভাগ উচ্চতম শৃঙ্গ এই শ্রেণিতে; পৃথিবীর উচ্চতম মাউন্ট এভারেস্ট নেপালে",
+            "en": "Most of the world's highest peaks; Everest, the highest, is in Nepal"
+          },
+          "claims": [
+            "c15",
+            "c17"
+          ]
+        },
+        {
+          "id": "kanchenjunga",
+          "level": 1,
+          "label": {
+            "bn": "কাঞ্চনজঙ্ঘা",
+            "en": "Kanchenjunga"
+          },
+          "value": {
+            "bn": "৮,৫৮৬ মিটার (২৮,১৬৯ ফুট); পৃথিবীর তৃতীয় উচ্চতম; পূর্ব হিমালয়ে সিকিম ও পূর্ব নেপালের সীমান্তে; মহা হিমালয় শ্রেণির অংশ",
+            "en": "8,586 m (28,169 ft); third highest in the world; on the Sikkim–eastern Nepal border; part of the Great Himalaya Range"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "uttarakhand_peaks",
+          "level": 2,
+          "label": {
+            "bn": "উত্তরাখণ্ডের উঁচু শৃঙ্গ",
+            "en": "High peaks of Uttarakhand"
+          },
+          "value": {
+            "bn": "নন্দাদেবী, কামেট, বদ্রীনাথ, কেদারনাথ",
+            "en": "Nanda Devi, Kamet, Badrinath, Kedarnath"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "namcha_barwa",
+          "level": 2,
+          "label": {
+            "bn": "নামচা বারওয়া",
+            "en": "Namcha Barwa"
+          },
+          "value": {
+            "bn": "৭,৭৫৫ মিটার; এর কাছে ব্রহ্মপুত্র মধ্য হিমালয়ে গভীর গিরিখাত কেটেছে",
+            "en": "7,755 m; the Brahmaputra cuts a deep gorge near it"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "ganga_cuts",
+          "level": 3,
+          "label": {
+            "bn": "ভাগীরথী কোন শ্রেণি কাটে",
+            "en": "Ranges the Bhagirathi cuts"
+          },
+          "value": {
+            "bn": "গঙ্গোত্রী হিমবাহে জন্মে মধ্য ও লঘু হিমালয় কেটে সরু গিরিখাতে নামে",
+            "en": "Rising at Gangotri, it cuts the Central and Lesser Himalayas in narrow gorges"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "himachal",
+      "title": {
+        "bn": "হিমাচল (লঘু হিমালয়)",
+        "en": "Himachal (Lesser Himalaya)"
+      },
+      "items": [
+        {
+          "id": "himachal_size",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান, উচ্চতা ও প্রস্থ",
+            "en": "Position, height and width"
+          },
+          "value": {
+            "bn": "শিবালিকের উত্তরে; গড় উচ্চতা ৩,৫০০–৪,৫০০ মিটার; প্রস্থ ৬০–৮০ কিমি; অন্য নাম লঘু হিমালয়",
+            "en": "North of the Shiwaliks; 3,500–4,500 m; 60–80 km wide; also called the Lesser Himalaya"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "himachal_ranges",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান শ্রেণি",
+            "en": "Main ranges"
+          },
+          "value": {
+            "bn": "পীর পাঞ্জাল, ধৌলাধর ও মহাভারত শ্রেণি",
+            "en": "Pir Panjal, Dhaula Dhar and Mahabharat ranges"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "hill_stations",
+          "level": 1,
+          "label": {
+            "bn": "শৈলশহর ও উপত্যকা",
+            "en": "Hill stations and valleys"
+          },
+          "value": {
+            "bn": "শিমলা, মুসৌরি, নৈনিতাল, দার্জিলিং; কাশ্মীর, কুলু, কাংড়া উপত্যকা",
+            "en": "Shimla, Mussoorie, Nainital, Darjeeling; Kashmir, Kullu and Kangra valleys"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "bharmaur",
+          "level": 3,
+          "label": {
+            "bn": "পীর পাঞ্জাল ও ধৌলাধর কোথায় মেলে",
+            "en": "Where Pir Panjal and Dhaula Dhar meet"
+          },
+          "value": {
+            "bn": "চম্বার ভারমৌর অঞ্চলের উত্তরে পীর পাঞ্জাল, দক্ষিণে ধৌলাধর; পূর্বে ধৌলাধরের প্রসার রোহতাং গিরিপথের কাছে পীর পাঞ্জালের সঙ্গে মিলেছে",
+            "en": "Bharmaur has Pir Panjal to the north and Dhaula Dhar to the south; in the east the Dhaula Dhar meets the Pir Panjal near Rohtang Pass"
+          },
+          "note": {
+            "bn": "ভারমৌর গদ্দি জনগোষ্ঠীর বাসভূমি; রাভি ও তার উপনদী এখানে গভীর গিরিখাত কেটেছে।",
+            "en": "Bharmaur is the homeland of the Gaddis; the Ravi and its tributaries cut deep gorges here."
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "banihal",
+          "level": 2,
+          "label": {
+            "bn": "বানিহাল গিরিপথ",
+            "en": "Banihal Pass"
+          },
+          "value": {
+            "bn": "পীর পাঞ্জাল শ্রেণি পেরিয়ে জম্মুকে কাশ্মীর উপত্যকার সঙ্গে জুড়েছে",
+            "en": "Crosses the Pir Panjal, linking Jammu with the Kashmir valley"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "atal_tunnel",
+          "level": 2,
+          "label": {
+            "bn": "অটল টানেল",
+            "en": "Atal Tunnel"
+          },
+          "value": {
+            "bn": "৯.০২ কিমি; পীর পাঞ্জাল শ্রেণিতে ৩,০০০ মিটার উচ্চতায়; মানালিকে সারা বছর লাহুল-স্পিতি উপত্যকার সঙ্গে জোড়ে, আগে তুষারপাতে উপত্যকা বছরে প্রায় ৬ মাস বিচ্ছিন্ন থাকত",
+            "en": "9.02 km, in the Pir Panjal at 3,000 m; links Manali with Lahaul-Spiti all year, which snow used to cut off for about six months"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "jhelum_verinag",
+          "level": 2,
+          "label": {
+            "bn": "ঝিলমের উৎস",
+            "en": "Source of the Jhelum"
+          },
+          "value": {
+            "bn": "কাশ্মীর উপত্যকার দক্ষিণ-পূর্বে পীর পাঞ্জালের পাদদেশে ভেরিনাগ ঝরনা",
+            "en": "A spring at Verinag at the foot of the Pir Panjal, south-east of the Kashmir valley"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "ravi_beas",
+          "level": 3,
+          "label": {
+            "bn": "রাভি ও বিয়াস",
+            "en": "The Ravi and the Beas"
+          },
+          "value": {
+            "bn": "রাভি: রোহতাং গিরিপথের পশ্চিমে কুলু পাহাড়ে জন্ম, পীর পাঞ্জালের দক্ষিণ-পূর্ব অংশ ও ধৌলাধরের মাঝের অঞ্চল নিষ্কাশন করে। বিয়াস: রোহতাংয়ের কাছে বিয়াস কুণ্ড (৪,০০০ মি), কুলু উপত্যকা পেরিয়ে ধৌলাধরে কাটি ও লারজিতে গিরিখাত",
+            "en": "Ravi: rises west of Rohtang in the Kullu hills, drains between the Pir Panjal and Dhauladhar. Beas: Beas Kund near Rohtang (4,000 m), through Kullu, gorges at Kati and Largi in the Dhauladhar"
+          },
+          "claims": [
+            "c29",
+            "c30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shiwalik",
+      "title": {
+        "bn": "শিবালিক (বহিঃ হিমালয়)",
+        "en": "Shiwalik (Outer Himalaya)"
+      },
+      "items": [
+        {
+          "id": "shiwalik_position",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Position"
+          },
+          "value": {
+            "bn": "হিমালয়ের সবচেয়ে দক্ষিণের শ্রেণি, গঙ্গা সমভূমির সীমা গড়ে; সবচেয়ে বাইরের অংশ বলে নাম বহিঃ হিমালয়",
+            "en": "Southernmost range, bordering the Ganga plains; the outermost part, hence Outer Himalaya"
+          },
+          "claims": [
+            "c31",
+            "c32"
+          ]
+        },
+        {
+          "id": "youngest",
+          "level": 1,
+          "label": {
+            "bn": "সবচেয়ে নবীন",
+            "en": "The youngest"
+          },
+          "value": {
+            "bn": "হিমালয়ের সবচেয়ে নবীন অংশ; প্রস্থ ১০–৫০ কিমি",
+            "en": "The youngest part of the Himalayas; 10–50 km wide"
+          },
+          "claims": [
+            "c33",
+            "c34"
+          ]
+        },
+        {
+          "id": "duns",
+          "level": 1,
+          "label": {
+            "bn": "দুন",
+            "en": "Duns"
+          },
+          "value": {
+            "bn": "লঘু হিমালয় (হিমাচল) আর শিবালিকের মাঝের সমতল উপত্যকা; যেমন দেরাদুন (উত্তরাখণ্ড), কোটলি দুন, পাটলি দুন",
+            "en": "Flat valleys between the Lesser Himalaya and the Shiwaliks, e.g. Dehradun, Kotli Dun, Patli Dun"
+          },
+          "claims": [
+            "c35",
+            "c36"
+          ]
+        },
+        {
+          "id": "bhabar",
+          "level": 2,
+          "label": {
+            "bn": "পাদদেশে ভাবর",
+            "en": "Bhabar at the foot"
+          },
+          "value": {
+            "bn": "শিবালিকের পাদদেশ বরাবর ঢাল ভাঙার জায়গায় ৮–১০ কিমি চওড়া সরু বলয়",
+            "en": "An 8–10 km belt along the Shiwalik foothills where the slope breaks"
+          },
+          "claims": [
+            "c37"
+          ]
+        },
+        {
+          "id": "indo_brahma",
+          "level": 3,
+          "label": {
+            "bn": "ইন্দো-ব্রহ্ম নদীর তত্ত্ব",
+            "en": "The Indo-Brahma river idea"
+          },
+          "value": {
+            "bn": "ভূতত্ত্ববিদদের মতে মায়োসিন যুগে (৫০ লক্ষ–২.৪ কোটি বছর আগে) 'শিবালিক' বা 'ইন্দো-ব্রহ্ম' নামে এক বিশাল নদী আসাম থেকে পাঞ্জাব হয়ে সিন্ধ পর্যন্ত হিমালয়ের পুরো দৈর্ঘ্য বরাবর বইত; শিবালিকের ধারাবাহিকতা, হ্রদজ উৎপত্তি আর বালি, পলি, কাদা, গোলাশিলা ও কংগ্লোমারেটের সঞ্চয় এর প্রমাণ",
+            "en": "Geologists believe a great river, the Shiwalik or Indo-Brahma, ran the whole length of the Himalaya from Assam to Sind in the Miocene (5–24 million years ago); the Shiwalik's continuity, lake origin and deposits support this"
+          },
+          "claims": [
+            "c38"
+          ]
+        },
+        {
+          "id": "ramganga",
+          "level": 3,
+          "label": {
+            "bn": "শিবালিক পেরোনো নদী: রামগঙ্গা",
+            "en": "A river crossing the Shiwalik: Ramganga"
+          },
+          "value": {
+            "bn": "গাড়োয়াল পাহাড়ে গৈরসৈনের কাছে জন্ম; শিবালিক পেরিয়ে দক্ষিণ-পশ্চিমে বাঁক নিয়ে নাজিবাবাদের কাছে উত্তরপ্রদেশের সমভূমিতে নামে",
+            "en": "Rises near Gairsain in the Garhwal hills; turns south-west after crossing the Shiwalik and enters the UP plains near Najibabad"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "shiwalik_climate",
+          "level": 2,
+          "label": {
+            "bn": "জলবায়ু",
+            "en": "Climate"
+          },
+          "value": {
+            "bn": "নিচের ঢাল ও শিবালিকের পাদদেশে মৃদু জলবায়ু; শিবালিকের দক্ষিণ ঢালে দক্ষিণ-পশ্চিম মৌসুমি বায়ুর বৃষ্টি",
+            "en": "Mild on the lower slopes and Shiwalik foothills; south-west monsoon rain on the southern slopes"
+          },
+          "claims": [
+            "c40",
+            "c41"
+          ]
+        },
+        {
+          "id": "someshwar",
+          "level": 3,
+          "label": {
+            "bn": "বিহারে শিবালিক",
+            "en": "The Shiwalik in Bihar"
+          },
+          "value": {
+            "bn": "পশ্চিম চম্পারণ জেলার উত্তর-পশ্চিমের পাহাড়ি অঞ্চল শিবালিকের অংশ, প্রায় ৮৫৬ বর্গকিমি, নাম সোমেশ্বর পাহাড়",
+            "en": "The north-west hills of West Champaran, about 856 sq km, are part of the Shiwalik: the Someshwar Hills"
+          },
+          "claims": [
+            "c36"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "উত্তর থেকে দক্ষিণে ক্রম: ট্রান্স-হিমালয় → হিমাদ্রি → হিমাচল → শিবালিক। শিবালিক সবচেয়ে বাইরের (বহিঃ হিমালয়) ও সবচেয়ে নবীন।"
+      },
+      {
+        "bn": "দুন উপত্যকা হিমাচল আর শিবালিকের মাঝে, হিমাদ্রি আর হিমাচলের মাঝে নয়।"
+      },
+      {
+        "bn": "K2 কারাকোরামে (পৃথিবীর দ্বিতীয়), কাঞ্চনজঙ্ঘা মহা হিমালয়ে (পৃথিবীর তৃতীয়)। এভারেস্ট নেপালে।"
+      },
+      {
+        "bn": "'হিমাচল' শ্রেণি আর 'হিমাচলপ্রদেশ' রাজ্য এক জিনিস নয়: হিমাচল শ্রেণিতে কাশ্মীর, শিমলা, নৈনিতাল, দার্জিলিং সবই পড়ে।"
+      }
+    ],
+    "memory": {
+      "bn": "উচ্চতা: হিমাদ্রি গড়ে ~৬,১০০ মি, হিমাচল ৩,৫০০–৪,৫০০ মি। প্রস্থ: হিমাদ্রি ~২৫ কিমি, হিমাচল ৬০–৮০ কিমি, শিবালিক ১০–৫০ কিমি। দুন = হিমাচল আর শিবালিকের মাঝে।"
+    },
+    "quick": [
+      {
+        "bn": "K2 ৮,৬১১ মি (কারাকোরাম); কাঞ্চনজঙ্ঘা ৮,৫৮৬ মি; নামচা বারওয়া ৭,৭৫৫ মি"
+      },
+      {
+        "bn": "পীর পাঞ্জাল: বানিহাল গিরিপথ, অটল টানেল, ভেরিনাগ (ঝিলম)"
+      },
+      {
+        "bn": "সিয়াচেন ও বাল্টোরো হিমবাহ; সিন্ধু লাদাখ ও জাস্করের মাঝে"
+      },
+      {
+        "bn": "দুন: দেরাদুন, কোটলি দুন, পাটলি দুন"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "himalaya"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plains"
+      }
+    ],
+    "facts": [
+      "GK-GEO-021"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "The Northern mountain ranges that form the north and the north eastern boundary of the Indian subcontinent includes several mountain ranges that originate from the Pamir Knot known as ‛the Roof of the World’ and it extends up to Purvachal in the east."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "Based on the topographical characteristics, the Northern mountain region can be classified into three. 1. Trans Himalayas 2. The Himalayas 3. The Eastern Hills"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "Don’t you see three parallel ranges that extend to the south of the Trans Himalayas towards the east? These parallel mountain ranges are the Himadri, The Himachal and the Shiwaliks. These three ranges together form the Himalayas."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 10",
+      "quote": "The northern most division of the Trans Himalayas is also known as the Tibetan Himalayas. Having an average elevation of 3000 metres, the Trans Himalayas has an approximate width of 40 km and a length of 965 km. The Karakoram range connects Himalayas with the Pamir Knot."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 19",
+      "quote": "Karakoram mountain range is situation on the north of Himalaya and is called Trans-Himalaya."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "Mount K2 (Godwin Austin - 8611 metres), the second highest peak in the world, is situated in the Karakoram range."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "Siachen, Boltoro etc. are the important glaciers of this region."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "Siachen Glacier is known as the world’s highest battlefield."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 20",
+      "quote": "After flowing in the northwest direction between the Ladakh and Zaskar ranges, it passes through Ladakh and Baltistan."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "page": "p. 28",
+      "quote": "it drops down to as low as minus 45°°C in winter around Leh."
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "page": "p. 28",
+      "quote": "On a December night, temperature in Drass (Ladakh) may drop down to minus 45°°C"
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "page": "p. 29",
+      "quote": "While the annual precipitation is less than 10 cm in the north-west Himalayas and the western deserts, it exceeds 400 cm in Meghalaya."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "page": "p. 38",
+      "quote": "Parts of the Peninsula, especially in Andhra Pradesh, Karnataka and Maharashtra, Ladakh and most of western Rajasthan receive rainfall below 50 cm."
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "page": "p. 67",
+      "quote": "Areas that receive less precipitation such as Trans-Himalayan areas of Ladakh and Spiti (Himachal Pradesh), undulated yet stable relief and low precipitation areas in the Aravali, rain shadow areas in the Western and Eastern Ghats and Deccan plateau also experience occasional landslides."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The Himadri, which is also known as the Greater Himalayas or the Inner Himalayas, is the mountain range that lies at an average elevation of about 6100 metres above the mean sea level. The width of the range is nearly 25 km. These are snow-clad mountains. Most of the world’s highest peaks are situated in this range."
+    },
+    {
+      "id": "c16",
+      "source": "s6",
+      "page": "p. 11",
+      "quote": "The approximate length of the Great Himalayan range, also known as the central axial range, is 2,500 km from east to west,"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "page": "p. 18",
+      "quote": "The world’s highest peak – Mount Everest-is in Nepal."
+    },
+    {
+      "id": "c18",
+      "source": "s7",
+      "page": "p. 16",
+      "quote": "Mount Kanchenjunga positions the third highest mountain in the world with an elevation of 28,169 feet (8,586 metres). It is situated in the eastern Himalayas on the border between Sikkim and eastern Nepal. The mountain is part of the Great Himalaya Range."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "Several high peaks such as Nandadevi, Kamet, Badrinath, Kedarnath etc. are situated in the Uttarakhand Himalaya."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "page": "p. 22",
+      "quote": "It emerges as a turbulent and dynamic river after carving out a deep gorge in the Central"
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "page": "p. 23",
+      "quote": "Himalayas near Namcha Barwa (7,755 m)."
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "page": "p. 21",
+      "quote": "It rises in the Gangotri glacier near Gaumukh (3,900 m) in the Uttarkashi district of Uttarakhand. Here, it is known as the Bhagirathi. It cuts through the Central and the Lesser Himalayas in narrow gorges."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "To the north of the Shiwaliks, is the Himachal mountain range, with an average elevation ranging from 3500 to 4500 metres above the mean sea level. This range is also known as the Lesser Himalayas and has a width ranging from 60 to 80 km."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "page": "p. 20",
+      "quote": "The Prominent ranges in this region are Pir Panjal, Dhaula Dhar and Mahabharata ranges. It comprises many famous hill stations such as Shimla, Mussoorie, Nanital, Darjeeling, etc. It also comprises famous valleys such as Kashmir, Kullu, Kangara etc."
+    },
+    {
+      "id": "c25",
+      "source": "s8",
+      "page": "p. 68",
+      "quote": "This region popularly known as the homeland of Gaddis is surrounded by lofty mountains on all sides. It has Pir Panjal in the north and Dhaula Dhar in the south. In the east, the extension of Dhaula Dhar converges with Pir Panjal near Rohtang Pass. The river Ravi and its tributaries– the Budhil and the Tundahen, drain this territory, and carve out deep gorges."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "Banihal Pass across the Pir-Panjal Range that connects Jammu with the Kashmir Valley is an example."
+    },
+    {
+      "id": "c27",
+      "source": "s9",
+      "page": "p. 78",
+      "quote": "Atal Tunnel (9.02 Km) has been built by Border Road Organisation. This tunnel connects Manali to Lahaul-Spiti valley throughout the year. Earlier the valley was cut off for about 6 months each year owing to heavy snowfall. The Tunnel is built with ultra-modern specifications in the Pir Panjal range of Himalayas at an altitude of 3000 metres from the Mean Sea Level (MSL)."
+    },
+    {
+      "id": "c28",
+      "source": "s3",
+      "page": "p. 21",
+      "quote": "The Jhelum, an important tributary of the Indus, rises from a spring at Verinag situated at the foot of the Pir Panjal in the south-eastern part of the valley of Kashmir."
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "page": "p. 21",
+      "quote": "It rises west of the Rohtang pass in the Kullu hills of Himachal Pradesh and flows through the Chamba valley of the state. Before entering Pakistan and joining the Chenab near Sarai Sidhu, it drains the area lying between the southeastern part of the Pir Panjal and the Dhauladhar ranges."
+    },
+    {
+      "id": "c30",
+      "source": "s3",
+      "page": "p. 21",
+      "quote": "The Beas is another important tributary of the Indus, originating from the Beas Kund near the Rohtang Pass at an elevation of 4,000 m above the mean sea level. The river flows through the Kullu valley and forms gorges at Kati and Largi in the Dhaoladhar range."
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "The Shiwalik Range, which is the southern most of the Himalayan ranges and forms the borders of the Ganga Plains,"
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "page": "p. 11",
+      "quote": "As it is the outer most part, this range is also known as the Outer Himalayas."
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "page": "p. 20",
+      "quote": "It is the youngest part of the Himalayas."
+    },
+    {
+      "id": "c34",
+      "source": "s2",
+      "page": "p. 20",
+      "quote": "The width lies between 10-50 km."
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "page": "p. 18",
+      "quote": "The flat valleys seen in between the Lesser Himalayas and the Shiwalik hill ranges are Duns. Dehradun in Uttarakhand state is famous among these."
+    },
+    {
+      "id": "c36",
+      "source": "s2",
+      "page": "p. 20",
+      "quote": "The valleys lying between Siwalik & Lesser Himalayas (Himachal) are called Duns like Dehera Dun, Kotli Dun and Patli Dun. The north-west hilly region of West Champaran District in Bihar is the part of Himalayan Siwaliks range. Its covers about 856 square kilometres of area in Bihar and is known as Someshwar Hills."
+    },
+    {
+      "id": "c37",
+      "source": "s6",
+      "page": "p. 11",
+      "quote": "Bhabar is a narrow belt ranging between 8-10 km parallel to the Shiwalik foothills at the break-up of the slope."
+    },
+    {
+      "id": "c38",
+      "source": "s3",
+      "page": "p. 20",
+      "quote": "geologists believe that a mighty river called Shiwalik or Indo-Brahma traversed the entire longitudinal extent of the Himalaya from Assam to Punjab and onwards to Sind, and finally discharged into the Gulf of Sind near lower Punjab during the Miocene period some 5-24 million years ago The remarkable continuity of the Shiwalik and its lacustrine origin and alluvial deposits consisting of sands, silt, clay, boulders and conglomerates support this viewpoint."
+    },
+    {
+      "id": "c39",
+      "source": "s3",
+      "page": "p. 22",
+      "quote": "The Ramganga is comparatively a small river rising in the Garhwal hills near Gairsain. It changes its course to the southwest direction after crossing the Shiwalik and enters into the plains of Uttar Pradesh near Najibabad."
+    },
+    {
+      "id": "c40",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "Mild climate prevails along the lower mountain slopes and the Shiwalik foothills."
+    },
+    {
+      "id": "c41",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "South West Monsoon rains are received along the southern slopes of the Shiwalik ranges and the North Eastern India."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 1: On the Roof of the World",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Land and People (Class IX Geography), Chapter 2: Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "District Census Handbook, Sikkim, Census of India 2011, Series-12, Part XII-B",
+      "publisher": "Directorate of Census Operations, Sikkim",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/13991/download/17114/DH_2011_1100_PART_B_DCHB_SIKKIM.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: People and Economy (Class XII), Chapter 6: Planning and Sustainable Development in Indian Context (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kanchenjunga 8,586 m from the Census Sikkim handbook, printed p. 16 (PDF page 39, checked by eye; the same book also prints 8,598). Kerala SCERT Shiwalik width (60–150 km) and Bihar SCERT figures not used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

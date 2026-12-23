@@ -1,0 +1,223 @@
+{
+  "id": "ursc",
+  "section": "space",
+  "kind": "centre",
+  "order": 12,
+  "status": "PUBLISHED",
+  "name": { "bn": "ইউ আর রাও উপগ্রহ কেন্দ্র (URSC), বেঙ্গালুরু", "en": "U R Rao Satellite Centre (URSC), Bengaluru" },
+  "summary": {
+    "bn": "বেঙ্গালুরুর ইউ আর রাও উপগ্রহ কেন্দ্র (আগের নাম ISRO Satellite Centre, ISAC) ইসরোর উপগ্রহ তৈরির প্রধান কেন্দ্র। আর্যভট থেকে চন্দ্রযান, মঙ্গলযান, আদিত্য-এল১ পর্যন্ত; ২০১৮-এ অধ্যাপক ইউ আর রাওয়ের নামে নামকরণ।",
+    "en": "URSC in Bengaluru (formerly the ISRO Satellite Centre, ISAC) is ISRO's lead centre for satellites, from Aryabhata to Chandrayaan, the Mars Orbiter Mission and Aditya-L1; renamed after Prof U R Rao in 2018."
+  },
+  "tags": ["isro_centre", "satellites", "bengaluru", "karnataka"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "The basics" },
+      "items": [
+        {
+          "id": "role", "level": 1,
+          "label": { "bn": "কী কাজ করে", "en": "What it does" },
+          "value": { "bn": "ইসরোর উপগ্রহ তৈরির প্রধান (lead) কেন্দ্র: উপগ্রহ নির্মাণ ও সংশ্লিষ্ট প্রযুক্তি", "en": "ISRO's lead centre for building satellites and satellite technologies" },
+          "claims": ["c01", "c02"]
+        },
+        {
+          "id": "location", "level": 1,
+          "label": { "bn": "অবস্থান", "en": "Location" },
+          "value": { "bn": "বেঙ্গালুরু, কর্নাটক (ওল্ড এয়ারপোর্ট রোড, বিমানপুরা)", "en": "Bengaluru, Karnataka (Old Airport Road, Vimanapura)" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "former_name", "level": 1,
+          "label": { "bn": "আগের নাম", "en": "Former name" },
+          "value": { "bn": "ইসরো স্যাটেলাইট সেন্টার (ISAC)", "en": "ISRO Satellite Centre (ISAC)" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "renamed", "level": 2,
+          "label": { "bn": "নতুন নাম কবে, কার নামে", "en": "When renamed, after whom" },
+          "value": { "bn": "২ এপ্রিল ২০১৮; 'ভারতের উপগ্রহ কর্মসূচির জনক' অধ্যাপক ইউ আর রাওয়ের সম্মানে", "en": "2 April 2018, in honour of Prof U R Rao, father of the Indian satellite programme" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "applications", "level": 2,
+          "label": { "bn": "কোন কোন ধরনের উপগ্রহ", "en": "Kinds of satellites" },
+          "value": { "bn": "যোগাযোগ, নেভিগেশন, আবহাওয়া, দূর-অনুধাবন, মহাকাশ বিজ্ঞান ও আন্তঃগ্রহ অভিযান; ছোট উপগ্রহ অভিযানও", "en": "Communication, navigation, meteorology, remote sensing, space science and interplanetary missions; small satellite missions too" },
+          "claims": ["c01", "c02"]
+        },
+        {
+          "id": "size_range", "level": 3,
+          "label": { "bn": "কত ছোট-বড় উপগ্রহ", "en": "Range of satellite sizes" },
+          "value": { "bn": "প্রায় ১০ কেজির ন্যানো-উপগ্রহ থেকে প্রায় ৬০০০ কেজির ভারী উপগ্রহ; কক্ষপথ পৃথিবীর কাছ থেকে মঙ্গলের কক্ষপথ পর্যন্ত", "en": "From nano-satellites of about 10 kg to heavy satellites of about 6000 kg, in orbits from near-Earth to Martian" },
+          "claims": ["c05"]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস: থুম্বা থেকে পিণ্যা হয়ে বেঙ্গালুরু", "en": "History" },
+      "items": [
+        {
+          "id": "ssd", "level": 3,
+          "label": { "bn": "উপগ্রহ প্রযুক্তির শুরু", "en": "Where satellite work began" },
+          "value": { "bn": "১৯৬০-এর দশকের শেষে (১৯৬৯) তিরুবনন্তপুরমের স্পেস সায়েন্স অ্যান্ড টেকনোলজি সেন্টারে (SSTC) 'স্যাটেলাইট সিস্টেমস ডিভিশন'", "en": "The Satellite Systems Division at SSTC, Thiruvananthapuram, in the late 1960s (1969)" },
+          "claims": ["c06", "c07"]
+        },
+        {
+          "id": "issp", "level": 2,
+          "label": { "bn": "আর্যভট প্রকল্প বেঙ্গালুরুতে", "en": "The Aryabhata project moves to Bengaluru" },
+          "value": { "bn": "১৯৭২-এ প্রথম ভারতীয় উপগ্রহ আর্যভট তৈরির সিদ্ধান্ত; ১১ মে ১৯৭২ বিভাগটি বেঙ্গালুরুতে সরে গিয়ে আলাদা একক ISSP হয়, নেতৃত্বে অধ্যাপক ইউ আর রাও", "en": "1972: decision to build Aryabhata; on 11 May 1972 the division moved to Bengaluru as ISSP, headed by Prof U R Rao" },
+          "claims": ["c08", "c09"]
+        },
+        {
+          "id": "issp_names", "level": 3,
+          "label": { "bn": "ISSP-এর তিন নাম", "en": "ISSP's three names" },
+          "value": { "bn": "প্রথমে ইন্দো-সোভিয়েত স্যাটেলাইট প্রজেক্ট, পরে ইন্ডিয়ান স্যাটেলাইট সিস্টেম প্রজেক্ট, শেষে ইন্ডিয়ান সায়েন্টিফিক স্যাটেলাইট প্রজেক্ট", "en": "Indo-Soviet Satellite Project, then Indian Satellite System Project, then Indian Scientific Satellite Project" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "peenya_sheds", "level": 2,
+          "label": { "bn": "আর্যভট কোথায় তৈরি", "en": "Where Aryabhata was built" },
+          "value": { "bn": "বেঙ্গালুরুর পিণ্যায় অস্থায়ী শিল্প-শেডে; তার আগে প্রকল্পের কাজ চলত ভারতীয় বিজ্ঞান প্রতিষ্ঠানের (IISc) চত্বরে", "en": "In makeshift industrial sheds at Peenya, Bengaluru; earlier the project was housed on the Indian Institute of Science campus" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "aryabhata", "level": 2,
+          "label": { "bn": "আর্যভট: ভর ও উৎক্ষেপণ", "en": "Aryabhata: mass and launch" },
+          "value": { "bn": "৩৬০ কেজি; ১৯ এপ্রিল ১৯৭৫ সোভিয়েত রাশিয়ার C-1 ইন্টারকসমস রকেটে, পরীক্ষামূলক উপগ্রহ হিসেবে", "en": "360 kg; launched on 19 April 1975 aboard the Soviet C-1 Intercosmos rocket as an experimental satellite" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "born_1976", "level": 3,
+          "label": { "bn": "কেন্দ্রের জন্ম", "en": "Centre established" },
+          "value": { "bn": "১৯৭৬, আর্যভটের সাফল্যের পরে", "en": "1976, after Aryabhata's success" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "campus_1984", "level": 3,
+          "label": { "bn": "বর্তমান চত্বর", "en": "Present campus" },
+          "value": { "bn": "১৯৮৪ সালে ওল্ড এয়ারপোর্ট রোড, বিমানপুরার ৩২ একরের চত্বরে", "en": "Moved in 1984 to the 32-acre campus at Old Airport Road, Vimanapura" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "phases", "level": 3,
+          "label": { "bn": "দুই পর্ব", "en": "Two phases" },
+          "value": { "bn": "৭০ ও ৮০-র দশক: উপগ্রহ তৈরির মৌলিক প্রযুক্তি আয়ত্ত; ৯০-এর দশকের শুরু থেকে: আধুনিক যোগাযোগ, আবহাওয়া, দূর-অনুধাবন, নেভিগেশন ও মহাকাশ বিজ্ঞান উপগ্রহ", "en": "1970s-80s: mastering basic satellite technologies; from the early 1990s: advanced communication, weather, remote sensing, navigation and science satellites" },
+          "claims": ["c10"]
+        }
+      ]
+    },
+    {
+      "id": "ur_rao",
+      "title": { "bn": "অধ্যাপক ইউ আর রাও", "en": "Prof U R Rao" },
+      "items": [
+        {
+          "id": "rao_1972", "level": 2,
+          "label": { "bn": "উপগ্রহ প্রযুক্তির দায়িত্ব", "en": "Took charge of satellite technology" },
+          "value": { "bn": "১৯৭২ সালে ভারতে উপগ্রহ প্রযুক্তি গড়ার দায়িত্ব নেন; তাঁর নেতৃত্বে ১৯৭৫-এর আর্যভট দিয়ে শুরু", "en": "In 1972 took on establishing satellite technology in India, beginning with Aryabhata in 1975" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "rao_chairman", "level": 2,
+          "label": { "bn": "ইসরোর চেয়ারম্যান", "en": "ISRO chairman" },
+          "value": { "bn": "১৯৮৪-১৯৯৪", "en": "1984-1994" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "rao_awards", "level": 3,
+          "label": { "bn": "সম্মান", "en": "Honours" },
+          "value": { "bn": "পদ্মভূষণ (১৯৭৬), পদ্মবিভূষণ (২০১৭); ১৯ মার্চ ২০১৩ ওয়াশিংটন ডিসির 'স্যাটেলাইট হল অফ ফেম'-এ প্রথম ভারতীয় মহাকাশ বিজ্ঞানী", "en": "Padma Bhushan (1976), Padma Vibhushan (2017); first Indian space scientist in the Satellite Hall of Fame, Washington DC, 19 March 2013" },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "title": { "bn": "সুবিধা ও একক", "en": "Facilities and units" },
+      "items": [
+        {
+          "id": "isite", "level": 3,
+          "label": { "bn": "ISITE (উপগ্রহ সংযোজন ও পরীক্ষা কেন্দ্র)", "en": "ISITE (Satellite Integration and Test Establishment)" },
+          "value": { "bn": "২০০৬ সালে ১১০ একরে; সব যোগাযোগ ও নেভিগেশন উপগ্রহের সংযোজন ও পরীক্ষা এখানে; ৬.৫ মিটার থার্মো-ভ্যাকুয়াম চেম্বার, ২৯ টনের কম্পন-পরীক্ষা, কমপ্যাক্ট অ্যান্টেনা টেস্ট ফেসিলিটি ও শব্দ-পরীক্ষা এক ছাদের নিচে", "en": "Set up in 2006 on 110 acres; assembles and tests all communication and navigation spacecraft; 6.5 m thermo vacuum chamber, 29-ton vibration facility, compact antenna and acoustic test facilities" },
+          "claims": ["c01", "c08"]
+        },
+        {
+          "id": "leos", "level": 3,
+          "label": { "bn": "LEOS (ল্যাবরেটরি ফর ইলেক্ট্রো-অপটিক্স সিস্টেমস)", "en": "LEOS (Laboratory for Electro-Optics Systems)" },
+          "value": { "bn": "URSC-র একক, পিণ্যা (বেঙ্গালুরু); ১৯৯৩-এ প্রতিষ্ঠিত; উপগ্রহ ও উৎক্ষেপণ যানের সেন্সর (স্টার, আর্থ, সান সেন্সর) ও ক্যামেরার অপটিক্স তৈরি করে", "en": "A URSC unit at Peenya, Bengaluru, established in 1993; makes sensors (star, earth, sun) and camera optics" },
+          "claims": ["c01", "c14"]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": { "bn": "উল্লেখযোগ্য উপগ্রহ ও অভিযান", "en": "Notable satellites and missions" },
+      "items": [
+        {
+          "id": "science_missions", "level": 2,
+          "label": { "bn": "জ্যোতির্বিজ্ঞান ও বিজ্ঞান অভিযান", "en": "Astronomy and science missions" },
+          "value": { "bn": "চন্দ্রযান-১ ও ২, মঙ্গলযান (মার্স অরবিটার মিশন), অ্যাস্ট্রোস্যাট, SROSS প্রভৃতি", "en": "Chandrayaan-1 and 2, the Mars Orbiter Mission, AstroSat, SROSS and others" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "aditya_l1", "level": 2,
+          "label": { "bn": "আদিত্য-এল১", "en": "Aditya-L1" },
+          "value": { "bn": "নকশা ও নির্মাণ URSC-তে, অন্যান্য ইসরো কেন্দ্রের অংশগ্রহণে", "en": "Designed and realised at URSC with other ISRO centres" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "remote_sensing_series", "level": 3,
+          "label": { "bn": "দূর-অনুধাবন উপগ্রহের সিরিজ", "en": "Remote sensing series" },
+          "value": { "bn": "ভাস্কর, রোহিণী, IRS, ওশেনস্যাট, কার্টোস্যাট, RISAT", "en": "Bhaskara, Rohini, IRS, Oceansat, Cartosat, RISAT" },
+          "claims": ["c17"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "URSC-র আগের নাম ISAC (ISRO Satellite Centre); ২০১৮-এ নাম বদল। উপগ্রহ বানায় URSC (বেঙ্গালুরু), রকেট বানায় VSSC (তিরুবনন্তপুরম)।" },
+      { "bn": "বিক্রম সারাভাই 'মহাকাশ কর্মসূচির জনক', ইউ আর রাও 'উপগ্রহ কর্মসূচির জনক'।" },
+      { "bn": "আর্যভট তৈরি বেঙ্গালুরুর পিণ্যার শেডে, কিন্তু উৎক্ষেপণ সোভিয়েত রকেটে (১৯৭৫)।" },
+      { "bn": "LEOS (পিণ্যা) URSC-র একক; সেন্সর ও অপটিক্স বানায়, উপগ্রহ নয়।" }
+    ],
+    "memory": { "bn": "SSD (১৯৬৯, তিরুবনন্তপুরম) → ISSP (১১ মে ১৯৭২, বেঙ্গালুরু) → আর্যভট (১৯৭৫) → ISAC (১৯৭৬) → URSC (২ এপ্রিল ২০১৮)।" },
+    "quick": [
+      { "bn": "URSC: বেঙ্গালুরু, উপগ্রহ তৈরির প্রধান কেন্দ্র" },
+      { "bn": "আগের নাম ISAC; নতুন নাম ২ এপ্রিল ২০১৮" },
+      { "bn": "ইউ আর রাও: ইসরো চেয়ারম্যান ১৯৮৪-৯৪; পদ্মবিভূষণ ২০১৭" },
+      { "bn": "আদিত্য-এল১ নির্মাণ URSC-তে" }
+    ]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "U R Rao Satellite Centre (URSC), Bengaluru, formerly known as ISRO Satellite Centre (ISAC) is the lead centre for building satellites and developing associated satellite technologies. These spacecraft are used for providing applications to various users in the area of Communication, Navigation, Meteorology, Remote Sensing, Space Science and interplanetary explorations. The Centre is also pursuing advanced technologies for future missions. URSC is housed with the state-of-the-art facilities for building satellites on end-to-end basis. ISRO Satellite Integration and Test Establishment (ISITE) is equipped with state-of-the-art clean room facilities for spacecraft integration and test facilities including a 6.5 Metre thermo vacuum chamber, 29 Ton vibration facility, Compact Antenna Test Facility and acoustic test facility under one roof. Assembly, Integration and Testing of all Communication and Navigation Spacecraft is carried out at ISITE. A dedicated facility for the productionisation of standardised subsystems is established at ISITE. URSC has a unit called Laboratory for Electro Optics System (LEOS), which is situated in Peenya, Bengaluru and is mainly responsible for research, development and productionisation of Sensors for ISRO programmes." },
+    { "id": "c02", "source": "s2", "quote": "U R Rao Satellite Centre is the lead centre of the Indian Space Research Organisation(ISRO) responsible for design, development, assembly & integration of communication, navigation, remote sensing, scientific and small satellite missions." },
+    { "id": "c03", "source": "s1", "quote": "U R Rao Satellite Centre (URSC) Old Airport Road Vimanapura Post, Bengaluru - 560 017 Karnataka, India" },
+    { "id": "c04", "source": "s3", "page": "p. 21", "quote": "Thus a small satellite division became a huge organization called ISRO Satellite Centre (ISAC) with state of the art laboratories. In honour of Prof. U R Rao, father of Indian satellite programme, this Centre was renamed as U R Rao Satellite Centre (URSC) on 02-04-2018." },
+    { "id": "c05", "source": "s3", "page": "p. 22", "quote": "“Aryabhata”, India's first satellite with a mass of 360kg, was successfully launched into space as an experimental satellite on April 19, 1975 aboard the then Soviet Russia's C-1 Intercosmos rocket. U R Rao Satellite Centre has realized a wide range of satellites from nano- satellites of about 10 kg to heavy satellites of about 6000 kg, with orbits varying from near-Earth orbits to Martian orbits." },
+    { "id": "c06", "source": "s3", "page": "p. 17", "quote": "In 1969, a new division called Satellite Systems Division (SSD) was formed at the SSTC centre in Thiruvananthapuram," },
+    { "id": "c07", "source": "s4", "quote": "Activities relating to satellite technology started in the right earnest at Satellite Systems Division at Space Science & Technology Centre, Trivandrum in the late sixties." },
+    { "id": "c08", "source": "s4", "quote": "Later when a conscious decision emerged in 1972 to build the first Indian Satellite 'Aryabhata' the scene shifted to Bangalore with the formulation of the Indian Scientific Satellite Project (ISSP). The Indian Institute of Science campus initially housed the project activities until it moved to the industrial sheds at Peenya. It was here that a handful of engineers and technicians fresh from the Universities sowed the first seeds of satellite technology in the country. With practically no prior art existing within the country, and with sparse infrastructure put together from scratch, this young team developed the first Indian Satellite ARYABHATA in the make shift industrial sheds at Peenya, Bangalore. With the success of the ARYABHATA mission, the fledgling space activity soon developed into a full-fledged programme with national priorities. Thus was born the U R Rao Satellite Centre ( URSC ) in 1976. In 1984 the Centre moved to the present 32 acre campus at Old Airport Road, Vimanapura in Bangalore. To cater to the growing need of satellite for various applications, ISRO Satellite Integration & Testing Establishment ( ISITE ) was established in 2006 in a 110 acre campus" },
+    { "id": "c09", "source": "s3", "page": "p. 18", "quote": "On May 11, 1972, this SSD Division was moved to Bengaluru and set up as a separate unit named ISSP headed by Prof. U. R. Rao. ISSP was initially called the Indo-Soviet Satellite Project, and later came to be known as Indian Satellite System Project. Later it was renamed as Indian Scientific Satellite Project." },
+    { "id": "c10", "source": "s5", "quote": "During the 70's and the 80's U R Rao Satellite Centre (URSC), the lead centre of ISRO was engaged in mastering the basic technologies and skills required for the specialized task of satellite building. Since the early 90's a host of contemporary and advanced communication, meteorological, remote sensing, navigation and space science were built and launched." },
+    { "id": "c11", "source": "s6", "quote": "Convinced of the imperative need to use space technology for rapid development, Prof. Rao undertook the responsibility for the establishment of satellite technology in India in 1972. Under his guidance, beginning with the first Indian satellite 'Aryabhata' in 1975," },
+    { "id": "c12", "source": "s7", "quote": "Prof U R Rao Tenure: 1984-1994" },
+    { "id": "c13", "source": "s6", "quote": "Prof Rao was awarded 'Padma Bhushan' by the Government of India in 1976, which is the third highest Civilian Award and ‘Padma Vibhushan’ in 2017 which is the second highest Civilian Award. Prof. U.R. Rao became the first Indian Space Scientist to be inducted into the highly Prestigious “Satellite Hall of Fame” at Washington DC, USA on March 19, 2013." },
+    { "id": "c14", "source": "s2", "quote": "Established in 1993, Laboratory for Electro-Optics Systems (LEOS) is situated at Peenya Industrial Estate, Bangalore. LEOS is engaged in design, development and production of Electro-Optic sensors and camera optics for satellites and launch vehicles. The sensors include star trackers, earth sensors, sun sensors & processing electronics." },
+    { "id": "c15", "source": "s3", "page": "p. 23", "quote": "Eight satellites like Chandrayaan 1 and 2, Mangalyaan or Mars Orbiter Mission, ASTROSAT, SROSS, etc., have been sent into space for astronomy and scientific studies." },
+    { "id": "c16", "source": "s8", "quote": "Aditya-L1 was designed and realised at UR Rao Satellite Centre (URSC) with participation from various ISRO centres." },
+    { "id": "c17", "source": "s3", "page": "p. 22", "quote": "About forty remote sensing satellites such as BHASKARA, ROHINI, IRS, OCEANSAT, CARTOSAT, RISAT series have" }
+  ],
+  "sources": [
+    { "id": "s1", "title": "U R Rao Satellite Centre (URSC)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/URSC.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Overview: U R Rao Satellite Centre (URSC), Bengaluru", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/overview.jsp", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "URSC: Evolution", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/isac-evolution.jsp", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "U R Rao Satellite Centre (URSC), Bengaluru (Formerly known as ISRO Satellite Centre (ISAC))", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/isac.jsp", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "Prof. Udupi Ramachandra Rao (1984-1994)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/URRao.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "Former Secretaries / Chairman", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/formerchairman.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Halo-Orbit Insertion of Aditya-L1 Successfully Accomplished", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: satellite counts ('more than 90' / 'more than 100' / 'over 18'; undated and inconsistent across pages), staff strength, the director's name."},
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,592 @@
+{
+  "id": "west_bengal",
+  "section": "states",
+  "kind": "state",
+  "order": 28,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পশ্চিমবঙ্গ",
+    "en": "West Bengal"
+  },
+  "summary": {
+    "bn": "পশ্চিমবঙ্গ ভারতের পূর্ব অঞ্চলের একটি রাজ্য। হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ।"
+  },
+  "tags": [
+    "west_bengal",
+    "state"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে পশ্চিমবঙ্গ",
+      "en": "Map highlighting West Bengal"
+    },
+    "caption": {
+      "bn": "শেখার মানচিত্রে পশ্চিমবঙ্গ চিহ্নিত",
+      "en": "West Bengal highlighted on the learning map"
+    },
+    "claims": [
+      "c01"
+    ],
+    "data": {
+      "highlight": [
+        {
+          "label": {
+            "bn": "পশ্চিমবঙ্গ",
+            "en": "West Bengal"
+          },
+          "states": [
+            "west_bengal"
+          ],
+          "tone": "sky"
+        }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Darjeeling_Himalayan_Railway.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway.jpg",
+      "alt": {
+        "bn": "দার্জিলিং হিমালয়ান রেলওয়ের ছোট টয় ট্রেন",
+        "en": "Darjeeling Himalayan Railway toy train"
+      },
+      "caption": {
+        "bn": "UNESCO বিশ্ব ঐতিহ্য দার্জিলিং হিমালয়ান রেলওয়ে",
+        "en": "UNESCO World Heritage Darjeeling Himalayan Railway"
+      },
+      "credit": "Mjanich",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "west_bengal_location",
+      "prompt": {
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
+        "en": "Which state is highlighted?"
+      },
+      "answer": {
+        "bn": "পশ্চিমবঙ্গ",
+        "en": "West Bengal"
+      },
+      "explanation": {
+        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা; এটি ভারতের পূর্ব অঞ্চলে অবস্থিত।",
+        "en": "West Bengal's capital is কলকাতা; it is in the পূর্ব region of India."
+      },
+      "hint": {
+        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
+        "en": "Look at the highlighted state and its position."
+      },
+      "memory": {
+        "bn": "পশ্চিমবঙ্গ — পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
+        "en": "West Bengal — region: পূর্ব."
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "west_bengal_capital",
+      "prompt": {
+        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কোনটি?",
+        "en": "What is the capital of West Bengal?"
+      },
+      "answer": {
+        "bn": "কলকাতা",
+        "en": "কলকাতা"
+      },
+      "explanation": {
+        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা।",
+        "en": "The capital of West Bengal is কলকাতা."
+      },
+      "hint": {
+        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
+        "en": "Keep the capital separate from major commercial cities."
+      },
+      "memory": {
+        "bn": "পশ্চিমবঙ্গ → কলকাতা",
+        "en": "West Bengal → কলকাতা"
+      },
+      "difficulty": "basic",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "west_bengal_famous_spot",
+      "prompt": {
+        "bn": "পশ্চিমবঙ্গ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
+        "en": "Which famous place or temple is in West Bengal?"
+      },
+      "answer": {
+        "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং",
+        "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং"
+      },
+      "explanation": {
+        "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং: ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল।",
+        "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং: ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "west_bengal_national_parks",
+      "prompt": {
+        "bn": "পশ্চিমবঙ্গ-এর জাতীয় উদ্যানগুলো কী কী?",
+        "en": "What are the national parks of West Bengal?"
+      },
+      "answer": {
+        "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান",
+        "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান"
+      },
+      "explanation": {
+        "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান পশ্চিমবঙ্গ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
+        "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান are national parks or protected landscapes of West Bengal."
+      },
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "west_bengal_unesco",
+      "prompt": {
+        "bn": "পশ্চিমবঙ্গ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
+        "en": "What are the major UNESCO World Heritage properties in West Bengal?"
+      },
+      "answer": {
+        "bn": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন",
+        "en": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন"
+      },
+      "explanation": {
+        "bn": "পশ্চিমবঙ্গ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
+        "en": "Remember the UNESCO World Heritage properties and locations of West Bengal."
+      },
+      "claims": [
+        "c01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "entity_type",
+          "level": 1,
+          "label": {
+            "bn": "ধরন",
+            "en": "Type"
+          },
+          "value": {
+            "bn": "রাজ্য",
+            "en": "State"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 1,
+          "label": {
+            "bn": "রাজধানী",
+            "en": "Capital"
+          },
+          "value": {
+            "bn": "কলকাতা",
+            "en": "কলকাতা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region",
+          "level": 1,
+          "label": {
+            "bn": "অঞ্চল",
+            "en": "Region"
+          },
+          "value": {
+            "bn": "পূর্ব",
+            "en": "পূর্ব"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography",
+          "level": 1,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Geographical feature"
+          },
+          "value": {
+            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ",
+            "en": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "bn": "প্রশাসন ও গঠন",
+        "en": "Administration and formation"
+      },
+      "items": [
+        {
+          "id": "formation",
+          "level": 1,
+          "label": {
+            "bn": "গঠনের দিন বা স্তর",
+            "en": "Formation"
+          },
+          "value": {
+            "bn": "১৯৪৭-তে ভারত স্বাধীনতার সময় পশ্চিমবঙ্গ সৃষ্টি"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "districts",
+          "level": 1,
+          "label": {
+            "bn": "জেলা",
+            "en": "Districts"
+          },
+          "value": {
+            "bn": "২৩ জেলা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "legislature",
+          "level": 2,
+          "label": {
+            "bn": "বিধানসভা",
+            "en": "Legislature"
+          },
+          "value": {
+            "bn": "এককক্ষীয় বিধানসভা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "সরকারি ভাষা",
+            "en": "Official language"
+          },
+          "value": {
+            "bn": "বাংলা ও ইংরেজি"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography_exam",
+      "title": {
+        "bn": "ভূপ্রকৃতি ও সীমান্ত",
+        "en": "Geography and boundaries"
+      },
+      "items": [
+        {
+          "id": "neighbours",
+          "level": 1,
+          "label": {
+            "bn": "সীমানা",
+            "en": "Neighbours"
+          },
+          "value": {
+            "bn": "ভূভাগে বিহার, ঝাড়খণ্ড, উড়িষ্যা, সিকিম, আসাম; আন্তর্জাতিক সীমায় বাংলাদেশ, ভুটান, নেপাল"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "rivers",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান নদী",
+            "en": "Main rivers"
+          },
+          "value": {
+            "bn": "গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "terrain",
+          "level": 2,
+          "label": {
+            "bn": "ভৌগোলিক বৈশিষ্ট্য",
+            "en": "Terrain"
+          },
+          "value": {
+            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "special",
+          "level": 2,
+          "label": {
+            "bn": "খাস বৈশিষ্ট্য",
+            "en": "Special feature"
+          },
+          "value": {
+            "bn": "হিমালয় থেকে সুন্দরবন পর্যন্ত উষ্ণ ভৌগোলিক বৈচিত্র্য"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": {
+        "bn": "কৃষি, শিল্প ও অর্থনীতি",
+        "en": "Agriculture, industry and economy"
+      },
+      "items": [
+        {
+          "id": "economy",
+          "level": 1,
+          "label": {
+            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
+            "en": "Economic feature"
+          },
+          "value": {
+            "bn": "ধান, পাট, চা; হালদিয়া ও কলকাতা বন্দর"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous_places",
+      "title": {
+        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
+        "en": "National parks and famous places"
+      },
+      "items": [
+        {
+          "id": "national_parks",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় উদ্যান",
+            "en": "National parks"
+          },
+          "value": {
+            "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান",
+            "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "famous_spot",
+          "level": 1,
+          "label": {
+            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
+            "en": "Famous temple or place"
+          },
+          "value": {
+            "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং",
+            "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "why_famous",
+          "level": 2,
+          "label": {
+            "bn": "কেন বিখ্যাত",
+            "en": "Why famous"
+          },
+          "value": {
+            "bn": "ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল",
+            "en": "ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "unesco_sites",
+          "level": 1,
+          "label": {
+            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
+            "en": "UNESCO World Heritage properties"
+          },
+          "value": {
+            "bn": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন",
+            "en": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "bn": "পরীক্ষায় বারবার আসা দিক",
+        "en": "Frequently tested points"
+      },
+      "items": [
+        {
+          "id": "capital_exam",
+          "level": 1,
+          "label": {
+            "bn": "রাজনৈতিক পরিচয়",
+            "en": "Political identity"
+          },
+          "value": {
+            "bn": "রাজধানী: কলকাতা",
+            "en": "Capital: কলকাতা"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "region_exam",
+          "level": 2,
+          "label": {
+            "bn": "অঞ্চল ও অবস্থান",
+            "en": "Region and location"
+          },
+          "value": {
+            "bn": "পশ্চিমবঙ্গ — পূর্ব অঞ্চলে অবস্থিত",
+            "en": "West Bengal — located in the পূর্ব region"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "geography_exam",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
+            "en": "Terrain-based tip"
+          },
+          "value": {
+            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ",
+            "en": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পশ্চিমবঙ্গ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+      },
+      {
+        "bn": "রাজধানী কলকাতা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+      },
+      {
+        "bn": "পশ্চিমবঙ্গ-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+      },
+      {
+        "bn": "পশ্চিমবঙ্গ-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিমবঙ্গ: কলকাতা | বাংলা ও ইংরেজি | ২৩ জেলা | গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা"
+    },
+    "quick": [
+      {
+        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা।"
+      },
+      {
+        "bn": "গঠন: ১৯৪৭-তে ভারত স্বাধীনতার সময় পশ্চিমবঙ্গ সৃষ্টি।"
+      },
+      {
+        "bn": "প্রধান নদী: গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা।"
+      },
+      {
+        "bn": "সীমানা: ভূভাগে বিহার, ঝাড়খণ্ড, উড়িষ্যা, সিকিম, আসাম; আন্তর্জাতিক সীমায় বাংলাদেশ, ভুটান, নেপাল।"
+      },
+      {
+        "bn": "জেলা ও ভাষা: ২৩ জেলা; বাংলা ও ইংরেজি।"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "states_capitals"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "states_capitals"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "States and Union Territories of India",
+      "publisher": "Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.india.gov.in/india-glance/states-india",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22"
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

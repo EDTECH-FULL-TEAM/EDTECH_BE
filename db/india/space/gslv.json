@@ -1,0 +1,317 @@
+{
+  "id": "gslv",
+  "section": "space",
+  "kind": "vehicle",
+  "order": 21,
+  "status": "PUBLISHED",
+  "name": { "bn": "জিএসএলভি (জিওসিনক্রোনাস স্যাটেলাইট লঞ্চ ভেহিকল)", "en": "GSLV (Geosynchronous Satellite Launch Vehicle)" },
+  "summary": {
+    "bn": "যোগাযোগ উপগ্রহকে জিওসিনক্রোনাস ট্রান্সফার অরবিটে পাঠানোর তিন পর্যায়ের যান (GSLV Mk II); তৃতীয় পর্যায় ক্রায়োজেনিক। প্রথম উড়ান ২০০১, দেশি ক্রায়োজেনিক পর্যায় নিয়ে প্রথম উড়ান ২০১৪।",
+    "en": "The three-stage GSLV Mk II carries communication satellites to geosynchronous transfer orbit with a cryogenic third stage. First flight 2001; first flight with the Indian cryogenic stage 2014."
+  },
+  "tags": ["launch_vehicle", "gslv", "cryogenic", "sriharikota"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "full_form", "level": 1,
+          "label": { "bn": "পুরো নাম", "en": "Full form" },
+          "value": { "bn": "জিওসিনক্রোনাস স্যাটেলাইট লঞ্চ ভেহিকল মার্ক II (GSLV Mk II)", "en": "Geosynchronous Satellite Launch Vehicle Mark II" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "purpose", "level": 1,
+          "label": { "bn": "কী কাজে", "en": "Purpose" },
+          "value": { "bn": "যোগাযোগ উপগ্রহকে জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO) পাঠানো; এর জন্য তৃতীয় পর্যায় ক্রায়োজেনিক", "en": "Putting communication satellites into geosynchronous transfer orbit (GTO), using a cryogenic third stage" },
+          "claims": ["c01", "c17"]
+        },
+        {
+          "id": "generation", "level": 2,
+          "label": { "bn": "কোন প্রজন্মের যান", "en": "Generation" },
+          "value": { "bn": "চতুর্থ প্রজন্মের উৎক্ষেপণ যান", "en": "Fourth-generation launch vehicle" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "pslv_heritage", "level": 2,
+          "label": { "bn": "পিএসএলভি-র সঙ্গে সম্পর্ক", "en": "Link with PSLV" },
+          "value": { "bn": "পিএসএলভি-র উড়ানে পরীক্ষিত কঠিন ও তরল পর্যায় নিয়ে, তার উপরে একটি ক্রায়োজেনিক ঊর্ধ্ব পর্যায়", "en": "Uses PSLV's flight-proven solid and liquid stages plus a cryogenic upper stage" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "stage_makers", "level": 3,
+          "label": { "bn": "তরল ও ক্রায়োজেনিক পর্যায় কোথায় তৈরি", "en": "Where the liquid and cryogenic stages are made" },
+          "value": { "bn": "লিকুইড প্রপালশন সিস্টেমস সেন্টার (LPSC), ভালিয়ামালা ও ইসরো প্রপালশন কমপ্লেক্স (IPRC), মহেন্দ্রগিরি", "en": "Liquid Propulsion Systems Centre, Valiamala, and ISRO Propulsion Complex, Mahendragiri" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "launch_pad", "level": 2,
+          "label": { "bn": "লঞ্চ প্যাড", "en": "Launch pad" },
+          "value": { "bn": "শ্রীহরিকোটার দ্বিতীয় লঞ্চ প্যাড (SLP), যা মূলত জিএসএলভি ও এলভিএম৩-এর জন্য তৈরি", "en": "The Second Launch Pad at Sriharikota, built mainly for GSLV and LVM3" },
+          "claims": ["c34", "c21"]
+        }
+      ]
+    },
+    {
+      "id": "cryogenic",
+      "title": { "bn": "ক্রায়োজেনিক পর্যায়", "en": "The cryogenic stage" },
+      "items": [
+        {
+          "id": "russian_to_indian", "level": 2,
+          "label": { "bn": "বিদেশি থেকে দেশি", "en": "From Russian to Indian" },
+          "value": { "bn": "শুরুতে রাশিয়ার সরবরাহ করা ক্রায়োজেনিক পর্যায় ব্যবহৃত হত; পরে দেশে তৈরি পর্যায় যুক্ত হয় জানুয়ারি ২০১৪-তে, GSLV-D5 থেকে", "en": "Russian-supplied cryogenic stages at first; the Indian stage was inducted in January 2014 from GSLV-D5" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "cus", "level": 2,
+          "label": { "bn": "তৃতীয় পর্যায়ের নাম", "en": "Third stage" },
+          "value": { "bn": "দেশে তৈরি ক্রায়োজেনিক আপার স্টেজ (CUS); তৈরি হয়েছে ক্রায়োজেনিক আপার স্টেজ প্রজেক্ট (CUSP)-এ", "en": "The indigenous Cryogenic Upper Stage (CUS), developed under the Cryogenic Upper Stage Project (CUSP)" },
+          "claims": ["c03", "c07"]
+        },
+        {
+          "id": "ce_7_5", "level": 1,
+          "label": { "bn": "ক্রায়োজেনিক ইঞ্জিন", "en": "Cryogenic engine" },
+          "value": { "bn": "CE-7.5: ভারতের প্রথম ক্রায়োজেনিক ইঞ্জিন, তৈরি করেছে লিকুইড প্রপালশন সিস্টেমস সেন্টার (LPSC)", "en": "CE-7.5, India's first cryogenic engine, developed by LPSC" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "ce_7_5_detail", "level": 3,
+          "label": { "bn": "CE-7.5-এর খুঁটিনাটি", "en": "CE-7.5 details" },
+          "value": { "bn": "স্টেজড কম্বাশন চক্রে চলে; সর্বোচ্চ থ্রাস্ট ৭৫ কিলোনিউটন; জ্বলে ৮১৪ সেকেন্ড", "en": "Staged combustion cycle; 75 kN maximum thrust; burns 814 s" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "cryo_fuel", "level": 2,
+          "label": { "bn": "ক্রায়োজেনিক জ্বালানি", "en": "Cryogenic propellants" },
+          "value": { "bn": "তরল অক্সিজেন (LOX) ও তরল হাইড্রোজেন (LH2)", "en": "Liquid oxygen and liquid hydrogen" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "cus_role", "level": 3,
+          "label": { "bn": "ক্রায়োজেনিক পর্যায়ের কাজ", "en": "What the cryogenic stage does" },
+          "value": { "bn": "পেলোডকে বিপুল বেগ দেয় এবং পেরিঅ্যাপসিসে আলাদা হয়; এই উচ্চ বেগই জিওসিনক্রোনাস ট্রান্সফার অরবিটের বৈশিষ্ট্য", "en": "Gives the payload a high velocity and separates at periapsis; that velocity is what a GTO needs" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "first_indian_cryo_flight", "level": 2,
+          "label": { "bn": "দেশি ক্রায়োজেনিক পর্যায় নিয়ে প্রথম উড়ান", "en": "First flight with the Indian cryogenic stage" },
+          "value": { "bn": "GSLV-D5, ৫ জানুয়ারি ২০১৪, দ্বিতীয় লঞ্চ প্যাড থেকে; উপগ্রহ GSAT-14 (GTO-তে)", "en": "GSLV-D5 on 5 January 2014 from the Second Launch Pad, carrying GSAT-14 to GTO" },
+          "claims": ["c04", "c21", "c22"]
+        },
+        {
+          "id": "d5_count", "level": 3,
+          "label": { "bn": "GSLV-D5 কততম উড়ান", "en": "Which flight GSLV-D5 was" },
+          "value": { "bn": "জিএসএলভি-র অষ্টম উড়ান এবং চতুর্থ উন্নয়নমূলক (developmental) উড়ান; প্রথম দুই পর্যায় আগের মতোই, তৃতীয়টি দেশি ক্রায়োজেনিক", "en": "GSLV's eighth flight and fourth developmental flight; first two stages as before, third stage Indian cryogenic" },
+          "claims": ["c20"]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": { "bn": "গঠন ও পর্যায়", "en": "Structure and stages" },
+      "items": [
+        {
+          "id": "stages", "level": 1,
+          "label": { "bn": "পর্যায় সংখ্যা", "en": "Number of stages" },
+          "value": { "bn": "৩টি পর্যায়, সঙ্গে ৪টি তরল স্ট্র্যাপ-অন", "en": "Three stages with four liquid strap-ons" },
+          "claims": ["c04", "c02"]
+        },
+        {
+          "id": "dimensions", "level": 2,
+          "label": { "bn": "উচ্চতা ও ভর", "en": "Height and mass" },
+          "value": { "bn": "উচ্চতা ৫১.৭৩ মি (ওজাইভ পেলোড ফেয়ারিং-সহ), উৎক্ষেপণ-ভর ৪২০ টন", "en": "51.73 m with the ogive fairing; 420 tonnes at lift-off" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "gs1", "level": 2,
+          "label": { "bn": "প্রথম পর্যায় (GS1)", "en": "First stage (GS1)" },
+          "value": { "bn": "পিএসএলভি-র PS1 থেকে নেওয়া S139 কঠিন রকেট মোটর (জ্বালানি HTPB), সঙ্গে চারটি তরল স্ট্র্যাপ-অন", "en": "The S139 solid motor (HTPB) taken from PSLV's PS1, with four liquid strap-ons" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "strap_ons", "level": 2,
+          "label": { "bn": "স্ট্র্যাপ-অন (L40)", "en": "Strap-ons (L40)" },
+          "value": { "bn": "৪টি তরল স্ট্র্যাপ-অন মোটর, প্রত্যেকটিতে একটি করে বিকাস ইঞ্জিন", "en": "Four liquid strap-on motors, each with one Vikas engine" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "gs2", "level": 2,
+          "label": { "bn": "দ্বিতীয় পর্যায় (GS2)", "en": "Second stage (GS2)" },
+          "value": { "bn": "একটি বিকাস ইঞ্জিন (বেশি চেম্বার-চাপের উন্নত সংস্করণ); পিএসএলভি-র PS2 থেকে নেওয়া; উড্ডয়নের ১৫০ সেকেন্ডে চালু হয়", "en": "One Vikas engine (an improved, higher chamber-pressure version) derived from PSLV's PS2; starts 150 s into flight" },
+          "claims": ["c08", "c14"]
+        },
+        {
+          "id": "liftoff_sequence", "level": 3,
+          "label": { "bn": "উড্ডয়নের ক্রম", "en": "Lift-off sequence" },
+          "value": {
+            "bn": "চারটি স্ট্র্যাপ-অন জ্বলে উড্ডয়নের ৪.৮ সেকেন্ড আগে, কঠিন কোর জ্বলে উড্ডয়নের মুহূর্তে; কোর ১০০ সেকেন্ড জ্বলে, স্ট্র্যাপ-অন আরও ৪০ সেকেন্ড থ্রাস্ট দেয়",
+            "en": "The four strap-ons ignite 4.8 s before lift-off and the solid core at lift-off; the core burns 100 s, the strap-ons 40 s longer"
+          },
+          "claims": ["c11"]
+        },
+        {
+          "id": "fairing", "level": 3,
+          "label": { "bn": "পেলোড ফেয়ারিং", "en": "Payload fairing" },
+          "value": { "bn": "দুই রকম: ৩.৪ মি ব্যাসের ধাতব আর ৪ মি ব্যাসের ওজাইভ", "en": "Two kinds: 3.4 m metallic and 4 m ogive" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "d1_configuration", "level": 3,
+          "label": { "bn": "প্রথম উড়ানের (GSLV-D1) গঠন", "en": "Make-up of the first flight (GSLV-D1)" },
+          "value": {
+            "bn": "৪৯ মি উঁচু, তিন পর্যায়: প্রথম পর্যায়ে S125 কঠিন মোটর ও চারটি L40 তরল স্ট্র্যাপ-অন, দ্বিতীয় পর্যায়ে একটি তরল ইঞ্জিন (L37.5), তৃতীয় পর্যায় ক্রায়োজেনিক C12",
+            "en": "49 m tall, three stages: S125 solid motor with four L40 liquid strap-ons, one liquid engine (L37.5), and the cryogenic C12"
+          },
+          "claims": ["c19"]
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
+      "items": [
+        {
+          "id": "gto", "level": 1,
+          "label": { "bn": "জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)", "en": "To GTO" },
+          "value": { "bn": "২,২৫০ কেজি; প্রধান পেলোড INSAT শ্রেণির যোগাযোগ উপগ্রহ", "en": "2,250 kg; mainly INSAT-class communication satellites" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "two_tonne", "level": 2,
+          "label": { "bn": "দেশি ক্রায়ো পর্যায়ের ফল", "en": "What the Indian cryogenic stage made possible" },
+          "value": { "bn": "২ টন শ্রেণির যোগাযোগ উপগ্রহ পাঠানো সম্ভব হয়েছে", "en": "Launching communication satellites of up to the 2-tonne class" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "leo", "level": 2,
+          "label": { "bn": "নিম্ন ভূ-কক্ষপথে (LEO)", "en": "To low Earth orbit" },
+          "value": { "bn": "৬,০০০ কেজি (৬ টন) পর্যন্ত; ভারী উপগ্রহ থেকে একাধিক ছোট উপগ্রহ, দুই-ই সম্ভব", "en": "Up to 6,000 kg, from heavy satellites to several small ones" },
+          "claims": ["c06"]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": { "bn": "ইতিহাস ও উল্লেখযোগ্য উড়ান", "en": "History and notable flights" },
+      "items": [
+        {
+          "id": "first_flight", "level": 1,
+          "label": { "bn": "প্রথম উড়ান", "en": "First flight" },
+          "value": { "bn": "১৮ এপ্রিল ২০০১, GSLV-D1 (প্রথম উন্নয়নমূলক উড়ান); পরীক্ষামূলক যোগাযোগ উপগ্রহ GSAT-1", "en": "18 April 2001, GSLV-D1 (first developmental flight), carrying the experimental communication satellite GSAT-1" },
+          "claims": ["c04", "c18", "c28"]
+        },
+        {
+          "id": "edusat", "level": 2,
+          "label": { "bn": "এডুস্যাট", "en": "EDUSAT" },
+          "value": { "bn": "GSLV-F01, ২০ সেপ্টেম্বর ২০০৪: EDUSAT (GSAT-3), GTO-তে", "en": "GSLV-F01 on 20 September 2004: EDUSAT (GSAT-3) to GTO" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "failures", "level": 3,
+          "label": { "bn": "যে উড়ানগুলি সফল হয়নি", "en": "Flights that failed" },
+          "value": {
+            "bn": "GSLV-F02/INSAT-4C (১০ জুলাই ২০০৬), GSLV-D3/GSAT-4 (১৫ এপ্রিল ২০১০), GSLV-F06/GSAT-5P (২৫ ডিসেম্বর ২০১০), GSLV-F10/EOS-03 (১২ আগস্ট ২০২১)",
+            "en": "GSLV-F02/INSAT-4C (10 July 2006), GSLV-D3/GSAT-4 (15 April 2010), GSLV-F06/GSAT-5P (25 December 2010), GSLV-F10/EOS-03 (12 August 2021)"
+          },
+          "claims": ["c24", "c25", "c26", "c27"]
+        },
+        {
+          "id": "hundredth_launch", "level": 2,
+          "label": { "bn": "শ্রীহরিকোটা থেকে ১০০তম উৎক্ষেপণ", "en": "100th launch from Sriharikota" },
+          "value": {
+            "bn": "GSLV-F15, ২৯ জানুয়ারি ২০২৫: জিএসএলভি-র ১৭তম উড়ান (দেশি ক্রায়ো পর্যায় নিয়ে একাদশ); নেভিগেশন উপগ্রহ NVS-02 ঠিকঠাক GTO-তে পৌঁছায়",
+            "en": "GSLV-F15 on 29 January 2025: GSLV's 17th flight (11th with the Indian cryogenic stage); the navigation satellite NVS-02 reached the intended GTO"
+          },
+          "note": { "bn": "পরে উপগ্রহের কক্ষপথ উত্তোলন করা যায়নি, কারণ থ্রাস্টারে অক্সিডাইজার পাঠানোর ভালভ খোলেনি (২ ফেব্রুয়ারি ২০২৫-এর হালনাগাদ)।", "en": "Orbit raising could not be done afterwards because the oxidiser valves for the thrusters did not open (update of 2 February 2025)." },
+          "claims": ["c31", "c32", "c33"]
+        },
+        {
+          "id": "nisar", "level": 2,
+          "label": { "bn": "নাইসার (NISAR)", "en": "NISAR" },
+          "value": { "bn": "GSLV-F16, ৩০ জুলাই ২০২৫: ইসরো ও নাসার প্রথম যৌথ উপগ্রহ NISAR; লক্ষ্য ছিল ৭৪৩ কিমি সূর্য-সমলয় কক্ষপথ", "en": "GSLV-F16 on 30 July 2025: NISAR, the first joint ISRO-NASA satellite, aimed at a 743 km Sun-synchronous orbit" },
+          "claims": ["c29", "c30"]
+        },
+        {
+          "id": "eos_05", "level": 3,
+          "label": { "bn": "ভূ-পর্যবেক্ষণ উপগ্রহ EOS-05", "en": "EOS-05" },
+          "value": { "bn": "GSLV-F17, ৪ সেপ্টেম্বর ২০২৬", "en": "GSLV-F17 on 4 September 2026" },
+          "claims": ["c35"]
+        },
+        {
+          "id": "weather_navigation", "level": 3,
+          "label": { "bn": "আবহাওয়া ও নেভিগেশন উপগ্রহ (উদাহরণ)", "en": "Weather and navigation satellites (examples)" },
+          "value": { "bn": "INSAT-3DS (GSLV-F14, ১৭ ফেব্রুয়ারি ২০২৪) ও NVS-01 (GSLV-F12, ২৯ মে ২০২৩), দুটিই GTO-তে", "en": "INSAT-3DS (GSLV-F14, 17 February 2024) and NVS-01 (GSLV-F12, 29 May 2023), both to GTO" },
+          "claims": ["c36", "c37"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "প্রথম উড়ান ১৮ এপ্রিল ২০০১ (GSLV-D1), তখন ক্রায়োজেনিক পর্যায় রাশিয়ার; দেশি ক্রায়োজেনিক পর্যায় নিয়ে প্রথম উড়ান ৫ জানুয়ারি ২০১৪ (GSLV-D5)।" },
+      { "bn": "জিএসএলভি-র ৪টি স্ট্র্যাপ-অন তরল (L40, প্রতিটিতে একটি বিকাস ইঞ্জিন), কঠিন নয়; এগুলি জ্বলে উড্ডয়নের ৪.৮ সেকেন্ড আগে।" },
+      { "bn": "ভারতের প্রথম ক্রায়োজেনিক ইঞ্জিন CE-7.5, তৈরি LPSC-তে; জ্বালানি তরল অক্সিজেন + তরল হাইড্রোজেন।" },
+      { "bn": "শ্রীহরিকোটা থেকে ১০০তম উৎক্ষেপণ GSLV-F15 (২৯ জানুয়ারি ২০২৫); এটি জিএসএলভি-র নিজের ১৭তম উড়ান, ১০০তম নয়।" }
+    ],
+    "memory": { "bn": "'০১ থেকে ১৪': প্রথম উড়ান ২০০১, দেশি ক্রায়ো ২০১৪। গঠন: ৩ পর্যায় + ৪ তরল স্ট্র্যাপ-অন; GTO-তে ২,২৫০ কেজি, LEO-তে ৬ টন।" },
+    "quick": [
+      { "bn": "উচ্চতা ৫১.৭৩ মি, ভর ৪২০ টন, ৩ পর্যায়" },
+      { "bn": "GTO: ২,২৫০ কেজি; LEO: ৬,০০০ কেজি" },
+      { "bn": "প্রথম উড়ান: GSLV-D1/GSAT-1 (১৮ এপ্রিল ২০০১)" },
+      { "bn": "NISAR: GSLV-F16 (৩০ জুলাই ২০২৫)" }
+    ]
+  },
+  "links": { "facts": ["GK-CA-010", "GK-CA-173", "GK-CA-176"] },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "Geosynchronous Satellite Launch Vehicle Mark II (GSLV Mk II) is the launch vehicle developed by India, to launch communication satellites in geo transfer orbit using cryogenic third stage." },
+    { "id": "c02", "source": "s1", "quote": "Initially Russian GK supplied cryogenic stages were used. Later cryogenic stage was indigenously developed and inducted in Jan 2014 from GSLV D5 onwards. This operational fourth generation launch vehicle is a three stage vehicle with four liquid strap-ons." },
+    { "id": "c03", "source": "s1", "quote": "The flight proven indigenously developed Cryogenic Upper Stage (CUS), forms the third stage of GSLV Mk II." },
+    { "id": "c04", "source": "s1", "quote": "Height : 51.73 m (With Ogive PLF) Number of Stages : 3 Lift Off Mass : 420 tonnes First Flight : April 18, 2001 First Flight (With Indigenous Cryo Stage) : January 5, 2014" },
+    { "id": "c05", "source": "s1", "quote": "Payload to GTO: 2,250 kg GSLV's primary payloads are INSAT class of communication satellites" },
+    { "id": "c06", "source": "s1", "quote": "Payload to LEO (Low Earth Orbit) : 6,000 kg Further, GSLV's capability of placing up to 6 tonnes in Low Earth Orbits broadens the scope of payloads from heavy satellites to multiple smaller satellites." },
+    { "id": "c07", "source": "s1", "quote": "Developed under the Cryogenic Upper Stage Project (CUSP), the CE-7.5 is India's first cryogenic engine, developed by the Liquid Propulsion Systems Centre. CE-7.5 has a staged combustion operating cycle. Fuel : LOX + LH2 Nominal Thrust (Max) : 75 kN Burn-time : 814 sec" },
+    { "id": "c08", "source": "s1", "quote": "One Vikas engine is used in the second stage of GSLV. The stage was derived from the PS2 of PSLV where the Vikas engine has proved its reliability" },
+    { "id": "c09", "source": "s1", "quote": "The first stage of GSLV was also derived from the PSLV's PS1. The 138 tonne solid rocket motor is augmented by 4 liquid strap-ons. Engine : S139 Fuel : HTPB" },
+    { "id": "c10", "source": "s1", "quote": "The GSLV uses 4 liquid strap-on motors. The strap-ons are powered by one Vikas engine each and along with the solid rocket motor core of the first stage, provide an enormous thrust to the launcher." },
+    { "id": "c11", "source": "s1", "quote": "The first stage of GSLV is ignited at Lift off(To) after the ignition of the four strap-ons occurring at (To-4.8 sec), ensuring their full functionality. This is required in order to extract maximum thrust out of the initial stages. The solid core of the first stage burns for 100 seconds while the strap-ons continue to provide thrust for another 40 seconds" },
+    { "id": "c12", "source": "s1", "quote": "The cryogenic upper stage of GSLV imparts a high velocity to the payload and detaches at the periapsis. This high velocity is characteristic of the Geosynchronous Transfer Orbit." },
+    { "id": "c13", "source": "s1", "quote": "There are two variant of payload fairing for GSLV vehicle: 1. Diameter of 3.4 m metallic PLF & 2. Diameter of 4 m ogive PLF." },
+    { "id": "c14", "source": "s1", "quote": "The high thrust hypergolic liquid propellant Vikas engine's newer improved version with a higher chamber pressure is used here. It is activated 150 seconds into flight." },
+    { "id": "c15", "source": "s2", "quote": "GSLV with indigenous Cryogenic Upper Stage has enabled the launching up to 2 tonne class of communication satellites." },
+    { "id": "c16", "source": "s2", "quote": "Liquid Propulsion Systems Centre and ISRO Propulsion Complex, located at Valiamala and Mahendragiri respectively, develop the liquid and cryogenic stages for these launch vehicles." },
+    { "id": "c17", "source": "s3", "quote": "The Geo-synchronous Satellite Launch Vehicle (GSLV) is designed to place satellites in Geo-Synchronous Transfer Orbit (GTO). It adopts the flight-proven solid and liquid stages of ISRO’s Polar Satellite Launch Vehicle (PSLV) and a cryogenic upper stage." },
+    { "id": "c18", "source": "s3", "quote": "The first development flight, GSLV-D1, carried experimental communication satellite, GSAT-1." },
+    { "id": "c19", "source": "s3", "quote": "GSLV is a three stage vehicle, 49m tall. The first stage, GS1, comprises a solid propellant motor (S125) and four liquid propellant strap-on stages(L40). The second stage (GS2) is powered by a single liquid propellant engine (L37.5). The third stage (GS3) is a cryogenic stage (C12) with re-startable" },
+    { "id": "c20", "source": "s4", "quote": "GSLV-D5 is the eighth flight of India's Geosynchronous Satellite Launch Vehicle (GSLV). It is also the fourth developmental flight of GSLV. GSLV-D5 vehicle is configured with its first and second stages similar to the ones flown during earlier GSLV missions. The third stage is the Indigenous Cryogenic Stage." },
+    { "id": "c21", "source": "s4", "quote": "GSLV-D5 was launched from the Second Launch Pad (SLP) at Satish Dhawan Space Centre SHAR, Sriharikota on January 05, 2014." },
+    { "id": "c22", "source": "s5", "quote": "GSLV-D5/GSAT-14 Jan 05, 2014 GSLV-MK-II GTO (Geosynchronous Transfer Orbit) GSAT-14" },
+    { "id": "c23", "source": "s5", "quote": "GSLV-F01 / EDUSAT(GSAT-3) Sep 20, 2004 GSLV-MK-II GTO (Geosynchronous Transfer Orbit) EDUSAT" },
+    { "id": "c24", "source": "s5", "quote": "GSLV-F02 / INSAT-4C Jul 10, 2006 GSLV-MK-II GTO (Geosynchronous Transfer Orbit) INSAT-4C Mission Unsuccessful" },
+    { "id": "c25", "source": "s5", "quote": "GSLV-D3 / GSAT-4 Apr 15, 2010 GSLV-MK-II GSAT-4 Mission Unsuccessful" },
+    { "id": "c26", "source": "s5", "quote": "GSLV-F06 / GSAT-5P Dec 25, 2010 GSLV-MK-II GTO (Geosynchronous Transfer Orbit) GSAT-5P Mission Unsuccessful" },
+    { "id": "c27", "source": "s5", "quote": "GSLV-F10 / EOS-03 Aug 12, 2021 GSLV GTO (Geosynchronous Transfer Orbit) EOS-03 Mission unsuccessful" },
+    { "id": "c28", "source": "s5", "quote": "GSLV-D1 / GSAT-1 Apr 18, 2001 GSLV-MK-II GTO (Geosynchronous Transfer Orbit) GSAT-1" },
+    { "id": "c29", "source": "s6", "quote": "NASA-ISRO Synthetic Aperture Radar (NISAR), the first joint satellite of ISRO and NASA will be launched by ISRO’s GSLV-F16 on July 30, 2025 at 1740 hrs IST from Satish Dhawan Space Centre (SDSC SHAR), Sriharikota. GSLV-F16 will inject the NISAR satellite into a 743 km Sun-synchronous orbit" },
+    { "id": "c30", "source": "s5", "quote": "GSLV-F16/NISAR Mission Jul 30, 2025 GSLV NISAR" },
+    { "id": "c31", "source": "s7", "quote": "GSLV-F15 is the 17th flight of India’s Geosynchronous Satellite Launch Vehicle (GSLV) and 11th flight with Indigenous Cryo stage.It is the 8th operational flight of GSLV with an indigenous Cryogenic stage and 100th Launch from the India’s Spaceport Sriharikota." },
+    { "id": "c32", "source": "s7", "quote": "ISRO successfully completed a century in the launches from its spaceport at Sriharikota on January 29, 2025 with the 17th launch of GSLV. In this mission NVS-02 navigation satellite was successfully injected into the intended Geosynchronous Transfer Orbit." },
+    { "id": "c33", "source": "s7", "quote": "But the orbit raising operations towards positioning the satellite to the designated orbital slot could not be carried out as the valves for admitting the oxidizer to fire the thrusters for orbit raising did not open." },
+    { "id": "c34", "source": "s8", "quote": "SLP was established primarily for GSLV & LVM3 and also functions as standby for PSLV." },
+    { "id": "c35", "source": "s5", "quote": "GSLV-F17/EOS-05 Mission Sept 04, 2026 GSLV EOS-05" },
+    { "id": "c36", "source": "s5", "quote": "GSLV-F14/INSAT-3DS Mission Feb 17, 2024 GSLV GTO (Geosynchronous Transfer Orbit) INSAT-3DS" },
+    { "id": "c37", "source": "s5", "quote": "GSLV-F12/NVS-01 Mission May 29, 2023 GSLV GTO (Geosynchronous Transfer Orbit) NVS-01" }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Geosynchronous Satellite Launch Vehicle Mark II", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLV_CON.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Launchers", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "GSLV-D1 / GSAT-1", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLV_D1.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "GSLV-D5/GSAT-14", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLV_D5GSAT_14.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "List of GSLV Launches", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLV_Launchers.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "ISRO's GSLV-F16 will launch ISRO-NASA joint satellite, NISAR, on July 30, 2025", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Mission_GSLVF16_NISAR.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "GSLV-F15 / NVS-02 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. NISAR's orbit is the pre-launch target (launch date confirmed by the launch list). Left out on purpose: 'six consecutive successes' since January 2014 (undated running count), the 138 t first-stage figure, and upcoming missions (GSLV-F19/NVS-04). Officials not named." },
+  "bengali_review": { "status": "PENDING" }
+}

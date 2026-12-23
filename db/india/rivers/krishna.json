@@ -1,0 +1,253 @@
+{
+  "id": "krishna",
+  "section": "rivers",
+  "kind": "river",
+  "order": 9,
+  "status": "PUBLISHED",
+  "name": { "bn": "কৃষ্ণা", "en": "The Krishna" },
+  "summary": {
+    "bn": "উপদ্বীপের দ্বিতীয় বৃহত্তম পূর্ববাহী নদী: মহাবালেশ্বরের কাছে সহ্যাদ্রি থেকে বঙ্গোপসাগর, ১,৪০১ কিমি। তুঙ্গভদ্রা-ভীমা-কোয়না উপনদী, নাগার্জুনসাগর-শ্রীশৈলম-কোয়না, তুঙ্গভদ্রা বোর্ড, কৃষ্ণা-গোদাবরী বিরোধ ও জাতীয় জলপথ ৪।",
+    "en": "The second largest east-flowing Peninsular river, from near Mahabaleshwar to the Bay of Bengal, 1,401 km: tributaries, projects, the Tungabhadra Board, the Krishna-Godavari dispute and NW 4."
+  },
+  "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "maharashtra", "karnataka"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে মহাবালেশ্বরের কাছে কৃষ্ণা নদীর উৎস থেকে অন্ধ্রপ্রদেশের হংসলদীবিতে বঙ্গোপসাগর পর্যন্ত পথ।",
+      "en": "Map of the Krishna from near Mahabaleshwar to the Bay of Bengal at Hamasaladeevi in Andhra Pradesh."
+    },
+    "caption": {
+      "bn": "উৎস: মহাবালেশ্বর; মোহনা: অন্ধ্রপ্রদেশের হংসলদীবি, বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Mahabaleshwar; mouth: Hamasaladeevi, Andhra Pradesh, on the Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c03", "c05"],
+    "data": {
+      "rivers": [
+        { "id": "krishna", "label": { "bn": "কৃষ্ণা", "en": "Krishna" }, "source_label": { "bn": "মহাবালেশ্বর", "en": "Mahabaleshwar" }, "mouth_label": { "bn": "হংসলদীবি, বঙ্গোপসাগর", "en": "Hamasaladeevi, Bay of Bengal" }, "tone": "rose" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "course",
+      "title": { "bn": "উৎস, দৈর্ঘ্য ও মোহনা", "en": "Source, length and mouth" },
+      "items": [
+        { "id": "identity", "level": 1,
+          "label": { "bn": "পরিচয় ও উৎস", "en": "Identity and source" },
+          "value": { "bn": "উপদ্বীপের দ্বিতীয় বৃহত্তম পূর্ববাহী নদী; সহ্যাদ্রিতে মহাবালেশ্বরের কাছে উৎপত্তি", "en": "The second largest east-flowing Peninsular river; rises near Mahabaleshwar in the Sahyadri" },
+          "claims": ["c01"] },
+        { "id": "source_detail", "level": 2,
+          "label": { "bn": "উৎসের খুঁটিনাটি", "en": "Source in detail" },
+          "value": { "bn": "মহারাষ্ট্রের সাতারা জেলার জোর গ্রামের কাছে পশ্চিমঘাটে, মহাবালেশ্বরের ঠিক উত্তরে, ১,৩৩৭ মি উচ্চতায়; আরব সাগর থেকে মাত্র প্রায় ৬৪ কিমি দূরে", "en": "In the Western Ghats near Jor village, Satara district, just north of Mahabaleshwar, at 1,337 m; only about 64 km from the Arabian Sea" },
+          "claims": ["c02", "c03"] },
+        { "id": "traditional_source", "level": 3,
+          "label": { "bn": "প্রথাগত উৎস", "en": "Traditional source" },
+          "value": { "bn": "মহাবালেশ্বরের প্রাচীন মহাদেব মন্দিরে গো-মূর্তির মুখ থেকে বেরোনো জলধারা", "en": "A spout from the mouth of a cow statue in the ancient Mahadev temple at Mahabaleshwar" },
+          "claims": ["c04"] },
+        { "id": "length", "level": 1,
+          "label": { "bn": "দৈর্ঘ্য", "en": "Length" },
+          "value": { "bn": "১,৪০১ কিমি", "en": "1,401 km" },
+          "claims": ["c01"] },
+        { "id": "mouth", "level": 2,
+          "label": { "bn": "পথ ও মোহনা", "en": "Course and mouth" },
+          "value": { "bn": "সাংলি হয়ে বয়ে অন্ধ্রপ্রদেশের হংসলদীবিতে বঙ্গোপসাগরে পড়ে", "en": "Passes Sangli and meets the Bay of Bengal at Hamasaladeevi, Andhra Pradesh" },
+          "claims": ["c05"] },
+        { "id": "ancient_names", "level": 3,
+          "label": { "bn": "প্রাচীন নাম", "en": "Ancient names" },
+          "value": { "bn": "পুরাণে কৃষ্ণবেণা, যোগিনীতন্ত্রে কৃষ্ণবেণী, জাতকে কন্হপেন্না, খারবেলের হাতিগুম্ফা লিপিতে কন্হপেনা; 'কৃষ্ণ' শব্দে কালো রং বোঝায়", "en": "Krsnavena (Puranas), Krsnaveni (Yoginitantra), Kanhapenna (Jatakas), Kanhapena (Kharavela's Hathigumpha inscription); 'Krishna' means dark" },
+          "claims": ["c06"] }
+      ]
+    },
+    {
+      "id": "basin",
+      "title": { "bn": "অববাহিকা, খরা ও বন্যা", "en": "Basin, drought and floods" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: কৃষ্ণা অববাহিকার ভাগ: কর্ণাটক ৪৪%, অন্ধ্রপ্রদেশ ও তেলঙ্গানা ২৯%, মহারাষ্ট্র ২৭%।", "en": "Picture: Share of the Krishna basin: Karnataka 44%, Andhra Pradesh & Telangana 29%, Maharashtra 27%." },
+        "caption": { "bn": "কৃষ্ণা অববাহিকার ভাগ; দণ্ডের মাপ অনুপাতে।", "en": "Share of the Krishna basin; bars in proportion." },
+        "claims": ["c01"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 44, "value_text": {"bn": "৪৪%", "en": "44%"}, "mark": true },
+            { "label": {"bn": "অন্ধ্রপ্রদেশ ও তেলঙ্গানা", "en": "Andhra Pradesh & Telangana"}, "value": 29, "value_text": {"bn": "২৯%", "en": "29%"} },
+            { "label": {"bn": "মহারাষ্ট্র", "en": "Maharashtra"}, "value": 27, "value_text": {"bn": "২৭%", "en": "27%"} }
+          ]
+        }
+      },
+      "items": [
+        { "id": "basin_split", "level": 1,
+          "label": { "bn": "অববাহিকার ভাগ", "en": "Split of the basin" },
+          "value": { "bn": "মহারাষ্ট্র ২৭%, কর্ণাটক ৪৪%, অন্ধ্রপ্রদেশ ও তেলেঙ্গানা ২৯%", "en": "Maharashtra 27%, Karnataka 44%, Andhra Pradesh and Telangana 29%" },
+          "claims": ["c01"] },
+        { "id": "basin_area", "level": 2,
+          "label": { "bn": "অববাহিকার আয়তন", "en": "Basin area" },
+          "value": { "bn": "২,৫৮,৯৪৮ বর্গ কিমি, দেশের আয়তনের প্রায় ৮%", "en": "2,58,948 sq km, nearly 8% of the country" },
+          "claims": ["c07"] },
+        { "id": "bounds", "level": 3,
+          "label": { "bn": "অববাহিকার সীমা", "en": "Bounds of the basin" },
+          "value": { "bn": "উত্তরে বালাঘাট পর্বতশ্রেণি, দক্ষিণ ও পূর্বে পূর্বঘাট, পশ্চিমে পশ্চিমঘাট", "en": "Balaghat range (north), Eastern Ghats (south and east), Western Ghats (west)" },
+          "claims": ["c08"] },
+        { "id": "drought_flood", "level": 2,
+          "label": { "bn": "খরা ও বন্যা", "en": "Drought and floods" },
+          "value": { "bn": "খরাপ্রবণ: অন্ধ্রের রায়লসীমা; কর্ণাটকের বেল্লারি, রায়চুর, ধারওয়াড়, চিত্রদুর্গ, বেলগাঁও, বিজাপুর; মহারাষ্ট্রের পুনে, শোলাপুর, ওসমানাবাদ, আহমেদনগর। বদ্বীপে বন্যা: পলিতে নদীখাত উঁচু হয়ে বহনক্ষমতা কমছে, উপকূলের প্রবল ঘূর্ণিঝড়-বৃষ্টি সমস্যা বাড়ায়", "en": "Drought-prone: Rayalaseema; Bellary, Raichur, Dharwar, Chitradurga, Belgaum, Bijapur; Pune, Sholapur, Osmanabad, Ahmednagar. The delta floods as silt raises the bed; intense cyclonic rain worsens it" },
+          "claims": ["c09"] },
+        { "id": "cyclones", "level": 3,
+          "label": { "bn": "ঘূর্ণিঝড়ের লক্ষ্য", "en": "Target of cyclones" },
+          "value": { "bn": "গোদাবরী, কৃষ্ণা ও কাবেরীর ঘনবসতিপূর্ণ বদ্বীপ ক্রান্তীয় ঘূর্ণিঝড়ের প্রধান লক্ষ্য", "en": "The densely populated Godavari, Krishna and Kaveri deltas are the preferred targets of tropical cyclones" },
+          "claims": ["c10"] },
+        { "id": "bhima_fault", "level": 3,
+          "label": { "bn": "ভীমা চ্যুতি", "en": "The Bhima fault" },
+          "value": { "bn": "বারবার ভূকম্পনের জন্য ভীমা চ্যুতি উল্লেখযোগ্য; লাতুর ও ওসমানাবাদের (মহারাষ্ট্র) কাছে ভীমা (কৃষ্ণা) নদী বরাবর চ্যুতিরেখায় শক্তি জমার তত্ত্ব আছে", "en": "The Bhima fault is noted for recurrent seismic activity; a theory links a fault line along the Bhima (Krishna) near Latur and Osmanabad to energy build-up" },
+          "claims": ["c11", "c12"] }
+      ]
+    },
+    {
+      "id": "tributaries",
+      "title": { "bn": "উপনদী", "en": "Tributaries" },
+      "items": [
+        { "id": "major", "level": 1,
+          "label": { "bn": "প্রধান উপনদী", "en": "Major tributaries" },
+          "value": { "bn": "কোয়না, তুঙ্গভদ্রা ও ভীমা", "en": "Koyna, Tungabhadra and Bhima" },
+          "claims": ["c01"] },
+        { "id": "banks", "level": 2,
+          "label": { "bn": "দুই তীরের উপনদী", "en": "Tributaries by bank" },
+          "value": { "bn": "ডান তীরে ঘাটপ্রভা, মালপ্রভা ও তুঙ্গভদ্রা; বাঁ তীরে ভীমা, মুসি ও মুন্নেরু", "en": "Right: Ghatprabha, Malprabha, Tungabhadra; left: Bhima, Musi, Munneru" },
+          "claims": ["c13"] },
+        { "id": "tungabhadra", "level": 1,
+          "label": { "bn": "তুঙ্গভদ্রা", "en": "The Tungabhadra" },
+          "value": { "bn": "কৃষ্ণার সবচেয়ে গুরুত্বপূর্ণ উপনদী; পশ্চিমঘাটে উৎপন্ন তুঙ্গা ও ভদ্রা মিলে তৈরি। অন্য উপনদী: কোয়না, ভীমা, মালপ্রভা, ঘাটপ্রভা, ইয়েরলা, ওয়ার্না, দিন্ডি, মুসি, দুধগঙ্গা", "en": "The most important tributary, formed by the Tunga and Bhadra from the Western Ghats. Others: Koyna, Bhima, Mallaprabha, Ghataprabha, Yerla, Warna, Dindi, Musi, Dudhganga" },
+          "claims": ["c04"] }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": { "bn": "প্রকল্প, বোর্ড ও বিরোধ", "en": "Projects, board and disputes" },
+      "items": [
+        { "id": "preplan", "level": 3,
+          "label": { "bn": "প্রাক-পরিকল্পনা যুগ", "en": "Pre-plan works" },
+          "value": { "bn": "কয়েকটি ডাইভারশন: কুর্নুল-কুডাপ্পা খাল, অন্ধ্রের কৃষ্ণা বদ্বীপ প্রকল্প, মহারাষ্ট্রের নীরা খাল", "en": "A few diversions: Kurnool-Cuddapah Canal, the Krishna delta (Andhra Pradesh), Neera canal (Maharashtra)" },
+          "claims": ["c14"] },
+        { "id": "plan_projects", "level": 2,
+          "label": { "bn": "পরিকল্পনা যুগের প্রকল্প", "en": "Plan-era projects" },
+          "value": { "bn": "তুঙ্গভদ্রা, ঘাটপ্রভা, নাগার্জুনসাগর, মালপ্রভা, ভীমা, ভদ্রা ও তেলুগু গঙ্গা", "en": "Tungabhadra, Ghataprabha, Nagarjunasagar, Malaprabha, Bhima, Bhadra and Telugu Ganga" },
+          "claims": ["c14"] },
+        { "id": "hydro", "level": 2,
+          "label": { "bn": "প্রধান জলবিদ্যুৎ কেন্দ্র", "en": "Main hydro power stations" },
+          "value": { "bn": "কোয়না, তুঙ্গভদ্রা, শ্রীশৈলম, নাগার্জুনসাগর, আলমাট্টি, নারায়ণপুর, ভদ্রা", "en": "Koyna, Tungabhadra, Srisailam, Nagarjuna Sagar, Almatti, Narayanpur, Bhadra" },
+          "claims": ["c15"] },
+        { "id": "koyna_dam", "level": 2,
+          "label": { "bn": "কোয়না বাঁধ", "en": "Koyna dam" },
+          "value": { "bn": "কোয়না নদীর ওপর, মহারাষ্ট্রের সাতারা জেলার পাটনে; জলবিদ্যুৎ; ১৯৬৪ সালে সম্পূর্ণ", "en": "On the Koyna at Patan, Satara district, Maharashtra; hydroelectric; completed 1964" },
+          "claims": ["c16"] },
+        { "id": "nagarjuna_sagar", "level": 2,
+          "label": { "bn": "নাগার্জুনসাগর", "en": "Nagarjuna Sagar" },
+          "value": { "bn": "পঞ্চবার্ষিক পরিকল্পনায় সেচকে অগ্রাধিকার দিয়ে নেওয়া বহুমুখী নদী-উপত্যকা প্রকল্পগুলির একটি (ভাকরা-নাঙ্গাল, হিরাকুদ, দামোদর ভ্যালির সঙ্গে)", "en": "One of the multipurpose river valley projects of the Five Year Plans, with Bhakra-Nangal, Hirakud and Damodar Valley" },
+          "claims": ["c17"] },
+        { "id": "tungabhadra_board", "level": 2,
+          "label": { "bn": "তুঙ্গভদ্রা বোর্ড", "en": "Tungabhadra Board" },
+          "value": { "bn": "অন্ধ্র রাজ্য আইন, ১৯৫৩-র ক্ষমতায় রাষ্ট্রপতি গঠন করেন, তুঙ্গভদ্রা প্রকল্প সম্পূর্ণ ও পরিচালনার জন্য; উপকৃত রাজ্য কর্ণাটক ও অন্ধ্রপ্রদেশের মধ্যে জলপ্রবাহ নিয়ন্ত্রণ করে", "en": "Constituted by the President under the Andhra State Act, 1953 to complete and run the Tungabhadra Project; regulates flows between Karnataka and Andhra Pradesh" },
+          "claims": ["c18", "c19"] },
+        { "id": "kg_dispute", "level": 2,
+          "label": { "bn": "কৃষ্ণা-গোদাবরী বিরোধ", "en": "Krishna-Godavari dispute" },
+          "value": { "bn": "মহারাষ্ট্র সরকার বহুমুখী প্রকল্পের জন্য কোয়নায় বেশি জল ঘোরাতে চাইলে কর্ণাটক ও অন্ধ্রপ্রদেশ আপত্তি তোলে: তাদের রাজ্যে ভাটির প্রবাহ কমে কৃষি ও শিল্পের ক্ষতি হবে", "en": "Karnataka and Andhra Pradesh objected to Maharashtra diverting more water at Koyna for a multipurpose project, as it would cut downstream flow" },
+          "claims": ["c20"] },
+        { "id": "tamil_nadu_share", "level": 3,
+          "label": { "bn": "তামিলনাড়ুর জন্য জল", "en": "Water for Tamil Nadu" },
+          "value": { "bn": "আলাদা চুক্তিতে প্রতিটি অববাহিকা-রাজ্য নিজের ভাগ থেকে ০.১৪ ঘন কিমি কৃষ্ণার জল তামিলনাড়ুকে ছাড়তে রাজি হয়েছে", "en": "By separate agreements each basin state agreed to spare 0.14 cubic km of its Krishna share to Tamil Nadu" },
+          "claims": ["c21"] }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": { "bn": "জলপথ, খনিজ, শহর ও বদ্বীপ", "en": "Waterway, minerals, towns and delta" },
+      "items": [
+        { "id": "nw4", "level": 1,
+          "label": { "bn": "জাতীয় জলপথ ৪", "en": "National Waterway 4" },
+          "value": { "bn": "গোদাবরী ও কৃষ্ণার নির্দিষ্ট অংশ এবং কাকিনাড়া-পুদুচেরি খাল: মোট ১,০৭৮ কিমি", "en": "Stretches of the Godavari and Krishna with the Kakinada-Puducherry canals: 1,078 km" },
+          "claims": ["c22"] },
+        { "id": "kg_gas", "level": 2,
+          "label": { "bn": "কৃষ্ণা-গোদাবরী অববাহিকার গ্যাস", "en": "Krishna-Godavari basin gas" },
+          "value": { "bn": "পূর্ব উপকূলে কৃষ্ণা-গোদাবরী অববাহিকায় প্রাকৃতিক গ্যাসের নতুন সঞ্চয় আবিষ্কৃত", "en": "New natural gas reserves found in the Krishna-Godavari basin on the east coast" },
+          "claims": ["c23"] },
+        { "id": "towns", "level": 2,
+          "label": { "bn": "প্রধান শহর", "en": "Main cities" },
+          "value": { "bn": "পুনে ও হায়দরাবাদ", "en": "Pune and Hyderabad" },
+          "claims": ["c24"] },
+        { "id": "delta", "level": 2,
+          "label": { "bn": "বদ্বীপ ও ম্যানগ্রোভ", "en": "Delta and mangroves" },
+          "value": { "bn": "বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে (মহানদী, গোদাবরী, কাবেরীর মতো); কৃষ্ণা বদ্বীপ ম্যানগ্রোভের উল্লেখযোগ্য এলাকা", "en": "Builds a delta before the Bay of Bengal, like the Mahanadi, Godavari and Kaveri; the Krishna delta is a significant mangrove area" },
+          "claims": ["c25", "c26"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "উৎস আরব সাগরের মাত্র প্রায় ৬৪ কিমি দূরে (মহাবালেশ্বর), তবু নদী পড়ে বঙ্গোপসাগরে।" },
+      { "bn": "তুঙ্গভদ্রা ডান তীরের উপনদী, ভীমা বাঁ তীরের।" },
+      { "bn": "অববাহিকার সবচেয়ে বড় ভাগ কর্ণাটকে (৪৪%), মহারাষ্ট্রে নয় (২৭%)।" },
+      { "bn": "'কৃষ্ণা-গোদাবরী বিরোধ' আসলে কোয়নায় মহারাষ্ট্রের জল ঘোরানো নিয়ে; আপত্তি কর্ণাটক ও অন্ধ্রের।" },
+      { "bn": "কোয়না বাঁধ জলবিদ্যুতের জন্য (১৯৬৪); তুঙ্গভদ্রা বোর্ড অন্ধ্র রাজ্য আইন, ১৯৫৩-তে।" }
+    ],
+    "memory": { "bn": "ডান তীর 'ঘা-মা-তু' (ঘাটপ্রভা, মালপ্রভা, তুঙ্গভদ্রা); বাঁ তীর 'ভী-মু-মু' (ভীমা, মুসি, মুন্নেরু)। ভাগ ২৭-৪৪-২৯ = ১০০।" },
+    "quick": [
+      { "bn": "উৎস: মহাবালেশ্বরের কাছে (সাতারা, ১,৩৩৭ মি)" },
+      { "bn": "দৈর্ঘ্য ১,৪০১ কিমি; অববাহিকা দেশের ~৮%" },
+      { "bn": "মোহনা: হংসলদীবি (অন্ধ্রপ্রদেশ)" },
+      { "bn": "সবচেয়ে গুরুত্বপূর্ণ উপনদী: তুঙ্গভদ্রা (তুঙ্গা + ভদ্রা)" },
+      { "bn": "জাতীয় জলপথ ৪: ১,০৭৮ কিমি" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-03", "section": "east_flowing" },
+      { "book": "geography", "chapter": "GEO-06", "section": "opposition" },
+      { "book": "geography", "chapter": "GEO-10", "section": "waterways_pipelines" }
+    ],
+    "facts": []
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 24", "quote": "The Krishna is the second largest east-flowing Peninsular river which rises near Mahabaleshwar in Sahyadri. Its total length is 1,401 km. The Koyna, the Tungbhadra and the Bhima are its major tributaries. Of the total catchment area of the Krishna, 27 per cent lies in Maharashtra, 44 per cent in Karnataka and 29 per cent in Andhra Pradesh and Telangana." },
+    { "id": "c02", "source": "s2", "quote": "The Krishna River rises from the Western Ghats near Jor village of Satara district of Maharashtra at an altitude of 1,337 m just north of Mahabaleshwar." },
+    { "id": "c03", "source": "s2", "quote": "Krishna river rises in the Western Ghats at an elevation of about 1337 m. just north of Mahabaleswar, about 64 km from the Arabian Sea" },
+    { "id": "c04", "source": "s3", "quote": "The traditional source of the river is a spout from the mouth of a statue of a cow in the ancient temple of Mahadev in Mahabaleshwar. Its most important tributary is the Tungabhadra River, which itself is formed by the Tunga and Bhadra rivers that originate in the Western Ghats. Other tributaries include the Koyna, Bhima, Mallaprabha, Ghataprabha, Yerla, Warna, Dindi, Musi and Dudhganga rivers." },
+    { "id": "c05", "source": "s3", "quote": "It originates at Mahabaleswar in Maharashtra, passes through Sangli and meets the sea in the Bay of Bengal at Hamasaladeevi in Andhra Pradesh." },
+    { "id": "c06", "source": "s2", "quote": "It is the same river as Krsnavena in the Puranas or Krsnaveni in the Yoginitantra. It is also known as Kanhapenna in Jatakas and Kanhapena in the Hathigumpha inscription of Kharavela. The word Krishna also indicates dark color" },
+    { "id": "c07", "source": "s2", "quote": "having a total area of 2,58,948 Sq.km which is nearly 8% of the total geographical area of the country." },
+    { "id": "c08", "source": "s2", "quote": "It is bounded by Balaghat range on the north, by the Eastern Ghats on the south and the east and by the Western Ghats on the west." },
+    { "id": "c09", "source": "s2", "quote": "Some parts of the basin, especially the Rayalaseema area of Andhra Pradesh, Bellary, Raichur, Dharwar, Chitradurga, Belgaum and Bijapur districts of Karnataka and Pune, Sholapur, Osmanabad and Ahmedanagar districts of Maharashtra are drought-prone. The delta area of the basin is subject to flooding. It has been observed that the river bed in delta area is continuously raised due to silt deposition resulting in reduction in carrying capacity of the channel. The coastal cyclonic rainfall of high intensity and short duration makes the flood problem worse." },
+    { "id": "c10", "source": "s4", "page": "p. 37", "quote": "These tropical cyclones are very destructive. The thickly populated deltas of the Godavari, Krishna and Kaveri are their preferred targets." },
+    { "id": "c11", "source": "s5", "page": "p. 12", "quote": "(The Bhima fault needs special mention, because of its recurrent seismic activities)." },
+    { "id": "c12", "source": "s6", "page": "p. 56", "quote": "Recently, some earth scientists have come up with a theory of emergence of a fault line and energy build-up along the fault line represented by the river Bhima (Krishna) near Latur and Osmanabad (Maharashtra)" },
+    { "id": "c13", "source": "s2", "quote": "Its principal tributaries joining from right are the Ghatprabha, the Malprabha and the Tungabhadra whereas those joining from left are the Bhima, the Musi and the Munneru are joining the river from left." },
+    { "id": "c14", "source": "s2", "quote": "The pre-plan water resources development in the basin was mostly through a few diversion works such as Kurnool-Cuddapah Canal, Krishna Delta in Andhra Pradesh and Neera canal in Maharashtra. During the plan period many storage and diversion projects were taken up and completed. Important among them are Tungabhadra, Ghataprabha, Nagarjunasagar, Malaprabha, Bhima, Bhadra and Telgu Ganga." },
+    { "id": "c15", "source": "s2", "quote": "The major Hydro Power stations in the basin are Koyna, Tungabhadara, Sri Sailam, Nagarjuna Sagar, Almatti, Naryanpur, Bhadra." },
+    { "id": "c16", "source": "s7", "quote": "Koyna Dam Hydroelectric Koyna Patan Satara Maharashtra Krishna Completed 1964" },
+    { "id": "c17", "source": "s8", "page": "p. 42", "quote": "multipurpose river valleys projects, like the Bhakra-Nangal, Hirakud, Damodar Valley, Nagarjuna Sagar, Indira Gandhi Canal Project, etc., have been taken up." },
+    { "id": "c18", "source": "s9", "quote": "The Tungabhadra Board was constituted by the President in exercise of the power vested under the Andhra State Act,1953 for completion of the Tungabhadra Project and for its operation and maintenance." },
+    { "id": "c19", "source": "s2", "quote": "In order to operate the project and to regulate the flows among the beneficiary States of Karnataka and Andhara Pradesh, Tungabhadra Board has been set up" },
+    { "id": "c20", "source": "s10", "page": "p. 23", "quote": "Do you know that the Krishna-Godavari dispute is due to the objections raised by Karnataka and Andhra Pradesh governments? It is regarding the diversion of more water at Koyna by the Maharashtra government for a multipurpose project. This would reduce downstream flow in their states with adverse consequences for agriculture and industry." },
+    { "id": "c21", "source": "s2", "quote": "By separate agreements each State has agreed to spare 0.14 cubic km of each of their share in Krishna waters to Tamil Nadu." },
+    { "id": "c22", "source": "s11", "page": "p. 77", "quote": "Specified stretches of Godavari and Krishna rivers along with Kakinada Puducherry stretch of canals (1078 km) – N.W. No.4" },
+    { "id": "c23", "source": "s12", "page": "p. 52", "quote": "Along the East Coast, new reserves of natural gas have been discovered in the Krishna-Godavari basin." },
+    { "id": "c24", "source": "s2", "quote": "The major Urban Centers in the Basin are Pune, Hyderabad." },
+    { "id": "c25", "source": "s5", "page": "p. 9", "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples." },
+    { "id": "c26", "source": "s13", "page": "p. 46", "quote": "Other areas of significance are the Mahanadi, the Godavari and the Krishna deltas." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India-WRIS Wiki: Krishna Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=krishna", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India-WRIS Wiki: River Info", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_info", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "India-WRIS Wiki: Large Dams in India", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "India: People and Economy (Class XII), Chapter 4: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "India-WRIS Wiki: River Basins", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s12", "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s13", "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: the Krishna Water Disputes Tribunal allocation (later tribunal exists), WRIS dam rows naming Telangana for Andhra districts, and WRIS's 1,400 km length (NCERT 1,401 km used)." },
+  "bengali_review": { "status": "PENDING" }
+}

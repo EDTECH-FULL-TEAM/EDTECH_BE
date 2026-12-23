@@ -1,0 +1,246 @@
+{
+  "id": "sdsc_shar",
+  "section": "space",
+  "kind": "centre",
+  "order": 11,
+  "status": "PUBLISHED",
+  "name": { "bn": "সতীশ ধাওয়ান মহাকাশ কেন্দ্র (SDSC SHAR), শ্রীহরিকোটা", "en": "Satish Dhawan Space Centre (SDSC SHAR), Sriharikota" },
+  "summary": {
+    "bn": "ভারতের মহাকাশবন্দর: অন্ধ্রপ্রদেশের নেল্লোর জেলার শ্রীহরিকোটা দ্বীপে। ১৯৭১-এ চালু, ২০০২-এ সতীশ ধাওয়ানের নামে নামকরণ। দুটি লঞ্চ প্যাড, ২০২৫-এ শততম উৎক্ষেপণ, তৃতীয় লঞ্চ প্যাড আর কুলশেখরপট্টিনমের এসএসএলভি কেন্দ্র।",
+    "en": "India's spaceport on Sriharikota island, Nellore district, Andhra Pradesh. Commissioned in 1971, renamed after Satish Dhawan in 2002. Two launch pads, the 100th launch in 2025, a third pad and the SSLV complex at Kulasekarapattinam."
+  },
+  "tags": ["isro_centre", "launch_site", "sriharikota", "andhra_pradesh"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "The basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "কী", "en": "What it is" },
+          "value": { "bn": "ভারতের মহাকাশবন্দর (স্পেসপোর্ট): মহাকাশ কর্মসূচির উৎক্ষেপণ-ভিত্তি; উপগ্রহ ও উৎক্ষেপণ যানের সংযোজন ও উৎক্ষেপণ এখানে", "en": "The Spaceport of India: launch base for the space programme, where satellites and launch vehicles are integrated and launched" },
+          "claims": ["c01", "c02"]
+        },
+        {
+          "id": "location", "level": 1,
+          "label": { "bn": "অবস্থান", "en": "Location" },
+          "value": { "bn": "শ্রীহরিকোটা, নেল্লোর জেলা, অন্ধ্রপ্রদেশ; চেন্নাই থেকে প্রায় ১০০ কিমি উত্তরে", "en": "Sriharikota, Nellore district, Andhra Pradesh; about 100 km north of Chennai" },
+          "claims": ["c03", "c04"]
+        },
+        {
+          "id": "island", "level": 2,
+          "label": { "bn": "শ্রীহরিকোটা কেমন জায়গা", "en": "What Sriharikota is" },
+          "value": { "bn": "সুলুরপেটের কাছে একটি দ্বীপ, বঙ্গোপসাগর ও পুলিকট হ্রদের মাঝে", "en": "An island near Sulurpet, between the Bay of Bengal and Pulicat Lake" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "why_here", "level": 2,
+          "label": { "bn": "এখানে কেন", "en": "Why here" },
+          "value": { "bn": "পূর্ব উপকূল উপযুক্ত মনে হয়েছিল; জায়গাটি নিরক্ষরেখার কাছে এবং পূর্ব দিকে উৎক্ষেপণের উপযোগী", "en": "The east coast suited a launch centre; the site is close to the equator and suitable for launching towards the east" },
+          "claims": ["c05", "c06"]
+        },
+        {
+          "id": "shar", "level": 2,
+          "label": { "bn": "SHAR-এর পুরো নাম", "en": "SHAR stands for" },
+          "value": { "bn": "শ্রীহরিকোটা হাই অল্টিটিউড রেঞ্জ (Sriharikota High Altitude Range)", "en": "Sriharikota High Altitude Range" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "named_after", "level": 1,
+          "label": { "bn": "কার নামে", "en": "Named after" },
+          "value": { "bn": "অধ্যাপক সতীশ ধাওয়ান, ইসরোর প্রাক্তন চেয়ারম্যান; তাঁর মৃত্যুর (২০০২) পরে, ৫ সেপ্টেম্বর ২০০২ SHAR কেন্দ্রের নতুন নাম সতীশ ধাওয়ান মহাকাশ কেন্দ্র", "en": "Prof Satish Dhawan, former ISRO chairman; after his death in 2002, SHAR was renamed Satish Dhawan Space Centre on 5 September 2002" },
+          "claims": ["c04", "c07"]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": { "bn": "ইতিহাস ও মাইলফলক", "en": "History and milestones" },
+      "items": [
+        {
+          "id": "commissioned", "level": 2,
+          "label": { "bn": "আনুষ্ঠানিক সূচনা", "en": "Commissioned" },
+          "value": { "bn": "৯ অক্টোবর ১৯৭১, রোহিণী-১২৫ সাউন্ডিং রকেট উৎক্ষেপণ দিয়ে দেশকে উৎসর্গ", "en": "9 October 1971, dedicated to the nation with the launch of a Rohini-125 sounding rocket" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "slv3_1980", "level": 2,
+          "label": { "bn": "প্রথম সফল উপগ্রহ উৎক্ষেপণ", "en": "First successful satellite launch" },
+          "value": { "bn": "১৮ জুলাই ১৯৮০, SLV-3 রোহিণী RS-1-কে কক্ষপথে পাঠায়; ভারত মহাকাশযাত্রী দেশগুলির ষষ্ঠ সদস্য", "en": "18 July 1980: SLV-3 put Rohini RS-1 in orbit, making India the sixth space-faring nation" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "pslv_c37_record", "level": 2,
+          "label": { "bn": "এক উৎক্ষেপণে ১০৪টি উপগ্রহ", "en": "104 satellites in one launch" },
+          "value": { "bn": "ফেব্রুয়ারি ২০১৭, PSLV-C37: নানা দেশের ১০৪টি উপগ্রহ; কেন্দ্রের এক নজিরবিহীন রেকর্ড", "en": "February 2017, PSLV-C37: 104 satellites from different countries, an unprecedented record" },
+          "claims": ["c09", "c10"]
+        },
+        {
+          "id": "hundredth_launch", "level": 2,
+          "label": { "bn": "শ্রীহরিকোটা থেকে শততম উৎক্ষেপণ", "en": "100th launch from Sriharikota" },
+          "value": { "bn": "২৯ জানুয়ারি ২০২৫, GSLV-F15 (জিএসএলভির ১৭তম উৎক্ষেপণ), NVS-02 নেভিগেশন উপগ্রহ নিয়ে", "en": "29 January 2025: GSLV-F15, the 17th GSLV launch, carrying the NVS-02 navigation satellite" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "first_private_orbital", "level": 2,
+          "label": { "bn": "প্রথম বেসরকারি কক্ষপথ-উৎক্ষেপণ", "en": "First private orbital launch" },
+          "value": { "bn": "১৮ জুলাই ২০২৬: স্টার্ট-আপ স্কাইরুট এরোস্পেসের 'বিক্রম-১' রকেট, প্রথম চেষ্টাতেই সফল; উৎক্ষেপণ প্রথম লঞ্চ প্যাড থেকে", "en": "18 July 2026: Skyroot Aerospace's Vikram-I, successful at the first attempt, launched from the First Launch Pad" },
+          "claims": ["c12", "c13", "c14"]
+        },
+        {
+          "id": "vikram_s", "level": 3,
+          "label": { "bn": "তার আগে: বিক্রম-এস", "en": "Before that: Vikram-S" },
+          "value": { "bn": "১৮ নভেম্বর ২০২২, স্কাইরুটের পরীক্ষামূলক রকেটের সাব-অরবিটাল (কক্ষপথে না পৌঁছানো) উৎক্ষেপণ, শ্রীহরিকোটা থেকে", "en": "18 November 2022: Skyroot's sub-orbital test launch from Sriharikota" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "vikram1_support", "level": 3,
+          "label": { "bn": "বিক্রম-১-এ ইসরোর সাহায্য", "en": "ISRO's help for Vikram-I" },
+          "value": { "bn": "SDSC-র কঠিন মোটর ঢালাই ও স্থির পরীক্ষার (static test) সুবিধা দেওয়া হয়; প্রথম পর্যায়ের মোটর SDSC-তেই ঢালাই ও পরীক্ষা", "en": "Access to SDSC's solid motor casting and static test facilities; the first stage motor was cast and tested at SDSC" },
+          "claims": ["c16"]
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "title": { "bn": "লঞ্চ প্যাড ও সুবিধা", "en": "Launch pads and facilities" },
+      "items": [
+        {
+          "id": "two_pads", "level": 1,
+          "label": { "bn": "কয়টি লঞ্চ প্যাড", "en": "How many launch pads" },
+          "value": { "bn": "দুটি: প্রথম লঞ্চ প্যাড (FLP) ও দ্বিতীয় লঞ্চ প্যাড (SLP); এখান থেকে পিএসএলভি ও জিএসএলভি উৎক্ষেপণ", "en": "Two, the First and Second Launch Pads, from which PSLV and GSLV are launched" },
+          "claims": ["c02", "c17"],
+          "as_of": "2025-01-16", "figure_status": "final", "review_by": "2027-06-30"
+        },
+        {
+          "id": "flp", "level": 2,
+          "label": { "bn": "প্রথম লঞ্চ প্যাড (FLP)", "en": "First Launch Pad (FLP)" },
+          "value": { "bn": "পিএসএলভির জন্য তৈরি; পিএসএলভি ও এসএসএলভি উৎক্ষেপণ", "en": "Built for PSLV; supports PSLV and SSLV" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "slp", "level": 2,
+          "label": { "bn": "দ্বিতীয় লঞ্চ প্যাড (SLP)", "en": "Second Launch Pad (SLP)" },
+          "value": { "bn": "মূলত জিএসএলভি ও এলভিএম৩-এর জন্য, পিএসএলভির বিকল্প প্যাডও; চন্দ্রযান-৩ এখান থেকে; গগনযানের মানব-উপযোগী এলভিএম৩-এর প্রস্তুতিও এখানে", "en": "Mainly for GSLV and LVM3, standby for PSLV; Chandrayaan-3 flew from here; being readied for the human-rated LVM3 of Gaganyaan" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "third_pad", "level": 3,
+          "label": { "bn": "তৃতীয় লঞ্চ প্যাড (TLP)", "en": "Third Launch Pad (TLP)" },
+          "value": { "bn": "১৬ জানুয়ারি ২০২৫ কেন্দ্রীয় মন্ত্রিসভার অনুমোদন; পরবর্তী প্রজন্মের উৎক্ষেপণ যানের (NGLV) জন্য এবং SLP-র বিকল্প; লক্ষ্য ৪৮ মাসে তৈরি; খরচ ৩৯৮৪.৮৬ কোটি টাকা", "en": "Approved by the Union Cabinet on 16 January 2025 for Next Generation Launch Vehicles and as standby for SLP; targeted within 48 months; Rs 3984.86 crore" },
+          "claims": ["c18", "c19", "c20"]
+        },
+        {
+          "id": "sounding_pad", "level": 3,
+          "label": { "bn": "সাউন্ডিং রকেটের প্যাড", "en": "Sounding rocket pad" },
+          "value": { "bn": "সাউন্ডিং রকেটের জন্য আলাদা লঞ্চ প্যাড আছে", "en": "A separate launch pad for sounding rockets" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "facilities_list", "level": 3,
+          "label": { "bn": "কেন্দ্রে কী কী সুবিধা", "en": "Facilities" },
+          "value": { "bn": "কঠিন জ্বালানি প্রক্রিয়াকরণ, কঠিন মোটরের স্থির পরীক্ষা, উৎক্ষেপণ যান সংযোজন ও উৎক্ষেপণ, টেলিমেট্রি-ট্র্যাকিং-কমান্ড নেটওয়ার্ক এবং মিশন নিয়ন্ত্রণ কেন্দ্র", "en": "Solid propellant processing, static testing of solid motors, vehicle integration and launch, telemetry, tracking and command, and mission control" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "mandate", "level": 3,
+          "label": { "bn": "তিন দায়িত্ব", "en": "Three-part mandate" },
+          "value": { "bn": "১) ইসরোর উৎক্ষেপণ যানের কঠিন জ্বালানির বুস্টার তৈরি; ২) উপব্যবস্থা ও কঠিন রকেট মোটরের যোগ্যতা-পরীক্ষার পরিকাঠামো; ৩) উপগ্রহ ও উৎক্ষেপণ যানের উৎক্ষেপণ-ভিত্তি", "en": "1) Produce solid boosters; 2) infrastructure to qualify subsystems and solid motors; 3) launch base for satellites and launch vehicles" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "pads_by_mission", "level": 3,
+          "label": { "bn": "কোন অভিযান কোন প্যাড থেকে", "en": "Which mission from which pad" },
+          "value": { "bn": "মঙ্গলযান (PSLV-C25): প্রথম লঞ্চ প্যাড; চন্দ্রযান-২ (GSLV Mk III-M1), চন্দ্রযান-৩ ও আদিত্য-এল১ (PSLV-C57): দ্বিতীয় লঞ্চ প্যাড", "en": "Mars Orbiter Mission (PSLV-C25): First Launch Pad; Chandrayaan-2 (GSLV Mk III-M1), Chandrayaan-3 and Aditya-L1 (PSLV-C57): Second Launch Pad" },
+          "claims": ["c21", "c22", "c23", "c17"]
+        }
+      ]
+    },
+    {
+      "id": "sslv_complex",
+      "title": { "bn": "নতুন উৎক্ষেপণ কেন্দ্র: কুলশেখরপট্টিনম", "en": "New launch complex: Kulasekarapattinam" },
+      "items": [
+        {
+          "id": "slc_where", "level": 2,
+          "label": { "bn": "এসএসএলভি লঞ্চ কমপ্লেক্স কোথায়", "en": "Where the SSLV Launch Complex is" },
+          "value": { "bn": "কুলশেখরপট্টিনম, তুতিকোরিন (থুথুকুডি) জেলা, তামিলনাড়ু", "en": "Kulasekarapattinam, Tuticorin district, Tamil Nadu" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "slc_purpose", "level": 2,
+          "label": { "bn": "কেন", "en": "Purpose" },
+          "value": { "bn": "মূলত এসএসএলভির মেরু-কক্ষপথ উৎক্ষেপণ এবং বেসরকারি সংস্থার (NGE) উৎক্ষেপণের জন্য নিবেদিত কেন্দ্র", "en": "A dedicated complex mainly for SSLV polar launches and launches by non-governmental entities" },
+          "claims": ["c24", "c25"]
+        },
+        {
+          "id": "slc_foundation", "level": 2,
+          "label": { "bn": "ভিত্তিপ্রস্তর", "en": "Foundation stone" },
+          "value": { "bn": "২৮ ফেব্রুয়ারি ২০২৪, প্রধানমন্ত্রী (তুতিকোরিন থেকে)", "en": "28 February 2024, laid by the Prime Minister from Tuticorin" },
+          "claims": ["c24"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "শ্রীহরিকোটা অন্ধ্রপ্রদেশের নেল্লোর জেলায়, তামিলনাড়ুতে নয় (যদিও চেন্নাই থেকে মাত্র ~১০০ কিমি)। কুলশেখরপট্টিনমের নতুন এসএসএলভি কেন্দ্রটি অবশ্য তামিলনাড়ুতে।" },
+      { "bn": "SHAR = Sriharikota High Altitude Range; ২০০২-এ নাম হয় সতীশ ধাওয়ান মহাকাশ কেন্দ্র। বিক্রম সারাভাইয়ের নামে তিরুবনন্তপুরমের VSSC, গুলিয়ো না।" },
+      { "bn": "মঙ্গলযান প্রথম লঞ্চ প্যাড থেকে; চন্দ্রযান-২, চন্দ্রযান-৩ ও আদিত্য-এল১ দ্বিতীয় লঞ্চ প্যাড থেকে।" },
+      { "bn": "শ্রীহরিকোটা থেকে শততম উৎক্ষেপণ জিএসএলভি-এফ১৫ (২৯ জানুয়ারি ২০২৫), পিএসএলভি নয়।" }
+    ],
+    "memory": { "bn": "৯/১০/১৯৭১ চালু (রোহিণী-১২৫) → ১৮/৭/১৯৮০ SLV-3 → ৫/৯/২০০২ নাম সতীশ ধাওয়ান → ফেব্রু ২০১৭ ১০৪ উপগ্রহ → ২৯/১/২০২৫ শততম উৎক্ষেপণ।" },
+    "quick": [
+      { "bn": "অবস্থান: শ্রীহরিকোটা, নেল্লোর, অন্ধ্রপ্রদেশ" },
+      { "bn": "নাম: সতীশ ধাওয়ানের নামে (২০০২)" },
+      { "bn": "লঞ্চ প্যাড: FLP (পিএসএলভি, এসএসএলভি), SLP (জিএসএলভি, এলভিএম৩); তৃতীয় প্যাড অনুমোদিত ২০২৫" },
+      { "bn": "প্রথম বেসরকারি কক্ষপথ-উৎক্ষেপণ: বিক্রম-১ (স্কাইরুট), ১৮ জুলাই ২০২৬" }
+    ]
+  },
+  "links": {
+    "facts": ["GK-CA-176", "GK-CA-010"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s2", "quote": "Integration and launching of satellites and launch vehicles are carried out from Satish Dhawan Space Centre (SDSC), Sriharikota;" },
+    { "id": "c02", "source": "s1", "quote": "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota, the Spaceport of India, is responsible for providing Launch Base Infrastructure for the Indian Space Programme. This Centre has the facilities for solid propellant processing, static testing of solid motors, launch vehicle integration and launch operations, range operations comprising telemetry, tracking and command network and mission control centre. The Centre has two launch pads from where the rocket launching operations of PSLV and GSLV are carried out. The mandate for the centre is (i) to produce solid propellant boosters for the launch vehicle programmes of ISRO (ii) to provide the infrastructure for qualifying various subsystems and solid rocket motors and carrying out the necessary tests (iii) to provide launch base infrastructure for satellites and launch vehicles. SDSC SHAR has a separate launch pad for launching sounding rockets." },
+    { "id": "c03", "source": "s1", "quote": "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota Range PO - 524 124 Nellore District, Andhra Pradesh" },
+    { "id": "c04", "source": "s3", "quote": "Following his death in 2002, the Indian satellite launch centre at Sriharikota, Andhra Pradesh, located about 100 km north of Chennai in South India was renamed as the Prof. SatishDhawan Space Centre." },
+    { "id": "c05", "source": "s4", "page": "p. 29", "quote": "The eastern coast was found to be suitable for India's satellite launching centre. Sriharikota, an island in Nellore district of Andhra Pradesh, near Sulurpet, between the Bay of Bengal and the Pulicat Lakes, was identified as an ideal location." },
+    { "id": "c06", "source": "s4", "page": "p. 29", "quote": "This location was close to the equator and was suitable for launching vehicles towards the east." },
+    { "id": "c07", "source": "s4", "page": "p. 30", "quote": "Sriharikota High Altitude Range Rocket Launch Centre, also known as SHAR Centre, was established. This Centre was formally commissioned and dedicated to the country on October 09, 1971 with the launch of a Rohini-125 sounding rocket. On September 05, 2002, SHAR centre was renamed as Satish Dhawan Space Centre in the memory of Prof. Satish Dhawan, former Chairman of ISRO. This launch centre has two launching pads." },
+    { "id": "c08", "source": "s5", "quote": "SLV-3 was successfully launched on July 18, 1980 from Sriharikota Range (SHAR), when Rohini satellite, RS-1, was placed in orbit, thereby making India the sixth member of an exclusive club of space-faring nations ." },
+    { "id": "c09", "source": "s4", "page": "p. 30", "quote": "This Centre has also created an unprecedented record" },
+    { "id": "c10", "source": "s4", "page": "p. 31", "quote": "in February 2017, by launching 104 satellites from different countries with PSLV-C37." },
+    { "id": "c11", "source": "s6", "quote": "ISRO successfully completed a century in the launches from its spaceport at Sriharikota on January 29, 2025 with the 17th launch of GSLV. In this mission NVS-02 navigation satellite was successfully injected into the intended Geosynchronous Transfer Orbit." },
+    { "id": "c12", "source": "s7", "quote": "Vikram-I, a small satellite launcher developed by an Indian Space Start-up, Skyroot Aerospace, lifted-off from Satish Dhawan Space Centre of ISRO on July 18, 2026 at 12:05:30 PM, marking a significant milestone in the Indian Space Programme. This launch is the first time that a private Indian company has undertaken an orbital launch of a rocket from Indian soil." },
+    { "id": "c13", "source": "s7", "quote": "Today’s launch has made Skyroot Aerospace, the first private company to successfully launch to orbit from Indian soil, that too, in the first attempt." },
+    { "id": "c14", "source": "s7", "quote": "During the pre-launch operations, all support was provided for the vehicle stage preparation, material handling, transport of stages to launch pad, trajectory analysis and vehicle integration on the First Launch Pad (FLP)." },
+    { "id": "c15", "source": "s7", "quote": "Skyroot Aerospace had earlier conducted a sub-orbital launch of a test rocket, Vikram-S from Sriharikota on November 18, 2022." },
+    { "id": "c16", "source": "s7", "quote": "ISRO provided access to the solid motor casting and static test facilities at SDSC, Sriharikota. The first stage solid motor was cast and tested at the facilities in SDSC." },
+    { "id": "c17", "source": "s8", "quote": "As on today, Indian Space Transportation Systems are completely reliant on two launch pads viz. First Launch Pad (FLP) & Second Launch Pad (SLP). FLP was realized 30 years ago for PSLV and continues to provide launch support for PSLV & SSLV. SLP was established primarily for GSLV & LVM3 and also functions as standby for PSLV. SLP has been operational for almost 20 years and has enhanced the launch capacity towards enabling some commercial missions of PSLV/LVM3 along with the national missions including the Chandrayaan-3 mission. SLP is also getting ready to launch the human rated LVM3 for the Gaganyaan missions." },
+    { "id": "c18", "source": "s8", "quote": "(Posted On: 16 JAN 2025 3:05PM by PIB Delhi) The Union Cabinet chaired by the Prime Minister Shri Narendra Modi today approved the establishment of the Third Launch Pad (TLP) at Satish Dhawan Space Centre of ISRO at Sriharikota, Andhra Pradesh. The Third Launch Pad project envisages the establishment of the launch infrastructure at Sriharikota, Andhra Pradesh for the Next Generation Launch Vehicles of ISRO and also to support as standby launch pad for the Second Launch Pad at Sriharikota." },
+    { "id": "c19", "source": "s8", "quote": "TLP is targeted to be established within a duration of 48 months or 4 years." },
+    { "id": "c20", "source": "s8", "quote": "The total fund requirement is Rs. 3984.86 Crore and includes the establishment of the Launch Pad and the associated facilities." },
+    { "id": "c21", "source": "s9", "quote": "PSLV-C25, twenty fifth flight of PSLV launched Mars Orbiter Mission Spacecraft from the First Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota." },
+    { "id": "c22", "source": "s10", "quote": "India’s Geosynchronous Satellite Launch Vehicle, GSLV MkIII-M1, successfully launched Chandrayaan-2 spacecraft on July 22, 2019 into its planned orbit with a perigee (nearest point to Earth) of 169.7 km and an apogee (farthest point to Earth) of 45,475 km. The launch took place from the Second Launch Pad at Satish Dhawan Space Centre SHAR, Sriharikota." },
+    { "id": "c23", "source": "s11", "quote": "Today, on September 02, 2023, at 11.50 hrs, the Polar Satellite Launch Vehicle (PSLV-C57) successfully launched the Aditya-L1 spacecraft, from the Second Launch Pad of Satish Dhawan Space Centre (SDSC), Sriharikota." },
+    { "id": "c24", "source": "s12", "quote": "The SSLV Launch Complex is being established as a dedicated launch complex at Kulasekarapattinam, Tuticorin Dt., Tamil Nadu, in order to meet the growing launch demands of the country, primarily for SSLV launches and for the launch activities of Non-Governmental Enterprises (NGEs). Honourable Prime Minister had earlier laid the foundation stone for the SSLV Launch Complex on February 28, 2024 from Tuticorin." },
+    { "id": "c25", "source": "s13", "quote": "The launch complex planned at Kulasekarapattinam is primarily to address the polar launches of the Small Satellite Launch Vehicle (SSLV) which is envisaged to capture the global launch service market for small satellites up to 500kg." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Satish Dhawan Space Centre (SDSC) SHAR", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SDSC.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "About ISRO (Profile)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/profile.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "Prof. Satish Dhawan (1972-1984)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SatishDhawan.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "SLV", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SLV.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "GSLV-F15/NVS-02 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "First private orbital launch lifts off from Sriharikota", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Cabinet approves the establishment of “Third Launch Pad”", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "PSLV-C25", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C25.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "GSLV-Mk III - M1 / Chandrayaan-2 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_GSLVMkIIIM1.html", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "PSLV-C57/ADITYA-L1 Mission - Press Release", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/PSLVC57_AdityaL1_PressRelease.html", "accessed_at": "2026-12-22" },
+    { "id": "s12", "title": "Foundation Stone Laid for Launch Pad at SSLV Launch Complex (SLC), Kulasekarapattinam", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html", "accessed_at": "2026-12-22" },
+    { "id": "s13", "title": "Commencement of the construction of SSLV Launch Complex at Kulasekarapattinam, Tamil Nadu", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SSLVLaunchComplexKulasekarapattinam.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. The 'two launch pads' item is dated to the 16 Jan 2025 Cabinet release (third pad approved, not yet built). Left out on purpose: the director's name; completion targets (third pad, second complex at Kulasekarapattinam); running launch totals."},
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,854 @@
+{
+  "id": "central_highlands",
+  "section": "mountains",
+  "kind": "plateau",
+  "order": 9,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "মধ্য উচ্চভূমি (আরাবল্লী, বিন্ধ্য, সাতপুরা, ছোটনাগপুর)",
+    "en": "The Central Highlands (Aravali, Vindhya, Satpura, Chotanagpur)"
+  },
+  "summary": {
+    "bn": "সাতপুরার উত্তরের মালভূমি অঞ্চল: মালব, বুন্দেলখণ্ড-বাঘেলখণ্ড, আরাবল্লী ও মাউন্ট আবু, বিন্ধ্য-সাতপুরা ও নর্মদার ফাটল উপত্যকা, নদীর উৎস, আর খনিজে ভরা ছোটনাগপুর মালভূমি।",
+    "en": "The plateau north of the Satpura: Malwa, Bundelkhand–Baghelkhand, the Aravali and Mount Abu, Vindhya–Satpura and the Narmada rift, river sources, and the mineral-rich Chotanagpur plateau."
+  },
+  "tags": [
+    "central_highlands",
+    "aravali",
+    "vindhya",
+    "satpura",
+    "malwa",
+    "chotanagpur"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে আরাবল্লী, বিন্ধ্য, সাতপুরা, ছোটনাগপুর, নর্মদা ও শোন",
+      "en": "Map of the Aravali, Vindhya, Satpura, Chotanagpur, Narmada and Son"
+    },
+    "caption": {
+      "bn": "মধ্য উচ্চভূমির প্রধান শ্রেণি, নদী ও মালভূমি",
+      "en": "Main ranges, rivers and plateaus of the Central Highlands"
+    },
+    "claims": ["c01", "c03", "c14", "c15", "c17", "c21"],
+    "data": {
+      "ranges": [
+        { "id": "aravalli", "label": { "bn": "আরাবল্লী", "en": "Aravali" }, "tone": "amber" },
+        { "id": "vindhya", "label": { "bn": "বিন্ধ্য", "en": "Vindhya" }, "tone": "rose" },
+        { "id": "satpura", "label": { "bn": "সাতপুরা", "en": "Satpura" }, "tone": "violet" },
+        { "id": "chota_nagpur", "label": { "bn": "ছোটনাগপুর মালভূমি", "en": "Chotanagpur plateau" }, "tone": "emerald" }
+      ],
+      "rivers": [
+        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "খাম্বাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "sky" },
+        { "id": "son", "label": { "bn": "শোন", "en": "Son" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "গঙ্গা", "en": "Ganga" }, "tone": "emerald" }
+      ],
+      "peaks": [
+        { "id": "guru_shikhar", "label": { "bn": "মাউন্ট আবু / গুরু শিখর", "en": "Mount Abu / Guru Shikhar" } }
+      ]
+    }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aravalli_Range.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aravalli_Range.jpg",
+      "alt": { "bn": "আরাবল্লী পর্বতশ্রেণির দৃশ্য", "en": "View of the Aravali Range" },
+      "caption": { "bn": "পশ্চিম সীমার পুরোনো ভঙ্গিল পর্বত আরাবল্লী", "en": "The old fold-mountain Aravali on the western margin" },
+      "credit": "Vibhijain",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Narmada_River.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Narmada_River.jpg",
+      "alt": { "bn": "নর্মদা নদীর দৃশ্য", "en": "View of the Narmada River" },
+      "caption": { "bn": "বিন্ধ্য ও সাতপুরার মাঝে প্রবাহিত নর্মদা", "en": "The Narmada flowing between Vindhya and Satpura" },
+      "credit": "Csheik",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "পরিচয় ও সীমা",
+        "en": "Identity and limits"
+      },
+      "items": [
+        {
+          "id": "where",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Location"
+          },
+          "value": {
+            "bn": "সাতপুরা শ্রেণির উত্তরে বিস্তৃত মালভূমি; পশ্চিম সীমায় আরাবল্লী, এই টেবিলভূমির নাম মালব মালভূমি",
+            "en": "The plateau north of the Satpura; the Aravali on its western margin; this tableland is the Malwa Plateau"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "height_slope",
+          "level": 2,
+          "label": {
+            "bn": "উচ্চতা ও ঢাল",
+            "en": "Height and slope"
+          },
+          "value": {
+            "bn": "সাধারণ উচ্চতা ৭০০–১,০০০ মিটার; ঢাল উত্তর ও উত্তর-পূর্ব দিকে",
+            "en": "700–1,000 m, sloping north and north-east"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "malwa_shape",
+          "level": 2,
+          "label": {
+            "bn": "মালব অঞ্চলের গড়ন",
+            "en": "Shape of the Malwa region"
+          },
+          "value": {
+            "bn": "পশ্চিমে চওড়া, পূর্বে সরু; পশ্চিমে রাজস্থানের মরুভূমি; প্রধান নদী চম্বল, সিন্ধ, বেতোয়া ও কেন",
+            "en": "Wide in the west, narrow in the east; the Rajasthan desert to its west; main rivers Chambal, Sindh, Betwa, Ken"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "east_parts",
+          "level": 2,
+          "label": {
+            "bn": "পূর্বদিকের অংশ",
+            "en": "Eastern parts"
+          },
+          "value": {
+            "bn": "পূর্বের প্রসার স্থানীয়ভাবে বুন্দেলখণ্ড ও বাঘেলখণ্ড; সবচেয়ে পূর্বে ছোটনাগপুর মালভূমি",
+            "en": "Eastward it is called Bundelkhand and Baghelkhand; furthest east lies the Chotanagpur plateau"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "rajmahal",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব প্রান্ত: রাজমহল",
+            "en": "Eastern end: Rajmahal"
+          },
+          "value": {
+            "bn": "মধ্য উচ্চভূমির পূর্ব প্রসার রাজমহল পাহাড়; তার দক্ষিণে খনিজে সমৃদ্ধ ছোটনাগপুর মালভূমি",
+            "en": "The Rajmahal hills are its eastern extension; south of them lies the mineral-rich Chotanagpur plateau"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "jaisalmer",
+          "level": 3,
+          "label": {
+            "bn": "পশ্চিমে জয়সলমের পর্যন্ত",
+            "en": "West as far as Jaisalmer"
+          },
+          "value": {
+            "bn": "উপদ্বীপীয় মালভূমির প্রসার জয়সলমের পর্যন্ত, সেখানে বালির শিরা ও বারখানে ঢাকা; মার্বেল, স্লেট, নাইসের মতো রূপান্তরিত শিলা তার প্রমাণ",
+            "en": "The plateau extends to Jaisalmer under sand ridges and barchans; metamorphic marble, slate and gneiss prove it"
+          },
+          "claims": [
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aravali",
+      "title": {
+        "bn": "আরাবল্লী",
+        "en": "The Aravali"
+      },
+      "items": [
+        {
+          "id": "old_fold",
+          "level": 1,
+          "label": {
+            "bn": "কী ধরনের পর্বত",
+            "en": "What kind of mountain"
+          },
+          "value": {
+            "bn": "প্রাচীন ভঙ্গিল পর্বত বা দীর্ঘ ক্ষয়ে নিচু হয়ে যাওয়া অবশিষ্ট পর্বত",
+            "en": "An old fold mountain, a residual range worn down by long erosion"
+          },
+          "claims": [
+            "c02",
+            "c05"
+          ]
+        },
+        {
+          "id": "direction",
+          "level": 1,
+          "label": {
+            "bn": "বিস্তারের দিক",
+            "en": "Alignment"
+          },
+          "value": {
+            "bn": "দক্ষিণ-পশ্চিমে গুজরাত থেকে উত্তর-পূর্বে দিল্লি; দিল্লির কাছে দিল্লি রিজ, যা আরাবল্লীরই প্রসার",
+            "en": "From Gujarat in the south-west to Delhi in the north-east; near Delhi it is the Delhi ridge"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "abu",
+          "level": 1,
+          "label": {
+            "bn": "মাউন্ট আবু",
+            "en": "Mount Abu"
+          },
+          "value": {
+            "bn": "আরাবল্লীর দক্ষিণ-পশ্চিমের শৃঙ্গ, ১৭২২ মিটার; প্রধান শৈলশহরও",
+            "en": "A peak in the south-west, 1,722 m, and a major hill station"
+          },
+          "claims": [
+            "c27",
+            "c02"
+          ]
+        },
+        {
+          "id": "divide",
+          "level": 2,
+          "label": {
+            "bn": "জলবিভাজিকা",
+            "en": "Water divide"
+          },
+          "value": {
+            "bn": "দিল্লি রিজ, আরাবল্লী ও সহ্যাদ্রি আরব সাগর ও বঙ্গোপসাগরের নদী-অববাহিকা আলাদা করে",
+            "en": "The Delhi ridge, Aravalis and Sahyadris separate Arabian Sea and Bay of Bengal drainage"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "aravali_rivers",
+          "level": 2,
+          "label": {
+            "bn": "আরাবল্লী থেকে নদী",
+            "en": "Rivers from the Aravali"
+          },
+          "value": {
+            "bn": "বনাস চম্বলের একমাত্র উল্লেখযোগ্য উপনদী যা পশ্চিমে আরাবল্লী থেকে আসে। লুনি (আরাবল্লীর পশ্চিমে রাজস্থানের সবচেয়ে বড় নদী-ব্যবস্থা) পুষ্করের কাছে উৎপন্ন হয়ে আরাবল্লী থেকে বেরিয়ে কচ্ছের রানে মেশে; পুরো নদী-ব্যবস্থা অনিত্যবহ",
+            "en": "Banas is the only significant Chambal tributary rising in the Aravalli; the Luni rises near Pushkar, leaves the Aravali, and ends in the Rann of Kachchh"
+          },
+          "claims": [
+            "c03",
+            "c09"
+          ]
+        },
+        {
+          "id": "aravali_rain",
+          "level": 2,
+          "label": {
+            "bn": "বৃষ্টি কম কেন",
+            "en": "Why little rain"
+          },
+          "value": {
+            "bn": "আরব সাগরের মৌসুমি বায়ুর একটি শাখা আরাবল্লী বরাবর এগিয়ে যায়, তাই সামান্য বৃষ্টি",
+            "en": "An Arabian Sea monsoon branch passes along the Aravalis, giving only scanty rain"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "aravali_minerals",
+          "level": 2,
+          "label": {
+            "bn": "খনিজ",
+            "en": "Minerals"
+          },
+          "value": {
+            "bn": "রাজস্থানের আরাবল্লী ও গুজরাতের লাগোয়া অংশে তামা, সিসা, দস্তা, ইউরেনিয়াম ও অভ্র; খনিজগুলি ধারওয়ার শিলাগোষ্ঠীর সঙ্গে যুক্ত",
+            "en": "Copper, lead, zinc, uranium and mica in the Aravali of Rajasthan and adjoining Gujarat, tied to Dharwar rocks"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vindhya_satpura",
+      "title": {
+        "bn": "বিন্ধ্য, সাতপুরা ও নর্মদা",
+        "en": "Vindhya, Satpura and the Narmada"
+      },
+      "items": [
+        {
+          "id": "satpura",
+          "level": 1,
+          "label": {
+            "bn": "সাতপুরা শ্রেণি",
+            "en": "Satpura range"
+          },
+          "value": {
+            "bn": "৬০০–৯০০ মিটার উঁচু খাড়া-কিনারা মালভূমির সারি; দাক্ষিণাত্য মালভূমির উত্তরতম সীমা; প্রবল ক্ষয়প্রাপ্ত, ছাড়া-ছাড়া অবশিষ্ট পর্বতের আদর্শ উদাহরণ",
+            "en": "Scarped plateaus at 600–900 m; the northernmost limit of the Deccan; a classic relict, discontinuous range"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "satpura_block",
+          "level": 3,
+          "label": {
+            "bn": "স্তূপ পর্বত",
+            "en": "Block mountain"
+          },
+          "value": {
+            "bn": "নর্মদা, তাপি ও মহানদীর ফাটল উপত্যকার মতো সাতপুরা স্তূপ পর্বতও উপদ্বীপের চ্যুতির উদাহরণ",
+            "en": "Like the Narmada, Tapi and Mahanadi rift valleys, the Satpura block mountains show the Peninsula's faulting"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "dhupgarh",
+          "level": 2,
+          "label": {
+            "bn": "সাতপুরার শৃঙ্গ",
+            "en": "Satpura's peak"
+          },
+          "value": {
+            "bn": "ধূপগড় (১৩৫০ মি), পাঁচমারি পাহাড়ে",
+            "en": "Dhupgarh (1,350 m) in the Pachmarhi hills"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "parallel",
+          "level": 2,
+          "label": {
+            "bn": "বিন্ধ্য ও সাতপুরা",
+            "en": "Vindhya and Satpura"
+          },
+          "value": {
+            "bn": "সাতপুরা বিন্ধ্যর সমান্তরাল; মাঝখানে নর্মদা",
+            "en": "The Satpura runs parallel to the Vindhya, with the Narmada between"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "narmada",
+          "level": 2,
+          "label": {
+            "bn": "নর্মদার উৎস ও ফাটল উপত্যকা",
+            "en": "Narmada: source and rift"
+          },
+          "value": {
+            "bn": "অমরকণ্টক মালভূমির পশ্চিম পাশে প্রায় ১,০৫৭ মিটারে উৎস; দক্ষিণে সাতপুরা ও উত্তরে বিন্ধ্যর মাঝে ফাটল উপত্যকা দিয়ে বয়; জব্বলপুরের কাছে মার্বেল শিলায় গিরিখাত ও ধুঁয়াধার জলপ্রপাত",
+            "en": "Rises on the western flank of the Amarkantak plateau at about 1,057 m; flows in a rift valley between the Satpura (S) and Vindhyan (N); marble gorge and Dhuandhar falls near Jabalpur"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "tapi",
+          "level": 2,
+          "label": {
+            "bn": "তাপির উৎস",
+            "en": "Source of the Tapi"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশের বেতুল জেলার মুলতাই",
+            "en": "Multai in Betul district, Madhya Pradesh"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "amarkantak",
+          "level": 2,
+          "label": {
+            "bn": "অমরকণ্টক থেকে আর কী",
+            "en": "Also from Amarkantak"
+          },
+          "value": {
+            "bn": "গঙ্গার বড় দক্ষিণতীরের উপনদী শোন অমরকণ্টক মালভূমিতে উৎপন্ন; মালভূমির কিনারায় জলপ্রপাতের সারি গড়ে পাটনার পশ্চিমে আরার কাছে গঙ্গায় মেশে",
+            "en": "The Son, a big south-bank Ganga tributary, rises on the Amarkantak plateau, falls over its edge and joins the Ganga near Arrah"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "yamuna_tribs",
+          "level": 2,
+          "label": {
+            "bn": "যমুনার উপনদীর উৎস",
+            "en": "Source of Yamuna tributaries"
+          },
+          "value": {
+            "bn": "যমুনার বেশিরভাগ উপনদীর উৎস বিন্ধ্য ও কাইমুর শ্রেণি",
+            "en": "Most Yamuna tributaries rise in the Vindhyan and Kaimur ranges"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "chambal",
+          "level": 2,
+          "label": {
+            "bn": "চম্বল",
+            "en": "Chambal"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশের মালব মালভূমিতে মৌ-এর কাছে উৎস; কোটার উজানে গান্ধীসাগর বাঁধ; বিখ্যাত চম্বল খাদ (ব্যাডল্যান্ড)",
+            "en": "Rises near Mhow on the Malwa plateau; Gandhisagar dam above Kota; famous Chambal ravines (badlands)"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "bauxite_shola",
+          "level": 3,
+          "label": {
+            "bn": "বক্সাইট ও অরণ্য",
+            "en": "Bauxite and forests"
+          },
+          "value": {
+            "bn": "বক্সাইট মূলত অমরকণ্টক মালভূমি, মাইকাল পাহাড় ও বিলাসপুর-কাটনি মালভূমিতে; শোলার মতো নাতিশীতোষ্ণ অরণ্য সাতপুরা ও মাইকাল শ্রেণিতেও আছে",
+            "en": "Bauxite mainly in the Amarkantak plateau, Maikal hills and Bilaspur–Katni; shola-type temperate forests also in the Satpura and Maikal"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chotanagpur",
+      "title": {
+        "bn": "ছোটনাগপুর মালভূমি",
+        "en": "The Chotanagpur plateau"
+      },
+      "items": [
+        {
+          "id": "cn_where",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Location"
+          },
+          "value": {
+            "bn": "মধ্য উচ্চভূমির পূর্ব অংশে, রাজমহল পাহাড়ের দক্ষিণে; বিহারে গয়া জেলার দক্ষিণ প্রান্ত পর্যন্ত বিস্তৃত",
+            "en": "In the east of the Central Highlands, south of the Rajmahal hills; in Bihar it reaches the south of Gaya district"
+          },
+          "claims": [
+            "c21",
+            "c14"
+          ]
+        },
+        {
+          "id": "patland",
+          "level": 2,
+          "label": {
+            "bn": "প্যাট মালভূমি",
+            "en": "Patland plateaus"
+          },
+          "value": {
+            "bn": "হাজারিবাগ, পালামৌ ও রাঁচি মালভূমি উপদ্বীপের প্যাটল্যান্ড মালভূমির উদাহরণ; পশ্চিম-মধ্য অংশ ১১০০ মিটার উঁচু, নাম 'পাট' অঞ্চল, ছোটনাগপুরের সবচেয়ে উঁচু অংশ; রাঁচি মালভূমির গড় উচ্চতা ৬০০ মিটার",
+            "en": "Hazaribagh, Palamu and Ranchi are patland plateaus; the 1,100 m west-central 'Paat' is the highest part; the Ranchi plateau averages 600 m"
+          },
+          "claims": [
+            "c22",
+            "c14"
+          ]
+        },
+        {
+          "id": "parasnath",
+          "level": 2,
+          "label": {
+            "bn": "পরেশনাথ পাহাড়",
+            "en": "Parasnath hill"
+          },
+          "value": {
+            "bn": "১৩৬৫ মিটার উঁচু",
+            "en": "1,365 m high"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "cn_rivers",
+          "level": 2,
+          "label": {
+            "bn": "নদী",
+            "en": "Rivers"
+          },
+          "value": {
+            "bn": "দামোদর, শোন ও সুবর্ণরেখা মালভূমির উপর দিয়ে বয়",
+            "en": "The Damodar, Son and Subarnarekha cross the plateau"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "damodar",
+          "level": 2,
+          "label": {
+            "bn": "দামোদর",
+            "en": "Damodar"
+          },
+          "value": {
+            "bn": "ছোটনাগপুরের পূর্ব প্রান্তে ফাটল উপত্যকা দিয়ে বয়ে হুগলিতে মেশে; প্রধান উপনদী বরাকর; একসময়ের 'বাংলার দুঃখ', এখন দামোদর ভ্যালি কর্পোরেশনের বহুমুখী প্রকল্পে বশে",
+            "en": "Flows through a rift valley on the eastern margin into the Hugli; main tributary Barakar; once the 'sorrow of Bengal', now tamed by the DVC"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "minerals",
+          "level": 1,
+          "label": {
+            "bn": "খনিজের ভাণ্ডার",
+            "en": "Storehouse of minerals"
+          },
+          "value": {
+            "bn": "খনিজের সবচেয়ে বড় ভাণ্ডার, 'খনিজের হৃৎপিণ্ড'; ঝাড়খণ্ড, পশ্চিমবঙ্গ ও ওড়িশা জুড়ে ছোটনাগপুর-ওড়িশা মালভূমি ভারতের সবচেয়ে সমৃদ্ধ খনিজ বলয়: কয়লা, লোহা, ম্যাঙ্গানিজ, অভ্র, বক্সাইট, তামা",
+            "en": "The richest storehouse, the 'heartland of minerals'; the Chotanagpur–Odisha plateau over Jharkhand, West Bengal and Odisha is India's richest mineral belt"
+          },
+          "claims": [
+            "c21",
+            "c25"
+          ]
+        },
+        {
+          "id": "mica",
+          "level": 2,
+          "label": {
+            "bn": "অভ্র",
+            "en": "Mica"
+          },
+          "value": {
+            "bn": "ছোটনাগপুরের উত্তর প্রান্তে; ঝাড়খণ্ডের কোডারমা-গয়া-হাজারিবাগ বলয় প্রধান উৎপাদক",
+            "en": "On the northern edge; the Koderma–Gaya–Hazaribagh belt of Jharkhand leads"
+          },
+          "claims": [
+            "c26"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "মধ্য উচ্চভূমির ঢাল উত্তর ও উত্তর-পূর্বে; তাই চম্বল উত্তরে বয়ে যমুনায় মেশে, আর যমুনার বেশিরভাগ উপনদীর উৎস বিন্ধ্য ও কাইমুর।"
+      },
+      {
+        "bn": "নর্মদা বয় বিন্ধ্য (উত্তরে) ও সাতপুরার (দক্ষিণে) মাঝের ফাটল উপত্যকায়; তাপির উৎস মুলতাই (বেতুল)।"
+      },
+      {
+        "bn": "বনাস চম্বলের উপনদী, আরাবল্লী থেকে আসে; লুনি সমুদ্রে নয়, কচ্ছের রানে পড়ে।"
+      },
+      {
+        "bn": "অমরকণ্টক মালভূমি থেকে নর্মদা ও শোন দুটোরই উৎস: নর্মদা যায় ফাটল উপত্যকা দিয়ে, শোন গিয়ে মেশে গঙ্গায়।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিম থেকে পূর্বে: আরাবল্লী → মালব → বুন্দেলখণ্ড-বাঘেলখণ্ড → ছোটনাগপুর → রাজমহল।"
+    },
+    "quick": [
+      {
+        "bn": "উচ্চতা ৭০০–১,০০০ মি; ঢাল উত্তর ও উত্তর-পূর্বে"
+      },
+      {
+        "bn": "মাউন্ট আবু ১৭২২ মি; ধূপগড় ১৩৫০ মি; পরেশনাথ ১৩৬৫ মি"
+      },
+      {
+        "bn": "নর্মদার উৎস অমরকণ্টক (~১,০৫৭ মি); ধুঁয়াধার জলপ্রপাত জব্বলপুরের কাছে"
+      },
+      {
+        "bn": "অভ্র: কোডারমা-গয়া-হাজারিবাগ"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plateau"
+      }
+    ],
+    "facts": [
+      "GK-GEO-012"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "The Central Highlands They are bounded to the west by the Aravali range."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 58",
+      "quote": "Central Highlands are the extensive plateau region that lies to the north of Satpura ranges. The Aravali mountains are on the western margin of this table land known as Malwa Plateau. The Aravali ranges is an example for old fold mountains or residual mountains worn down by long term erosion. Mount Abu, a major hill station, is in Aravali ranges."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "The Satpura range is formed by a series of scarped plateaus on the south, generally at an elevation varying between 600-900 m above the mean sea level. This forms the northernmost boundary of the Deccan plateau. It is a classic example of the relict mountains which are highly denuded and form discontinuous ranges. The extension of the Peninsular plateau can be seen as far as Jaisalmer in the West, where it has been covered by the longitudinal sand ridges and crescent-shaped sand dunes called barchans. This region has undergone metamorphic processes in its geological history, which can be corroborated by the presence of metamorphic rocks such as marble, slate, gneiss, etc. The general elevation of the Central Highlands ranges between 700-1,000 m above the mean sea level and it slopes towards the north and northeastern directions. Most of the tributaries of the river Yamuna have their origin in the Vindhyan and Kaimur ranges. Banas is the only significant tributary of the river Chambal that originates from the Aravalli in the west. An eastern extension of the Central Highland is formed by the Rajmahal hills, to the south of which lies a large reserve of mineral resources in the Chotanagpur plateau."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "page": "p. 24",
+      "quote": "Aravalli range in the north-west and Vindhyachal range in the centre. The desert of Rajasthan is situated in its west. Chambal, Sindh, Betwa and Ken are the major rivers of this region. The slope of this region is from the south-west to the north-east. The region is wider in the west and narrow in the east. Its eastern expansion is locally known as Bundelkhand and Baghelkhand. Its eastern most expansion is Chota Nagpur plateau where Damodar and Swarnrekha rivers flow."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "The Peninsula mostly consists of relict and residual mountains like the Aravali hills, the Nallamala hills, the Javadi hills, the Veliconda hills, the Palkonda range and the Mahendragiri hills, etc."
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "page": "p. 25",
+      "quote": "Aravalli hills spread from south-west in Gujrat to north-east in Delhi. Near Delhi, they are called Hills of Delhi."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "Delhi ridge in the northwest, (extension of Aravalis)"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "page": "p. 19",
+      "quote": "They are separated from each other through the Delhi ridge, the Aravalis and the Sahyadris"
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "page": "p. 24",
+      "quote": "Luni is the largest river system of Rajasthan, west of Aravali. It originates near Pushkar in two branches, i.e. the Saraswati and the Sabarmati, which join with each other at Govindgarh. From here, the river comes out of Aravali and is known as Luni. It flows towards the west till Telwara and then takes a southwest direction to join the Rann of Kuchchh. The entire river system is ephemeral."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "page": "p. 37",
+      "quote": "Rajasthan and along the Aravalis, causing only a scanty rainfall."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "page": "p. 73",
+      "quote": "The Aravali range in Rajasthan and the adjoining parts of Gujarat are rich in copper, lead, zinc, uranium and mica."
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "page": "p. 54",
+      "quote": "This belt extends along Aravali in Rajasthan and part of Gujarat and minerals are associated with Dharwar system of rocks. Copper, zinc have been major minerals."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 8",
+      "quote": "The rift valleys of the Narmada, the Tapi and the Mahanadi and the Satpura block"
+    },
+    {
+      "id": "c14",
+      "source": "s3",
+      "page": "p. 25",
+      "quote": "There is Satpura range parallel to Vindhyachal range, and also Amarkantak and Chota Nagpur plateau in the east. Dhoopgarh peak (1350 meters) of Satpura range is situated on Panchamardi hills. In Bihar, the expansion of Chota Nagpur plateau is upto the southern end of Gaya district. Damodar, Sone and Swarnrekha flow through the plateau. Its western central part is 1100 meters high, which is called as 'Paat' region and the highest region of Chota Nagpur plateau. Plateau of Ranchi is in its east with average height of 600 meters."
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "page": "p. 24",
+      "quote": "The Narmada originates on the western flank of the Amarkantak plateau at a height of about 1,057 m. Flowing in a rift valley between the Satpura in the south and the Vindhyan range in the north, it forms a picturesque gorge in marble rocks and Dhuandhar waterfall near Jabalpur."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "page": "p. 24",
+      "quote": "It originates from Multai in the Betul district of Madhya Pradesh."
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "page": "p. 22",
+      "quote": "The Son is a large south bank tributary of the Ganga, originating in the Amarkantak plateau. After forming a series of waterfalls at the edge of the plateau, it reaches Arrah, west of Patna, to join the Ganga."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "page": "p. 22",
+      "quote": "The Chambal rises near Mhow in the Malwa plateau of Madhya Pradesh and flows northwards through a gorge up wards of Kota in Rajasthan, where the Gandhisagar dam has been constructed. From Kota, it traverses down to Bundi, Sawai Madhopur and Dholpur, and finally joins the Yamuna. The Chambal is famous for its badland topography called the Chambal ravines."
+    },
+    {
+      "id": "c19",
+      "source": "s7",
+      "page": "p. 47",
+      "quote": "India’s bauxite deposits are mainly found in the Amarkantak plateau, Maikal hills and the plateau region of Bilaspur-Katni."
+    },
+    {
+      "id": "c20",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "The temperate forests are called Sholas in the Nilgiris, Anaimalai and Palani hills. Some of the other trees of this forest of economic significance include, magnolia, laurel, cinchona and wattle. Such forests are also found in the Satpura and the Maikal ranges."
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "page": "p. 59",
+      "quote": "The plateau region along the eastern part of the Central Highlands is the Chota Nagpur Plateau. This plateau, situated at the south of Rajmahal Hills is the richest store house of minerals."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "The Peninsular India is made up of a series of patland plateaus such as the Hazaribagh plateau, the Palamu plateau, the Ranchi plateau, the Malwa plateau, the Coimbatore plateau and the Karnataka plateau, etc."
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "page": "p. 25",
+      "quote": "Here, Parasnath hill is situated which is 1365 meters high."
+    },
+    {
+      "id": "c24",
+      "source": "s4",
+      "page": "p. 22",
+      "quote": "The Damodar occupies the eastern margins of the Chotanagpur Plateau where it flows through a rift valley and finally joins the Hugli. The Barakar is its main tributary. Once known as the ‘sorrow of Bengal’, the Damodar has been now tamed by the Damodar Valley corporation, a multipurpose project."
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "page": "p. 72",
+      "quote": "Chota Nagpur Plateau is termed as the heartland of minerals. The Chotanagpur-Odisha Plateau which spreads over Jharkhand, West Bengal and Odisha, is the richest mineral belt in India. This region is rich in metallic and non-metallic minerals such as coal, iron ore, manganese, mica, bauxite and copper."
+    },
+    {
+      "id": "c26",
+      "source": "s7",
+      "page": "p. 48",
+      "quote": "Mica deposits are found in the northern edge of the Chota Nagpur plateau. Koderma Gaya – Hazaribagh belt of Jharkhand is the leading producer."
+    },
+    {
+      "id": "c27",
+      "source": "s3",
+      "page": "p. 25",
+      "quote": "In south-west, mount Abu is one of its peaks, which is 1722 meter high."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 3: Plateau where the earth's history slumbers",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Land and People (Class IX Geography), Chapter 2: Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kerala SCERT 'Mount Abu highest peak in Malwa Plateau', Bihar SCERT Hazaribagh 300 m and Aravalli average height, kegy104 'Chotanagpur gets 15 cm' line."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

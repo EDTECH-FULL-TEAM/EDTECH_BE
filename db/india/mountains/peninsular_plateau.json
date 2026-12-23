@@ -1,0 +1,705 @@
+{
+  "id": "peninsular_plateau",
+  "section": "mountains",
+  "kind": "plateau",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "উপদ্বীপীয় মালভূমি",
+    "en": "The Peninsular Plateau"
+  },
+  "summary": {
+    "bn": "ভারতের সবচেয়ে প্রাচীন ও স্থির ভূখণ্ড: ত্রিভুজাকার মালভূমির উচ্চতা ও সীমা, গঠন, ছোট ছোট মালভূমি, তিন ভাগ, ঢাল ও নদী, দাক্ষিণাত্য ট্র্যাপ ও কালো মাটি, ভূমিকম্প আর খনিজ।",
+    "en": "India's oldest, most stable landmass: the triangle's height and limits, structure, patland plateaus, three divisions, slope and rivers, the Deccan Traps and black soil, earthquakes and minerals."
+  },
+  "tags": [
+    "plateau",
+    "deccan",
+    "peninsula",
+    "black_soil",
+    "minerals"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "আকার, উচ্চতা ও সীমা",
+        "en": "Shape, height and limits"
+      },
+      "items": [
+        {
+          "id": "shape_height",
+          "level": 1,
+          "label": {
+            "bn": "আকার ও উচ্চতা",
+            "en": "Shape and height"
+          },
+          "value": {
+            "bn": "অনিয়মিত ত্রিভুজ; নদী-সমভূমির ১৫০ মিটার থেকে উঠে ৬০০–৯০০ মিটার পর্যন্ত",
+            "en": "An irregular triangle rising from 150 m above the river plains to 600–900 m"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "outer_limits",
+          "level": 1,
+          "label": {
+            "bn": "বাইরের সীমা",
+            "en": "Outer limits"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিমে দিল্লি রিজ (আরাবল্লীর প্রসার), পূর্বে রাজমহল পাহাড়, পশ্চিমে গির শ্রেণি, দক্ষিণে এলাচ পাহাড় (কার্ডামম); উত্তর-পূর্বে শিলং ও কার্বি অ্যাংলং মালভূমি এর প্রসার",
+            "en": "Delhi ridge (Aravali extension) NW, Rajmahal hills E, Gir range W, Cardamom hills S; extends NE as the Shillong and Karbi Anglong plateau"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 2,
+          "label": {
+            "bn": "আয়তন",
+            "en": "Area"
+          },
+          "value": {
+            "bn": "১৬ লক্ষ বর্গকিমির বেশি; উত্তর ভারতের সমভূমির দক্ষিণে, পশ্চিমে পশ্চিমঘাট ও পূর্বে পূর্বঘাট",
+            "en": "Over 16 lakh sq km, south of the northern plain, between the Western and Eastern Ghats"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "oldest",
+          "level": 1,
+          "label": {
+            "bn": "বৈশিষ্ট্য",
+            "en": "Character"
+          },
+          "value": {
+            "bn": "ভারতের সবচেয়ে প্রাচীন ও স্থির ভূখণ্ডগুলির একটি",
+            "en": "One of India's oldest and most stable landmasses"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "slope",
+          "level": 2,
+          "label": {
+            "bn": "সাধারণ ঢাল",
+            "en": "General slope"
+          },
+          "value": {
+            "bn": "পশ্চিম থেকে পূর্বে; নদীর প্রবাহ থেকেই বোঝা যায়। সবচেয়ে উঁচু অংশ পশ্চিমঘাট, উপদ্বীপের প্রধান জলবিভাজিকা",
+            "en": "West to east, as the rivers show; the Western Ghats are the highest part and the main water divide"
+          },
+          "claims": [
+            "c01",
+            "c03"
+          ]
+        },
+        {
+          "id": "deccan_name",
+          "level": 1,
+          "label": {
+            "bn": "'দাক্ষিণাত্য' নামের উৎস",
+            "en": "Origin of the word Deccan"
+          },
+          "value": {
+            "bn": "সংস্কৃত 'দক্ষিণ' থেকে, অর্থাৎ দক্ষিণ দিক",
+            "en": "From Sanskrit 'Dakshin', the South"
+          },
+          "claims": [
+            "c04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "bn": "গঠন ও উৎপত্তি",
+        "en": "Structure and origin"
+      },
+      "items": [
+        {
+          "id": "block_boundary",
+          "level": 2,
+          "label": {
+            "bn": "উপদ্বীপীয় ভূখণ্ডের উত্তর সীমা",
+            "en": "Northern edge of the Peninsular Block"
+          },
+          "value": {
+            "bn": "কচ্ছ থেকে দিল্লির কাছে আরাবল্লীর পশ্চিম পাশ ধরে, তারপর যমুনা ও গঙ্গার প্রায় সমান্তরালে রাজমহল পাহাড় ও গঙ্গার বদ্বীপ পর্যন্ত এক আঁকাবাঁকা রেখা",
+            "en": "An irregular line from Kachchh along the western flank of the Aravali near Delhi, then roughly parallel to the Yamuna and Ganga to the Rajmahal hills and the Ganga delta"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "extensions",
+          "level": 2,
+          "label": {
+            "bn": "মূল অংশের বাইরে প্রসার",
+            "en": "Extensions beyond the main block"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বে কার্বি অ্যাংলং ও মেঘালয় মালভূমি, পশ্চিমে রাজস্থান; জয়সলমেরের মার্বেল, স্লেট, নাইস শিলার অঞ্চল আর কচ্ছ-কাথিয়াওয়াড়ের শিলাস্তরও এর অংশ",
+            "en": "Karbi Anglong and the Meghalaya plateau in the NE, Rajasthan in the W; Jaisalmer's metamorphic rocks and the Kachchh–Kathiawar outcrops too"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "rocks",
+          "level": 1,
+          "label": {
+            "bn": "শিলা",
+            "en": "Rocks"
+          },
+          "value": {
+            "bn": "প্রধানত অতি প্রাচীন নাইস ও গ্রানাইট",
+            "en": "Mainly very ancient gneisses and granites"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "rigid",
+          "level": 2,
+          "label": {
+            "bn": "কঠিন ভূখণ্ড",
+            "en": "A rigid block"
+          },
+          "value": {
+            "bn": "ক্যামব্রিয়ান যুগ থেকে কঠিন ভূখণ্ড হিসেবে দাঁড়িয়ে; ব্যতিক্রম পশ্চিম উপকূলের কিছু অংশ, যা সমুদ্রে ডুবে গেছে",
+            "en": "A rigid block since the Cambrian, except parts of the west coast now under the sea"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "faulting",
+          "level": 2,
+          "label": {
+            "bn": "চ্যুতি ও ফাটল উপত্যকা",
+            "en": "Faulting and rift valleys"
+          },
+          "value": {
+            "bn": "ইন্দো-অস্ট্রেলীয় পাতের অংশ হিসেবে উল্লম্ব সরণ ও স্তূপ-চ্যুতি; উদাহরণ নর্মদা, তাপি ও মহানদীর ফাটল উপত্যকা আর সাতপুরা স্তূপ পর্বত",
+            "en": "Vertical movements and block faulting as part of the Indo-Australian Plate: the Narmada, Tapi and Mahanadi rift valleys and the Satpura block mountains"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "relict",
+          "level": 2,
+          "label": {
+            "bn": "ক্ষয়ে যাওয়া অবশিষ্ট পাহাড়",
+            "en": "Relict and residual mountains"
+          },
+          "value": {
+            "bn": "আরাবল্লী, নল্লামালা, জাভাদি, ভেলিকোন্ডা, পালকোন্ডা ও মহেন্দ্রগিরি; নদী-উপত্যকা অগভীর, ঢাল কম",
+            "en": "Aravali, Nallamala, Javadi, Veliconda, Palkonda and Mahendragiri; shallow, low-gradient valleys"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "deccan_traps",
+          "level": 3,
+          "label": {
+            "bn": "দাক্ষিণাত্য ট্র্যাপ কবে",
+            "en": "When the Deccan Traps formed"
+          },
+          "value": {
+            "bn": "ভারতীয় পাত ইউরেশীয় পাতের দিকে সরার সময় লাভা উদ্গিরণে; শুরু প্রায় ৬ কোটি বছর আগে, চলেছে দীর্ঘ সময়",
+            "en": "Lava outpouring as India moved towards Eurasia, from about 60 million years ago for a long time"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "uplift",
+          "level": 3,
+          "label": {
+            "bn": "বারবার উত্থান-অবনমন",
+            "en": "Repeated uplift and sinking"
+          },
+          "value": {
+            "bn": "বারবার উত্থান ও নিমজ্জন, সঙ্গে ভূত্বকের চ্যুতি ও ফাটল; তাই মালভূমির ভূপ্রকৃতিতে বৈচিত্র্য",
+            "en": "Recurrent uplift and submergence with faulting, which diversified the relief"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divisions",
+      "title": {
+        "bn": "ভাগ ও ভূমিরূপ",
+        "en": "Divisions and landforms"
+      },
+      "items": [
+        {
+          "id": "three",
+          "level": 1,
+          "label": {
+            "bn": "তিন ভাগ",
+            "en": "Three divisions"
+          },
+          "value": {
+            "bn": "দাক্ষিণাত্য মালভূমি, মধ্য উচ্চভূমি, উত্তর-পূর্বের মালভূমি",
+            "en": "Deccan Plateau, Central Highlands, North-eastern Plateau"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "deccan_bounds",
+          "level": 1,
+          "label": {
+            "bn": "দাক্ষিণাত্য মালভূমির সীমা",
+            "en": "Bounds of the Deccan Plateau"
+          },
+          "value": {
+            "bn": "পশ্চিমে পশ্চিমঘাট, পূর্বে পূর্বঘাট, উত্তরে সাতপুরা, মাইকাল শ্রেণি ও মহাদেও পাহাড়",
+            "en": "Western Ghats W, Eastern Ghats E, Satpura, Maikal and Mahadeo hills N"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "patland",
+          "level": 2,
+          "label": {
+            "bn": "প্যাটল্যান্ড মালভূমি",
+            "en": "Patland plateaus"
+          },
+          "value": {
+            "bn": "হাজারিবাগ, পালামৌ, রাঁচি, মালব, কোয়েম্বাটোর ও কর্ণাটক মালভূমি",
+            "en": "Hazaribagh, Palamu, Ranchi, Malwa, Coimbatore and Karnataka plateaus"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "landforms",
+          "level": 2,
+          "label": {
+            "bn": "বিশেষ ভূমিরূপ",
+            "en": "Typical landforms"
+          },
+          "value": {
+            "bn": "টর, স্তূপ পর্বত, ফাটল উপত্যকা, স্পার, নগ্ন পাথুরে গঠন, ঢিবির মতো পাহাড়ের সারি, আর জল ধরে রাখার প্রাকৃতিক জায়গা দেয় এমন দেওয়ালের মতো কোয়ার্টজাইট ডাইক",
+            "en": "Tors, block mountains, rift valleys, spurs, bare rock, hummocky hills and wall-like quartzite dykes that hold water"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "ravines",
+          "level": 2,
+          "label": {
+            "bn": "খাদ ও গিরিখাত",
+            "en": "Ravines"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম অংশে খাদ ও গিরিখাতের জটিল ভূমিরূপ; চম্বল, ভিন্ড ও মোরেনার খাদ বিখ্যাত",
+            "en": "Ravines and gorges in the north-west, e.g. Chambal, Bhind and Morena"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "black_soil",
+          "level": 1,
+          "label": {
+            "bn": "কালো মাটি (রেগুর)",
+            "en": "Black soil (regur)"
+          },
+          "value": {
+            "bn": "উত্তর-পশ্চিম দাক্ষিণাত্যের ব্যাসল্ট (দাক্ষিণাত্য ট্র্যাপ) অঞ্চলে লাভা থেকে তৈরি; মহারাষ্ট্র, সৌরাষ্ট্র, মালব, মধ্যপ্রদেশ ও ছত্তিশগড়ের মালভূমিতে, গোদাবরী ও কৃষ্ণা উপত্যকা ধরে দক্ষিণ-পূর্বে বিস্তৃত; তুলো চাষে আদর্শ",
+            "en": "From lava in the basaltic Deccan Trap of the NW Deccan; on the plateaus of Maharashtra, Saurashtra, Malwa, MP and Chhattisgarh, extending SE along the Godavari and Krishna; ideal for cotton"
+          },
+          "claims": [
+            "c12",
+            "c13",
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivers_quakes_minerals",
+      "title": {
+        "bn": "নদী, ভূমিকম্প ও খনিজ",
+        "en": "Rivers, earthquakes and minerals"
+      },
+      "items": [
+        {
+          "id": "older_drainage",
+          "level": 2,
+          "label": {
+            "bn": "নদী-ব্যবস্থা পুরনো",
+            "en": "An older drainage"
+          },
+          "value": {
+            "bn": "হিমালয়ের নদীর চেয়ে পুরনো: চওড়া, প্রায় সমতল অগভীর উপত্যকা আর নদীর পরিণত অবস্থা তার প্রমাণ; নির্দিষ্ট খাত, বাঁক কম, সারা বছর জল থাকে না",
+            "en": "Older than the Himalayan system: broad, graded shallow valleys and mature rivers; fixed courses, few meanders, non-perennial"
+          },
+          "claims": [
+            "c14",
+            "c16"
+          ]
+        },
+        {
+          "id": "east_flowing",
+          "level": 1,
+          "label": {
+            "bn": "বেশিরভাগ নদী পূর্বমুখী",
+            "en": "Most rivers flow east"
+          },
+          "value": {
+            "bn": "নর্মদা ও তাপি ছাড়া প্রধান নদীগুলি পশ্চিম থেকে পূর্বে বয়ে বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে: মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী",
+            "en": "Except the Narmada and Tapi, the main rivers flow east and build deltas before the Bay of Bengal: Mahanadi, Godavari, Krishna, Kaveri"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "tilt",
+          "level": 3,
+          "label": {
+            "bn": "নদী পূর্বমুখী কেন",
+            "en": "Why rivers flow east"
+          },
+          "value": {
+            "bn": "প্রাচীন তৃতীয় যুগে পশ্চিম পাশ সমুদ্রে ডুবে যায়; আর উপদ্বীপীয় ভূখণ্ড উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে সামান্য হেলে যাওয়ায় গোটা নদী-ব্যবস্থা বঙ্গোপসাগরমুখী হয়",
+            "en": "The western flank sank in the early Tertiary, and a slight NW-to-SE tilt turned the drainage towards the Bay of Bengal"
+          },
+          "claims": [
+            "c17",
+            "c21"
+          ]
+        },
+        {
+          "id": "bhima_fault",
+          "level": 3,
+          "label": {
+            "bn": "স্থির ভূখণ্ডেও ভূমিকম্প কেন",
+            "en": "Why quakes in a stable block"
+          },
+          "value": {
+            "bn": "ভীমা (কৃষ্ণা) নদী বরাবর লাতুর-ওসমানাবাদের (মহারাষ্ট্র) কাছে চ্যুতিরেখায় শক্তি জমার তত্ত্ব; ভীমা চ্যুতি বারবার ভূমিকম্পের জন্য বিশেষ উল্লেখযোগ্য। মহারাষ্ট্রে ১৯৬৭ ও ১৯৯৩, গুজরাতে ১৮১৯, ১৯৫৬ ও ২০০১-এ বড় ভূমিকম্প",
+            "en": "A fault along the Bhima (Krishna) near Latur and Osmanabad; the Bhima fault is noted for recurrent quakes. Severe quakes: Maharashtra 1967, 1993; Gujarat 1819, 1956, 2001"
+          },
+          "claims": [
+            "c18",
+            "c10"
+          ]
+        },
+        {
+          "id": "rain",
+          "level": 2,
+          "label": {
+            "bn": "বৃষ্টি",
+            "en": "Rainfall"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাটের পশ্চিম ঢাল বাদে গোটা মালভূমিতে বৃষ্টি মাঝারি বা কম",
+            "en": "Moderate or scanty except on the western slopes of the Western Ghats"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "minerals",
+          "level": 2,
+          "label": {
+            "bn": "খনিজ কোথায়",
+            "en": "Where the minerals are"
+          },
+          "value": {
+            "bn": "ভারতের বেশিরভাগ ধাতব খনিজ উপদ্বীপীয় মালভূমির প্রাচীন কেলাসিত শিলায়; ৯৭%-এর বেশি কয়লা দামোদর, শোন, মহানদী ও গোদাবরী উপত্যকায়",
+            "en": "Most metallic minerals are in the plateau's old crystalline rocks; over 97% of coal is in the Damodar, Sone, Mahanadi and Godavari valleys"
+          },
+          "claims": [
+            "c20"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "মালভূমির ঢাল পশ্চিম থেকে পূর্বে; তাই বেশিরভাগ নদী বঙ্গোপসাগরে। ব্যতিক্রম নর্মদা ও তাপি (ফাটল উপত্যকা দিয়ে পশ্চিমে)।"
+      },
+      {
+        "bn": "উপদ্বীপীয় মালভূমির তিন ভাগ: দাক্ষিণাত্য, মধ্য উচ্চভূমি, উত্তর-পূর্বের মালভূমি। মেঘালয় মালভূমি উত্তর-পূর্বে হলেও এই ভূখণ্ডেরই অংশ।"
+      },
+      {
+        "bn": "স্থির ভূখণ্ডেও ভূমিকম্প হয়: লাতুর (মহারাষ্ট্র, ১৯৯৩) ভীমা চ্যুতির কাছে।"
+      }
+    ],
+    "memory": {
+      "bn": "চার কোণে চার সীমা: উত্তর-পশ্চিমে দিল্লি রিজ, পূর্বে রাজমহল, পশ্চিমে গির, দক্ষিণে এলাচ পাহাড়।"
+    },
+    "quick": [
+      {
+        "bn": "উচ্চতা ৬০০–৯০০ মি; আয়তন ১৬ লক্ষ বর্গকিমির বেশি"
+      },
+      {
+        "bn": "শিলা: নাইস ও গ্রানাইট; ক্যামব্রিয়ান যুগ থেকে কঠিন ভূখণ্ড"
+      },
+      {
+        "bn": "দাক্ষিণাত্য ট্র্যাপ: ~৬ কোটি বছর আগে লাভা; কালো মাটি"
+      },
+      {
+        "bn": "৯৭%-এর বেশি কয়লা: দামোদর, শোন, মহানদী, গোদাবরী উপত্যকা"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plateau"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "divisions"
+      }
+    ],
+    "facts": [
+      "GK-GEO-009"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "Rising from the height of 150 m above the river plains up to an elevation of 600-900 m is the irregular triangle known as the Peninsular plateau. Delhi ridge in the northwest, (extension of Aravalis), the Rajmahal hills in the east, Gir range in the west and the Cardamom hills in the south constitute the outer extent of the Peninsular plateau. However, an extension of this is also seen in the northeast, in the form of Shillong and Karbi-Anglong plateau. The Peninsular India is made up of a series of patland plateaus such as the Hazaribagh plateau, the Palamu plateau, the Ranchi plateau, the Malwa plateau, the Coimbatore plateau and the Karnataka plateau, etc. This is one of the oldest and the most stable landmass of India. The general elevation of the plateau is from the west to the east, which is also proved by the pattern of the flow of rivers."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 56",
+      "quote": "The Peninsular Plateau lies south of the North Indian Plain bordered by the Western Ghats in the west and the Eastern Ghats in the east. This landform extending over 16 lakh sq.km in area"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "page": "p. 62",
+      "quote": "Haven't you noticed that the general slope of the Peninsular Plateau is from west to east? The highest part in this plateau is the Western Ghats. The Western Ghats is the major water divide in Peninsular India."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "page": "p. 56",
+      "quote": "The term ‛Deccan’ has been derived from the Sanskrit word ‛Dakshin’, meaning ‛the South’."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 8",
+      "quote": "The northern boundary of the Peninsular Block may be taken as an irregular line running from Kachchh along the western flank of the Aravali Range near Delhi and then roughly parallel to the Yamuna and the Ganga as far as the Rajmahal Hills and the Ganga delta. Apart from these, the Karbi Anglong and the Meghalaya Plateau in the northeast and Rajasthan in the west are also extensions of this block."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "page": "p. 60",
+      "quote": "Yes, it has been ascertained that the regions composed of metamorphic rocks, such as marble, slate and gneiss, at Jaisalmer in Rajasthan are part of the Peninsular Plateau. Studies also reveal that the Meghalaya Plateau region was originally part of the Peninsular Plateau which was later separated by geomorphic processes. The rock outcrops along the Kachchh and Kathiawar regions in Gujarat have also been found to a part of Peninsular Plateau."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 8",
+      "quote": "The Peninsula is formed essentially by a great complex of very ancient gneisses and granites, which constitutes a major part of it. Since the Cambrian period, the Peninsula has been standing like a rigid block with the exception of some of its western coast which is submerged beneath the sea and some other parts changed due to tectonic activity without affecting the original basement. As a part of the Indo-Australian Plate, it has been subjected to various vertical movements and block faulting. The rift valleys of the Narmada, the Tapi and the Mahanadi and the Satpura block"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "mountains are some examples of it. The Peninsula mostly consists of relict and residual mountains like the Aravali hills, the Nallamala hills, the Javadi hills, the Veliconda hills, the Palkonda range and the Mahendragiri hills, etc. The river valleys here are shallow with low gradients."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 34",
+      "quote": "During the movement of the Indian plate towards the Eurasian plate, a major event that occurred was the outpouring of lava and formation of the Deccan Traps. This started somewhere around 60 million years ago and continued for a long period of time."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "Some of the important physiographic features of this region are tors, block mountains, rift valleys, spurs, bare rocky structures, series of hummocky hills and wall-like quartzite dykes offering natural sites for water storage. The western and northwestern part of the plateau has an emphatic presence of black soil. This Peninsular plateau has undergone recurrent phases of upliftment and submergence accompanied by crustal faulting and fractures. (The Bhima fault needs special mention, because of its recurrent seismic activities). These spatial variations have brought in elements of diversity in the relief of the Peninsular plateau. The northwestern part of the plateau has a complex relief of ravines and gorges. The ravines of Chambal, Bhind and Morena are some of the well-known examples. On the basis of the prominent relief features, the Peninsular plateau can be divided into three broad groups: (i) The Deccan Plateau (ii) The Central Highlands (iii) The Northeastern Plateau."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "This is bordered by the Western Ghats in the west, Eastern Ghats in the east and the Satpura, Maikal range and Mahadeo hills in the north."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "page": "p. 7",
+      "quote": "Black soil is ideal for growing cotton and is also known as black cotton soil. It is believed that climatic condition along with the parent rock material are the important factors for the formation of black soil. This type of soil is typical of the Deccan trap (Basalt) region spread over northwest Deccan plateau and is made up of lava flows. They cover the plateaus of Maharashtra, Saurashtra, Malwa, Madhya Pradesh and Chhattisgarh and extend in the south east direction along the Godavari and the Krishna valleys."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "page": "p. 56",
+      "quote": "The north western part of the Deccan Plateau is composed of lava rocks called basalt. This region is called as Deccan Trap. The black soil formed by the weathering of basalt rocks is the peculiarity of this region. This soil is also known as Regur soil."
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "page": "p. 23",
+      "quote": "The Peninsular drainage system is older than the Himalayan one. This is evident from the broad, largely-graded shallow valleys, and the maturity of the rivers. The Western Ghats running close to the western coast act as the water divide between the major Peninsular rivers, discharging their water in the Bay of Bengal and as small rivulets joining the Arabian Sea. Most of the major Peninsular rivers except Narmada and Tapi flow from west to east."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "page": "p. 9",
+      "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples."
+    },
+    {
+      "id": "c16",
+      "source": "s5",
+      "page": "p. 23",
+      "quote": "Peninsular rivers are characterised by fixed course, absence of meanders and non-perennial flow of water."
+    },
+    {
+      "id": "c17",
+      "source": "s5",
+      "page": "p. 23",
+      "quote": "(i) Subsidence of the western flank of the Peninsula leading to its submergence below the sea during the early tertiary period. Generally, it has disturbed the symmetrical plan of the river on either side of the original watershed."
+    },
+    {
+      "id": "c18",
+      "source": "s6",
+      "page": "p. 56",
+      "quote": "the central-western parts of India, particularly Gujarat (in 1819, 1956 and 2001) and Maharashtra (in 1967 and 1993) have also experienced some severe earthquakes. Earth scientists have found it difficult to explain the occurrence of earthquakes in one of the oldest, most stable and mature landmass of Peninsular block for a long time. Recently, some earth scientists have come up with a theory of emergence of a fault line and energy build-up along the fault line represented by the river Bhima (Krishna) near Latur and Osmanabad (Maharashtra) and the possible breaking down of the Indian plate (Figure 6.2)."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "page": "p. 60",
+      "quote": "Rainfall is moderate or scanty throughout the Peninsular Plateau except the western slopes of the Western Ghats."
+    },
+    {
+      "id": "c20",
+      "source": "s7",
+      "page": "p. 54",
+      "quote": "Most of the metallic minerals in India occur in the peninsular plateau region in the old crystalline rocks. Over 97 per cent of coal reserves occur in the valleys of Damodar, Sone, Mahanadi and Godavari."
+    },
+    {
+      "id": "c21",
+      "source": "s5",
+      "page": "p. 23",
+      "quote": "(iii) Slight tilting of the Peninsular block from northwest to the southeastern direction gave orientation to the entire drainage system towards the Bay of Bengal during the same period."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 3: Plateau where the earth's history slumbers",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Fundamentals of Physical Geography (Class XI), Chapter 4: Distribution of Oceans and Continents (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy204.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

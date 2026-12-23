@@ -1,0 +1,558 @@
+{
+  "id": "islands",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 13,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতের দ্বীপপুঞ্জ",
+    "en": "The Islands of India"
+  },
+  "summary": {
+    "bn": "বঙ্গোপসাগরের আন্দামান-নিকোবর ও আরব সাগরের লাক্ষাদ্বীপ: অবস্থান, সংখ্যা, টেন ও নাইন ডিগ্রি চ্যানেল, উৎপত্তি, ব্যারেন দ্বীপ, শৃঙ্গ, প্রবাল, বৃষ্টি ও অরণ্য, সুনামি ও ধস।",
+    "en": "Andaman–Nicobar in the Bay of Bengal and Lakshadweep in the Arabian Sea: location, numbers, the Ten and Nine Degree Channels, origin, Barren Island, peaks, corals, rain and forests, tsunami and landslides."
+  },
+  "tags": [
+    "islands",
+    "andaman_nicobar",
+    "lakshadweep",
+    "barren_island",
+    "coral"
+  ],
+  "groups": [
+    {
+      "id": "andaman_basic",
+      "title": {
+        "bn": "আন্দামান ও নিকোবর: অবস্থান ও গঠন",
+        "en": "Andaman and Nicobar: location and make-up"
+      },
+      "items": [
+        {
+          "id": "two_groups",
+          "level": 1,
+          "label": {
+            "bn": "দুই প্রধান দ্বীপগোষ্ঠী",
+            "en": "Two main island groups"
+          },
+          "value": {
+            "bn": "একটি বঙ্গোপসাগরে, অন্যটি আরব সাগরে",
+            "en": "One in the Bay of Bengal, the other in the Arabian Sea"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "count",
+          "level": 1,
+          "label": {
+            "bn": "দ্বীপের সংখ্যা",
+            "en": "Number of islands"
+          },
+          "value": {
+            "bn": "বঙ্গোপসাগরের দ্বীপগোষ্ঠীতে প্রায় ৫৭২টি দ্বীপ ও ক্ষুদ্র দ্বীপ",
+            "en": "About 572 islands and islets in the Bay of Bengal group"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "latlong",
+          "level": 2,
+          "label": {
+            "bn": "অক্ষাংশ-দ্রাঘিমা",
+            "en": "Latitude and longitude"
+          },
+          "value": {
+            "bn": "মোটামুটি ৬° উ থেকে ১৪° উ এবং ৯২° পূ থেকে ৯৪° পূ",
+            "en": "Roughly 6°N–14°N and 92°E–94°E"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "sub_groups",
+          "level": 3,
+          "label": {
+            "bn": "দুই প্রধান দ্বীপমালা",
+            "en": "Two principal groups of islets"
+          },
+          "value": {
+            "bn": "রিচি'জ আর্কিপেলাগো ও ল্যাবিরিন্থ দ্বীপ",
+            "en": "Ritchie's archipelago and the Labyrinth island"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ten_degree",
+          "level": 1,
+          "label": {
+            "bn": "টেন ডিগ্রি চ্যানেল",
+            "en": "Ten Degree Channel"
+          },
+          "value": {
+            "bn": "উত্তরে আন্দামান ও দক্ষিণে নিকোবরকে আলাদা করেছে টেন ডিগ্রি চ্যানেল",
+            "en": "Separates the Andamans (north) from the Nicobars (south)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "origin",
+          "level": 2,
+          "label": {
+            "bn": "উৎপত্তি",
+            "en": "Origin"
+          },
+          "value": {
+            "bn": "মনে করা হয় সমুদ্রের নীচের পর্বতের উঁচু হয়ে ওঠা অংশ; কিছু ছোট দ্বীপ আগ্নেয় উৎপত্তির",
+            "en": "Believed to be raised parts of submarine mountains; some small islands are volcanic"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "barren",
+          "level": 1,
+          "label": {
+            "bn": "ব্যারেন দ্বীপ",
+            "en": "Barren Island"
+          },
+          "value": {
+            "bn": "ভারতের একমাত্র সক্রিয় আগ্নেয়গিরি, আন্দামান-নিকোবরে",
+            "en": "India's only active volcano, in the Andaman and Nicobar Islands"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "peaks",
+          "level": 2,
+          "label": {
+            "bn": "উল্লেখযোগ্য শৃঙ্গ",
+            "en": "Notable peaks"
+          },
+          "value": {
+            "bn": "স্যাডল পিক (উত্তর আন্দামান, ৭৩৮ মি), মাউন্ট থুইলিয়ার (গ্রেট নিকোবর, ৬৪২ মি), মাউন্ট ডায়াভোলো (মধ্য আন্দামান, ৫১৫ মি), মাউন্ট কয়োব (দক্ষিণ আন্দামান, ৪৬০ মি)",
+            "en": "Saddle Peak (North Andaman, 738 m), Mount Thuiller (Great Nicobar, 642 m), Mount Diavolo (Middle Andaman, 515 m), Mount Koyob (South Andaman, 460 m)"
+          },
+          "claims": [
+            "c02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andaman_life",
+      "title": {
+        "bn": "আন্দামান ও নিকোবর: জলবায়ু, অরণ্য ও বিপদ",
+        "en": "Andaman and Nicobar: climate, forests and hazards"
+      },
+      "items": [
+        {
+          "id": "coral_rain",
+          "level": 1,
+          "label": {
+            "bn": "উপকূল, বৃষ্টি ও উদ্ভিদ",
+            "en": "Coast, rain and vegetation"
+          },
+          "value": {
+            "bn": "উপকূলে প্রবাল ও সুন্দর সৈকত; পরিচলন বৃষ্টি; নিরক্ষীয় ধরনের উদ্ভিদ",
+            "en": "Coral deposits and beaches; convectional rain; equatorial vegetation"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "small_range",
+          "level": 2,
+          "label": {
+            "bn": "দিন-রাতের তাপের তফাত",
+            "en": "Day–night range"
+          },
+          "value": {
+            "bn": "আন্দামানে দিন ও রাতের তাপমাত্রার তফাত মাত্র সাত-আট ডিগ্রি সেলসিয়াস",
+            "en": "Hardly 7–8°C between day and night"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "evergreen",
+          "level": 2,
+          "label": {
+            "bn": "অরণ্য",
+            "en": "Forests"
+          },
+          "value": {
+            "bn": "ক্রান্তীয় বৃষ্টি-অরণ্য; ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ অরণ্য এখানে",
+            "en": "Tropical rain forests; tropical evergreen and semi-evergreen forests"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "mangroves",
+          "level": 2,
+          "label": {
+            "bn": "ম্যানগ্রোভ",
+            "en": "Mangroves"
+          },
+          "value": {
+            "bn": "ম্যানগ্রোভ অরণ্য সবচেয়ে উন্নত আন্দামান-নিকোবর ও সুন্দরবনে; দ্বীপমালার ম্যানগ্রোভ ও জলাভূমি ভারতের জলাভূমির একটি শ্রেণি",
+            "en": "Mangroves are best developed here and in the Sundarbans; the island arcs' mangroves form a wetland category"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "biosphere",
+          "level": 3,
+          "label": {
+            "bn": "বায়োস্ফিয়ার রিজার্ভ",
+            "en": "Biosphere reserve"
+          },
+          "value": {
+            "bn": "গ্রেট নিকোবর বায়োস্ফিয়ার রিজার্ভ, ১৯৮৯",
+            "en": "Great Nicobar Biosphere Reserve, 1989"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "tsunami",
+          "level": 2,
+          "label": {
+            "bn": "২০০৪-এর সুনামি",
+            "en": "The 2004 tsunami"
+          },
+          "value": {
+            "bn": "২৬ ডিসেম্বর ২০০৪-এ আন্দামান-নিকোবর অন্যতম ভয়াবহ প্রাকৃতিক দুর্যোগের শিকার; সেই সুনামিতে ৩,০০,০০০-এর বেশি মানুষ মারা যান; এরপর ভারত আন্তর্জাতিক সুনামি সতর্কতা ব্যবস্থায় যোগ দিতে এগিয়ে আসে",
+            "en": "On 26 December 2004 the islands suffered one of the worst calamities; over 300,000 died in that tsunami; India then volunteered to join the International Tsunami Warning System"
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "landslide",
+          "level": 2,
+          "label": {
+            "bn": "ধসপ্রবণতা",
+            "en": "Landslide risk"
+          },
+          "value": {
+            "bn": "আন্দামান-নিকোবরের অস্থির, অপেক্ষাকৃত নবীন পার্বত্য অঞ্চল ধসের 'অতি উচ্চ' ঝুঁকির অঞ্চলে",
+            "en": "Its unstable, relatively young hills are in the very high landslide zone"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lakshadweep",
+      "title": {
+        "bn": "লাক্ষাদ্বীপ",
+        "en": "Lakshadweep"
+      },
+      "items": [
+        {
+          "id": "ld_where",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Location"
+          },
+          "value": {
+            "bn": "আরব সাগরের দ্বীপ লাক্ষাদ্বীপ ও মিনিকয়; ৮° উ থেকে ১২° উ এবং ৭১° পূ থেকে ৭৪° পূ-এর মধ্যে ছড়ানো",
+            "en": "Lakshadweep and Minicoy in the Arabian Sea, between 8°N–12°N and 71°E–74°E"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "ld_distance",
+          "level": 2,
+          "label": {
+            "bn": "কেরল থেকে দূরত্ব",
+            "en": "Distance from Kerala"
+          },
+          "value": {
+            "bn": "কেরল উপকূল থেকে ২২০–৪৪০ কিমি দূরে",
+            "en": "220–440 km off the Kerala coast"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "ld_coral",
+          "level": 1,
+          "label": {
+            "bn": "গঠন",
+            "en": "Make-up"
+          },
+          "value": {
+            "bn": "পুরো দ্বীপগোষ্ঠী প্রবাল দিয়ে গড়া; প্রায় ৩৬টি দ্বীপ",
+            "en": "Built wholly of coral; about 36 islands"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "nine_degree",
+          "level": 1,
+          "label": {
+            "bn": "নাইন ডিগ্রি চ্যানেল",
+            "en": "Nine Degree Channel"
+          },
+          "value": {
+            "bn": "দ্বীপগোষ্ঠীকে ভাগ করেছে নাইন ডিগ্রি চ্যানেল: উত্তরে আমিনি দ্বীপ, দক্ষিণে ক্যানানোর দ্বীপ",
+            "en": "Divides the group: Amini Island to the north, Canannore Island to the south"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "storm_beach",
+          "level": 3,
+          "label": {
+            "bn": "ঝড়-সৈকত",
+            "en": "Storm beaches"
+          },
+          "value": {
+            "bn": "পূর্ব দিকের উপকূলে আলগা নুড়ি, শিংগল, কবল ও বোল্ডারের ঝড়-সৈকত",
+            "en": "Storm beaches of loose pebbles, shingle, cobbles and boulders on the eastern seaboard"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "wind",
+          "level": 3,
+          "label": {
+            "bn": "বায়ুশক্তি",
+            "en": "Wind power"
+          },
+          "value": {
+            "bn": "লাক্ষাদ্বীপেও গুরুত্বপূর্ণ বায়ু-বিদ্যুৎ খামার আছে",
+            "en": "Lakshadweep also has important wind farms"
+          },
+          "claims": [
+            "c15"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "টেন ডিগ্রি চ্যানেল আন্দামান ও নিকোবরের মাঝে; নাইন ডিগ্রি চ্যানেল লাক্ষাদ্বীপে (আমিনি ও ক্যানানোরের মাঝে)।"
+      },
+      {
+        "bn": "ব্যারেন দ্বীপ ভারতের একমাত্র সক্রিয় আগ্নেয়গিরি, বঙ্গোপসাগরে; লাক্ষাদ্বীপ আগ্নেয় নয়, পুরোটা প্রবালের।"
+      },
+      {
+        "bn": "আন্দামান-নিকোবর সমুদ্রের নীচের পর্বতের উঁচু অংশ, তাই এখানে শৃঙ্গ আছে; তালিকার চারটির মধ্যে সবচেয়ে উঁচু স্যাডল পিক (৭৩৮ মি)।"
+      }
+    ],
+    "memory": {
+      "bn": "\"দশে দুই ভাই, নয়ে প্রবাল\": টেন ডিগ্রি আন্দামান-নিকোবরকে আলাদা করে, নাইন ডিগ্রি প্রবালের লাক্ষাদ্বীপে।"
+    },
+    "quick": [
+      {
+        "bn": "আন্দামান-নিকোবর: প্রায় ৫৭২টি দ্বীপ; ৬°–১৪° উ, ৯২°–৯৪° পূ"
+      },
+      {
+        "bn": "লাক্ষাদ্বীপ: প্রায় ৩৬টি দ্বীপ; ৮°–১২° উ, ৭১°–৭৪° পূ; কেরল থেকে ২২০–৪৪০ কিমি"
+      },
+      {
+        "bn": "স্যাডল পিক ৭৩৮ মি (উত্তর আন্দামান)"
+      },
+      {
+        "bn": "গ্রেট নিকোবর বায়োস্ফিয়ার রিজার্ভ ১৯৮৯"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "coast_islands"
+      }
+    ],
+    "facts": [
+      "GK-GEO-024"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "There are two major island groups in India – one in the Bay of Bengal and the other in the Arabian Sea. The Bay of Bengal island groups consist of about 572 islands/islets. These are situated roughly between 6°°N-14°°N and 92°°E -94°°E. The two principal groups of islets include the Ritchie’s archipelago and the Labrynth island. The entire group of island is divided into two broad categories – the Andaman in the north and the Nicobar in the south. They are separated by a waterbody which is called the Ten degree channel. It is believed that these islands are an elevated portion of submarine mountains. However, some smaller islands are volcanic in origin. Barren island, the only active volcano in India is also situated in the Andaman and Nicobar islands."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "Some important mountain peaks in Andaman and Nicobar Islands are Saddle peak (North Andaman – 738 m), Mount Diavolo (Middle Andaman – 515 m), Mount Koyob (South Andaman – 460 m) and Mount Thuiller (Great Nicobar – 642 m)."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "The coastal line has some coral deposits, and beautiful beaches. These islands receive convectional rainfall and have an equatorial type of vegetation."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "page": "p. 28",
+      "quote": "In Kerala and in the Andaman Islands, the difference between day and night temperatures may be hardly seven or eight degree Celsius."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "page": "p. 42",
+      "quote": "the Western Ghats and the Andaman Nicobar Islands have tropical rain forests"
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "page": "p. 42",
+      "quote": "Tropical Evergreen and Semi Evergreen Forests These forests are found in the western slope of the Western Ghats, hills of the northeastern region and the Andaman and Nicobar Islands."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "page": "p. 46",
+      "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "page": "p. 45",
+      "quote": "(viii) the mangrove forest and other wetlands of the island arcs of the Andaman and Nicobar Islands."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 48",
+      "quote": "Great Nicobar 1989 Andaman and Nicobar Islands."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "On 26 December 2004, the Andaman and Nicobar Islands experienced one of the most devasting natural calamity."
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "page": "p. 59",
+      "quote": "the tsunami that occurred on 26th December 2004 in which more than 300,000 people lost their lives. India has volunteered to join the International Tsunami Warning System after the December 2004 tsunami disaster."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "page": "p. 66",
+      "quote": "Very High Vulnerability Zone : Highly unstable, relatively young mountainous areas in the Himalayas and Andaman and Nicobar"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "The islands of the Arabian sea include Lakshadweep and Minicoy. These are scattered between 8°°N-12°°N and 71°°E -74°°E longitude. These islands are located at a distance of 220 km-440 km off the Kerala coast. The entire island group is built of coral deposits. There are approximately 36 islands"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "The entire group of islands is broadly divided by the Nine degree channel, north of which is the Amini Island and to the south of the Canannore Island. The Islands of this archipelago have storm beaches consisting of unconsolidated pebbles, shingles, cobbles and boulders on the eastern seaboard."
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "page": "p. 54",
+      "quote": "Apart from these, Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep have important wind farms."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Minicoy '453 sq. km' (textbook error), '11 inhabited', mangrove area figure."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

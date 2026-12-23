@@ -1,0 +1,628 @@
+{
+  "id": "coastal_plains",
+  "section": "mountains",
+  "kind": "topic",
+  "order": 12,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "উপকূলীয় সমভূমি",
+    "en": "The Coastal Plains"
+  },
+  "summary": {
+    "bn": "পশ্চিম ও পূর্ব উপকূলীয় সমভূমি: নিমজ্জিত বনাম উত্থিত উপকূল, আঞ্চলিক ভাগ, কায়াল, বদ্বীপ, চিলকা ও সুন্দরবন, বন্দর, আর দুই উপকূলের বৃষ্টির তফাত।",
+    "en": "The western and eastern coastal plains: submerged vs emergent coasts, regional divisions, kayals, deltas, Chilika and the Sundarbans, ports, and the two coasts' different rains."
+  },
+  "tags": [
+    "coast",
+    "western_coast",
+    "eastern_coast",
+    "deltas",
+    "ports"
+  ],
+  "groups": [
+    {
+      "id": "west",
+      "title": {
+        "bn": "পশ্চিম উপকূলীয় সমভূমি",
+        "en": "Western coastal plain"
+      },
+      "items": [
+        {
+          "id": "two",
+          "level": 1,
+          "label": {
+            "bn": "দুই ভাগ",
+            "en": "Two divisions"
+          },
+          "value": {
+            "bn": "অবস্থান ও সক্রিয় ভূমিরূপ-প্রক্রিয়া অনুযায়ী পশ্চিম ও পূর্ব উপকূলীয় সমভূমি",
+            "en": "By location and active processes: the western and the eastern coastal plains"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "submerged",
+          "level": 1,
+          "label": {
+            "bn": "নিমজ্জিত উপকূল",
+            "en": "A submerged coast"
+          },
+          "value": {
+            "bn": "পশ্চিম উপকূলীয় সমভূমি নিমজ্জিত উপকূলের উদাহরণ; মনে করা হয় একসময় মূল ভূখণ্ডের অংশ দ্বারকা শহর জলে ডুবে গেছে",
+            "en": "An example of a submerged coastal plain; Dwaraka, once on the mainland, is believed to be under water"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "ports_natural",
+          "level": 2,
+          "label": {
+            "bn": "প্রাকৃতিক বন্দর কেন বেশি",
+            "en": "Why many natural ports"
+          },
+          "value": {
+            "bn": "নিমজ্জনের ফলে সরু উপকূল, বন্দর গড়ার প্রাকৃতিক সুবিধা: কান্ডলা, মাজাগাঁও, জেএলএন বন্দর নহাভা শেভা, মারমাগাঁও, ম্যাঙ্গালোর, কোচিন",
+            "en": "Submergence left a narrow belt suited to ports: Kandla, Mazagaon, JLN Nhava Sheva, Marmagao, Mangalore, Cochin"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "divisions",
+          "level": 1,
+          "label": {
+            "bn": "আঞ্চলিক ভাগ",
+            "en": "Regional divisions"
+          },
+          "value": {
+            "bn": "উত্তরে গুজরাত থেকে দক্ষিণে কেরল: গুজরাতের কচ্ছ ও কাথিয়াওয়াড় উপকূল, মহারাষ্ট্রের কোঙ্কণ উপকূল, গোয়া উপকূল, মালাবার উপকূল",
+            "en": "From Gujarat to Kerala: Kachchh and Kathiawar (Gujarat), Konkan (Maharashtra), Goan coast, Malabar coast"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "width_delta",
+          "level": 2,
+          "label": {
+            "bn": "চওড়া ও বদ্বীপ",
+            "en": "Width and deltas"
+          },
+          "value": {
+            "bn": "মাঝখানে সরু, উত্তর ও দক্ষিণে চওড়া; এখানকার নদী কোনো বদ্বীপ গড়ে না",
+            "en": "Narrow in the middle, broader north and south; its rivers form no delta"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "kayal",
+          "level": 1,
+          "label": {
+            "bn": "কায়াল (ব্যাকওয়াটার)",
+            "en": "Kayals (backwaters)"
+          },
+          "value": {
+            "bn": "মালাবার উপকূলের বৈশিষ্ট্য; মাছ ধরা, অন্তর্দেশীয় জলপথ ও পর্যটনে কাজে লাগে; কেরলের পুন্নামাডা কায়ালে প্রতি বছর নেহরু ট্রফি বল্লমকলি (নৌকাবাইচ)",
+            "en": "A Malabar feature used for fishing, inland navigation and tourism; the Nehru Trophy Vallamkali is held yearly at Punnamada Kayal"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "lagoons",
+          "level": 2,
+          "label": {
+            "bn": "উপহ্রদ ও হ্রদের জল",
+            "en": "Lagoon water"
+          },
+          "value": {
+            "bn": "কেরল, ওড়িশা ও পশ্চিমবঙ্গে উপহ্রদ ও হ্রদে বিপুল জল; জল সাধারণত নোনা, তবু মাছ ধরা ও কিছু ধানের সেচে কাজে লাগে",
+            "en": "Kerala, Odisha and West Bengal hold much water in lagoons and lakes; brackish but used for fishing and some paddy"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "west_ports",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম উপকূলের বন্দর",
+            "en": "West-coast ports"
+          },
+          "value": {
+            "bn": "কচ্ছের দীনদয়াল (কান্ডলা): স্বাধীনতার পর প্রথম গড়া বন্দর, জোয়ার-ভাটার বন্দর। মুম্বই: সবচেয়ে বড় বন্দর, প্রশস্ত প্রাকৃতিক আশ্রিত পোতাশ্রয়। মারমাগাঁও (গোয়া): লৌহ আকরিক রপ্তানির প্রধান বন্দর। নিউ ম্যাঙ্গালোর: কুদ্রেমুখের আকরিক। কোচিন: উপহ্রদের মুখে প্রাকৃতিক পোতাশ্রয়",
+            "en": "Deendayal (Kandla): first post-Independence port, tidal. Mumbai: biggest, natural sheltered harbour. Mormugao: premier iron-ore port. New Mangalore: Kudremukh ore. Cochin: natural harbour at a lagoon mouth"
+          },
+          "claims": [
+            "c07",
+            "c08",
+            "c09",
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "title": {
+        "bn": "পূর্ব উপকূলীয় সমভূমি",
+        "en": "Eastern coastal plain"
+      },
+      "items": [
+        {
+          "id": "emergent",
+          "level": 1,
+          "label": {
+            "bn": "উত্থিত উপকূল",
+            "en": "An emergent coast"
+          },
+          "value": {
+            "bn": "পশ্চিমের তুলনায় চওড়া; উত্থিত উপকূলের উদাহরণ",
+            "en": "Broader than the western plain; an emergent coast"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "deltas",
+          "level": 1,
+          "label": {
+            "bn": "বদ্বীপ",
+            "en": "Deltas"
+          },
+          "value": {
+            "bn": "বঙ্গোপসাগরে পড়া পূর্ববাহিনী নদীর সুগঠিত বদ্বীপ: মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী",
+            "en": "Well-developed deltas of the Mahanadi, Godavari, Krishna and Kaveri"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "fewer_ports",
+          "level": 2,
+          "label": {
+            "bn": "বন্দর কম কেন",
+            "en": "Why fewer ports"
+          },
+          "value": {
+            "bn": "উত্থিত প্রকৃতির জন্য বন্দর ও পোতাশ্রয় কম",
+            "en": "Its emergent nature means fewer ports and harbours"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "alluvial",
+          "level": 2,
+          "label": {
+            "bn": "পলিমাটি",
+            "en": "Alluvial soil"
+          },
+          "value": {
+            "bn": "পূর্ব উপকূলীয় সমভূমিতে, বিশেষত মহানদী, গোদাবরী, কৃষ্ণা ও কাবেরীর বদ্বীপে পলিমাটি",
+            "en": "Alluvial soil in the eastern coastal plains, especially the four deltas"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "chilika",
+          "level": 2,
+          "label": {
+            "bn": "চিলকা হ্রদ",
+            "en": "Chilika Lake"
+          },
+          "value": {
+            "bn": "পূর্ব উপকূলের বদ্বীপ-জলাভূমি ও উপহ্রদের উদাহরণ চিলকা; ওড়িশার চিলকা রামসার কনভেনশনে সুরক্ষিত জলচর পাখির আবাস",
+            "en": "Chilika exemplifies the east coast's delta wetlands and lagoons; protected under the Ramsar Convention as a waterfowl habitat"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "mangroves",
+          "level": 2,
+          "label": {
+            "bn": "ম্যানগ্রোভ",
+            "en": "Mangroves"
+          },
+          "value": {
+            "bn": "সবচেয়ে উন্নত আন্দামান-নিকোবর ও পশ্চিমবঙ্গের সুন্দরবনে; এছাড়া মহানদী, গোদাবরী ও কৃষ্ণা বদ্বীপে",
+            "en": "Best developed in Andaman–Nicobar and the Sundarbans; also in the Mahanadi, Godavari and Krishna deltas"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "sundarbans",
+          "level": 1,
+          "label": {
+            "bn": "সুন্দরবন",
+            "en": "The Sundarbans"
+          },
+          "value": {
+            "bn": "পশ্চিমবঙ্গে গঙ্গা সমভূমির জলাময় বিস্তীর্ণ বদ্বীপ অঞ্চল; প্রাকৃতিক উদ্ভিদ ম্যানগ্রোভ; রয়্যাল বেঙ্গল টাইগারের প্রাকৃতিক আবাস",
+            "en": "The marshy deltaic region of the Ganga plain in West Bengal; mangroves; home of the Royal Bengal Tiger"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "east_ports",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব উপকূলের বন্দর",
+            "en": "East-coast ports"
+          },
+          "value": {
+            "bn": "তুতিকোরিন (ভি.ও. চিদম্বরনার): চরম দক্ষিণ-পূর্বের বন্দর, প্রাকৃতিক পোতাশ্রয়। চেন্নাই: দেশের প্রাচীনতম কৃত্রিম বন্দরগুলির একটি। বিশাখাপত্তনম: গভীরতম স্থলবেষ্টিত সুরক্ষিত বন্দর। পারাদ্বীপ (ওড়িশা): লৌহ আকরিক রপ্তানি। কলকাতা: অন্তর্দেশীয় নদী-বন্দর, জোয়ারের বন্দর বলে হুগলিতে নিয়মিত ড্রেজিং লাগে; চাপ কমাতে হলদিয়া",
+            "en": "Tuticorin: extreme SE, natural harbour. Chennai: one of the oldest artificial ports. Visakhapatnam: deepest landlocked port. Paradip: iron ore. Kolkata: inland riverine tidal port needing dredging; Haldia relieves it"
+          },
+          "claims": [
+            "c07",
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "title": {
+        "bn": "দুই উপকূলের জলবায়ু",
+        "en": "Climate of the two coasts"
+      },
+      "items": [
+        {
+          "id": "equable",
+          "level": 2,
+          "label": {
+            "bn": "সমভাবাপন্ন জলবায়ু",
+            "en": "Equable climate"
+          },
+          "value": {
+            "bn": "লম্বা উপকূলের জন্য উপকূলীয় এলাকায় সমভাবাপন্ন জলবায়ু; মুম্বই ও কোঙ্কণ উপকূলের মানুষ চরম তাপমাত্রা প্রায় টেরই পান না",
+            "en": "Coastal areas have an equable climate; Mumbai and the Konkan coast hardly know temperature extremes"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "west_rain",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম উপকূলে বৃষ্টি",
+            "en": "West-coast rain"
+          },
+          "value": {
+            "bn": "সহ্যাদ্রির প্রতিবাত দিক ও পশ্চিম উপকূলীয় সমভূমিতে ২৫০–৪০০ সেমি বৃষ্টি",
+            "en": "The windward Sahyadri and west coastal plain get 250–400 cm"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "odisha_storms",
+          "level": 3,
+          "label": {
+            "bn": "জুলাই-আগস্টে দুই চিত্র",
+            "en": "July–August contrast"
+          },
+          "value": {
+            "bn": "গঙ্গা বদ্বীপ ও ওড়িশার উপকূলে প্রায় প্রতি তৃতীয় বা পঞ্চম দিনে প্রবল বৃষ্টির ঝড়; অথচ হাজার কিমি দক্ষিণে করমণ্ডল উপকূল তখন সাধারণত শুকনো",
+            "en": "The Ganga delta and Odisha coast get rain storms every third to fifth day, while the Coromandel coast stays dry"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "tn_dry",
+          "level": 3,
+          "label": {
+            "bn": "তামিলনাড়ু উপকূল বর্ষায় শুকনো কেন",
+            "en": "Why the Tamil Nadu coast is dry in the monsoon"
+          },
+          "value": {
+            "bn": "দুই কারণ: উপকূলটি দক্ষিণ-পশ্চিম মৌসুমির বঙ্গোপসাগরীয় শাখার সমান্তরাল, আর আরব সাগরীয় শাখার বৃষ্টিচ্ছায়ায়",
+            "en": "It lies parallel to the Bay of Bengal branch and in the rain shadow of the Arabian Sea branch"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "tn_winter_rain",
+          "level": 2,
+          "label": {
+            "bn": "তামিলনাড়ুর শীতের বৃষ্টি",
+            "en": "Tamil Nadu's winter rain"
+          },
+          "value": {
+            "bn": "অক্টোবর-নভেম্বরে উত্তর-পূর্ব মৌসুমি বায়ু বঙ্গোপসাগর থেকে জলীয় বাষ্প নিয়ে তামিলনাড়ু উপকূল, দক্ষিণ অন্ধ্রপ্রদেশ, দক্ষিণ-পূর্ব কর্ণাটক ও দক্ষিণ-পূর্ব কেরলে প্রবল বৃষ্টি ঝরায়",
+            "en": "In Oct–Nov the north-east monsoon picks up moisture over the Bay and pours on the Tamil Nadu coast, south Andhra Pradesh, SE Karnataka and SE Kerala"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পশ্চিম উপকূল নিমজ্জিত (সরু, প্রাকৃতিক বন্দর বেশি, বদ্বীপ নেই); পূর্ব উপকূল উত্থিত (চওড়া, বদ্বীপ বেশি, বন্দর কম)।"
+      },
+      {
+        "bn": "কায়াল মালাবার উপকূলের, নেহরু ট্রফি নৌকাবাইচ পুন্নামাডা কায়ালে।"
+      },
+      {
+        "bn": "তামিলনাড়ু উপকূলে বেশি বৃষ্টি অক্টোবর-নভেম্বরে (উত্তর-পূর্ব মৌসুমি), জুন-সেপ্টেম্বরে নয়।"
+      },
+      {
+        "bn": "কলকাতা নদী-বন্দর; বিশাখাপত্তনম গভীরতম স্থলবেষ্টিত বন্দর; চেন্নাই প্রাচীনতম কৃত্রিম বন্দরগুলির একটি।"
+      }
+    ],
+    "memory": {
+      "bn": "পশ্চিমে উত্তর থেকে দক্ষিণে \"কচ্ছ-কোঙ্কণ-গোয়া-মালাবার\"; পূর্বে বদ্বীপ \"মহা-গো-কৃ-কা\" (মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী)।"
+    },
+    "quick": [
+      {
+        "bn": "পশ্চিম উপকূল: নিমজ্জিত, দ্বারকা জলের তলায়"
+      },
+      {
+        "bn": "পূর্ব উপকূল: উত্থিত, চারটি বড় বদ্বীপ"
+      },
+      {
+        "bn": "কান্ডলা (দীনদয়াল): স্বাধীনতার পর প্রথম বন্দর, জোয়ার-ভাটার বন্দর"
+      },
+      {
+        "bn": "সুন্দরবন: ম্যানগ্রোভ ও রয়্যাল বেঙ্গল টাইগার"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "coast_islands"
+      }
+    ],
+    "facts": []
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "On the basis of the location and active geomorphological processes, it can be broadly divided into two: (i) the western coastal plains; (ii) the eastern coastal plains."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "The western coastal plains are an example of submerged coastal plain. It is believed that the city of Dwaraka which was once a part of the Indian mainland situated along the west coast is submerged under water. Because of this submergence it is a narrow belt and provides natural conditions for the development of ports and harbours. Kandla, Mazagaon, JLN port Navha Sheva, Marmagao, Mangalore, Cochin, etc. are some of the important natural ports located along the west coast."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "Extending from the Gujarat coast in the north to the Kerala coast in the south, the western coast may be divided into following divisions – the Kachchh and Kathiawar coast in Gujarat, Konkan coast in Maharashtra, Goan coast and Malabar coast"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "The western coastal plains are narrow in the middle and get broader towards north and south. The rivers flowing through this coastal plain do not form any delta. The Malabar coast has got certain distinguishing features in the form of ‘Kayals’ (backwaters), which are used for fishing, inland navigation and also due to its special attraction for tourists. Every year the famous Nehru Trophy Vallamkali (boat race) is held in Punnamada Kayal in Kerala."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 82",
+      "quote": "The backwaters (Kayal) of Kerala has special significance in Inland Waterway. Apart from providing cheap means of transport, they are also attracting a large number of tourists in Kerala. The famous Nehru Trophy Boat Race (VALLAMKALI) is also held in the backwaters."
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "page": "p. 42",
+      "quote": "of lagoons and lakes have formed. The States like Kerala, Odisha and West Bengal have vast surface water resources in these lagoons and lakes. Although, water is generally brackish in these water bodies, it is used for fishing and irrigating certain varieties of paddy crops,"
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "page": "p. 77",
+      "quote": "Deendayal Port (Kandla) in Kuchchh was the first port developed soon after Independence to ease the volume of trade on the Mumbai port, in the wake of loss of Karachi port to Pakistan after the Partition. Moving along the east coast, you would see the extreme south-eastern port of V.O. Chidambaranar (Tuticorin), in Tamil Nadu. This port has a natural harbour and rich hinterland."
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "page": "p. 77",
+      "quote": "Deendayal Port, is a tidal port."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "page": "p. 77",
+      "quote": "Mumbai is the biggest port with a spacious natural and well-sheltered harbour. The Jawaharlal Nehru port was planned with a view to decongest the Mumbai port and serve as a hub port for this region. Mormugao port (Goa) is the premier iron ore exporting port of the country."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "page": "p. 77",
+      "quote": "New Mangalore port, located in Karnataka caters to the export of iron ore concentrates from Kudremukh mines. Cochin is the extreme south-western port, located at the entrance of a lagoon with a natural harbour."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 14",
+      "quote": "As compared to the western coastal plain, the eastern coastal plain is broader and is an example of an emergent coast. There are well-developed deltas here, formed by the rivers flowing eastward in to the Bay of Bengal. These include the deltas of the Mahanadi, the Godavari, the Krishna and the Kaveri. Because of its emergent nature, it has less number of ports and harbours."
+    },
+    {
+      "id": "c12",
+      "source": "s5",
+      "page": "p. 7",
+      "quote": "Alluvial soil is also found in the eastern coastal plains particularly in the deltas of the Mahanadi, the Godavari, the Krishna and the Kaveri rivers."
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "page": "p. 45",
+      "quote": "(iv) the delta wetlands and lagoons of India’s east coast (Chilika Lake)"
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "page": "p. 45",
+      "quote": "Chilika Lake (Odisha) and Keoladeo National Park (Bharatpur) are protected as water-fowl habitats under the Convention of Wetlands of International Importance (Ramsar Convention)."
+    },
+    {
+      "id": "c15",
+      "source": "s6",
+      "page": "p. 46",
+      "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal. Other areas of significance are the Mahanadi, the Godavari and the Krishna deltas."
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "page": "p. 45",
+      "quote": "The marshy and expansive deltaic region of Ganga Plain in West Bengal is Sundarbans. The natural vegetation found luxuriously in this region is mangroves. This region serves as a natural habitat for the Royal Bengal Tiger."
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "page": "p. 78",
+      "quote": "Chennai is one of the oldest artificial ports of the country. It is ranked next to Mumbai in terms of the volume of trade and cargo. Vishakhapatnam is the deepest landlocked and well-protected port. This port was, originally, conceived as an outlet for iron ore exports. Paradwip port located in Odisha, specialises in the export of iron ore. Shyama Prasad Mookerjee, Kolkata is an inland riverine port. This port serves a very large and rich hinterland of Ganga- Brahmaputra basin. Being a tidal port, it requires constant dredging of Hoogly. Haldia port was developed as a subsidiary port, in order to relieve growing pressure on the Kolkata port."
+    },
+    {
+      "id": "c18",
+      "source": "s8",
+      "page": "p. 29",
+      "quote": "Distance from the Sea : With a long coastline, large coastal areas have an equable climate. Areas in the interior of India are far away from the moderating influence of the sea. Such areas have extremes of climate. That is why, the people of Mumbai and the Konkan coast have hardly any idea of extremes of temperature and the seasonal rhythm of weather."
+    },
+    {
+      "id": "c19",
+      "source": "s8",
+      "page": "p. 35",
+      "quote": "the windward side of the Sahyadris and Western Coastal Plain receive very heavy rainfall ranging between 250 cm and 400 cm."
+    },
+    {
+      "id": "c20",
+      "source": "s8",
+      "page": "p. 29",
+      "quote": "The Ganga delta and the coastal plains of Odisha are hit by strong rain-bearing storms almost every third or fifth day in July and August while the Coromandal coast, a thousand km to the south, goes generally dry during these months."
+    },
+    {
+      "id": "c21",
+      "source": "s8",
+      "page": "p. 37",
+      "quote": "Here it is important to know why the Tamil Nadu coast remains dry during this season. There are two factors responsible for it: (i) The Tamil Nadu coast is situated parallel to the Bay of Bengal branch of southwest monsoon. (ii) It lies in the rainshadow area of the Arabian Sea branch of the south-west monsoon."
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "page": "p. 34",
+      "quote": "During October and November, northeast monsoon while crossing over the Bay of Bengal, picks up moisture and causes torrential rainfall over the Tamil Nadu coast, southern Andhra Pradesh, southeast Karnataka and southeast Kerala."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: People and Economy (Class XII), Chapter 4: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 2: In the Expansive Plain",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: eastern continental shelf 'up to 500 km', coastline lengths, port counts and trade shares."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

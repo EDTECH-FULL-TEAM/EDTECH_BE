@@ -1,0 +1,233 @@
+{
+  "id": "kaveri",
+  "section": "rivers",
+  "kind": "river",
+  "order": 10,
+  "status": "PUBLISHED",
+  "name": { "bn": "কাবেরী", "en": "The Kaveri (Cauvery)" },
+  "summary": {
+    "bn": "কর্ণাটকের ব্রহ্মগিরির তালাকাবেরী থেকে বঙ্গোপসাগর, ৮০০ কিমি। দুই মৌসুমি বায়ুতে প্রায় সারা বছর জল; শিবসমুদ্রম জলপ্রপাত, মেকেদাটু, হোগেনাক্কাল, মেট্টুর, শ্রীরঙ্গম দ্বীপ, গ্র্যান্ড অ্যানিকাট, উপনদী ও প্রকল্প।",
+    "en": "From Talakaveri in the Brahmagiri hills to the Bay of Bengal, 800 km: fed by both monsoons, with Shivanasamudram falls, Mekedatu, Hogenakkal, Mettur, Srirangam, the Grand Anicut, tributaries and projects."
+  },
+  "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "karnataka", "tamil_nadu"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে কর্ণাটকের তালাকাবেরী থেকে তামিলনাড়ু হয়ে বঙ্গোপসাগর পর্যন্ত কাবেরী নদীর পথ।",
+      "en": "Map of the Kaveri from Talakaveri in Karnataka through Tamil Nadu to the Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: ব্রহ্মগিরির তালাকাবেরী; মোহনা: বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Talakaveri in the Brahmagiri hills; mouth: Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c02", "c04"],
+    "data": {
+      "rivers": [
+        { "id": "kaveri", "label": { "bn": "কাবেরী", "en": "Kaveri" }, "source_label": { "bn": "তালাকাবেরী, ব্রহ্মগিরি", "en": "Talakaveri, Brahmagiri hills" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "violet" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "course",
+      "title": { "bn": "উৎস, দৈর্ঘ্য ও অববাহিকা", "en": "Source, length and basin" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: কাবেরী অববাহিকার ভাগ: তামিলনাড়ু ৫৬%, কর্ণাটক ৪১%, কেরল ৩%।", "en": "Picture: Share of the Kaveri basin: Tamil Nadu 56%, Karnataka 41%, Kerala 3%." },
+        "caption": { "bn": "কাবেরী অববাহিকার ভাগ; দণ্ডের মাপ অনুপাতে।", "en": "Share of the Kaveri basin; bars in proportion." },
+        "claims": ["c03", "c05"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "তামিলনাড়ু", "en": "Tamil Nadu"}, "value": 56, "value_text": {"bn": "৫৬%", "en": "56%"}, "mark": true },
+            { "label": {"bn": "কর্ণাটক", "en": "Karnataka"}, "value": 41, "value_text": {"bn": "৪১%", "en": "41%"} },
+            { "label": {"bn": "কেরল", "en": "Kerala"}, "value": 3, "value_text": {"bn": "৩%", "en": "3%"} }
+          ]
+        }
+      },
+      "items": [
+        { "id": "source", "level": 1,
+          "label": { "bn": "উৎস", "en": "Source" },
+          "value": { "bn": "কর্ণাটকের কোডাগু (কূর্গ) জেলায় পশ্চিমঘাটের ব্রহ্মগিরি পাহাড়ে তালাকাবেরী, ১,৩৪১ মি উচ্চতায়", "en": "Talakaveri on the Brahmagiri hills of the Western Ghats, Kodagu (Coorg) district, Karnataka, at 1,341 m" },
+          "claims": ["c01", "c02"] },
+        { "id": "length", "level": 1,
+          "label": { "bn": "দৈর্ঘ্য", "en": "Length" },
+          "value": { "bn": "৮০০ কিমি: কর্ণাটকে ৩২০, তামিলনাড়ুতে ৪১৬, আর ৬৪ কিমি দুই রাজ্যের সীমানা বরাবর; বঙ্গোপসাগরে পড়ে", "en": "800 km: 320 in Karnataka, 416 in Tamil Nadu and 64 along their border; falls into the Bay of Bengal" },
+          "claims": ["c03", "c04"] },
+        { "id": "basin", "level": 1,
+          "label": { "bn": "অববাহিকা", "en": "Basin" },
+          "value": { "bn": "৮১,১৫৫ বর্গ কিমি, দেশের প্রায় ২.৭%; কেরলে ৩%, কর্ণাটকে ৪১%, তামিলনাড়ুতে ৫৬%", "en": "81,155 sq km, about 2.7% of India; 3% in Kerala, 41% in Karnataka, 56% in Tamil Nadu" },
+          "claims": ["c03", "c05"] },
+        { "id": "basin_states", "level": 2,
+          "label": { "bn": "অববাহিকার রাজ্য ও সীমা", "en": "Basin states and bounds" },
+          "value": { "bn": "তামিলনাড়ু, কর্ণাটক, কেরল ও কেন্দ্রশাসিত পুদুচেরি; পশ্চিমে পশ্চিমঘাট, পূর্ব ও দক্ষিণে পূর্বঘাট, উত্তরে কৃষ্ণা ও পেন্নার অববাহিকার বিভাজিকা", "en": "Tamil Nadu, Karnataka, Kerala and Puducherry; Western Ghats (west), Eastern Ghats (east and south), ridges with the Krishna and Pennar basins (north)" },
+          "claims": ["c05"] },
+        { "id": "perennial", "level": 1,
+          "label": { "bn": "প্রায় সারা বছর জল কেন", "en": "Why it flows all year" },
+          "value": { "bn": "ওপরের অববাহিকায় দক্ষিণ-পশ্চিম মৌসুমি বায়ুতে (গ্রীষ্মে) আর নিচের অংশে উত্তর-পূর্ব মৌসুমি বায়ুতে (শীতে) বৃষ্টি হয়; তাই অন্য উপদ্বীপীয় নদীর চেয়ে ওঠানামা কম, সারা বছর জল থাকে", "en": "The upper catchment gets the south-west monsoon (summer) and the lower part the north-east monsoon (winter), so it flows all year with less fluctuation than other Peninsular rivers" },
+          "claims": ["c03"] },
+        { "id": "basin_shape", "level": 3,
+          "label": { "bn": "অববাহিকার আকৃতি", "en": "Shape of the basin" },
+          "value": { "bn": "কর্ণাটকে পাখার মতো, তামিলনাড়ুতে পাতার মতো; এই আকৃতির জন্য জল দ্রুত নামে না, তাই হঠাৎ বাড়া বন্যা হয় না", "en": "Fan-shaped in Karnataka, leaf-shaped in Tamil Nadu; run-off drains slowly, so no fast-rising floods" },
+          "claims": ["c04"] },
+        { "id": "nilgiris", "level": 3,
+          "label": { "bn": "নীলগিরির বিভাজন", "en": "The Nilgiri divide" },
+          "value": { "bn": "পূর্বমুখী নীলগিরি অববাহিকাকে উত্তরে কর্ণাটক মালভূমি ও দক্ষিণে তামিলনাড়ু মালভূমিতে ভাগ করে", "en": "The Nilgiris divide the basin into the Karnataka plateau (north) and the Tamil Nadu plateau (south)" },
+          "claims": ["c06"] }
+      ]
+    },
+    {
+      "id": "falls_gorge",
+      "title": { "bn": "জলপ্রপাত, গিরিখাত ও মেট্টুর", "en": "Falls, gorge and Mettur" },
+      "items": [
+        { "id": "shivanasamudram", "level": 1,
+          "label": { "bn": "শিবসমুদ্রম", "en": "Shivanasamudram" },
+          "value": { "bn": "এখানে নদী দুই শাখায় ভাগ হয়ে জলপ্রপাত ও খরস্রোতের সারিতে ৯১ মি নিচে নামে; প্রপাতের জলে বিদ্যুৎ উৎপাদন, শক্তিকেন্দ্রটি ১৯০২ সালেই তৈরি", "en": "The river splits and drops 91 m in a series of falls and rapids; used for power, with a station built as early as 1902" },
+          "claims": ["c07"] },
+        { "id": "mekedatu", "level": 2,
+          "label": { "bn": "মেকেদাটু ও আন্তঃরাজ্য সীমানা", "en": "Mekedatu and the interstate border" },
+          "value": { "bn": "প্রপাতের পর দুই শাখা মিলে 'মেকেদাটু' (ছাগলের লাফ) নামের চওড়া গিরিখাত দিয়ে বয়; তারপর ৬৪ কিমি কর্ণাটক-তামিলনাড়ু সীমানা গড়ে", "en": "The branches rejoin and flow through the wide gorge of Mekedatu (Goat's leap), then form the Karnataka-Tamil Nadu border for 64 km" },
+          "claims": ["c07"] },
+        { "id": "hogenakkal_mettur", "level": 1,
+          "label": { "bn": "হোগেনাক্কাল ও মেট্টুর", "en": "Hogenakkal and Mettur" },
+          "value": { "bn": "হোগেনাক্কাল জলপ্রপাতে দক্ষিণমুখী হয়ে মেট্টুর জলাধারে ঢোকে; মেট্টুর তৈরি ১৯৩৪ সালে", "en": "At Hogenakkal Falls it turns south into the Mettur Reservoir, built in 1934" },
+          "claims": ["c07"] },
+        { "id": "akhanda", "level": 3,
+          "label": { "bn": "অখণ্ড কাবেরী", "en": "Akhanda Cauvery" },
+          "value": { "bn": "মেট্টুরের প্রায় ৪৫ কিমি নিচে ডান তীরে ভবানী মেশে; তারপর তামিলনাড়ুর সমভূমিতে নোয়িল ও অমরাবতী (ডান তীর) মিশলে বালুময় চওড়া খাতে নদীর নাম 'অখণ্ড কাবেরী'", "en": "The Bhavani joins on the right 45 km below Mettur; after the Noyil and Amaravathi join, the wide sandy river is called the 'Akhanda Cauvery'" },
+          "claims": ["c07"] }
+      ]
+    },
+    {
+      "id": "delta",
+      "title": { "bn": "বদ্বীপ, শ্রীরঙ্গম ও গ্র্যান্ড অ্যানিকাট", "en": "Delta, Srirangam and the Grand Anicut" },
+      "items": [
+        { "id": "delta_start", "level": 1,
+          "label": { "bn": "বদ্বীপের শুরু", "en": "Start of the delta" },
+          "value": { "bn": "তিরুচিরাপল্লি জেলা পেরিয়েই নদী দুই ভাগ: উত্তরের শাখা কোলেরুন, দক্ষিণের শাখা কাবেরী; এখান থেকে কাবেরী বদ্বীপ শুরু", "en": "Just past Tiruchirapalli district it splits: the northern branch is the Coleroon, the southern stays the Cauvery; here the delta begins" },
+          "claims": ["c08"] },
+        { "id": "srirangam", "level": 1,
+          "label": { "bn": "শ্রীরঙ্গম দ্বীপ", "en": "Srirangam Island" },
+          "value": { "bn": "প্রায় ১৬ কিমি পরে দুই শাখা আবার মিলে শ্রীরঙ্গম দ্বীপ গড়ে", "en": "The two branches rejoin after about 16 km, forming Srirangam Island" },
+          "claims": ["c08"] },
+        { "id": "grand_anicut", "level": 1,
+          "label": { "bn": "গ্র্যান্ড অ্যানিকাট", "en": "Grand Anicut" },
+          "value": { "bn": "কাবেরী শাখার ওপর; কথিত আছে খ্রিস্টীয় প্রথম শতকে এক চোল রাজা এটি নির্মাণ করেন", "en": "On the Cauvery branch; said to have been built by a Chola king in the 1st century AD" },
+          "claims": ["c08"] },
+        { "id": "vennar", "level": 3,
+          "label": { "bn": "কাবেরী ও ভেন্নার", "en": "Cauvery and Vennar" },
+          "value": { "bn": "গ্র্যান্ড অ্যানিকাটের নিচে কাবেরী শাখা কাবেরী ও ভেন্নারে ভাগ হয়; এরা আরও ছোট শাখায় ভাগ হয়ে গোটা বদ্বীপে জাল বিছায়", "en": "Below the Grand Anicut the branch splits into the Cauvery and the Vennar, which subdivide into a network over the delta" },
+          "claims": ["c08"] },
+        { "id": "delta_fertile", "level": 2,
+          "label": { "bn": "উর্বর বদ্বীপ", "en": "Fertile delta" },
+          "value": { "bn": "অববাহিকার সবচেয়ে উর্বর অঞ্চল বদ্বীপ; সেখানে পলিমাটি", "en": "The delta is the most fertile tract, with alluvial soils" },
+          "claims": ["c09"] },
+        { "id": "cyclones", "level": 3,
+          "label": { "bn": "ঘূর্ণিঝড়ের লক্ষ্য", "en": "Target of cyclones" },
+          "value": { "bn": "গোদাবরী, কৃষ্ণা ও কাবেরীর ঘনবসতিপূর্ণ বদ্বীপ ক্রান্তীয় ঘূর্ণিঝড়ের প্রধান লক্ষ্য", "en": "The densely populated Godavari, Krishna and Kaveri deltas are the preferred targets of tropical cyclones" },
+          "claims": ["c10"] }
+      ]
+    },
+    {
+      "id": "tributaries",
+      "title": { "bn": "উপনদী", "en": "Tributaries" },
+      "items": [
+        { "id": "important", "level": 1,
+          "label": { "bn": "গুরুত্বপূর্ণ উপনদী", "en": "Important tributaries" },
+          "value": { "bn": "কাবিনী, ভবানী ও অমরাবতী", "en": "Kabini, Bhavani and Amravati" },
+          "claims": ["c03"] },
+        { "id": "banks", "level": 2,
+          "label": { "bn": "দুই তীরের উপনদী", "en": "Tributaries by bank" },
+          "value": { "bn": "বাঁ তীরে হারাঙ্গি, হেমাবতী, শিমশা ও আর্কাবতী; ডান তীরে লক্ষ্মণতীর্থ, কাবিনী, সুবর্ণবতী, ভবানী, নোয়িল ও অমরাবতী", "en": "Left: Harangi, Hemavati, Shimsha, Arkavati; right: Lakshmantirtha, Kabbani, Suvarnavati, Bhavani, Noyil, Amaravati" },
+          "claims": ["c11"] },
+        { "id": "records", "level": 3,
+          "label": { "bn": "বড় ও দীর্ঘ উপনদী", "en": "Largest and longest tributaries" },
+          "value": { "bn": "২৫০ বর্গ কিমির বেশি অববাহিকার ২১টি প্রধান উপনদী; অববাহিকায় বৃহত্তম শিমশা, অমরাবতী ও কাবিনী; দীর্ঘতম উপনদী হেমাবতী (২৪৫ কিমি); ভবানী চতুর্থ বৃহত্তম ও দ্বিতীয় দীর্ঘতম", "en": "21 principal tributaries; largest by catchment Shimsha, Amaravathi, Kabini; longest the Hemavathi (245 km); the Bhavani fourth largest and second longest" },
+          "claims": ["c12"] },
+        { "id": "kabini", "level": 2,
+          "label": { "bn": "কাবিনী ও ত্রিবেণী সঙ্গম", "en": "Kabini and Triveni Sangama" },
+          "value": { "bn": "বারোমাসি নদী, প্রায় ২৪০ কিমি; কেরলের উত্তর ওয়ানাড়ে পশ্চিমঘাটে উৎপত্তি; তিরুমাকুদালু নরসিপুরে কাবেরীতে মেশে, এই পবিত্র সঙ্গমের নাম 'ত্রিবেণী সঙ্গম'", "en": "Perennial, about 240 km; rises in North Wayanad, Kerala; joins at Tirumakudalu Narasipur, the sacred 'Triveni Sangama'" },
+          "claims": ["c13"] },
+        { "id": "bhavani", "level": 2,
+          "label": { "bn": "ভবানী", "en": "The Bhavani" },
+          "value": { "bn": "বারোমাসি নদী; কেরলের আট্টাপাড়ি উপত্যকায় উৎপত্তি, মান্নারের কাছে তামিলনাড়ুতে ঢুকে ১৭০ কিমি পূর্বে বয়ে ভবানী শহরের কাছে কাবেরীতে মেশে", "en": "Perennial; rises in the Attappadi valley, Kerala, enters Tamil Nadu near Mannar, flows 170 km east and joins near Bhavani town" },
+          "claims": ["c14"] }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": { "bn": "প্রকল্প, শিল্প ও খনিজ", "en": "Projects, industry and minerals" },
+      "items": [
+        { "id": "projects", "level": 1,
+          "label": { "bn": "প্রধান প্রকল্প", "en": "Main projects" },
+          "value": { "bn": "প্রাক-পরিকল্পনা যুগে কর্ণাটকের কৃষ্ণরাজসাগর এবং তামিলনাড়ুর মেট্টুর বাঁধ ও কাবেরী বদ্বীপ প্রণালী; পরিকল্পনা যুগে নিম্ন ভবানী, হেমাবতী, হারাঙ্গি ও কাবিনী", "en": "Pre-plan: Krishnarajasagar (Karnataka), Mettur dam and the Cauvery delta system (Tamil Nadu); plan era: Lower Bhavani, Hemavati, Harangi, Kabini" },
+          "claims": ["c15"] },
+        { "id": "bhavani_dams", "level": 3,
+          "label": { "bn": "ভবানীর ওপর বাঁধ", "en": "Dams on the Bhavani" },
+          "value": { "bn": "উচ্চ ভবানী বাঁধ (নীলগিরি, ১৯৬৫) ও পিল্লুর বাঁধ (কোয়েম্বাটুর, ১৯৬৭), দুটিই জলবিদ্যুতের জন্য", "en": "Upper Bhavani dam (Nilgiris, 1965) and Pillur dam (Coimbatore, 1967), both hydroelectric" },
+          "claims": ["c16", "c17"] },
+        { "id": "industry", "level": 2,
+          "label": { "bn": "শিল্প", "en": "Industry" },
+          "value": { "bn": "বেঙ্গালুরু অববাহিকার ঠিক বাইরে; কোয়েম্বাটুর ও মহীশূরে সুতিবস্ত্র, কোয়েম্বাটুর ও তিরুচিরাপল্লিতে সিমেন্ট; সালেম ইস্পাত কারখানা", "en": "Bengaluru lies just outside; cotton textiles in Coimbatore and Mysore, cement in Coimbatore and Tiruchirappalli; the Salem steel plant" },
+          "claims": ["c18"] },
+        { "id": "oil", "level": 2,
+          "label": { "bn": "তেল ও গ্যাস", "en": "Oil and gas" },
+          "value": { "bn": "পূর্ব উপকূলে কৃষ্ণা-গোদাবরী ও কাবেরী অববাহিকায় অনুসন্ধানী কূপে তেল ও প্রাকৃতিক গ্যাস মিলেছে; এখানে পেট্রোলিয়ামের নতুন সঞ্চয়", "en": "Oil and gas found in exploratory wells in the Krishna-Godavari and Kaveri basins; new petroleum reserves located there" },
+          "claims": ["c19", "c20"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "কাবেরীর অববাহিকার বড় ভাগ তামিলনাড়ুতে (৫৬%), উৎস কিন্তু কর্ণাটকে (তালাকাবেরী)।" },
+      { "bn": "কাবেরী সারা বছর জল পায় দুই মৌসুমি বায়ুর জন্য: ওপরে দক্ষিণ-পশ্চিম (গ্রীষ্ম), নিচে উত্তর-পূর্ব (শীত)।" },
+      { "bn": "কাবেরী বদ্বীপের উত্তর শাখা কোলেরুন; শ্রীরঙ্গম দ্বীপ দুই শাখার মাঝে।" },
+      { "bn": "উপনদী-রেকর্ড গুলিয়ো না: দীর্ঘতম হেমাবতী (২৪৫ কিমি), কিন্তু অববাহিকায় বৃহত্তম শিমশা।" },
+      { "bn": "কাবিনী-কাবেরী সঙ্গম তিরুমাকুদালু নরসিপুরে, যার নাম 'ত্রিবেণী সঙ্গম'।" }
+    ],
+    "memory": { "bn": "উজান থেকে ভাটি: তালাকাবেরী → শিবসমুদ্রম (৯১ মি, ১৯০২) → মেকেদাটু → হোগেনাক্কাল → মেট্টুর (১৯৩৪) → শ্রীরঙ্গম → গ্র্যান্ড অ্যানিকাট। ভাগ ৩-৪১-৫৬ (কেরল-কর্ণাটক-তামিলনাড়ু)।" },
+    "quick": [
+      { "bn": "উৎস: তালাকাবেরী, ব্রহ্মগিরি (১,৩৪১ মি), কোডাগু" },
+      { "bn": "দৈর্ঘ্য ৮০০ কিমি; অববাহিকা ৮১,১৫৫ বর্গ কিমি" },
+      { "bn": "শিবসমুদ্রম জলবিদ্যুৎ কেন্দ্র: ১৯০২" },
+      { "bn": "মেট্টুর জলাধার: ১৯৩৪" },
+      { "bn": "গ্র্যান্ড অ্যানিকাট: চোল রাজা, খ্রিস্টীয় প্রথম শতক" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-03", "section": "east_flowing" }
+    ],
+    "facts": []
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 24", "quote": "The Kaveri rises in Brahmagiri hills (1,341m)" },
+    { "id": "c02", "source": "s2", "quote": "It rises at an elevation of 1,341 m at Talakaveri on the Brahmagiri range near Cherangala village of Kodagu district of Karnataka." },
+    { "id": "c03", "source": "s1", "page": "p. 24", "quote": "Its length is 800 km and it drains an area of 81,155 sq. km. Since the upper catchment area receives rainfall during the southwest monsoon season (summer) and the lower part during the northeast monsoon season (winter), the river carries water throughout the year with comparatively less fluctuation than the other Peninsular rivers. About 3 per cent of the Kaveri basin falls in Kerala, 41 per cent in Karnataka and 56 per cent in Tamil Nadu. Its important tributaries are the Kabini, the Bhavani and the Amravati." },
+    { "id": "c04", "source": "s2", "quote": "The total length of the river from the origin to its outfall into the sea is 800 Kms. of which 320 Kms.is in Karnataka,416 Kms.in Tamilnadu and 64 Kms. forms the common border between the Karnataka and Tamilnadu states.The Cauvery basin is fan shaped in Karnataka and leaf shaped in Tamilnadu.The run-off does not drain off quickly because of its shape and therefore no fast raising floods occur in the basin." },
+    { "id": "c05", "source": "s2", "quote": "The Cauvery basin extends over states of Tamil Nadu, Karnataka, Kerala and Union Territory of Puducherry draining an area of 81,155 Sq.km which is nearly 2.7% of the total geographical area of the country with a maximum length and width of about 560 km and 245 km. It lies between 75°27’ to 79°54’ east longitudes and 10°9’ to 13°30’ north latitudes. It is bounded by the Western Ghats on the west, by the Eastern Ghats on the east and the south and by the ridges separating it from Krishna basin and Pennar basin on the north." },
+    { "id": "c06", "source": "s2", "quote": "The Nilgiris, an offshore of Western ghats, extend Eastwards to the Eastern ghats and divide the basin into two natural and political regions i.e.,Karnataka plateau in the North and the Tamilnadu plateau in the South." },
+    { "id": "c07", "source": "s2", "quote": "At Shivanasamudram, the river branches off into two parts and falls through a height of 91 m. in a series of falls and rapids. The falls at this point is utilised for power generation.The power station at Shivanasamudram was built as early as 1902.The two branches of the river join after the fall and flow through a wide gorge which is known as “Mekedatu”(Goats leap) and continues its journey to form the boundary between Karnataka and Tamilnadu States for a distance of 64 Kms.At Hogennekkal Falls, it takes Southernly direction and enters the Mettur Reservoir which was constructed in 1934.A tributary called Bhavani joins Cauvery on the Right bank about 45 Kms below Mettur Reservoir.Thereafter it takes Easternly course to enter the plains of Tamilnadu.Two more tributaries Noyil and Amaravathi join on the right bank and here the river widens with sandy bed and flows as “Akhanda Cauvery”." },
+    { "id": "c08", "source": "s2", "quote": "Immediately after crossing Tiruchirapalli district, the river divides into two parts, the Northern branch being called “The Coleron” and Southern branch remains as Cauvery and from here the Cauvery Delta begins. After flowing for about 16 Kms, the two branches join again to form “Srirangam Island”. On the Cauvery branch lies the “Grand Anicut” said to have been constructed by a Chola King in 1st Century A.D. Below the Grand Anicut, the Cauvery branch splits into two, Cauvery and Vennar.These branches divide and sub-divide into small branches and form a network all over the delta." },
+    { "id": "c09", "source": "s2", "quote": "The delta area is the most fertile tract in the basin." },
+    { "id": "c10", "source": "s3", "page": "p. 37", "quote": "The thickly populated deltas of the Godavari, Krishna and Kaveri are their preferred targets." },
+    { "id": "c11", "source": "s2", "quote": "Its important tributaries joining from left are the Harangi, the Hemavati, the Shimsha and the Arkavati whereas the Lakshmantirtha, the Kabbani, the Suvarnavati, the Bhavani, the Noyil and the Amaravati joins from right." },
+    { "id": "c12", "source": "s2", "quote": "The Cauvery river system consists of 21 principal tributaries each with Catchment Area exceeding 250 Sq.Kms. The largest of all of them are the Catchment Area Shimsha, lying wholly in Karnataka, the Amaravathi rising in Kerala but lying mostly in Tamilandu and the Kabini rising in both Kerala and Tamilnadu but lying mostly in Karnataka. The Bhavani is the fourth largest and the second longest. It rises in Kerala and Karnataka but lies mostly in Tamilnadu. The longest tributary, the Hemavathi (245 Kms.) is the fifth largest in Catchment Area and lies wholly in Karnataka." },
+    { "id": "c13", "source": "s2", "quote": "The Kabini is an important tributary of the Cauvery. it is a perennial river, 150 to 200 M. wide and has a course of about 240 Kms. It rises in the Western ghats in North Wynad in Kerala State as two streams i.e. the Mannantoddypuzha and Panamarampuzha. About 16 Kms. below their confluence, the Kabini forms border between Kerala and Karnataka for about 12 Kms. before entering Karnataka state. It joins the Cauvery at Tirumakudalu Narasipur (T.N.Pur) and this confluence point is being considered as a spot of great sanctity. The confluence point is also called as “Triveni Sangama”." },
+    { "id": "c14", "source": "s2", "quote": "The Bhavani is a picturesque perennial river of South India, rising in Attappadi valley in Kerala. It enters Tamilnadu near Mannar and traverses from West to East for 170 Kms. and joins the Cauvery near Bhavani Town." },
+    { "id": "c15", "source": "s2", "quote": "During the pre-plan period many projects were completed in this basin which included Krishnarajasagar in Karnataka, Mettur dam and Cauvery delta system in Tamil Nadu. Lower Bhavani, Hemavati,Harangi, Kabini are important projects completed duing the plan period." },
+    { "id": "c16", "source": "s4", "quote": "Upper Bhavani Dam Hydroelectric Bhavani Udagamandalam The Nilgiris Tamil Nadu Cauvery Completed 1965" },
+    { "id": "c17", "source": "s4", "quote": "Pillur Dam Hydroelectric Bhavani Mettuppalaiyam Coimbatore Tamil Nadu Cauvery Completed 1967" },
+    { "id": "c18", "source": "s2", "quote": "The city of Bangalore is situated just outside this basin. Important industries in the basin include cotton textile industry in Coimbatore and Mysore, cement factories in Coimbatore and Trichinapally and industries based on mineral and metals. The Salem steel plant and many engineering industies in Coimbatore and Trichinapally are also situated in this basin." },
+    { "id": "c19", "source": "s5", "page": "p. 59", "quote": "Oil and natural gas have been found in exploratory wells in Krishna-Godavari and Kaveri basin on the east coast." },
+    { "id": "c20", "source": "s5", "page": "p. 54", "quote": "New reserves have been located in the Krishna-Godavari and Kaveri basins." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India-WRIS Wiki: Cauvery Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=cauvery", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "India-WRIS Wiki: Large Dams in India", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: NCERT's 'Kogadu district' typo (WRIS Kodagu used), the 'Dakshin Ganga' label WRIS River Info gives the Kaveri (NCERT gives it to the Godavari), and storage figures; the Cauvery tribunal is not covered." },
+  "bengali_review": { "status": "PENDING" }
+}

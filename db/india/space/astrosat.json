@@ -1,0 +1,704 @@
+{
+  "id": "astrosat",
+  "section": "space",
+  "kind": "mission",
+  "order": 35,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "অ্যাস্ট্রোস্যাট",
+    "en": "AstroSat"
+  },
+  "summary": {
+    "bn": "জ্যোতির্বিজ্ঞানের জন্য ভারতের প্রথম নিবেদিত মহাকাশ মানমন্দির: ২৮ সেপ্টেম্বর ২০১৫ PSLV-C30-এ ৬৫০ কিমি কক্ষপথে উৎক্ষেপণ; পাঁচটি যন্ত্রে অতিবেগুনি থেকে এক্স-রে পর্যন্ত একসঙ্গে বহু-তরঙ্গদৈর্ঘ্যে পর্যবেক্ষণ।",
+    "en": "India's first dedicated space astronomy observatory: launched by PSLV-C30 into a 650 km orbit on 28 September 2015; five instruments observe from ultraviolet to X-rays at the same time."
+  },
+  "tags": [
+    "astronomy",
+    "observatory",
+    "pslv",
+    "x_ray",
+    "ultraviolet"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "Basic facts"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "অভিযানটি কী",
+            "en": "What it is"
+          },
+          "value": {
+            "bn": "জ্যোতির্বিজ্ঞানের জন্য ভারতের প্রথম নিবেদিত মহাকাশ মানমন্দির; ভারতের প্রথম বহু-তরঙ্গদৈর্ঘ্য (multi-wavelength) মহাকাশ মানমন্দির",
+            "en": "India's first dedicated space astronomy observatory, and its first multi-wavelength space observatory"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "launch_date",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণের তারিখ",
+            "en": "Launch date"
+          },
+          "value": {
+            "bn": "২৮ সেপ্টেম্বর ২০১৫",
+            "en": "28 September 2015"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "vehicle",
+          "level": 1,
+          "label": {
+            "bn": "উৎক্ষেপণ যান",
+            "en": "Launch vehicle"
+          },
+          "value": {
+            "bn": "পিএসএলভি-সি৩০ (XL সংস্করণ)",
+            "en": "PSLV-C30 (XL)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "launch_pad",
+          "level": 2,
+          "label": {
+            "bn": "উৎক্ষেপণ মঞ্চ",
+            "en": "Launch pad"
+          },
+          "value": {
+            "bn": "প্রথম উৎক্ষেপণ মঞ্চ (FLP), সতীশ ধাওয়ান মহাকাশ কেন্দ্র, শ্রীহরিকোটা",
+            "en": "First Launch Pad, Satish Dhawan Space Centre, Sriharikota"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "orbit",
+          "level": 2,
+          "label": {
+            "bn": "কক্ষপথ",
+            "en": "Orbit"
+          },
+          "value": {
+            "bn": "৬৫০ কিমি উচ্চতা, বিষুবরেখার সঙ্গে ৬° নতি; নিম্ন-নতির পৃথিবী-কক্ষপথ",
+            "en": "650 km, 6° inclination to the equator: a low-inclination Earth orbit"
+          },
+          "claims": [
+            "c01",
+            "c04"
+          ]
+        },
+        {
+          "id": "mass",
+          "level": 3,
+          "label": {
+            "bn": "উৎক্ষেপণ-ভর",
+            "en": "Lift-off mass"
+          },
+          "value": {
+            "bn": "১৫১৫ কেজি",
+            "en": "1515 kg"
+          },
+          "note": {
+            "bn": "PSLV-C30 অভিযানের পাতায় ভর লেখা ১৫১৩ কেজি; দুটি সরকারি পাতায় সামান্য অমিল।",
+            "en": "The PSLV-C30 mission page gives 1513 kg; the two official pages differ slightly."
+          },
+          "claims": [
+            "c01",
+            "c05"
+          ]
+        },
+        {
+          "id": "pslv_flight",
+          "level": 3,
+          "label": {
+            "bn": "পিএসএলভি-র কততম উড্ডয়ন",
+            "en": "Which PSLV flight"
+          },
+          "value": {
+            "bn": "পিএসএলভি-র ৩১তম উড্ডয়ন; XL সংস্করণের দশম উড্ডয়ন",
+            "en": "PSLV's 31st flight and the tenth flight in the XL configuration"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "co_passengers",
+          "level": 2,
+          "label": {
+            "bn": "সহযাত্রী উপগ্রহ",
+            "en": "Co-passenger satellites"
+          },
+          "value": {
+            "bn": "বিদেশি গ্রাহকদের ৬টি উপগ্রহ: ইন্দোনেশিয়ার LAPAN-A2, কানাডার NLS-14 (Ev9) ও আমেরিকার ৪টি একই রকম LEMUR",
+            "en": "Six satellites of international customers: LAPAN-A2 (Indonesia), NLS-14 (Ev9) (Canada) and four LEMUR satellites (USA)"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "total_payload",
+          "level": 3,
+          "label": {
+            "bn": "PSLV-C30-এর মোট পেলোড",
+            "en": "PSLV-C30's total payload"
+          },
+          "value": {
+            "bn": "১৬৩১ কেজি",
+            "en": "1631 kg"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "title": {
+        "bn": "পাঁচটি যন্ত্র",
+        "en": "The five instruments"
+      },
+      "items": [
+        {
+          "id": "five",
+          "level": 1,
+          "label": {
+            "bn": "যন্ত্রের সংখ্যা ও কাজ",
+            "en": "Instruments and their job"
+          },
+          "value": {
+            "bn": "৫টি বৈজ্ঞানিক যন্ত্র; একই প্ল্যাটফর্ম থেকে বহু তরঙ্গদৈর্ঘ্যে ছায়াপথের ভিতরের ও বাইরের মহাজাগতিক উৎসের ছবি, সময়-পরিবর্তন ও বর্ণালি অধ্যয়ন",
+            "en": "5 scientific instruments for imaging, timing and spectral study of galactic and extragalactic sources across many wavelengths from one platform"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "unique",
+          "level": 1,
+          "label": {
+            "bn": "বিশেষত্ব",
+            "en": "Unique feature"
+          },
+          "value": {
+            "bn": "দূর-অতিবেগুনি (far ultraviolet) থেকে গামা রশ্মি পর্যন্ত একসঙ্গে বিস্তৃত বহু-তরঙ্গদৈর্ঘ্যে পর্যবেক্ষণের ক্ষমতা",
+            "en": "Broad-band simultaneous multi-wavelength observation from far ultraviolet to gamma rays"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "uvit",
+          "level": 2,
+          "label": {
+            "bn": "ইউভিআইটি (UVIT): অতিবেগুনি টেলিস্কোপ",
+            "en": "UVIT"
+          },
+          "value": {
+            "bn": "আল্ট্রা ভায়োলেট ইমেজিং টেলিস্কোপ; বানিয়েছে IIA; ৩৮০ মিমি অ্যাপারচারের দুটি একই রকম টেলিস্কোপ",
+            "en": "Ultra Violet Imaging Telescope, built by IIA: two identical 380 mm telescopes"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "laxpc",
+          "level": 3,
+          "label": {
+            "bn": "ল্যাক্সপিসি (LAXPC)",
+            "en": "LAXPC"
+          },
+          "value": {
+            "bn": "লার্জ এরিয়া এক্স-রে প্রোপোরশনাল কাউন্টার; বানিয়েছে TIFR; তিনটি একই রকম গ্যাস ডিটেক্টর",
+            "en": "Large Area X-ray Proportional Counter, built by TIFR: three identical gas detectors"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "czti",
+          "level": 3,
+          "label": {
+            "bn": "সিজেডটিআই (CZTI)",
+            "en": "CZTI"
+          },
+          "value": {
+            "bn": "ক্যাডমিয়াম-জিঙ্ক-টেলুরাইড ইমেজার; বানিয়েছে TIFR; ২০-১০০ keV-তে কাজ করে, এক্স-রে পোলারাইজেশনও মাপতে পারে",
+            "en": "Cadmium-Zinc-Telluride Imager, built by TIFR: works at 20-100 keV and can measure X-ray polarisation"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "sxt",
+          "level": 3,
+          "label": {
+            "bn": "এসএক্সটি (SXT): নরম এক্স-রে টেলিস্কোপ",
+            "en": "SXT"
+          },
+          "value": {
+            "bn": "সফট এক্স-রে টেলিস্কোপ; বানিয়েছে TIFR; ০.৩-৮ keV-তে ছবি ও বর্ণালি",
+            "en": "Soft X-ray Telescope, built by TIFR: imaging and spectra at 0.3-8 keV"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "ssm",
+          "level": 3,
+          "label": {
+            "bn": "এসএসএম (SSM): আকাশ-পর্যবেক্ষক",
+            "en": "SSM"
+          },
+          "value": {
+            "bn": "স্ক্যানিং স্কাই মনিটর; বানিয়েছে ইসরো; সারা আকাশে ক্ষণস্থায়ী এক্স-রে উৎস খোঁজে (২.৫-১০ keV); চালু হয় ১২ অক্টোবর ২০১৫",
+            "en": "Scanning Sky Monitor, built by ISRO: an all-sky monitor for transient X-ray sources (2.5-10 keV); made operational on 12 October 2015"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "institutions",
+          "level": 2,
+          "label": {
+            "bn": "সহযোগী ভারতীয় প্রতিষ্ঠান",
+            "en": "Indian partner institutions"
+          },
+          "value": {
+            "bn": "TIFR (মুম্বই), IIA (বেঙ্গালুরু), IUCAA (পুনে) ও PRL (আমেদাবাদ)",
+            "en": "TIFR Mumbai, IIA Bangalore, IUCAA Pune and PRL Ahmedabad"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "international",
+          "level": 3,
+          "label": {
+            "bn": "আন্তর্জাতিক সহযোগিতা",
+            "en": "International collaboration"
+          },
+          "value": {
+            "bn": "UVIT-এ কানাডিয়ান স্পেস এজেন্সি (CSA), SXT-তে ব্রিটেনের ইউনিভার্সিটি অব লেস্টার",
+            "en": "UVIT with the Canadian Space Agency; SXT with the University of Leicester, UK"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "bn": "পরিচালনা ও ব্যবহার",
+        "en": "Operations and use"
+      },
+      "items": [
+        {
+          "id": "ops_centre",
+          "level": 2,
+          "label": {
+            "bn": "কোথা থেকে চালানো হয়",
+            "en": "Operated from"
+          },
+          "value": {
+            "bn": "বেঙ্গালুরুর ISTRAC-এর মিশন অপারেশনস সেন্টার; বৈজ্ঞানিক তথ্য বিতরণ ISSDC-র মাধ্যমে",
+            "en": "The mission operations centre at ISTRAC, Bengaluru; science data through ISSDC"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "proposal_based",
+          "level": 2,
+          "label": {
+            "bn": "কারা ব্যবহার করতে পারেন",
+            "en": "Who can use it"
+          },
+          "value": {
+            "bn": "প্রস্তাব-ভিত্তিক মানমন্দির; পর্যবেক্ষণের সময় দেশি-বিদেশি সব ব্যবহারকারীর জন্য খোলা",
+            "en": "A proposal-based observatory; observing time is open to national and international users"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "asc",
+          "level": 3,
+          "label": {
+            "bn": "অ্যাস্ট্রোস্যাট সাপোর্ট সেল",
+            "en": "AstroSat Support Cell"
+          },
+          "value": {
+            "bn": "পুনের IUCAA-তে স্থাপিত",
+            "en": "Set up at IUCAA, Pune"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "users",
+          "level": 3,
+          "label": {
+            "bn": "নিবন্ধিত ব্যবহারকারী",
+            "en": "Registered users"
+          },
+          "value": {
+            "bn": "৫৭টি দেশের প্রায় ৩৪০০ জন; ভারতের ১৩২টি বিশ্ববিদ্যালয়ে জ্যোতিঃপদার্থবিদ্যা গবেষণা পৌঁছেছে; ব্যবহারকারীদের প্রায় অর্ধেক ভারতীয়",
+            "en": "About 3400 from 57 countries; research reached 132 Indian universities; about half the users are Indian"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2025-09-28",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "decade",
+          "level": 2,
+          "label": {
+            "bn": "এক দশক পূর্তি",
+            "en": "A decade in orbit"
+          },
+          "value": {
+            "bn": "২৮ সেপ্টেম্বর ২০২৫-এ সফল পরিচালনার দশ বছর পূর্ণ; নকশার আয়ু অনেক আগেই ছাড়িয়ে গেছে",
+            "en": "Completed ten years of operation on 28 September 2025, far beyond its design life"
+          },
+          "claims": [
+            "c02",
+            "c23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discoveries",
+      "title": {
+        "bn": "উল্লেখযোগ্য আবিষ্কার",
+        "en": "Notable discoveries"
+      },
+      "items": [
+        {
+          "id": "far_uv_galaxy",
+          "level": 2,
+          "label": {
+            "bn": "সুদূর ছায়াপথের অতিবেগুনি আলো",
+            "en": "Far-UV light from a distant galaxy"
+          },
+          "value": {
+            "bn": "প্রায় ৯৩০ কোটি (৯.৩ বিলিয়ন) আলোকবর্ষ দূরের ছায়াপথ AUDFs01 থেকে দূর-অতিবেগুনি ফোটন প্রথম শনাক্ত (UVIT)",
+            "en": "First detection of far-UV photons from the galaxy AUDFs01, 9.3 billion light years away (UVIT)"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "crab_polarisation",
+          "level": 3,
+          "label": {
+            "bn": "ক্র্যাব পালসারে এক্স-রে পোলারাইজেশন",
+            "en": "X-ray polarisation in the Crab pulsar"
+          },
+          "value": {
+            "bn": "CZTI প্রথমবার ক্র্যাব পালসারের 'অফ-পালস' অংশ থেকে এক্স-রে পোলারাইজেশন আবিষ্কার করে",
+            "en": "CZTI found X-ray polarisation from the off-pulse region of the Crab pulsar for the first time"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "andromeda",
+          "level": 3,
+          "label": {
+            "bn": "অ্যান্ড্রোমিডা (M31) সমীক্ষা",
+            "en": "Andromeda (M31) survey"
+          },
+          "value": {
+            "bn": "UVIT-এর গভীর সমীক্ষায় M31-এর কেন্দ্রের বাইরে স্ফীত অংশে (bulge) তরুণ মেইন-সিকোয়েন্স নক্ষত্র প্রথম শনাক্ত",
+            "en": "A deep UVIT survey first detected young main-sequence stars in M31's bulge outside the nucleus"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "first_result",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম বড় সমাধান",
+            "en": "First big result"
+          },
+          "value": {
+            "bn": "অতিবেগুনি ও অবলোহিত দুই আলোতেই অস্বাভাবিক উজ্জ্বল এক লোহিত দানব নক্ষত্রের দুই দশকের পুরোনো ধাঁধার সমাধান",
+            "en": "Solved a two-decade-old puzzle of a red giant unusually bright in both UV and infrared"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "black_hole_spin",
+          "level": 3,
+          "label": {
+            "bn": "ঘূর্ণায়মান কৃষ্ণগহ্বর",
+            "en": "Spinning black hole"
+          },
+          "value": {
+            "bn": "LAXPC ও SXT-এর পর্যবেক্ষণে 4U 1630-17 যুগ্ম ব্যবস্থার কৃষ্ণগহ্বর প্রায় সর্বোচ্চ সম্ভাব্য বেগে ঘুরছে বলে দেখা যায়",
+            "en": "LAXPC and SXT found the black hole in the binary 4U 1630-17 spinning close to the maximum possible rate"
+          },
+          "claims": [
+            "c28"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "'জ্যোতির্বিজ্ঞানের প্রথম নিবেদিত মহাকাশ মানমন্দির' আর 'প্রথম বহু-তরঙ্গদৈর্ঘ্য মহাকাশ মানমন্দির', দুটি বিশেষণই অ্যাস্ট্রোস্যাটের।"
+      },
+      {
+        "bn": "উৎক্ষেপণ যান PSLV-C30 (XL), প্রথম উৎক্ষেপণ মঞ্চ থেকে; সঙ্গে ছিল বিদেশি গ্রাহকদের ৬টি উপগ্রহ।"
+      },
+      {
+        "bn": "৫টি যন্ত্রের মধ্যে UVIT IIA-র, LAXPC-CZTI-SXT তিনটিই TIFR-এর, SSM ইসরোর।"
+      },
+      {
+        "bn": "কক্ষপথ ৬৫০ কিমি, নতি মাত্র ৬°: নিম্ন-নতির কক্ষপথ, মেরু কক্ষপথ নয়।"
+      }
+    ],
+    "memory": {
+      "bn": "২৮-৯-১৫, PSLV-C30, ৬৫০ কিমি / ৬°। পাঁচ যন্ত্র: 'U-L-C-S-S' = UVIT, LAXPC, CZTI, SXT, SSM।"
+    },
+    "quick": [
+      {
+        "bn": "ভারতের প্রথম বহু-তরঙ্গদৈর্ঘ্য মহাকাশ মানমন্দির"
+      },
+      {
+        "bn": "উৎক্ষেপণ: ২৮ সেপ্টেম্বর ২০১৫, PSLV-C30"
+      },
+      {
+        "bn": "দূর-অতিবেগুনি থেকে গামা রশ্মি পর্যন্ত একসঙ্গে পর্যবেক্ষণ"
+      },
+      {
+        "bn": "পরিচালনা: ISTRAC, বেঙ্গালুরু; সাপোর্ট সেল: IUCAA, পুনে"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "AstroSat is India’s first dedicated Space Astronomy Observatory launched into a 650-km, 6° inclination orbit on September 28, 2015, with a lift-off mass of 1515 kg, by PSLV-C30 (XL) rocket from Satish Dhawan Space Centre Sriharikota."
+    },
+    {
+      "id": "c02",
+      "source": "s3",
+      "quote": "On September 28, 2025 AstroSat ( https://www.isro.gov.in/AstroSat.html ) India’s first multi wavelength space observatory dedicated for astronomy, completed a decade filled with groundbreaking discoveries and dedicated service to the global scientific community."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "PSLV-C30 successfully launched from First Launch Pad (FLP) of Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Mission operations centre at ISTRAC Bengaluru manages the task of operating AstroSat, as celestial objects space observatory in a low inclination Earth orbit and provides all scientific data to user community through International Space Science Data Centre(ISSDC)."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "India’s Polar Satellite Launch Vehicle, in its thirty first flight (PSLV-C30), launches 1513 kg AstroSat into a 650 km orbit of 6 deg inclination to the equator."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "PSLV-C30 is the tenth flight of PSLV in its 'XL' Configuration."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Along with AstroSat, six satellites from international customers viz., 76 kg LAPAN-A2 of Indonesia, 14 kg NLS-14 (Ev9) of Canada and four identical LEMUR satellites of USA together weighing about 28 kg – launched in this PSLV flight."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "The total payload weight of PSLV-C30 is 1631 kg."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "AstroSat carries a total of five scientific payloads enabling imaging, studying temporal and spectral properties of galactic and extra- galactic cosmic sources in a wide range of wavelengths on a common platform."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "The unique feature of this observatory is its capability for carrying out broad band simultaneous multi-wavelength observation going from far ultra violet to gamma rays."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Ultra Violet Imaging Telescope (UVIT), developed by IIA, consist of two identical telescopes of aperture 380 mm."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Large Area X-ray Proportional Counter (LAXPC), developed by TIFR has three identical gas detectors."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Cadmium–Zinc–Telluride Imager (CZTI), developed by TIFR works in 20–100 keV. The imaging capability is achieved with coded mask. CZTI also has the capability of making X-ray polarization measurements."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Soft X-ray Telescope (SXT), developed by TIFR, uses X-ray reflecting mirrors and an X-ray CCD for imaging and spectral studies in 0.3–8 keV."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Scanning Sky Monitor (SSM) developed by ISRO is an all sky monitor for detecting and monitoring transient sources and for follow-up studies of known X-ray sources in 2.5–10 keV region."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Scanning Sky Monitor (SSM) Payload onboard AstroSat made Operational – October 12th, 2015"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "ISRO enabled Indian academic institutions Tata Institute of Fundamental Research (TIFR) Mumbai, Indian Institute of Astrophysics (IIA) Bangalore, Inter University Centre for Astronomy &Astrophysics (IUCAA) Pune and Physical research laboratory (PRL) Ahmedabad"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "UVIT and SXT also collaborated with Canadian Space Agency (CSA) and University of Leicester, UK respectively making AstroSat a true international collaboration effort."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "AstroSat is operated as a proposal based observatory."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "The observations time is open to national and international users."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "AstroSat Support Cell (ASC) has been Set up at IUCAA, Pune"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "AstroSat has a registered userbase close to 3400 from 57 countries world over from countries like US to Afghanistan and Angola. Within India, AstroSat has helped popularize space science, bringing astrophysics research into 132 Indian universities . About half of the observatory's users are Indian scientists and students, fostering a new generation of astronomers."
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "Though AstroSat has far exceeded its design life, all the five scientific experiments onboard AstroSat are working satisfactorily"
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "This is the first detection of a FUV photons from Lyman Alpha emitting galaxy AUDFs01 at a distance of 9.3 billion light years (redshift z=1.42)."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "For the first time, CZTI discovered X-ray polarization from the off-pulse region of Crab pulsar."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "Deep survey of M31 galaxy, popularly known as Andromeda galaxy with UVIT led to the first detection of young main-sequence stars in the bulge of M31 outside the nucleus."
+    },
+    {
+      "id": "c27",
+      "source": "s3",
+      "quote": "AstroSat began its scientific journey by solving a two decade old puzzle involving a red giant star unusually bright in both ultraviolet (UV) light and Infrared."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "LAXPC and SXT observations of 4U 1630-17 found that the blackhole in the binary is rotating at a speed close to the maximum possible speed of spin."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Astrosat",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Astrosat_Spacecraft.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "PSLV-C30/AstroSat Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_PSLV_C30_AstroSat.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Celebrating a Decade of India's first Astronomy Observatory AstroSat (28 September 2025)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/celebrating_decade_Indias_first_Astronomy_Observatory_AstroSat.html",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: UVIT 'best resolution operational today' (undated record); 'operational' status (changing). Mass differs across ISRO pages (1515 kg vs 1513 kg) and is shown in the item note. User count dated as_of 2025-09-28."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

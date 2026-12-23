@@ -1,0 +1,348 @@
+{
+  "id": "keoladeo",
+  "section": "wildlife",
+  "kind": "national_park",
+  "order": 14,
+  "status": "PUBLISHED",
+  "name": { "bn": "কেওলাদেও জাতীয় উদ্যান", "en": "Keoladeo National Park" },
+  "summary": {
+    "bn": "রাজস্থানের ভরতপুরে কেওলাদেও (ঘানা) জাতীয় উদ্যান: একসময় মহারাজার হাঁস-শিকারের এলাকা, চিলিকার সঙ্গে ভারতের প্রথম রামসার স্থল, ১৯৮৫-র বিশ্ব ঐতিহ্যস্থল। পাখির বৈচিত্র্য, সাইবেরীয় সারসের শীতের আবাস, আর জলসংকট ও তার প্রতিকার।",
+    "en": "Keoladeo (Ghana) National Park at Bharatpur, Rajasthan: a former royal duck-shooting preserve, one of India's first two Ramsar sites with Chilika and a 1985 World Heritage site; its birds, the Siberian crane, and the water crisis."
+  },
+  "tags": ["keoladeo", "bharatpur", "rajasthan", "ramsar", "world_heritage", "siberian_crane"],
+  "images": [{
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Amidst_the_blue.jpg/500px-Amidst_the_blue.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amidst_the_blue.jpg",
+    "alt": { "bn": "কেওলাদেও পাখি অভয়ারণ্যে বন্যপ্রাণ" },
+    "caption": { "bn": "রাজস্থানের ভরতপুরের কেওলাদেও পাখি অভয়ারণ্যে বন্যপ্রাণ।" },
+    "credit": "Artsyaesthetic",
+    "license": "CC0"
+  }],
+  "groups": [
+    {
+      "id": "identity",
+      "title": { "bn": "পরিচয় ও মর্যাদা", "en": "Identity and status" },
+      "items": [
+        {
+          "id": "world_heritage", "level": 1,
+          "label": { "bn": "বিশ্ব ঐতিহ্যস্থল", "en": "World Heritage site" },
+          "value": { "bn": "১৯৮৫ সালে, রাজস্থান, প্রাকৃতিক শ্রেণিতে", "en": "Inscribed in 1985, Rajasthan, natural category" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "why_heritage", "level": 1,
+          "label": { "bn": "কেন বিশ্ব ঐতিহ্য", "en": "Why it is World Heritage" },
+          "value": {
+            "bn": "মহারাজাদের প্রাক্তন হাঁস-শিকারের সংরক্ষিত এলাকা; আফগানিস্তান, তুর্কমেনিস্তান, চিন ও সাইবেরিয়া থেকে আসা বিপুল জলচর পাখির অন্যতম প্রধান শীতকালীন আবাস",
+            "en": "A former duck-hunting reserve of the Maharajas; one of the major wintering areas for aquatic birds from Afghanistan, Turkmenistan, China and Siberia"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "first_ramsar", "level": 1,
+          "label": { "bn": "ভারতের প্রথম রামসার স্থল", "en": "India's first Ramsar site" },
+          "value": { "bn": "১ অক্টোবর ১৯৮১: ওড়িশার চিলিকা হ্রদের সঙ্গে ভারতের প্রথম দুটি রামসার স্থলের একটি", "en": "1 October 1981: with Chilika Lake in Odisha, one of India's first two Ramsar sites" },
+          "claims": ["c03", "c04"]
+        },
+        {
+          "id": "waterfowl_habitat", "level": 2,
+          "label": { "bn": "রামসারে কী হিসেবে সুরক্ষিত", "en": "Protected under Ramsar as" },
+          "value": { "bn": "রামসার কনভেনশনের অধীনে জলচর পাখির (ওয়াটার-ফাউল) বাসস্থান হিসেবে সুরক্ষিত", "en": "A water-fowl habitat protected under the Ramsar Convention" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "royal_past", "level": 2,
+          "label": { "bn": "রাজকীয় অতীত ও পাখিরালয়", "en": "Royal past and bird sanctuary" },
+          "value": { "bn": "আগে ভরতপুরের মহারাজার ব্যক্তিগত হাঁস-শিকারের সংরক্ষিত এলাকা; ১৩ মার্চ ১৯৫৬ পাখিরালয় (বার্ড স্যাংচুয়ারি) ঘোষিত", "en": "Once the private duck-shooting preserve of the Maharaja of Bharatpur; designated a bird sanctuary on 13 March 1956" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "area", "level": 2,
+          "label": { "bn": "আয়তন ও জলাভূমির জন্ম", "en": "Area and origin of the marshes" },
+          "value": { "bn": "২,৮৭৩ হেক্টর (২৮.৭৩ বর্গ কিমি); গাঙ্গেয় সমভূমিতে সমতল, টুকরো টুকরো জলাভূমি, ১৮৫০ সালে কৃত্রিমভাবে তৈরি", "en": "2,873 hectares (28.73 sq km) of flat patchwork marshes in the Gangetic plain, artificially created in 1850" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "ghana", "level": 2,
+          "label": { "bn": "'ঘানা' নাম কেন", "en": "Why 'Ghana'" },
+          "value": { "bn": "আধা-শুষ্ক অঞ্চলে এই উদ্যানই একমাত্র ঘন গাছপালার এলাকা; তাই একে 'ঘানা' বলা হয়, অর্থ 'ঘন ঝোপ' (thicket)", "en": "In a semi-arid region it is the only area with much vegetation, hence 'Ghana', meaning 'thicket'" },
+          "claims": ["c08", "c15"]
+        },
+        {
+          "id": "wetland_category", "level": 3,
+          "label": { "bn": "জলাভূমির কোন শ্রেণিতে", "en": "Which wetland category" },
+          "value": { "bn": "ভারতের জলাভূমির আটটি শ্রেণির তৃতীয়টি: গুজরাট থেকে পূর্বে রাজস্থান (কেওলাদেও) ও মধ্যপ্রদেশ পর্যন্ত মিঠে জলের হ্রদ ও জলাধার", "en": "Category (iii) of India's eight wetland groups: freshwater lakes and reservoirs from Gujarat eastwards through Rajasthan (Keoladeo) and Madhya Pradesh" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "birds",
+      "title": { "bn": "পাখি ও প্রাণী", "en": "Birds and animals" },
+      "items": [
+        {
+          "id": "bird_species", "level": 1,
+          "label": { "bn": "পাখির প্রজাতি", "en": "Bird species" },
+          "value": { "bn": "প্রায় ৩৬৪ প্রজাতির পাখি নথিভুক্ত, বিরল সাইবেরীয় সারস সমেত", "en": "Some 364 bird species recorded, including the rare Siberian crane" },
+          "claims": ["c02"],
+          "as_of": "2024-07-18", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "breeding", "level": 2,
+          "label": { "bn": "প্রজনন ও শীতের আবাস", "en": "Breeding and wintering" },
+          "value": { "bn": "গাঙ্গেয় সমভূমিতে অবস্থানের জন্য বক (হেরন), স্টর্ক ও পানকৌড়ির অতুলনীয় প্রজননস্থল; বহু পরিযায়ী হাঁসের গুরুত্বপূর্ণ শীতকালীন আবাস", "en": "Its Gangetic-plain location makes it an unrivalled breeding site for herons, storks and cormorants and an important wintering ground for migrant ducks" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "threatened_birds", "level": 3,
+          "label": { "bn": "বিপন্ন পাখি", "en": "Threatened birds" },
+          "value": { "bn": "ডালমেশিয়ান পেলিকান, স্পট-বিল্‌ড পেলিকান, লেসার ও গ্রেটার অ্যাডজুট্যান্ট, বেয়ারের পোচার্ড, সিনেরিয়াস শকুন", "en": "Dalmatian pelican, spot-billed pelican, lesser and greater adjutants, Baer's pochard, cinereous vulture" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "mammals", "level": 3,
+          "label": { "bn": "স্তন্যপায়ী", "en": "Mammals" },
+          "value": { "bn": "প্রাইমেট; ছোট মাংসাশী যেমন বেঙ্গল ফক্স, শিয়াল; খুরওয়ালা প্রাণী যেমন কৃষ্ণসার (ব্ল্যাকবাক), চিতল", "en": "Primates; small carnivores such as Bengal fox and jackal; ungulates such as blackbuck and chital" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "ramsar_tag", "level": 2,
+          "label": { "bn": "রামসার সূচিতে বৈশিষ্ট্য", "en": "Feature in the Ramsar list" },
+          "value": { "bn": "জলচর পাখি; সাইবেরীয় সারসের ঐতিহাসিক শীতকালীন আবাস", "en": "Waterbirds; historic wintering ground of the Siberian crane" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "rajasthan_ramsar", "level": 3,
+          "label": { "bn": "রাজস্থানের অন্য রামসার স্থল", "en": "Other Ramsar sites in Rajasthan" },
+          "value": { "bn": "সম্ভর হ্রদ (বিশাল অন্তর্দেশীয় লবণাক্ত হ্রদ; ফ্ল্যামিঙ্গো), মেনার জলাভূমি-গুচ্ছ, খীচন জলাভূমি (ডেমোইসেল সারসের শীতের আবাস), সিলিসেড় হ্রদ (আলওয়ারের কাছে জলাধার)", "en": "Sambhar Lake (large inland saline lake; flamingos), Menar Wetland Complex, Khichan Wetland (wintering demoiselle cranes), Siliserh Lake (reservoir near Alwar)" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "monitoring", "level": 3,
+          "label": { "bn": "পরিযায়ী পাখির নজরদারি", "en": "Monitoring migratory birds" },
+          "value": { "bn": "কেওলাদেওর পরিযায়ী পাখির নজরদারি-গবেষণা করে WII (ওয়াইল্ডলাইফ ইনস্টিটিউট অফ ইন্ডিয়া), BNHS (বম্বে ন্যাচারাল হিস্ট্রি সোসাইটি) ও SACON (সেলিম আলি সেন্টার ফর অরনিথোলজি অ্যান্ড ন্যাচারাল হিস্ট্রি); কেন্দ্র এদের আর্থিক ও কারিগরি সাহায্য দেয়", "en": "Migratory birds of Keoladeo are monitored by WII, BNHS and SACON, which receive central financial and technical assistance" },
+          "claims": ["c14"]
+        }
+      ]
+    },
+    {
+      "id": "siberian_crane",
+      "title": { "bn": "সাইবেরীয় সারস", "en": "The Siberian crane" },
+      "items": [
+        {
+          "id": "only_wintering", "level": 1,
+          "label": { "bn": "ভারতে একমাত্র শীতের আবাস", "en": "Only wintering ground in India" },
+          "value": { "bn": "১৯৪০-এর দশক থেকে কেওলাদেও ঘানা জাতীয় উদ্যানই ভারতে সাইবেরীয় সারসের একমাত্র জানা শীতকালীন আবাস", "en": "Since the 1940s Keoladeo Ghana National Park has been the only known wintering ground of the Siberian crane in India" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "decline", "level": 2,
+          "label": { "bn": "সংখ্যা কমে যাওয়া", "en": "Decline" },
+          "value": { "bn": "১৯৮৪-৮৫-র শীতে এক দশকের সর্বোচ্চ ৪১টি সারস এসেছিল; তারপর ক্রমশ কমে ১৯৯৩ ও ১৯৯৪-এর শীতে একটিও দেখা যায়নি", "en": "A decade-high 41 birds came in the winter of 1984-85; numbers fell steadily and none were seen in the winters of 1993 and 1994" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "restore", "level": 2,
+          "label": { "bn": "জলাভূমি ফেরানোর চেষ্টা", "en": "Restoring the wetland" },
+          "value": { "bn": "সাইবেরীয় সারসের প্রধান শীতকালীন আবাস কেওলাদেওর জলাভূমি-চরিত্র ফিরিয়ে আনতে সরকার ব্যবস্থা নিচ্ছে", "en": "The government is taking measures to restore the wetland character of Keoladeo, the crane's major wintering site" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "cms_mou", "level": 3,
+          "label": { "bn": "বন কনভেনশনের সমঝোতাপত্র", "en": "MoU under the Bonn Convention" },
+          "value": { "bn": "পরিযায়ী বন্যপ্রাণী কনভেনশন (CMS, বন কনভেনশন)-এর অধীনে সাইবেরীয় সারস সংরক্ষণের সমঝোতাপত্র (MoU) সই হয়েছে: পরিযাণ-পথের দেশগুলির সঙ্গে অংশীদারি, বিপদ কমানো ও জলাভূমি রক্ষা", "en": "An MoU on Conservation of Siberian Cranes under the Convention on Migratory Species (Bonn Convention) builds partnership with countries on the migratory route" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "india_russia", "level": 3,
+          "label": { "bn": "ভারত–রাশিয়া চুক্তি", "en": "India–Russia treaty" },
+          "value": { "bn": "প্রজনন ও শীতকালীন এলাকায় সারসদের সুরক্ষার জন্য ভারত ও রাশিয়ার দ্বিপাক্ষিক চুক্তি", "en": "A bilateral India–Russia treaty to conserve cranes in their breeding and wintering sites" },
+          "claims": ["c17"]
+        }
+      ]
+    },
+    {
+      "id": "water_crisis",
+      "title": { "bn": "জলসংকট ও ব্যবস্থাপনা", "en": "Water crisis and management" },
+      "items": [
+        {
+          "id": "water_source", "level": 2,
+          "label": { "bn": "জল আসে কোথা থেকে", "en": "Where the water comes from" },
+          "value": { "bn": "সাধারণত বছরে দুবার গম্ভীর ও বাণগঙ্গা নদীর প্লাবনের জল; উদ্যানের দক্ষিণে কৃত্রিম বাঁধ 'অজন বাঁধ' (Ajan Bund) এই জল আটকে রাখে", "en": "Floodwater of the Gambhir and Banganga rivers, twice a year, held by the artificial Ajan Bund south of the park" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "water_shortage", "level": 1,
+          "label": { "bn": "পাখি কমার প্রধান কারণ", "en": "Main reason birds declined" },
+          "value": { "bn": "জলের অভাব; প্রধান জল-উৎস অস্থায়ী জলাধার অজন বাঁধ, যা গম্ভীর নদী থেকে জল পায়; গম্ভীরের ওপর পাঁচনা বাঁধ সমস্যা বাড়িয়েছে", "en": "Shortage of water; the main source, the temporary Ajan dam, is fed by the Gambhir, and the Panchana dam across the Gambhir worsened matters" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "panchana", "level": 3,
+          "label": { "bn": "পাঁচনা বাঁধ", "en": "Panchana dam" },
+          "value": { "bn": "করৌলি জেলায় পাঁচনা বাঁধে গম্ভীর নদীর জল ধরে রাখায় অজন বাঁধে জলের জোগান আরও কমেছে", "en": "Harnessing the Gambhir at Panchana dam in Karauli district further cut the supply to the Ajan dam" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "prosopis", "level": 2,
+          "label": { "bn": "আগ্রাসী আগাছা", "en": "Invasive weed" },
+          "value": { "bn": "প্রোসোপিস জুলিফ্লোরা গোটা উদ্যানে ছড়িয়ে বনভূমি, তৃণভূমি ও হ্রদের বাসস্থানের ক্ষতি করেছে", "en": "Prosopis juliflora has invaded the whole park, harming woodland, grassland and lake habitats" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "feral_cattle", "level": 3,
+          "label": { "bn": "মালিকহীন গবাদি পশু", "en": "Feral cattle" },
+          "value": { "bn": "মালিকহীন (ফেরাল) গবাদি পশু তৃণভোজীদের চারণভূমিতে চাপ বাড়ায় ও প্রাণীদের মধ্যে কিছু রোগ ছড়ায়", "en": "Feral cattle pressure the herbivores' feeding grounds and spread some cattle diseases to the animals" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "grazing_ban", "level": 3,
+          "label": { "bn": "পশুচারণ নিষেধ", "en": "Grazing ban" },
+          "value": { "bn": "বন্যপ্রাণ (সুরক্ষা) আইন, ১৯৭২-এর বিধান অনুযায়ী ১৯৮২-তে উদ্যানের ভিতরে গবাদি পশুচারণ নিষিদ্ধ হয়", "en": "Livestock grazing inside the park was banned in 1982 under the Wild Life (Protection) Act, 1972" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "chiksana_govardhan", "level": 3,
+          "label": { "bn": "চিকসানা খাল ও গোবর্ধন ড্রেন", "en": "Chiksana canal and Govardhan drain" },
+          "value": { "bn": "রাজ্য সরকার চিকসানা খাল প্রকল্প শেষ করেছে (প্রায় ২০০ মিলিয়ন ঘনফুট জল); গোবর্ধন ড্রেন প্রকল্পে যমুনার বন্যার জল ঘুরিয়ে এনে জুলাই–সেপ্টেম্বরের ঘাটতি মেটানোর পরিকল্পনা", "en": "The state completed the Chiksana canal project (about 200 million cubic feet); the Govardhan drain project plans to divert Yamuna floodwater to meet the July–September deficit" },
+          "note": { "bn": "২০১০ সালের সরকারি বিবরণ অনুযায়ী অবস্থা", "en": "Status as described in 2010" },
+          "claims": ["c25", "c26"]
+        },
+        {
+          "id": "chambal", "level": 3,
+          "label": { "bn": "চম্বল–ধোলপুর–ভরতপুর প্রকল্প", "en": "Chambal–Dholpur–Bharatpur project" },
+          "value": { "bn": "মূলত ভরতপুরের মানুষের পানীয় জলের প্রকল্প; ভারতীয় বন্যপ্রাণ পর্ষদের শর্তে নির্দিষ্ট পরিমাণ জল উদ্যানকে দিতে হবে; চম্বলের জল দুটি পাম্পিং স্টেশন হয়ে ৮ কিমি পাইপলাইনে উদ্যানে আনার পরিকল্পনা", "en": "Mainly a drinking-water project for Bharatpur; under Indian Board of Wildlife conditions some water must go to the park, brought from the Chambal by an 8-km pipeline" },
+          "note": { "bn": "২০১০ সালের সরকারি বিবরণ অনুযায়ী অবস্থা", "en": "Status as described in 2010" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "wh_programme", "level": 3,
+          "label": { "bn": "ইউনেস্কো জীববৈচিত্র্য কর্মসূচি", "en": "UNESCO biodiversity programme" },
+          "value": { "bn": "'ওয়ার্ল্ড হেরিটেজ বায়োডাইভার্সিটি প্রোগ্রাম ফর ইন্ডিয়া': ইউনেস্কো ও ইউনাইটেড নেশনস ফাউন্ডেশনের (UNF) অনুদান থেকে, ১০ বছরের দুই পর্যায়ের প্রকল্প, চারটি বিশ্ব ঐতিহ্যস্থলে: কাজিরাঙ্গা, মানস, নন্দাদেবী ও কেওলাদেও", "en": "The World Heritage Biodiversity Programme for India, from a UNESCO and UN Foundation grant: a 10-year, two-phase project in Kaziranga, Manas, Nanda Devi and Keoladeo" },
+          "claims": ["c28"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "রামসার আগে (১৯৮১), বিশ্ব ঐতিহ্য পরে (১৯৮৫); ভারতের প্রথম দুটি রামসার স্থল চিলিকা ও কেওলাদেও।" },
+      { "bn": "১৯৮৫-তে তিনটি প্রাকৃতিক বিশ্ব ঐতিহ্য: কাজিরাঙ্গা ও মানস (অসম) এবং কেওলাদেও (রাজস্থান)।" },
+      { "bn": "কেওলাদেও সাইবেরীয় সারসের জন্য বিখ্যাত; খীচন জলাভূমি ডেমোইসেল সারসের জন্য; দুটিই রাজস্থানে, গুলিয়ে ফেলো না।" },
+      { "bn": "'ঘানা' মানে ঘন ঝোপ (thicket), আফ্রিকার দেশ নয়।" },
+      { "bn": "জলাভূমিটি প্রাকৃতিক নয়, ১৮৫০-এ কৃত্রিমভাবে তৈরি; জল আসে গম্ভীর ও বাণগঙ্গা থেকে, অজন বাঁধ হয়ে।" }
+    ],
+    "memory": { "bn": "'৫৬-৮১-৮৫': ১৯৫৬ পাখিরালয়, ১৯৮১ রামসার, ১৯৮৫ বিশ্ব ঐতিহ্য।" },
+    "quick": [
+      { "bn": "অবস্থান: ভরতপুর, রাজস্থান" },
+      { "bn": "রামসার: ১ অক্টোবর ১৯৮১ (চিলিকার সঙ্গে প্রথম)" },
+      { "bn": "বিশ্ব ঐতিহ্য: ১৯৮৫ (প্রাকৃতিক)" },
+      { "bn": "পাখি: প্রায় ৩৬৪ প্রজাতি" },
+      { "bn": "বিখ্যাত শীতের অতিথি: সাইবেরীয় সারস" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" }
+    ],
+    "facts": ["GK-GEO-013"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s2", "page": "p. 5", "quote": "1985 Kaziranga National Park Assam Natural 1985 Keoladeo National Park Rajasthan Natural 1985 Manas Wildlife Sanctuary Assam Natural" },
+    { "id": "c02", "source": "s1", "page": "p. 6", "quote": "This former duck-hunting reserve of the Maharajas is one of the major wintering areas for large numbers of aquatic birds from Afghanistan, Turkmenistan, China and Siberia. Some 364 species of birds, including the rare Siberian crane, have been recorded in the park." },
+    { "id": "c03", "source": "s3", "quote": "Chilika Lake in Odisha and Keoladeo National Park in Rajasthan became India’s first Ramsar Sites on 1 October 1981." },
+    { "id": "c04", "source": "s5", "quote": "It was also notified as Ramsar Site in October 1981." },
+    { "id": "c05", "source": "s4", "page": "p. 45", "quote": "Two sites — Chilika Lake (Odisha) and Keoladeo National Park (Bharatpur) are protected as water-fowl habitats under the Convention of Wetlands of International Importance (Ramsar Convention)." },
+    { "id": "c06", "source": "s5", "quote": "a World Heritage Site which was previously the private duck shooting preserve of the Maharaja of Bharatpur , designated as bird sanctuary on 13 March 1956" },
+    { "id": "c07", "source": "s5", "quote": "Keoladeo National Park consists of an area of 2873 hectare (28.73 sq.kms ) . It has flat patchwork marshes in the Gangetic plain , artificially created in 1850." },
+    { "id": "c08", "source": "s5", "quote": "In a semi-arid biotype, the park is the only area with much vegetation, hence the term ‘ Ghana ’ meaning ‘thicket’ is also used for it." },
+    { "id": "c09", "source": "s4", "page": "p. 45", "quote": "(iii) freshwater lakes and reservoirs from Gujarat eastwards through Rajasthan (Keoladeo National Park) and Madhya Pradesh;" },
+    { "id": "c10", "source": "s5", "quote": "The park’s location in the Gangetic Plain makes it an unrivalled breeding site for herons, storks and cormorants and an important wintering ground for large number of migrant ducks." },
+    { "id": "c11", "source": "s5", "quote": "Several other threatened avifauna species are also found, including Dalmatian pelican, spot–billed pelican, lesser and greater adjutants, Baer’s pochard , cinereous vulture." },
+    { "id": "c12", "source": "s5", "quote": "In addition to birds, both migratory and resident, the Park has a population of primates, small carnivores like Bengal Fox, Jackal, etc and ungulates like blackbuck, Chital etc." },
+    { "id": "c13", "source": "s3", "quote": "Rajasthan Keoladeo National Park Waterbirds; historic wintering ground of Siberian crane Sambhar Lake Large inland saline lake; flamingos Menar Wetland Complex Community-protected village wetlands; migratory birds Khichan Wetland Wintering demoiselle cranes; community conservation Siliserh Lake Reservoir near Alwar; wetland biodiversity" },
+    { "id": "c14", "source": "s7", "quote": "The Government of India is providing financial and technical assistance to specialized institutions like Salim Ali Centre for Ornithology and Natural History (SACON), Wildlife Institute of India (WII), Bombay Natural History Society (BNHS) etc. for conducting various studies for monitoring populations of important bird species and their habitat. The important studies relating to status of birds, including migratory birds, and their habitats in India are: 1. Monitoring migratory birds of Keoladeo National Park, Bharatpur by WII, BNHS and SACON" },
+    { "id": "c15", "source": "s6", "quote": "Keoladeo Ghana National Park, Bharatpur in Rajasthan has been the only known wintering grounds for Siberian Crane in India since 1940s." },
+    { "id": "c16", "source": "s5", "quote": "During the winter of 1984-85, a decade-high total of 41 birds had visited the Park. However, the numbers have been steadily decreasing and in the winter of 1993 and 1994, none were observed." },
+    { "id": "c17", "source": "s6", "quote": "The Minister stated that the Government has taken following steps to ensure the migration of Siberian Cranes to India: (i) A Memorandum of Understanding (MOU) on Conservation of Siberian Cranes under the auspices of the Convention on Migratory Species of wild animals (Bonn Convention) has been signed to develop partnership with other countries along the migratory route of the species in Asia to help reduce threats for Siberian Cranes and preserve wetland sites required for their migration to India. (ii) Governments of India and Russia have signed a bilateral treaty to conserve cranes and ensure their safety in the breeding and wintering sites." },
+    { "id": "c18", "source": "s6", "quote": "(iii) The Government is taking necessary measures to restore the wetland character of Keoladeo National Park, which is the major wintering site of Siberian Crane." },
+    { "id": "c19", "source": "s5", "quote": "Normally, water is fed into the marshes twice a year from inundations of the Gambhir and Banganga rivers, which are impounded on arable land by means of a artificial dam called Ajan Bund, to the south of the park." },
+    { "id": "c20", "source": "s5", "quote": "One of the most important reasons for the decrease in the number of migratory birds visiting Keoladeo National Park is the shortage of water in the park. The main sources of water to the park are a temporary reservoir, viz , the Ajan dam that gets water from the River Gambhir . The construction of Panchana dam across the river Gambhir has added to the misery." },
+    { "id": "c21", "source": "s5", "quote": "With harnessing of river Gambhir at Panchana dam in district Karauli , the water supply to Ajan dam has been further curtailed." },
+    { "id": "c22", "source": "s5", "quote": "Prosopis juliflora , an obnoxious weed has invaded the entire park and this has adversely affected the habitat of woodland, grassland and lakes." },
+    { "id": "c23", "source": "s5", "quote": "Further, the presence of feral, i.e. undomesticated cattle also poses a management problem to the park. Feral cattle generate biotic pressure over the feeding ground of herbivores and these also become a cause of spreading/transmission of certain cattle diseases to the animals." },
+    { "id": "c24", "source": "s8", "quote": "As per the provision of the Wild life ( Protection) Act, 1972, grazing of livestocks inside the Keoladeo Ghana NP was banned in 1982" },
+    { "id": "c25", "source": "s5", "quote": "Firstly, the State Government has completed the Chiksana canal project which would provide about 200 million cubic feet of water to the Park." },
+    { "id": "c26", "source": "s5", "quote": "The Project envisages channelisation of water from Govardhan drain and is expected to meet water deficit in the park during July-September months. The park will get water through diversion and lifting of floodwater of Yamuna River ." },
+    { "id": "c27", "source": "s5", "quote": "Chambal - Dholpur - Bharatpur Water Supply Project This is basically a Public Health Engineering (PHE) drinking water project for people of Bharatpur . As per the conditions laid down by the Indian Board of Wildlife certain quantity of water is to be made available to the Park. Under this project the Chambal water will be brought to this park through an 8- km, long pipeline after pumping at two stations." },
+    { "id": "c28", "source": "s5", "quote": "An externally aided project has been undertaken titled “World Heritage Bio-diversity Programme for India : Building Partnerships to Support UNESCO’s World Heritage programme ’. The project is an outcome of a planning grant received from the UNESCO & United Nation Foundation (UNF) and was developed under the guidance of Project Steering Committee. The total period of the project is 10 years with two phases, viz , Phase-I four years and Phase –II of six years. The project is to be undertaken in four world Heritage Sites of India, Kaziranga National Park , Manas National Park , Nanda Devi National Park , and Keoladeo National Park ." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "UNESCO World Heritage Sites: Preserving Legacy and Cultural Treasures (PIB explainer, Ministry of Culture, 18 July 2024)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jul/doc2024718350501.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Turning the Wheel of Heritage: Sarnath's Path to the World Heritage List (PIB backgrounder, 26 August 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9701_20260826_11583001.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance (PIB backgrounder, 25 October 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Keoladeo National Park – Engulfed by Water Crisis (PIB feature, Ministry of Environment and Forests, 11 February 2010)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=57791",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Migration of Siberian Cranes to India (PIB, reply in Rajya Sabha, 8 May 2012)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=83324",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Protection of Migratory Birds (PIB, Ministry of Environment and Forests, 28 November 2011)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=77741",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "Salient Features of some prominent wetlands of India identified under National Wetland Conservation Programme (PIB, 8 August 2007)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=29706",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the national-park date (10 March 1982 vs 26 August 1981 in two PIB texts), the Siberian crane population label (western vs central), the last-sighting year (2000-01 vs 2001-02), 375 vs 364 bird species, and the 2010 water-volume figures (internally inconsistent)."},
+  "bengali_review": { "status": "PENDING" }
+}

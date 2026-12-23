@@ -1,0 +1,413 @@
+{
+  "id": "biosphere_reserves",
+  "section": "wildlife",
+  "kind": "topic",
+  "order": 9,
+  "status": "PUBLISHED",
+  "name": { "bn": "ভারতের জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)", "en": "Biosphere reserves of India" },
+  "summary": {
+    "bn": "জীবমণ্ডল সংরক্ষিত এলাকা কী, ইউনেস্কোর MAB কর্মসূচি, কোর-বাফার-ট্রানজিশন অঞ্চল, ভারতের ১৮টি বায়োস্ফিয়ার রিজার্ভের রাজ্য, ঘোষণার বছর ও আয়তন, ইউনেস্কো তালিকাভুক্ত ১৩টি এবং কেন্দ্রের অর্থসাহায্য।",
+    "en": "What a biosphere reserve is, UNESCO's MAB programme, core-buffer-transition zones, India's 18 reserves with states, years and areas, the 13 in UNESCO's network and central funding."
+  },
+  "tags": ["biosphere_reserves", "mab", "unesco"],
+  "images": [{
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pic_from_Lamb%27s_Rock.jpg/960px-Pic_from_Lamb%27s_Rock.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pic_from_Lamb%27s_Rock.jpg",
+    "alt": { "bn": "তামিলনাড়ুর নীলগিরি অঞ্চলে ল্যাম্বস রক থেকে দেখা দৃশ্য" },
+    "caption": { "bn": "নীলগিরি বায়োস্ফিয়ার রিজার্ভের পশ্চিমঘাট অঞ্চল থেকে দৃশ্য।" },
+    "credit": "Vpad236",
+    "license": "CC BY-SA 4.0"
+  }],
+  "groups": [
+    {
+      "id": "concept",
+      "title": { "bn": "ধারণা", "en": "The concept" },
+      "items": [
+        {
+          "id": "definition", "level": 1,
+          "label": { "bn": "সংজ্ঞা", "en": "Definition" },
+          "value": {
+            "bn": "স্থলভাগ ও উপকূলের এক অনন্য ও প্রতিনিধিত্বমূলক বাস্তুতন্ত্র, যা ইউনেস্কোর 'ম্যান অ্যান্ড বায়োস্ফিয়ার' (MAB) কর্মসূচির কাঠামোয় আন্তর্জাতিকভাবে স্বীকৃত",
+            "en": "A unique, representative ecosystem of land and coast, internationally recognised under UNESCO's Man and Biosphere (MAB) Programme"
+          },
+          "claims": ["c01"]
+        },
+        {
+          "id": "purpose", "level": 1,
+          "label": { "bn": "উদ্দেশ্য", "en": "Purpose" },
+          "value": {
+            "bn": "জাতীয় সরকার চিহ্নিত করে জীববৈচিত্র্য সংরক্ষণ ও টেকসই উন্নয়নের জন্য; প্রাকৃতিক বাসস্থান ও বাস্তু-ভারসাম্য রক্ষা এবং জৈব সম্পদের টেকসই ব্যবহার",
+            "en": "Identified by national governments to conserve biodiversity and promote sustainable development and sustainable use of biological resources"
+          },
+          "claims": ["c02"]
+        },
+        {
+          "id": "mab", "level": 2,
+          "label": { "bn": "MAB কর্মসূচি", "en": "MAB Programme" },
+          "value": {
+            "bn": "ইউনেস্কোর 'ম্যান অ্যান্ড দ্য বায়োস্ফিয়ার' কর্মসূচি শুরু ১৯৭১-এ; বায়োস্ফিয়ার রিজার্ভ টেকসই উন্নয়নের 'জীবন্ত পরীক্ষাগার'",
+            "en": "UNESCO's Man and the Biosphere Programme began in 1971; biosphere reserves act as living laboratories for sustainable development"
+          },
+          "claims": ["c03"]
+        },
+        {
+          "id": "vs_parks", "level": 2,
+          "label": { "bn": "জাতীয় উদ্যান-অভয়ারণ্য থেকে তফাত", "en": "How it differs from parks" },
+          "value": {
+            "bn": "জাতীয় উদ্যান ও অভয়ারণ্য মূলত বন্যপ্রাণ আইনে বন্যপ্রাণী ও বাসস্থান রক্ষা করে; বায়োস্ফিয়ার রিজার্ভের দৃষ্টিভঙ্গি আরও চওড়া, সুরক্ষিত বাস্তুতন্ত্রকে আশপাশের জনগোষ্ঠীর সঙ্গে যুক্ত করে",
+            "en": "Parks and sanctuaries mainly protect wildlife under wildlife laws; biosphere reserves take a broader approach that links ecosystems with surrounding communities"
+          },
+          "claims": ["c04"]
+        },
+        {
+          "id": "functions", "level": 2,
+          "label": { "bn": "তিনটি কাজ", "en": "Three functions" },
+          "value": {
+            "bn": "সংরক্ষণ (জীববৈচিত্র্য, জিনসম্পদ, বাস্তুতন্ত্র ও সাংস্কৃতিক বৈচিত্র্য); টেকসই অর্থনৈতিক উন্নয়ন; বৈজ্ঞানিক সহায়তা (গবেষণা, নজরদারি, শিক্ষা ও প্রশিক্ষণ)",
+            "en": "Conservation; sustainable economic development; scientific support through research, monitoring, education and training"
+          },
+          "claims": ["c05"]
+        },
+        {
+          "id": "core", "level": 1,
+          "label": { "bn": "কোর এলাকা", "en": "Core area" },
+          "value": { "bn": "সর্বোচ্চ সুরক্ষা; মানুষের কাজকর্ম কঠোরভাবে সীমিত, কেবল উপযুক্ত গবেষণা ও নজরদারি", "en": "Highest protection; human activity strictly limited to compatible research and monitoring" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "buffer", "level": 1,
+          "label": { "bn": "বাফার অঞ্চল", "en": "Buffer zone" },
+          "value": { "bn": "কোরকে ঘিরে বা লাগোয়া; পরিবেশ-শিক্ষা, বৈজ্ঞানিক গবেষণা ও নিয়ন্ত্রিত ইকো-ট্যুরিজমের মতো সংরক্ষণ-সহায়ক কাজ চলে", "en": "Surrounds or adjoins the core; allows compatible uses such as education, research and regulated ecotourism" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "transition", "level": 1,
+          "label": { "bn": "ট্রানজিশন অঞ্চল", "en": "Transition area" },
+          "value": { "bn": "বসতি, জীবিকা ও টেকসই অর্থনৈতিক কাজ: দায়িত্বশীল কৃষি, টেকসই বনায়ন, ইকো-ট্যুরিজম", "en": "Settlements, livelihoods and sustainable economic activity such as farming, forestry and ecotourism" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "zone_shares", "level": 3,
+          "label": { "bn": "বিশ্বে অঞ্চলের গড় ভাগ", "en": "Average zone shares worldwide" },
+          "value": { "bn": "গড়ে কোর ১৮%, বাফার ৩০%, ট্রানজিশন ৫২%", "en": "On average 18% core, 30% buffer and 52% transition" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "br_day", "level": 1,
+          "label": { "bn": "আন্তর্জাতিক বায়োস্ফিয়ার রিজার্ভ দিবস", "en": "International Day for Biosphere Reserves" },
+          "value": { "bn": "প্রতি বছর ৩ নভেম্বর; ইউনেস্কো ঘোষিত", "en": "3 November every year, proclaimed by UNESCO" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "wnbr_world", "level": 3,
+          "label": { "bn": "বিশ্ব নেটওয়ার্ক", "en": "World network" },
+          "value": {
+            "bn": "ইউনেস্কোর নেটওয়ার্কে ১৪৫টি দেশের ৭৯৭টি বায়োস্ফিয়ার রিজার্ভ; পৃথিবীর স্থলভাগের প্রায় ৫%, অথচ স্থলচর মেরুদণ্ডী প্রজাতি-সমৃদ্ধির ৬০%-এর বেশি এখানে",
+            "en": "797 reserves in 145 countries; about 5% of the land surface but over 60% of terrestrial vertebrate species richness"
+          },
+          "claims": ["c10"],
+          "as_of": "2026-11-02", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": { "bn": "ভারতের নেটওয়ার্ক", "en": "India's network" },
+      "items": [
+        {
+          "id": "count", "level": 1,
+          "label": { "bn": "কয়টি বায়োস্ফিয়ার রিজার্ভ", "en": "How many reserves" },
+          "value": {
+            "bn": "১৮টি বিজ্ঞাপিত বায়োস্ফিয়ার রিজার্ভ, তার ১৩টি ইউনেস্কোর বিশ্ব নেটওয়ার্কে (WNBR); দক্ষিণ এশিয়ায় আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত বায়োস্ফিয়ার রিজার্ভ ভারতেই সবচেয়ে বেশি",
+            "en": "18 notified reserves, 13 in UNESCO's World Network; the most internationally recognised reserves in South Asia"
+          },
+          "claims": ["c11"],
+          "as_of": "2026-11-02", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "cold_desert_wnbr", "level": 2,
+          "label": { "bn": "১৩তম ইউনেস্কো স্বীকৃতি", "en": "The 13th UNESCO listing" },
+          "value": {
+            "bn": "২৭ সেপ্টেম্বর ২০২৫ MAB-এর আন্তর্জাতিক সমন্বয় পরিষদের ৩৭তম অধিবেশনে হিমাচলপ্রদেশের শীতল মরু (Cold Desert) বায়োস্ফিয়ার রিজার্ভ বিশ্ব নেটওয়ার্কে যুক্ত হয়; এতে সংখ্যা হয় ১৩",
+            "en": "On 27 September 2025, at the 37th MAB International Coordinating Council, Himachal Pradesh's Cold Desert reserve joined the world network, making 13"
+          },
+          "claims": ["c12", "c13"]
+        },
+        {
+          "id": "not_wnbr", "level": 2,
+          "label": { "bn": "ইউনেস্কো তালিকার বাইরে পাঁচটি", "en": "Five not in UNESCO's network" },
+          "value": {
+            "bn": "মানস (অসম), ডিব্রু-সাইখোয়া (অসম), দেহাং-দেবাং (অরুণাচলপ্রদেশ), গ্রেট রান অফ কচ্ছ (গুজরাত) ও শেষাচলম (অন্ধ্রপ্রদেশ)",
+            "en": "Manas, Dibru-Saikhowa (Assam), Dehang-Dibang (Arunachal Pradesh), Great Rann of Kutch (Gujarat) and Seshachalam (Andhra Pradesh)"
+          },
+          "claims": ["c19", "c22", "c23", "c28", "c30", "c32"]
+        },
+        {
+          "id": "funding", "level": 3,
+          "label": { "bn": "কেন্দ্রের অর্থসাহায্য", "en": "Central funding" },
+          "value": {
+            "bn": "'কনজারভেশন অফ ন্যাচারাল রিসোর্সেস অ্যান্ড ইকো-সিস্টেমস'-এর উপ-প্রকল্প 'বায়োডাইভার্সিটি কনজারভেশন' (কেন্দ্র-প্রযোজিত); রাজ্য বন দপ্তর রূপায়ণ করে; কেন্দ্র:রাজ্য ব্যয়ভাগ ৬০:৪০, উত্তর-পূর্ব ও হিমালয়ের রাজ্যে ৯০:১০",
+            "en": "The centrally sponsored 'Biodiversity Conservation' sub-scheme; state forest departments implement it; cost sharing 60:40, or 90:10 for North-Eastern and Himalayan states"
+          },
+          "claims": ["c14", "c15"]
+        },
+        {
+          "id": "imp", "level": 3,
+          "label": { "bn": "সমন্বিত পরিচালন পরিকল্পনা", "en": "Integrated Management Plans" },
+          "value": {
+            "bn": "২০২২–২৩ থেকে চারটি রিজার্ভে পাঁচ বছরের পরীক্ষামূলক পরিকল্পনা: নন্দাদেবী (উত্তরাখণ্ড), পাচমারি (মধ্যপ্রদেশ), দেহাং-দেবাং (অরুণাচলপ্রদেশ) ও অগস্ত্যমালাই (কেরল ও তামিলনাড়ু)",
+            "en": "Since 2022–23, five-year pilot plans for Nanda Devi, Pachmarhi, Dehang-Dibang and Agasthyamalai"
+          },
+          "claims": ["c16", "c17"]
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "title": { "bn": "১৮টি বায়োস্ফিয়ার রিজার্ভ: রাজ্য, ঘোষণা ও ইউনেস্কো-স্বীকৃতির বছর", "en": "The 18 reserves: state, designation and UNESCO years" },
+      "items": [
+        {
+          "id": "nilgiri", "level": 1,
+          "label": { "bn": "নীলগিরি", "en": "Nilgiri" },
+          "value": { "bn": "১৯৮৬ (ভারতের প্রথম); ইউনেস্কো ২০০০; তামিলনাড়ু, কেরল ও কর্ণাটক; ৫,৫২০ বর্গ কিমি", "en": "1986 (the first); UNESCO 2000; Tamil Nadu, Kerala and Karnataka; 5,520 sq km" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "nanda_devi", "level": 1,
+          "label": { "bn": "নন্দাদেবী", "en": "Nanda Devi" },
+          "value": { "bn": "১৯৮৮; ইউনেস্কো ২০০৪; উত্তরাখণ্ড; ৬,৪০৭.০৩ বর্গ কিমি", "en": "1988; UNESCO 2004; Uttarakhand; 6,407.03 sq km" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "nokrek", "level": 2,
+          "label": { "bn": "নোকরেক", "en": "Nokrek" },
+          "value": { "bn": "১৯৮৮; ইউনেস্কো ২০০৯; মেঘালয়; ৮২০ বর্গ কিমি", "en": "1988; UNESCO 2009; Meghalaya; 820 sq km" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "gulf_of_mannar", "level": 1,
+          "label": { "bn": "মান্নার উপসাগর", "en": "Gulf of Mannar" },
+          "value": { "bn": "১৯৮৯; ইউনেস্কো ২০০১; তামিলনাড়ু; ১০,৫০০ বর্গ কিমি", "en": "1989; UNESCO 2001; Tamil Nadu; 10,500 sq km" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "sundarbans", "level": 1,
+          "label": { "bn": "সুন্দরবন", "en": "Sundarbans" },
+          "value": { "bn": "১৯৮৯; ইউনেস্কো ২০০১; পশ্চিমবঙ্গ; ৯,৬৩০ বর্গ কিমি", "en": "1989; UNESCO 2001; West Bengal; 9,630 sq km" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "manas", "level": 2,
+          "label": { "bn": "মানস", "en": "Manas" },
+          "value": { "bn": "১৯৮৯; ইউনেস্কো তালিকায় নেই; অসম; ২,৮৩৭ বর্গ কিমি", "en": "1989; not in UNESCO's network; Assam; 2,837 sq km" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "great_nicobar", "level": 2,
+          "label": { "bn": "গ্রেট নিকোবর", "en": "Great Nicobar" },
+          "value": { "bn": "১৯৮৯; ইউনেস্কো ২০১৩; আন্দামান ও নিকোবর দ্বীপপুঞ্জ; ৮৮৫ বর্গ কিমি", "en": "1989; UNESCO 2013; Andaman and Nicobar Islands; 885 sq km" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "similipal", "level": 2,
+          "label": { "bn": "সিমলিপাল", "en": "Similipal" },
+          "value": { "bn": "১৯৯৪; ইউনেস্কো ২০০৯; ওড়িশা; ৫,৫৬৯ বর্গ কিমি", "en": "1994; UNESCO 2009; Odisha; 5,569 sq km" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "dibru_saikhowa", "level": 2,
+          "label": { "bn": "ডিব্রু-সাইখোয়া", "en": "Dibru-Saikhowa" },
+          "value": { "bn": "১৯৯৭; ইউনেস্কো তালিকায় নেই; অসম; ৭৬৫ বর্গ কিমি", "en": "1997; not in UNESCO's network; Assam; 765 sq km" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "dehang_dibang", "level": 2,
+          "label": { "bn": "দেহাং-দেবাং", "en": "Dehang-Dibang" },
+          "value": { "bn": "১৯৯৮; ইউনেস্কো তালিকায় নেই; অরুণাচলপ্রদেশ; ৫,১১১.৫০ বর্গ কিমি", "en": "1998; not in UNESCO's network; Arunachal Pradesh; 5,111.50 sq km" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "pachmarhi", "level": 2,
+          "label": { "bn": "পাচমারি", "en": "Pachmarhi" },
+          "value": { "bn": "১৯৯৯; ইউনেস্কো ২০০৯; মধ্যপ্রদেশ; ৪,৯৮১.৭২ বর্গ কিমি", "en": "1999; UNESCO 2009; Madhya Pradesh; 4,981.72 sq km" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "khangchendzonga", "level": 2,
+          "label": { "bn": "খাংচেনজোংগা", "en": "Khangchendzonga" },
+          "value": { "bn": "২০০০; ইউনেস্কো ২০১৮; সিকিম; ২,৯৩১.১২ বর্গ কিমি", "en": "2000; UNESCO 2018; Sikkim; 2,931.12 sq km" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "agasthyamalai", "level": 2,
+          "label": { "bn": "অগস্ত্যমালাই", "en": "Agasthyamalai" },
+          "value": { "bn": "২০০১; ইউনেস্কো ২০১৬; কেরল ও তামিলনাড়ু; ৩,৫০০ বর্গ কিমি", "en": "2001; UNESCO 2016; Kerala and Tamil Nadu; 3,500 sq km" },
+          "claims": ["c26"]
+        },
+        {
+          "id": "achanakmar", "level": 2,
+          "label": { "bn": "অচানকমার-অমরকণ্টক", "en": "Achanakmar-Amarkantak" },
+          "value": { "bn": "২০০৫; ইউনেস্কো ২০১২; মধ্যপ্রদেশ ও ছত্তিশগড়; ৩,৮৩৫.৪৬ বর্গ কিমি", "en": "2005; UNESCO 2012; Madhya Pradesh and Chhattisgarh; 3,835.46 sq km" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "rann_of_kutch", "level": 2,
+          "label": { "bn": "গ্রেট রান অফ কচ্ছ", "en": "Great Rann of Kutch" },
+          "value": { "bn": "২০০৮; ইউনেস্কো তালিকায় নেই; গুজরাত; ১২,৪৫৪ বর্গ কিমি", "en": "2008; not in UNESCO's network; Gujarat; 12,454 sq km" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "cold_desert", "level": 2,
+          "label": { "bn": "শীতল মরু (কোল্ড ডেজার্ট)", "en": "Cold Desert" },
+          "value": { "bn": "২০০৯; ইউনেস্কো ২০২৫; হিমাচলপ্রদেশ; ৭,৭৭০ বর্গ কিমি", "en": "2009; UNESCO 2025; Himachal Pradesh; 7,770 sq km" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "seshachalam", "level": 2,
+          "label": { "bn": "শেষাচলম", "en": "Seshachalam" },
+          "value": { "bn": "২০১০; ইউনেস্কো তালিকায় নেই; অন্ধ্রপ্রদেশ; ৪,৭৫৫.৫৮ বর্গ কিমি", "en": "2010; not in UNESCO's network; Andhra Pradesh; 4,755.58 sq km" },
+          "claims": ["c30"]
+        },
+        {
+          "id": "panna", "level": 2,
+          "label": { "bn": "পান্না", "en": "Panna" },
+          "value": { "bn": "২০১১ (সর্বশেষ ঘোষিত); ইউনেস্কো ২০২০; মধ্যপ্রদেশ; ২,৯৯৮.৯৮ বর্গ কিমি", "en": "2011 (the latest); UNESCO 2020; Madhya Pradesh; 2,998.98 sq km" },
+          "claims": ["c31"]
+        }
+      ]
+    },
+    {
+      "id": "profiles",
+      "title": { "bn": "কয়েকটি রিজার্ভের বৈশিষ্ট্য", "en": "Some reserves up close" },
+      "items": [
+        {
+          "id": "nilgiri_life", "level": 2,
+          "label": { "bn": "নীলগিরির জীববৈচিত্র্য", "en": "Life in the Nilgiri reserve" },
+          "value": {
+            "bn": "পশ্চিমঘাটে, প্রায় ৫,৫২,০০০ হেক্টর; ক্রান্তীয় চিরসবুজ বন, পার্বত্য শোলা বন ও তৃণভূমি; বিপন্ন সিংহপুচ্ছ বানর (lion-tailed macaque) ও নীলগিরি তাহর, সঙ্গে হাতি, বাঘ, গৌর",
+            "en": "In the Western Ghats, about 5,52,000 ha; evergreen forest, shola and grassland; home to the endangered lion-tailed macaque and Nilgiri tahr"
+          },
+          "claims": ["c33"]
+        },
+        {
+          "id": "lantana", "level": 3,
+          "label": { "bn": "ল্যান্টানার হাতি", "en": "Lantana elephants" },
+          "value": {
+            "bn": "নীলগিরির আদিবাসীরা উপড়ে ফেলা আগাছা ল্যান্টানা দিয়ে হাতির মূর্তি ও আসবাব বানান; ২০২১-এ লন্ডনে ১২৫টি পূর্ণ আকারের ল্যান্টানা-হাতি প্রদর্শিত; ল্যান্টানা ক্যামারা ভারতের প্রায় ৩,০০,০০০ বর্গ কিমি বনে ছড়ানো আগ্রাসী গুল্ম",
+            "en": "Nilgiri communities make elephant sculptures from uprooted Lantana; 125 were shown in London in 2021; Lantana camara has spread over about 300,000 sq km of Indian forest"
+          },
+          "claims": ["c34", "c35"]
+        },
+        {
+          "id": "cold_desert_life", "level": 2,
+          "label": { "bn": "শীতল মরুর বৈশিষ্ট্য", "en": "Cold Desert up close" },
+          "value": {
+            "bn": "৩,৩০০–৬,৬০০ মিটার উচ্চতায়; ৭৩২টি সংবাহী উদ্ভিদ প্রজাতি (৩০টি স্থানীয়), তুষার চিতা, হিমালয়ান আইবেক্স ও ব্লু শিপ (ভরাল); প্রায় ১২,০০০ মানুষ, পশুপালন, ইয়াক ও ছাগল চরানো, যব ও মটর চাষ",
+            "en": "At 3,300–6,600 m; 732 vascular plants (30 endemic), snow leopard, Himalayan ibex and blue sheep; about 12,000 people living by herding and farming"
+          },
+          "claims": ["c36"]
+        },
+        {
+          "id": "mannar_life", "level": 2,
+          "label": { "bn": "মান্নার উপসাগরের বৈশিষ্ট্য", "en": "Gulf of Mannar up close" },
+          "value": {
+            "bn": "তামিলনাড়ুর দক্ষিণ-পূর্ব উপকূলে, ভারতের সবচেয়ে সমৃদ্ধ সামুদ্রিক জীববৈচিত্র্য অঞ্চলের একটি; প্রবাল প্রাচীর, সিগ্রাস ও ম্যানগ্রোভ; ৪,২২৩টি উদ্ভিদ ও প্রাণী প্রজাতি",
+            "en": "Off south-eastern Tamil Nadu, one of India's richest marine areas, with coral reefs, seagrass beds and mangroves supporting 4,223 species"
+          },
+          "claims": ["c37"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "শীতল মরু যুক্ত হওয়ার আগে ইউনেস্কো-তালিকায় ছিল ১২টি; ২৭ সেপ্টেম্বর ২০২৫-এর পর ১৩টি। প্রশ্নে সাল দেখে উত্তর দাও।" },
+      { "bn": "ঘোষণার বছর আর ইউনেস্কো-স্বীকৃতির বছর আলাদা: সুন্দরবন ১৯৮৯-এ ঘোষিত, ইউনেস্কো ২০০১-এ; নীলগিরি ১৯৮৬, ইউনেস্কো ২০০০।" },
+      { "bn": "তালিকায় আয়তনে সবচেয়ে বড় গ্রেট রান অফ কচ্ছ (১২,৪৫৪ বর্গ কিমি), তারপর মান্নার উপসাগর (১০,৫০০); সবচেয়ে ছোট ডিব্রু-সাইখোয়া (৭৬৫)।" },
+      { "bn": "মানস বায়োস্ফিয়ার রিজার্ভ (১৯৮৯) ইউনেস্কোর বায়োস্ফিয়ার নেটওয়ার্কে নেই; অসমের দুটি বায়োস্ফিয়ার রিজার্ভই (মানস, ডিব্রু-সাইখোয়া) এই তালিকার বাইরে।" },
+      { "bn": "কোর এলাকায় মানুষের কাজ কঠোরভাবে সীমিত; বসতি ও চাষ চলে ট্রানজিশন অঞ্চলে, বাফারে নয়।" }
+    ],
+    "memory": { "bn": "'১৮ – ১৩ – ৫': মোট ১৮টি, ইউনেস্কো-তালিকায় ১৩টি, বাইরে ৫টি (মানস, ডিব্রু-সাইখোয়া, দেহাং-দেবাং, কচ্ছ, শেষাচলম; 'দুই অসম, এক অরুণাচল, এক গুজরাত, এক অন্ধ্র')।" },
+    "quick": [
+      { "bn": "প্রথম বায়োস্ফিয়ার রিজার্ভ: নীলগিরি, ১৯৮৬" },
+      { "bn": "সর্বশেষ ঘোষিত: পান্না, ২০১১" },
+      { "bn": "MAB কর্মসূচি: ১৯৭১" },
+      { "bn": "আন্তর্জাতিক বায়োস্ফিয়ার রিজার্ভ দিবস: ৩ নভেম্বর" },
+      { "bn": "পশ্চিমবঙ্গের বায়োস্ফিয়ার রিজার্ভ: সুন্দরবন (৯,৬৩০ বর্গ কিমি)" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-05", "section": "parks_reserves" }
+    ],
+    "facts": ["GK-WBG-191"]
+  },
+  "practice": { "topic": "environment", "subtopic": "protected_areas" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 50", "quote": "A Biosphere Reserve is a unique and representative ecosystem of terrestrial and coastal areas which are internationally recognised within the framework of UNESCO’s Man and Biosphere (MAB) Programme." },
+    { "id": "c02", "source": "s2", "page": "p. 1", "quote": "Biosphere reserves are areas identified by national governments for conserving biodiversity and promoting sustainable development. They protect natural habitats, maintain ecological balance and promote the sustainable use of biological resources." },
+    { "id": "c03", "source": "s2", "page": "p. 2", "quote": "Launched in 1971, UNESCO's Man and the Biosphere (MAB) Programme promotes scientific approaches to improving relationships between people and their environment. Biosphere reserves function as living laboratories for testing and demonstrating sustainable development practices." },
+    { "id": "c04", "source": "s2", "page": "p. 2", "quote": "Protected areas such as National Parks and Wildlife Sanctuaries primarily focus on protecting wildlife and their habitats under India’s wildlife protection laws. Biosphere reserves adopt a broader approach. They connect protected ecosystems with surrounding communities" },
+    { "id": "c05", "source": "s2", "page": "p. 2", "quote": "Conservation: Protect biodiversity, genetic resources, ecosystems and landscapes, including associated cultural diversity. ● Sustainable Economic Development: Encourage economic and social activities that respect ecological limits and local cultural values. ● Scientific Support: Underpin scientific research, environmental monitoring, education, training and knowledge exchange to improve conservation practices." },
+    { "id": "c06", "source": "s2", "page": "p. 2", "quote": "Core Area: The core area provides the highest level of protection for ecosystems and biodiversity. It conserves habitats, species and genetic diversity while maintaining essential ecological processes. Human activities are strictly limited, with compatible research and monitoring supporting long-term conservation. ● Buffer Zone: The buffer zone surrounds or adjoins the core zone. It accommodates activities compatible with conservation, including environmental education, scientific research and regulated ecotourism." },
+    { "id": "c07", "source": "s2", "page": "p. 3", "quote": "Transition Area: The transition area supports settlements, livelihoods and sustainable economic activities. Communities can practise responsible agriculture, sustainable forestry, ecotourism and other locally appropriate activities." },
+    { "id": "c08", "source": "s2", "page": "p. 3", "quote": "Globally, biosphere reserves comprise an average of 18% core zones, 30% buffer zones and 52% transition zones." },
+    { "id": "c09", "source": "s2", "page": "p. 1", "quote": "Recognising their global importance, the International Day for Biosphere Reserves is observed annually on 3rd November. Proclaimed by UNESCO, the day highlights the contribution of these reserves to biodiversity conservation and sustainable development." },
+    { "id": "c10", "source": "s2", "page": "p. 3", "quote": "UNESCO’s Network of Biosphere Reserves comprises 797 biosphere reserves across 145 countries. These sites directly benefit around 300 million people who live within these areas. Their ecological significance extends far beyond their geographical footprint. Biosphere reserves cover approximately 5% of Earth’s terrestrial surface, yet sustain over 60% of the world’s terrestrial vertebrate species richness." },
+    { "id": "c11", "source": "s2", "page": "p. 4", "quote": "As per the Ministry of Environment Forest and Climate Change (MoEFCC), the country has 18 notified Biosphere Reserves, of which 13 belong to UNESCO’s World Network of Biosphere Reserves. This represents the highest number of internationally recognised biosphere reserves in South Asia." },
+    { "id": "c12", "source": "s3", "quote": "Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav informed that during the 37th Session of UNESCO’s International Coordinating Council - Man and the Biosphere - held on 27.09.2025, India’s Cold Desert Biosphere Reserve, Himachal Pradesh, has been included in the World Network of Biosphere Reserves." },
+    { "id": "c13", "source": "s3", "quote": "In a post on Social Media platform ‘X’, the Minister stated that with this addition, India now has 13 Biospheres listed in UNESCO’s World Network of Biosphere Reserves" },
+    { "id": "c14", "source": "s2", "page": "p. 5", "quote": "The Biosphere Reserve division of the Ministry of Environment, Forest & Climate Change administers a Centrally Sponsored Scheme namely 'Biodiversity Conservation' scheme, which is a sub--scheme under umbrella scheme 'Conservation of Natural Resources and Eco-systems'." },
+    { "id": "c15", "source": "s2", "page": "p. 5", "quote": "The implementation of this scheme is undertaken by the State Forest Departments. Thus, the Ministry provides grants- in -aid to the states on cost sharing basis i.e. 60:40 (Central: State) for other States and 90:10 (Central: State) to North Eastern and Himalayan States." },
+    { "id": "c16", "source": "s2", "page": "p. 5", "quote": "Since 2022–23, the Ministry has piloted five-year Integrated Management Plans for four reserves: Nanda Devi (Uttarakhand), Pachmarhi (Madhya Pradesh), Dehang-Dibang (Arunachal Pradesh)" },
+    { "id": "c17", "source": "s2", "page": "p. 6", "quote": "and Agasthyamalai (Kerala & Tamil Nadu)." },
+    { "id": "c18", "source": "s2", "page": "p. 4", "quote": "1 Nilgiri* 1986 2000 Tamil Nadu, Kerala and Karnataka 5,520 2 Nanda Devi* 1988 2004 Uttarakhand 6,407.03 3 Nokrek* 1988 2009 Meghalaya 820 4 Gulf of Mannar* 1989 2001 Tamil Nadu 10,500 5 Sundarbans* 1989 2001 West Bengal 9,630" },
+    { "id": "c19", "source": "s2", "page": "p. 4", "quote": "6 Manas 1989 — Assam 2,837" },
+    { "id": "c20", "source": "s2", "page": "p. 4", "quote": "7 Great Nicobar* 1989 2013 Andaman and Nicobar Islands 885" },
+    { "id": "c21", "source": "s2", "page": "p. 4", "quote": "8 Similipal* 1994 2009 Odisha 5,569" },
+    { "id": "c22", "source": "s2", "page": "p. 4", "quote": "9 Dibru-Saikhowa 1997 — Assam 765" },
+    { "id": "c23", "source": "s2", "page": "p. 4", "quote": "10 Dehang-Dibang 1998 — Arunachal Pradesh 5,111.50" },
+    { "id": "c24", "source": "s2", "page": "p. 4", "quote": "11 Pachmarhi* 1999 2009 Madhya Pradesh 4,981.72" },
+    { "id": "c25", "source": "s2", "page": "p. 4", "quote": "12 Khangchendzonga* 2000 2018 Sikkim 2,931.12" },
+    { "id": "c26", "source": "s2", "page": "p. 4", "quote": "13 Agasthyamalai* 2001 2016 Kerala and Tamil Nadu 3,500" },
+    { "id": "c27", "source": "s2", "page": "p. 4", "quote": "14 Achanakmar-Amarkantak* 2005 2012 Madhya Pradesh and Chhattisgarh 3,835.46" },
+    { "id": "c28", "source": "s2", "page": "p. 4", "quote": "15 Great Rann of Kutch 2008 — Gujarat 12,454" },
+    { "id": "c29", "source": "s2", "page": "p. 5", "quote": "16 Cold Desert* 2009 2025 Himachal Pradesh 7,770" },
+    { "id": "c30", "source": "s2", "page": "p. 5", "quote": "17 Seshachalam 2010 — Andhra Pradesh 4,755.58" },
+    { "id": "c31", "source": "s2", "page": "p. 5", "quote": "18 Panna* 2011 2020 Madhya Pradesh 2,998.98" },
+    { "id": "c32", "source": "s2", "page": "p. 5", "quote": "Note: An (*) indicates Biosphere Reserves included in UNESCO's World Network of Biosphere Reserves (WNBR)." },
+    { "id": "c33", "source": "s2", "page": "p. 6", "quote": "Nilgiri: Located within the Western Ghats, the Nilgiri Biosphere Reserve is a globally significant biodiversity hotspot. Spanning approximately 5,52,000 hectares across Tamil Nadu, Kerala and Karnataka, it encompasses tropical evergreen forests, montane shola forests and grasslands. This diverse landscape supports rich biodiversity, including endemic and threatened species. The reserve harbours the endangered lion-tailed macaque and Nilgiri tahr, alongside elephants, tigers, gaur, sambar and chital." },
+    { "id": "c34", "source": "s2", "page": "p. 7", "quote": "The indigenous communities in the Nilgiri Biosphere Reserve turn uprooted Lantana vines into elephant sculptures, furniture, and crafts. This initiative supports local livelihoods while raising awareness about habitat degradation. In 2021, 125 life-sized Lantana elephants were displayed in London, promoting wildlife coexistence." },
+    { "id": "c35", "source": "s2", "page": "p. 8", "quote": "Lantana camara is an invasive shrub that has spread across approximately 300,000 square kilometres of Indian forests." },
+    { "id": "c36", "source": "s2", "page": "p. 7", "quote": "Cold Desert: The Cold Desert Biosphere Reserve in Himachal Pradesh spans 7,770 square kilometres at elevations of 3,300–6,600 metres. Its harsh, high-altitude landscape supports 732 vascular plant species, including 30 endemics, alongside snow leopards, Himalayan ibex, and blue sheep. Around 12,000 people inhabit the region, sustaining traditional livelihoods through pastoralism, yak and goat herding, barley and pea farming, and Tibetan herbal medicine." },
+    { "id": "c37", "source": "s2", "page": "p. 7", "quote": "Gulf of Mannar: The Gulf of Mannar Biosphere Reserve, located off the southeastern coast of Tamil Nadu, is one of India’s richest marine biodiversity regions. Spanning approximately 1.05 million hectares, it also encompasses coral reefs, seagrass beds and mangroves. These interconnected ecosystems support 4,223 plant and animal species." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Biosphere Reserves in India: Celebrating the International Day for Biosphere Reserves (PIB backgrounder, 2 November 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10354_20261102_19022401.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India's Cold Desert Biosphere Reserve in Himachal Pradesh included in UNESCO's World Network of Biosphere Reserves (Ministry of Environment, Forest and Climate Change, 27 September 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2172428",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's 'twelve' reserves in the UNESCO network (now 13) and the statement that reserves are declared under the 1972 Act."},
+  "bengali_review": { "status": "PENDING" }
+}

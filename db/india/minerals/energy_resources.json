@@ -1,0 +1,286 @@
+{
+  "id": "energy_resources",
+  "section": "minerals",
+  "kind": "topic",
+  "order": 12,
+  "status": "PUBLISHED",
+  "name": { "bn": "শক্তিসম্পদ: প্রচলিত ও অপ্রচলিত", "en": "Energy resources: conventional and non-conventional" },
+  "summary": {
+    "bn": "শক্তিসম্পদের শ্রেণিবিভাগ (প্রচলিত ও অপ্রচলিত), জলবিদ্যুৎ ও তাপবিদ্যুৎ, বহুমুখী প্রকল্প, ভারতের শক্তির ঝুড়ি ও আমদানি-নির্ভরতা (সালসহ), এবং শক্তি সংরক্ষণের উপায়।",
+    "en": "How energy resources are classified, hydel and thermal power, multi-purpose projects, India's dated energy mix and import dependence, and energy conservation."
+  },
+  "tags": ["energy", "conventional", "non_conventional", "electricity", "hydel", "thermal", "conservation"],
+  "groups": [
+    {
+      "id": "classes",
+      "title": { "bn": "শক্তি ও তার শ্রেণিবিভাগ", "en": "Energy and its classes" },
+      "items": [
+        {
+          "id": "need", "level": 1,
+          "label": { "bn": "শক্তি কেন লাগে", "en": "Why energy is needed" },
+          "value": { "bn": "রান্না, আলো ও তাপ, যানবাহন চালানো এবং শিল্পের যন্ত্র চালাতে — সব কাজেই", "en": "For cooking, light and heat, vehicles and industrial machinery — every activity" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "fuel_minerals", "level": 1,
+          "label": { "bn": "শক্তির উৎস", "en": "Sources of energy" },
+          "value": { "bn": "জ্বালানি খনিজ — কয়লা, পেট্রোলিয়াম, প্রাকৃতিক গ্যাস, ইউরেনিয়াম — এবং বিদ্যুৎ", "en": "Fuel minerals — coal, petroleum, natural gas, uranium — and electricity" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "conventional", "level": 1,
+          "label": { "bn": "প্রচলিত উৎস", "en": "Conventional sources" },
+          "value": { "bn": "জ্বালানি কাঠ, গোবরের ঘুঁটে, কয়লা, পেট্রোলিয়াম, প্রাকৃতিক গ্যাস ও বিদ্যুৎ (জলবিদ্যুৎ ও তাপবিদ্যুৎ দুই-ই)", "en": "Firewood, cattle dung cake, coal, petroleum, natural gas and electricity (hydel and thermal)" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "non_conventional", "level": 1,
+          "label": { "bn": "অপ্রচলিত উৎস", "en": "Non-conventional sources" },
+          "value": { "bn": "সৌর, বায়ু, জোয়ার-ভাটা, ভূতাপ, বায়োগ্যাস ও পারমাণবিক শক্তি", "en": "Solar, wind, tidal, geothermal, biogas and atomic energy" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "other_view", "level": 3,
+          "label": { "bn": "অন্য শ্রেণিবিভাগ", "en": "Another classification" },
+          "value": { "bn": "কয়লা, পেট্রোলিয়াম, প্রাকৃতিক গ্যাস (জীবাশ্ম জ্বালানি) ও পারমাণবিক খনিজ — প্রচলিত ও নিঃশেষযোগ্য উৎস", "en": "Coal, petroleum, natural gas (fossil fuels) and nuclear minerals as conventional, exhaustible sources" },
+          "note": { "bn": "এখানে পারমাণবিক শক্তি প্রচলিত দলে; আগের তালিকায় অপ্রচলিত দলে", "en": "Here nuclear is conventional; in the earlier list it is non-conventional" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "mineral_fuels_role", "level": 2,
+          "label": { "bn": "খনিজ জ্বালানির ভূমিকা", "en": "Role of mineral fuels" },
+          "value": { "bn": "কৃষি, শিল্প, পরিবহণসহ অর্থনীতির সব ক্ষেত্রের বিদ্যুৎ উৎপাদনে অপরিহার্য", "en": "Essential to generate power for agriculture, industry, transport and other sectors" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "rural", "level": 2,
+          "label": { "bn": "গ্রামের প্রধান জ্বালানি", "en": "Main rural fuels" },
+          "value": { "bn": "জ্বালানি কাঠ ও গোবরের ঘুঁটে; বনভূমি কমায় কাঠ পাওয়া কঠিন, আর ঘুঁটে পোড়ালে মূল্যবান সার নষ্ট হয় বলে নিরুৎসাহিত", "en": "Firewood and dung cake; forests are shrinking, and burning dung wastes valuable manure" },
+          "claims": ["c02", "c05"]
+        },
+        {
+          "id": "why_renewable", "level": 2,
+          "label": { "bn": "অপ্রচলিত উৎস কেন দরকার", "en": "Why non-conventional sources are needed" },
+          "value": { "bn": "জীবাশ্ম জ্বালানির ওপর নির্ভরতা বাড়ছে, তেল-গ্যাসের দাম ও ঘাটতিতে জোগানের নিরাপত্তা অনিশ্চিত, আর জীবাশ্ম জ্বালানি পরিবেশ দূষণ ঘটায়", "en": "Growing fossil-fuel dependence, price and supply insecurity, and environmental harm" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "sustainable", "level": 2,
+          "label": { "bn": "টেকসই শক্তি", "en": "Sustainable energy" },
+          "value": { "bn": "কেবল পুনর্নবীকরণযোগ্য উৎস — সৌর, বায়ু, জল-ভূতাপ ও জৈবভর; এগুলি বেশি সমভাবে ছড়ানো ও পরিবেশবান্ধব, প্রাথমিক খরচের পর সস্তা", "en": "Only renewables — solar, wind, hydro-geothermal, biomass; more evenly spread, eco-friendly and cheaper after initial cost" },
+          "claims": ["c07"]
+        }
+      ]
+    },
+    {
+      "id": "electricity",
+      "title": { "bn": "বিদ্যুৎ: জলবিদ্যুৎ ও তাপবিদ্যুৎ", "en": "Electricity: hydel and thermal" },
+      "items": [
+        {
+          "id": "index", "level": 1,
+          "label": { "bn": "উন্নয়নের সূচক", "en": "Index of development" },
+          "value": { "bn": "মাথাপিছু বিদ্যুৎ ব্যবহারকে উন্নয়নের সূচক ধরা হয়", "en": "Per capita electricity consumption is taken as an index of development" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "two_ways", "level": 1,
+          "label": { "bn": "বিদ্যুৎ তৈরির দুই উপায়", "en": "Two ways to generate electricity" },
+          "value": { "bn": "প্রবহমান জলে টারবাইন ঘুরিয়ে জলবিদ্যুৎ; কয়লা, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস পুড়িয়ে তাপবিদ্যুৎ — তৈরি হওয়ার পর বিদ্যুৎ একই রকম", "en": "Running water drives turbines for hydel; burning coal, oil and gas gives thermal power — the electricity is the same" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "hydel", "level": 1,
+          "label": { "bn": "জলবিদ্যুৎ", "en": "Hydroelectricity" },
+          "value": { "bn": "দ্রুত প্রবাহিত জল থেকে — পুনর্নবীকরণযোগ্য সম্পদ; বহুমুখী প্রকল্প: ভাকরা-নাঙ্গাল, দামোদর ভ্যালি কর্পোরেশন, কোপিলি জলবিদ্যুৎ প্রকল্প", "en": "From fast-flowing water, a renewable resource; projects such as Bhakra Nangal, Damodar Valley Corporation, Kopili" },
+          "claims": ["c09"]
+        },
+        {
+          "id": "thermal", "level": 1,
+          "label": { "bn": "তাপবিদ্যুৎ", "en": "Thermal power" },
+          "value": { "bn": "কয়লা, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস দিয়ে; অপুনর্নবীকরণযোগ্য জীবাশ্ম জ্বালানি ব্যবহার করে", "en": "From coal, petroleum and gas; uses non-renewable fossil fuels" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "thermal_location", "level": 2,
+          "label": { "bn": "তাপবিদ্যুৎকেন্দ্রের অবস্থান", "en": "Where thermal plants are sited" },
+          "value": { "bn": "কয়লা ভারী, পুড়ে ছাই হয়ে ওজন কমে — তাই তাপবিদ্যুৎকেন্দ্র কয়লাক্ষেত্রের ওপর বা কাছে", "en": "Coal is bulky and loses weight as ash, so thermal plants sit on or near coalfields" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "multipurpose", "level": 2,
+          "label": { "bn": "বহুমুখী প্রকল্প", "en": "Multi-purpose projects" },
+          "value": { "bn": "বাঁধ এখন শুধু সেচ নয় — বিদ্যুৎ, জল সরবরাহ, বন্যা নিয়ন্ত্রণ, বিনোদন, অন্তর্দেশীয় নৌপরিবহণ ও মাছ চাষেও", "en": "Dams now serve power, water supply, flood control, recreation, navigation and fisheries, not just irrigation" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "bhakra", "level": 2,
+          "label": { "bn": "ভাকরা-নাঙ্গাল", "en": "Bhakra-Nangal" },
+          "value": { "bn": "শতদ্রু-বিপাশা অববাহিকায়; জল একই সঙ্গে জলবিদ্যুৎ উৎপাদন ও সেচে লাগে", "en": "In the Sutlej-Beas basin; its water serves both hydel power and irrigation" },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "title": { "bn": "ভারতের শক্তির ঝুড়ি (সালসহ)", "en": "India's energy mix (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: ভারতের শক্তির ঝুড়ি (২০২৫): কয়লা ৫৯.০১%, তেল ২৭.৮৬%, প্রাকৃতিক গ্যাস ৬.১৩%, পুনর্নবীকরণযোগ্য ৩.৮৬%, জলবিদ্যুৎ ১.৬৪%, পারমাণবিক ১.৫%।", "en": "Picture: India's energy basket (2025): Coal 59.01%, Oil 27.86%, Natural gas 6.13%, Renewables 3.86%, Hydro 1.64%, Nuclear 1.5%." },
+        "caption": { "bn": "ভারতের শক্তির ঝুড়ি (২০২৫); দণ্ডের মাপ অনুপাতে।", "en": "India's energy basket (2025); bars in proportion." },
+        "claims": ["c14"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "কয়লা", "en": "Coal"}, "value": 59.01, "value_text": {"bn": "৫৯.০১%", "en": "59.01%"}, "mark": true },
+            { "label": {"bn": "তেল", "en": "Oil"}, "value": 27.86, "value_text": {"bn": "২৭.৮৬%", "en": "27.86%"} },
+            { "label": {"bn": "প্রাকৃতিক গ্যাস", "en": "Natural gas"}, "value": 6.13, "value_text": {"bn": "৬.১৩%", "en": "6.13%"} },
+            { "label": {"bn": "পুনর্নবীকরণযোগ্য", "en": "Renewables"}, "value": 3.86, "value_text": {"bn": "৩.৮৬%", "en": "3.86%"} },
+            { "label": {"bn": "জলবিদ্যুৎ", "en": "Hydro"}, "value": 1.64, "value_text": {"bn": "১.৬৪%", "en": "1.64%"} },
+            { "label": {"bn": "পারমাণবিক", "en": "Nuclear"}, "value": 1.5, "value_text": {"bn": "১.৫%", "en": "1.5%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "basket", "level": 2,
+          "label": { "bn": "প্রাথমিক শক্তির ঝুড়ি, ২০২৫", "en": "Primary energy basket, 2025" },
+          "value": { "bn": "কয়লা ৫৯.০১%, তেল ২৭.৮৬%, প্রাকৃতিক গ্যাস ৬.১৩%, পুনর্নবীকরণযোগ্য ৩.৮৬%, জলবিদ্যুৎ ১.৬৪%, পারমাণবিক ১.৫০%", "en": "Coal 59.01%, oil 27.86%, gas 6.13%, renewables 3.86%, hydro 1.64%, nuclear 1.50%" },
+          "claims": ["c14"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "oil_dependency", "level": 2,
+          "label": { "bn": "তেলে আমদানি-নির্ভরতা", "en": "Oil import dependence" },
+          "value": { "bn": "ব্যবহারের ভিত্তিতে ৮৮.৭% (২০২৫-২৬); পেট্রোলিয়ামজাত দ্রব্যের ব্যবহার ২৪১.৬ মিলিয়ন টন", "en": "88.7% of consumption (2025-26); petroleum product consumption 241.6 MMT" },
+          "claims": ["c15"],
+          "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "gas_dependency", "level": 3,
+          "label": { "bn": "গ্যাসে আমদানি-নির্ভরতা", "en": "Gas import dependence" },
+          "value": { "bn": "ব্যবহারের ভিত্তিতে ৫০.১% (২০২৫-২৬); LNG আমদানি ৩৪,৪২৭ MMSCM, মোট ব্যবহার ৬৮,৭৫৩ MMSCM", "en": "50.1% of consumption (2025-26); LNG imports 34,427 MMSCM of total 68,753 MMSCM" },
+          "claims": ["c16"],
+          "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "non_fossil", "level": 2,
+          "label": { "bn": "অ-জীবাশ্ম উৎসের বিদ্যুৎ-ক্ষমতা", "en": "Non-fossil power capacity" },
+          "value": { "bn": "জুলাই ২০২৫-এ বিদ্যুৎ উৎপাদন ক্ষমতার ৫১%-এর বেশি অ-জীবাশ্ম উৎস থেকে", "en": "Over 51% of generation capacity was non-fossil in July 2025" },
+          "claims": ["c17"],
+          "as_of": "2025", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "conservation",
+      "title": { "bn": "শক্তি সংরক্ষণ", "en": "Energy conservation" },
+      "items": [
+        {
+          "id": "basic_need", "level": 2,
+          "label": { "bn": "উন্নয়ন ও শক্তি", "en": "Development and energy" },
+          "value": { "bn": "অর্থনীতির প্রতিটি ক্ষেত্রে (কৃষি, শিল্প, পরিবহণ, বাণিজ্য, গৃহস্থালি) শক্তি লাগে; স্বাধীনতার পর পরিকল্পনার ফলে সব রকম শক্তির ব্যবহার ক্রমাগত বাড়ছে", "en": "Every sector needs energy; consumption has risen steadily under development plans since Independence" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "twin_planks", "level": 1,
+          "label": { "bn": "টেকসই শক্তির দুই স্তম্ভ", "en": "Two planks of sustainable energy" },
+          "value": { "bn": "শক্তি সংরক্ষণ এবং পুনর্নবীকরণযোগ্য উৎসের ব্যবহার বাড়ানো", "en": "Energy conservation and greater use of renewables" },
+          "claims": ["c19"]
+        },
+        {
+          "id": "citizens", "level": 1,
+          "label": { "bn": "নাগরিক কী করতে পারে", "en": "What citizens can do" },
+          "value": { "bn": "ব্যক্তিগত গাড়ির বদলে গণপরিবহণ, অপ্রয়োজনে সুইচ বন্ধ, বিদ্যুৎ-সাশ্রয়ী যন্ত্র ও অপ্রচলিত শক্তির ব্যবহার; 'যে শক্তি বাঁচে, সেটাই উৎপাদন'", "en": "Public transport, switching off, power-saving devices and non-conventional energy; 'energy saved is energy produced'" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "replace_exhaustible", "level": 2,
+          "label": { "bn": "নিঃশেষযোগ্য উৎসের বিকল্প", "en": "Replacing exhaustible sources" },
+          "value": { "bn": "সৌর, বায়ু, তরঙ্গ ও ভূতাপ শক্তি অফুরান; এগুলি গড়ে তুলে নিঃশেষযোগ্য উৎসের জায়গা নিতে হবে", "en": "Solar, wind, wave and geothermal are inexhaustible and should replace exhaustible sources" },
+          "claims": ["c21"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "জলবিদ্যুৎ প্রচলিত উৎস হলেও পুনর্নবীকরণযোগ্য; 'প্রচলিত মানেই অপুনর্নবীকরণযোগ্য' ভাবা ভুল।" },
+      { "bn": "পারমাণবিক শক্তি: এক তালিকায় অপ্রচলিত, অন্যটিতে প্রচলিত ও নিঃশেষযোগ্য — প্রশ্নের বিকল্প দেখে উত্তর দাও।" },
+      { "bn": "উন্নয়নের সূচক মাথাপিছু বিদ্যুৎ ব্যবহার, মোট উৎপাদন নয়।" },
+      { "bn": "শক্তির ঝুড়িতে (২০২৫) কয়লা প্রায় ৫৯%; তেলে আমদানি-নির্ভরতা প্রায় ৮৯%, গ্যাসে প্রায় অর্ধেক (২০২৫-২৬)।" }
+    ],
+    "memory": { "bn": "অপ্রচলিত ছয় 'সৌ-বা-জো-ভূ-বা-প': সৌর, বায়ু, জোয়ার, ভূতাপ, বায়োগ্যাস, পারমাণবিক।" },
+    "quick": [
+      { "bn": "টেকসই শক্তির দুই স্তম্ভ: সংরক্ষণ + পুনর্নবীকরণযোগ্য" },
+      { "bn": "ভাকরা-নাঙ্গাল: শতদ্রু-বিপাশা অববাহিকা" },
+      { "bn": "শক্তির ঝুড়ি ২০২৫: কয়লা ৫৯.০১%" },
+      { "bn": "জুলাই ২০২৫: বিদ্যুৎ-ক্ষমতার ৫১%+ অ-জীবাশ্ম" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "power" },
+      { "book": "geography", "chapter": "GEO-08", "section": "nonconventional" }
+    ]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 50", "quote": "Energy is required for all activities. It is needed to cook, to provide light and heat, to propel vehicles and to drive machinery in industries." },
+    { "id": "c02", "source": "s1", "page": "p. 50", "quote": "Energy can be generated from fuel minerals like coal, petroleum, natural gas, uranium and from electricity. Energy resources can be classified as conventional and non-conventional sources. Conventional sources include: firewood, cattle dung cake, coal, petroleum, natural gas and electricity (both hydel and thermal). Non-conventional sources include solar, wind, tidal, geothermal, biogas and atomic energy. Firewood and cattle dung cake are most common in rural India." },
+    { "id": "c03", "source": "s2", "page": "p. 57", "quote": "Mineral fuels like coal, petroleum and natural gas (known as fossil fuels), nuclear energy minerals, are the conventional sources of energy. These conventional sources are exhaustible resources." },
+    { "id": "c04", "source": "s2", "page": "p. 57", "quote": "Mineral fuels are essential for generation of power, required by agriculture, industry, transport and other sectors of the economy." },
+    { "id": "c05", "source": "s1", "page": "p. 50", "quote": "continuation of these is increasingly becoming difficult due to decreasing forest area. Moreover, using dung cake too is being discouraged because it consumes most valuable manure which could be used in agriculture." },
+    { "id": "c06", "source": "s1", "page": "p. 54", "quote": "The growing consumption of energy has resulted in the country becoming increasingly dependent on fossil fuels such as coal, oil and gas.  Rising prices of oil and gas and their potential shortages have raised uncertainties about the security of energy supply in future, which in turn has serious repercussions on the growth of the national economy. Moreover, increasing use of fossil fuels also causes serious environmental problems. Hence, there is a pressing need to use renewable energy sources like solar energy, wind, tide, biomass and energy from waste material. These are called non-conventional energy sources." },
+    { "id": "c07", "source": "s2", "page": "p. 61", "quote": "Sustainable energy resources are only the renewable energy sources like solar, wind, hydro-geothermal and biomass. These energy sources are more equitably distributed and environment-friendly. The non-conventional energy sources will provide more sustained, eco-friendly cheaper energy after the initial cost is taken care of." },
+    { "id": "c08", "source": "s1", "page": "p. 52", "quote": "Electricity has such a wide range of applications in today’s world that, its percapita consumption is considered as an index of development. Electricity is generated mainly in two  ways: by running water which drives hydro turbines to generate hydro electricity; and by burning other fuels such as coal, petroleum and natural gas to drive turbines to produce thermal power. Once generated the electricity is exactly the same." },
+    { "id": "c09", "source": "s1", "page": "p. 52", "quote": "Hydro electricity is generated by fast flowing water, which is a renewable resource. India has a number of multi-purpose projects like the Bhakra Nangal, Damodar Valley corporation, the Kopili Hydel Project etc. producing hydroelectric power." },
+    { "id": "c10", "source": "s1", "page": "p. 52", "quote": "Thermal electricity is generated by using coal, petroleum and natural gas. The thermal power stations use non-renewable fossil fuels for generating electricity." },
+    { "id": "c11", "source": "s1", "page": "p. 52", "quote": "Remember coal is a bulky material, which loses weight on use as it is reduced to ash. Hence, heavy industries and thermal power stations are located on or near the coalfields." },
+    { "id": "c12", "source": "s3", "page": "p. 22", "quote": "Today, dams are built not just for irrigation but for electricity generation, water supply for domestic and industrial uses, flood control, recreation, inland navigation and fish breeding. Hence, dams are now referred to as multi-purpose projects" },
+    { "id": "c13", "source": "s3", "page": "p. 22", "quote": "For example, in the Sutluj-Beas river basin, the Bhakra – Nangal project water is being used both for hydel power production and irrigation." },
+    { "id": "c14", "source": "s4", "page": "p. 3", "quote": "Oil 27.86% Natural Gas 6.13% Coal 59.01% Nuclear Energy 1.50% Hydro Electricity 1.64% Renewables 3.86% INDIA'S ENERGY BASKET IN 2025" },
+    { "id": "c15", "source": "s4", "page": "p. 3", "quote": "Petroleum Sl. No. Particulars Source Unit/ Base 2020- 21 2021- 22 2022- 23 2023- 24 2024- 25 2025- 26 1 Crude oil production in India ONGC/OIL/DGH MMT 30.5 29.7 29.2 29.4 28.7 28.0 2 Consumption of petroleum products in India OMCs/PPAC MMT 194.3 201.7 223.0 234.3 239.2 241.6 3 Petroleum products production in India Oil Cos MMT 233.5 254.3 266.5 276.1 283.8 284.9 4 Imports & exports Crude oil imports Oil Cos $ Billion 62.2 120.7 157.5 133.4 137.2 123.4 Petroleum products imports Oil Cos & DGCIS $ Billion 14.8 23.7 26.9 22.9 23.7 20.8 \"Total petroleum imports (crude oil + petroleum products)\" Oil Cos & DGCIS $ Billion 77.0 144.3 184.4 156.3 160.8 144.2 Petroleum products exports Oil Cos $ Billion 21.4 44.4 57.3 47.7 44.4 41.1 5 Gross petroleum imports as % of India's gross imports in value terms MOC&I/PPAC % 19.5 23.6 25.8 23.0 22.3 40.2 6 Gross petroleum exports as % of India's gross exports in value terms MOC&I/PPAC % 7.3 10.6 12.8 10.9 10.2 19.3 7 Import dependency (based on consumption) PPAC % 84.4 85.5 87.4 87.8 88.2 88.7 Import/Export for FY 2025-26 data is provisional" },
+    { "id": "c16", "source": "s4", "page": "p. 3", "quote": "Natural gas Sl. No. Particulars Source Unit/ Base 2020- 21 2021- 22 2022- 23 2023- 24 2024- 25 2025- 26 1 Gross Production ONGC/OIL/DGH MMSCM 28,672 34,024 34,450 36,438 36,113 34,776 2 Net Production (net of flare and loss) ONGC/OIL/DGH MMSCM 27,784 33,131 33,664 35,717 35,594 34,326 3 LNG Import DGCIS MMSCM 33,198 31,028 26,304 31,795 35,720 34,427 4 Total Consumption including internal use (Net Production+ LNG import) MMSCM 60,981 64,159 59,969 67,512 71,314 68,753 5 Import dependency (based on consumption) {(sl no.3/sl no.4 )*100} % 54.4 48.4 43.9 47.1 50.1 50.1" },
+    { "id": "c17", "source": "s4", "page": "p. IV", "quote": "In July 2025, non-fossil sources met over 51% of electricity generation capacity." },
+    { "id": "c18", "source": "s1", "page": "p. 55", "quote": "Energy is a basic requirement for economic development.  Every sector of the national economy – agriculture, industry, transport, commercial and domestic – needs inputs of energy. The economic development plans implemented since Independence necessarily required increasing amounts of energy to remain operational.  As a result, consumption of energy in all forms has been steadily rising all over the country." },
+    { "id": "c19", "source": "s1", "page": "p. 55", "quote": "In this background, there is an urgent need to develop a sustainable path of energy development. Promotion of energy conservation and increased use of renewable energy sources are the twin planks of sustainable energy." },
+    { "id": "c20", "source": "s1", "page": "p. 55", "quote": "For example, as concerned citizens we can do our bit by using public transport systems instead of individual vehicles; switching off electricity when not in use, using power-saving devices and using non-conventional sources of energy. After all, “energy saved is energy produced”." },
+    { "id": "c21", "source": "s2", "page": "p. 64", "quote": "The alternative energy sources like solar power, wind, wave, geothermal energy are inexhaustible resource. These should be developed to replace the exhaustible resources." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "PPAC Ready Reckoner FY 2025-26 (final version, July 2026)",
+      "publisher": "Petroleum Planning & Analysis Cell, Ministry of Petroleum and Natural Gas",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ppac.gov.in/download.php?file=rep_studies/1784899305_The_PPAC_Ready_Reckoner_FY_2025%E2%80%9326_Final.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

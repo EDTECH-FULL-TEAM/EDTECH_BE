@@ -1,0 +1,912 @@
+{
+  "id": "western_ghats",
+  "section": "mountains",
+  "kind": "range",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পশ্চিমঘাট (সহ্যাদ্রি)",
+    "en": "The Western Ghats (Sahyadri)"
+  },
+  "summary": {
+    "bn": "দাক্ষিণাত্যের পশ্চিম প্রান্তের পর্বতশ্রেণি: আঞ্চলিক নাম, দৈর্ঘ্য ও উচ্চতা, আনাইমুদি-ডোডাবেট্টা, নীলগিরি, গিরিপথ, নদীর উৎস ও জলবিভাজিকা, বৃষ্টিচ্ছায়া, শোলা অরণ্য, বাগিচা আর ধস।",
+    "en": "The range on the Deccan's western edge: local names, length and height, Anaimudi and Dodabetta, the Nilgiris, passes, river sources and water divide, rain shadow, sholas, plantations and landslides."
+  },
+  "tags": [
+    "western_ghats",
+    "sahyadri",
+    "nilgiri",
+    "peaks",
+    "rain_shadow"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "পরিচয় ও বিস্তার",
+        "en": "Identity and extent"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সহ্যাদ্রি: মহারাষ্ট্র; নীলগিরি: কর্ণাটক, তামিলনাড়ু; আনাইমালাই ও কার্ডামম পাহাড়: কেরল।", "en": "Picture: map of India with states coloured — Sahyadri: Maharashtra; Nilgiri hills: Karnataka, Tamil Nadu; Anaimalai & Cardamom hills: Kerala." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c01", "c05"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "সহ্যাদ্রি", "en": "Sahyadri"}, "states": ["maharashtra"], "tone": "emerald" },
+            { "label": {"bn": "নীলগিরি", "en": "Nilgiri hills"}, "states": ["karnataka", "tamil_nadu"], "tone": "amber" },
+            { "label": {"bn": "আনাইমালাই ও কার্ডামম পাহাড়", "en": "Anaimalai & Cardamom hills"}, "states": ["kerala"], "tone": "violet" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "local_names",
+          "level": 1,
+          "label": {
+            "bn": "আঞ্চলিক নাম",
+            "en": "Local names"
+          },
+          "value": {
+            "bn": "মহারাষ্ট্রে সহ্যাদ্রি, কর্ণাটক ও তামিলনাড়ুতে নীলগিরি পাহাড়, কেরলে আনাইমালাই ও এলাচ পাহাড় (কার্ডামম; কেরলে 'এলামালাই')",
+            "en": "Sahyadri in Maharashtra, Nilgiri hills in Karnataka and Tamil Nadu, Anaimalai and Cardamom hills (Elamalai) in Kerala"
+          },
+          "claims": [
+            "c01",
+            "c05"
+          ]
+        },
+        {
+          "id": "length",
+          "level": 1,
+          "label": {
+            "bn": "দৈর্ঘ্য",
+            "en": "Length"
+          },
+          "value": {
+            "bn": "প্রায় ১৬০০ কিমি: দক্ষিণে কন্যাকুমারী থেকে উত্তরে গুজরাত পর্যন্ত",
+            "en": "About 1,600 km, from Kanyakumari in the south to Gujarat in the north"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "deccan_edge",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Position"
+          },
+          "value": {
+            "bn": "দাক্ষিণাত্য মালভূমির পশ্চিম প্রান্ত",
+            "en": "The western edge of the Deccan Plateau"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "height",
+          "level": 2,
+          "label": {
+            "bn": "উচ্চতা",
+            "en": "Height"
+          },
+          "value": {
+            "bn": "গড়ে প্রায় ১,৫০০ মিটার; উত্তর থেকে দক্ষিণে উচ্চতা বাড়ে",
+            "en": "Average about 1,500 m, rising from north to south"
+          },
+          "claims": [
+            "c03",
+            "c02"
+          ]
+        },
+        {
+          "id": "vs_eastern",
+          "level": 2,
+          "label": {
+            "bn": "পূর্বঘাটের সঙ্গে তুলনা",
+            "en": "Compared with the Eastern Ghats"
+          },
+          "value": {
+            "bn": "পূর্বঘাটের চেয়ে বেশি উঁচু ও বেশি অবিচ্ছিন্ন",
+            "en": "Higher and more continuous than the Eastern Ghats"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "highest_part",
+          "level": 2,
+          "label": {
+            "bn": "মালভূমির সবচেয়ে উঁচু অংশ",
+            "en": "Highest part of the plateau"
+          },
+          "value": {
+            "bn": "উপদ্বীপীয় মালভূমির সবচেয়ে উঁচু অংশ; উপদ্বীপীয় ভারতের প্রধান জলবিভাজিকা",
+            "en": "The highest part of the Peninsular plateau and its main water divide"
+          },
+          "claims": [
+            "c04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peaks_hills",
+      "title": {
+        "bn": "শৃঙ্গ, পাহাড় ও গিরিপথ",
+        "en": "Peaks, hills and passes"
+      },
+      "items": [
+        {
+          "id": "anaimudi",
+          "level": 1,
+          "label": {
+            "bn": "সর্বোচ্চ শৃঙ্গ",
+            "en": "Highest peak"
+          },
+          "value": {
+            "bn": "আনাইমুদি (২,৬৯৫ মি), আনাইমালাই পাহাড়ে; উপদ্বীপীয় মালভূমির সর্বোচ্চ শৃঙ্গ",
+            "en": "Anaimudi (2,695 m) in the Anaimalai hills, the highest peak of the Peninsular plateau"
+          },
+          "claims": [
+            "c03",
+            "c02"
+          ]
+        },
+        {
+          "id": "dodabetta",
+          "level": 1,
+          "label": {
+            "bn": "দ্বিতীয়: ডোডাবেট্টা",
+            "en": "Next: Dodabetta"
+          },
+          "value": {
+            "bn": "ডোডাবেট্টা (২,৬৩৭ মি), তামিলনাড়ুর নীলগিরিতে",
+            "en": "Dodabetta (2,637 m) in the Nilgiris of Tamil Nadu"
+          },
+          "claims": [
+            "c03",
+            "c05"
+          ]
+        },
+        {
+          "id": "kudremukh",
+          "level": 2,
+          "label": {
+            "bn": "কুদ্রেমুখ",
+            "en": "Kudremukh"
+          },
+          "value": {
+            "bn": "কন্নড়ে 'কুদ্রে' মানে ঘোড়া; কর্ণাটকের পশ্চিমঘাটের সর্বোচ্চ শৃঙ্গ ঘোড়ার মুখের মতো দেখতে",
+            "en": "'Kudre' is Kannada for horse; the highest peak of the Western Ghats in Karnataka looks like a horse's face"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "nilgiri",
+          "level": 1,
+          "label": {
+            "bn": "নীলগিরি পাহাড়",
+            "en": "Nilgiri hills"
+          },
+          "value": {
+            "bn": "তামিলনাড়ু, কর্ণাটক ও কেরলের মিলনস্থলে; শৈলশহর উটি (উদগমণ্ডলম, 'পাহাড়ের রানি'), কোটাগিরি, কুন্নুর",
+            "en": "Where Tamil Nadu, Karnataka and Kerala meet; hill stations Ooty ('Queen of Hills'), Kotagiri, Coonoor"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "ghats_meet",
+          "level": 1,
+          "label": {
+            "bn": "দুই ঘাটের মিলন",
+            "en": "Where the two Ghats meet"
+          },
+          "value": {
+            "bn": "পূর্বঘাট ও পশ্চিমঘাট মিলেছে নীলগিরি পাহাড়ে",
+            "en": "The Eastern and Western Ghats meet at the Nilgiri hills"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম জীবমণ্ডল সংরক্ষণ ক্ষেত্র",
+            "en": "First Biosphere Reserve"
+          },
+          "value": {
+            "bn": "সমৃদ্ধ জীববৈচিত্র্যের নীলগিরি ভারতের প্রথম বায়োস্ফিয়ার রিজার্ভ",
+            "en": "The Nilgiris, rich in biodiversity, are India's first Biosphere Reserve"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "passes",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান গিরিপথ",
+            "en": "Main passes"
+          },
+          "value": {
+            "bn": "থালঘাট, ভোরঘাট ও পালঘাট",
+            "en": "Thalghat, Bhorghat and Palghat"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "crossing",
+          "level": 3,
+          "label": {
+            "bn": "সহ্যাদ্রি পেরোনো",
+            "en": "Crossing the Sahyadri"
+          },
+          "value": {
+            "bn": "টানা সহ্যাদ্রি রেলপথে পেরোনো যেত শুধু ফাঁক বা গিরিপথ (ঘাট) দিয়ে",
+            "en": "Railways could cross the continuous Sahyadri only through gaps or passes (ghats)"
+          },
+          "claims": [
+            "c32",
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": {
+        "bn": "নদী ও জলবিভাজিকা",
+        "en": "Rivers and water divide"
+      },
+      "items": [
+        {
+          "id": "origin",
+          "level": 1,
+          "label": {
+            "bn": "নদীর উৎস",
+            "en": "Source of rivers"
+          },
+          "value": {
+            "bn": "উপদ্বীপের বেশিরভাগ নদীর উৎস পশ্চিমঘাট; বড় নদীগুলি সেখান থেকে বেরিয়ে বঙ্গোপসাগরে পড়ে",
+            "en": "Most Peninsular rivers rise here; the large ones flow to the Bay of Bengal"
+          },
+          "claims": [
+            "c03",
+            "c12"
+          ]
+        },
+        {
+          "id": "divide",
+          "level": 2,
+          "label": {
+            "bn": "দুই সাগরের জলবিভাজিকা",
+            "en": "Divide between two seas"
+          },
+          "value": {
+            "bn": "আরব সাগর ও বঙ্গোপসাগরের নদী-অববাহিকাকে আলাদা করেছে দিল্লি রিজ, আরাবল্লী ও সহ্যাদ্রি",
+            "en": "Arabian Sea and Bay of Bengal drainage are separated by the Delhi ridge, the Aravalis and the Sahyadris"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "east_rivers",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ববাহিনী বড় নদীর উৎস",
+            "en": "Sources of big east-flowing rivers"
+          },
+          "value": {
+            "bn": "গোদাবরী (দক্ষিণ গঙ্গা): মহারাষ্ট্রের নাসিক জেলা; কৃষ্ণা: সহ্যাদ্রির মহাবালেশ্বরের কাছে; কাবেরী: ব্রহ্মগিরি পাহাড় (১,৩৪১ মি)",
+            "en": "Godavari (Dakshin Ganga): Nasik district, Maharashtra; Krishna: near Mahabaleshwar in the Sahyadri; Kaveri: Brahmagiri hills (1,341 m)"
+          },
+          "claims": [
+            "c14",
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "west_rivers",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিমবাহিনী ছোট নদী",
+            "en": "Short west-flowing rivers"
+          },
+          "value": {
+            "bn": "গোয়ার মান্ডবী ও জুয়ারি; কর্ণাটকের কালিন্দী, গঙ্গাবেলি, শরাবতী ও নেত্রাবতী; কেরলের পেরিয়ার, পম্পা ও মণিমালা",
+            "en": "Mandovi and Zuari (Goa); Kalindi, Gangavali, Sharavati, Netravati (Karnataka); Periyar, Pamba, Manimala (Kerala)"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "jog",
+          "level": 2,
+          "label": {
+            "bn": "জোগ জলপ্রপাত",
+            "en": "Jog Falls"
+          },
+          "value": {
+            "bn": "শরাবতী নদীতে",
+            "en": "On the Sharavati"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate_forest",
+      "title": {
+        "bn": "বৃষ্টি, অরণ্য ও মাটি",
+        "en": "Rain, forests and soil"
+      },
+      "items": [
+        {
+          "id": "windward",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিবাত ঢালে প্রবল বৃষ্টি",
+            "en": "Heavy rain on the windward side"
+          },
+          "value": {
+            "bn": "আরব সাগরের মৌসুমি বায়ুর একটি শাখা ৯০০–১২০০ মিটার ঢাল বেয়ে ওঠে; সহ্যাদ্রির প্রতিবাত দিক ও পশ্চিম উপকূলীয় সমভূমিতে ২৫০–৪০০ সেমি বৃষ্টি",
+            "en": "A branch of the Arabian Sea monsoon climbs the 900–1,200 m slopes; the windward Sahyadri and west coastal plain get 250–400 cm"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "rain_shadow",
+          "level": 1,
+          "label": {
+            "bn": "বৃষ্টিচ্ছায়া অঞ্চল",
+            "en": "Rain-shadow area"
+          },
+          "value": {
+            "bn": "ঘাট পেরিয়ে বায়ু নেমে গরম ও শুষ্ক হয়; পশ্চিমঘাটের পূর্বে বৃষ্টি কম, এটাই বৃষ্টিচ্ছায়া অঞ্চল",
+            "en": "Descending winds warm and dry; little rain east of the Ghats, the rain-shadow area"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "temperature",
+          "level": 2,
+          "label": {
+            "bn": "গ্রীষ্মে তাপমাত্রা",
+            "en": "Hot-season temperature"
+          },
+          "value": {
+            "bn": "উচ্চতার জন্য গ্রীষ্মেও পশ্চিমঘাটের পাহাড়ে তাপমাত্রা ২৫°সে-এর নীচে",
+            "en": "Owing to altitude, the hills stay below 25°C in the hot season"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "evergreen",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম ঢালে চিরসবুজ অরণ্য",
+            "en": "Evergreen forest on the western slope"
+          },
+          "value": {
+            "bn": "ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ অরণ্য পশ্চিম ঢালে; বার্ষিক বৃষ্টি ২০০ সেমির বেশি",
+            "en": "Tropical evergreen and semi-evergreen forest on the western slope, with over 200 cm rain"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "moist_deciduous",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব ঢালে আর্দ্র পর্ণমোচী",
+            "en": "Moist deciduous on the eastern slope"
+          },
+          "value": {
+            "bn": "১০০–২০০ সেমি বৃষ্টির আর্দ্র পর্ণমোচী অরণ্য পশ্চিমঘাটের পূর্ব ঢালে",
+            "en": "Moist deciduous forest (100–200 cm rain) on the eastern slopes"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "shola",
+          "level": 3,
+          "label": {
+            "bn": "শোলা অরণ্য",
+            "en": "Sholas"
+          },
+          "value": {
+            "bn": "দক্ষিণের পার্বত্য অরণ্য পশ্চিমঘাট, বিন্ধ্য ও নীলগিরিতে; উঁচু অংশে নাতিশীতোষ্ণ, নিচু অংশে উপক্রান্তীয়। নীলগিরি, আনাইমালাই ও পালনি পাহাড়ের নাতিশীতোষ্ণ অরণ্যের নাম শোলা",
+            "en": "Southern montane forests in the Western Ghats, Vindhyas and Nilgiris; the temperate forests of the Nilgiri, Anaimalai and Palani hills are called sholas"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "laterite",
+          "level": 2,
+          "label": {
+            "bn": "ল্যাটেরাইট মাটি",
+            "en": "Laterite soil"
+          },
+          "value": {
+            "bn": "মহারাষ্ট্রের পশ্চিমঘাট অঞ্চলেও ল্যাটেরাইট মাটি; অম্লধর্মী, পুষ্টি কম",
+            "en": "Found in the Western Ghats region of Maharashtra too; acidic and nutrient-poor"
+          },
+          "claims": [
+            "c24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy_hazards",
+      "title": {
+        "bn": "বাগিচা, খনিজ, রেলপথ ও ধস",
+        "en": "Plantations, minerals, railway and landslides"
+      },
+      "items": [
+        {
+          "id": "plantations",
+          "level": 1,
+          "label": {
+            "bn": "বাগিচা ফসল",
+            "en": "Plantation crops"
+          },
+          "value": {
+            "bn": "পশ্চিমঘাটে বাগিচা ফসলের প্রাধান্য; নীলগিরিতে চা ও কফি বাগান সাধারণ",
+            "en": "Plantation crops dominate; tea and coffee estates are common in the Nilgiris"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "bababudan",
+          "level": 3,
+          "label": {
+            "bn": "ভারতীয় কফির জন্মস্থান",
+            "en": "Birthplace of Indian coffee"
+          },
+          "value": {
+            "bn": "কর্ণাটকের চিকমাগালুরুর বাবাবুদান পাহাড়; বাবাবুদান আরব থেকে সাতটি কফি বীজ এনে চাষ শুরু করেন",
+            "en": "Bababudan Hills, Chikkamagaluru (Karnataka), where Bababudan planted seven coffee seeds from Arabia"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "iron_ore",
+          "level": 2,
+          "label": {
+            "bn": "লৌহ আকরিক",
+            "en": "Iron ore"
+          },
+          "value": {
+            "bn": "কর্ণাটকের চিকমাগালুরু জেলার বাবাবুদান পাহাড় ও কুদ্রেমুখে লৌহ আকরিকের ভাণ্ডার",
+            "en": "Iron ore deposits in the Baba Budan hills and Kudremukh, Chikkamagaluru district, Karnataka"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "landslides",
+          "level": 2,
+          "label": {
+            "bn": "ধসপ্রবণতা",
+            "en": "Landslide risk"
+          },
+          "value": {
+            "bn": "বেশি বৃষ্টি ও খাড়া ঢালের পশ্চিমঘাট ও নীলগিরি ধসের 'অতি উচ্চ' ঝুঁকির অঞ্চল; তবে পশ্চিম ও পূর্বঘাটের বৃষ্টিচ্ছায়া অঞ্চল মাঝারি থেকে কম ঝুঁকির",
+            "en": "The high-rainfall, steep Western Ghats and Nilgiris are a very high landslide zone; the rain-shadow parts are moderate to low"
+          },
+          "claims": [
+            "c28",
+            "c31"
+          ]
+        },
+        {
+          "id": "konkan_railway",
+          "level": 2,
+          "label": {
+            "bn": "কোঙ্কণ রেলপথ",
+            "en": "Konkan Railway"
+          },
+          "value": {
+            "bn": "১৯৯৮-এ তৈরি; মহারাষ্ট্রের রোহা থেকে কর্ণাটকের ম্যাঙ্গালোর; প্রকৌশলের বিস্ময়। পশ্চিম উপকূল ধরে চলে; সমস্যা লাইন বসে যাওয়া ও ধস",
+            "en": "Built in 1998, Roha (Maharashtra) to Mangalore (Karnataka), an engineering marvel along the west coast; problems: sinking track and landslides"
+          },
+          "claims": [
+            "c29",
+            "c30",
+            "c11"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "সর্বোচ্চ শৃঙ্গ আনাইমুদি (২,৬৯৫ মি, আনাইমালাই); ডোডাবেট্টা (২,৬৩৭ মি, নীলগিরি) দ্বিতীয়। দুটোর তফাত মাত্র ৫৮ মিটার, তাই প্রশ্নে গুলিয়ে যায়।"
+      },
+      {
+        "bn": "পশ্চিমঘাটের উচ্চতা উত্তর থেকে দক্ষিণে বাড়ে; তাই সবচেয়ে উঁচু শৃঙ্গ দক্ষিণে।"
+      },
+      {
+        "bn": "'সহ্যাদ্রি' মহারাষ্ট্রের নাম; কেরলে আনাইমালাই ও এলাচ পাহাড়, কর্ণাটক-তামিলনাড়ুতে নীলগিরি।"
+      },
+      {
+        "bn": "বৃষ্টি বেশি পশ্চিম ঢালে; পূর্বে বৃষ্টিচ্ছায়া। তাই পশ্চিম ঢালে চিরসবুজ, পূর্ব ঢালে আর্দ্র পর্ণমোচী অরণ্য।"
+      }
+    ],
+    "memory": {
+      "bn": "\"উত্তরে সহ্যাদ্রি, মাঝে নীলগিরি, দক্ষিণে আনাইমালাই-এলাচ\"; দুই ঘাটের গিঁট নীলগিরি।"
+    },
+    "quick": [
+      {
+        "bn": "দৈর্ঘ্য প্রায় ১৬০০ কিমি; গড় উচ্চতা প্রায় ১,৫০০ মি"
+      },
+      {
+        "bn": "আনাইমুদি ২,৬৯৫ মি; ডোডাবেট্টা ২,৬৩৭ মি"
+      },
+      {
+        "bn": "গিরিপথ: থালঘাট, ভোরঘাট, পালঘাট"
+      },
+      {
+        "bn": "কৃষ্ণা: মহাবালেশ্বর; কাবেরী: ব্রহ্মগিরি; জোগ জলপ্রপাত: শরাবতী"
+      },
+      {
+        "bn": "নীলগিরি: ভারতের প্রথম বায়োস্ফিয়ার রিজার্ভ"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "plateau"
+      }
+    ],
+    "facts": [
+      "GK-GEO-007",
+      "GK-GEO-011"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 12",
+      "quote": "Western Ghats are locally known by different names such as Sahyadri in Maharashtra, Nilgiri hills in Karnataka and Tamil Nadu and Anaimalai hills and Cardamom hills in Kerala."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 57",
+      "quote": "This mountain range, extending for about 1600 km from Kanyakumari in the south to the state of Gujarat in the north, is commonly known as Western Ghats. This range is the western edge of the Deccan Plateau. The height of this range gradually increases from north to south. Anamudi (2695 metres), the highest peak in Peninsular India, is located in Anamalai of the Western Ghats"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "comparatively higher in elevation and more continuous than the Eastern Ghats. Their average elevation is about 1,500 m with the height increasing from north to south. ‘Anaimudi’ (2,695 m), the highest peak of Peninsular plateau is located on the Anaimalai hills of the Western Ghats followed by Dodabetta (2,637 m) on the Nilgiri hills. Most of the Peninsular rivers have their origin in the Western Ghats."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "page": "p. 62",
+      "quote": "The highest part in this plateau is the Western Ghats. The Western Ghats is the major water divide in Peninsular India."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 57",
+      "quote": "The Western Ghat ranges, known as Anamalai and Elamalai in Kerala, is called as the Nilgiris in Karnataka and Tamilnadu, and the Sahyadris, in Maharashtra. Dodabetta (2637 metres) in Nilgiris of Tamil Nadu is another major peak in this region."
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "page": "p. 44",
+      "quote": "Kudre in Kannada means horse. The highest peak in the western ghats of Karnataka resembles the face of a horse."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "page": "p. 59",
+      "quote": "The mountain ranges along the meeting place of Tamil Nadu, Karnataka and Kerala are known as the Nilgiri Hills. Hill stations such as Ooty, Kotagiri and Coonor are the main attractions of this region belonging to the Western Ghats. Ooty (Udhagamandalam), known as the Queen of Hills, is one of the major hill stations in South India."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "page": "p. 59",
+      "quote": "The Nilgiris, with its rich biodiversity, is the first Biosphere Reserve in India."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "page": "p. 13",
+      "quote": "The Eastern and the Western Ghats meet each other at the Nilgiri hills."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "page": "p. 16",
+      "quote": "There is Western Ghat in the west which is also known as Sahyadri. Three major passes are here which are known as Thalghat, Bhorghat and Palghat."
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "page": "p. 75",
+      "quote": "only through gaps or passes (Ghats). In recent times, the development of the Konkan railway along the west coast has facilitated the movement of passengers and goods in this most important economic region of India. It has also faced a number of problem such as sinking of track in some stretches and landslides."
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "page": "p. 19",
+      "quote": "Large rivers flowing on the Peninsular plateau have their origin in the Western Ghats and discharge their waters in the Bay of Bengal."
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "page": "p. 19",
+      "quote": "On the basis of discharge of water (orientations to the sea), it may be grouped into: (i) the Arabian Sea drainage; and (ii) the Bay of Bengal drainage. They are separated from each other through the Delhi ridge, the Aravalis and the Sahyadris"
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "page": "p. 23",
+      "quote": "The Godavari is the largest Peninsular river system. It is also called the Dakshin Ganga. It rises in the Nasik district of Maharashtra and discharges its water into the Bay of Bengal."
+    },
+    {
+      "id": "c15",
+      "source": "s6",
+      "page": "p. 24",
+      "quote": "The Krishna is the second largest east-flowing Peninsular river which rises near Mahabaleshwar in Sahyadri."
+    },
+    {
+      "id": "c16",
+      "source": "s6",
+      "page": "p. 24",
+      "quote": "The Kaveri rises in Brahmagiri hills (1,341m)"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "page": "p. 37",
+      "quote": "Other than these, there as many rivers that emerges from western Ghat and discharges in Arabian Sea. They include Mandawi and Juari of Goa, Kalindi, Gangaveli, Sharvati and Netravati of Karnatka and Periyar, Pamba and Manimala of Kerala."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "page": "p. 25",
+      "quote": "The famous waterfalls are Jogfalls on Sharavathi"
+    },
+    {
+      "id": "c19",
+      "source": "s7",
+      "page": "p. 35",
+      "quote": "Its one branch is obstructed by the Western Ghats. These winds climb the slopes of the Western Ghats from 900-1200 m. Soon, they become cool, and as a result, the windward side of the Sahyadris and Western Coastal Plain receive very heavy rainfall ranging between 250 cm and 400 cm. After crossing the Western Ghats, these winds descend and get heated up. This reduces humidity in the winds. As a result, these winds cause little rainfall east of the Western Ghats. This region of low rainfall is known as the rain-shadow area."
+    },
+    {
+      "id": "c20",
+      "source": "s7",
+      "page": "p. 34",
+      "quote": "The hot weather season in south India is mild and not so intense as found in north India. The Peninsular situation of south India with moderating effect of the oceans keeps the temperatures lower than that prevailing in north India. So, temperatures remain between 26°°C and 32°°C. Due to altitude, the temperatures in the hills of Western Ghats remain below 25°°C."
+    },
+    {
+      "id": "c21",
+      "source": "s8",
+      "page": "p. 42",
+      "quote": "Tropical Evergreen and Semi Evergreen Forests These forests are found in the western slope of the Western Ghats, hills of the northeastern region and the Andaman and Nicobar Islands. They are found in warm and humid areas with an annual precipitation of over 200 cm"
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "page": "p. 44",
+      "quote": "The Moist deciduous forests are more pronounced in the regions which record rainfall between 100-200 cm. These forests are found in the northeastern states along the foothills of Himalayas, eastern slopes of the Western Ghats and Odisha."
+    },
+    {
+      "id": "c23",
+      "source": "s8",
+      "page": "p. 45",
+      "quote": "The southern mountain forests include the forests found in three distinct areas of Peninsular India viz; the Western Ghats, the Vindhyas and the Nilgiris. As they are closer to the tropics, and only 1,500 m above the sea level, vegetation is temperate in the higher regions, and subtropical on the lower regions of the Western Ghats, especially in Kerala, Tamil Nadu and Karnataka. The temperate forests are called Sholas in the Nilgiris, Anaimalai and Palani hills."
+    },
+    {
+      "id": "c24",
+      "source": "s9",
+      "page": "p. 9",
+      "quote": "Lateritic soils are mostly deep to very deep, acidic (pH<6.0), generally deficient in plant nutrients and occur mostly in southern states, Western Ghats region of Maharashtra, Odisha, some parts of West Bengal and North-east regions."
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "page": "p. 70",
+      "quote": "Plantation crops dominate in the Western Ghats. Tea and coffee plantations are quite common in the Nilgiris."
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "page": "p. 71",
+      "quote": "It was Bababudan, a Muslim priest, who brought seven coffee seeds from Arabia and started coffee cultivation in the hill ranges of Chikamagaluru in Karnataka. This region, which is the birth place of Indian coffee, is known as Bababudan Hills."
+    },
+    {
+      "id": "c27",
+      "source": "s10",
+      "page": "p. 55",
+      "quote": "In Karnataka, iron ore deposits occur in Sandur-Hospet area of Ballari district, Baba Budan hills and Kudremukh in Chikkamagaluru district and parts of Shivamogga, Chitradurg and Tumakuru districts."
+    },
+    {
+      "id": "c28",
+      "source": "s11",
+      "page": "p. 66",
+      "quote": "Very High Vulnerability Zone : Highly unstable, relatively young mountainous areas in the Himalayas and Andaman and Nicobar, high rainfall regions with steep slopes in the Western Ghats and Nilgiris, the north-eastern regions"
+    },
+    {
+      "id": "c29",
+      "source": "s12",
+      "page": "p. 80",
+      "quote": "One of the important achievements of the Indian Railways has been the construction of Konkan Railway in 1998."
+    },
+    {
+      "id": "c30",
+      "source": "s12",
+      "page": "p. 80",
+      "quote": "long rail route connecting Roha in Maharashtra to Mangalore in Karnataka. It is considered an engineering marvel."
+    },
+    {
+      "id": "c31",
+      "source": "s11",
+      "page": "p. 67",
+      "quote": "Moderate to Low Vulnerability Zone : Areas that receive less precipitation such as Trans-Himalayan areas of Ladakh and Spiti (Himachal Pradesh), undulated yet stable relief and low precipitation areas in the Aravali, rain shadow areas in the Western and Eastern Ghats and Deccan plateau also experience occasional landslides."
+    },
+    {
+      "id": "c32",
+      "source": "s5",
+      "page": "p. 74",
+      "quote": "The contiguous stretch of Sahyadri could be crossed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 3: Plateau where the earth's history slumbers",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Land and People (Class IX Geography), Chapters 1–3: Location and Extent; Physical Form — Structure and Relief; Drainage Pattern",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s11",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s12",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kudremukh '100 per cent export unit' (outdated), Konkan Railway length (760 km, doubtful), Bihar SCERT heights."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

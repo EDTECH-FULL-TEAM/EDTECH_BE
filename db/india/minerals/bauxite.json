@@ -1,0 +1,370 @@
+{
+  "id": "bauxite",
+  "section": "minerals",
+  "kind": "mineral",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": { "bn": "বক্সাইট", "en": "Bauxite" },
+  "summary": {
+    "bn": "অ্যালুমিনিয়ামের প্রধান আকরিক বক্সাইট: কীভাবে তৈরি, কোন মালভূমি ও জেলায় মেলে, অ্যালুমিনা-অ্যালুমিনিয়াম কারখানা কোথায়, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
+    "en": "Bauxite, the principal ore of aluminium: how it forms, the plateaus and districts where it occurs, where alumina and aluminium plants stand, and dated reserve and production figures."
+  },
+  "tags": ["non_ferrous", "metallic", "aluminium", "odisha", "laterite"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "বক্সাইট কী", "en": "What bauxite is" },
+          "value": { "bn": "কাদার মতো পদার্থ; এ থেকে প্রথমে অ্যালুমিনা, পরে অ্যালুমিনিয়াম পাওয়া যায়", "en": "A clay-like substance from which alumina and then aluminium are obtained" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "class", "level": 1,
+          "label": { "bn": "কোন শ্রেণির খনিজ", "en": "Class of mineral" },
+          "value": { "bn": "অলৌহঘটিত ধাতব খনিজ (লোহা নেই)", "en": "A non-ferrous metallic mineral (no iron content)" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "formation", "level": 1,
+          "label": { "bn": "কীভাবে তৈরি", "en": "How it forms" },
+          "value": { "bn": "ভূপৃষ্ঠের শিলা পচে দ্রবণীয় অংশ ধুয়ে গেলে আকরিকসমৃদ্ধ অবশিষ্ট স্তর থেকে যায়; অ্যালুমিনিয়াম-সিলিকেটসমৃদ্ধ নানা শিলার পচনে বক্সাইট জমে", "en": "Surface rocks decompose and soluble parts wash away, leaving an ore-rich residue; bauxite forms from rocks rich in aluminium silicates" },
+          "claims": ["c01", "c02"]
+        },
+        {
+          "id": "principal_ore", "level": 1,
+          "label": { "bn": "গুরুত্ব", "en": "Importance" },
+          "value": { "bn": "অ্যালুমিনিয়ামের প্রধান আকরিক; রিফ্র্যাক্টরি ও রাসায়নিক শিল্পেরও অপরিহার্য আকরিক", "en": "The principal ore of aluminium; also essential for refractory and chemical industries" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "except_bauxite", "level": 2,
+          "label": { "bn": "অলৌহঘটিত খনিজে ভারতের অবস্থা", "en": "India and non-ferrous minerals" },
+          "value": { "bn": "বক্সাইট ছাড়া অলৌহঘটিত ধাতব খনিজে ভারত দরিদ্র", "en": "India is poorly endowed with non-ferrous metallic minerals except bauxite" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "laterite", "level": 2,
+          "label": { "bn": "কোন শিলার সঙ্গে", "en": "Associated rocks" },
+          "value": { "bn": "প্রধানত টার্শিয়ারি স্তরে, ল্যাটেরাইট শিলার সঙ্গে; উপদ্বীপের মালভূমি ও পাহাড়ে আর উপকূলীয় অঞ্চলে", "en": "Mainly in tertiary deposits with laterite rocks, on peninsular plateaus and hill ranges and in coastal tracts" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "appearance", "level": 2,
+          "label": { "bn": "দেখতে কেমন", "en": "Appearance" },
+          "value": { "bn": "খুব ভারী, গাঢ় লালচে রঙের শিলা", "en": "A very bulky, dark reddish rock" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "composition", "level": 3,
+          "label": { "bn": "উপাদান", "en": "Composition" },
+          "value": { "bn": "মূল উপাদান জলযুক্ত অ্যালুমিনিয়াম অক্সাইড; সামান্য আয়রন অক্সাইড, সিলিকা ও টাইটানিয়া", "en": "Mainly hydrated aluminium oxide, with minor iron oxide, silica and titania" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "bayer", "level": 3,
+          "label": { "bn": "অ্যালুমিনা তৈরির পদ্ধতি", "en": "Process for alumina" },
+          "value": { "bn": "বায়ার পদ্ধতি; অ্যালুমিনিয়াম শিল্প সাধারণত অন্তত ৪০% Al₂O₃ যুক্ত বক্সাইট নেয়", "en": "The Bayer process; the aluminium industry normally uses bauxite with at least 40% Al2O3" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "steel_use", "level": 3,
+          "label": { "bn": "ইস্পাত শিল্পে", "en": "In the steel industry" },
+          "value": { "bn": "ফ্লুরাইটের বদলে স্ল্যাগ সংশোধক হিসেবে", "en": "As a slag corrector in place of fluorite" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": { "bn": "কোথায় পাওয়া যায়", "en": "Where it is found" },
+      "items": [
+        {
+          "id": "plateaus", "level": 2,
+          "label": { "bn": "প্রধান অঞ্চল", "en": "Main areas" },
+          "value": { "bn": "অমরকণ্টক মালভূমি, মাইকাল পাহাড় ও বিলাসপুর-কাটনির মালভূমি অঞ্চল", "en": "The Amarkantak plateau, the Maikal hills and the Bilaspur–Katni plateau region" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "panchpatmali", "level": 2,
+          "label": { "bn": "পাঁচপত্মালি", "en": "Panchpatmali" },
+          "value": { "bn": "ওড়িশার কোরাপুট জেলায়; রাজ্যের সবচেয়ে গুরুত্বপূর্ণ বক্সাইট সঞ্চয়", "en": "In Koraput district; the most important bauxite deposits of Odisha" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "odisha_districts", "level": 2,
+          "label": { "bn": "ওড়িশার উৎপাদক জেলা", "en": "Producing districts of Odisha" },
+          "value": { "bn": "কালাহান্ডি ও সম্বলপুর প্রধান; বলাঙ্গির ও কোরাপুটে উৎপাদন বাড়ছে", "en": "Kalahandi and Sambalpur lead; Bolangir and Koraput are increasing production" },
+          "claims": ["c12"]
+        },
+        {
+          "id": "lohardaga", "level": 2,
+          "label": { "bn": "ঝাড়খণ্ড", "en": "Jharkhand" },
+          "value": { "bn": "লোহারডাগার পাটভূমিতে (patlands) সমৃদ্ধ সঞ্চয়", "en": "Rich deposits in the patlands of Lohardaga" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "gujarat", "level": 3,
+          "label": { "bn": "গুজরাত", "en": "Gujarat" },
+          "value": { "bn": "ভাবনগর ও জামনগর", "en": "Bhavnagar and Jamnagar" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "central_india", "level": 3,
+          "label": { "bn": "ছত্তিশগড় ও মধ্যপ্রদেশ", "en": "Chhattisgarh and Madhya Pradesh" },
+          "value": { "bn": "ছত্তিশগড়ে অমরকণ্টক মালভূমি; মধ্যপ্রদেশে কাটনি-জব্বলপুর অঞ্চল ও বালাঘাট", "en": "Amarkantak plateau in Chhattisgarh; Katni–Jabalpur and Balaghat in MP" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "maharashtra", "level": 3,
+          "label": { "bn": "মহারাষ্ট্র", "en": "Maharashtra" },
+          "value": { "bn": "কোলাবা, থানে, রত্নগিরি, সাতারা, পুনে ও কোলহাপুর", "en": "Kolaba, Thane, Ratnagiri, Satara, Pune and Kolhapur" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "minor", "level": 3,
+          "label": { "bn": "ছোট উৎপাদক", "en": "Minor producers" },
+          "value": { "bn": "তামিলনাড়ু, কর্ণাটক ও গোয়া", "en": "Tamil Nadu, Karnataka and Goa" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "east_coast", "level": 3,
+          "label": { "bn": "সবচেয়ে বড় ভান্ডার কোথায়", "en": "Where the big resources are" },
+          "value": { "bn": "ওড়িশা ও অন্ধ্রপ্রদেশের পূর্ব উপকূলীয় বক্সাইট সঞ্চয়ে", "en": "In the East Coast bauxite deposits of Odisha and Andhra Pradesh" },
+          "claims": ["c18"]
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": { "bn": "মজুত ও উৎপাদন (সালসহ)", "en": "Reserves and production (dated)" },
+      "visual": {
+        "type": "bars",
+        "alt": { "bn": "ছবি: বক্সাইট সম্পদে রাজ্যের ভাগ (১.৪.২০২০): ওড়িশা ৪১%, ছত্তিশগড় ২০%, অন্ধ্রপ্রদেশ ১২%, গুজরাত ৮%, ঝাড়খণ্ড ৬%, মহারাষ্ট্র ৫%, মধ্যপ্রদেশ ৪%।", "en": "Picture: State shares of bauxite resources (1.4.2020): Odisha 41%, Chhattisgarh 20%, Andhra Pradesh 12%, Gujarat 8%, Jharkhand 6%, Maharashtra 5%, Madhya Pradesh 4%." },
+        "caption": { "bn": "বক্সাইট সম্পদে রাজ্যের ভাগ (১.৪.২০২০); দণ্ডের মাপ অনুপাতে।", "en": "State shares of bauxite resources (1.4.2020); bars in proportion." },
+        "claims": ["c20"],
+        "data": {
+          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "rows": [
+            { "label": {"bn": "ওড়িশা", "en": "Odisha"}, "value": 41, "value_text": {"bn": "৪১%", "en": "41%"}, "mark": true },
+            { "label": {"bn": "ছত্তিশগড়", "en": "Chhattisgarh"}, "value": 20, "value_text": {"bn": "২০%", "en": "20%"} },
+            { "label": {"bn": "অন্ধ্রপ্রদেশ", "en": "Andhra Pradesh"}, "value": 12, "value_text": {"bn": "১২%", "en": "12%"} },
+            { "label": {"bn": "গুজরাত", "en": "Gujarat"}, "value": 8, "value_text": {"bn": "৮%", "en": "8%"} },
+            { "label": {"bn": "ঝাড়খণ্ড", "en": "Jharkhand"}, "value": 6, "value_text": {"bn": "৬%", "en": "6%"} },
+            { "label": {"bn": "মহারাষ্ট্র", "en": "Maharashtra"}, "value": 5, "value_text": {"bn": "৫%", "en": "5%"} },
+            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 4, "value_text": {"bn": "৪%", "en": "4%"} }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "reserves", "level": 2,
+          "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
+          "value": { "bn": "৪,৯৫৮ মিলিয়ন টন (১.৪.২০২০ অনুযায়ী)", "en": "4,958 million tonnes (as on 1.4.2020)" },
+          "claims": ["c19"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "reserve_states", "level": 2,
+          "label": { "bn": "মজুতে প্রধান রাজ্য", "en": "Leading states by resources" },
+          "value": { "bn": "ওড়িশা (৪১%), ছত্তিশগড় (২০%), অন্ধ্রপ্রদেশ (১২%), গুজরাত (৮%), ঝাড়খণ্ড (৬%), মহারাষ্ট্র (৫%), মধ্যপ্রদেশ (৪%)", "en": "Odisha 41%, Chhattisgarh 20%, Andhra Pradesh 12%, Gujarat 8%, Jharkhand 6%, Maharashtra 5%, MP 4%" },
+          "claims": ["c20"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "metallurgical", "level": 3,
+          "label": { "bn": "কোন গ্রেড বেশি", "en": "Main grade" },
+          "value": { "bn": "প্রায় ৭৯% সম্পদ ধাতুবিদ্যার (metallurgical) গ্রেডের; রিফ্র্যাক্টরি ও রাসায়নিক গ্রেড মিলিয়ে মাত্র প্রায় ৪%", "en": "About 79% metallurgical grade; refractory and chemical grades together only about 4%" },
+          "claims": ["c19"],
+          "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production", "level": 2,
+          "label": { "bn": "উৎপাদন", "en": "Production" },
+          "value": { "bn": "২৩,৯৬৮ হাজার টন (২০২৩-২৪)", "en": "23,968 thousand tonnes (2023-24)" },
+          "claims": ["c21"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "leading_state", "level": 2,
+          "label": { "bn": "উৎপাদনে প্রধান রাজ্য", "en": "Leading producing state" },
+          "value": { "bn": "ওড়িশা, মোট উৎপাদনের প্রায় ৭৩% (২০২৩-২৪)", "en": "Odisha, about 73% of production (2023-24)" },
+          "claims": ["c21"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "nalco_share", "level": 3,
+          "label": { "bn": "প্রধান উৎপাদক সংস্থা", "en": "Leading producing company" },
+          "value": { "bn": "NALCO, মোট উৎপাদনের ৩১% (২০২৩-২৪)", "en": "NALCO, 31% of production (2023-24)" },
+          "claims": ["c21"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "aluminium",
+      "title": { "bn": "অ্যালুমিনিয়াম শিল্প", "en": "The aluminium industry" },
+      "items": [
+        {
+          "id": "why_aluminium", "level": 1,
+          "label": { "bn": "অ্যালুমিনিয়াম কেন গুরুত্বপূর্ণ", "en": "Why aluminium matters" },
+          "value": { "bn": "লোহার মতো শক্তি, অসাধারণ হালকা, ভালো পরিবাহী ও খুব নমনীয়", "en": "Strength like iron, extreme lightness, good conductivity and great malleability" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "second_industry", "level": 2,
+          "label": { "bn": "ধাতুশিল্পে স্থান", "en": "Rank among metal industries" },
+          "value": { "bn": "অ্যালুমিনিয়াম গলানো ভারতের দ্বিতীয় গুরুত্বপূর্ণ ধাতুশিল্প", "en": "Aluminium smelting is India's second most important metallurgical industry" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "uses", "level": 2,
+          "label": { "bn": "ব্যবহার", "en": "Uses" },
+          "value": { "bn": "বিমান, বাসনপত্র ও তার; বহু শিল্পে ইস্পাত, তামা, দস্তা ও সিসার বিকল্প", "en": "Aircraft, utensils and wires; a substitute for steel, copper, zinc and lead" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "smelter_states", "level": 2,
+          "label": { "bn": "গলানোর কারখানা কোন রাজ্যে", "en": "States with smelters" },
+          "value": { "bn": "ওড়িশা, পশ্চিমবঙ্গ, কেরল, উত্তরপ্রদেশ, ছত্তিশগড়, মহারাষ্ট্র ও তামিলনাড়ু", "en": "Odisha, West Bengal, Kerala, Uttar Pradesh, Chhattisgarh, Maharashtra and Tamil Nadu" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "location_factors", "level": 2,
+          "label": { "bn": "কারখানার অবস্থান ঠিক করে কী", "en": "What decides location" },
+          "value": { "bn": "নিয়মিত বিদ্যুৎ সরবরাহ ও কম খরচে নিশ্চিত কাঁচামাল", "en": "Regular electricity and an assured, cheap source of raw material" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "nalco", "level": 3,
+          "label": { "bn": "ন্যালকো (NALCO)", "en": "NALCO" },
+          "value": { "bn": "একমাত্র সরকারি সংস্থা; অ্যালুমিনিয়াম স্মেল্টার অঙ্গুলে, অ্যালুমিনা শোধনাগার কোরাপুটের দামনজোড়িতে (ওড়িশা)", "en": "The only public sector company; smelter at Angul, alumina refinery at Damanjodi, Koraput (Odisha)" },
+          "claims": ["c25", "c31"]
+        },
+        {
+          "id": "balco", "level": 3,
+          "label": { "bn": "বালকো (BALCO)", "en": "BALCO" },
+          "value": { "bn": "অ্যালুমিনা-অ্যালুমিনিয়াম কমপ্লেক্স কোরবায় (ছত্তিশগড়)", "en": "Alumina–aluminium complex at Korba (Chhattisgarh)" },
+          "claims": ["c26"]
+        },
+        {
+          "id": "hindalco", "level": 3,
+          "label": { "bn": "হিন্দালকো (HINDALCO)", "en": "HINDALCO" },
+          "value": { "bn": "রেণুকূট (উত্তরপ্রদেশ), আদিত্য অ্যালুমিনিয়াম (ওড়িশা), মাহান অ্যালুমিনিয়াম (মধ্যপ্রদেশ) ও হীরাকুদ (ওড়িশা)", "en": "Renukoot (UP), Aditya Aluminium (Odisha), Mahan Aluminium (MP) and Hirakud (Odisha)" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "lanjigarh", "level": 3,
+          "label": { "bn": "লাঞ্জিগড়", "en": "Lanjigarh" },
+          "value": { "bn": "এখানকার অ্যালুমিনা শোধনাগার ঝারসুগুদা ও BALCO-র স্মেল্টারে অ্যালুমিনা জোগায়", "en": "Its alumina refinery feeds the smelters at Jharsuguda and BALCO" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "indal", "level": 3,
+          "label": { "bn": "প্রথম অ্যালুমিনিয়াম কোম্পানি", "en": "First aluminium company" },
+          "value": { "bn": "ইন্ডিয়ান অ্যালুমিনিয়াম কোম্পানি (INDAL), ১৯৩৮", "en": "Indian Aluminium Company (INDAL), 1938" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "napoleon", "level": 3,
+          "label": { "bn": "একসময় সোনার চেয়েও দামি", "en": "Once dearer than gold" },
+          "value": { "bn": "আবিষ্কারের পর সম্রাট তৃতীয় নেপোলিয়ন অ্যালুমিনিয়ামের বোতাম পরতেন, বিশিষ্ট অতিথিদের অ্যালুমিনিয়ামের বাসনে খেতে দিতেন; তিরিশ বছর পরে প্যারিসের ভিখারিদের হাতেও অ্যালুমিনিয়ামের বাটি", "en": "Napoleon III wore aluminium buttons and served honoured guests in aluminium; thirty years later beggars in Paris used aluminium bowls" },
+          "claims": ["c30"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "বক্সাইট তৈরি হয় শিলার পচনের অবশেষ থেকে, প্লেসার সঞ্চয় বা শিরা-লোড থেকে নয়।" },
+      { "bn": "পাঁচপত্মালি ওড়িশার কোরাপুটে; কিন্তু লোহারডাগা ঝাড়খণ্ডে। দুটিই বক্সাইটের জন্য পরিচিত।" },
+      { "bn": "NALCO-র স্মেল্টার অঙ্গুলে, অ্যালুমিনা শোধনাগার দামনজোড়িতে: স্মেল্টার আর শোধনাগার আলাদা জায়গায়।" },
+      { "bn": "বক্সাইট থেকে প্রথমে অ্যালুমিনা, তারপর অ্যালুমিনিয়াম; সরাসরি অ্যালুমিনিয়াম নয়।" }
+    ],
+    "memory": { "bn": "'অমর-মাই-বিকা': অমরকণ্টক মালভূমি, মাইকাল পাহাড়, বিলাসপুর-কাটনি। বক্সাইট → (বায়ার পদ্ধতি) → অ্যালুমিনা → (গলানো) → অ্যালুমিনিয়াম।" },
+    "quick": [
+      { "bn": "মজুত ৪,৯৫৮ মিলিয়ন টন (১.৪.২০২০); ওড়িশা ৪১%" },
+      { "bn": "উৎপাদন ২০২৩-২৪: ২৩,৯৬৮ হাজার টন; ওড়িশা প্রায় ৭৩%" },
+      { "bn": "অ্যালুমিনিয়াম কারখানার দুই শর্ত: নিয়মিত বিদ্যুৎ ও সস্তা কাঁচামাল" },
+      { "bn": "প্রথম অ্যালুমিনিয়াম কোম্পানি INDAL, ১৯৩৮" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "nonferrous" },
+      { "book": "geography", "chapter": "GEO-09" }
+    ]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 43", "quote": "Another mode of formation involves the decomposition of surface rocks, and the removal of soluble constituents, leaving a residual mass of weathered material containing ores. Bauxite is formed this way." },
+    { "id": "c02", "source": "s1", "page": "p. 47", "quote": "Though, several ores contain aluminium, it is from bauxite, a clay-like substance that alumina and later aluminium is obtained. Bauxite deposits are formed by the decomposition of a wide variety of rocks rich in aluminium silicates." },
+    { "id": "c03", "source": "s2", "page": "p. 54", "quote": "All those minerals which have iron content are ferrous such as iron ore itself and those which do not have iron content are non-ferrous such as copper, bauxite, etc." },
+    { "id": "c04", "source": "s2", "page": "p. 57", "quote": "India is poorly endowed with non-ferrous metallic minerals except bauxite." },
+    { "id": "c05", "source": "s2", "page": "p. 57", "quote": "Bauxite is the ore, which is used in manufacturing of aluminium. Bauxite is found mainly in tertiary deposits and is associated with laterite rocks occurring extensively either on the plateau or hill ranges of peninsular India and also in the coastal tracts of the country." },
+    { "id": "c06", "source": "s3", "page": "p. 434", "quote": "Bauxite is the principal ore of aluminium which is one of the most important non-ferrous metals used in the modern industry. It is also an essential ore for Refractory and Chemical industries." },
+    { "id": "c07", "source": "s3", "page": "p. 434", "quote": "is basically an aluminous rock that contains hydrated aluminium oxide as the main constituent and iron oxide, silica & titania as minor constituents present in varying proportions." },
+    { "id": "c08", "source": "s3", "page": "p. 441", "quote": "Bauxite is primarily used to produce alumina through the Bayer process. Aluminium Industry normally uses bauxite containing minimum 40% Al2O3." },
+    { "id": "c09", "source": "s3", "page": "p. 441", "quote": "In Steel Industry, bauxite is used as a slag corrector in place of fluorite" },
+    { "id": "c10", "source": "s1", "page": "p. 47", "quote": "India’s bauxite deposits are mainly found in the Amarkantak plateau, Maikal hills and the plateau region of Bilaspur-Katni." },
+    { "id": "c11", "source": "s1", "page": "p. 47", "quote": "Odisha was the largest bauxite producing state in India in 2018-19. Panchpatmali deposits in Koraput district are the most important bauxite deposits in the state." },
+    { "id": "c12", "source": "s2", "page": "p. 57", "quote": "Odisha happens to be the largest producer of Bauxite. Kalahandi and Sambalpur are the leading producers. The other two areas which have been increasing their production are Bolangir and Koraput." },
+    { "id": "c13", "source": "s2", "page": "p. 57", "quote": "The patlands of Lohardaga in Jharkhand have rich deposits." },
+    { "id": "c14", "source": "s2", "page": "p. 57", "quote": "Bhavanagar, and Jamnagar in Gujarat have the major deposits." },
+    { "id": "c15", "source": "s2", "page": "p. 57", "quote": "Chhattisgarh has bauxite deposits in Amarkantak plateau while Katni-Jabalpur area and Balaghat in M.P. have important deposits of bauxite." },
+    { "id": "c16", "source": "s2", "page": "p. 57", "quote": "Kolaba, Thane, Ratnagiri, Satara, Pune and Kolhapur in Maharashtra are important producers." },
+    { "id": "c17", "source": "s2", "page": "p. 57", "quote": "Tamil Nadu, Karnataka and Goa are minor producers of bauxite." },
+    { "id": "c18", "source": "s3", "page": "p. 434", "quote": "Major bauxite resources are concentrated in the East Coast bauxite deposits in Odisha and Andhra Pradesh" },
+    { "id": "c19", "source": "s3", "page": "p. 434", "quote": "As per the NMI data, based on UNFC system as on 1.4.2020, all India reserves/resources of Bauxite have been placed at 4,958 million tonnes. These resources include 646 million tonnes Reserves and 4,311 million tonnes Remaining Resources. The country is endowed with huge quantities of metallurgical grade bauxite. By grades, about 79% resources are of Metallurgical grade (I, II & Mixed). The resources of Refractory and Chemical grades are limited and together account for about 4%." },
+    { "id": "c20", "source": "s3", "page": "p. 434", "quote": "By States, Odisha alone accounts for 41% of country's resources of bauxite followed by Chhattisgarh (20%), Andhra Pradesh (12%), Gujarat (8%), Jharkhand (6%), Maharashtra (5%) and Madhya Pradesh (4%)." },
+    { "id": "c21", "source": "s3", "page": "p. 435", "quote": "NALCO is the leading producer of bauxite contributed 31% of the total production. The share of Public Sector mines was about 46% of the total production in 2023-24 as same as in the previous year. About 81% of the total production of bauxite was of 40%-45% Al2O3 grade followed by 10% of Cement grade, 7% of 45%-50% Al2O3 grade and remaining production was reported in other grades except one grade (60% Al2O3 grade) during the year 2023-24. Odisha emerged as the leading producing state accounting for about 73% of the total production during 2023-24." },
+    { "id": "c22", "source": "s4", "page": "p. 64", "quote": "Aluminium smelting plants in the country are located in Odisha, West Bengal, Kerala, Uttar Pradesh, Chhattisgarh, Maharashtra and Tamil Nadu. Bauxite, the raw material used in the smelters is a very bulky, dark reddish coloured rock. The flow chart given below shows the process of manufacturing aluminium. Regular supply of electricity and an assured source of raw material at minimum cost are the two prime factors for location of the industry." },
+    { "id": "c23", "source": "s1", "page": "p. 47", "quote": "Aluminium is an important metal because it combines the strength of metals such as iron, with extreme lightness and also with good conductivity and great malleability." },
+    { "id": "c24", "source": "s4", "page": "p. 64", "quote": "Aluminium smelting is the second most important metallurgical industry in India. It is light, resistant to corrosion, a good conductor of heat, malleable and becomes strong when it is mixed with other metals. It is used to manufacture aircraft, utensils and wires. It has gained popularity as a substitute of steel, copper, zinc and lead in a number of industries." },
+    { "id": "c25", "source": "s3", "page": "p. 251", "quote": "NALCO is the only company in the Public Sector with an installed capacity of 4,60,000 tpy." },
+    { "id": "c26", "source": "s3", "page": "p. 251", "quote": "The aluminium plants of NALCO and BALCO have their alumina-aluminium complexes at Damanjodi-Angul (Odisha) and Korba (Chhattisgarh)" },
+    { "id": "c27", "source": "s3", "page": "p. 251", "quote": "HINDALCO Aluminium smelting operations are located at Renukoot (Uttar Pradesh), Aditya Aluminium (Odisha), Mahan Aluminium (Madhya Pradesh) and Hirakud (Odisha)." },
+    { "id": "c28", "source": "s3", "page": "p. 253", "quote": "The state-of-the-art alumina refinery at Lanjigarh feeds the aluminium smelters at Jharsuguda and BALCO" },
+    { "id": "c29", "source": "s3", "page": "p. 249", "quote": "The Indian Aluminium Industry scaled significant heights since the establishment of the first manufacturing company, namely, Indian Aluminium Company (INDAL) in 1938." },
+    { "id": "c30", "source": "s1", "page": "p. 48", "quote": "After the discovery of aluminium Emperor Napoleon III wore buttons and hooks on his clothes made of aluminium and served food to his more illustrious guests in aluminium utensils and the less honourable ones were served in gold and silver utensils. Thirty years after this incident aluminium bowls were most common with the beggars in Paris." },
+    { "id": "c31", "source": "s3", "page": "p. 251", "quote": "The Company has 4,60,000 tpy Aluminium Smelter at Angul and 22,75,000 tpy Alumina Refinery located at Damanjodi in Koraput, Odisha." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapters 11 (Aluminium and Alumina) and 32 (Bauxite) (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 6: Manufacturing Industries (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

@@ -1,0 +1,433 @@
+{
+  "id": "mineral_basics",
+  "section": "minerals",
+  "kind": "topic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": { "bn": "খনিজের মূল কথা", "en": "Minerals: the basics" },
+  "summary": {
+    "bn": "খনিজ ও আকরিকের সংজ্ঞা, খনিজ কোন কোন রূপে মেলে (শিরা, স্তর, অবশিষ্ট, প্লেসার, সমুদ্র), ধাতব-অধাতব শ্রেণিবিভাগ, খননের বিপদ, সংরক্ষণ, গুরুত্বপূর্ণ ও কৌশলগত খনিজ, এবং খনিজ নীতি ও অর্থনীতির সালসহ তথ্য।",
+    "en": "What minerals and ores are, how minerals occur, metallic and non-metallic classes, mining hazards, conservation, critical and strategic minerals, and dated facts on mineral policy and the mineral economy."
+  },
+  "tags": ["minerals", "ore", "classification", "conservation", "mining", "policy"],
+  "groups": [
+    {
+      "id": "what",
+      "title": { "bn": "খনিজ কী", "en": "What a mineral is" },
+      "items": [
+        {
+          "id": "def_geologist", "level": 1,
+          "label": { "bn": "ভূতাত্ত্বিকের সংজ্ঞা", "en": "Geologists' definition" },
+          "value": { "bn": "সুনির্দিষ্ট অভ্যন্তরীণ গঠনযুক্ত, প্রাকৃতিকভাবে সৃষ্ট সমসত্ত্ব পদার্থ", "en": "A homogenous, naturally occurring substance with a definable internal structure" },
+          "note": { "bn": "সবচেয়ে কঠিন হীরে থেকে সবচেয়ে নরম ট্যালক পর্যন্ত নানা রূপে মেলে", "en": "From the hardest diamond to the softest talc" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "def_other", "level": 2,
+          "label": { "bn": "আরেকটি সংজ্ঞা", "en": "Another definition" },
+          "value": { "bn": "জৈব বা অজৈব উৎসের প্রাকৃতিক পদার্থ, যার নির্দিষ্ট রাসায়নিক ও ভৌত ধর্ম আছে", "en": "A natural substance of organic or inorganic origin with definite chemical and physical properties" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "rocks", "level": 2,
+          "label": { "bn": "শিলা ও খনিজ", "en": "Rocks and minerals" },
+          "value": { "bn": "শিলা খনিজের সমষ্টি; চুনাপাথরের মতো কিছু শিলা একটিমাত্র খনিজে তৈরি; ২০০০-এর বেশি খনিজ শনাক্ত, কিন্তু অল্প কয়েকটিই বেশি মেলে", "en": "Rocks combine minerals; some like limestone have one; over 2000 minerals known, few abundant" },
+          "claims": ["c03"]
+        },
+        {
+          "id": "properties", "level": 3,
+          "label": { "bn": "খনিজের ধর্ম কীসে ঠিক হয়", "en": "What sets a mineral's properties" },
+          "value": { "bn": "গঠনের সময়ের ভৌত-রাসায়নিক অবস্থা; তাতেই রং, কাঠিন্য, কেলাসের রূপ, দ্যুতি ও ঘনত্ব আলাদা হয় — এসব দেখেই শ্রেণিবিভাগ", "en": "Physical and chemical conditions of formation, giving colour, hardness, crystal form, lustre and density used to classify" },
+          "claims": ["c04"]
+        },
+        {
+          "id": "geographer_geologist", "level": 3,
+          "label": { "bn": "ভূগোলবিদ বনাম ভূতাত্ত্বিক", "en": "Geographer vs geologist" },
+          "value": { "bn": "ভূগোলবিদ দেখেন বণ্টন ও তার সঙ্গে যুক্ত অর্থনৈতিক কাজ; ভূতাত্ত্বিক দেখেন খনিজের গঠন, বয়স ও ভৌত-রাসায়নিক উপাদান", "en": "Geographers study distribution and economic activity; geologists study formation, age and composition" },
+          "claims": ["c05"]
+        },
+        {
+          "id": "everyday", "level": 1,
+          "label": { "bn": "দৈনন্দিন জীবনে খনিজ", "en": "Minerals in daily life" },
+          "value": { "bn": "ছোট্ট পিন থেকে উঁচু বাড়ি, বড় জাহাজ, রেললাইন, রাস্তার পিচ, যন্ত্রপাতি — সবই খনিজে তৈরি", "en": "From a pin to tall buildings, ships, rail lines, road tarmac and machinery" },
+          "claims": ["c06"]
+        },
+        {
+          "id": "nutrition", "level": 3,
+          "label": { "bn": "খাদ্যে খনিজ", "en": "Minerals in food" },
+          "value": { "bn": "পুষ্টি গ্রহণের মাত্র প্রায় ০.৩% খনিজ, তবু খনিজ ছাড়া বাকি ৯৯.৭% খাদ্য কাজে লাগানো যায় না", "en": "About 0.3% of nutrient intake, yet without it the other 99.7% cannot be used" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "toothpaste", "level": 3,
+          "label": { "bn": "টুথপেস্টের খনিজ", "en": "Minerals in toothpaste" },
+          "value": { "bn": "ফ্লোরাইড আসে ফ্লোরাইট থেকে; সাদা রঙের টাইটানিয়াম অক্সাইড আসে রুটাইল, ইলমেনাইট ও অ্যানাটেজ থেকে; ঝিকমিক অভ্র থেকে", "en": "Fluoride from fluorite; white titanium oxide from rutile, ilmenite and anatase; sparkle from mica" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "india_base", "level": 2,
+          "label": { "bn": "ভারতের খনিজ ভিত্তি", "en": "India's mineral base" },
+          "value": { "bn": "বৈচিত্র্যময় ভূতাত্ত্বিক গঠনের জন্য খনিজে সমৃদ্ধ; মূল্যবান খনিজের বেশিরভাগ প্রাক-প্যালিওজোয়িক যুগের, উপদ্বীপের রূপান্তরিত ও আগ্নেয় শিলায়; উত্তরের পলিগঠিত সমভূমিতে অর্থনৈতিক খনিজ নেই", "en": "Rich due to varied geology; most valuable minerals are pre-Palaeozoic, in peninsular metamorphic and igneous rocks; the northern alluvial plain lacks them" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "occurrence",
+      "title": { "bn": "আকরিক ও খনিজের অবস্থান-রূপ", "en": "Ores and modes of occurrence" },
+      "items": [
+        {
+          "id": "ore", "level": 1,
+          "label": { "bn": "আকরিক (ore)", "en": "Ore" },
+          "value": { "bn": "অন্য মৌলের সঙ্গে মেশানো খনিজের সঞ্চয়; বাণিজ্যিকভাবে তোলার মতো ঘনত্ব থাকতে হবে", "en": "An accumulation of a mineral mixed with other elements, concentrated enough to mine profitably" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "veins_lodes", "level": 1,
+          "label": { "bn": "শিরা ও লোড", "en": "Veins and lodes" },
+          "value": { "bn": "আগ্নেয় ও রূপান্তরিত শিলার ফাটল, চ্যুতি বা সন্ধিতে; ছোটগুলি শিরা (vein), বড়গুলি লোড (lode); টিন, তামা, দস্তা, সিসা এভাবে মেলে", "en": "In cracks, faults or joints of igneous and metamorphic rocks; small ones are veins, large ones lodes; tin, copper, zinc, lead" },
+          "claims": ["c11", "c12"]
+        },
+        {
+          "id": "beds", "level": 2,
+          "label": { "bn": "পাললিক শিলার স্তর", "en": "Beds in sedimentary rock" },
+          "value": { "bn": "অনুভূমিক স্তরে জমে; কয়লা ও কিছু লোহা আকরিক দীর্ঘ তাপ-চাপে ঘনীভূত; জিপসাম, পটাশ লবণ ও সোডিয়াম লবণ শুষ্ক অঞ্চলে বাষ্পীভবনে তৈরি", "en": "Horizontal beds: coal and some iron ore by long heat and pressure; gypsum, potash and sodium salts by evaporation in arid areas" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "residual", "level": 1,
+          "label": { "bn": "অবশিষ্ট সঞ্চয়", "en": "Residual deposits" },
+          "value": { "bn": "ভূপৃষ্ঠের শিলা ক্ষয়ে দ্রবণীয় অংশ ধুয়ে গিয়ে আকরিকযুক্ত অবশেষ থাকে — বক্সাইট এভাবেই তৈরি", "en": "Weathering removes soluble parts, leaving ore-bearing residue — bauxite forms this way" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "placer", "level": 1,
+          "label": { "bn": "প্লেসার সঞ্চয়", "en": "Placer deposits" },
+          "value": { "bn": "উপত্যকার তল ও পাহাড়ের পাদদেশের বালিতে পলি-সঞ্চয়; জলে ক্ষয় হয় না এমন খনিজ — সোনা, রুপো, টিন, প্ল্যাটিনাম", "en": "Alluvial deposits in valley-floor and foothill sands; minerals not corroded by water — gold, silver, tin, platinum" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "ocean", "level": 2,
+          "label": { "bn": "সমুদ্রের খনিজ", "en": "Minerals from the ocean" },
+          "value": { "bn": "সমুদ্রজল থেকে প্রধানত লবণ, ম্যাগনেসিয়াম ও ব্রোমিন; সমুদ্রতলে প্রচুর ম্যাঙ্গানিজ পিণ্ড (nodule)", "en": "Common salt, magnesium and bromine from seawater; ocean beds rich in manganese nodules" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "ownership", "level": 2,
+          "label": { "bn": "খনিজের মালিকানা", "en": "Ownership of minerals" },
+          "value": { "bn": "ভারতে বেশিরভাগ খনিজ জাতীয়কৃত, সরকারি অনুমতি ছাড়া তোলা যায় না; কিন্তু উত্তর-পূর্বের উপজাতি অঞ্চলে খনিজ ব্যক্তি বা গোষ্ঠীর মালিকানায়", "en": "Most minerals are nationalised and need government permission; in north-eastern tribal areas they are owned by individuals or communities" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "rat_hole", "level": 2,
+          "label": { "bn": "র‍্যাট-হোল খনন", "en": "Rat-hole mining" },
+          "value": { "bn": "মেঘালয়ের জোয়াই ও চেরাপুঞ্জিতে পরিবারের লোকেরা লম্বা সরু সুড়ঙ্গ কেটে কয়লা তোলে; জাতীয় সবুজ ট্রাইব্যুনাল (NGT) অবৈধ ঘোষণা করেছে", "en": "Long narrow family-dug tunnels for coal at Jowai and Cherrapunji; declared illegal by the NGT" },
+          "claims": ["c18"]
+        },
+        {
+          "id": "viability", "level": 2,
+          "label": { "bn": "কখন সঞ্চয় খনি হয়", "en": "When a deposit becomes a mine" },
+          "value": { "bn": "আকরিকে খনিজের ঘনত্ব, তোলার সহজতা ও বাজারের নৈকট্য বিচার করে বেছে নিলে 'সঞ্চয়' বা 'মজুত' খনিতে পরিণত হয়", "en": "Ore grade, ease of extraction and nearness to market decide when a deposit becomes a mine" },
+          "claims": ["c19"]
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": { "bn": "শ্রেণিবিভাগ ও বৈশিষ্ট্য", "en": "Classification and traits" },
+      "items": [
+        {
+          "id": "two_groups", "level": 1,
+          "label": { "bn": "দুই প্রধান ভাগ", "en": "Two main groups" },
+          "value": { "bn": "ভৌত ও রাসায়নিক ধর্ম অনুযায়ী ধাতব ও অধাতব", "en": "Metallic and non-metallic, by chemical and physical properties" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "metallic", "level": 1,
+          "label": { "bn": "ধাতব: লৌহ ও অলৌহ", "en": "Metallic: ferrous and non-ferrous" },
+          "value": { "bn": "ধাতব খনিজ ধাতুর উৎস (লোহা আকরিক, তামা, সোনা); লোহা থাকলে লৌহঘটিত (যেমন লোহা আকরিক), না থাকলে অলৌহ (যেমন তামা, বক্সাইট)", "en": "Sources of metals; with iron = ferrous (iron ore), without = non-ferrous (copper, bauxite)" },
+          "claims": ["c21"]
+        },
+        {
+          "id": "non_metallic", "level": 1,
+          "label": { "bn": "অধাতব: জৈব ও অজৈব", "en": "Non-metallic: organic and inorganic" },
+          "value": { "bn": "জৈব — জীবাশ্ম বা খনিজ জ্বালানি (কয়লা, পেট্রোলিয়াম); অজৈব — অভ্র, চুনাপাথর, গ্রাফাইট", "en": "Organic — fossil fuels (coal, petroleum); inorganic — mica, limestone, graphite" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "traits", "level": 2,
+          "label": { "bn": "খনিজের তিন বৈশিষ্ট্য", "en": "Three traits of minerals" },
+          "value": { "bn": "অসম বণ্টন; গুণ ও পরিমাণে বিপরীত সম্পর্ক (ভালো মানের খনিজ কম); সময়ের সঙ্গে নিঃশেষযোগ্য — 'দ্বিতীয় ফসল' নেই", "en": "Uneven spread; inverse quality–quantity relation; exhaustible — no 'second crop'" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "minor_2015", "level": 3,
+          "label": { "bn": "২০১৫-তে অপ্রধান খনিজ ঘোষিত", "en": "Declared minor minerals in 2015" },
+          "value": { "bn": "S.O. 423(E), ১০ ফেব্রুয়ারি ২০১৫: ব্যারাইটস, ডলোমাইট, ফেল্ডস্পার, ফায়ারক্লে, কোয়ার্টজ/সিলিকা বালি এবং ট্যালক/স্টিয়াটাইট/সোপস্টোন ও পাইরোফিলাইট", "en": "S.O. 423(E), 10 Feb 2015: barytes, dolomite, felspar, fireclay, quartz/silica sand, talc/steatite/soapstone and pyrophyllite" },
+          "claims": ["c24"]
+        }
+      ]
+    },
+    {
+      "id": "hazards_conservation",
+      "title": { "bn": "খননের বিপদ ও সংরক্ষণ", "en": "Mining hazards and conservation" },
+      "items": [
+        {
+          "id": "health", "level": 2,
+          "label": { "bn": "শ্রমিকের স্বাস্থ্য", "en": "Miners' health" },
+          "value": { "bn": "ধুলো ও বিষাক্ত ধোঁয়ায় ফুসফুসের রোগ; খনির ছাদ ধস, প্লাবন ও কয়লাখনিতে আগুনের বিপদ", "en": "Dust and fumes cause lung disease; roof collapse, flooding and coal-mine fires" },
+          "claims": ["c25", "c26"]
+        },
+        {
+          "id": "environment", "level": 2,
+          "label": { "bn": "পরিবেশের ক্ষতি", "en": "Environmental damage" },
+          "value": { "bn": "জলের উৎস দূষিত; বর্জ্য ও কাদাগোলা (slurry) ফেলায় জমি ও মাটির অবনতি, নদী-নালার দূষণ বৃদ্ধি", "en": "Water contaminated; waste and slurry degrade land and soil and pollute streams" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "killer", "level": 3,
+          "label": { "bn": "'ঘাতক শিল্প' রোধে", "en": "To stop a 'killer industry'" },
+          "value": { "bn": "কঠোর নিরাপত্তা বিধি ও পরিবেশ আইনের প্রয়োগ", "en": "Stricter safety rules and enforcement of environmental laws" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "finite", "level": 1,
+          "label": { "bn": "খনিজ সীমিত কেন", "en": "Why minerals are finite" },
+          "value": { "bn": "কাজে লাগানোর মতো খনিজ ভূত্বকের মাত্র ১%; গঠনের প্রক্রিয়া এত ধীর যে পূরণের হার ব্যবহারের তুলনায় নগণ্য — তাই সীমিত ও অপুনর্নবীকরণযোগ্য", "en": "Workable deposits are just 1% of the crust and form far slower than we use them — finite and non-renewable" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "cost_rise", "level": 2,
+          "label": { "bn": "খরচ বাড়ে কেন", "en": "Why costs rise" },
+          "value": { "bn": "যত তোলা হয় তত গভীর থেকে তুলতে হয়, মানও কমে", "en": "Extraction goes deeper while quality falls" },
+          "claims": ["c30"]
+        },
+        {
+          "id": "conserve", "level": 1,
+          "label": { "bn": "সংরক্ষণের উপায়", "en": "Ways to conserve" },
+          "value": { "bn": "পরিকল্পিত ও টেকসই ব্যবহার; কম খরচে নিম্নমানের আকরিক ব্যবহারের উন্নত প্রযুক্তি; ধাতুর পুনর্ব্যবহার, স্ক্র্যাপ ধাতু ও বিকল্পের ব্যবহার", "en": "Planned, sustainable use; technology for low-grade ores; recycling, scrap and substitutes" },
+          "claims": ["c31"]
+        },
+        {
+          "id": "scrap", "level": 2,
+          "label": { "bn": "স্ক্র্যাপ কোথায় বেশি জরুরি", "en": "Where scrap matters most" },
+          "value": { "bn": "তামা, সিসা ও দস্তা — যেগুলির মজুত ভারতে কম; দুষ্প্রাপ্য ও কৌশলগত খনিজের রপ্তানিও কমাতে হবে", "en": "Copper, lead and zinc, where India's reserves are meagre; exports of strategic, scarce minerals should fall" },
+          "claims": ["c32"]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": { "bn": "খনিজ নীতি ও অর্থনীতি (সালসহ)", "en": "Mineral policy and economy (dated)" },
+      "items": [
+        {
+          "id": "nmp_2019", "level": 2,
+          "label": { "bn": "জাতীয় খনিজ নীতি, ২০১৯", "en": "National Mineral Policy, 2019" },
+          "value": { "bn": "কেন্দ্রীয় মন্ত্রিসভার অনুমোদন ২৮ ফেব্রুয়ারি ২০১৯; লক্ষ্য স্বচ্ছতা, উন্নত নিয়ন্ত্রণ ও প্রয়োগ, সুষম সামাজিক-অর্থনৈতিক বৃদ্ধি ও টেকসই খনন", "en": "Approved by the Union Cabinet on 28 Feb 2019; aims at transparency, better regulation, balanced growth and sustainable mining" },
+          "claims": ["c33", "c34"]
+        },
+        {
+          "id": "nmp_provisions", "level": 3,
+          "label": { "bn": "নীতি ২০১৯-এর কিছু ব্যবস্থা", "en": "Some provisions of NMP 2019" },
+          "value": { "bn": "RP/PL ধারকদের 'প্রথম প্রত্যাখ্যানের অধিকার' (Right of First Refusal); বেসরকারি অনুসন্ধানে উৎসাহ; খনি-লিজ হস্তান্তর ও খনিজ করিডর; খনন কাজকে 'শিল্পের মর্যাদা' দেওয়ার প্রস্তাব", "en": "Right of First Refusal for RP/PL holders; private exploration; lease transfer and mineral corridors; proposed industry status for mining" },
+          "claims": ["c40", "c41", "c42", "c43"]
+        },
+        {
+          "id": "mmdr_1957", "level": 2,
+          "label": { "bn": "MMDR আইন", "en": "MMDR Act" },
+          "value": { "bn": "খনি ও খনিজ (উন্নয়ন ও নিয়ন্ত্রণ) আইন, ১৯৫৭ (১৯৫৭ সালের ৬৭ নং আইন)", "en": "Mines and Minerals (Development and Regulation) Act, 1957 (67 of 1957)" },
+          "claims": ["c44"]
+        },
+        {
+          "id": "offshore_act", "level": 3,
+          "label": { "bn": "সমুদ্রাঞ্চলের খনিজ আইন", "en": "Offshore minerals law" },
+          "value": { "bn": "অফশোর এরিয়াস মিনারেল (উন্নয়ন ও নিয়ন্ত্রণ) আইন, ২০০২ — আইন নম্বর ২০০৩ সালের ১৭", "en": "Offshore Areas Mineral (Development and Regulation) Act, 2002 (17 of 2003)" },
+          "claims": ["c45"]
+        },
+        {
+          "id": "critical_def", "level": 2,
+          "label": { "bn": "গুরুত্বপূর্ণ বনাম কৌশলগত খনিজ", "en": "Critical vs strategic minerals" },
+          "value": { "bn": "গুরুত্বপূর্ণ (critical): জোগান-ঘাটতির ঝুঁকি ও অর্থনীতিতে তার প্রভাব অন্য কাঁচামালের চেয়ে বেশি; কৌশলগত (strategic): দেশে সম্পদ নগণ্য, জোগানের জন্য বাইরের ওপর নির্ভর", "en": "Critical: higher supply-risk and economic impact; strategic: negligible domestic resource, dependent on imports" },
+          "note": { "bn": "জোগান-ঝুঁকি মাপতে দেখা হয় আমদানি-নির্ভরতা, পুনর্ব্যবহারের সম্ভাবনা ও বিকল্পযোগ্যতা", "en": "Supply risk reflects import dependence, recycling potential and substitutability" },
+          "claims": ["c46"]
+        },
+        {
+          "id": "critical_30", "level": 2,
+          "label": { "bn": "৩০টি গুরুত্বপূর্ণ খনিজ", "en": "30 critical minerals" },
+          "value": { "bn": "খনি মন্ত্রক ০১.১১.২০২২-এ কমিটি গঠন করে; তিন-ধাপ মূল্যায়নে কমিটি ৩০টি গুরুত্বপূর্ণ খনিজ চিহ্নিত করে", "en": "Committee set up on 01.11.2022 identified 30 critical minerals through a three-stage assessment" },
+          "claims": ["c47"]
+        },
+        {
+          "id": "critical_list", "level": 3,
+          "label": { "bn": "তালিকায় কারা", "en": "Who is on the list" },
+          "value": { "bn": "অ্যান্টিমনি, বেরিলিয়াম, বিসমাথ, কোবাল্ট, তামা, গ্যালিয়াম, জার্মেনিয়াম, গ্রাফাইট, হাফনিয়াম, ইন্ডিয়াম, লিথিয়াম, মলিবডেনাম, নায়োবিয়াম, নিকেল, PGE, ফসফরাস, পটাশ, REE, রেনিয়াম, সিলিকন, স্ট্রনশিয়াম, ট্যানটালাম, টেলুরিয়াম, টিন, টাইটানিয়াম, টাংস্টেন, ভ্যানাডিয়াম, জারকোনিয়াম, সেলেনিয়াম ও ক্যাডমিয়াম", "en": "Antimony to Cadmium — 30 names including lithium, cobalt, graphite, REE and potash" },
+          "claims": ["c48"]
+        },
+        {
+          "id": "mmdr_2023", "level": 3,
+          "label": { "bn": "MMDR সংশোধনী ২০২৩", "en": "MMDR Amendment 2023" },
+          "value": { "bn": "প্রথম তফসিলের Part D-তে ২৪টি গুরুত্বপূর্ণ ও কৌশলগত খনিজ", "en": "Schedule I Part D lists 24 critical and strategic minerals" },
+          "claims": ["c49"]
+        },
+        {
+          "id": "future_tech", "level": 2,
+          "label": { "bn": "ভবিষ্যতের প্রযুক্তির খনিজ", "en": "Minerals for future technology" },
+          "value": { "bn": "লিথিয়াম, গ্রাফাইট, কোবাল্ট, টাইটানিয়াম ও বিরল মৃত্তিকা মৌল (rare earth)", "en": "Lithium, graphite, cobalt, titanium and rare-earth elements" },
+          "claims": ["c50"]
+        },
+        {
+          "id": "dmf", "level": 3,
+          "label": { "bn": "জেলা খনিজ ফাউন্ডেশন (DMF)", "en": "District Mineral Foundation (DMF)" },
+          "value": { "bn": "খনি কোম্পানির অনুদানে গঠিত, খনন-ক্ষতিগ্রস্ত জনগোষ্ঠীর জন্য; এর অধীনে প্রধানমন্ত্রী খনিজ ক্ষেত্র কল্যাণ যোজনা (PMKKKY); ৩১.০৩.২০২৪ পর্যন্ত সংগ্রহ ৯০,৭৩০.০৭ কোটি টাকা", "en": "Funded by mining companies for affected communities; PMKKKY runs under it; ₹90,730.07 crore collected till 31.03.2024" },
+          "claims": ["c35", "c36"],
+          "as_of": "2024-03-31", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "gva", "level": 3,
+          "label": { "bn": "GVA-তে খনন", "en": "Mining in GVA" },
+          "value": { "bn": "খনন ও খাদান ক্ষেত্র মোট GVA-র প্রায় ১.৯৭% (২০২৩-২৪)", "en": "Mining and quarrying about 1.97% of total GVA (2023-24)" },
+          "claims": ["c37"],
+          "as_of": "FY2023-24", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "production_value", "level": 3,
+          "label": { "bn": "খনিজ উৎপাদনের মূল্য", "en": "Value of mineral production" },
+          "value": { "bn": "২০২৩-২৪: ১,৪১,৮০৩ কোটি টাকা (ধাতব ১,২৮,৬৩২; অধাতব ১৩,১৭১) — পারমাণবিক, জ্বালানি ও অপ্রধান খনিজ বাদে", "en": "2023-24: ₹1,41,803 crore (metallic 1,28,632; non-metallic 13,171), excluding atomic, fuel and minor minerals" },
+          "claims": ["c38"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        },
+        {
+          "id": "mines_count", "level": 3,
+          "label": { "bn": "রিপোর্ট করা খনি", "en": "Reporting mines" },
+          "value": { "bn": "১,৩৫৯টি (২০২৩-২৪; জ্বালানি, পারমাণবিক ও অপ্রধান খনিজ বাদে)", "en": "1,359 (2023-24; excluding fuel, atomic and minor minerals)" },
+          "claims": ["c39"],
+          "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "বক্সাইট অবশিষ্ট সঞ্চয় (শিলা ক্ষয়ে), প্লেসার নয়; প্লেসারে মেলে সোনা, রুপো, টিন, প্ল্যাটিনাম।" },
+      { "bn": "শিরা (vein) ছোট, লোড (lode) বড় — উল্টো নয়।" },
+      { "bn": "কয়লা ও পেট্রোলিয়াম অধাতব (জৈব) খনিজ; অভ্র, চুনাপাথর, গ্রাফাইট অধাতব (অজৈব)।" },
+      { "bn": "বক্সাইটে লোহা নেই বলে এটি অলৌহ ধাতব খনিজ।" },
+      { "bn": "ডলোমাইট ও সিলিকা বালি ২০১৫ থেকে অপ্রধান খনিজ।" },
+      { "bn": "উত্তর-পূর্বের উপজাতি অঞ্চলে খনিজ ব্যক্তি বা গোষ্ঠীর মালিকানায় — দেশের বাকি অংশে বেশিরভাগ জাতীয়কৃত।" },
+      { "bn": "কমিটির তালিকায় ৩০টি গুরুত্বপূর্ণ খনিজ, কিন্তু MMDR সংশোধনী ২০২৩-এর Part D-তে ২৪টি — সংখ্যা গুলিয়ো না।" },
+      { "bn": "কৌশলগত খনিজ = দেশে সম্পদ নগণ্য, আমদানিনির্ভর; গুরুত্বপূর্ণ খনিজ = জোগান-ঘাটতির ঝুঁকি বেশি — দুটি সংজ্ঞা আলাদা।" },
+      { "bn": "অফশোর খনিজ আইনের নাম ২০০২-এর, কিন্তু আইন নম্বর ২০০৩ সালের ১৭।" }
+    ],
+    "memory": { "bn": "খনিজ মেলার পাঁচ রূপ 'শি-স্ত-অ-প্লে-স': শিরা/লোড, স্তর, অবশিষ্ট, প্লেসার, সমুদ্র।" },
+    "quick": [
+      { "bn": "কাজের মতো খনিজ = ভূত্বকের ১%" },
+      { "bn": "জাতীয় খনিজ নীতি: ২৮ ফেব্রুয়ারি ২০১৯" },
+      { "bn": "সমুদ্রজল থেকে: লবণ, ম্যাগনেসিয়াম, ব্রোমিন" },
+      { "bn": "GVA-তে খনন ~১.৯৭% (২০২৩-২৪)" },
+      { "bn": "MMDR আইন: ১৯৫৭ (৬৭ নং)" },
+      { "bn": "DMF-এর অধীনে প্রকল্প: PMKKKY" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "basics" }
+    ]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 42", "quote": "Geologists define mineral as a “homogenous, naturally occurring substance with a definable internal structure.” Minerals are found in varied forms in nature, ranging from the hardest diamond to the softest talc." },
+    { "id": "c02", "source": "s2", "page": "p. 53", "quote": "A mineral is a natural substance of organic or inorganic origin with definite chemical and physical properties." },
+    { "id": "c03", "source": "s1", "page": "p. 43", "quote": "Rocks are combinations of homogenous substances called minerals. Some rocks, for instance limestone, consist of a single mineral only, but majority of the rock consist of several minerals in varying proportions. Although, over 2000 minerals have been identified, only a few are abundantly found in most of the rocks." },
+    { "id": "c04", "source": "s1", "page": "p. 43", "quote": "A particular mineral that will be formed from a certain combination of elements depends upon the physical and chemical conditions under which the material forms. This, in turn, results in a wide range of colours, hardness, crystal forms, lustre and density that a particular mineral possesses. Geologists use these properties to classify the minerals." },
+    { "id": "c05", "source": "s1", "page": "p. 43", "quote": "Geographers study minerals as part of the earth’s crust for a better understanding of landforms. The distribution of mineral resources and associated  economic activities are of interest to geographers. A geologist, however, is interested in the formation of minerals, their age and physical and chemical composition." },
+    { "id": "c06", "source": "s1", "page": "p. 42", "quote": "Minerals are an indispensable part of our lives. Almost everything we use, from a tiny pin to a towering building or a big ship, all are made from minerals. The railway lines and the tarmac (paving) of the roads, our implements and machinery too are made from minerals." },
+    { "id": "c07", "source": "s1", "page": "p. 42", "quote": "Although our mineral intake represents only about 0.3 per cent of our total intake of nutrients, they are so potent and so important that without them we would not be able to utilise the other 99.7 per cent of foodstuffs." },
+    { "id": "c08", "source": "s1", "page": "p. 42", "quote": "Fluoride which is used to reduce cavities, comes from a mineral fluorite. Most toothpaste are made white with titanium oxide, which comes from minerals called rutile, ilmenite and anatase. The sparkle in some  toothpastes comes from mica." },
+    { "id": "c09", "source": "s2", "page": "p. 53", "quote": "India is endowed with a rich variety of mineral resources due to its varied geological structure. Bulk of the valuable minerals are products of pre-palaezoic age (Refer: Chapter 2 of Class XI, Textbook: “Fundamentals of Physical Geography” and are mainly associated with metamorphic and igneous rocks of the peninsular India. The vast alluvial plain tract of north India is devoid of minerals of economic use." },
+    { "id": "c10", "source": "s1", "page": "p. 43", "quote": "Minerals are usually found in “ores”. The term ore is used to describe an accumulation of any mineral mixed with other elements. The mineral content of the ore must be in sufficient concentration to make its extraction commercially viable." },
+    { "id": "c11", "source": "s1", "page": "p. 43", "quote": "In igneous and metamorphic rocks minerals may occur in the cracks, crevices, faults or joints. The smaller occurrences are called veins and the larger are called lodes." },
+    { "id": "c12", "source": "s1", "page": "p. 43", "quote": "Major metallic minerals like tin, copper, zinc and lead etc. are obtained from veins and lodes." },
+    { "id": "c13", "source": "s1", "page": "p. 43", "quote": "In sedimentary rocks a number of minerals occur in beds or layers. They have been formed as a result of deposition, accumulation and concentration in horizontal strata. Coal and some forms of iron ore have been concentrated as a result of long periods under great heat and pressure. Another group of sedimentary minerals include gypsum, potash salt and sodium salt. These are formed as a result of evaporation especially in arid regions." },
+    { "id": "c14", "source": "s1", "page": "p. 43", "quote": "Another mode of formation involves the decomposition of surface rocks, and the removal of soluble constituents, leaving a residual mass of weathered material containing ores. Bauxite is formed this way." },
+    { "id": "c15", "source": "s1", "page": "p. 44", "quote": "Certain minerals may occur as alluvial deposits in sands of valley floors and the base of hills. These deposits are called ‘placer deposits’ and generally contain minerals, which are not corroded by water. Gold, silver, tin and platinum are most important among such minerals." },
+    { "id": "c16", "source": "s1", "page": "p. 44", "quote": "The ocean waters contain vast quantities of minerals, but most of these are too widely diffused to be of economic significance. However, common salt, magnesium and bromine are largely derived from ocean waters. The ocean beds, too, are rich in manganese nodules." },
+    { "id": "c17", "source": "s1", "page": "p. 44", "quote": "Do you know that most of the minerals in India are nationalised and their extraction is possible only after obtaining due permission from the government? But in most of the tribal areas of the north-east India, minerals are owned by individuals or communities." },
+    { "id": "c18", "source": "s1", "page": "p. 44", "quote": "Coal mining in Jowai and Cherapunjee is done by family member in the form of a long narrow tunnel, known as ‘Rat hole’ mining. The National Green Tribunal has declared such activities illegal and recommended that these should be stopped forthwith." },
+    { "id": "c19", "source": "s1", "page": "p. 44", "quote": "Always remember that the concentration of mineral in the ore, the ease of extraction and closeness to the market play an important role in affecting the economic viability of a reserve. Thus, to meet the demand, a choice has to be made between a number of possible options. When this is done a mineral ‘deposit’ or ‘reserve’ turns into a mine." },
+    { "id": "c20", "source": "s2", "page": "p. 53", "quote": "On the basis of chemical and physical properties, minerals may be grouped under two main categories of metallics and non-metallics" },
+    { "id": "c21", "source": "s2", "page": "p. 54", "quote": "metallic minerals are the sources of metals. Iron ore, copper, gold produce metal and are included in this category. Metallic minerals are further divided into ferrous and non-ferrous metallic minerals. Ferrous, as you know, refers to iron. All those minerals which have iron content are ferrous such as iron ore itself and those which do not have iron content are non-ferrous such as copper, bauxite, etc." },
+    { "id": "c22", "source": "s2", "page": "p. 54", "quote": "Non-metallic minerals are either organic in origin such as fossil fuels also known as mineral fuels which are derived from the buried animal and plant life such as coal and petroleum. Other type of non-metallic minerals are inorganic in origin such as mica, limestone and graphite, etc." },
+    { "id": "c23", "source": "s2", "page": "p. 54", "quote": "Minerals have certain characteristics. These are unevenly distributed over space. There is inverse relationship in quality and quantity of minerals i.e. good quality minerals are less in quantity as compared to low quality minerals. The third main characteristic is that all minerals are exhaustible over time. These take long to develop geologically and they cannot be replenished immediately at the time of need. Thus, they have to be conserved and not misused as they do not have the second crop." },
+    { "id": "c24", "source": "s3", "page": "p. 5", "quote": "As per Government of India Notification S.O. 423(E) dated 10th February, 2015, following minerals have been declared as minor minerals: i) barytes ii) dolomite iii) felspar iv) fireclay v) quartz/silica sand and vi) talc/steatite/soapstone & pyrophyllite" },
+    { "id": "c25", "source": "s1", "page": "p. 48", "quote": "The dust and noxious fumes inhaled by miners make them vulnerable to pulmonary diseases." },
+    { "id": "c26", "source": "s1", "page": "p. 48", "quote": "The risk of collapsing mine roofs, inundation and fires in coalmines are a constant threat to miners." },
+    { "id": "c27", "source": "s1", "page": "p. 48", "quote": "The water sources in the region get contaminated due to mining. Dumping of waste and slurry leads to degradation of land, soil, and increase in stream and river pollution." },
+    { "id": "c28", "source": "s1", "page": "p. 49", "quote": "Stricter safety regulations and implementation of environmental laws are essential to prevent mining from becoming a “killer industry”." },
+    { "id": "c29", "source": "s1", "page": "p. 49", "quote": "The total volume of workable mineral deposits is an insignificant fraction i.e. one per cent of the earth’s crust. We are rapidly consuming mineral resources that required millions of years to be created and concentrated. The geological processes of mineral formation are so slow that the rates of replenishment are infinitely small in comparison to the present rates of consumption. Mineral resources are, therefore, finite and non-renewable." },
+    { "id": "c30", "source": "s1", "page": "p. 49", "quote": "Continued extraction of ores leads to increasing costs as mineral extraction comes from greater depths along with decrease in quality." },
+    { "id": "c31", "source": "s1", "page": "p. 50", "quote": "A concerted effort has to be made in order to use our mineral resources in a planned and sustainable manner. Improved technologies need to be constantly evolved to allow use of low grade ores at low costs. Recycling of metals, using scrap metals and other substitutes are steps in conserving our mineral resources for the future." },
+    { "id": "c32", "source": "s2", "page": "p. 64", "quote": "In case of metallic minerals, use of scrap metals will enable recycling of metals. Use of scrap is specially significant in metals like copper, lead and zinc in which India’s reserves are meagre. Use of substitutes for scarce metals may also reduce their consumption. Export of strategic and scarce minerals must be reduced, so that the existing reserve may be used for a longer period." },
+    { "id": "c33", "source": "s4", "page": "p. 12", "quote": "National Mineral Policy, 2019 was approved by the Union Cabinet on 28th February, 2019." },
+    { "id": "c34", "source": "s4", "page": "p. 12", "quote": "The aim of National Mineral Policy, 2019 is to have a more effective, meaningful and implementable policy that brings in further transparency, better regulation and enforcement, balanced social and economic growth as well as sustainable mining practices." },
+    { "id": "c35", "source": "s3", "page": "p. 7", "quote": "District Mineral Foundation (DMF) established by contributions from the mining companies, came into force specially for addressing the long-time grievances of the neglected communities affected by mining activities. Pradhan Mantri Khanij Kshetra Kalyan Yojana (PMKKKY) scheme formulated for the welfare and development of the mining affected areas and people under DMF was also launched." },
+    { "id": "c36", "source": "s3", "page": "p. 7", "quote": "90,730.07 crore have been collected till 31.03.2024." },
+    { "id": "c37", "source": "s3", "page": "p. 1", "quote": "Mining & Quarrying Sector accounted for approximately 1.97% of the total GVA in 2023-24." },
+    { "id": "c38", "source": "s3", "page": "p. 3", "quote": "Table – 1: Indian Mineral Industry: Value of Mineral Production* 2021-22 to 2023-24 (In ₹ crore) Sector 2021-22 (R) 2022-23 (R) 2023-24 (P) Total: All Minerals 137421 123317 141803 Metallic minerals 126428 110829 128632 Non-metallic minerals 10993 12488 13171 * Excluding the minerals declared as prescribed substances under the Atomic Energy Act,1962; fuel minerals and minor minerals." },
+    { "id": "c39", "source": "s3", "page": "p. 1", "quote": "1,359 mines (excluding Fuel Minerals, Atomic and Minor Minerals) were reported in the Country during 2023-24." },
+    { "id": "c40", "source": "s4", "page": "p. 12", "quote": "Introduction of Right of First Refusal for RP/PL holders;" },
+    { "id": "c41", "source": "s4", "page": "p. 12", "quote": "Encouraging the Private Sector to take up exploration;" },
+    { "id": "c42", "source": "s4", "page": "p. 12", "quote": "Transfer of mining leases and creation of dedicated mineral corridors to boost Private Sector mining areas;" },
+    { "id": "c43", "source": "s4", "page": "p. 12", "quote": "Proposes to grant status of industry to mining activity to boost financing of mining for Private Sector and for acquisitions of mineral assets in other countries by Private Sector;" },
+    { "id": "c44", "source": "s4", "page": "p. 13", "quote": "Sub-section (1) of Section 4 of the Mines and Minerals (Development and Regulation) Act, 1957 (67 of 1957), the Central Government hereby notifies the M/s NTPC Mining Limited" },
+    { "id": "c45", "source": "s4", "page": "p. 14", "quote": "Section 4 of the Offshore Areas Mineral (Development and Regulation) Act, 2002 (17 of 2003)" },
+    { "id": "c46", "source": "s5", "page": "p. 389", "quote": "A mineral is labelled as critical when the risk of supply shortage and associated impact on the economy is higher than for other raw materials. The risk of supply shortage would ideally capture import dependence, recycling potential, and substitutability of the mineral in question. Strategic Minerals are those minerals in which a country has negligible domestic resource and depends upon external resources for supply." },
+    { "id": "c47", "source": "s5", "page": "p. 389", "quote": "The Ministry of Mines vide order No. 11/1/2022-IC dated 01.11.2022 constituted a Committee for the identification of critical and strategic minerals. Based on a three-stage assessment process that considered important parameters such as resource/ reserve position in the country, production, import dependency, use for future technology/ clean energy, requirement of fertilizer minerals in an agrarian economy, the Committee identified a set of 30 critical minerals." },
+    { "id": "c48", "source": "s5", "page": "p. 389", "quote": "These are Antimony, Beryllium, Bismuth, Cobalt, Copper, Gallium, Germanium, Graphite, Hafnium, Indium, Lithium, Molybdenum, Niobium, Nickel, PGE, Phosphorous, Potash, REE, Rhenium, Silicon, Strontium, Tantalum, Tellurium, Tin, Titanium, Tungsten, Vanadium, Zirconium, Selenium and Cadmium." },
+    { "id": "c49", "source": "s5", "page": "p. 389", "quote": "Further, MMDR (Amendment) Act 2023, Schedule I Part D prescribed 24 Critical and Strategic Minerals." },
+    { "id": "c50", "source": "s5", "page": "p. 389", "quote": "The future of India’s economy will be underpinned by technologies that depend on minerals such as lithium, graphite, cobalt, titanium and rare- earth elements." }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Minerals Yearbook 2024, Chapter 1: Indian Mineral Industry and National Economy (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Indian Minerals Yearbook 2024, Chapter 2: Mineral Policy & Legislation (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Indian Minerals Yearbook 2024, Chapter 26: Strategic and Critical Minerals (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

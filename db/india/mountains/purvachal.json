@@ -1,0 +1,517 @@
+{
+  "id": "purvachal",
+  "section": "mountains",
+  "kind": "hills",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পূর্বাচল পাহাড়",
+    "en": "Purvachal hills"
+  },
+  "summary": {
+    "bn": "অরুণাচলপ্রদেশ থেকে মিজোরাম পর্যন্ত উত্তর-দক্ষিণে বিস্তৃত নিচু পাহাড়ের সারি, ভারত-মায়ানমার সীমান্ত বরাবর: পাটকাই, নাগা, মণিপুর ও মিজো (লুসাই) পাহাড়; উচ্চতা, বৃষ্টি, বন আর ভূমিকম্পের ঝুঁকি।",
+    "en": "Low north–south hills from Arunachal Pradesh to Mizoram along the Myanmar border: Patkai, Naga, Manipur and Mizo (Lushai) hills; height, rain, forests and earthquake risk."
+  },
+  "tags": [
+    "purvachal",
+    "northeast",
+    "patkai",
+    "naga_hills",
+    "mizo_hills"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "অবস্থান ও বিস্তার",
+        "en": "Location and extent"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — পূর্বাচলের পাহাড়: অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর, মিজোরাম।", "en": "Picture: map of India with states coloured — Purvachal hills: Arunachal Pradesh, Nagaland, Manipur, Mizoram." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c02"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "পূর্বাচলের পাহাড়", "en": "Purvachal hills"}, "states": ["arunachal_pradesh", "nagaland", "manipur", "mizoram"], "tone": "emerald" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "পূর্বাচল কী",
+            "en": "What Purvachal is"
+          },
+          "value": {
+            "bn": "হিমালয়ই এখানে কম উঁচু পাহাড় হয়ে অরুণাচলপ্রদেশ থেকে মিজোরাম পর্যন্ত উত্তর-দক্ষিণে চলে গেছে; গড় উচ্চতা ৫০০–৩,০০০ মিটার",
+            "en": "The Himalaya continues as lower hills running north–south from Arunachal Pradesh to Mizoram; 500–3,000 m"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "main_hills",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান পাহাড়",
+            "en": "Main hills"
+          },
+          "value": {
+            "bn": "পাটকাই (পাটকাইবুম), নাগা, মিজো ও মণিপুর পাহাড়",
+            "en": "Patkai (Patkaibum), Naga, Mizo and Manipur hills"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "states",
+          "level": 2,
+          "label": {
+            "bn": "কোন পাহাড় কোন রাজ্যে",
+            "en": "Which hills in which state"
+          },
+          "value": {
+            "bn": "পাটকাই: অরুণাচলপ্রদেশ; নাগা: নাগাল্যান্ড; মণিপুর পাহাড়; লুসাই: মিজোরাম",
+            "en": "Patkai: Arunachal Pradesh; Naga: Nagaland; Manipur hills; Lushai: Mizoram"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "brahmaputra_turn",
+          "level": 2,
+          "label": {
+            "bn": "কোথা থেকে শুরু",
+            "en": "Where it begins"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র হিমালয়ের পূর্ব সীমা; ডিহাং গিরিখাতের পর পর্বতমালা দক্ষিণে বাঁক নিয়ে ভারতের পূর্ব সীমান্ত বরাবর ছড়িয়েছে, এটিই পূর্বাচল বা পূর্বের পাহাড়",
+            "en": "The Brahmaputra is the Himalaya's eastern limit; after the Dihang gorge the mountains turn south along India's eastern border as Purvachal"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "direction",
+          "level": 2,
+          "label": {
+            "bn": "দিক",
+            "en": "Direction"
+          },
+          "value": {
+            "bn": "নাগাল্যান্ড, মণিপুর ও মিজোরামে পর্বতশ্রেণি উত্তর-দক্ষিণমুখী",
+            "en": "North–south in Nagaland, Manipur and Mizoram"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "subcontinent",
+          "level": 2,
+          "label": {
+            "bn": "উপমহাদেশের উত্তর-পূর্ব সীমা",
+            "en": "North-east limit of the subcontinent"
+          },
+          "value": {
+            "bn": "উপমহাদেশকে উত্তর-পূর্বে ঘিরে রেখেছে পূর্বাচল পাহাড়",
+            "en": "The Purvachal hills bound the subcontinent in the north-east"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "myanmar",
+          "level": 3,
+          "label": {
+            "bn": "দক্ষিণে কী হয়",
+            "en": "What happens to the south"
+          },
+          "value": {
+            "bn": "পূর্বাচল ভারতকে মায়ানমার থেকে আলাদা করে; দক্ষিণে মায়ানমারের আরাকান শ্রেণির সঙ্গে মিশে বঙ্গোপসাগরে ডুবে যায়, আবার আন্দামান ও নিকোবর দ্বীপপুঞ্জ হয়ে জেগে ওঠে",
+            "en": "Separates India from Myanmar; joins Myanmar's Arakan range, sinks into the Bay of Bengal and re-emerges as the Andaman and Nicobar Islands"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "brahmaputra_plain",
+          "level": 3,
+          "label": {
+            "bn": "ব্রহ্মপুত্র সমভূমির পূর্ব সীমা",
+            "en": "Eastern edge of the Brahmaputra plain"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র সমভূমির উত্তরে পূর্ব হিমালয়, পূর্বে পাটকাই-নাগা পাহাড়, দক্ষিণে গারো-খাসি-জয়ন্তিয়া ও মিকির পাহাড়",
+            "en": "Brahmaputra plain: Eastern Himalaya north, Patkai–Naga hills east, Garo–Khasi–Jaintia and Mikir hills south"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "title": {
+        "bn": "বৃষ্টি ও বন",
+        "en": "Rain and forests"
+      },
+      "items": [
+        {
+          "id": "trap_monsoon",
+          "level": 2,
+          "label": {
+            "bn": "উত্তর-পূর্বে এত বৃষ্টি কেন",
+            "en": "Why the north-east is so wet"
+          },
+          "value": {
+            "bn": "বঙ্গোপসাগরের মৌসুমি বায়ু আসাম হিমালয় ও পূর্বাচল পাহাড়ের মাঝে আটকে পড়ে বেশিরভাগ জলীয় বাষ্প বৃষ্টি হয়ে ঝরায়; তাই উত্তর-পূর্ব ভারতে, বিশেষত মেঘালয় মালভূমিতে, প্রচুর বৃষ্টি",
+            "en": "Bay of Bengal winds are trapped between the Assam Himalaya and Purvachal and shed most of their moisture, so the north-east, especially Meghalaya, gets heavy rain"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "arakan",
+          "level": 3,
+          "label": {
+            "bn": "আরাকান পাহাড়ের ভূমিকা",
+            "en": "Role of the Arakan hills"
+          },
+          "value": {
+            "bn": "মায়ানমার উপকূলের আরাকান পাহাড় বঙ্গোপসাগর শাখার বড় অংশকে ভারতের দিকে ঘুরিয়ে দেয়; তাই মৌসুমি বায়ু পশ্চিমবঙ্গ ও বাংলাদেশে দক্ষিণ ও দক্ষিণ-পূর্ব দিক থেকে ঢোকে",
+            "en": "The Arakan hills deflect much of the Bay branch towards India, so the monsoon enters West Bengal and Bangladesh from the south and south-east"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "high_rain",
+          "level": 2,
+          "label": {
+            "bn": "বৃষ্টির পরিমাণ",
+            "en": "Rainfall"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের উপ-হিমালয় এলাকা ও মেঘালয়ের পাহাড়ে বছরে ২০০ সেমির বেশি",
+            "en": "Over 200 cm in the sub-Himalayan north-east and the Meghalaya hills"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "evergreen",
+          "level": 2,
+          "label": {
+            "bn": "চিরসবুজ বন",
+            "en": "Evergreen forest"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের পাহাড়ে ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ বন: বৃষ্টি বছরে ২০০ সেমির বেশি, গড় তাপমাত্রা ২২° সে.-এর বেশি",
+            "en": "Tropical evergreen and semi-evergreen forest in the north-eastern hills: over 200 cm rain, mean above 22°C"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "oak",
+          "level": 3,
+          "label": {
+            "bn": "উঁচু পাহাড়ের বন",
+            "en": "Forests of the higher hills"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের উঁচু পাহাড়ে ওক ও চেস্টনাটের মতো চিরসবুজ চওড়া-পাতার গাছ বেশি",
+            "en": "Evergreen broad-leaved oak and chestnut dominate the higher hills"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "loktak",
+          "level": 3,
+          "label": {
+            "bn": "লোকটাক ও কেইবুল লামজাও",
+            "en": "Loktak and Keibul Lamjao"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের বৃহত্তম মিঠা জলের হ্রদ লোকটাক (মণিপুর); ভাসমান জৈব পদার্থ ও মাটির ছোট দ্বীপের নাম 'ফুমদি'; এমন অনেক ফুমদি নিয়ে কেইবুল লামজাও জাতীয় উদ্যান",
+            "en": "Loktak (Manipur), the largest freshwater lake of the north-east; floating islands called phumdis make up Keibul Lamjao National Park"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hazards",
+      "title": {
+        "bn": "ভূমিকম্প ও ধস",
+        "en": "Earthquakes and landslides"
+      },
+      "items": [
+        {
+          "id": "quakes",
+          "level": 2,
+          "label": {
+            "bn": "ভূমিকম্পের ঝুঁকি",
+            "en": "Earthquake risk"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের সাতটি রাজ্যই সবচেয়ে বিপন্নদের তালিকায়; উত্তর-পূর্বের রাজ্যগুলি সবচেয়ে বিধ্বংসী ভূমিকম্পের এলাকায়",
+            "en": "All seven north-eastern states are among the most vulnerable, in the areas of the most devastating quakes"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "landslides",
+          "level": 2,
+          "label": {
+            "bn": "ধসের ঝুঁকি",
+            "en": "Landslide risk"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বাঞ্চল ধসের 'অতি উচ্চ' ঝুঁকিতে; অসমের সমভূমি বাদে উত্তর-পূর্বের সব রাজ্য 'উচ্চ' ঝুঁকিতে",
+            "en": "The north-east is in the very high landslide zone; all north-eastern states except the Assam plains in the high zone"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "পূর্বাচল উত্তর-দক্ষিণে বিস্তৃত, হিমালয়ের মূল অংশের মতো পূর্ব-পশ্চিমে নয়।"
+      },
+      {
+        "bn": "লুসাই পাহাড় = মিজো পাহাড়, মিজোরামে। পাটকাই অরুণাচলে, নাগা পাহাড় নাগাল্যান্ডে।"
+      },
+      {
+        "bn": "গারো-খাসি-জয়ন্তিয়া ও মিকির পাহাড় ব্রহ্মপুত্র সমভূমির দক্ষিণে; পূর্বাচলের প্রধান পাহাড়ের তালিকায় এদের নাম নেই।"
+      }
+    ],
+    "memory": {
+      "bn": "উত্তর থেকে দক্ষিণে: পাটকাই → নাগা → মণিপুর → মিজো (লুসাই) → আরাকান (মায়ানমার) → সাগরে ডুবে আন্দামান-নিকোবর।"
+    },
+    "quick": [
+      {
+        "bn": "পূর্বাচলের গড় উচ্চতা ৫০০–৩,০০০ মি"
+      },
+      {
+        "bn": "লোকটাক: উত্তর-পূর্বের বৃহত্তম মিঠা জলের হ্রদ; ফুমদি; কেইবুল লামজাও"
+      },
+      {
+        "bn": "মৌসুমি বায়ু আসাম হিমালয় ও পূর্বাচলের মাঝে আটকে বৃষ্টি ঝরায়"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "himalaya"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "mountains_plateaus"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "The Himalaya mountains are seen as hills of lesser elevation in the north – south direction from Arunachal Pradesh up to Mizoram. These hills having an average elevation from 500 to 3000 metres above mean sea level are known as Purvachal Hills. Of these the most important are the Patkaibum, the Naga Hills, the Mizo Hills and the Manipur Hills."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "page": "p. 21",
+      "quote": "As you know that Brahmaputra river forms the eastern most boundary of the Himalaya. After Dihang George, it takes a sharp turn towards south and spread along eastern border line of India. It is also known as Purvanchal hills or Eastern Hills. These hills are in the north east States of India. Patkai hills (Arunachal Pradesh), Naga hills (Nagaland), Manipur hills and Lushai hills (Mizoram) are situated here."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "page": "p. 11",
+      "quote": "In Nagaland, Manipur and Mizoram, they are in the northsouth direction."
+    },
+    {
+      "id": "c04",
+      "source": "s4",
+      "page": "p. 5",
+      "quote": "bounded by the Himalayas in the north, Hindukush and Sulaiman ranges in the north-west, Purvachal hills in the north-east"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 9",
+      "quote": "Afterwards, there are Purvanchal hills. They separate India from Myanmar. Moving towards south, these hills get merged with Aarakan mountain range of Myanmar. Then, they get submerged in the Bay of Bengal and remerge in the form of Andaman and Nicobar islands."
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "page": "p. 35",
+      "quote": "The Eastern Himalaya in the north, the Patkai-Naga Hills in the east, and the Garo-Khasi-Jaintia Hills and Mikir Hills in the south serve as its natural boundaries, separating the plain from the surrounding areas."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Monsoon winds blowing from the Bay of Bengal get trapped in between the Assam Himalayas and the Purvachal Hills. As a result, most of its moisture reaches back to earth as rain. Hence, the North Eastern India, especially the Meghalaya Plateau, receives heavy rainfall."
+    },
+    {
+      "id": "c08",
+      "source": "s6",
+      "page": "p. 37",
+      "quote": "But the Arakan Hills along the coast of Myanmar deflect a big portion of this branch towards the Indian subcontinent. The monsoon, therefore, enters West Bengal and Bangladesh from south and southeast instead of from the south-westerly direction."
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "page": "p. 38",
+      "quote": "is the northeast and the hills of Meghalaya. Here the rainfall exceeds 200 cm."
+    },
+    {
+      "id": "c10",
+      "source": "s7",
+      "page": "p. 42",
+      "quote": "These forests are found in the western slope of the Western Ghats, hills of the northeastern region and the Andaman and Nicobar Islands. They are found in warm and humid areas with an annual precipitation of over 200 cm and mean annual temperature above 22oC."
+    },
+    {
+      "id": "c11",
+      "source": "s7",
+      "page": "p. 45",
+      "quote": "In the higher hill ranges of northeastern India, hilly areas of West Bengal and Uttaranchal, evergreen broad leaf trees such as oak and chestnut are predominant."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "page": "p. 20",
+      "quote": "The Keibul Lamjao National Park is situated in the largest freshwater lake of North Eastern India (Manipur). The small islands formed in the lake by the floating organic matter along with soil are called Phumdi. The Keibul Lamjao National Park consists of several such phumdis in Loktak Lake."
+    },
+    {
+      "id": "c13",
+      "source": "s8",
+      "page": "p. 56",
+      "quote": "Some of the most vulnerable union territories/states are Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and the Darjeeling subdivision of West Bengal, and all the seven states of the northeast."
+    },
+    {
+      "id": "c14",
+      "source": "s8",
+      "page": "p. 56",
+      "quote": "Out of these, the first two zones had experienced some of the most devastating earthquakes in India. As shown in the Figure 6.2, areas vulnerable to these earthquakes are the North-east states,"
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "page": "p. 66",
+      "quote": "high rainfall regions with steep slopes in the Western Ghats and Nilgiris, the north-eastern regions,"
+    },
+    {
+      "id": "c16",
+      "source": "s8",
+      "page": "p. 67",
+      "quote": "All the Himalayan states and the states from the north-eastern regions except the plains of Assam are included in the high vulnerability zones."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 1: On the Roof of the World",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Land and People (Class IX Geography), Chapters 1–2: Location and Extent; Physical Form — Structure and Relief",
+      "publisher": "SCERT Bihar, Government of Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 1: India — Location (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Social Science II, Standard IX, Part 1 (2024), Chapter 2: In the Expansive Plain",
+      "publisher": "SCERT Kerala, Department of General Education, Government of Kerala",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT placing Cherrapunji and Mawsynram in Purvachal left out."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "id": "isro",
+  "section": "space",
+  "kind": "organisation",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": { "bn": "ইসরো (ভারতীয় মহাকাশ গবেষণা সংস্থা)", "en": "ISRO (Indian Space Research Organisation)" },
+  "summary": {
+    "bn": "ভারতের মহাকাশ সংস্থা ইসরো: ১৯৬২-র INCOSPAR থেকে ১৫ আগস্ট ১৯৬৯-এ জন্ম, ১৯৭২ থেকে মহাকাশ দপ্তরের অধীনে, সদর দপ্তর বেঙ্গালুরু। থুম্বার প্রথম রকেট, আর্যভট, SLV-3, প্রাক্তন চেয়ারম্যান আর প্রধান কেন্দ্রগুলি এক পাতায়।",
+    "en": "ISRO, India's space agency: grew out of INCOSPAR (1962), formed on 15 August 1969, under the Department of Space since 1972, headquartered in Bengaluru. The first Thumba rocket, Aryabhata, SLV-3, past chairmen and the main centres on one page."
+  },
+  "tags": ["isro", "department_of_space", "history", "space_programme"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "The basics" },
+      "items": [
+        {
+          "id": "what", "level": 1,
+          "label": { "bn": "ইসরো কী", "en": "What ISRO is" },
+          "value": { "bn": "ভারতের মহাকাশ সংস্থা", "en": "The space agency of India" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "formed", "level": 1,
+          "label": { "bn": "প্রতিষ্ঠা", "en": "Formed" },
+          "value": { "bn": "১৫ আগস্ট ১৯৬৯; INCOSPAR-এর জায়গা নেয়, শুরুতে পরমাণু শক্তি দপ্তরের (DAE) অধীনে", "en": "15 August 1969; superseded INCOSPAR, at first under the Department of Atomic Energy (DAE)" },
+          "claims": ["c03", "c11"]
+        },
+        {
+          "id": "headquarters", "level": 1,
+          "label": { "bn": "সদর দপ্তর", "en": "Headquarters" },
+          "value": { "bn": "বেঙ্গালুরু: অন্তরীক্ষ ভবন, নিউ বেল রোড (মহাকাশ দপ্তরের সচিবালয়ও এখানে)", "en": "Bengaluru: Antariksh Bhavan, New BEL Road (also the Secretariat of the Department of Space)" },
+          "claims": ["c04", "c05", "c06"]
+        },
+        {
+          "id": "parent", "level": 1,
+          "label": { "bn": "কোন দপ্তরের অধীনে", "en": "Parent department" },
+          "value": { "bn": "ভারত সরকারের মহাকাশ দপ্তর (Department of Space, DOS); ইসরো তার প্রধান অংশ, দপ্তর মূলত ইসরোর কেন্দ্রগুলির মাধ্যমেই মহাকাশ কর্মসূচি চালায়", "en": "Department of Space (DOS), Government of India; ISRO is its major constituent and the department runs the programme mainly through ISRO's centres" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "father", "level": 1,
+          "label": { "bn": "ভারতের মহাকাশ কর্মসূচির জনক", "en": "Founding father of the space programme" },
+          "value": { "bn": "ড. বিক্রম সারাভাই", "en": "Dr Vikram Sarabhai" },
+          "note": { "bn": "টোকিও অলিম্পিকের সরাসরি সম্প্রচার (মার্কিন উপগ্রহ সিনকম-৩) দেখে তিনি ভারতের জন্য মহাকাশ প্রযুক্তির সুফল বুঝেছিলেন।", "en": "The live telecast of the Tokyo Olympics via the American satellite Syncom-3 showed him what space technology could do for India." },
+          "claims": ["c09"]
+        },
+        {
+          "id": "objective", "level": 2,
+          "label": { "bn": "প্রধান লক্ষ্য", "en": "Prime objective" },
+          "value": { "bn": "দেশের নানা প্রয়োজনে মহাকাশ প্রযুক্তির উন্নয়ন ও প্রয়োগ", "en": "Developing and applying space technology for national needs" },
+          "claims": ["c07"]
+        },
+        {
+          "id": "chairman_role", "level": 2,
+          "label": { "bn": "চেয়ারম্যানের তিন পদ", "en": "The chairman's three posts" },
+          "value": { "bn": "ইসরোর চেয়ারম্যানই মহাকাশ দপ্তরের সচিব এবং মহাকাশ কমিশনের চেয়ারম্যান", "en": "ISRO's chairman is also Secretary, DOS and Chairman, Space Commission" },
+          "note": { "bn": "মহাকাশ কমিশন সর্বোচ্চ সংস্থা: নীতি ঠিক করে ও কর্মসূচির রূপায়ণ দেখে।", "en": "The Space Commission is the apex body that frames policy and oversees the programme." },
+          "claims": ["c08"]
+        },
+        {
+          "id": "three_elements", "level": 2,
+          "label": { "bn": "কর্মসূচির তিন স্তম্ভ", "en": "Three elements of the programme" },
+          "value": { "bn": "যোগাযোগ ও দূর-অনুধাবন (রিমোট সেন্সিং) উপগ্রহ, মহাকাশ পরিবহণ ব্যবস্থা (উৎক্ষেপণ যান) এবং প্রয়োগ কর্মসূচি", "en": "Communication and remote sensing satellites, the space transportation system, and application programmes" },
+          "claims": ["c21"]
+        }
+      ]
+    },
+    {
+      "id": "origins",
+      "title": { "bn": "জন্ম ও বিবর্তন", "en": "Origins" },
+      "items": [
+        {
+          "id": "incospar", "level": 1,
+          "label": { "bn": "INCOSPAR (১৯৬২)", "en": "INCOSPAR (1962)" },
+          "value": { "bn": "ইন্ডিয়ান ন্যাশনাল কমিটি ফর স্পেস রিসার্চ, ১৯৬২ সালে পরমাণু শক্তি দপ্তরের অধীনে গঠিত; এরই উত্তরসূরি ইসরো", "en": "Indian National Committee for Space Research, set up in 1962 under the Department of Atomic Energy; ISRO succeeded it" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "incospar_founding", "level": 3,
+          "label": { "bn": "INCOSPAR কে গড়লেন, প্রথম চেয়ারম্যান কে", "en": "Who formed INCOSPAR, its first chairman" },
+          "value": { "bn": "ড. হোমি জাহাঙ্গির ভাবা ১৬ ফেব্রুয়ারি ১৯৬২ গঠন করেন; প্রথম চেয়ারম্যান ড. বিক্রম সারাভাই", "en": "Formed by Dr Homi Bhabha on 16 February 1962; Dr Vikram Sarabhai its first chairman" },
+          "claims": ["c19", "c18"]
+        },
+        {
+          "id": "first_rocket", "level": 1,
+          "label": { "bn": "প্রথম সাউন্ডিং রকেট", "en": "First sounding rocket" },
+          "value": { "bn": "২১ নভেম্বর ১৯৬৩, থুম্বা (তিরুবনন্তপুরম, কেরল) থেকে; এটিই ভারতীয় মহাকাশ কর্মসূচির সূচনা", "en": "21 November 1963 from Thumba near Thiruvananthapuram, Kerala; the beginning of the Indian space programme" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "first_rocket_details", "level": 3,
+          "label": { "bn": "প্রথম রকেটটি কেমন ছিল", "en": "The first rocket" },
+          "value": { "bn": "আমেরিকায় তৈরি দুই পর্যায়ের সাউন্ডিং রকেট 'নাইকি অ্যাপাচি', সোডিয়াম বাষ্পের পেলোডসহ", "en": "The American-made two-stage sounding rocket Nike Apache, with a sodium vapour payload" },
+          "claims": ["c17", "c39"]
+        },
+        {
+          "id": "terls_un", "level": 3,
+          "label": { "bn": "থুম্বা কেন্দ্র (TERLS) রাষ্ট্রসংঘকে উৎসর্গ", "en": "TERLS dedicated to the UN" },
+          "value": { "bn": "২ ফেব্রুয়ারি ১৯৬৮", "en": "2 February 1968" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "esces", "level": 3,
+          "label": { "bn": "প্রথম পরীক্ষামূলক উপগ্রহ যোগাযোগ ভূ-কেন্দ্র (ESCES)", "en": "First Experimental Satellite Communication Earth Station (ESCES)" },
+          "value": { "bn": "আমেদাবাদে, ১৯৬৭ সালে চালু; দেশি-বিদেশি বিজ্ঞানী ও ইঞ্জিনিয়ারদের প্রশিক্ষণ কেন্দ্রও", "en": "Ahmedabad, made operational in 1967; also a training centre for Indian and international scientists and engineers" },
+          "claims": ["c20"]
+        },
+        {
+          "id": "dos_1972", "level": 2,
+          "label": { "bn": "মহাকাশ কমিশন ও মহাকাশ দপ্তর", "en": "Space Commission and Department of Space" },
+          "value": { "bn": "জুন ১৯৭২-এ গঠিত (টাইমলাইনে ১ জুন ১৯৭২); ইসরো মহাকাশ দপ্তরের অধীনে আসে সেপ্টেম্বর ১৯৭২-এ", "en": "Set up in June 1972 (1 June 1972 on the timeline); ISRO came under DOS in September 1972" },
+          "claims": ["c10", "c12"]
+        },
+        {
+          "id": "first_chairman", "level": 2,
+          "label": { "bn": "ইসরোর প্রথম চেয়ারম্যান", "en": "ISRO's first chairman" },
+          "value": { "bn": "ড. বিক্রম সারাভাই; সঙ্গে পরমাণু শক্তি দপ্তরের সচিবের দায়িত্বও ছিল", "en": "Dr Vikram Sarabhai, who was also Secretary, Department of Atomic Energy" },
+          "claims": ["c40"]
+        },
+        {
+          "id": "government_organisation", "level": 3,
+          "label": { "bn": "সরকারি সংস্থা হয়", "en": "Became a government organisation" },
+          "value": { "bn": "১ এপ্রিল ১৯৭৫", "en": "1 April 1975" },
+          "claims": ["c13"]
+        }
+      ]
+    },
+    {
+      "id": "milestones",
+      "title": { "bn": "প্রথম সাফল্য ও মাইলফলক", "en": "Firsts and milestones" },
+      "items": [
+        {
+          "id": "aryabhata", "level": 1,
+          "label": { "bn": "ভারতের প্রথম উপগ্রহ", "en": "India's first satellite" },
+          "value": { "bn": "আর্যভট (বিখ্যাত ভারতীয় জ্যোতির্বিদের নামে); পুরোপুরি ভারতে নকশা ও তৈরি, ১৯ এপ্রিল ১৯৭৫ সোভিয়েত কসমস-৩এম রকেটে কাপুস্তিন ইয়ার থেকে উৎক্ষেপণ", "en": "Aryabhata, named after the famous Indian astronomer; designed and built in India, launched on 19 April 1975 by a Soviet Kosmos-3M rocket from Kapustin Yar" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "aryabhata_details", "level": 3,
+          "label": { "bn": "আর্যভটের ভর ও কক্ষপথে আয়ু", "en": "Aryabhata: mass and orbital life" },
+          "value": { "bn": "ভর ৩৬০ কেজি; প্রায় সতেরো বছর কক্ষপথে, ১০ ফেব্রুয়ারি ১৯৯২ বায়ুমণ্ডলে ফিরে আসে", "en": "360 kg; nearly seventeen years in orbit, re-entered on 10 February 1992" },
+          "claims": ["c26", "c27"]
+        },
+        {
+          "id": "site", "level": 2,
+          "label": { "bn": "SITE (১৯৭৫-৭৬)", "en": "SITE (1975-76)" },
+          "value": { "bn": "উপগ্রহ শিক্ষামূলক টেলিভিশন পরীক্ষা: মার্কিন ATS-6 উপগ্রহে ছয় রাজ্যের ২৪০০ গ্রামে উন্নয়নমূলক অনুষ্ঠান; 'বিশ্বের বৃহত্তম সমাজতাত্ত্বিক পরীক্ষা' আখ্যা", "en": "Satellite Instructional Television Experiment: development programmes to 2400 villages in six states via the American ATS-6; hailed as 'the largest sociological experiment in the world'" },
+          "claims": ["c22"]
+        },
+        {
+          "id": "step", "level": 3,
+          "label": { "bn": "STEP (১৯৭৭-৭৯)", "en": "STEP (1977-79)" },
+          "value": { "bn": "উপগ্রহ টেলিযোগাযোগ পরীক্ষা প্রকল্প: ইসরো ও ডাক-তার দপ্তরের যৌথ প্রকল্প, ফরাসি-জার্মান 'সিমফোনি' উপগ্রহ ব্যবহার করে", "en": "Satellite Telecommunication Experiments Project: ISRO and the Posts and Telegraphs Department, using the Franco-German Symphonie satellite" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "kheda", "level": 3,
+          "label": { "bn": "খেদা যোগাযোগ প্রকল্পের পুরস্কার", "en": "Kheda Communications Project award" },
+          "value": { "bn": "গুজরাতের খেদা জেলায় প্রকল্পটি ১৯৮৪ সালে গ্রামীণ যোগাযোগের জন্য UNESCO-IPDC পুরস্কার পায়", "en": "The project in Kheda district, Gujarat won the UNESCO-IPDC award for rural communication in 1984" },
+          "claims": ["c24"]
+        },
+        {
+          "id": "slv3", "level": 1,
+          "label": { "bn": "প্রথম ভারতীয় উৎক্ষেপণ যান", "en": "India's first launch vehicle" },
+          "value": { "bn": "SLV-3: পরীক্ষামূলক, চার পর্যায়ের, পুরোটাই কঠিন জ্বালানির; ওজন ১৭ টন, উচ্চতা ২২ মিটার, নিম্ন কক্ষপথে ৪০ কেজি শ্রেণির উপগ্রহ বহন", "en": "SLV-3: experimental, all solid, four stages; 17 tonnes, 22 m tall, 40 kg class payloads to low Earth orbit" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "slv3_success", "level": 2,
+          "label": { "bn": "SLV-3-এর সফল উৎক্ষেপণ", "en": "SLV-3's successful launch" },
+          "value": { "bn": "১৮ জুলাই ১৯৮০, শ্রীহরিকোটা (SHAR) থেকে; রোহিণী উপগ্রহ RS-1 কক্ষপথে, ভারত মহাকাশযাত্রী দেশগুলির বিশেষ গোষ্ঠীর ষষ্ঠ সদস্য", "en": "18 July 1980 from Sriharikota (SHAR); Rohini RS-1 put in orbit, making India the sixth member of the club of space-faring nations" },
+          "claims": ["c29"]
+        },
+        {
+          "id": "slv3_first_flight", "level": 3,
+          "label": { "bn": "SLV-3-এর প্রথম পরীক্ষামূলক উড়ান", "en": "SLV-3's first experimental flight" },
+          "value": { "bn": "আগস্ট ১৯৭৯, আংশিক সফল", "en": "August 1979, only partially successful" },
+          "claims": ["c30"]
+        },
+        {
+          "id": "bhaskara_apple", "level": 2,
+          "label": { "bn": "ভাস্কর ও অ্যাপল", "en": "Bhaskara and APPLE" },
+          "value": { "bn": "ভাস্কর-১ ও ২: দূর-অনুধাবনে পথিকৃৎ পদক্ষেপ; অ্যাপল (Ariane Passenger Payload Experiment): ভবিষ্যৎ যোগাযোগ উপগ্রহ ব্যবস্থার অগ্রদূত", "en": "Bhaskara-I and II: pioneering steps in remote sensing; APPLE: forerunner of the communication satellite system" },
+          "claims": ["c31"]
+        },
+        {
+          "id": "india_soviet_mission", "level": 2,
+          "label": { "bn": "ভারত-সোভিয়েত মানুষসহ মহাকাশ অভিযান", "en": "India-Soviet manned space mission" },
+          "value": { "bn": "২ এপ্রিল ১৯৮৪", "en": "2 April 1984" },
+          "claims": ["c15"]
+        },
+        {
+          "id": "insat_irs", "level": 2,
+          "label": { "bn": "নব্বইয়ের দশকের দুই ব্যবস্থা", "en": "Two systems of the 1990s" },
+          "value": { "bn": "INSAT (যোগাযোগ, সম্প্রচার ও আবহাওয়া) এবং IRS (ভারতীয় দূর-অনুধাবন উপগ্রহ)", "en": "INSAT (communication, broadcasting, meteorology) and IRS (Indian Remote Sensing satellites)" },
+          "claims": ["c32"]
+        },
+        {
+          "id": "national_space_day", "level": 1,
+          "label": { "bn": "জাতীয় মহাকাশ দিবস", "en": "National Space Day" },
+          "value": { "bn": "২৩ আগস্ট: চন্দ্রযান-৩-এর চাঁদে নরম অবতরণের দিন; ২৬ আগস্ট ২০২৩ বেঙ্গালুরুর ISTRAC-এ ইসরো দলের উদ্দেশে ভাষণে প্রধানমন্ত্রী ঘোষণা করেন", "en": "23 August, the day of Chandrayaan-3's soft landing on the Moon; declared by the Prime Minister on 26 August 2023 while addressing Team ISRO at ISTRAC, Bengaluru" },
+          "claims": ["c33", "c57"]
+        }
+      ]
+    },
+    {
+      "id": "leaders",
+      "title": { "bn": "প্রাক্তন চেয়ারম্যান", "en": "Past chairmen" },
+      "items": [
+        {
+          "id": "chair_sarabhai", "level": 2,
+          "label": { "bn": "ড. বিক্রম সারাভাই", "en": "Dr Vikram Sarabhai" },
+          "value": { "bn": "১৯৬৩-১৯৭১", "en": "1963-1971" },
+          "note": { "bn": "মৃত্যু ৩০ ডিসেম্বর ১৯৭১, কোভালাম (তিরুবনন্তপুরম, কেরল)।", "en": "Died on 30 December 1971 at Kovalam, Thiruvananthapuram, Kerala." },
+          "claims": ["c34", "c41"]
+        },
+        {
+          "id": "chair_menon", "level": 3,
+          "label": { "bn": "অধ্যাপক এম জি কে মেনন", "en": "Prof M G K Menon" },
+          "value": { "bn": "জানুয়ারি-সেপ্টেম্বর ১৯৭২", "en": "January-September 1972" },
+          "claims": ["c35"]
+        },
+        {
+          "id": "chair_dhawan", "level": 2,
+          "label": { "bn": "অধ্যাপক সতীশ ধাওয়ান", "en": "Prof Satish Dhawan" },
+          "value": { "bn": "১৯৭২-১৯৮৪", "en": "1972-1984" },
+          "claims": ["c36"]
+        },
+        {
+          "id": "chair_rao", "level": 2,
+          "label": { "bn": "অধ্যাপক ইউ আর রাও", "en": "Prof U R Rao" },
+          "value": { "bn": "১৯৮৪-১৯৯৪", "en": "1984-1994" },
+          "claims": ["c37"]
+        },
+        {
+          "id": "chair_kasturirangan", "level": 3,
+          "label": { "bn": "ড. কে কস্তুরীরঙ্গন", "en": "Dr K Kasturirangan" },
+          "value": { "bn": "১৯৯৪-২০০৩", "en": "1994-2003" },
+          "claims": ["c38"]
+        },
+        {
+          "id": "sarabhai_crater", "level": 3,
+          "label": { "bn": "চাঁদে 'সারাভাই ক্রেটার'", "en": "Sarabhai Crater on the Moon" },
+          "value": { "bn": "১৯৭৪ সালে আন্তর্জাতিক জ্যোতির্বিজ্ঞান সংঘ (সিডনি) প্রশান্তি সাগরের (Sea of Serenity) 'বেসেল' খাদের নাম দেয় সারাভাই ক্রেটার", "en": "In 1974 the International Astronomical Union (Sydney) named the crater Bessel in the Sea of Serenity the Sarabhai Crater" },
+          "claims": ["c42"]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": { "bn": "সংগঠন, কেন্দ্র ও সহযোগী সংস্থা", "en": "Structure, centres and related bodies" },
+      "items": [
+        {
+          "id": "space_commission", "level": 2,
+          "label": { "bn": "মহাকাশ কমিশনের কাজ", "en": "Role of the Space Commission" },
+          "value": { "bn": "নীতি তৈরি করে ও ভারতীয় মহাকাশ কর্মসূচির রূপায়ণ তত্ত্বাবধান করে", "en": "Frames policy and oversees the implementation of the Indian space programme" },
+          "claims": ["c43"]
+        },
+        {
+          "id": "centre_roles", "level": 1,
+          "label": { "bn": "কোন কাজ কোন কেন্দ্রে", "en": "Which centre does what" },
+          "value": { "bn": "উৎক্ষেপণ যান: বিক্রম সারাভাই মহাকাশ কেন্দ্র (VSSC), তিরুবনন্তপুরম; উপগ্রহ: ইউ আর রাও উপগ্রহ কেন্দ্র (URSC), বেঙ্গালুরু; সংযোজন ও উৎক্ষেপণ: সতীশ ধাওয়ান মহাকাশ কেন্দ্র (SDSC), শ্রীহরিকোটা", "en": "Launch vehicles: VSSC, Thiruvananthapuram; satellites: URSC, Bengaluru; integration and launch: SDSC, Sriharikota" },
+          "claims": ["c44"]
+        },
+        {
+          "id": "lpsc", "level": 2,
+          "label": { "bn": "তরল ও ক্রায়োজেনিক পর্যায়", "en": "Liquid and cryogenic stages" },
+          "value": { "bn": "তরল নোদন ব্যবস্থা কেন্দ্র (LPSC), ভালিয়ামালা ও বেঙ্গালুরু", "en": "Liquid Propulsion Systems Centre (LPSC), Valiamala and Bengaluru" },
+          "claims": ["c45"]
+        },
+        {
+          "id": "sac_nrsc", "level": 2,
+          "label": { "bn": "সেন্সর ও উপগ্রহ-তথ্য", "en": "Sensors and satellite data" },
+          "value": { "bn": "যোগাযোগ ও দূর-অনুধাবন উপগ্রহের সেন্সর এবং প্রয়োগ: মহাকাশ প্রয়োগ কেন্দ্র (SAC), আমেদাবাদ; দূর-অনুধাবন তথ্য গ্রহণ, প্রক্রিয়াকরণ ও বিতরণ: জাতীয় দূর-অনুধাবন কেন্দ্র (NRSC), হায়দরাবাদ", "en": "Sensors and applications: SAC, Ahmedabad; remote sensing data reception, processing and dissemination: NRSC, Hyderabad" },
+          "claims": ["c46"]
+        },
+        {
+          "id": "other_units", "level": 3,
+          "label": { "bn": "আরও কয়েকটি একক ও তাদের অবস্থান", "en": "Other units and where they are" },
+          "value": { "bn": "ইসরো প্রপালশন কমপ্লেক্স (IPRC): মহেন্দ্রগিরি; মাস্টার কন্ট্রোল ফেসিলিটি (MCF): হাসান; ভারতীয় দূর-অনুধাবন প্রতিষ্ঠান (IIRS): দেহরাদুন", "en": "IPRC: Mahendragiri; Master Control Facility: Hassan; IIRS: Dehradun" },
+          "claims": ["c47", "c48", "c49"]
+        },
+        {
+          "id": "hsfc", "level": 3,
+          "label": { "bn": "মানব মহাকাশযাত্রা কেন্দ্র (HSFC)", "en": "Human Space Flight Centre (HSFC)" },
+          "value": { "bn": "৩০ জানুয়ারি ২০১৯ বেঙ্গালুরুর ইসরো সদর দপ্তর চত্বরে উদ্বোধন; গগনযান প্রকল্পের রূপায়ণ এর দায়িত্ব", "en": "Inaugurated on 30 January 2019 at the ISRO Headquarters campus, Bengaluru; responsible for implementing the Gaganyaan project" },
+          "claims": ["c50", "c51"]
+        },
+        {
+          "id": "reforms_2020", "level": 2,
+          "label": { "bn": "মহাকাশ ক্ষেত্রে সংস্কার", "en": "Space-sector reforms" },
+          "value": { "bn": "২০২০ সালে ঘোষণা: দেশের মহাকাশ কর্মকাণ্ডে বেসরকারি শিল্পের অংশগ্রহণের সুযোগ", "en": "Announced in 2020, allowing private industry to take part in space activities" },
+          "claims": ["c52"]
+        },
+        {
+          "id": "in_space", "level": 2,
+          "label": { "bn": "ইন-স্পেস (IN-SPACe)", "en": "IN-SPACe" },
+          "value": { "bn": "ইন্ডিয়ান ন্যাশনাল স্পেস প্রোমোশন অ্যান্ড অথরাইজেশন সেন্টার: মহাকাশ দপ্তরের স্বশাসিত, একক-জানালা নোডাল সংস্থা, বেসরকারি অংশগ্রহণের জন্য সংস্কারের পরে গঠিত; অবস্থান আমেদাবাদ", "en": "Indian National Space Promotion and Authorisation Centre: an autonomous single-window nodal agency in DOS, formed after the reforms to enable private players; based in Ahmedabad" },
+          "claims": ["c53", "c54"]
+        },
+        {
+          "id": "nsil", "level": 3,
+          "label": { "bn": "নিউস্পেস ইন্ডিয়া লিমিটেড (NSIL)", "en": "NewSpace India Limited (NSIL)" },
+          "value": { "bn": "৬ মার্চ ২০১৯ নিবন্ধিত, সম্পূর্ণ সরকারি মালিকানাধীন সংস্থা; ইসরোর বাণিজ্যিক শাখা", "en": "Incorporated on 6 March 2019, wholly owned by the Government of India; ISRO's commercial arm" },
+          "claims": ["c55"]
+        },
+        {
+          "id": "antrix", "level": 3,
+          "label": { "bn": "অ্যানট্রিক্স কর্পোরেশন", "en": "Antrix Corporation" },
+          "value": { "bn": "১৯৯২ সালে প্রতিষ্ঠিত সরকারি সংস্থা; মহাকাশ পণ্য ও পরিষেবা বিপণন করে", "en": "Government-owned company set up in 1992 to market space products and services" },
+          "claims": ["c56"]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "তিনটি সাল আলাদা রাখো: INCOSPAR ১৯৬২ (পরমাণু শক্তি দপ্তরের অধীনে), ইসরো ১৫ আগস্ট ১৯৬৯, মহাকাশ দপ্তর ও মহাকাশ কমিশন জুন ১৯৭২; ইসরো মহাকাশ দপ্তরের অধীনে আসে সেপ্টেম্বর ১৯৭২-এ।" },
+      { "bn": "আর্যভট ভারতে তৈরি, কিন্তু উৎক্ষেপণ সোভিয়েত রকেটে (১৯৭৫)। ভারতের নিজের রকেটে প্রথম উপগ্রহ পাঠানো SLV-3 দিয়ে, ১৮ জুলাই ১৯৮০ (রোহিণী RS-1)।" },
+      { "bn": "SLV-3-এর প্রথম উড়ান আগস্ট ১৯৭৯ (আংশিক সফল); সফল উৎক্ষেপণ ১৮ জুলাই ১৯৮০। 'প্রথম উড়ান' আর 'প্রথম সাফল্য' গুলিয়ো না।" },
+      { "bn": "সদর দপ্তর বেঙ্গালুরুর অন্তরীক্ষ ভবন; শ্রীহরিকোটা উৎক্ষেপণ কেন্দ্র, তিরুবনন্তপুরম রকেট তৈরির কেন্দ্র।" },
+      { "bn": "জাতীয় মহাকাশ দিবস ২৩ আগস্ট (চন্দ্রযান-৩-এর অবতরণের দিন); ঘোষণা ২৬ আগস্ট ২০২৩।" }
+    ],
+    "memory": { "bn": "৬২-৬৩-৬৯-৭২-৭৫-৮০: INCOSPAR → থুম্বার প্রথম রকেট → ইসরো → মহাকাশ দপ্তর → আর্যভট → SLV-3।" },
+    "quick": [
+      { "bn": "ইসরো প্রতিষ্ঠা: ১৫ আগস্ট ১৯৬৯; সদর দপ্তর: অন্তরীক্ষ ভবন, বেঙ্গালুরু" },
+      { "bn": "প্রথম রকেট: ২১ নভেম্বর ১৯৬৩, থুম্বা (নাইকি অ্যাপাচি)" },
+      { "bn": "প্রথম উপগ্রহ: আর্যভট, ১৯ এপ্রিল ১৯৭৫" },
+      { "bn": "প্রথম চেয়ারম্যান: বিক্রম সারাভাই; পরে সতীশ ধাওয়ান (১৯৭২-৮৪), ইউ আর রাও (১৯৮৪-৯৪)" },
+      { "bn": "চেয়ারম্যান = মহাকাশ দপ্তরের সচিব = মহাকাশ কমিশনের চেয়ারম্যান" }
+    ]
+  },
+  "links": {
+    "facts": ["GK-IGK-018", "GK-IGK-271", "GK-ORG-013", "GK-IGK-014"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "quote": "Indian Space Research Organisation (ISRO) is the space agency of India." },
+    { "id": "c02", "source": "s1", "quote": "ISRO is a major constituent of the Department of Space (DOS), Government of India. The department executes the Indian Space Programme primarily through various Centres or units within ISRO." },
+    { "id": "c03", "source": "s1", "quote": "ISRO was previously the Indian National Committee for Space Research (INCOSPAR), set up by the Government of India in 1962, as envisioned by Dr. VikramA Sarabhai. ISRO was formed on August 15, 1969 and superseded INCOSPAR with an expanded role to harness space technology." },
+    { "id": "c04", "source": "s1", "quote": "ISRO has its headquarters in Bengaluru." },
+    { "id": "c05", "source": "s3", "quote": "The Secretariat of DOS and ISRO Headquarters are located at Antariksh Bhavan in Bangalore." },
+    { "id": "c06", "source": "s3", "quote": "Department of Space and ISRO HQ Antariksh Bhavan, New BEL Road Bangalore 560 231" },
+    { "id": "c07", "source": "s1", "quote": "The prime objective of ISRO/DOS is the development and application of space technology for various national needs." },
+    { "id": "c08", "source": "s1", "quote": "The activities of ISRO are guided by its Chairman, who would also be the secretary of DOS and Chairman of Space commission – the apex body that formulates the policies and overseas the implementation of the Indian Space Programme." },
+    { "id": "c09", "source": "s2", "quote": "With the live transmission of Tokyo Olympic Games across the Pacific by the American Satellite ‘Syncom-3’ demonstrating the power of communication satellites, Dr.Vikram Sarabhai, the founding father of Indian space programme, quickly recognized the benefits of space technologies for India." },
+    { "id": "c10", "source": "s2", "quote": "To spearhead the space research activities, Indian National Committee for Space Research (INCOSPAR) was set up in 1962 under the Department of Atomic Energy. Subsequently, Indian Space Research Organisation (ISRO) was established in August 1969, in place of INCOSPAR. The Government of India constituted the Space Commission and established Department of Space (DOS) in June 1972 and brought ISRO under DOS in September 1972." },
+    { "id": "c11", "source": "s4", "quote": "15 August 1969 ISRO formed under DAE" },
+    { "id": "c12", "source": "s4", "quote": "01 June 1972 Space Commission and Department of Space set up" },
+    { "id": "c13", "source": "s4", "quote": "01 April 1975 Becomes Government organization" },
+    { "id": "c14", "source": "s4", "quote": "02 February 1968 TERLS dedicated to the United Nations" },
+    { "id": "c15", "source": "s4", "quote": "02 April 1984 India-Soviet manned space mission" },
+    { "id": "c16", "source": "s7", "quote": "The launch of the first sounding rocket from Thumba near Thiruvananthapuram, Kerala on 21 November 1963, marked the beginning of the Indian Space Programme ." },
+    { "id": "c17", "source": "s10", "page": "p. 12", "quote": "TERLS successfully carried out its first launch from “Thumba” on November 21, 1963 by sending the American made two-stage sounding rocket, “Nike Apache” into space." },
+    { "id": "c18", "source": "s10", "page": "p. 11", "quote": "February 16, 1962 and Dr. Vikram Sarabhai was appointed as its first Chairman." },
+    { "id": "c19", "source": "s10", "page": "p. 10", "quote": "Dr. Homi Bhabha formed INCOSPAR (Indian National Committee on Space Research) on" },
+    { "id": "c20", "source": "s2", "quote": "In 1967, the first ‘Experimental Satellite Communication Earth Station (ESCES)’ located in Ahmedabad was operationalized, which also doubled as a training centre for the Indian as well as International scientists and engineers." },
+    { "id": "c21", "source": "s2", "quote": "Since inception, the Indian space programme has been orchestrated well and had three distinct elements such as, satellites for communication and remote sensing, the space transportation system and application programmes." },
+    { "id": "c22", "source": "s2", "quote": "The next logical step was the Satellite Instructional Television Experiment (SITE), hailed as ‘the largest sociological experiment in the world’ during 1975-76. This experiment benefited around 200,000 people, covering 2400 villages of six states and transmitted development oriented programmes using the American Technology Satellite (ATS-6)." },
+    { "id": "c23", "source": "s2", "quote": "SITE was followed by the Satellite Telecommunication Experiments Project (STEP), a joint project of ISRO-and Post and Telegraphs Department (P&T) using the Franco-German Symphonie satellite during 1977-79." },
+    { "id": "c24", "source": "s2", "quote": "SITE was followed by the ‘Kheda Communications Project (KCP)’, which worked as a field laboratory for need-based and locale specific programme transmission in the Kheda district of Gujarat State. KCP was awarded the UNESCO-IPDC (International Programme for the Development of Communication) award for rural communication efficiency in the 1984." },
+    { "id": "c25", "source": "s5", "quote": "The Aryabhata spacecraft, named after the famous Indian astronomer, was India's first satellite; it was completely designed and fabricated in India and launched by a Soviet Kosmos-3M rocket from Kapustin Yar on April 19, 1975." },
+    { "id": "c26", "source": "s5", "quote": "Weight 360 kg" },
+    { "id": "c27", "source": "s5", "quote": "Orbital Life Nearly seventeen years (Re-entered on February 10,1992)" },
+    { "id": "c28", "source": "s6", "quote": "Satellite Launch Vehicle-3 (SLV-3) was India's first experimental satellite launch vehicle, which was an all solid, four stage vehicle weighing 17 tonnes with a height of 22m and capable of placing 40 kg class payloads in Low Earth Orbit (LEO (Low Earth Orbit) )." },
+    { "id": "c29", "source": "s6", "quote": "SLV-3 was successfully launched on July 18, 1980 from Sriharikota Range (SHAR), when Rohini satellite, RS-1, was placed in orbit, thereby making India the sixth member of an exclusive club of space-faring nations ." },
+    { "id": "c30", "source": "s6", "quote": "The first experimental flight of SLV-3, in August 1979, was only partially successful." },
+    { "id": "c31", "source": "s2", "quote": "Bhaskara-I & II missions were pioneering steps in the remote sensing area whereas ‘Ariane Passenger Payload Experiment (APPLE)’ became the forerunner for future communication satellite system." },
+    { "id": "c32", "source": "s2", "quote": "During the operational phase in 90’s, major space infrastructure was created under two broad classes: one for the communication, broadcasting and meteorology through a multi-purpose Indian National Satellite system (INSAT), and the other for Indian Remote Sensing Satellite (IRS) system." },
+    { "id": "c33", "source": "s11", "quote": "The Prime Minister declared that 23rd August, the day of the soft landing of Chandrayaan 3 on the Moon will be commemorated as ‘National Space Day’." },
+    { "id": "c34", "source": "s8", "quote": "Dr Vikram A Sarabhai Tenure: 1963-1971" },
+    { "id": "c35", "source": "s8", "quote": "Prof M G K Menon Tenure: Jan -Sept 1972" },
+    { "id": "c36", "source": "s8", "quote": "Prof Satish Dhawan Tenure: 1972-1984" },
+    { "id": "c37", "source": "s8", "quote": "Prof U R Rao Tenure: 1984-1994" },
+    { "id": "c38", "source": "s8", "quote": "Dr K Kasturirangan Tenure: 1994-2003" },
+    { "id": "c39", "source": "s9", "quote": "the inaugural flight was launched on November 21, 1963 with a sodium vapour payload." },
+    { "id": "c40", "source": "s10", "page": "p. 14", "quote": "Atomic Energy with Dr. Vikram Sarabhai as the first Chairman of ISRO, along with the additional responsibility of Secretary, Department of Atomic Energy." },
+    { "id": "c41", "source": "s9", "quote": "Dr. Vikram Sarabhai died on 30 December 1971 at Kovalam, Thiruvananthapuram, Kerala." },
+    { "id": "c42", "source": "s9", "quote": "In 1974, the International Astronomical Union at Sydney decided that a Moon Crater BESSEL in the Sea of Serenity will be known as the Sarabhai Crater." },
+    { "id": "c43", "source": "s3", "quote": "The Space Commission formulates the policies and oversees the implementation of the Indian space programme to promote the development and application of space science and technology for the socio-economic benefit of the country." },
+    { "id": "c44", "source": "s1", "quote": "Launch Vehicles are built at VikramSarabhai Space Centre (VSSC), Thiruvananthapuram; Satellites are designed and developed at U R Rao Satellite Centre (URSC), Bengalure; Integration and launching of satellites and launch vehicles are carried out from Satish Dhawan Space Centre (SDSC), Sriharikota;" },
+    { "id": "c45", "source": "s1", "quote": "Development of liquid stages including cryogenic stage is carried out at Liquid Propulsion Systems Centre (LPSC), Valiamala& Bengaluru;" },
+    { "id": "c46", "source": "s1", "quote": "Sensors for Communication and Remote Sensing satellites and application aspects of the space technology are taken up at Space Applications Centre (SAC), Ahmedabad and Remote Sensing satellite data reception processing and dissemination is entrusted to National Remote Sensing Centre (NRSC), Hyderabad." },
+    { "id": "c47", "source": "s12", "quote": "ISRO Propulsion Complex (IPRC) Mahendragiri" },
+    { "id": "c48", "source": "s12", "quote": "Master Control Facility (MCF) Hassan" },
+    { "id": "c49", "source": "s12", "quote": "Indian Institute of Remote Sensing (IIRS) DehraDun" },
+    { "id": "c50", "source": "s16", "quote": "inaugurated Human Space Flight Centre (HSFC) today (30th Jan’2019) at ISRO Headquarter campus in Bengaluru." },
+    { "id": "c51", "source": "s16", "quote": "HSFC shall be responsible for implementation of GAGANYAAN Project which involves end-to-end mission planning, development of Engineering systems for crew survival in space, crew selection & training and also pursue activities for sustained human space flight missions." },
+    { "id": "c52", "source": "s15", "quote": "The Government of India had announced space-sector reforms in 2020 allowing the participation of private industry in space activities in the country." },
+    { "id": "c53", "source": "s13", "quote": "Indian National Space Promotion and Authorisation Centre (IN-SPACe) is a single-window, independent, nodal agency that functions as an autonomous agency in the Department of Space (DOS). It is formed following the Space sector reforms to enable and facilitate the participation of private players." },
+    { "id": "c54", "source": "s12", "quote": "1 IN-SPACe Ahmedabad" },
+    { "id": "c55", "source": "s14", "quote": "NewSpace India Limited (NSIL), incorporated on 6 March 2019 (under the Companies Act, 2013) is a wholly owned Government of India company, under the administrative control of Department of Space (DOS). NSIL is the commercial arm of Indian Space Research Organisation (ISRO)" },
+    { "id": "c56", "source": "s3", "quote": "The Antrix Corporation, established in 1992 as a government owned company, markets the space products and services." },
+    { "id": "c57", "source": "s11", "quote": "Posted On: 26 AUG 2023 9:34AM by PIB Delhi The Prime Minister, Shri Narendra Modi visited the ISRO Telemetry Tracking and Command Network (ISTRAC) in Bengaluru after his arrival from Greece and addressed Team ISRO on the success of Chandrayaan-3." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "About ISRO (Profile)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/profile.html", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "Genesis", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/genesis.html", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "Department of Space and ISRO HQ", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/DOS&ISROHQ.html", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "Timeline", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Timeline.html", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "Aryabhata", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/aryabhata_1.html", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "SLV", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/SLV.html", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "Sounding Rockets", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/soundingRockets.html", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "Former Secretaries / Chairman", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/formerchairman.html", "accessed_at": "2026-12-22" },
+    { "id": "s9", "title": "Dr. Vikram Ambalal Sarabhai (1963-1971)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/sarabhaiformer.html", "accessed_at": "2026-12-22" },
+    { "id": "s10", "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s11", "title": "PM addresses Team ISRO on success of Chandrayaan-3 (26 August 2023)", "publisher": "Press Information Bureau (PIB), Government of India", "publisher_type": "OFFICIAL", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1952360", "accessed_at": "2026-12-22" },
+    { "id": "s12", "title": "DoS Centers/ Units", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/isro_centre.html", "accessed_at": "2026-12-22" },
+    { "id": "s13", "title": "Indian National Space Promotion and Authorization Center (IN-SPACe)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/IN-SPACe.html", "accessed_at": "2026-12-22" },
+    { "id": "s14", "title": "NewSpace India Limited (NSIL)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/NSIL.html", "accessed_at": "2026-12-22" },
+    { "id": "s15", "title": "First private orbital launch lifts off from Sriharikota", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html", "accessed_at": "2026-12-22" },
+    { "id": "s16", "title": "Inauguration of Human Space Flight Centre (HSFC)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/HSFC.html", "accessed_at": "2026-12-22" }
+  ],
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: the current chairman and other office holders; running counts (missions, satellites, start-ups); the Aryabhata page's second launch-site line ('Volgograd Launch Station'), which disagrees with its own first line (Kapustin Yar); the sounding-rocket page line on the first rockets being Russian M-100 / French Centaure, which conflicts with the Nike Apache named for the first Thumba launch."},
+  "bengali_review": { "status": "PENDING" }
+}

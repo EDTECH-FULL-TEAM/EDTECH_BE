@@ -1,0 +1,1300 @@
+{
+  "id": "location",
+  "section": "at_a_glance",
+  "kind": "overview",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারত: অবস্থান, আয়তন ও সময়",
+    "en": "India: location, size and time"
+  },
+  "summary": {
+    "bn": "এশিয়ার দক্ষিণ-মধ্য অংশের দেশ ভারত। আয়তনে বিশ্বে সপ্তম, প্রমাণ দ্রাঘিমা ৮২°৩০´ পূর্ব। মানচিত্রে অক্ষাংশ-দ্রাঘিমা, কর্কটক্রান্তির ৮ রাজ্য, সময় ও প্রতিবেশী।",
+    "en": "India lies in south-central Asia: seventh largest country, standard meridian 82°30' E. Latitudes and longitudes on the map, the Tropic of Cancer's 8 states, time and neighbours."
+  },
+  "tags": [
+    "location",
+    "size",
+    "time",
+    "neighbours",
+    "tropic_of_cancer",
+    "coordinates"
+  ],
+  "map": {
+    "alt": {
+      "bn": "ছবি: ভারতের মানচিত্রে কর্কটক্রান্তির রেখা এবং যে আটটি রাজ্যের ওপর দিয়ে যায়",
+      "en": "Picture: a map of India showing the Tropic of Cancer and the eight states it crosses"
+    },
+    "caption": {
+      "bn": "শেখার জন্য ভারতের মানচিত্র; কর্কটক্রান্তি ২৩°৩০´ উত্তর অক্ষাংশে",
+      "en": "Learning map of India; the Tropic of Cancer is at 23°30' North"
+    },
+    "claims": ["c15"],
+    "data": {
+      "highlight": [
+        {
+          "label": { "bn": "কর্কটক্রান্তি অতিক্রমকারী রাজ্য", "en": "States crossed by the Tropic of Cancer" },
+          "states": ["gujarat", "rajasthan", "madhya_pradesh", "chhattisgarh", "jharkhand", "west_bengal", "tripura", "mizoram"],
+          "tone": "amber"
+        }
+      ],
+      "lines": [
+        { "lat": 23.5, "label": { "bn": "কর্কটক্রান্তি", "en": "Tropic of Cancer" }, "short": { "bn": "২৩°৩০´ উ", "en": "23°30' N" }, "tone": "amber" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "location",
+      "title": {
+        "bn": "অবস্থান",
+        "en": "Location"
+      },
+      "visual": {
+        "type": "zones",
+        "alt": {
+          "bn": "ছবি: উত্তরে কাশ্মীর থেকে দক্ষিণে কন্যাকুমারী পর্যন্ত মূল ভূখণ্ড; মাঝখান দিয়ে কর্কটক্রান্তি রেখা; তার দক্ষিণে ক্রান্তীয় মণ্ডল, উত্তরে উপক্রান্তীয় ও উষ্ণ নাতিশীতোষ্ণ মণ্ডল; দেশের দক্ষিণ সীমা আরও দক্ষিণে, ৬°৪৫´ উত্তর অক্ষাংশে।",
+          "en": "Picture: the mainland runs from Kashmir to Kanniyakumari; the Tropic of Cancer crosses the middle, with the tropical zone to its south and the sub-tropical / warm temperate zone to its north; the southern boundary lies further south, at 6°45' N."
+        },
+        "caption": {
+          "bn": "বোঝার জন্য আঁকা নকশা, মাপমতো মানচিত্র নয়।",
+          "en": "A diagram to explain the idea, not a map to scale."
+        },
+        "claims": [
+          "c01",
+          "c02",
+          "c05",
+          "c15"
+        ],
+        "data": {
+          "north": {
+            "bn": "কাশ্মীর",
+            "en": "Kashmir"
+          },
+          "south": {
+            "bn": "কন্যাকুমারী",
+            "en": "Kanniyakumari"
+          },
+          "mainland": {
+            "bn": "মূল ভূখণ্ড",
+            "en": "Mainland"
+          },
+          "limit": {
+            "bn": "দক্ষিণ সীমা ৬°৪৫´ উ (বঙ্গোপসাগরে)",
+            "en": "Southern boundary 6°45' N (Bay of Bengal)"
+          },
+          "line": {
+            "bn": "কর্কটক্রান্তি রেখা",
+            "en": "Tropic of Cancer"
+          },
+          "upper": {
+            "bn": "উপক্রান্তীয় / উষ্ণ নাতিশীতোষ্ণ মণ্ডল",
+            "en": "Sub-tropical / warm temperate zone"
+          },
+          "lower": {
+            "bn": "ক্রান্তীয় মণ্ডল",
+            "en": "Tropical zone"
+          }
+        }
+      },
+      "items": [
+        {
+          "id": "in_asia",
+          "level": 1,
+          "label": {
+            "bn": "এশিয়ায় অবস্থান",
+            "en": "Place in Asia"
+          },
+          "value": {
+            "bn": "এশিয়া মহাদেশের দক্ষিণ-মধ্য অংশে; ভারত মহাসাগর এবং তার দুই বাহু বঙ্গোপসাগর ও আরব সাগরের তীরে",
+            "en": "South-central Asia, bordering the Indian Ocean and its two arms, the Bay of Bengal and the Arabian Sea"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "mainland_extent",
+          "level": 1,
+          "label": {
+            "bn": "মূল ভূখণ্ডের বিস্তার",
+            "en": "Extent of the mainland"
+          },
+          "value": {
+            "bn": "উত্তরে কাশ্মীর থেকে দক্ষিণে কন্যাকুমারী, পূর্বে অরুণাচলপ্রদেশ থেকে পশ্চিমে গুজরাত",
+            "en": "Kashmir in the north to Kanniyakumari in the south, Arunachal Pradesh in the east to Gujarat in the west"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "tropic_of_cancer",
+          "level": 1,
+          "label": {
+            "bn": "কর্কটক্রান্তি রেখা",
+            "en": "Tropic of Cancer"
+          },
+          "value": {
+            "bn": "দেশের মাঝখান দিয়ে পূর্ব-পশ্চিমে গেছে",
+            "en": "Passes through the central part of India, east to west"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "climate_zones",
+          "level": 2,
+          "label": {
+            "bn": "কোন অংশ কোন মণ্ডলে",
+            "en": "Which part lies in which zone"
+          },
+          "value": {
+            "bn": "দক্ষিণ অংশ ক্রান্তীয় মণ্ডলে; উত্তর অংশ উপক্রান্তীয় বা উষ্ণ নাতিশীতোষ্ণ মণ্ডলে",
+            "en": "The south lies in the tropics; the north in the sub-tropical or warm temperate zone"
+          },
+          "note": {
+            "bn": "এই অবস্থানের জন্যই ভূমিরূপ, জলবায়ু, মাটি ও স্বাভাবিক উদ্ভিদে এত বৈচিত্র্য।",
+            "en": "This location explains the wide variety of landforms, climate, soils and natural vegetation."
+          },
+          "claims": [
+            "c05",
+            "c15"
+          ]
+        },
+        {
+          "id": "southern_boundary",
+          "level": 2,
+          "label": {
+            "bn": "দেশের দক্ষিণ সীমা",
+            "en": "Southern boundary"
+          },
+          "value": {
+            "bn": "৬°৪৫´ উত্তর অক্ষাংশ (বঙ্গোপসাগরে)",
+            "en": "6°45' N latitude, in the Bay of Bengal"
+          },
+          "note": {
+            "bn": "মূল ভূখণ্ডের দক্ষিণ প্রান্ত কন্যাকুমারী, কিন্তু দেশের দক্ষিণ সীমা আরও দক্ষিণে, বঙ্গোপসাগরে।",
+            "en": "Kanniyakumari ends the mainland; the country's southern boundary lies further south, in the Bay of Bengal."
+          },
+          "claims": [
+            "c02",
+            "c01"
+          ]
+        },
+        {
+          "id": "territorial_sea",
+          "level": 2,
+          "label": {
+            "bn": "সমুদ্রে আঞ্চলিক সীমা",
+            "en": "Territorial limit at sea"
+          },
+          "value": {
+            "bn": "উপকূল থেকে ১২ নটিক্যাল মাইল (প্রায় ২১.৯ কিমি)",
+            "en": "12 nautical miles (about 21.9 km) from the coast"
+          },
+          "claims": [
+            "c01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coordinates",
+      "title": {
+        "bn": "অক্ষাংশ, দ্রাঘিমা ও শেষ বিন্দু",
+        "en": "Latitudes, longitudes and end points"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে চারটি রেখা: দক্ষিণে ৮°৪´ উ (কন্যাকুমারী), উত্তরে ৩৭°৬´ উ, পশ্চিমে ৬৮°৭´ পূ, পূর্বে ৯৭°২৫´ পূ; মূল ভূখণ্ড এই চার রেখার মধ্যে। আরও দক্ষিণে নিকোবরের ইন্দিরা পয়েন্ট।",
+          "en": "Picture: map of India with four lines: 8°4' N in the south (Kanniyakumari), 37°6' N in the north, 68°7' E in the west and 97°25' E in the east; the mainland lies between them. Indira Point in the Nicobars lies further south."
+        },
+        "caption": {
+          "bn": "ভারতের সীমানা ভারত সরকারের দাবি অনুযায়ী আঁকা; শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়।",
+          "en": "India's boundary is drawn as India claims it; a learning map, not an official map."
+        },
+        "claims": [
+          "c16",
+          "c17",
+          "c18",
+          "c02"
+        ],
+        "data": {
+          "lines": [
+            {
+              "lat": 37.1,
+              "label": {
+                "bn": "৩৭°৬´ উ",
+                "en": "37°6' N"
+              },
+              "tone": "violet"
+            },
+            {
+              "lat": 8.0667,
+              "label": {
+                "bn": "৮°৪´ উ",
+                "en": "8°4' N"
+              },
+              "tone": "violet"
+            },
+            {
+              "lon": 68.1167,
+              "label": {
+                "bn": "৬৮°৭´ পূ",
+                "en": "68°7' E"
+              },
+              "tone": "rose"
+            },
+            {
+              "lon": 97.4167,
+              "label": {
+                "bn": "৯৭°২৫´ পূ",
+                "en": "97°25' E"
+              },
+              "tone": "rose"
+            }
+          ],
+          "points": [
+            {
+              "lat": 8.08,
+              "lon": 77.55,
+              "label": {
+                "bn": "কন্যাকুমারী",
+                "en": "Kanniyakumari"
+              }
+            },
+            {
+              "lat": 6.75,
+              "lon": 93.84,
+              "label": {
+                "bn": "ইন্দিরা পয়েন্ট",
+                "en": "Indira Point"
+              }
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "latitude_extent",
+          "level": 1,
+          "label": {
+            "bn": "অক্ষাংশের বিস্তার (মূল ভূখণ্ড)",
+            "en": "Latitudinal extent (mainland)"
+          },
+          "value": {
+            "bn": "৮°৪´ উত্তর থেকে ৩৭°৬´ উত্তর",
+            "en": "8°4' N to 37°6' N"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "longitude_extent",
+          "level": 1,
+          "label": {
+            "bn": "দ্রাঘিমার বিস্তার (মূল ভূখণ্ড)",
+            "en": "Longitudinal extent (mainland)"
+          },
+          "value": {
+            "bn": "৬৮°৭´ পূর্ব থেকে ৯৭°২৫´ পূর্ব",
+            "en": "68°7' E to 97°25' E"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "hemispheres",
+          "level": 2,
+          "label": {
+            "bn": "কোন গোলার্ধে",
+            "en": "Hemispheres"
+          },
+          "value": {
+            "bn": "পুরোটাই উত্তর গোলার্ধে এবং পূর্ব গোলার্ধে",
+            "en": "Entirely in the northern and the eastern hemispheres"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "south_mainland",
+          "level": 1,
+          "label": {
+            "bn": "মূল ভূখণ্ডের দক্ষিণতম বিন্দু",
+            "en": "Southernmost point of the mainland"
+          },
+          "value": {
+            "bn": "কন্যাকুমারী (৮°৪´ উত্তর)",
+            "en": "Kanniyakumari (8°4' N)"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "south_country",
+          "level": 1,
+          "label": {
+            "bn": "দেশের দক্ষিণতম বিন্দু",
+            "en": "Southernmost point of the country"
+          },
+          "value": {
+            "bn": "ইন্দিরা পয়েন্ট, নিকোবর দ্বীপপুঞ্জ (৬°৪৫´ উত্তর)",
+            "en": "Indira Point, Nicobar Islands (6°45' N)"
+          },
+          "claims": [
+            "c17",
+            "c02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tropic_meridian",
+      "title": {
+        "bn": "কর্কটক্রান্তি ও প্রমাণ দ্রাঘিমা: কোন কোন রাজ্য",
+        "en": "Tropic of Cancer and the standard meridian: which states"
+      },
+      "visual": {
+        "type": "india_map",
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে কর্কটক্রান্তি রেখা (২৩°৩০´ উ) আর ৮২°৩০´ পূর্ব দ্রাঘিমা; কর্কটক্রান্তি যে ৮টি রাজ্যের ওপর দিয়ে গেছে সেগুলি এক রঙে, ৮২°৩০´ পূর্ব যে ৫টির ওপর দিয়ে গেছে সেগুলি আরেক রঙে; মধ্যপ্রদেশ আর ছত্তিশগড়ে দুটিই; মির্জাপুর চিহ্নিত।",
+          "en": "Picture: map of India with the Tropic of Cancer (23°30' N) and 82°30' E; the 8 states the Tropic crosses in one colour, the 5 the meridian crosses in another; Madhya Pradesh and Chhattisgarh have both; Mirzapur marked."
+        },
+        "caption": {
+          "bn": "কোন রাজ্যের ওপর দিয়ে কোন রেখা গেছে, তা এই মানচিত্রে মেপে দেখা।",
+          "en": "Which states each line crosses is measured on this map."
+        },
+        "claims": [
+          "c22",
+          "c23",
+          "c19",
+          "c20"
+        ],
+        "data": {
+          "highlight": [
+            {
+              "label": {
+                "bn": "কর্কটক্রান্তি যায়: ৮টি রাজ্য",
+                "en": "Tropic of Cancer crosses: 8 states"
+              },
+              "states": [
+                "gujarat",
+                "rajasthan",
+                "madhya_pradesh",
+                "chhattisgarh",
+                "jharkhand",
+                "west_bengal",
+                "tripura",
+                "mizoram"
+              ],
+              "tone": "amber"
+            },
+            {
+              "label": {
+                "bn": "৮২°৩০´ পূ যায়: ৫টি রাজ্য",
+                "en": "82°30' E crosses: 5 states"
+              },
+              "states": [
+                "uttar_pradesh",
+                "madhya_pradesh",
+                "chhattisgarh",
+                "odisha",
+                "andhra_pradesh"
+              ],
+              "tone": "sky"
+            }
+          ],
+          "lines": [
+            {
+              "lat": 23.5,
+              "label": {
+                "bn": "কর্কটক্রান্তি ২৩°৩০´ উ",
+                "en": "Tropic of Cancer 23°30' N"
+              },
+              "tone": "rose",
+              "short": {
+                "bn": "২৩°৩০´ উ",
+                "en": "23°30' N"
+              }
+            },
+            {
+              "lon": 82.5,
+              "label": {
+                "bn": "৮২°৩০´ পূ",
+                "en": "82°30' E"
+              },
+              "tone": "violet"
+            }
+          ],
+          "points": [
+            {
+              "lat": 25.15,
+              "lon": 82.57,
+              "label": {
+                "bn": "মির্জাপুর",
+                "en": "Mirzapur"
+              }
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "tropic_states",
+          "level": 1,
+          "label": {
+            "bn": "কর্কটক্রান্তি রেখা যে রাজ্যগুলির ওপর দিয়ে গেছে",
+            "en": "States the Tropic of Cancer crosses"
+          },
+          "value": {
+            "bn": "৮টি, পশ্চিম থেকে পূর্বে: গুজরাত, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা, মিজোরাম",
+            "en": "Eight, west to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "tropic_halves",
+          "level": 2,
+          "label": {
+            "bn": "কর্কটক্রান্তি দেশকে ভাগ করে",
+            "en": "The Tropic divides the country"
+          },
+          "value": {
+            "bn": "প্রায় সমান দুই ভাগে",
+            "en": "Into almost two equal parts"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "meridian_states",
+          "level": 1,
+          "label": {
+            "bn": "৮২°৩০´ পূর্ব দ্রাঘিমা যে রাজ্যগুলির ওপর দিয়ে গেছে",
+            "en": "States 82°30' E crosses"
+          },
+          "value": {
+            "bn": "৫টি, উত্তর থেকে দক্ষিণে: উত্তরপ্রদেশ, মধ্যপ্রদেশ, ছত্তিশগড়, ওড়িশা, অন্ধ্রপ্রদেশ",
+            "en": "Five, north to south: Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "meridian_mirzapur",
+          "level": 1,
+          "label": {
+            "bn": "প্রমাণ দ্রাঘিমা কোন শহরের ওপর দিয়ে",
+            "en": "Town on the standard meridian"
+          },
+          "value": {
+            "bn": "মির্জাপুর (উত্তরপ্রদেশ)",
+            "en": "Mirzapur (Uttar Pradesh)"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "both_lines",
+          "level": 2,
+          "label": {
+            "bn": "দুটি রেখাই যায় যে রাজ্যে",
+            "en": "States both lines cross"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশ ও ছত্তিশগড়",
+            "en": "Madhya Pradesh and Chhattisgarh"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "title": {
+        "bn": "আয়তন ও বিস্তার",
+        "en": "Size and extent"
+      },
+      "visual": {
+        "type": "extent",
+        "alt": {
+          "bn": "ছবি: উত্তর-দক্ষিণে ৩,২১৪ কিমি আর পূর্ব-পশ্চিমে ২,৯৩৩ কিমি, দুটি তির; ১০০ ঘরের মধ্যে ২.৪ ঘর রঙিন, অর্থাৎ পৃথিবীর স্থলভাগের ২.৪%; আয়তনে বিশ্বে সপ্তম।",
+          "en": "Picture: two arrows, 3,214 km north–south and 2,933 km east–west; 2.4 of 100 squares coloured for 2.4% of the world's land; seventh largest in the world."
+        },
+        "caption": {
+          "bn": "তিরের দৈর্ঘ্য দূরত্বের অনুপাতে আঁকা।",
+          "en": "Arrow lengths are in proportion to the distances."
+        },
+        "claims": [
+          "c01",
+          "c03",
+          "c09"
+        ],
+        "data": {
+          "north": {
+            "bn": "কাশ্মীর",
+            "en": "Kashmir"
+          },
+          "south": {
+            "bn": "কন্যাকুমারী",
+            "en": "Kanniyakumari"
+          },
+          "east": {
+            "bn": "অরুণাচলপ্রদেশ",
+            "en": "Arunachal\nPradesh"
+          },
+          "west": {
+            "bn": "গুজরাত",
+            "en": "Gujarat"
+          },
+          "ns": {
+            "bn": "৩,২১৪ কিমি",
+            "en": "3,214 km"
+          },
+          "ew": {
+            "bn": "২,৯৩৩ কিমি",
+            "en": "2,933 km"
+          },
+          "note": {
+            "bn": "দুই দিকেই প্রায় ৩০°",
+            "en": "About 30° each way"
+          },
+          "share": {
+            "bn": "পৃথিবীর স্থলভাগের\n২.৪%",
+            "en": "2.4% of the\nworld's land"
+          },
+          "rank_text": {
+            "bn": "আয়তনে\nবিশ্বে সপ্তম",
+            "en": "7th largest\nin the world"
+          },
+          "ns_km": 3214,
+          "ew_km": 2933,
+          "share_percent": 2.4,
+          "rank": 7
+        }
+      },
+      "items": [
+        {
+          "id": "area",
+          "level": 1,
+          "label": {
+            "bn": "আয়তন",
+            "en": "Area"
+          },
+          "value": {
+            "bn": "৩.২৮ মিলিয়ন বর্গ কিমি (৩২.৮ লক্ষ বর্গ কিমি)",
+            "en": "3.28 million sq km"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "world_share",
+          "level": 1,
+          "label": {
+            "bn": "পৃথিবীর স্থলভাগের কত অংশ",
+            "en": "Share of the world's land"
+          },
+          "value": {
+            "bn": "২.৪ শতাংশ",
+            "en": "2.4 per cent"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "world_rank",
+          "level": 1,
+          "label": {
+            "bn": "আয়তনে বিশ্বে স্থান",
+            "en": "World rank by area"
+          },
+          "value": {
+            "bn": "সপ্তম",
+            "en": "Seventh"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "ns_distance",
+          "level": 2,
+          "label": {
+            "bn": "উত্তর-দক্ষিণে দূরত্ব",
+            "en": "North–south distance"
+          },
+          "value": {
+            "bn": "৩,২১৪ কিমি",
+            "en": "3,214 km"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "ew_distance",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব-পশ্চিমে দূরত্ব",
+            "en": "East–west distance"
+          },
+          "value": {
+            "bn": "২,৯৩৩ কিমি",
+            "en": "2,933 km"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "degree_extent",
+          "level": 2,
+          "label": {
+            "bn": "অক্ষাংশ ও দ্রাঘিমার বিস্তার",
+            "en": "Latitudinal and longitudinal extent"
+          },
+          "value": {
+            "bn": "দুটিই মোটামুটি ৩০°",
+            "en": "Both roughly 30 degrees"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "why_ns_longer",
+          "level": 3,
+          "label": {
+            "bn": "দুই দিকেই ৩০°, তবু উত্তর-দক্ষিণ দূরত্ব বেশি কেন",
+            "en": "Why north–south is longer though both span 30°"
+          },
+          "value": {
+            "bn": "দুই দ্রাঘিমারেখার মধ্যে দূরত্ব মেরুর দিকে কমে যায়, কিন্তু দুই অক্ষরেখার মধ্যে দূরত্ব সব জায়গায় সমান থাকে",
+            "en": "The distance between two longitudes decreases towards the poles; the distance between two latitudes stays the same"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "diversity",
+          "level": 3,
+          "label": {
+            "bn": "বড় আয়তনের ফল",
+            "en": "What the size gives India"
+          },
+          "value": {
+            "bn": "প্রাকৃতিক বৈচিত্র্য: উত্তরে উঁচু পর্বত; গঙ্গা, ব্রহ্মপুত্র, মহানদী, কৃষ্ণা, গোদাবরী ও কাবেরীর মতো বড় নদী; উত্তর-পূর্ব ও দক্ষিণ ভারতের সবুজ বনাবৃত পাহাড়; মরুস্থলীর বিস্তীর্ণ বালুকাময় অঞ্চল",
+            "en": "Great physical diversity: lofty northern mountains; large rivers such as the Ganga, Brahmaputra, Mahanadi, Krishna, Godavari and Kaveri; green forested hills in the north-east and south; the sandy Marusthali"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": {
+        "bn": "সময় ও প্রমাণ দ্রাঘিমা",
+        "en": "Time and the standard meridian"
+      },
+      "visual": {
+        "type": "clocks",
+        "alt": {
+          "bn": "ছবি: গ্রিনিচে সকাল ৬:৩০ হলে ভারতে দুপুর ১২:০০, অর্থাৎ ৫ ঘণ্টা ৩০ মিনিট এগিয়ে; নিচে ০° থেকে ৮২°৩০´ পূর্ব পর্যন্ত ৭°৩০´-এর ১১টি ধাপ।",
+          "en": "Picture: 6:30 a.m. at Greenwich is 12:00 noon in India, 5 hours 30 minutes ahead; below, 11 steps of 7°30' from 0° to 82°30' E."
+        },
+        "caption": {
+          "bn": "ঘড়ির সময় একটা উদাহরণ: গ্রিনিচের যে কোনো সময়ের সঙ্গে ৫ ঘণ্টা ৩০ মিনিট যোগ করলেই ভারতের সময়।",
+          "en": "The clock times are an example: add 5 h 30 min to any Greenwich time."
+        },
+        "claims": [
+          "c08"
+        ],
+        "data": {
+          "from_label": {
+            "bn": "গ্রিনিচ (GMT)",
+            "en": "Greenwich (GMT)"
+          },
+          "from_time": "06:30",
+          "from_text": {
+            "bn": "সকাল ৬:৩০",
+            "en": "6:30 a.m."
+          },
+          "to_label": {
+            "bn": "ভারত (IST)",
+            "en": "India (IST)"
+          },
+          "to_time": "12:00",
+          "to_text": {
+            "bn": "দুপুর ১২:০০",
+            "en": "12:00 noon"
+          },
+          "diff": {
+            "bn": "+ ৫ ঘণ্টা ৩০ মিনিট",
+            "en": "+ 5 h 30 min"
+          },
+          "ruler_start": {
+            "bn": "০° গ্রিনিচ",
+            "en": "0° Greenwich"
+          },
+          "ruler_end": {
+            "bn": "৮২°৩০´ পূ",
+            "en": "82°30' E"
+          },
+          "ruler_step": {
+            "bn": "প্রতি ধাপ ৭°৩০´ × ১১ ধাপ",
+            "en": "7°30' a step × 11 steps"
+          },
+          "steps": 11
+        }
+      },
+      "items": [
+        {
+          "id": "standard_meridian",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রমাণ দ্রাঘিমা",
+            "en": "Standard meridian of India"
+          },
+          "value": {
+            "bn": "৮২°৩০´ পূর্ব",
+            "en": "82°30' E"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "ist",
+          "level": 1,
+          "label": {
+            "bn": "ভারতীয় প্রমাণ সময় (IST)",
+            "en": "Indian Standard Time (IST)"
+          },
+          "value": {
+            "bn": "গ্রিনিচ গড় সময়ের (GMT) চেয়ে ৫ ঘণ্টা ৩০ মিনিট এগিয়ে",
+            "en": "5 hours 30 minutes ahead of Greenwich Mean Time"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "time_gap",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব ও পশ্চিম প্রান্তের সময়ের পার্থক্য",
+            "en": "Time gap between east and west"
+          },
+          "value": {
+            "bn": "প্রায় ২ ঘণ্টা (দ্রাঘিমার পার্থক্য প্রায় ৩০°)",
+            "en": "Nearly two hours (longitudes differ by nearly 30°)"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "same_clock",
+          "level": 2,
+          "label": {
+            "bn": "সারা দেশে ঘড়িতে একই সময়",
+            "en": "One clock time for the whole country"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বের রাজ্যে সূর্য জয়সলমেরের চেয়ে প্রায় ২ ঘণ্টা আগে ওঠে, তবু পূর্বের ডিব্রুগড়, ইম্ফল আর জয়সলমের, ভোপাল বা চেন্নাই, সব জায়গার ঘড়িতে একই সময়",
+            "en": "The sun rises about two hours earlier in the north-eastern states than in Jaisalmer, yet clocks in Dibrugarh, Imphal, Jaisalmer, Bhopal and Chennai show the same time"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "meridian_rule",
+          "level": 3,
+          "label": {
+            "bn": "কেন ৮২°৩০´",
+            "en": "Why 82°30'"
+          },
+          "value": {
+            "bn": "বিশ্বের দেশগুলি সাধারণত ৭°৩০´-এর গুণিতকে প্রমাণ দ্রাঘিমা বেছে নেয়; ৮২°৩০´ = ৭°৩০´ × ১১",
+            "en": "Countries generally choose a standard meridian in multiples of 7°30'; 82°30' = 7°30' × 11"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "many_meridians",
+          "level": 3,
+          "label": {
+            "bn": "একাধিক প্রমাণ দ্রাঘিমা",
+            "en": "More than one standard meridian"
+          },
+          "value": {
+            "bn": "পূর্ব-পশ্চিমে খুব বিস্তৃত কিছু দেশে একাধিক প্রমাণ দ্রাঘিমা থাকে",
+            "en": "Some countries with a vast east–west extent have more than one standard meridian"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neighbours",
+      "title": {
+        "bn": "প্রতিবেশী ও সীমানা",
+        "en": "Neighbours and boundaries"
+      },
+      "visual": {
+        "type": "compass",
+        "alt": {
+          "bn": "ছবি: মাঝে ভারত; উত্তরে হিমালয়, উত্তর-পশ্চিমে হিন্দুকুশ ও সুলেমান, উত্তর-পূর্বে পূর্বাচল পাহাড়, দক্ষিণে ভারত মহাসাগর; দক্ষিণ-পূর্বে শ্রীলঙ্কা (মাঝে মান্নার উপসাগর ও পক প্রণালী), দক্ষিণ-পশ্চিমে মালদ্বীপ।",
+          "en": "Picture: India in the middle; the Himalayas to the north, the Hindukush and Sulaiman to the north-west, the Purvachal hills to the north-east, the Indian Ocean to the south; Sri Lanka to the south-east across the Gulf of Mannar and Palk Strait, Maldives to the south-west."
+        },
+        "caption": {
+          "bn": "দিক বোঝানোর নকশা, মানচিত্র নয়।",
+          "en": "A diagram of directions, not a map."
+        },
+        "claims": [
+          "c11",
+          "c13"
+        ],
+        "data": {
+          "centre": {
+            "bn": "ভারত",
+            "en": "India"
+          },
+          "n": {
+            "bn": "হিমালয়",
+            "en": "Himalayas"
+          },
+          "nw": {
+            "bn": "হিন্দুকুশ ও\nসুলেমান",
+            "en": "Hindukush and\nSulaiman"
+          },
+          "ne": {
+            "bn": "পূর্বাচল\nপাহাড়",
+            "en": "Purvachal\nhills"
+          },
+          "s": {
+            "bn": "ভারত মহাসাগর",
+            "en": "Indian Ocean"
+          },
+          "se": {
+            "bn": "শ্রীলঙ্কা",
+            "en": "Sri Lanka"
+          },
+          "sw": {
+            "bn": "মালদ্বীপ",
+            "en": "Maldives"
+          },
+          "gap": {
+            "bn": "মান্নার উপসাগর ও\nপক প্রণালী",
+            "en": "Gulf of Mannar and\nPalk Strait"
+          }
+        }
+      },
+      "items": [
+        {
+          "id": "island_neighbours",
+          "level": 1,
+          "label": {
+            "bn": "দ্বীপরাষ্ট্র প্রতিবেশী",
+            "en": "Island neighbours"
+          },
+          "value": {
+            "bn": "শ্রীলঙ্কা ও মালদ্বীপ (ভারত মহাসাগরে)",
+            "en": "Sri Lanka and Maldives, in the Indian Ocean"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "sri_lanka_gap",
+          "level": 1,
+          "label": {
+            "bn": "ভারত ও শ্রীলঙ্কার মাঝে",
+            "en": "Between India and Sri Lanka"
+          },
+          "value": {
+            "bn": "মান্নার উপসাগর ও পক প্রণালী",
+            "en": "The Gulf of Mannar and the Palk Strait"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "subcontinent",
+          "level": 2,
+          "label": {
+            "bn": "ভারতীয় উপমহাদেশের সীমা",
+            "en": "Bounds of the Indian subcontinent"
+          },
+          "value": {
+            "bn": "উত্তরে হিমালয়, উত্তর-পশ্চিমে হিন্দুকুশ ও সুলেমান পর্বতশ্রেণি, উত্তর-পূর্বে পূর্বাচল পাহাড়, দক্ষিণে বিশাল ভারত মহাসাগর",
+            "en": "The Himalayas in the north, the Hindukush and Sulaiman ranges in the north-west, the Purvachal hills in the north-east and the Indian Ocean in the south"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "subcontinent_countries",
+          "level": 2,
+          "label": {
+            "bn": "উপমহাদেশের দেশগুলি",
+            "en": "Countries of the subcontinent"
+          },
+          "value": {
+            "bn": "পাকিস্তান, নেপাল, ভুটান, বাংলাদেশ ও ভারত",
+            "en": "Pakistan, Nepal, Bhutan, Bangladesh and India"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "passes",
+          "level": 3,
+          "label": {
+            "bn": "হিমালয় পার হওয়ার পথ",
+            "en": "Crossing the Himalayas"
+          },
+          "value": {
+            "bn": "অতীতে হিমালয় ছিল দুর্লঙ্ঘ্য প্রাকৃতিক বাধা; খাইবার, বোলান, শিপকি লা, নাথুলা ও বমডিলার মতো কয়েকটি গিরিপথ দিয়েই পার হওয়া যেত",
+            "en": "The Himalayas were a formidable barrier; only a few passes such as the Khyber, Bolan, Shipkila, Nathula and Bomdila allowed a crossing"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "sea_links",
+          "level": 3,
+          "label": {
+            "bn": "সামুদ্রিক অবস্থানের সুবিধা",
+            "en": "The advantage of a maritime location"
+          },
+          "value": {
+            "bn": "উপদ্বীপীয় ভারতের সামুদ্রিক অবস্থান সমুদ্র ও আকাশপথে প্রতিবেশী অঞ্চলের সঙ্গে যোগাযোগ গড়ে দিয়েছে",
+            "en": "Peninsular India's maritime location links it to neighbouring regions by sea and air routes"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "trade_passes",
+          "level": 3,
+          "label": {
+            "bn": "বাণিজ্য ও যোগাযোগের গিরিপথ",
+            "en": "Passes for trade and travel"
+          },
+          "value": {
+            "bn": "নাথু লা (সিকিম), শিপকি লা (হিমাচলপ্রদেশ); দার্জিলিঙের কাছে কালিম্পং থেকে তিব্বতের লাসার পুরোনো বাণিজ্যপথ জেলেপ লা দিয়ে",
+            "en": "Nathu La (Sikkim), Shipki La (Himachal Pradesh); the old Kalimpong–Lhasa trade route near Darjeeling runs through Jelep La"
+          },
+          "claims": [
+            "c21"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "দক্ষিণতম বিন্দুর প্রশ্নে 'মূল ভূখণ্ড' কথাটি আছে কি না দেখো: মূল ভূখণ্ডে কন্যাকুমারী, কিন্তু দেশের দক্ষিণ সীমা ৬°৪৫´ উত্তর অক্ষাংশ, বঙ্গোপসাগরে।"
+      },
+      {
+        "bn": "অক্ষাংশ ও দ্রাঘিমা দুটির বিস্তারই প্রায় ৩০°, তবু উত্তর-দক্ষিণ দূরত্ব (৩,২১৪ কিমি) পূর্ব-পশ্চিমের (২,৯৩৩ কিমি) চেয়ে বেশি।"
+      },
+      {
+        "bn": "IST গ্রিনিচ সময়ের চেয়ে ৫ ঘণ্টা ৩০ মিনিট এগিয়ে, পিছিয়ে নয়।"
+      },
+      {
+        "bn": "শ্রীলঙ্কা আর মালদ্বীপ দুটিই দ্বীপরাষ্ট্র প্রতিবেশী; ভারত আর শ্রীলঙ্কার মাঝে মান্নার উপসাগর ও পক প্রণালী।"
+      },
+      {
+        "bn": "কর্কটক্রান্তি রেখা ৮টি রাজ্যের ওপর দিয়ে যায়; ওড়িশা, বিহার বা উত্তরপ্রদেশ এই তালিকায় নেই।"
+      },
+      {
+        "bn": "মধ্যপ্রদেশ আর ছত্তিশগড়ের ওপর দিয়ে কর্কটক্রান্তি আর ৮২°৩০´ পূর্ব দ্রাঘিমা দুটিই গেছে।"
+      },
+      {
+        "bn": "দেশের দক্ষিণতম বিন্দু ইন্দিরা পয়েন্ট (৬°৪৫´ উ); মূল ভূখণ্ডের দক্ষিণতম বিন্দু কন্যাকুমারী (৮°৪´ উ)।"
+      }
+    ],
+    "memory": {
+      "bn": "কর্কটক্রান্তির ৮ রাজ্য পশ্চিম থেকে পূর্বে: গু-রা-ম-ছ-ঝা-প-ত্রি-মি। ৮২½° = ৭½° × ১১; ১° দ্রাঘিমা = ৪ মিনিট, তাই ৮২½ × ৪ = ৩৩০ মিনিট = ৫ ঘণ্টা ৩০ মিনিট।"
+    },
+    "quick": [
+      {
+        "bn": "মূল ভূখণ্ড: ৮°৪´–৩৭°৬´ উত্তর, ৬৮°৭´–৯৭°২৫´ পূর্ব"
+      },
+      {
+        "bn": "কর্কটক্রান্তি: ৮টি রাজ্য; ৮২°৩০´ পূর্ব: ৫টি রাজ্য, মির্জাপুর দিয়ে"
+      },
+      {
+        "bn": "আয়তন: ৩.২৮ মিলিয়ন বর্গ কিমি, বিশ্বে সপ্তম, স্থলভাগের ২.৪%"
+      },
+      {
+        "bn": "প্রমাণ দ্রাঘিমা: ৮২°৩০´ পূর্ব; IST = GMT + ৫:৩০"
+      },
+      {
+        "bn": "সমুদ্রে আঞ্চলিক সীমা: ১২ নটিক্যাল মাইল (প্রায় ২১.৯ কিমি)"
+      },
+      {
+        "bn": "দক্ষিণ সীমা: ৬°৪৫´ উত্তর (বঙ্গোপসাগরে)"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "location"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "time"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-01",
+        "section": "neighbours"
+      }
+    ],
+    "facts": [
+      "GK-GEO-001",
+      "GK-GEO-002",
+      "GK-GEO-021",
+      "GK-GEO-024"
+    ]
+  },
+  "practice": {
+    "topic": "geography",
+    "subtopic": "physical_india"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "The mainland of India, extends from Kashmir in the north to Kanniyakumari in the south and Arunachal Pradesh in the east to Gujarat in the west. India’s territorial limit further extends towards the sea upto 12 nautical miles (about 21.9 km) from the coast."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "Our southern boundary extends upto 6°45' N latitude in the Bay of Bengal."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "If you work out the latitudinal and longitudinal extent of India, they are roughly about 30 degrees, whereas the actual distance measured from north to south extremity is 3,214 km, and that from east to west is only 2,933 km."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "This difference is based on the fact that the distance between two longitudes decreases towards the poles whereas the distance between two latitudes remains the same everywhere."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "From the values of latitude, it is understood that the southern part of the country lies within the tropics and the northern part lies in the sub-tropical zone or the warm temperate zone. This location is responsible for large variations in land forms, climate, soil types and natural vegetation in the country."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "From the values of longitude, it is quite discernible that there is a variation of nearly 30 degrees, which causes a time difference of nearly two hours between the easternmost and the westernmost parts of our country."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "While the sun rises in the northeastern states about two hours earlier as compared to Jaisalmer, the watches in Dibrugarh, Imphal in the east and Jaisalmer, Bhopal or Chennai in the other parts of India show the same time."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 2",
+      "quote": "There is a general understanding among the countries of the world to select the standard meridian in multiples of 7°30' of longitude. That is why 82°30' E has been selected as the “standard meridian” of India. Indian Standard Time is ahead of Greenwich Mean Time by 5 hours and 30 minutes. There are some countries where there are more than one standard meridian due to their vast east-to-west extent."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "India with its area of 3.28 million sq. km accounts for 2.4 per cent of the world’s land surface area and stands as the seventh largest country in the world."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "The size of India has endowed her with great physical diversity. Thus, you may appreciate the presence of lofty mountains in the north; large rivers such as Ganga, Brahmaputra, Mahanadi, Krishna, Godavari and Kaveri; green forested hills in northeast and south India; and the vast sandy expanse of Marusthali."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "bounded by the Himalayas in the north, Hindukush and Sulaiman ranges in the north-west, Purvachal hills in the north-east and by the large expanse of the Indian ocean in the south, it forms a great geographic entity known as the Indian subcontinent. It includes the countries — Pakistan, Nepal, Bhutan, Bangladesh and India."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "The Himalayas, together with other ranges, have acted as a formidable physical barrier in the past. Except for a few mountain passes such as the Khyber, the Bolan, the Shipkila, the Nathula, the Bomdila, etc. it was difficult to cross it."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "Sri Lanka and Maldives are the two island countries located in the Indian Ocean, which are our neighbours. Sri Lanka is separated from India by the Gulf of Mannar and Palk Strait."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "page": "p. 5",
+      "quote": "India is located in the south-central part of the continent of Asia, bordering the Indian ocean and its two arms extending in the form of Bay of Bengal and the Arabian Sea. This maritime location of Peninsular India has provided links to its neighbouring regions through the sea and air routes."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "page": "p. 29",
+      "quote": "You also know that the Tropic of Cancer passes through the central part of India in east-west direction. Thus, northern part of the India lies in sub-tropical and temperate zone and the part lying south of the Tropic of Cancer falls in the tropical zone."
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "page": "p. 194",
+      "quote": "The Indian mainland extends between 8°4′ North and 37°6′ North latitudes and from 68°7′ East and 97°25′ East longitudes."
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "page": "p. 195",
+      "quote": "The southern most point of the country is Indira Point (Nicobar Islands)"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "page": "p. 195",
+      "quote": "Kannya Kumari is southern most point of Indian mainland which lies on 8°4′ N latitudes."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "page": "p. 196",
+      "quote": "The 82°30′E longitude passes through Mirzapur (in Uttar Pradesh). This is the Standard Meridian of the country."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "page": "p. 194",
+      "quote": "India lies entirely in the northern hemisphere, and eastern hemisphere. The Tropic of Cancer (23°30′ North) passes through the centre of the country. It divides the country into almost two equal parts"
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "page": "p. 196",
+      "quote": "Various passes like Nathu-La (Sikkim), Shipki-La (Himachal Pradesh), Zoji-La and Burji la pass (Jammu & Kashmir) have their own importance. The main India-Tibet trade route that connects Kalimpong near Darjeeling with Lhasa in Tibet passes through Jelepa La."
+    },
+    {
+      "id": "c22",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c23",
+      "kind": "MAP",
+      "check": {
+        "lon": 82.5
+      },
+      "states": [
+        "uttar_pradesh",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "odisha",
+        "andhra_pradesh"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 1: India — Location (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Social Science (213), Lesson 9: Physiography of India",
+      "publisher": "National Institute of Open Schooling (NIOS)",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://digital.nios.ac.in/content/213en/Lesson-09.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote found word for word (scripts/content/checkIndiaQuotes.py) in the NCERT PDFs and the NIOS lesson PDF downloaded on 2026-12-22; page numbers are the printed ones. The NCERT PDFs' text layer turns ° and — into U+FFFD; the glyphs were checked on the rendered page. c22 and c23 are MAP claims: measured on the hub map and checked by the validator. Left out on purpose: NIOS gives Indira Point as 6°4′ N, a misprint for NCERT's 6°45′ N (used here); the coastline (now in borders_coast); the box's 1 statute mile = 1.584 km (the true value is 1.609 km). Map points (Kanniyakumari, Indira Point, Mirzapur) are placed by their coordinates, not stated as facts."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

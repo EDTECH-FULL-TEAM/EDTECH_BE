@@ -1,0 +1,394 @@
+{
+  "id": "nuclear_energy",
+  "section": "minerals",
+  "kind": "energy",
+  "order": 11,
+  "status": "PUBLISHED",
+  "name": { "bn": "পারমাণবিক শক্তি", "en": "Nuclear energy" },
+  "summary": {
+    "bn": "পারমাণবিক শক্তি: ইউরেনিয়াম ও থোরিয়াম কোথায় মেলে, কেরলের মোনাজাইট বালি, AEC-DAE-BARC-এর সাল, তারাপুর থেকে কুদানকুলাম পর্যন্ত সব চালু বিদ্যুৎকেন্দ্র, চুল্লির ধরন ও সাল-উল্লেখসহ স্থাপিত ক্ষমতা।",
+    "en": "Nuclear energy: where uranium and thorium occur, Kerala's monazite sands, the AEC–DAE–BARC dates, every operating station from Tarapur to Kudankulam, reactor types and dated installed capacity."
+  },
+  "tags": ["nuclear", "energy", "uranium", "thorium", "monazite", "tarapur", "npcil"],
+  "groups": [
+    {
+      "id": "basic",
+      "title": { "bn": "মৌলিক পরিচয়", "en": "Basics" },
+      "items": [
+        {
+          "id": "how", "level": 1,
+          "label": { "bn": "কীভাবে শক্তি মেলে", "en": "How the energy is obtained" },
+          "value": { "bn": "পরমাণুর গঠন বদলালে বিপুল তাপশক্তি বেরোয়; সেই তাপে বিদ্যুৎ তৈরি হয়", "en": "Altering the structure of atoms releases much heat, used to generate electricity" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "minerals", "level": 1,
+          "label": { "bn": "পারমাণবিক খনিজ", "en": "Nuclear minerals" },
+          "value": { "bn": "ইউরেনিয়াম ও থোরিয়াম", "en": "Uranium and thorium" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "jess_places", "level": 1,
+          "label": { "bn": "ইউরেনিয়াম-থোরিয়াম কোথায়", "en": "Where uranium and thorium occur" },
+          "value": { "bn": "ঝাড়খণ্ড ও রাজস্থানের আরাবল্লি পর্বতশ্রেণি; কেরলের মোনাজাইট বালিও থোরিয়ামে সমৃদ্ধ", "en": "Jharkhand and the Aravalli ranges of Rajasthan; Kerala's monazite sands are rich in thorium" },
+          "claims": ["c01"]
+        },
+        {
+          "id": "classification", "level": 3,
+          "label": { "bn": "প্রচলিত না অপ্রচলিত — দুই মত", "en": "Conventional or not — two views" },
+          "value": { "bn": "এক শ্রেণিবিভাগে পারমাণবিক শক্তি অপ্রচলিত উৎস (সৌর, বায়ু, জোয়ার, ভূতাপ, বায়োগ্যাসের সঙ্গে); অন্যটিতে পারমাণবিক খনিজ প্রচলিত ও নিঃশেষযোগ্য উৎস, জীবাশ্ম জ্বালানির সঙ্গে এক দলে", "en": "One list puts atomic energy among non-conventional sources; another treats nuclear minerals as conventional, exhaustible sources grouped with fossil fuels" },
+          "claims": ["c03", "c04", "c05"]
+        }
+      ]
+    },
+    {
+      "id": "uranium",
+      "title": { "bn": "ইউরেনিয়াম", "en": "Uranium" },
+      "items": [
+        {
+          "id": "dharwar", "level": 2,
+          "label": { "bn": "কোন শিলায়", "en": "Host rocks" },
+          "value": { "bn": "ধারওয়ার শিলায়", "en": "In Dharwar rocks" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "u_places", "level": 2,
+          "label": { "bn": "ইউরেনিয়ামের অঞ্চল", "en": "Uranium areas" },
+          "value": { "bn": "সিংভূম তামা বলয়ের নানা জায়গা; রাজস্থানের উদয়পুর, আলওয়ার ও ঝুনঝুনু; ছত্তিশগড়ের দুর্গ; মহারাষ্ট্রের ভান্ডারা; হিমাচলপ্রদেশের কুলু", "en": "Along the Singhbhum copper belt; Udaipur, Alwar, Jhunjhunu (Rajasthan); Durg (Chhattisgarh); Bhandara (Maharashtra); Kullu (Himachal)" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "ucil", "level": 2,
+          "label": { "bn": "ইউরেনিয়াম কর্পোরেশন (UCIL)", "en": "Uranium Corporation (UCIL)" },
+          "value": { "bn": "পরমাণু শক্তি বিভাগের রাষ্ট্রায়ত্ত সংস্থা; নিগমবদ্ধ ৪ অক্টোবর ১৯৬৭; ঝাড়খণ্ডের জাদুগোড়ায় ভূগর্ভস্থ খনি", "en": "A DAE public sector unit, incorporated 4 October 1967; underground mine at Jaduguda, Jharkhand" },
+          "claims": ["c06", "c07"]
+        },
+        {
+          "id": "jharkhand_ucil", "level": 3,
+          "label": { "bn": "ঝাড়খণ্ডে ইউরেনিয়াম খনন", "en": "Uranium mining in Jharkhand" },
+          "value": { "bn": "UCIL এখানে ইউরেনিয়াম আকরিক তোলে ও প্রক্রিয়াজাত করে দেশের পারমাণবিক চুল্লির জ্বালানি জোগায়; ভূগর্ভস্থ ও খোলামুখ দুই ধরনের খনি আছে", "en": "UCIL mines and processes ore here to fuel India's reactors, from underground and opencast mines" },
+          "claims": ["c08"]
+        },
+        {
+          "id": "u_from_monazite", "level": 3,
+          "label": { "bn": "মোনাজাইট থেকেও ইউরেনিয়াম", "en": "Uranium from monazite too" },
+          "value": { "bn": "মোনাজাইটের ইউরেনিয়াম পারমাণবিক মানের অ্যামোনিয়াম ডাইইউরানেট (ADU) রূপে উদ্ধার হয়, দেশীয় জোগানের গুরুত্বপূর্ণ পরিপূরক", "en": "Recovered as nuclear-grade ammonium diuranate (ADU), a vital supplement to domestic supply" },
+          "claims": ["c09"]
+        }
+      ]
+    },
+    {
+      "id": "thorium",
+      "title": { "bn": "থোরিয়াম ও মোনাজাইট", "en": "Thorium and monazite" },
+      "items": [
+        {
+          "id": "th_source", "level": 1,
+          "label": { "bn": "থোরিয়াম কোথা থেকে", "en": "Source of thorium" },
+          "value": { "bn": "প্রধানত কেরল ও তামিলনাড়ুর সৈকত বালির মোনাজাইট ও ইলমেনাইট থেকে", "en": "Mainly monazite and ilmenite in the beach sands of Kerala and Tamil Nadu" },
+          "claims": ["c02"]
+        },
+        {
+          "id": "monazite_what", "level": 2,
+          "label": { "bn": "মোনাজাইট কী", "en": "What monazite is" },
+          "value": { "bn": "থোরিয়াম ও বিরল মৃত্তিকা খনিজের জটিল ফসফেট, তেজস্ক্রিয়; ভারতে বিরল মৃত্তিকা ও থোরিয়ামের প্রধান উৎস", "en": "A radioactive complex phosphate of thorium and rare earths; India's main source of rare earths and thorium" },
+          "claims": ["c10"]
+        },
+        {
+          "id": "beach_sands", "level": 2,
+          "label": { "bn": "সৈকত বালির খনি", "en": "Beach-sand mines" },
+          "value": { "bn": "কেরল, তামিলনাড়ু, ওড়িশা ও অন্ধ্রপ্রদেশের সৈকত বালিতে মোনাজাইট; চাভারা (কেরল), মানাভালাকুরিচি (তামিলনাড়ু) ও ছত্রপুর (ওড়িশা)-এ IREL খনন করে", "en": "Monazite in beach sands of Kerala, Tamil Nadu, Odisha and Andhra; IREL mines Chavara, Manavalakurichi and Chhatrapur" },
+          "claims": ["c11"]
+        },
+        {
+          "id": "monazite_resource", "level": 3,
+          "label": { "bn": "মোনাজাইটের মোট সম্পদ", "en": "Total monazite resource" },
+          "value": { "bn": "১২.৭৩ মিলিয়ন টন (মার্চ ২০২১ পর্যন্ত প্রতিষ্ঠিত)", "en": "12.73 million tonnes (established as of March 2021)" },
+          "claims": ["c12"],
+          "as_of": "2021", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "aluva", "level": 3,
+          "label": { "bn": "আলুভা কারখানা", "en": "The Aluva plant" },
+          "value": { "bn": "IREL-এর উদ্যোগমণ্ডল, আলুভা (এর্নাকুলাম, কেরল) কারখানায় মানাভালাকুরিচির মোনাজাইট থেকে বিরল মৃত্তিকা ও থোরিয়াম পৃথক করা হয়", "en": "IREL's Udyogamandal, Aluva (Ernakulam) plant separates rare earths and thorium from Manavalakurichi monazite" },
+          "claims": ["c13"]
+        },
+        {
+          "id": "thorium_fuel", "level": 3,
+          "label": { "bn": "থোরিয়াম-ভিত্তিক জ্বালানি", "en": "Thorium-based fuel" },
+          "value": { "bn": "পারমাণবিক মানের থোরিয়াম অক্সাইড গুঁড়ো যায় BARC ও নিউক্লিয়ার ফুয়েল কমপ্লেক্সে (NFC), থোরিয়াম-ভিত্তিক চুল্লি-জ্বালানি তৈরির জন্য", "en": "Nuclear-grade thorium oxide goes to BARC and NFC to develop thorium-based reactor fuel" },
+          "claims": ["c14"]
+        },
+        {
+          "id": "atomic_minerals_law", "level": 3,
+          "label": { "bn": "পারমাণবিক খনিজের আইনি মর্যাদা", "en": "Legal status of atomic minerals" },
+          "value": { "bn": "MMDR আইন, ১৯৫৭-র প্রথম তফসিলের পার্ট-B-তে; জাতীয় স্বার্থে এগুলির খনন-অধিকার দেওয়া নিষিদ্ধ", "en": "Listed in Part B of the First Schedule of the MMDR Act, 1957; operating rights are prohibited in the national interest" },
+          "claims": ["c15"]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": { "bn": "প্রতিষ্ঠান ও সাল", "en": "Institutions and dates" },
+      "items": [
+        {
+          "id": "aec_1948", "level": 2,
+          "label": { "bn": "পরমাণু শক্তি কমিশন (AEC)", "en": "Atomic Energy Commission (AEC)" },
+          "value": { "bn": "প্রতিষ্ঠা ১৯৪৮", "en": "Established 1948" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "barc", "level": 1,
+          "label": { "bn": "ট্রম্বে থেকে BARC", "en": "From Trombay to BARC" },
+          "value": { "bn": "ট্রম্বেতে পরমাণু শক্তি প্রতিষ্ঠান (১৯৫৪); ১৯৬৭-তে নাম হয় ভাবা অ্যাটমিক রিসার্চ সেন্টার (BARC)", "en": "Atomic Energy Institute at Trombay (1954), renamed Bhabha Atomic Research Centre in 1967" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "dae_1954", "level": 2,
+          "label": { "bn": "পরমাণু শক্তি বিভাগ (DAE)", "en": "Department of Atomic Energy (DAE)" },
+          "value": { "bn": "৩ আগস্ট ১৯৫৪, রাষ্ট্রপতির আদেশে, সরাসরি প্রধানমন্ত্রীর দায়িত্বে; পরমাণু শক্তি আইন, ১৯৪৮-এর কাজও এই বিভাগে", "en": "3 August 1954, by Presidential Order, directly under the Prime Minister; it also handles work under the Atomic Energy Act, 1948" },
+          "claims": ["c17"]
+        },
+        {
+          "id": "aec_1958", "level": 3,
+          "label": { "bn": "পূর্ণ ক্ষমতার AEC", "en": "AEC with full powers" },
+          "value": { "bn": "পূর্ণ প্রশাসনিক ও আর্থিক ক্ষমতাসহ AEC গঠিত হয় ১ মার্চ ১৯৫৮-র সরকারি প্রস্তাবে; DAE-র নীতি তৈরি করে AEC", "en": "The AEC with full executive and financial powers was set up by a resolution of 1 March 1958; it frames DAE policy" },
+          "claims": ["c18"]
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "title": { "bn": "পারমাণবিক বিদ্যুৎকেন্দ্র", "en": "Nuclear power stations" },
+      "visual": {
+        "type": "india_map",
+        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — চালু পারমাণবিক বিদ্যুৎকেন্দ্র: মহারাষ্ট্র, রাজস্থান, তামিলনাড়ু, উত্তরপ্রদেশ, কর্ণাটক, গুজরাত; নতুন স্থান: গোরখপুর (হরিয়ানা), নির্মাণাধীন: হরিয়ানা।", "en": "Picture: map of India with states coloured — Operating nuclear power stations: Maharashtra, Rajasthan, Tamil Nadu, Uttar Pradesh, Karnataka, Gujarat; New site under construction: Gorakhpur (Haryana): Haryana." },
+        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
+        "claims": ["c16", "c29", "c19", "c20", "c23", "c24", "c26", "c27", "c28", "c32"],
+        "data": {
+          "highlight": [
+            { "label": {"bn": "চালু পারমাণবিক বিদ্যুৎকেন্দ্র", "en": "Operating nuclear power stations"}, "states": ["maharashtra", "rajasthan", "tamil_nadu", "uttar_pradesh", "karnataka", "gujarat"], "tone": "violet" },
+            { "label": {"bn": "নতুন স্থান: গোরখপুর (হরিয়ানা), নির্মাণাধীন", "en": "New site under construction: Gorakhpur (Haryana)"}, "states": ["haryana"], "tone": "amber" }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "six_projects", "level": 1,
+          "label": { "bn": "প্রধান ছয় প্রকল্প", "en": "Six main projects" },
+          "value": { "bn": "তারাপুর (মহারাষ্ট্র), কোটার কাছে রাওয়াতভাটা (রাজস্থান), কলপক্কম (তামিলনাড়ু), নারোরা (উত্তরপ্রদেশ), কাইগা (কর্ণাটক), কাকরাপাড়া (গুজরাত)", "en": "Tarapur (Maharashtra), Rawatbhata near Kota (Rajasthan), Kalpakkam (TN), Narora (UP), Kaiga (Karnataka), Kakrapar (Gujarat)" },
+          "claims": ["c16"]
+        },
+        {
+          "id": "tarapur", "level": 1,
+          "label": { "bn": "তারাপুর (TAPS)", "en": "Tarapur (TAPS)" },
+          "value": { "bn": "ভারতের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র; ইউনিট ১ ও ২ (BWR, ১৬০ মেগাওয়াট করে) বাণিজ্যিক উৎপাদন শুরু ২৮ অক্টোবর ১৯৬৯; পরে ইউনিট ৩ ও ৪ (PHWR, ৫৪০ মেগাওয়াট করে)", "en": "India's first nuclear station: Units 1–2 (BWR, 160 MWe each) commercial from 28 Oct 1969; Units 3–4 PHWR, 540 MWe each" },
+          "claims": ["c19", "c20"]
+        },
+        {
+          "id": "tarapur_records", "level": 2,
+          "label": { "bn": "তারাপুরের রেকর্ড", "en": "Tarapur's records" },
+          "value": { "bn": "TAPS ১ ও ২ বিশ্বের প্রাচীনতম চালু বাণিজ্যিক পারমাণবিক চুল্লি; সোভিয়েত গোষ্ঠীর বাইরে এশিয়ার প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র", "en": "TAPS 1–2 are the world's oldest operating commercial nuclear reactors; Tarapur was Asia's first nuclear station outside the Soviet bloc" },
+          "note": { "bn": "সম্প্রতি এদের আরও ১০ বছর চালানোর অনুমতি (life-extension) মিলেছে", "en": "Recently granted a 10-year life extension" },
+          "claims": ["c21", "c20", "c22"]
+        },
+        {
+          "id": "rawatbhata", "level": 2,
+          "label": { "bn": "রাওয়াতভাটা (RAPS), রাজস্থান", "en": "Rawatbhata (RAPS), Rajasthan" },
+          "value": { "bn": "চালু ইউনিট ২-৭, সবই PHWR; ইউনিট ৭ (৭০০ মেগাওয়াট) বাণিজ্যিক উৎপাদন শুরু ১৫ এপ্রিল ২০২৫", "en": "Units 2–7 operating, all PHWR; Unit 7 (700 MWe) commercial from 15 April 2025" },
+          "claims": ["c23"]
+        },
+        {
+          "id": "kalpakkam", "level": 2,
+          "label": { "bn": "কলপক্কম (MAPS), তামিলনাড়ু", "en": "Kalpakkam (MAPS), Tamil Nadu" },
+          "value": { "bn": "নাম 'মাদ্রাজ অ্যাটমিক পাওয়ার স্টেশন'; ইউনিট ১ (১৯৮৪) ও ২ (১৯৮৬), PHWR, ২২০ মেগাওয়াট করে", "en": "Named Madras Atomic Power Station; Units 1 (1984) and 2 (1986), PHWR, 220 MWe each" },
+          "claims": ["c24", "c30"]
+        },
+        {
+          "id": "pfbr", "level": 3,
+          "label": { "bn": "কলপক্কমের ফাস্ট ব্রিডার", "en": "Kalpakkam fast breeder" },
+          "value": { "bn": "দেশীয় প্রোটোটাইপ ফাস্ট ব্রিডার রিঅ্যাক্টর (PFBR) ক্রিটিক্যালিটিতে পৌঁছেছে; পারমাণবিক অগ্রগতির জন্য SHANTI আইন, ২০২৫", "en": "The indigenous Prototype Fast Breeder Reactor reached criticality; the SHANTI Act, 2025 for nuclear advancement" },
+          "claims": ["c25"]
+        },
+        {
+          "id": "narora", "level": 3,
+          "label": { "bn": "নারোরা (NAPS), উত্তরপ্রদেশ", "en": "Narora (NAPS), Uttar Pradesh" },
+          "value": { "bn": "ইউনিট ১ (১৯৯১) ও ২ (১৯৯২), PHWR, ২২০ মেগাওয়াট করে", "en": "Units 1 (1991) and 2 (1992), PHWR, 220 MWe each" },
+          "claims": ["c26"]
+        },
+        {
+          "id": "kakrapar", "level": 2,
+          "label": { "bn": "কাকরাপাড়া (KAPS), গুজরাত", "en": "Kakrapar (KAPS), Gujarat" },
+          "value": { "bn": "ইউনিট ১-২ (২২০ মেগাওয়াট); ইউনিট ৩ (৩০ জুন ২০২৩) ও ৪ (৩১ মার্চ ২০২৪) — ৭০০ মেগাওয়াট PHWR", "en": "Units 1–2 (220 MWe); Units 3 (30 June 2023) and 4 (31 March 2024) are 700 MWe PHWRs" },
+          "claims": ["c27"]
+        },
+        {
+          "id": "kaiga", "level": 3,
+          "label": { "bn": "কাইগা (KGS), কর্ণাটক", "en": "Kaiga (KGS), Karnataka" },
+          "value": { "bn": "চারটি ইউনিট, PHWR, ২২০ মেগাওয়াট করে (২০০০-২০১১)", "en": "Four units, PHWR, 220 MWe each (2000–2011)" },
+          "claims": ["c28"]
+        },
+        {
+          "id": "kudankulam", "level": 1,
+          "label": { "bn": "কুদানকুলাম (KKNPS), তামিলনাড়ু", "en": "Kudankulam (KKNPS), Tamil Nadu" },
+          "value": { "bn": "ইউনিট ১ (৩১ ডিসেম্বর ২০১৪) ও ২ (৩১ মার্চ ২০১৭); PWR, ১০০০ মেগাওয়াট করে — দেশের সবচেয়ে বড় ইউনিট", "en": "Units 1 (31 Dec 2014) and 2 (31 Mar 2017); PWR, 1000 MWe each — the largest units" },
+          "claims": ["c29", "c19", "c20", "c23", "c24", "c26", "c27", "c28"]
+        },
+        {
+          "id": "reactor_types", "level": 2,
+          "label": { "bn": "চুল্লির ধরন", "en": "Reactor types" },
+          "value": { "bn": "BWR (বয়েলিং ওয়াটার) — তারাপুর ১-২; PWR (প্রেশারাইজড ওয়াটার) — কুদানকুলাম ১-২; বাকি সব চালু ইউনিট PHWR (প্রেশারাইজড হেভি ওয়াটার)", "en": "BWR — Tarapur 1–2; PWR — Kudankulam 1–2; all other operating units are PHWRs" },
+          "claims": ["c30", "c19", "c20", "c23", "c24", "c26", "c27", "c28", "c29"]
+        },
+        {
+          "id": "installed", "level": 2,
+          "label": { "bn": "NPCIL-এর মোট স্থাপিত ক্ষমতা", "en": "NPCIL's total installed capacity" },
+          "value": { "bn": "৮,৭৮০ মেগাওয়াট (২৪টি ইউনিট, নভেম্বর ২০২৬-এর তথ্য)", "en": "8,780 MWe (24 units; data to November 2026)" },
+          "claims": ["c31", "c19", "c29"],
+          "as_of": "2026", "figure_status": "final", "review_by": "2027-12-31"
+        },
+        {
+          "id": "ongoing", "level": 3,
+          "label": { "bn": "চলমান প্রকল্প", "en": "Ongoing projects" },
+          "value": { "bn": "রাজস্থান ৭ ও ৮, কুদানকুলাম ৩-৪ ও ৫-৬, গোরখপুর হরিয়ানা অণু বিদ্যুৎ পরিযোজনা ১ ও ২, কাইগা ৫ ও ৬", "en": "Rajasthan 7–8, Kudankulam 3–4 and 5–6, Gorakhpur Haryana Anu Vidyut Pariyojana 1–2, Kaiga 5–6" },
+          "claims": ["c32"],
+          "as_of": "2026", "figure_status": "final", "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "AEC প্রতিষ্ঠা ১৯৪৮; কিন্তু পূর্ণ প্রশাসনিক ও আর্থিক ক্ষমতার AEC ১ মার্চ ১৯৫৮। DAE ৩ আগস্ট ১৯৫৪।" },
+      { "bn": "ট্রম্বের প্রতিষ্ঠান ১৯৫৪-য় গড়া, BARC নাম হয় ১৯৬৭-তে।" },
+      { "bn": "কলপক্কমের কেন্দ্রের নাম 'মাদ্রাজ অ্যাটমিক পাওয়ার স্টেশন' (MAPS) — চেন্নাই শহরে নয়।" },
+      { "bn": "কুদানকুলামও তামিলনাড়ুতে; 'ছয় প্রকল্প'-এর পুরোনো তালিকায় এটি নেই, অথচ এর ইউনিটই সবচেয়ে বড় (১০০০ মেগাওয়াট)।" },
+      { "bn": "তারাপুর ১-২ BWR, কুদানকুলাম PWR; বাকিরা PHWR — 'সব চুল্লি PHWR' লিখলে ভুল।" },
+      { "bn": "পারমাণবিক শক্তি প্রচলিত না অপ্রচলিত — তালিকাভেদে দুই রকম উত্তর আছে; প্রশ্নের বিকল্প দেখে উত্তর দাও।" },
+      { "bn": "থোরিয়ামের উৎস মোনাজাইট (সৈকত বালি); ইউরেনিয়াম ধারওয়ার শিলায় — দুটো গুলিয়ো না।" }
+    ],
+    "memory": { "bn": "চালু সাত কেন্দ্র 'তা-রা-ক-না-কা-কা-কু': তারাপুর, রাওয়াতভাটা, কলপক্কম, নারোরা, কাকরাপাড়া, কাইগা, কুদানকুলাম।" },
+    "quick": [
+      { "bn": "প্রথম কেন্দ্র: তারাপুর, বাণিজ্যিক উৎপাদন ২৮.১০.১৯৬৯" },
+      { "bn": "UCIL: ৪ অক্টোবর ১৯৬৭; জাদুগোড়া, ঝাড়খণ্ড" },
+      { "bn": "মোনাজাইট: থোরিয়াম ও বিরল মৃত্তিকার প্রধান উৎস" },
+      { "bn": "NPCIL স্থাপিত ক্ষমতা ৮,৭৮০ মেগাওয়াট (২০২৬)" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-08", "section": "power" }
+    ],
+    "facts": ["GK-GEO-012", "GK-IGK-016", "GK-IGK-203", "GK-IGK-272"]
+  },
+  "practice": { "topic": "geography", "subtopic": "minerals_resources" },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 54", "quote": "It is obtained by altering the structure of atoms. When such an alteration is made, much energy is released in the form of heat and this is used to generate electric power. Uranium and Thorium, which are available in Jharkhand and the Aravalli ranges of Rajasthan are used for generating atomic or nuclear power. The Monazite sands of Kerala is also rich in Thorium." },
+    { "id": "c02", "source": "s2", "page": "p. 61", "quote": "Nuclear energy has emerged as a viable source in recent times. Important minerals used for the generation of nuclear energy are uranium and thorium. Uranium deposits occur in the Dharwar rocks.  Geographically, uranium ores are known to occur in several locations along the Singbhum Copper belt.  It is also found in Udaipur, Alwar and Jhunjhunu districts of Rajasthan, Durg district of Chhattisgarh, Bhandara district of Maharashtra and Kullu district of Himachal Pradesh. Thorium is mainly obtained from monazite and ilmenite in the beach sands along the coast of Kerala and Tamil Nadu." },
+    { "id": "c03", "source": "s1", "page": "p. 50", "quote": "Non-conventional sources include solar, wind, tidal, geothermal, biogas and atomic energy." },
+    { "id": "c04", "source": "s2", "page": "p. 57", "quote": "Mineral fuels like coal, petroleum and natural gas (known as fossil fuels), nuclear energy minerals, are the conventional sources of energy. These conventional sources are exhaustible resources." },
+    { "id": "c05", "source": "s2", "page": "p. 61", "quote": "Fossil fuel sources, such as coal, petroleum, natural gas and nuclear energy use exhaustible raw materials." },
+    { "id": "c06", "source": "s5", "quote": "Uranium Corporation of India Limited, a PSU under the Department of Atomic Energy, celebrated its Diamond Jubilee Year, marking six decades since its incorporation on 4 October 1967" },
+    { "id": "c07", "source": "s5", "quote": "the proposed new site of the Dark Matter Laboratory at the 815-metre level of the Jaduguda underground mine" },
+    { "id": "c08", "source": "s6", "page": "p. 175", "quote": "Uranium ore is mined and processed by Uranium Corporation of India Ltd (UCIL) for supply as fuel to the country's nuclear power reactors through six underground mines, one opencast mine, and two processing plants." },
+    { "id": "c09", "source": "s7", "page": "p. 619", "quote": "Uranium values presenting monazite which are recovered in the form of nuclear grade ammonium diuranate (ADU) are vital supplement to the indigenous supply of uranium." },
+    { "id": "c10", "source": "s7", "page": "p. 616", "quote": "In India, monazite is the principal source of rare earths and thorium. Monazite is a complex phosphate of thorium and Rare-earth minerals [(Ce, La, Nd, Th, Y) PO4] and this is radioactive in nature." },
+    { "id": "c11", "source": "s7", "page": "p. 617", "quote": "Several decades of exploration has proved substantial reserves of LREE contained in monazite and other associated minerals in the beach sands of Kerala, Tamil Nadu, Odisha and Andhra Pradesh. Some of these deposits, namely, Chavara in Kerala, Manavalakurichi in Tamil Nadu and Chhatrapur in Odisha, are being mined by IREL, a Public Sector undertaking of DAE, for REE since last few decades." },
+    { "id": "c12", "source": "s7", "page": "p. 615", "quote": "12.73 million tonnes Total resource deposits of monazite have been established as on March, 2021." },
+    { "id": "c13", "source": "s7", "page": "p. 617", "quote": "IREL has a plant at Udyogamandal, Aluva, located in Ernakulam district, Kerala, wherein the monazite obtained from Manavalakurichi, is chemically treated to separate rare earths in its composite chloride form and thorium as hydroxide upgrade." },
+    { "id": "c14", "source": "s7", "page": "p. 619", "quote": "A small part of the purified thorium nitrate is converted to nuclear grade thorium oxide powder for supply to Bhabha Atomic Research Centre (BARC) and Nuclear Fuel Complex (NFC) for developing thorium-based fuel for nuclear reactors." },
+    { "id": "c15", "source": "s7", "page": "p. 617", "quote": "In order to safeguard the strategic interest of the nation it is expedient in larger national interest to prohibit the grant of operating rights in terms of any reconnaissance permit exploration license or production lease of atomic minerals as defined in Part-B of the first schedule of the MM(DR) Act, 1957." },
+    { "id": "c16", "source": "s2", "page": "p. 61", "quote": "Atomic Energy Commission was established in 1948, progress could be made only after the establishment of the Atomic Energy Institute at Trombay in 1954 which was renamed as the Bhabha Atomic Research Centre in 1967. The important nuclear power projects are Tarapur (Maharashtra), Rawatbhata near Kota (Rajasthan), Kalpakkam (Tamil Nadu), Narora (Uttar Pradesh), Kaiga (Karnataka) and Kakarapara (Gujarat)." },
+    { "id": "c17", "source": "s4", "quote": "The Department of Atomic Energy (DAE) was set up under the direct charge of the Prime Minister through a Presidential Order on August 3, 1954. As per this order, all businesses of the Government of India, related to Atomic Energy and to the functions of the Central Government under the Atomic Energy Act, 1948 (XXIX of 1948) were directed to be transacted in the Department of Atomic Energy." },
+    { "id": "c18", "source": "s4", "quote": "Accordingly, the Atomic Energy Commission with full executive and financial powers was set up by the Government through a resolution dated March 1, 1958. The Atomic Energy Commission is responsible for formulating the policy of the Department of Atomic Energy." },
+    { "id": "c19", "source": "s3", "quote": "01 Tarapur, Maharashtra TAPS Unit-1 BWR 160 October 28, 1969 02 TAPS Unit-2 BWR 160 October 28, 1969 03 TAPS Unit-3 PHWR 540 August 18, 2006 04 TAPS Unit-4 PHWR 540 September 12, 2005" },
+    { "id": "c20", "source": "s8", "quote": "Commissioned in 1969, TAPS 1&2 marked the beginning of commercial nuclear power generation in the country and established Tarapur as the first nuclear power station in Asia outside the Soviet bloc." },
+    { "id": "c21", "source": "s8", "quote": "Tarapur Atomic Power Station (TAPS) Units 1&2, commissioned in 1969, are the oldest operating commercial nuclear power reactors in the world" },
+    { "id": "c22", "source": "s8", "quote": "reviewed the recently granted 10 years life-extension of the world’s oldest operating twin reactors, TAPS 1 and 2." },
+    { "id": "c23", "source": "s3", "quote": "05 Rawatbhata, Rajasthan RAPS Unit-2 PHWR 200 April 1, 1981 06 RAPS Unit-3 PHWR 220 June 1, 2000 07 RAPS Unit-4 PHWR 220 December 23, 2000 08 RAPS Unit-5 PHWR 220 February 4, 2010 09 RAPS Unit-6 PHWR 220 March 31, 2010 10 RAPS Unit-7 PHWR 700 April 15, 2025" },
+    { "id": "c24", "source": "s3", "quote": "11 Kalpakkam, Tamilnadu MAPS Unit-1 PHWR 220 January 27, 1984 12 MAPS Unit-2 PHWR 220 March 21, 1986" },
+    { "id": "c25", "source": "s9", "page": "p. IV", "quote": "The SHANTI Act, 2025 for nuclear advancements and the criticality of the indigenous Prototype Fast Breeder Reactor at Kalpakkam mark significant strides in long-term baseload stability." },
+    { "id": "c26", "source": "s3", "quote": "13 Narora, Uttar pradesh NAPS Unit-1 PHWR 220 January 1, 1991 14 NAPS Unit-2 PHWR 220 July 1, 1992" },
+    { "id": "c27", "source": "s3", "quote": "15 Kakrapar, Gujarat KAPS Unit-1 PHWR 220 May 6, 1993 16 KAPS Unit-2 PHWR 220 September 1, 1995 17 KAPS Unit-3 PHWR 700 June 30, 2023 18 KAPS Unit-4 PHWR 700 March 31, 2024" },
+    { "id": "c28", "source": "s3", "quote": "19 Kaiga, Karnataka KGS Unit-1 PHWR 220 November 16, 2000 20 KGS Unit-2 PHWR 220 March 16, 2000 21 KGS Unit-3 PHWR 220 May 6, 2007 22 KGS Unit-4 PHWR 220 January 20, 2011" },
+    { "id": "c29", "source": "s3", "quote": "23 Kudankulam, Tamilnadu KKNPS Unit-1 PWR 1000 December 31, 2014 24 KKNPS Unit-2 PWR 1000 March 31, 2017" },
+    { "id": "c30", "source": "s3", "quote": "TAPS - Tarapur Atomic Power Station RAPS - Rajasthan Atomic Power Station MAPS - Madras Atomic Power Station KGS - Kaiga Generating Station KKNPS - Kudankulam Nuclear Power Station NAPS - Narora Atomic Power Station KAPS - Kakrapar Atomic Power Station BWR - Boiling Water Reactor PHWR - Pressurized Heavy Water Reactor PWR - Pressurized Water Reactor" },
+    { "id": "c31", "source": "s3", "quote": "NPCIL's Total Nuclear Power Installed Capacity 8780 NPCIL Generation Performance since October 1969 Period Cumulative Generation (MUs) Contribution in avoidance of CO2eq emission (Million Tonnes) From October 1969 to November 2026" },
+    { "id": "c32", "source": "s3", "quote": "Ongoing Projects Rajasthan Atomic Power Project - 7 & 8 Kudankulam Nuclear Power Project - 3 & 4 Kudankulam Nuclear Power Project - 5 & 6 Gorakhpur Haryana Anu Vidhyut Pariyojna - 1 & 2 Kaiga Atomic Power Project - 5 & 6" }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "NPCIL Nuclear Power Plants: Details and Installed Capacity (All Plants)",
+      "publisher": "Nuclear Power Corporation of India Limited, Department of Atomic Energy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://npcil.nic.in/content/302_1_AllPlants.aspx",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "History (Department of Atomic Energy)",
+      "publisher": "Department of Atomic Energy, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://dae.gov.in/history/",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "UCIL Celebrates Diamond Jubilee Year, Marks Six Decades of India's Uranium Mining and Processing Capability (press release, 6 October 2026)",
+      "publisher": "Department of Atomic Energy, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://dae.gov.in/ucil-celebrates-diamond-jubilee-year-marks-six-decades-of-indias-uranium-mining-and-processing-capability/",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Indian Minerals Yearbook 2024, Chapter 10: State Reviews (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Indian Minerals Yearbook 2024, Chapter 50: Rare Earths (issued January 2026)",
+      "publisher": "Indian Bureau of Mines, Ministry of Mines",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "Secretary, DAE & Chairman, AEC visits Tarapur Atomic Power Station (press release, 2026)",
+      "publisher": "Department of Atomic Energy, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://dae.gov.in/secretary-dae-chairman-aec-visits-tarapur-atomic-power-station-commends-the-continuing-legacy-of-worlds-oldest-running-power-reactors/",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "PPAC Ready Reckoner FY 2025-26 (final version, July 2026), Preface",
+      "publisher": "Petroleum Planning & Analysis Cell, Ministry of Petroleum and Natural Gas",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ppac.gov.in/download.php?file=rep_studies/1784899305_The_PPAC_Ready_Reckoner_FY_2025%E2%80%9326_Final.pdf",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "bengali_review": { "status": "PENDING" }
+}

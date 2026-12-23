@@ -1,0 +1,221 @@
+{
+  "id": "godavari",
+  "section": "rivers",
+  "kind": "river",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": { "bn": "গোদাবরী", "en": "The Godavari" },
+  "summary": {
+    "bn": "উপদ্বীপের বৃহত্তম নদীপ্রণালী, 'দক্ষিণ গঙ্গা'। নাসিকের ত্র্যম্বকেশ্বর থেকে বঙ্গোপসাগর, ১,৪৬৫ কিমি; প্রাণহিতা-ইন্দ্রাবতী-শবরী উপনদী, রাজামুন্দ্রির পরে বদ্বীপ, প্রকল্প, ট্রাইব্যুনাল, জাতীয় জলপথ ৪ ও কৃষ্ণা-গোদাবরী অববাহিকার গ্যাস।",
+    "en": "The largest Peninsular river system, the 'Dakshin Ganga': Trimbakeshwar to the Bay of Bengal, 1,465 km; tributaries, the delta below Rajahmundry, projects, the tribunal, NW 4 and K-G basin gas."
+  },
+  "tags": ["peninsular_rivers", "east_flowing", "bay_of_bengal", "maharashtra", "delta"],
+  "map": {
+    "alt": {
+      "bn": "ভারতের মানচিত্রে নাসিকের ত্র্যম্বকেশ্বর থেকে গোদাবরী বদ্বীপ হয়ে বঙ্গোপসাগর পর্যন্ত গোদাবরী নদীর পথ।",
+      "en": "Map of the Godavari from Trimbakeshwar in Nashik through its delta to the Bay of Bengal."
+    },
+    "caption": {
+      "bn": "উৎস: নাসিক জেলার ত্র্যম্বকেশ্বর; মোহনা: বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
+      "en": "Source: Trimbakeshwar in Nashik district; mouth: Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
+    },
+    "claims": ["c03"],
+    "data": {
+      "rivers": [
+        { "id": "godavari", "label": { "bn": "গোদাবরী", "en": "Godavari" }, "source_label": { "bn": "ত্র্যম্বকেশ্বর, নাসিক", "en": "Trimbakeshwar, Nashik" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "emerald" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "course",
+      "title": { "bn": "উৎস, দৈর্ঘ্য ও পথ", "en": "Source, length and course" },
+      "items": [
+        { "id": "largest", "level": 1,
+          "label": { "bn": "পরিচয়", "en": "Identity" },
+          "value": { "bn": "উপদ্বীপের বৃহত্তম নদীপ্রণালী; একে 'দক্ষিণ গঙ্গা' বলা হয়", "en": "The largest Peninsular river system, also called the Dakshin Ganga" },
+          "claims": ["c01"] },
+        { "id": "vriddh_ganga", "level": 2,
+          "label": { "bn": "বৃদ্ধ গঙ্গা", "en": "Vriddh Ganga" },
+          "value": { "bn": "ভারতের ভেতরে দ্বিতীয় দীর্ঘতম গতিপথের নদী; 'বৃদ্ধ (পুরোনো) গঙ্গা' বা 'দক্ষিণ গঙ্গা' নামে পরিচিত", "en": "The river with the second-longest course within India; called the Vriddh (Old) Ganga or Dakshin Ganga" },
+          "claims": ["c02"] },
+        { "id": "source", "level": 1,
+          "label": { "bn": "উৎস", "en": "Source" },
+          "value": { "bn": "মহারাষ্ট্রের নাসিক জেলার ত্র্যম্বকেশ্বর; আরব সাগর থেকে মাত্র প্রায় ৮০ কিমি দূরে, ১,০৬৭ মি উচ্চতায়", "en": "Trimbakeshwar in Nashik district, Maharashtra, only about 80 km from the Arabian Sea, at 1,067 m" },
+          "claims": ["c01", "c03"] },
+        { "id": "length", "level": 1,
+          "label": { "bn": "দৈর্ঘ্য ও মোহনা", "en": "Length and mouth" },
+          "value": { "bn": "১,৪৬৫ কিমি; বঙ্গোপসাগরে পড়ে", "en": "1,465 km; falls into the Bay of Bengal" },
+          "claims": ["c01", "c03", "c04"] },
+        { "id": "polavaram_gorge", "level": 2,
+          "label": { "bn": "পোলাভরমের গিরিখাত ও বন্যা", "en": "Polavaram gorge and floods" },
+          "value": { "bn": "নিম্নপ্রবাহে পোলাভরমের দক্ষিণে ভারী বন্যা হয়; সেখানে নদী মনোরম গিরিখাত গড়েছে", "en": "Heavy floods in the lower reaches south of Polavaram, where it forms a picturesque gorge" },
+          "claims": ["c05"] },
+        { "id": "navigable", "level": 2,
+          "label": { "bn": "নৌচলাচল", "en": "Navigation" },
+          "value": { "bn": "কেবল বদ্বীপ অংশে নাব্য", "en": "Navigable only in the deltaic stretch" },
+          "claims": ["c05"] },
+        { "id": "delta", "level": 1,
+          "label": { "bn": "বদ্বীপ", "en": "Delta" },
+          "value": { "bn": "রাজামুন্দ্রির পরে নদী কয়েকটি শাখায় ভাগ হয়ে বড় বদ্বীপ গড়ে", "en": "Below Rajamundri it splits into several branches forming a large delta" },
+          "claims": ["c05"] },
+        { "id": "delta_growth", "level": 3,
+          "label": { "bn": "বাড়তে থাকা বদ্বীপ", "en": "A growing delta" },
+          "value": { "bn": "বদ্বীপটি নদীবাহিত পলির চওড়া বলয়; মোহনায় পলি জমা এখনও চলছে, বদ্বীপ ধীরে ধীরে সমুদ্রের দিকে বাড়ছে", "en": "A wide belt of river-borne alluvium; silting at the mouth continues and the delta is slowly extending into the sea" },
+          "claims": ["c06"] }
+      ]
+    },
+    {
+      "id": "basin",
+      "title": { "bn": "অববাহিকা ও সমস্যা", "en": "Basin and problems" },
+      "items": [
+        { "id": "basin_area", "level": 1,
+          "label": { "bn": "অববাহিকা", "en": "Basin" },
+          "value": { "bn": "প্রায় ৩.১৩ লক্ষ বর্গ কিমি, দেশের আয়তনের প্রায় ৯.৫%", "en": "About 3.13 lakh sq km, nearly 9.5% of the country" },
+          "claims": ["c04", "c07"] },
+        { "id": "basin_split", "level": 2,
+          "label": { "bn": "অববাহিকার ভাগ", "en": "Split of the basin" },
+          "value": { "bn": "৪৯% মহারাষ্ট্রে, ২০% মধ্যপ্রদেশ ও ছত্তিশগড়ে", "en": "49% in Maharashtra, 20% in Madhya Pradesh and Chhattisgarh" },
+          "claims": ["c04"] },
+        { "id": "problems", "level": 2,
+          "label": { "bn": "অববাহিকার সমস্যা", "en": "Problems of the basin" },
+          "value": { "bn": "নিম্নপ্রবাহে বন্যা; উপকূল ঘূর্ণিঝড়প্রবণ; সমতল ভূমির জন্য বদ্বীপে নিকাশি জট; অববাহিকায় পড়া মহারাষ্ট্রের বড় অংশ (মারাঠওয়াড়া) খরাপ্রবণ", "en": "Floods in the lower reaches; a cyclone-prone coast; drainage congestion in the flat delta; much of Marathwada is drought-prone" },
+          "claims": ["c08"] }
+      ]
+    },
+    {
+      "id": "tributaries",
+      "title": { "bn": "উপনদী", "en": "Tributaries" },
+      "items": [
+        { "id": "principal", "level": 1,
+          "label": { "bn": "প্রধান উপনদী", "en": "Principal tributaries" },
+          "value": { "bn": "পেনগঙ্গা, ইন্দ্রাবতী, প্রাণহিতা ও মঞ্জিরা", "en": "Penganga, Indravati, Pranhita and Manjra" },
+          "claims": ["c09", "c05"] },
+        { "id": "pranhita", "level": 1,
+          "label": { "bn": "বৃহত্তম উপনদী: প্রাণহিতা", "en": "Largest tributary: the Pranhita" },
+          "value": { "bn": "অববাহিকার প্রায় ৩৪.৮৭% জুড়ে; পেনগঙ্গা, ওয়ার্ধা ও ওয়াইনগঙ্গার মিলিত জল বয়ে আনে, যারা নাগপুর ও সাতপুরার দক্ষিণ ঢাল থেকে জল নিয়ে আসে", "en": "Covers about 34.87% of the basin; carries the combined waters of the Penganga, Wardha and Wainganga, which drain Nagpur and the southern Satpura slopes" },
+          "claims": ["c10"] },
+        { "id": "indravati_sabari", "level": 2,
+          "label": { "bn": "ইন্দ্রাবতী ও শবরী", "en": "Indravati and Sabari" },
+          "value": { "bn": "প্রাণহিতার সঙ্গমের ৪৮ কিমি ভাটিতে ইন্দ্রাবতী মেশে; শেষ বড় উপনদী শবরী, রাজামুন্দ্রির ১০০ কিমি উজানে মেশে", "en": "The Indravati joins 48 km below the Pranhita; the last major tributary, the Sabari, joins 100 km above Rajahmundry" },
+          "claims": ["c10"] },
+        { "id": "banks", "level": 2,
+          "label": { "bn": "দুই তীরের উপনদী", "en": "Tributaries by bank" },
+          "value": { "bn": "ডান তীরে প্রবরা, মঞ্জিরা ও মানের; বাঁ তীরে পূর্ণা, প্রাণহিতা, ইন্দ্রাবতী ও শবরী (বাঁ তীরের এরা অববাহিকার প্রায় ৫৯.৭%)", "en": "Right: Pravara, Manjira, Maner; left: Purna, Pranhita, Indravati, Sabari (the left-bank ones cover about 59.7% of the basin)" },
+          "claims": ["c11"] }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": { "bn": "প্রকল্প ও জলবণ্টন", "en": "Projects and water sharing" },
+      "items": [
+        { "id": "preplan", "level": 3,
+          "label": { "bn": "প্রাক-পরিকল্পনা যুগের প্রকল্প", "en": "Pre-plan projects" },
+          "value": { "bn": "গোদাবরী বদ্বীপ প্রণালী, নিজাম সাগর জলাধার, উইলসন বাঁধ, নন্দুর মধমেশ্বর সেচ প্রকল্প (গোদাবরী খাল) ও প্রবরা বাঁধ", "en": "Godavari delta system, Nizam Sagar reservoir, Wilson dam, Nandur Madhmeshwar scheme (Godavari canal) and Pravara dam" },
+          "claims": ["c12"] },
+        { "id": "plan_projects", "level": 2,
+          "label": { "bn": "পরিকল্পনা যুগের প্রকল্প", "en": "Plan-era projects" },
+          "value": { "bn": "কাদ্দাম, পূর্ণা, পুস, বাঘ, মুলা, ইটিয়াডোহ, শ্রীরাম সাগর, গোদাবরী ব্যারেজ, ঊর্ধ্ব পেনগঙ্গা, জয়কওয়াড়ি, ঊর্ধ্ব ওয়াইনগঙ্গা, ঊর্ধ্ব ইন্দ্রাবতী, ঊর্ধ্ব ওয়ার্ধা", "en": "Kaddam, Purna, Pus, Bagh, Mula, Itiadoh, Srirama Sagar, Godavari barrage, Upper Penganga, Jaikwadi, Upper Wainganga, Upper Indravati, Upper Wardha" },
+          "claims": ["c12"] },
+        { "id": "hydro", "level": 3,
+          "label": { "bn": "প্রধান জলবিদ্যুৎ কেন্দ্র", "en": "Main hydro power stations" },
+          "value": { "bn": "ঊর্ধ্ব ইন্দ্রাবতী, ঊর্ধ্ব কোলাব, বালিমেলা, জয়কওয়াড়ি, ঊর্ধ্ব সিলেরু, নিম্ন সিলেরু", "en": "Upper Indravati, Upper Kolab, Balimela, Jayakwadi, Upper Sileru, Lower Sileru" },
+          "claims": ["c13"] },
+        { "id": "tribunal", "level": 2,
+          "label": { "bn": "গোদাবরী জলবিরোধ ট্রাইব্যুনাল", "en": "Godavari Water Disputes Tribunal" },
+          "value": { "bn": "রাজ্যগুলির মধ্যে প্রবাহ ভাগ করে দেয়নি; বলেছে, রাজ্যগুলির মধ্যে থাকা চুক্তিগুলিই প্রকল্পের ক্ষেত্রে মানতে হবে", "en": "Did not allocate flows among the states; ruled that the existing inter-state agreements on projects be carried out" },
+          "claims": ["c14"] },
+        { "id": "polavaram", "level": 3,
+          "label": { "bn": "পোলাভরম চুক্তি", "en": "Polavaram agreement" },
+          "value": { "bn": "২ এপ্রিল ১৯৮০: অন্ধ্রপ্রদেশ, মধ্যপ্রদেশ ও ওড়িশার মধ্যে পোলাভরম প্রকল্প নিয়ে চুক্তি", "en": "2 April 1980: agreement between Andhra Pradesh, Madhya Pradesh and Odisha on the Polavaram Project" },
+          "claims": ["c15"] }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": { "bn": "জলপথ, খনিজ ও শহর", "en": "Waterway, minerals and towns" },
+      "items": [
+        { "id": "nw4", "level": 1,
+          "label": { "bn": "জাতীয় জলপথ ৪", "en": "National Waterway 4" },
+          "value": { "bn": "গোদাবরী ও কৃষ্ণার নির্দিষ্ট অংশ এবং কাকিনাড়া-পুদুচেরি খাল: মোট ১,০৭৮ কিমি", "en": "Stretches of the Godavari and Krishna with the Kakinada-Puducherry canals: 1,078 km" },
+          "claims": ["c16", "c17"] },
+        { "id": "kg_gas", "level": 1,
+          "label": { "bn": "কৃষ্ণা-গোদাবরী অববাহিকার গ্যাস", "en": "Gas in the Krishna-Godavari basin" },
+          "value": { "bn": "পূর্ব উপকূলে কৃষ্ণা-গোদাবরী অববাহিকায় প্রাকৃতিক গ্যাসের নতুন সঞ্চয় আবিষ্কৃত; কৃষ্ণা-গোদাবরী ও কাবেরী অববাহিকায় পেট্রোলিয়ামের নতুন সঞ্চয়ও মিলেছে", "en": "New natural gas reserves found in the Krishna-Godavari basin on the east coast; new petroleum reserves too in the K-G and Kaveri basins" },
+          "claims": ["c18", "c19"] },
+        { "id": "coal", "level": 2,
+          "label": { "bn": "কয়লা", "en": "Coal" },
+          "value": { "bn": "গোদাবরী উপত্যকায় কয়লা আছে (মহানদী, শোন ও ওয়ার্ধা উপত্যকার মতো)", "en": "The Godavari valley holds coal, as do the Mahanadi, Son and Wardha valleys" },
+          "claims": ["c20"] },
+        { "id": "towns", "level": 2,
+          "label": { "bn": "শহর ও শিল্প", "en": "Towns and industry" },
+          "value": { "bn": "প্রধান শহর নাগপুর, ঔরঙ্গাবাদ, নাসিক ও রাজামুন্দ্রি; নাসিক ও ঔরঙ্গাবাদে বহু শিল্প, বিশেষত মোটরগাড়ি", "en": "Nagpur, Aurangabad, Nashik and Rajahmundry; Nashik and Aurangabad have many industries, especially automobiles" },
+          "claims": ["c21"] },
+        { "id": "mangroves", "level": 3,
+          "label": { "bn": "ম্যানগ্রোভ", "en": "Mangroves" },
+          "value": { "bn": "মহানদী ও কৃষ্ণার সঙ্গে গোদাবরী বদ্বীপও ম্যানগ্রোভের উল্লেখযোগ্য এলাকা", "en": "The Godavari delta, with the Mahanadi and Krishna deltas, is a significant mangrove area" },
+          "claims": ["c22"] }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      { "bn": "উৎস আরব সাগরের মাত্র প্রায় ৮০ কিমি দূরে (ত্র্যম্বকেশ্বর), অথচ নদী পড়ে বঙ্গোপসাগরে।" },
+      { "bn": "গোদাবরীর বৃহত্তম উপনদী প্রাণহিতা; ওয়ার্ধা, ওয়াইনগঙ্গা, পেনগঙ্গার জল প্রাণহিতা হয়ে আসে।" },
+      { "bn": "শবরী শেষ বড় উপনদী (রাজামুন্দ্রির উজানে); বদ্বীপ শুরু রাজামুন্দ্রির পরে।" },
+      { "bn": "জাতীয় জলপথ ৪ = গোদাবরী + কৃষ্ণা + কাকিনাড়া-পুদুচেরি খাল (১,০৭৮ কিমি); শুধু গোদাবরী নয়।" },
+      { "bn": "গোদাবরী ট্রাইব্যুনাল জল ভাগ করে দেয়নি; রাজ্যগুলির পুরোনো চুক্তিই বহাল রেখেছে।" }
+    ],
+    "memory": { "bn": "বাঁ তীর 'পূ-প্রা-ই-শ' (পূর্ণা, প্রাণহিতা, ইন্দ্রাবতী, শবরী); ডান তীর 'প্র-ম-মা' (প্রবরা, মঞ্জিরা, মানের)। '১৪৬৫-তে দক্ষিণ গঙ্গা'।" },
+    "quick": [
+      { "bn": "উৎস: ত্র্যম্বকেশ্বর, নাসিক (১,০৬৭ মি)" },
+      { "bn": "দৈর্ঘ্য ১,৪৬৫ কিমি; অববাহিকা দেশের ~৯.৫%" },
+      { "bn": "বৃহত্তম উপনদী: প্রাণহিতা" },
+      { "bn": "বদ্বীপ: রাজামুন্দ্রির পর" },
+      { "bn": "জাতীয় জলপথ ৪: ১,০৭৮ কিমি" }
+    ]
+  },
+  "links": {
+    "book": [
+      { "book": "geography", "chapter": "GEO-03", "section": "east_flowing" },
+      { "book": "geography", "chapter": "GEO-10", "section": "waterways_pipelines" }
+    ],
+    "facts": ["GK-GEO-005"]
+  },
+  "claims": [
+    { "id": "c01", "source": "s1", "page": "p. 23", "quote": "The Godavari is the largest Peninsular river system. It is also called the Dakshin Ganga. It rises in the Nasik district of Maharashtra and discharges its water into the Bay of Bengal." },
+    { "id": "c02", "source": "s2", "quote": "The river with second longest course within India, Godavari is often referred to as the Vriddh (Old) Ganga or the Dakshin (South) Ganga." },
+    { "id": "c03", "source": "s3", "quote": "The Godavari River rises from Trimbakeshwar in the Nashik district of Maharashtra about 80 km from the Arabian Sea at an elevation of 1,067 m. The total length of Godavari from its origin to outfall into the Bay of Bengal is 1,465 km." },
+    { "id": "c04", "source": "s1", "page": "p. 23", "quote": "It is 1,465 km long with a catchment area spreading over 3.13 lakh sq. km 49 per cent of this, lies in Maharashtra, 20 per cent in Madhya Pradesh and Chhattisgarh" },
+    { "id": "c05", "source": "s1", "page": "p. 24", "quote": "Pranhita, and the Manjra are its principal tributaries. The Godavari is subjected to heavy floods in its lower reaches to the south of Polavaram, where it forms a picturesque gorge. It is navigable only in the deltaic stretch. The river after Rajamundri splits into several branches forming a large delta." },
+    { "id": "c06", "source": "s3", "quote": "The delta of Godavari consists of a wide belt of river borne alluvium formed by deposits at the mouth of the river over the ages. The process of silting at the mouth of the river is still continuing and the delta is gradually extending into the sea." },
+    { "id": "c07", "source": "s3", "quote": "accounts for nearly 9.5% of the total geographical area of the country." },
+    { "id": "c08", "source": "s3", "quote": "Godavari basin faces flooding problem in its lower reaches. The coastal areas are cyclone-prone. The delta areas face drainage congestion due to flat topography. A large portion of Maharashtra falling (Marathwada) in the basin is drought prone." },
+    { "id": "c09", "source": "s1", "page": "p. 23", "quote": "The Penganga, the Indravati, the" },
+    { "id": "c10", "source": "s3", "quote": "The river Pranhita, conveying the combined waters of Penganga, the Wardha and Wainganga, which drain Nagpur and southern slopes of the Satpura ranges, falls into Godavari about 306 km. below its confluence with the Manjira. The waters of the Indravathi join the river Godavari 48 Km down stream. The last major tributary is the Sabari, which joins the Godavari, 100 km. up-stream of Rajahmundry. The largest tributary of the Godavari is the Pranhita with about 34.87% coverage of drainage area." },
+    { "id": "c11", "source": "s3", "quote": "The Pravara, Manjira and Maner are right bank tributaries covering about 16.14%, the Purna, Pranhita, Indravathi and Sabari are important left bank tributaries, covering nearly 59.7% of the total catchment area of the basin." },
+    { "id": "c12", "source": "s3", "quote": "During the pre-plan period, many storage and diversion projects were taken up in this basin. Important among these are the Godavari delta system, Nizm Sagar reservoir, Wilson dam, Nandu Madhmeshwar irrigation scheme (Godavari canal) and Pravara dam. Important projects completed duing the plan period are Kaddam, Purna, Pus, Bagh, Mula and Itiadoh, Srirama Sagar, Godavari barrage, Upper Penganga, Jaikwadi, Upper Wainganga, Upper Indravati, Upper Wardha" },
+    { "id": "c13", "source": "s3", "quote": "The major Hydro Power Stations in the basins are Upper Indravati, Upper Kolab, Balimela, Jayakwadi, Upper Sileru, Lower Sileru" },
+    { "id": "c14", "source": "s3", "quote": "The Godavari Water Disputes Tribunal has not allocated the flows among the basin States, but observed that the existing agreements between the basin States so far as they relate to the projects on the Godavari river and in the Godavari river basin, be carried out." },
+    { "id": "c15", "source": "s3", "quote": "Agreement Dated 2nd April, 1980 entered into between the states of Andhra Pradesh, Madhya Pradesh and Orissa on Polavaram Project" },
+    { "id": "c16", "source": "s4", "page": "p. 77", "quote": "Specified stretches of Godavari and Krishna rivers along with Kakinada Puducherry stretch of canals (1078 km) – N.W. No.4" },
+    { "id": "c17", "source": "s5", "page": "p. 81", "quote": "Specified streches of Godavari and Krishna rivers along with Kakinada Puducherry stretch of canals (1078 km)" },
+    { "id": "c18", "source": "s6", "page": "p. 52", "quote": "Along the East Coast, new reserves of natural gas have been discovered in the Krishna-Godavari basin." },
+    { "id": "c19", "source": "s7", "page": "p. 54", "quote": "New reserves have been located in the Krishna-Godavari and Kaveri basins." },
+    { "id": "c20", "source": "s6", "page": "p. 52", "quote": "The Godavari, Mahanadi, Son and Wardha valleys also contain coal deposits." },
+    { "id": "c21", "source": "s3", "quote": "The major urban Centers in the basin are Nagpur, Aurangabad, Nashik, Rajhmundry. Nashik and Aurangabad have large number of industries especially automobile." },
+    { "id": "c22", "source": "s8", "page": "p. 46", "quote": "Other areas of significance are the Mahanadi, the Godavari and the Krishna deltas." }
+  ],
+  "sources": [
+    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s2", "title": "India-WRIS Wiki: River Info", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_info", "accessed_at": "2026-12-22" },
+    { "id": "s3", "title": "India-WRIS Wiki: Godavari Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=godavari", "accessed_at": "2026-12-22" },
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s5", "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s6", "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s7", "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf", "accessed_at": "2026-12-22" },
+    { "id": "s8", "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf", "accessed_at": "2026-12-22" }
+  ],
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: the pre-Telangana state split ('rest in Andhra Pradesh') and WRIS basin state list, WRIS's self-contradictory basin-boundary sentence, and storage/utilisation figures." },
+  "bengali_review": { "status": "PENDING" }
+}

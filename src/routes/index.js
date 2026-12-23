@@ -16,6 +16,13 @@ router.use('/practice', require('./practice.routes'));
 router.use('/learn', require('./learn.routes'));
 router.use('/gk', require('./gk.routes'));
 router.use('/books', require('./books.routes'));
+router.use('/india', require('./india.routes'));
+// Same content on every system: compare this fingerprint between two servers (services/contentStatus.service.js).
+router.get('/content-status', async (req, res) => {
+  await require('../services/bookAdmin.service').ensureFresh().catch(() => {});
+  res.set('Cache-Control', 'no-store');
+  res.json(require('../services/contentStatus.service').contentStatus());
+});
 router.use('/admin/gk', require('./gkAdmin.routes'));
 router.use('/admin/books', require('./bookAdmin.routes'));
 router.use('/vocabulary', require('./vocabulary.routes'));

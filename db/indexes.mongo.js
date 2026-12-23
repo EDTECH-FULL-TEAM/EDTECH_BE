@@ -303,6 +303,10 @@ db.book_progress.createIndex({ user_id: 1, book: 1 }, { name: "uniq_user_book", 
 // English Book reading state, one document per student (docs/ENGLISH_LEARNING_ROADMAP.md).
 db.english_progress.createIndex({ user_id: 1 }, { name: "uniq_english_progress_user", unique: true });
 
+// --------------------------------------------------------- india_hub_progress
+// India Knowledge Hub: studied / bookmarked / last viewed, one document per student (docs/INDIA_KNOWLEDGE_HUB_ROADMAP.md).
+db.india_hub_progress.createIndex({ user_id: 1 }, { name: "uniq_india_hub_progress_user", unique: true });
+
 // --------------------------------------------------------- english_attempts / english_concept_states / english_mistakes
 // English Book quizzes (one per submitted quiz; the token hash stops double counting), spaced-revision state per
 // concept, and the mistake notebook.
