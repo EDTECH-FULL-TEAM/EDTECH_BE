@@ -12,6 +12,22 @@
     "bn": "সিন্ধু, গঙ্গা ও ব্রহ্মপুত্রের পলিতে গড়া বিশাল সমভূমি: কীভাবে তৈরি, মাপ, উত্তর থেকে দক্ষিণে ভাবর-তরাই-ভাঙর-খাদার, চার আঞ্চলিক ভাগ ও দোয়াব, জলবিভাজিকা, বদ্বীপ আর কৃষি।",
     "en": "The great alluvial plain of the Indus, Ganga and Brahmaputra: origin, size, Bhabar–Tarai–Bhangar–Khadar, four regional divisions and doabs, the water divide, deltas and farming."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wheat_fields_IN_Haryana.jpg/960px-Wheat_fields_IN_Haryana.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wheat_fields_IN_Haryana.jpg",
+      "alt": {
+        "bn": "ছবি: উত্তরের সমভূমিতে গমের খেত",
+        "en": "Photo: a wheat field on the northern plains"
+      },
+      "caption": {
+        "bn": "গমের খেত, হরিয়ানা।",
+        "en": "A wheat field in Haryana."
+      },
+      "credit": "Aman Rania",
+      "license": "CC0"
+    }
+  ],
   "tags": [
     "plains",
     "alluvium",
@@ -62,7 +78,7 @@
         },
         {
           "id": "length_width",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দৈর্ঘ্য ও প্রস্থ",
             "en": "Length and width"
@@ -77,7 +93,7 @@
         },
         {
           "id": "india_share",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ভারতে কতটা",
             "en": "How much lies in India"
@@ -107,7 +123,7 @@
         },
         {
           "id": "depth",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "পলির গভীরতা",
             "en": "Depth of alluvium"
@@ -147,7 +163,7 @@
       "items": [
         {
           "id": "three_zones",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "তিনটি বলয়",
             "en": "Three belts"
@@ -162,7 +178,7 @@
         },
         {
           "id": "bhabar",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভাবর",
             "en": "Bhabar"
@@ -177,7 +193,7 @@
         },
         {
           "id": "tarai",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "তরাই",
             "en": "Tarai"
@@ -192,7 +208,7 @@
         },
         {
           "id": "bhangar_khadar",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভাঙর ও খাদার",
             "en": "Bhangar and Khadar"
@@ -207,7 +223,7 @@
         },
         {
           "id": "kankar",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "কোনটি বেশি উর্বর",
             "en": "Which is more fertile"
@@ -365,7 +381,7 @@
         },
         {
           "id": "ganga_parts",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "উচ্চ, মধ্য ও নিম্ন গঙ্গা সমভূমির সীমা",
             "en": "Limits of the upper, middle and lower Ganga plain"
@@ -396,7 +412,7 @@
         },
         {
           "id": "dhubri",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ধুবড়িতে ব্রহ্মপুত্রের বাঁক",
             "en": "The Brahmaputra's turn at Dhubri"
@@ -466,7 +482,7 @@
         },
         {
           "id": "why_farming",
-          "level": 2,
+          "level": 1,
           "label": {
             "bn": "কৃষির উপযোগী কেন",
             "en": "Why good for farming"
@@ -782,7 +798,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT state lists for the Punjab-Haryana and Ganga plains left out."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT state lists for the Punjab-Haryana and Ganga plains left out. 2026-12-23 WBCS level audit: levels reset (Bhabar, Tarai, Bhangar and Khadar belts and the upper/middle/lower Ganga plain level 2; alluvium depth and the Dhubri turn level 3). WBCS asked and not added (no official quote): Bhur as undulating aeolian sand of the upper Ganga plain, Rohilkhand in northern Uttar Pradesh, western Tista as Terai, Chambal badlands as a named plain type."
   },
   "bengali_review": {
     "status": "PENDING"

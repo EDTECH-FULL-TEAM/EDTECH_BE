@@ -9,6 +9,22 @@
     "bn": "পলি, কৃষ্ণ, লোহিত-হলুদ, ল্যাটেরাইট, মরু ও বনজ মৃত্তিকা: কোথায় পাওয়া যায়, কীভাবে তৈরি, কোন পুষ্টি বেশি বা কম, আর কোন মাটিতে কোন ফসল ভালো হয়।",
     "en": "Alluvial, black, red-yellow, laterite, arid and forest soils: where they occur, how they form, their nutrients, and which crops suit them."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Laterite_stones_03.jpg/960px-Laterite_stones_03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Laterite_stones_03.jpg",
+      "alt": {
+        "bn": "ছবি: লাল ল্যাটেরাইট পাথুরে জমি",
+        "en": "Photo: red laterite rocky ground"
+      },
+      "caption": {
+        "bn": "লাল ল্যাটেরাইট শিলা ও মাটি।",
+        "en": "Red laterite rock and soil."
+      },
+      "credit": "Eloquenttheory",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["soil", "alluvial", "black_soil", "laterite", "bangar_khadar"],
   "groups": [
     {
@@ -19,15 +35,15 @@
           "label": { "bn": "মাটির উপাদান", "en": "What soil contains" },
           "value": { "bn": "জৈব (হিউমাস) ও অজৈব পদার্থ", "en": "Organic (humus) and inorganic materials" },
           "claims": ["c01"] },
-        { "id": "basis", "level": 2,
+        { "id": "basis", "level": 3,
           "label": { "bn": "শ্রেণিবিভাগের ভিত্তি", "en": "Basis of classification" },
           "value": { "bn": "মাটি গঠনের নিয়ামক, রং, গভীরতা, গঠন (টেক্সচার), বয়স এবং রাসায়নিক ও ভৌত ধর্ম", "en": "Soil-forming factors, colour, thickness, texture, age, chemical and physical properties" },
           "claims": ["c02"] },
-        { "id": "why_varied", "level": 2,
+        { "id": "why_varied", "level": 1,
           "label": { "bn": "এত রকম মাটি কেন", "en": "Why soils vary" },
           "value": { "bn": "ভারতের ভূপ্রকৃতি, ভূমিরূপ, জলবায়ু অঞ্চল ও উদ্ভিদের বৈচিত্র্য", "en": "Varied relief, landforms, climatic realms and vegetation" },
           "claims": ["c03"] },
-        { "id": "al_spread", "level": 1,
+        { "id": "al_spread", "level": 2,
           "label": { "bn": "সবচেয়ে বিস্তৃত মাটি", "en": "Most widespread soil" },
           "value": { "bn": "পলি মৃত্তিকা; গোটা উত্তরের সমভূমি এই মাটিতে গড়া, যা সিন্ধু, গঙ্গা ও ব্রহ্মপুত্র নদীতন্ত্র বয়ে এনেছে", "en": "Alluvial; the whole northern plain, laid by the Indus, Ganga and Brahmaputra systems" },
           "claims": ["c04"] },
@@ -35,7 +51,7 @@
           "label": { "bn": "সরু করিডর ধরে বিস্তার", "en": "Extension through a narrow corridor" },
           "value": { "bn": "রাজস্থান ও গুজরাত", "en": "Rajasthan and Gujarat" },
           "claims": ["c04"] },
-        { "id": "al_deltas", "level": 2,
+        { "id": "al_deltas", "level": 3,
           "label": { "bn": "পূর্ব উপকূলের কোন বদ্বীপে পলি মৃত্তিকা", "en": "East-coast deltas with alluvium" },
           "value": { "bn": "মহানদী, গোদাবরী, কৃষ্ণা ও কাবেরী", "en": "Mahanadi, Godavari, Krishna and Kaveri" },
           "claims": ["c04"] },
@@ -43,7 +59,7 @@
           "label": { "bn": "কণার আকার", "en": "Particle size" },
           "value": { "bn": "বালি, পলি ও কাদা মিশ্রিত; নদী উপত্যকার উজানে ঢালের ভাঙনের কাছে মাটি মোটা দানার, যেমন দুয়ার, চোস ও তরাইয়ের পাদদেশীয় সমভূমিতে", "en": "Sand, silt and clay; coarse near the break of slope, as in the Duars, Chos and Terai piedmont plains" },
           "claims": ["c05"] },
-        { "id": "bangar_khadar", "level": 1,
+        { "id": "bangar_khadar", "level": 2,
           "label": { "bn": "বয়স অনুযায়ী ভাগ", "en": "Division by age" },
           "value": { "bn": "পুরোনো পলি = ভাঙ্গার; নতুন পলি = খাদার", "en": "Old alluvium = Bangar; new alluvium = Khadar" },
           "claims": ["c06"] },
@@ -69,7 +85,7 @@
       "id": "black",
       "title": { "bn": "কৃষ্ণমৃত্তিকা", "en": "Black soil" },
       "items": [
-        { "id": "bl_names", "level": 1,
+        { "id": "bl_names", "level": 2,
           "label": { "bn": "অন্য নাম", "en": "Other names" },
           "value": { "bn": "রেগুর মাটি; তুলা চাষে আদর্শ বলে 'কৃষ্ণ তুলা মৃত্তিকা' (black cotton soil)", "en": "Regur; also black cotton soil, being ideal for cotton" },
           "claims": ["c08"] },
@@ -115,7 +131,7 @@
           "label": { "bn": "রং কেন লাল বা হলুদ", "en": "Why red or yellow" },
           "value": { "bn": "স্ফটিকময় ও রূপান্তরিত শিলায় লোহার বিস্তারে লাল; জলযুক্ত (হাইড্রেটেড) অবস্থায় হলুদ", "en": "Red from diffused iron; yellow when hydrated" },
           "claims": ["c11"] },
-        { "id": "lat_name", "level": 1,
+        { "id": "lat_name", "level": 2,
           "label": { "bn": "'ল্যাটেরাইট' নামের উৎস", "en": "Origin of the name 'laterite'" },
           "value": { "bn": "লাতিন শব্দ 'later', অর্থাৎ ইট", "en": "Latin 'later', meaning brick" },
           "claims": ["c12"] },
@@ -179,11 +195,11 @@
           "label": { "bn": "গম", "en": "Wheat" },
           "value": { "bn": "দুই প্রধান অঞ্চল: উত্তর-পশ্চিমের গঙ্গা-শতদ্রু সমভূমি ও দাক্ষিণাত্যের কৃষ্ণমৃত্তিকা অঞ্চল", "en": "Ganga-Satluj plains and the black soil region of the Deccan" },
           "claims": ["c17"] },
-        { "id": "sc_bajra_ragi", "level": 2,
+        { "id": "sc_bajra_ragi", "level": 3,
           "label": { "bn": "বাজরা ও রাগি", "en": "Bajra and ragi" },
           "value": { "bn": "বাজরা: বালুময় ও অগভীর কৃষ্ণমৃত্তিকা; রাগি: লাল, কালো, বালুময়, দোআঁশ ও অগভীর কৃষ্ণমৃত্তিকা", "en": "Bajra: sandy and shallow black; ragi: red, black, sandy, loamy and shallow black" },
           "claims": ["c18"] },
-        { "id": "sc_maize", "level": 2,
+        { "id": "sc_maize", "level": 3,
           "label": { "bn": "ভুট্টা", "en": "Maize" },
           "value": { "bn": "পুরোনো পলি মৃত্তিকা", "en": "Old alluvial soil" },
           "claims": ["c19"] },
@@ -195,7 +211,7 @@
           "label": { "bn": "পাট", "en": "Jute" },
           "value": { "bn": "প্লাবনভূমির সুনিষ্কাশিত উর্বর মাটি, যা প্রতি বছর নতুন হয়", "en": "Well-drained fertile flood-plain soils renewed every year" },
           "claims": ["c21"] },
-        { "id": "sc_cotton", "level": 1,
+        { "id": "sc_cotton", "level": 2,
           "label": { "bn": "তুলা", "en": "Cotton" },
           "value": { "bn": "দাক্ষিণাত্য মালভূমির কৃষ্ণ তুলা মৃত্তিকার শুষ্কতর অংশে", "en": "Drier parts of the black cotton soil of the Deccan plateau" },
           "claims": ["c22"] },
@@ -262,6 +278,6 @@
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess101.pdf, jess104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. jess101 PDF pages 1-6 have no text layer, so only printed pp. 7, 9 and 10 were quoted." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess101.pdf, jess104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. jess101 PDF pages 1-6 have no text layer, so only printed pp. 7, 9 and 10 were quoted. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (10 level changes; L1/L2/L3 8/24/9 -> 4/24/13); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

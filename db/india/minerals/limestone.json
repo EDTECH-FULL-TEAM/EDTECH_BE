@@ -9,6 +9,22 @@
     "bn": "সিমেন্ট শিল্পের মূল কাঁচামাল চুনাপাথর: কী দিয়ে তৈরি, ব্লাস্ট ফার্নেসে কেন লাগে, কোন বলয়ে মেলে, সিমেন্ট শিল্পের অবস্থান, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
     "en": "Limestone, the basic raw material of cement: what it is made of, why blast furnaces need it, where it occurs, the cement industry, and dated reserve and production figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Limestone_varities.jpg/960px-Limestone_varities.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Limestone_varities.jpg",
+      "alt": {
+        "bn": "ছবি: বিভিন্ন ধরনের চুনাপাথরের নমুনা",
+        "en": "Photo: samples of different kinds of limestone"
+      },
+      "caption": {
+        "bn": "বিভিন্ন ধরনের চুনাপাথরের নমুনা।",
+        "en": "Samples of different kinds of limestone."
+      },
+      "credit": "ANBARASU THIRAVIYAM",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["non_metallic", "cement", "sedimentary", "rajasthan", "karnataka"],
   "groups": [
     {
@@ -34,7 +50,7 @@
           "claims": ["c03"]
         },
         {
-          "id": "single_mineral", "level": 2,
+          "id": "single_mineral", "level": 3,
           "label": { "bn": "একটিমাত্র খনিজের শিলা", "en": "A one-mineral rock" },
           "value": { "bn": "বেশিরভাগ শিলায় নানা খনিজ মেশানো থাকে, কিন্তু চুনাপাথরের মতো কিছু শিলা একটিমাত্র খনিজে তৈরি", "en": "Most rocks mix several minerals, but some, such as limestone, consist of a single mineral" },
           "claims": ["c04"]
@@ -76,7 +92,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "blast_furnace", "level": 1,
+          "id": "blast_furnace", "level": 2,
           "label": { "bn": "লোহা গলানোয়", "en": "In smelting iron" },
           "value": { "bn": "ব্লাস্ট ফার্নেসে লোহা আকরিক গলাতে অপরিহার্য", "en": "Essential for smelting iron ore in the blast furnace" },
           "claims": ["c02"]
@@ -112,7 +128,7 @@
           "claims": ["c13"]
         },
         {
-          "id": "first_cement", "level": 2,
+          "id": "first_cement", "level": 3,
           "label": { "bn": "প্রথম সিমেন্ট কারখানা", "en": "First cement plant" },
           "value": { "bn": "চেন্নাই, ১৯০৪; স্বাধীনতার পর শিল্পের প্রসার", "en": "Chennai, 1904; the industry expanded after Independence" },
           "claims": ["c14"]
@@ -171,7 +187,7 @@
       },
       "items": [
         {
-          "id": "reserves", "level": 2,
+          "id": "reserves", "level": 3,
           "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
           "value": { "bn": "২,২৭,৫৮৯ মিলিয়ন টন (০১.০৪.২০২০ অনুযায়ী)", "en": "2,27,589 million tonnes (as on 01.04.2020)" },
           "claims": ["c19"],
@@ -192,7 +208,7 @@
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "production", "level": 2,
+          "id": "production", "level": 3,
           "label": { "bn": "উৎপাদন", "en": "Production" },
           "value": { "bn": "৪৫২ মিলিয়ন টন (২০২৩-২৪); এর ৯৭.৪৭% সিমেন্ট গ্রেড", "en": "452 million tonnes (2023-24), 97.47% of it cement grade" },
           "claims": ["c21", "c23"],
@@ -289,6 +305,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (5 level changes; L1/L2/L3 5/10/10 -> 4/7/14); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

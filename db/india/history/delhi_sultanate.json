@@ -1,0 +1,851 @@
+{
+  "id": "delhi_sultanate",
+  "section": "history",
+  "kind": "period",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "দিল্লি সুলতানি (১২০৬–১৫২৬)",
+    "en": "Delhi Sultanate (1206–1526)"
+  },
+  "summary": {
+    "bn": "১২০৬ সালে কুতুবউদ্দিন আইবকের হাতে শুরু, ১৫২৬-এর প্রথম পানিপথের যুদ্ধে ইব্রাহিম লোদির পতনে শেষ। পাঁচ বংশের (ইলবারি/দাস, খলজি, তুঘলক, সৈয়দ, লোদি) সুলতান, তাঁদের কাজ ও সন-তারিখ এক পাতায়।",
+    "en": "Delhi Sultanate from Qutbuddin Aibak (1206) to the fall of Ibrahim Lodi at Panipat (1526): the five dynasties, their rulers, deeds and dates."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Qutb_Minar_with_Neem_Tree.jpg/960px-Qutb_Minar_with_Neem_Tree.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_with_Neem_Tree.jpg",
+      "alt": {
+        "bn": "ছবি: নিম গাছের নিচ থেকে দেখা কুতুব মিনার",
+        "en": "Photo: the Qutb Minar seen from below a neem tree"
+      },
+      "caption": {
+        "bn": "কুতুব মিনার, দিল্লি।",
+        "en": "The Qutb Minar, Delhi."
+      },
+      "credit": "Shikhers",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "medieval",
+    "sultanate",
+    "delhi"
+  ],
+  "groups": [
+    {
+      "id": "overview",
+      "title": {
+        "bn": "সুলতানির কাঠামো",
+        "en": "The sultanate at a glance"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১১৯১-এর তরাইনের প্রথম যুদ্ধ, তারপর দাস, খলজি, তুঘলক, সৈয়দ ও লোদি বংশের সময়কাল।", "en": "Timeline: the first Battle of Tarain in 1191, then the periods of the Slave, Khalji, Tughlaq, Sayyid and Lodi dynasties." },
+        "caption": { "bn": "পাঁচ বংশ ও তাদের সময়, তারিখ অনুযায়ী।", "en": "The five dynasties and their years, in date order." },
+        "claims": ["c04", "c01", "c02", "c03"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১১৯১", "en": "1191" }, "label": { "bn": "তরাইনের প্রথম যুদ্ধ", "en": "First Battle of Tarain" }, "note": { "bn": "থানেশ্বরের যুদ্ধ নামেও পরিচিত", "en": "Also called the battle of Thaneswar" } },
+            { "when": { "bn": "১২০৬–১২৯০", "en": "1206-1290" }, "label": { "bn": "দাস বংশ", "en": "Slave dynasty" }, "mark": true },
+            { "when": { "bn": "১২৯০–১৩২০", "en": "1290-1320" }, "label": { "bn": "খলজি বংশ", "en": "Khalji dynasty" } },
+            { "when": { "bn": "১৩২০–১৪১৪", "en": "1320-1414" }, "label": { "bn": "তুঘলক বংশ", "en": "Tughlaq dynasty" } },
+            { "when": { "bn": "১৪১৪ থেকে", "en": "from 1414" }, "label": { "bn": "সৈয়দ বংশ", "en": "Sayyid dynasty" } },
+            { "when": { "bn": "১৪৫১–১৫২৬", "en": "1451-1526" }, "label": { "bn": "লোদি বংশ", "en": "Lodi dynasty" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "dynasties",
+          "level": 1,
+          "label": {
+            "bn": "পাঁচ বংশ ও সময়",
+            "en": "Five dynasties and their years"
+          },
+          "value": {
+            "bn": "দাস (১২০৬–১২৯০), খলজি (১২৯০–১৩২০), তুঘলক (১৩২০–১৪১৪), সৈয়দ (১৪১৪ থেকে), লোদি (১৪৫১–১৫২৬)",
+            "en": "Slave (1206-1290), Khalji (1290-1320), Tughlaq (1320-1414), Sayyid (from 1414), Lodi (1451-1526)"
+          },
+          "claims": [
+            "c01",
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "tarain",
+          "level": 2,
+          "label": {
+            "bn": "তরাইনের প্রথম যুদ্ধ",
+            "en": "First Battle of Tarain"
+          },
+          "value": {
+            "bn": "১১৯১ সাল (থানেশ্বরের যুদ্ধ নামেও পরিচিত)",
+            "en": "1191, also called the battle of Thaneswar"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "iqta",
+          "level": 2,
+          "label": {
+            "bn": "ইক্তা",
+            "en": "Iqta"
+          },
+          "value": {
+            "bn": "সুলতানি সাম্রাজ্য প্রদেশে ভাগ ছিল; প্রদেশের নাম ইক্তা",
+            "en": "The sultanate was divided into provinces called iqtas"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "barani",
+          "level": 2,
+          "label": {
+            "bn": "তারিখ-ই-ফিরোজশাহি",
+            "en": "Tarikh-i-Firoz Shahi"
+          },
+          "value": {
+            "bn": "লেখক জিয়াউদ্দিন বরনি; মিনহাজ-উস-সিরাজের রচনা তবকত-ই-নাসিরি",
+            "en": "By Ziauddin Barani; Minhaj-us-Siraj wrote the Tabqat-i-Nasiri"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "ibn_battuta",
+          "level": 2,
+          "label": {
+            "bn": "ইবন বতুতা",
+            "en": "Ibn Battuta"
+          },
+          "value": {
+            "bn": "চতুর্দশ শতকের মরক্কোর পর্যটক, ভারতে এসে বিবরণ লিখেছেন",
+            "en": "A fourteenth-century traveller from Morocco who left an account of India"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slave",
+      "title": {
+        "bn": "দাস বংশ (১২০৬–১২৯০)",
+        "en": "The Slave dynasty"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১২০৬-এ আইবকের শুরু থেকে ইলতুতমিশ, ১২৩৬-এ রাজিয়া এবং ১২৪৬ থেকে ১২৮৬ পর্যন্ত বলবনের শাসন।", "en": "Timeline of the Slave dynasty: Aibak from 1206, Iltutmish, Raziyya in 1236, and Balban’s rule from 1246 to 1286." },
+        "caption": { "bn": "দাস বংশের মূল সময়কাল।", "en": "Key periods of the Slave dynasty." },
+        "claims": ["c09", "c10", "c12", "c13", "c14", "c15"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১২০৬–১২১০", "en": "1206-1210" }, "label": { "bn": "কুতুবউদ্দিন আইবক", "en": "Qutb-ud-din Aibak" }, "note": { "bn": "বংশের প্রতিষ্ঠাতা", "en": "Founder" }, "mark": true },
+            { "when": { "bn": "১২১১–১২৩৬", "en": "1211-1236" }, "label": { "bn": "ইলতুতমিশ", "en": "Iltutmish" }, "note": { "bn": "কেন্দ্রীয়ভাবে নিয়োগ-বেতন-পরিচালিত সেনার কথা ভাবেন", "en": "Centrally recruited, paid and administered army" } },
+            { "when": { "bn": "১২৩৬", "en": "1236" }, "label": { "bn": "সুলতান রাজিয়া", "en": "Sultan Raziyya" }, "note": { "bn": "ইলতুতমিশের কন্যা", "en": "Daughter of Iltutmish" }, "mark": true },
+            { "when": { "bn": "১২৪৬–৬৬", "en": "1246-66" }, "label": { "bn": "বলবন: মন্ত্রী", "en": "Balban as chief minister" }, "note": { "bn": "২০ বছর", "en": "20 years" } },
+            { "when": { "bn": "১২৬৬–৮৬", "en": "1266-86" }, "label": { "bn": "বলবন: সুলতান", "en": "Balban as Sultan" }, "note": { "bn": "২০ বছর", "en": "20 years" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "aibak",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠাতা",
+            "en": "Founder"
+          },
+          "value": {
+            "bn": "কুতুবউদ্দিন আইবক (১২০৬–১২১০)",
+            "en": "Qutb-ud-din Aibak (1206-1210)"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "qutb_minar",
+          "level": 2,
+          "label": {
+            "bn": "কুতুব মিনার",
+            "en": "Qutb Minar"
+          },
+          "value": {
+            "bn": "ভিত গড়েন আইবক, শেষ করেন ইলতুতমিশ",
+            "en": "Foundation by Aibak, completed by Iltutmish"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "iltutmish",
+          "level": 2,
+          "label": {
+            "bn": "ইলতুতমিশ (১২১১–১২৩৬)",
+            "en": "Iltutmish (1211-1236)"
+          },
+          "value": {
+            "bn": "দিল্লির প্রথম তুর্কি শাসক যিনি কেন্দ্রীয়ভাবে নিয়োগ-বেতন-পরিচালিত সেনা গড়ার কথা ভাবেন",
+            "en": "First Turkish ruler of Delhi to organise a centrally recruited, paid and administered army"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "raziya",
+          "level": 2,
+          "label": {
+            "bn": "সুলতান রাজিয়া (১২৩৬)",
+            "en": "Sultan Raziyya (1236)"
+          },
+          "value": {
+            "bn": "ইলতুতমিশের কন্যা; ১২৩৬ সালে সুলতান হন",
+            "en": "Daughter of Iltutmish; became Sultan in 1236"
+          },
+          "claims": [
+            "c14"
+          ],
+          "note": {
+            "bn": "দাস বংশের সুলতানদের মধ্যে রাজিয়া ক্রীতদাস ছিলেন না, তিনি সুলতানের কন্যা।",
+            "en": "Among the Slave-dynasty sultans Raziyya was not a slave: she was the Sultan's daughter."
+          }
+        },
+        {
+          "id": "balban",
+          "level": 2,
+          "label": {
+            "bn": "বলবন",
+            "en": "Balban"
+          },
+          "value": {
+            "bn": "প্রায় চল্লিশ বছর দিল্লির প্রকৃত শাসক: ২০ বছর মন্ত্রী (১২৪৬–৬৬), ২০ বছর সুলতান (১২৬৬–৮৬)",
+            "en": "De facto ruler for forty years: 20 as chief minister (1246-66), 20 as Sultan (1266-86)"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "kaiqubad",
+          "level": 3,
+          "label": {
+            "bn": "দাস বংশের শেষ সুলতান",
+            "en": "Last Slave-dynasty ruler"
+          },
+          "value": {
+            "bn": "কাইকুবাদ; জালালউদ্দিন ফিরোজ খলজি তাঁকে হত্যা করেন",
+            "en": "Kaiqubad, murdered in a coup by Jalaluddin Firuz Khilji"
+          },
+          "claims": [
+            "c16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalji",
+      "title": {
+        "bn": "খলজি বংশ (১২৯০–১৩২০)",
+        "en": "The Khalji dynasty"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১২৯০-এ জালালউদ্দিন, ১২৯৬-এ আলাউদ্দিন এবং ১৩০৬–০৭ ও ১৩০৯-এ মালিক কাফুরের অভিযান।", "en": "Timeline of the Khaljis: Jalaluddin in 1290, Alauddin in 1296, and Malik Kafur’s campaigns of 1306-07 and 1309." },
+        "caption": { "bn": "খলজি বংশের মূল সাল।", "en": "Key years of the Khalji dynasty." },
+        "claims": ["c17", "c18", "c21", "c22"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১২৯০–১২৯৬", "en": "1290-1296" }, "label": { "bn": "জালালউদ্দিন খলজি", "en": "Jalaluddin Khilji" }, "note": { "bn": "সিংহাসনে বসার সময় বয়স ছিল সত্তর", "en": "Seventy when he took the throne" }, "mark": true },
+            { "when": { "bn": "১২৯৬–১৩১৬", "en": "1296-1316" }, "label": { "bn": "আলাউদ্দিন খলজি", "en": "Alauddin Khilji" }, "note": { "bn": "জালালউদ্দিনের ভাইপো ও জামাতা", "en": "Nephew and son-in-law of Jalaluddin" }, "mark": true },
+            { "when": { "bn": "১৩০৬–০৭", "en": "1306-07" }, "label": { "bn": "মালিক কাফুরের দেবগিরি অভিযান", "en": "Malik Kafur against Devagiri" }, "note": { "bn": "রামচন্দ্রদেবের বিরুদ্ধে", "en": "Against Ramachandradeva" } },
+            { "when": { "bn": "১৩০৯", "en": "1309" }, "label": { "bn": "ওয়ারাঙ্গল অভিযান", "en": "Warangal campaign" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "jalaluddin",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠাতা",
+            "en": "Founder"
+          },
+          "value": {
+            "bn": "জালালউদ্দিন খলজি (১২৯০–১২৯৬); সিংহাসনে বসার সময় বয়স ছিল সত্তর",
+            "en": "Jalaluddin Khilji (1290-1296), seventy when he took the throne"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "alauddin",
+          "level": 1,
+          "label": {
+            "bn": "আলাউদ্দিন খলজি (১২৯৬–১৩১৬)",
+            "en": "Alauddin Khilji (1296-1316)"
+          },
+          "value": {
+            "bn": "জালালউদ্দিনের ভাইপো ও জামাতা",
+            "en": "Nephew and son-in-law of Jalaluddin"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "market",
+          "level": 2,
+          "label": {
+            "bn": "বাজার নিয়ন্ত্রণ",
+            "en": "Market regulations"
+          },
+          "value": {
+            "bn": "বড় সেনা রেখে সৈনিকদের স্বচ্ছন্দ জীবনের জন্য আলাউদ্দিনের বাজার-বিধি",
+            "en": "Introduced so a large army could live comfortably"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "salary",
+          "level": 2,
+          "label": {
+            "bn": "সৈনিকের বেতন",
+            "en": "Soldiers' salary"
+          },
+          "value": {
+            "bn": "পদ-অনুযায়ী বেতন-ব্যবস্থা",
+            "en": "A salary system graded by category of soldier"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "malik_kafur",
+          "level": 2,
+          "label": {
+            "bn": "মালিক কাফুর",
+            "en": "Malik Kafur"
+          },
+          "value": {
+            "bn": "১৩০৬–০৭ সালে দেবগিরির রামচন্দ্রদেবের বিরুদ্ধে প্রেরিত; ১৩০৯-এ ওয়ারাঙ্গলে অভিযান",
+            "en": "Sent against Ramachandradeva of Devagiri in 1306-07; Warangal campaign 1309"
+          },
+          "claims": [
+            "c21",
+            "c22"
+          ]
+        },
+        {
+          "id": "mongols",
+          "level": 3,
+          "label": {
+            "bn": "মোঙ্গল আক্রমণ",
+            "en": "Mongol invasions"
+          },
+          "value": {
+            "bn": "আলাউদ্দিনকে ছয়বারের বেশি মোঙ্গল আক্রমণ সামলাতে হয়",
+            "en": "Alauddin faced more than six Mongol invasions"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "khusrau",
+          "level": 2,
+          "label": {
+            "bn": "আমীর খুসরো",
+            "en": "Amir Khusrau"
+          },
+          "value": {
+            "bn": "রণথম্ভোর অভিযানে আলাউদ্দিনের সঙ্গী কবি; দুর্গের বর্ণনা দিয়েছেন",
+            "en": "The poet who went with Alauddin to Ranthambhor and described the fort"
+          },
+          "claims": [
+            "c24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tughlaq",
+      "title": {
+        "bn": "তুঘলক বংশ (১৩২০–১৪১৪)",
+        "en": "The Tughlaq dynasty"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৩২০-এ গিয়াসুদ্দিন তুঘলক, ১৩২৭-এ রাজধানী স্থানান্তর, ফিরোজ শাহের শাসন (১৩৫১–১৩৮৮) এবং ১৩৯৮-এ তৈমুরের দিল্লি দখল।", "en": "Timeline of the Tughlaqs: Ghiyasuddin in 1320, the transfer of the capital in 1327, Firoz Shah’s reign (1351-1388) and Timur’s capture of Delhi in 1398." },
+        "caption": { "bn": "তুঘলক বংশের মূল সাল।", "en": "Key years of the Tughlaq dynasty." },
+        "claims": ["c25", "c26", "c28", "c29", "c30"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৩২০", "en": "1320" }, "label": { "bn": "গিয়াসুদ্দিন তুঘলক", "en": "Ghiyasuddin Tughlaq" }, "note": { "bn": "গাজি মালিক এই নামে সিংহাসনে", "en": "Gazi Malik took the throne under this name" }, "mark": true },
+            { "when": { "bn": "১৩২৭", "en": "1327" }, "label": { "bn": "রাজধানী স্থানান্তর", "en": "Transfer of the capital" }, "note": { "bn": "মুহম্মদ বিন তুঘলক দিল্লি থেকে দৌলতাবাদে (দেবগিরি) সরান", "en": "Muhammad bin Tughlaq moved it from Delhi to Daulatabad (Devagiri)" }, "mark": true },
+            { "when": { "bn": "১৩৫১–১৩৮৮", "en": "1351-1388" }, "label": { "bn": "ফিরোজ শাহ তুঘলক", "en": "Firoz Shah Tughlaq" }, "note": { "bn": "নতুন শহর গড়ায় আগ্রহী", "en": "Passionate about founding new cities" } },
+            { "when": { "bn": "১৩৯৮", "en": "1398" }, "label": { "bn": "তৈমুরের দিল্লি দখল", "en": "Timur captures Delhi" }, "note": { "bn": "সুলতানির কেন্দ্রীয় শক্তি মারাত্মক দুর্বল", "en": "Central authority fatally weakened" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "ghiyasuddin",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠাতা",
+            "en": "Founder"
+          },
+          "value": {
+            "bn": "গাজি মালিক, ১৩২০ সালে গিয়াসুদ্দিন তুঘলক নামে সিংহাসনে",
+            "en": "Gazi Malik, who took the throne as Ghiyasuddin Tughlaq in 1320"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "capital",
+          "level": 2,
+          "label": {
+            "bn": "রাজধানী স্থানান্তর (১৩২৭)",
+            "en": "Transfer of the capital (1327)"
+          },
+          "value": {
+            "bn": "মুহম্মদ বিন তুঘলক রাজধানী দিল্লি থেকে দৌলতাবাদে (দেবগিরি) সরান",
+            "en": "Muhammad bin Tughlaq moved it from Delhi to Daulatabad (Devagiri)"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "token",
+          "level": 2,
+          "label": {
+            "bn": "প্রতীকী মুদ্রা",
+            "en": "Token currency"
+          },
+          "value": {
+            "bn": "মুহম্মদ বিন তুঘলক সোনা-রুপোর পাশে প্রতীকী মুদ্রা চালান",
+            "en": "Muhammad bin Tughlaq experimented with token currency besides gold and silver"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "firoz",
+          "level": 2,
+          "label": {
+            "bn": "ফিরোজ শাহ তুঘলক (১৩৫১–১৩৮৮)",
+            "en": "Firoz Shah Tughlaq (1351-1388)"
+          },
+          "value": {
+            "bn": "মুহম্মদের জ্ঞাতিভাই; নতুন শহর গড়া ও পুরনো শহরের নাম বদলানোয় আগ্রহী",
+            "en": "Cousin of Muhammad; passionate about founding new cities"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "timur",
+          "level": 2,
+          "label": {
+            "bn": "তৈমুরের দিল্লি দখল (১৩৯৮)",
+            "en": "Timur captures Delhi (1398)"
+          },
+          "value": {
+            "bn": "তৈমুরের আক্রমণে সুলতানির কেন্দ্রীয় শক্তি মারাত্মক দুর্বল হয়",
+            "en": "Delhi's central authority was fatally weakened"
+          },
+          "claims": [
+            "c30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "title": {
+        "bn": "সৈয়দ ও লোদি বংশ",
+        "en": "Sayyid and Lodi dynasties"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৪১৪-য় সৈয়দ বংশের শুরু, ১৪৫১-য় বহলুল লোদি, ১৫১৭ থেকে ইব্রাহিম লোদি এবং ১৫২৬-এর প্রথম পানিপথ।", "en": "Timeline: the Sayyid dynasty from 1414, Bahlul Lodi from 1451, Ibrahim Lodi from 1517 and the First Battle of Panipat in 1526." },
+        "caption": { "bn": "সৈয়দ ও লোদি বংশ, তারিখ অনুযায়ী।", "en": "The Sayyids and Lodis, in date order." },
+        "claims": ["c31", "c32", "c33", "c34", "c35"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৪১৪", "en": "1414" }, "label": { "bn": "খিজির খান", "en": "Khizr Khan" }, "note": { "bn": "সৈয়দ বংশের প্রতিষ্ঠাতা", "en": "Founder of the Sayyid dynasty" } },
+            { "when": { "bn": "১৪৫১–১৪৮৯", "en": "1451-1489" }, "label": { "bn": "বহলুল লোদি", "en": "Bahlul Lodi" }, "note": { "bn": "লোদি বংশের প্রতিষ্ঠাতা", "en": "Founder of the Lodi dynasty" }, "mark": true },
+            { "when": { "bn": "১৫১৭–১৫২৬", "en": "1517-1526" }, "label": { "bn": "ইব্রাহিম লোদি", "en": "Ibrahim Lodi" }, "note": { "bn": "শেষ সুলতান", "en": "The last Sultan" } },
+            { "when": { "bn": "১৫২৬", "en": "1526" }, "label": { "bn": "প্রথম পানিপথের যুদ্ধ", "en": "First Battle of Panipat" }, "note": { "bn": "বাবর ইব্রাহিম লোদিকে পরাজিত ও নিহত করেন; মুঘল শাসনের শুরু", "en": "Babur defeated and killed Ibrahim Lodi; Mughal rule began" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "khizr",
+          "level": 1,
+          "label": {
+            "bn": "সৈয়দ বংশের প্রতিষ্ঠাতা",
+            "en": "Founder of the Sayyid dynasty"
+          },
+          "value": {
+            "bn": "খিজির খান, ১৪১৪ সালে (পাঞ্জাবের শাসক ছিলেন)",
+            "en": "Khizr Khan, viceroy of Punjab, 1414"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "bahlul",
+          "level": 1,
+          "label": {
+            "bn": "লোদি বংশের প্রতিষ্ঠাতা",
+            "en": "Founder of the Lodi dynasty"
+          },
+          "value": {
+            "bn": "বহলুল লোদি (১৪৫১–১৪৮৯)",
+            "en": "Bahlul Lodi (1451-1489)"
+          },
+          "claims": [
+            "c32",
+            "c33"
+          ]
+        },
+        {
+          "id": "ibrahim",
+          "level": 1,
+          "label": {
+            "bn": "শেষ সুলতান",
+            "en": "The last Sultan"
+          },
+          "value": {
+            "bn": "ইব্রাহিম লোদি (১৫১৭–১৫২৬), সিকন্দর লোদির পুত্র",
+            "en": "Ibrahim Lodi (1517-1526), son of Sikandar Lodi"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "panipat",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম পানিপথের যুদ্ধ (১৫২৬)",
+            "en": "First Battle of Panipat (1526)"
+          },
+          "value": {
+            "bn": "বাবর ইব্রাহিম লোদিকে পরাজিত ও নিহত করেন; লোদি বংশের অবসান, মুঘল শাসনের শুরু",
+            "en": "Babur defeated and killed Ibrahim Lodi; Mughal rule began"
+          },
+          "claims": [
+            "c35"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "দাস বংশের সুলতানদের মধ্যে রাজিয়া ক্রীতদাস নন, সুলতানের কন্যা।",
+        "en": "Raziyya was a sultan's daughter, not a slave."
+      },
+      {
+        "bn": "কুতুব মিনারের ভিত আইবকের, শেষ করেন ইলতুতমিশ।",
+        "en": "Qutb Minar: begun by Aibak, completed by Iltutmish."
+      },
+      {
+        "bn": "রাজধানী দৌলতাবাদে সরানো মুহম্মদ বিন তুঘলকের কাজ (১৩২৭), ফিরোজের নয়।",
+        "en": "The Daulatabad move was Muhammad bin Tughlaq (1327), not Firoz."
+      }
+    ],
+    "memory": {
+      "bn": "দাস-খলজি-তুঘলক-সৈয়দ-লোদি: ১২০৬, ১২৯০, ১৩২০, ১৪১৪, ১৪৫১।",
+      "en": "Slave-Khalji-Tughlaq-Sayyid-Lodi: 1206, 1290, 1320, 1414, 1451."
+    },
+    "quick": [
+      {
+        "bn": "সুলতানির শুরু ১২০৬, শেষ ১৫২৬।",
+        "en": "Starts 1206, ends 1526."
+      },
+      {
+        "bn": "তৈমুরের আক্রমণ ১৩৯৮।",
+        "en": "Timur's invasion 1398."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-10"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "sultanate"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s4",
+      "quote": "The slave dynasty (1206-1290) 21. The khilji (khalji) dynasty (1290 – 1320) 22. The tughlaq dynasty (1320 – 1414)"
+    },
+    {
+      "id": "c02",
+      "source": "s4",
+      "quote": "Lodi Dynasty (1451-1526)"
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "founded the Sayyid dynasty in 1414"
+    },
+    {
+      "id": "c04",
+      "source": "s6",
+      "quote": "First Battle of Tarain or Thaneswar 1191"
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "Delhi Sultanate was divided into smaller units called provinces (Iqta)."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Minhaj-us-Siraj– Tabqat-i-Nasiri Ziauddin Barani – Tarikh-i-Firoz Shahi"
+    },
+    {
+      "id": "c07",
+      "source": "s5",
+      "quote": "Ibn Battuta, a fourteenth-century traveller from Morocco, Africa,"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "Ibn Battuta who travelled widely all over India has left a very interesting account"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Qutb-ud-din Aibak was the founder of the Slave/Mamluk dynasty."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Qutbuddin Aybak 1206 –1210"
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "quote": "Its foundation was laid by Qutubuddin Aibak but it was completed by Iltutmish."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Iltutmish (1211 – 1236) Iltutmish was one of the able kings of Delhi Sultanate."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Iltutmish was the first Turkish ruler of Delhi who thought of organizing the king’s army i.e., an army centrally recruited, centrally paid and centrally administered."
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "In 1236 Sultan Iltutmish’s daughter, Raziyya, became Sultan."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Thus Balban was de facto ruler of Delhi for forty years, 20 years as the chief minister (1246-1266) of Nasiruddin and 20 years (1266-1286) as Sultan."
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Jalaluddin Firuz Khilji led a coup and murdered the 17 year old Mamluk successor Kaiqubad, the last ruler of Slave dynasty."
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Jalaluddin Khilji (1290-1296) Jalaluddin was an old man of seventy when he occupied the throne."
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "Alauddin Khilji (1296 – 1316) Alauddin was the nephew and son-in-law of Jalaluddin."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "It was with the intention of maintaining a large army and to make the soldiers lead a relatively comfortable life Alauddin introduced his famous market regulations."
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "Alauddin with the help of the sagacious advisers evolved a salary system in conformity with comfortable standard of living of the various grades and categories of soldiers."
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "In 1306 – 1307 he sent Malik Kafur to chastise Raja Ramachandradeva of Devagiri for withholding tribute."
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Again in 1309 Malik Kafur launched his campaign against Warangal"
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Alauddin Khilji had to face more than six Mongol invasions."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "The famous poet, Amir Khusrau, who went along with Alauddin, has given a graphic description of the fort"
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "Gazi Malik, the governor of Dipalpur, killed the Sultan Kushrau Shah and ascended the throne of Delhi under the title of Ghiyasuddin Thughlaq in 1320."
+    },
+    {
+      "id": "c26",
+      "source": "s3",
+      "quote": "3.1 Transfer of the Capital (1327) The most controversial step which Muhmmad Bin Tuglaq under took soon after his accession was the transfer of the capital from Delhi to Daulatabad (Devagiri)."
+    },
+    {
+      "id": "c27",
+      "source": "s4",
+      "quote": "Muhammad Bin Tughlaq experimented Token currency besides Gold and Silver Coins."
+    },
+    {
+      "id": "c28",
+      "source": "s3",
+      "quote": "Firoz Shah Tughlaq (1351 – 1388) Muhammad Bin Tughlaq was succeeded by his cousin Firoz Tughlaq"
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "Firoz Shah had great passion for building new cities and renaming the old ones with new names."
+    },
+    {
+      "id": "c30",
+      "source": "s4",
+      "quote": "The central authority of the Delhi sultanate had been fatally weakened by the invasion of the Turkish conqueror Timur and his capture of Delhi in 1398."
+    },
+    {
+      "id": "c31",
+      "source": "s3",
+      "quote": "Khizr Khan Sayyid, the viceroy of Punjab, founded the Sayyid dynasty in 1414."
+    },
+    {
+      "id": "c32",
+      "source": "s4",
+      "quote": "Bahlul was the founder of the Lodi dynasty."
+    },
+    {
+      "id": "c33",
+      "source": "s4",
+      "quote": "2.1 Bahlul Lodi (1451 – 1489)"
+    },
+    {
+      "id": "c34",
+      "source": "s4",
+      "quote": "Ibrahim the son of Sikandar Lodi was the last king of the Lodi dynasty and of the Dellhi Sultanate."
+    },
+    {
+      "id": "c35",
+      "source": "s4",
+      "quote": "Babar defeated and killed Ibrahim Lodi in the first battle of Panipat (1526)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Slave Dynasty (1206-1290)",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-slave-dynasty-1206-1290/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Khilji (Khalji) Dynasty (1290-1320)",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-khilji-khalji-dynasty-1290-1320/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "The Tughlaq Dynasty (1320-1414)",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-tughlaq-dynasty-1320-1414/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Sayyid and Lodi Dynasties and Salient Features of the Delhi Sultanate",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-sayyid-and-lodi-dynasties-salient-features-of-the-delhi-sultanate/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Our Pasts II, Class VII, Chapter 3: The Delhi Sultans",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/gess103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Muslim Invasions on India (Arabs, Ghazni and Ghor)",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/muslim-invasions-on-india-arabs-ghazni-and-ghor/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "35/35 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out for want of a sourced quote: Chahalgani nobles, Balban's frontier policy, Alauddin's price controls by name, Amir Khusrau as \"Parrot of India\", Adina mosque, Ibn Battuta's ruler, Tarikh-i-Firoz Shahi on Balban."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

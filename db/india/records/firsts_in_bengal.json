@@ -1,0 +1,344 @@
+{
+  "id": "firsts_in_bengal",
+  "section": "records",
+  "kind": "topic",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পশ্চিমবঙ্গ ও কলকাতার প্রথম: মেট্রো ও রেল",
+    "en": "Firsts of West Bengal and Kolkata: metro and rail"
+  },
+  "summary": {
+    "bn": "ভারতের প্রথম মেট্রো (কলকাতা, ১৯৮৪), হাওড়া-হুগলি প্রথম রেল (১৮৫৪), প্রথম রাজধানী ও দুরন্ত এক্সপ্রেস ও আন্তর্জাতিক ট্রেনগুলির শুরু।",
+    "en": "India's first metro (Kolkata, 1984), the first train from Howrah to Hooghly (1854), and the first Rajdhani, Duronto and international trains."
+  },
+  "tags": [
+    "firsts",
+    "west_bengal",
+    "kolkata",
+    "metro",
+    "railways"
+  ],
+  "groups": [
+    {
+      "id": "metro",
+      "title": {
+        "bn": "কলকাতা মেট্রো",
+        "en": "Kolkata Metro"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯৪৯-এ কলকাতা মেট্রোর ভাবনা থেকে ১৯৬৯-এর প্রকল্প, ১৯৭২-এর অনুমোদন ও ভিত্তিপ্রস্তর, ১৯৮৪-র প্রথম পরিষেবা ও ১৯৯৫-এ গোটা প্রথম লাইন চালু।", "en": "Timeline of the Calcutta Metro: the idea in 1949, the project of 1969, sanction and foundation stone in 1972, first service in 1984 and the full first stretch in 1995." },
+        "caption": { "bn": "কলকাতা মেট্রোর পথচলা, তারিখ অনুযায়ী।", "en": "The making of the Calcutta Metro, in date order." },
+        "claims": ["c02", "c03", "c04", "c01", "c05", "c06"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৯৪৯", "en": "1949" }, "label": { "bn": "ভূগর্ভস্থ রেলের ভাবনা", "en": "The underground railway idea" }, "note": { "bn": "মুখ্যমন্ত্রী ডা. বি সি রায় প্রথম ভাবনা করেন", "en": "Chief Minister Dr B. C. Roy first conceived it" } },
+            { "when": { "bn": "১৯৬৯", "en": "1969" }, "label": { "bn": "মেট্রোপলিটান ট্রান্সপোর্ট প্রজেক্ট", "en": "Metropolitan Transport Project" }, "note": { "bn": "রেলওয়ের অধীনে গঠিত", "en": "Set up under Railways" } },
+            { "when": { "bn": "১ জুন ১৯৭২", "en": "1 June 1972" }, "label": { "bn": "কাজ অনুমোদিত", "en": "Work sanctioned" } },
+            { "when": { "bn": "২৯ ডিসেম্বর ১৯৭২", "en": "29 December 1972" }, "label": { "bn": "ভিত্তিপ্রস্তর", "en": "Foundation stone" }, "note": { "bn": "প্রধানমন্ত্রী ইন্দিরা গান্ধী স্থাপন করেন", "en": "Laid by Prime Minister Indira Gandhi" } },
+            { "when": { "bn": "২৪ অক্টোবর ১৯৮৪", "en": "24 October 1984" }, "label": { "bn": "প্রথম আংশিক বাণিজ্যিক পরিষেবা", "en": "First partial commercial service" }, "note": { "bn": "এসপ্ল্যানেড–নেতাজি ভবন, ৩.৪০ কিমি, পাঁচটি স্টেশন", "en": "Esplanade to Netaji Bhavan, 3.40 km, five stations" }, "mark": true },
+            { "when": { "bn": "১২ নভেম্বর ১৯৮৪", "en": "12 November 1984" }, "label": { "bn": "দমদম–বেলগাছিয়া", "en": "Dum Dum-Belgachia" }, "note": { "bn": "২.১৫ কিমি", "en": "2.15 km" } },
+            { "when": { "bn": "২৭ সেপ্টেম্বর ১৯৯৫", "en": "27 September 1995" }, "label": { "bn": "গোটা প্রথম লাইন চালু", "en": "Entire first stretch in service" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "metro_first",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম মেট্রো",
+            "en": "India's first metro"
+          },
+          "value": {
+            "bn": "কলকাতা মেট্রো: ভারতের প্রথম, এশিয়ার পঞ্চম; ২৪ অক্টোবর ১৯৮৪ এসপ্ল্যানেড-নেতাজি ভবন (৩.৪০ কিমি, পাঁচটি স্টেশন) আংশিক বাণিজ্যিক পরিষেবা",
+            "en": "Calcutta Metro: India's first and Asia's fifth; partial commercial service on 24 October 1984 between Esplanade and Netaji Bhavan (3.40 km, five stations)"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "metro_idea",
+          "level": 2,
+          "label": {
+            "bn": "ভাবনা থেকে অনুমোদন",
+            "en": "From idea to sanction"
+          },
+          "value": {
+            "bn": "১৯৪৯: মুখ্যমন্ত্রী ডা. বি সি রায় প্রথম ভূগর্ভস্থ রেলের ভাবনা করেন; ১৯৬৯: মেট্রোপলিটান ট্রান্সপোর্ট প্রজেক্ট (রেলওয়ে); ১ জুন ১৯৭২ কাজ অনুমোদিত; ২৯ ডিসেম্বর ১৯৭২ প্রধানমন্ত্রী ইন্দিরা গান্ধী ভিত্তিপ্রস্তর স্থাপন করেন",
+            "en": "1949: Chief Minister Dr B. C. Roy first conceived the idea of an underground railway; 1969: Metropolitan Transport Project (Railways) set up; work sanctioned 1 June 1972; foundation stone laid by Prime Minister Indira Gandhi on 29 December 1972"
+          },
+          "claims": [
+            "c02",
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "metro_phases",
+          "level": 3,
+          "label": {
+            "bn": "পরের ধাপ",
+            "en": "Later stages"
+          },
+          "value": {
+            "bn": "১২ নভেম্বর ১৯৮৪ দমদম-বেলগাছিয়া (২.১৫ কিমি); ২৭ সেপ্টেম্বর ১৯৯৫ গোটা প্রথম লাইন চালু",
+            "en": "12 November 1984 Dum Dum-Belgachia (2.15 km); 27 September 1995 the entire first stretch in service"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rail",
+      "title": {
+        "bn": "রেল"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৮৫৩-র মুম্বাই–থানে, ১৮৫৪-র হাওড়া–হুগলি, ১৯৬৯-এর রাজধানী এক্সপ্রেস, ২০০৮-এর মৈত্রী, ২০০৯-এর দুরন্ত ও ২০১৬-র বন্ধন এক্সপ্রেস।", "en": "Timeline: Mumbai-Thane in 1853, Howrah-Hooghly in 1854, the Rajdhani Express in 1969, Maitree in 2008, Duronto in 2009 and Bandhan Express in 2016." },
+        "caption": { "bn": "রেলের প্রথমগুলি, তারিখ অনুযায়ী।", "en": "Railway firsts, in date order." },
+        "claims": ["c08", "c07", "c09", "c12", "c10", "c13"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৮৫৩", "en": "1853" }, "label": { "bn": "ভারতের প্রথম ট্রেন", "en": "India’s first train" }, "note": { "bn": "মুম্বাই থেকে থানে, ৩৪ কিমি", "en": "Mumbai to Thane, 34 km" }, "mark": true },
+            { "when": { "bn": "১৫ আগস্ট ১৮৫৪", "en": "15 August 1854" }, "label": { "bn": "পশ্চিমবঙ্গের প্রথম রেল", "en": "First railway in West Bengal" }, "note": { "bn": "হাওড়া থেকে হুগলি, ২৪ মাইল", "en": "Howrah to Hooghly, 24 miles" }, "mark": true },
+            { "when": { "bn": "১৯৬৯", "en": "1969" }, "label": { "bn": "প্রথম রাজধানী এক্সপ্রেস", "en": "First Rajdhani Express" }, "note": { "bn": "হাওড়া–নতুন দিল্লি", "en": "Howrah-New Delhi" } },
+            { "when": { "bn": "১৪ এপ্রিল ২০০৮", "en": "14 April 2008" }, "label": { "bn": "মৈত্রী এক্সপ্রেসের প্রথম যাত্রা", "en": "Maitree Express first run" }, "note": { "bn": "কলকাতা–ঢাকা, গেদে হয়ে", "en": "Kolkata-Dhaka via Gede" } },
+            { "when": { "bn": "১৮ সেপ্টেম্বর ২০০৯", "en": "18 September 2009" }, "label": { "bn": "প্রথম দুরন্ত এক্সপ্রেস", "en": "First Duronto Express" }, "note": { "bn": "শিয়ালদহ–নতুন দিল্লি", "en": "Sealdah-New Delhi" } },
+            { "when": { "bn": "৯ নভেম্বর ২০১৬", "en": "9 November 2016" }, "label": { "bn": "বন্ধন এক্সপ্রেস", "en": "Bandhan Express" }, "note": { "bn": "কলকাতা–খুলনা; সবুজ সংকেত", "en": "Kolkata-Khulna; flagged off" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "rail_wb",
+          "level": 1,
+          "label": {
+            "bn": "পশ্চিমবঙ্গের প্রথম রেল",
+            "en": "First railway line in West Bengal"
+          },
+          "value": {
+            "bn": "১৫ আগস্ট ১৮৫৪: ইস্ট ইন্ডিয়ান রেলওয়ের প্রথম ট্রেন হাওড়া থেকে হুগলি, ২৪ মাইল; স্টপ বালি, শ্রীরামপুর, চন্দননগর",
+            "en": "15 August 1854: East Indian Railway's first train from Howrah to Hooghly, 24 miles; stops at Bally, Serampore and Chandannagore"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "rail_india",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের প্রথম ট্রেন",
+            "en": "India's first train"
+          },
+          "value": {
+            "bn": "১৮৫৩: মুম্বাই থেকে থানে, ৩৪ কিমি",
+            "en": "1853: Mumbai to Thane, 34 km"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "rajdhani",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম রাজধানী এক্সপ্রেস",
+            "en": "First Rajdhani Express"
+          },
+          "value": {
+            "bn": "১৯৬৯: হাওড়া-নতুন দিল্লি",
+            "en": "1969: Howrah-New Delhi"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "duronto",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম দুরন্ত এক্সপ্রেস",
+            "en": "First Duronto Express"
+          },
+          "value": {
+            "bn": "১৮ সেপ্টেম্বর ২০০৯: শিয়ালদহ-নতুন দিল্লি",
+            "en": "18 September 2009: Sealdah-New Delhi"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "dmu",
+          "level": 3,
+          "label": {
+            "bn": "ডিজেল মাল্টিপল ইউনিট",
+            "en": "Diesel Multiple Units"
+          },
+          "value": {
+            "bn": "পূর্ব রেল দেশে প্রথম ডিএমইউ পরিষেবা চালু করে",
+            "en": "Eastern Railway introduced Diesel Multiple Unit service for the first time in the country"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "maitree",
+          "level": 3,
+          "label": {
+            "bn": "আন্তর্জাতিক ট্রেন",
+            "en": "International trains"
+          },
+          "value": {
+            "bn": "মৈত্রী এক্সপ্রেস (কলকাতা-ঢাকা, গেদে হয়ে): প্রথম যাত্রা ১৪-০৪-২০০৮; বন্ধন এক্সপ্রেস (কলকাতা-খুলনা): ৯ নভেম্বর ২০১৬ সবুজ সংকেত",
+            "en": "Maitree Express (Kolkata-Dhaka via Gede): first run 14-04-2008; Bandhan Express (Kolkata-Khulna): flagged off 9 November 2016"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "ভারতের প্রথম ট্রেন মুম্বাই-থানে (১৮৫৩); পশ্চিমবঙ্গের প্রথম ট্রেন হাওড়া-হুগলি (১৮৫৪)।"
+      },
+      {
+        "bn": "কলকাতা মেট্রোর ভিত্তিপ্রস্তর ১৯৭২, চালু ১৯৮৪; দুটি সাল গুলিও না।"
+      }
+    ],
+    "memory": {
+      "bn": "মেট্রো: ৪৯ ভাবনা, ৬৯ প্রকল্প, ৭২ ভিত্তি, ৮৪ চালু, ৯৫ পুরো লাইন।"
+    },
+    "quick": [
+      {
+        "bn": "কলকাতা মেট্রো: ভারতের প্রথম, এশিয়ার পঞ্চম, ২৪ অক্টোবর ১৯৮৪"
+      },
+      {
+        "bn": "প্রথম রাজধানী এক্সপ্রেস: হাওড়া-দিল্লি, ১৯৬৯"
+      },
+      {
+        "bn": "পশ্চিমবঙ্গের প্রথম রেল: হাওড়া-হুগলি, ১৫ আগস্ট ১৮৫৪"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-IGK-015"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Calcutta Metro, India's first and Asia's fifth, became a reality on OCTOBER 24, 1984 with the commissioning of partial commercial service covering a distance of 3.40 km with five stations between Esplanade and Netaji Bhavan."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "It was Dr. B.C. Roy, the then Chief Minister of West Bengal, who for the first time conceived the idea in 1949 of building an Underground Railway for Kolkata"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "the Metropolitan Transport Project (Rlys) was set up in 1969."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "the work on this project was sanctioned on 1.6.72. The foundation stone of the project was laid by Smt. Indira Gandhi, the then Prime Minister of India, on December 29, 1972"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "This was quickly followed by commuter services on another 2.15 km stretch in the north between Dum Dum and Belgachia on NOVERMBER 12, 1984."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Services on the entire stretch of Metro were introduced from September 27, 1995"
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "On 15th August 1854, East Indian Railway (EIR)’s first train ran from Howrah to Hooghly, a distance of 24 miles. Regular services were introduced from that day, with stops at Bally, Serampore and Chandannagore."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "The first train steamed off from Mumbai to Thane in 1853, covering a distance of 34 km."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "Rajdhani Express was introduced for the first time on Indian Railways between Howrah and New Delhi over Eastern and Northern Railways in 1969."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The first Duronto Express on Indian Railways ran from Sealdah to New Delhi on 18-09-2009."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "Eastern Railway has also been the pioneer in introducing Diesel Multiple Units service for the first time in the country"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "which runs from Kolkata to Dhaka via Gede, made its first run on 14-04-2008."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "Bandhan Express\" which was flagged off on 9th November ,2016 from Kolkata to Khulna."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Kolkata Metro (Metro Railway, Kolkata)",
+      "publisher": "Metro Railway, Kolkata, Ministry of Railways",
+      "publisher_type": "OFFICIAL",
+      "url": "https://mtp.indianrailways.gov.in/ministry/about-us",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Eastern Railway: a brief profile",
+      "publisher": "Eastern Railway, Ministry of Railways",
+      "publisher_type": "OFFICIAL",
+      "url": "https://er.indianrailways.gov.in/ministry/about-us",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 13/13 with scripts/content/checkIndiaQuotes.py against the saved official pages. Left out for want of an allowed source: first newspaper of India (Hicky's Bengal Gazette, asked in WBCS 2023), first cotton mill at Ghusuri (WBCS 2023), first paper mill at Srirampur (WBCS 2023), first Indian Nobel laureate Tagore (nobelprize.org only), first jute mill. Covered from the WBCS papers: Kolkata Metro 1984 (2019), first railway line Howrah-Hooghly (2019), first railway of India Bombay-Thane (2017)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

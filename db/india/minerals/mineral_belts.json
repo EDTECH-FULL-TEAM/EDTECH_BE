@@ -9,6 +9,22 @@
     "bn": "ভারতে খনিজ কোথায় কেন বেশি — উপদ্বীপের প্রাচীন শিলা, পাললিক অববাহিকা, ম্যাঙ্গালুরু–কানপুর রেখা; উত্তর-পূর্ব মালভূমি, দক্ষিণ-পশ্চিম মালভূমি, উত্তর-পশ্চিম ও হিমালয় বলয়; লোহা-কয়লার নৈকট্য এবং রাজস্থান, মেঘালয় ও পশ্চিমবঙ্গের খনিজ।",
     "en": "Where India's minerals lie and why: old peninsular rocks, sedimentary basins, the Mangaluru–Kanpur line; the north-eastern, south-western, north-western and Himalayan belts; iron–coal proximity; and notes on Rajasthan, Meghalaya and West Bengal."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Jharia_coalfield%2C_Jharkhand.jpg/960px-Jharia_coalfield%2C_Jharkhand.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jharia_coalfield%2C_Jharkhand.jpg",
+      "alt": {
+        "bn": "ছবি: ঝরিয়া কয়লাক্ষেত্রের খনি",
+        "en": "Photo: a mine in the Jharia coalfield"
+      },
+      "caption": {
+        "bn": "ঝরিয়া কয়লাক্ষেত্র, ঝাড়খণ্ড।",
+        "en": "Jharia coalfield, Jharkhand."
+      },
+      "credit": "Rahuldcosta",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["minerals", "mineral_belts", "distribution", "chhotanagpur", "aravali", "west_bengal"],
   "groups": [
     {
@@ -64,7 +80,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "mangaluru_kanpur", "level": 2,
+          "id": "mangaluru_kanpur", "level": 3,
           "label": { "bn": "ম্যাঙ্গালুরু–কানপুর রেখা", "en": "Mangaluru–Kanpur line" },
           "value": { "bn": "প্রধান খনিজ সম্পদের বেশিরভাগ এই রেখার পূর্ব দিকে", "en": "Most major mineral resources lie east of this line" },
           "claims": ["c05"]
@@ -96,7 +112,7 @@
           "claims": ["c06", "c07", "c08", "c10", "c12"]
         },
         {
-          "id": "ne_plateau", "level": 1,
+          "id": "ne_plateau", "level": 2,
           "label": { "bn": "উত্তর-পূর্ব মালভূমি অঞ্চল: বিস্তার", "en": "North-Eastern Plateau: extent" },
           "value": { "bn": "ছোটনাগপুর (ঝাড়খণ্ড), ওড়িশা মালভূমি, পশ্চিমবঙ্গ ও ছত্তিশগড়ের কিছু অংশ", "en": "Chhotanagpur (Jharkhand), Odisha plateau, West Bengal and parts of Chhattisgarh" },
           "claims": ["c07"]
@@ -108,7 +124,7 @@
           "claims": ["c07"]
         },
         {
-          "id": "sw_plateau", "level": 1,
+          "id": "sw_plateau", "level": 2,
           "label": { "bn": "দক্ষিণ-পশ্চিম মালভূমি অঞ্চল", "en": "South-Western Plateau" },
           "value": { "bn": "কর্ণাটক, গোয়া, সংলগ্ন তামিলনাড়ু উচ্চভূমি ও কেরল; লৌহ ধাতু ও বক্সাইটে সমৃদ্ধ, উচ্চমানের লোহা আকরিক, ম্যাঙ্গানিজ ও চুনাপাথর", "en": "Karnataka, Goa, adjoining Tamil Nadu uplands and Kerala; rich in ferrous metals and bauxite, high-grade iron ore, manganese, limestone" },
           "claims": ["c08"]
@@ -120,19 +136,19 @@
           "claims": ["c08"]
         },
         {
-          "id": "sw_details", "level": 2,
+          "id": "sw_details", "level": 3,
           "label": { "bn": "দক্ষিণ-পশ্চিম: আরও কথা", "en": "South-west: more" },
           "value": { "bn": "উত্তর-পূর্ব বলয়ের মতো বৈচিত্র্য নেই; কেরলে মোনাজাইট ও থোরিয়াম, বক্সাইট কাদা; গোয়ায় লোহা আকরিক", "en": "Less diverse than the north-east; Kerala has monazite, thorium and bauxite clay; Goa has iron ore" },
           "claims": ["c09"]
         },
         {
-          "id": "nw_region", "level": 1,
+          "id": "nw_region", "level": 2,
           "label": { "bn": "উত্তর-পশ্চিম অঞ্চল", "en": "North-Western Region" },
           "value": { "bn": "রাজস্থানের আরাবল্লি বরাবর ও গুজরাতের অংশে; খনিজ ধারওয়ার শিলাতন্ত্রের সঙ্গে যুক্ত; প্রধান খনিজ তামা ও দস্তা", "en": "Along the Aravali in Rajasthan and part of Gujarat; Dharwar rocks; copper and zinc" },
           "claims": ["c10"]
         },
         {
-          "id": "nw_details", "level": 2,
+          "id": "nw_details", "level": 3,
           "label": { "bn": "উত্তর-পশ্চিম: আরও কথা", "en": "North-west: more" },
           "value": { "bn": "রাজস্থানে বেলেপাথর, গ্রানাইট, মার্বেলের মতো নির্মাণ-পাথর; জিপসাম ও ফুলার্স আর্থ; সিমেন্টের কাঁচামাল ডলোমাইট ও চুনাপাথর; গুজরাতে পেট্রোলিয়াম; গুজরাত ও রাজস্থানে লবণ", "en": "Building stones, gypsum, Fuller's earth, dolomite and limestone in Rajasthan; petroleum in Gujarat; salt in both" },
           "claims": ["c11"]
@@ -168,7 +184,7 @@
           "claims": ["c15"]
         },
         {
-          "id": "steel_cluster", "level": 3,
+          "id": "steel_cluster", "level": 2,
           "label": { "bn": "লোহা-ইস্পাত শিল্পের সর্বাধিক কেন্দ্রীভবন", "en": "Greatest cluster of steel plants" },
           "value": { "bn": "ছোটনাগপুর মালভূমি অঞ্চল — কম দামের লোহা আকরিক, কাছেই উচ্চমানের কাঁচামাল, সস্তা শ্রম ও দেশীয় বাজারের বড় সম্ভাবনা", "en": "Chhotanagpur plateau — cheap iron ore, nearby high-grade raw materials, cheap labour, large home market" },
           "claims": ["c16"]
@@ -192,7 +208,7 @@
       "title": { "bn": "কয়েকটি রাজ্যের খনিজ", "en": "Minerals of some states" },
       "items": [
         {
-          "id": "rajasthan", "level": 2,
+          "id": "rajasthan", "level": 3,
           "label": { "bn": "রাজস্থান (২০২৩-২৪)", "en": "Rajasthan (2023-24)" },
           "value": { "bn": "খনিজের প্রাচুর্য ও বৈচিত্র্যে সবচেয়ে ধনী রাজ্য; ২০২৩-২৪-এ ২২টি প্রধান খনিজ উৎপাদন; সিসা-দস্তা আকরিক, সেলেনাইট ও উলাস্টোনাইটের একমাত্র উৎপাদক", "en": "Richest state in availability and variety; 22 major minerals in 2023-24; sole producer of lead-zinc ores, selenite, wollastonite" },
           "claims": ["c19"],
@@ -205,13 +221,13 @@
           "claims": ["c20"]
         },
         {
-          "id": "makrana", "level": 1,
+          "id": "makrana", "level": 2,
           "label": { "bn": "মকরানা", "en": "Makrana" },
           "value": { "bn": "রাজস্থানের মার্বেল খননের বিশ্ববিখ্যাত কেন্দ্র", "en": "World-famous marble mining centre in Rajasthan" },
           "claims": ["c21"]
         },
         {
-          "id": "meghalaya", "level": 2,
+          "id": "meghalaya", "level": 3,
           "label": { "bn": "মেঘালয়", "en": "Meghalaya" },
           "value": { "bn": "বাণিজ্যিকভাবে তোলা প্রধান খনিজ কয়লা ও চুনাপাথর; কয়লা খাসি, জয়ন্তিয়া ও গারো পাহাড়ে; চুনাপাথর পশ্চিম গারো, পূর্ব ও পশ্চিম খাসি এবং জয়ন্তিয়া পাহাড়ে", "en": "Coal and limestone are mined; coal in Khasi, Jaintia and Garo Hills; limestone in West Garo, Khasi and Jaintia Hills" },
           "claims": ["c22"]
@@ -315,6 +331,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (10 level changes; L1/L2/L3 9/18/3 -> 5/18/7); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

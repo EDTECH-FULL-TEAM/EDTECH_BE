@@ -1,0 +1,413 @@
+{
+  "id": "election_commission",
+  "section": "constitution",
+  "kind": "body",
+  "order": 12,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "নির্বাচন কমিশন",
+    "en": "The Election Commission"
+  },
+  "summary": {
+    "bn": "অনুচ্ছেদ ৩২৪-এর অধীন নির্বাচন কমিশনের গঠন, নিয়োগ, অপসারণ, দায়িত্ব এবং ভোটাধিকার ও নির্বাচনী বিরোধ সংক্রান্ত অনুচ্ছেদ।",
+    "en": "Composition, appointment, removal and functions of the Election Commission under Article 324, and articles on suffrage and election disputes."
+  },
+  "tags": [
+    "election_commission"
+  ],
+  "groups": [
+    {
+      "id": "body",
+      "title": {
+        "bn": "আয়োগ ও এখতিয়ার (অনুচ্ছেদ ৩২৪)",
+        "en": "The Commission and its powers (Article 324)"
+      },
+      "items": [
+        {
+          "id": "a324",
+          "level": 1,
+          "label": {
+            "bn": "কী দায়িত্ব",
+            "en": "Functions"
+          },
+          "value": {
+            "bn": "সংসদ, রাজ্য আইনসভা এবং রাষ্ট্রপতি ও উপরাষ্ট্রপতি পদের সব নির্বাচনের ভোটার তালিকা তৈরি ও নির্বাচন পরিচালনার তত্ত্বাবধান, নির্দেশ ও নিয়ন্ত্রণ নির্বাচন কমিশনের হাতে",
+            "en": "Superintendence, direction and control of electoral rolls and all elections to Parliament, State Legislatures and the offices of President and Vice-President"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "a324_2",
+          "level": 1,
+          "label": {
+            "bn": "গঠন",
+            "en": "Composition"
+          },
+          "value": {
+            "bn": "মুখ্য নির্বাচন কমিশনার (CEC) এবং রাষ্ট্রপতি যত সংখ্যক অন্য নির্বাচন কমিশনার ঠিক করেন",
+            "en": "The Chief Election Commissioner and such number of other Election Commissioners as the President fixes"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "appoint",
+          "level": 1,
+          "label": {
+            "bn": "নিয়োগ",
+            "en": "Appointment"
+          },
+          "value": {
+            "bn": "সংসদের আইন সাপেক্ষে রাষ্ট্রপতি CEC ও অন্য কমিশনারদের নিয়োগ করেন",
+            "en": "The President appoints, subject to any law of Parliament"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "chair",
+          "level": 2,
+          "label": {
+            "bn": "সভাপতি",
+            "en": "Chairman"
+          },
+          "value": {
+            "bn": "অন্য কমিশনার থাকলে CEC কমিশনের সভাপতি (Chairman)",
+            "en": "The CEC acts as Chairman when other Commissioners are appointed"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "regional",
+          "level": 3,
+          "label": {
+            "bn": "আঞ্চলিক কমিশনার",
+            "en": "Regional Commissioners"
+          },
+          "value": {
+            "bn": "সাধারণ নির্বাচনের আগে কমিশনের পরামর্শে রাষ্ট্রপতি আঞ্চলিক কমিশনার নিয়োগ করতে পারেন",
+            "en": "Before a general election the President may appoint Regional Commissioners after consulting the Commission"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "remove_cec",
+          "level": 2,
+          "label": {
+            "bn": "CEC অপসারণ",
+            "en": "Removal of the CEC"
+          },
+          "value": {
+            "bn": "সুপ্রিম কোর্টের বিচারপতির মতোই একই পদ্ধতি ও কারণে; চাকরির শর্ত নিয়োগের পর তাঁর প্রতিকূলে বদলানো যায় না",
+            "en": "Only in the manner and on the grounds of a Supreme Court Judge"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "remove_ec",
+          "level": 3,
+          "label": {
+            "bn": "অন্য কমিশনার অপসারণ",
+            "en": "Removal of other Commissioners"
+          },
+          "value": {
+            "bn": "CEC-র সুপারিশ ছাড়া অন্য নির্বাচন কমিশনার বা আঞ্চলিক কমিশনারকে সরানো যায় না",
+            "en": "Only on the recommendation of the CEC"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "staff",
+          "level": 3,
+          "label": {
+            "bn": "কর্মী সরবরাহ",
+            "en": "Staff"
+          },
+          "value": {
+            "bn": "কমিশন অনুরোধ করলে রাষ্ট্রপতি বা রাজ্যপাল প্রয়োজনীয় কর্মী সরবরাহ করেন",
+            "en": "The President or Governor must make available staff when requested"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "oath",
+          "level": 3,
+          "label": {
+            "bn": "সংসদ সদস্যের শপথ",
+            "en": "Oath of candidates"
+          },
+          "value": {
+            "bn": "নির্বাচন কমিশন-অনুমোদিত ব্যক্তির সামনে প্রার্থী শপথ বা অঙ্গীকার করেন (অনুচ্ছেদ ৮৪)",
+            "en": "Candidates make an oath before a person authorised by the Election Commission (Art 84)"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elections",
+      "title": {
+        "bn": "নির্বাচন সংক্রান্ত অনুচ্ছেদ",
+        "en": "Election-related articles"
+      },
+      "items": [
+        {
+          "id": "a325",
+          "level": 2,
+          "label": {
+            "bn": "অনুচ্ছেদ ৩২৫",
+            "en": "Article 325"
+          },
+          "value": {
+            "bn": "প্রতিটি কেন্দ্রের জন্য একটিই সাধারণ ভোটার তালিকা; ধর্ম, জাতি, বর্ণ বা লিঙ্গের কারণে বাদ দেওয়া যায় না",
+            "en": "One general electoral roll for every constituency; no exclusion on grounds of religion, race, caste or sex"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "a326",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ৩২৬",
+            "en": "Article 326"
+          },
+          "value": {
+            "bn": "লোকসভা ও বিধানসভা নির্বাচন প্রাপ্তবয়স্কের ভোটাধিকারের ভিত্তিতে",
+            "en": "Elections to the House of the People and Assemblies are on adult suffrage"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "age18",
+          "level": 1,
+          "label": {
+            "bn": "ভোটের বয়স",
+            "en": "Voting age"
+          },
+          "value": {
+            "bn": "৬১তম সংশোধনী ১৯৮৮ ২১ বছর বদলে ১৮ বছর করে (কার্যকর ২৮-৩-১৯৮৯)",
+            "en": "The 61st Amendment, 1988 lowered it from 21 to 18 (w.e.f. 28-3-1989)"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "a329",
+          "level": 2,
+          "label": {
+            "bn": "অনুচ্ছেদ ৩২৯",
+            "en": "Article 329"
+          },
+          "value": {
+            "bn": "নির্বাচন নিয়ে আপত্তি শুধু নির্বাচনী আবেদনের (election petition) মাধ্যমেই করা যায়",
+            "en": "An election can be questioned only by an election petition"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "a71",
+          "level": 2,
+          "label": {
+            "bn": "রাষ্ট্রপতি নির্বাচন বিরোধ",
+            "en": "President's election disputes"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি বা উপরাষ্ট্রপতির নির্বাচন-বিরোধ সুপ্রিম কোর্ট মীমাংসা করে",
+            "en": "Decided by the Supreme Court"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "sec",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য নির্বাচন কমিশন",
+            "en": "State Election Commission"
+          },
+          "value": {
+            "bn": "পঞ্চায়েত নির্বাচনের জন্য রাজ্য নির্বাচন কমিশনার রাজ্যপাল নিয়োগ করেন (অনুচ্ছেদ ২৪৩ট); একই কমিশন পৌরসভা নির্বাচনও পরিচালনা করে (২৪৩যক)",
+            "en": "The State Election Commissioner, appointed by the Governor, conducts Panchayat elections (Art 243K) and Municipal elections (Art 243ZA)"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "নির্বাচন কমিশন গঠিত হয় রাষ্ট্রপতির দ্বারা (নিয়োগ); অনুচ্ছেদ ৩২৪।"
+      },
+      {
+        "bn": "অর্থ কমিশনের অনুচ্ছেদ ২৮০, নির্বাচন কমিশনের ৩২৪: গুলিয়ে ফেলো না।"
+      },
+      {
+        "bn": "ভোটের বয়স ১৮: ৬১তম সংশোধনী (১৯৮৮), অনুচ্ছেদ ৩২৬।"
+      },
+      {
+        "bn": "পঞ্চায়েত-পৌরসভা নির্বাচন করে রাজ্য নির্বাচন কমিশন, ভারতের নির্বাচন কমিশন নয়।"
+      }
+    ],
+    "memory": {
+      "bn": "৩২৪ = EC, ৩২৫ = এক ভোটার তালিকা, ৩২৬ = প্রাপ্তবয়স্ক ভোটাধিকার, ৩২৯ = আদালতের বাধা।"
+    },
+    "quick": [
+      {
+        "bn": "নির্বাচন কমিশন: অনুচ্ছেদ ৩২৪"
+      },
+      {
+        "bn": "CEC অপসারণ: সুপ্রিম কোর্টের বিচারপতির মতো"
+      },
+      {
+        "bn": "ভোটের বয়স: ১৮ (৬১তম)"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-17"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "elections"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "the superintendence, direction and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State and of elections to the offices of President and Vice-President held under this Constitution"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "shall be vested in a Commission (referred to in this Constitution as the Election Commission)."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The Election Commission shall consist of the Chief Election Commissioner and such number of other Election Commissioners, if any, as the President may from time to time fix"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "the appointment of the Chief Election Commissioner and other Election Commissioners shall, subject to the provisions of any law made in that behalf by Parliament, be made by the President."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "When any other Election Commissioner is so appointed the Chief Election Commissioner shall act as the Chairman of the Election Commission."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "the President may also appoint after consultation with the Election Commission such Regional Commissioners as he may consider necessary to assist the Election Commission"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "the Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of the Supreme Court and the conditions of service of the Chief Election Commissioner shall not be varied to his disadvantage after his appointment"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "any other Election Commissioner or a Regional Commissioner shall not be removed from office except on the recommendation of the Chief Election Commissioner."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "shall, when so requested by the Election Commission, make available to the Election Commission or to a Regional Commissioner such staff as may be necessary"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "There shall be one general electoral roll for every territorial constituency for election to either House of Parliament or to the House or either House of the Legislature of a State"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The elections to the House of the People and to the Legislative Assembly of every State shall be on the basis of adult suffrage;"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Subs. by the Constitution (Sixty-first Amendment) Act, 1988, s. 2, for \"twenty-one years\" (w.e.f. 28-3-1989)."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "no election to either House of Parliament or to the House or either House of the Legislature of a State shall be called in question except by an election petition"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "vested in a State Election Commission consisting of a State Election Commissioner to be appointed by the Governor."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "shall be vested in the State Election Commission referred to in article 243K."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "All doubts and disputes arising out of or in connection with the election of a President or Vice-President shall be inquired into and decided by the Supreme Court whose decision shall be final."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "makes and subscribes before some person authorised in that behalf by the Election Commission an oath or affirmation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 17/17 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text). eci.gov.in pages fetched were script-only, so no ECI page was quoted. Left out: current CEC and Election Commissioners, strength of the Commission, the 2023 appointment Act (not in the May 2022 text)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

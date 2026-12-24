@@ -9,8 +9,24 @@
     "en": "Assam"
   },
   "summary": {
-    "bn": "অসম ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। ব্রহ্মপুত্র উপত্যকা।"
+    "bn": "অসম ভারতের একটি রাজ্য। রাজধানী দিসপুর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_13.jpg/960px-Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_13.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_13.jpg",
+      "alt": {
+        "bn": "ছবি: কাজিরাঙা জাতীয় উদ্যানে এক-শৃঙ্গ গন্ডার",
+        "en": "Photo: One-horned rhinoceros in Kaziranga National Park"
+      },
+      "caption": {
+        "bn": "কাজিরাঙা জাতীয় উদ্যানের এক-শৃঙ্গ গন্ডার, অসম।",
+        "en": "Indian one-horned rhinoceros in Kaziranga National Park, Assam."
+      },
+      "credit": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "assam",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "assam_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "অসম",
         "en": "Assam"
       },
       "explanation": {
-        "bn": "অসম-এর রাজধানী দিসপুর; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Assam's capital is দিসপুর; it is in the উত্তর-পূর্ব region of India."
+        "bn": "অসম ভারতের একটি রাজ্য। রাজধানী দিসপুর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "অসম — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Assam — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "assam_capital",
       "prompt": {
-        "bn": "অসম-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Assam?"
+        "bn": "অসম: রাজধানী কী?"
       },
       "answer": {
-        "bn": "দিসপুর",
-        "en": "দিসপুর"
+        "bn": "দিসপুর"
       },
       "explanation": {
-        "bn": "অসম-এর রাজধানী দিসপুর।",
-        "en": "The capital of Assam is দিসপুর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "অসম → দিসপুর",
-        "en": "Assam → দিসপুর"
+        "bn": "অসম — রাজধানী: দিসপুর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "assam_famous_spot",
+      "id": "assam_language",
       "prompt": {
-        "bn": "অসম-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Assam?"
+        "bn": "অসম: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "কামাখ্যা মন্দির",
-        "en": "কামাখ্যা মন্দির"
+        "bn": "অসমিয়া"
       },
       "explanation": {
-        "bn": "কামাখ্যা মন্দির: শক্তিপীঠ এবং গুহা/হিমলয় তীর্থ।",
-        "en": "কামাখ্যা মন্দির: শক্তিপীঠ এবং গুহা/হিমলয় তীর্থ."
+        "bn": "অসম — প্রধান ভাষা: অসমিয়া"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "assam_national_parks",
+      "id": "assam_borders",
       "prompt": {
-        "bn": "অসম-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Assam?"
+        "bn": "অসম: আন্তর্জাতিক সীমানা কী?"
       },
       "answer": {
-        "bn": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান",
-        "en": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান"
+        "bn": "রাজ্যটি বাংলাদেশ ও ভুটানের আন্তর্জাতিক সীমানার কাছাকাছি।"
       },
       "explanation": {
-        "bn": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান অসম-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান are national parks or protected landscapes of Assam."
+        "bn": "অসম — আন্তর্জাতিক সীমানা: রাজ্যটি বাংলাদেশ ও ভুটানের আন্তর্জাতিক সীমানার কাছাকাছি।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "assam_unesco",
-      "prompt": {
-        "bn": "অসম-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Assam?"
-      },
-      "answer": {
-        "bn": "মানাস জাতীয় উদ্যান; কাজিরাঙ্গা জাতীয় উদ্যান",
-        "en": "মানাস জাতীয় উদ্যান; কাজিরাঙ্গা জাতীয় উদ্যান"
-      },
-      "explanation": {
-        "bn": "অসম-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Assam."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "দিসপুর",
-            "en": "দিসপুর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "ব্রহ্মপুত্র উপত্যকা",
-            "en": "ব্রহ্মপুত্র উপত্যকা"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "২৬ জানুয়ারি ১৯৫০-তে স্বাধীন ভারতের রাজ্য; ১৯৬৩-এ নাগাল্যান্ড পৃথক"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "৩৫ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "এককক্ষীয় বিধানসভা"
+            "en": "Dispur"
           },
           "claims": [
             "c01"
@@ -275,265 +155,453 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "অসমীয়া এবং ইংরেজি"
+            "bn": "অসমিয়া",
+            "en": "Assamese"
           },
           "claims": [
-            "c01"
+            "c02"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "৭৮,৪৩৮ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "history_ahom",
+          "level": 3,
+          "label": {
+            "bn": "অহমদের আগমন",
+            "en": "Arrival of the Ahoms"
+          },
+          "value": {
+            "bn": "১২২৮ খ্রিস্টাব্দে অহমরা পূর্বের পাহাড় পেরিয়ে আসামে আসে — এটি আসামের ইতিহাসের মোড় ঘোরানো ঘটনা; তাঁরা প্রায় ছয় শতক শাসন করেন।",
+            "en": "The Ahoms arrived in 1228 A.D. and ruled for nearly six centuries"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "yandabo",
+          "level": 3,
+          "label": {
+            "bn": "ইয়ান্দাবু চুক্তি",
+            "en": "Treaty of Yandabo"
+          },
+          "value": {
+            "bn": "১৮২৬ সালে ইয়ান্দাবু চুক্তিতে বর্মিরা আসাম ব্রিটিশদের ছেড়ে দিলে আসাম ব্রিটিশ আশ্রিত রাজ্যে পরিণত হয়।",
+            "en": "Assam became a British protectorate in 1826 under the Treaty of Yandabo"
+          },
+          "claims": [
+            "c19"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
+        {
+          "id": "borders",
+          "level": 2,
+          "label": {
+            "bn": "আন্তর্জাতিক সীমানা"
+          },
+          "value": {
+            "bn": "রাজ্যটি বাংলাদেশ ও ভুটানের আন্তর্জাতিক সীমানার কাছাকাছি।"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
         {
           "id": "neighbours",
-          "level": 1,
-          "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
-          },
-          "value": {
-            "bn": "অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর, মিজোরাম, ত্রিপুরা, মেঘালয়, পশ্চিমবঙ্গ; আন্তর্জাতিক সীমায় ভুটান ও বাংলাদেশ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "ব্রহ্মপুত্র, বরাক"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "প্রতিবেশী রাজ্য ও দেশ",
+            "en": "Neighbouring states and countries"
           },
           "value": {
-            "bn": "ব্রহ্মপুত্র উপত্যকা"
+            "bn": "উত্তরে ভুটান ও অরুণাচল প্রদেশ; পূর্বে মণিপুর, নাগাল্যান্ড ও অরুণাচল প্রদেশ; দক্ষিণে মেঘালয়, ত্রিপুরা ও মিজোরাম। বাংলাদেশ ও ভুটানের আন্তর্জাতিক সীমানার কাছে।",
+            "en": "North: Bhutan, Arunachal Pradesh; east: Manipur, Nagaland, Arunachal Pradesh; south: Meghalaya, Tripura, Mizoram"
           },
           "claims": [
-            "c01"
+            "c20"
           ]
         },
         {
-          "id": "special",
+          "id": "gateway",
           "level": 2,
           "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
+            "bn": "উত্তর-পূর্বের প্রবেশদ্বার",
+            "en": "Gateway to the North-East"
           },
           "value": {
-            "bn": "কাজিরাঙা ও মনা-মাস, ব্রহ্মপুত্র উপত্যকা"
+            "bn": "আসাম উত্তর-পূর্ব ভারতের প্রহরী এবং উত্তর-পূর্বের রাজ্যগুলির প্রবেশদ্বার।",
+            "en": "Sentinel of north-east India and gateway to the North-Eastern States"
           },
           "claims": [
-            "c01"
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "চা, খনিজ তেল, পেট্রোকেমিক্যাল ও আসামের সিল্ক"
+            "bn": "৩,১২,০৫,৫৭৬ জন",
+            "en": "31,205,576"
           },
           "claims": [
-            "c01"
+            "c22"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে প্রায় ৩৯৮ জন",
+            "en": "398 per sq. km"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,৫৯,৩৯,৪৪৩ ও নারী ১,৫২,৬৬,১৩৩।",
+            "en": "Males 15,939,443; females 15,266,133"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী আসাম-এর রাজ্যসভায় ৭টি আসন।",
+            "en": "7 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
+          },
+          "value": {
+            "bn": "গৌহাটি হাইকোর্ট — আসাম, নাগাল্যান্ড, মিজোরাম ও অরুণাচল প্রদেশের যৌথ হাইকোর্ট; কোহিমা (নাগাল্যান্ড), আইজল (মিজোরাম) ও ইটানগর (অরুণাচল) স্থায়ী বেঞ্চ।",
+            "en": "Gauhati High Court, common to Assam, Nagaland, Mizoram and Arunachal Pradesh; permanent benches at Kohima, Aizawl, Itanagar"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় আসাম-এর আসন ১৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "14 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c30"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান",
-            "en": "কাজিরাঙ্গা, মানাস, নামেরি, ওরাং, ডিব্রু-সাইখোয়া জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কামাখ্যা মন্দির",
-            "en": "কামাখ্যা মন্দির"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "tea",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "চা"
           },
           "value": {
-            "bn": "শক্তিপীঠ এবং গুহা/হিমলয় তীর্থ",
-            "en": "শক্তিপীঠ এবং গুহা/হিমলয় তীর্থ"
+            "bn": "প্রধান চা-উৎপাদক রাজ্য: আসাম, পশ্চিমবঙ্গের দার্জিলিং ও জলপাইগুড়ি, তামিলনাড়ু ও কেরল।"
           },
           "claims": [
-            "c01"
+            "c12"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "oil",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "খনিজ তেল"
           },
           "value": {
-            "bn": "মানাস জাতীয় উদ্যান; কাজিরাঙ্গা জাতীয় উদ্যান",
-            "en": "মানাস জাতীয় উদ্যান; কাজিরাঙ্গা জাতীয় উদ্যান"
+            "bn": "মুম্বই হাই, গুজরাট ও আসাম দেশের প্রধান খনিজ তেল উৎপাদক অঞ্চল।"
           },
           "claims": [
-            "c01"
+            "c13"
           ]
+        },
+        {
+          "id": "crops",
+          "level": 1,
+          "label": {
+            "bn": "কৃষি",
+            "en": "Agriculture"
+          },
+          "value": {
+            "bn": "প্রধান খাদ্যফসল ধান; অর্থকরী ফসল পাট, চা, তুলা, তৈলবীজ, আখ, আলু প্রভৃতি।",
+            "en": "Rice is the principal food crop; cash crops include jute, tea, cotton, oilseeds"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "muga",
+          "level": 2,
+          "label": {
+            "bn": "মুগা রেশম",
+            "en": "Muga silk"
+          },
+          "value": {
+            "bn": "পৃথিবীতে মুগা রেশম কেবল আসামেই উৎপন্ন হয়; আসামে এন্ডি, মুগা, তসর প্রভৃতি রেশম হয়।",
+            "en": "Muga silk is produced only in Assam in the world"
+          },
+          "claims": [
+            "c27",
+            "c28"
+          ]
+        },
+        {
+          "id": "digboi",
+          "level": 2,
+          "label": {
+            "bn": "তেল শোধনাগার",
+            "en": "Oil refinery"
+          },
+          "value": {
+            "bn": "আসামে একাধিক তেল শোধনাগার আছে; তার মধ্যে ডিগবয়ের শোধনাগার অন্যতম।",
+            "en": "Assam has oil refineries, including the one at Digboi"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
+          },
+          "value": {
+            "bn": "আসাম-এ ৪টি টাইগার রিজার্ভ: কাজিরাঙা, মানস, নামেরি, ওরাং।",
+            "en": "4 tiger reserve(s) listed by NTCA"
+          },
+          "claims": [
+            "c31",
+            "c32",
+            "c33",
+            "c34"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "wildlife",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "বিখ্যাত অভয়ারণ্য"
           },
           "value": {
-            "bn": "রাজধানী: দিসপুর",
-            "en": "Capital: দিসপুর"
+            "bn": "কাজিরাঙা জাতীয় উদ্যান একশৃঙ্গ গন্ডারের জন্য এবং মানস ব্যাঘ্র প্রকল্প রয়্যাল বেঙ্গল টাইগারের জন্য বিখ্যাত।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "unesco",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "অসম — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Assam — located in the উত্তর-পূর্ব region"
+            "bn": "কাজিরাঙা জাতীয় উদ্যান (১৯৮৫) ও মানস বন্যপ্রাণ অভয়ারণ্য (১৯৮৫) এবং অহোম রাজবংশের মৈদাম (২০২৪) বিশ্ব ঐতিহ্য তালিকায় আছে।"
           },
           "claims": [
-            "c01"
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "biosphere",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা"
           },
           "value": {
-            "bn": "ব্রহ্মপুত্র উপত্যকা",
-            "en": "ব্রহ্মপুত্র উপত্যকা"
+            "bn": "মানস (১৯৮৯) ও ডিব্রু-সাইখোয়া (১৯৯৭) — আসামের দুটি জীবমণ্ডল সংরক্ষিত এলাকা।"
           },
           "claims": [
-            "c01"
+            "c14",
+            "c15"
           ]
+        },
+        {
+          "id": "bihu",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান উৎসব"
+          },
+          "value": {
+            "bn": "বিহু আসামের প্রধান উৎসব; ভোগালি বা মাঘ বিহু ফসল তোলার উৎসব।"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "আসাম-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: দীপোর বিল।",
+            "en": "1 Ramsar site(s)"
+          },
+          "claims": [
+            "c35"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "অসম-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: দিসপুর"
       },
       {
-        "bn": "রাজধানী দিসপুর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: অসমিয়া"
       },
       {
-        "bn": "অসম-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "আন্তর্জাতিক সীমানা: রাজ্যটি বাংলাদেশ ও ভুটানের আন্তর্জাতিক সীমানার কাছাকাছি।"
       },
       {
-        "bn": "অসম-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "জনসংখ্যা (২০১১): ৩,১২,০৫,৫৭৬ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী আসাম-এর রাজ্যসভায় ৭টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: গৌহাটি হাইকোর্ট — আসাম, নাগাল্যান্ড, মিজোরাম ও অরুণাচল প্রদেশের যৌথ হাইকোর্ট; কোহিমা (নাগাল্যান্ড), আইজল (মিজোরাম) ও ইটানগর (অরুণাচল) স্থায়ী বেঞ্চ।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় আসাম-এর আসন ১৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): আসাম-এ ৪টি টাইগার রিজার্ভ: কাজিরাঙা, মানস, নামেরি, ওরাং।"
+      },
+      {
+        "bn": "রামসার সাইট: আসাম-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: দীপোর বিল।"
       }
     ],
     "memory": {
-      "bn": "অসম: দিসপুর | অসমীয়া এবং ইংরেজি | ৩৫ জেলা | ব্রহ্মপুত্র, বরাক"
-    },
-    "quick": [
-      {
-        "bn": "অসম-এর রাজধানী দিসপুর।"
-      },
-      {
-        "bn": "গঠন: ২৬ জানুয়ারি ১৯৫০-তে স্বাধীন ভারতের রাজ্য; ১৯৬৩-এ নাগাল্যান্ড পৃথক।"
-      },
-      {
-        "bn": "প্রধান নদী: ব্রহ্মপুত্র, বরাক।"
-      },
-      {
-        "bn": "সীমানা: অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর, মিজোরাম, ত্রিপুরা, মেঘালয়, পশ্চিমবঙ্গ; আন্তর্জাতিক সীমায় ভুটান ও বাংলাদেশ।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ৩৫ জেলা; অসমীয়া এবং ইংরেজি।"
-      }
-    ]
+      "bn": "অসম → রাজধানী দিসপুর"
+    }
   },
   "links": {
     "book": [
@@ -552,23 +620,298 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Dispur"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Assamese"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 78,438 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The State is close to India's international borders with Bangladesh and Bhutan."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The Kaziranga National Park and the Manas Tiger Project (National Park) are internationally famous for one horned Rhino and Royal Bengal Tiger respectively."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "Kaziranga National Park In the heart of Assam"
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "Manas Wildlife Sanctuary is located in the State of Assam in North-East India"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "Set in the foothills of the Patkai Ranges in eastern Assam, the property contains the royal necropolis of the Tai-Ahom."
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "Kaziranga National Park (1985)"
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Manas Wildlife Sanctuary (1985)"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Moidams – the Mound-Burial System of the Ahom Dynasty (2024)"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "Major tea- producing states are Assam, hills of Darjeeling and Jalpaiguri districts, West Bengal, Tamil Nadu and Kerala."
+    },
+    {
+      "id": "c13",
+      "source": "s7",
+      "quote": "Mumbai High, Gujarat and Assam are major petroleum production areas in India."
+    },
+    {
+      "id": "c14",
+      "source": "s8",
+      "quote": "Manas 1989 Assam"
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "Dibru-Saikhowa 1997 Assam"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Bihu is the chief festival celebrated on the three occasions."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Bhogali Bihu or Magh Bihu is the harvest festival"
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "The advent of the Ahoms across the eastern hills in 1228 A.D. was the turning point in Assam history. They ruled Assam nearly for six centuries."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "It became a British protectorate in 1826 when the Burmese ceded Assam to the British under the provision of the Treaty of Yandabo."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "Assam is surrounded by Bhutan and Arunachal Pradesh on the north, Manipur, Nagaland and Arunachal Pradesh on the east and Meghalaya, Tripura and Mizoram on the south."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Assam is the sentinel of north-east India and gateway to the North-Eastern States."
+    },
+    {
+      "id": "c22",
+      "source": "s9",
+      "quote": "STATE: ASSAM | Total | Population Persons: 31205576 | Males: 15939443 | Females: 15266133 | Area (In sq. km): 78438 | Population per sq. km.: 397.837476733216"
+    },
+    {
+      "id": "c23",
+      "source": "s10",
+      "quote": "Assam .................................................................... 7"
+    },
+    {
+      "id": "c24",
+      "source": "s11",
+      "quote": "THE GAUHATI HIGH COURT – High Court of Assam, Nagaland, Mizoram and Arunachal Pradesh"
+    },
+    {
+      "id": "c25",
+      "source": "s11",
+      "quote": "PERMANENT BENCHES Kohima Bench (State of Nagaland) Aizawl Bench (State of Mizoram) Itanagar Bench (State of Arunachal)"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "The principal food crop is rice. The cash crops are jute, tea, cotton, oilseeds, sugarcane, potato, etc."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "Muga silk is produced only in Assam in the world."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "Assam produces varieties of silk, Endi , Muga , Tassar , etc."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "Presently four oil refineries have been working in the state including the one at Digboi."
+    },
+    {
+      "id": "c30",
+      "source": "s12",
+      "quote": "3. Assam 14 1 2 14 1 2"
+    },
+    {
+      "id": "c31",
+      "source": "s13",
+      "quote": "Assam (4) Sl No Tiger Reserve Website 50 Kaziranga"
+    },
+    {
+      "id": "c32",
+      "source": "s13",
+      "quote": "51 Manas"
+    },
+    {
+      "id": "c33",
+      "source": "s13",
+      "quote": "52 Nameri"
+    },
+    {
+      "id": "c34",
+      "source": "s13",
+      "quote": "53 Orang"
+    },
+    {
+      "id": "c35",
+      "source": "s14",
+      "quote": "3. Assam Deepor Beel Brahmaputra floodplain wetland; migratory waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Assam (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/assam.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Centre: Kaziranga National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/337/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Manas Wildlife Sanctuary",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/338/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Moidams – the Mound-Burial System of the Ahom Dynasty",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1711/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "Gauhati High Court: home page (High Court of Assam, Nagaland, Mizoram and Arunachal Pradesh)",
+      "publisher": "Gauhati High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ghconline.gov.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s14",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 2/6/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 10 -> 25): 35 of 35 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Know India lists a population (3,11,69,272, marked *) that differs from Census Table A-1 (31,205,576); only the Census figure is used. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -1,0 +1,509 @@
+{
+  "id": "longest_rivers_dams_bridges",
+  "section": "records",
+  "kind": "topic",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "দীর্ঘতম-বৃহত্তম: নদী, বাঁধ, সুড়ঙ্গ ও সেতু",
+    "en": "Longest and biggest: rivers, dams, tunnels and bridges"
+  },
+  "summary": {
+    "bn": "গঙ্গার দৈর্ঘ্য, গোদাবরী ও কৃষ্ণা, বৃহত্তম নদী অববাহিকা, বাঁধের উচ্চতার তালিকায় তেহরি, অটল সুড়ঙ্গ ও গোদাবরীর রেল-সড়ক সেতু (উৎসের বছরসহ)।",
+    "en": "Length of the Ganga, Godavari and Krishna, the largest basins, Tehri at the top of the dam-height list, Atal Tunnel and the Godavari rail-cum-road bridge, with years."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hirakud_Dam.jpg/960px-Hirakud_Dam.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hirakud_Dam.jpg",
+      "alt": {
+        "bn": "ছবি: আকাশ থেকে হীরাকুদ বাঁধ",
+        "en": "Photo: Hirakud Dam seen from above"
+      },
+      "caption": {
+        "bn": "হীরাকুদ বাঁধ, ওড়িশা।",
+        "en": "Hirakud Dam, Odisha."
+      },
+      "credit": "Government of Odisha",
+      "license": "CC BY 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bogibeel_Bridge.jpg/960px-Bogibeel_Bridge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bogibeel_Bridge.jpg",
+      "alt": {
+        "bn": "ছবি: সন্ধ্যার আলোয় বগিবিল সেতু",
+        "en": "Photo: the Bogibeel Bridge lit up at dusk"
+      },
+      "caption": {
+        "bn": "বগিবিল সেতু, ডিব্রুগড়, অসম।",
+        "en": "Bogibeel Bridge, Dibrugarh, Assam."
+      },
+      "credit": "Vikramjit Kakati",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "rivers",
+    "dams",
+    "longest",
+    "records"
+  ],
+  "groups": [
+    {
+      "id": "rivers",
+      "title": {
+        "bn": "নদী",
+        "en": "Rivers"
+      },
+      "items": [
+        {
+          "id": "ganga_length",
+          "level": 1,
+          "label": {
+            "bn": "গঙ্গার দৈর্ঘ্য",
+            "en": "Length of the Ganga"
+          },
+          "value": {
+            "bn": "২,৫২৫ কিমি (উত্তরাখণ্ড ১১০, উত্তরপ্রদেশ ১,৪৫০, বিহার ৪৪৫, পশ্চিমবঙ্গ ৫২০ কিমি)",
+            "en": "2,525 km (Uttarakhand 110, Uttar Pradesh 1,450, Bihar 445, West Bengal 520 km)"
+          },
+          "claims": [
+            "c01"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "ganga_basin",
+          "level": 1,
+          "label": {
+            "bn": "বৃহত্তম নদী অববাহিকা",
+            "en": "Largest river basin"
+          },
+          "value": {
+            "bn": "গঙ্গা অববাহিকা দেশের প্রায় এক-চতুর্থাংশ নিষ্কাশন করে, ভারতের বৃহত্তম নদী ব্যবস্থা",
+            "en": "The Ganga basin drains almost a quarter of the country, India's largest river system"
+          },
+          "claims": [
+            "c02"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "godavari",
+          "level": 2,
+          "label": {
+            "bn": "গোদাবরী",
+            "en": "Godavari"
+          },
+          "value": {
+            "bn": "ভারতের মধ্যে দ্বিতীয় দীর্ঘতম গতিপথ (প্রায় ১,৪৬৫ কিমি); উপদ্বীপের বৃহত্তম নদী ব্যবস্থা, \"দক্ষিণ গঙ্গা\"",
+            "en": "Second longest course within India (about 1,465 km); the largest Peninsular river system, called Dakshin Ganga"
+          },
+          "claims": [
+            "c03",
+            "c04",
+            "c05"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "krishna",
+          "level": 2,
+          "label": {
+            "bn": "কৃষ্ণা",
+            "en": "Krishna"
+          },
+          "value": {
+            "bn": "পূর্বমুখী উপদ্বীপীয় নদীগুলির মধ্যে দ্বিতীয় বৃহত্তম; মোট দৈর্ঘ্য ১,৪০১ কিমি",
+            "en": "Second largest east-flowing Peninsular river; total length 1,401 km"
+          },
+          "note": {
+            "bn": "India-WRIS পাতায় একই নদীর দৈর্ঘ্য \"প্রায় ১৪০০ কিমি\" বলা হয়েছে; দুই সংখ্যা সামঞ্জস্যপূর্ণ।",
+            "en": "India-WRIS gives \"about 1400 km\"; consistent."
+          },
+          "claims": [
+            "c06"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "yamuna",
+          "level": 2,
+          "label": {
+            "bn": "গঙ্গার দীর্ঘতম উপনদী",
+            "en": "Longest tributary of the Ganga"
+          },
+          "value": {
+            "bn": "যমুনা: গঙ্গার পশ্চিমতম ও দীর্ঘতম উপনদী, উৎস যমুনোত্রী হিমবাহ",
+            "en": "The Yamuna: the westernmost and longest tributary of the Ganga, rising in the Yamunotri glacier"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "luni",
+          "level": 3,
+          "label": {
+            "bn": "রাজস্থানের বৃহত্তম নদী ব্যবস্থা",
+            "en": "Largest river system of Rajasthan"
+          },
+          "value": {
+            "bn": "লুনি: আরাবল্লির পশ্চিমে, পুষ্করের কাছে উৎপত্তি",
+            "en": "Luni: west of the Aravali, originating near Pushkar"
+          },
+          "claims": [
+            "c08"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dams",
+      "title": {
+        "bn": "বাঁধ",
+        "en": "Dams"
+      },
+      "items": [
+        {
+          "id": "tehri",
+          "level": 2,
+          "label": {
+            "bn": "উচ্চতম বাঁধ (ভারতের বড় বাঁধের তালিকায় শীর্ষে)",
+            "en": "Tallest dam (top of the large-dams list)"
+          },
+          "value": {
+            "bn": "তেহরি বাঁধ (ভাগীরথী, উত্তরাখণ্ড): সর্বোচ্চ উচ্চতা ২৬০.৫ মিটার, ২০০৫-এ সম্পূর্ণ, তালিকায় ১ নম্বর",
+            "en": "Tehri Dam (Bhagirathi, Uttarakhand): maximum height 260.5 m, completed 2005, number 1 on the list"
+          },
+          "note": {
+            "bn": "India-WRIS তালিকার পরের নাম: লাখওয়ার (প্রস্তাবিত) ২০৪ মিটার, ইডুক্কি আর্চ বাঁধ ১৬৯ মিটার, ভাকরা ১৬৭.৬৪ মিটার।",
+            "en": "Next on the list: Lakhwar (proposed) 204 m, Idukki arch dam 169 m, Bhakra 167.64 m."
+          },
+          "claims": [
+            "c09"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "next_dams",
+          "level": 3,
+          "label": {
+            "bn": "উচ্চতার তালিকায় পরের বাঁধ",
+            "en": "Next dams on the height list"
+          },
+          "value": {
+            "bn": "২য় লাখওয়ার (প্রস্তাবিত) ২০৪ মি; ৩য় ইডুক্কি আর্চ (কেরল, ১৯৭৪) ১৬৯ মি; ৪র্থ ভাকরা (সতলজ, ১৯৬৩) ১৬৭.৬৪ মি",
+            "en": "2 Lakhwar (proposed) 204 m; 3 Idukki arch (Kerala, 1974) 169 m; 4 Bhakra (Sutlej, 1963) 167.64 m"
+          },
+          "claims": [
+            "c10",
+            "c11",
+            "c12"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "bridges_tunnels",
+      "title": {
+        "bn": "সেতু ও সুড়ঙ্গ",
+        "en": "Bridges and tunnels"
+      },
+      "items": [
+        {
+          "id": "atal",
+          "level": 2,
+          "label": {
+            "bn": "দীর্ঘতম হাইওয়ে সুড়ঙ্গ",
+            "en": "Longest highway tunnel"
+          },
+          "value": {
+            "bn": "অটল সুড়ঙ্গ (৯.০২ কিমি), BRO নির্মিত: মানালি-লাহুল-স্পিতি, পীর পাঞ্জাল পর্বতে ৩০০০ মিটার উচ্চতায়; বিশ্বের দীর্ঘতম হাইওয়ে সুড়ঙ্গ বলে বর্ণিত",
+            "en": "Atal Tunnel (9.02 km), built by BRO: connects Manali to Lahul-Spiti, in the Pir Panjal at 3000 m; described as the world's longest highway tunnel"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ],
+          "as_of": "2020",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "godavari_bridge",
+          "level": 3,
+          "label": {
+            "bn": "গোদাবরীর রেল-সড়ক সেতু",
+            "en": "Godavari rail-cum-road bridge"
+          },
+          "value": {
+            "bn": "কোভ্বুর ও রাজামুন্দ্রিকে যুক্ত করা সেতু: \"এশিয়ার বৃহত্তম রেল-কাম-রোড সেতু\" বলে বর্ণিত",
+            "en": "The bridge linking Kovvur and Rajahmundry, described as \"Asia's largest rail-cum-road bridge\""
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "title": {
+        "bn": "সড়ক, রেল ও ডাক"
+      },
+      "items": [
+        {
+          "id": "roads",
+          "level": 2,
+          "label": {
+            "bn": "সড়ক-নেটওয়ার্ক",
+            "en": "Road network"
+          },
+          "value": {
+            "bn": "বিশ্বের দ্বিতীয় বৃহত্তম, প্রায় ৬২.১৬ লক্ষ কিমি (২০২০-২১)",
+            "en": "Second largest in the world, about 62.16 lakh km (2020-21)"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "FY2020-21",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "railways",
+          "level": 2,
+          "label": {
+            "bn": "ভারতীয় রেল",
+            "en": "Indian Railways"
+          },
+          "value": {
+            "bn": "দেশের বৃহত্তম সরকারি ক্ষেত্রের উদ্যোগ; ১৭টি জোনে পুনর্গঠিত",
+            "en": "The largest public sector undertaking in the country; reorganised into 17 zones"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ],
+          "as_of": "2026",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "post",
+          "level": 2,
+          "label": {
+            "bn": "ডাক-নেটওয়ার্ক ও বৃহত্তম বন্দর",
+            "en": "Postal network and biggest port"
+          },
+          "value": {
+            "bn": "ভারতীয় ডাক-নেটওয়ার্ক বিশ্বের বৃহত্তম; মুম্বাই বৃহত্তম বন্দর",
+            "en": "The Indian postal network is the largest in the world; Mumbai is the biggest port"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ],
+          "as_of": "2026",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "গঙ্গার দৈর্ঘ্য ২,৫২৫ কিমি (ভাগীরথী-হুগলি ধরে মোহনা পর্যন্ত); এর মধ্যে পশ্চিমবঙ্গে ৫২০ কিমি।"
+      },
+      {
+        "bn": "গোদাবরী ভারতের মধ্যে দ্বিতীয় দীর্ঘতম গতিপথ এবং উপদ্বীপের বৃহত্তম নদী; কৃষ্ণা পূর্বমুখী উপদ্বীপীয় নদীগুলির মধ্যে দ্বিতীয় বৃহত্তম।"
+      },
+      {
+        "bn": "বাঁধের উচ্চতায় তেহরি ২৬০.৫ মিটার (তালিকায় শীর্ষে); ভাকরা তালিকায় ১৬৭.৬৪ মিটার, তাই \"ভাকরা সবচেয়ে উঁচু\" ভুল।"
+      }
+    ],
+    "memory": {
+      "bn": "গঙ্গা ২৫২৫; গোদাবরী ১৪৬৫ (২য়); কৃষ্ণা ১৪০১; তেহরি ২৬০.৫।"
+    },
+    "quick": [
+      {
+        "bn": "গঙ্গার দৈর্ঘ্য: ২,৫২৫ কিমি"
+      },
+      {
+        "bn": "উচ্চতম বাঁধ (তালিকায়): তেহরি, ২৬০.৫ মি"
+      },
+      {
+        "bn": "অটল সুড়ঙ্গ: ৯.০২ কিমি, ৩০০০ মি উচ্চতায়"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The river has a length of 2,525 km. It is shared by Uttarakhand (110 km) and Uttar Pradesh (1,450 km), Bihar (445 km) and West Bengal (520 km)."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "The Gangetic basin is the largest river system in India, draining almost a quarter of the country."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "The river with second longest course within India, Godavari is often referred to as the Vriddh (Old) Ganga or the Dakshin (South) Ganga."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "The river is about 1,465 km (900 miles) long."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The Godavari is the largest Peninsular river system. It is also called the Dakshin Ganga."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The Krishna is the second largest east- flowing Peninsular river which rises near Mahabaleshwar in Sahyadri. Its total length is 1,401 km."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The Yamuna, the western most and the longest tributary of the Ganga, has its source in the Yamunotri glacier on the western slopes of Banderpunch range (6,316 m)."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Luni is the largest river system of Rajasthan, west of Aravali. It originates near Pushkar"
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "1 Tehri Dam Hydroelectric,Irrigation Bhagirathi Pratapnagar Tehri Garhwal Uttarakhand Ganga Completed 2005 Earthen / Gravity & Masonry 575 260.5"
+    },
+    {
+      "id": "c10",
+      "source": "s3",
+      "quote": "2 Lakhwar Dam Hydroelectric,Irrigation Yamuna Dehradun Dehradun Uttarakhand Ganga Proposed Earthen / Gravity & Masonry 451 204 587.84"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "Idukki (Eb)/Idukki Arch Dam Hydroelectric Periyar Todupulai Idukki Kerala West flowing rivers from Tadri to Kanyakumari Completed 1974 Gravity & Masonry 366 169 1998.57"
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "4 Bhakra Dam Hydroelectric,Irrigation,Recreation Satluj Bilaspur Bilaspur Himachal Pradesh Indus up to International Border Completed 1963 Earthen / Gravity & Masonry 518.16 167.64 9867.84"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "The World’s longest Highway tunnel-Atal Tunnel (9.02 Km) has been built by Border Road Organisation. This tunnel connects Manali to Lahul-Spiti valley throughout the year."
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "The tunnel is buit with ultra-modern specifications in the Pir Panjal range of Himalayas at an altitude of 3000 metres from the Mean Sea Level (MSL)."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "The Asia's largest rail-cum-road bridge on the river Godavari linking Kovvur and Rajahmundry is considered to be an engineering feat."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "India has second largest road networks in the world, aggregating to about 62.16 lakh km (2020–21)."
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "The Indian Railways is the largest public sector undertaking in the country."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "The Indian Railway is now reorganised into 17 zones."
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "quote": "The Indian postal network is the largest in the world."
+    },
+    {
+      "id": "c20",
+      "source": "s4",
+      "quote": "Mumbai is the biggest port with a spacious natural and well-sheltered harbour."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "River Info",
+      "publisher": "India-WRIS, Ministry of Jal Shakti",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=river_info",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Large Dams in India",
+      "publisher": "India-WRIS, Ministry of Jal Shakti",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 20/20 with scripts/content/checkIndiaQuotes.py against the saved official pages. Dam heights are India-WRIS's list of 50 large dams (appears ordered by height); Tehri is described as 'top of the list', not 'tallest in India' because the page does not say so. Source disagreement: GK-GEO-018 gives Bhakra as 226 m; India-WRIS lists 167.64 m, so Bhakra's height is not asserted as a record and GK-GEO-018 should be reviewed. Left out: longest river of India as a ranked statement beyond the Ganga length, longest sea bridge, longest rail/road bridge (Bogibeel, Atal Setu, Chenab) and Hirakud 'longest earthen dam' for want of an allowed page; longest river of Western Bengal (Damodar, asked in WBCS 2016) unsourced."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

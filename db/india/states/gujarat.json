@@ -9,8 +9,24 @@
     "en": "Gujarat"
   },
   "summary": {
-    "bn": "গুজরাত ভারতের পশ্চিম অঞ্চলের একটি রাজ্য। কচ্ছ ও আরব সাগরীয় উপকূল।"
+    "bn": "গুজরাত ভারতের একটি রাজ্য। রাজধানী গান্ধীনগর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/960px-Rani_ki_vav_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg",
+      "alt": {
+        "bn": "ছবি: রানি কি ভাব ধাপকূপ",
+        "en": "Photo: Rani ki Vav stepwell"
+      },
+      "caption": {
+        "bn": "রানি কি ভাব, পাটন, গুজরাত।",
+        "en": "Rani ki Vav, Patan, Gujarat."
+      },
+      "credit": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "gujarat",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "gujarat_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "গুজরাত",
         "en": "Gujarat"
       },
       "explanation": {
-        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর; এটি ভারতের পশ্চিম অঞ্চলে অবস্থিত।",
-        "en": "Gujarat's capital is গান্ধীনগর; it is in the পশ্চিম region of India."
+        "bn": "গুজরাত ভারতের একটি রাজ্য। রাজধানী গান্ধীনগর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "গুজরাত — পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Gujarat — region: পশ্চিম."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "gujarat_capital",
       "prompt": {
-        "bn": "গুজরাত-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Gujarat?"
+        "bn": "গুজরাত: রাজধানী কী?"
       },
       "answer": {
-        "bn": "গান্ধীনগর",
-        "en": "গান্ধীনগর"
+        "bn": "গান্ধীনগর"
       },
       "explanation": {
-        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর।",
-        "en": "The capital of Gujarat is গান্ধীনগর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "গুজরাত → গান্ধীনগর",
-        "en": "Gujarat → গান্ধীনগর"
+        "bn": "গুজরাত — রাজধানী: গান্ধীনগর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "gujarat_famous_spot",
+      "id": "gujarat_language",
       "prompt": {
-        "bn": "গুজরাত-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Gujarat?"
+        "bn": "গুজরাত: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি",
-        "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি"
+        "bn": "গুজরাটি"
       },
       "explanation": {
-        "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি: জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক।",
-        "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি: জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক."
+        "bn": "গুজরাত — প্রধান ভাষা: গুজরাটি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "gujarat_national_parks",
+      "id": "gujarat_west",
       "prompt": {
-        "bn": "গুজরাত-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Gujarat?"
+        "bn": "গুজরাত: পশ্চিমপ্রান্ত কী?"
       },
       "answer": {
-        "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান",
-        "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান"
+        "bn": "ভারতের মূল ভূখণ্ডের পশ্চিমপ্রান্তে গুজরাট, পূর্বপ্রান্তে অরুণাচল প্রদেশ।"
       },
       "explanation": {
-        "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান গুজরাত-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান are national parks or protected landscapes of Gujarat."
+        "bn": "গুজরাত — পশ্চিমপ্রান্ত: ভারতের মূল ভূখণ্ডের পশ্চিমপ্রান্তে গুজরাট, পূর্বপ্রান্তে অরুণাচল প্রদেশ।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "gujarat_unesco",
-      "prompt": {
-        "bn": "গুজরাত-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Gujarat?"
-      },
-      "answer": {
-        "bn": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা",
-        "en": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা"
-      },
-      "explanation": {
-        "bn": "গুজরাত-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Gujarat."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "গান্ধীনগর",
-            "en": "গান্ধীনগর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "পশ্চিম",
-            "en": "পশ্চিম"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল",
-            "en": "কচ্ছ ও আরব সাগরীয় উপকূল"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "১ মে ১৯৬০-তে বোম্বাই রাজ্য থেকে পৃথক"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "৩৩ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "এককক্ষীয় বিধানসভা"
+            "en": "Gandhinagar"
           },
           "claims": [
             "c01"
@@ -275,265 +155,393 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "গুজরাটি"
+            "bn": "গুজরাটি",
+            "en": "Gujarati"
           },
           "claims": [
-            "c01"
+            "c02"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "১,৯৬,০২৪ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য গঠন",
+            "en": "Formation"
+          },
+          "value": {
+            "bn": "বোম্বে পুনর্গঠন আইন, ১৯৬০ অনুযায়ী ১৯৬০ সালের ১ মে গুজরাট রাজ্য গঠিত হয়; তার আগে এটি দ্বিভাষিক বোম্বে রাজ্যের অংশ ছিল।",
+            "en": "Present State of Gujarat came into being on 1 May 1960 under the Bombay Reorganisation Act, 1960"
+          },
+          "claims": [
+            "c22",
+            "c23",
+            "c24"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "neighbours",
-          "level": 1,
-          "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
-          },
-          "value": {
-            "bn": "রাজস্থান, মধ্যপ্রদেশ, মহারাষ্ট্র; আন্তর্জাতিক সীমায় পাকিস্তান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "নর্মদা, তাপি, সাবরমতি, মহি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
+          "id": "west",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "পশ্চিমপ্রান্ত"
           },
           "value": {
-            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল"
+            "bn": "ভারতের মূল ভূখণ্ডের পশ্চিমপ্রান্তে গুজরাট, পূর্বপ্রান্তে অরুণাচল প্রদেশ।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "special",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "কচ্ছের রান, Gir, Statue of Unity"
+            "bn": "পশ্চিমে আরব সাগর; উত্তরে পাকিস্তান, উত্তর-পূর্বে রাজস্থান, দক্ষিণ-পূর্বে মধ্যপ্রদেশ ও দক্ষিণে মহারাষ্ট্র।"
           },
           "claims": [
-            "c01"
+            "c05"
+          ]
+        },
+        {
+          "id": "tropic",
+          "level": 2,
+          "label": {
+            "bn": "কর্কটক্রান্তি রেখা"
+          },
+          "value": {
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+          },
+          "claims": [
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "বস্ত্র, রসায়ন, পেট্রোকেমিক্যাল, বন্দর ও পশুচাষ"
+            "bn": "৬,০৪,৩৯,৬৯২ জন",
+            "en": "60,439,692"
           },
           "claims": [
-            "c01"
+            "c26"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে প্রায় ৩০৮ জন",
+            "en": "308 per sq. km"
+          },
+          "claims": [
+            "c26"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৩,১৪,৯১,২৬০ ও নারী ২,৮৯,৪৮,৪৩২।",
+            "en": "Males 31,491,260; females 28,948,432"
+          },
+          "claims": [
+            "c26"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী গুজরাট-এর রাজ্যসভায় ১১টি আসন।",
+            "en": "11 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
+          },
+          "value": {
+            "bn": "গুজরাট হাইকোর্ট (হাই কোর্ট অব গুজরাট)।",
+            "en": "High Court of Gujarat"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় গুজরাট-এর আসন ২৬টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "26 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c29"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান",
-            "en": "গির, বনসদা, ভাঁদেলাভ, ব্ল্যাকবাক জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি",
-            "en": "সোমনাথ মন্দির ও স্ট্যাচু অব ইউনিটি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "port",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "বন্দর"
           },
           "value": {
-            "bn": "জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক",
-            "en": "জ্যোতির্লিঙ্গ তীর্থ ও সর্বোচ্চ স্মারক"
+            "bn": "কান্দলা (দীনদয়াল) বন্দর কচ্ছে অবস্থিত; দেশভাগে করাচি বন্দর হারানোর পর মুম্বই বন্দরের চাপ কমাতে স্বাধীনতার পরেই এটি প্রথম গড়া হয়।"
           },
           "claims": [
-            "c01"
+            "c07",
+            "c08"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "sardar_sarovar",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "সর্দার সরোবর বাঁধ"
           },
           "value": {
-            "bn": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা",
-            "en": "চাম্পানির ঐতিহাসিক নগর; রানি কি ভাও; আহমেদাবাদের প্রাচীন শহর; ডোলাভীরা"
+            "bn": "নর্মদা নদীর ওপর গুজরাটে সর্দার সরোবর বাঁধ — প্রকল্পটি মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট ও রাজস্থান — চারটি রাজ্যকে জড়িয়ে।"
           },
           "claims": [
-            "c01"
+            "c18",
+            "c19"
           ]
+        },
+        {
+          "id": "groundnut",
+          "level": 3,
+          "label": {
+            "bn": "চিনাবাদাম"
+          },
+          "value": {
+            "bn": "২০১৯–২০ সালে গুজরাট ছিল চিনাবাদামের বৃহত্তম উৎপাদক; তারপর রাজস্থান ও তামিলনাড়ু।"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "FY2019-20",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "somnath",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "সোমনাথ মন্দির"
           },
           "value": {
-            "bn": "রাজধানী: গান্ধীনগর",
-            "en": "Capital: গান্ধীনগর"
+            "bn": "সোমনাথ মন্দির সৌরাষ্ট্রের পশ্চিম উপকূলে প্রভাস পাটনে; শিবের বারোটি জ্যোতির্লিঙ্গের প্রথম।"
           },
           "claims": [
-            "c01"
+            "c09"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "unesco",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "গুজরাত — পশ্চিম অঞ্চলে অবস্থিত",
-            "en": "Gujarat — located in the পশ্চিম region"
+            "bn": "চাম্পানের-পাভাগড় প্রত্নতাত্ত্বিক উদ্যান (২০০৪), পাটনের রানি-কি-ভাভ (২০১৪), আহমেদাবাদ ঐতিহাসিক শহর (২০১৭) ও ধোলাভীরা (২০২১) গুজরাটের বিশ্ব ঐতিহ্যস্থল।"
           },
           "claims": [
-            "c01"
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "biosphere",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
           },
           "value": {
-            "bn": "কচ্ছ ও আরব সাগরীয় উপকূল",
-            "en": "কচ্ছ ও আরব সাগরীয় উপকূল"
+            "bn": "কচ্ছ জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৮ সালে ঘোষিত, গুজরাটে।"
           },
           "claims": [
-            "c01"
+            "c21"
           ]
+        },
+        {
+          "id": "tarnetar",
+          "level": 3,
+          "label": {
+            "bn": "তারনেতর মেলা",
+            "en": "Tarnetar fair"
+          },
+          "value": {
+            "bn": "তারনেতর গ্রামে ভাদ্রপদ মাসের শুক্লপক্ষের ৪, ৫ ও ৬ তিথিতে শিবের সম্মানে তারনেতর মেলা হয়।",
+            "en": "Tarnetar fair is held in honour of Lord Shiva"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "গুজরাট-এ রামসার সম্মেলনে স্বীকৃত ৫টি জলাভূমি: নলসরোবর, ওয়াধওয়ানা জলাভূমি, থোল হ্রদ, খিজাডিয়া ও ছারি ধান্ড।",
+            "en": "5 Ramsar site(s)"
+          },
+          "claims": [
+            "c30",
+            "c31",
+            "c32",
+            "c33",
+            "c34"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "গুজরাত-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: গান্ধীনগর"
       },
       {
-        "bn": "রাজধানী গান্ধীনগর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: গুজরাটি"
       },
       {
-        "bn": "গুজরাত-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "পশ্চিমপ্রান্ত: ভারতের মূল ভূখণ্ডের পশ্চিমপ্রান্তে গুজরাট, পূর্বপ্রান্তে অরুণাচল প্রদেশ।"
       },
       {
-        "bn": "গুজরাত-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "রাজ্য গঠন: বোম্বে পুনর্গঠন আইন, ১৯৬০ অনুযায়ী ১৯৬০ সালের ১ মে গুজরাট রাজ্য গঠিত হয়; তার আগে এটি দ্বিভাষিক বোম্বে রাজ্যের অংশ ছিল।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৬,০৪,৩৯,৬৯২ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী গুজরাট-এর রাজ্যসভায় ১১টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: গুজরাট হাইকোর্ট (হাই কোর্ট অব গুজরাট)।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় গুজরাট-এর আসন ২৬টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: গুজরাট-এ রামসার সম্মেলনে স্বীকৃত ৫টি জলাভূমি: নলসরোবর, ওয়াধওয়ানা জলাভূমি, থোল হ্রদ, খিজাডিয়া ও ছারি ধান্ড।"
       }
     ],
     "memory": {
-      "bn": "গুজরাত: গান্ধীনগর | গুজরাটি | ৩৩ জেলা | নর্মদা, তাপি, সাবরমতি, মহি"
-    },
-    "quick": [
-      {
-        "bn": "গুজরাত-এর রাজধানী গান্ধীনগর।"
-      },
-      {
-        "bn": "গঠন: ১ মে ১৯৬০-তে বোম্বাই রাজ্য থেকে পৃথক।"
-      },
-      {
-        "bn": "প্রধান নদী: নর্মদা, তাপি, সাবরমতি, মহি।"
-      },
-      {
-        "bn": "সীমানা: রাজস্থান, মধ্যপ্রদেশ, মহারাষ্ট্র; আন্তর্জাতিক সীমায় পাকিস্তান।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ৩৩ জেলা; গুজরাটি।"
-      }
-    ]
+      "bn": "গুজরাত → রাজধানী গান্ধীনগর"
+    }
   },
   "links": {
     "book": [
@@ -552,23 +560,321 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Gandhinagar"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Gujarati"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 1,96,024 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "extends from Kashmir in the north to Kanniyakumari in the south and Arunachal Pradesh in the east to Gujarat in the west"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The state is bounded by the Arabian Sea on the west, Pakistan and Rajasthan in the north and north-east respectively, Madhya Pradesh in the south-east and Maharashtra in the south."
+    },
+    {
+      "id": "c06",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "Deendayal Port (Kandla) in Kuchchh was the first port developed soon after Independence to ease the volume of trade on the Mumbai port, in the wake of loss of Karachi port to Pakistan after the Partition"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Gujarat has 41 minor and intermediate and one major port is Kandla port."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "is the first among the twelve Jyotirlinga shrines of Shiva"
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "Champaner-Pavagadh Archaeological Park (2004)"
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "quote": "Historic City of Ahmadabad (2017)"
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "Dholavira: a Harappan City (2021)"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat (2014)"
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "remains of the 16th-century capital of the state of Gujarat"
+    },
+    {
+      "id": "c15",
+      "source": "s6",
+      "quote": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat"
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "quote": "The city continued to flourish as the capital of the State of Gujarat for six centuries"
+    },
+    {
+      "id": "c17",
+      "source": "s8",
+      "quote": "is sited on the arid island of Khadir in the State of Gujarat"
+    },
+    {
+      "id": "c18",
+      "source": "s9",
+      "quote": "Sardar Sarovar Dam has been built over the Narmada River in Gujarat."
+    },
+    {
+      "id": "c19",
+      "source": "s9",
+      "quote": "covering four states—Maharashtra, Madhya Pradesh, Gujarat and Rajasthan"
+    },
+    {
+      "id": "c20",
+      "source": "s10",
+      "quote": "Gujarat was the largest producer of groundnut followed by Rajasthan and Tamil Nadu in 2019–20."
+    },
+    {
+      "id": "c21",
+      "source": "s11",
+      "quote": "Kachchh 2008 Gujarat"
+    },
+    {
+      "id": "c22",
+      "source": "s13",
+      "quote": "The territories referred to in sub-section (1) of section 3 of the Bombay Reorganisation Act, 1960."
+    },
+    {
+      "id": "c23",
+      "source": "s13",
+      "quote": "Subs. by the Bombay Reorganisation Act, 1960 (11 of 1960), s. 4 (w.e.f. 1-5-1960)."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "Gujarat became a part of the biggest bilingual State of Bombay. The present State of Gujarat came into being on May, 1960."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "Tarnetar fair is held at village Tarnetar in the honour of Lord Shiva"
+    },
+    {
+      "id": "c26",
+      "source": "s12",
+      "quote": "STATE: GUJARAT | Total | Population Persons: 60439692 | Males: 31491260 | Females: 28948432 | Area (In sq. km): 196244 | Population per sq. km.: 307.98236888771123"
+    },
+    {
+      "id": "c27",
+      "source": "s13",
+      "quote": "Gujarat ................................................................... 11]]"
+    },
+    {
+      "id": "c28",
+      "source": "s14",
+      "quote": "High Court of Gujarat"
+    },
+    {
+      "id": "c29",
+      "source": "s15",
+      "quote": "7. Gujarat 26 2 4 26 2 4"
+    },
+    {
+      "id": "c30",
+      "source": "s16",
+      "quote": "13. Gujarat Nalsarovar Natural freshwater lake; sarus crane and waterbirds"
+    },
+    {
+      "id": "c31",
+      "source": "s16",
+      "quote": "14. Wadhvana Wetland Irrigation reservoir; wintering migratory birds"
+    },
+    {
+      "id": "c32",
+      "source": "s16",
+      "quote": "15. Thol Lake Wildlife Sanctuary Human-made reservoir; waterbirds including sarus crane"
+    },
+    {
+      "id": "c33",
+      "source": "s16",
+      "quote": "16. Khijadia Wildlife Sanctuary Coastal freshwater and salt marsh wetland near Gulf of Kutch; diverse birds"
+    },
+    {
+      "id": "c34",
+      "source": "s16",
+      "quote": "17. Chhari Dhand Seasonal desert wetland near Banni; cranes and flamingos"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Gujarat (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/gujarat.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment, Ch.1 India — Location (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.7 Lifelines of National Economy (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: Champaner-Pavagadh Archaeological Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1101/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "UNESCO World Heritage Centre: Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/922/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "UNESCO World Heritage Centre: Historic City of Ahmadabad",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1551/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "UNESCO World Heritage Centre: Dholavira: a Harappan City",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1645/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II, Ch.3 Water Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s12",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s14",
+      "title": "High Court of Gujarat: home page",
+      "publisher": "High Court of Gujarat",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gujarathighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s15",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s16",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "20 of 20 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 2/8/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 12 -> 21): 33 of 33 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: Know India area 1,96,024 sq km (existing item) vs Census A-1 196,244; only Know India figure shown. High Court seat not stated on the saved page. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

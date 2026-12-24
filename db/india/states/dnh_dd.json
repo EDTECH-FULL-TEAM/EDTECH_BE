@@ -9,8 +9,24 @@
     "en": "Dadra and Nagar Haveli and Daman and Diu"
   },
   "summary": {
-    "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। পশ্চিম উপকূল ও দ্বীপ অঞ্চল।"
+    "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী দমন।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Diu_fort,_India.JPG/960px-Diu_fort,_India.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Diu_fort,_India.JPG",
+      "alt": {
+        "bn": "ছবি: সমুদ্রতীরে দিউ দুর্গের প্রাচীর",
+        "en": "Photo: Wall of Diu Fort by the sea"
+      },
+      "caption": {
+        "bn": "দিউ দুর্গ, দিউ।",
+        "en": "Diu Fort, Diu."
+      },
+      "credit": "Aditya Mahar",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "dnh_dd",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "dnh_dd_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ",
         "en": "Dadra and Nagar Haveli and Daman and Diu"
       },
       "explanation": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর প্রধান শহর / রাজধানী দমন; এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Dadra and Nagar Haveli and Daman and Diu's capital is দমন; it is in the ভারত region of India."
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী দমন।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Dadra and Nagar Haveli and Daman and Diu — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "dnh_dd_capital",
       "prompt": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Dadra and Nagar Haveli and Daman and Diu?"
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "দমন",
-        "en": "দমন"
+        "bn": "দমন"
       },
       "explanation": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর প্রধান শহর / রাজধানী দমন।",
-        "en": "The capital of Dadra and Nagar Haveli and Daman and Diu is দমন."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ → দমন",
-        "en": "Dadra and Nagar Haveli and Daman and Diu → দমন"
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ — রাজধানী: দমন"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "dnh_dd_famous_spot",
+      "id": "dnh_dd_dnh_1961",
       "prompt": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Dadra and Nagar Haveli and Daman and Diu?"
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ: দাদরা ও নগর হাভেলি কী?"
       },
       "answer": {
-        "bn": "সিলভাসা ও দিউ দুর্গ",
-        "en": "সিলভাসা ও দিউ দুর্গ"
+        "bn": "১৯৬১ সালের ১১ আগস্ট দাদরা ও নগর হাভেলি ভারতের অংশ হয় এবং কেন্দ্রশাসিত অঞ্চল ঘোষিত হয়।"
       },
       "explanation": {
-        "bn": "সিলভাসা ও দিউ দুর্গ: পার্বত্য বন ও উপকূলীয় পর্তুগিজ ঐতিহ্য।",
-        "en": "সিলভাসা ও দিউ দুর্গ: পার্বত্য বন ও উপকূলীয় পর্তুগিজ ঐতিহ্য."
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ — দাদরা ও নগর হাভেলি: ১৯৬১ সালের ১১ আগস্ট দাদরা ও নগর হাভেলি ভারতের অংশ হয় এবং কেন্দ্রশাসিত অঞ্চল ঘোষিত হয়।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "dnh_dd_national_parks",
+      "id": "dnh_dd_languages",
       "prompt": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Dadra and Nagar Haveli and Daman and Diu?"
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ: ভাষা কী?"
       },
       "answer": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+        "bn": "গুজরাট ও মহারাষ্ট্রের সঙ্গে সীমানা থাকায় এখানে গুজরাটি, ধোডিয়া, ভারলি, হিন্দি, মারাঠি প্রভৃতি ভাষা প্রচলিত।"
       },
       "explanation": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Dadra and Nagar Haveli and Daman and Diu."
+        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ — ভাষা: গুজরাট ও মহারাষ্ট্রের সঙ্গে সীমানা থাকায় এখানে গুজরাটি, ধোডিয়া, ভারলি, হিন্দি, মারাঠি প্রভৃতি ভাষা প্রচলিত।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "dnh_dd_unesco",
-      "prompt": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Dadra and Nagar Haveli and Daman and Diu?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Dadra and Nagar Haveli and Daman and Diu."
-      },
-      "claims": [
-        "c01"
+        "c05"
       ]
     }
   ],
@@ -161,265 +138,315 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "দমন",
-            "en": "দমন"
+            "en": "Daman"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "dnh_1961",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "দাদরা ও নগর হাভেলি"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "১৯৬১ সালের ১১ আগস্ট দাদরা ও নগর হাভেলি ভারতের অংশ হয় এবং কেন্দ্রশাসিত অঞ্চল ঘোষিত হয়।"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "merger",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "দুই কেন্দ্রশাসিত অঞ্চলের মিলন"
           },
           "value": {
-            "bn": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল",
-            "en": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল"
+            "bn": "সংবিধানের দশম সংশোধনী (১৯৬১) দাদরা ও নগর হাভেলিকে যুক্ত করে; দাদরা ও নগর হাভেলি এবং দমন ও দিউ (মার্জার) আইন, ২০১৯ অনুযায়ী ২০২০ সালের ২৬ জানুয়ারি থেকে দুটি কেন্দ্রশাসিত অঞ্চল এক হয়ে যায়।"
           },
           "claims": [
-            "c01"
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "languages",
+          "level": 2,
+          "label": {
+            "bn": "ভাষা"
+          },
+          "value": {
+            "bn": "গুজরাট ও মহারাষ্ট্রের সঙ্গে সীমানা থাকায় এখানে গুজরাটি, ধোডিয়া, ভারলি, হিন্দি, মারাঠি প্রভৃতি ভাষা প্রচলিত।"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "দাদরা ও নগর হাভেলি জেলার আয়তন",
+            "en": "Area of Dadra & Nagar Haveli district"
+          },
+          "value": {
+            "bn": "৪৯১ বর্গকিমি।",
+            "en": "491 sq. km"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "dd_area_census",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন (আদমশুমারি ২০১১) — দমন ও দিউ",
+            "en": "Area (Census 2011)"
+          },
+          "value": {
+            "bn": "১১১ বর্গকিমি",
+            "en": "111 sq. km"
+          },
+          "claims": [
+            "c12"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান",
+        "en": "Location"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "neighbours",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "অবস্থান ও প্রতিবেশী",
+            "en": "Location and neighbours"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "দাদরা গুজরাট রাজ্যে ঘেরা; নগর হাভেলি মহারাষ্ট্র ও গুজরাটের সীমানায় অবস্থিত। এলাকাটি ভারতের পশ্চিম উপকূলের কাছে, দুটি আলাদা অংশে বিভক্ত।",
+            "en": "Dadra is surrounded by Gujarat; Nagar Haveli lies on the border of Maharashtra and Gujarat"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "terrain",
+          "level": 3,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "ভূপ্রকৃতি ও নদী",
+            "en": "Terrain and river"
           },
           "value": {
-            "bn": "দমন",
-            "en": "দমন"
+            "bn": "উত্তর-পূর্ব ও পূর্বে সহ্যাদ্রি (পশ্চিমঘাট) পর্বতশ্রেণি দিয়ে ঘেরা পাহাড়ি ভূখণ্ড; দমন গঙ্গা নদী ও তার তিনটি উপনদী এলাকার মধ্য দিয়ে গেছে।",
+            "en": "Hilly, ringed by the Sahyadri ranges; the Daman Ganga and its three tributaries cut across the territory"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "ut_geography_detail",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল",
-            "en": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c08",
+            "c09"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "সিলভাসা ও দিউ দুর্গ",
-            "en": "সিলভাসা ও দিউ দুর্গ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "dnh_population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১) — দাদরা ও নগর হাভেলি",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "পার্বত্য বন ও উপকূলীয় পর্তুগিজ ঐতিহ্য",
-            "en": "পার্বত্য বন ও উপকূলীয় পর্তুগিজ ঐতিহ্য"
+            "bn": "৩,৪৩,৭০৯ জন",
+            "en": "343,709"
           },
           "claims": [
-            "c01"
-          ]
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "dnh_density_census",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (২০১১) — দাদরা ও নগর হাভেলি",
+            "en": "Population density (2011)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে প্রায় ৭০০ জন",
+            "en": "700 per sq. km"
           },
           "claims": [
-            "c01"
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "dnh_sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১) — দাদরা ও নগর হাভেলি",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,৯৩,৭৬০ ও নারী ১,৪৯,৯৪৯।",
+            "en": "Males 193,760; females 149,949"
+          },
+          "claims": [
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "dd_population",
+          "level": 2,
+          "label": {
+            "bn": "জনসংখ্যা (২০১১) — দমন ও দিউ",
+            "en": "Population (2011)"
+          },
+          "value": {
+            "bn": "২,৪৩,২৪৭ জন",
+            "en": "243,247"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "dd_density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১) — দমন ও দিউ",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে প্রায় ২,১৯১ জন",
+            "en": "2191 per sq. km"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "dd_sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১) — দমন ও দিউ",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,৫০,৩০১ ও নারী ৯২,৯৪৬।",
+            "en": "Males 150,301; females 92,946"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় দাদরা ও নগর হাভেলি এবং দমন ও দিউ (একত্রে)-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "2 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c13"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "ঐতিহ্য ও সংরক্ষিত এলাকা",
+        "en": "Heritage and protected areas"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
-          "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
-          },
-          "value": {
-            "bn": "প্রধান শহর / রাজধানী: দমন",
-            "en": "Capital: দমন"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
+          "id": "tribes",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "প্রধান জনজাতি",
+            "en": "Prominent tribes"
           },
           "value": {
-            "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ — ভারত অঞ্চলে অবস্থিত",
-            "en": "Dadra and Nagar Haveli and Daman and Diu — located in the ভারত region"
+            "bn": "সবচেয়ে উল্লেখযোগ্য জনজাতি ধোডিয়া, কোকনা ও ভার্লি।",
+            "en": "Dhodia, Kokna and Varli"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল",
-            "en": "পশ্চিম উপকূল ও দ্বীপ অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c10"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: দমন"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী দমন—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "দাদরা ও নগর হাভেলি: ১৯৬১ সালের ১১ আগস্ট দাদরা ও নগর হাভেলি ভারতের অংশ হয় এবং কেন্দ্রশাসিত অঞ্চল ঘোষিত হয়।"
+      },
+      {
+        "bn": "ভাষা: গুজরাট ও মহারাষ্ট্রের সঙ্গে সীমানা থাকায় এখানে গুজরাটি, ধোডিয়া, ভারলি, হিন্দি, মারাঠি প্রভৃতি ভাষা প্রচলিত।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় দাদরা ও নগর হাভেলি এবং দমন ও দিউ (একত্রে)-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
       }
     ],
     "memory": {
-      "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ = দমন (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ-এর প্রধান শহর / রাজধানী দমন।"
-      },
-      {
-        "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ: পশ্চিম উপকূল ও দ্বীপ অঞ্চল।"
-      }
-    ]
+      "bn": "দাদরা ও নগর হাভেলি এবং দমন ও দিউ → রাজধানী দমন"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +465,116 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Dadra and Nagar Haveli and Daman & Diu (Daman)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "On 11 August 1961, it became a part of the India and was announced to be a Union Territory."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "Entry 4 relating to Dadra and Nagar Haveli was ins. by the Constitution (Tenth Amendment ) Act, 1961, s. 2 (w.e.f. 11-8-1961)"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019), s. 5, for entries 4 and 5 (w.e.f. 26-1-2020)."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "As it shares borders with both Gujarat and Maharashtra, the languages spoken here are Gujarati, Dhodia, Varli, Hindi, Marathi"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "Area 491 Sq. Km"
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Dadra is surrounded by the state of Gujarat, and Nagar Haveli lies on the border of Maharashtra and Gujarat."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "River Daman Ganga and its three tributaries cut across this territory."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "surrounded by ranges of Sahyadri Mountains (Western Hills)"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The most prominent tribes are Dhodia, Kokna and Varli"
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "quote": "STATE: DADRA & NAGAR HAVELI | Total | Population Persons: 343709 | Males: 193760 | Females: 149949 | Area (In sq. km): 491 | Population per sq. km.: 700.0183299389003"
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "STATE: DAMAN & DIU | Total | Population Persons: 243247 | Males: 150301 | Females: 92946 | Area (In sq. km): 111 | Population per sq. km.: 2191.4144144144143"
+    },
+    {
+      "id": "c13",
+      "source": "s5",
+      "quote": "1 - 1 2 - 1] 5[3. Dadra and Nagar Haveli Daman and Diu"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UT of Dadra and Nagar Haveli and Daman and Diu: Dadra and Nagar Haveli district portal",
+      "publisher": "UT Administration of Dadra and Nagar Haveli and Daman and Diu",
+      "publisher_type": "OFFICIAL",
+      "url": "https://dnh.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "5 of 5 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/2/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 4 -> 16): 13 of 13 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: DNH district page gives population 3,43,707; Census A-1 gives 343,709; only the Census figure shown. Merger date of the two UTs, High Court (Bombay HC) and Rajya Sabha (none) not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -9,8 +9,24 @@
     "en": "Telangana"
   },
   "summary": {
-    "bn": "তেলঙ্গানা ভারতের দক্ষিণ অঞ্চলের একটি রাজ্য। দাক্ষিণাত্য মালভূমি।"
+    "bn": "তেলঙ্গানা ভারতের একটি রাজ্য। রাজধানী হায়দরাবাদ।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/The_Charminar_on_a_cloudy_day.jpg/960px-The_Charminar_on_a_cloudy_day.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Charminar_on_a_cloudy_day.jpg",
+      "alt": {
+        "bn": "ছবি: হায়দরাবাদের চারমিনার",
+        "en": "Photo: Charminar, Hyderabad"
+      },
+      "caption": {
+        "bn": "চারমিনার, হায়দরাবাদ, তেলঙ্গানা।",
+        "en": "Charminar, Hyderabad, Telangana."
+      },
+      "credit": "Santosh Kumar Velamala",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "telangana",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "telangana_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "তেলঙ্গানা",
         "en": "Telangana"
       },
       "explanation": {
-        "bn": "তেলঙ্গানা-এর রাজধানী হায়দ্রাবাদ; এটি ভারতের দক্ষিণ অঞ্চলে অবস্থিত।",
-        "en": "Telangana's capital is হায়দ্রাবাদ; it is in the দক্ষিণ region of India."
+        "bn": "তেলঙ্গানা ভারতের একটি রাজ্য। রাজধানী হায়দরাবাদ।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "তেলঙ্গানা — দক্ষিণ অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Telangana — region: দক্ষিণ."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "telangana_capital",
       "prompt": {
-        "bn": "তেলঙ্গানা-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Telangana?"
+        "bn": "তেলঙ্গানা: রাজধানী কী?"
       },
       "answer": {
-        "bn": "হায়দ্রাবাদ",
-        "en": "হায়দ্রাবাদ"
+        "bn": "হায়দরাবাদ"
       },
       "explanation": {
-        "bn": "তেলঙ্গানা-এর রাজধানী হায়দ্রাবাদ।",
-        "en": "The capital of Telangana is হায়দ্রাবাদ."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "তেলঙ্গানা → হায়দ্রাবাদ",
-        "en": "Telangana → হায়দ্রাবাদ"
+        "bn": "তেলঙ্গানা — রাজধানী: হায়দরাবাদ"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "telangana_famous_spot",
+      "id": "telangana_high_court",
       "prompt": {
-        "bn": "তেলঙ্গানা-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Telangana?"
+        "bn": "তেলঙ্গানা: হাইকোর্ট কী?"
       },
       "answer": {
-        "bn": "চরমিনার ও রামপ্পা মন্দির",
-        "en": "চরমিনার ও রামপ্পা মন্দির"
+        "bn": "তেলঙ্গানা (হায়দরাবাদ) ২০১৯ সালের ১ জানুয়ারি থেকে নিজস্ব হাইকোর্ট পেয়েছে।"
       },
       "explanation": {
-        "bn": "চরমিনার ও রামপ্পা মন্দির: হায়দ্রাবাদী স্থাপত্য ও কাকাতীয় ঐতিহ্য।",
-        "en": "চরমিনার ও রামপ্পা মন্দির: হায়দ্রাবাদী স্থাপত্য ও কাকাতীয় ঐতিহ্য."
+        "bn": "তেলঙ্গানা — হাইকোর্ট: তেলঙ্গানা (হায়দরাবাদ) ২০১৯ সালের ১ জানুয়ারি থেকে নিজস্ব হাইকোর্ট পেয়েছে।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "telangana_national_parks",
+      "id": "telangana_formation",
       "prompt": {
-        "bn": "তেলঙ্গানা-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Telangana?"
+        "bn": "তেলঙ্গানা: রাজ্য গঠন কী?"
       },
       "answer": {
-        "bn": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান",
-        "en": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান"
+        "bn": "অন্ধ্রপ্রদেশ পুনর্গঠন আইন, ২০১৪ অনুযায়ী ২০১৪ সালের ২ জুন থেকে তেলঙ্গানা সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
       },
       "explanation": {
-        "bn": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান তেলঙ্গানা-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান are national parks or protected landscapes of Telangana."
+        "bn": "তেলঙ্গানা — রাজ্য গঠন: অন্ধ্রপ্রদেশ পুনর্গঠন আইন, ২০১৪ অনুযায়ী ২০১৪ সালের ২ জুন থেকে তেলঙ্গানা সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "telangana_unesco",
-      "prompt": {
-        "bn": "তেলঙ্গানা-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Telangana?"
-      },
-      "answer": {
-        "bn": "রামাপ্পা মন্দির",
-        "en": "রামাপ্পা মন্দির"
-      },
-      "explanation": {
-        "bn": "তেলঙ্গানা-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Telangana."
-      },
-      "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,184 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "হায়দ্রাবাদ",
-            "en": "হায়দ্রাবাদ"
+            "bn": "হায়দরাবাদ",
+            "en": "Hyderabad"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "হাইকোর্ট"
           },
           "value": {
-            "bn": "দক্ষিণ",
-            "en": "দক্ষিণ"
+            "bn": "তেলঙ্গানা (হায়দরাবাদ) ২০১৯ সালের ১ জানুয়ারি থেকে নিজস্ব হাইকোর্ট পেয়েছে।"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "formation",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "রাজ্য গঠন"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি",
-            "en": "দাক্ষিণাত্য মালভূমি"
+            "bn": "অন্ধ্রপ্রদেশ পুনর্গঠন আইন, ২০১৪ অনুযায়ী ২০১৪ সালের ২ জুন থেকে তেলঙ্গানা সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
           },
           "claims": [
-            "c01"
+            "c03",
+            "c04"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "polity",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "lok_sabha",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "১৭টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
-          ]
+            "c09"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "state_region_detail",
+          "id": "rajya_sabha",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "রাজ্যসভার আসন"
           },
           "value": {
-            "bn": "দক্ষিণ",
-            "en": "দক্ষিণ"
+            "bn": "৭টি (সংবিধানের চতুর্থ তফসিল)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি",
-            "en": "দাক্ষিণাত্য মালভূমি"
-          },
-          "claims": [
-            "c01"
-          ]
+            "c10"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
+          "id": "coal",
+          "level": 3,
           "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
+            "bn": "কয়লা"
           },
           "value": {
-            "bn": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান",
-            "en": "মহাবীর হরিণ বনসথলী, মৃগাভনী, কাসু ব্রহ্মানন্দ রেড্ডি জাতীয় উদ্যান"
+            "bn": "সিঙ্গারেনি তেলঙ্গানার গুরুত্বপূর্ণ কয়লাখনি কেন্দ্র।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "চরমিনার ও রামপ্পা মন্দির",
-            "en": "চরমিনার ও রামপ্পা মন্দির"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "sugarcane",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "আখ"
           },
           "value": {
-            "bn": "হায়দ্রাবাদী স্থাপত্য ও কাকাতীয় ঐতিহ্য",
-            "en": "হায়দ্রাবাদী স্থাপত্য ও কাকাতীয় ঐতিহ্য"
+            "bn": "তেলঙ্গানা প্রধান আখ-উৎপাদক রাজ্যগুলির একটি।"
           },
           "claims": [
-            "c01"
+            "c08"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "tiger_reserves",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
           },
           "value": {
-            "bn": "রামাপ্পা মন্দির",
-            "en": "রামাপ্পা মন্দির"
+            "bn": "২টি: অমরাবাদ, কাওয়াল।"
           },
           "claims": [
-            "c01"
-          ]
+            "c11",
+            "c12",
+            "c13"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
-          "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
-          },
-          "value": {
-            "bn": "রাজধানী: হায়দ্রাবাদ",
-            "en": "Capital: হায়দ্রাবাদ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
+          "id": "unesco",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "তেলঙ্গানা — দক্ষিণ অঞ্চলে অবস্থিত",
-            "en": "Telangana — located in the দক্ষিণ region"
+            "bn": "কাকতীয় রুদ্রেশ্বর (রামাপ্পা) মন্দির, তেলঙ্গানা (২০২১) বিশ্ব ঐতিহ্যস্থল; হায়দরাবাদ থেকে প্রায় ২০০ কিমি উত্তর-পূর্বে পালামপেট গ্রামে।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি",
-            "en": "দাক্ষিণাত্য মালভূমি"
-          },
-          "claims": [
-            "c01"
+            "c05",
+            "c06"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "তেলঙ্গানা-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: হায়দরাবাদ"
       },
       {
-        "bn": "রাজধানী হায়দ্রাবাদ—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "হাইকোর্ট: তেলঙ্গানা (হায়দরাবাদ) ২০১৯ সালের ১ জানুয়ারি থেকে নিজস্ব হাইকোর্ট পেয়েছে।"
+      },
+      {
+        "bn": "রাজ্য গঠন: অন্ধ্রপ্রদেশ পুনর্গঠন আইন, ২০১৪ অনুযায়ী ২০১৪ সালের ২ জুন থেকে তেলঙ্গানা সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+      },
+      {
+        "bn": "লোকসভা ১৭, রাজ্যসভা ৭"
       }
     ],
     "memory": {
-      "bn": "তেলঙ্গানা = হায়দ্রাবাদ (দক্ষিণ অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "তেলঙ্গানা-এর রাজধানী হায়দ্রাবাদ।"
-      },
-      {
-        "bn": "তেলঙ্গানা: দাক্ষিণাত্য মালভূমি।"
-      }
-    ]
+      "bn": "তেলঙ্গানা → রাজধানী হায়দরাবাদ"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +334,148 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Telangana (Hyderabad)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Andhra Pradesh (Amaravati) and Telangana (Hyderabad) have separate High Courts from 1 January 2019."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "Telangana The territories specified in section 3 of the Andhra Pradesh Reorganisation Act, 2014."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Ins. by the Andhra Pradesh Reorganisation Act, 2014 (6 of 2014) , s. 10 (w.e.f. 2-6-2014)."
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "is located in the village of Palampet approximately 200km north-east of Hyderabad, in the State of Telangana"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "Kakatiya Rudreshwara (Ramappa) Temple, Telangana (2021)"
+    },
+    {
+      "id": "c07",
+      "source": "s6",
+      "quote": "Singareni in Telangana"
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "The major sugarcane-producing states are Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana."
+    },
+    {
+      "id": "c09",
+      "source": "s8",
+      "quote": "24. Telangana - - - 17 3 2]"
+    },
+    {
+      "id": "c10",
+      "source": "s3",
+      "quote": "Telangana ..............................................................\n7]"
+    },
+    {
+      "id": "c11",
+      "source": "s9",
+      "quote": "Telangana (2) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c12",
+      "source": "s9",
+      "quote": "45 Amrabad"
+    },
+    {
+      "id": "c13",
+      "source": "s9",
+      "quote": "46 Kawal"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Social and Political Life, Ch.4 The Judiciary (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess304.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Kakatiya Rudreshwara (Ramappa) Temple, Telangana",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1570/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "8 of 8 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/4/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. Source note: the Constitution footnote gives 2-6-2014 as the date the State came into force; some printed question keys give 1 June 2014. 2026-12-24 profile fill: items now 9; 13 of 13 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Census 2011 has no separate Telangana row (Table A-1 lists undivided Andhra Pradesh), so population/density are left out. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

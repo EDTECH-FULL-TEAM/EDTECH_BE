@@ -9,8 +9,24 @@
     "en": "Puducherry"
   },
   "summary": {
-    "bn": "পুদুচেরি ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল।"
+    "bn": "পুদুচেরি ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী পুদুচেরি।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Beach_Promenade%2C_Pondicherry%2C_India.jpg/960px-Beach_Promenade%2C_Pondicherry%2C_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beach_Promenade%2C_Pondicherry%2C_India.jpg",
+      "alt": {
+        "bn": "ছবি: সন্ধ্যায় পুদুচেরির সমুদ্রতীরের প্রমেনাড",
+        "en": "Photo: the seafront Promenade of Puducherry at dusk"
+      },
+      "caption": {
+        "bn": "প্রমেনাড সৈকত, পুদুচেরি।",
+        "en": "The Promenade beach road, Puducherry."
+      },
+      "credit": "Dey.sandip",
+      "license": "CC BY 3.0"
+    }
+  ],
   "tags": [
     "puducherry",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "puducherry_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "পুদুচেরি",
         "en": "Puducherry"
       },
       "explanation": {
-        "bn": "পুদুচেরি-এর প্রধান শহর / রাজধানী পুদুচেরি; এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Puducherry's capital is পুদুচেরি; it is in the ভারত region of India."
+        "bn": "পুদুচেরি ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী পুদুচেরি।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "পুদুচেরি — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Puducherry — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "puducherry_capital",
       "prompt": {
-        "bn": "পুদুচেরি-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Puducherry?"
+        "bn": "পুদুচেরি: রাজধানী কী?"
       },
       "answer": {
-        "bn": "পুদুচেরি",
-        "en": "পুদুচেরি"
+        "bn": "পুদুচেরি"
       },
       "explanation": {
-        "bn": "পুদুচেরি-এর প্রধান শহর / রাজধানী পুদুচেরি।",
-        "en": "The capital of Puducherry is পুদুচেরি."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "পুদুচেরি → পুদুচেরি",
-        "en": "Puducherry → পুদুচেরি"
+        "bn": "পুদুচেরি — রাজধানী: পুদুচেরি"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "puducherry_famous_spot",
+      "id": "puducherry_parts",
       "prompt": {
-        "bn": "পুদুচেরি-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Puducherry?"
+        "bn": "পুদুচেরি: চারটি অংশ কী?"
       },
       "answer": {
-        "bn": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার",
-        "en": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার"
+        "bn": "পুদুচেরি, কারাইকাল (পূর্ব উপকূলে), মাহে (মালাবার উপকূলে, কেরল দ্বারা বেষ্টিত) ও ইয়ানাম (অন্ধ্রপ্রদেশের পূর্ব গোদাবরী জেলার গায়ে)।"
       },
       "explanation": {
-        "bn": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার: আধ্যাত্মিক কেন্দ্র ও ফরাসি উপনিবেশিক স্থাপত্য।",
-        "en": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার: আধ্যাত্মিক কেন্দ্র ও ফরাসি উপনিবেশিক স্থাপত্য."
+        "bn": "পুদুচেরি — চারটি অংশ: পুদুচেরি, কারাইকাল (পূর্ব উপকূলে), মাহে (মালাবার উপকূলে, কেরল দ্বারা বেষ্টিত) ও ইয়ানাম (অন্ধ্রপ্রদেশের পূর্ব গোদাবরী জেলার গায়ে)।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "puducherry_national_parks",
+      "id": "puducherry_borders",
       "prompt": {
-        "bn": "পুদুচেরি-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Puducherry?"
+        "bn": "পুদুচেরি: সীমানা কী?"
       },
       "answer": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+        "bn": "পুদুচেরির পূর্বে বঙ্গোপসাগর এবং বাকি তিন দিকে তামিলনাড়ু।"
       },
       "explanation": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই পুদুচেরি-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Puducherry."
+        "bn": "পুদুচেরি — সীমানা: পুদুচেরির পূর্বে বঙ্গোপসাগর এবং বাকি তিন দিকে তামিলনাড়ু।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "puducherry_unesco",
-      "prompt": {
-        "bn": "পুদুচেরি-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Puducherry?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "পুদুচেরি-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Puducherry."
-      },
-      "claims": [
-        "c01"
+        "c06"
       ]
     }
   ],
@@ -161,265 +138,247 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "পুদুচেরি",
-            "en": "পুদুচেরি"
+            "en": "Puducherry"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "parts",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "চারটি অংশ"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "পুদুচেরি, কারাইকাল (পূর্ব উপকূলে), মাহে (মালাবার উপকূলে, কেরল দ্বারা বেষ্টিত) ও ইয়ানাম (অন্ধ্রপ্রদেশের পূর্ব গোদাবরী জেলার গায়ে)।"
           },
           "claims": [
-            "c01"
+            "c02",
+            "c03",
+            "c04"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল",
-            "en": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল"
+            "bn": "৪৭৯ বর্গকিমি।"
           },
           "claims": [
-            "c01"
+            "c05"
+          ]
+        },
+        {
+          "id": "french",
+          "level": 2,
+          "label": {
+            "bn": "ফরাসি ভারত"
+          },
+          "value": {
+            "bn": "১৯৬২ সালের ১৬ আগস্টের আগে এলাকাটি পন্ডিচেরি, কারিকাল, মাহে ও ইয়ানাম নামে ফরাসি উপনিবেশ ছিল।"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "rename",
+          "level": 3,
+          "label": {
+            "bn": "নাম পরিবর্তন"
+          },
+          "value": {
+            "bn": "২০০৬ সালের আইনে \"পন্ডিচেরি\" বদলে \"পুদুচেরি\" হয়, কার্যকর ১ অক্টোবর ২০০৬।"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "ভাষা"
+          },
+          "value": {
+            "bn": "তামিল, তেলুগু, মালয়ালম, ইংরেজি ও ফরাসি"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "merger",
+          "level": 2,
+          "label": {
+            "bn": "ভারতভুক্তি"
+          },
+          "value": {
+            "bn": "প্রায় ১৩৮ বছর ফরাসি শাসনের পর ১৯৫৪ সালের ১ নভেম্বর পুদুচেরি ভারতীয় ইউনিয়নে যুক্ত হয়।"
+          },
+          "claims": [
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "borders",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "পুদুচেরির পূর্বে বঙ্গোপসাগর এবং বাকি তিন দিকে তামিলনাড়ু।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "ut_capital_detail",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
-          },
-          "value": {
-            "bn": "পুদুচেরি",
-            "en": "পুদুচেরি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "ut_geography_detail",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল",
-            "en": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার",
-            "en": "শ্রী অরবিন্দ আশ্রম ও ফ্রেঞ্চ কোয়ার্টার"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "আধ্যাত্মিক কেন্দ্র ও ফরাসি উপনিবেশিক স্থাপত্য",
-            "en": "আধ্যাত্মিক কেন্দ্র ও ফরাসি উপনিবেশিক স্থাপত্য"
+            "bn": "১২,৪৭,৯৫৩ জন (পুরুষ ৬,১২,৫১১, নারী ৬,৩৫,৪৪২)"
           },
           "claims": [
-            "c01"
-          ]
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ২,৫৪৭ জন (আয়তন ৪৯০ বর্গকিমি)"
           },
           "claims": [
-            "c01"
-          ]
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "polity",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
-          "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
-          },
-          "value": {
-            "bn": "প্রধান শহর / রাজধানী: পুদুচেরি",
-            "en": "Capital: পুদুচেরি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
+          "id": "lok_sabha",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "পুদুচেরি — ভারত অঞ্চলে অবস্থিত",
-            "en": "Puducherry — located in the ভারত region"
+            "bn": "১টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
-          ]
+            "c15"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "geography_exam",
+          "id": "rajya_sabha",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "রাজ্যসভার আসন"
           },
           "value": {
-            "bn": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল",
-            "en": "দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল"
+            "bn": "১টি (সংবিধানের চতুর্থ তফসিল)"
           },
           "claims": [
-            "c01"
+            "c16"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "town",
+          "level": 3,
+          "label": {
+            "bn": "নগর পরিকল্পনা"
+          },
+          "value": {
+            "bn": "ফরাসি ধাঁচের \"বাস্তিদ\" মডেলে গড়া শহর; একসময় ফরাসি ভারতের রাজধানী।"
+          },
+          "claims": [
+            "c09",
+            "c10"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "পুদুচেরি-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: পুদুচেরি"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী পুদুচেরি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "চারটি অংশ: পুদুচেরি, কারাইকাল (পূর্ব উপকূলে), মাহে (মালাবার উপকূলে, কেরল দ্বারা বেষ্টিত) ও ইয়ানাম (অন্ধ্রপ্রদেশের পূর্ব গোদাবরী জেলার গায়ে)।"
+      },
+      {
+        "bn": "সীমানা: পুদুচেরির পূর্বে বঙ্গোপসাগর এবং বাকি তিন দিকে তামিলনাড়ু।"
+      },
+      {
+        "bn": "লোকসভা ১, রাজ্যসভা ১"
       }
     ],
     "memory": {
-      "bn": "পুদুচেরি = পুদুচেরি (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "পুদুচেরি-এর প্রধান শহর / রাজধানী পুদুচেরি।"
-      },
-      {
-        "bn": "পুদুচেরি: দক্ষিণ উপকূলের চার ভাগে বিস্তৃত কেন্দ্রশাসিত অঞ্চল।"
-      }
-    ]
+      "bn": "পুদুচেরি → রাজধানী পুদুচেরি"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +397,123 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Puducherry"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "About 150 kms south of Puducherry on the East Coast lies Karaikal."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Mahe is situated on the Malabar coast on the Western Ghats surrounded by Kerala."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Yanam is situated adjoining the East Godavari district of Andhra Pradesh"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Area 479 sq km"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "It is bounded on the east by the Bay of Bengal and on the three sides by Tamil Nadu."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "The territories which immediately before the sixteenth day of August, 1962, were comprised in the French Establishments in India known as Pondicherry, Karikal, Mahe and Yanam."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Subs. by the Pondicherry (Alteration of Name) Act, 2006 (44 of 2006), s. 5 for \"Pondicherry\" (w.e.f. 1-10-2006)."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The town is built on the model of \"bastide\", a fortified French coastal town of the late 18th Century."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "once capital of French India"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "STATE: PUDUCHERRY | Total | Population Persons: 1247953 | Males: 612511 | Females: 635442"
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "Area (In sq. km): 490 | Population per sq. km.: 2547"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Principal Languages Tamil, Telugu, Malayalam, English and French"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "It was under the French rule for 138 years and merged with the Indian Union on 1st November 1954."
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "1 - - 1 - -\n6. Puducherry"
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Puducherry]  .........................................................\n1]]"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Puducherry (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/puducherry.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "10 of 10 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/3/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 13; 16 of 16 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Area: Know India 479 sq km (existing item) vs Census A-1 490. High Court row left out (no clear official statement fetched). Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

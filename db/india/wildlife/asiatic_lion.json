@@ -39,7 +39,7 @@
           "claims": ["c03", "c30", "c04"]
         },
         {
-          "id": "range", "level": 2,
+          "id": "range", "level": 3,
           "label": { "bn": "বিচরণ-এলাকা", "en": "Range" },
           "value": {
             "bn": "সৌরাষ্ট্রের ১১টি জেলায় প্রায় ৩৫,০০০ বর্গ কিমি; ২০২০-তে ছিল প্রায় ৩০,০০০ বর্গ কিমি",
@@ -86,7 +86,7 @@
           "as_of": "2025-08-10", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "apex", "level": 2,
+          "id": "apex", "level": 1,
           "label": { "bn": "বাস্তুতন্ত্রে ভূমিকা", "en": "Role in the ecosystem" },
           "value": {
             "bn": "সিংহ শীর্ষ শিকারি; তৃণভোজীর সংখ্যা নিয়ন্ত্রণ করে বাস্তুতন্ত্রের ভারসাম্য বজায় রাখে",
@@ -107,7 +107,7 @@
       "title": { "bn": "সংখ্যার ইতিহাস", "en": "Population over time" },
       "items": [
         {
-          "id": "count_2025", "level": 1,
+          "id": "count_2025", "level": 2,
           "label": { "bn": "সর্বশেষ গণনা", "en": "Latest count" },
           "value": { "bn": "মে ২০২৫-এর গণনায় ৮৯১টি সিংহ (২০২০-তে ৬৭৪), অর্থাৎ ২০২০-র তুলনায় ৩২% বেশি", "en": "891 lions in the May 2025 estimation (674 in 2020), up 32% since 2020" },
           "claims": ["c05", "c18"],
@@ -150,7 +150,7 @@
       "title": { "bn": "সুরক্ষা ও প্রজেক্ট লায়ন", "en": "Protection and Project Lion" },
       "items": [
         {
-          "id": "threatened", "level": 1,
+          "id": "threatened", "level": 2,
           "label": { "bn": "কেন্দ্রের বিশেষ প্রকল্প", "en": "A central project species" },
           "value": { "bn": "বাঘ, গন্ডার, হাঙ্গুল ও কুমিরের সঙ্গে গুরুতর বিপন্ন এশীয় সিংহের জন্যও কেন্দ্র বিশেষ প্রকল্প ঘোষণা করে", "en": "The Centre announced projects for gravely threatened animals including the Asiatic lion" },
           "claims": ["c01"]
@@ -168,7 +168,7 @@
           "claims": ["c22"]
         },
         {
-          "id": "project_lion", "level": 1,
+          "id": "project_lion", "level": 2,
           "label": { "bn": "প্রজেক্ট লায়ন", "en": "Project Lion" },
           "value": {
             "bn": "১৫ আগস্ট ২০২০, ৭৪তম স্বাধীনতা দিবসে লালকেল্লা থেকে প্রধানমন্ত্রী ঘোষণা করেন; কেন্দ্রীয় পরিবেশ মন্ত্রক ₹২,৯২৭.৭১ কোটির ১০ বছরের প্রকল্প অনুমোদন করেছে",
@@ -222,7 +222,7 @@
       "title": { "bn": "দিবস ও আন্তর্জাতিক মঞ্চ", "en": "Days and global platforms" },
       "items": [
         {
-          "id": "lion_day", "level": 1,
+          "id": "lion_day", "level": 2,
           "label": { "bn": "বিশ্ব সিংহ দিবস", "en": "World Lion Day" },
           "value": { "bn": "প্রতি বছর ১০ আগস্ট; শুরু করে 'বিগ ক্যাট রেসকিউ' নামের বড় বিড়ালদের অভয়াশ্রম", "en": "10 August every year; started by Big Cat Rescue, a big-cat sanctuary" },
           "claims": ["c30", "c33"]
@@ -355,6 +355,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: IBCA Cabinet-approval date and member-country count (sources differ)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: IBCA Cabinet-approval date and member-country count (sources differ). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

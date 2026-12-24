@@ -9,6 +9,22 @@
     "bn": "ছোট উপগ্রহের জন্য ইসরোর 'লঞ্চ-অন-ডিমান্ড' যান: তিনটি কঠিন পর্যায় আর তরল-চালিত ভেলোসিটি ট্রিমিং মডিউল; ৫০০ কিমি কক্ষপথে প্রায় ৫০০ কেজি। প্রথম সফল উড়ান ২০২৩, প্রযুক্তি গেছে HAL-এর হাতে।",
     "en": "ISRO's launch-on-demand rocket for small satellites: three solid stages and a liquid Velocity Trimming Module; about 500 kg to a 500 km orbit. First success in 2023; the technology has been transferred to HAL."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/SSLV_first_stage_(SS1)_being_static_fired_at_SDSC_SHAR.jpg/960px-SSLV_first_stage_(SS1)_being_static_fired_at_SDSC_SHAR.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SSLV_first_stage_(SS1)_being_static_fired_at_SDSC_SHAR.jpg",
+      "alt": {
+        "bn": "ছবি: শ্রীহরিকোটায় এসএসএলভি-র প্রথম ধাপের স্ট্যাটিক ফায়ার পরীক্ষার ধোঁয়া",
+        "en": "Photo: Smoke from the static-fire test of the SSLV first stage at Sriharikota"
+      },
+      "caption": {
+        "bn": "এসএসএলভি-র প্রথম ধাপের (SS1) স্থির পরীক্ষা, শ্রীহরিকোটা।",
+        "en": "Ground test of the SSLV first stage (SS1), Sriharikota."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["launch_vehicle", "sslv", "small_satellites", "kulasekarapattinam"],
   "groups": [
     {
@@ -34,7 +50,7 @@
           "claims": ["c08"]
         },
         {
-          "id": "key_features", "level": 2,
+          "id": "key_features", "level": 3,
           "label": { "bn": "মূল বৈশিষ্ট্য", "en": "Key features" },
           "value": { "bn": "কম খরচ, অল্প সময়ে পরের উৎক্ষেপণের প্রস্তুতি (low turn-around), একসঙ্গে একাধিক উপগ্রহ, চাহিদামতো উৎক্ষেপণ, ন্যূনতম উৎক্ষেপণ-পরিকাঠামো", "en": "Low cost, low turn-around time, room for several satellites, launch on demand, minimal launch infrastructure" },
           "claims": ["c02"]
@@ -58,7 +74,7 @@
           "claims": ["c01"]
         },
         {
-          "id": "size", "level": 2,
+          "id": "size", "level": 3,
           "label": { "bn": "মাপ ও ভর", "en": "Size and mass" },
           "value": { "bn": "দৈর্ঘ্য ৩৪ মি, ব্যাস ২ মি, উৎক্ষেপণ-ভর প্রায় ১২০ টন", "en": "34 m long, 2 m wide, about 120 tonnes at lift-off" },
           "claims": ["c02"]
@@ -94,7 +110,7 @@
       "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
       "items": [
         {
-          "id": "capacity", "level": 1,
+          "id": "capacity", "level": 2,
           "label": { "bn": "কত ভার, কোন কক্ষপথে", "en": "How much, to which orbit" },
           "value": { "bn": "৫০০ কিমি সমতলীয় কক্ষপথে প্রায় ৫০০ কেজির উপগ্রহ, শ্রীহরিকোটা থেকে", "en": "About 500 kg to a 500 km planar orbit, from Sriharikota" },
           "claims": ["c02"]
@@ -118,7 +134,7 @@
           "claims": ["c09", "c10", "c11"]
         },
         {
-          "id": "d2", "level": 1,
+          "id": "d2", "level": 2,
           "label": { "bn": "প্রথম সফল উড়ান (SSLV-D2)", "en": "First successful flight (SSLV-D2)" },
           "value": { "bn": "১০ ফেব্রুয়ারি ২০২৩, সকাল ৯টা ১৮, প্রথম লঞ্চ প্যাড থেকে; EOS-07, Janus-1 ও AzaadiSAT-2 উপগ্রহকে ৪৫০ কিমি বৃত্তাকার কক্ষপথে, ১৫ মিনিটের উড়ানে", "en": "10 February 2023 at 09:18 IST from the First Launch Pad; EOS-07, Janus-1 and AzaadiSAT-2 to a 450 km circular orbit in a 15-minute flight" },
           "claims": ["c10", "c12"]
@@ -148,7 +164,7 @@
       "title": { "bn": "শিল্পে হস্তান্তর ও উৎক্ষেপণ কেন্দ্র", "en": "Transfer to industry and launch sites" },
       "items": [
         {
-          "id": "tech_transfer", "level": 2,
+          "id": "tech_transfer", "level": 3,
           "label": { "bn": "প্রযুক্তি হস্তান্তর", "en": "Technology transfer" },
           "value": { "bn": "১০ সেপ্টেম্বর ২০২৫, ইসরোর সদর দপ্তর বেঙ্গালুরুতে: NSIL, ইসরো, IN-SPACe ও হিন্দুস্তান অ্যারোনটিক্স লিমিটেড (HAL)-এর মধ্যে এসএসএলভি প্রযুক্তি হস্তান্তরের চুক্তি", "en": "10 September 2025 at ISRO HQ, Bengaluru: agreement among NSIL, ISRO, IN-SPACe and HAL to transfer SSLV technology" },
           "note": { "bn": "সরকারের মহাকাশ-ক্ষেত্র সংস্কারের ফলেই এই মাইলফলক।", "en": "A milestone made possible by the space-sector reforms." },
@@ -239,6 +255,6 @@
     { "id": "s9", "title": "ISRO tests an improved version of the first stage of Small Satellite Launch vehicle (SSLV)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/first_stage_of_Small_Satellite_Launch_vehicle.html", "accessed_at": "2026-12-22" },
     { "id": "s10", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the estimated ~100 kg payload gain from the improved SS1 (an estimate), the launch complex's 2025 progress and targets (status changes), and officials' names." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the estimated ~100 kg payload gain from the improved SS1 (an estimate), the launch complex's 2025 progress and targets (status changes), and officials' names. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)." },
   "bengali_review": { "status": "PENDING" }
 }

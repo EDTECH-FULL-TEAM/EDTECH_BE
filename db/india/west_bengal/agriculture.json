@@ -1,0 +1,344 @@
+{
+ "id": "agriculture",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 80,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "পশ্চিমবঙ্গের কৃষি",
+  "en": "Agriculture of West Bengal"
+ },
+ "summary": {
+  "bn": "ধান (আউশ, আমন, বোরো), পাট, চা, আলু-ফল-সবজি, মাছ উৎপাদন এবং রাজ্যের প্রধান ফসল।",
+  "en": "Rice (aus, aman, boro), jute, tea, potato-fruit-vegetables, fish production and the state's main crops."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Tea_garden_in_dooars.jpg/960px-Tea_garden_in_dooars.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_dooars.jpg",
+   "alt": {
+    "bn": "ছবি: ডুয়ার্সের চা-বাগান",
+    "en": "Photo: A tea garden in the Dooars"
+   },
+   "caption": {
+    "bn": "ডুয়ার্সের চা-বাগান, উত্তরবঙ্গ।",
+    "en": "Tea garden in the Dooars, North Bengal."
+   },
+   "credit": "Rajibnandi",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "tags": [
+  "agriculture",
+  "rice",
+  "jute",
+  "tea"
+ ],
+ "groups": [
+  {
+   "id": "crops",
+   "title": {
+    "bn": "প্রধান ফসল",
+    "en": "Main crops"
+   },
+   "items": [
+    {
+     "id": "crops_list",
+     "level": 1,
+     "label": {
+      "bn": "প্রধান ফসলের তালিকা",
+      "en": "Main crops"
+     },
+     "value": {
+      "bn": "ধান, গম, ডাল, রেপসিড-সরিষা, পাট, মেস্তা, আখ, তামাক, আলু, লঙ্কা, আদা, বার্লি, চা",
+      "en": "Paddy, wheat, pulses, rapeseed, mustard, jute, mesta, sugarcane, tobacco, potato, chilies, ginger, barley, tea"
+     },
+     "claims": [
+      "c01"
+     ]
+    },
+    {
+     "id": "rice3",
+     "level": 2,
+     "label": {
+      "bn": "তিন ধানের ফসল",
+      "en": "Three rice crops"
+     },
+     "value": {
+      "bn": "পশ্চিমবঙ্গে কৃষকেরা আউশ, আমন ও বোরো—তিনটি ধান চাষ করেন",
+      "en": "Farmers grow three rice crops: aus, aman and boro"
+     },
+     "claims": [
+      "c02"
+     ]
+    },
+    {
+     "id": "rice_lead",
+     "level": 2,
+     "label": {
+      "bn": "ধান উৎপাদন",
+      "en": "Rice-producing rank"
+     },
+     "value": {
+      "bn": "পশ্চিমবঙ্গ, উত্তরপ্রদেশ ও পাঞ্জাব দেশের প্রধান ধান-উৎপাদক রাজ্য",
+      "en": "West Bengal, Uttar Pradesh and Punjab are the leading rice-producing states"
+     },
+     "claims": [
+      "c03"
+     ]
+    },
+    {
+     "id": "jute",
+     "level": 2,
+     "label": {
+      "bn": "পাট",
+      "en": "Jute"
+     },
+     "value": {
+      "bn": "পশ্চিমবঙ্গ ও পূর্বাঞ্চলের অর্থকরী ফসল; দেশের প্রায় তিন-চতুর্থাংশ পাট এ রাজ্যে",
+      "en": "A cash crop of West Bengal and the eastern parts; the state accounts for about three-fourth of the country's production"
+     },
+     "claims": [
+      "c04"
+     ]
+    },
+    {
+     "id": "tea",
+     "level": 2,
+     "label": {
+      "bn": "চা",
+      "en": "Tea"
+     },
+     "value": {
+      "bn": "চা আসামের পরে পশ্চিমবঙ্গ ও তামিলনাড়ু প্রধান উৎপাদক; পশ্চিমবঙ্গে চা দার্জিলিং, জলপাইগুড়ি ও কোচবিহার জেলায়",
+      "en": "West Bengal and Tamil Nadu are the other leading tea producers after Assam; in West Bengal tea is grown in Darjeeling, Jalpaiguri and Cooch Behar"
+     },
+     "claims": [
+      "c05",
+      "c06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rank",
+   "title": {
+    "bn": "উৎপাদন-তালিকায় স্থান",
+    "en": "Rankings"
+   },
+   "items": [
+    {
+     "id": "veg",
+     "level": 2,
+     "label": {
+      "bn": "সবজি ও ফল",
+      "en": "Vegetables and fruit"
+     },
+     "value": {
+      "bn": "সবজি উৎপাদনে দেশের প্রথম; আনারস উৎপাদনে প্রথম; লিচু উৎপাদনে দ্বিতীয়",
+      "en": "1st in vegetable production; 1st in pineapple; 2nd largest producer of litchi"
+     },
+     "claims": [
+      "c07",
+      "c08",
+      "c09"
+     ],
+     "as_of": "2025",
+     "figure_status": "estimate",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "potato",
+     "level": 3,
+     "label": {
+      "bn": "আলু ও ভেন্ডি",
+      "en": "Potato and okra"
+     },
+     "value": {
+      "bn": "আলু ও ভেন্ডি (ঢেঁড়স) উৎপাদনে দেশের দ্বিতীয়",
+      "en": "2nd largest producer of okra and potato"
+     },
+     "claims": [
+      "c10"
+     ],
+     "as_of": "2025",
+     "figure_status": "estimate",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "fish",
+     "level": 2,
+     "label": {
+      "bn": "মাছ",
+      "en": "Fish"
+     },
+     "value": {
+      "bn": "মাছ উৎপাদনে দেশের দ্বিতীয়",
+      "en": "Ranked 2nd in fish production"
+     },
+     "claims": [
+      "c11"
+     ],
+     "as_of": "2025",
+     "figure_status": "estimate",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "net_sown",
+     "level": 3,
+     "label": {
+      "bn": "নিট চাষের জমি",
+      "en": "Net sown area"
+     },
+     "value": {
+      "bn": "২০১২-১৩ সালে নিট বপন-এলাকা ৫২,৫৬,০০০ হেক্টর (৫২৫৬ হাজার হেক্টর)",
+      "en": "Net area sown 5,256 thousand hectares in 2012-13"
+     },
+     "claims": [
+      "c12"
+     ],
+     "as_of": "2012",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Agriculture : Paddy, Wheat, Pulses, Rapeseed, Mustard, Jute, Mesta, Sugarcane, Tobacco, Potato, Chilies, Ginger, Barley, Tea."
+  },
+  {
+   "id": "c02",
+   "source": "s2",
+   "quote": "In West Bengal farmers grow three crops of rice called ‘aus’, ‘aman’ and ‘boro’."
+  },
+  {
+   "id": "c03",
+   "source": "s2",
+   "quote": "West Bengal, Uttar Pradesh, and Punjab are the leading rice producing states in the country."
+  },
+  {
+   "id": "c04",
+   "source": "s2",
+   "quote": "West Bengal accounts for about three-fourth of the production in the country."
+  },
+  {
+   "id": "c05",
+   "source": "s2",
+   "quote": "West Bengal and Tamil Nadu are the other leading producers of tea."
+  },
+  {
+   "id": "c06",
+   "source": "s2",
+   "quote": "Later on, its plantation was introduced in the sub-Himalayan region of West Bengal (Darjeeling, Jalpaiguri and Cooch Behar districts)."
+  },
+  {
+   "id": "c07",
+   "source": "s3",
+   "quote": "Ranked 1st in vegetable production in India."
+  },
+  {
+   "id": "c08",
+   "source": "s3",
+   "quote": "Ranked 1st in production of pineapple in the country."
+  },
+  {
+   "id": "c09",
+   "source": "s3",
+   "quote": "2nd largest producer of Litchi."
+  },
+  {
+   "id": "c10",
+   "source": "s3",
+   "quote": "2nd largest producer of Okra/ Ladyfinger & Potato."
+  },
+  {
+   "id": "c11",
+   "source": "s3",
+   "quote": "Ranked #2 in fish production"
+  },
+  {
+   "id": "c12",
+   "source": "s1",
+   "quote": "Net area sown (2012-13) : 5256 Th.Hectares"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "State Profile: West Bengal, Ministry of Food Processing Industries",
+   "publisher": "Ministry of Food Processing Industries, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://mofpi.gov.in/api/documents/file/West_Bengal.pdf",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-14"
+   },
+   {
+    "book": "geography",
+    "chapter": "GEO-07"
+   }
+  ],
+  "facts": [
+   "GK-WBG-014"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "economy_industry"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "চা উৎপাদনে পশ্চিমবঙ্গ দ্বিতীয় (আসামের পরে)।"
+   },
+   {
+    "bn": "আউশ-আমন-বোরো—পশ্চিমবঙ্গে তিনটি ধানের ফসল।"
+   }
+  ],
+  "memory": {
+   "bn": "ধান-পাট-চা: ধান (তিন ফসল), পাট (তিন-চতুর্থাংশ), চা (দ্বিতীয়)।"
+  },
+  "quick": [
+   {
+    "bn": "সবজি উৎপাদনে প্রথম, মাছে দ্বিতীয়।"
+   },
+   {
+    "bn": "চা-জেলা: দার্জিলিং, জলপাইগুড়ি, কোচবিহার।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 12/12. Left out: leading districts (tobacco Cooch Behar etc.): no official source."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

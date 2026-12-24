@@ -1,0 +1,550 @@
+{
+  "id": "gst",
+  "section": "economy",
+  "kind": "topic",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পণ্য ও পরিষেবা কর (জিএসটি)",
+    "en": "Goods and Services Tax (GST)"
+  },
+  "summary": {
+    "bn": "জিএসটি আনার সাংবিধানিক ভিত্তি (১০১তম সংশোধনী, ২০১৬, ধারা ২৪৬এ ও ২৭৯এ), জিএসটি কাউন্সিলের গঠন, ভোট ও কাজ, ২০১৭-র সূচনা এবং ২২ সেপ্টেম্বর ২০২৫ থেকে ৫% ও ১৮% হারের কাঠামো।",
+    "en": "The constitutional basis of GST (101st Amendment 2016, Articles 246A and 279A), the GST Council's composition, voting and functions, the July 2017 start and the 5% and 18% structure from 22 September 2025."
+  },
+  "tags": [
+    "gst",
+    "gst_council",
+    "amendment_101",
+    "indirect_tax"
+  ],
+  "groups": [
+    {
+      "id": "law",
+      "title": {
+        "bn": "সাংবিধানিক ভিত্তি",
+        "en": "Constitutional basis"
+      },
+      "items": [
+        {
+          "id": "amend101",
+          "level": 1,
+          "label": {
+            "bn": "১০১তম সংবিধান সংশোধনী",
+            "en": "101st Constitution Amendment"
+          },
+          "value": {
+            "bn": "২০১৬-র ১০১তম সংশোধনী আইন সংসদ ও রাজ্য বিধানমণ্ডলকে একই সঙ্গে জিএসটি-সংক্রান্ত আইন করার ক্ষমতা দেয় এবং জিএসটি কাউন্সিল গঠন করে",
+            "en": "The 101st Amendment Act, 2016 conferred simultaneous power on Parliament and the State Legislatures to make laws on GST and created the GST Council"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "assent",
+          "level": 2,
+          "label": {
+            "bn": "বিল পাশ ও রাষ্ট্রপতির সম্মতি",
+            "en": "Passage and assent"
+          },
+          "value": {
+            "bn": "৩ আগস্ট ২০১৬ রাজ্যসভায়, ৮ আগস্ট ২০১৬ লোকসভায় পাস; ১৫টির বেশি রাজ্যের সম্মতি; রাষ্ট্রপতির সম্মতি ৮ সেপ্টেম্বর ২০১৬",
+            "en": "Passed by Rajya Sabha on 3 August 2016 and Lok Sabha on 8 August 2016; more than 15 States ratified; President's assent on 8 September 2016"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "bill_number",
+          "level": 3,
+          "label": {
+            "bn": "মূল বিল",
+            "en": "The Bill"
+          },
+          "value": {
+            "bn": "সংবিধান (১২২তম সংশোধনী) বিল, ২০১৪; লোকসভায় পাস মে ২০১৫-এ",
+            "en": "Constitution (122nd Amendment) Bill, 2014; passed by the Lok Sabha in May 2015"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "art246a",
+          "level": 2,
+          "label": {
+            "bn": "ধারা ২৪৬এ",
+            "en": "Article 246A"
+          },
+          "value": {
+            "bn": "জিএসটি-র ক্ষেত্রে সংসদ এবং (দফা ২-এর শর্তে) প্রতিটি রাজ্যের বিধানমণ্ডলের আইন করার ক্ষমতা আছে",
+            "en": "Parliament and, subject to clause (2), the Legislature of every State have power to make laws with respect to GST"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "art279a_force",
+          "level": 3,
+          "label": {
+            "bn": "ধারা ২৭৯এ কার্যকর",
+            "en": "Article 279A in force"
+          },
+          "value": {
+            "bn": "১২ সেপ্টেম্বর ২০১৬ থেকে কার্যকর (বিজ্ঞপ্তি ১০ সেপ্টেম্বর ২০১৬); ৬০ দিনের মধ্যে কাউন্সিল গঠনের বিধান",
+            "en": "In force from 12 September 2016 (notified 10 September 2016); Council to be constituted within 60 days"
+          },
+          "claims": [
+            "c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "title": {
+        "bn": "জিএসটি কাউন্সিল",
+        "en": "GST Council"
+      },
+      "items": [
+        {
+          "id": "members",
+          "level": 1,
+          "label": {
+            "bn": "সদস্য",
+            "en": "Members"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় অর্থমন্ত্রী (চেয়ারপার্সন), রাজস্ব বা অর্থের ভারপ্রাপ্ত কেন্দ্রীয় রাষ্ট্রমন্ত্রী এবং প্রতিটি রাজ্যের অর্থ বা কর-মন্ত্রী (বা মনোনীত অন্য মন্ত্রী)",
+            "en": "Union Finance Minister (Chairperson), Union Minister of State in charge of Revenue or Finance, and the Minister in charge of Finance or Taxation (or another nominated Minister) of each State"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "vice_chair",
+          "level": 2,
+          "label": {
+            "bn": "ভাইস-চেয়ারপার্সন",
+            "en": "Vice-Chairperson"
+          },
+          "value": {
+            "bn": "রাজ্যের সদস্যরা নিজেদের মধ্য থেকে একজনকে ভাইস-চেয়ারপার্সন বেছে নেন",
+            "en": "The State members choose one amongst themselves as Vice-Chairperson"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "functions",
+          "level": 2,
+          "label": {
+            "bn": "সুপারিশের বিষয়",
+            "en": "What it recommends"
+          },
+          "value": {
+            "bn": "কোন কর জিএসটিতে মিশবে, কোন পণ্য-পরিষেবা জিএসটির আওতায় বা ছাড়ে, আদর্শ আইন, সীমা-টার্নওভার, ফ্লোর রেট-সহ হারের ব্যান্ড, বিপর্যয়ে বিশেষ হার",
+            "en": "Taxes to be subsumed, goods and services to be taxed or exempted, model laws, the turnover threshold, rates including floor rates with bands, special rates during calamities"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "petrol",
+          "level": 3,
+          "label": {
+            "bn": "পেট্রোলিয়াম পণ্য",
+            "en": "Petroleum products"
+          },
+          "value": {
+            "bn": "অপরিশোধিত তেল, হাই স্পিড ডিজেল, পেট্রল, প্রাকৃতিক গ্যাস ও বিমান জ্বালানি কবে জিএসটির আওতায় আসবে তা কাউন্সিল সুপারিশ করবে",
+            "en": "The Council recommends the date on which GST is levied on petroleum crude, high speed diesel, motor spirit (petrol), natural gas and aviation turbine fuel"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "quorum",
+          "level": 2,
+          "label": {
+            "bn": "কোরাম",
+            "en": "Quorum"
+          },
+          "value": {
+            "bn": "মোট সদস্যের অর্ধেক",
+            "en": "One-half of the total number of Members"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "voting",
+          "level": 2,
+          "label": {
+            "bn": "ভোটের নিয়ম",
+            "en": "Voting"
+          },
+          "value": {
+            "bn": "প্রতিটি সিদ্ধান্ত উপস্থিত ও ভোটদানকারী সদস্যদের ওজনযুক্ত ভোটের অন্তত তিন-চতুর্থাংশ সংখ্যাগরিষ্ঠতায়; কেন্দ্রের ভোটের ওজন মোট ভোটের এক-তৃতীয়াংশ, সব রাজ্য মিলিয়ে দুই-তৃতীয়াংশ",
+            "en": "Decisions by a majority of not less than three-fourths of the weighted votes of members present and voting; the Centre has one-third of the votes cast, all States together two-thirds"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "secretariat",
+          "level": 3,
+          "label": {
+            "bn": "সচিবালয়",
+            "en": "Secretariat"
+          },
+          "value": {
+            "bn": "কাউন্সিলের সচিবালয় নতুন দিল্লিতে; রাজস্ব সচিব পদাধিকারবলে কাউন্সিলের সচিব; CBIC চেয়ারপার্সন স্থায়ী আমন্ত্রিত (ভোটাধিকারহীন)",
+            "en": "Secretariat in New Delhi; Secretary (Revenue) is ex-officio Secretary; the CBIC Chairperson is a permanent non-voting invitee"
+          },
+          "claims": [
+            "c13",
+            "c14",
+            "c15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "bn": "চালু ও হারের কাঠামো",
+        "en": "Launch and rate structure"
+      },
+      "items": [
+        {
+          "id": "launch",
+          "level": 1,
+          "label": {
+            "bn": "চালু",
+            "en": "Launch"
+          },
+          "value": {
+            "bn": "জুলাই ২০১৭ সালে জিএসটি চালু হয়; রাজ্যগুলির রাজস্ব-ক্ষতির জন্য পাঁচ বছরের ক্ষতিপূরণের সংস্থান সংবিধানে রাখা হয়",
+            "en": "GST was implemented in July 2017; the Constitution provided compensation to States for five years for any revenue loss"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "slabs_now",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান হারের কাঠামো",
+            "en": "Current rate structure"
+          },
+          "value": {
+            "bn": "ছাড়-প্রাপ্ত পণ্য, বিদ্যমান বিশেষ হার এবং সরল ৫% ও ১৮% হার, সঙ্গে কিছু বিলাসদ্রব্য ও ক্ষতিকর পণ্য-পরিষেবার জন্য নতুন বিশেষ ৪০% হার",
+            "en": "Exempt items, existing special rates, simplified slabs of 5% and 18%, and a new special rate of 40% for a few luxury and sin goods and services"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ],
+          "as_of": "2025-09-22",
+          "figure_status": "final",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "effective",
+          "level": 2,
+          "label": {
+            "bn": "কবে থেকে",
+            "en": "Effective date"
+          },
+          "value": {
+            "bn": "৫৬তম বৈঠকে (৩ সেপ্টেম্বর ২০২৫) অনুমোদিত; পরিষেবার হার এবং (পান মসলা, গুটখা, সিগারেট, জর্দা, বিড়ি ইত্যাদি ছাড়া) সব পণ্যের হার ২২ সেপ্টেম্বর ২০২৫ থেকে",
+            "en": "Approved at the 56th meeting (3 September 2025); rates on services, and on all goods except pan masala, gutkha, cigarettes, zarda and bidi, from 22 September 2025"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ],
+          "as_of": "2025-09-22",
+          "figure_status": "final",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "forty",
+          "level": 3,
+          "label": {
+            "bn": "৪০% হারে যা যা",
+            "en": "What is taxed at 40%"
+          },
+          "value": {
+            "bn": "তামাকজাত পণ্য, মাঝারি ও বিলাসবহুল গাড়ি, ৩৫০ সিসির বেশি মোটরসাইকেল, ইয়ট ও ব্যক্তিগত বিমান; ক্যাসিনো ও জুয়া-বাজি, লটারি ও অনলাইন মানি গেমিং ইত্যাদির প্রস্তাব",
+            "en": "Proposed at 40%: tobacco products, mid-sized and luxury cars, motorcycles above 350 cc, yachts and personal aircraft; betting, casinos, gambling, lottery and online money gaming"
+          },
+          "claims": [
+            "c21",
+            "c22",
+            "c23"
+          ],
+          "as_of": "2025-09-22",
+          "figure_status": "final",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "cess",
+          "level": 3,
+          "label": {
+            "bn": "ক্ষতিপূরণ উপকর (কম্পেনসেশন সেস)",
+            "en": "Compensation cess"
+          },
+          "value": {
+            "bn": "কাউন্সিল সিদ্ধান্ত নেয়, সেসের দায়বদ্ধতা মিটলে সেস তুলে দেওয়া হবে; পান মসলা, গুটখা, সিগারেট, জর্দা, বিড়ি এতদিন বিদ্যমান হারে থাকবে",
+            "en": "The Council decided to abolish the cess on fulfilment of obligations; pan masala, gutkha, cigarettes, zarda and bidi continue at existing rates until the obligations are discharged"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ],
+          "as_of": "2025-09-22",
+          "figure_status": "final",
+          "review_by": "2027-03-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "জিএসটি কাউন্সিলের সিদ্ধান্তে কেন্দ্রের ভোট ১/৩, রাজ্যের ২/৩; সিদ্ধান্তে ৩/৪ ওজনযুক্ত সংখ্যাগরিষ্ঠতা লাগে।",
+        "en": "Centre has 1/3 and States 2/3 of the weighted votes; decisions need a three-fourths majority."
+      },
+      {
+        "bn": "১০১তম সংশোধনী ২০১৬, জিএসটি চালু ২০১৭; দুটি সাল গুলিয়ে ফেলবেন না।",
+        "en": "101st Amendment is 2016, GST launch is 2017; do not mix them."
+      }
+    ],
+    "memory": {
+      "bn": "ধারা ২৪৬এ = আইন করার ক্ষমতা, ধারা ২৭৯এ = কাউন্সিল।",
+      "en": "246A = power to legislate, 279A = Council."
+    },
+    "quick": [
+      {
+        "bn": "১০১তম সংশোধনী: রাষ্ট্রপতির সম্মতি ৮ সেপ্টেম্বর ২০১৬।",
+        "en": "101st Amendment: assent on 8 September 2016."
+      },
+      {
+        "bn": "কোরাম: সদস্যদের অর্ধেক।",
+        "en": "Quorum: one-half of members."
+      },
+      {
+        "bn": "২২ সেপ্টেম্বর ২০২৫ থেকে মূল হার ৫% ও ১৮%, বিশেষ হার ৪০%।",
+        "en": "From 22 September 2025: 5% and 18%, with a special 40% rate."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-03"
+      }
+    ],
+    "facts": [
+      "GK-ECO-007"
+    ]
+  },
+  "practice": {
+    "topic": "economy",
+    "subtopic": "budget_tax"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "has been enacted as the 101st Constitution Amendment Act, 2016 conferring simultaneous power upon Parliament and the State Legislatures to make laws governing goods and services tax and creation of Goods and Services Tax Council."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The Bill with certain amendments was finally passed in the in the Rajya Sabha on 3rd August, 2016 and thereafter by the Lok Sabha on 8th August, 2016. The Constitution Amendment Bill was passed by more than 15 States and received Hon’ble President’s assent on 8th of September, 2016"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "the Constitutional (122nd Amendment) Bill, 2014 was introduced in the Parliament. The Constitution Amendment Bill was passed by the Lok Sabha in May, 2015."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "Notwithstanding anything contained in articles 246 and 254, Parliament, and, subject to clause (2), the Legislature of every State, have power to make laws with respect to goods and services tax imposed by the Union or by such State.",
+      "page": "PDF p. 176"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The notification for bringing into force Article 279A with effect from 12th September, 2016 was issued on 10th September, 2016."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "(a) the Union Finance Minister — Chairperson; (b) the Union Minister of State in charge of Revenue or Finance — Member; (c) the Minister in charge of Finance or Taxation or any other Minister nominated by each State Government — Members.",
+      "page": "PDF p. 191"
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "shall, as soon as may be, choose one amongst themselves to be the Vice-Chairperson of the Council for such period as they may decide.",
+      "page": "PDF p. 191"
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "(e) the rates including floor rates with bands of goods and services tax ; (f) any special rate or rates for a specified period, to raise additional resources during any natural calamity or disaster;",
+      "page": "PDF p. 191"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "The Goods and Services Tax Council shall recommend the date on which the goods and services tax be levied on petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas and aviation turbine fuel.",
+      "page": "PDF p. 192"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "One-half of the total number of Members of the Goods and Services Tax Council shall constitute the quorum at its meetings.",
+      "page": "PDF p. 192"
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "Every decision of the Goods and Services Tax Council shall be taken at a meeting, by a majority of not less than three-fourths of the weighted votes of the members present and voting",
+      "page": "PDF p. 192"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "(a) the vote of the Central Government shall have a weightage of one-third of the total votes cast, and (b) the votes of all the State Governments taken together shall have a weightage of two-thirds of the total votes cast, in that meeting.",
+      "page": "PDF p. 192"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "The Union Cabinet approved setting up of the GST Council on 12th September, 2016 and also setting up its Secretariat, with its office in New Delhi."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Appointment of the Secretary (Revenue) as the Ex-officio Secretary to the GST Council."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "as a permanent invitee (non-voting) to all proceedings of the GST Council."
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "quote": "when GST was implemented in July, 2017 the Constitution had been amended to provide compensation to the States for a period of five years to cover any loss of revenue arising from the introduction of GST.",
+      "page": "PDF p. 9"
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "quote": "the system would comprise exempt items, existing special rates, and simplified slabs of 5% and 18% with a new special rate of 40% for few luxury and sin goods and services.",
+      "page": "PDF p. 15"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "Acceptance of the Union proposal for GST Rate Rationalisation and Reform as recommended by the GoM on Rate Rationalisation.",
+      "page": "PDF p. 90"
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "The changes in GST rates on services will be implemented with effect from 22nd September, 2025; g) The changes in GST rates of all goods except pan masala, gutkha, cigarettes, chewing tobacco products like zarda, unmanufactured tobacco and bidi, will be implemented with effect from 22nd September, 2025",
+      "page": "PDF p. 91"
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "The 56th meeting of the GST Council was held on 3rd September, 2025",
+      "page": "PDF p. 1"
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "quote": "all tobacco products be moved from 28 % to 40%.",
+      "page": "PDF p. 22"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "The GST rates on Mid-sized cars, luxury cars, SUVs, MUVs, motorcycles ex9eeding 350 cc, yachts, and aircrafts for personal use were also proposed to be revised from 28% to 40 %.",
+      "page": "PDF p. 22"
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "Specified actionable claims such as betting, casinos, gambling, horse racing, lottery and online money gaming, currently taxed at 28%, were also proposed to be taxed at 40%.",
+      "page": "PDF p. 23"
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "quote": "to abolish the Cess on fulfilment of obligations under the Compensation Cess account.",
+      "page": "PDF p. 90"
+    },
+    {
+      "id": "c25",
+      "source": "s3",
+      "quote": "will continue at the existing rates of GST and compensation cess where applicable, till loan and interest payment obligations under the compensation cess accounts are completely discharged",
+      "page": "PDF p. 91"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The GST Council (About the Council)",
+      "publisher": "Goods and Services Tax Council, Ministry of Finance",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gstcouncil.gov.in/gst-council-0",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022): Articles 246A and 279A",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://legislative.gov.in/constitution-of-india/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Minutes of the 56th Meeting of the GST Council (3 September 2025)",
+      "publisher": "Goods and Services Tax Council, Ministry of Finance",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gstcouncil.gov.in/sites/default/files/Minutes/minutes_56th_gstcm.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "25/25 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

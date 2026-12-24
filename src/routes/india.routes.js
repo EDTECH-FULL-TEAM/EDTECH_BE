@@ -40,6 +40,12 @@ router.get('/', (_req, res) => {
   res.json({ success: true, data: india.hubView() });
 });
 
+// Search across every published page (hub home): ?q=, at least 2 letters.
+router.get('/search', validate({ query: z.object({ q: z.string().trim().min(2).max(80) }) }), (req, res) => {
+  publicCache(res);
+  res.json({ success: true, data: india.searchView(req.valid.query.q) });
+});
+
 // The India map (outline, states, neighbours, projection), drawn by the frontend's india_map visuals.
 router.get('/map', (_req, res) => {
   const map = india.mapView();

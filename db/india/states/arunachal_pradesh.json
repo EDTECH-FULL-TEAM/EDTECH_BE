@@ -9,8 +9,24 @@
     "en": "Arunachal Pradesh"
   },
   "summary": {
-    "bn": "অরুণাচলপ্রদেশ ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। পূর্ব হিমালয় ও পার্বত্য অঞ্চল।"
+    "bn": "অরুণাচলপ্রদেশ ভারতের একটি রাজ্য। রাজধানী ইটানগর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Tawang_Monastery_%28Tibetan_Buddhist%29.jpg/960px-Tawang_Monastery_%28Tibetan_Buddhist%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tawang_Monastery_%28Tibetan_Buddhist%29.jpg",
+      "alt": {
+        "bn": "ছবি: পাহাড়ের গায়ে তাওয়াং মঠ",
+        "en": "Photo: Tawang Monastery on its hillside"
+      },
+      "caption": {
+        "bn": "তাওয়াং মঠ, অরুণাচল প্রদেশ।",
+        "en": "Tawang Monastery, Arunachal Pradesh."
+      },
+      "credit": "Vikramjit Kakati",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "arunachal_pradesh",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "arunachal_pradesh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "অরুণাচলপ্রদেশ",
         "en": "Arunachal Pradesh"
       },
       "explanation": {
-        "bn": "অরুণাচলপ্রদেশ-এর রাজধানী ইটানগর; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Arunachal Pradesh's capital is ইটানগর; it is in the উত্তর-পূর্ব region of India."
+        "bn": "অরুণাচলপ্রদেশ ভারতের একটি রাজ্য। রাজধানী ইটানগর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "অরুণাচলপ্রদেশ — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Arunachal Pradesh — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "arunachal_pradesh_capital",
       "prompt": {
-        "bn": "অরুণাচলপ্রদেশ-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Arunachal Pradesh?"
+        "bn": "অরুণাচলপ্রদেশ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "ইটানগর",
-        "en": "ইটানগর"
+        "bn": "ইটানগর"
       },
       "explanation": {
-        "bn": "অরুণাচলপ্রদেশ-এর রাজধানী ইটানগর।",
-        "en": "The capital of Arunachal Pradesh is ইটানগর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "অরুণাচলপ্রদেশ → ইটানগর",
-        "en": "Arunachal Pradesh → ইটানগর"
+        "bn": "অরুণাচলপ্রদেশ — রাজধানী: ইটানগর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "arunachal_pradesh_famous_spot",
+      "id": "arunachal_pradesh_area",
       "prompt": {
-        "bn": "অরুণাচলপ্রদেশ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Arunachal Pradesh?"
+        "bn": "অরুণাচলপ্রদেশ: আয়তন কী?"
       },
       "answer": {
-        "bn": "তাওয়াং মঠ",
-        "en": "তাওয়াং মঠ"
+        "bn": "৮৩,৭৪৩ বর্গকিমি"
       },
       "explanation": {
-        "bn": "তাওয়াং মঠ: বৌদ্ধধর্মের এক গুরুত্বপূর্ণ তিব্বতীয় মঠ ও তাওয়াং শহর।",
-        "en": "তাওয়াং মঠ: বৌদ্ধধর্মের এক গুরুত্বপূর্ণ তিব্বতীয় মঠ ও তাওয়াং শহর."
+        "bn": "অরুণাচলপ্রদেশ — আয়তন: ৮৩,৭৪৩ বর্গকিমি"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "arunachal_pradesh_national_parks",
+      "id": "arunachal_pradesh_east",
       "prompt": {
-        "bn": "অরুণাচলপ্রদেশ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Arunachal Pradesh?"
+        "bn": "অরুণাচলপ্রদেশ: পূর্বপ্রান্ত কী?"
       },
       "answer": {
-        "bn": "নামদাফা, মোয়লিং জাতীয় উদ্যান",
-        "en": "নামদাফা, মোয়লিং জাতীয় উদ্যান"
+        "bn": "ভারতের মূল ভূখণ্ডের পূর্বপ্রান্তে অরুণাচল প্রদেশ, পশ্চিমপ্রান্তে গুজরাট।"
       },
       "explanation": {
-        "bn": "নামদাফা, মোয়লিং জাতীয় উদ্যান অরুণাচলপ্রদেশ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নামদাফা, মোয়লিং জাতীয় উদ্যান are national parks or protected landscapes of Arunachal Pradesh."
+        "bn": "অরুণাচলপ্রদেশ — পূর্বপ্রান্ত: ভারতের মূল ভূখণ্ডের পূর্বপ্রান্তে অরুণাচল প্রদেশ, পশ্চিমপ্রান্তে গুজরাট।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "arunachal_pradesh_unesco",
-      "prompt": {
-        "bn": "অরুণাচলপ্রদেশ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Arunachal Pradesh?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "অরুণাচলপ্রদেশ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Arunachal Pradesh."
-      },
-      "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,359 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "ইটানগর",
-            "en": "ইটানগর"
+            "en": "Itanagar"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "৮৩,৭৪৩ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "nefa",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "পুরোনো নাম"
           },
           "value": {
-            "bn": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল",
-            "en": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল"
+            "bn": "১৯৭২ সাল পর্যন্ত এটি নর্থ-ইস্ট ফ্রন্টিয়ার এজেন্সি (NEFA) নামে পরিচিত ছিল।"
           },
           "claims": [
-            "c01"
+            "c04"
+          ]
+        },
+        {
+          "id": "density",
+          "level": 3,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)"
+          },
+          "value": {
+            "bn": "জনঘনত্ব প্রতি বর্গকিমিতে মাত্র ১৭ জন — দেশের মধ্যে সর্বনিম্ন প্রান্তে; উচ্চতম দিল্লিতে ১১,২৯৭।"
+          },
+          "claims": [
+            "c05"
+          ],
+          "as_of": "2011",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "formation",
+          "level": 3,
+          "label": {
+            "bn": "রাজ্যের মর্যাদা"
+          },
+          "value": {
+            "bn": "অরুণাচল প্রদেশ রাজ্য আইন, ১৯৮৬ অনুযায়ী ১৯৮৭ সালের ২০ ফেব্রুয়ারি থেকে সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "languages",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান ভাষা (জনজাতির ভাষা)",
+            "en": "Principal languages"
+          },
+          "value": {
+            "bn": "মোনপা, মিজি, আকা, শেরদুকপেন, নিশি, আপাতানি, তাগিন, হিল মিরি, আদি, দিগারু-মিশমি, ইদু-মিশমি, খাম্তি, মিজু-মিশমি, নকতে, তাংসা ও ওয়াঞ্চো।",
+            "en": "Monpa, Miji, Aka, Sherdukpen, Nyishi, Apatani, Tagin, Hill Miri, Adi and others"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "capital_district",
+          "level": 3,
+          "label": {
+            "bn": "রাজধানীর জেলা",
+            "en": "District of the capital"
+          },
+          "value": {
+            "bn": "রাজ্যের রাজধানী ইটানগর পাপুম পারে জেলায় অবস্থিত।",
+            "en": "Itanagar lies in Papum Pare district"
+          },
+          "claims": [
+            "c10"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "east",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "পূর্বপ্রান্ত"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "ভারতের মূল ভূখণ্ডের পূর্বপ্রান্তে অরুণাচল প্রদেশ, পশ্চিমপ্রান্তে গুজরাট।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল",
-            "en": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c03"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নামদাফা, মোয়লিং জাতীয় উদ্যান",
-            "en": "নামদাফা, মোয়লিং জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "তাওয়াং মঠ",
-            "en": "তাওয়াং মঠ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "বৌদ্ধধর্মের এক গুরুত্বপূর্ণ তিব্বতীয় মঠ ও তাওয়াং শহর",
-            "en": "বৌদ্ধধর্মের এক গুরুত্বপূর্ণ তিব্বতীয় মঠ ও তাওয়াং শহর"
+            "bn": "১৩,৮৩,৭২৭ জন",
+            "en": "1,383,727"
           },
           "claims": [
-            "c01"
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৭,১৩,৯১২ ও নারী ৬,৬৯,৮১৫।",
+            "en": "Males 713,912; females 669,815"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী অরুণাচল প্রদেশ-এর রাজ্যসভায় ১টি আসন।",
+            "en": "1 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c13"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "গৌহাটি হাইকোর্ট — অসম, নাগাল্যান্ড, মিজোরাম ও অরুণাচল প্রদেশের যৌথ হাইকোর্ট; অরুণাচলের জন্য ইটানগর বেঞ্চ আছে।",
+            "en": "Common Gauhati High Court for Assam, Nagaland, Mizoram and Arunachal Pradesh; Itanagar Bench for Arunachal"
           },
           "claims": [
-            "c01"
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় অরুণাচল প্রদেশ-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "2 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ",
+        "en": "Resources"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "tiger_reserves",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
           },
           "value": {
-            "bn": "রাজধানী: ইটানগর",
-            "en": "Capital: ইটানগর"
+            "bn": "অরুণাচল প্রদেশ-এ ৩টি টাইগার রিজার্ভ: কামলাং, নামদাফা, পাক্কে।",
+            "en": "3 tiger reserve(s) listed by NTCA"
           },
           "claims": [
-            "c01"
+            "c17",
+            "c18",
+            "c19"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
+          },
+          "value": {
+            "bn": "দেহাং দেবাং জীবমণ্ডল সংরক্ষিত এলাকা — ১৯৯৮ সালে ঘোষিত, অরুণাচল প্রদেশে।"
+          },
+          "claims": [
+            "c06"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "festivals",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "উৎসব"
           },
           "value": {
-            "bn": "অরুণাচলপ্রদেশ — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Arunachal Pradesh — located in the উত্তর-পূর্ব region"
+            "bn": "মোপিন ও সোলুং (আদি), লোসার (মোনপা), ড্রি (আপাতানি) প্রধান উৎসবের মধ্যে।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "festivals_more",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "আরও উৎসব",
+            "en": "More festivals"
           },
           "value": {
-            "bn": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল",
-            "en": "পূর্ব হিমালয় ও পার্বত্য অঞ্চল"
+            "bn": "আদিদের মোপিন ও সোলুং; মোনপাদের লোসার; হিল মিরি ও শেরদুকপেনদের বুরি-বুট; আপাতানিদের ড্রি; তাগিনদের সি-দোনি; ইদু-মিশমিদের রেহ; নিশিদের ন্যোকুম।",
+            "en": "Boori-boot, Dree, Si-Donyi, Reh, Nyokum, with Mopin, Solung and Lossar"
           },
           "claims": [
-            "c01"
+            "c11"
           ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "অরুণাচল প্রদেশ-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: গ্লো হ্রদ (Glaw Lake)।",
+            "en": "1 Ramsar site(s)"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "অরুণাচলপ্রদেশ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: ইটানগর"
       },
       {
-        "bn": "রাজধানী ইটানগর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "পূর্বপ্রান্ত: ভারতের মূল ভূখণ্ডের পূর্বপ্রান্তে অরুণাচল প্রদেশ, পশ্চিমপ্রান্তে গুজরাট।"
+      },
+      {
+        "bn": "পুরোনো নাম: ১৯৭২ সাল পর্যন্ত এটি নর্থ-ইস্ট ফ্রন্টিয়ার এজেন্সি (NEFA) নামে পরিচিত ছিল।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ১৩,৮৩,৭২৭ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী অরুণাচল প্রদেশ-এর রাজ্যসভায় ১টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: গৌহাটি হাইকোর্ট — অসম, নাগাল্যান্ড, মিজোরাম ও অরুণাচল প্রদেশের যৌথ হাইকোর্ট; অরুণাচলের জন্য ইটানগর বেঞ্চ আছে।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় অরুণাচল প্রদেশ-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): অরুণাচল প্রদেশ-এ ৩টি টাইগার রিজার্ভ: কামলাং, নামদাফা, পাক্কে।"
+      },
+      {
+        "bn": "রামসার সাইট: অরুণাচল প্রদেশ-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: গ্লো হ্রদ (Glaw Lake)।"
       }
     ],
     "memory": {
-      "bn": "অরুণাচলপ্রদেশ = ইটানগর (উত্তর-পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "অরুণাচলপ্রদেশ-এর রাজধানী ইটানগর।"
-      },
-      {
-        "bn": "অরুণাচলপ্রদেশ: পূর্ব হিমালয় ও পার্বত্য অঞ্চল।"
-      }
-    ]
+      "bn": "অরুণাচলপ্রদেশ → রাজধানী ইটানগর"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +509,199 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Itanagar"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Area 83,743 sq. km"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "extends from Kashmir in the north to Kanniyakumari in the south and Arunachal Pradesh in the east to Gujarat in the west"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Till 1972, it was known as the North-East Frontier Agency (NEFA)."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "ranges from as low as 17 persons per sq km in Arunachal Pradesh to 11,297 persons in the National Capital Territory of Delhi"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Dehang Debang 1998 Arunachal Pradesh"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Mopin and Solung of the Adis, Lossar of the Monpas and Boori-boot of the Hill Miris, Sherdukpens, Dree of the Apatanis"
+    },
+    {
+      "id": "c08",
+      "source": "s5",
+      "quote": "Ins. by the State of Arunachal Pradesh Act, 1986 (69 of 1986), s. 4 (w.e.f. 20-2-1987)."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Principal Languages Monpa, Miji, Aka, Sherdukpen, Nyishi, Apatani, Tagin, Hill Miri, Adi, Digaru-Mismi, Idu-Mishmi, Khamti, Miju-Mishmi, Nocte, Tangsa and Wancho."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Capital of the State is Itanagar in Papum Para district."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Some of the important festivals of the State are: Mopin and Solung of the Adis, Lossar of the Monpas and Boori-boot of the Hill Miris, Sherdukpens, Dree of the Apatanis, Si-Donyi of the Tagins, Reh of the ldu-Mishmis, Nyokum of the Nishs, etc."
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "STATE: ARUNACHAL PRADESH | Total | Population Persons: 1383727 | Males: 713912 | Females: 669815 | Area (In sq. km): 83743 | Population per sq. km.: 17"
+    },
+    {
+      "id": "c13",
+      "source": "s5",
+      "quote": "Arunachal Pradesh ................................................. 1]]"
+    },
+    {
+      "id": "c14",
+      "source": "s7",
+      "quote": "four North Eastern states of Assam, Nagaland, Mizoram and Arunachal Pradesh have a common High Court at Guwahati"
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "PERMANENT BENCHES Kohima Bench (State of Nagaland) Aizawl Bench (State of Mizoram) Itanagar Bench (State of Arunachal)"
+    },
+    {
+      "id": "c16",
+      "source": "s9",
+      "quote": "2. Arunachal Pradesh 2 - - 2 - -"
+    },
+    {
+      "id": "c17",
+      "source": "s10",
+      "quote": "Arunachal Pradesh (3) Sl No Tiger Reserve Website 47 Kamlang"
+    },
+    {
+      "id": "c18",
+      "source": "s10",
+      "quote": "48 Namdapha"
+    },
+    {
+      "id": "c19",
+      "source": "s10",
+      "quote": "49 Pakke"
+    },
+    {
+      "id": "c20",
+      "source": "s11",
+      "quote": "2. Arunachal Pradesh Glaw Lake Eastern Himalayan Lake; 150+ tree and 49 orchid species"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Arunachal Pradesh (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/arunachal-pradesh.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment, Ch.1 India — Location (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: People and Economy, Ch.1 Population (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "Social and Political Life III, Ch.4 Judiciary (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess304.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "Gauhati High Court: home page (High Court of Assam, Nagaland, Mizoram and Arunachal Pradesh)",
+      "publisher": "Gauhati High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ghconline.gov.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "8 of 8 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/3/4); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 8 -> 18): 20 of 20 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Know India says sixteen districts (old figure, not used). Density already on the page (17 = Census A-1). Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -9,8 +9,24 @@
     "en": "Odisha"
   },
   "summary": {
-    "bn": "ওড়িশা ভারতের পূর্ব উপকূল অঞ্চলের একটি রাজ্য। মাহানদী বদ্বীপ ও পূর্বঘাট।"
+    "bn": "ওড়িশা ভারতের একটি রাজ্য। রাজধানী ভুবনেশ্বর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Konark_Sun_Temple_Puri_district,_Odisha,_India_3.jpg/960px-Konark_Sun_Temple_Puri_district,_Odisha,_India_3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_Puri_district,_Odisha,_India_3.jpg",
+      "alt": {
+        "bn": "ছবি: কোণার্ক সূর্য মন্দির",
+        "en": "Photo: Konark Sun Temple"
+      },
+      "caption": {
+        "bn": "কোণার্ক সূর্য মন্দির, ওড়িশা।",
+        "en": "Konark Sun Temple, Odisha."
+      },
+      "credit": "Joydeep Chakraborty",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "odisha",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "odisha_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "ওড়িশা",
         "en": "Odisha"
       },
       "explanation": {
-        "bn": "ওড়িশা-এর রাজধানী ভুবনেশ্বর; এটি ভারতের পূর্ব উপকূল অঞ্চলে অবস্থিত।",
-        "en": "Odisha's capital is ভুবনেশ্বর; it is in the পূর্ব উপকূল region of India."
+        "bn": "ওড়িশা ভারতের একটি রাজ্য। রাজধানী ভুবনেশ্বর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "ওড়িশা — পূর্ব উপকূল অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Odisha — region: পূর্ব উপকূল."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "odisha_capital",
       "prompt": {
-        "bn": "ওড়িশা-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Odisha?"
+        "bn": "ওড়িশা: রাজধানী কী?"
       },
       "answer": {
-        "bn": "ভুবনেশ্বর",
-        "en": "ভুবনেশ্বর"
+        "bn": "ভুবনেশ্বর"
       },
       "explanation": {
-        "bn": "ওড়িশা-এর রাজধানী ভুবনেশ্বর।",
-        "en": "The capital of Odisha is ভুবনেশ্বর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "ওড়িশা → ভুবনেশ্বর",
-        "en": "Odisha → ভুবনেশ্বর"
+        "bn": "ওড়িশা — রাজধানী: ভুবনেশ্বর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "odisha_famous_spot",
+      "id": "odisha_language",
       "prompt": {
-        "bn": "ওড়িশা-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Odisha?"
+        "bn": "ওড়িশা: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ",
-        "en": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ"
+        "bn": "ওড়িয়া"
       },
       "explanation": {
-        "bn": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ: শিল্পস্থাপত্য ও ভাইষ্ণব তীর্থ।",
-        "en": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ: শিল্পস্থাপত্য ও ভাইষ্ণব তীর্থ."
+        "bn": "ওড়িশা — প্রধান ভাষা: ওড়িয়া"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "odisha_national_parks",
-      "prompt": {
-        "bn": "ওড়িশা-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Odisha?"
-      },
-      "answer": {
-        "bn": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান",
-        "en": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান"
-      },
-      "explanation": {
-        "bn": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান ওড়িশা-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান are national parks or protected landscapes of Odisha."
-      },
-      "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
       "id": "odisha_unesco",
       "prompt": {
-        "bn": "ওড়িশা-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Odisha?"
+        "bn": "ওড়িশা: ইউনেস্কো বিশ্ব ঐতিহ্য কী?"
       },
       "answer": {
-        "bn": "সুন্দরবন নয়—অডিশায় বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "সুন্দরবন নয়—অডিশায় বর্তমানে কোনো UNESCO World Heritage property নেই"
+        "bn": "পুরীর কোনারক সূর্য মন্দির (১৯৮৪) ওড়িশার বিশ্ব ঐতিহ্যস্থল।"
       },
       "explanation": {
-        "bn": "ওড়িশা-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Odisha."
+        "bn": "ওড়িশা — ইউনেস্কো বিশ্ব ঐতিহ্য: পুরীর কোনারক সূর্য মন্দির (১৯৮৪) ওড়িশার বিশ্ব ঐতিহ্যস্থল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,409 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "ভুবনেশ্বর",
-            "en": "ভুবনেশ্বর"
+            "en": "Bhubaneswar"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "পূর্ব উপকূল",
-            "en": "পূর্ব উপকূল"
+            "bn": "ওড়িয়া",
+            "en": "Oriya"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "মাহানদী বদ্বীপ ও পূর্বঘাট",
-            "en": "মাহানদী বদ্বীপ ও পূর্বঘাট"
+            "bn": "১,৫৫,৭০৭ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "name_origin",
+          "level": 3,
+          "label": {
+            "bn": "নামের উৎস"
+          },
+          "value": {
+            "bn": "ওডিশা নামটি সংস্কৃত ‘ওড্র বিষয়’ বা ‘ওড্র দেশ’ থেকে এসেছে।"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "odra_desa",
+          "level": 3,
+          "label": {
+            "bn": "প্রাচীন ওড্র দেশ"
+          },
+          "value": {
+            "bn": "প্রাচীন ওড্র দেশ ছিল মহানদীর উপত্যকা ও সুবর্ণরেখা নদীর নিম্নগতি পর্যন্ত সীমিত।"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "rename",
+          "level": 3,
+          "label": {
+            "bn": "নাম পরিবর্তন"
+          },
+          "value": {
+            "bn": "‘উড়িষ্যা’ (Orissa) থেকে ‘ওডিশা’ নাম হয় ২০১১ সালের ১ নভেম্বর থেকে (ওড়িশা (নাম পরিবর্তন) আইন, ২০১১)।"
+          },
+          "claims": [
+            "c24"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
-          "level": 2,
+          "id": "tropic_not",
+          "level": 3,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "কর্কটক্রান্তি রেখা ও ওড়িশা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "কর্কটক্রান্তি রেখা ছুঁয়ে যাওয়া আট রাজ্যের (গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা, মিজোরাম) তালিকায় ওড়িশা নেই।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "পূর্ব উপকূল",
-            "en": "পূর্ব উপকূল"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "মাহানদী বদ্বীপ ও পূর্বঘাট",
-            "en": "মাহানদী বদ্বীপ ও পূর্বঘাট"
-          },
-          "claims": [
-            "c01"
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান",
-            "en": "সিমিলিপাল, ভিতর্কানিকা জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ",
-            "en": "কোনার্ক সূর্যমন্দির ও পুরী জগন্নাথ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "শিল্পস্থাপত্য ও ভাইষ্ণব তীর্থ",
-            "en": "শিল্পস্থাপত্য ও ভাইষ্ণব তীর্থ"
+            "bn": "৪,১৯,৭৪,২১৮ জন (পুরুষ ২,১২,১২,১৩৬, নারী ২,০৭,৬২,০৮২)"
           },
           "claims": [
-            "c01"
-          ]
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "সুন্দরবন নয়—অডিশায় বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "সুন্দরবন নয়—অডিশায় বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ২৬৯.৬ জন (আয়তন ১,৫৫,৭০৭ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "২১টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c25"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১০টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c26"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "ওডিশা হাইকোর্ট কটকে অবস্থিত।"
+          },
+          "claims": [
+            "c30"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "minerals",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "খনিজ"
           },
           "value": {
-            "bn": "রাজধানী: ভুবনেশ্বর",
-            "en": "Capital: ভুবনেশ্বর"
+            "bn": "লৌহ আকরিক, ম্যাঙ্গানিজ, কয়লা, বক্সাইট, ডলোমাইট, টিন ইত্যাদি।"
           },
           "claims": [
-            "c01"
+            "c09"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "manganese",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ম্যাঙ্গানিজ"
           },
           "value": {
-            "bn": "ওড়িশা — পূর্ব উপকূল অঞ্চলে অবস্থিত",
-            "en": "Odisha — located in the পূর্ব উপকূল region"
+            "bn": "মধ্যপ্রদেশ ও ওড়িশা ম্যাঙ্গানিজের প্রধান উৎপাদক; ওড়িশার খনিগুলি লৌহ আকরিক বলয়ের মধ্যভাগে (বোনাই, কেন্দুঝড়, সুন্দরগড় প্রভৃতি)।"
           },
           "claims": [
-            "c01"
+            "c10",
+            "c11"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "bauxite",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "বক্সাইট"
           },
           "value": {
-            "bn": "মাহানদী বদ্বীপ ও পূর্বঘাট",
-            "en": "মাহানদী বদ্বীপ ও পূর্বঘাট"
+            "bn": "ওড়িশা বক্সাইটের বৃহত্তম উৎপাদক; কোরাপুটের পঞ্চপাটমালি রাজ্যের সবচেয়ে গুরুত্বপূর্ণ মজুত।"
           },
           "claims": [
-            "c01"
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "iron_belt",
+          "level": 3,
+          "label": {
+            "bn": "লৌহ আকরিক বেল্ট"
+          },
+          "value": {
+            "bn": "ওড়িশা–ঝাড়খণ্ড বেল্টে ময়ূরভঞ্জ ও কেন্দুঝড় জেলার বাদামপাহাড় খনিতে উচ্চমানের হেমাটাইট মেলে।"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "paradip",
+          "level": 2,
+          "label": {
+            "bn": "পারাদ্বীপ বন্দর"
+          },
+          "value": {
+            "bn": "ওড়িশার পারাদ্বীপ বন্দর লৌহ আকরিক রপ্তানিতে বিশেষজ্ঞ।"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "rourkela",
+          "level": 2,
+          "label": {
+            "bn": "শিল্প"
+          },
+          "value": {
+            "bn": "রাউরকেলা ইস্পাত কারখানা, ন্যাশনাল অ্যালুমিনিয়াম কোম্পানি ইত্যাদি খনিজভিত্তিক বড় শিল্প।"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
+          },
+          "value": {
+            "bn": "২টি: সাতকোশিয়া, সিমলিপাল।"
+          },
+          "claims": [
+            "c27",
+            "c28",
+            "c29"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "পুরীর কোনারক সূর্য মন্দির (১৯৮৪) ওড়িশার বিশ্ব ঐতিহ্যস্থল।"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
+          },
+          "value": {
+            "bn": "সিমলিপাল জীবমণ্ডল সংরক্ষিত এলাকা (১৯৯৪) — ওড়িশায়।"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "chilika",
+          "level": 2,
+          "label": {
+            "bn": "চিল্কা হ্রদ"
+          },
+          "value": {
+            "bn": "চিল্কা হ্রদ (ওড়িশা) জলচর পাখির আবাস হিসেবে রামসার চুক্তির আওতায় সংরক্ষিত; এটি এশিয়ার বৃহত্তম লবণাম্বু হ্রদ বলে পরিচিত।"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "tribal",
+          "level": 3,
+          "label": {
+            "bn": "আদিবাসী গোষ্ঠী"
+          },
+          "value": {
+            "bn": "ওড়িশায় ৬০টিরও বেশি আদিবাসী গোষ্ঠীর বাস।"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "chhou",
+          "level": 3,
+          "label": {
+            "bn": "ছৌ নৃত্য"
+          },
+          "value": {
+            "bn": "বারিপদায় ছৌ নৃত্য ওড়িশার ঐতিহ্যবাহী উৎসবের অংশ।"
+          },
+          "claims": [
+            "c19"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "ওড়িশা-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: ভুবনেশ্বর"
       },
       {
-        "bn": "রাজধানী ভুবনেশ্বর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: ওড়িয়া"
+      },
+      {
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য: পুরীর কোনারক সূর্য মন্দির (১৯৮৪) ওড়িশার বিশ্ব ঐতিহ্যস্থল।"
+      },
+      {
+        "bn": "লোকসভা ২১, রাজ্যসভা ১০"
+      },
+      {
+        "bn": "হাইকোর্ট: কটক"
       }
     ],
     "memory": {
-      "bn": "ওড়িশা = ভুবনেশ্বর (পূর্ব উপকূল অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "ওড়িশা-এর রাজধানী ভুবনেশ্বর।"
-      },
-      {
-        "bn": "ওড়িশা: মাহানদী বদ্বীপ ও পূর্বঘাট।"
-      }
-    ]
+      "bn": "ওড়িশা → রাজধানী ভুবনেশ্বর"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +559,277 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Bhubaneshwar"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Oriya"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 1,55,707 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "Dossier: 246 State of Orissa, Puri District"
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "Sun Temple, Konârak (1984)"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Similipal 1994 Odisha"
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "quote": "Two sites — Chilika Lake (Odisha) and Keoladeo National Park (Bharatpur) are protected as water-fowl habitats"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Chilika Lake which is the largest brackish Water Lake in Asia"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The mineral resources of Odisha include Iron ore, Manganese, Coal, Bauxite, Dolomite, Tin, etc."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Madhya Pradesh and Odisha are the leading producers of Manganese."
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Major mines in Odisha are located in the central part of the iron ore belt of India"
+    },
+    {
+      "id": "c12",
+      "source": "s5",
+      "quote": "Odisha happens to be the largest producer of Bauxite."
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "Panchpatmali deposits in Koraput district are the most important bauxite deposits in the state."
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "quote": "Odisha-Jharkhand belt: In Odisha high grade hematite ore is found in Badampahar mines in the Mayurbhanj and Kendujhar districts."
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "Paradwip port located in Odisha, specialises in the export of iron ore."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "big industries, like Rourkela Steel Plant, National Aluminum Company, National Thermal Power Corporation"
+    },
+    {
+      "id": "c17",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c18",
+      "source": "s8",
+      "quote": "A state like Odisha is home to more than 60 different tribal groups."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Chhou dance at Baripada"
+    },
+    {
+      "id": "c20",
+      "source": "s9",
+      "quote": "STATE: ODISHA | Total | Population Persons: 41974218 | Males: 21212136 | Females: 20762082"
+    },
+    {
+      "id": "c21",
+      "source": "s9",
+      "quote": "Area (In sq. km): 155707 | Population per sq. km.: 269.57181115813677"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "The name Odisha is derived from Sanskrit word \"Odra Vishaya\" or \"Odra Desa\"."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "The ancient province of \"Odra desa\" or \"Or-desa\" was limited to the valley of the Mahanadi and to the lower course of the Subarnarekha River."
+    },
+    {
+      "id": "c24",
+      "source": "s10",
+      "quote": "Subs. by the Orissa (Alteration of Name) Act, 2011 (15 of 2011), s. 7 for \"Orissa\" (w.e.f. 1-11-2011)."
+    },
+    {
+      "id": "c25",
+      "source": "s11",
+      "quote": "19. Orissa 21 3 5 21 3 5"
+    },
+    {
+      "id": "c26",
+      "source": "s10",
+      "quote": "Odisha] ................................................................\n10]"
+    },
+    {
+      "id": "c27",
+      "source": "s12",
+      "quote": "Odisha (2) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c28",
+      "source": "s12",
+      "quote": "20 Satkosia"
+    },
+    {
+      "id": "c29",
+      "source": "s12",
+      "quote": "21 Similipal"
+    },
+    {
+      "id": "c30",
+      "source": "s13",
+      "quote": "Orissa High Court, Cuttack"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Odisha (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/odisha.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Centre: Sun Temple, Konârak",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/246/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II, Ch.7 Lifelines of National Economy (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Social and Political Life, Ch.5 Marginalisation (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess305.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "High Court of Orissa: Home",
+      "publisher": "High Court of Orissa",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.orissahighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "18 of 18 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/6/7); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 24; 29 of 29 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -1,0 +1,554 @@
+{
+  "id": "revolt_1857",
+  "section": "history",
+  "kind": "period",
+  "order": 9,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "১৮৫৭-র মহাবিদ্রোহ",
+    "en": "The Revolt of 1857"
+  },
+  "summary": {
+    "bn": "১৮৫৭-র ১০ মে মিরাটে শুরু; দিল্লি, কানপুর, লখনউ, ঝাঁসি ও বিহারের নেতারা, বিদ্রোহের কারণ ও দমন, এবং ১৮৫৮-র আইনে কোম্পানির শাসনের অবসান।",
+    "en": "The Revolt from Meerut (10 May 1857): leaders at Delhi, Kanpur, Lucknow, Jhansi and Bihar, causes, suppression and the Crown takeover of 1858."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ruins_of_Residency_Lucknow_-_1880%27s.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Residency_Lucknow_-_1880%27s.jpg",
+      "alt": {
+        "bn": "ছবি: লখনউ রেসিডেন্সির ভাঙা ভবনের পুরোনো আলোকচিত্র",
+        "en": "Photo: an old photograph of the ruined Residency buildings at Lucknow"
+      },
+      "caption": {
+        "bn": "লখনউ রেসিডেন্সির ধ্বংসাবশেষ।",
+        "en": "Ruins of the Residency, Lucknow."
+      },
+      "credit": "Unknown author",
+      "license": "Public domain"
+    }
+  ],
+  "tags": [
+    "modern",
+    "revolt_1857"
+  ],
+  "groups": [
+    {
+      "id": "causes",
+      "title": {
+        "bn": "পটভূমি",
+        "en": "Background"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৮৫৬-য় অযোধ্যা দখল ও শেষ মুঘল রাজা সংক্রান্ত ক্যানিংয়ের সিদ্ধান্ত, তারপর ৮ এপ্রিল ১৮৫৭-য় মঙ্গল পাণ্ডের ফাঁসি।", "en": "Timeline of the build-up: the takeover of Awadh and Canning’s decision on the last Mughal king in 1856, then the hanging of Mangal Pandey on 8 April 1857." },
+        "caption": { "bn": "বিদ্রোহের আগের ঘটনা, তারিখ অনুযায়ী।", "en": "Events before the revolt, in date order." },
+        "claims": ["c01", "c03", "c05"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৮৫৬", "en": "1856" }, "label": { "bn": "অযোধ্যা দখল", "en": "Takeover of Awadh" }, "note": { "bn": "সেই প্রক্রিয়ার শেষ ধাপ বলে মনে করা হয়েছিল", "en": "Expected to complete the process of annexation" } },
+            { "when": { "bn": "১৮৫৬", "en": "1856" }, "label": { "bn": "শেষ মুঘল রাজা নিয়ে ক্যানিংয়ের ঘোষণা", "en": "Canning’s decision on the last Mughal king" }, "note": { "bn": "বাহাদুর শাহ জাফরের পর কোনো বংশধর রাজা বলে স্বীকৃত হবে না", "en": "No descendant of Bahadur Shah Zafar to be recognised as king" } },
+            { "when": { "bn": "৮ এপ্রিল ১৮৫৭", "en": "8 April 1857" }, "label": { "bn": "মঙ্গল পাণ্ডের ফাঁসি", "en": "Mangal Pandey hanged" }, "note": { "bn": "ব্যারাকপুরে অফিসারদের আক্রমণের জন্য", "en": "For attacking officers at Barrackpore" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "awadh",
+          "level": 2,
+          "label": {
+            "bn": "অযোধ্যা দখল (১৮৫৬)",
+            "en": "Annexation of Awadh"
+          },
+          "value": {
+            "bn": "১৮৫০-এর দশকের গোড়ায় প্রায় সারা ভারত জয় হয়; ১৮৫৬-র অযোধ্যা দখল সেই প্রক্রিয়ার শেষ ধাপ বলে মনে করা হয়েছিল",
+            "en": "Awadh's takeover in 1856 was expected to complete annexation"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "sepoys",
+          "level": 2,
+          "label": {
+            "bn": "সিপাহির উৎস",
+            "en": "Origin of sepoys"
+          },
+          "value": {
+            "bn": "বাংলার সেনার বেশির ভাগ সিপাহি অযোধ্যা ও পূর্ব উত্তরপ্রদেশের গ্রামের",
+            "en": "Most Bengal Army sepoys came from Awadh and eastern UP villages"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "last_king",
+          "level": 3,
+          "label": {
+            "bn": "শেষ মুঘল রাজা",
+            "en": "Last Mughal king"
+          },
+          "value": {
+            "bn": "১৮৫৬-তে ক্যানিং ঘোষণা করেন বাহাদুর শাহ জাফরের পর কোনো বংশধর রাজা বলে স্বীকৃত হবে না",
+            "en": "In 1856 Canning decided no descendant would be recognised as king"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "cartridge",
+          "level": 1,
+          "label": {
+            "bn": "টোটার গুজব",
+            "en": "The cartridge rumour"
+          },
+          "value": {
+            "bn": "নতুন রাইফেলের কার্তুজে গরু ও শূকরের চর্বি মাখানো—এই গুজব",
+            "en": "Rumour that rifle cartridges were greased with cow and pig fat"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "mangal",
+          "level": 2,
+          "label": {
+            "bn": "মঙ্গল পাণ্ডে",
+            "en": "Mangal Pandey"
+          },
+          "value": {
+            "bn": "৮ এপ্রিল ১৮৫৭ ব্যারাকপুরে অফিসারদের আক্রমণের জন্য ফাঁসি",
+            "en": "Hanged 8 April 1857 for attacking officers at Barrackpore"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "chapati",
+          "level": 2,
+          "label": {
+            "bn": "রুটি বিতরণ",
+            "en": "Chapattis"
+          },
+          "value": {
+            "bn": "উত্তর ভারতে গ্রাম থেকে গ্রামে চাপাটি বিলির খবর",
+            "en": "Chapattis reportedly distributed village to village"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": {
+        "bn": "ঘটনাপ্রবাহ",
+        "en": "Course of the revolt"
+      },
+      "items": [
+        {
+          "id": "meerut",
+          "level": 1,
+          "label": {
+            "bn": "মিরাট (১০ মে)",
+            "en": "Meerut, 10 May"
+          },
+          "value": {
+            "bn": "সিপাহিরা জেলে ঢুকে আটক সিপাহিদের মুক্ত করে",
+            "en": "Sepoys released imprisoned sepoys from the jail"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "delhi",
+          "level": 1,
+          "label": {
+            "bn": "দিল্লি",
+            "en": "Delhi"
+          },
+          "value": {
+            "bn": "বিদ্রোহীরা বাহাদুর শাহ জাফরকে নেতা ঘোষণা করে; ১৮৫৭-র সেপ্টেম্বরে দিল্লি পুনর্দখল",
+            "en": "Rebels proclaimed Bahadur Shah Zafar leader; recaptured September 1857"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "kanpur",
+          "level": 2,
+          "label": {
+            "bn": "কানপুর: নানা সাহেব",
+            "en": "Kanpur: Nana Saheb"
+          },
+          "value": {
+            "bn": "শেষ পেশোয়া বাজি রাওয়ের দত্তকপুত্র; ব্রিটিশ সেনা তাড়ান",
+            "en": "Adopted son of the late Peshwa Baji Rao; expelled the garrison"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "lucknow",
+          "level": 2,
+          "label": {
+            "bn": "লখনউ",
+            "en": "Lucknow"
+          },
+          "value": {
+            "bn": "ওয়াজিদ আলি শাহের পুত্র বিরজিস কাদর নবাব ঘোষিত; মা বেগম হজরত মহল সংগঠক",
+            "en": "Birjis Qadr proclaimed Nawab; his mother Begum Hazrat Mahal organised the uprising"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "jhansi",
+          "level": 2,
+          "label": {
+            "bn": "ঝাঁসি",
+            "en": "Jhansi"
+          },
+          "value": {
+            "bn": "রানি লক্ষ্মীবাই তাঁতিয়া টোপির সঙ্গে লড়েন; ১৮৫৮-র জুনে পরাজিত ও নিহত",
+            "en": "Fought with Tantia Tope; defeated and killed in June 1858"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "bihar",
+          "level": 2,
+          "label": {
+            "bn": "বিহার: কুঁয়ার সিং",
+            "en": "Bihar: Kunwar Singh"
+          },
+          "value": {
+            "bn": "প্রবীণ জমিদার, কয়েক মাস ব্রিটিশদের সঙ্গে লড়েন",
+            "en": "Old zamindar who battled the British for months"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "ahmadullah",
+          "level": 3,
+          "label": {
+            "bn": "মৌলবি আহমদুল্লা শাহ",
+            "en": "Ahmadullah Shah"
+          },
+          "value": {
+            "bn": "ফৈজাবাদের মৌলবি; ব্রিটিশ রাজ শিগগির শেষ হবে বলে ভবিষ্যদ্বাণী",
+            "en": "Maulvi from Faizabad who prophesied the end of British rule"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "recruit",
+          "level": 3,
+          "label": {
+            "bn": "দমনের পর সেনা নিয়োগ",
+            "en": "Recruitment after"
+          },
+          "value": {
+            "bn": "অযোধ্যা, বিহার ইত্যাদির বদলে গুর্খা, শিখ ও পাঠান নিয়োগ",
+            "en": "More Gurkhas, Sikhs and Pathans recruited instead"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "title": {
+        "bn": "পরিণাম (১৮৫৮)",
+        "en": "Aftermath (1858)"
+      },
+      "items": [
+        {
+          "id": "act1858",
+          "level": 1,
+          "label": {
+            "bn": "১৮৫৮-র ভারত শাসন আইন",
+            "en": "Government of India Act 1858"
+          },
+          "value": {
+            "bn": "কোম্পানির জায়গায় ব্রিটিশ সরকার ভারতশাসনের দায়িত্ব নেয়",
+            "en": "The Home Government took the Company's place"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "secretary",
+          "level": 2,
+          "label": {
+            "bn": "ভারত-সচিব",
+            "en": "Secretary of State"
+          },
+          "value": {
+            "bn": "ব্রিটিশ মন্ত্রিসভার সদস্য ভারত-সচিব হন",
+            "en": "A Cabinet member became Secretary of State for India"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "canning",
+          "level": 1,
+          "label": {
+            "bn": "শেষ গভর্নর-জেনারেল ও প্রথম ভাইসরয়",
+            "en": "Last Governor-General, first Viceroy"
+          },
+          "value": {
+            "bn": "লর্ড ক্যানিং (১৮৫৬–৬২)",
+            "en": "Lord Canning (1856-1862)"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "proclamation",
+          "level": 2,
+          "label": {
+            "bn": "রানির ঘোষণাপত্র",
+            "en": "Queen's Proclamation"
+          },
+          "value": {
+            "bn": "১ নভেম্বর ১৮৫৮; ধর্মীয় বিশ্বাসে অহস্তক্ষেপের প্রতিশ্রুতি",
+            "en": "1 November 1858; non-interference with religious belief"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "lapse",
+          "level": 2,
+          "label": {
+            "bn": "স্বত্ববিলোপ নীতি",
+            "en": "Doctrine of Lapse"
+          },
+          "value": {
+            "bn": "বাতিল করা হয়",
+            "en": "Discontinued"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "শুরু মিরাটে (১০ মে), দিল্লি দখল পরে।",
+        "en": "Began at Meerut on 10 May."
+      },
+      {
+        "bn": "বিদ্রোহের সময় গভর্নর-জেনারেল ক্যানিং; ডালহৌসি নয়।",
+        "en": "Canning, not Dalhousie, was Governor-General."
+      }
+    ],
+    "memory": {
+      "bn": "মিরাট-দিল্লি-কানপুর-লখনউ-ঝাঁসি-আরা।",
+      "en": "Meerut, Delhi, Kanpur, Lucknow, Jhansi, Bihar."
+    },
+    "quick": [
+      {
+        "bn": "শেষ মুঘল সম্রাট বাহাদুর শাহ জাফর।",
+        "en": "Last Mughal: Bahadur Shah Zafar."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-19"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "revolt_1857"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s2",
+      "quote": "The takeover of Awadh in 1856 was expected to complete a process of territorial annexation"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "The large majority of the sepoys of the Bengal Army were recruited from the villages of Awadh and eastern Uttar Pradesh."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "In 1856, Governor-General Canning decided that Bahadur Shah Zafar would be the last Mughal king"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "the cartridges used for these new rifles were greased with the fat of cows and pigs"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "On 8 April 1857, a young soldier, Mangal Pandey, was hanged to death for attacking his officers in Barrackpore."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "Reports came from various parts of North India that chapattis were being distributed from village to village."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "On 10 May, the soldiers marched to the jail in Meerut and released the imprisoned sepoys."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "They forced their way into the palace and proclaimed Bahadur Shah Zafar as their leader."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Delhi was recaptured from the rebel forces in September 1857."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Nana Saheb, the adopted son of the late Peshwa Baji Rao who lived near Kanpur, gathered armed forces and expelled the British garrison from the city."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "In Lucknow, Birjis Qadr, the son of the deposed Nawab Wajid Ali Shah, was proclaimed the new Nawab."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "His mother Begum Hazrat Mahal took an active part in organising the uprising against the British."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "In Jhansi, Rani Lakshmibai joined the rebel sepoys and fought the British along with Tantia Tope"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Rani Lakshmibai was defeated and killed in June 1858."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "In Bihar, an old zamindar, Kunwar Singh, joined the rebel sepoys and battled with the British for many months."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Ahmadullah Shah, a maulvi from Faizabad, prophesied that the rule of the British would come to an end soon."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "more soldiers would be recruited from among the Gurkhas, Sikhs and Pathans"
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "it gave an opportunity to the Home Government to step in and take the place of the East lndia Company in India"
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "A member of the British Cabinet was appointed Secretary of State for India and made responsible for all matters related to the governance of India."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "He was given the title of Viceroy. Lord Canning (1856-1862) was the last Governors-General of India under the Crown."
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "quote": "The change was formally announced by the Queen’s Proclamation of November1, 1858"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "The policy of ‘lapse’ or Doctrine of Lapse introduced during Dalhousie’s tenure was discontinued."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Our Pasts III, Class VIII, Chapter 5: When People Rebel (1857 and After)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Themes in Indian History Part III, Chapter 11: Rebels and the Raj",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India under British Crown",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/india-under-british-crown/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Unit 23: Charter Acts and the Government of India Act 1858 (Block 6)",
+      "publisher": "IGNOU (eGyanKosh)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/62949/1/Block-6.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "22/22 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out: Punjab unaffected, Chapati as symbol beyond the cartridge/chapatti reports as written, Tantia Tope details."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

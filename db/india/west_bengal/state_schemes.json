@@ -1,0 +1,171 @@
+{
+ "id": "state_schemes",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 90,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "রাজ্য সরকারের প্রকল্প: স্বাস্থ্যসাথী",
+  "en": "State schemes: Swasthya Sathi"
+ },
+ "summary": {
+  "bn": "স্বাস্থ্যসাথী প্রকল্পের সূচনা, বিমা-কভারের পরিমাণ ও সুবিধা।",
+  "en": "Launch, coverage and features of the Swasthya Sathi health scheme."
+ },
+ "tags": [
+  "swasthya_sathi",
+  "schemes"
+ ],
+ "groups": [
+  {
+   "id": "ss",
+   "title": {
+    "bn": "স্বাস্থ্যসাথী",
+    "en": "Swasthya Sathi"
+   },
+   "items": [
+    {
+     "id": "announce",
+     "level": 2,
+     "label": {
+      "bn": "ঘোষণা ও সূচনা",
+      "en": "Announcement and launch"
+     },
+     "value": {
+      "bn": "মন্ত্রিসভায় ১৭ ফেব্রুয়ারি ২০১৬-তে ঘোষিত; মুখ্যমন্ত্রী ৩০ ডিসেম্বর ২০১৬-তে আনুষ্ঠানিকভাবে চালু করেন",
+      "en": "Announced in Cabinet on 17 February 2016; launched by the Chief Minister on 30 December 2016"
+     },
+     "claims": [
+      "c01",
+      "c02"
+     ]
+    },
+    {
+     "id": "cover",
+     "level": 2,
+     "label": {
+      "bn": "বিমা-কভার",
+      "en": "Cover"
+     },
+     "value": {
+      "bn": "পরিবারপিছু বছরে ৫ লক্ষ টাকা পর্যন্ত দ্বিতীয় ও তৃতীয় স্তরের চিকিৎসার মূল স্বাস্থ্য-কভার",
+      "en": "Basic health cover for secondary and tertiary care up to Rs. 5 lakh per annum per family"
+     },
+     "claims": [
+      "c03"
+     ],
+     "as_of": "2026",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "cost",
+     "level": 2,
+     "label": {
+      "bn": "খরচ কে বহন করে",
+      "en": "Who pays"
+     },
+     "value": {
+      "bn": "সম্পূর্ণ খরচ রাজ্য সরকার বহন করে; উপভোক্তার কোনো অবদান নেই",
+      "en": "The entire cost is borne by the State Government; no contribution from the beneficiary"
+     },
+     "claims": [
+      "c04"
+     ]
+    },
+    {
+     "id": "features",
+     "level": 3,
+     "label": {
+      "bn": "বৈশিষ্ট্য",
+      "en": "Features"
+     },
+     "value": {
+      "bn": "কাগজবিহীন, নগদবিহীন, স্মার্ট কার্ড-ভিত্তিক; আগে থেকে থাকা সব রোগ কভার; পরিবারের সদস্যসংখ্যার সীমা নেই",
+      "en": "Paperless, cashless, smart-card based; all pre-existing diseases covered; no cap on family size"
+     },
+     "claims": [
+      "c05"
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Swasthya Sathi” was announced in Cabinet No – 2625 dated 17th February, 2016"
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "The scheme was officially launched by Hon’ble Chief Minister of West Bengal on 30th December 2016."
+  },
+  {
+   "id": "c03",
+   "source": "s1",
+   "quote": "Basic health cover for secondary and tertiary care up to Rs. 5 lakh per annum per family."
+  },
+  {
+   "id": "c04",
+   "source": "s1",
+   "quote": "The entire cost is borne by the State Government and no contribution from the beneficiary."
+  },
+  {
+   "id": "c05",
+   "source": "s1",
+   "quote": "Paperless, Cashless, Smart Card based. All pre-existing diseases are covered. There is no cap on the family size"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Swasthya Sathi (home page)",
+   "publisher": "Department of Health and Family Welfare, Government of West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://swasthyasathi.gov.in/",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-11"
+   }
+  ],
+  "facts": [
+   "GK-WBG-101",
+   "GK-WBG-102"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "schemes"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "স্বাস্থ্যসাথীর খরচের পুরোটাই রাজ্য সরকার বহন করে—উপভোক্তা কিছু দেন না।"
+   }
+  ],
+  "memory": {
+   "bn": "স্বাস্থ্যসাথী: ২০১৬, ৫ লক্ষ, খরচ ১০০% রাজ্য।"
+  },
+  "quick": [
+   {
+    "bn": "কভার পরিবারপিছু বছরে ৫ লক্ষ টাকা পর্যন্ত।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 5/5. Left out: Kanyashree, Sabooj Sathi, Gatidhara, Lakshmir Bhandar, Rupashree: official scheme sites unreachable from this machine."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

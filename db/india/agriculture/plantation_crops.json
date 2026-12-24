@@ -9,6 +9,22 @@
     "bn": "বাগিচা ও অর্থকরী ফসল: চা-কফি-রবারের জলবায়ু, মাটি ও অঞ্চল, ভারতে চা-বাগানের শুরু, অ্যারাবিকা কফির ইতিহাস, আখের শর্ত ও অঞ্চল, আর কোন রাজ্যের কোন ফল বিখ্যাত।",
     "en": "Plantation and cash crops: climate, soil and regions of tea, coffee and rubber, the start of tea estates, Arabica coffee, sugarcane needs and regions, and famous fruits by state."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PXL_20240323_065728783_Cloud_and_Tea_Garden_at_Namring_Tea_Garden_Darjeeling_West_Bengal_734226_04.jpg/960px-PXL_20240323_065728783_Cloud_and_Tea_Garden_at_Namring_Tea_Garden_Darjeeling_West_Bengal_734226_04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PXL_20240323_065728783_Cloud_and_Tea_Garden_at_Namring_Tea_Garden_Darjeeling_West_Bengal_734226_04.jpg",
+      "alt": {
+        "bn": "ছবি: কুয়াশায় ঢাকা দার্জিলিংয়ের চা-বাগান",
+        "en": "Photo: a misty tea garden in Darjeeling"
+      },
+      "caption": {
+        "bn": "নামরিং চা-বাগান, দার্জিলিং, পশ্চিমবঙ্গ।",
+        "en": "Namring tea garden, Darjeeling, West Bengal."
+      },
+      "credit": "Sourabh.biswas003",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["plantation", "tea", "coffee", "rubber", "sugarcane", "horticulture"],
   "groups": [
     {
@@ -35,7 +51,7 @@
           "label": { "bn": "চা: পরিচয়", "en": "Tea: basics" },
           "value": { "bn": "বাগিচা কৃষির উদাহরণ ও পানীয় ফসল; ভারতে প্রথম আনে ব্রিটিশরা, এখন বেশিরভাগ বাগান ভারতীয়দের মালিকানায়", "en": "A plantation and beverage crop, introduced by the British; most estates are now Indian-owned" },
           "claims": ["c10"] },
-        { "id": "tea_climate", "level": 1,
+        { "id": "tea_climate", "level": 2,
           "label": { "bn": "জলবায়ু", "en": "Climate" },
           "value": { "bn": "ক্রান্তীয় ও উপক্রান্তীয়; সারা বছর উষ্ণ, আর্দ্র ও তুষারমুক্ত (frost-free)", "en": "Tropical and sub-tropical; warm, moist and frost-free all year" },
           "claims": ["c10", "c11"] },
@@ -43,7 +59,7 @@
           "label": { "bn": "মাটি ও ভূমি", "en": "Soil and land" },
           "value": { "bn": "গভীর, উর্বর, জল-নিকাশি ভালো মাটি, হিউমাস ও জৈব পদার্থে সমৃদ্ধ; ঢেউখেলানো পাহাড়ি ঢাল", "en": "Deep, fertile, well-drained soil rich in humus and organic matter; undulating hill slopes" },
           "claims": ["c10", "c13"] },
-        { "id": "tea_rain", "level": 2,
+        { "id": "tea_rain", "level": 3,
           "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
           "value": { "bn": "সারা বছর সমানভাবে ছড়ানো ঘনঘন বৃষ্টি, যাতে কচি পাতা টানা বাড়ে", "en": "Frequent showers spread over the year keep tender leaves growing" },
           "claims": ["c11"] },
@@ -102,11 +118,11 @@
         }
       },
       "items": [
-        { "id": "coffee_quality", "level": 1,
+        { "id": "coffee_quality", "level": 2,
           "label": { "bn": "ভারতীয় কফির পরিচয়", "en": "Indian coffee" },
           "value": { "bn": "গুণমানের জন্য বিশ্বে পরিচিত; মূলত উৎকৃষ্ট অ্যারাবিকা জাত, আন্তর্জাতিক বাজারে খুব চাহিদা", "en": "Known for quality; mostly superior Arabica, in great international demand" },
           "claims": ["c20", "c21"] },
-        { "id": "coffee_yemen", "level": 2,
+        { "id": "coffee_yemen", "level": 3,
           "label": { "bn": "অ্যারাবিকা এল কোথা থেকে", "en": "Where Arabica came from" },
           "value": { "bn": "ইয়েমেন থেকে; ভারতে চাষ প্রথম শুরু বাবা বুদান পাহাড়ে", "en": "From Yemen; first grown in India on the Baba Budan Hills" },
           "claims": ["c20"] },
@@ -114,7 +130,13 @@
           "label": { "bn": "কোথায় হয়", "en": "Where it grows" },
           "value": { "bn": "পশ্চিমঘাটের উচ্চভূমিতে: কর্ণাটক, কেরল ও তামিলনাড়ু", "en": "Highlands of the Western Ghats in Karnataka, Kerala and Tamil Nadu" },
           "claims": ["c22", "c20"] },
-        { "id": "coffee_varieties", "level": 3,
+        {
+          "id": "coffee_research", "level": 2,
+          "label": {"bn": "কফি গবেষণা কেন্দ্র", "en": "Coffee research station"},
+          "value": {"bn": "কফির জন্য আলাদা গবেষণাকেন্দ্র — মহীশূর কফি এক্সপেরিমেন্টাল স্টেশন — কর্ণাটকের চিক্কামাগালুরু জেলায় বালেহোন্নুরের কাছে, ১৯২৫ সালে", "en": "An exclusive coffee research station, the Mysore Coffee Experimental Station, near Balehonnur in Chikmagalur district, Karnataka, in 1925"},
+          "claims": ["c32"]
+        },
+        { "id": "coffee_varieties", "level": 2,
           "label": { "bn": "কফির জাত", "en": "Varieties" },
           "value": { "bn": "তিনটি: অ্যারাবিকা, রোবাস্টা ও লাইবেরিকা; কফি ক্রান্তীয় বাগিচা ফসল", "en": "Three: arabica, robusta and liberica; a tropical plantation crop" },
           "claims": ["c21"] },
@@ -152,7 +174,7 @@
           "label": { "bn": "গুরুত্ব", "en": "Importance" },
           "value": { "bn": "গুরুত্বপূর্ণ শিল্প-কাঁচামাল", "en": "An important industrial raw material" },
           "claims": ["c25"] },
-        { "id": "rubber_climate", "level": 2,
+        { "id": "rubber_climate", "level": 3,
           "label": { "bn": "জলবায়ু", "en": "Climate" },
           "value": { "bn": "নিরক্ষীয় ফসল, বিশেষ অবস্থায় ক্রান্তীয় ও উপক্রান্তীয় অঞ্চলেও; আর্দ্র জলবায়ু, বছরে ২০০ সেমির বেশি বৃষ্টি, ২৫° সে.-এর বেশি তাপমাত্রা", "en": "An equatorial crop, also tropical and sub-tropical under special conditions; humid, rainfall over 200 cm, temperature above 25°C" },
           "claims": ["c25"] },
@@ -177,7 +199,7 @@
         }
       },
       "items": [
-        { "id": "sc_climate", "level": 1,
+        { "id": "sc_climate", "level": 2,
           "label": { "bn": "জলবায়ু", "en": "Climate" },
           "value": { "bn": "ক্রান্তীয় ও উপক্রান্তীয় ফসল; গরম ও আর্দ্র জলবায়ু, ২১° থেকে ২৭° সে. তাপমাত্রা, বছরে ৭৫ থেকে ১০০ সেমি বৃষ্টি", "en": "Tropical and subtropical; hot and humid, 21°C to 27°C, 75 to 100 cm of rain" },
           "claims": ["c01"] },
@@ -185,11 +207,11 @@
           "label": { "bn": "সেচ", "en": "Irrigation" },
           "value": { "bn": "কম বৃষ্টির অঞ্চলে সেচ লাগে; ভারতে আখ মূলত সেচের ফসল (বৃষ্টিনির্ভর হলে আধা-আর্দ্র ও আর্দ্র জলবায়ুতে)", "en": "Needs irrigation where rain is low; largely irrigated in India (rainfed only in sub-humid and humid climates)" },
           "claims": ["c01", "c04"] },
-        { "id": "sc_soil_labour", "level": 2,
+        { "id": "sc_soil_labour", "level": 3,
           "label": { "bn": "মাটি ও শ্রম", "en": "Soil and labour" },
           "value": { "bn": "নানা ধরনের মাটিতে হয়; বোনা থেকে কাটা পর্যন্ত হাতের শ্রম লাগে", "en": "Grows on a variety of soils; needs manual labour from sowing to harvest" },
           "claims": ["c01", "c02"] },
-        { "id": "sc_duration", "level": 2,
+        { "id": "sc_duration", "level": 3,
           "label": { "bn": "পাকতে সময়", "en": "Time to grow" },
           "value": { "bn": "প্রায় এক বছর", "en": "Almost a year" },
           "claims": ["c03"] },
@@ -197,7 +219,7 @@
           "label": { "bn": "কী তৈরি হয়", "en": "Products" },
           "value": { "bn": "চিনি, গুড়, খান্ডসারি ও চিটেগুড় (মোলাসেস)", "en": "Sugar, gur (jaggery), khandsari and molasses" },
           "claims": ["c02"] },
-        { "id": "sc_regions", "level": 2,
+        { "id": "sc_regions", "level": 3,
           "label": { "bn": "আখের অঞ্চল", "en": "Sugarcane regions" },
           "value": { "bn": "সিন্ধু-গঙ্গা সমভূমিতে মূলত উত্তরপ্রদেশ; পশ্চিমে মহারাষ্ট্র ও গুজরাত; দক্ষিণে কর্ণাটক, তামিলনাড়ু, তেলঙ্গানা ও অন্ধ্রপ্রদেশের সেচসেবিত এলাকা", "en": "Uttar Pradesh in the Indo-Gangetic plain; Maharashtra and Gujarat in the west; irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh in the south" },
           "claims": ["c04", "c05"] },
@@ -220,7 +242,7 @@
       "id": "horticulture",
       "title": { "bn": "ফল ও সবজি", "en": "Fruits and vegetables" },
       "items": [
-        { "id": "fruit_types", "level": 2,
+        { "id": "fruit_types", "level": 1,
           "label": { "bn": "কী ধরনের ফল", "en": "Kinds of fruit" },
           "value": { "bn": "ক্রান্তীয় ও নাতিশীতোষ্ণ দুই রকম ফলই হয়", "en": "Both tropical and temperate fruits" },
           "claims": ["c27"] },
@@ -228,7 +250,7 @@
           "label": { "bn": "কোথাকার কোন ফল", "en": "Which fruit, where" },
           "value": { "bn": "আম: মহারাষ্ট্র, অন্ধ্রপ্রদেশ, তেলঙ্গানা, উত্তরপ্রদেশ, পশ্চিমবঙ্গ; কমলালেবু: নাগপুর ও চেরাপুঞ্জি (মেঘালয়); কলা: কেরল, মিজোরাম, মহারাষ্ট্র, তামিলনাড়ু; লিচু ও পেয়ারা: উত্তরপ্রদেশ, বিহার; আনারস: মেঘালয়; আঙুর: অন্ধ্রপ্রদেশ, তেলঙ্গানা, মহারাষ্ট্র; আপেল, নাশপাতি, খুবানি ও আখরোট: জম্মু ও কাশ্মীর, হিমাচলপ্রদেশ", "en": "Mangoes (Maharashtra, AP, Telangana, UP, WB); oranges (Nagpur, Cherrapunjee); bananas (Kerala, Mizoram, Maharashtra, TN); lichi and guava (UP, Bihar); pineapples (Meghalaya); grapes (AP, Telangana, Maharashtra); apples, pears, apricots, walnuts (J&K, HP)" },
           "claims": ["c28"] },
-        { "id": "vegetables", "level": 2,
+        { "id": "vegetables", "level": 3,
           "label": { "bn": "সবজি", "en": "Vegetables" },
           "value": { "bn": "মটর, ফুলকপি, পেঁয়াজ, বাঁধাকপি, টমেটো, বেগুন ও আলুর গুরুত্বপূর্ণ উৎপাদক", "en": "An important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato" },
           "claims": ["c29"] },
@@ -291,14 +313,23 @@
     { "id": "c28", "source": "s1", "page": "p. 37", "quote": "Mangoes of Maharashtra, Andhra Pradesh, Telangana, Uttar Pradesh and West Bengal, oranges of Nagpur and Cherrapunjee (Meghalaya), bananas of Kerala, Mizoram, Maharashtra and Tamil Nadu, lichi and guava of Uttar Pradesh and Bihar, pineapples of Meghalaya, grapes of Andhra Pradesh, Telangana and Maharashtra, apples, pears, apricots and walnuts of Jammu and Kashmir and Himachal Pradesh are in great demand the world over." },
     { "id": "c29", "source": "s1", "page": "p. 38", "quote": "India is an important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato." },
     { "id": "c30", "source": "s3", "page": "p. 35", "quote": "Some Famous Local Storms of Hot Weather Season (i) Mango Shower : Towards the end of summer, there are pre-monsoon showers which are a common phenomena in Kerala and coastal areas of Karnataka. Locally, they are known as mango showers since they help in the early ripening of mangoes. (ii) Blossom Shower : With this shower, coffee flowers blossom in Kerala and nearby areas." },
-    { "id": "c31", "source": "s1", "page": "p. 31", "quote": "In India, tea, coffee, rubber, sugarcane, banana, etc., are important plantation crops. Tea in Assam and North Bengal coffee in Karnataka are some of the important plantation crops grown in these states." }
+    { "id": "c31", "source": "s1", "page": "p. 31", "quote": "In India, tea, coffee, rubber, sugarcane, banana, etc., are important plantation crops. Tea in Assam and North Bengal coffee in Karnataka are some of the important plantation crops grown in these states." },
+    { "id": "c32", "source": "s5", "page": "—", "quote": "established an exclusive research station for coffee namely the Mysore Coffee Experimental Station near Balehonnur in Chikmagalur district of Karnataka in the year 1925" }
   ],
   "sources": [
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" }
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" },
+    {
+      "id": "s5",
+      "title": "Coffee Board of India: Research (history of coffee research in India)",
+      "publisher": "Coffee Board, Ministry of Commerce and Industry, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://coffeeboard.gov.in/research.aspx",
+      "accessed_at": "2026-12-23"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: Assam 53.2 per cent of 'total cropped area' (legy203 p. 34, should be tea area) and India's tea-export rank (doubtful); jess104 p. 37 places the Nilgiri in Karnataka, so only the state names were used. Dated items keep as_of." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: Assam 53.2 per cent of 'total cropped area' (legy203 p. 34, should be tea area) and India's tea-export rank (doubtful); jess104 p. 37 places the Nilgiri in Karnataka, so only the state names were used. Dated items keep as_of. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (12 level changes; L1/L2/L3 7/16/15 -> 5/13/21); added coffee_research with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

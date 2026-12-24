@@ -9,6 +9,22 @@
     "bn": "অ্যালুমিনিয়ামের প্রধান আকরিক বক্সাইট: কীভাবে তৈরি, কোন মালভূমি ও জেলায় মেলে, অ্যালুমিনা-অ্যালুমিনিয়াম কারখানা কোথায়, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
     "en": "Bauxite, the principal ore of aluminium: how it forms, the plateaus and districts where it occurs, where alumina and aluminium plants stand, and dated reserve and production figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg/960px-Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg",
+      "alt": {
+        "bn": "ছবি: বক্সাইট আকরিকের নমুনা",
+        "en": "Photo: a sample of bauxite ore"
+      },
+      "caption": {
+        "bn": "বক্সাইট আকরিকের নমুনা (অ্যালুমিনিয়ামের আকরিক)।",
+        "en": "A sample of bauxite, the ore of aluminium."
+      },
+      "credit": "James St. John",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": ["non_ferrous", "metallic", "aluminium", "odisha", "laterite"],
   "groups": [
     {
@@ -52,7 +68,7 @@
           "claims": ["c05"]
         },
         {
-          "id": "appearance", "level": 2,
+          "id": "appearance", "level": 1,
           "label": { "bn": "দেখতে কেমন", "en": "Appearance" },
           "value": { "bn": "খুব ভারী, গাঢ় লালচে রঙের শিলা", "en": "A very bulky, dark reddish rock" },
           "claims": ["c22"]
@@ -94,13 +110,13 @@
           "claims": ["c11"]
         },
         {
-          "id": "odisha_districts", "level": 2,
+          "id": "odisha_districts", "level": 3,
           "label": { "bn": "ওড়িশার উৎপাদক জেলা", "en": "Producing districts of Odisha" },
           "value": { "bn": "কালাহান্ডি ও সম্বলপুর প্রধান; বলাঙ্গির ও কোরাপুটে উৎপাদন বাড়ছে", "en": "Kalahandi and Sambalpur lead; Bolangir and Koraput are increasing production" },
           "claims": ["c12"]
         },
         {
-          "id": "lohardaga", "level": 2,
+          "id": "lohardaga", "level": 3,
           "label": { "bn": "ঝাড়খণ্ড", "en": "Jharkhand" },
           "value": { "bn": "লোহারডাগার পাটভূমিতে (patlands) সমৃদ্ধ সঞ্চয়", "en": "Rich deposits in the patlands of Lohardaga" },
           "claims": ["c13"]
@@ -160,14 +176,14 @@
       },
       "items": [
         {
-          "id": "reserves", "level": 2,
+          "id": "reserves", "level": 3,
           "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
           "value": { "bn": "৪,৯৫৮ মিলিয়ন টন (১.৪.২০২০ অনুযায়ী)", "en": "4,958 million tonnes (as on 1.4.2020)" },
           "claims": ["c19"],
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "reserve_states", "level": 2,
+          "id": "reserve_states", "level": 3,
           "label": { "bn": "মজুতে প্রধান রাজ্য", "en": "Leading states by resources" },
           "value": { "bn": "ওড়িশা (৪১%), ছত্তিশগড় (২০%), অন্ধ্রপ্রদেশ (১২%), গুজরাত (৮%), ঝাড়খণ্ড (৬%), মহারাষ্ট্র (৫%), মধ্যপ্রদেশ (৪%)", "en": "Odisha 41%, Chhattisgarh 20%, Andhra Pradesh 12%, Gujarat 8%, Jharkhand 6%, Maharashtra 5%, MP 4%" },
           "claims": ["c20"],
@@ -181,7 +197,7 @@
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "production", "level": 2,
+          "id": "production", "level": 3,
           "label": { "bn": "উৎপাদন", "en": "Production" },
           "value": { "bn": "২৩,৯৬৮ হাজার টন (২০২৩-২৪)", "en": "23,968 thousand tonnes (2023-24)" },
           "claims": ["c21"],
@@ -220,7 +236,7 @@
           "claims": ["c24"]
         },
         {
-          "id": "uses", "level": 2,
+          "id": "uses", "level": 1,
           "label": { "bn": "ব্যবহার", "en": "Uses" },
           "value": { "bn": "বিমান, বাসনপত্র ও তার; বহু শিল্পে ইস্পাত, তামা, দস্তা ও সিসার বিকল্প", "en": "Aircraft, utensils and wires; a substitute for steel, copper, zinc and lead" },
           "claims": ["c24"]
@@ -238,7 +254,7 @@
           "claims": ["c22"]
         },
         {
-          "id": "nalco", "level": 3,
+          "id": "nalco", "level": 2,
           "label": { "bn": "ন্যালকো (NALCO)", "en": "NALCO" },
           "value": { "bn": "একমাত্র সরকারি সংস্থা; অ্যালুমিনিয়াম স্মেল্টার অঙ্গুলে, অ্যালুমিনা শোধনাগার কোরাপুটের দামনজোড়িতে (ওড়িশা)", "en": "The only public sector company; smelter at Angul, alumina refinery at Damanjodi, Koraput (Odisha)" },
           "claims": ["c25", "c31"]
@@ -365,6 +381,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (8 level changes; L1/L2/L3 5/15/16 -> 7/9/20); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

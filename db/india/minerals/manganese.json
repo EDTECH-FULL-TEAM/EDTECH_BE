@@ -9,6 +9,22 @@
     "bn": "ইস্পাত শক্ত করার অপরিহার্য লৌহঘটিত খনিজ ম্যাঙ্গানিজ: আকরিক, ভূতাত্ত্বিক শিলাক্রম, রাজ্য ও জেলাভিত্তিক বলয়, ব্যবহার, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
     "en": "Manganese, the ferrous mineral steel cannot do without: ores, rock series, state and district belts, uses, and dated reserve and production figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Psilomelane_%28GeoDIL_number_-_145%29.jpg/960px-Psilomelane_%28GeoDIL_number_-_145%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Psilomelane_%28GeoDIL_number_-_145%29.jpg",
+      "alt": {
+        "bn": "ছবি: ম্যাঙ্গানিজ আকরিক সাইলোমেলেনের নমুনা",
+        "en": "Photo: a sample of psilomelane, a manganese ore"
+      },
+      "caption": {
+        "bn": "ম্যাঙ্গানিজ আকরিকের নমুনা (সাইলোমেলেন)।",
+        "en": "A sample of manganese ore (psilomelane)."
+      },
+      "credit": "Shannon Heinle",
+      "license": "CC0"
+    }
+  ],
   "tags": ["ferrous", "metallic", "steel", "madhya_pradesh", "maharashtra", "odisha", "karnataka"],
   "groups": [
     {
@@ -28,13 +44,13 @@
           "claims": ["c02"]
         },
         {
-          "id": "per_tonne", "level": 1,
+          "id": "per_tonne", "level": 3,
           "label": { "bn": "এক টন ইস্পাতে কত ম্যাঙ্গানিজ", "en": "Manganese per tonne of steel" },
           "value": { "bn": "প্রায় ১০ কেজি", "en": "Nearly 10 kg" },
           "claims": ["c02"]
         },
         {
-          "id": "other_uses", "level": 2,
+          "id": "other_uses", "level": 1,
           "label": { "bn": "অন্য ব্যবহার", "en": "Other uses" },
           "value": { "bn": "ব্লিচিং পাউডার, কীটনাশক ও রং তৈরি", "en": "Bleaching powder, insecticides and paints" },
           "claims": ["c02"]
@@ -94,7 +110,7 @@
           "claims": ["c09"]
         },
         {
-          "id": "dharwar", "level": 2,
+          "id": "dharwar", "level": 3,
           "label": { "bn": "কোন শিলাক্রমে বেশি", "en": "Main rock system" },
           "value": { "bn": "প্রায় সব ভূতাত্ত্বিক স্তরে মেলে, তবে প্রধানত ধারওয়ার শিলাক্রমের সঙ্গে যুক্ত", "en": "Found in almost all formations, but mainly associated with the Dharwar system" },
           "claims": ["c10"]
@@ -177,7 +193,7 @@
       },
       "items": [
         {
-          "id": "reserves", "level": 2,
+          "id": "reserves", "level": 3,
           "label": { "bn": "মোট মজুত/সম্পদ", "en": "Total reserves/resources" },
           "value": { "bn": "৫০৩.৬২ মিলিয়ন টন (১.০৪.২০২০ অনুযায়ী)", "en": "503.62 million tonnes (as on 1.04.2020)" },
           "claims": ["c20"],
@@ -191,7 +207,7 @@
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "production", "level": 2,
+          "id": "production", "level": 3,
           "label": { "bn": "উৎপাদন", "en": "Production" },
           "value": { "bn": "৩,৩৮১ হাজার টন (২০২৩-২৪)", "en": "3,381 thousand tonnes (2023-24)" },
           "claims": ["c22"],
@@ -293,6 +309,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (5 level changes; L1/L2/L3 3/13/10 -> 3/9/14); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

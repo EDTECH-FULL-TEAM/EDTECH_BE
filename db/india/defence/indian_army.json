@@ -1,0 +1,797 @@
+{
+  "id": "indian_army",
+  "section": "defence",
+  "kind": "force",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় সেনাবাহিনী",
+    "en": "Indian Army"
+  },
+  "summary": {
+    "bn": "ভারতের স্থলবাহিনী: ১৮৯৫-এ গঠন, কাজ, নীতিবাক্য, সাতটি কমান্ডের পরিচয় ও গঠনের তারিখ, সেনাপ্রধান আর NDA-র মতো প্রশিক্ষণ প্রতিষ্ঠান।",
+    "en": "India's land force: formed 1895, role, motto, the commands and when they were raised, the Army chief and the NDA."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Indian_Army_contingent_Republic_Day_parade_2023_Img1.jpg/960px-Indian_Army_contingent_Republic_Day_parade_2023_Img1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_Army_contingent_Republic_Day_parade_2023_Img1.jpg",
+      "alt": {
+        "bn": "ছবি: প্রজাতন্ত্র দিবসের কুচকাওয়াজে মার্চ করছে ভারতীয় সেনাবাহিনীর দল",
+        "en": "Photo: Indian Army contingent marching at the Republic Day parade"
+      },
+      "caption": {
+        "bn": "প্রজাতন্ত্র দিবসের কুচকাওয়াজ ২০২৩: ভারতীয় সেনাবাহিনীর মার্চিং দল।",
+        "en": "Indian Army contingent, Republic Day parade 2023."
+      },
+      "credit": "Government of India",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "army",
+    "commands",
+    "nda"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },
+      "items": [
+        {
+          "id": "role",
+          "level": 1,
+          "label": {
+            "bn": "ভূমিকা",
+            "en": "Role"
+          },
+          "value": {
+            "bn": "বাইরের আক্রমণ ও অভ্যন্তরীণ অস্থিরতা থেকে জাতীয় স্বার্থ রক্ষা",
+            "en": "Safeguard national interests from external aggression and internal subversion"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "formed",
+          "level": 1,
+          "label": {
+            "bn": "ভারতীয় সেনাবাহিনীর জন্ম",
+            "en": "Formation of the Indian Army"
+          },
+          "value": {
+            "bn": "১ এপ্রিল ১৮৯৫: প্রেসিডেন্সি সেনাবাহিনীগুলি তুলে দিয়ে গঠিত",
+            "en": "With effect from 1 April 1895 the Presidency Armies were abolished to form the Indian Army"
+          },
+          "note": {
+            "bn": "১৮৫৭-র মহাবিদ্রোহের পর কোম্পানির হাত থেকে ক্ষমতা ব্রিটিশ রাজের হাতে যায় এবং সামরিক বাহিনী নতুন করে সাজানো হয়।",
+            "en": "After the Rebellion of 1857 power passed from the Company to the Crown and the forces were reorganised."
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "supreme_commander",
+          "level": 1,
+          "label": {
+            "bn": "সর্বোচ্চ সেনাধিনায়ক",
+            "en": "Supreme Commander"
+          },
+          "value": {
+            "bn": "ভারতের রাষ্ট্রপতি সশস্ত্র বাহিনীর সর্বোচ্চ অধিনায়ক",
+            "en": "The President of India is the Supreme Commander of the Indian Armed Forces"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "control_chain",
+          "level": 2,
+          "label": {
+            "bn": "নিয়ন্ত্রণের ধাপ",
+            "en": "Chain of executive control"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় মন্ত্রিসভা, প্রতিরক্ষামন্ত্রী, চিফস অফ স্টাফ কমিটি (COSC), তারপর তিন বাহিনীর প্রধান",
+            "en": "Union Cabinet, the Defence Minister, the Chiefs of Staff Committee (COSC), then the Chiefs of Army, Naval and Air Staff"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "mod_role",
+          "level": 2,
+          "label": {
+            "bn": "প্রতিরক্ষা মন্ত্রকের কাজ",
+            "en": "What the Ministry of Defence handles"
+          },
+          "value": {
+            "bn": "কর্মী, আর্থিক ও সম্পদ ব্যবস্থাপনা সংক্রান্ত বিষয়",
+            "en": "Matters related to personnel, financial and resource management"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "chief_title",
+          "level": 2,
+          "label": {
+            "bn": "সেনাপ্রধানের পদনাম",
+            "en": "Title of the Army chief"
+          },
+          "value": {
+            "bn": "চিফ অফ দ্য আর্মি স্টাফ (COAS); ১৯৫৫ সালে কমান্ডার-ইন-চিফ পদ এই নামে বদলায় (নৌ ও বিমানবাহিনীতেও একই বছরে CNS ও CAS)",
+            "en": "Chief of the Army Staff (COAS); in 1955 the Commanders-in-Chief were redesignated COAS, CNS and CAS"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "chief_now",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান সেনাপ্রধান",
+            "en": "Current Army chief"
+          },
+          "value": {
+            "bn": "জেনারেল ধীরজ শেঠ, ৩০ জুন ২০২৬ থেকে (সরকারি সাইটের তথ্য অনুযায়ী ২০২৬-এর ডিসেম্বরে)",
+            "en": "General Dhiraj Seth, since 30 June 2026 (as on the official site in December 2026)"
+          },
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30",
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "motto",
+          "level": 1,
+          "label": {
+            "bn": "নীতিবাক্য",
+            "en": "Motto"
+          },
+          "value": {
+            "bn": "\"সার্ভিস বিফোর সেলফ\" (নিজের আগে সেবা)",
+            "en": "\"Service Before Self\""
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "ethos_comradeship",
+          "level": 3,
+          "label": {
+            "bn": "সেনার আদর্শ: ভ্রাতৃত্ব",
+            "en": "Ethos: comradeship"
+          },
+          "value": {
+            "bn": "জাতি-ধর্ম-বর্ণ নির্বিশেষে ভ্রাতৃত্ব; মূলমন্ত্র \"One for all and all for one\"",
+            "en": "Comradeship regardless of caste, creed or religion; motto \"One for all and all for one\""
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "three_n",
+          "level": 3,
+          "label": {
+            "bn": "তিন \"ন\": নাম, নামক, নিশান",
+            "en": "The three \"Ns\""
+          },
+          "value": {
+            "bn": "নাম (ইউনিট/সেনা/দেশের সম্মান), নামক (লবণ, অর্থাৎ দেশের প্রতি আনুগত্য) ও নিশান (পতাকা বা প্রতীক)",
+            "en": "Naam (honour of the unit/Army/Nation), Namak (salt, loyalty to the Nation) and Nishan (the insignia or flag)"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commands",
+      "title": {
+        "bn": "কমান্ড",
+        "en": "Commands"
+      },
+      "items": [
+        {
+          "id": "cmd_list",
+          "level": 2,
+          "label": {
+            "bn": "সাতটি কমান্ড",
+            "en": "Seven commands"
+          },
+          "value": {
+            "bn": "এখানে সরকারি সাইটে পাওয়া কমান্ড: কেন্দ্রীয়, পশ্চিম, পূর্ব, উত্তর, দক্ষিণ, দক্ষিণ-পশ্চিম ও ARTRAC (প্রশিক্ষণ কমান্ড)",
+            "en": "Commands on the official site: Central, Western, Eastern, Northern, Southern, South Western and ARTRAC (the training command)"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "central",
+          "level": 2,
+          "label": {
+            "bn": "কেন্দ্রীয় কমান্ড (সূর্য কমান্ড)",
+            "en": "Central Command (Surya Command)"
+          },
+          "value": {
+            "bn": "১ মে ১৯৬৩ লখনউ-এ গঠিত, ১৯৬২-র চিন আগ্রাসনের পর; প্রথম GOC-in-C লেঃ জেঃ কানওয়ার বাহাদুর সিং",
+            "en": "Raised 1 May 1963 at Lucknow after the 1962 Chinese aggression; first GOC-in-C Lt Gen Kanwar Bahadur Singh"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "western",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম কমান্ড",
+            "en": "Western Command"
+          },
+          "value": {
+            "bn": "সদর দপ্তর চণ্ডীমন্দির; ১৫ সেপ্টেম্বর ১৯৪৭ দিল্লি ও পূর্ব পাঞ্জাব কমান্ড নামে গঠিত, জানুয়ারি ১৯৪৮-এ পশ্চিম কমান্ড নাম; স্বাধীন ভারতের প্রথম সেনা কমান্ড",
+            "en": "Based at Chandimandir; raised 15 September 1947 as Delhi and East Punjab Command, renamed Western Command in January 1948; the first Army command of independent India"
+          },
+          "claims": [
+            "c14",
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "western_pvc",
+          "level": 3,
+          "label": {
+            "bn": "পশ্চিম কমান্ড: প্রথম পরমবীর চক্র",
+            "en": "Western Command and the first Param Vir Chakra"
+          },
+          "value": {
+            "bn": "এই কমান্ডের সেনারা ভারতের প্রথম পরমবীর চক্র-সহ নানা সম্মান পান; আদর্শবাক্য \"Ever Westwards\"",
+            "en": "Its troops earned several accolades including the first Param Vir Chakra of India; credo \"Ever Westwards\""
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "eastern",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব কমান্ড",
+            "en": "Eastern Command"
+          },
+          "value": {
+            "bn": "সদর দপ্তর ফোর্ট উইলিয়াম, ব্রিটিশ সাম্রাজ্যের প্রাক্তন ক্ষমতার কেন্দ্র",
+            "en": "Headquarters in Fort William, former seat of the British Empire"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "northern",
+          "level": 2,
+          "label": {
+            "bn": "উত্তর কমান্ড",
+            "en": "Northern Command"
+          },
+          "value": {
+            "bn": "চিন ও পাকিস্তান সীমান্ত, বাস্তবিক নিয়ন্ত্রণরেখা (LAC) ও নিয়ন্ত্রণরেখা (LoC)-র দায়িত্বে; এলাকায় সিয়াচেন হিমবাহ পড়ে",
+            "en": "Responsible for the borders with China and Pakistan including the LAC and the LoC; its theatre covers the Siachen Glacier"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "southern",
+          "level": 2,
+          "label": {
+            "bn": "দক্ষিণ কমান্ড",
+            "en": "Southern Command"
+          },
+          "value": {
+            "bn": "ভারতীয় সেনার সবচেয়ে পুরনো মাঠ-গঠন; শুরু ১৮৯৫-র বোম্বে কমান্ড থেকে, যার সদর দপ্তর ছিল পুনেতে",
+            "en": "The oldest field formation of the Indian Army, traced to the Bombay Command of 1895, headquartered at Pune"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "south_western",
+          "level": 2,
+          "label": {
+            "bn": "দক্ষিণ-পশ্চিম কমান্ড",
+            "en": "South Western Command"
+          },
+          "value": {
+            "bn": "১৫ এপ্রিল ২০০৫ গঠিত, ১৫ আগস্ট ২০০৫ চালু, জয়পুর সামরিক স্টেশনে; সপ্তম কমান্ড",
+            "en": "Raised 15 April 2005, operationalised 15 August 2005 at Jaipur Military Station; the seventh command"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "artrac",
+          "level": 3,
+          "label": {
+            "bn": "সেনা প্রশিক্ষণ কমান্ড (ARTRAC)",
+            "en": "Army Training Command (ARTRAC)"
+          },
+          "value": {
+            "bn": "১ অক্টোবর ১৯৯১ মধ্যপ্রদেশের মউ-এ গঠিত; ৩১ মার্চ ১৯৯৩ শিমলায় স্থানান্তর",
+            "en": "Came into being 1 October 1991 at Mhow, Madhya Pradesh; shifted to Shimla on 31 March 1993"
+          },
+          "claims": [
+            "c26"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": {
+        "bn": "প্রশিক্ষণ",
+        "en": "Training"
+      },
+      "items": [
+        {
+          "id": "nda",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় প্রতিরক্ষা অ্যাকাডেমি (NDA)",
+            "en": "National Defence Academy (NDA)"
+          },
+          "value": {
+            "bn": "খাদাকওয়াসলা (পুনে), তিন বাহিনীর যৌথ প্রশিক্ষণ প্রতিষ্ঠান",
+            "en": "Khadakwasla (Pune), the tri-service training academy"
+          },
+          "claims": [
+            "c27",
+            "c28"
+          ]
+        },
+        {
+          "id": "nda_history",
+          "level": 3,
+          "label": {
+            "bn": "NDA-র ইতিহাস",
+            "en": "History of the NDA"
+          },
+          "value": {
+            "bn": "১৯৪৫-এ কমান্ডার-ইন-চিফ ফিল্ড মার্শাল অকিনলেকের কমিটি ধারণা দেয়; ১৯৪৯-এর জানুয়ারিতে দেরাদুনে জয়েন্ট সার্ভিস উইং হিসেবে কাজ শুরু; খাদাকওয়াসলায় ভিত্তিপ্রস্তর ৬ অক্টোবর ১৯৪৯, উদ্বোধন ১৬ জানুয়ারি ১৯৫৫",
+            "en": "Conceived in 1945 by a committee under Field Marshal Auchinleck; began as Joint Service Wing at Dehradun in Jan 1949; foundation stone at Khadakwasla 6 Oct 1949, inaugurated 16 Jan 1955"
+          },
+          "claims": [
+            "c29",
+            "c30"
+          ]
+        },
+        {
+          "id": "nda_course",
+          "level": 2,
+          "label": {
+            "bn": "NDA-তে প্রশিক্ষণ",
+            "en": "Training at the NDA"
+          },
+          "value": {
+            "bn": "ক্যাডেটরা তিন বছরের কঠোর সামরিক প্রশিক্ষণ নেন; আদর্শ \"সেবা পরমো ধর্ম:\" (Service before Self)",
+            "en": "Cadets undergo three years of rigorous military training; ethos \"Seva Paramo Dharma\" (Service before Self)"
+          },
+          "claims": [
+            "c31",
+            "c32"
+          ]
+        },
+        {
+          "id": "nda_cds",
+          "level": 3,
+          "label": {
+            "bn": "NDA-র উল্লেখযোগ্য প্রাক্তনী",
+            "en": "NDA alumni of note"
+          },
+          "value": {
+            "bn": "প্রথম প্রতিরক্ষা প্রধান (CDS) এবং ১৩ জন সেনাপ্রধান, ১১ জন নৌসেনাপ্রধান, ৯ জন বিমানবাহিনী প্রধান (২০২১ সাল পর্যন্ত)",
+            "en": "The first Chief of the Defence Staff, 13 Army chiefs, 11 Navy chiefs and 9 Air chiefs (till 2021)"
+          },
+          "as_of": "2021-08-21",
+          "figure_status": "final",
+          "review_by": "2027-06-30",
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "rimc",
+          "level": 3,
+          "label": {
+            "bn": "অন্যান্য সামরিক শিক্ষা প্রতিষ্ঠান",
+            "en": "Other military education sites"
+          },
+          "value": {
+            "bn": "সেনা সাইটে তালিকাভুক্ত: রাষ্ট্রীয় ইন্ডিয়ান মিলিটারি কলেজ (RIMC), রাষ্ট্রীয় মিলিটারি স্কুল, সৈনিক স্কুল",
+            "en": "Listed on the Army site: Rashtriya Indian Military College (RIMC), Rashtriya Military Schools, Sainik Schools"
+          },
+          "claims": [
+            "c34",
+            "c35",
+            "c36"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "ভারতীয় সেনার জন্ম ১৮৯৫ (প্রেসিডেন্সি সেনা বিলুপ্ত), স্বাধীনতার বছর ১৯৪৭ নয়; ১৯৫৫-তে কমান্ডার-ইন-চিফ পদ বদলে COAS/CNS/CAS।"
+      },
+      {
+        "bn": "পশ্চিম কমান্ড স্বাধীন ভারতের প্রথম সেনা কমান্ড (১৯৪৭); দক্ষিণ-পশ্চিম কমান্ড সপ্তম কমান্ড (২০০৫, জয়পুর)।"
+      },
+      {
+        "bn": "সর্বোচ্চ অধিনায়ক রাষ্ট্রপতি; প্রতিরক্ষামন্ত্রী ও COSC-র মাধ্যমে নিয়ন্ত্রণ চলে।"
+      }
+    ],
+    "memory": {
+      "bn": "৯৫-৪৭-৬৩-০৫: ১৮৯৫ সেনা; ১৯৪৭ প্রথম কমান্ড (পশ্চিম); ১৯৬৩ কেন্দ্রীয় (লখনউ); ২০০৫ দক্ষিণ-পশ্চিম (জয়পুর)।"
+    },
+    "quick": [
+      {
+        "bn": "ভারতীয় সেনা গঠন: ১ এপ্রিল ১৮৯৫"
+      },
+      {
+        "bn": "পূর্ব কমান্ডের সদর দপ্তর: ফোর্ট উইলিয়াম"
+      },
+      {
+        "bn": "কেন্দ্রীয় কমান্ড: ১৯৬৩, লখনউ"
+      },
+      {
+        "bn": "NDA: খাদাকওয়াসলা, পুনে; উদ্বোধন ১৬ জানুয়ারি ১৯৫৫"
+      },
+      {
+        "bn": "সেনাপ্রধানের পদনাম: Chief of the Army Staff"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Indian Army is mandated to safeguard National Interests from External Aggression and Internal Subversion."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "With effect from April 1, 1895 the Presidency Armies were abolished to form the Indian Army."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "The President of India is the Supreme Commander of the Indian Armed Forces."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Executive control is exercised sequentially through the Union Cabinet, the Defence Minister, the Chiefs of Staff Committee (COSC) and the Chiefs of Army, Naval and Air Staff of their respective Services."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "The Ministry of Defence handles matters related to personnel, financial and resource management."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "In 1955, each of the Commanders-in-Chief was redesignated as the Chief of the Army Staff (COAS), the Chief of the Naval Staff (CNS) and the Chief of the Air Staff (CAS)."
+    },
+    {
+      "id": "c07",
+      "source": "s5",
+      "quote": "General Dhiraj Seth, PVSM, UYSM, AVSM, assumed the appointment of Chief of the Army Staff (COAS) of the Indian Army on 30 June 2026."
+    },
+    {
+      "id": "c08",
+      "source": "s15",
+      "quote": "the Indian Army continues to uphold its motto of \"Service Before Self.\""
+    },
+    {
+      "id": "c09",
+      "source": "s14",
+      "quote": "The motto is, \"One for all and all for one\"!"
+    },
+    {
+      "id": "c10",
+      "source": "s14",
+      "quote": "Naam, i.e. name-honour- of the unit/Army/Nation, 'Namak'(salt) i.e. loyalty to the Nation, and 'Nishan', i.e. the insignia or flag of his unit/regiment/Army/Nation"
+    },
+    {
+      "id": "c11",
+      "source": "s9",
+      "quote": "heralding the Seventh Command"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "Central Command, also known as Surya Command, was raised on 01 May 1963 at Lucknow, in the aftermath of the Chinese aggression of 1962"
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "Lt Gen Kanwar Bahadur Singh was the first GOC-in-C of Central Command."
+    },
+    {
+      "id": "c14",
+      "source": "s7",
+      "quote": "The first Army Command of Independent India, the Chandimandir - based Western Command"
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "Raised on 15 September 1947 as Delhi and East Punjab Command"
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "quote": "Redesignated as the Western Command in January 1948"
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "earning several accolades including the first Param Vir Chakra of India"
+    },
+    {
+      "id": "c18",
+      "source": "s7",
+      "quote": "stands committed to its credo ‘Ever Westwards’"
+    },
+    {
+      "id": "c19",
+      "source": "s8",
+      "quote": "Headquarters of Eastern Command, occupying Fort William, the former seat and symbol of authority of the British Empire"
+    },
+    {
+      "id": "c20",
+      "source": "s11",
+      "quote": "responsible for the sanctity of Borders with China and Pakistan including Line of Actual Control (LAC) and Line of Control (LC)"
+    },
+    {
+      "id": "c21",
+      "source": "s11",
+      "quote": "The Command Theatre covers Siachen Glacier"
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "At the time of independence, the Southern Command was and still remains the oldest field formation of the Indian Army"
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Bombay Command being headquartered in Pune since April 1, 1895"
+    },
+    {
+      "id": "c24",
+      "source": "s9",
+      "quote": "The South Western Command was formally raised on 15 April 2005 and Operationalised on 15 August 2005"
+    },
+    {
+      "id": "c25",
+      "source": "s9",
+      "quote": "at ‘Gothic Lines’ at Jaipur Military Station"
+    },
+    {
+      "id": "c26",
+      "source": "s10",
+      "quote": "The Army Training Command (ARTRAC) came into being on 01 October 1991, at Mhow in Madhya Pradesh. It subsequently shifted to Shimla on 31 March 1993."
+    },
+    {
+      "id": "c27",
+      "source": "s12",
+      "quote": "Tri-Service Training Academy"
+    },
+    {
+      "id": "c28",
+      "source": "s13",
+      "quote": "unique tri-services military academy"
+    },
+    {
+      "id": "c29",
+      "source": "s12",
+      "quote": "Auchinlek in 1945 and Academy commenced functioning in its interim location at Dehradun as Joint Service Wing in Jan 1949"
+    },
+    {
+      "id": "c30",
+      "source": "s12",
+      "quote": "The foundation stone of the Academy at Khadakwasla was laid on 06 Oct 1949 and inaugurated on 16 Jan 1955."
+    },
+    {
+      "id": "c31",
+      "source": "s13",
+      "quote": "The Cadets undergo three years of rigorous military training"
+    },
+    {
+      "id": "c32",
+      "source": "s13",
+      "quote": "Service before Self"
+    },
+    {
+      "id": "c33",
+      "source": "s12",
+      "quote": "the Academy has produced the first Chief of the Defence Staff, 13 Chiefs of Army Staff, 11 Chiefs of Navy Staff and 09 Chiefs of the Air Staff"
+    },
+    {
+      "id": "c34",
+      "source": "s1",
+      "quote": "Rashtriya Indian Military College"
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "Rashtriya Military Schools"
+    },
+    {
+      "id": "c36",
+      "source": "s1",
+      "quote": "Sainik Schools"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Role",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/KnowYourArmy/know-your-army-main/role",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Southern Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/southern-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Command and Control",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/KnowYourArmy/know-your-army-main/command-and-control",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Organisation of Ministry of Defence",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/about/about-us-site-main/organisation-of-ministry-of-defence",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Chief of the Army Staff",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/leaders/leaders-site-main/chief-of-the-army-staff-leaders-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Central Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/central-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Western Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/western-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Eastern Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/eastern-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "South Western Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/south-western-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "ARTRAC",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/artrac-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "Northern Command",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/command/command/northern-command-commands-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s12",
+      "title": "Chiefs of the Army, Navy & Air Force visit National Defence Academy, Khadakwasla",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1747873",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s13",
+      "title": "National Defence Academy",
+      "publisher": "Headquarters Integrated Defence Staff (HQ IDS), Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ids.nic.in/landing_page?id=TVRJek5EVTJOemd4TWpNME5UWTNPREV5TXpRMU5qYzRNVEl6TkdvZGxIVGMzYnJzUUU2MlFZZDEyQkRzNVE=&type=SubModule",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s14",
+      "title": "Our Ethos",
+      "publisher": "Indian Army",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianarmy.nic.in/about/about-us-site-main/our-ethos-about-us-site-main",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s15",
+      "title": "History of Assam Rifles (site text)",
+      "publisher": "Assam Rifles, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://assamrifles.gov.in/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 36/36 by scripts/content/checkIndiaQuotes.py against the pages saved in india_sources/defence. Left out: Army HQ city, Northern Command HQ city and raising date, the first-ever Army Day (15 January) and IMA/OTA details because no official page fetched states them; the current Army chief is dated (as on the official site 2026-12-23)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  },
+  "practice": {
+    "topic": "indian_gk",
+    "subtopic": "institutions_hq"
+  }
+}

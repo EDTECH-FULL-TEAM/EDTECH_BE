@@ -9,6 +9,36 @@
     "bn": "ভারতের তিন ফসল-ঋতু রবি, খরিফ ও জায়িদ: কবে বোনা, কবে কাটা, কোন ফসল, কোন রাজ্যে; দক্ষিণ ভারতে ঋতুভেদ কেন নেই আর কোন ফসল দুই ঋতুতেই হয়।",
     "en": "India's three cropping seasons: when crops are sown and harvested, which crops and where; why the south has no clear seasons and which crops grow in both."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Apatani_Rice_Paddies.jpg/960px-Apatani_Rice_Paddies.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apatani_Rice_Paddies.jpg",
+      "alt": {
+        "bn": "ছবি: জলভরা ধানখেত (খরিফ ফসল)",
+        "en": "Photo: flooded rice paddies (a kharif crop)"
+      },
+      "caption": {
+        "bn": "ধানখেত: খরিফ মরশুমের প্রধান ফসল।",
+        "en": "Rice paddies, the main kharif crop."
+      },
+      "credit": "Kuntal Narayan Chaudhuri",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg/960px-Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg",
+      "alt": {
+        "bn": "ছবি: গমের খেত (রবি ফসল)",
+        "en": "Photo: a wheat field (a rabi crop)"
+      },
+      "caption": {
+        "bn": "গমের খেত: রবি মরশুমের প্রধান ফসল।",
+        "en": "A wheat field, the main rabi crop."
+      },
+      "credit": "Drishtikaran",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["rabi", "kharif", "zaid", "crop_calendar"],
   "groups": [
     {
@@ -31,7 +61,7 @@
           "label": { "bn": "জায়িদ কখন", "en": "When is zaid" },
           "value": { "bn": "রবি ও খরিফের মাঝে, গ্রীষ্মের মাসগুলিতে একটি ছোট ঋতু", "en": "A short season in the summer months, between rabi and kharif" },
           "claims": ["c07"] },
-        { "id": "where_three", "level": 2,
+        { "id": "where_three", "level": 3,
           "label": { "bn": "তিন ঋতু স্পষ্ট কোথায়", "en": "Where the three seasons are distinct" },
           "value": { "bn": "দেশের উত্তর ও অভ্যন্তরের অংশে", "en": "In the northern and interior parts of the country" },
           "claims": ["c08"] }
@@ -135,7 +165,7 @@
           "label": { "bn": "দক্ষিণ ভারতে ঋতুভেদ", "en": "Seasons in south India" },
           "value": { "bn": "রবি-খরিফ-জায়িদের এই ভাগ নেই; তাপমাত্রা সারা বছর ক্রান্তীয় ফসলের উপযোগী, মাটিতে আর্দ্রতা থাকলেই যে কোনো সময় চাষ", "en": "No such division; temperatures suit tropical crops all year, given soil moisture" },
           "claims": ["c11"] },
-        { "id": "thrice_a_year", "level": 2,
+        { "id": "thrice_a_year", "level": 3,
           "label": { "bn": "এক কৃষিবর্ষে কতবার", "en": "How often in one year" },
           "value": { "bn": "যথেষ্ট আর্দ্রতা থাকলে একই ফসল তিনবার", "en": "The same crop three times, if soil moisture suffices" },
           "claims": ["c11"] },
@@ -219,6 +249,6 @@
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated cropped-area shares and other changing percentages." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated cropped-area shares and other changing percentages. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (2 level changes; L1/L2/L3 7/15/9 -> 7/13/11); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

@@ -1,0 +1,439 @@
+{
+  "id": "largest_states",
+  "section": "records",
+  "kind": "topic",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "বৃহত্তম-ক্ষুদ্রতম রাজ্য ও কেন্দ্রশাসিত অঞ্চল (জনগণনা ২০১১)",
+    "en": "Largest and smallest states and UTs (Census 2011)"
+  },
+  "summary": {
+    "bn": "জনসংখ্যায় সবচেয়ে বড় ও ছোট রাজ্য-কেন্দ্রশাসিত অঞ্চল, জনঘনত্ব, লিঙ্গ অনুপাত, সাক্ষরতা ও জেলার সর্বোচ্চ-সর্বনিম্ন: জনগণনা ২০১১-র প্রভিশনাল মোট অনুযায়ী।",
+    "en": "Most and least populous states and UTs, density, sex ratio, literacy and district extremes, per the Census 2011 provisional totals."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Dunes%2C_D%C3%A9sert_du_Thar.jpg/960px-Dunes%2C_D%C3%A9sert_du_Thar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dunes%2C_D%C3%A9sert_du_Thar.jpg",
+      "alt": {
+        "bn": "ছবি: থর মরুভূমির বালিয়াড়ি",
+        "en": "Photo: a sand dune in the Thar Desert"
+      },
+      "caption": {
+        "bn": "থর মরুভূমির বালিয়াড়ি, রাজস্থান।",
+        "en": "A sand dune in the Thar Desert, Rajasthan."
+      },
+      "credit": "Clément Bardot",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "census_2011",
+    "population",
+    "largest",
+    "smallest"
+  ],
+  "groups": [
+    {
+      "id": "population",
+      "title": {
+        "bn": "জনসংখ্যা",
+        "en": "Population"
+      },
+      "items": [
+        {
+          "id": "basis",
+          "level": 1,
+          "label": {
+            "bn": "কোন জনগণনা, কোন সংখ্যা",
+            "en": "Which census, which figures"
+          },
+          "value": {
+            "bn": "জনগণনা ২০১১-র প্রভিশনাল জনসংখ্যা মোট (৩১ মার্চ ২০১১ প্রকাশিত); পরবর্তী সরকারি জনগণনা প্রকাশের আগে পর্যন্ত এটিই ভিত্তি",
+            "en": "Census 2011 provisional population totals (released 31 March 2011), the basis until a newer census is officially published"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "india",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের মোট জনসংখ্যা",
+            "en": "Population of India"
+          },
+          "value": {
+            "bn": "১২১০.২ মিলিয়ন (প্রভিশনাল)",
+            "en": "1210.2 million (provisional)"
+          },
+          "claims": [
+            "c03"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "most_populous",
+          "level": 1,
+          "label": {
+            "bn": "সবচেয়ে জনবহুল রাজ্য",
+            "en": "Most populous state"
+          },
+          "value": {
+            "bn": "উত্তরপ্রদেশ: ১৯,৯৫,৮১,৪৭৭ (প্রায় ২০ কোটি)",
+            "en": "Uttar Pradesh: 19,95,81,477 (about 200 million)"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "top5",
+          "level": 2,
+          "label": {
+            "bn": "জনসংখ্যায় প্রথম পাঁচ রাজ্য",
+            "en": "Top five states by population"
+          },
+          "value": {
+            "bn": "১. উত্তরপ্রদেশ ১৯,৯৫,৮১,৪৭৭; ২. মহারাষ্ট্র ১১,২৩,৭২,৯৭২; ৩. বিহার ১০,৩৮,০৪,৬৩৭; ৪. পশ্চিমবঙ্গ ৯,১৩,৪৭,৭৩৬; ৫. অন্ধ্রপ্রদেশ ৮,৪৬,৬৫,৫৩৩ (অন্ধ্রপ্রদেশ তখন অবিভক্ত)",
+            "en": "1 Uttar Pradesh 19,95,81,477; 2 Maharashtra 11,23,72,972; 3 Bihar 10,38,04,637; 4 West Bengal 9,13,47,736; 5 Andhra Pradesh 8,46,65,533 (Andhra Pradesh was then undivided)"
+          },
+          "note": {
+            "bn": "পশ্চিমবঙ্গ জনসংখ্যায় চতুর্থ।",
+            "en": "West Bengal is fourth."
+          },
+          "claims": [
+            "c06"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "bottom5",
+          "level": 2,
+          "label": {
+            "bn": "জনসংখ্যায় সবচেয়ে ছোট পাঁচ রাজ্য/কেন্দ্রশাসিত অঞ্চল",
+            "en": "Five smallest states/UTs by population"
+          },
+          "value": {
+            "bn": "লাক্ষাদ্বীপ ৬৪,৪২৯; দমন ও দিউ ২,৪২,৯১১; দাদরা ও নগর হাভেলি ৩,৪২,৮৫৩; আন্দামান ও নিকোবর ৩,৭৯,৯৪৪; সিকিম ৬,০৭,৬৮৮",
+            "en": "Lakshadweep 64,429; Daman & Diu 2,42,911; Dadra & Nagar Haveli 3,42,853; Andaman & Nicobar Islands 3,79,944; Sikkim 6,07,688"
+          },
+          "note": {
+            "bn": "তালিকায় একমাত্র রাজ্য সিকিম; বাকি চারটি কেন্দ্রশাসিত অঞ্চল।",
+            "en": "Sikkim is the only state in the list; the other four are UTs."
+          },
+          "claims": [
+            "c06"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "districts",
+          "level": 3,
+          "label": {
+            "bn": "জেলা: সবচেয়ে জনবহুল ও সবচেয়ে কম",
+            "en": "Districts: most and least populous"
+          },
+          "value": {
+            "bn": "থানে (মহারাষ্ট্র) ১,১০,৫৪,১৩১; দ্বিতীয় উত্তর ২৪ পরগনা (পশ্চিমবঙ্গ) ১,০০,৮২,৮৫২; সবচেয়ে কম দিবাং ভ্যালি (অরুণাচল) ৭,৯৪৮, তারপর আঞ্জাও ২১,০৮৯",
+            "en": "Thane (Maharashtra) 1,10,54,131; second North Twenty Four Parganas (West Bengal) 1,00,82,852; least Dibang Valley (Arunachal Pradesh) 7,948, then Anjaw 21,089"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "density_sex_literacy",
+      "title": {
+        "bn": "ঘনত্ব, লিঙ্গ অনুপাত ও সাক্ষরতা",
+        "en": "Density, sex ratio and literacy"
+      },
+      "items": [
+        {
+          "id": "density_national",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের জনঘনত্ব",
+            "en": "India's density"
+          },
+          "value": {
+            "bn": "২০০১: ৩২৫, ২০১১: ৩৮২ জন প্রতি বর্গ কিমি",
+            "en": "325 in 2001, 382 in 2011 persons per sq km"
+          },
+          "claims": [
+            "c08"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_extremes",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্বে সর্বোচ্চ ও সর্বনিম্ন",
+            "en": "Highest and lowest density"
+          },
+          "value": {
+            "bn": "সর্বোচ্চ: দিল্লি (NCT) ১১,২৯৭, চণ্ডীগড় ৯,২৫২; সর্বনিম্ন: অরুণাচল প্রদেশ ১৭, আন্দামান ও নিকোবর ৪৬",
+            "en": "Highest: NCT of Delhi 11,297, Chandigarh 9,252; lowest: Arunachal Pradesh 17, Andaman & Nicobar Islands 46"
+          },
+          "note": {
+            "bn": "রাজ্যগুলির মধ্যে সবচেয়ে কম ঘনত্ব অরুণাচল প্রদেশে।",
+            "en": "Among states, the lowest density is in Arunachal Pradesh."
+          },
+          "claims": [
+            "c09"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sex_ratio",
+          "level": 2,
+          "label": {
+            "bn": "লিঙ্গ অনুপাত (প্রতি ১০০০ পুরুষে নারী)",
+            "en": "Sex ratio (females per 1000 males)"
+          },
+          "value": {
+            "bn": "ভারত ৯৪০ (২০০১: ৯৩৩); সর্বোচ্চ কেরল ১,০৮৪ ও পুদুচেরি ১,০৩৮; সর্বনিম্ন দমন ও দিউ ৬১৮ ও দাদরা ও নগর হাভেলি ৭৭৫",
+            "en": "India 940 (933 in 2001); highest Kerala 1,084 and Puducherry 1,038; lowest Daman & Diu 618 and Dadra & Nagar Haveli 775"
+          },
+          "note": {
+            "bn": "কেন্দ্রশাসিত অঞ্চলের মধ্যে সর্বোচ্চ পুদুচেরি; সামগ্রিকভাবে সর্বোচ্চ কেরল।",
+            "en": "Among UTs the highest is Puducherry; overall the highest is Kerala."
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "child_sex_ratio",
+          "level": 3,
+          "label": {
+            "bn": "শিশু লিঙ্গ অনুপাত (০-৬ বছর)",
+            "en": "Child sex ratio (0-6 years)"
+          },
+          "value": {
+            "bn": "সর্বোচ্চ: মিজোরাম ৯৭১, মেঘালয় ৯৭০; সর্বনিম্ন: হরিয়ানা ৮৩০, পাঞ্জাব ৮৪৬; ভারত ৯১৪",
+            "en": "Highest: Mizoram 971, Meghalaya 970; lowest: Haryana 830, Punjab 846; India 914"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "literacy",
+          "level": 2,
+          "label": {
+            "bn": "সাক্ষরতার হার",
+            "en": "Literacy rate"
+          },
+          "value": {
+            "bn": "ভারত ৭৪.০৪% (২০০১: ৬৪.৮৩%); সর্বোচ্চ কেরল ৯৩.৯১%, লাক্ষাদ্বীপ ৯২.২৮%; সর্বনিম্ন বিহার ৬৩.৮২%, অরুণাচল প্রদেশ ৬৬.৯৫%",
+            "en": "India 74.04% (64.83% in 2001); highest Kerala 93.91%, Lakshadweep 92.28%; lowest Bihar 63.82%, Arunachal Pradesh 66.95%"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ],
+          "as_of": "2011",
+          "figure_status": "provisional",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "title": {
+        "bn": "আয়তন",
+        "en": "Area"
+      },
+      "items": [
+        {
+          "id": "smallest_state",
+          "level": 1,
+          "label": {
+            "bn": "আয়তনে ক্ষুদ্রতম রাজ্য",
+            "en": "Smallest state by area"
+          },
+          "value": {
+            "bn": "গোয়া (রাজ্য সরকারের বিবরণে: \"ভারতের ক্ষুদ্রতম রাজ্য\")",
+            "en": "Goa (the state government describes it as \"India's smallest State\")"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "2026",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "জনসংখ্যায় পশ্চিমবঙ্গ চতুর্থ (উত্তরপ্রদেশ, মহারাষ্ট্র, বিহারের পরে)। সংখ্যাগুলি প্রভিশনাল মোট; ক্রমটি মনে রাখো।"
+      },
+      {
+        "bn": "জনঘনত্বে রাজ্যগুলির মধ্যে সর্বনিম্ন অরুণাচল প্রদেশ (১৭); সর্বোচ্চ ঘনত্ব কেন্দ্রশাসিত অঞ্চল দিল্লির (১১,২৯৭)।"
+      },
+      {
+        "bn": "সবচেয়ে কম লিঙ্গ অনুপাতের ও সবচেয়ে বেশির উত্তর আলাদা: কেন্দ্রশাসিত অঞ্চলে সর্বোচ্চ পুদুচেরি (১,০৩৮), রাজ্যে ও সামগ্রিক সর্বোচ্চ কেরল (১,০৮৪)।"
+      }
+    ],
+    "memory": {
+      "bn": "জনবহুল: UP-মহা-বিহার-পশ্চিমবঙ্গ-অন্ধ্র। সবচেয়ে কম: লাক্ষাদ্বীপ; রাজ্যে সিকিম।"
+    },
+    "quick": [
+      {
+        "bn": "সবচেয়ে জনবহুল রাজ্য: উত্তরপ্রদেশ; সবচেয়ে কম জনসংখ্যার রাজ্য: সিকিম"
+      },
+      {
+        "bn": "সাক্ষরতায় শীর্ষে কেরল (৯৩.৯১%), সবচেয়ে নিচে বিহার (৬৩.৮২%)"
+      },
+      {
+        "bn": "সবচেয়ে জনবহুল জেলা: থানে; দ্বিতীয়: উত্তর ২৪ পরগনা"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "CENSUS 2011 PROVISIONAL POPULATION TOTALS"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "31st March 2011"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The population of India, at 1210.2"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Uttar Pradesh (200 million) is the most populous State in the country"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Uttar Pradesh 19,95,81,477"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Uttar Pradesh 19,95,81,477 Lakshadweep 64,429 Maharashtra 11,23,72,972 Daman & Diu 2,42,911 Bihar 10,38,04,637 D. & N. Haveli 3,42,853 West Bengal 9,13,47,736 A. & N. Islands 3,79,944 Andhra Pradesh 8,46,65,533 Sikkim 6,07,688"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Thane (Maharashtra) 1,10,54,131 Dibang Valley (Arunachal Pradesh) 7,948 North Twenty Four Parganas (West Bengal) 1,00,82,852 Anjaw (Arunachal Pradesh) 21,089"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Density 325 382 57 17.5"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "NCT of Delhi 11,297 Arunachal Pradesh 17 Chandigarh 9,252 A. & N. Islands 46"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Sex Ratio 933 940"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Kerala 1,084 Daman & Diu 618 Puducherry 1,038 Dadra & Nagar Haveli 775"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Mizoram 971 Haryana 830 Meghalaya 970 Punjab 846"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Sex Ratio 927 914"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Persons 64.83 74.04 9.2"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Kerala 93.91 Bihar 63.82 Lakshadweep 92.28 Arunachal Pradesh 66.95"
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Goa is India's smallest State-with the largest heart."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Census of India 2011: Provisional Population Totals (presentation)",
+      "publisher": "Office of the Registrar General and Census Commissioner, India, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42611/download/46274/Census%20of%20India%202011-Provisional%20Population%20Totals.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "About Goa",
+      "publisher": "Government of Goa",
+      "publisher_type": "OFFICIAL",
+      "url": "https://goa.gov.in/about-goa/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 16/16 with scripts/content/checkIndiaQuotes.py against the saved official pages. Provisional totals (released 31 March 2011) used throughout and labelled provisional; final-table figures were not available from a fetchable official page, so no final figure is given. Left out: state-wise area ranking and the largest state by area (Rajasthan) because no allowed page stating it could be fetched; highest urbanised state (Goa) and West Bengal literacy (77.08% asked in WBCS 2019) because only provisional extremes were available; the 'Bottom 5' item keeps the source's order."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -9,6 +9,22 @@
     "bn": "আবহাওয়া ও জলবায়ুর পার্থক্য, মৌসুমি জলবায়ুর ঐক্য ও আঞ্চলিক বৈচিত্র্য, জলবায়ুর ছয় নিয়ামক, বৃষ্টিপাতের বণ্টন (২০০, ১০০ ও ৫০ সেমির সীমা) এবং বিশ্ব উষ্ণায়নের মূল কথা।",
     "en": "Weather vs climate, unity and diversity of the monsoon climate, six controls of climate, rainfall distribution (200, 100 and 50 cm bands) and the basics of global warming."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Monsoon_clouds_over_Chamundi_hill.jpg/960px-Monsoon_clouds_over_Chamundi_hill.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Monsoon_clouds_over_Chamundi_hill.jpg",
+      "alt": {
+        "bn": "ছবি: চামুণ্ডি পাহাড়ের উপর মৌসুমি মেঘ",
+        "en": "Photo: monsoon clouds over Chamundi hill"
+      },
+      "caption": {
+        "bn": "চামুণ্ডি পাহাড়ের উপর মৌসুমি মেঘ, কর্ণাটক।",
+        "en": "Monsoon clouds over Chamundi hill, Karnataka."
+      },
+      "credit": "Rohini",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["climate", "rainfall", "mawsynram", "climate_factors", "global_warming"],
   "groups": [
     {
@@ -23,7 +39,7 @@
           "label": { "bn": "জলবায়ুর পরিবর্তন কখন বোঝা যায়", "en": "When climate change is noticed" },
           "value": { "bn": "আবহাওয়া এক দিন বা সপ্তাহেই বদলায়; জলবায়ু অলক্ষ্যে বদলায়, ৫০ বছর বা তারও বেশি পরে বোঝা যায়", "en": "Weather changes within days; climate imperceptibly, noticed after 50 years or more" },
           "claims": ["c01"] },
-        { "id": "weather_elements", "level": 2,
+        { "id": "weather_elements", "level": 1,
           "label": { "bn": "আবহাওয়ার উপাদান", "en": "Elements of weather" },
           "value": { "bn": "উষ্ণতা, বায়ুচাপ, বায়ুর দিক ও বেগ, আর্দ্রতা ও অধঃক্ষেপণ", "en": "Temperature, pressure, wind direction and velocity, humidity and precipitation" },
           "claims": ["c01"] },
@@ -35,7 +51,7 @@
           "label": { "bn": "ভারতের জলবায়ুর ধরন", "en": "India's climate type" },
           "value": { "bn": "উষ্ণ মৌসুমি জলবায়ু, যা দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার প্রধান জলবায়ু", "en": "Hot monsoonal, prevalent in South and Southeast Asia" },
           "claims": ["c02"] },
-        { "id": "unity", "level": 2,
+        { "id": "unity", "level": 3,
           "label": { "bn": "মৌসুমির ঐক্য", "en": "Unity of the monsoon" },
           "value": { "bn": "মৌসুমি ব্যবস্থা দক্ষিণ-পূর্ব এশিয়ার সঙ্গে ভারতের ঐক্য তুলে ধরে; কেরল-তামিলনাড়ু আর উত্তরপ্রদেশ-বিহারের জলবায়ু আলাদা হলেও সবই মৌসুমি ধরনের", "en": "Links India with Southeast Asia; Kerala-Tamil Nadu and UP-Bihar differ yet are all monsoonal" },
           "claims": ["c03"] },
@@ -57,7 +73,7 @@
           "label": { "bn": "তুষারপাত কোথায়", "en": "Where it snows" },
           "value": { "bn": "শুধু হিমালয় অঞ্চলে; দেশের বাকি অংশে কেবল বৃষ্টি", "en": "Only in the Himalaya; rain elsewhere" },
           "claims": ["c05", "c19"] },
-        { "id": "cherrapunji_jaisalmer", "level": 1,
+        { "id": "cherrapunji_jaisalmer", "level": 2,
           "label": { "bn": "সর্বাধিক বনাম সর্বনিম্ন", "en": "Wettest vs driest" },
           "value": { "bn": "মেঘালয়ের খাসি পাহাড়ের চেরাপুঞ্জি ও মৌসিনরামে বছরে ১,০৮০ সেমির বেশি; রাজস্থানের জয়সলমেরে কদাচিৎ ৯ সেমির বেশি", "en": "Cherrapunji and Mawsynram over 1,080 cm a year; Jaisalmer rarely over 9 cm" },
           "claims": ["c05"] },
@@ -77,7 +93,7 @@
           "label": { "bn": "তামিলনাড়ু উপকূলে বৃষ্টি কখন", "en": "When the Tamil Nadu coast gets rain" },
           "value": { "bn": "দেশের বেশিরভাগ জায়গায় জুন-সেপ্টেম্বরে, কিন্তু তামিলনাড়ুর উপকূলে শীতের শুরুতে", "en": "Most of India in June-September; Tamil Nadu coast at the start of winter" },
           "claims": ["c07"] },
-        { "id": "monsoonal_rhythm", "level": 2,
+        { "id": "monsoonal_rhythm", "level": 3,
           "label": { "bn": "বৈচিত্র্য সত্ত্বেও", "en": "Despite the diversity" },
           "value": { "bn": "ভারতের জলবায়ু ছন্দে ও চরিত্রে মৌসুমি", "en": "India's climate is monsoonal in rhythm and character" },
           "claims": ["c07"] }
@@ -87,15 +103,15 @@
       "id": "factors",
       "title": { "bn": "জলবায়ুর নিয়ামক", "en": "Factors determining the climate" },
       "items": [
-        { "id": "latitude", "level": 1,
+        { "id": "latitude", "level": 2,
           "label": { "bn": "অক্ষাংশ", "en": "Latitude" },
           "value": { "bn": "কর্কটক্রান্তি রেখা মধ্য ভারত দিয়ে পূর্ব-পশ্চিমে গেছে; উত্তরাংশ উপক্রান্তীয় ও নাতিশীতোষ্ণ, দক্ষিণাংশ ক্রান্তীয় মণ্ডলে", "en": "Tropic of Cancer crosses central India; north is subtropical and temperate, south tropical" },
           "claims": ["c08"] },
-        { "id": "latitude_range", "level": 2,
+        { "id": "latitude_range", "level": 3,
           "label": { "bn": "উষ্ণতার প্রসর", "en": "Temperature range" },
           "value": { "bn": "ক্রান্তীয় অংশে সারা বছর উচ্চ উষ্ণতা, দৈনিক ও বার্ষিক প্রসর কম; কর্কটক্রান্তির উত্তরে চরম জলবায়ু, প্রসর বেশি", "en": "Tropical part: high temperatures, small range; north of the Tropic: extreme, high range" },
           "claims": ["c08"] },
-        { "id": "himalaya_shield", "level": 1,
+        { "id": "himalaya_shield", "level": 2,
           "label": { "bn": "হিমালয়: জলবায়ুর বিভাজিকা", "en": "Himalaya as a climatic divide" },
           "value": { "bn": "আর্কটিক বৃত্তের কাছে উৎপন্ন হয়ে মধ্য ও পূর্ব এশিয়া পেরোনো ঠান্ডা উত্তুরে বায়ু থেকে উপমহাদেশকে আড়াল করে", "en": "Shields the subcontinent from cold northern winds from near the Arctic circle" },
           "claims": ["c09"] },
@@ -125,15 +141,15 @@
       "id": "rainfall",
       "title": { "bn": "বৃষ্টিপাতের বণ্টন", "en": "Distribution of rainfall" },
       "items": [
-        { "id": "average", "level": 1,
+        { "id": "average", "level": 2,
           "label": { "bn": "গড় বার্ষিক বৃষ্টিপাত", "en": "Average annual rainfall" },
           "value": { "bn": "প্রায় ১২৫ সেমি, তবে স্থানভেদে বিরাট পার্থক্য", "en": "About 125 cm, with great spatial variation" },
           "claims": ["c15"] },
-        { "id": "high", "level": 1,
+        { "id": "high", "level": 2,
           "label": { "bn": "অধিক বৃষ্টি (২০০ সেমির বেশি)", "en": "High rainfall (over 200 cm)" },
           "value": { "bn": "পশ্চিম উপকূল, পশ্চিমঘাট, উত্তর-পূর্বের উপ-হিমালয় অঞ্চল ও মেঘালয়ের পাহাড়", "en": "West coast, Western Ghats, sub-Himalayan north-east, Meghalaya hills" },
           "claims": ["c16"] },
-        { "id": "khasi_jaintia", "level": 2,
+        { "id": "khasi_jaintia", "level": 3,
           "label": { "bn": "১,০০০ সেমির বেশি", "en": "Over 1,000 cm" },
           "value": { "bn": "খাসি ও জয়ন্তিয়া পাহাড়ের কিছু অংশ", "en": "Parts of the Khasi and Jaintia hills" },
           "claims": ["c16"] },
@@ -149,14 +165,20 @@
           "label": { "bn": "কম বৃষ্টি (৫০-১০০ সেমি)", "en": "Low rainfall (50-100 cm)" },
           "value": { "bn": "পশ্চিম উত্তরপ্রদেশ, দিল্লি, হরিয়ানা, পাঞ্জাব, জম্মু ও কাশ্মীর, পূর্ব রাজস্থান, গুজরাত ও দাক্ষিণাত্য মালভূমি", "en": "West UP, Delhi, Haryana, Punjab, J&K, east Rajasthan, Gujarat, Deccan plateau" },
           "claims": ["c18"] },
-        { "id": "inadequate", "level": 2,
+        { "id": "inadequate", "level": 3,
           "label": { "bn": "অপর্যাপ্ত বৃষ্টি (৫০ সেমির কম)", "en": "Inadequate rainfall (below 50 cm)" },
           "value": { "bn": "উপদ্বীপের কিছু অংশ (বিশেষত অন্ধ্রপ্রদেশ, কর্ণাটক ও মহারাষ্ট্র), লাদাখ এবং পশ্চিম রাজস্থানের বেশিরভাগ", "en": "Parts of AP, Karnataka, Maharashtra; Ladakh; most of western Rajasthan" },
           "claims": ["c19"] },
-        { "id": "mawsynram", "level": 1,
+        { "id": "mawsynram", "level": 2,
           "label": { "bn": "বিশ্বে সর্বাধিক গড় বার্ষিক বৃষ্টি", "en": "Highest average annual rainfall in the world" },
           "value": { "bn": "মৌসিনরাম, খাসি পাহাড়ের শীর্ষে", "en": "Mawsynram, on the crest of the Khasi hills" },
-          "claims": ["c20"] }
+          "claims": ["c20"] },
+        {
+          "id": "rain_variability", "level": 2,
+          "label": {"bn": "বৃষ্টির অনিশ্চয়তা (variability)", "en": "Variability of rainfall"},
+          "value": {"bn": "বৃষ্টির এই অনিশ্চয়তায় প্রতি বছর দেশের কোথাও না কোথাও খরা বা বন্যা হয়", "en": "Variability of rainfall brings droughts or floods every year in some part of the country"},
+          "claims": ["c26"]
+        }
       ]
     },
     {
@@ -238,11 +260,12 @@
     { "id": "c22", "source": "s1", "page": "p. 38", "quote": "Carbon dioxide produced by human activities is a major source of concern. This gas, released to the atmosphere in large quantities by burning of fossil fuel, is increasing gradually. Other gases like methane, chlorofluorocarbons, and nitrous oxide which are present in much smaller concentrations in the atmosphere, together with carbon dioxide are known as" },
     { "id": "c23", "source": "s1", "page": "p. 40", "quote": "green house gases. These gases are better absorbers of long wave radiations than carbon dioxide, and so, are more effective at enhancing the green house effect. These gases have been contributing to global warming. It is said that due to global warming the polar ice caps and mountain glaciers would melt and the amount of water in the oceans would increase. The mean annual surface temperature of the earth in the past 150 years has increased." },
     { "id": "c24", "source": "s1", "page": "p. 40", "quote": "Climatic change would promote insect-borne diseases like malaria, and lead to shift in climatic boundaries, making some regions wetter and others drier. Agricultural pattern would shift and human population as well as the ecosystem would experience change." },
-    { "id": "c25", "source": "s1", "page": "p. 40", "quote": "one of these is a rise in sea level, as a result of melting of glaciers and sea-ice due to warming." }
+    { "id": "c25", "source": "s1", "page": "p. 40", "quote": "one of these is a rise in sea level, as a result of melting of glaciers and sea-ice due to warming." },
+    { "id": "c26", "source": "s1", "page": "p. 38", "quote": "Variability of rainfall brings droughts or floods every year in some parts of the country." }
   ],
   "sources": [
     { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: degree-bearing temperature examples and the 48 cm sea-level projection." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: degree-bearing temperature examples and the 48 cm sea-level projection. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (12 level changes; L1/L2/L3 11/18/7 -> 6/19/12); added rain_variability with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

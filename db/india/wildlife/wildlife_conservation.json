@@ -51,7 +51,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "why_conserve", "level": 2,
+          "id": "why_conserve", "level": 1,
           "label": { "bn": "সংরক্ষণ কেন দরকার", "en": "Why conserve" },
           "value": {
             "bn": "বাস্তুতন্ত্রের বৈচিত্র্য ও জীবনধারণের ভিত্তি (জল, বায়ু, মাটি) রক্ষা; প্রজাতির উন্নতি ও প্রজননের জন্য উদ্ভিদ ও প্রাণীর জিনগত বৈচিত্র্য রক্ষা",
@@ -66,7 +66,7 @@
       "title": { "bn": "বন্যপ্রাণ (সুরক্ষা) আইন, ১৯৭২", "en": "The Wild Life (Protection) Act, 1972" },
       "items": [
         {
-          "id": "wpa_year", "level": 1,
+          "id": "wpa_year", "level": 2,
           "label": { "bn": "কবে, কেন", "en": "When and why" },
           "value": {
             "bn": "১৯৭২ সালে; ১৯৬০ ও ৭০-এর দশকে সংরক্ষণবিদরা জাতীয় বন্যপ্রাণ সুরক্ষা কর্মসূচি দাবি করেন; এই আইনই ভারতে বন্যপ্রাণ সংরক্ষণের মূল আইনি কাঠামো",
@@ -84,7 +84,7 @@
           "claims": ["c04"]
         },
         {
-          "id": "wpa_thrust", "level": 2,
+          "id": "wpa_thrust", "level": 3,
           "label": { "bn": "আইনের জোর কোথায়", "en": "Thrust of the law" },
           "value": {
             "bn": "সর্বভারতীয় সুরক্ষিত প্রজাতির তালিকা প্রকাশ; শিকার নিষিদ্ধ করে, বাসস্থানের আইনি সুরক্ষা দিয়ে ও বন্যপ্রাণের ব্যবসা নিয়ন্ত্রণ করে বিপন্ন প্রজাতির বাকি সংখ্যা রক্ষা",
@@ -102,7 +102,7 @@
           "claims": ["c07"]
         },
         {
-          "id": "amend_1991", "level": 2,
+          "id": "amend_1991", "level": 3,
           "label": { "bn": "১৯৯১-এর সংশোধন", "en": "1991 amendment" },
           "value": {
             "bn": "ব্যাপক সংশোধন: শাস্তি আরও কড়া; নির্দিষ্ট উদ্ভিদ প্রজাতি ও বিপন্ন বন্য প্রাণীর সুরক্ষার বিধান",
@@ -176,7 +176,7 @@
           "as_of": "2023-11-27", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "pa_2025", "level": 2,
+          "id": "pa_2025", "level": 3,
           "label": { "bn": "২০২০ থেকে ২০২৫", "en": "2020 to 2025" },
           "value": {
             "bn": "সুরক্ষিত এলাকা ৯৮১ থেকে ১১৩৪; ব্যাঘ্র প্রকল্প ৫০ থেকে ৫৮; এলিফ্যান্ট রিজার্ভ ৩০ থেকে ৩৩",
@@ -208,7 +208,7 @@
       "title": { "bn": "প্রজাতি-ভিত্তিক প্রকল্প", "en": "Species projects" },
       "items": [
         {
-          "id": "early_projects", "level": 1,
+          "id": "early_projects", "level": 2,
           "label": { "bn": "যাদের জন্য কেন্দ্রের প্রকল্প", "en": "Animals with central projects" },
           "value": {
             "bn": "গুরুতর বিপন্ন বাঘ, এক-শৃঙ্গ গন্ডার, কাশ্মীরি হরিণ বা হাঙ্গুল, তিন রকম কুমির (মিঠাজলের কুমির, নোনাজলের কুমির ও ঘড়িয়াল) এবং এশীয় সিংহ",
@@ -217,7 +217,7 @@
           "claims": ["c18"]
         },
         {
-          "id": "later_protection", "level": 2,
+          "id": "later_protection", "level": 3,
           "label": { "bn": "পরে সুরক্ষা পেয়েছে", "en": "Protected later" },
           "value": {
             "bn": "ভারতীয় হাতি, কৃষ্ণসার, গ্রেট ইন্ডিয়ান বাস্টার্ড (গোদাওয়ান) ও তুষার চিতা সারা দেশে শিকার ও ব্যবসার বিরুদ্ধে পূর্ণ বা আংশিক আইনি সুরক্ষা পেয়েছে",
@@ -226,7 +226,7 @@
           "claims": ["c19"]
         },
         {
-          "id": "tiger_elephant", "level": 1,
+          "id": "tiger_elephant", "level": 2,
           "label": { "bn": "প্রজেক্ট টাইগার ও প্রজেক্ট এলিফ্যান্ট", "en": "Project Tiger and Project Elephant" },
           "value": { "bn": "প্রজেক্ট টাইগার ১৯৭৩, প্রজেক্ট এলিফ্যান্ট ১৯৯২", "en": "Project Tiger 1973, Project Elephant 1992" },
           "claims": ["c22"]
@@ -238,7 +238,7 @@
           "claims": ["c20", "c21"]
         },
         {
-          "id": "project_mode", "level": 2,
+          "id": "project_mode", "level": 3,
           "label": { "bn": "ফ্ল্যাগশিপ প্রজাতির প্রকল্প", "en": "Flagship-species projects" },
           "value": {
             "bn": "প্রজেক্ট টাইগার, প্রজেক্ট এলিফ্যান্ট, প্রজেক্ট লায়ন, প্রজেক্ট স্নো লেপার্ড ও প্রজেক্ট ডলফিন; আর ২৪টি চিহ্নিত অতি-বিপন্ন (critically endangered) প্রজাতির জন্য 'রিকভারি প্রোগ্রাম'",
@@ -309,6 +309,76 @@
           "claims": ["c32", "c33"]
         }
       ]
+    },
+    {
+      "id": "west_bengal",
+      "title": {
+        "bn": "পশ্চিমবঙ্গের সুরক্ষিত এলাকা",
+        "en": "Protected areas of West Bengal"
+      },
+      "items": [
+        {
+          "id": "singalila",
+          "level": 2,
+          "label": {
+            "bn": "সিঙ্গালিলা জাতীয় উদ্যান",
+            "en": "Singalila National Park"
+          },
+          "value": {
+            "bn": "পশ্চিমবঙ্গের সর্বোচ্চ জাতীয় উদ্যান; সমুদ্রতল থেকে ৭০০০ ফুটের বেশি উচ্চতায়",
+            "en": "The highest national park in West Bengal, at more than 7,000 feet above sea level"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "singalila_dates",
+          "level": 3,
+          "label": {
+            "bn": "সিঙ্গালিলার ঘোষণা ও আয়তন",
+            "en": "Singalila: declaration and area"
+          },
+          "value": {
+            "bn": "১৯৮৬-তে অভয়ারণ্য, ১৯৯২-তে জাতীয় উদ্যান; আয়তন ৭৮.৬০ বর্গ কিমি",
+            "en": "Wildlife sanctuary in 1986, national park in 1992; 78.60 sq km"
+          },
+          "claims": [
+            "c36",
+            "c37"
+          ]
+        },
+        {
+          "id": "singalila_wildlife",
+          "level": 3,
+          "label": {
+            "bn": "সিঙ্গালিলার প্রাণী",
+            "en": "Singalila: wildlife"
+          },
+          "value": {
+            "bn": "লাল পান্ডা ও হিমালয়ান কালো ভালুকের বাসস্থান",
+            "en": "Home of the red panda and the Himalayan black bear"
+          },
+          "claims": [
+            "c38"
+          ]
+        },
+        {
+          "id": "singalila_peaks",
+          "level": 3,
+          "label": {
+            "bn": "সিঙ্গালিলার শৃঙ্গ",
+            "en": "Singalila: peaks"
+          },
+          "value": {
+            "bn": "স্যান্ডাকফু ও ফালুট, পশ্চিমবঙ্গের দুই সর্বোচ্চ শৃঙ্গ, উদ্যানের ভেতরেই",
+            "en": "Sandakphu and Phalut, two of the highest peaks in West Bengal, lie inside the park"
+          },
+          "claims": [
+            "c39"
+          ]
+        }
+      ]
     }
   ],
   "exam": {
@@ -368,7 +438,12 @@
     { "id": "c30", "source": "s4", "page": "p. 11", "quote": "Announcement of a National Great Indian Bustard Conservation Action Plan to upscale conservation efforts." },
     { "id": "c31", "source": "s4", "page": "p. 4", "quote": "National Wildlife Action Plan (2017-2031): This strategic plan emphasizes landscape-level conservation, community involvement, and the integration of climate change considerations into wildlife management." },
     { "id": "c32", "source": "s4", "page": "p. 1", "quote": "Prime Minister Shri Narendra Modi visited Gir National Park in Gujarat today to chair the 7th meeting of the National Board for Wildlife." },
-    { "id": "c33", "source": "s4", "page": "p. 1", "quote": "Every year on March 3rd, the world celebrates United Nations World Wildlife Day (WWD) to honour the vital role of wild animals and plants in our lives and the planet’s health." }
+    { "id": "c33", "source": "s4", "page": "p. 1", "quote": "Every year on March 3rd, the world celebrates United Nations World Wildlife Day (WWD) to honour the vital role of wild animals and plants in our lives and the planet’s health." },
+    {"id": "c35", "source": "s6", "quote": "Singalila National Park is located at an altitude of more than 7000 feet above the sea and is the highest national park in West Bengal."},
+    {"id": "c36", "source": "s6", "quote": "The park was declared a Wildlife Sanctuary in 1986 and was made an Indian National Park in 1992."},
+    {"id": "c37", "source": "s6", "quote": "The national park encompasses a beautiful, 78.60 sq km land of virgin rhododendron forests, alpine valley and rare species of animals and orchids."},
+    {"id": "c38", "source": "s6", "quote": "Singalila is home to the very rare and exotic red panda and the Himalayan black bear."},
+    {"id": "c39", "source": "s6", "quote": "Sandakphu and Phalut, two of the highest peaks in West Bengal, are located right inside the park."}
   ],
   "sources": [
     {
@@ -410,8 +485,16 @@
       "publisher_type": "OFFICIAL",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290233",
       "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Singalila National Park (Department of Tourism, Government of West Bengal)",
+      "publisher": "Department of Tourism, Government of West Bengal",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.wbtourism.gov.in/Wildlife/details?template_id=1&id=63d80f25e4bbd858c20633c6",
+      "accessed_at": "2026-12-23"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '4-5 per cent of species' (conflicts with 7-8 per cent) and 'black buck (chinkara)' (two different species)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-23", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '4-5 per cent of species' (conflicts with 7-8 per cent) and 'black buck (chinkara)' (two different species). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3). Added a West Bengal group with Singalila National Park (WB Tourism page, s6)."},
   "bengali_review": { "status": "PENDING" }
 }

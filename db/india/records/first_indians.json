@@ -1,0 +1,485 @@
+{
+  "id": "first_indians",
+  "section": "records",
+  "kind": "topic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "প্রথম ভারতীয়: সর্বোচ্চ পদ ও প্রথম সাফল্য",
+    "en": "First Indians: top offices and first achievements"
+  },
+  "summary": {
+    "bn": "ভারতের প্রথম রাষ্ট্রপতি, উপরাষ্ট্রপতি, প্রধানমন্ত্রী, গভর্নর-জেনারেল, প্রথম মহিলা প্রধানমন্ত্রী ও রাষ্ট্রপতি, মহাকাশে প্রথম ভারতীয় এবং অলিম্পিকের প্রথম পদক: নামের সঙ্গে সাল ও কার্যকাল।",
+    "en": "The first President, Vice-President, Prime Minister and Governor-General, the first woman Prime Minister and President, the first Indian in space and Olympic firsts, with years and tenures."
+  },
+  "tags": [
+    "firsts",
+    "president",
+    "prime_minister",
+    "space"
+  ],
+  "groups": [
+    {
+      "id": "offices",
+      "title": {
+        "bn": "সর্বোচ্চ সাংবিধানিক পদের প্রথম ব্যক্তি",
+        "en": "First holders of the highest offices"
+      },
+      "items": [
+        {
+          "id": "first_president",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম রাষ্ট্রপতি",
+            "en": "First President of India"
+          },
+          "value": {
+            "bn": "ড. রাজেন্দ্র প্রসাদ",
+            "en": "Dr Rajendra Prasad"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "next_presidents",
+          "level": 2,
+          "label": {
+            "bn": "দ্বিতীয় ও তৃতীয় রাষ্ট্রপতি",
+            "en": "The 2nd and 3rd Presidents"
+          },
+          "value": {
+            "bn": "২য়: ড. সর্বপল্লী রাধাকৃষ্ণন; ৩য়: ড. জাকির হুসেন",
+            "en": "2nd: Dr Sarvepalli Radhakrishnan; 3rd: Dr Zakir Husain"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "first_vp",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম উপরাষ্ট্রপতি ও রাজ্যসভার প্রথম চেয়ারম্যান",
+            "en": "First Vice-President and first Chairman of the Rajya Sabha"
+          },
+          "value": {
+            "bn": "ড. এস রাধাকৃষ্ণন (তিনিই দ্বিতীয় রাষ্ট্রপতি হন)",
+            "en": "Dr S. Radhakrishnan (he later became the 2nd President)"
+          },
+          "note": {
+            "bn": "১৩ মে ১৯৫২ তারিখে রাজ্যসভার সদস্যদের অভিনন্দনের উত্তরে তিনি সভার কাজ ব্যাখ্যা করেন।",
+            "en": "He replied to the felicitations of the members on 13 May 1952."
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "first_pm",
+          "level": 1,
+          "label": {
+            "bn": "স্বাধীন ভারতের প্রথম প্রধানমন্ত্রী",
+            "en": "First Prime Minister of independent India"
+          },
+          "value": {
+            "bn": "জওহরলাল নেহরু: ১৫ আগস্ট ১৯৪৭ থেকে ২৭ মে ১৯৬৪",
+            "en": "Jawaharlal Nehru: 15 August 1947 to 27 May 1964"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "governor_generals",
+          "level": 2,
+          "label": {
+            "bn": "স্বাধীন ভারতের গভর্নর-জেনারেল",
+            "en": "Governors-General of independent India"
+          },
+          "value": {
+            "bn": "প্রথম গভর্নর-জেনারেল লর্ড মাউন্টব্যাটেন; তাঁর মেয়াদ শেষ হলে সি রাজগোপালাচারী (রাজাজি) দায়িত্ব নেন",
+            "en": "The first was Lord Mountbatten; after his term ended C. Rajagopalachari (Rajaji) took over"
+          },
+          "note": {
+            "bn": "মাউন্টব্যাটেন ব্রিটিশ ভারতের শেষ ভাইসরয়ও ছিলেন; রাজাজি তাঁর পরে গভর্নর-জেনারেল হন।",
+            "en": "Mountbatten was also British India's last Viceroy; Rajaji followed him as Governor-General."
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "women_top",
+      "title": {
+        "bn": "শীর্ষ পদে প্রথম মহিলা",
+        "en": "First women in the top offices"
+      },
+      "items": [
+        {
+          "id": "woman_pm",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম মহিলা প্রধানমন্ত্রী",
+            "en": "First woman Prime Minister"
+          },
+          "value": {
+            "bn": "ইন্দিরা গান্ধী; প্রথম কার্যকাল ২৪ জানুয়ারি ১৯৬৬ থেকে ২৪ মার্চ ১৯৭৭",
+            "en": "Indira Gandhi; first term 24 January 1966 to 24 March 1977"
+          },
+          "note": {
+            "bn": "দ্বিতীয় কার্যকাল ১৪ জানুয়ারি ১৯৮০ থেকে ৩১ অক্টোবর ১৯৮৪।",
+            "en": "Second term: 14 January 1980 to 31 October 1984."
+          },
+          "claims": [
+            "c08",
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "woman_president",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম মহিলা রাষ্ট্রপতি",
+            "en": "First woman President"
+          },
+          "value": {
+            "bn": "প্রতিভা দেবীসিং পাটিল: ২০০৭ সালের জুলাইয়ে নির্বাচিত; ১২তম রাষ্ট্রপতি (২০০৭-২০১২)",
+            "en": "Pratibha Devisingh Patil: elected in July 2007; the 12th President (2007-2012)"
+          },
+          "claims": [
+            "c11",
+            "c12",
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space_sports",
+      "title": {
+        "bn": "মহাকাশ ও খেলাধুলায় প্রথম",
+        "en": "Firsts in space and sport"
+      },
+      "items": [
+        {
+          "id": "first_in_space",
+          "level": 1,
+          "label": {
+            "bn": "মহাকাশে যাওয়া প্রথম ভারতীয়",
+            "en": "First Indian to travel to space"
+          },
+          "value": {
+            "bn": "উইং কমান্ডার (অবসরপ্রাপ্ত) রাকেশ শর্মা: ১৯৮৪ সালে সোভিয়েত সয়ুজ-এ; ২ এপ্রিল ১৯৮৪ ভারত-সোভিয়েত মানুষসহ মহাকাশ অভিযান",
+            "en": "Wing Commander (Retd.) Rakesh Sharma: 1984, aboard the Soviet Soyuz; India-Soviet manned space mission of 2 April 1984"
+          },
+          "claims": [
+            "c14",
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "first_olympic_gold",
+          "level": 2,
+          "label": {
+            "bn": "অলিম্পিকে ভারতের প্রথম সোনা",
+            "en": "India's first Olympic gold"
+          },
+          "value": {
+            "bn": "পুরুষ হকি, অ্যামস্টারডাম ১৯২৮, নেতৃত্বে ধ্যানচাঁদ",
+            "en": "Men's hockey, Amsterdam 1928, led by Dhyan Chand"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "first_individual_medal",
+          "level": 2,
+          "label": {
+            "bn": "অলিম্পিকে প্রথম ব্যক্তিগত পদক",
+            "en": "First individual Olympic medal"
+          },
+          "value": {
+            "bn": "কুস্তিগির কে ডি যাদব, ব্রোঞ্জ, হেলসিঙ্কি ১৯৫২",
+            "en": "Wrestler K. D. Jadhav, bronze, Helsinki 1952"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "first_individual_gold",
+          "level": 3,
+          "label": {
+            "bn": "অলিম্পিকে প্রথম ব্যক্তিগত সোনা",
+            "en": "First individual Olympic gold"
+          },
+          "value": {
+            "bn": "অভিনব বিন্দ্রা, ১০ মিটার এয়ার রাইফেল, বেইজিং ২০০৮",
+            "en": "Abhinav Bindra, 10m air rifle, Beijing 2008"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "first_athletics_gold",
+          "level": 3,
+          "label": {
+            "bn": "অলিম্পিকে প্রথম অ্যাথলেটিক্স সোনা",
+            "en": "First Olympic track-and-field gold"
+          },
+          "value": {
+            "bn": "নীরজ চোপড়া, জ্যাভেলিন থ্রো, টোকিও (২০২০ অলিম্পিক)",
+            "en": "Neeraj Chopra, javelin throw, Tokyo (2020 Games)"
+          },
+          "claims": [
+            "c20"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "প্রথম মহিলা প্রধানমন্ত্রী (ইন্দিরা গান্ধী, ১৯৬৬) আর প্রথম মহিলা রাষ্ট্রপতি (প্রতিভা পাটিল, ২০০৭) গুলিও না।"
+      },
+      {
+        "bn": "স্বাধীন ভারতের প্রথম গভর্নর-জেনারেল মাউন্টব্যাটেন; তাঁর পরে রাজাজি। প্রশ্নে \"প্রথম ভারতীয় গভর্নর-জেনারেল\" এলে উত্তর রাজাজি, \"প্রথম গভর্নর-জেনারেল\" এলে মাউন্টব্যাটেন।"
+      },
+      {
+        "bn": "রাধাকৃষ্ণন প্রথম উপরাষ্ট্রপতি; দ্বিতীয় রাষ্ট্রপতিও তিনিই। প্রথম রাষ্ট্রপতি রাজেন্দ্র প্রসাদ।"
+      }
+    ],
+    "memory": {
+      "bn": "রাষ্ট্রপতি ১ রাজেন্দ্র, ২ রাধাকৃষ্ণন, ৩ জাকির হুসেন; প্রধানমন্ত্রী ১ নেহরু, মহিলা ইন্দিরা; রাষ্ট্রপতি (মহিলা) প্রতিভা, ১২তম।"
+    },
+    "quick": [
+      {
+        "bn": "প্রথম রাষ্ট্রপতি: রাজেন্দ্র প্রসাদ; প্রথম উপরাষ্ট্রপতি: রাধাকৃষ্ণন"
+      },
+      {
+        "bn": "প্রথম প্রধানমন্ত্রী: নেহরু (১৫ আগস্ট ১৯৪৭ - ২৭ মে ১৯৬৪)"
+      },
+      {
+        "bn": "প্রথম মহিলা প্রধানমন্ত্রী: ইন্দিরা গান্ধী; প্রথম মহিলা রাষ্ট্রপতি: প্রতিভা পাটিল"
+      },
+      {
+        "bn": "মহাকাশে প্রথম ভারতীয়: রাকেশ শর্মা, ১৯৮৪"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-IGK-009",
+      "GK-IGK-010",
+      "GK-IGK-011",
+      "GK-IGK-012",
+      "GK-IGK-013",
+      "GK-IGK-014",
+      "GK-HIS-205",
+      "GK-POL-130"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Dr. Rajendra Prasad 1st President of India"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Dr. Sarvepalli Radhakrishnan 2nd President of India"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Dr. Zakir Husain 3rd President of India"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "The first Vice-President of India and the first Chairman of the Rajya Sabha, Dr. S. Radhakrishnan"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "Shri Jawaharlal Nehru August 15, 1947 to May 27, 1964"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "after the term of the first Governor-General of Independent India Lord Mountbatten ended, Shri Rajagopalachari was chosen to assume the post"
+    },
+    {
+      "id": "c07",
+      "source": "s10",
+      "quote": "A new government, led by Prime Minister Jawaharlal Nehru and Governor-General Mountbatten, took charge of the new nation"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "the first woman Prime Minister of our country, Shrimati Indira Gandhi"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "Smt. Indira Gandhi January 24, 1966 - March 24, 1977"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Smt. Indira Gandhi January 14, 1980 - October 31, 1984"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "she acquired the distinction of being the first woman to have been elected as the President of India in July 2007."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Smt Pratibha Devisingh Patil 12th President of India"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "She is the first woman to become the president of India."
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "quote": "The first Indian to travel to space, Wing Commander (Retd.) Rakesh Sharma undertook his iconic mission in 1984 through such a collaborative effort."
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "It follows in the legacy of international cooperation that sent Rakesh Sharma to space in 1984 aboard the Soviet Soyuz."
+    },
+    {
+      "id": "c16",
+      "source": "s8",
+      "quote": "02 April 1984 India-Soviet manned space mission"
+    },
+    {
+      "id": "c17",
+      "source": "s9",
+      "quote": "where India secured its first Olympic gold medal, led by the iconic Dhyan Chand"
+    },
+    {
+      "id": "c18",
+      "source": "s9",
+      "quote": "At the Helsinki 1952 Olympics, wrestler KD Jadhav made history by clinching India's first individual Olympic medal, a bronze."
+    },
+    {
+      "id": "c19",
+      "source": "s9",
+      "quote": "shooter Abhinav Bindra secured the nation's first individual gold medal in the 10m Air Rifle event"
+    },
+    {
+      "id": "c20",
+      "source": "s9",
+      "quote": "Neeraj Chopra clinched India's first track-and-field gold in javelin throw"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Former Presidents of India",
+      "publisher": "Rashtrapati Bhavan, President's Secretariat",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.presidentofindia.gov.in/former-presidents",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Former Prime Ministers",
+      "publisher": "Prime Minister's Office, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pmindia.gov.in/en/former-prime-ministers/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Sixty Years of Rajya Sabha (1952-2012)",
+      "publisher": "Rajya Sabha Secretariat, Parliament of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Sixty%20Year%20RS_New.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Smt Pratibha Devisingh Patil",
+      "publisher": "Rashtrapati Bhavan, President's Secretariat",
+      "publisher_type": "OFFICIAL",
+      "url": "https://presidentofindia.gov.in/former-president/smt-pratibha-devisingh-patil",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Bharat Ratna: C. Rajagopalachari",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2201771",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Indian Microgravity Research Portfolio in upcoming Axiom-4 Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Indian_microgravity_research_Axiom4_mission.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Successful Launch of Axiom Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Successful_Launch_of_Axiom_Mission.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Timeline",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Timeline.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "India at the Olympics",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2036514&reg=48&lang=2",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Themes in Indian History / Our Pasts: Partition and independence (hees202)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hees202.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 20/20 with scripts/content/checkIndiaQuotes.py against the saved official pages. Left out: first Indian Nobel laureate (only source found is nobelprize.org, not an allowed site); the claim 'first Indian Governor-General' is shown as Mountbatten then Rajagopalachari, because the source does not use the words 'first Indian'. First Vice-President tenure dates not quoted."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

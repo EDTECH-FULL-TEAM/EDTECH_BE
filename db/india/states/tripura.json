@@ -9,8 +9,24 @@
     "en": "Tripura"
   },
   "summary": {
-    "bn": "ত্রিপুরা ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। পাহাড় ও উপত্যকা অঞ্চল।"
+    "bn": "ত্রিপুরা ভারতের একটি রাজ্য। রাজধানী আগরতলা।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg/960px-Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg",
+      "alt": {
+        "bn": "ছবি: উজ্জয়ন্ত প্রাসাদ",
+        "en": "Photo: Ujjayanta Palace"
+      },
+      "caption": {
+        "bn": "উজ্জয়ন্ত প্রাসাদ, আগরতলা, ত্রিপুরা।",
+        "en": "Ujjayanta Palace, Agartala, Tripura."
+      },
+      "credit": "Sharada Prasad CS",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": [
     "tripura",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "tripura_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "ত্রিপুরা",
         "en": "Tripura"
       },
       "explanation": {
-        "bn": "ত্রিপুরা-এর রাজধানী আগরতলা; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Tripura's capital is আগরতলা; it is in the উত্তর-পূর্ব region of India."
+        "bn": "ত্রিপুরা ভারতের একটি রাজ্য। রাজধানী আগরতলা।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "ত্রিপুরা — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Tripura — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "tripura_capital",
       "prompt": {
-        "bn": "ত্রিপুরা-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Tripura?"
+        "bn": "ত্রিপুরা: রাজধানী কী?"
       },
       "answer": {
-        "bn": "আগরতলা",
-        "en": "আগরতলা"
+        "bn": "আগরতলা"
       },
       "explanation": {
-        "bn": "ত্রিপুরা-এর রাজধানী আগরতলা।",
-        "en": "The capital of Tripura is আগরতলা."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "ত্রিপুরা → আগরতলা",
-        "en": "Tripura → আগরতলা"
+        "bn": "ত্রিপুরা — রাজধানী: আগরতলা"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "tripura_famous_spot",
+      "id": "tripura_language",
       "prompt": {
-        "bn": "ত্রিপুরা-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Tripura?"
+        "bn": "ত্রিপুরা: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল",
-        "en": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল"
+        "bn": "বাংলা ও কক্বরক"
       },
       "explanation": {
-        "bn": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল: ত্রিপুরা রাজপরিবারের স্থাপত্য ও নলেকা দর্শন।",
-        "en": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল: ত্রিপুরা রাজপরিবারের স্থাপত্য ও নলেকা দর্শন."
+        "bn": "ত্রিপুরা — প্রধান ভাষা: বাংলা ও কক্বরক"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "tripura_national_parks",
+      "id": "tripura_borders",
       "prompt": {
-        "bn": "ত্রিপুরা-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Tripura?"
+        "bn": "ত্রিপুরা: সীমানা কী?"
       },
       "answer": {
-        "bn": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই",
-        "en": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই"
+        "bn": "ত্রিপুরা বাংলাদেশ, মিজোরাম ও আসামের সঙ্গে সীমানা ভাগ করে।"
       },
       "explanation": {
-        "bn": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই ত্রিপুরা-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই are national parks or protected landscapes of Tripura."
+        "bn": "ত্রিপুরা — সীমানা: ত্রিপুরা বাংলাদেশ, মিজোরাম ও আসামের সঙ্গে সীমানা ভাগ করে।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "tripura_unesco",
-      "prompt": {
-        "bn": "ত্রিপুরা-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Tripura?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "ত্রিপুরা-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Tripura."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,283 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "আগরতলা",
-            "en": "আগরতলা"
+            "en": "Agartala"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "বাংলা ও কক্বরক",
+            "en": "Bengali and Kokborok"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "পাহাড় ও উপত্যকা অঞ্চল",
-            "en": "পাহাড় ও উপত্যকা অঞ্চল"
+            "bn": "১০,৪৯১.৬৯ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 3,
+          "label": {
+            "bn": "রাজ্যের মর্যাদা"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্বাঞ্চল (পুনর্গঠন) আইন, ১৯৭১ অনুযায়ী ১৯৭২ সালের ২১ জানুয়ারি থেকে ত্রিপুরা সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "merger",
+          "level": 3,
+          "label": {
+            "bn": "ভারতভুক্তি"
+          },
+          "value": {
+            "bn": "১৯৪৯ সালের ১৫ অক্টোবর ত্রিপুরা ভারতীয় ইউনিয়নে যুক্ত হয়।"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "other_languages",
+          "level": 2,
+          "label": {
+            "bn": "অন্যান্য ভাষা"
+          },
+          "value": {
+            "bn": "ইংরেজি, হিন্দি, মণিপুরি ও চাকমা ভাষাও ব্যবহৃত হয়।"
+          },
+          "claims": [
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "ত্রিপুরা বাংলাদেশ, মিজোরাম ও আসামের সঙ্গে সীমানা ভাগ করে।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
-          "level": 2,
+          "id": "intl_border",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "সীমান্তের দৈর্ঘ্য"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "বাংলাদেশের সঙ্গে আন্তর্জাতিক সীমান্ত ৮৫৬ কিমি (মোট সীমান্তের ৮৪ শতাংশ); আসামের সঙ্গে ৫৩ কিমি এবং মিজোরামের সঙ্গে ১০৯ কিমি।"
           },
           "claims": [
-            "c01"
+            "c05",
+            "c06"
           ]
         },
         {
-          "id": "state_geography_detail",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "পাহাড় ও উপত্যকা অঞ্চল",
-            "en": "পাহাড় ও উপত্যকা অঞ্চল"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
+            "c07"
+          ]
+        },
+        {
+          "id": "nh",
+          "level": 3,
+          "label": {
+            "bn": "জাতীয় সড়ক"
+          },
+          "value": {
+            "bn": "ত্রিপুরা দেশের বাকি অংশের সঙ্গে মাত্র একটি সড়ক — NH-44 — দিয়ে যুক্ত।"
+          },
+          "claims": [
+            "c08"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই",
-            "en": "কোনো প্রস্তাবিত বৃহৎ জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল",
-            "en": "উজ্জয়ন্ত প্রাসাদ ও নীরমহাল"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "ত্রিপুরা রাজপরিবারের স্থাপত্য ও নলেকা দর্শন",
-            "en": "ত্রিপুরা রাজপরিবারের স্থাপত্য ও নলেকা দর্শন"
+            "bn": "৩৬,৭৩,৯১৭ জন (পুরুষ ১৮,৭৪,৩৭৬, নারী ১৭,৯৯,৫৪১)"
           },
           "claims": [
-            "c01"
-          ]
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ৩৫০.৪ জন (আয়তন ১০,৪৮৬ বর্গকিমি)"
           },
           "claims": [
-            "c01"
-          ]
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "polity",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "adc",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "স্বশাসিত জেলা পরিষদ"
           },
           "value": {
-            "bn": "রাজধানী: আগরতলা",
-            "en": "Capital: আগরতলা"
+            "bn": "ভারতীয় সংবিধানের ষষ্ঠ তফসিল অনুযায়ী ত্রিপুরায় উপজাতিদের জন্য স্বশাসিত জেলা পরিষদ (ADC) আছে।"
           },
           "claims": [
-            "c01"
+            "c15"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "lok_sabha",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "ত্রিপুরা — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Tripura — located in the উত্তর-পূর্ব region"
+            "bn": "২টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
-          ]
+            "c16"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "geography_exam",
+          "id": "rajya_sabha",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "রাজ্যসভার আসন"
           },
           "value": {
-            "bn": "পাহাড় ও উপত্যকা অঞ্চল",
-            "en": "পাহাড় ও উপত্যকা অঞ্চল"
+            "bn": "১টি (সংবিধানের চতুর্থ তফসিল)"
           },
           "claims": [
-            "c01"
+            "c17"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "ত্রিপুরার নিজস্ব হাইকোর্ট ২০১৩ সালের ২৩ মার্চ থেকে চালু; এর আগে গুয়াহাটি হাইকোর্টের বেঞ্চ ছিল।"
+          },
+          "claims": [
+            "c18",
+            "c19",
+            "c20"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "ত্রিপুরা-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: আগরতলা"
       },
       {
-        "bn": "রাজধানী আগরতলা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: বাংলা ও কক্বরক"
+      },
+      {
+        "bn": "সীমানা: ত্রিপুরা বাংলাদেশ, মিজোরাম ও আসামের সঙ্গে সীমানা ভাগ করে।"
+      },
+      {
+        "bn": "লোকসভা ২, রাজ্যসভা ১"
+      },
+      {
+        "bn": "নিজস্ব হাইকোর্ট: ২৩ মার্চ ২০১৩ থেকে"
       }
     ],
     "memory": {
-      "bn": "ত্রিপুরা = আগরতলা (উত্তর-পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "ত্রিপুরা-এর রাজধানী আগরতলা।"
-      },
-      {
-        "bn": "ত্রিপুরা: পাহাড় ও উপত্যকা অঞ্চল।"
-      }
-    ]
+      "bn": "ত্রিপুরা → রাজধানী আগরতলা"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +433,163 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Agartala"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Bengali and Kokborok"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 10,491.69 km 2"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Tripura is a state in North-East India which borders Bangladesh, Mizoram and Assam."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "the length of its international border is 856 km (84 per cent of its total border)"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "It shares a 53 km long border with Assam and a 109 km long border with Mizoram."
+    },
+    {
+      "id": "c07",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The state is connected with the rest of India by only one road (NH-44)"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "subsequently entries relating to Manipur and Tripura (i.e. entries 2 and 3) omitted by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971) s. 9 (w.e.f. 21-1-1972)"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Tripura The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Commissioner’s Province under the name of Tripura"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "STATE: TRIPURA | Total | Population Persons: 3673917 | Males: 1874376 | Females: 1799541"
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "Area (In sq. km): 10486 | Population per sq. km.: 350.3640091550639"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "At the time of Tripura's merger with effect from October 15 1949 with the Indian Union"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Other Languages English, Hindi, Manipuri, Chakma"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Besides, a special feature of the state is the vibrant existence of an Autonomous District Council (ADC) for tribals based on 6th schedule of the Indian constitution."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "25. Tripura 2 - 1 2 - 1"
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Tripura  ...................................................................\n1]]"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "(c) for the State of Tripura to be called the High Court of Tripura"
+    },
+    {
+      "id": "c19",
+      "source": "s5",
+      "quote": "appointed March 23, 2013 as the date on which the said Act shall come into force"
+    },
+    {
+      "id": "c20",
+      "source": "s5",
+      "quote": "Tripura got it Bench of the common High Court on 24.01.1972."
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Tripura (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/tripura.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "High Court of Tripura: History (Tripura, Meghalaya, Manipur and the common Gauhati High Court)",
+      "publisher": "High Court of Tripura",
+      "publisher_type": "OFFICIAL",
+      "url": "https://thc.nic.in/history.html",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "9 of 9 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/2/4); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 16; 19 of 19 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

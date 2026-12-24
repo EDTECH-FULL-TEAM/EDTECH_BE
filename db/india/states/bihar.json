@@ -9,8 +9,24 @@
     "en": "Bihar"
   },
   "summary": {
-    "bn": "বিহার ভারতের পূর্ব অঞ্চলের একটি রাজ্য। গঙ্গা সমভূমি।"
+    "bn": "বিহার ভারতের একটি রাজ্য। রাজধানী পাটনা।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Bodhgaya21.JPG/960px-Bodhgaya21.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bodhgaya21.JPG",
+      "alt": {
+        "bn": "ছবি: মহাবোধি মন্দির চত্বরের ছোট স্তূপ",
+        "en": "Photo: Votive stupas at the Mahabodhi Temple complex"
+      },
+      "caption": {
+        "bn": "মহাবোধি মন্দির চত্বর, বোধগয়া, বিহার।",
+        "en": "Mahabodhi Temple complex, Bodh Gaya, Bihar."
+      },
+      "credit": "பா.ஜம்புலிங்கம்",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "bihar",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "bihar_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "বিহার",
         "en": "Bihar"
       },
       "explanation": {
-        "bn": "বিহার-এর রাজধানী পাটনা; এটি ভারতের পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Bihar's capital is পাটনা; it is in the পূর্ব region of India."
+        "bn": "বিহার ভারতের একটি রাজ্য। রাজধানী পাটনা।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "বিহার — পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Bihar — region: পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "bihar_capital",
       "prompt": {
-        "bn": "বিহার-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Bihar?"
+        "bn": "বিহার: রাজধানী কী?"
       },
       "answer": {
-        "bn": "পাটনা",
-        "en": "পাটনা"
+        "bn": "পাটনা"
       },
       "explanation": {
-        "bn": "বিহার-এর রাজধানী পাটনা।",
-        "en": "The capital of Bihar is পাটনা."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "বিহার → পাটনা",
-        "en": "Bihar → পাটনা"
+        "bn": "বিহার — রাজধানী: পাটনা"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "bihar_famous_spot",
+      "id": "bihar_language",
       "prompt": {
-        "bn": "বিহার-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Bihar?"
+        "bn": "বিহার: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়",
-        "en": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়"
+        "bn": "হিন্দি"
       },
       "explanation": {
-        "bn": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়: বুদ্ধের বোধিলাভ ও প্রাচীন শিক্ষা-কেন্দ্র।",
-        "en": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়: বুদ্ধের বোধিলাভ ও প্রাচীন শিক্ষা-কেন্দ্র."
+        "bn": "বিহার — প্রধান ভাষা: হিন্দি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "bihar_national_parks",
+      "id": "bihar_borders",
       "prompt": {
-        "bn": "বিহার-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Bihar?"
+        "bn": "বিহার: সীমানা কী?"
       },
       "answer": {
-        "bn": "বাল্মীকি জাতীয় উদ্যান",
-        "en": "বাল্মীকি জাতীয় উদ্যান"
+        "bn": "উত্তরে নেপাল, পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও দক্ষিণে ঝাড়খণ্ড।"
       },
       "explanation": {
-        "bn": "বাল্মীকি জাতীয় উদ্যান বিহার-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "বাল্মীকি জাতীয় উদ্যান are national parks or protected landscapes of Bihar."
+        "bn": "বিহার — সীমানা: উত্তরে নেপাল, পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও দক্ষিণে ঝাড়খণ্ড।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "bihar_unesco",
-      "prompt": {
-        "bn": "বিহার-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Bihar?"
-      },
-      "answer": {
-        "bn": "মহাবোধি মন্দির (বুদ্ধগয়া); নালন্দা মহাবিহার",
-        "en": "মহাবোধি মন্দির (বুদ্ধগয়া); নালন্দা মহাবিহার"
-      },
-      "explanation": {
-        "bn": "বিহার-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Bihar."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "পাটনা",
-            "en": "পাটনা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "পূর্ব",
-            "en": "পূর্ব"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "গঙ্গা সমভূমি",
-            "en": "গঙ্গা সমভূমি"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "১৯৩৬-তে পৃথক প্রদেশ; স্বাধীনতার পর রাজ্য"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "৩৮ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "দ্বিকক্ষীয় বিধানসভা"
+            "en": "Patna"
           },
           "claims": [
             "c01"
@@ -275,265 +155,398 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "হিন্দি"
+            "bn": "হিন্দি",
+            "en": "Hindi"
           },
           "claims": [
-            "c01"
+            "c02"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "৯৪,১৬৩ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "density",
+          "level": 3,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১, এনসিইআরটি পাঠ্যবইয়ের তথ্য)"
+          },
+          "value": {
+            "bn": "বিহারের জনঘনত্ব প্রতি বর্গকিমিতে ১,১০২ জন; পশ্চিমবঙ্গে ১,০২৯ ও উত্তরপ্রদেশে ৮২৮।"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2011",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "buddha",
+          "level": 2,
+          "label": {
+            "bn": "বুদ্ধ ও জৈন তীর্থঙ্কর",
+            "en": "Buddha and the Jain Tirthankaras"
+          },
+          "value": {
+            "bn": "বিহার বেদ, পুরাণ, মহাকাব্যে উল্লিখিত; বুদ্ধ ও ২৪ জন জৈন তীর্থঙ্করের কর্মকাণ্ডের প্রধান ক্ষেত্র।",
+            "en": "Main scene of activities of Buddha and 24 Jain Tirthankars"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "pataliputra",
+          "level": 3,
+          "label": {
+            "bn": "পাটলিপুত্র",
+            "en": "Pataliputra"
+          },
+          "value": {
+            "bn": "খ্রিস্টপূর্ব যুগের মহান শাসকদের মধ্যে বিম্বিসার ও উদয়ী; উদয়ী পাটলিপুত্র নগরের প্রতিষ্ঠাতা।",
+            "en": "Udayin founded the city of Pataliputra"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "khalji",
+          "level": 3,
+          "label": {
+            "bn": "বিহারের প্রথম বিজেতা",
+            "en": "First conqueror of Bihar"
+          },
+          "value": {
+            "bn": "বিহারের প্রথম বিজেতা মহম্মদ-বিন-বখতিয়ার খলজি।",
+            "en": "Mohammed-bin-Bakhtiar Khalji was the first conqueror of Bihar"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "split_2000",
+          "level": 3,
+          "label": {
+            "bn": "২০০০ সালে বিভাজন",
+            "en": "Division in 2000"
+          },
+          "value": {
+            "bn": "বিহার পুনর্গঠন আইন, ২০০০ অনুযায়ী ২০০০ সালের ১৫ নভেম্বর বিহারের একটি অংশ আলাদা হয় (ঝাড়খণ্ড রাজ্য গঠিত হয়)।",
+            "en": "Territories separated under the Bihar Reorganisation Act, 2000, w.e.f. 15-11-2000"
+          },
+          "claims": [
+            "c19",
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "neighbours",
-          "level": 1,
+          "id": "borders",
+          "level": 2,
           "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "উত্তরপ্রদেশ, ঝাড়খণ্ড, পশ্চিমবঙ্গ; আন্তর্জাতিক সীমায় নেপাল"
+            "bn": "উত্তরে নেপাল, পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও দক্ষিণে ঝাড়খণ্ড।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
           "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "গঙ্গা, কুশী, গণ্ডক, সরণি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "নদী"
           },
           "value": {
-            "bn": "গঙ্গা সমভূমি"
+            "bn": "বিহারের সবচেয়ে গুরুত্বপূর্ণ নদী গঙ্গা; অন্যান্য নদী শোন, পুনপুন, ফল্গু, কর্মনাশা, দুর্গাবতী, কোশী, গণ্ডক, ঘাঘরা ইত্যাদি।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "special",
-          "level": 2,
-          "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
-          },
-          "value": {
-            "bn": "গঙ্গা সমভূমি এবং প্রাচীন নালন্দা-বোধগয়া"
-          },
-          "claims": [
-            "c01"
+            "c05",
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ধান, গম, লিচি, মৌরি ও লোহার নির্ভর শিল্প"
+            "bn": "১০,৪০,৯৯,৪৫২ জন",
+            "en": "104,099,452"
           },
           "claims": [
-            "c01"
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১, আদমশুমারি সারণি A-1)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ১,১০৬ জন",
+            "en": "1106 per sq. km"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৫,৪২,৭৮,১৫৭ ও নারী ৪,৯৮,২১,২৯৫।",
+            "en": "Males 54,278,157; females 49,821,295"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী বিহার-এর রাজ্যসভায় ১৬টি আসন।",
+            "en": "16 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
+          },
+          "value": {
+            "bn": "পাটনা হাইকোর্ট (হাই কোর্ট অব জুডিকেচার অ্যাট পাটনা)।",
+            "en": "The High Court of Judicature at Patna"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় বিহার-এর আসন ৪০টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "40 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c24"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "বাল্মীকি জাতীয় উদ্যান",
-            "en": "বাল্মীকি জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়",
-            "en": "বৌদ্ধ মহাবোধি মন্দির, নালন্দা বিশ্ববিদ্যালয়"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "jute",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "পাট"
           },
           "value": {
-            "bn": "বুদ্ধের বোধিলাভ ও প্রাচীন শিক্ষা-কেন্দ্র",
-            "en": "বুদ্ধের বোধিলাভ ও প্রাচীন শিক্ষা-কেন্দ্র"
+            "bn": "পশ্চিমবঙ্গ, বিহার, আসাম, ওড়িশা ও মেঘালয় প্রধান পাট-উৎপাদক রাজ্য।"
           },
           "claims": [
-            "c01"
+            "c12"
           ]
         },
         {
-          "id": "unesco_sites",
+          "id": "crops",
           "level": 1,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "প্রধান ফসল"
           },
           "value": {
-            "bn": "মহাবোধি মন্দির (বুদ্ধগয়া); নালন্দা মহাবিহার",
-            "en": "মহাবোধি মন্দির (বুদ্ধগয়া); নালন্দা মহাবিহার"
+            "bn": "খাদ্যশস্য: ধান, গম, ভুট্টা ও ডাল। অর্থকরী ফসল: আখ, আলু, তামাক, তৈলবীজ, পেঁয়াজ, লঙ্কা, পাট ও মেস্তা।"
           },
           "claims": [
-            "c01"
+            "c13",
+            "c14"
           ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
+          },
+          "value": {
+            "bn": "বিহার-এ ১টি টাইগার রিজার্ভ: বাল্মীকি।",
+            "en": "1 tiger reserve(s) listed by NTCA"
+          },
+          "claims": [
+            "c25"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "unesco",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "রাজধানী: পাটনা",
-            "en": "Capital: পাটনা"
+            "bn": "বুদ্ধগয়ার মহাবোধি মন্দির (২০০২) ও নালন্দা মহাবিহারের প্রত্নস্থল (২০১৬) বিহারে অবস্থিত বিশ্ব ঐতিহ্যস্থল।"
           },
           "claims": [
-            "c01"
+            "c08",
+            "c09",
+            "c10",
+            "c11"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "ramsar",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
           },
           "value": {
-            "bn": "বিহার — পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Bihar — located in the পূর্ব region"
+            "bn": "বিহার-এ রামসার সম্মেলনে স্বীকৃত ৬টি জলাভূমি: কানওয়ার ঝিল (কাবরতাল), নাগি পাখিরালয়, নাকতি পাখিরালয়, গোকুল জলাশয়, উদয়পুর ঝিল ও গোগাবিল হ্রদ।",
+            "en": "6 Ramsar site(s)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "গঙ্গা সমভূমি",
-            "en": "গঙ্গা সমভূমি"
-          },
-          "claims": [
-            "c01"
-          ]
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "বিহার-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: পাটনা"
       },
       {
-        "bn": "রাজধানী পাটনা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি"
       },
       {
-        "bn": "বিহার-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "সীমানা: উত্তরে নেপাল, পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও দক্ষিণে ঝাড়খণ্ড।"
       },
       {
-        "bn": "বিহার-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "জনসংখ্যা (২০১১): ১০,৪০,৯৯,৪৫২ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী বিহার-এর রাজ্যসভায় ১৬টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: পাটনা হাইকোর্ট (হাই কোর্ট অব জুডিকেচার অ্যাট পাটনা)।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় বিহার-এর আসন ৪০টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): বিহার-এ ১টি টাইগার রিজার্ভ: বাল্মীকি।"
+      },
+      {
+        "bn": "রামসার সাইট: বিহার-এ রামসার সম্মেলনে স্বীকৃত ৬টি জলাভূমি: কানওয়ার ঝিল (কাবরতাল), নাগি পাখিরালয়, নাকতি পাখিরালয়, গোকুল জলাশয়, উদয়পুর ঝিল ও গোগাবিল হ্রদ।"
       }
     ],
     "memory": {
-      "bn": "বিহার: পাটনা | হিন্দি | ৩৮ জেলা | গঙ্গা, কুশী, গণ্ডক, সরণি"
-    },
-    "quick": [
-      {
-        "bn": "বিহার-এর রাজধানী পাটনা।"
-      },
-      {
-        "bn": "গঠন: ১৯৩৬-তে পৃথক প্রদেশ; স্বাধীনতার পর রাজ্য।"
-      },
-      {
-        "bn": "প্রধান নদী: গঙ্গা, কুশী, গণ্ডক, সরণি।"
-      },
-      {
-        "bn": "সীমানা: উত্তরপ্রদেশ, ঝাড়খণ্ড, পশ্চিমবঙ্গ; আন্তর্জাতিক সীমায় নেপাল।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ৩৮ জেলা; হিন্দি।"
-      }
-    ]
+      "bn": "বিহার → রাজধানী পাটনা"
+    }
   },
   "links": {
     "book": [
@@ -552,23 +565,262 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Patna"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 94,163 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Bihar is bounded on the north by Nepal, on the east by West Bengal, on west by Uttar Pradesh and on the south by Jharkhand."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Bihar has a number of rivers, the most important of which is the Ganga."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The other rivers are the Sone, Poonpoon, Falgu, Karmanasa, Durgawati, Kosi, Gandak, Ghaghara, etc."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Bihar (1102), West Bengal (1029) and and Uttar Pradesh (828) have higher densities"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "The Mahabodhi Temple Complex is the property of the State Government of Bihar."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "quote": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar"
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Mahabodhi Temple Complex at Bodh Gaya (2002)"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar (2016)"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "West Bengal, Bihar, Assam, Odisha and Meghalaya are the major jute producing states."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "The principal food crops are paddy, wheat, maize and pulses."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Main cash crops are sugarcane, potato, tobacco, oilseeds, onion, chillies, jute and mesta."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "was the main scene of activities of Buddha, and 24 Jain Tirthankars"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Udayin, who founded the city of Pataliputra."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Great rulers of the State before the Christian era were Bimbisar"
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "The first conqueror of Bihar was Mohammed- bin-Bakhtiar Khalji."
+    },
+    {
+      "id": "c19",
+      "source": "s8",
+      "quote": "and the territories specified in section 3 of the Bihar Reorganisation Act, 2000"
+    },
+    {
+      "id": "c20",
+      "source": "s8",
+      "quote": "Added by the Bihar Reorganisation Act, 2000 (30 of 2000), s. 5 (w.e.f. 15-11-"
+    },
+    {
+      "id": "c21",
+      "source": "s7",
+      "quote": "STATE: BIHAR | Total | Population Persons: 104099452 | Males: 54278157 | Females: 49821295 | Area (In sq. km): 94163 | Population per sq. km.: 1106"
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "Bihar ...................................................................... 5[16]"
+    },
+    {
+      "id": "c23",
+      "source": "s9",
+      "quote": "The High Court of Judicature at Patna"
+    },
+    {
+      "id": "c24",
+      "source": "s10",
+      "quote": "4. Bihar 40 7 - 40 6 -"
+    },
+    {
+      "id": "c25",
+      "source": "s11",
+      "quote": "Bihar (1) Sl No Tiger Reserve Website 54 Valmiki"
+    },
+    {
+      "id": "c26",
+      "source": "s12",
+      "quote": "4. Bihar Kanwar Jheel (Kabartal) Floodplain wetland; migratory waterbirds and fish"
+    },
+    {
+      "id": "c27",
+      "source": "s12",
+      "quote": "5. Nagi Bird Sanctuary Human-made reservoir; wintering waterbirds"
+    },
+    {
+      "id": "c28",
+      "source": "s12",
+      "quote": "6. Nakti Bird Sanctuary Human-made reservoir; wintering waterbirds"
+    },
+    {
+      "id": "c29",
+      "source": "s12",
+      "quote": "7. Gokul Jalashay Ganga oxbow lake; birds, fisheries and flood buffering"
+    },
+    {
+      "id": "c30",
+      "source": "s12",
+      "quote": "8. Udaipur Jheel Oxbow lake; wintering migratory birds"
+    },
+    {
+      "id": "c31",
+      "source": "s12",
+      "quote": "9. Gogabil Lake Oxbow lake; resident and migratory birds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Bihar (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/bihar.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy, Ch.1 Population (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Mahabodhi Temple Complex at Bodh Gaya",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1056/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1502/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "High Court of Judicature at Patna: home page",
+      "publisher": "Patna High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://patnahighcourt.gov.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "14 of 14 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 3/4/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. Source note: NCERT (Census 2011) gives Bihar 1102 and West Bengal 1029 persons per sq km, so Bihar is the denser of the two. 2026-12-24 state profile fill (items 9 -> 21): 31 of 31 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: existing density item (1,102, NCERT text) vs Census Table A-1 (1,106); both shown, each with its source. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

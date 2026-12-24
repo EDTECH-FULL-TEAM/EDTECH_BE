@@ -9,6 +9,22 @@
     "bn": "বেঙ্গালুরুর ইউ আর রাও উপগ্রহ কেন্দ্র (আগের নাম ISRO Satellite Centre, ISAC) ইসরোর উপগ্রহ তৈরির প্রধান কেন্দ্র। আর্যভট থেকে চন্দ্রযান, মঙ্গলযান, আদিত্য-এল১ পর্যন্ত; ২০১৮-এ অধ্যাপক ইউ আর রাওয়ের নামে নামকরণ।",
     "en": "URSC in Bengaluru (formerly the ISRO Satellite Centre, ISAC) is ISRO's lead centre for satellites, from Aryabhata to Chandrayaan, the Mars Orbiter Mission and Aditya-L1; renamed after Prof U R Rao in 2018."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Chandrayaan-3_Integrated_Module_going_through_Dynamic_Testing_01.webp/960px-Chandrayaan-3_Integrated_Module_going_through_Dynamic_Testing_01.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_Integrated_Module_going_through_Dynamic_Testing_01.webp",
+      "alt": {
+        "bn": "ছবি: ইউআরএসসি-তে গতিশীল পরীক্ষার সময় চন্দ্রযান-৩-এর সংযুক্ত মডিউল",
+        "en": "Photo: Chandrayaan-3 integrated module during dynamic tests at URSC"
+      },
+      "caption": {
+        "bn": "ইউআরএসসি-তে চন্দ্রযান-৩-এর সংযুক্ত মডিউলের গতিশীল পরীক্ষা।",
+        "en": "Dynamic tests of the Chandrayaan-3 integrated module at URSC."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["isro_centre", "satellites", "bengaluru", "karnataka"],
   "groups": [
     {
@@ -64,7 +80,7 @@
           "claims": ["c06", "c07"]
         },
         {
-          "id": "issp", "level": 2,
+          "id": "issp", "level": 3,
           "label": { "bn": "আর্যভট প্রকল্প বেঙ্গালুরুতে", "en": "The Aryabhata project moves to Bengaluru" },
           "value": { "bn": "১৯৭২-এ প্রথম ভারতীয় উপগ্রহ আর্যভট তৈরির সিদ্ধান্ত; ১১ মে ১৯৭২ বিভাগটি বেঙ্গালুরুতে সরে গিয়ে আলাদা একক ISSP হয়, নেতৃত্বে অধ্যাপক ইউ আর রাও", "en": "1972: decision to build Aryabhata; on 11 May 1972 the division moved to Bengaluru as ISSP, headed by Prof U R Rao" },
           "claims": ["c08", "c09"]
@@ -76,7 +92,7 @@
           "claims": ["c09"]
         },
         {
-          "id": "peenya_sheds", "level": 2,
+          "id": "peenya_sheds", "level": 3,
           "label": { "bn": "আর্যভট কোথায় তৈরি", "en": "Where Aryabhata was built" },
           "value": { "bn": "বেঙ্গালুরুর পিণ্যায় অস্থায়ী শিল্প-শেডে; তার আগে প্রকল্পের কাজ চলত ভারতীয় বিজ্ঞান প্রতিষ্ঠানের (IISc) চত্বরে", "en": "In makeshift industrial sheds at Peenya, Bengaluru; earlier the project was housed on the Indian Institute of Science campus" },
           "claims": ["c08"]
@@ -218,6 +234,6 @@
     { "id": "s7", "title": "Former Secretaries / Chairman", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/formerchairman.html", "accessed_at": "2026-12-22" },
     { "id": "s8", "title": "Halo-Orbit Insertion of Aditya-L1 Successfully Accomplished", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html", "accessed_at": "2026-12-22" }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: satellite counts ('more than 90' / 'more than 100' / 'over 18'; undated and inconsistent across pages), staff strength, the director's name."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: satellite counts ('more than 90' / 'more than 100' / 'over 18'; undated and inconsistent across pages), staff strength, the director's name. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

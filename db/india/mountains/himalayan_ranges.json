@@ -29,16 +29,52 @@
       "bn": "উত্তর থেকে দক্ষিণে হিমালয়ের প্রধান শ্রেণিগুলি ও উচ্চ শৃঙ্গ",
       "en": "Main Himalayan ranges from north to south and major peaks"
     },
-    "claims": ["c03", "c06"],
+    "claims": [
+      "c03",
+      "c06"
+    ],
     "data": {
       "ranges": [
-        { "id": "karakoram", "label": { "bn": "কারাকোরাম / ট্রান্স-হিমালয়", "en": "Karakoram / Trans-Himalaya" }, "tone": "violet" },
-        { "id": "himalayas", "label": { "bn": "হিমাদ্রি / মূল হিমালয়", "en": "Himadri / Main Himalaya" }, "tone": "amber" },
-        { "id": "siwalik", "label": { "bn": "সিয়ালিক", "en": "Siwalik" }, "tone": "emerald" }
+        {
+          "id": "karakoram",
+          "label": {
+            "bn": "কারাকোরাম / ট্রান্স-হিমালয়",
+            "en": "Karakoram / Trans-Himalaya"
+          },
+          "tone": "violet"
+        },
+        {
+          "id": "himalayas",
+          "label": {
+            "bn": "হিমাদ্রি / মূল হিমালয়",
+            "en": "Himadri / Main Himalaya"
+          },
+          "tone": "amber"
+        },
+        {
+          "id": "siwalik",
+          "label": {
+            "bn": "সিয়ালিক",
+            "en": "Siwalik"
+          },
+          "tone": "emerald"
+        }
       ],
       "peaks": [
-        { "id": "k2", "label": { "bn": "K2", "en": "K2" } },
-        { "id": "kanchenjunga", "label": { "bn": "কাঞ্চনজঙ্ঘা", "en": "Kanchenjunga" } }
+        {
+          "id": "k2",
+          "label": {
+            "bn": "K2",
+            "en": "K2"
+          }
+        },
+        {
+          "id": "kanchenjunga",
+          "label": {
+            "bn": "কাঞ্চনজঙ্ঘা",
+            "en": "Kanchenjunga"
+          }
+        }
       ]
     }
   },
@@ -46,8 +82,14 @@
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kangchenjunga.JPG",
       "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga.JPG",
-      "alt": { "bn": "কাঞ্চনজঙ্ঘা পর্বতশৃঙ্গ", "en": "Kangchenjunga peak" },
-      "caption": { "bn": "ভারতের সিকিমে কাঞ্চনজঙ্ঘা শৃঙ্গের ছবি", "en": "View of Kangchenjunga in Sikkim, India" },
+      "alt": {
+        "bn": "কাঞ্চনজঙ্ঘা পর্বতশৃঙ্গ",
+        "en": "Kangchenjunga peak"
+      },
+      "caption": {
+        "bn": "ভারতের সিকিমে কাঞ্চনজঙ্ঘা শৃঙ্গের ছবি",
+        "en": "View of Kangchenjunga in Sikkim, India"
+      },
       "credit": "Siegmund Stiehler",
       "license": "CC BY-SA 3.0"
     }
@@ -62,7 +104,7 @@
       "items": [
         {
           "id": "pamir",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কোথা থেকে শুরু",
             "en": "Where they start"
@@ -77,7 +119,7 @@
         },
         {
           "id": "three_divisions",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "উত্তরের পর্বতের তিন ভাগ",
             "en": "Three divisions"
@@ -116,7 +158,7 @@
       "items": [
         {
           "id": "trans_size",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ট্রান্স-হিমালয়ের মাপ",
             "en": "Size of the Trans-Himalaya"
@@ -147,7 +189,7 @@
         },
         {
           "id": "k2",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "K2 (গডউইন অস্টেন)",
             "en": "K2 (Godwin Austen)"
@@ -178,7 +220,7 @@
         },
         {
           "id": "indus_between",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "সিন্ধু কোন দুই শ্রেণির মাঝে",
             "en": "The Indus between two ranges"
@@ -193,7 +235,7 @@
         },
         {
           "id": "cold",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "চরম ঠান্ডা",
             "en": "Extreme cold"
@@ -237,6 +279,22 @@
           "claims": [
             "c14"
           ]
+        },
+        {
+          "id": "range_order",
+          "level": 2,
+          "label": {
+            "bn": "উত্তর দিকে পরপর শ্রেণি",
+            "en": "Ranges in order towards the north"
+          },
+          "value": {
+            "bn": "মহাহিমালয়ের উত্তরে জাস্কর শ্রেণি, তার উত্তরে লাদাখ শ্রেণি, আর চরম উত্তরে কারাকোরাম",
+            "en": "North of the Greater Himalaya lies the Zaskar range, north of it the Ladakh range, and the Karakoram lies in the extreme north"
+          },
+          "claims": [
+            "c42",
+            "c43"
+          ]
         }
       ]
     },
@@ -265,7 +323,7 @@
         },
         {
           "id": "himadri_height",
-          "level": 1,
+          "level": 3,
           "label": {
             "bn": "গড় উচ্চতা ও প্রস্থ",
             "en": "Average height and width"
@@ -280,7 +338,7 @@
         },
         {
           "id": "himadri_length",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দৈর্ঘ্য",
             "en": "Length"
@@ -311,7 +369,7 @@
         },
         {
           "id": "kanchenjunga",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "কাঞ্চনজঙ্ঘা",
             "en": "Kanchenjunga"
@@ -341,7 +399,7 @@
         },
         {
           "id": "namcha_barwa",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "নামচা বারওয়া",
             "en": "Namcha Barwa"
@@ -381,7 +439,7 @@
       "items": [
         {
           "id": "himachal_size",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অবস্থান, উচ্চতা ও প্রস্থ",
             "en": "Position, height and width"
@@ -396,7 +454,7 @@
         },
         {
           "id": "himachal_ranges",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "প্রধান শ্রেণি",
             "en": "Main ranges"
@@ -531,7 +589,7 @@
         },
         {
           "id": "youngest",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "সবচেয়ে নবীন",
             "en": "The youngest"
@@ -547,7 +605,7 @@
         },
         {
           "id": "duns",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দুন",
             "en": "Duns"
@@ -940,6 +998,18 @@
       "source": "s1",
       "page": "p. 21",
       "quote": "South West Monsoon rains are received along the southern slopes of the Shiwalik ranges and the North Eastern India."
+    },
+    {
+      "id": "c42",
+      "source": "s10",
+      "page": "p. 201",
+      "quote": "extends north of greater Himalaya and parallel to it is called zaskar range. North of Zaskar range lies Ladakh range."
+    },
+    {
+      "id": "c43",
+      "source": "s10",
+      "page": "p. 201",
+      "quote": "The Karakoram range lie extreme north of the country."
     }
   ],
   "sources": [
@@ -1014,13 +1084,21 @@
       "publisher_type": "TEXTBOOK",
       "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
       "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "Social Science (213), Lesson 9: Physiography of India",
+      "publisher": "National Institute of Open Schooling (NIOS)",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://digital.nios.ac.in/content/213en/Lesson-09.pdf",
+      "accessed_at": "2026-12-23"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kanchenjunga 8,586 m from the Census Sikkim handbook, printed p. 16 (PDF page 39, checked by eye; the same book also prints 8,598). Kerala SCERT Shiwalik width (60–150 km) and Bihar SCERT figures not used."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kanchenjunga 8,586 m from the Census Sikkim handbook, printed p. 16 (PDF page 39, checked by eye; the same book also prints 8,598). Kerala SCERT Shiwalik width (60–150 km) and Bihar SCERT figures not used. 2026-12-23 WBCS level audit: levels reset (K2, Kanchenjunga, Himachal ranges, Shiwalik youngest part and duns level 2; exact heights and widths level 3); added the Zaskar-Ladakh-Karakoram order. WBCS asked and not added (no official quote): Siachen as the largest glacier of India; oldest Himalayan range."
   },
   "bengali_review": {
     "status": "PENDING"

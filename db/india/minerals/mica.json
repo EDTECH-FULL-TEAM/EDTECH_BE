@@ -9,6 +9,22 @@
     "bn": "পাতলা পাতে ভাগ হওয়া অধাতব খনিজ অভ্র: কেন বৈদ্যুতিক ও ইলেকট্রনিক শিল্পে অপরিহার্য, আর ঝাড়খণ্ড, অন্ধ্রপ্রদেশ ও রাজস্থানের কোন বলয়ে মেলে।",
     "en": "Mica, the non-metallic mineral that splits into thin sheets: why the electrical and electronic industries depend on it, and the belts of Jharkhand, Andhra Pradesh and Rajasthan where it occurs."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Mica%2C_feldspar.jpg/960px-Mica%2C_feldspar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mica%2C_feldspar.jpg",
+      "alt": {
+        "bn": "ছবি: ফেল্ডস্পারের উপর অভ্রের পাত",
+        "en": "Photo: mica flakes on feldspar"
+      },
+      "caption": {
+        "bn": "অভ্র (মাইকা) ও ফেল্ডস্পারের নমুনা।",
+        "en": "A specimen of mica and feldspar."
+      },
+      "credit": "Géry PARENT",
+      "license": "Public domain"
+    }
+  ],
   "tags": ["non_metallic", "electrical", "jharkhand", "andhra_pradesh", "rajasthan", "west_bengal"],
   "groups": [
     {
@@ -28,13 +44,13 @@
           "claims": ["c02"]
         },
         {
-          "id": "thinness", "level": 2,
+          "id": "thinness", "level": 3,
           "label": { "bn": "কত পাতলা", "en": "How thin" },
           "value": { "bn": "এক হাজার পাত জুড়েও মাত্র কয়েক সেন্টিমিটার উঁচু হয়", "en": "A thousand sheets can be layered into a sheet only a few centimetres high" },
           "claims": ["c02"]
         },
         {
-          "id": "colours", "level": 2,
+          "id": "colours", "level": 1,
           "label": { "bn": "রং", "en": "Colours" },
           "value": { "bn": "স্বচ্ছ, কালো, সবুজ, লাল, হলুদ বা বাদামি", "en": "Clear, black, green, red, yellow or brown" },
           "claims": ["c02"]
@@ -100,13 +116,13 @@
           "claims": ["c03"]
         },
         {
-          "id": "nellore", "level": 2,
+          "id": "nellore", "level": 3,
           "label": { "bn": "নেলোর (অন্ধ্রপ্রদেশ)", "en": "Nellore (Andhra Pradesh)" },
           "value": { "bn": "নেলোর অভ্র বলয় দেশের গুরুত্বপূর্ণ উৎপাদক; অন্ধ্রপ্রদেশে নেলোর জেলার অভ্র সবচেয়ে ভালো মানের", "en": "The Nellore mica belt is an important producer; Nellore district gives Andhra Pradesh's best quality mica" },
           "claims": ["c07", "c03"]
         },
         {
-          "id": "ajmer", "level": 2,
+          "id": "ajmer", "level": 3,
           "label": { "bn": "রাজস্থান", "en": "Rajasthan" },
           "value": { "bn": "প্রধান অঞ্চল আজমেরের আশপাশ; বলয়টি জয়পুর থেকে ভিলওয়াড়া পর্যন্ত প্রায় ৩২০ কিমি, আর উদয়পুরের চারপাশে", "en": "Mainly around Ajmer; the belt runs about 320 km from Jaipur to Bhilwara and around Udaipur" },
           "claims": ["c07", "c03"]
@@ -185,6 +201,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (4 level changes; L1/L2/L3 3/10/3 -> 4/6/6); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

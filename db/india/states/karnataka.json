@@ -9,8 +9,24 @@
     "en": "Karnataka"
   },
   "summary": {
-    "bn": "কর্ণাটক ভারতের দক্ষিণ অঞ্চলের একটি রাজ্য। দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট।"
+    "bn": "কর্ণাটক ভারতের একটি রাজ্য। রাজধানী বেঙ্গালুরু।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Le_temple_de_Virupaksha_(Hampi,_Inde)_(14255857272).jpg/960px-Le_temple_de_Virupaksha_(Hampi,_Inde)_(14255857272).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_temple_de_Virupaksha_(Hampi,_Inde)_(14255857272).jpg",
+      "alt": {
+        "bn": "ছবি: হাম্পিতে বিরূপাক্ষ মন্দির",
+        "en": "Photo: Virupaksha Temple at Hampi"
+      },
+      "caption": {
+        "bn": "বিরূপাক্ষ মন্দির, হাম্পি, কর্ণাটক।",
+        "en": "Virupaksha Temple, Hampi, Karnataka."
+      },
+      "credit": "Jean-Pierre Dalbéra",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": [
     "karnataka",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "karnataka_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "কর্ণাটক",
         "en": "Karnataka"
       },
       "explanation": {
-        "bn": "কর্ণাটক-এর রাজধানী বেঙ্গালুরু; এটি ভারতের দক্ষিণ অঞ্চলে অবস্থিত।",
-        "en": "Karnataka's capital is বেঙ্গালুরু; it is in the দক্ষিণ region of India."
+        "bn": "কর্ণাটক ভারতের একটি রাজ্য। রাজধানী বেঙ্গালুরু।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "কর্ণাটক — দক্ষিণ অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Karnataka — region: দক্ষিণ."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "karnataka_capital",
       "prompt": {
-        "bn": "কর্ণাটক-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Karnataka?"
+        "bn": "কর্ণাটক: রাজধানী কী?"
       },
       "answer": {
-        "bn": "বেঙ্গালুরু",
-        "en": "বেঙ্গালুরু"
+        "bn": "বেঙ্গালুরু"
       },
       "explanation": {
-        "bn": "কর্ণাটক-এর রাজধানী বেঙ্গালুরু।",
-        "en": "The capital of Karnataka is বেঙ্গালুরু."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "কর্ণাটক → বেঙ্গালুরু",
-        "en": "Karnataka → বেঙ্গালুরু"
+        "bn": "কর্ণাটক — রাজধানী: বেঙ্গালুরু"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "karnataka_famous_spot",
+      "id": "karnataka_language",
       "prompt": {
-        "bn": "কর্ণাটক-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Karnataka?"
+        "bn": "কর্ণাটক: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির",
-        "en": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির"
+        "bn": "কন্নড়"
       },
       "explanation": {
-        "bn": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির: ইউনেস্কো ঐতিহ্য ও দাক্ষিণাত্য স্থাপত্য।",
-        "en": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির: ইউনেস্কো ঐতিহ্য ও দাক্ষিণাত্য স্থাপত্য."
+        "bn": "কর্ণাটক — প্রধান ভাষা: কন্নড়"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "karnataka_national_parks",
+      "id": "karnataka_port",
       "prompt": {
-        "bn": "কর্ণাটক-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Karnataka?"
+        "bn": "কর্ণাটক: প্রধান বন্দর কী?"
       },
       "answer": {
-        "bn": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান",
-        "en": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান"
+        "bn": "কর্ণাটকে একটিই প্রধান বন্দর — ম্যাঙ্গালুরু; নিউ ম্যাঙ্গালুরু বন্দর কুদ্রেমুখ খনির লৌহ আকরিক-ঘন রপ্তানি করে।"
       },
       "explanation": {
-        "bn": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান কর্ণাটক-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান are national parks or protected landscapes of Karnataka."
+        "bn": "কর্ণাটক — প্রধান বন্দর: কর্ণাটকে একটিই প্রধান বন্দর — ম্যাঙ্গালুরু; নিউ ম্যাঙ্গালুরু বন্দর কুদ্রেমুখ খনির লৌহ আকরিক-ঘন রপ্তানি করে।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "karnataka_unesco",
-      "prompt": {
-        "bn": "কর্ণাটক-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Karnataka?"
-      },
-      "answer": {
-        "bn": "হাম্পি; পট্টদকল স্মারকসমূহ; পশ্চিমঘাট",
-        "en": "হাম্পি; পট্টদকল স্মারকসমূহ; পশ্চিমঘাট"
-      },
-      "explanation": {
-        "bn": "কর্ণাটক-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Karnataka."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,396 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "বেঙ্গালুরু",
-            "en": "বেঙ্গালুরু"
+            "en": "Bengaluru"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "দক্ষিণ",
-            "en": "দক্ষিণ"
+            "bn": "কন্নড়",
+            "en": "Kannada"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
+            "bn": "১,৯১,৭৯১ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "history_name",
+          "level": 3,
+          "label": {
+            "bn": "মহীশূর থেকে কর্ণাটক",
+            "en": "From Mysore to Karnataka"
+          },
+          "value": {
+            "bn": "১৯৫৩ সালে মহীশূর রাজ্য গঠিত হয়; ১৯৫৬ সালে বর্ধিত মহীশূর রাজ্য তৈরি হয় এবং ১৯৭৩ সালে তার নাম হয় কর্ণাটক (মহীশূর রাজ্য (নাম পরিবর্তন) আইন, ১৯৭৩; কার্যকর ১ নভেম্বর ১৯৭৩)।",
+            "en": "Mysore State created in 1953; enlarged in 1956; renamed Karnataka in 1973"
+          },
+          "claims": [
+            "c19",
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "coast",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "উপকূল"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পশ্চিম উপকূলের মালাবার উপকূল কর্ণাটক ও কেরলে; গোয়ান উপকূল তার উত্তরে।"
           },
           "claims": [
-            "c01"
+            "c18"
           ]
         },
         {
-          "id": "state_region_detail",
-          "level": 2,
+          "id": "extent",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "অক্ষাংশ ও দ্রাঘিমাংশ",
+            "en": "Latitude and longitude"
           },
           "value": {
-            "bn": "দক্ষিণ",
-            "en": "দক্ষিণ"
+            "bn": "কর্ণাটক ১১°৩১′ থেকে ১৮°১৪′ উত্তর অক্ষাংশ এবং ৭৪°১২′ থেকে ৭৮°১০′ দ্রাঘিমাংশের মধ্যে অবস্থিত।",
+            "en": "Between 11°31′ and 18°14′ N latitude and 74°12′ and 78°10′ longitude"
           },
           "claims": [
-            "c01"
+            "c21"
           ]
         },
         {
-          "id": "state_geography_detail",
-          "level": 2,
+          "id": "coastline",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
+            "bn": "উপকূলরেখা",
+            "en": "Coastline"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
+            "bn": "কর্ণাটকের সামুদ্রিক উপকূলরেখা ১৫৫ নটিক্যাল মাইল (প্রায় ৩০০ কিমি)।",
+            "en": "Maritime coastline of 155 nautical miles (300 km)"
           },
           "claims": [
-            "c01"
+            "c22"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান",
-            "en": "বান্দিপুর, নগরহোল, ব্যানারঘট্ট, অনশি জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির",
-            "en": "হাম্পি ও মহাবালেশ্বর-মুরদেশ্বর মন্দির"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ইউনেস্কো ঐতিহ্য ও দাক্ষিণাত্য স্থাপত্য",
-            "en": "ইউনেস্কো ঐতিহ্য ও দাক্ষিণাত্য স্থাপত্য"
+            "bn": "৬,১০,৯৫,২৯৭ জন",
+            "en": "61,095,297"
           },
           "claims": [
-            "c01"
+            "c23"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ৩১৯ জন",
+            "en": "319 per sq. km"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৩,০৯,৬৬,৬৫৭ ও নারী ৩,০১,২৮,৬৪০।",
+            "en": "Males 30,966,657; females 30,128,640"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী কর্ণাটক-এর রাজ্যসভায় ১২টি আসন।",
+            "en": "12 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c24"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
           },
           "value": {
-            "bn": "হাম্পি; পট্টদকল স্মারকসমূহ; পশ্চিমঘাট",
-            "en": "হাম্পি; পট্টদকল স্মারকসমূহ; পশ্চিমঘাট"
+            "bn": "লোকসভায় কর্ণাটক-এর আসন ২৮টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "28 seats in the House of the People (Delimitation Order, 2008)"
           },
           "claims": [
-            "c01"
+            "c25"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "port",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "প্রধান বন্দর"
           },
           "value": {
-            "bn": "রাজধানী: বেঙ্গালুরু",
-            "en": "Capital: বেঙ্গালুরু"
+            "bn": "কর্ণাটকে একটিই প্রধান বন্দর — ম্যাঙ্গালুরু; নিউ ম্যাঙ্গালুরু বন্দর কুদ্রেমুখ খনির লৌহ আকরিক-ঘন রপ্তানি করে।"
           },
           "claims": [
-            "c01"
+            "c04",
+            "c05"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "elec",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইলেকট্রনিক্স"
           },
           "value": {
-            "bn": "কর্ণাটক — দক্ষিণ অঞ্চলে অবস্থিত",
-            "en": "Karnataka — located in the দক্ষিণ region"
+            "bn": "বেঙ্গালুরু ভারতের ইলেকট্রনিক রাজধানী হিসেবে গড়ে উঠেছে।"
           },
           "claims": [
-            "c01"
+            "c13"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "coffee",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "কফি"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
+            "bn": "পশ্চিমঘাটের উচ্চভূমিতে কর্ণাটক, কেরল ও তামিলনাড়ুতে কফি চাষ; কর্ণাটক একাই দেশের কফির দুই-তৃতীয়াংশেরও বেশি উৎপাদন করে।"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
+        },
+        {
+          "id": "iron",
+          "level": 3,
+          "label": {
+            "bn": "লৌহ আকরিক"
+          },
+          "value": {
+            "bn": "বল্লারি–চিত্রদুর্গ–চিক্কমগালুরু–তুমকুরু বেল্টে বড় লৌহ আকরিক মজুত; পশ্চিমঘাটের কুদ্রেমুখ খনি ১০০ শতাংশ রপ্তানিমুখী।"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
+          },
+          "value": {
+            "bn": "কর্ণাটক-এ ৫টি টাইগার রিজার্ভ: বান্দিপুর, ভদ্রা, বিলিগিরি রঙ্গনাথ, কালী, নাগরহোলে।",
+            "en": "5 tiger reserve(s) listed by NTCA"
+          },
+          "claims": [
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "হাম্পির স্মারকসমূহ (১৯৮৬), পট্টদকলের স্মারকসমূহ (১৯৮৭), হোয়সলদের পবিত্র মন্দির-সমষ্টি (২০২৩) ও পশ্চিমঘাট (২০১২)।"
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
+          },
+          "value": {
+            "bn": "নীলগিরি জীবমণ্ডল সংরক্ষিত এলাকা (১৯৮৬) — তামিলনাড়ু, কেরল ও কর্ণাটকে বিস্তৃত।"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "কর্ণাটক-এ রামসার সম্মেলনে স্বীকৃত ৪টি জলাভূমি: রঙ্গনাথিট্টু পাখিরালয়, অঘনাশিনী মোহনা, মাগাদি কেরে ও অঙ্কসমুদ্র।",
+            "en": "4 Ramsar site(s)"
+          },
+          "claims": [
+            "c31",
+            "c32",
+            "c33",
+            "c34"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "কর্ণাটক-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: বেঙ্গালুরু"
       },
       {
-        "bn": "রাজধানী বেঙ্গালুরু—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: কন্নড়"
+      },
+      {
+        "bn": "প্রধান বন্দর: কর্ণাটকে একটিই প্রধান বন্দর — ম্যাঙ্গালুরু; নিউ ম্যাঙ্গালুরু বন্দর কুদ্রেমুখ খনির লৌহ আকরিক-ঘন রপ্তানি করে।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৬,১০,৯৫,২৯৭ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী কর্ণাটক-এর রাজ্যসভায় ১২টি আসন।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় কর্ণাটক-এর আসন ২৮টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): কর্ণাটক-এ ৫টি টাইগার রিজার্ভ: বান্দিপুর, ভদ্রা, বিলিগিরি রঙ্গনাথ, কালী, নাগরহোলে।"
+      },
+      {
+        "bn": "রামসার সাইট: কর্ণাটক-এ রামসার সম্মেলনে স্বীকৃত ৪টি জলাভূমি: রঙ্গনাথিট্টু পাখিরালয়, অঘনাশিনী মোহনা, মাগাদি কেরে ও অঙ্কসমুদ্র।"
       }
     ],
     "memory": {
-      "bn": "কর্ণাটক = বেঙ্গালুরু (দক্ষিণ অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "কর্ণাটক-এর রাজধানী বেঙ্গালুরু।"
-      },
-      {
-        "bn": "কর্ণাটক: দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট।"
-      }
-    ]
+      "bn": "কর্ণাটক → রাজধানী বেঙ্গালুরু"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +546,301 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Bangalore"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Kannada"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 1,91,791 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "has only one Major Port at Manglore"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "New Mangalore port, located in Karnataka caters to the export of iron ore concentrates from Kudremukh mines."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Hampi and Pattadakal have been declared as world heritage sites."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "The Sacred Ensembles of the Hoysalas"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "Group of Monuments at Hampi (1986)"
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "quote": "Group of Monuments at Pattadakal (1987)"
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "Sacred Ensembles of the Hoysalas (2023)"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Kerala, Tamil Nadu, Karnataka, Goa, Maharashtra and Gujarat"
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "Western Ghats (2012)"
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "Bengaluru has emerged as the electronic capital of India."
+    },
+    {
+      "id": "c14",
+      "source": "s7",
+      "quote": "Coffee is cultivated in the highlands of Western Ghats in Karnataka, Kerala and Tamil Nadu. Karnataka alone accounts for more than two-third of total production of coffee in the country."
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "Ballari-Chitradurga-Chikkamagaluru- Tumakuru belt in Karnataka has large reserves of iron ore."
+    },
+    {
+      "id": "c16",
+      "source": "s8",
+      "quote": "The Kudremukh mines located in the Western Ghats of Karnataka are a 100 per cent export unit."
+    },
+    {
+      "id": "c17",
+      "source": "s9",
+      "quote": "Nilgiri 1986 Tamil Nadu, Kerala and Karnataka"
+    },
+    {
+      "id": "c18",
+      "source": "s10",
+      "quote": "Konkan coast in Maharashtra, Goan coast and Malabar coast in Karnataka and Kerala respectively"
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "the Mysore State was created in 1953, wherein all the Kannada dominant areas under different dispensations were unified and the enlarged Mysore state carved in 1956 and was renamed Karnataka in 1973"
+    },
+    {
+      "id": "c20",
+      "source": "s12",
+      "quote": "Subs. by the Mysore State (Alteration of Name) Act, 1973 (31 of 1973), s. 5, for \"9. Mysore\" (w.e.f. 1-11-1973)."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Karnataka State is situated between 11°31' and 18°14' north latitudes and 74°12' and 78°10'"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "The Karnataka has a maritime coastline of 155 nautical mile (300 kilometers)"
+    },
+    {
+      "id": "c23",
+      "source": "s11",
+      "quote": "STATE: KARNATAKA | Total | Population Persons: 61095297 | Males: 30966657 | Females: 30128640 | Area (In sq. km): 191791 | Population per sq. km.: 319"
+    },
+    {
+      "id": "c24",
+      "source": "s12",
+      "quote": "Karnataka ............................................................... 12]]"
+    },
+    {
+      "id": "c25",
+      "source": "s13",
+      "quote": "11. Karnataka 28 4 - 28 5 2"
+    },
+    {
+      "id": "c26",
+      "source": "s14",
+      "quote": "Karnataka (5) Sl No Tiger Reserve Website 33 Bandipur"
+    },
+    {
+      "id": "c27",
+      "source": "s14",
+      "quote": "34 Bhadra"
+    },
+    {
+      "id": "c28",
+      "source": "s14",
+      "quote": "35 Biligiri Ranganatha"
+    },
+    {
+      "id": "c29",
+      "source": "s14",
+      "quote": "35 Biligiri Ranganatha Website coming soon 36 Kali"
+    },
+    {
+      "id": "c30",
+      "source": "s14",
+      "quote": "37 Nagarhole"
+    },
+    {
+      "id": "c31",
+      "source": "s15",
+      "quote": "24. Karnataka Ranganathittu Bird Sanctuary Kaveri islets; nesting waterbirds and mugger crocodile"
+    },
+    {
+      "id": "c32",
+      "source": "s15",
+      "quote": "25. Aghanashini Estuary Estuary and mangroves; fisheries"
+    },
+    {
+      "id": "c33",
+      "source": "s15",
+      "quote": "26. Magadi Kere Conservation Reserve Human-made tank; wintering bar-headed goose"
+    },
+    {
+      "id": "c34",
+      "source": "s15",
+      "quote": "27. Ankasamudra Bird Conservation Reserve Village irrigation tank; nesting waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Karnataka (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/karnataka.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Contemporary India II, Ch.7 Lifelines of National Economy (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Sacred Ensembles of the Hoysalas",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1670/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: Western Ghats",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1342/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.6 Manufacturing Industries (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "India: People and Economy, Ch.3 Land Resources and Agriculture (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "India: Physical Environment, Ch.2 Structure and Physiography (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s14",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s15",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "18 of 18 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/5/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 10 -> 20): 34 of 34 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. High Court site not reachable, so not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

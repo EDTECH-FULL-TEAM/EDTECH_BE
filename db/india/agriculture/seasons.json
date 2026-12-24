@@ -9,6 +9,22 @@
     "bn": "আবহবিদদের চার ঋতু ও প্রথাগত ছয় ঋতু; শীতের পশ্চিমি ঝঞ্ঝা ও শীতকালীন বৃষ্টি, গ্রীষ্মের লু, কালবৈশাখী, আমের ও ব্লসম বৃষ্টি, আর প্রত্যাবর্তনকারী মৌসুমির 'অক্টোবরের গরম' ও ঘূর্ণিঝড়।",
     "en": "The four meteorological and six traditional seasons; western disturbances and winter rain, Loo, Kalbaisakhi, mango and blossom showers, and the 'October heat' and cyclones of the retreating monsoon."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Monsoon_Maharashtra_India_Rain_Landscape_%281%29_10.jpg/960px-Monsoon_Maharashtra_India_Rain_Landscape_%281%29_10.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Monsoon_Maharashtra_India_Rain_Landscape_%281%29_10.jpg",
+      "alt": {
+        "bn": "ছবি: বর্ষায় কুয়াশা ও সবুজে ঢাকা মহারাষ্ট্রের প্রান্তর",
+        "en": "Photo: a misty, green Maharashtra landscape in the rains"
+      },
+      "caption": {
+        "bn": "বর্ষাকালের সবুজ প্রান্তর, মহারাষ্ট্র।",
+        "en": "A green landscape in the rainy season, Maharashtra."
+      },
+      "credit": "Nikhil More",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["seasons", "western_disturbance", "kalbaisakhi", "loo", "retreating_monsoon"],
   "groups": [
     {
@@ -19,11 +35,11 @@
           "label": { "bn": "আবহবিদদের চার ঋতু", "en": "Four meteorological seasons" },
           "value": { "bn": "শীত ঋতু, গ্রীষ্ম ঋতু, দক্ষিণ-পশ্চিম মৌসুমি ঋতু ও প্রত্যাবর্তনকারী মৌসুমি ঋতু", "en": "Cold weather, hot weather, southwest monsoon and retreating monsoon" },
           "claims": ["c01"] },
-        { "id": "six_seasons", "level": 2,
+        { "id": "six_seasons", "level": 3,
           "label": { "bn": "প্রথাগত ছয় ঋতু", "en": "Six traditional seasons" },
           "value": { "bn": "দুই মাস করে ছয় ঋতু; উত্তর ও মধ্য ভারতের সাধারণ মানুষের বাস্তব অভিজ্ঞতা থেকে, তবে দক্ষিণ ভারতের ঋতুর সঙ্গে মেলে না, কারণ সেখানে ঋতুভেদ কম", "en": "Six two-month seasons followed in north and central India; they do not fit the south" },
           "claims": ["c23"] },
-        { "id": "six_table", "level": 2,
+        { "id": "six_table", "level": 3,
           "label": { "bn": "ছয় ঋতু ও মাস", "en": "The six seasons and their months" },
           "value": { "bn": "বসন্ত: চৈত্র-বৈশাখ (মার্চ-এপ্রিল); গ্রীষ্ম: জ্যৈষ্ঠ-আষাঢ় (মে-জুন); বর্ষা: শ্রাবণ-ভাদ্র (জুলাই-আগস্ট); শরৎ: আশ্বিন-কার্তিক (সেপ্টেম্বর-অক্টোবর); হেমন্ত: মার্গশীর্ষ-পৌষ (নভেম্বর-ডিসেম্বর); শিশির: মাঘ-ফাল্গুন (জানুয়ারি-ফেব্রুয়ারি)", "en": "Vasanta, Grishma, Varsha, Sharada, Hemanta, Shishira with their Indian and Gregorian months" },
           "claims": ["c24"] }
@@ -57,11 +73,11 @@
           "label": { "bn": "শীতের বায়ু", "en": "Winter winds" },
           "value": { "bn": "চাপের নতিমাত্রা কম, তাই ঘণ্টায় ৩-৫ কিমি বেগের মৃদু বায়ু; গঙ্গা উপত্যকায় পশ্চিমা বা উত্তর-পশ্চিমা, গঙ্গা-ব্রহ্মপুত্র বদ্বীপে উত্তুরে, বঙ্গোপসাগরের ওপর স্পষ্টতই উত্তর-পূর্বী", "en": "Light 3-5 km/h winds: westerly down the Ganga valley, northerly in the delta, northeasterly over the Bay" },
           "claims": ["c08"] },
-        { "id": "western_disturbance", "level": 1,
+        { "id": "western_disturbance", "level": 2,
           "label": { "bn": "পশ্চিমি ঝঞ্ঝা", "en": "Western disturbances" },
           "value": { "bn": "পূর্ব ভূমধ্যসাগরে সৃষ্ট অগভীর ঘূর্ণবাতীয় নিম্নচাপ, পশ্চিম এশিয়া, ইরান, আফগানিস্তান ও পাকিস্তান হয়ে উত্তর-পশ্চিম ভারতে আসে; পথে উত্তরে কাস্পিয়ান সাগর ও দক্ষিণে পারস্য উপসাগর থেকে আর্দ্রতা বাড়ে", "en": "Shallow depressions from the east Mediterranean via West Asia, Iran, Afghanistan, Pakistan; moisture from the Caspian and Persian Gulf" },
           "claims": ["c09"] },
-        { "id": "winter_monsoon_dry", "level": 2,
+        { "id": "winter_monsoon_dry", "level": 3,
           "label": { "bn": "শীতের মৌসুমিতে বৃষ্টি হয় না কেন", "en": "Why winter monsoons bring no rain" },
           "value": { "bn": "স্থল থেকে সমুদ্রের দিকে বয়; আর্দ্রতা কম আর স্থলে প্রতীপ ঘূর্ণবাত, তাই দেশের বেশিরভাগে শীতে বৃষ্টি নেই", "en": "They blow land to sea, carry little humidity, and face anticyclonic conditions" },
           "claims": ["c10"] }
@@ -71,7 +87,7 @@
       "id": "winter_rain",
       "title": { "bn": "শীতকালীন বৃষ্টির ব্যতিক্রম", "en": "Exceptions: winter rainfall" },
       "items": [
-        { "id": "nw_rain", "level": 1,
+        { "id": "nw_rain", "level": 2,
           "label": { "bn": "উত্তর-পশ্চিম ভারতে শীতের বৃষ্টি", "en": "Winter rain in north-west India" },
           "value": { "bn": "ভূমধ্যসাগর থেকে আসা দুর্বল নাতিশীতোষ্ণ ঘূর্ণবাতে পাঞ্জাব, হরিয়ানা, দিল্লি ও পশ্চিম উত্তরপ্রদেশে বৃষ্টি; পরিমাণে কম, কিন্তু রবি ফসলের পক্ষে খুব উপকারী", "en": "Weak temperate cyclones bring meagre rain to Punjab, Haryana, Delhi, west UP, very useful for rabi" },
           "claims": ["c11"] },
@@ -87,7 +103,7 @@
           "label": { "bn": "শীতকালীন বৃষ্টির পরিমাণ", "en": "Winter rainfall amounts" },
           "value": { "bn": "দিল্লিতে গড়ে প্রায় ৫৩ মিমি; পাঞ্জাবে ২৫ মিমি ও বিহারে ১৮ মিমি; অরুণাচলপ্রদেশ ও অসমে ২৫-৫০ মিমি; মধ্য ভারত ও দক্ষিণ উপদ্বীপের উত্তরাংশে মাঝেমধ্যে", "en": "Delhi about 53 mm; Punjab 25 mm, Bihar 18 mm; Arunachal and Assam 25-50 mm" },
           "claims": ["c11", "c12"] },
-        { "id": "ne_monsoon_tn", "level": 1,
+        { "id": "ne_monsoon_tn", "level": 2,
           "label": { "bn": "অক্টোবর-নভেম্বরে উত্তর-পূর্ব মৌসুমি", "en": "NE monsoon in October-November" },
           "value": { "bn": "বঙ্গোপসাগর পেরোনোর সময় আর্দ্রতা নিয়ে তামিলনাড়ু উপকূল, দক্ষিণ অন্ধ্রপ্রদেশ, দক্ষিণ-পূর্ব কর্ণাটক ও দক্ষিণ-পূর্ব কেরলে মুষলধারে বৃষ্টি", "en": "Picks up moisture over the Bay; torrential rain on the Tamil Nadu coast, south AP, SE Karnataka and SE Kerala" },
           "claims": ["c12"] }
@@ -101,7 +117,7 @@
           "label": { "bn": "উত্তর ভারতে গ্রীষ্ম", "en": "Summer in north India" },
           "value": { "bn": "মার্চে সূর্যের আপাত উত্তরায়ণে উষ্ণতা বাড়তে শুরু; এপ্রিল, মে ও জুন গ্রীষ্মের মাস", "en": "Temperatures rise from March; April, May and June are summer" },
           "claims": ["c13"] },
-        { "id": "south_mild", "level": 2,
+        { "id": "south_mild", "level": 3,
           "label": { "bn": "দক্ষিণে গ্রীষ্ম মৃদু কেন", "en": "Why the south is milder" },
           "value": { "bn": "উপদ্বীপীয় অবস্থান ও সমুদ্রের মৃদুকারী প্রভাব", "en": "Peninsular position and moderating oceans" },
           "claims": ["c14"] },
@@ -117,19 +133,19 @@
           "label": { "bn": "লু ও ধূলিঝড়", "en": "Loo and dust storms" },
           "value": { "bn": "উত্তর-পশ্চিমে ITCZ-এর কেন্দ্রে বিকেলে শুষ্ক গরম 'লু', প্রায়ই মাঝরাত পর্যন্ত; মে মাসে পাঞ্জাব, হরিয়ানা, পূর্ব রাজস্থান ও উত্তরপ্রদেশে সন্ধ্যায় ধূলিঝড়, যা হালকা বৃষ্টি ও ঠান্ডা হাওয়ায় স্বস্তি আনে", "en": "Hot dry Loo in the afternoon; evening dust storms in May bring brief relief" },
           "claims": ["c18"] },
-        { "id": "local_storms", "level": 3,
+        { "id": "local_storms", "level": 2,
           "label": { "bn": "তীব্র স্থানীয় ঝড়", "en": "Intense local storms" },
           "value": { "bn": "শুষ্ক ও আর্দ্র বায়ুপুঞ্জের হঠাৎ সংস্পর্শে; প্রবল বাতাস, মুষলধারে বৃষ্টি, এমনকি শিলাবৃষ্টি", "en": "Sudden contact of dry and moist air: violent winds, torrential rain, even hail" },
           "claims": ["c18"] },
-        { "id": "mango_shower", "level": 1,
+        { "id": "mango_shower", "level": 2,
           "label": { "bn": "আমের বৃষ্টি (Mango Shower)", "en": "Mango shower" },
           "value": { "bn": "গ্রীষ্মের শেষে কেরল ও কর্ণাটকের উপকূলে প্রাক্‌-মৌসুমি বৃষ্টি; আম তাড়াতাড়ি পাকাতে সাহায্য করে", "en": "Pre-monsoon showers in Kerala and coastal Karnataka that ripen mangoes early" },
           "claims": ["c19"] },
-        { "id": "blossom_shower", "level": 1,
+        { "id": "blossom_shower", "level": 2,
           "label": { "bn": "ব্লসম বৃষ্টি (Blossom Shower)", "en": "Blossom shower" },
           "value": { "bn": "এতে কেরল ও কাছের অঞ্চলে কফির ফুল ফোটে", "en": "Coffee flowers blossom in Kerala and nearby" },
           "claims": ["c19"] },
-        { "id": "kalbaisakhi", "level": 1,
+        { "id": "kalbaisakhi", "level": 2,
           "label": { "bn": "নরওয়েস্টার বা কালবৈশাখী", "en": "Nor'westers (Kalbaisakhi)" },
           "value": { "bn": "বাংলা ও অসমের ভয়ংকর সান্ধ্য বজ্রঝড়, 'বৈশাখ মাসের সর্বনাশ'; চা, পাট ও ধান চাষে উপকারী; অসমে এর নাম 'বরদৈসিলা'", "en": "Dreaded evening thunderstorms of Bengal and Assam; useful for tea, jute, rice; 'Bardoisila' in Assam" },
           "claims": ["c19"] },
@@ -155,7 +171,7 @@
           "label": { "bn": "বিদায়ের ক্রম", "en": "Withdrawal sequence" },
           "value": { "bn": "পশ্চিম রাজস্থান থেকে সেপ্টেম্বরের প্রথম সপ্তাহে; রাজস্থান, গুজরাত, পশ্চিম গঙ্গা সমভূমি ও মধ্য উচ্চভূমি থেকে মাসের শেষে; অক্টোবরের শুরুতে নিম্নচাপ উত্তর বঙ্গোপসাগরে, নভেম্বরের শুরুতে কর্ণাটক-তামিলনাড়ুতে; ডিসেম্বরের মাঝামাঝি উপদ্বীপ থেকে পুরো সরে যায়", "en": "West Rajasthan first week of September; out of the Peninsula by mid-December" },
           "claims": ["c20"] },
-        { "id": "october_heat", "level": 1,
+        { "id": "october_heat", "level": 2,
           "label": { "bn": "অক্টোবরের গরম (October heat)", "en": "October heat" },
           "value": { "bn": "পরিষ্কার আকাশ, উষ্ণতা বৃদ্ধি আর ভেজা মাটি; উচ্চ উষ্ণতা ও আর্দ্রতায় আবহাওয়া অস্বস্তিকর; অক্টোবরের দ্বিতীয়ার্ধে উত্তর ভারতে পারদ দ্রুত নামে", "en": "Clear skies, rising heat and humidity make weather oppressive; falls fast in late October" },
           "claims": ["c21"] },
@@ -232,6 +248,6 @@
   "sources": [
     { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: all degree-bearing temperature values." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: all degree-bearing temperature values. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (12 level changes; L1/L2/L3 11/15/7 -> 4/19/10); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

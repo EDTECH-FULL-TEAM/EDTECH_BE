@@ -4,12 +4,37 @@
   "kind": "river_system",
   "order": 6,
   "status": "PUBLISHED",
-  "name": { "bn": "ব্রহ্মপুত্র নদীপ্রণালী", "en": "The Brahmaputra system" },
+  "name": {
+    "bn": "ব্রহ্মপুত্র নদীপ্রণালী",
+    "en": "The Brahmaputra system"
+  },
   "summary": {
     "bn": "তিব্বতের সাংপো, অরুণাচলের সিয়াং, অসমের ব্রহ্মপুত্র, বাংলাদেশের যমুনা: এক নদীর নানা নাম। উৎস, দৈর্ঘ্য, অববাহিকা, দুই তীরের উপনদী, উত্তরবঙ্গের নদী, বন্যা, মাজুলি ও জাতীয় জলপথ ২।",
     "en": "Tsangpo in Tibet, Siang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh: source, length, basin, tributaries on both banks, North Bengal rivers, floods, Majuli and National Waterway 2."
   },
-  "tags": ["himalayan_rivers", "brahmaputra", "assam", "north_bengal", "national_waterway"],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Brahmaputra_River%2CGuwahati%2CAssam%2CIndia.jpg/960px-Brahmaputra_River%2CGuwahati%2CAssam%2CIndia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahmaputra_River%2CGuwahati%2CAssam%2CIndia.jpg",
+      "alt": {
+        "bn": "ছবি: গুয়াহাটির কাছে চওড়া ব্রহ্মপুত্র নদ",
+        "en": "Photo: the wide Brahmaputra river at Guwahati"
+      },
+      "caption": {
+        "bn": "ব্রহ্মপুত্র নদ, গুয়াহাটি, অসম।",
+        "en": "The Brahmaputra at Guwahati, Assam."
+      },
+      "credit": "Nilotpal Hazarika123",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "himalayan_rivers",
+    "brahmaputra",
+    "assam",
+    "north_bengal",
+    "national_waterway"
+  ],
   "map": {
     "alt": {
       "bn": "ভারতের মানচিত্রে তিব্বতের চেমায়ুংদুং হিমবাহ থেকে অসম ও বাংলাদেশ হয়ে পদ্মা-বঙ্গোপসাগর পর্যন্ত ব্রহ্মপুত্রের পথ।",
@@ -19,262 +44,942 @@
       "bn": "উৎস: কৈলাসশ্রেণির চেমায়ুংদুং হিমবাহ; শেষপ্রান্ত: পদ্মা হয়ে বঙ্গোপসাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
       "en": "Source: Chemayungdung glacier in the Kailash range; outlet: via the Padma to the Bay of Bengal. Educational map based on Natural Earth geography; river path is simplified."
     },
-    "claims": ["c01", "c07"],
+    "claims": [
+      "c01",
+      "c07"
+    ],
     "data": {
       "rivers": [
-        { "id": "brahmaputra", "label": { "bn": "ব্রহ্মপুত্র", "en": "Brahmaputra" }, "source_label": { "bn": "চেমায়ুংদুং হিমবাহ", "en": "Chemayungdung glacier" }, "mouth_label": { "bn": "পদ্মা হয়ে বঙ্গোপসাগর", "en": "Via the Padma to the Bay of Bengal" }, "tone": "sky" }
+        {
+          "id": "brahmaputra",
+          "label": {
+            "bn": "ব্রহ্মপুত্র",
+            "en": "Brahmaputra"
+          },
+          "source_label": {
+            "bn": "চেমায়ুংদুং হিমবাহ",
+            "en": "Chemayungdung glacier"
+          },
+          "mouth_label": {
+            "bn": "পদ্মা হয়ে বঙ্গোপসাগর",
+            "en": "Via the Padma to the Bay of Bengal"
+          },
+          "tone": "sky"
+        }
       ]
     }
   },
   "groups": [
     {
       "id": "course",
-      "title": { "bn": "উৎস ও নামের পালা", "en": "Source and changing names" },
+      "title": {
+        "bn": "উৎস ও নামের পালা",
+        "en": "Source and changing names"
+      },
       "items": [
-        { "id": "source", "level": 1,
-          "label": { "bn": "উৎস", "en": "Source" },
-          "value": { "bn": "মানস সরোবরের কাছে কৈলাস পর্বতশ্রেণির চেমায়ুংদুং হিমবাহ; পৃথিবীর বৃহত্তম নদীগুলির একটি", "en": "The Chemayungdung glacier of the Kailash range near Mansarovar lake; one of the largest rivers of the world" },
-          "claims": ["c01"] },
-        { "id": "tsangpo", "level": 1,
-          "label": { "bn": "তিব্বতে সাংপো", "en": "The Tsangpo in Tibet" },
-          "value": { "bn": "দক্ষিণ তিব্বতের শুষ্ক, সমতল অঞ্চলে প্রায় ১,২০০ কিমি পূর্বমুখে বয়; সেখানে নাম সাংপো, অর্থ 'পরিশোধক'", "en": "Flows east nearly 1,200 km through dry, flat southern Tibet as the Tsangpo, 'the purifier'" },
-          "claims": ["c01"] },
-        { "id": "rango", "level": 3,
-          "label": { "bn": "তিব্বতে প্রধান ডান-তীরের উপনদী", "en": "Main right-bank tributary in Tibet" },
-          "value": { "bn": "রাঙ্গো সাংপো", "en": "The Rango Tsangpo" },
-          "claims": ["c01"] },
-        { "id": "namcha_barwa", "level": 2,
-          "label": { "bn": "নামচা বারওয়ার গিরিখাত", "en": "Gorge at Namcha Barwa" },
-          "value": { "bn": "মধ্য হিমালয়ে নামচা বারওয়ার (৭,৭৫৫ মি) কাছে গভীর গিরিখাত কেটে খরস্রোতা নদী হয়ে বেরোয়", "en": "Carves a deep gorge in the Central Himalayas near Namcha Barwa (7,755 m) and emerges turbulent" },
-          "claims": ["c01", "c02"] },
-        { "id": "siang", "level": 1,
-          "label": { "bn": "ভারতে প্রবেশ", "en": "Entry into India" },
-          "value": { "bn": "পাদদেশ থেকে সিয়াং বা ডিহং নামে বেরিয়ে অরুণাচলপ্রদেশে সদিয়া শহরের পশ্চিমে ভারতে ঢোকে", "en": "Emerges from the foothills as the Siang or Dihang and enters India west of Sadiya, Arunachal Pradesh" },
-          "claims": ["c02"] },
-        { "id": "yarlung", "level": 2,
-          "label": { "bn": "সিয়াং: চীনে ইয়ারলুং জাংবো", "en": "The Siang: Yarlung Zangbo in China" },
-          "value": { "bn": "ব্রহ্মপুত্রের প্রধান গঠনকারী নদী সিয়াং, চীনে নাম ইয়ারলুং জাংবো; অরুণাচলে প্রায় ২৩০ কিমি বয়ে পাসিঘাটে পৌঁছায়", "en": "The Siang, the main constituent, is the Yarlung Zangbo in China; flows about 230 km in Arunachal to Pasighat" },
-          "claims": ["c03", "c04"] },
-        { "id": "becomes_brahmaputra", "level": 1,
-          "label": { "bn": "নাম 'ব্রহ্মপুত্র' কোথা থেকে", "en": "Where it becomes the Brahmaputra" },
-          "value": { "bn": "দক্ষিণ-পশ্চিমে বয়ে বাঁ তীরে দিবাং (সিকাং) ও লোহিত পায়, তারপর থেকে নাম ব্রহ্মপুত্র; এরা পাসিঘাটের প্রায় ৩০ কিমি ভাটিতে সিয়াংয়ে মেশে", "en": "After the left-bank Dibang (Sikang) and Lohit join, about 30 km below Pasighat, it is called the Brahmaputra" },
-          "claims": ["c02", "c04"] }
+        {
+          "id": "source",
+          "level": 1,
+          "label": {
+            "bn": "উৎস",
+            "en": "Source"
+          },
+          "value": {
+            "bn": "মানস সরোবরের কাছে কৈলাস পর্বতশ্রেণির চেমায়ুংদুং হিমবাহ; পৃথিবীর বৃহত্তম নদীগুলির একটি",
+            "en": "The Chemayungdung glacier of the Kailash range near Mansarovar lake; one of the largest rivers of the world"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "tsangpo",
+          "level": 1,
+          "label": {
+            "bn": "তিব্বতে সাংপো",
+            "en": "The Tsangpo in Tibet"
+          },
+          "value": {
+            "bn": "দক্ষিণ তিব্বতের শুষ্ক, সমতল অঞ্চলে প্রায় ১,২০০ কিমি পূর্বমুখে বয়; সেখানে নাম সাংপো, অর্থ 'পরিশোধক'",
+            "en": "Flows east nearly 1,200 km through dry, flat southern Tibet as the Tsangpo, 'the purifier'"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "rango",
+          "level": 3,
+          "label": {
+            "bn": "তিব্বতে প্রধান ডান-তীরের উপনদী",
+            "en": "Main right-bank tributary in Tibet"
+          },
+          "value": {
+            "bn": "রাঙ্গো সাংপো",
+            "en": "The Rango Tsangpo"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "namcha_barwa",
+          "level": 3,
+          "label": {
+            "bn": "নামচা বারওয়ার গিরিখাত",
+            "en": "Gorge at Namcha Barwa"
+          },
+          "value": {
+            "bn": "মধ্য হিমালয়ে নামচা বারওয়ার (৭,৭৫৫ মি) কাছে গভীর গিরিখাত কেটে খরস্রোতা নদী হয়ে বেরোয়",
+            "en": "Carves a deep gorge in the Central Himalayas near Namcha Barwa (7,755 m) and emerges turbulent"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "siang",
+          "level": 2,
+          "label": {
+            "bn": "ভারতে প্রবেশ",
+            "en": "Entry into India"
+          },
+          "value": {
+            "bn": "পাদদেশ থেকে সিয়াং বা ডিহং নামে বেরিয়ে অরুণাচলপ্রদেশে সদিয়া শহরের পশ্চিমে ভারতে ঢোকে",
+            "en": "Emerges from the foothills as the Siang or Dihang and enters India west of Sadiya, Arunachal Pradesh"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "yarlung",
+          "level": 2,
+          "label": {
+            "bn": "সিয়াং: চীনে ইয়ারলুং জাংবো",
+            "en": "The Siang: Yarlung Zangbo in China"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্রের প্রধান গঠনকারী নদী সিয়াং, চীনে নাম ইয়ারলুং জাংবো; অরুণাচলে প্রায় ২৩০ কিমি বয়ে পাসিঘাটে পৌঁছায়",
+            "en": "The Siang, the main constituent, is the Yarlung Zangbo in China; flows about 230 km in Arunachal to Pasighat"
+          },
+          "claims": [
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "becomes_brahmaputra",
+          "level": 2,
+          "label": {
+            "bn": "নাম 'ব্রহ্মপুত্র' কোথা থেকে",
+            "en": "Where it becomes the Brahmaputra"
+          },
+          "value": {
+            "bn": "দক্ষিণ-পশ্চিমে বয়ে বাঁ তীরে দিবাং (সিকাং) ও লোহিত পায়, তারপর থেকে নাম ব্রহ্মপুত্র; এরা পাসিঘাটের প্রায় ৩০ কিমি ভাটিতে সিয়াংয়ে মেশে",
+            "en": "After the left-bank Dibang (Sikang) and Lohit join, about 30 km below Pasighat, it is called the Brahmaputra"
+          },
+          "claims": [
+            "c02",
+            "c04"
+          ]
+        }
       ]
     },
     {
       "id": "length_basin",
-      "title": { "bn": "দৈর্ঘ্য ও অববাহিকা", "en": "Length and basin" },
+      "title": {
+        "bn": "দৈর্ঘ্য ও অববাহিকা",
+        "en": "Length and basin"
+      },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — ভারতে ব্রহ্মপুত্র অববাহিকা: অরুণাচলপ্রদেশ, অসম, পশ্চিমবঙ্গ, মেঘালয়, নাগাল্যান্ড, সিকিম।", "en": "Picture: map of India with states coloured — Brahmaputra basin in India: Arunachal Pradesh, Assam, West Bengal, Meghalaya, Nagaland, Sikkim." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c09"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — ভারতে ব্রহ্মপুত্র অববাহিকা: অরুণাচলপ্রদেশ, অসম, পশ্চিমবঙ্গ, মেঘালয়, নাগাল্যান্ড, সিকিম।",
+          "en": "Picture: map of India with states coloured — Brahmaputra basin in India: Arunachal Pradesh, Assam, West Bengal, Meghalaya, Nagaland, Sikkim."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c09"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "ভারতে ব্রহ্মপুত্র অববাহিকা", "en": "Brahmaputra basin in India"}, "states": ["arunachal_pradesh", "assam", "west_bengal", "meghalaya", "nagaland", "sikkim"], "tone": "sky" }
+            {
+              "label": {
+                "bn": "ভারতে ব্রহ্মপুত্র অববাহিকা",
+                "en": "Brahmaputra basin in India"
+              },
+              "states": [
+                "arunachal_pradesh",
+                "assam",
+                "west_bengal",
+                "meghalaya",
+                "nagaland",
+                "sikkim"
+              ],
+              "tone": "sky"
+            }
           ]
         }
       },
       "items": [
-        { "id": "length", "level": 1,
-          "label": { "bn": "দৈর্ঘ্য", "en": "Length" },
-          "value": { "bn": "মোট প্রায় ২,৯০০ কিমি; ভারতে ৯১৬ কিমি", "en": "About 2,900 km in all; 916 km in India" },
-          "claims": ["c05"] },
-        { "id": "assam_valley", "level": 2,
-          "label": { "bn": "অসম উপত্যকায়", "en": "In the Assam valley" },
-          "value": { "bn": "অসম উপত্যকায় ৭৫০ কিমি পথে বহু উপনদী পায়", "en": "Receives many tributaries in its 750 km course through the Assam valley" },
-          "claims": ["c06"] },
-        { "id": "basin_countries", "level": 2,
-          "label": { "bn": "অববাহিকার দেশ ও রাজ্য", "en": "Basin countries and states" },
-          "value": { "bn": "তিব্বত (চীন), ভুটান, ভারত ও বাংলাদেশ, মোট ৫,৮০,০০০ বর্গ কিমি; ভারতে অরুণাচলপ্রদেশ, অসম, পশ্চিমবঙ্গ, মেঘালয়, নাগাল্যান্ড ও সিকিম", "en": "Tibet (China), Bhutan, India and Bangladesh, 5,80,000 sq km; in India Arunachal, Assam, West Bengal, Meghalaya, Nagaland and Sikkim" },
-          "claims": ["c09"] },
-        { "id": "basin_india", "level": 2,
-          "label": { "bn": "ভারতে অববাহিকা", "en": "Basin in India" },
-          "value": { "bn": "১,৯৪,৪১৩ বর্গ কিমি, দেশের মোট আয়তনের প্রায় ৫.৯%", "en": "1,94,413 sq km, nearly 5.9% of the country" },
-          "claims": ["c10"] },
-        { "id": "basin_bounds", "level": 3,
-          "label": { "bn": "অববাহিকার সীমা", "en": "Bounds of the basin" },
-          "value": { "bn": "উত্তরে হিমালয়, পূর্বে ভারত-মায়ানমার সীমান্ত বরাবর পাহাড়শ্রেণি, দক্ষিণে অসম পাহাড়শ্রেণি, পশ্চিমে হিমালয় ও গঙ্গা অববাহিকার সঙ্গে বিভাজক শৈলশিরা", "en": "Himalayas (north), hills along the India-Myanmar border (east), Assam range (south), Himalayas and the ridge with the Ganga basin (west)" },
-          "claims": ["c10"] },
-        { "id": "water_share", "level": 3,
-          "label": { "bn": "ভূপৃষ্ঠের জলে ভাগ", "en": "Share of surface water" },
-          "value": { "bn": "গঙ্গা, ব্রহ্মপুত্র ও বরাক অববাহিকা দেশের আয়তনের মাত্র প্রায় এক-তৃতীয়াংশ, কিন্তু মোট ভূপৃষ্ঠের জলসম্পদের ৬০%; ব্রহ্মপুত্র ও গঙ্গা অববাহিকায় বার্ষিক প্রবাহ এখনও কাজে লাগানো বাকি", "en": "The Ganga, Brahmaputra and Barak cover about one-third of the area but hold 60% of surface water resources; flows in the Brahmaputra and Ganga basins are yet to be harnessed" },
-          "claims": ["c11"] },
-        { "id": "urban", "level": 3,
-          "label": { "bn": "শহর ও সম্পদ", "en": "Towns and resources" },
-          "value": { "bn": "প্রধান শহর গুয়াহাটি, শিলং ও শিলিগুড়ি; উপ-অববাহিকা পেট্রোলিয়াম ও কয়লায় সমৃদ্ধ; প্রায় ১৯৫৩-৫৪ পর্যন্ত অসমের ডিগবয় ছিল ভারতের একমাত্র পেট্রোলিয়ামের উৎস", "en": "Guwahati, Shillong and Siliguri; rich in petroleum and coal; Digboi was India's only petroleum source until about 1953-54" },
-          "claims": ["c12"] }
+        {
+          "id": "length",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য",
+            "en": "Length"
+          },
+          "value": {
+            "bn": "মোট প্রায় ২,৯০০ কিমি; ভারতে ৯১৬ কিমি",
+            "en": "About 2,900 km in all; 916 km in India"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "assam_valley",
+          "level": 3,
+          "label": {
+            "bn": "অসম উপত্যকায়",
+            "en": "In the Assam valley"
+          },
+          "value": {
+            "bn": "অসম উপত্যকায় ৭৫০ কিমি পথে বহু উপনদী পায়",
+            "en": "Receives many tributaries in its 750 km course through the Assam valley"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "basin_countries",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার দেশ ও রাজ্য",
+            "en": "Basin countries and states"
+          },
+          "value": {
+            "bn": "তিব্বত (চীন), ভুটান, ভারত ও বাংলাদেশ, মোট ৫,৮০,০০০ বর্গ কিমি; ভারতে অরুণাচলপ্রদেশ, অসম, পশ্চিমবঙ্গ, মেঘালয়, নাগাল্যান্ড ও সিকিম",
+            "en": "Tibet (China), Bhutan, India and Bangladesh, 5,80,000 sq km; in India Arunachal, Assam, West Bengal, Meghalaya, Nagaland and Sikkim"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "basin_india",
+          "level": 3,
+          "label": {
+            "bn": "ভারতে অববাহিকা",
+            "en": "Basin in India"
+          },
+          "value": {
+            "bn": "১,৯৪,৪১৩ বর্গ কিমি, দেশের মোট আয়তনের প্রায় ৫.৯%",
+            "en": "1,94,413 sq km, nearly 5.9% of the country"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "basin_bounds",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার সীমা",
+            "en": "Bounds of the basin"
+          },
+          "value": {
+            "bn": "উত্তরে হিমালয়, পূর্বে ভারত-মায়ানমার সীমান্ত বরাবর পাহাড়শ্রেণি, দক্ষিণে অসম পাহাড়শ্রেণি, পশ্চিমে হিমালয় ও গঙ্গা অববাহিকার সঙ্গে বিভাজক শৈলশিরা",
+            "en": "Himalayas (north), hills along the India-Myanmar border (east), Assam range (south), Himalayas and the ridge with the Ganga basin (west)"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "water_share",
+          "level": 3,
+          "label": {
+            "bn": "ভূপৃষ্ঠের জলে ভাগ",
+            "en": "Share of surface water"
+          },
+          "value": {
+            "bn": "গঙ্গা, ব্রহ্মপুত্র ও বরাক অববাহিকা দেশের আয়তনের মাত্র প্রায় এক-তৃতীয়াংশ, কিন্তু মোট ভূপৃষ্ঠের জলসম্পদের ৬০%; ব্রহ্মপুত্র ও গঙ্গা অববাহিকায় বার্ষিক প্রবাহ এখনও কাজে লাগানো বাকি",
+            "en": "The Ganga, Brahmaputra and Barak cover about one-third of the area but hold 60% of surface water resources; flows in the Brahmaputra and Ganga basins are yet to be harnessed"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "urban",
+          "level": 3,
+          "label": {
+            "bn": "শহর ও সম্পদ",
+            "en": "Towns and resources"
+          },
+          "value": {
+            "bn": "প্রধান শহর গুয়াহাটি, শিলং ও শিলিগুড়ি; উপ-অববাহিকা পেট্রোলিয়াম ও কয়লায় সমৃদ্ধ; প্রায় ১৯৫৩-৫৪ পর্যন্ত অসমের ডিগবয় ছিল ভারতের একমাত্র পেট্রোলিয়ামের উৎস",
+            "en": "Guwahati, Shillong and Siliguri; rich in petroleum and coal; Digboi was India's only petroleum source until about 1953-54"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
       ]
     },
     {
       "id": "tributaries",
-      "title": { "bn": "দুই তীরের উপনদী", "en": "Tributaries on both banks" },
+      "title": {
+        "bn": "দুই তীরের উপনদী",
+        "en": "Tributaries on both banks"
+      },
       "items": [
-        { "id": "assam_tribs", "level": 1,
-          "label": { "bn": "অসম উপত্যকার প্রধান উপনদী", "en": "Main tributaries in the Assam valley" },
-          "value": { "bn": "বাঁ তীরে বুড়িদিহিং ও ধনশিরি (দক্ষিণ); ডান তীরে সুবনসিরি, কামেং, মানস ও সংকোশ", "en": "Left: Burhi Dihing and Dhansari (South); right: Subansiri, Kameng, Manas and Sankosh" },
-          "claims": ["c06"] },
-        { "id": "subansiri", "level": 2,
-          "label": { "bn": "সুবনসিরি", "en": "The Subansiri" },
-          "value": { "bn": "তিব্বতে উৎপত্তি; পূর্ববর্তী (অ্যান্টিসিডেন্ট) নদী", "en": "Rises in Tibet; an antecedent river" },
-          "claims": ["c06"] },
-        { "id": "kameng", "level": 3,
-          "label": { "bn": "কামেং", "en": "The Kameng" },
-          "value": { "bn": "অসমে নাম জিয়াভরলি; ভালুকপংয়ে পাহাড়ি যাত্রা শেষ করে", "en": "Called the Jiabharali in Assam; ends its hill course at Bhalukpong" },
-          "claims": ["c13", "c14"] },
-        { "id": "manas", "level": 2,
-          "label": { "bn": "মানস", "en": "The Manas" },
-          "value": { "bn": "মাথানগুড়ির কাছে অসমের সমভূমিতে নেমে মানস সংরক্ষিত অরণ্যের মধ্য দিয়ে বয়; মাথানগুড়িতে দুই শাখা: পূর্বে বেকি, পশ্চিমে মানস; যোগীঘোপার কাছে ব্রহ্মপুত্রে মেশে", "en": "Enters the Assam plains near Mathanguri, flows through the Manas reserve forest, splits into the Beki (east) and Manas (west), and meets the Brahmaputra near Jogighopa" },
-          "claims": ["c15"] },
-        { "id": "kopili", "level": 2,
-          "label": { "bn": "কপিলি", "en": "The Kopili" },
-          "value": { "bn": "বাঁ তীরের গুরুত্বপূর্ণ উপনদী; মেঘালয়ের সাইপং সংরক্ষিত অরণ্যে উৎপত্তি, অসমের নগাঁও জেলায় সমভূমিতে নেমে কপিলিমুখে ব্রহ্মপুত্রে মেশে; কপিলি জলবিদ্যুৎ প্রকল্প", "en": "An important left-bank tributary from the Saipong Reserve Forest, Meghalaya; enters the plains in Nagaon and joins at Kopilimukh; the Kopili Hydel Project" },
-          "claims": ["c16", "c17"] },
-        { "id": "bank_contrast", "level": 2,
-          "label": { "bn": "উত্তর তীর বনাম দক্ষিণ তীরের উপনদী", "en": "North-bank vs south-bank tributaries" },
-          "value": { "bn": "উত্তর তীরের উপনদী: হঠাৎ বান, খাড়া ঢাল, অগভীর বেণীবদ্ধ খাত, মোটা বালির তলদেশ, প্রচুর পলি। দক্ষিণ তীরের উপনদী: ঢাল কম, গভীর সর্পিল খাত, মিহি পলিমাটি, পলি তুলনায় কম", "en": "North bank: flashy, steep, shallow braided channels, coarse sandy beds, heavy silt. South bank: flatter, deep meandering channels, fine alluvium, low silt" },
-          "claims": ["c18"] }
+        {
+          "id": "assam_tribs",
+          "level": 2,
+          "label": {
+            "bn": "অসম উপত্যকার প্রধান উপনদী",
+            "en": "Main tributaries in the Assam valley"
+          },
+          "value": {
+            "bn": "বাঁ তীরে বুড়িদিহিং ও ধনশিরি (দক্ষিণ); ডান তীরে সুবনসিরি, কামেং, মানস ও সংকোশ",
+            "en": "Left: Burhi Dihing and Dhansari (South); right: Subansiri, Kameng, Manas and Sankosh"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "subansiri",
+          "level": 2,
+          "label": {
+            "bn": "সুবনসিরি",
+            "en": "The Subansiri"
+          },
+          "value": {
+            "bn": "তিব্বতে উৎপত্তি; পূর্ববর্তী (অ্যান্টিসিডেন্ট) নদী",
+            "en": "Rises in Tibet; an antecedent river"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "kameng",
+          "level": 3,
+          "label": {
+            "bn": "কামেং",
+            "en": "The Kameng"
+          },
+          "value": {
+            "bn": "অসমে নাম জিয়াভরলি; ভালুকপংয়ে পাহাড়ি যাত্রা শেষ করে",
+            "en": "Called the Jiabharali in Assam; ends its hill course at Bhalukpong"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "manas",
+          "level": 2,
+          "label": {
+            "bn": "মানস",
+            "en": "The Manas"
+          },
+          "value": {
+            "bn": "মাথানগুড়ির কাছে অসমের সমভূমিতে নেমে মানস সংরক্ষিত অরণ্যের মধ্য দিয়ে বয়; মাথানগুড়িতে দুই শাখা: পূর্বে বেকি, পশ্চিমে মানস; যোগীঘোপার কাছে ব্রহ্মপুত্রে মেশে",
+            "en": "Enters the Assam plains near Mathanguri, flows through the Manas reserve forest, splits into the Beki (east) and Manas (west), and meets the Brahmaputra near Jogighopa"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "kopili",
+          "level": 3,
+          "label": {
+            "bn": "কপিলি",
+            "en": "The Kopili"
+          },
+          "value": {
+            "bn": "বাঁ তীরের গুরুত্বপূর্ণ উপনদী; মেঘালয়ের সাইপং সংরক্ষিত অরণ্যে উৎপত্তি, অসমের নগাঁও জেলায় সমভূমিতে নেমে কপিলিমুখে ব্রহ্মপুত্রে মেশে; কপিলি জলবিদ্যুৎ প্রকল্প",
+            "en": "An important left-bank tributary from the Saipong Reserve Forest, Meghalaya; enters the plains in Nagaon and joins at Kopilimukh; the Kopili Hydel Project"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "bank_contrast",
+          "level": 3,
+          "label": {
+            "bn": "উত্তর তীর বনাম দক্ষিণ তীরের উপনদী",
+            "en": "North-bank vs south-bank tributaries"
+          },
+          "value": {
+            "bn": "উত্তর তীরের উপনদী: হঠাৎ বান, খাড়া ঢাল, অগভীর বেণীবদ্ধ খাত, মোটা বালির তলদেশ, প্রচুর পলি। দক্ষিণ তীরের উপনদী: ঢাল কম, গভীর সর্পিল খাত, মিহি পলিমাটি, পলি তুলনায় কম",
+            "en": "North bank: flashy, steep, shallow braided channels, coarse sandy beds, heavy silt. South bank: flatter, deep meandering channels, fine alluvium, low silt"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
       ]
     },
     {
       "id": "north_bengal",
-      "title": { "bn": "উত্তরবঙ্গের নদী ও বাংলাদেশে যমুনা", "en": "North Bengal rivers and the Jamuna" },
+      "title": {
+        "bn": "উত্তরবঙ্গের নদী ও বাংলাদেশে যমুনা",
+        "en": "North Bengal rivers and the Jamuna"
+      },
       "items": [
-        { "id": "six_rivers", "level": 2,
-          "label": { "bn": "উত্তরবঙ্গের ছয় উপনদী", "en": "Six tributaries from North Bengal" },
-          "value": { "bn": "তিস্তা, সংকোশ, রায়ডাক-১, রায়ডাক-২, তোর্সা ও জলঢাকা উত্তরবঙ্গ দিয়ে বয়ে বাংলাদেশের সমভূমিতে ব্রহ্মপুত্রে মেশে", "en": "Tista, Sankosh, Raidak-I, Raidak-II, Torsa and Jaldhaka flow through North Bengal and join the Brahmaputra in the plains of Bangladesh" },
-          "claims": ["c18"] },
-        { "id": "tista", "level": 1,
-          "label": { "bn": "তিস্তা", "en": "The Tista" },
-          "value": { "bn": "উত্তরবঙ্গের বৃহত্তম নদী; উত্তর সিকিমের হিমালয়ে উৎপত্তি, প্রায় ১৩৮ কিমি সংকীর্ণ গিরিখাত পেরিয়ে জলপাইগুড়ি জেলার সেবকে সমভূমিতে নামে; ৩০৯ কিমি পথ শেষে বাংলাদেশের রংপুরের কাছে ব্রহ্মপুত্রে মেশে", "en": "The largest river of North Bengal; rises in North Sikkim, runs 138 km of gorges, debouches at Sevoke (Jalpaiguri), and after 309 km joins the Brahmaputra near Rangpur, Bangladesh" },
-          "claims": ["c19"] },
-        { "id": "jamuna", "level": 1,
-          "label": { "bn": "বাংলাদেশে যমুনা", "en": "The Jamuna in Bangladesh" },
-          "value": { "bn": "ধুবড়ির কাছে বাংলাদেশে ঢুকে দক্ষিণে বয়; ডান তীরে তিস্তা মেশার পর নাম যমুনা; শেষে পদ্মায় মিশে বঙ্গোপসাগরে", "en": "Enters Bangladesh near Dhubri and flows south; after the Tista joins on its right bank it is the Jamuna; finally merges with the Padma, which falls into the Bay of Bengal" },
-          "claims": ["c07"] },
-        { "id": "dhubri_turn", "level": 1,
-          "label": { "bn": "ধুবড়ির বাঁক", "en": "The turn at Dhubri" },
-          "value": { "bn": "উত্তর-পূর্ব থেকে দক্ষিণ-পশ্চিমে বয়ে ধুবড়িতে প্রায় ৯০° দক্ষিণে বাঁক নিয়ে বাংলাদেশে ঢোকে", "en": "Flows north-east to south-west, then turns almost 90° south at Dhubri before entering Bangladesh" },
-          "claims": ["c24"] },
-        { "id": "torsa", "level": 3,
-          "label": { "bn": "তোর্সা", "en": "The Torsa" },
-          "value": { "bn": "তিব্বতের চুম্বি উপত্যকায় জন্ম (সেখানে নাম মাচু); ওপরের অংশ ভুটানে; ফুন্টশোলিংয়ের কাছে ভারতে ঢুকে জলপাইগুড়ি ও কোচবিহার জেলা দিয়ে বয়ে বাংলাদেশে ব্রহ্মপুত্রে মেশে", "en": "Born in the Chumbi valley of Tibet (the Machu); upper reaches in Bhutan; enters India near Phuentsholling, flows through Jalpaiguri and Cooch Behar, joins the Brahmaputra in Bangladesh" },
-          "claims": ["c20"] },
-        { "id": "jaldhaka", "level": 3,
-          "label": { "bn": "জলঢাকা", "en": "The Jaldhaka" },
-          "value": { "bn": "সিকিমে উৎপত্তি; ভুটান এবং পশ্চিমবঙ্গের দার্জিলিং, জলপাইগুড়ি ও কোচবিহার দিয়ে মোট ১৮৬ কিমি বয়ে বাংলাদেশের কুড়িগ্রাম জেলার কাছে ব্রহ্মপুত্রে মেশে", "en": "Rises in Sikkim; 186 km through Bhutan, Darjeeling, Jalpaiguri and Cooch Behar to the Brahmaputra near Kurigram, Bangladesh" },
-          "claims": ["c21"] }
+        {
+          "id": "six_rivers",
+          "level": 2,
+          "label": {
+            "bn": "উত্তরবঙ্গের ছয় উপনদী",
+            "en": "Six tributaries from North Bengal"
+          },
+          "value": {
+            "bn": "তিস্তা, সংকোশ, রায়ডাক-১, রায়ডাক-২, তোর্সা ও জলঢাকা উত্তরবঙ্গ দিয়ে বয়ে বাংলাদেশের সমভূমিতে ব্রহ্মপুত্রে মেশে",
+            "en": "Tista, Sankosh, Raidak-I, Raidak-II, Torsa and Jaldhaka flow through North Bengal and join the Brahmaputra in the plains of Bangladesh"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "tista",
+          "level": 2,
+          "label": {
+            "bn": "তিস্তা",
+            "en": "The Tista"
+          },
+          "value": {
+            "bn": "উত্তরবঙ্গের বৃহত্তম নদী; উত্তর সিকিমের হিমালয়ে উৎপত্তি, প্রায় ১৩৮ কিমি সংকীর্ণ গিরিখাত পেরিয়ে জলপাইগুড়ি জেলার সেবকে সমভূমিতে নামে; ৩০৯ কিমি পথ শেষে বাংলাদেশের রংপুরের কাছে ব্রহ্মপুত্রে মেশে",
+            "en": "The largest river of North Bengal; rises in North Sikkim, runs 138 km of gorges, debouches at Sevoke (Jalpaiguri), and after 309 km joins the Brahmaputra near Rangpur, Bangladesh"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "jamuna",
+          "level": 2,
+          "label": {
+            "bn": "বাংলাদেশে যমুনা",
+            "en": "The Jamuna in Bangladesh"
+          },
+          "value": {
+            "bn": "ধুবড়ির কাছে বাংলাদেশে ঢুকে দক্ষিণে বয়; ডান তীরে তিস্তা মেশার পর নাম যমুনা; শেষে পদ্মায় মিশে বঙ্গোপসাগরে",
+            "en": "Enters Bangladesh near Dhubri and flows south; after the Tista joins on its right bank it is the Jamuna; finally merges with the Padma, which falls into the Bay of Bengal"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "dhubri_turn",
+          "level": 2,
+          "label": {
+            "bn": "ধুবড়ির বাঁক",
+            "en": "The turn at Dhubri"
+          },
+          "value": {
+            "bn": "উত্তর-পূর্ব থেকে দক্ষিণ-পশ্চিমে বয়ে ধুবড়িতে প্রায় ৯০° দক্ষিণে বাঁক নিয়ে বাংলাদেশে ঢোকে",
+            "en": "Flows north-east to south-west, then turns almost 90° south at Dhubri before entering Bangladesh"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "torsa",
+          "level": 2,
+          "label": {
+            "bn": "তোর্সা",
+            "en": "The Torsa"
+          },
+          "value": {
+            "bn": "তিব্বতের চুম্বি উপত্যকায় জন্ম (সেখানে নাম মাচু); ওপরের অংশ ভুটানে; ফুন্টশোলিংয়ের কাছে ভারতে ঢুকে জলপাইগুড়ি ও কোচবিহার জেলা দিয়ে বয়ে বাংলাদেশে ব্রহ্মপুত্রে মেশে",
+            "en": "Born in the Chumbi valley of Tibet (the Machu); upper reaches in Bhutan; enters India near Phuentsholling, flows through Jalpaiguri and Cooch Behar, joins the Brahmaputra in Bangladesh"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "jaldhaka",
+          "level": 2,
+          "label": {
+            "bn": "জলঢাকা",
+            "en": "The Jaldhaka"
+          },
+          "value": {
+            "bn": "সিকিমে উৎপত্তি; ভুটান এবং পশ্চিমবঙ্গের দার্জিলিং, জলপাইগুড়ি ও কোচবিহার দিয়ে মোট ১৮৬ কিমি বয়ে বাংলাদেশের কুড়িগ্রাম জেলার কাছে ব্রহ্মপুত্রে মেশে",
+            "en": "Rises in Sikkim; 186 km through Bhutan, Darjeeling, Jalpaiguri and Cooch Behar to the Brahmaputra near Kurigram, Bangladesh"
+          },
+          "claims": [
+            "c21"
+          ]
+        }
       ]
     },
     {
       "id": "floods_use",
-      "title": { "bn": "বন্যা, দ্বীপ ও জলপথ", "en": "Floods, islands and waterway" },
+      "title": {
+        "bn": "বন্যা, দ্বীপ ও জলপথ",
+        "en": "Floods, islands and waterway"
+      },
       "items": [
-        { "id": "floods", "level": 1,
-          "label": { "bn": "বন্যা ও পাড় ভাঙন কেন", "en": "Why floods and bank erosion" },
-          "value": { "bn": "বন্যা, খাত বদল ও পাড় ভাঙনের জন্য পরিচিত; কারণ বেশিরভাগ উপনদী বড় এবং অববাহিকায় প্রবল বৃষ্টিতে প্রচুর পলি আনে", "en": "Known for floods, channel shifting and bank erosion, because its large tributaries bring heavy sediment from a very rainy catchment" },
-          "claims": ["c08"] },
-        { "id": "valley_problems", "level": 2,
-          "label": { "bn": "উপত্যকার প্রধান সমস্যা", "en": "Main problems of the valley" },
-          "value": { "bn": "বন্যা, ভাঙন ও নিকাশি জট", "en": "Floods, erosion and drainage congestion" },
-          "claims": ["c27"] },
-        { "id": "majuli", "level": 1,
-          "label": { "bn": "মাজুলি", "en": "Majuli" },
-          "value": { "bn": "অসমের মাজুলি পৃথিবীর বৃহত্তম নদীদ্বীপ; ব্রহ্মপুত্রের বার্ষিক বন্যার পলিতে ভালো ধান হয়", "en": "Majuli (Assam), the largest riverine island in the world; good paddy after the annual Brahmaputra floods" },
-          "claims": ["c22"] },
-        { "id": "riverine_islands", "level": 2,
-          "label": { "bn": "নদীদ্বীপ ও বালুচর", "en": "Riverine islands and sand bars" },
-          "value": { "bn": "ব্রহ্মপুত্র সমভূমি নদীদ্বীপ ও বালুচরের জন্য পরিচিত", "en": "The Brahmaputra plains are known for riverine islands and sand bars" },
-          "claims": ["c23"] },
-        { "id": "board", "level": 2,
-          "label": { "bn": "ব্রহ্মপুত্র বোর্ড", "en": "Brahmaputra Board" },
-          "value": { "bn": "ব্রহ্মপুত্র বোর্ড আইন, ১৯৮০ অনুযায়ী কেন্দ্রীয় সরকার গঠন করে: সমীক্ষা এবং বন্যা ও পাড় ভাঙন নিয়ন্ত্রণ ও নিকাশির মাস্টার প্ল্যান; সংলগ্ন বরাক উপত্যকাও এর এক্তিয়ারে", "en": "Set up under the Brahmaputra Board Act, 1980 for surveys and a master plan for flood and erosion control and drainage; also covers the Barak valley" },
-          "claims": ["c25", "c26"] },
-        { "id": "projects", "level": 3,
-          "label": { "bn": "উপ-অববাহিকার তিন বড় প্রকল্প", "en": "Three major projects in the sub-basin" },
-          "value": { "bn": "ধনশিরি, চম্পামতী ও তিস্তা ব্যারেজ", "en": "Dhansiri, Champamati and the Teesta barrage" },
-          "claims": ["c28"] },
-        { "id": "nw2", "level": 1,
-          "label": { "bn": "জাতীয় জলপথ ২", "en": "National Waterway 2" },
-          "value": { "bn": "ব্রহ্মপুত্র: সদিয়া থেকে ধুবড়ি, ৮৯১ কিমি", "en": "The Brahmaputra from Sadiya to Dhubri, 891 km" },
-          "claims": ["c29", "c30"] },
-        { "id": "steamers", "level": 2,
-          "label": { "bn": "স্টিমার চলাচল", "en": "Steamer navigation" },
-          "value": { "bn": "ডিব্রুগড় পর্যন্ত (১,৩৮৪ কিমি) স্টিমার চলে; এই পথ ভারত ও বাংলাদেশের যৌথ", "en": "Navigable by steamers up to Dibrugarh (1,384 km), a route shared by India and Bangladesh" },
-          "claims": ["c30"] }
+        {
+          "id": "floods",
+          "level": 1,
+          "label": {
+            "bn": "বন্যা ও পাড় ভাঙন কেন",
+            "en": "Why floods and bank erosion"
+          },
+          "value": {
+            "bn": "বন্যা, খাত বদল ও পাড় ভাঙনের জন্য পরিচিত; কারণ বেশিরভাগ উপনদী বড় এবং অববাহিকায় প্রবল বৃষ্টিতে প্রচুর পলি আনে",
+            "en": "Known for floods, channel shifting and bank erosion, because its large tributaries bring heavy sediment from a very rainy catchment"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "valley_problems",
+          "level": 2,
+          "label": {
+            "bn": "উপত্যকার প্রধান সমস্যা",
+            "en": "Main problems of the valley"
+          },
+          "value": {
+            "bn": "বন্যা, ভাঙন ও নিকাশি জট",
+            "en": "Floods, erosion and drainage congestion"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "majuli",
+          "level": 1,
+          "label": {
+            "bn": "মাজুলি",
+            "en": "Majuli"
+          },
+          "value": {
+            "bn": "অসমের মাজুলি পৃথিবীর বৃহত্তম নদীদ্বীপ; ব্রহ্মপুত্রের বার্ষিক বন্যার পলিতে ভালো ধান হয়",
+            "en": "Majuli (Assam), the largest riverine island in the world; good paddy after the annual Brahmaputra floods"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "riverine_islands",
+          "level": 2,
+          "label": {
+            "bn": "নদীদ্বীপ ও বালুচর",
+            "en": "Riverine islands and sand bars"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র সমভূমি নদীদ্বীপ ও বালুচরের জন্য পরিচিত",
+            "en": "The Brahmaputra plains are known for riverine islands and sand bars"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "board",
+          "level": 3,
+          "label": {
+            "bn": "ব্রহ্মপুত্র বোর্ড",
+            "en": "Brahmaputra Board"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র বোর্ড আইন, ১৯৮০ অনুযায়ী কেন্দ্রীয় সরকার গঠন করে: সমীক্ষা এবং বন্যা ও পাড় ভাঙন নিয়ন্ত্রণ ও নিকাশির মাস্টার প্ল্যান; সংলগ্ন বরাক উপত্যকাও এর এক্তিয়ারে",
+            "en": "Set up under the Brahmaputra Board Act, 1980 for surveys and a master plan for flood and erosion control and drainage; also covers the Barak valley"
+          },
+          "claims": [
+            "c25",
+            "c26"
+          ]
+        },
+        {
+          "id": "projects",
+          "level": 3,
+          "label": {
+            "bn": "উপ-অববাহিকার তিন বড় প্রকল্প",
+            "en": "Three major projects in the sub-basin"
+          },
+          "value": {
+            "bn": "ধনশিরি, চম্পামতী ও তিস্তা ব্যারেজ",
+            "en": "Dhansiri, Champamati and the Teesta barrage"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "nw2",
+          "level": 2,
+          "label": {
+            "bn": "জাতীয় জলপথ ২",
+            "en": "National Waterway 2"
+          },
+          "value": {
+            "bn": "ব্রহ্মপুত্র: সদিয়া থেকে ধুবড়ি, ৮৯১ কিমি",
+            "en": "The Brahmaputra from Sadiya to Dhubri, 891 km"
+          },
+          "claims": [
+            "c29",
+            "c30"
+          ]
+        },
+        {
+          "id": "steamers",
+          "level": 3,
+          "label": {
+            "bn": "স্টিমার চলাচল",
+            "en": "Steamer navigation"
+          },
+          "value": {
+            "bn": "ডিব্রুগড় পর্যন্ত (১,৩৮৪ কিমি) স্টিমার চলে; এই পথ ভারত ও বাংলাদেশের যৌথ",
+            "en": "Navigable by steamers up to Dibrugarh (1,384 km), a route shared by India and Bangladesh"
+          },
+          "claims": [
+            "c30"
+          ]
+        }
       ]
     }
   ],
   "exam": {
     "traps": [
-      { "bn": "নামের পালা মনে রাখো: তিব্বতে সাংপো, অরুণাচলে সিয়াং/ডিহং, দিবাং ও লোহিত মেলার পর ব্রহ্মপুত্র, বাংলাদেশে তিস্তা মেলার পর যমুনা।" },
-      { "bn": "দিবাং ও লোহিত বাঁ তীরের উপনদী; সুবনসিরি, কামেং, মানস ও সংকোশ ডান তীরের।" },
-      { "bn": "তিস্তা ব্রহ্মপুত্রে মেশে বাংলাদেশে (রংপুরের কাছে), ভারতে নয়।" },
-      { "bn": "বাংলাদেশের 'যমুনা' আসলে ব্রহ্মপুত্র; গঙ্গার উপনদী যমুনার সঙ্গে গুলিয়ো না।" },
-      { "bn": "জাতীয় জলপথ ২ সদিয়া–ধুবড়ি (৮৯১ কিমি); ডিব্রুগড় (১,৩৮৪ কিমি) হলো স্টিমার চলাচলের সীমা।" },
-      { "bn": "কপিলি ও বুড়িদিহিং দক্ষিণ (বাঁ) তীরের; উত্তর তীরের উপনদীতে পলি বেশি।" }
+      {
+        "bn": "নামের পালা মনে রাখো: তিব্বতে সাংপো, অরুণাচলে সিয়াং/ডিহং, দিবাং ও লোহিত মেলার পর ব্রহ্মপুত্র, বাংলাদেশে তিস্তা মেলার পর যমুনা।"
+      },
+      {
+        "bn": "দিবাং ও লোহিত বাঁ তীরের উপনদী; সুবনসিরি, কামেং, মানস ও সংকোশ ডান তীরের।"
+      },
+      {
+        "bn": "তিস্তা ব্রহ্মপুত্রে মেশে বাংলাদেশে (রংপুরের কাছে), ভারতে নয়।"
+      },
+      {
+        "bn": "বাংলাদেশের 'যমুনা' আসলে ব্রহ্মপুত্র; গঙ্গার উপনদী যমুনার সঙ্গে গুলিয়ো না।"
+      },
+      {
+        "bn": "জাতীয় জলপথ ২ সদিয়া–ধুবড়ি (৮৯১ কিমি); ডিব্রুগড় (১,৩৮৪ কিমি) হলো স্টিমার চলাচলের সীমা।"
+      },
+      {
+        "bn": "কপিলি ও বুড়িদিহিং দক্ষিণ (বাঁ) তীরের; উত্তর তীরের উপনদীতে পলি বেশি।"
+      }
     ],
-    "memory": { "bn": "'সা-সি-ব্র-য': সাংপো → সিয়াং → ব্রহ্মপুত্র → যমুনা। ধুবড়িতে ৯০° বাঁক, তারপর বাংলাদেশ।" },
+    "memory": {
+      "bn": "'সা-সি-ব্র-য': সাংপো → সিয়াং → ব্রহ্মপুত্র → যমুনা। ধুবড়িতে ৯০° বাঁক, তারপর বাংলাদেশ।"
+    },
     "quick": [
-      { "bn": "উৎস: চেমায়ুংদুং হিমবাহ, কৈলাস পর্বতশ্রেণি" },
-      { "bn": "দৈর্ঘ্য প্রায় ২,৯০০ কিমি; ভারতে ৯১৬ কিমি" },
-      { "bn": "ভারতে অববাহিকা দেশের ~৫.৯%" },
-      { "bn": "মাজুলি: পৃথিবীর বৃহত্তম নদীদ্বীপ" },
-      { "bn": "ব্রহ্মপুত্র বোর্ড: ১৯৮০" },
-      { "bn": "জাতীয় জলপথ ২: সদিয়া–ধুবড়ি, ৮৯১ কিমি" }
+      {
+        "bn": "উৎস: চেমায়ুংদুং হিমবাহ, কৈলাস পর্বতশ্রেণি"
+      },
+      {
+        "bn": "দৈর্ঘ্য প্রায় ২,৯০০ কিমি; ভারতে ৯১৬ কিমি"
+      },
+      {
+        "bn": "ভারতে অববাহিকা দেশের ~৫.৯%"
+      },
+      {
+        "bn": "মাজুলি: পৃথিবীর বৃহত্তম নদীদ্বীপ"
+      },
+      {
+        "bn": "ব্রহ্মপুত্র বোর্ড: ১৯৮০"
+      },
+      {
+        "bn": "জাতীয় জলপথ ২: সদিয়া–ধুবড়ি, ৮৯১ কিমি"
+      }
     ]
   },
   "links": {
     "book": [
-      { "book": "geography", "chapter": "GEO-03", "section": "brahmaputra" },
-      { "book": "geography", "chapter": "GEO-12", "section": "north_bengal" },
-      { "book": "geography", "chapter": "GEO-10", "section": "waterways_pipelines" }
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "brahmaputra"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-12",
+        "section": "north_bengal"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-10",
+        "section": "waterways_pipelines"
+      }
     ],
-    "facts": ["GK-GEO-017", "GK-WBG-203", "GK-WBG-195"]
+    "facts": [
+      "GK-GEO-017",
+      "GK-WBG-203",
+      "GK-WBG-195"
+    ]
   },
   "claims": [
-    { "id": "c01", "source": "s1", "page": "p. 22", "quote": "The Brahmaputra, one of the largest rivers of the world, has its origin in the Chemayungdung glacier of the Kailash range near the Mansarovar lake. From here, it traverses eastward longitudinally for a distance of nearly 1,200 km in a dry and flat region of southern Tibet, where it is known as the Tsangpo, which means ‘the purifier.’ The Rango Tsangpo is the major right bank tributary of this river in Tibet. It emerges as a turbulent and dynamic river after carving out a deep gorge in the Central" },
-    { "id": "c02", "source": "s1", "page": "p. 23", "quote": "Himalayas near Namcha Barwa (7,755 m). The river emerges from the foothills under the name of Siang or Dihang. It enters India west of Sadiya town in Arunachal Pradesh. Flowing southwest, it receives its main left bank tributaries, viz., Dibang or Sikang and Lohit; thereafter, it is known as the Brahmaputra." },
-    { "id": "c03", "source": "s2", "quote": "The Siang is the principal constituent river of the Brahmaputra known as Yarlung Zangbo in China." },
-    { "id": "c04", "source": "s2", "quote": "The river then flows through Arunachal Pradesh in a south/ south easterly direction for about 230 km to reach Pasighat. Two other rivers viz. the Lohit and the Dibang join the Siang at about 30 km downstream of Pasighat to form the mighty Brahmaputra river." },
-    { "id": "c05", "source": "s2", "quote": "flows for about a total length of 2,900 km. In India, it flows for 916 km." },
-    { "id": "c06", "source": "s1", "page": "p. 23", "quote": "The Brahmaputra receives numerous tributaries in its 750 km long journey through the Assam valley. Its major left bank tributaries are the Burhi Dihing and Dhansari (South) whereas the important right bank tributaries are the Subansiri, Kameng, Manas and Sankosh. The Subansiri which has its origin in Tibet, is an antecedent river." },
-    { "id": "c07", "source": "s1", "page": "p. 23", "quote": "The Brahmaputra enters into Bangladesh near Dhubri and flows southward. In Bangladesh, the Tista joins it on its right bank from where the river is known as the Jamuna. It finally merges with the river Padma, which falls in the Bay of Bengal." },
-    { "id": "c08", "source": "s1", "page": "p. 23", "quote": "The Brahmaputra is well-known for floods, channel shifting and bank erosion. This is due to the fact that most of its tributaries are large, and bring large quantity of sediments owing to heavy rainfall in its catchment area." },
-    { "id": "c09", "source": "s2", "quote": "The Brahmaputra basin spreads over countries of Tibet (China), Bhutan, India and Bangladesh having a total area of 5,80,000 Sq.km. In India, it spreads over states of Arunachal Pradesh, Assam, West Bengal, Meghalaya, Nagaland and Sikkim" },
-    { "id": "c10", "source": "s2", "quote": "extends over an area of 1,94,413 Sq.km which is nearly 5.9 % of the total geographical area of the country. It is bounded by the Himalayas on the north, by the Patkari range of hills on the east running along the India-Myanmar border, by the Assam range of hills on the south and by the Himalayas and the ridge separating it from Ganga basin on the west." },
-    { "id": "c11", "source": "s3", "page": "p. 42", "quote": "Given that precipitation is relatively high in the catchment areas of the Ganga, the Brahmaputra and the Barak rivers, these rivers, although account for only about one-third of the total area in the country, have 60 per cent of the total surface water resources. Much of the annual water flow in south Indian rivers like the Godavari, the Krishna, and the Kaveri has been harnessed, but it is yet to be done in the Brahmaputra and the Ganga basins." },
-    { "id": "c12", "source": "s2", "quote": "Guwahati, Shillong and Siliguri are the important urban centres. The sub-basin is rich in petroleum and coal. Digboi in Assam was the only source of petroleum in India until about 1953-54." },
-    { "id": "c13", "source": "s2", "quote": "The Kameng (Jiabharali in Assam)" },
-    { "id": "c14", "source": "s2", "quote": "The river kameng flows for 55 km in south westerly direction and then reach Bhalukpong where it ends its hilly journey." },
-    { "id": "c15", "source": "s2", "quote": "The river enters into plains of Assam near Mathanguri and flows through Manas reserve forest. At Mathanguri, this river bifurcates into two branches, the eastern branch is known as Beki and western branch is known as Manas. The river Manas meets the river Brahmaputra near Jogighopa." },
-    { "id": "c16", "source": "s2", "quote": "The river Kopili is one of the important major tributaries of the Brahmaputra on its left bank. It originates in the Saipong Reserve Forest situated in south east of Meghalaya and passes through the borders of Meghalaya, North Cachar hills and karbi anglong and enters the plains in Nagaon district of Assam and finally joins the Brahmaputra at Kopilimukh." },
-    { "id": "c17", "source": "s4", "page": "p. 52", "quote": "India has a number of multi-purpose projects like the Bhakra Nangal, Damodar Valley corporation, the Kopili Hydel Project etc. producing hydroelectric power." },
-    { "id": "c18", "source": "s2", "quote": "In addition, six tributaries namely the Tista, the Sankosh, the Raidak-I, the Raidak-II, the Torsa and the Jaldhaka flowing through the northern West Bengal also join the main stream of Brahmaputra but, in the plains of Bangladesh. The North bank tributaries are flashy and have steep slopes, shallow braided channels, coarse sandy beds, carry a heavy silt charge. The South bank tributaries have flatter grades, deep meandering channels, fine alluvial soils and comparatively low silt charge." },
-    { "id": "c19", "source": "s2", "quote": "The Tista is the largest river of North Bengal. It rises in the Himalayas in North Sikkim. Running through narrow gorges for nearly 138 km, it debouches into the plains of the Jalpaiguri district at sevoke. It flows in a steady course upto Jalpaiguri town beyond which it records frequent changes. It joins the Brahmaputra near Rangpur town in Bangladesh after traversing a length of 309 km." },
-    { "id": "c20", "source": "s2", "quote": "The Torsa takes its birth in the Chumbi valley of Tibet where it is called Machu. Its upper reaches fall in the territory of Bhutan. It enters Indian territory near Phuentsholling after travelling about 70 km in China and 78 km in Bhutan. It then flows through the districts of jalpaiguri and Cooech Behar in West Bengal and joins Brahmaputra in Bangladesh." },
-    { "id": "c21", "source": "s2", "quote": "The Jaldhaka has its origin in Sikkim. It traverses a total distance of 186 km passing through Bhutan, Darjeeling, Jalpaiguri and Cooch Behar districts of West Bengal, before finally joining Brahmaputra near Kurigram district of Bangladesh." },
-    { "id": "c22", "source": "s5", "page": "p. 62", "quote": "Majuli (Assam), the largest riverine island in the world, is the best example of good paddy crops after the annual floods in Brahmaputra." },
-    { "id": "c23", "source": "s6", "page": "p. 11", "quote": "The Brahmaputra plains are known for their riverine islands and sand bars." },
-    { "id": "c24", "source": "s6", "page": "p. 12", "quote": "the Brahmaputra river flows from the northeast to the southwest direction before it takes an almost 90° southward turn at Dhubri before it enters into Bangladesh." },
-    { "id": "c25", "source": "s7", "quote": "Brahmaputra Board was established by the Govt. of India under the Brahmaputra Board Act, 1980 . The Board was set up with the objective of carrying out surveys and investigations and preparing a master plan for the control of flood and bank erosion and improvement of drainage of the Brahmaputra Valley." },
-    { "id": "c26", "source": "s7", "quote": "Apart from Brahmaputra Valley, the Board has jurisdiction over the adjacent Barak Valley also." },
-    { "id": "c27", "source": "s2", "quote": "Floods, erosion and drainage congestion are the main problems of the valley." },
-    { "id": "c28", "source": "s2", "quote": "Dhansiri, Champamati and Teesta barrage are three major projects in the sub-basins." },
-    { "id": "c29", "source": "s8", "page": "p. 77", "quote": "The Brahmaputra river between Sadiya and Dhubri (891 km)-N.W. No.2" },
-    { "id": "c30", "source": "s9", "page": "p. 81", "quote": "Sadiya-Dhubri stretch (891 km) Brahmaputra is navigable by steamers up to Dibrugarh (1,384 km) which is shared by India and Bangladesh" }
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 22",
+      "quote": "The Brahmaputra, one of the largest rivers of the world, has its origin in the Chemayungdung glacier of the Kailash range near the Mansarovar lake. From here, it traverses eastward longitudinally for a distance of nearly 1,200 km in a dry and flat region of southern Tibet, where it is known as the Tsangpo, which means ‘the purifier.’ The Rango Tsangpo is the major right bank tributary of this river in Tibet. It emerges as a turbulent and dynamic river after carving out a deep gorge in the Central"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "Himalayas near Namcha Barwa (7,755 m). The river emerges from the foothills under the name of Siang or Dihang. It enters India west of Sadiya town in Arunachal Pradesh. Flowing southwest, it receives its main left bank tributaries, viz., Dibang or Sikang and Lohit; thereafter, it is known as the Brahmaputra."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "The Siang is the principal constituent river of the Brahmaputra known as Yarlung Zangbo in China."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "The river then flows through Arunachal Pradesh in a south/ south easterly direction for about 230 km to reach Pasighat. Two other rivers viz. the Lohit and the Dibang join the Siang at about 30 km downstream of Pasighat to form the mighty Brahmaputra river."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "flows for about a total length of 2,900 km. In India, it flows for 916 km."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "The Brahmaputra receives numerous tributaries in its 750 km long journey through the Assam valley. Its major left bank tributaries are the Burhi Dihing and Dhansari (South) whereas the important right bank tributaries are the Subansiri, Kameng, Manas and Sankosh. The Subansiri which has its origin in Tibet, is an antecedent river."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "The Brahmaputra enters into Bangladesh near Dhubri and flows southward. In Bangladesh, the Tista joins it on its right bank from where the river is known as the Jamuna. It finally merges with the river Padma, which falls in the Bay of Bengal."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "The Brahmaputra is well-known for floods, channel shifting and bank erosion. This is due to the fact that most of its tributaries are large, and bring large quantity of sediments owing to heavy rainfall in its catchment area."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "The Brahmaputra basin spreads over countries of Tibet (China), Bhutan, India and Bangladesh having a total area of 5,80,000 Sq.km. In India, it spreads over states of Arunachal Pradesh, Assam, West Bengal, Meghalaya, Nagaland and Sikkim"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "extends over an area of 1,94,413 Sq.km which is nearly 5.9 % of the total geographical area of the country. It is bounded by the Himalayas on the north, by the Patkari range of hills on the east running along the India-Myanmar border, by the Assam range of hills on the south and by the Himalayas and the ridge separating it from Ganga basin on the west."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "page": "p. 42",
+      "quote": "Given that precipitation is relatively high in the catchment areas of the Ganga, the Brahmaputra and the Barak rivers, these rivers, although account for only about one-third of the total area in the country, have 60 per cent of the total surface water resources. Much of the annual water flow in south Indian rivers like the Godavari, the Krishna, and the Kaveri has been harnessed, but it is yet to be done in the Brahmaputra and the Ganga basins."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "Guwahati, Shillong and Siliguri are the important urban centres. The sub-basin is rich in petroleum and coal. Digboi in Assam was the only source of petroleum in India until about 1953-54."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "The Kameng (Jiabharali in Assam)"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "The river kameng flows for 55 km in south westerly direction and then reach Bhalukpong where it ends its hilly journey."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "The river enters into plains of Assam near Mathanguri and flows through Manas reserve forest. At Mathanguri, this river bifurcates into two branches, the eastern branch is known as Beki and western branch is known as Manas. The river Manas meets the river Brahmaputra near Jogighopa."
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "The river Kopili is one of the important major tributaries of the Brahmaputra on its left bank. It originates in the Saipong Reserve Forest situated in south east of Meghalaya and passes through the borders of Meghalaya, North Cachar hills and karbi anglong and enters the plains in Nagaon district of Assam and finally joins the Brahmaputra at Kopilimukh."
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "page": "p. 52",
+      "quote": "India has a number of multi-purpose projects like the Bhakra Nangal, Damodar Valley corporation, the Kopili Hydel Project etc. producing hydroelectric power."
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "In addition, six tributaries namely the Tista, the Sankosh, the Raidak-I, the Raidak-II, the Torsa and the Jaldhaka flowing through the northern West Bengal also join the main stream of Brahmaputra but, in the plains of Bangladesh. The North bank tributaries are flashy and have steep slopes, shallow braided channels, coarse sandy beds, carry a heavy silt charge. The South bank tributaries have flatter grades, deep meandering channels, fine alluvial soils and comparatively low silt charge."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "The Tista is the largest river of North Bengal. It rises in the Himalayas in North Sikkim. Running through narrow gorges for nearly 138 km, it debouches into the plains of the Jalpaiguri district at sevoke. It flows in a steady course upto Jalpaiguri town beyond which it records frequent changes. It joins the Brahmaputra near Rangpur town in Bangladesh after traversing a length of 309 km."
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "The Torsa takes its birth in the Chumbi valley of Tibet where it is called Machu. Its upper reaches fall in the territory of Bhutan. It enters Indian territory near Phuentsholling after travelling about 70 km in China and 78 km in Bhutan. It then flows through the districts of jalpaiguri and Cooech Behar in West Bengal and joins Brahmaputra in Bangladesh."
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "The Jaldhaka has its origin in Sikkim. It traverses a total distance of 186 km passing through Bhutan, Darjeeling, Jalpaiguri and Cooch Behar districts of West Bengal, before finally joining Brahmaputra near Kurigram district of Bangladesh."
+    },
+    {
+      "id": "c22",
+      "source": "s5",
+      "page": "p. 62",
+      "quote": "Majuli (Assam), the largest riverine island in the world, is the best example of good paddy crops after the annual floods in Brahmaputra."
+    },
+    {
+      "id": "c23",
+      "source": "s6",
+      "page": "p. 11",
+      "quote": "The Brahmaputra plains are known for their riverine islands and sand bars."
+    },
+    {
+      "id": "c24",
+      "source": "s6",
+      "page": "p. 12",
+      "quote": "the Brahmaputra river flows from the northeast to the southwest direction before it takes an almost 90° southward turn at Dhubri before it enters into Bangladesh."
+    },
+    {
+      "id": "c25",
+      "source": "s7",
+      "quote": "Brahmaputra Board was established by the Govt. of India under the Brahmaputra Board Act, 1980 . The Board was set up with the objective of carrying out surveys and investigations and preparing a master plan for the control of flood and bank erosion and improvement of drainage of the Brahmaputra Valley."
+    },
+    {
+      "id": "c26",
+      "source": "s7",
+      "quote": "Apart from Brahmaputra Valley, the Board has jurisdiction over the adjacent Barak Valley also."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "Floods, erosion and drainage congestion are the main problems of the valley."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "Dhansiri, Champamati and Teesta barrage are three major projects in the sub-basins."
+    },
+    {
+      "id": "c29",
+      "source": "s8",
+      "page": "p. 77",
+      "quote": "The Brahmaputra river between Sadiya and Dhubri (891 km)-N.W. No.2"
+    },
+    {
+      "id": "c30",
+      "source": "s9",
+      "page": "p. 81",
+      "quote": "Sadiya-Dhubri stretch (891 km) Brahmaputra is navigable by steamers up to Dibrugarh (1,384 km) which is shared by India and Bangladesh"
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "India-WRIS Wiki: Brahmaputra Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=brahmaputra", "accessed_at": "2026-12-22" },
-    { "id": "s3", "title": "India: People and Economy (Class XII), Chapter 4: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s5", "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s6", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s7", "title": "India-WRIS Wiki: River Basins", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins", "accessed_at": "2026-12-22" },
-    { "id": "s8", "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s9", "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf", "accessed_at": "2026-12-22" }
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India-WRIS Wiki: Brahmaputra Basin",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=brahmaputra",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: People and Economy (Class XII), Chapter 4: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India-WRIS Wiki: River Basins",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's Konggyu Tsho origin variant, WRIS listing the Lohit and Dibang as right-bank tributaries (NCERT: left bank), and hydropower/storage figures." },
-  "bengali_review": { "status": "PENDING" }
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's Konggyu Tsho origin variant, WRIS listing the Lohit and Dibang as right-bank tributaries (NCERT: left bank), and hydropower/storage figures. 2026-12-23 WBCS level audit: levels reset (the six North Bengal tributaries Tista, Sankosh, Raidak, Torsa, Jaldhaka level 2; basin figures level 3). WBCS asked and not added (no official quote): Sankosh as the West Bengal-Assam boundary river."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
 }

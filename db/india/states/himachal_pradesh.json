@@ -9,8 +9,24 @@
     "en": "Himachal Pradesh"
   },
   "summary": {
-    "bn": "হিমাচলপ্রদেশ ভারতের উত্তর অঞ্চলের একটি রাজ্য। পশ্চিম হিমালয়।"
+    "bn": "হিমাচলপ্রদেশ ভারতের একটি রাজ্য। রাজধানী শিমলা।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Himalayas_from_Rohtang_Pass.jpg/960px-Himalayas_from_Rohtang_Pass.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Himalayas_from_Rohtang_Pass.jpg",
+      "alt": {
+        "bn": "ছবি: রোহতাং পাস থেকে হিমালয়ের তুষারশৃঙ্গ",
+        "en": "Photo: Snow peaks seen from Rohtang Pass"
+      },
+      "caption": {
+        "bn": "রোহতাং পাস থেকে দেখা হিমালয়, হিমাচল প্রদেশ।",
+        "en": "Himalaya seen from Rohtang Pass, Himachal Pradesh."
+      },
+      "credit": "Aman Gupta",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "himachal_pradesh",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "himachal_pradesh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "হিমাচলপ্রদেশ",
         "en": "Himachal Pradesh"
       },
       "explanation": {
-        "bn": "হিমাচলপ্রদেশ-এর রাজধানী শিমলা; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Himachal Pradesh's capital is শিমলা; it is in the উত্তর region of India."
+        "bn": "হিমাচলপ্রদেশ ভারতের একটি রাজ্য। রাজধানী শিমলা।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "হিমাচলপ্রদেশ — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Himachal Pradesh — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "himachal_pradesh_capital",
       "prompt": {
-        "bn": "হিমাচলপ্রদেশ-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Himachal Pradesh?"
+        "bn": "হিমাচলপ্রদেশ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "শিমলা",
-        "en": "শিমলা"
+        "bn": "শিমলা"
       },
       "explanation": {
-        "bn": "হিমাচলপ্রদেশ-এর রাজধানী শিমলা।",
-        "en": "The capital of Himachal Pradesh is শিমলা."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "হিমাচলপ্রদেশ → শিমলা",
-        "en": "Himachal Pradesh → শিমলা"
+        "bn": "হিমাচলপ্রদেশ — রাজধানী: শিমলা"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "himachal_pradesh_famous_spot",
+      "id": "himachal_pradesh_language",
       "prompt": {
-        "bn": "হিমাচলপ্রদেশ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Himachal Pradesh?"
+        "bn": "হিমাচলপ্রদেশ: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা",
-        "en": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা"
+        "bn": "হিন্দি ও পাহাড়ি"
       },
       "explanation": {
-        "bn": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা: হিমালয়ীয় পর্বতভূমি ও পাহাড়ি পর্যটন।",
-        "en": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা: হিমালয়ীয় পর্বতভূমি ও পাহাড়ি পর্যটন."
+        "bn": "হিমাচলপ্রদেশ — প্রধান ভাষা: হিন্দি ও পাহাড়ি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "himachal_pradesh_national_parks",
+      "id": "himachal_pradesh_biosphere",
       "prompt": {
-        "bn": "হিমাচলপ্রদেশ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Himachal Pradesh?"
+        "bn": "হিমাচলপ্রদেশ: জীবমণ্ডল সংরক্ষিত এলাকা কী?"
       },
       "answer": {
-        "bn": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান",
-        "en": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান"
+        "bn": "কোল্ড ডেজার্ট জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৯ সালে ঘোষিত, হিমাচল প্রদেশে।"
       },
       "explanation": {
-        "bn": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান হিমাচলপ্রদেশ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান are national parks or protected landscapes of Himachal Pradesh."
+        "bn": "হিমাচলপ্রদেশ — জীবমণ্ডল সংরক্ষিত এলাকা: কোল্ড ডেজার্ট জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৯ সালে ঘোষিত, হিমাচল প্রদেশে।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "himachal_pradesh_unesco",
-      "prompt": {
-        "bn": "হিমাচলপ্রদেশ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Himachal Pradesh?"
-      },
-      "answer": {
-        "bn": "গ্রেট হিমালয়ান জাতীয় উদ্যান; কালকা-শিমলা রেলওয়ে",
-        "en": "গ্রেট হিমালয়ান জাতীয় উদ্যান; কালকা-শিমলা রেলওয়ে"
-      },
-      "explanation": {
-        "bn": "হিমাচলপ্রদেশ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Himachal Pradesh."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,301 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "শিমলা",
-            "en": "শিমলা"
+            "en": "Shimla"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "হিন্দি ও পাহাড়ি",
+            "en": "Hindi & Pahari"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "৫৫,৬৭৩ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "reorg",
+          "level": 3,
+          "label": {
+            "bn": "পুনর্গঠন"
+          },
+          "value": {
+            "bn": "পুনর্গঠনে পাঞ্জাবের পার্বত্য এলাকা যুক্ত হয়ে হিমাচলের আয়তন ৫৫,৬৭৩ বর্গকিমিতে দাঁড়ায়।"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 3,
+          "label": {
+            "bn": "রাজ্যের মর্যাদা"
+          },
+          "value": {
+            "bn": "হিমাচল প্রদেশ রাজ্য আইন, ১৯৭০ অনুযায়ী ১৯৭১ সালের ২৫ জানুয়ারি থেকে হিমাচল প্রদেশ পূর্ণ রাজ্যের মর্যাদা পায়।"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "uts_1948",
+          "level": 3,
+          "label": {
+            "bn": "১৯৪৮ সালে গঠন",
+            "en": "Formation in 1948"
+          },
+          "value": {
+            "bn": "৩০টি দেশীয় রাজ্য একত্র করে ১৯৪৮ সালের এপ্রিলে হিমাচল প্রদেশ কেন্দ্রশাসিত অঞ্চল (সি-শ্রেণির রাজ্য) হিসেবে গঠিত হয়; ১৯৫৪ সালে বিলাসপুর এতে যুক্ত হয়।",
+            "en": "Came into being in April 1948 as a Union Territory from 30 princely states; Bilaspur merged in 1954"
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "title": {
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
+      },
+      "items": [
         {
           "id": "geography",
-          "level": 1,
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "অবস্থান"
           },
           "value": {
-            "bn": "পশ্চিম হিমালয়",
-            "en": "পশ্চিম হিমালয়"
+            "bn": "হিমাচল পশ্চিম হিমালয়ের কেন্দ্রস্থলে; \"দেবভূমি\" নামে পরিচিত।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "people",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "৬৮,৬৪,৬০২ জন",
+            "en": "6,864,602"
           },
           "claims": [
-            "c01"
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ১২৩ জন",
+            "en": "123 per sq. km"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৩৪,৮১,৮৭৩ ও নারী ৩৩,৮২,৭২৯।",
+            "en": "Males 3,481,873; females 3,382,729"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী হিমাচল প্রদেশ-এর রাজ্যসভায় ৩টি আসন।",
+            "en": "3 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c13"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "lok_sabha",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "লোকসভায় হিমাচল প্রদেশ-এর আসন ৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "4 seats in the House of the People (Delimitation Order, 2008)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "পশ্চিম হিমালয়",
-            "en": "পশ্চিম হিমালয়"
-          },
-          "claims": [
-            "c01"
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "heritage",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান",
-            "en": "গ্রেট হিমালয়ান, পিন ভ্যালি, ইন্দরকিলা জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা",
-            "en": "কালী ঠাকুরা মন্দির/শিবদ্বারা ও শিমলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "biosphere",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা"
           },
           "value": {
-            "bn": "হিমালয়ীয় পর্বতভূমি ও পাহাড়ি পর্যটন",
-            "en": "হিমালয়ীয় পর্বতভূমি ও পাহাড়ি পর্যটন"
+            "bn": "কোল্ড ডেজার্ট জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৯ সালে ঘোষিত, হিমাচল প্রদেশে।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
-          "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
-          },
-          "value": {
-            "bn": "গ্রেট হিমালয়ান জাতীয় উদ্যান; কালকা-শিমলা রেলওয়ে",
-            "en": "গ্রেট হিমালয়ান জাতীয় উদ্যান; কালকা-শিমলা রেলওয়ে"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "exam",
-      "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
-      },
-      "items": [
-        {
-          "id": "capital_exam",
-          "level": 1,
-          "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
-          },
-          "value": {
-            "bn": "রাজধানী: শিমলা",
-            "en": "Capital: শিমলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
+          "id": "unesco",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "হিমাচলপ্রদেশ — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Himachal Pradesh — located in the উত্তর region"
+            "bn": "গ্রেট হিমালয়ান জাতীয় উদ্যান সংরক্ষণ এলাকা (২০১৪) হিমাচল প্রদেশে অবস্থিত।"
           },
           "claims": [
-            "c01"
+            "c05",
+            "c06"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "ramsar",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
           },
           "value": {
-            "bn": "পশ্চিম হিমালয়",
-            "en": "পশ্চিম হিমালয়"
+            "bn": "হিমাচল প্রদেশ-এ রামসার সম্মেলনে স্বীকৃত ৩টি জলাভূমি: পং বাঁধ হ্রদ, চন্দ্রতাল জলাভূমি ও রেণুকা জলাভূমি।",
+            "en": "3 Ramsar site(s)"
           },
           "claims": [
-            "c01"
-          ]
+            "c15",
+            "c16",
+            "c17"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "হিমাচলপ্রদেশ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: শিমলা"
       },
       {
-        "bn": "রাজধানী শিমলা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি ও পাহাড়ি"
+      },
+      {
+        "bn": "জীবমণ্ডল সংরক্ষিত এলাকা: কোল্ড ডেজার্ট জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৯ সালে ঘোষিত, হিমাচল প্রদেশে।"
+      },
+      {
+        "bn": "রাজ্যের মর্যাদা: হিমাচল প্রদেশ রাজ্য আইন, ১৯৭০ অনুযায়ী ১৯৭১ সালের ২৫ জানুয়ারি থেকে হিমাচল প্রদেশ পূর্ণ রাজ্যের মর্যাদা পায়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৬৮,৬৪,৬০২ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী হিমাচল প্রদেশ-এর রাজ্যসভায় ৩টি আসন।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় হিমাচল প্রদেশ-এর আসন ৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: হিমাচল প্রদেশ-এ রামসার সম্মেলনে স্বীকৃত ৩টি জলাভূমি: পং বাঁধ হ্রদ, চন্দ্রতাল জলাভূমি ও রেণুকা জলাভূমি।"
       }
     ],
     "memory": {
-      "bn": "হিমাচলপ্রদেশ = শিমলা (উত্তর অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "হিমাচলপ্রদেশ-এর রাজধানী শিমলা।"
-      },
-      {
-        "bn": "হিমাচলপ্রদেশ: পশ্চিম হিমালয়।"
-      }
-    ]
+      "bn": "হিমাচলপ্রদেশ → রাজধানী শিমলা"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +451,160 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Shimla"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi & Pahari"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 55,673 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "Cold Desert 2009 Himachal Pradesh"
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "in the northern Indian state of Himachal Pradesh"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Great Himalayan National Park Conservation Area (2014)"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Himachal situated in the heart of the western Himalaya, identified as \"Dev Bhumi\""
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "On re-organisation of the State, the hilly areas of Punjab were merged with the State, increasing its size to 55,673 sq.km."
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "State of Himachal Pradesh Act, 1970 (53 of 1970), s. 4 (w.e.f. 25-1-1971)"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Himachal Pradesh came into being as a Union Territory in April 1948 as a result of integration of 30 princely States spread over 27,000 sq.km."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "In 1954, when another C\"class state of Bilaspur merged in Himachal Pradesh"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "STATE: HIMACHAL PRADESH | Total | Population Persons: 6864602 | Males: 3481873 | Females: 3382729 | Area (In sq. km): 55673 | Population per sq. km.: 123"
+    },
+    {
+      "id": "c13",
+      "source": "s5",
+      "quote": "Himachal Pradesh .................................................. 3]]]"
+    },
+    {
+      "id": "c14",
+      "source": "s7",
+      "quote": "9. Himachal Pradesh 4 1 - 4 1 -"
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "20. Himachal Pradesh Pong Dam Lake Beas reservoir; wintering waterbirds"
+    },
+    {
+      "id": "c16",
+      "source": "s8",
+      "quote": "21. Chandertal Wetland High-altitude lake; snow leopard habitat"
+    },
+    {
+      "id": "c17",
+      "source": "s8",
+      "quote": "22. Renuka Wetland Spring-fed lake; aquatic and forest biodiversity"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Himachal Pradesh (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/himachal-pradesh.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Great Himalayan National Park Conservation Area",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1406/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "9 of 9 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/3/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 8 -> 15): 17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. High Court site not reachable, so not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

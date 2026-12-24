@@ -9,6 +9,36 @@
     "bn": "শক্তিসম্পদের শ্রেণিবিভাগ (প্রচলিত ও অপ্রচলিত), জলবিদ্যুৎ ও তাপবিদ্যুৎ, বহুমুখী প্রকল্প, ভারতের শক্তির ঝুড়ি ও আমদানি-নির্ভরতা (সালসহ), এবং শক্তি সংরক্ষণের উপায়।",
     "en": "How energy resources are classified, hydel and thermal power, multi-purpose projects, India's dated energy mix and import dependence, and energy conservation."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Neyveli_mines.jpg/960px-Neyveli_mines.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli_mines.jpg",
+      "alt": {
+        "bn": "ছবি: নেইভেলির উন্মুক্ত লিগনাইট খনি",
+        "en": "Photo: the open-pit lignite mine at Neyveli"
+      },
+      "caption": {
+        "bn": "নেইভেলি লিগনাইট খনি, তামিলনাড়ু।",
+        "en": "Neyveli lignite mine, Tamil Nadu."
+      },
+      "credit": "Shanmathi Moorthi",
+      "license": "CC0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/ONGC_Oil_Platform.jpg/960px-ONGC_Oil_Platform.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ONGC_Oil_Platform.jpg",
+      "alt": {
+        "bn": "ছবি: সমুদ্রে ওএনজিসির তেল উত্তোলন প্ল্যাটফর্ম",
+        "en": "Photo: an ONGC offshore oil platform"
+      },
+      "caption": {
+        "bn": "ওএনজিসির সমুদ্রের তেল উত্তোলন প্ল্যাটফর্ম।",
+        "en": "An ONGC offshore oil platform."
+      },
+      "credit": "Nandu Chitnis",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": ["energy", "conventional", "non_conventional", "electricity", "hydel", "thermal", "conservation"],
   "groups": [
     {
@@ -142,7 +172,7 @@
       },
       "items": [
         {
-          "id": "basket", "level": 2,
+          "id": "basket", "level": 3,
           "label": { "bn": "প্রাথমিক শক্তির ঝুড়ি, ২০২৫", "en": "Primary energy basket, 2025" },
           "value": { "bn": "কয়লা ৫৯.০১%, তেল ২৭.৮৬%, প্রাকৃতিক গ্যাস ৬.১৩%, পুনর্নবীকরণযোগ্য ৩.৮৬%, জলবিদ্যুৎ ১.৬৪%, পারমাণবিক ১.৫০%", "en": "Coal 59.01%, oil 27.86%, gas 6.13%, renewables 3.86%, hydro 1.64%, nuclear 1.50%" },
           "claims": ["c14"],
@@ -163,7 +193,7 @@
           "as_of": "FY2025-26", "figure_status": "provisional", "review_by": "2027-12-31"
         },
         {
-          "id": "non_fossil", "level": 2,
+          "id": "non_fossil", "level": 3,
           "label": { "bn": "অ-জীবাশ্ম উৎসের বিদ্যুৎ-ক্ষমতা", "en": "Non-fossil power capacity" },
           "value": { "bn": "জুলাই ২০২৫-এ বিদ্যুৎ উৎপাদন ক্ষমতার ৫১%-এর বেশি অ-জীবাশ্ম উৎস থেকে", "en": "Over 51% of generation capacity was non-fossil in July 2025" },
           "claims": ["c17"],
@@ -281,6 +311,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (2 level changes; L1/L2/L3 10/12/2 -> 10/10/4); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

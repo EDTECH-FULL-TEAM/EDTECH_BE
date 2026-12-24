@@ -12,6 +12,22 @@
     "bn": "ভারতের প্রথম আন্তঃগ্রহ অভিযান: ৫ নভেম্বর ২০১৩ PSLV-C25-এ উৎক্ষেপণ, ২৪ সেপ্টেম্বর ২০১৪ মঙ্গলের কক্ষপথে; প্রথম চেষ্টাতেই সাফল্য, খরচ ৪৫০ কোটি টাকা; ৬ মাসের নকশা, কাজ করেছে প্রায় ৮ বছর।",
     "en": "India's first interplanetary mission: launched by PSLV-C25 on 5 November 2013, entered Mars orbit on 24 September 2014; succeeded at the first attempt for Rs 450 crore; designed for 6 months, it lasted about 8 years."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mars_Orbiter_Mission_in_cleanroom_(1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_in_cleanroom_(1).jpg",
+      "alt": {
+        "bn": "ছবি: ক্লিনরুমে মার্স অরবিটার মিশনের মহাকাশযান",
+        "en": "Photo: Mars Orbiter Mission spacecraft in a cleanroom"
+      },
+      "caption": {
+        "bn": "ক্লিনরুমে মার্স অরবিটার মিশনের মহাকাশযান।",
+        "en": "Mars Orbiter Mission spacecraft in a cleanroom."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "mars",
     "interplanetary",
@@ -73,7 +89,7 @@
         },
         {
           "id": "launch_vehicle",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "উৎক্ষেপণ যান",
             "en": "Launch vehicle"
@@ -89,7 +105,7 @@
         },
         {
           "id": "launch_pad",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উৎক্ষেপণ মঞ্চ",
             "en": "Launch pad"
@@ -104,7 +120,7 @@
         },
         {
           "id": "mars_orbit_date",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মঙ্গলের কক্ষপথে প্রবেশ",
             "en": "Entered Mars orbit"
@@ -120,7 +136,7 @@
         },
         {
           "id": "fourth_agency",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বিশ্বে ইসরোর স্থান",
             "en": "ISRO's place in the world"
@@ -135,7 +151,7 @@
         },
         {
           "id": "first_attempt",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "প্রথম চেষ্টাতেই সাফল্য ও খরচ",
             "en": "First-attempt success and cost"
@@ -468,7 +484,7 @@
         },
         {
           "id": "design_vs_actual",
-          "level": 1,
+          "level": 3,
           "label": {
             "bn": "নকশার আয়ু বনাম আসল আয়ু",
             "en": "Design life vs actual life"
@@ -483,7 +499,7 @@
         },
         {
           "id": "end",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "অভিযানের সমাপ্তি",
             "en": "End of the mission"
@@ -784,7 +800,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: launch date '11-05-2013' on SpacecraftMissions page (month/day swapped; 5 Nov 2013 used from mission pages); current officials; undated records."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: launch date '11-05-2013' on SpacecraftMissions page (month/day swapped; 5 Nov 2013 used from mission pages); current officials; undated records. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

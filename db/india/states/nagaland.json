@@ -9,8 +9,24 @@
     "en": "Nagaland"
   },
   "summary": {
-    "bn": "নাগাল্যান্ড ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। নাগা পাহাড়।"
+    "bn": "নাগাল্যান্ড ভারতের একটি রাজ্য। রাজধানী কোহিমা।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Kohima_War_Cemetery_(2024).jpg/960px-Kohima_War_Cemetery_(2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kohima_War_Cemetery_(2024).jpg",
+      "alt": {
+        "bn": "ছবি: কোহিমা যুদ্ধ সমাধিক্ষেত্র",
+        "en": "Photo: Kohima War Cemetery"
+      },
+      "caption": {
+        "bn": "কোহিমা যুদ্ধ সমাধিক্ষেত্র, নাগাল্যান্ড।",
+        "en": "Kohima War Cemetery, Nagaland."
+      },
+      "credit": "Ly.n0m",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "nagaland",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "nagaland_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "নাগাল্যান্ড",
         "en": "Nagaland"
       },
       "explanation": {
-        "bn": "নাগাল্যান্ড-এর রাজধানী কোহিমা; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Nagaland's capital is কোহিমা; it is in the উত্তর-পূর্ব region of India."
+        "bn": "নাগাল্যান্ড ভারতের একটি রাজ্য। রাজধানী কোহিমা।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "নাগাল্যান্ড — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Nagaland — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "nagaland_capital",
       "prompt": {
-        "bn": "নাগাল্যান্ড-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Nagaland?"
+        "bn": "নাগাল্যান্ড: রাজধানী কী?"
       },
       "answer": {
-        "bn": "কোহিমা",
-        "en": "কোহিমা"
+        "bn": "কোহিমা"
       },
       "explanation": {
-        "bn": "নাগাল্যান্ড-এর রাজধানী কোহিমা।",
-        "en": "The capital of Nagaland is কোহিমা."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "নাগাল্যান্ড → কোহিমা",
-        "en": "Nagaland → কোহিমা"
+        "bn": "নাগাল্যান্ড — রাজধানী: কোহিমা"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "nagaland_famous_spot",
+      "id": "nagaland_area",
       "prompt": {
-        "bn": "নাগাল্যান্ড-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Nagaland?"
+        "bn": "নাগাল্যান্ড: আয়তন কী?"
       },
       "answer": {
-        "bn": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী",
-        "en": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী"
+        "bn": "১৬,৫৭৯ বর্গকিমি"
       },
       "explanation": {
-        "bn": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী: দ্বিতীয় বিশ্বযুদ্ধ স্মৃতিস্তম্ভ ও নাগা ঐতিহ্য।",
-        "en": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী: দ্বিতীয় বিশ্বযুদ্ধ স্মৃতিস্তম্ভ ও নাগা ঐতিহ্য."
+        "bn": "নাগাল্যান্ড — আয়তন: ১৬,৫৭৯ বর্গকিমি"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "nagaland_national_parks",
+      "id": "nagaland_borders",
       "prompt": {
-        "bn": "নাগাল্যান্ড-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Nagaland?"
+        "bn": "নাগাল্যান্ড: সীমানা কী?"
       },
       "answer": {
-        "bn": "ইন্টাংকি জাতীয় উদ্যান",
-        "en": "ইন্টাংকি জাতীয় উদ্যান"
+        "bn": "পূর্বে মায়ানমার, উত্তরে অরুণাচল প্রদেশ, পশ্চিমে আসাম ও দক্ষিণে মণিপুর।"
       },
       "explanation": {
-        "bn": "ইন্টাংকি জাতীয় উদ্যান নাগাল্যান্ড-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "ইন্টাংকি জাতীয় উদ্যান are national parks or protected landscapes of Nagaland."
+        "bn": "নাগাল্যান্ড — সীমানা: পূর্বে মায়ানমার, উত্তরে অরুণাচল প্রদেশ, পশ্চিমে আসাম ও দক্ষিণে মণিপুর।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "nagaland_unesco",
-      "prompt": {
-        "bn": "নাগাল্যান্ড-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Nagaland?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "নাগাল্যান্ড-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Nagaland."
-      },
-      "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,310 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "কোহিমা",
-            "en": "কোহিমা"
+            "en": "Kohima"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "১৬,৫৭৯ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "statehood",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "রাজ্য গঠন"
           },
           "value": {
-            "bn": "নাগা পাহাড়",
-            "en": "নাগা পাহাড়"
+            "bn": "নাগাল্যান্ড ভারতীয় ইউনিয়নের ১৬তম রাজ্য; ১৯৬৩ সালের ১ ডিসেম্বর প্রতিষ্ঠিত।"
           },
           "claims": [
-            "c01"
+            "c11"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান ভাষা"
+          },
+          "value": {
+            "bn": "ইংরেজি, হিন্দি ও ১৬টি উপজাতীয় ভাষা (উপভাষা)।"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "naga_hills",
+          "level": 3,
+          "label": {
+            "bn": "আগের প্রশাসনিক নাম"
+          },
+          "value": {
+            "bn": "স্বাধীনতার পর এলাকাটি ১৯৫৭ সালে আসামের রাজ্যপালের অধীনে কেন্দ্রীয়ভাবে শাসিত অঞ্চল হয়; এর নাম ছিল নাগা হিলস তুয়েনসাং এরিয়া।"
+          },
+          "claims": [
+            "c13",
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পূর্বে মায়ানমার, উত্তরে অরুণাচল প্রদেশ, পশ্চিমে আসাম ও দক্ষিণে মণিপুর।"
           },
           "claims": [
-            "c01"
+            "c03"
           ]
         },
         {
-          "id": "state_region_detail",
-          "level": 2,
+          "id": "saramati",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "সর্বোচ্চ শৃঙ্গ"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "নাগাল্যান্ডের সর্বোচ্চ শৃঙ্গ সারামাতি (৩,৮৪০ মিটার); এর পর্বতশ্রেণি নাগাল্যান্ড ও মায়ানমারের মধ্যে প্রাকৃতিক প্রাচীর।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "নাগা পাহাড়",
-            "en": "নাগা পাহাড়"
-          },
-          "claims": [
-            "c01"
+            "c04"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "ইন্টাংকি জাতীয় উদ্যান",
-            "en": "ইন্টাংকি জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী",
-            "en": "কোহিমা যুদ্ধ স্মৃতিস্থল ও দিবাচা রাজধানী"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "দ্বিতীয় বিশ্বযুদ্ধ স্মৃতিস্তম্ভ ও নাগা ঐতিহ্য",
-            "en": "দ্বিতীয় বিশ্বযুদ্ধ স্মৃতিস্তম্ভ ও নাগা ঐতিহ্য"
+            "bn": "১৯,৭৮,৫০২ জন (পুরুষ ১০,২৪,৬৪৯, নারী ৯,৫৩,৮৫৩)"
           },
           "claims": [
-            "c01"
-          ]
+            "c09"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ১১৯.৩ জন (আয়তন ১৬,৫৭৯ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c10"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "naga_languages",
+          "level": 3,
+          "label": {
+            "bn": "নাগা ভাষা"
+          },
+          "value": {
+            "bn": "নাগাদের ভাষা উপজাতিভেদে এমনকি গ্রামভেদেও আলাদা; সবই তিব্বতি-বর্মি ভাষাগোষ্ঠীর।"
+          },
+          "claims": [
+            "c15"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "polity",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "রাজধানী: কোহিমা",
-            "en": "Capital: কোহিমা"
+            "bn": "১টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
+            "c16"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "নাগাল্যান্ড গুয়াহাটি হাইকোর্টের অধীন (আসাম, নাগাল্যান্ড, মিজোরাম ও অরুণাচল প্রদেশের হাইকোর্ট); প্রধান আসন গুয়াহাটি।"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": {
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
+      },
+      "items": [
+        {
+          "id": "jhum",
+          "level": 3,
+          "label": {
+            "bn": "ঝুম ও ধাপ-চাষ"
+          },
+          "value": {
+            "bn": "ঝুম ও ধাপ-চাষের আওতায় প্রায় ১,০১,৪০০ হেক্টর জমি।"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "tribes",
+          "level": 3,
+          "label": {
+            "bn": "প্রধান উপজাতি"
+          },
+          "value": {
+            "bn": "আঙ্গামি, আও, চাখেসাং, চাং, খিয়ামনিয়ুঙ্গান, কুকি, কোনিয়াক, লোথা, ফোম, পোচুরি, রেংমা, সাংতাম, সুমি, ইমচুংরু ও জেলিয়াং স্বীকৃত প্রধান উপজাতি।"
+          },
+          "claims": [
+            "c05"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "hornbill",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "হর্নবিল উৎসব"
           },
           "value": {
-            "bn": "নাগাল্যান্ড — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Nagaland — located in the উত্তর-পূর্ব region"
+            "bn": "ডিসেম্বরের প্রথম সপ্তাহে হর্নবিল উৎসব হয়, যেখানে নাগাল্যান্ডের সব উপজাতি একত্র হয়।"
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "festivals",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "অন্যান্য উৎসব"
           },
           "value": {
-            "bn": "নাগা পাহাড়",
-            "en": "নাগা পাহাড়"
+            "bn": "সেক্রেনি, মোয়াৎসু, তোখু ইমং ও তুলুনি গুরুত্বপূর্ণ উৎসব।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "নাগাল্যান্ড-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: কোহিমা"
       },
       {
-        "bn": "রাজধানী কোহিমা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "সীমানা: পূর্বে মায়ানমার, উত্তরে অরুণাচল প্রদেশ, পশ্চিমে আসাম ও দক্ষিণে মণিপুর।"
+      },
+      {
+        "bn": "হর্নবিল উৎসব: ডিসেম্বরের প্রথম সপ্তাহে হর্নবিল উৎসব হয়, যেখানে নাগাল্যান্ডের সব উপজাতি একত্র হয়।"
+      },
+      {
+        "bn": "লোকসভা ১, রাজ্যসভা ১"
+      },
+      {
+        "bn": "গঠন: ১ ডিসেম্বর ১৯৬৩ (১৬তম রাজ্য)"
       }
     ],
     "memory": {
-      "bn": "নাগাল্যান্ড = কোহিমা (উত্তর-পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "নাগাল্যান্ড-এর রাজধানী কোহিমা।"
-      },
-      {
-        "bn": "নাগাল্যান্ড: নাগা পাহাড়।"
-      }
-    ]
+      "bn": "নাগাল্যান্ড → রাজধানী কোহিমা"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +460,154 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Kohima"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Area 16,579 sq. km"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "It is bounded by Myanmar on the East, Arunachal Pradesh on the North, Assam on the West, and Manipur on the South."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Mount Saramati is the highest peak in Nagaland with a height of 3,840 metres, and its range forms a natural barrier between Nagaland and Myanmar."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The major-recognised tribes of Nagaland are Angami, Ao, Chakhesang, Chang, Khiamniungan, Kuki, Konyak, Lotha, Phom, Pochury, Rengma, Sangtam, Sumi, Yimchungru and Zeliang."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The HORNBILL festival conceived by the Tourism Department and held in the first week of December"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Some of the important festivals are Sekrenyi, Moatsu, Tokhu Emong and Tuluni."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Area under jhum and terraced cultivation is about 1,01,400 hectare"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "STATE: NAGALAND | Total | Population Persons: 1978502 | Males: 1024649 | Females: 953853"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Area (In sq. km): 16579 | Population per sq. km.: 119.3378370227396"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Nagaland, the 16 th state of the Indian Union, was established on 1 December 1963."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Principal Languages English, Hindi and 16 tribal dialects"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "After independence, this territory was made a centrally administered area in 1957 administered by the Governor of Assam."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "It was known as the Naga Hills Tuensang Area."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "The Naga languages differ from tribe to tribe, and sometimes even from one village to another."
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "quote": "18. Nagaland 1 - - 1 - -"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "Nagaland ................................................................\n1]]"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "High Court of Assam, Nagaland, Mizoram and Arunachal Pradesh"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "having the Principal Seat at Guwahati"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Nagaland (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/nagaland.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s3",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "The Gauhati High Court: Home",
+      "publisher": "Gauhati High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.ghconline.gov.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "High Court of Tripura: History (Tripura, Meghalaya, Manipur and the common Gauhati High Court)",
+      "publisher": "High Court of Tripura",
+      "publisher_type": "OFFICIAL",
+      "url": "https://thc.nic.in/history.html",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "8 of 8 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/3/4); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 17; 19 of 19 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Know India gives Nagaland longitude as \"98 and 96 degree East\", which looks wrong, so coordinates are left out. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

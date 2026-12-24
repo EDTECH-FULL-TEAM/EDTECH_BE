@@ -1,0 +1,361 @@
+{
+  "id": "maurya_empire",
+  "section": "history",
+  "kind": "period",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "মৌর্য সাম্রাজ্য",
+    "en": "Maurya Empire"
+  },
+  "summary": {
+    "bn": "চন্দ্রগুপ্ত (আনু. ৩২২ খ্রিস্টপূর্ব), বিন্দুসার ও অশোকের রাজত্বকাল, কলিঙ্গ যুদ্ধ, অশোকের লিপি ও ধম্ম, এবং মৌর্য ইতিহাসের উৎস।",
+    "en": "The Mauryas: Chandragupta, Bindusara and Ashoka, the Kalinga war, edicts and dhamma, and the sources."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Rock_edicts_of_Ashoka_at_Dhauli.jpg/960px-Rock_edicts_of_Ashoka_at_Dhauli.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rock_edicts_of_Ashoka_at_Dhauli.jpg",
+      "alt": {
+        "bn": "ছবি: ধৌলিতে পাথরের গায়ে খোদাই করা অশোকের শিলালিপি",
+        "en": "Photo: Ashoka's rock edict carved on the rock at Dhauli"
+      },
+      "caption": {
+        "bn": "ধৌলির অশোকের শিলালিপি, ওড়িশা।",
+        "en": "Ashoka's rock edict at Dhauli, Odisha."
+      },
+      "credit": "Bhajish Bharathan",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "ancient",
+    "maurya"
+  ],
+  "groups": [
+    {
+      "id": "rulers",
+      "title": {
+        "bn": "শাসক ও সময়",
+        "en": "Rulers and dates"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: চন্দ্রগুপ্ত (আনু. ৩২২–২৯৮ খ্রিস্টপূর্ব), বিন্দুসার (২৯৮–২৭৩), অশোক (২৭৩/২৬৯–২৩২) এবং ১৮৫ খ্রিস্টপূর্বে বৃহদ্রথের সঙ্গে মৌর্য বংশের শেষ।", "en": "Timeline: Chandragupta (c. 322-298 BCE), Bindusara (298-273), Ashoka (273/269-232), and the end of the dynasty with Brihadratha in 185 BCE." },
+        "caption": { "bn": "মৌর্য শাসকদের রাজত্বকাল।", "en": "Reigns of the Mauryan rulers." },
+        "claims": ["c01", "c02", "c03", "c04", "c05", "c06"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "আনু. ৩২২–২৯৮ খ্রিস্টপূর্ব", "en": "c. 322-298 BCE" }, "label": { "bn": "চন্দ্রগুপ্ত", "en": "Chandragupta" }, "note": { "bn": "কৌটিল্যের সাহায্যে নন্দদের উৎখাত", "en": "Overthrew the Nandas with Kautilya’s help" }, "mark": true },
+            { "when": { "bn": "আনু. ২৯৮–২৭৩ খ্রিস্টপূর্ব", "en": "c. 298-273 BCE" }, "label": { "bn": "বিন্দুসার", "en": "Bindusara" } },
+            { "when": { "bn": "আনু. ২৭৩/২৬৯–২৩২ খ্রিস্টপূর্ব", "en": "c. 273/269-232 BCE" }, "label": { "bn": "অশোক", "en": "Ashoka" }, "note": { "bn": "সিংহাসনে বসা ২৬৮-২৬৯ খ্রিস্টপূর্বে ধরা হয়", "en": "Accession placed in 268-269 BCE" }, "mark": true },
+            { "when": { "bn": "১৮৫ খ্রিস্টপূর্ব", "en": "185 BCE" }, "label": { "bn": "মৌর্য বংশের শেষ", "en": "End of the dynasty" }, "note": { "bn": "শেষ রাজা বৃহদ্রথ; বংশ টেকে ১৩৭ বছর", "en": "Last king Brihadratha; the dynasty lasted 137 years" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "chandragupta",
+          "level": 1,
+          "label": {
+            "bn": "চন্দ্রগুপ্ত",
+            "en": "Chandragupta"
+          },
+          "value": {
+            "bn": "আনু. ৩২২–২৯৮ খ্রিস্টপূর্ব; কৌটিল্যের সাহায্যে নন্দদের উৎখাত",
+            "en": "c. 322-298 BCE; overthrew the Nandas with Kautilya's help"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "bindusara",
+          "level": 1,
+          "label": {
+            "bn": "বিন্দুসার",
+            "en": "Bindusara"
+          },
+          "value": {
+            "bn": "আনু. ২৯৮–২৭৩ খ্রিস্টপূর্ব",
+            "en": "c. 298-273 BCE"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "ashoka",
+          "level": 1,
+          "label": {
+            "bn": "অশোক",
+            "en": "Ashoka"
+          },
+          "value": {
+            "bn": "আনু. ২৭৩/২৬৯–২৩২ খ্রিস্টপূর্ব; সিংহাসনে বসা ২৬৮-২৬৯ খ্রিস্টপূর্বে ধরা হয়",
+            "en": "c. 273/269-232 BCE; accession placed in 268-269 BCE"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "last",
+          "level": 2,
+          "label": {
+            "bn": "শেষ রাজা ও স্থিতিকাল",
+            "en": "Last king and duration"
+          },
+          "value": {
+            "bn": "বৃহদ্রথ; মৌর্য বংশ ১৩৭ বছর টেকে (শেষ ১৮৫ খ্রিস্টপূর্ব)",
+            "en": "Brihadratha; the dynasty lasted 137 years (to 185 BCE)"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "seleucus",
+          "level": 2,
+          "label": {
+            "bn": "সেলুকাস নিকাটর",
+            "en": "Seleucus Nicator"
+          },
+          "value": {
+            "bn": "চন্দ্রগুপ্তের সাম্রাজ্য গড়ার সময় ম্যাসিডনীয় সাম্রাজ্যের অধিকাংশ প্রদেশ দখল করেন",
+            "en": "Held most of the Macedonian empire's provinces"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "greek_names",
+          "level": 2,
+          "label": {
+            "bn": "গ্রিক নাম",
+            "en": "Greek names"
+          },
+          "value": {
+            "bn": "চন্দ্রগুপ্ত = সান্দ্রোকোত্তাস, বিন্দুসার = অমিত্রোকেটিস, পাটলিপুত্র = পালিবোথ্রা",
+            "en": "Sandrocottus, Amitrochates, Palimbothra"
+          },
+          "claims": [
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ashoka_edicts",
+      "title": {
+        "bn": "অশোক: লিপি ও ধম্ম",
+        "en": "Ashoka: edicts and dhamma"
+      },
+      "items": [
+        {
+          "id": "titles",
+          "level": 2,
+          "label": {
+            "bn": "অশোকের উপাধি",
+            "en": "Ashoka's titles"
+          },
+          "value": {
+            "bn": "লিপিতে \"দেবানাম্পিয় ও পিয়দসি\" (দেবপ্রিয়, প্রিয়দর্শী)",
+            "en": "\"Devanampiya and Piyadasi\" in his edicts"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "kalinga",
+          "level": 1,
+          "label": {
+            "bn": "কলিঙ্গ যুদ্ধ",
+            "en": "Kalinga war"
+          },
+          "value": {
+            "bn": "১৩ নং শিলালিপি থেকে কলিঙ্গ যুদ্ধের তথ্য মেলে",
+            "en": "Rock Edict XIII gives information about the war"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "dhamma",
+          "level": 2,
+          "label": {
+            "bn": "ধম্ম মহামাত্র",
+            "en": "Dhamma Mahamatras"
+          },
+          "value": {
+            "bn": "ধম্ম নীতি রূপায়ণে নতুন শ্রেণির কর্মচারী",
+            "en": "A new class of officers to implement dhamma"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": {
+        "bn": "উৎস",
+        "en": "Sources"
+      },
+      "items": [
+        {
+          "id": "indica",
+          "level": 2,
+          "label": {
+            "bn": "ইন্ডিকা",
+            "en": "Indica"
+          },
+          "value": {
+            "bn": "মেগাস্থিনিসের গ্রিক বিবরণ; মৌর্য যুগের প্রামাণ্য উৎস",
+            "en": "Megasthenes' Greek account; an authentic source"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "mudra",
+          "level": 3,
+          "label": {
+            "bn": "মুদ্রারাক্ষস",
+            "en": "Mudrarakshasa"
+          },
+          "value": {
+            "bn": "বিশাখদত্তের সংস্কৃত নাটক, পঞ্চম শতকে রচিত",
+            "en": "Vishakadatta's Sanskrit drama, 5th century CE"
+          },
+          "claims": [
+            "c13"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "মেগাস্থিনিস এসেছিলেন চন্দ্রগুপ্তের আমলে; বইয়ের নাম ইন্ডিকা।",
+        "en": "Megasthenes wrote Indica in Chandragupta's time."
+      }
+    ],
+    "memory": {
+      "bn": "৩২২ চন্দ্র, ২৯৮ বিন্দুসার, ২৭৩ অশোক।",
+      "en": "322, 298, 273."
+    },
+    "quick": [
+      {
+        "bn": "অশোক = দেবানাম্পিয় পিয়দসি।",
+        "en": "Ashoka = Devanampiya Piyadasi."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-06"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "maurya_gupta"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "King Period Chandragupta 322 BCE – 298 BCE"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "described how Chandragupta with the assistance of Kautilya overthrew the Nandas"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Bindusara 298 BCE – 273 BCE"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Ashoka 273/269 BCE – 232 BCE"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Hence Ashoka’s accession to the throne may be placed in 268-269 BCE."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Satadhanvan Brihadratha that the Mauryan dynasty lasted for 137 years."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "the Greek King Seleucus Nicator gained control of most of the provinces of the Macedonian Empire"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Greeco-Roman accounts mention kings Sandrocottus (Chandragupta) and Amitrochates (Bindusara) and their capital Palimbothra (Pataliputra)"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "In his edicts emperor Ashoka was referred to as “Devanampiya and Piyadasi”"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "The Rock edict XIII, the most important one, provides us information about Kalinga war."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Ashoka created new class of officers known as ‘Dhamma Mahamatras’."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The Greek account called Indica, written by Megasthenes, is another authentic source for the Mauryan period."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Mudrarakshasa of Vishakadatta, a Sanskrit Drama written in 5th century CE"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Mauryan Empire",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-mauryan-empire/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "13/13 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out: Kautilya's Arthashastra authorship, Megasthenes' date, Ashoka edict counts."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

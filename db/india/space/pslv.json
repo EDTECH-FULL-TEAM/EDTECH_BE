@@ -9,6 +9,22 @@
     "bn": "ইসরোর 'ওয়ার্কহর্স' পিএসএলভি: চার পর্যায়ের উৎক্ষেপণ যান, কঠিন ও তরল পর্যায় পালাক্রমে। প্রথম সফল উড়ান ১৯৯৪; চন্দ্রযান-১, মঙ্গলযান, অ্যাস্ট্রোস্যাট, আদিত্য-এল১ আর এক উড়ানে ১০৪টি উপগ্রহ এর কৃতিত্ব।",
     "en": "ISRO's 'workhorse': a four-stage launcher with solid and liquid stages in turn. First success in 1994; it launched Chandrayaan-1, the Mars Orbiter, AstroSat, Aditya-L1 and 104 satellites in one flight."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/PSLV_C-61_grand_view.webp/960px-PSLV_C-61_grand_view.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:PSLV_C-61_grand_view.webp",
+      "alt": {
+        "bn": "ছবি: উৎক্ষেপণ মঞ্চে দাঁড়ানো পিএসএলভি-সি৬১ রকেট",
+        "en": "Photo: PSLV-C61 rocket standing on the launch pad"
+      },
+      "caption": {
+        "bn": "উৎক্ষেপণ মঞ্চে পিএসএলভি-সি৬১।",
+        "en": "PSLV-C61 on the launch pad."
+      },
+      "credit": "ISRO, Department of Space, Government of India",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["launch_vehicle", "pslv", "sriharikota"],
   "groups": [
     {
@@ -77,7 +93,7 @@
           "claims": ["c06", "c25"]
         },
         {
-          "id": "first_success", "level": 1,
+          "id": "first_success", "level": 2,
           "label": { "bn": "প্রথম সফল উৎক্ষেপণ", "en": "First successful launch" },
           "value": { "bn": "অক্টোবর ১৯৯৪: PSLV-D2, ১৫ অক্টোবর ১৯৯৪ (উপগ্রহ IRS-P2)", "en": "October 1994: PSLV-D2 on 15 October 1994 (IRS-P2)" },
           "note": { "bn": "এর পর থেকেই পিএসএলভি ভারতের নির্ভরযোগ্য ও বহুমুখী উৎক্ষেপণ যান হয়ে ওঠে; দেশি-বিদেশি বহু উপগ্রহ উৎক্ষেপণ করেছে।", "en": "From then on PSLV became India's reliable, versatile launcher, carrying many Indian and foreign satellites." },
@@ -147,7 +163,7 @@
           "claims": ["c08"]
         },
         {
-          "id": "ps2", "level": 2,
+          "id": "ps2", "level": 3,
           "label": { "bn": "দ্বিতীয় পর্যায় (PS2)", "en": "Second stage (PS2)" },
           "value": { "bn": "তরল জ্বালানির বিকাস ইঞ্জিন (তৈরি করেছে LPSC, নব্বইয়ের দশকের গোড়ায়); জ্বালানি UDMH + N2O4", "en": "The liquid Vikas engine (by LPSC, early 1990s); UDMH + N2O4" },
           "claims": ["c09", "c10"]
@@ -159,7 +175,7 @@
           "claims": ["c11", "c12"]
         },
         {
-          "id": "ps4", "level": 2,
+          "id": "ps4", "level": 3,
           "label": { "bn": "চতুর্থ পর্যায় (PS4)", "en": "Fourth stage (PS4)" },
           "value": { "bn": "দুটি তরল ইঞ্জিন (জ্বালানি MMH + MON); উপগ্রহকে নির্দিষ্ট কক্ষপথে ঠিকঠাক স্থাপনের দায়িত্ব এর", "en": "Two liquid engines (MMH + MON); responsible for injecting the satellites into their orbits" },
           "claims": ["c13", "c14"]
@@ -186,19 +202,19 @@
       "title": { "bn": "বহনক্ষমতা ও কক্ষপথ", "en": "Payload and orbits" },
       "items": [
         {
-          "id": "sspo", "level": 1,
+          "id": "sspo", "level": 2,
           "label": { "bn": "সূর্য-সমলয় মেরু কক্ষপথে (SSPO)", "en": "To Sun-synchronous polar orbit" },
           "value": { "bn": "৬০০ কিমি উচ্চতায় ১,৭৫০ কেজি পর্যন্ত", "en": "Up to 1,750 kg at 600 km" },
           "claims": ["c03"]
         },
         {
-          "id": "sub_gto", "level": 2,
+          "id": "sub_gto", "level": 3,
           "label": { "bn": "সাব-জিটিও-তে", "en": "To sub-GTO" },
           "value": { "bn": "১,৪২৫ কেজি", "en": "1,425 kg" },
           "claims": ["c18"]
         },
         {
-          "id": "geo_orbits", "level": 2,
+          "id": "geo_orbits", "level": 3,
           "label": { "bn": "উঁচু কক্ষপথেও", "en": "Higher orbits too" },
           "value": {
             "bn": "জিওসিনক্রোনাস ও জিওস্টেশনারি কক্ষপথেও উপগ্রহ পাঠিয়েছে, যেমন IRNSS নক্ষত্রপুঞ্জের উপগ্রহ; আবহাওয়া উপগ্রহ KALPANA-1-কে জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)",
@@ -351,6 +367,6 @@
     { "id": "s10", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" },
     { "id": "s11", "title": "PSLV-C1 / IRS-1D", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C1.html", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the spec line 'Variants : 4 (PSLV,CA,DL,QL,XL)' (names five), PSLV-C11's '138 tonne' first stage (the PSLV page says the S139 holds 139 t), the '10 satellites in 2008' line, the AstroSat mass (1513 kg here, 1515 kg on the AstroSat page; not used in any value), the undated 'three active operational launch vehicles' and running launch totals." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: the spec line 'Variants : 4 (PSLV,CA,DL,QL,XL)' (names five), PSLV-C11's '138 tonne' first stage (the PSLV page says the S139 holds 139 t), the '10 satellites in 2008' line, the AstroSat mass (1513 kg here, 1515 kg on the AstroSat page; not used in any value), the undated 'three active operational launch vehicles' and running launch totals. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)." },
   "bengali_review": { "status": "PENDING" }
 }

@@ -9,8 +9,24 @@
     "en": "Lakshadweep"
   },
   "summary": {
-    "bn": "লাক্ষাদ্বীপ ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। আরব সাগরের প্রবাল দ্বীপপুঞ্জ।"
+    "bn": "লাক্ষাদ্বীপ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী কাভারাত্তি।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/LakshadweepIsland.jpg/960px-LakshadweepIsland.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:LakshadweepIsland.jpg",
+      "alt": {
+        "bn": "ছবি: লাক্ষাদ্বীপের একটি প্রবাল দ্বীপ ও লেগুন",
+        "en": "Photo: A coral island and lagoon in Lakshadweep"
+      },
+      "caption": {
+        "bn": "লাক্ষাদ্বীপের একটি দ্বীপ।",
+        "en": "An island of Lakshadweep."
+      },
+      "credit": "Lenish Namath",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "lakshadweep",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "lakshadweep_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "লাক্ষাদ্বীপ",
         "en": "Lakshadweep"
       },
       "explanation": {
-        "bn": "লাক্ষাদ্বীপ-এর প্রধান শহর / রাজধানী কাবরত্তি; এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Lakshadweep's capital is কাবরত্তি; it is in the ভারত region of India."
+        "bn": "লাক্ষাদ্বীপ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী কাভারাত্তি।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "লাক্ষাদ্বীপ — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Lakshadweep — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "lakshadweep_capital",
       "prompt": {
-        "bn": "লাক্ষাদ্বীপ-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Lakshadweep?"
+        "bn": "লাক্ষাদ্বীপ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "কাবরত্তি",
-        "en": "কাবরত্তি"
+        "bn": "কাভারাত্তি"
       },
       "explanation": {
-        "bn": "লাক্ষাদ্বীপ-এর প্রধান শহর / রাজধানী কাবরত্তি।",
-        "en": "The capital of Lakshadweep is কাবরত্তি."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "লাক্ষাদ্বীপ → কাবরত্তি",
-        "en": "Lakshadweep → কাবরত্তি"
+        "bn": "লাক্ষাদ্বীপ — রাজধানী: কাভারাত্তি"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "lakshadweep_famous_spot",
+      "id": "lakshadweep_area",
       "prompt": {
-        "bn": "লাক্ষাদ্বীপ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Lakshadweep?"
+        "bn": "লাক্ষাদ্বীপ: আয়তন কী?"
       },
       "answer": {
-        "bn": "আগাত্তি ও বাংলা দ্বীপ",
-        "en": "আগাত্তি ও বাংলা দ্বীপ"
+        "bn": "৩২ বর্গকিমি — ভারতের ক্ষুদ্রতম কেন্দ্রশাসিত অঞ্চল।"
       },
       "explanation": {
-        "bn": "আগাত্তি ও বাংলা দ্বীপ: প্রবাল দ্বীপ, প্রবাল ভল্ট ও সামুদ্রিক পর্যটন।",
-        "en": "আগাত্তি ও বাংলা দ্বীপ: প্রবাল দ্বীপ, প্রবাল ভল্ট ও সামুদ্রিক পর্যটন."
+        "bn": "লাক্ষাদ্বীপ — আয়তন: ৩২ বর্গকিমি — ভারতের ক্ষুদ্রতম কেন্দ্রশাসিত অঞ্চল।"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "lakshadweep_national_parks",
+      "id": "lakshadweep_name",
       "prompt": {
-        "bn": "লাক্ষাদ্বীপ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Lakshadweep?"
+        "bn": "লাক্ষাদ্বীপ: নামের অর্থ কী?"
       },
       "answer": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+        "bn": "মালয়ালম ও সংস্কৃতে লাক্ষাদ্বীপ মানে \"এক লক্ষ দ্বীপ\"।"
       },
       "explanation": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই লাক্ষাদ্বীপ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Lakshadweep."
+        "bn": "লাক্ষাদ্বীপ — নামের অর্থ: মালয়ালম ও সংস্কৃতে লাক্ষাদ্বীপ মানে \"এক লক্ষ দ্বীপ\"।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "lakshadweep_unesco",
-      "prompt": {
-        "bn": "লাক্ষাদ্বীপ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Lakshadweep?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "লাক্ষাদ্বীপ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Lakshadweep."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,289 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "কাবরত্তি",
-            "en": "কাবরত্তি"
+            "bn": "কাভারাত্তি",
+            "en": "Kavaratti"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "৩২ বর্গকিমি — ভারতের ক্ষুদ্রতম কেন্দ্রশাসিত অঞ্চল।"
           },
           "claims": [
-            "c01"
+            "c02",
+            "c03"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "name",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "নামের অর্থ"
           },
           "value": {
-            "bn": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ",
-            "en": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ"
+            "bn": "মালয়ালম ও সংস্কৃতে লাক্ষাদ্বীপ মানে \"এক লক্ষ দ্বীপ\"।"
           },
           "claims": [
-            "c01"
+            "c04"
+          ]
+        },
+        {
+          "id": "rename",
+          "level": 3,
+          "label": {
+            "bn": "নাম পরিবর্তন"
+          },
+          "value": {
+            "bn": "১৯৭৩ সালের আইনে \"ল্যাকাডিভ, মিনিকয় ও আমিনদিভি দ্বীপপুঞ্জ\" নাম বদলে লাক্ষাদ্বীপ হয়, কার্যকর ১ নভেম্বর ১৯৭৩।"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "ভাষা",
+            "en": "Language"
+          },
+          "value": {
+            "bn": "হিন্দি ও ইংরেজি (প্রশাসনিক পোর্টালে উল্লিখিত)।",
+            "en": "Hindi, English"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "islands",
+          "level": 2,
+          "label": {
+            "bn": "দ্বীপের সংখ্যা",
+            "en": "Number of islands"
+          },
+          "value": {
+            "bn": "লাক্ষাদ্বীপ ৩৬টি দ্বীপের দ্বীপপুঞ্জ; তার মধ্যে ১০টি দ্বীপে জনবসতি আছে।",
+            "en": "An archipelago of 36 islands, ten of them inhabited"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "unidistrict",
+          "level": 2,
+          "label": {
+            "bn": "জেলা",
+            "en": "District"
+          },
+          "value": {
+            "bn": "লাক্ষাদ্বীপ একজেলাবিশিষ্ট (ইউনি-ডিস্ট্রিক্ট) কেন্দ্রশাসিত অঞ্চল।",
+            "en": "A uni-district Union Territory"
+          },
+          "claims": [
+            "c13"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "atolls",
+          "level": 3,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "গঠন"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "লাক্ষাদ্বীপ ১২টি প্রবালবলয়, তিনটি রিফ, পাঁচটি নিমজ্জিত চড়া এবং দশটি বসতিপূর্ণ দ্বীপ নিয়ে গঠিত।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "sea",
+          "level": 2,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "অবস্থান"
           },
           "value": {
-            "bn": "কাবরত্তি",
-            "en": "কাবরত্তি"
+            "bn": "লাক্ষাদ্বীপ ও মিনিকয় আরব সাগরের দ্বীপ; কোচি থেকে ২২০–৪৪০ কিমি দূরে।"
           },
           "claims": [
-            "c01"
+            "c06",
+            "c07"
           ]
         },
         {
-          "id": "ut_geography_detail",
-          "level": 1,
+          "id": "permit",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "প্রবেশ অনুমতি",
+            "en": "Entry permit"
           },
           "value": {
-            "bn": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ",
-            "en": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ"
+            "bn": "দ্বীপগুলিতে প্রবেশ নিয়ন্ত্রিত; লাক্ষাদ্বীপ প্রশাসনের দেওয়া প্রবেশ অনুমতিপত্র (এন্ট্রি পারমিট) লাগে।",
+            "en": "Entry is restricted; an entry permit issued by the Lakshadweep Administration is needed"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "আগাত্তি ও বাংলা দ্বীপ",
-            "en": "আগাত্তি ও বাংলা দ্বীপ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "প্রবাল দ্বীপ, প্রবাল ভল্ট ও সামুদ্রিক পর্যটন",
-            "en": "প্রবাল দ্বীপ, প্রবাল ভল্ট ও সামুদ্রিক পর্যটন"
+            "bn": "৬৪,৪৭৩ জন",
+            "en": "64,473"
           },
           "claims": [
-            "c01"
-          ]
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density_census",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ২,১৪৯ জন",
+            "en": "2149 per sq. km"
           },
           "claims": [
-            "c01"
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৩৩,১২৩ ও নারী ৩১,৩৫০।",
+            "en": "Males 33,123; females 31,350"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় লাক্ষাদ্বীপ-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "1 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "wind",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "বায়ুশক্তি"
           },
           "value": {
-            "bn": "প্রধান শহর / রাজধানী: কাবরত্তি",
-            "en": "Capital: কাবরত্তি"
+            "bn": "অন্ধ্রপ্রদেশ, কর্ণাটক, গুজরাট, কেরল, মহারাষ্ট্র ও লাক্ষাদ্বীপে গুরুত্বপূর্ণ বায়ুকল ক্ষেত্র আছে।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
-          },
-          "value": {
-            "bn": "লাক্ষাদ্বীপ — ভারত অঞ্চলে অবস্থিত",
-            "en": "Lakshadweep — located in the ভারত region"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ",
-            "en": "আরব সাগরের প্রবাল দ্বীপপুঞ্জ"
-          },
-          "claims": [
-            "c01"
+            "c08"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "লাক্ষাদ্বীপ-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: কাভারাত্তি"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী কাবরত্তি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "নামের অর্থ: মালয়ালম ও সংস্কৃতে লাক্ষাদ্বীপ মানে \"এক লক্ষ দ্বীপ\"।"
+      },
+      {
+        "bn": "অবস্থান: লাক্ষাদ্বীপ ও মিনিকয় আরব সাগরের দ্বীপ; কোচি থেকে ২২০–৪৪০ কিমি দূরে।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৬৪,৪৭৩ জন"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় লাক্ষাদ্বীপ-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
       }
     ],
     "memory": {
-      "bn": "লাক্ষাদ্বীপ = কাবরত্তি (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "লাক্ষাদ্বীপ-এর প্রধান শহর / রাজধানী কাবরত্তি।"
-      },
-      {
-        "bn": "লাক্ষাদ্বীপ: আরব সাগরের প্রবাল দ্বীপপুঞ্জ।"
-      }
-    ]
+      "bn": "লাক্ষাদ্বীপ → রাজধানী কাভারাত্তি"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +439,139 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "The capital is Kavaratti and it is also the principal town of the UT."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The islands have a total area of 32 sq km."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "India’s smallest Union Territory Lakshadweep"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The name Lakshadweep in Malayalam and Sanskrit means ‘a hundred thousand islands’"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "comprises of 12 atolls, three reefs, five submerged banks and ten inhabited islands"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "The islands of the Arabian sea include Lakshadweep and Minicoy."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "All Islands are 220 to 440 km away from the coastal city of Kochi in Kerala"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep have important wind farms."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "quote": "Subs. by the Laccadive, Minicoy and Amindivi Islands (Alteration of Name) Act, 1973 (34 of 1973), s. 5, for \"The Laccadive, Minicoy and Amindivi Islands\" (w.e.f. 1-11-1973)."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Language Hindi, English"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Lakshadweep is an archipelago consisting of 36 islands with an area of 32 sq km."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "ten inhabited islands"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "It is a uni-district Union Territory"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "The entry to Lakshadweep islands is restricted. One requires an entry permit issued by Lakshadweep Administration to visit these islands."
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "quote": "STATE: LAKSHADWEEP | Total | Population Persons: 64473 | Males: 33123 | Females: 31350 | Area (In sq. km): 30 | Population per sq. km.: 2149"
+    },
+    {
+      "id": "c16",
+      "source": "s6",
+      "quote": "1 - 1 1 - 1 5. Lakshadweep"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Union Territory of Lakshadweep, official portal",
+      "publisher": "UT Administration of Lakshadweep",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://lakshadweep.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment, Ch.2 Structure and Physiography (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "9 of 9 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/2/4); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 7 -> 15): 16 of 16 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Official page also says literacy 100%, not used. High Court (Kerala HC) not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

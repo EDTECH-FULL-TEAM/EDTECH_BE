@@ -9,6 +9,22 @@
     "bn": "ইসরোর ভারী উৎক্ষেপণ যান: দুটি S200 কঠিন বুস্টার, L110 তরল কোর আর CE-20 ইঞ্জিনের C25 ক্রায়োজেনিক পর্যায়। GTO-তে ৪ টন; চন্দ্রযান-২ ও চন্দ্রযান-৩ এতেই উড়েছে, গগনযানের জন্য এর মানুষ-বহনযোগ্য সংস্করণ।",
     "en": "ISRO's heavy-lift launcher: two S200 solid boosters, the L110 liquid core and the C25 cryogenic stage with the CE-20 engine. 4 tonnes to GTO; it flew Chandrayaan-2 and -3, and a human-rated version is for Gaganyaan."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/01_Launch_of_GSLV_Mk_III_D2_with_GSAT-29_from_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre%2C_Sriharikota_(SDSC_SHAR).jpg/960px-01_Launch_of_GSLV_Mk_III_D2_with_GSAT-29_from_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre%2C_Sriharikota_(SDSC_SHAR).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:01_Launch_of_GSLV_Mk_III_D2_with_GSAT-29_from_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre%2C_Sriharikota_(SDSC_SHAR).jpg",
+      "alt": {
+        "bn": "ছবি: আকাশে উঠছে জিএসএলভি এমকে-৩ ডি২ রকেট",
+        "en": "Photo: GSLV Mk III-D2 rocket rising into the sky"
+      },
+      "caption": {
+        "bn": "জিএসএলভি এমকে-৩ ডি২ রকেটের উৎক্ষেপণ, শ্রীহরিকোটা।",
+        "en": "Launch of GSLV Mk III-D2, Sriharikota."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["launch_vehicle", "lvm3", "cryogenic", "gaganyaan"],
   "groups": [
     {
@@ -40,7 +56,7 @@
           "claims": ["c04"]
         },
         {
-          "id": "launch_pad", "level": 2,
+          "id": "launch_pad", "level": 3,
           "label": { "bn": "লঞ্চ প্যাড", "en": "Launch pad" },
           "value": { "bn": "শ্রীহরিকোটার দ্বিতীয় লঞ্চ প্যাড (SLP), যা মূলত জিএসএলভি ও এলভিএম৩-এর জন্য তৈরি", "en": "The Second Launch Pad at Sriharikota, built mainly for GSLV and LVM3" },
           "claims": ["c38"]
@@ -109,7 +125,7 @@
       "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
       "items": [
         {
-          "id": "gto", "level": 1,
+          "id": "gto", "level": 2,
           "label": { "bn": "জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)", "en": "To GTO" },
           "value": { "bn": "৪,০০০ কেজি (৪ টন শ্রেণি), যেমন GSAT সিরিজের উপগ্রহ", "en": "4,000 kg (4-tonne class), such as GSAT-series satellites" },
           "claims": ["c01", "c05"]
@@ -128,13 +144,13 @@
       "title": { "bn": "উল্লেখযোগ্য উড়ান", "en": "Notable flights" },
       "items": [
         {
-          "id": "moon_missions", "level": 1,
+          "id": "moon_missions", "level": 2,
           "label": { "bn": "চাঁদের দুই অভিযান", "en": "Two Moon missions" },
           "value": { "bn": "চন্দ্রযান-২ (২০১৯) ও চন্দ্রযান-৩ (২০২৩)", "en": "Chandrayaan-2 (2019) and Chandrayaan-3 (2023)" },
           "claims": ["c25", "c31"]
         },
         {
-          "id": "care", "level": 2,
+          "id": "care", "level": 3,
           "label": { "bn": "প্রথম (পরীক্ষামূলক) উড়ান", "en": "First (experimental) flight" },
           "value": { "bn": "LVM3-X/CARE, ১৮ ডিসেম্বর ২০১৪; পেলোড ক্রু মডিউল অ্যাটমস্ফেরিক রি-এন্ট্রি এক্সপেরিমেন্ট (CARE)", "en": "LVM3-X/CARE on 18 December 2014, carrying the Crew module Atmospheric Re-entry Experiment" },
           "claims": ["c18", "c19"]
@@ -150,7 +166,7 @@
           "claims": ["c19", "c20", "c44", "c21"]
         },
         {
-          "id": "d1", "level": 2,
+          "id": "d1", "level": 3,
           "label": { "bn": "প্রথম উন্নয়নমূলক উড়ান", "en": "First developmental flight" },
           "value": { "bn": "GSLV Mk III-D1, ৫ জুন ২০১৭: ৩,১৩৬ কেজির GSAT-19 উপগ্রহ, GTO-তে; দ্বিতীয় লঞ্চ প্যাড থেকে", "en": "GSLV Mk III-D1 on 5 June 2017: the 3,136 kg GSAT-19 to GTO, from the Second Launch Pad" },
           "claims": ["c22", "c23"]
@@ -315,6 +331,6 @@
     { "id": "s12", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" },
     { "id": "s13", "title": "LVM3-M6 / BlueBird Block-2 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/LVM3_M6_BlueBird_Block2_Mission.html", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: S200 propellant (205 t in the spec, 204 t in the text), the L110 fuel line ('UDMH + H2O', a page typo), the M6 page's 4,200 kg GTO figure (other pages: 4,000 kg), and running counts ('all successful launches', 'seven successive successful launches'). LEO capacity shows both official figures (8,000 kg; '10 tonne class'). The records item is dated 2025-12-24." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. Left out on purpose: S200 propellant (205 t in the spec, 204 t in the text), the L110 fuel line ('UDMH + H2O', a page typo), the M6 page's 4,200 kg GTO figure (other pages: 4,000 kg), and running counts ('all successful launches', 'seven successive successful launches'). LEO capacity shows both official figures (8,000 kg; '10 tonne class'). The records item is dated 2025-12-24. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)." },
   "bengali_review": { "status": "PENDING" }
 }

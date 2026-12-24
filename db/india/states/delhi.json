@@ -9,8 +9,24 @@
     "en": "Delhi"
   },
   "summary": {
-    "bn": "দিল্লি ভারতের উত্তর অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। যমুনার তীরের রাজধানী অঞ্চল।"
+    "bn": "দিল্লি ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী দিল্লি।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/India_Gate,_New_Delhi.jpg/960px-India_Gate,_New_Delhi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi.jpg",
+      "alt": {
+        "bn": "ছবি: ইন্ডিয়া গেটের উপরের অংশ",
+        "en": "Photo: Upper part of India Gate"
+      },
+      "caption": {
+        "bn": "ইন্ডিয়া গেট, নয়াদিল্লি।",
+        "en": "India Gate, New Delhi."
+      },
+      "credit": "Yann",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "delhi",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "delhi_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "দিল্লি",
         "en": "Delhi"
       },
       "explanation": {
-        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Delhi's capital is নয়াদিল্লি; it is in the উত্তর region of India."
+        "bn": "দিল্লি ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী দিল্লি।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "দিল্লি — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Delhi — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "delhi_capital",
       "prompt": {
-        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Delhi?"
+        "bn": "দিল্লি: রাজধানী কী?"
       },
       "answer": {
-        "bn": "নয়াদিল্লি",
-        "en": "নয়াদিল্লি"
+        "bn": "দিল্লি"
       },
       "explanation": {
-        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি।",
-        "en": "The capital of Delhi is নয়াদিল্লি."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "দিল্লি → নয়াদিল্লি",
-        "en": "Delhi → নয়াদিল্লি"
+        "bn": "দিল্লি — রাজধানী: দিল্লি"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "delhi_famous_spot",
+      "id": "delhi_density",
       "prompt": {
-        "bn": "দিল্লি-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Delhi?"
+        "bn": "দিল্লি: জনঘনত্ব (২০১১) কী?"
       },
       "answer": {
-        "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার",
-        "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার"
+        "bn": "জাতীয় রাজধানী অঞ্চল দিল্লিতে জনঘনত্ব প্রতি বর্গকিমিতে ১১,২৯৭ জন — দেশে সর্বোচ্চ।"
       },
       "explanation": {
-        "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার: ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র।",
-        "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার: ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র."
+        "bn": "দিল্লি — জনঘনত্ব (২০১১): জাতীয় রাজধানী অঞ্চল দিল্লিতে জনঘনত্ব প্রতি বর্গকিমিতে ১১,২৯৭ জন — দেশে সর্বোচ্চ।"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "delhi_national_parks",
-      "prompt": {
-        "bn": "দিল্লি-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Delhi?"
-      },
-      "answer": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-      },
-      "explanation": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই দিল্লি-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Delhi."
-      },
-      "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
       "id": "delhi_unesco",
       "prompt": {
-        "bn": "দিল্লি-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Delhi?"
+        "bn": "দিল্লি: ইউনেস্কো বিশ্ব ঐতিহ্য কী?"
       },
       "answer": {
-        "bn": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি",
-        "en": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি"
+        "bn": "দিল্লির লালকেল্লা (২০০৭), হুমায়ুনের সমাধি (১৯৯৩) এবং কুতুব মিনার ও তার স্মারকসমূহ (১৯৯৩) বিশ্ব ঐতিহ্যস্থল।"
       },
       "explanation": {
-        "bn": "দিল্লি-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Delhi."
+        "bn": "দিল্লি — ইউনেস্কো বিশ্ব ঐতিহ্য: দিল্লির লালকেল্লা (২০০৭), হুমায়ুনের সমাধি (১৯৯৩) এবং কুতুব মিনার ও তার স্মারকসমূহ (১৯৯৩) বিশ্ব ঐতিহ্যস্থল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,346 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "নয়াদিল্লি",
-            "en": "নয়াদিল্লি"
+            "bn": "দিল্লি",
+            "en": "Delhi"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "জনঘনত্ব (২০১১, এনসিইআরটি পাঠ্যবইয়ের তথ্য)"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "জাতীয় রাজধানী অঞ্চল দিল্লিতে জনঘনত্ব প্রতি বর্গকিমিতে ১১,২৯৭ জন — দেশে সর্বোচ্চ।"
           },
           "claims": [
-            "c01"
+            "c02"
+          ],
+          "as_of": "2011",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "uts_origin",
+          "level": 2,
+          "label": {
+            "bn": "সাংবিধানিক মর্যাদা"
+          },
+          "value": {
+            "bn": "সংবিধানের প্রথম তফসিলে দিল্লি কেন্দ্রশাসিত অঞ্চল হিসেবে তালিকাভুক্ত — সংবিধান চালুর আগে এটি চিফ কমিশনারের প্রদেশ ছিল।"
+          },
+          "claims": [
+            "c06"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "uts_1956",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "কেন্দ্রশাসিত অঞ্চলের মর্যাদা",
+            "en": "Union Territory since"
           },
           "value": {
-            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
-            "en": "যমুনার তীরের রাজধানী অঞ্চল"
+            "bn": "১৯৫৬ সালে দিল্লিকে কেন্দ্রশাসিত অঞ্চল করা হয়।",
+            "en": "Delhi was made a Union Territory in 1956"
           },
           "claims": [
-            "c01"
+            "c07"
+          ]
+        },
+        {
+          "id": "capital_1911",
+          "level": 3,
+          "label": {
+            "bn": "রাজধানী স্থানান্তর",
+            "en": "Capital shifted"
+          },
+          "value": {
+            "bn": "১৯১১ সালে কলকাতা থেকে রাজধানী স্থানান্তরিত হয়ে দিল্লি সব কর্মকাণ্ডের কেন্দ্র হয়।",
+            "en": "In 1911 Delhi became the centre of all activities after the capital was shifted from Kolkata"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "nct_act",
+          "level": 3,
+          "label": {
+            "bn": "বিধানসভা",
+            "en": "Legislative Assembly"
+          },
+          "value": {
+            "bn": "৬৯তম সংবিধান সংশোধনের পর জাতীয় রাজধানী অঞ্চল আইন, ১৯৯১ প্রণয়নের মাধ্যমে দিল্লি বিধানসভা পায়।",
+            "en": "Delhi got a Legislative Assembly through the 69th Amendment and the National Capital Territory Act, 1991"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "area_census",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন (আদমশুমারি ২০১১)",
+            "en": "Area (Census 2011)"
+          },
+          "value": {
+            "bn": "১,৪৮৩ বর্গকিমি",
+            "en": "1,483 sq. km"
+          },
+          "claims": [
+            "c10"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান",
+        "en": "Location"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "neighbours",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "প্রতিবেশী রাজ্য",
+            "en": "Neighbouring states"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "দিল্লির পূর্বদিকে উত্তরপ্রদেশ; বাকি সব দিকে হরিয়ানা দিয়ে ঘেরা।",
+            "en": "Surrounded by Haryana on all sides except the east, where it borders Uttar Pradesh"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "ut_capital_detail",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
-          },
-          "value": {
-            "bn": "নয়াদিল্লি",
-            "en": "নয়াদিল্লি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "ut_geography_detail",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
-            "en": "যমুনার তীরের রাজধানী অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c11"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার",
-            "en": "লোদী বাগান, লালকেল্লা ও কুতুব মিনার"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র",
-            "en": "ঐতিহাসিক স্মারক ও ভারতীয় রাজধানীর সাংস্কৃতিক কেন্দ্র"
+            "bn": "১,৬৭,৮৭,৯৪১ জন",
+            "en": "16,787,941"
           },
           "claims": [
-            "c01"
+            "c10"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১, আদমশুমারি সারণি A-1)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ১১,৩২০ জন",
+            "en": "11320 per sq. km"
+          },
+          "claims": [
+            "c10"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৮৯,৮৭,৩২৬ ও নারী ৭৮,০০,৬১৫।",
+            "en": "Males 8,987,326; females 7,800,615"
+          },
+          "claims": [
+            "c10"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী দিল্লি-এর রাজ্যসভায় ৩টি আসন।",
+            "en": "3 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c12"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি",
-            "en": "লালকেল্লা; কুতুব মিনার; হুমায়ুনের সমাধি"
+            "bn": "দিল্লি হাইকোর্ট (হাই কোর্ট অব দিল্লি) ১৯৬৬ সালে প্রতিষ্ঠিত।",
+            "en": "High Court of Delhi came up in 1966"
           },
           "claims": [
-            "c01"
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় দিল্লি-এর আসন ৭টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "7 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ",
+        "en": "Resources"
       },
       "items": [
         {
-          "id": "capital_exam",
+          "id": "crops",
           "level": 1,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "প্রধান ফসল",
+            "en": "Main crops"
           },
           "value": {
-            "bn": "প্রধান শহর / রাজধানী: নয়াদিল্লি",
-            "en": "Capital: নয়াদিল্লি"
+            "bn": "প্রধান খাদ্যশস্য গম, বাজরা, জোয়ার, ছোলা ও ভুট্টা।",
+            "en": "Wheat, bajra, jowar, gram and maize"
           },
           "claims": [
-            "c01"
+            "c15"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "industry",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "শিল্প",
+            "en": "Industry"
           },
           "value": {
-            "bn": "দিল্লি — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Delhi — located in the উত্তর region"
+            "bn": "দিল্লি উত্তর ভারতের বৃহত্তম বাণিজ্যকেন্দ্র এবং ক্ষুদ্রশিল্পের বৃহত্তম কেন্দ্র।",
+            "en": "Largest commercial centre in northern India and the largest centre of small industries"
           },
           "claims": [
-            "c01"
+            "c16"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
         {
-          "id": "geography_exam",
+          "id": "unesco",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "যমুনার তীরের রাজধানী অঞ্চল",
-            "en": "যমুনার তীরের রাজধানী অঞ্চল"
+            "bn": "দিল্লির লালকেল্লা (২০০৭), হুমায়ুনের সমাধি (১৯৯৩) এবং কুতুব মিনার ও তার স্মারকসমূহ (১৯৯৩) বিশ্ব ঐতিহ্যস্থল।"
           },
           "claims": [
-            "c01"
+            "c03",
+            "c04",
+            "c05"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "দিল্লি-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: দিল্লি"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী নয়াদিল্লি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য: দিল্লির লালকেল্লা (২০০৭), হুমায়ুনের সমাধি (১৯৯৩) এবং কুতুব মিনার ও তার স্মারকসমূহ (১৯৯৩) বিশ্ব ঐতিহ্যস্থল।"
+      },
+      {
+        "bn": "সাংবিধানিক মর্যাদা: সংবিধানের প্রথম তফসিলে দিল্লি কেন্দ্রশাসিত অঞ্চল হিসেবে তালিকাভুক্ত — সংবিধান চালুর আগে এটি চিফ কমিশনারের প্রদেশ ছিল।"
+      },
+      {
+        "bn": "কেন্দ্রশাসিত অঞ্চলের মর্যাদা: ১৯৫৬ সালে দিল্লিকে কেন্দ্রশাসিত অঞ্চল করা হয়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ১,৬৭,৮৭,৯৪১ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী দিল্লি-এর রাজ্যসভায় ৩টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: দিল্লি হাইকোর্ট (হাই কোর্ট অব দিল্লি) ১৯৬৬ সালে প্রতিষ্ঠিত।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় দিল্লি-এর আসন ৭টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
       }
     ],
     "memory": {
-      "bn": "দিল্লি = নয়াদিল্লি (উত্তর অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "দিল্লি-এর প্রধান শহর / রাজধানী নয়াদিল্লি।"
-      },
-      {
-        "bn": "দিল্লি: যমুনার তীরের রাজধানী অঞ্চল।"
-      }
-    ]
+      "bn": "দিল্লি → রাজধানী দিল্লি"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +496,168 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "The Government of NCT of Delhi (Delhi)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "ranges from as low as 17 persons per sq km in Arunachal Pradesh to 11,297 persons in the National Capital Territory of Delhi"
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "Red Fort Complex (2007)"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Humayun's Tomb, Delhi (1993)"
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "Qutb Minar and its Monuments, Delhi (1993)"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "II. THE UNION TERRITORIES Name Extent 1. Delhi The territory which immediately before the commencement of this Constitution was comprised in the Chief Commissioner’s Province of Delhi."
+    },
+    {
+      "id": "c07",
+      "source": "s5",
+      "quote": "It was made a Union Territory in 1956."
+    },
+    {
+      "id": "c08",
+      "source": "s5",
+      "quote": "In 1911, Delhi became the centre of all activities after the capital was shifted from Kolkata."
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "The 69th Constitutional amendment is a milestone in Delhi's history, as it got a Legislative Assembly with the enactment of the National Capital Territory Act, 1991."
+    },
+    {
+      "id": "c10",
+      "source": "s6",
+      "quote": "STATE: NCT OF DELHI | Total | Population Persons: 16787941 | Males: 8987326 | Females: 7800615 | Area (In sq. km): 1483 | Population per sq. km.: 11320"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Delhi is surrounded by Haryana on all sides except the east, where it borders with Uttar Pradesh."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "Delhi ...................................................................... 3]"
+    },
+    {
+      "id": "c13",
+      "source": "s7",
+      "quote": "Welcome to High Court of Delhi"
+    },
+    {
+      "id": "c14",
+      "source": "s8",
+      "quote": "The High Court of Delhi came up in 1966."
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "quote": "The principal food crops are wheat, bajra, jowar, gram and maize."
+    },
+    {
+      "id": "c16",
+      "source": "s5",
+      "quote": "Delhi is not only the largest commercial centre in northern India, but also the largest centre of small industries."
+    },
+    {
+      "id": "c17",
+      "source": "s9",
+      "quote": "7 1 - 7 1 - 4. Delhi"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy, Ch.1 Population (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Government of NCT of Delhi: About Us (History and Geography)",
+      "publisher": "Government of NCT of Delhi",
+      "publisher_type": "OFFICIAL",
+      "url": "https://delhi.gov.in/page/about-us",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "High Court of Delhi: home page",
+      "publisher": "High Court of Delhi",
+      "publisher_type": "OFFICIAL",
+      "url": "https://delhihighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "Social and Political Life III, Ch.4 Judiciary (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess304.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "6 of 6 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/2/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 4 -> 17): 17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: existing density item (11,297, NCERT text) vs Census Table A-1 (11,320); both shown, each with its source. Area from Census A-1 only. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

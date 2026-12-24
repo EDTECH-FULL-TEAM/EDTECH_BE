@@ -9,8 +9,24 @@
     "en": "Manipur"
   },
   "summary": {
-    "bn": "মণিপুর ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। মণিপুর উপত্যকা ও পূর্ব পাহাড়।"
+    "bn": "মণিপুর ভারতের একটি রাজ্য। রাজধানী ইম্ফল।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/The_Loktak_Lake.jpg/960px-The_Loktak_Lake.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Loktak_Lake.jpg",
+      "alt": {
+        "bn": "ছবি: লোকতাক হ্রদ",
+        "en": "Photo: Loktak Lake"
+      },
+      "caption": {
+        "bn": "লোকতাক হ্রদ, মণিপুর।",
+        "en": "Loktak Lake, Manipur."
+      },
+      "credit": "Sudiptorana",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "manipur",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "manipur_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "মণিপুর",
         "en": "Manipur"
       },
       "explanation": {
-        "bn": "মণিপুর-এর রাজধানী ইমফল; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Manipur's capital is ইমফল; it is in the উত্তর-পূর্ব region of India."
+        "bn": "মণিপুর ভারতের একটি রাজ্য। রাজধানী ইম্ফল।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "মণিপুর — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Manipur — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "manipur_capital",
       "prompt": {
-        "bn": "মণিপুর-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Manipur?"
+        "bn": "মণিপুর: রাজধানী কী?"
       },
       "answer": {
-        "bn": "ইমফল",
-        "en": "ইমফল"
+        "bn": "ইম্ফল"
       },
       "explanation": {
-        "bn": "মণিপুর-এর রাজধানী ইমফল।",
-        "en": "The capital of Manipur is ইমফল."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "মণিপুর → ইমফল",
-        "en": "Manipur → ইমফল"
+        "bn": "মণিপুর — রাজধানী: ইম্ফল"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "manipur_famous_spot",
+      "id": "manipur_language",
       "prompt": {
-        "bn": "মণিপুর-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Manipur?"
+        "bn": "মণিপুর: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ",
-        "en": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ"
+        "bn": "মণিপুরি"
       },
       "explanation": {
-        "bn": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ: একমাত্র ভাসমান জাতীয় উদ্যান ও মণিপুরি সংস্কৃতি।",
-        "en": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ: একমাত্র ভাসমান জাতীয় উদ্যান ও মণিপুরি সংস্কৃতি."
+        "bn": "মণিপুর — প্রধান ভাষা: মণিপুরি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "manipur_national_parks",
+      "id": "manipur_borders",
       "prompt": {
-        "bn": "মণিপুর-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Manipur?"
+        "bn": "মণিপুর: সীমানা কী?"
       },
       "answer": {
-        "bn": "কেইবুল লামজাও জাতীয় উদ্যান",
-        "en": "কেইবুল লামজাও জাতীয় উদ্যান"
+        "bn": "পূর্বে মায়ানমার, উত্তরে নাগাল্যান্ড, পশ্চিমে আসাম এবং দক্ষিণে মিজোরাম ও মায়ানমার।"
       },
       "explanation": {
-        "bn": "কেইবুল লামজাও জাতীয় উদ্যান মণিপুর-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কেইবুল লামজাও জাতীয় উদ্যান are national parks or protected landscapes of Manipur."
+        "bn": "মণিপুর — সীমানা: পূর্বে মায়ানমার, উত্তরে নাগাল্যান্ড, পশ্চিমে আসাম এবং দক্ষিণে মিজোরাম ও মায়ানমার।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "manipur_unesco",
-      "prompt": {
-        "bn": "মণিপুর-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Manipur?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "মণিপুর-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Manipur."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,300 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "ইমফল",
-            "en": "ইমফল"
+            "bn": "ইম্ফল",
+            "en": "Imphal"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "মণিপুরি",
+            "en": "Manipuri"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "মণিপুর উপত্যকা ও পূর্ব পাহাড়",
-            "en": "মণিপুর উপত্যকা ও পূর্ব পাহাড়"
+            "bn": "২২,৩২৭ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 3,
+          "label": {
+            "bn": "রাজ্যের মর্যাদা"
+          },
+          "value": {
+            "bn": "মণিপুর ও ত্রিপুরা উত্তর-পূর্বাঞ্চল (পুনর্গঠন) আইন, ১৯৭১ অনুযায়ী ১৯৭২ সালের ২১ জানুয়ারি থেকে সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "merger",
+          "level": 3,
+          "label": {
+            "bn": "ভারতভুক্তি"
+          },
+          "value": {
+            "bn": "১৯৪৯ সালের ১৫ অক্টোবর মণিপুর ভারতীয় ইউনিয়নে ‘সি’ শ্রেণির রাজ্য হিসেবে যুক্ত হয়।"
+          },
+          "claims": [
+            "c13"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পূর্বে মায়ানমার, উত্তরে নাগাল্যান্ড, পশ্চিমে আসাম এবং দক্ষিণে মিজোরাম ও মায়ানমার।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "terrain",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "ভূপ্রকৃতি"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "রাজ্যের মাঝখানে উপত্যকা, চারপাশে পাহাড়; পাহাড় মোট আয়তনের প্রায় ৯/১০ অংশ।"
           },
           "claims": [
-            "c01"
+            "c05",
+            "c06"
           ]
         },
         {
-          "id": "state_geography_detail",
-          "level": 2,
+          "id": "coordinates",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
+            "bn": "অক্ষাংশ ও দ্রাঘিমাংশ"
           },
           "value": {
-            "bn": "মণিপুর উপত্যকা ও পূর্ব পাহাড়",
-            "en": "মণিপুর উপত্যকা ও পূর্ব পাহাড়"
+            "bn": "মণিপুর ২৩.৮৩০° উত্তর থেকে ২৫.৬৮০° উত্তর অক্ষাংশ এবং ৯৩.০৩০° পূর্ব থেকে ৯৪.৭৮০° পূর্ব দ্রাঘিমাংশের মধ্যে।"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কেইবুল লামজাও জাতীয় উদ্যান",
-            "en": "কেইবুল লামজাও জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ",
-            "en": "শ্রী গোবিন্দজি মন্দির ও লোকটাক হ্রদ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "একমাত্র ভাসমান জাতীয় উদ্যান ও মণিপুরি সংস্কৃতি",
-            "en": "একমাত্র ভাসমান জাতীয় উদ্যান ও মণিপুরি সংস্কৃতি"
+            "bn": "২৮,৫৫,৭৯৪ জন (পুরুষ ১৪,৩৮,৫৮৬, নারী ১৪,১৭,২০৮)"
           },
           "claims": [
-            "c01"
-          ]
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ১২৭.৯ জন (আয়তন ২২,৩২৭ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "২টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "মণিপুরের নিজস্ব হাইকোর্ট (ইম্ফল) ২০১৩ সালের ২৩ মার্চ থেকে চালু; এর আগে ১৯৭২ সালের ২১ জানুয়ারি গুয়াহাটি হাইকোর্টের ইম্ফল বেঞ্চ গঠিত হয়।"
+          },
+          "claims": [
+            "c18",
+            "c19",
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "handloom",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "তাঁতশিল্প"
           },
           "value": {
-            "bn": "রাজধানী: ইমফল",
-            "en": "Capital: ইমফল"
+            "bn": "হস্তচালিত তাঁতশিল্প মণিপুরের সবচেয়ে বড় ও গুরুত্বপূর্ণ কুটিরশিল্প।"
           },
           "claims": [
-            "c01"
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "festivals",
+          "level": 2,
+          "label": {
+            "bn": "উৎসব"
+          },
+          "value": {
+            "bn": "লাই হারাওবা, রাসলীলা, চেইরাওবা, নিংগল চাকুবা, গান-নগাই ইত্যাদি রাজ্যের গুরুত্বপূর্ণ উৎসব।"
+          },
+          "claims": [
+            "c07"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "loktak",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "লোকটাক হ্রদ ও কেইবুল লামজাও"
           },
           "value": {
-            "bn": "মণিপুর — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Manipur — located in the উত্তর-পূর্ব region"
+            "bn": "লোকটাক হ্রদ ও কেইবুল লামজাও জাতীয় উদ্যান মণিপুরের গুরুত্বপূর্ণ পর্যটনকেন্দ্র।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "মণিপুর উপত্যকা ও পূর্ব পাহাড়",
-            "en": "মণিপুর উপত্যকা ও পূর্ব পাহাড়"
-          },
-          "claims": [
-            "c01"
+            "c15"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "মণিপুর-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: ইম্ফল"
       },
       {
-        "bn": "রাজধানী ইমফল—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: মণিপুরি"
+      },
+      {
+        "bn": "সীমানা: পূর্বে মায়ানমার, উত্তরে নাগাল্যান্ড, পশ্চিমে আসাম এবং দক্ষিণে মিজোরাম ও মায়ানমার।"
+      },
+      {
+        "bn": "লোকসভা ২, রাজ্যসভা ১"
+      },
+      {
+        "bn": "হাইকোর্ট: ইম্ফল (২০১৩ থেকে নিজস্ব)"
       }
     ],
     "memory": {
-      "bn": "মণিপুর = ইমফল (উত্তর-পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "মণিপুর-এর রাজধানী ইমফল।"
-      },
-      {
-        "bn": "মণিপুর: মণিপুর উপত্যকা ও পূর্ব পাহাড়।"
-      }
-    ]
+      "bn": "মণিপুর → রাজধানী ইম্ফল"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +450,159 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Imphal"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Manipuri"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 22,327 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "It is bounded on the east by Myammar (Burma), on the north by the State of Nagaland, on the west by the State of Assam and on the south by the State of Mizoram and Myanmar."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The valley is at the centre surrounded by hills on all sides."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The hills cover about 9/10 of the total area of the State."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Important festivals of the State are: Dol-jatra , Lai Haraoba , Rasa Leela , Cheiraoba , Ningol Chakouba"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The handloom industry is by far the largest and most important cottage industry in Manipur."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "subsequently entries relating to Manipur and Tripura (i.e. entries 2 and 3) omitted by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971) s. 9 (w.e.f. 21-1-1972)"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Manipur The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Commissioner’s Province under the name of Manipur."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "STATE: MANIPUR | Total | Population Persons: 2855794 | Males: 1438586 | Females: 1417208"
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "Area (In sq. km): 22327 | Population per sq. km.: 127.90764545169526"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "later on it was merged in the Indian Union as part \"C\" State on 15 October, 1949."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Manipur lies between 23.830 N and 25.680 N latitude and between 93.030 E and 94.780 E longitude."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Loktak Lake, Keibul Lamjao National Park"
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "15. Manipur 2 - 1 2 - 1"
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Manipur  .................................................................\n1]"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "(b) for the State of Manipur to be called the High Court of Manipur"
+    },
+    {
+      "id": "c19",
+      "source": "s5",
+      "quote": "appointed March 23, 2013 as the date on which the said Act shall come into force"
+    },
+    {
+      "id": "c20",
+      "source": "s6",
+      "quote": "Imphal Bench of the Gauhati High Court came into existence on Friday, the 21st day of January 1972"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Manipur (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/manipur.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "High Court of Tripura: History (Tripura, Meghalaya, Manipur and the common Gauhati High Court)",
+      "publisher": "High Court of Tripura",
+      "publisher_type": "OFFICIAL",
+      "url": "https://thc.nic.in/history.html",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "High Court of Manipur at Imphal: Home / History",
+      "publisher": "High Court of Manipur",
+      "publisher_type": "OFFICIAL",
+      "url": "https://hcmimphal.nic.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "10 of 10 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/3/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 16; 20 of 20 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

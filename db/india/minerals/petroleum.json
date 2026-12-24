@@ -9,6 +9,22 @@
     "bn": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস: অ্যান্টিক্লাইন ফাঁদ, অসম-গুজরাত-মুম্বই হাই তৈলক্ষেত্র, ডিগবয় থেকে জামনগর পর্যন্ত শোধনাগার, HVJ পাইপলাইন, LNG টার্মিনাল, CBM এবং সাল-উল্লেখসহ উৎপাদন ও আমদানির হিসাব।",
     "en": "Petroleum and natural gas: anticline traps, the Assam–Gujarat–Mumbai High fields, refineries from Digboi to Jamnagar, the HVJ pipeline, LNG terminals, CBM and dated production and import figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/ONGC_Oil_Platform.jpg/960px-ONGC_Oil_Platform.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ONGC_Oil_Platform.jpg",
+      "alt": {
+        "bn": "ছবি: সমুদ্রে ওএনজিসির তেল উত্তোলন প্ল্যাটফর্ম",
+        "en": "Photo: an ONGC offshore oil platform"
+      },
+      "caption": {
+        "bn": "ওএনজিসির সমুদ্রের তেল উত্তোলন প্ল্যাটফর্ম।",
+        "en": "An ONGC offshore oil platform."
+      },
+      "credit": "Nandu Chitnis",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": ["fossil_fuel", "energy", "oil", "natural_gas", "refinery", "mumbai_high", "digboi"],
   "groups": [
     {
@@ -23,13 +39,13 @@
           "claims": ["c01"]
         },
         {
-          "id": "nodal", "level": 2,
+          "id": "nodal", "level": 3,
           "label": { "bn": "'নোডাল শিল্প'", "en": "'Nodal industry'" },
           "value": { "bn": "তেল শোধনাগার কৃত্রিম বস্ত্র, সার ও নানা রাসায়নিক শিল্পের নোডাল শিল্প", "en": "Refineries are the nodal industry for synthetic textiles, fertiliser and chemicals" },
           "claims": ["c01"]
         },
         {
-          "id": "composition", "level": 2,
+          "id": "composition", "level": 1,
           "label": { "bn": "অপরিশোধিত তেল কী", "en": "What crude oil is" },
           "value": { "bn": "তরল ও গ্যাসীয় হাইড্রোকার্বন; রাসায়নিক গঠন, রং ও আপেক্ষিক গুরুত্বে ভিন্ন ভিন্ন", "en": "Liquid and gaseous hydrocarbons, varying in composition, colour and specific gravity" },
           "claims": ["c02"]
@@ -47,7 +63,7 @@
           "claims": ["c03"]
         },
         {
-          "id": "refining", "level": 2,
+          "id": "refining", "level": 1,
           "label": { "bn": "শোধন কেন দরকার", "en": "Why refining is needed" },
           "value": { "bn": "কূপ থেকে তোলা অপরিশোধিত তেলে অনেক অশুদ্ধি থাকে, সরাসরি ব্যবহার করা যায় না", "en": "Crude from wells has many impurities and cannot be used directly" },
           "claims": ["c04"]
@@ -59,7 +75,7 @@
       "title": { "bn": "কোথায় ও কীভাবে জমে", "en": "Where and how it is trapped" },
       "items": [
         {
-          "id": "tertiary", "level": 1,
+          "id": "tertiary", "level": 2,
           "label": { "bn": "কোন যুগের শিলায়", "en": "Rocks of which age" },
           "value": { "bn": "টার্শিয়ারি যুগের পাললিক শিলায়", "en": "Sedimentary rocks of the Tertiary period" },
           "claims": ["c05"]
@@ -77,7 +93,7 @@
           "claims": ["c07"]
         },
         {
-          "id": "basins", "level": 3,
+          "id": "basins", "level": 2,
           "label": { "bn": "প্রথম আবিষ্কার ও অববাহিকা", "en": "First discovery and basins" },
           "value": { "bn": "প্রথম তেল আবিষ্কার ১৮৮৯-এ অসমের ডিগবয় শহরের কাছে; এখন ২৬টি পাললিক অববাহিকা, মোট ৩৪ লক্ষ বর্গ কিমি", "en": "First oil found in 1889 near Digboi, Assam; now 26 sedimentary basins over 3.4 million sq km" },
           "claims": ["c08"]
@@ -135,7 +151,7 @@
           "claims": ["c12"]
         },
         {
-          "id": "mumbai_high", "level": 1,
+          "id": "mumbai_high", "level": 2,
           "label": { "bn": "মুম্বই হাই", "en": "Mumbai High" },
           "value": { "bn": "মুম্বই থেকে ১৬০ কিমি দূরে সমুদ্রে; আবিষ্কার ১৯৭৩, উৎপাদন শুরু ১৯৭৬", "en": "160 km off Mumbai; discovered 1973, production from 1976" },
           "claims": ["c11"]
@@ -165,7 +181,7 @@
           "claims": ["c15"]
         },
         {
-          "id": "crude_output", "level": 2,
+          "id": "crude_output", "level": 3,
           "label": { "bn": "দেশীয় অপরিশোধিত তেল উৎপাদন", "en": "Domestic crude output" },
           "value": { "bn": "২৭.৯ মিলিয়ন মেট্রিক টন (২০২৫-২৬, কনডেনসেট সহ); পশ্চিম উপকূল-অদূরবর্তী (offshore) ৪৩%, গুজরাত স্থলভাগ ১৯%, অসম স্থলভাগ ১৬%, রাজস্থান স্থলভাগ ১১%, পূর্ব offshore ১০%", "en": "27.9 MMT in FY2025-26 (with condensate): Western Offshore 43%, Gujarat onshore 19%, Assam onshore 16%, Rajasthan onshore 11%, Eastern Offshore 10%" },
           "claims": ["c16", "c17"],
@@ -184,7 +200,7 @@
           "claims": ["c04"]
         },
         {
-          "id": "capacity", "level": 2,
+          "id": "capacity", "level": 3,
           "label": { "bn": "মোট শোধন ক্ষমতা", "en": "Total refining capacity" },
           "value": { "bn": "২৫৮.১ MMTPA (এপ্রিল ২০২৬); চালু শোধনাগার ২২টি; বেসরকারি অংশ প্রায় ৩৪.৩%", "en": "258.1 MMTPA (April 2026); 22 operating refineries; private share about 34.3%" },
           "claims": ["c18"],
@@ -255,7 +271,7 @@
           "claims": ["c25"]
         },
         {
-          "id": "gas_output", "level": 2,
+          "id": "gas_output", "level": 3,
           "label": { "bn": "গ্যাস উৎপাদন", "en": "Gas production" },
           "value": { "bn": "৩৪,৭৭৬ MMSCM (২০২৫-২৬, অস্থায়ী); ২০২৪-২৫-এর ৩৬,১১৩ থেকে ৩.৭% কম", "en": "34,776 MMSCM in FY2025-26 (P), down 3.7% from 36,113 in 2024-25" },
           "claims": ["c26"],
@@ -401,6 +417,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (9 level changes; L1/L2/L3 7/17/15 -> 7/14/18); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

@@ -9,8 +9,24 @@
     "en": "Goa"
   },
   "summary": {
-    "bn": "গোয়া ভারতের পশ্চিম উপকূল অঞ্চলের একটি রাজ্য। পশ্চিমঘাট ও আরব সাগরীয় উপকূল।"
+    "bn": "গোয়া ভারতের একটি রাজ্য। রাজধানী পানাজি।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Front_Elevation_of_Basilica_of_Bom_Jesus.jpg/960px-Front_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+      "alt": {
+        "bn": "ছবি: বম জেসুস বাসিলিকার সামনের দিক",
+        "en": "Photo: Front of the Basilica of Bom Jesus"
+      },
+      "caption": {
+        "bn": "বম জেসুস বাসিলিকা, পুরনো গোয়া।",
+        "en": "Basilica of Bom Jesus, Old Goa."
+      },
+      "credit": "iMahesh",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "goa",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "goa_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "গোয়া",
         "en": "Goa"
       },
       "explanation": {
-        "bn": "গোয়া-এর রাজধানী পণজি; এটি ভারতের পশ্চিম উপকূল অঞ্চলে অবস্থিত।",
-        "en": "Goa's capital is পণজি; it is in the পশ্চিম উপকূল region of India."
+        "bn": "গোয়া ভারতের একটি রাজ্য। রাজধানী পানাজি।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "গোয়া — পশ্চিম উপকূল অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Goa — region: পশ্চিম উপকূল."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "goa_capital",
       "prompt": {
-        "bn": "গোয়া-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Goa?"
+        "bn": "গোয়া: রাজধানী কী?"
       },
       "answer": {
-        "bn": "পণজি",
-        "en": "পণজি"
+        "bn": "পানাজি"
       },
       "explanation": {
-        "bn": "গোয়া-এর রাজধানী পণজি।",
-        "en": "The capital of Goa is পণজি."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "গোয়া → পণজি",
-        "en": "Goa → পণজি"
+        "bn": "গোয়া — রাজধানী: পানাজি"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "goa_famous_spot",
+      "id": "goa_language",
       "prompt": {
-        "bn": "গোয়া-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Goa?"
+        "bn": "গোয়া: ভাষা কী?"
       },
       "answer": {
-        "bn": "বাসিলিকা অব বোম জেসুস",
-        "en": "বাসিলিকা অব বোম জেসুস"
+        "bn": "কোঙ্কনি"
       },
       "explanation": {
-        "bn": "বাসিলিকা অব বোম জেসুস: পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য।",
-        "en": "বাসিলিকা অব বোম জেসুস: পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য."
+        "bn": "গোয়া — ভাষা: কোঙ্কনি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "goa_national_parks",
+      "id": "goa_borders",
       "prompt": {
-        "bn": "গোয়া-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Goa?"
+        "bn": "গোয়া: সীমানা কী?"
       },
       "answer": {
-        "bn": "মোল্লেম জাতীয় উদ্যান",
-        "en": "মোল্লেম জাতীয় উদ্যান"
+        "bn": "উত্তরে তেরেখোল নদী গোয়াকে মহারাষ্ট্র থেকে আলাদা করেছে; পূর্ব ও দক্ষিণে কর্ণাটক এবং পশ্চিমে আরব সাগর।"
       },
       "explanation": {
-        "bn": "মোল্লেম জাতীয় উদ্যান গোয়া-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "মোল্লেম জাতীয় উদ্যান are national parks or protected landscapes of Goa."
+        "bn": "গোয়া — সীমানা: উত্তরে তেরেখোল নদী গোয়াকে মহারাষ্ট্র থেকে আলাদা করেছে; পূর্ব ও দক্ষিণে কর্ণাটক এবং পশ্চিমে আরব সাগর।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "goa_unesco",
-      "prompt": {
-        "bn": "গোয়া-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Goa?"
-      },
-      "answer": {
-        "bn": "গোয়া এবং দমন-দিউয়ের Church and Convents",
-        "en": "গোয়া এবং দমন-দিউয়ের Church and Convents"
-      },
-      "explanation": {
-        "bn": "গোয়া-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Goa."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,392 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "পণজি",
-            "en": "পণজি"
+            "bn": "পানাজি",
+            "en": "Panaji"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "ভাষা"
           },
           "value": {
-            "bn": "পশ্চিম উপকূল",
-            "en": "পশ্চিম উপকূল"
+            "bn": "কোঙ্কনি"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
-            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
+            "bn": "৩,৭০২ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যের মর্যাদা"
+          },
+          "value": {
+            "bn": "গোয়া ভারতের ২৫তম রাজ্য; ১৯৬১ সালে পর্তুগিজ শাসন থেকে মুক্ত হয়ে ১৯৮৭ সালের ৩০ মে গোয়া, দমন ও দিউ কেন্দ্রশাসিত অঞ্চল থেকে আলাদা রাজ্য হয়।"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "act_1987",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য গঠনের তারিখ",
+            "en": "Date of statehood"
+          },
+          "value": {
+            "bn": "গোয়া, দমন ও দিউ পুনর্গঠন আইন, ১৯৮৭ অনুযায়ী ১৯৮৭ সালের ৩০ মে গোয়া পূর্ণ রাজ্য হয়।",
+            "en": "Goa became a State under the Goa, Daman and Diu Reorganisation Act, 1987, w.e.f. 30-5-1987"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "smallest",
+          "level": 1,
+          "label": {
+            "bn": "আয়তনে স্থান",
+            "en": "Smallest state"
+          },
+          "value": {
+            "bn": "গোয়া ভারতের ক্ষুদ্রতম রাজ্য।",
+            "en": "Goa is India's smallest State"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "languages",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান ভাষাসমূহ",
+            "en": "Principal languages"
+          },
+          "value": {
+            "bn": "কোঙ্কনি, মারাঠি ও ইংরেজি; ১৯৬১ সালে মুক্তির আগে পর্তুগিজ ছিল সরকারি ভাষা।",
+            "en": "Konkani, Marathi and English; Portuguese was the official language till 1961"
+          },
+          "claims": [
+            "c15",
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "উত্তরে তেরেখোল নদী গোয়াকে মহারাষ্ট্র থেকে আলাদা করেছে; পূর্ব ও দক্ষিণে কর্ণাটক এবং পশ্চিমে আরব সাগর।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "coast",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "উপকূল"
           },
           "value": {
-            "bn": "পশ্চিম উপকূল",
-            "en": "পশ্চিম উপকূল"
+            "bn": "পশ্চিম উপকূলের গোয়া উপকূল (গোয়ান কোস্ট) কর্ণাটকের মালাবার উপকূলের উত্তরে অবস্থিত।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
-            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
-          },
-          "claims": [
-            "c01"
+            "c09"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "মোল্লেম জাতীয় উদ্যান",
-            "en": "মোল্লেম জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "বাসিলিকা অব বোম জেসুস",
-            "en": "বাসিলিকা অব বোম জেসুস"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য",
-            "en": "পর্তুগিজ ঐতিহ্য এবং প্রাক-ঔপনিবেশিক গির্জা স্থাপত্য"
+            "bn": "১৪,৫৮,৫৪৫ জন",
+            "en": "1,458,545"
           },
           "claims": [
-            "c01"
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ৩৯৪ জন",
+            "en": "394 per sq. km"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৭,৩৯,১৪০ ও নারী ৭,১৯,৪০৫।",
+            "en": "Males 739,140; females 719,405"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sex_ratio",
+          "level": 2,
+          "label": {
+            "bn": "লিঙ্গানুপাত (২০১১)",
+            "en": "Sex ratio (2011)"
+          },
+          "value": {
+            "bn": "প্রতি ১,০০০ পুরুষে ৯৭৩ জন নারী (১৯৯১ সালে ছিল ৯৬৭)।",
+            "en": "973 females per 1,000 males in 2011 (967 in 1991)"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী গোয়া-এর রাজ্যসভায় ১টি আসন।",
+            "en": "1 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c22"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
           },
           "value": {
-            "bn": "গোয়া এবং দমন-দিউয়ের Church and Convents",
-            "en": "গোয়া এবং দমন-দিউয়ের Church and Convents"
+            "bn": "লোকসভায় গোয়া-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "2 seats in the House of the People (Delimitation Order, 2008)"
           },
           "claims": [
-            "c01"
+            "c23"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "iron_port",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "লৌহ আকরিক ও বন্দর"
           },
           "value": {
-            "bn": "রাজধানী: পণজি",
-            "en": "Capital: পণজি"
+            "bn": "গোয়া ও মহারাষ্ট্রের রত্নাগিরি জেলায় লৌহ আকরিক মেলে; আকরিক মার্মাগাঁও বন্দর দিয়ে রপ্তানি হয়।"
           },
           "claims": [
-            "c01"
+            "c10",
+            "c11"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "rivers",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "প্রধান নদী",
+            "en": "Major rivers"
           },
           "value": {
-            "bn": "গোয়া — পশ্চিম উপকূল অঞ্চলে অবস্থিত",
-            "en": "Goa — located in the পশ্চিম উপকূল region"
+            "bn": "গোয়ার প্রধান নদী মান্ডবি, জুয়ারি, তেরেখোল, চাপোরা ও বেতুল।",
+            "en": "Mandovi, Zuari, Terekhol, Chapora and Betul"
           },
           "claims": [
-            "c01"
+            "c17"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "minerals",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "খনিজ",
+            "en": "Minerals"
           },
           "value": {
-            "bn": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল",
-            "en": "পশ্চিমঘাট ও আরব সাগরীয় উপকূল"
+            "bn": "প্রধান খনিজ লৌহ আকরিক, ম্যাঙ্গানিজ, ফেরো-ম্যাঙ্গানিজ, বক্সাইট ও সিলিকা বালি; লৌহ ও ম্যাঙ্গানিজ খনিশিল্প রাজ্যের অর্থনীতির মেরুদণ্ড।",
+            "en": "Iron ore, manganese, ferro-manganese, bauxite and silica sand"
           },
           "claims": [
-            "c01"
+            "c18",
+            "c19"
           ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "গোয়ার গির্জা ও কনভেন্ট (১৯৮৬) বিশ্ব ঐতিহ্যস্থল; এর মধ্যে বম জেসুসের গির্জায় সেন্ট ফ্রান্সিস জেভিয়ারের সমাধি আছে।"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "গোয়া-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: নন্দা হ্রদ।",
+            "en": "1 Ramsar site(s)"
+          },
+          "claims": [
+            "c24"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "গোয়া-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: পানাজি"
       },
       {
-        "bn": "রাজধানী পণজি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "ভাষা: কোঙ্কনি"
+      },
+      {
+        "bn": "সীমানা: উত্তরে তেরেখোল নদী গোয়াকে মহারাষ্ট্র থেকে আলাদা করেছে; পূর্ব ও দক্ষিণে কর্ণাটক এবং পশ্চিমে আরব সাগর।"
+      },
+      {
+        "bn": "রাজ্যের মর্যাদা: গোয়া ভারতের ২৫তম রাজ্য; ১৯৬১ সালে পর্তুগিজ শাসন থেকে মুক্ত হয়ে ১৯৮৭ সালের ৩০ মে গোয়া, দমন ও দিউ কেন্দ্রশাসিত অঞ্চল থেকে আলাদা রাজ্য হয়।"
+      },
+      {
+        "bn": "রাজ্য গঠনের তারিখ: গোয়া, দমন ও দিউ পুনর্গঠন আইন, ১৯৮৭ অনুযায়ী ১৯৮৭ সালের ৩০ মে গোয়া পূর্ণ রাজ্য হয়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ১৪,৫৮,৫৪৫ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী গোয়া-এর রাজ্যসভায় ১টি আসন।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় গোয়া-এর আসন ২টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: গোয়া-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: নন্দা হ্রদ।"
       }
     ],
     "memory": {
-      "bn": "গোয়া = পণজি (পশ্চিম উপকূল অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "গোয়া-এর রাজধানী পণজি।"
-      },
-      {
-        "bn": "গোয়া: পশ্চিমঘাট ও আরব সাগরীয় উপকূল।"
-      }
-    ]
+      "bn": "গোয়া → রাজধানী পানাজি"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +542,211 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "CAPITAL Panaji"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "LANGUAGE Konkani"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "AREA 3702 km2"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "North Terekhol river which separates it from Maharashtra, in the East and South by Karnataka State and West by Arabian Sea"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "the 25th state of the Union states of India, was liberated from Portuguese rule in 1961"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "It was a part of Union Territory of Goa, Daman & Diu till 30th May 1987 when it was carved out of form a separate state."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "The churches and convents of Goa, the former capital of the Portuguese Indies – particularly the Church of Bom Jesus, which contains the tomb of St Francis-Xavier"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "Churches and Convents of Goa (1986)"
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "Konkan coast in Maharashtra, Goan coast and Malabar coast in Karnataka and Kerala respectively"
+    },
+    {
+      "id": "c10",
+      "source": "s6",
+      "quote": "Iron ore is exported through Marmagao port."
+    },
+    {
+      "id": "c11",
+      "source": "s6",
+      "quote": "the state of Goa and Ratnagiri district of Maharashtra"
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "The territories specified in section 3 of the Goa, Daman and Diu Reorganisation Act, 1987."
+    },
+    {
+      "id": "c13",
+      "source": "s8",
+      "quote": "Ins. by the Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 5 (w.e.f. 30-5-1987)."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Goa is India’s smallest State"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "PRINCIPAL LANGUAGES PRINCIPAL LANGUAGES Konkani, Marathi and English"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "the official language till 1961 before liberation"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "The major rivers flowing through the state are Mandovi, Zuari, Terekhol, Chapora and Betul."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "Major minerals include iron ore, manganese, ferro-manganese, bauxite and silica sand."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Iron and manganese mining industries are the backbone of Goa’s economy."
+    },
+    {
+      "id": "c20",
+      "source": "s7",
+      "quote": "STATE: GOA | Total | Population Persons: 1458545 | Males: 739140 | Females: 719405 | Area (In sq. km): 3702 | Population per sq. km.: 394"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "The sex-ratio (number of females per thousand males) in Goa is 973 in 2011 compared to 967 in 1991."
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "Goa ........................................................................ 1]]"
+    },
+    {
+      "id": "c23",
+      "source": "s9",
+      "quote": "6. Goa 2 - - 2 - -"
+    },
+    {
+      "id": "c24",
+      "source": "s10",
+      "quote": "12. Goa Nanda Lake Freshwater marsh; wintering waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Government of Goa: About Goa",
+      "publisher": "Government of Goa",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://www.goa.gov.in/about-goa/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Government of Goa, official portal home page",
+      "publisher": "Government of Goa",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.goa.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Churches and Convents of Goa",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/234/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment, Ch.2 Structure and Physiography (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "11 of 11 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/5/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 8 -> 20): 24 of 24 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Goa page also says literacy 80 per cent and density 364 (2001), older figures not used. High Court (Bombay HC bench) not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

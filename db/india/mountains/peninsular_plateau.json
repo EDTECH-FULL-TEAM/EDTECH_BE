@@ -12,6 +12,22 @@
     "bn": "ভারতের সবচেয়ে প্রাচীন ও স্থির ভূখণ্ড: ত্রিভুজাকার মালভূমির উচ্চতা ও সীমা, গঠন, ছোট ছোট মালভূমি, তিন ভাগ, ঢাল ও নদী, দাক্ষিণাত্য ট্র্যাপ ও কালো মাটি, ভূমিকম্প আর খনিজ।",
     "en": "India's oldest, most stable landmass: the triangle's height and limits, structure, patland plateaus, three divisions, slope and rivers, the Deccan Traps and black soil, earthquakes and minerals."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Dek%C3%A1nsk%C3%A1_krajina_u_Hajdar%C3%A1b%C3%A1du.jpg/960px-Dek%C3%A1nsk%C3%A1_krajina_u_Hajdar%C3%A1b%C3%A1du.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dek%C3%A1nsk%C3%A1_krajina_u_Hajdar%C3%A1b%C3%A1du.jpg",
+      "alt": {
+        "bn": "ছবি: দাক্ষিণাত্য মালভূমির পাথুরে ভূদৃশ্য",
+        "en": "Photo: rocky landscape of the Deccan plateau"
+      },
+      "caption": {
+        "bn": "দাক্ষিণাত্য মালভূমির ভূদৃশ্য, হায়দরাবাদের কাছে।",
+        "en": "Deccan plateau landscape near Hyderabad."
+      },
+      "credit": "Zeman",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "plateau",
     "deccan",
@@ -44,7 +60,7 @@
         },
         {
           "id": "outer_limits",
-          "level": 1,
+          "level": 3,
           "label": {
             "bn": "বাইরের সীমা",
             "en": "Outer limits"
@@ -59,7 +75,7 @@
         },
         {
           "id": "area",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "আয়তন",
             "en": "Area"
@@ -129,7 +145,7 @@
       "items": [
         {
           "id": "block_boundary",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উপদ্বীপীয় ভূখণ্ডের উত্তর সীমা",
             "en": "Northern edge of the Peninsular Block"
@@ -144,7 +160,7 @@
         },
         {
           "id": "extensions",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "মূল অংশের বাইরে প্রসার",
             "en": "Extensions beyond the main block"
@@ -160,7 +176,7 @@
         },
         {
           "id": "rocks",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "শিলা",
             "en": "Rocks"
@@ -175,7 +191,7 @@
         },
         {
           "id": "rigid",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কঠিন ভূখণ্ড",
             "en": "A rigid block"
@@ -206,7 +222,7 @@
         },
         {
           "id": "relict",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ক্ষয়ে যাওয়া অবশিষ্ট পাহাড়",
             "en": "Relict and residual mountains"
@@ -221,7 +237,7 @@
         },
         {
           "id": "deccan_traps",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "দাক্ষিণাত্য ট্র্যাপ কবে",
             "en": "When the Deccan Traps formed"
@@ -275,7 +291,7 @@
         },
         {
           "id": "deccan_bounds",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দাক্ষিণাত্য মালভূমির সীমা",
             "en": "Bounds of the Deccan Plateau"
@@ -290,7 +306,7 @@
         },
         {
           "id": "patland",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "প্যাটল্যান্ড মালভূমি",
             "en": "Patland plateaus"
@@ -305,7 +321,7 @@
         },
         {
           "id": "landforms",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "বিশেষ ভূমিরূপ",
             "en": "Typical landforms"
@@ -320,7 +336,7 @@
         },
         {
           "id": "ravines",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "খাদ ও গিরিখাত",
             "en": "Ravines"
@@ -335,7 +351,7 @@
         },
         {
           "id": "black_soil",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "কালো মাটি (রেগুর)",
             "en": "Black soil (regur)"
@@ -377,7 +393,7 @@
         },
         {
           "id": "east_flowing",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বেশিরভাগ নদী পূর্বমুখী",
             "en": "Most rivers flow east"
@@ -697,7 +713,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. 2026-12-23 WBCS level audit: levels reset (very ancient gneisses and granites, Deccan Trap and black soil level 2; exact limits, area and block detail level 3). WBCS asked and not added (no official quote): Chotanagpur plateau archaean rocks by name."
   },
   "bengali_review": {
     "status": "PENDING"

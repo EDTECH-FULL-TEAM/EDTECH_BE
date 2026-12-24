@@ -9,8 +9,24 @@
     "en": "Rajasthan"
   },
   "summary": {
-    "bn": "রাজস্থান ভারতের উত্তর-পশ্চিম অঞ্চলের একটি রাজ্য। থর মরুভূমি ও আরাবল্লী।"
+    "bn": "রাজস্থান ভারতের একটি রাজ্য। রাজধানী জয়পুর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Hawa_Mahal.JPG/960px-Hawa_Mahal.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal.JPG",
+      "alt": {
+        "bn": "ছবি: জয়পুরের হাওয়া মহল",
+        "en": "Photo: Hawa Mahal, Jaipur"
+      },
+      "caption": {
+        "bn": "হাওয়া মহল, জয়পুর, রাজস্থান।",
+        "en": "Hawa Mahal, Jaipur, Rajasthan."
+      },
+      "credit": "Janwiki",
+      "license": "Public domain"
+    }
+  ],
   "tags": [
     "rajasthan",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "rajasthan_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "রাজস্থান",
         "en": "Rajasthan"
       },
       "explanation": {
-        "bn": "রাজস্থান-এর রাজধানী জয়পুর; এটি ভারতের উত্তর-পশ্চিম অঞ্চলে অবস্থিত।",
-        "en": "Rajasthan's capital is জয়পুর; it is in the উত্তর-পশ্চিম region of India."
+        "bn": "রাজস্থান ভারতের একটি রাজ্য। রাজধানী জয়পুর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "রাজস্থান — উত্তর-পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Rajasthan — region: উত্তর-পশ্চিম."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "rajasthan_capital",
       "prompt": {
-        "bn": "রাজস্থান-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Rajasthan?"
+        "bn": "রাজস্থান: রাজধানী কী?"
       },
       "answer": {
-        "bn": "জয়পুর",
-        "en": "জয়পুর"
+        "bn": "জয়পুর"
       },
       "explanation": {
-        "bn": "রাজস্থান-এর রাজধানী জয়পুর।",
-        "en": "The capital of Rajasthan is জয়পুর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "রাজস্থান → জয়পুর",
-        "en": "Rajasthan → জয়পুর"
+        "bn": "রাজস্থান — রাজধানী: জয়পুর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "rajasthan_famous_spot",
-      "prompt": {
-        "bn": "রাজস্থান-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Rajasthan?"
-      },
-      "answer": {
-        "bn": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির",
-        "en": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির"
-      },
-      "explanation": {
-        "bn": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির: রাজপুত স্থাপত্য, মরুভূমি বন্যপ্রাণ ও ঐতিহ্য।",
-        "en": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির: রাজপুত স্থাপত্য, মরুভূমি বন্যপ্রাণ ও ঐতিহ্য."
-      },
-      "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "rajasthan_national_parks",
-      "prompt": {
-        "bn": "রাজস্থান-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Rajasthan?"
-      },
-      "answer": {
-        "bn": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান",
-        "en": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান"
-      },
-      "explanation": {
-        "bn": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান রাজস্থান-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান are national parks or protected landscapes of Rajasthan."
-      },
-      "claims": [
-        "c01"
-      ]
-    },
-    {
       "id": "rajasthan_unesco",
       "prompt": {
-        "bn": "রাজস্থান-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Rajasthan?"
+        "bn": "রাজস্থান: ইউনেস্কো বিশ্ব ঐতিহ্য কী?"
       },
       "answer": {
-        "bn": "জন্তর মন্তর (জয়পুর); পাহাড়ি দুর্গ; জয়পুর শহর",
-        "en": "জন্তর মন্তর (জয়পুর); পাহাড়ি দুর্গ; জয়পুর শহর"
+        "bn": "রাজস্থানের পাহাড়ি দুর্গসমূহ (২০১৩), কেওলাদেও জাতীয় উদ্যান (১৯৮৫) ও জয়পুর শহর (২০১৯) বিশ্ব ঐতিহ্যস্থল।"
       },
       "explanation": {
-        "bn": "রাজস্থান-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Rajasthan."
+        "bn": "রাজস্থান — ইউনেস্কো বিশ্ব ঐতিহ্য: রাজস্থানের পাহাড়ি দুর্গসমূহ (২০১৩), কেওলাদেও জাতীয় উদ্যান (১৯৮৫) ও জয়পুর শহর (২০১৯) বিশ্ব ঐতিহ্যস্থল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c03"
+      ]
+    },
+    {
+      "id": "rajasthan_tiger",
+      "prompt": {
+        "bn": "রাজস্থান: ব্যাঘ্র সংরক্ষিত এলাকা কী?"
+      },
+      "answer": {
+        "bn": "উত্তরাখণ্ডের করবেট, পশ্চিমবঙ্গের সুন্দরবন, মধ্যপ্রদেশের বান্ধবগড়, রাজস্থানের সরিস্কা, আসামের মানস ও কেরলের পেরিয়ার — ভারতের কয়েকটি ব্যাঘ্র সংরক্ষিত এলাকা।"
+      },
+      "explanation": {
+        "bn": "রাজস্থান — ব্যাঘ্র সংরক্ষিত এলাকা: উত্তরাখণ্ডের করবেট, পশ্চিমবঙ্গের সুন্দরবন, মধ্যপ্রদেশের বান্ধবগড়, রাজস্থানের সরিস্কা, আসামের মানস ও কেরলের পেরিয়ার — ভারতের কয়েকটি ব্যাঘ্র সংরক্ষিত এলাকা।"
+      },
+      "difficulty": "moderate",
+      "claims": [
+        "c09"
       ]
     }
   ],
@@ -161,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "জয়পুর",
-            "en": "জয়পুর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "উত্তর-পশ্চিম",
-            "en": "উত্তর-পশ্চিম"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "থর মরুভূমি ও আরাবল্লী",
-            "en": "থর মরুভূমি ও আরাবল্লী"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "রাজস্থান রাজ্য গঠিত ১৯৪৯–১৯৫৬; রাজ্যিভবন সংযুক্তি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "৫০ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "এককক্ষীয় বিধানসভা"
+            "en": "Jaipur"
           },
           "claims": [
             "c01"
@@ -275,265 +155,345 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "হিন্দি"
+            "bn": "হিন্দি ও রাজস্থানি"
           },
           "claims": [
-            "c01"
+            "c16"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "৩,৪২,২৩৯ বর্গকিমি"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "largest",
+          "level": 2,
+          "label": {
+            "bn": "আয়তনে সবচেয়ে বড় রাজ্য"
+          },
+          "value": {
+            "bn": "রাজস্থান আয়তনে ভারতের বৃহত্তম রাজ্য।"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "rajputana",
+          "level": 2,
+          "label": {
+            "bn": "পুরোনো নাম"
+          },
+          "value": {
+            "bn": "স্বাধীনতার আগে এই অঞ্চল রাজপুতানা নামে পরিচিত ছিল।"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "matsya",
+          "level": 3,
+          "label": {
+            "bn": "মৎস্য ইউনিয়ন"
+          },
+          "value": {
+            "bn": "১৯৪৮ সালে মৎস্য ইউনিয়ন গঠনের মাধ্যমে রাজ্যগুলির একত্রীকরণ শুরু হয়।"
+          },
+          "claims": [
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "neighbours",
-          "level": 1,
-          "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
-          },
-          "value": {
-            "bn": "পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, গুজরাত; আন্তর্জাতিক সীমায় পাকিস্তান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "চম্বল, লুনি, বানাস"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "থর মরুভূমি ও আরাবল্লী"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "special",
-          "level": 2,
+          "id": "rain",
+          "level": 3,
           "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
+            "bn": "বৃষ্টিপাত"
           },
           "value": {
-            "bn": "থর মরুভূমি ও আরাবল্লী"
+            "bn": "রাজস্থানের জয়সলমিরে বছরে সাধারণত ৯ সেমি-র বেশি বৃষ্টি হয় না; মেঘালয়ের চেরাপুঞ্জি-মৌসিনরামে ১,০৮০ সেমি-র বেশি।"
           },
           "claims": [
-            "c01"
+            "c10"
+          ]
+        },
+        {
+          "id": "borders",
+          "level": 2,
+          "label": {
+            "bn": "সীমানা"
+          },
+          "value": {
+            "bn": "রাজ্যের পুরো পশ্চিম সীমানা পাকিস্তানের সঙ্গে; উত্তর-পূর্বে পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ ও মধ্যপ্রদেশ, দক্ষিণ-পশ্চিমে গুজরাট।"
+          },
+          "claims": [
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "খনিজ, কৃষি, টেক্সটাইল ও পর্যটন"
+            "bn": "৬,৮৫,৪৮,৪৩৭ জন (পুরুষ ৩,৫৫,৫০,৯৯৭, নারী ৩,২৯,৯৭,৪৪০)"
           },
           "claims": [
-            "c01"
+            "c14"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density",
+          "level": 3,
+          "label": {
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ২০০ জন (আয়তন ৩,৪২,২৩৯ বর্গকিমি)"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "২৫টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১০টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "রাজস্থান হাইকোর্টের প্রধান আসন যোধপুরে; জয়পুরে একটি বেঞ্চ আছে।"
+          },
+          "claims": [
+            "c30",
+            "c31"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
+          "id": "copper",
+          "level": 3,
           "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
+            "bn": "তামা"
           },
           "value": {
-            "bn": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান",
-            "en": "রানথম্ভোর, সরিসকা, ডেজার্ট জাতীয় উদ্যান"
+            "bn": "রাজস্থানের খেতড়ি খনি তামার প্রধান উৎপাদকের একটি।"
           },
           "claims": [
-            "c01"
+            "c11"
           ]
         },
         {
-          "id": "famous_spot",
-          "level": 1,
+          "id": "wind",
+          "level": 3,
           "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
+            "bn": "বায়ুশক্তি"
           },
           "value": {
-            "bn": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির",
-            "en": "হাওয়া মহল, আমের দুর্গ ও মিষ্টি মন্দির"
+            "bn": "জয়সলমির বায়ুশক্তি কার্যকরভাবে ব্যবহারের জন্য সুপরিচিত।"
           },
           "claims": [
-            "c01"
+            "c12"
           ]
         },
         {
-          "id": "why_famous",
+          "id": "wheat",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "গম"
           },
           "value": {
-            "bn": "রাজপুত স্থাপত্য, মরুভূমি বন্যপ্রাণ ও ঐতিহ্য",
-            "en": "রাজপুত স্থাপত্য, মরুভূমি বন্যপ্রাণ ও ঐতিহ্য"
+            "bn": "প্রধান গম-উৎপাদক রাজ্যের মধ্যে রাজস্থান আছে।"
           },
           "claims": [
-            "c01"
+            "c13"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "tiger_reserves",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
           },
           "value": {
-            "bn": "জন্তর মন্তর (জয়পুর); পাহাড়ি দুর্গ; জয়পুর শহর",
-            "en": "জন্তর মন্তর (জয়পুর); পাহাড়ি দুর্গ; জয়পুর শহর"
+            "bn": "৫টি: ধোলপুর-করৌলি, মুকুন্দরা, রামগড় বিষধারী, রণথম্ভোর, সারিস্কা।"
           },
           "claims": [
-            "c01"
-          ]
+            "c24",
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "unesco",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "রাজধানী: জয়পুর",
-            "en": "Capital: জয়পুর"
+            "bn": "রাজস্থানের পাহাড়ি দুর্গসমূহ (২০১৩), কেওলাদেও জাতীয় উদ্যান (১৯৮৫) ও জয়পুর শহর (২০১৯) বিশ্ব ঐতিহ্যস্থল।"
           },
           "claims": [
-            "c01"
+            "c03",
+            "c04",
+            "c05",
+            "c06",
+            "c07",
+            "c08"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "tiger",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা"
           },
           "value": {
-            "bn": "রাজস্থান — উত্তর-পশ্চিম অঞ্চলে অবস্থিত",
-            "en": "Rajasthan — located in the উত্তর-পশ্চিম region"
+            "bn": "উত্তরাখণ্ডের করবেট, পশ্চিমবঙ্গের সুন্দরবন, মধ্যপ্রদেশের বান্ধবগড়, রাজস্থানের সরিস্কা, আসামের মানস ও কেরলের পেরিয়ার — ভারতের কয়েকটি ব্যাঘ্র সংরক্ষিত এলাকা।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "থর মরুভূমি ও আরাবল্লী",
-            "en": "থর মরুভূমি ও আরাবল্লী"
-          },
-          "claims": [
-            "c01"
+            "c09"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "রাজস্থান-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: জয়পুর"
       },
       {
-        "bn": "রাজধানী জয়পুর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য: রাজস্থানের পাহাড়ি দুর্গসমূহ (২০১৩), কেওলাদেও জাতীয় উদ্যান (১৯৮৫) ও জয়পুর শহর (২০১৯) বিশ্ব ঐতিহ্যস্থল।"
       },
       {
-        "bn": "রাজস্থান-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "গম: প্রধান গম-উৎপাদক রাজ্যের মধ্যে রাজস্থান আছে।"
       },
       {
-        "bn": "রাজস্থান-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "লোকসভা ২৫, রাজ্যসভা ১০"
+      },
+      {
+        "bn": "হাইকোর্ট: যোধপুর (বেঞ্চ: জয়পুর)"
       }
     ],
     "memory": {
-      "bn": "রাজস্থান: জয়পুর | হিন্দি | ৫০ জেলা | চম্বল, লুনি, বানাস"
-    },
-    "quick": [
-      {
-        "bn": "রাজস্থান-এর রাজধানী জয়পুর।"
-      },
-      {
-        "bn": "গঠন: রাজস্থান রাজ্য গঠিত ১৯৪৯–১৯৫৬; রাজ্যিভবন সংযুক্তি।"
-      },
-      {
-        "bn": "প্রধান নদী: চম্বল, লুনি, বানাস।"
-      },
-      {
-        "bn": "সীমানা: পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, গুজরাত; আন্তর্জাতিক সীমায় পাকিস্তান।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ৫০ জেলা; হিন্দি।"
-      }
-    ]
+      "bn": "রাজস্থান → রাজধানী জয়পুর"
+    }
   },
   "links": {
     "book": [
@@ -552,23 +512,298 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Rajasthan (Jaipur)"
+    },
+    {
+      "id": "c02",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "The serial site, situated in the state of Rajastahan, includes six majestic forts"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Keoladeo National Park, located in the State of Rajasthan"
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "The walled city of Jaipur, in India’s north-western state of Rajasthan"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "Hill Forts of Rajasthan (2013)"
+    },
+    {
+      "id": "c07",
+      "source": "s5",
+      "quote": "Keoladeo National Park (1985)"
+    },
+    {
+      "id": "c08",
+      "source": "s5",
+      "quote": "Jaipur City, Rajasthan (2019)"
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "Corbett National Park in Uttarakhand, Sunderbans National Park in West Bengal, Bandhavgarh National Park in Madhya Pradesh, Sariska Wildlife Sanctuary in Rajasthan, Manas Tiger Reserve in Assam and Periyar Tiger Reserve in Kerala are some of the tiger reserves of India."
+    },
+    {
+      "id": "c10",
+      "source": "s7",
+      "quote": "While Cherrapunji and Mawsynram in the Khasi Hills of Meghalaya receive rainfall over 1,080 cm in a year, Jaisalmer in Rajasthan rarely gets more than 9 cm of rainfall during the same period."
+    },
+    {
+      "id": "c11",
+      "source": "s8",
+      "quote": "The Balaghat mines in Madhya Pradesh, Khetri mines in Rajasthan and Singhbhum district of Jharkhand are leading producers of copper."
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "Nagarcoil and Jaisalmer are well known for effective use of wind energy in the country."
+    },
+    {
+      "id": "c13",
+      "source": "s9",
+      "quote": "The major wheat-producing states are Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan."
+    },
+    {
+      "id": "c14",
+      "source": "s10",
+      "quote": "STATE: RAJASTHAN | Total | Population Persons: 68548437 | Males: 35550997 | Females: 32997440"
+    },
+    {
+      "id": "c15",
+      "source": "s10",
+      "quote": "Area (In sq. km): 342239 | Population per sq. km.: 200"
+    },
+    {
+      "id": "c16",
+      "source": "s11",
+      "quote": "Principal Languages Hindi and Rajasthani"
+    },
+    {
+      "id": "c17",
+      "source": "s11",
+      "quote": "Area 3,42,239 sq. km"
+    },
+    {
+      "id": "c18",
+      "source": "s11",
+      "quote": "Rajasthan, area-wise the largest State in India"
+    },
+    {
+      "id": "c19",
+      "source": "s11",
+      "quote": "prior to Independence was known as Rajputana"
+    },
+    {
+      "id": "c20",
+      "source": "s11",
+      "quote": "First came Matsya Union (1948) consisting of a fraction of states"
+    },
+    {
+      "id": "c21",
+      "source": "s11",
+      "quote": "The entire western flank of the State borders with Pakistan, while Punjab, Haryana, Uttar Pradesh and Madhya Pradesh bound Rajasthan in north-east, south-east and Gujarat in south-west."
+    },
+    {
+      "id": "c22",
+      "source": "s12",
+      "quote": "21. Rajasthan 25 4 3 25 4 3"
+    },
+    {
+      "id": "c23",
+      "source": "s13",
+      "quote": "Rajasthan ...............................................................\n10]"
+    },
+    {
+      "id": "c24",
+      "source": "s14",
+      "quote": "Rajasthan (5) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c25",
+      "source": "s14",
+      "quote": "22 Dholpur-Karauli"
+    },
+    {
+      "id": "c26",
+      "source": "s14",
+      "quote": "23 Mukundara"
+    },
+    {
+      "id": "c27",
+      "source": "s14",
+      "quote": "24 Ramgarh Vishdhari"
+    },
+    {
+      "id": "c28",
+      "source": "s14",
+      "quote": "25 Ranthambore"
+    },
+    {
+      "id": "c29",
+      "source": "s14",
+      "quote": "26 Sariska"
+    },
+    {
+      "id": "c30",
+      "source": "s15",
+      "quote": "Rajasthan High Court Principal Seat Jodhpur"
+    },
+    {
+      "id": "c31",
+      "source": "s15",
+      "quote": "Rajasthan High Court Bench Jaipur"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Centre: Hill Forts of Rajasthan",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/247/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Keoladeo National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/340/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Jaipur City, Rajasthan",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1605/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II, Ch.2 Forest and Wildlife Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "India: Physical Environment, Ch.4 Climate (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "Know India: States/UTs - Rajasthan (copy of the page archived by the Internet Archive)",
+      "publisher": "National Portal of India (Know India)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://knowindia.india.gov.in/states-uts/rajasthan.php",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s14",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s15",
+      "title": "Rajasthan High Court: Home",
+      "publisher": "Rajasthan High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://hcraj.nic.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "12 of 12 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 1/4/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 20; 30 of 30 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Know India says the present Rajasthan \"formally came into being\" in 1958, which differs from 1 Nov 1956 (States Reorganisation Act); the formation year is left out. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -1,0 +1,535 @@
+{
+  "id": "indus_valley",
+  "section": "history",
+  "kind": "period",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সিন্ধু (হরপ্পা) সভ্যতা",
+    "en": "Indus (Harappan) Civilization"
+  },
+  "summary": {
+    "bn": "১৯২১-২২-এ হরপ্পা ও মহেঞ্জোদারো আবিষ্কার, নগর-পরিকল্পনা, গুরুত্বপূর্ণ কেন্দ্র (লোথাল, কালিবঙ্গান, ধোলাভিরা), লিপি ও জীবিকা।",
+    "en": "The Indus civilization: discovery of Harappa and Mohenjodaro (1921-22), town planning, key sites, script and economy."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Great_Bath%2C_Mohenjo-daro_20160806_JYN-02.jpg/960px-Great_Bath%2C_Mohenjo-daro_20160806_JYN-02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Bath%2C_Mohenjo-daro_20160806_JYN-02.jpg",
+      "alt": {
+        "bn": "ছবি: মহেঞ্জোদারোর মহাস্নানাগারের ইটের কাঠামো",
+        "en": "Photo: the brick structure of the Great Bath at Mohenjo-daro"
+      },
+      "caption": {
+        "bn": "মহেঞ্জোদারোর মহাস্নানাগার।",
+        "en": "The Great Bath, Mohenjo-daro."
+      },
+      "credit": "Aakashaliraza",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "ancient",
+    "harappa"
+  ],
+  "groups": [
+    {
+      "id": "discovery",
+      "title": {
+        "bn": "আবিষ্কার ও কালনির্ণয়",
+        "en": "Discovery and dating"
+      },
+      "items": [
+        {
+          "id": "harappa",
+          "level": 1,
+          "label": {
+            "bn": "হরপ্পা আবিষ্কার",
+            "en": "Discovery of Harappa"
+          },
+          "value": {
+            "bn": "১৯২১ সালে দয়ারাম সাহনি",
+            "en": "Daya Ram Sahni, 1921"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "mohenjo",
+          "level": 1,
+          "label": {
+            "bn": "মহেঞ্জোদারো আবিষ্কার",
+            "en": "Discovery of Mohenjodaro"
+          },
+          "value": {
+            "bn": "১৯২২ সালে আর. ডি. বন্দ্যোপাধ্যায়",
+            "en": "R. D. Banerjee, 1922"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "masson",
+          "level": 3,
+          "label": {
+            "bn": "হরপ্পার ঢিবি প্রথম উল্লেখ",
+            "en": "First report of the Harappa mounds"
+          },
+          "value": {
+            "bn": "১৮২৬ সালে ম্যাসন; কানিংহাম ১৮৫৩ ও ১৮৭৩-এ পরিদর্শন",
+            "en": "Masson 1826; Cunningham visited in 1853 and 1873"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "marshall",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম কালনির্ণয়",
+            "en": "First estimate of duration"
+          },
+          "value": {
+            "bn": "১৯৩১ সালে স্যার জন মার্শাল মহেঞ্জোদারোর বসতিকাল অনুমান করেন",
+            "en": "Sir John Marshall, 1931"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "age",
+          "level": 1,
+          "label": {
+            "bn": "যুগ",
+            "en": "Age"
+          },
+          "value": {
+            "bn": "ব্রোঞ্জ যুগের সভ্যতা; লোহা হরপ্পাবাসীর অজানা",
+            "en": "Bronze Age; iron was unknown to the Harappans"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "mehrgarh",
+          "level": 2,
+          "label": {
+            "bn": "মেহেরগড়",
+            "en": "Mehrgarh"
+          },
+          "value": {
+            "bn": "বোলান নদীর তীরে; ফরাসি প্রত্নতাত্ত্বিকের নির্দেশে খননে সভ্যতার উৎস-ধারণা বদলে যায়",
+            "en": "On the Bolan River; excavation by a French archaeologist changed ideas on origins"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sites",
+      "title": {
+        "bn": "প্রধান কেন্দ্র",
+        "en": "Major sites"
+      },
+      "items": [
+        {
+          "id": "mohenjo_loc",
+          "level": 1,
+          "label": {
+            "bn": "মহেঞ্জোদারো",
+            "en": "Mohenjodaro"
+          },
+          "value": {
+            "bn": "সিন্ধুর লারকানা জেলায়, সিন্ধু নদের তীরে (পাকিস্তান)",
+            "en": "Larkana district, Sind, on the Indus (Pakistan)"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "great_bath",
+          "level": 1,
+          "label": {
+            "bn": "বিশাল স্নানাগার",
+            "en": "Great Bath"
+          },
+          "value": {
+            "bn": "মহেঞ্জোদারোর সবচেয়ে গুরুত্বপূর্ণ সার্বজনীন স্থান; ৩৯×২৩×৮ ফুট",
+            "en": "Most important public place at Mohenjodaro; 39 x 23 x 8 feet"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "lothal",
+          "level": 2,
+          "label": {
+            "bn": "লোথাল",
+            "en": "Lothal"
+          },
+          "value": {
+            "bn": "একমাত্র সিন্ধু কেন্দ্র যেখানে কৃত্রিম ইটের ডকইয়ার্ড ছিল; ধান চাষের প্রাচীনতম প্রমাণ (১৮০০ খ্রিস্টপূর্ব)",
+            "en": "Only site with an artificial brick dockyard; earliest rice (1800 BCE)"
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "kalibangan",
+          "level": 2,
+          "label": {
+            "bn": "কালিবঙ্গান",
+            "en": "Kalibangan"
+          },
+          "value": {
+            "bn": "কালিবঙ্গান মানে কালো চুড়ি; রাজস্থানের গঙ্গানগর জেলায় ঘগ্গর নদীর তীরে",
+            "en": "Means black bangles; Ganganagar district, Rajasthan, on the Ghaggar"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "plough",
+          "level": 3,
+          "label": {
+            "bn": "লাঙলের প্রমাণ",
+            "en": "Plough evidence"
+          },
+          "value": {
+            "bn": "কালিবঙ্গানে লাঙলের দাগ, বানওয়ালিতে মাটির লাঙলের মডেল",
+            "en": "Plough marks at Kalibangan; terracotta plough model at Banwali"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "beads",
+          "level": 3,
+          "label": {
+            "bn": "পুঁতি শিল্প",
+            "en": "Bead making"
+          },
+          "value": {
+            "bn": "লোথাল ও চানহুদারো কার্নেলিয়ান পুঁতি তৈরির কেন্দ্র",
+            "en": "Lothal and Chanhudaro made carnelian beads"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "dholavira",
+          "level": 2,
+          "label": {
+            "bn": "ধোলাভিরা",
+            "en": "Dholavira"
+          },
+          "value": {
+            "bn": "গুজরাটে; ঘোড়ার অবশেষ ও তামার জিনিস পাওয়া গেছে",
+            "en": "In Gujarat; remains of a horse and copper objects found"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "others",
+          "level": 3,
+          "label": {
+            "bn": "অন্যান্য কেন্দ্র",
+            "en": "Other sites"
+          },
+          "value": {
+            "bn": "রোপার (পাঞ্জাব), সুরকোটদা (গুজরাট), মিত্তাথল ও বানওয়ালি (হরিয়ানা), আলমগিরপুর (উত্তরপ্রদেশ), কোটদিজি (সিন্ধ)",
+            "en": "Ropar, Surkotada, Mittathal, Banwali, Alamgirpur, Kotdiji"
+          },
+          "claims": [
+            "c16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "title": {
+        "bn": "নগর ও জীবন",
+        "en": "Towns and life"
+      },
+      "items": [
+        {
+          "id": "planning",
+          "level": 1,
+          "label": {
+            "bn": "নগর-পরিকল্পনা",
+            "en": "Town planning"
+          },
+          "value": {
+            "bn": "নগর-পরিকল্পনা ব্যবস্থাই হরপ্পা সংস্কৃতির বৈশিষ্ট্য",
+            "en": "Distinguished by its system of town planning"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "citadel",
+          "level": 2,
+          "label": {
+            "bn": "দুর্গ",
+            "en": "Citadel"
+          },
+          "value": {
+            "bn": "বিশাল স্নানাগার দুর্গের কেন্দ্রে, নিখুঁত ইটের কাজ",
+            "en": "The Great Bath lay at the centre of the Citadel, with fine brickwork"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "script",
+          "level": 2,
+          "label": {
+            "bn": "লিপি",
+            "en": "Script"
+          },
+          "value": {
+            "bn": "লিপি আজও পাঠোদ্ধার হয়নি",
+            "en": "The script is still undeciphered"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "seals",
+          "level": 2,
+          "label": {
+            "bn": "সিলমোহর",
+            "en": "Seals"
+          },
+          "value": {
+            "bn": "পশুবলি, মাতৃদেবী, পশু-গাছ পূজা ও আদি শিব-পশুপতির ধারণার ইঙ্গিত",
+            "en": "Hints of animal sacrifice, mother goddess, animal and tree worship, proto Siva-Pasupati"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "cloth",
+          "level": 3,
+          "label": {
+            "bn": "পোশাক",
+            "en": "Dress"
+          },
+          "value": {
+            "bn": "তুলো ও উল দিয়ে পোশাক",
+            "en": "Cotton and wool were used for dress"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "dates",
+          "level": 3,
+          "label": {
+            "bn": "মহেঞ্জোদারোর স্তরকাল",
+            "en": "Mohenjodaro levels"
+          },
+          "value": {
+            "bn": "ম্যাকের মতে নিচের স্তর প্রায় ২৮০০, ওপরের ২৫০০ খ্রিস্টপূর্ব",
+            "en": "Mackay: lowest level c. 2800 BCE, uppermost c. 2500 BCE"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "লোথাল বন্দর-কেন্দ্র (ডকইয়ার্ড) ও ধান; কালিবঙ্গান রাজস্থানে।",
+        "en": "Lothal: dockyard and rice; Kalibangan is in Rajasthan."
+      },
+      {
+        "bn": "হরপ্পা ১৯২১ (সাহনি), মহেঞ্জোদারো ১৯২২ (বন্দ্যোপাধ্যায়)।",
+        "en": "Harappa 1921 (Sahni), Mohenjodaro 1922 (Banerjee)."
+      }
+    ],
+    "memory": {
+      "bn": "২১ সাহনি-হরপ্পা, ২২ বন্দ্যো-মহেঞ্জো।",
+      "en": "21 Sahni-Harappa, 22 Banerjee-Mohenjo."
+    },
+    "quick": [
+      {
+        "bn": "লোহা অজানা, ব্রোঞ্জ যুগ।",
+        "en": "Bronze Age, no iron."
+      },
+      {
+        "bn": "লিপির পাঠোদ্ধার হয়নি।",
+        "en": "Script undeciphered."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-02"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "ivc"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Rao Bahadur Dayaram Shahani discovered the famous Harappa in 1921."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "In 1922 R.D. Banerjee discovered Mohenjodaro."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The vast mounds at Harappa were first reported by Masson in 1826 and visited by Cunningham in 1853 and 1873."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The first estimate of the duration of the occupation at Mohenjodaro was made by Sir John Marshall in 1931."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "It is agreed that the Indus civilization belonged to Bronze Age."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Iron was not known to the Harappans."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The perception of origins of Indus valley civilization was altered dramatically with the discovery of the extraordinary complex of culture sites on the Bolan River around Mehrgarh"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Mohenjodaro : The site of Mohenjodaro is situated in Larkana district of Sind in Pakistan on the bank of river Indus."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Great Bath of Mohenjodaro is the most important public place measuring 39 feet (length) x 23 feet (breadth) x 8 feet (depth)."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "It was the only Indus site with an artificial brick dockyard."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Lothal has evidence for the earliest cultivation of rice (1800 BCE)."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The literal meaning of Kalibangan is black bangles. It is situated on the southern bank of the present dry Ghaggar River in Ganganagar district of Rajasthan."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "The plough marks discovered at Kalibangan and the discovery of a terracotta plough model at Banwali bear evidence to it."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Lothal and Chanhudaro were also centres for the manufacture of beads of carnelian."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Other important material finds recorded from Dholavira are remains of a horse, many copper objects"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Ropar in Punjab, Rangapur and Surkotada in Gujarat, Mittathal and Banwali in Haryana, Alamgirpur in Uttar Pradesh, Kotdiji and Ali Murad in Sindh"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Harappan culture was distinguished by its system of town planning."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "It is located at the centre of the Citadel and was remarkable for beautiful brick work."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "But the script has not yet been deciphered despite repeated attempts."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "The depictions on the seals throw light on animal sacrifice, cult of mother goddess, worship of animal and tree and a belief in the proto form of Siva-Pasupati."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Cotton and Wool were used for the preparation of the dress."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "Mackay assigned the lowest assignable level of Mohenjodaro to about 2800 BCE and uppermost to 2500 BCE."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Indus Civilization",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/indus-civilization/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "22/22 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out: Lothal-vs-other port wording beyond dockyard line, unicorn seal, Rakhigarhi size."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

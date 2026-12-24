@@ -1,0 +1,541 @@
+{
+ "id": "rivers",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 20,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "পশ্চিমবঙ্গের নদী ও নদী-প্রকল্প",
+  "en": "Rivers and river projects of West Bengal"
+ },
+ "summary": {
+  "bn": "গঙ্গা-ভাগীরথী-হুগলি, তিস্তা-মহানন্দা-সংকোশ, দামোদর ও দামোদর ভ্যালি কর্পোরেশন, ফরাক্কা ব্যারেজ এবং ম্যাসাঞ্জোর বাঁধ: নদী, উৎস, শাখা ও প্রকল্পের মূল তথ্য।",
+  "en": "Ganga-Bhagirathi-Hooghly, Teesta-Mahananda-Sankosh, the Damodar and DVC, the Farakka Barrage and the Massanjore dam: rivers, courses and projects."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Teesta_River_from_Coronation_Bridge_02.jpg/960px-Teesta_River_from_Coronation_Bridge_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teesta_River_from_Coronation_Bridge_02.jpg",
+   "alt": {
+    "bn": "ছবি: দুই পাশের বনঢাকা পাহাড়ের মাঝ দিয়ে বয়ে চলা তিস্তা",
+    "en": "Photo: the Teesta flowing between forested hills"
+   },
+   "caption": {
+    "bn": "করোনেশন সেতু থেকে তিস্তা নদী।",
+    "en": "The Teesta River seen from Coronation Bridge."
+   },
+   "credit": "Paramanu Sarkar",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "tags": [
+  "rivers",
+  "damodar",
+  "farakka",
+  "dvc",
+  "hooghly"
+ ],
+ "groups": [
+  {
+   "id": "ganga",
+   "title": {
+    "bn": "গঙ্গা, ভাগীরথী-হুগলি ও উত্তরের নদী",
+    "en": "Ganga, Bhagirathi-Hooghly and northern rivers"
+   },
+   "items": [
+    {
+     "id": "ganga_split",
+     "level": 1,
+     "label": {
+      "bn": "গঙ্গার দুই শাখা",
+      "en": "Two distributaries of the Ganga"
+     },
+     "value": {
+      "bn": "গঙ্গা সমভূমিতে নেমে দক্ষিণ-পূর্ব ও পূর্ব দিকে বইতে বইতে ভাগীরথী ও পদ্মা—এই দুই শাখায় ভাগ হয়েছে",
+      "en": "The Ganga splits into two distributaries, the Bhagirathi and the Padma"
+     },
+     "claims": [
+      "c01"
+     ]
+    },
+    {
+     "id": "ganga_length_wb",
+     "level": 2,
+     "label": {
+      "bn": "পশ্চিমবঙ্গে গঙ্গার দৈর্ঘ্য",
+      "en": "Length of the Ganga in West Bengal"
+     },
+     "value": {
+      "bn": "গঙ্গার মোট দৈর্ঘ্য ২,৫২৫ কিমির মধ্যে পশ্চিমবঙ্গে ৫২০ কিমি",
+      "en": "Of the Ganga's 2,525 km, 520 km lie in West Bengal"
+     },
+     "claims": [
+      "c02",
+      "c03"
+     ]
+    },
+    {
+     "id": "sagar",
+     "level": 2,
+     "label": {
+      "bn": "গঙ্গার মোহনা",
+      "en": "Mouth of the Ganga"
+     },
+     "value": {
+      "bn": "গঙ্গা সাগরদ্বীপের কাছে বঙ্গোপসাগরে মিশেছে",
+      "en": "The Ganga discharges into the Bay of Bengal near Sagar Island"
+     },
+     "claims": [
+      "c04"
+     ]
+    },
+    {
+     "id": "mahananda",
+     "level": 2,
+     "label": {
+      "bn": "মহানন্দা",
+      "en": "Mahananda"
+     },
+     "value": {
+      "bn": "দার্জিলিং পাহাড়ে উৎপন্ন; পশ্চিমবঙ্গে গঙ্গার শেষ বাম তীরের উপনদী হিসেবে গঙ্গায় মিশেছে",
+      "en": "Rises in the Darjiling hills; the last left-bank tributary of the Ganga in West Bengal"
+     },
+     "claims": [
+      "c05"
+     ]
+    },
+    {
+     "id": "teesta",
+     "level": 2,
+     "label": {
+      "bn": "তিস্তা",
+      "en": "Teesta"
+     },
+     "value": {
+      "bn": "বাংলাদেশে তিস্তা ব্রহ্মপুত্রের (যমুনা) ডান তীরে মিশেছে; এরপর নদীটির নাম যমুনা",
+      "en": "In Bangladesh the Tista joins the Brahmaputra on its right bank; from there the river is known as the Jamuna"
+     },
+     "claims": [
+      "c06"
+     ]
+    },
+    {
+     "id": "sankosh",
+     "level": 2,
+     "label": {
+      "bn": "তিস্তা-সংকোশ ডুয়ার্স",
+      "en": "Teesta to Sankosh"
+     },
+     "value": {
+      "bn": "ডুয়ার্স উপত্যকা পশ্চিমে তিস্তা থেকে পূর্বে সংকোশ নদী পর্যন্ত বিস্তৃত",
+      "en": "The Dooars valley stretches from the Teesta on the west to the Sankosh on the east"
+     },
+     "claims": [
+      "c07"
+     ]
+    },
+    {
+     "id": "hooghly_port",
+     "level": 2,
+     "label": {
+      "bn": "হুগলি ও কলকাতা বন্দর",
+      "en": "Hooghly and Kolkata port"
+     },
+     "value": {
+      "bn": "কলকাতা শ্যামাপ্রসাদ মুখার্জি বন্দর হুগলি নদীর ওপর নদীবন্দর; জোয়ারের বন্দর হওয়ায় হুগলিতে নিয়মিত ড্রেজিং লাগে",
+      "en": "Kolkata is an inland riverine port on the Hugli; being a tidal port, it needs constant dredging"
+     },
+     "claims": [
+      "c08",
+      "c09"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "damodar",
+   "title": {
+    "bn": "দামোদর ও পশ্চিমের নদী",
+    "en": "Damodar and rivers of the west"
+   },
+   "items": [
+    {
+     "id": "damodar_course",
+     "level": 2,
+     "label": {
+      "bn": "দামোদরের গতিপথ",
+      "en": "Course of the Damodar"
+     },
+     "value": {
+      "bn": "ছোটনাগপুর মালভূমির পূর্ব প্রান্ত দিয়ে চ্যুতি-উপত্যকা (rift valley) ধরে বয়ে হুগলিতে মিশেছে; প্রধান উপনদী বরাকর",
+      "en": "The Damodar flows through a rift valley on the eastern margin of the Chotanagpur Plateau and joins the Hugli; the Barakar is its main tributary"
+     },
+     "claims": [
+      "c10"
+     ]
+    },
+    {
+     "id": "sorrow",
+     "level": 1,
+     "label": {
+      "bn": "বাংলার দুঃখ",
+      "en": "Sorrow of Bengal"
+     },
+     "value": {
+      "bn": "দামোদর একসময় ‘বাংলার দুঃখ’ নামে পরিচিত ছিল; এখন দামোদর ভ্যালি কর্পোরেশন (বহুমুখী প্রকল্প) একে নিয়ন্ত্রণে এনেছে",
+      "en": "The Damodar was once the 'sorrow of Bengal'; it is now tamed by the Damodar Valley Corporation, a multipurpose project"
+     },
+     "claims": [
+      "c11"
+     ]
+    },
+    {
+     "id": "dvc",
+     "level": 2,
+     "label": {
+      "bn": "দামোদর ভ্যালি কর্পোরেশন",
+      "en": "Damodar Valley Corporation"
+     },
+     "value": {
+      "bn": "ভারতের প্রথম বহুমুখী নদী উপত্যকা প্রকল্প; ৭ জুলাই ১৯৪৮-এ স্থাপিত; কর্মক্ষেত্র ২৪,২৩৫ বর্গকিমি, পশ্চিমবঙ্গ ও ঝাড়খণ্ড জুড়ে",
+      "en": "India's first multipurpose river valley project, set up on 7 July 1948; command area 24,235 sq km across West Bengal and Jharkhand"
+     },
+     "claims": [
+      "c12"
+     ],
+     "as_of": "2026",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "massanjore",
+     "level": 2,
+     "label": {
+      "bn": "ম্যাসাঞ্জোর বাঁধ",
+      "en": "Massanjore dam"
+     },
+     "value": {
+      "bn": "ময়ূরাক্ষী নদীর ওপর, ঝাড়খণ্ডের দুমকা জেলায় (পশ্চিমবঙ্গে নয়); কানাডার সাহায্যে তৈরি, ‘কানাডা ড্যাম’ বা ‘পিয়ার্সন ড্যাম’; ১৯৫৫-তে চালু",
+      "en": "On the Mayurakshi in Dumka district of Jharkhand (not in West Bengal); built with Canadian aid, also called Canada Dam or Pearson Dam; commissioned in 1955"
+     },
+     "claims": [
+      "c13",
+      "c14"
+     ]
+    },
+    {
+     "id": "hydel_wb",
+     "level": 3,
+     "label": {
+      "bn": "রাজ্যের জলবিদ্যুৎ কেন্দ্র",
+      "en": "State hydel stations"
+     },
+     "value": {
+      "bn": "রাজ্যের প্রধান জলবিদ্যুৎ কেন্দ্র: জলঢাকা, রামাম, তিস্তা লো ড্যাম ও তিস্তা ক্যানাল ফল",
+      "en": "Major hydel stations: Jaldhaka, Ramman, Teesta Low Dam and Teesta Canal Fall"
+     },
+     "claims": [
+      "c15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farakka",
+   "title": {
+    "bn": "ফরাক্কা ব্যারেজ",
+    "en": "Farakka Barrage"
+   },
+   "items": [
+    {
+     "id": "farakka_year",
+     "level": 2,
+     "label": {
+      "bn": "ফরাক্কা ব্যারেজ প্রকল্প",
+      "en": "Farakka Barrage Project"
+     },
+     "value": {
+      "bn": "সদর দপ্তর ফরাক্কা; ১৯৭৫-এ চালু; উদ্দেশ্য ভাগীরথী-হুগলি নদীব্যবস্থার নাব্যতা ও গতিধারা উন্নত করে কলকাতা বন্দর রক্ষা ও রক্ষণাবেক্ষণ",
+      "en": "Headquartered at Farakka, commissioned in 1975 to preserve and maintain Kolkata Port by improving the regime and navigability of the Bhagirath-Hoogly system"
+     },
+     "claims": [
+      "c16"
+     ]
+    },
+    {
+     "id": "farakka_water",
+     "level": 2,
+     "label": {
+      "bn": "ফরাক্কার জল-সুবিধা",
+      "en": "What the extra flow does"
+     },
+     "value": {
+      "bn": "গঙ্গা থেকে ভাগীরথীতে বাড়তি জল আসায় লবণাক্ততা কমে এবং কলকাতা ও আশপাশে মিষ্টি জলের জোগান থাকে",
+      "en": "Increased supply from the Ganga into the Bhagirathi reduces salinity and ensures sweet water for Kolkata and surrounding areas"
+     },
+     "claims": [
+      "c17"
+     ]
+    },
+    {
+     "id": "farakka_components",
+     "level": 3,
+     "label": {
+      "bn": "ফরাক্কা প্রকল্পের অংশ",
+      "en": "Components"
+     },
+     "value": {
+      "bn": "গঙ্গার ওপর ২,২৪৫ মিটার লম্বা ব্যারেজ (১০৯ বে) ও ১১ বে-র হেড রেগুলেটর; জঙ্গিপুরে ভাগীরথীর ওপর ২১৩ মিটার ব্যারেজ (১৫ বে); ৩৮.৩৮ কিমি ফিডার ক্যানাল, ক্ষমতা ১,১৩৩ কিউমেক (৪০,০০০ কিউসেক)",
+      "en": "A 2245 m barrage on the Ganga with 109 bays and an 11-bay head regulator; a 213 m barrage on the Bhagirathi at Jangipur (15 bays); a 38.38 km feeder canal of 1133 cumec (40,000 cusec)"
+     },
+     "claims": [
+      "c18",
+      "c19"
+     ],
+     "as_of": "2023",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "farakka_nw1",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় জলপথ-১",
+      "en": "National Waterway No. 1"
+     },
+     "value": {
+      "bn": "ভাগীরথী-হুগলি, ফিডার ক্যানাল ও ফরাক্কার নেভিগেশন লক হলদিয়া-এলাহাবাদ অন্তর্দেশীয় জলপথের (জাতীয় জলপথ-১) অংশ; ফরাক্কায় গঙ্গার ওপর রেল-কাম-রোড সেতু উত্তর-পূর্ব ভারতের সঙ্গে যোগ রাখে",
+      "en": "The Bhagirathi/Hooghly, Feeder Canal and Navigation Lock form part of the Haldia-Allahabad Inland Waterway (NW-1); the rail-cum-road bridge links the North-East"
+     },
+     "claims": [
+      "c20",
+      "c21"
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "before splitting into two distributaries, namely the Bhagirathi and the Padma."
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "The river has a length of 2,525 km."
+  },
+  {
+   "id": "c03",
+   "source": "s1",
+   "quote": "and West Bengal (520 km)"
+  },
+  {
+   "id": "c04",
+   "source": "s1",
+   "quote": "The river finally discharges itself into the Bay of Bengal near the Sagar Island."
+  },
+  {
+   "id": "c05",
+   "source": "s1",
+   "quote": "The Mahananda is another important tributary of the Ganga rising in the Darjiling hills. It joins the Ganga as its last left bank tributary in West Bengal."
+  },
+  {
+   "id": "c06",
+   "source": "s1",
+   "quote": "In Bangladesh, the Tista joins it on its right bank from where the river is known as the Jamuna."
+  },
+  {
+   "id": "c07",
+   "source": "s2",
+   "quote": "The Dooars valley stretches from the river Teesta on the west to river Sankosh on the east"
+  },
+  {
+   "id": "c08",
+   "source": "s3",
+   "quote": "Kolkata is an inland riverine port."
+  },
+  {
+   "id": "c09",
+   "source": "s3",
+   "quote": "Being a tidal port, it requires constant dredging of Hoogly."
+  },
+  {
+   "id": "c10",
+   "source": "s1",
+   "quote": "The Damodar occupies the eastern margins of the Chotanagpur Plateau where it flows through a rift valley and finally joins the Hugli. The Barakar is its main tributary."
+  },
+  {
+   "id": "c11",
+   "source": "s1",
+   "quote": "Once known as the 'sorrow of Bengal', the Damodar has been now tamed by the Damodar Valley corporation, a multipurpose project."
+  },
+  {
+   "id": "c12",
+   "source": "s4",
+   "quote": "दामोदर घाटी निगम (DVC) भारत की पहली बहुउद्देशीय नदी घाटी परियोजना है, जिसकी स्थापना 7 जुलाई 1948 को हुई थी। DVC का कमांड क्षेत्र 24,235 वर्ग किलोमीटर में फैला हुआ है, जिसमें पश्चिम बंगाल और झारखंड के विभिन्न क्षेत्र शामिल हैं।"
+  },
+  {
+   "id": "c13",
+   "source": "s5",
+   "quote": "Massanjore dam situated across the Mayurakshi River in Dumka district of Jharkhand."
+  },
+  {
+   "id": "c14",
+   "source": "s5",
+   "quote": "the dam was built with Candian aid, it is also called Canada Dam or Pearson Dam. It was commissioned in 1955."
+  },
+  {
+   "id": "c15",
+   "source": "s6",
+   "quote": "Its major hydel power stations are Jaldhaka Hydel Power Station, Ramman Hydel Project, Teesta Low Dam Hydro Electric Project, Teesta Canal Fall Hydel Power Station etc."
+  },
+  {
+   "id": "c16",
+   "source": "s7",
+   "quote": "Farakka Barrage Project, with headquarters at Farakka in West Bengal, was commissioned in the year 1975 for preservation and maintenance of Kolkata Port by improving the regime and navigability of the Bhagirath-Hoogly river system."
+  },
+  {
+   "id": "c17",
+   "source": "s7",
+   "quote": "The increased upland supply from Ganga at Farakka into Bhagirathi reduces salinity and ensures sweet water supply to Kolkata and surrounding"
+  },
+  {
+   "id": "c18",
+   "source": "s7",
+   "quote": "A 2245 metre long Barrage across river Ganga, with 109 bays and a Head Regulator with 11 bays"
+  },
+  {
+   "id": "c19",
+   "source": "s7",
+   "quote": "A 213 metre long Barrage across river Bhagirathi at Jangipur with 15 bays"
+  },
+  {
+   "id": "c20",
+   "source": "s7",
+   "quote": "The Bhagirathi/Hooghly river system, the Feeder Canal and the Navigation Lock at Farakka form part of the Haldia- Allahabad Inland Waterway (National Waterway No:1)."
+  },
+  {
+   "id": "c21",
+   "source": "s7",
+   "quote": "The rail-cum-road bridge built across the river Ganga at Farakka establishes direct road and rail communication link to the North-Eastern States"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "Forests (areas to visit), Government of West Bengal state portal",
+   "publisher": "Government of West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://wb.gov.in/visitors-areas-to-visit-Forests.aspx",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s4",
+   "title": "Damodar Valley Corporation (official website, home page)",
+   "publisher": "Damodar Valley Corporation",
+   "publisher_type": "OFFICIAL",
+   "url": "https://www.dvc.gov.in/",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s5",
+   "title": "Massanjore Dam, Jharkhand Tourism",
+   "publisher": "Department of Tourism, Government of Jharkhand",
+   "publisher_type": "OFFICIAL",
+   "url": "https://tourism.jharkhand.gov.in/how-to-reach/98/1",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s6",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s7",
+   "title": "Outcome Budget, Department of Water Resources: Farakka Barrage Project, Ministry of Jal Shakti",
+   "publisher": "Ministry of Jal Shakti, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3a70dc40477bc2adceef4d2c90f47eb82/uploads/2023/02/2023020677.pdf",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-12"
+   },
+   {
+    "book": "geography",
+    "chapter": "GEO-03"
+   }
+  ],
+  "facts": [
+   "GK-WBG-004",
+   "GK-WBG-017",
+   "GK-WBG-191",
+   "GK-WBG-193"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "geography_rivers"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "ম্যাসাঞ্জোর বাঁধ ঝাড়খণ্ডে (ময়ূরাক্ষী নদী)—পশ্চিমবঙ্গে নয়।"
+   },
+   {
+    "bn": "ফরাক্কার মূল উদ্দেশ্য কলকাতা বন্দরের নাব্যতা রক্ষা (ভাগীরথী-হুগলিতে জল বাড়ানো), শুধু বন্যা নিয়ন্ত্রণ বা বিদ্যুৎ নয়।"
+   },
+   {
+    "bn": "DVC কেবল কেন্দ্রীয় বা কেবল রাজ্যের সংস্থা নয়—পশ্চিমবঙ্গ ও ঝাড়খণ্ড জুড়ে তার কর্মক্ষেত্র।"
+   }
+  ],
+  "memory": {
+   "bn": "ফরাক্কা = ১৯৭৫, কলকাতা বন্দর বাঁচানো; DVC = ১৯৪৮, ভারতের প্রথম বহুমুখী প্রকল্প, দামোদর = ‘বাংলার দুঃখ’।"
+  },
+  "quick": [
+   {
+    "bn": "তিস্তা বাংলাদেশে ব্রহ্মপুত্রে (যমুনা) মেশে।"
+   },
+   {
+    "bn": "মহানন্দা পশ্চিমবঙ্গে গঙ্গার শেষ বাম তীরের উপনদী।"
+   },
+   {
+    "bn": "দামোদরের প্রধান উপনদী বরাকর।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 21/21. Left out (no checkable official source): Teesta/Torsa/Jaldhaka/Karola course details, Kasai-Keleghai-Haldi, Rupnarayan, Ajay, Subarnarekha, Mukutmanipur dam; WBBSE class VII/VIII PDFs are scanned images with no text layer. DVC fact quoted from the Hindi page of dvc.gov.in."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

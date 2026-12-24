@@ -9,6 +9,36 @@
     "bn": "পারমাণবিক শক্তি: ইউরেনিয়াম ও থোরিয়াম কোথায় মেলে, কেরলের মোনাজাইট বালি, AEC-DAE-BARC-এর সাল, তারাপুর থেকে কুদানকুলাম পর্যন্ত সব চালু বিদ্যুৎকেন্দ্র, চুল্লির ধরন ও সাল-উল্লেখসহ স্থাপিত ক্ষমতা।",
     "en": "Nuclear energy: where uranium and thorium occur, Kerala's monazite sands, the AEC–DAE–BARC dates, every operating station from Tarapur to Kudankulam, reactor types and dated installed capacity."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kudankulam_Nuclear_Power_Plant_Unit_1_and_2.jpg/960px-Kudankulam_Nuclear_Power_Plant_Unit_1_and_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kudankulam_Nuclear_Power_Plant_Unit_1_and_2.jpg",
+      "alt": {
+        "bn": "ছবি: কুডানকুলাম পারমাণবিক বিদ্যুৎ কেন্দ্র",
+        "en": "Photo: Kudankulam Nuclear Power Plant"
+      },
+      "caption": {
+        "bn": "কুডানকুলাম পারমাণবিক বিদ্যুৎ কেন্দ্র, তামিলনাড়ু।",
+        "en": "Kudankulam Nuclear Power Plant, Tamil Nadu."
+      },
+      "credit": "Reetesh Chaurasia",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Glimpses_of_the_Unit_III_dome_and_the_project_site_of_Tarapur_Atomic_Power_Project_%28TAPP%29_near_Mumbai.jpg/960px-Glimpses_of_the_Unit_III_dome_and_the_project_site_of_Tarapur_Atomic_Power_Project_%28TAPP%29_near_Mumbai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_Unit_III_dome_and_the_project_site_of_Tarapur_Atomic_Power_Project_%28TAPP%29_near_Mumbai.jpg",
+      "alt": {
+        "bn": "ছবি: তারাপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের এলাকা",
+        "en": "Photo: the Tarapur Atomic Power Project site"
+      },
+      "caption": {
+        "bn": "তারাপুর পারমাণবিক বিদ্যুৎ প্রকল্প, মহারাষ্ট্র।",
+        "en": "Tarapur Atomic Power Project, Maharashtra."
+      },
+      "credit": "Department of Atomic Energy",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["nuclear", "energy", "uranium", "thorium", "monazite", "tarapur", "npcil"],
   "groups": [
     {
@@ -28,7 +58,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "jess_places", "level": 1,
+          "id": "jess_places", "level": 2,
           "label": { "bn": "ইউরেনিয়াম-থোরিয়াম কোথায়", "en": "Where uranium and thorium occur" },
           "value": { "bn": "ঝাড়খণ্ড ও রাজস্থানের আরাবল্লি পর্বতশ্রেণি; কেরলের মোনাজাইট বালিও থোরিয়ামে সমৃদ্ধ", "en": "Jharkhand and the Aravalli ranges of Rajasthan; Kerala's monazite sands are rich in thorium" },
           "claims": ["c01"]
@@ -46,7 +76,7 @@
       "title": { "bn": "ইউরেনিয়াম", "en": "Uranium" },
       "items": [
         {
-          "id": "dharwar", "level": 2,
+          "id": "dharwar", "level": 3,
           "label": { "bn": "কোন শিলায়", "en": "Host rocks" },
           "value": { "bn": "ধারওয়ার শিলায়", "en": "In Dharwar rocks" },
           "claims": ["c02"]
@@ -58,7 +88,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "ucil", "level": 2,
+          "id": "ucil", "level": 3,
           "label": { "bn": "ইউরেনিয়াম কর্পোরেশন (UCIL)", "en": "Uranium Corporation (UCIL)" },
           "value": { "bn": "পরমাণু শক্তি বিভাগের রাষ্ট্রায়ত্ত সংস্থা; নিগমবদ্ধ ৪ অক্টোবর ১৯৬৭; ঝাড়খণ্ডের জাদুগোড়ায় ভূগর্ভস্থ খনি", "en": "A DAE public sector unit, incorporated 4 October 1967; underground mine at Jaduguda, Jharkhand" },
           "claims": ["c06", "c07"]
@@ -82,7 +112,7 @@
       "title": { "bn": "থোরিয়াম ও মোনাজাইট", "en": "Thorium and monazite" },
       "items": [
         {
-          "id": "th_source", "level": 1,
+          "id": "th_source", "level": 2,
           "label": { "bn": "থোরিয়াম কোথা থেকে", "en": "Source of thorium" },
           "value": { "bn": "প্রধানত কেরল ও তামিলনাড়ুর সৈকত বালির মোনাজাইট ও ইলমেনাইট থেকে", "en": "Mainly monazite and ilmenite in the beach sands of Kerala and Tamil Nadu" },
           "claims": ["c02"]
@@ -137,7 +167,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "barc", "level": 1,
+          "id": "barc", "level": 2,
           "label": { "bn": "ট্রম্বে থেকে BARC", "en": "From Trombay to BARC" },
           "value": { "bn": "ট্রম্বেতে পরমাণু শক্তি প্রতিষ্ঠান (১৯৫৪); ১৯৬৭-তে নাম হয় ভাবা অ্যাটমিক রিসার্চ সেন্টার (BARC)", "en": "Atomic Energy Institute at Trombay (1954), renamed Bhabha Atomic Research Centre in 1967" },
           "claims": ["c16"]
@@ -173,13 +203,13 @@
       },
       "items": [
         {
-          "id": "six_projects", "level": 1,
+          "id": "six_projects", "level": 2,
           "label": { "bn": "প্রধান ছয় প্রকল্প", "en": "Six main projects" },
           "value": { "bn": "তারাপুর (মহারাষ্ট্র), কোটার কাছে রাওয়াতভাটা (রাজস্থান), কলপক্কম (তামিলনাড়ু), নারোরা (উত্তরপ্রদেশ), কাইগা (কর্ণাটক), কাকরাপাড়া (গুজরাত)", "en": "Tarapur (Maharashtra), Rawatbhata near Kota (Rajasthan), Kalpakkam (TN), Narora (UP), Kaiga (Karnataka), Kakrapar (Gujarat)" },
           "claims": ["c16"]
         },
         {
-          "id": "tarapur", "level": 1,
+          "id": "tarapur", "level": 2,
           "label": { "bn": "তারাপুর (TAPS)", "en": "Tarapur (TAPS)" },
           "value": { "bn": "ভারতের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র; ইউনিট ১ ও ২ (BWR, ১৬০ মেগাওয়াট করে) বাণিজ্যিক উৎপাদন শুরু ২৮ অক্টোবর ১৯৬৯; পরে ইউনিট ৩ ও ৪ (PHWR, ৫৪০ মেগাওয়াট করে)", "en": "India's first nuclear station: Units 1–2 (BWR, 160 MWe each) commercial from 28 Oct 1969; Units 3–4 PHWR, 540 MWe each" },
           "claims": ["c19", "c20"]
@@ -228,7 +258,7 @@
           "claims": ["c28"]
         },
         {
-          "id": "kudankulam", "level": 1,
+          "id": "kudankulam", "level": 2,
           "label": { "bn": "কুদানকুলাম (KKNPS), তামিলনাড়ু", "en": "Kudankulam (KKNPS), Tamil Nadu" },
           "value": { "bn": "ইউনিট ১ (৩১ ডিসেম্বর ২০১৪) ও ২ (৩১ মার্চ ২০১৭); PWR, ১০০০ মেগাওয়াট করে — দেশের সবচেয়ে বড় ইউনিট", "en": "Units 1 (31 Dec 2014) and 2 (31 Mar 2017); PWR, 1000 MWe each — the largest units" },
           "claims": ["c29", "c19", "c20", "c23", "c24", "c26", "c27", "c28"]
@@ -240,7 +270,7 @@
           "claims": ["c30", "c19", "c20", "c23", "c24", "c26", "c27", "c28", "c29"]
         },
         {
-          "id": "installed", "level": 2,
+          "id": "installed", "level": 3,
           "label": { "bn": "NPCIL-এর মোট স্থাপিত ক্ষমতা", "en": "NPCIL's total installed capacity" },
           "value": { "bn": "৮,৭৮০ মেগাওয়াট (২৪টি ইউনিট, নভেম্বর ২০২৬-এর তথ্য)", "en": "8,780 MWe (24 units; data to November 2026)" },
           "claims": ["c31", "c19", "c29"],
@@ -389,6 +419,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (9 level changes; L1/L2/L3 8/13/12 -> 2/16/15); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

@@ -12,6 +12,22 @@
     "bn": "বঙ্গোপসাগরের আন্দামান-নিকোবর ও আরব সাগরের লাক্ষাদ্বীপ: অবস্থান, সংখ্যা, টেন ও নাইন ডিগ্রি চ্যানেল, উৎপত্তি, ব্যারেন দ্বীপ, শৃঙ্গ, প্রবাল, বৃষ্টি ও অরণ্য, সুনামি ও ধস।",
     "en": "Andaman–Nicobar in the Bay of Bengal and Lakshadweep in the Arabian Sea: location, numbers, the Ten and Nine Degree Channels, origin, Barren Island, peaks, corals, rain and forests, tsunami and landslides."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Havelock_Island%2C_Sandy_lagoon%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Sandy_lagoon%2C_Andaman_Islands.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Havelock_Island%2C_Sandy_lagoon%2C_Andaman_Islands.jpg",
+      "alt": {
+        "bn": "ছবি: আন্দামানের হ্যাভলক দ্বীপের সৈকত",
+        "en": "Photo: a beach on Havelock Island, Andaman"
+      },
+      "caption": {
+        "bn": "হ্যাভলক দ্বীপের সৈকত, আন্দামান।",
+        "en": "Beach on Havelock Island, Andaman Islands."
+      },
+      "credit": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0"
+    }
+  ],
   "tags": [
     "islands",
     "andaman_nicobar",
@@ -44,7 +60,7 @@
         },
         {
           "id": "count",
-          "level": 1,
+          "level": 3,
           "label": {
             "bn": "দ্বীপের সংখ্যা",
             "en": "Number of islands"
@@ -59,7 +75,7 @@
         },
         {
           "id": "latlong",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "অক্ষাংশ-দ্রাঘিমা",
             "en": "Latitude and longitude"
@@ -89,7 +105,7 @@
         },
         {
           "id": "ten_degree",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "টেন ডিগ্রি চ্যানেল",
             "en": "Ten Degree Channel"
@@ -119,7 +135,7 @@
         },
         {
           "id": "barren",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ব্যারেন দ্বীপ",
             "en": "Barren Island"
@@ -145,6 +161,21 @@
           },
           "claims": [
             "c02"
+          ]
+        },
+        {
+          "id": "saddle_peak",
+          "level": 2,
+          "label": {
+            "bn": "আন্দামান-নিকোবরের সর্বোচ্চ উল্লেখযোগ্য চূড়া",
+            "en": "Highest of the main peaks"
+          },
+          "value": {
+            "bn": "স্যাডল পিক (উত্তর আন্দামান, ৭৩৮ মিটার); অন্যগুলি: মাউন্ট ডায়াভোলো ৫১৫ মিটার, কয়োব ৪৬০ মিটার, থুইলার (গ্রেট নিকোবর) ৬৪২ মিটার",
+            "en": "Saddle Peak (North Andaman, 738 m); others: Diavolo 515 m, Koyob 460 m, Thuiller (Great Nicobar) 642 m"
+          },
+          "claims": [
+            "c16"
           ]
         }
       ]
@@ -173,7 +204,7 @@
         },
         {
           "id": "small_range",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দিন-রাতের তাপের তফাত",
             "en": "Day–night range"
@@ -251,7 +282,7 @@
         },
         {
           "id": "landslide",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ধসপ্রবণতা",
             "en": "Landslide risk"
@@ -275,7 +306,7 @@
       "items": [
         {
           "id": "ld_where",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অবস্থান",
             "en": "Location"
@@ -290,7 +321,7 @@
         },
         {
           "id": "ld_distance",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কেরল থেকে দূরত্ব",
             "en": "Distance from Kerala"
@@ -305,7 +336,7 @@
         },
         {
           "id": "ld_coral",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "গঠন",
             "en": "Make-up"
@@ -320,7 +351,7 @@
         },
         {
           "id": "nine_degree",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "নাইন ডিগ্রি চ্যানেল",
             "en": "Nine Degree Channel"
@@ -502,6 +533,12 @@
       "source": "s5",
       "page": "p. 54",
       "quote": "Apart from these, Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep have important wind farms."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "page": "p. 15",
+      "quote": "Saddle peak (North Andaman – 738 m), Mount Diavolo (Middle Andaman – 515 m), Mount Koyob (South Andaman – 460 m) and Mount Thuiller (Great Nicobar – 642 m)."
     }
   ],
   "sources": [
@@ -550,7 +587,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Minicoy '453 sq. km' (textbook error), '11 inhabited', mangrove area figure."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Minicoy '453 sq. km' (textbook error), '11 inhabited', mangrove area figure. 2026-12-23 WBCS level audit: levels reset (Ten Degree Channel, Barren Island, Nine Degree Channel, Lakshadweep coral origin level 2; counts, coordinates and distances level 3); added the peak ranking. WBCS asked and not added (no official quote): Jarawa tribe of Andaman, Eight Degree Channel, \"Saddle Peak is the highest peak\" in so many words (the page lists the four named peaks and their heights)."
   },
   "bengali_review": {
     "status": "PENDING"

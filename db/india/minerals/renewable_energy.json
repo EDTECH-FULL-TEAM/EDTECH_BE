@@ -9,6 +9,36 @@
     "bn": "সৌর, বায়ু, জোয়ার-ভাটা, ভূতাপ, বায়োগ্যাস ও জৈবশক্তি: কোথায় সম্ভাবনা, নাগেরকোয়েল-জয়সলমের, খাম্ভাত-কচ্ছ-সুন্দরবন, মণিকরণ-পুগা, ওখলা, এবং ইথানল মিশ্রণ ও অ-জীবাশ্ম বিদ্যুৎ-ক্ষমতার সাল-উল্লেখসহ তথ্য।",
     "en": "Solar, wind, tidal, geothermal, biogas and bio-energy: where the potential lies, key sites, and dated facts on ethanol blending and non-fossil power capacity."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Wind_Farm_Muppandal.jpg/960px-Wind_Farm_Muppandal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wind_Farm_Muppandal.jpg",
+      "alt": {
+        "bn": "ছবি: মুপ্পান্ডালের বায়ুবিদ্যুৎ খামার",
+        "en": "Photo: the wind farm at Muppandal"
+      },
+      "caption": {
+        "bn": "মুপ্পান্ডাল বায়ুবিদ্যুৎ খামার, তামিলনাড়ু।",
+        "en": "Muppandal wind farm, Tamil Nadu."
+      },
+      "credit": "Deepa vasudevan",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/India_One_Solar_Thermal_Power_Plant_-_India_-_Brahma_Kumaris_00.jpg/960px-India_One_Solar_Thermal_Power_Plant_-_India_-_Brahma_Kumaris_00.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_One_Solar_Thermal_Power_Plant_-_India_-_Brahma_Kumaris_00.jpg",
+      "alt": {
+        "bn": "ছবি: সূর্যাস্তের সময় সৌর তাপ বিদ্যুৎ কেন্দ্রের ডিশ",
+        "en": "Photo: dishes of a solar thermal power plant at sunset"
+      },
+      "caption": {
+        "bn": "ইন্ডিয়া ওয়ান সৌর তাপ বিদ্যুৎ কেন্দ্র।",
+        "en": "India One solar thermal power plant."
+      },
+      "credit": "Bkwcreator",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": ["renewable", "solar", "wind", "tidal", "geothermal", "biogas", "energy"],
   "groups": [
     {
@@ -34,7 +64,7 @@
           "claims": ["c03"]
         },
         {
-          "id": "non_fossil_capacity", "level": 2,
+          "id": "non_fossil_capacity", "level": 3,
           "label": { "bn": "অ-জীবাশ্ম বিদ্যুৎ-ক্ষমতা", "en": "Non-fossil power capacity" },
           "value": { "bn": "জুলাই ২০২৫-এ বিদ্যুৎ উৎপাদন ক্ষমতার ৫১%-এর বেশি", "en": "Over 51% of generation capacity in July 2025" },
           "claims": ["c04"],
@@ -77,7 +107,7 @@
           "claims": ["c08", "c09"]
         },
         {
-          "id": "solar_west", "level": 1,
+          "id": "solar_west", "level": 2,
           "label": { "bn": "সবচেয়ে সম্ভাবনাময় অঞ্চল", "en": "Highest-potential region" },
           "value": { "bn": "পশ্চিম ভারত — গুজরাত ও রাজস্থান", "en": "Western India — Gujarat and Rajasthan" },
           "claims": ["c09"]
@@ -101,7 +131,7 @@
       },
       "items": [
         {
-          "id": "wind_nature", "level": 2,
+          "id": "wind_nature", "level": 1,
           "label": { "bn": "বায়ুশক্তির প্রকৃতি", "en": "Nature of wind energy" },
           "value": { "bn": "সম্পূর্ণ দূষণমুক্ত ও অফুরান; টারবাইনে বায়ুর গতিশক্তি বিদ্যুৎশক্তিতে রূপান্তরিত হয়", "en": "Pollution-free and inexhaustible; turbines turn wind's kinetic energy into electricity" },
           "claims": ["c10"]
@@ -113,13 +143,13 @@
           "claims": ["c11"]
         },
         {
-          "id": "tn_cluster", "level": 1,
+          "id": "tn_cluster", "level": 2,
           "label": { "bn": "তামিলনাড়ুর বায়ুখামার গুচ্ছ", "en": "Tamil Nadu wind cluster" },
           "value": { "bn": "নাগেরকোয়েল থেকে মাদুরাই পর্যন্ত", "en": "From Nagercoil to Madurai" },
           "claims": ["c12"]
         },
         {
-          "id": "nagercoil_jaisalmer", "level": 1,
+          "id": "nagercoil_jaisalmer", "level": 2,
           "label": { "bn": "বায়ুশক্তির সফল ব্যবহারে খ্যাত", "en": "Known for effective use of wind" },
           "value": { "bn": "নাগেরকোয়েল (তামিলনাড়ু) ও জয়সলমের (রাজস্থান)", "en": "Nagercoil (Tamil Nadu) and Jaisalmer (Rajasthan)" },
           "claims": ["c12"]
@@ -149,7 +179,7 @@
           "claims": ["c14"]
         },
         {
-          "id": "tidal_sites", "level": 1,
+          "id": "tidal_sites", "level": 2,
           "label": { "bn": "জোয়ার-শক্তির আদর্শ স্থান", "en": "Ideal tidal sites" },
           "value": { "bn": "গুজরাতের খাম্ভাত উপসাগর ও কচ্ছ উপসাগর (পশ্চিম উপকূল) এবং পশ্চিমবঙ্গের সুন্দরবনের গাঙ্গেয় বদ্বীপ", "en": "Gulfs of Khambhat and Kachchh (Gujarat) and the Gangetic delta in the Sundarbans (West Bengal)" },
           "claims": ["c15"]
@@ -173,7 +203,7 @@
           "claims": ["c18"]
         },
         {
-          "id": "geo_sites", "level": 1,
+          "id": "geo_sites", "level": 2,
           "label": { "bn": "ভূতাপ পরীক্ষামূলক প্রকল্প", "en": "Experimental geothermal projects" },
           "value": { "bn": "দুটি: হিমাচলপ্রদেশে মণিকরণের কাছে পার্বতী উপত্যকা এবং লাদাখের পুগা উপত্যকা; দেশে কয়েকশো উষ্ণ প্রস্রবণ আছে", "en": "Two: Parvati valley near Manikaran (Himachal) and Puga valley (Ladakh); India has several hundred hot springs" },
           "claims": ["c19"]
@@ -197,7 +227,7 @@
       "title": { "bn": "বায়োগ্যাস ও জৈবশক্তি", "en": "Biogas and bio-energy" },
       "items": [
         {
-          "id": "biogas", "level": 1,
+          "id": "biogas", "level": 2,
           "label": { "bn": "বায়োগ্যাস", "en": "Biogas" },
           "value": { "bn": "ঝোপঝাড়, খামারের বর্জ্য, প্রাণী ও মানুষের বর্জ্য পচে তৈরি; কেরোসিন, ঘুঁটে ও কাঠকয়লার চেয়ে তাপদক্ষতা বেশি", "en": "From shrubs, farm, animal and human waste; more thermally efficient than kerosene, dung cake and charcoal" },
           "claims": ["c22"]
@@ -221,7 +251,7 @@
           "claims": ["c24"]
         },
         {
-          "id": "okhla", "level": 1,
+          "id": "okhla", "level": 3,
           "label": { "bn": "বর্জ্য থেকে বিদ্যুৎ", "en": "Waste to energy" },
           "value": { "bn": "দিল্লির ওখলা — পৌর বর্জ্য থেকে শক্তি উৎপাদনের প্রকল্প", "en": "Okhla, Delhi — a municipal waste-to-energy project" },
           "claims": ["c25"]
@@ -313,6 +343,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (9 level changes; L1/L2/L3 11/12/7 -> 5/16/9); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

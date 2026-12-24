@@ -12,6 +12,22 @@
     "bn": "ভারতের প্রথম চন্দ্র অভিযান: ২২ অক্টোবর ২০০৮ শ্রীহরিকোটা থেকে PSLV-C11-এ উৎক্ষেপণ, ১১টি যন্ত্র, চাঁদে জলের চিহ্ন আবিষ্কার, ৩১২ দিন সক্রিয়।",
     "en": "India's first mission to the Moon: launched by PSLV-C11 from Sriharikota on 22 October 2008, 11 instruments, found traces of water, operated for 312 days."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Chandrayaan-1-01.jpg/960px-Chandrayaan-1-01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chandrayaan-1-01.jpg",
+      "alt": {
+        "bn": "ছবি: উৎক্ষেপণের আগে পরীক্ষার সময় চন্দ্রযান-১ মহাকাশযান",
+        "en": "Photo: Chandrayaan-1 spacecraft during pre-launch tests"
+      },
+      "caption": {
+        "bn": "উৎক্ষেপণ-পূর্ব পরীক্ষায় চন্দ্রযান-১।",
+        "en": "Chandrayaan-1 undergoing pre-launch tests."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "moon",
     "lunar_mission",
@@ -74,7 +90,7 @@
         },
         {
           "id": "launch_site",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "উৎক্ষেপণ কেন্দ্র",
             "en": "Launch site"
@@ -204,7 +220,7 @@
         },
         {
           "id": "launch_mass",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উৎক্ষেপণ-ভর",
             "en": "Lift-off mass"
@@ -324,7 +340,7 @@
       "items": [
         {
           "id": "eleven",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মোট যন্ত্র",
             "en": "Total instruments"
@@ -538,7 +554,7 @@
       "items": [
         {
           "id": "orbits",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "চাঁদকে প্রদক্ষিণ",
             "en": "Orbits of the Moon"
@@ -553,7 +569,7 @@
         },
         {
           "id": "end_date",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অভিযান শেষ",
             "en": "Mission ended"
@@ -896,7 +912,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: MIP impact date (ISRO page says 'November 14, 2009', an apparent typo for 2008); current officials; undated 'first'/record claims not stated on the pages."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: MIP impact date (ISRO page says 'November 14, 2009', an apparent typo for 2008); current officials; undated 'first'/record claims not stated on the pages. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -9,6 +9,22 @@
     "bn": "ভারতের প্রধান জীবাশ্ম জ্বালানি কয়লা: পিট থেকে অ্যানথ্রাসাইট, গন্ডোয়ানা ও টার্শিয়ারি কয়লা, দামোদর উপত্যকার কয়লাক্ষেত্র, রাজ্যভিত্তিক মজুত, লিগনাইট, জাতীয়করণের ইতিহাস ও সাল-উল্লেখসহ উৎপাদন।",
     "en": "Coal, India's main fossil fuel: peat to anthracite, Gondwana and Tertiary coal, the Damodar valley fields, state-wise resources, lignite, nationalisation history and dated production."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Open_pit_mine_in_Jharia.jpg/960px-Open_pit_mine_in_Jharia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Open_pit_mine_in_Jharia.jpg",
+      "alt": {
+        "bn": "ছবি: ঝরিয়ার উন্মুক্ত কয়লাখনি",
+        "en": "Photo: an open-pit coal mine at Jharia"
+      },
+      "caption": {
+        "bn": "ঝরিয়ার উন্মুক্ত কয়লাখনি, ঝাড়খণ্ড।",
+        "en": "Open-pit coal mine at Jharia, Jharkhand."
+      },
+      "credit": "international accountability project",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": ["fossil_fuel", "energy", "gondwana", "tertiary", "lignite", "damodar", "raniganj", "jharia"],
   "groups": [
     {
@@ -71,13 +87,13 @@
           "claims": ["c08"]
         },
         {
-          "id": "peat", "level": 2,
+          "id": "peat", "level": 1,
           "label": { "bn": "পিট", "en": "Peat" },
           "value": { "bn": "জলাভূমিতে পচা উদ্ভিদ থেকে; কার্বন কম, আর্দ্রতা বেশি, তাপ দেওয়ার ক্ষমতা কম", "en": "From decaying swamp plants; low carbon, high moisture, low heating capacity" },
           "claims": ["c09"]
         },
         {
-          "id": "lignite", "level": 1,
+          "id": "lignite", "level": 2,
           "label": { "bn": "লিগনাইট", "en": "Lignite" },
           "value": { "bn": "নিম্নমানের বাদামি কয়লা, নরম, আর্দ্রতা বেশি; প্রধান মজুত তামিলনাড়ুর নেইভেলিতে, বিদ্যুৎ উৎপাদনে ব্যবহৃত", "en": "Low-grade soft brown coal with high moisture; main reserves at Neyveli (Tamil Nadu), used for power" },
           "claims": ["c10"]
@@ -87,6 +103,12 @@
           "label": { "bn": "বিটুমিনাস", "en": "Bituminous" },
           "value": { "bn": "গভীরে চাপা পড়ে বেশি তাপে তৈরি; বাণিজ্যে সবচেয়ে প্রচলিত কয়লা", "en": "Formed deep at higher temperature; the most popular coal in commercial use" },
           "claims": ["c11"]
+        },
+        {
+          "id": "bituminous_share", "level": 2,
+          "label": {"bn": "ভারতের কয়লায় বিটুমিনাসের ভাগ", "en": "Share of bituminous coal in India"},
+          "value": {"bn": "ভারতের কয়লা-সঞ্চয়ের প্রায় ৮০ শতাংশ বিটুমিনাস ধরনের এবং কোকিং-গ্রেড নয়", "en": "About 80 per cent of India's coal deposits are bituminous and of non-coking grade"},
+          "claims": ["c56"]
         },
         {
           "id": "metallurgical", "level": 2,
@@ -133,7 +155,7 @@
       },
       "items": [
         {
-          "id": "two_ages", "level": 1,
+          "id": "two_ages", "level": 2,
           "label": { "bn": "দুই ভূতাত্ত্বিক যুগ", "en": "Two geological ages" },
           "value": { "bn": "গন্ডোয়ানা (২০ কোটি বছরের কিছু বেশি পুরোনো) ও টার্শিয়ারি (মাত্র প্রায় ৫.৫ কোটি বছর)", "en": "Gondwana (a little over 200 million years) and Tertiary (only about 55 million years)" },
           "claims": ["c14"]
@@ -163,7 +185,7 @@
           "claims": ["c17"]
         },
         {
-          "id": "tertiary_states", "level": 2,
+          "id": "tertiary_states", "level": 3,
           "label": { "bn": "টার্শিয়ারি কয়লার রাজ্য", "en": "States with Tertiary coal" },
           "value": { "bn": "উত্তর-পূর্বের মেঘালয়, অসম, অরুণাচলপ্রদেশ ও নাগাল্যান্ড", "en": "North-eastern Meghalaya, Assam, Arunachal Pradesh and Nagaland" },
           "claims": ["c18"]
@@ -288,7 +310,7 @@
       },
       "items": [
         {
-          "id": "resources", "level": 2,
+          "id": "resources", "level": 3,
           "label": { "bn": "মোট সম্পদ", "en": "Total resources" },
           "value": { "bn": "কয়লা ৪১১.৫৩ বিলিয়ন টন, লিগনাইট ৪৮.১৯ বিলিয়ন টন (১.৪.২০২৬)", "en": "Coal 411.53 billion tonnes, lignite 48.19 billion tonnes (1.4.2026)" },
           "claims": ["c38"],
@@ -316,7 +338,7 @@
           "as_of": "2026-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "production", "level": 2,
+          "id": "production", "level": 3,
           "label": { "bn": "সর্বভারতীয় উৎপাদন", "en": "All-India production" },
           "value": { "bn": "২০২৩-২৪: ৯৯৭.৮৩ মিলিয়ন টন; ২০২৪-২৫: ১০৪৭.৫২৩ মিলিয়ন টন (৪.৯৮% বৃদ্ধি)", "en": "2023-24: 997.83 Mt; 2024-25: 1047.523 Mt (growth 4.98%)" },
           "claims": ["c43"],
@@ -469,7 +491,8 @@
     { "id": "c52", "source": "s3", "quote": "On account of the growing needs of the steel industry, a thrust had to be given on systematic exploitation of coking coal reserves in Jharia Coalfield." },
     { "id": "c53", "source": "s3", "quote": "The nationalisation was done in two phases, the first with the coking coal mines in 1971-72 and then with the non-coking coal mines in 1973." },
     { "id": "c54", "source": "s3", "quote": "This was followed by the Coking Coal Mines (Nationalisation) Act, 1972 under which the coking coal mines and the coke oven plants other than those with the Tata Iron & Steel Company Limited and Indian Iron & Steel Company Limited, were nationalised on 1.5.1972 and brought under the Bharat Coking Coal Limited (BCCL), a new Central Government Undertaking." },
-    { "id": "c55", "source": "s3", "quote": "This was followed by the nationalisation of all these mines on 1.5.1973 with the enactment of the Coal Mines (Nationalisation) Act, 1973 which now is the piece of Central legislation determining the eligibility of coal mining in India." }
+    { "id": "c55", "source": "s3", "quote": "This was followed by the nationalisation of all these mines on 1.5.1973 with the enactment of the Coal Mines (Nationalisation) Act, 1973 which now is the piece of Central legislation determining the eligibility of coal mining in India." },
+    { "id": "c56", "source": "s2", "page": "p. 59", "quote": "About 80 per cent of the coal deposits in India is of bituminous type and is of non-coking grade." }
   ],
   "sources": [
     {
@@ -521,6 +544,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (6 level changes; L1/L2/L3 6/22/21 -> 5/21/24); added bituminous_share with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

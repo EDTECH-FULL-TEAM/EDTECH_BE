@@ -9,8 +9,24 @@
     "en": "Maharashtra"
   },
   "summary": {
-    "bn": "মহারাষ্ট্র ভারতের পশ্চিম অঞ্চলের একটি রাজ্য। দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট।"
+    "bn": "মহারাষ্ট্র ভারতের একটি রাজ্য। রাজধানী মুম্বই।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Gateway_of_India,_Bombay._1911.JPG/960px-Gateway_of_India,_Bombay._1911.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gateway_of_India,_Bombay._1911.JPG",
+      "alt": {
+        "bn": "ছবি: গেটওয়ে অফ ইন্ডিয়া (পুরনো আলোকচিত্র)",
+        "en": "Photo: Gateway of India (old photograph)"
+      },
+      "caption": {
+        "bn": "গেটওয়ে অফ ইন্ডিয়া, মুম্বই, মহারাষ্ট্র।",
+        "en": "Gateway of India, Mumbai, Maharashtra."
+      },
+      "credit": "Myers Brothers",
+      "license": "Public domain"
+    }
+  ],
   "tags": [
     "maharashtra",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "maharashtra_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "মহারাষ্ট্র",
         "en": "Maharashtra"
       },
       "explanation": {
-        "bn": "মহারাষ্ট্র-এর রাজধানী মুম্বই; এটি ভারতের পশ্চিম অঞ্চলে অবস্থিত।",
-        "en": "Maharashtra's capital is মুম্বই; it is in the পশ্চিম region of India."
+        "bn": "মহারাষ্ট্র ভারতের একটি রাজ্য। রাজধানী মুম্বই।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "মহারাষ্ট্র — পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Maharashtra — region: পশ্চিম."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "maharashtra_capital",
       "prompt": {
-        "bn": "মহারাষ্ট্র-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Maharashtra?"
+        "bn": "মহারাষ্ট্র: রাজধানী কী?"
       },
       "answer": {
-        "bn": "মুম্বই",
-        "en": "মুম্বই"
+        "bn": "মুম্বই"
       },
       "explanation": {
-        "bn": "মহারাষ্ট্র-এর রাজধানী মুম্বই।",
-        "en": "The capital of Maharashtra is মুম্বই."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "মহারাষ্ট্র → মুম্বই",
-        "en": "Maharashtra → মুম্বই"
+        "bn": "মহারাষ্ট্র — রাজধানী: মুম্বই"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "maharashtra_famous_spot",
+      "id": "maharashtra_coast",
       "prompt": {
-        "bn": "মহারাষ্ট্র-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Maharashtra?"
+        "bn": "মহারাষ্ট্র: কোঙ্কন উপকূল কী?"
       },
       "answer": {
-        "bn": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর",
-        "en": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর"
+        "bn": "পশ্চিম উপকূলে মহারাষ্ট্রে কোঙ্কন উপকূল; গুজরাটে কচ্ছ ও কাঠিয়াওয়াড় উপকূল।"
       },
       "explanation": {
-        "bn": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর: গুহাচিত্র, বৌদ্ধ-হিন্দু-জৈন স্মৃতি এবং জ্যোতির্লিঙ্গ।",
-        "en": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর: গুহাচিত্র, বৌদ্ধ-হিন্দু-জৈন স্মৃতি এবং জ্যোতির্লিঙ্গ."
+        "bn": "মহারাষ্ট্র — কোঙ্কন উপকূল: পশ্চিম উপকূলে মহারাষ্ট্রে কোঙ্কন উপকূল; গুজরাটে কচ্ছ ও কাঠিয়াওয়াড় উপকূল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "maharashtra_national_parks",
+      "id": "maharashtra_oil",
       "prompt": {
-        "bn": "মহারাষ্ট্র-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Maharashtra?"
+        "bn": "মহারাষ্ট্র: খনিজ তেল কী?"
       },
       "answer": {
-        "bn": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান",
-        "en": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান"
+        "bn": "মুম্বই হাই, গুজরাট ও আসাম দেশের প্রধান খনিজ তেল উৎপাদক অঞ্চল।"
       },
       "explanation": {
-        "bn": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান মহারাষ্ট্র-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান are national parks or protected landscapes of Maharashtra."
+        "bn": "মহারাষ্ট্র — খনিজ তেল: মুম্বই হাই, গুজরাট ও আসাম দেশের প্রধান খনিজ তেল উৎপাদক অঞ্চল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "maharashtra_unesco",
-      "prompt": {
-        "bn": "মহারাষ্ট্র-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Maharashtra?"
-      },
-      "answer": {
-        "bn": "আজন্তা গুহা; এলোরা গুহা; এলিফ্যান্টা গুহা; ছত্রপতি শিবাজী টার্মিনাস; পশ্চিমঘাট",
-        "en": "আজন্তা গুহা; এলোরা গুহা; এলিফ্যান্টা গুহা; ছত্রপতি শিবাজী টার্মিনাস; পশ্চিমঘাট"
-      },
-      "explanation": {
-        "bn": "মহারাষ্ট্র-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Maharashtra."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,373 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "মুম্বই",
-            "en": "মুম্বই"
+            "en": "Mumbai"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "পশ্চিম",
-            "en": "পশ্চিম"
+            "bn": "মারাঠি"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
+            "bn": "৩,০৭,৭১৩ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c15"
+          ]
+        },
+        {
+          "id": "formation",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য গঠন"
+          },
+          "value": {
+            "bn": "ভাষাভিত্তিক রাজ্য পুনর্গঠনের ফলে ১৯৬০ সালের ১ মে মহারাষ্ট্র রাজ্য গঠিত হয়।"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "formed_from",
+          "level": 3,
+          "label": {
+            "bn": "কোন অঞ্চল জুড়ে গঠিত"
+          },
+          "value": {
+            "bn": "সব সংলগ্ন মারাঠিভাষী এলাকা একত্র করে রাজ্যটি গঠিত; এগুলি আগে চারটি ভিন্ন প্রশাসনিক ব্যবস্থার অধীন ছিল।"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "satavahana",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম পরিচিত শাসক"
+          },
+          "value": {
+            "bn": "মহারাষ্ট্রের প্রথম পরিচিত শাসক ছিলেন সাতবাহনরা।"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "congress",
+          "level": 2,
+          "label": {
+            "bn": "ভারতীয় জাতীয় কংগ্রেসের জন্ম"
+          },
+          "value": {
+            "bn": "মহারাষ্ট্র স্বাধীনতা সংগ্রামের সামনের সারিতে ছিল এবং এখানেই ভারতীয় জাতীয় কংগ্রেসের জন্ম।"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "sevagram",
+          "level": 3,
+          "label": {
+            "bn": "সেবাগ্রাম"
+          },
+          "value": {
+            "bn": "গান্ধি-যুগে সেবাগ্রাম ছিল জাতীয়তাবাদী ভারতের রাজধানী।"
+          },
+          "claims": [
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "coast",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "কোঙ্কন উপকূল"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পশ্চিম উপকূলে মহারাষ্ট্রে কোঙ্কন উপকূল; গুজরাটে কচ্ছ ও কাঠিয়াওয়াড় উপকূল।"
           },
           "claims": [
-            "c01"
+            "c02",
+            "c03"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "sahyadri",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "সহ্যাদ্রি"
           },
           "value": {
-            "bn": "পশ্চিম",
-            "en": "পশ্চিম"
+            "bn": "মহারাষ্ট্রের পশ্চিম প্রান্ত উঁচু হয়ে সহ্যাদ্রি পর্বতশ্রেণি গড়ে উঠেছে, যা সমুদ্রতটের সমান্তরাল।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
-          },
-          "claims": [
-            "c01"
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান",
-            "en": "তাডোবা, সঞ্জয় গান্ধী, নাভেগাঁও, পেঞ্চ জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর",
-            "en": "আজন্তা-ইলোরা গুহা ও শিবনিরি ত্রিম্বকেশ্বর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "গুহাচিত্র, বৌদ্ধ-হিন্দু-জৈন স্মৃতি এবং জ্যোতির্লিঙ্গ",
-            "en": "গুহাচিত্র, বৌদ্ধ-হিন্দু-জৈন স্মৃতি এবং জ্যোতির্লিঙ্গ"
+            "bn": "১১,২৩,৭৪,৩৩৩ জন (পুরুষ ৫,৮২,৪৩,০৫৬, নারী ৫,৪১,৩১,২৭৭)"
           },
           "claims": [
-            "c01"
-          ]
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "আজন্তা গুহা; এলোরা গুহা; এলিফ্যান্টা গুহা; ছত্রপতি শিবাজী টার্মিনাস; পশ্চিমঘাট",
-            "en": "আজন্তা গুহা; এলোরা গুহা; এলিফ্যান্টা গুহা; ছত্রপতি শিবাজী টার্মিনাস; পশ্চিমঘাট"
+            "bn": "প্রতি বর্গকিমিতে ৩৬৫.২ জন (আয়তন ৩,০৭,৭১৩ বর্গকিমি)"
           },
           "claims": [
-            "c01"
-          ]
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "polity",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "রাজধানী: মুম্বই",
-            "en": "Capital: মুম্বই"
+            "bn": "৪৮টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
+            "c23"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১৯টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c24"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": {
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
+      },
+      "items": [
+        {
+          "id": "oil",
+          "level": 2,
+          "label": {
+            "bn": "খনিজ তেল"
+          },
+          "value": {
+            "bn": "মুম্বই হাই, গুজরাট ও আসাম দেশের প্রধান খনিজ তেল উৎপাদক অঞ্চল।"
+          },
+          "claims": [
+            "c04"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "coal",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "কয়লা"
           },
           "value": {
-            "bn": "মহারাষ্ট্র — পশ্চিম অঞ্চলে অবস্থিত",
-            "en": "Maharashtra — located in the পশ্চিম region"
+            "bn": "চান্দা–ওয়ার্ধা, কামটি ও বন্ডার মহারাষ্ট্রের গুরুত্বপূর্ণ কয়লাখনি কেন্দ্র।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "sugarcane",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "আখ"
           },
           "value": {
-            "bn": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট",
-            "en": "দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট"
+            "bn": "প্রধান আখ-উৎপাদক রাজ্য: উত্তরপ্রদেশ, মহারাষ্ট্র, কর্ণাটক, তামিলনাড়ু, অন্ধ্রপ্রদেশ, তেলঙ্গানা, বিহার, পাঞ্জাব ও হরিয়ানা।"
           },
           "claims": [
-            "c01"
+            "c10"
+          ]
+        },
+        {
+          "id": "narmada",
+          "level": 3,
+          "label": {
+            "bn": "সর্দার সরোবর প্রকল্প"
+          },
+          "value": {
+            "bn": "নর্মদার সর্দার সরোবর প্রকল্প মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট ও রাজস্থান — চার রাজ্যকে জড়িয়ে।"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
+          },
+          "value": {
+            "bn": "৬টি: বোর, মেলঘাট, নাওয়েগাঁও নাগজিরা, পেঞ্চ (মহারাষ্ট্র), সহ্যাদ্রি, তাডোবা-অন্ধারি।"
+          },
+          "claims": [
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "ইলোরা গুহা (১৯৮৩) ও মারাঠা সামরিক ভূদৃশ্য (২০২৫) মহারাষ্ট্রের বিশ্ব ঐতিহ্যস্থল; মারাঠা দুর্গগুলির বেশিরভাগ মহারাষ্ট্রে, একটি তামিলনাড়ুতে।"
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "tourist_centres",
+          "level": 2,
+          "label": {
+            "bn": "পর্যটনকেন্দ্র"
+          },
+          "value": {
+            "bn": "অজন্তা, ইলোরা, এলিফ্যান্টা, কানহেরি ও কার্লা গুহা এবং মহাবালেশ্বর, মাথেরান ও পাঁচগনি মহারাষ্ট্রের গুরুত্বপূর্ণ পর্যটনকেন্দ্র।"
+          },
+          "claims": [
+            "c22"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "মহারাষ্ট্র-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: মুম্বই"
       },
       {
-        "bn": "রাজধানী মুম্বই—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "কোঙ্কন উপকূল: পশ্চিম উপকূলে মহারাষ্ট্রে কোঙ্কন উপকূল; গুজরাটে কচ্ছ ও কাঠিয়াওয়াড় উপকূল।"
+      },
+      {
+        "bn": "খনিজ তেল: মুম্বই হাই, গুজরাট ও আসাম দেশের প্রধান খনিজ তেল উৎপাদক অঞ্চল।"
+      },
+      {
+        "bn": "লোকসভা ৪৮, রাজ্যসভা ১৯"
+      },
+      {
+        "bn": "গঠন: ১ মে ১৯৬০"
       }
     ],
     "memory": {
-      "bn": "মহারাষ্ট্র = মুম্বই (পশ্চিম অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "মহারাষ্ট্র-এর রাজধানী মুম্বই।"
-      },
-      {
-        "bn": "মহারাষ্ট্র: দাক্ষিণাত্য মালভূমি ও পশ্চিমঘাট।"
-      }
-    ]
+      "bn": "মহারাষ্ট্র → রাজধানী মুম্বই"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +523,278 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Maharashtra (Mumbai)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Konkan coast in Maharashtra, Goan coast and Malabar coast in Karnataka and Kerala respectively"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "the Kachchh and Kathiawar coast in Gujarat"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Mumbai High, Gujarat and Assam are major petroleum production areas in India."
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "Chanda–Wardha, Kamptee and Bander in Maharashtra"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "Maharashtra State, Aurangabad District"
+    },
+    {
+      "id": "c07",
+      "source": "s6",
+      "quote": "Ellora Caves (1983)"
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "The property includes twelve major fortifications, mostly in Maharashtra State, with one in Tamil Nadu."
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "Maratha Military Landscapes of India (2025)"
+    },
+    {
+      "id": "c10",
+      "source": "s8",
+      "quote": "The major sugarcane-producing states are Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana."
+    },
+    {
+      "id": "c11",
+      "source": "s9",
+      "quote": "covering four states—Maharashtra, Madhya Pradesh, Gujarat and Rajasthan"
+    },
+    {
+      "id": "c12",
+      "source": "s10",
+      "quote": "STATE: MAHARASHTRA | Total | Population Persons: 112374333 | Males: 58243056 | Females: 54131277"
+    },
+    {
+      "id": "c13",
+      "source": "s10",
+      "quote": "Area (In sq. km): 307713 | Population per sq. km.: 365.1920230864474"
+    },
+    {
+      "id": "c14",
+      "source": "s11",
+      "quote": "Principal Languages Marathi"
+    },
+    {
+      "id": "c15",
+      "source": "s11",
+      "quote": "Area 3,07,713 sq. km"
+    },
+    {
+      "id": "c16",
+      "source": "s11",
+      "quote": "The administrative evolution of the state of Maharashtra is the outcome of the linguistic reorganisation of the States of India, effected on 1 May, 1960."
+    },
+    {
+      "id": "c17",
+      "source": "s11",
+      "quote": "The State was formed by bringing together all contiguous Marathi-speaking areas, which previously belonged to four different administrative hegemonies"
+    },
+    {
+      "id": "c18",
+      "source": "s11",
+      "quote": "The first well-known rulers of Maharashtra were the Satavahanas"
+    },
+    {
+      "id": "c19",
+      "source": "s11",
+      "quote": "Maharashtra was in the forefront of the freedom struggle, and it was here that the Indian National Congress was born."
+    },
+    {
+      "id": "c20",
+      "source": "s11",
+      "quote": "Sevagram was the capital of nationalistic India during the Gandhian era"
+    },
+    {
+      "id": "c21",
+      "source": "s11",
+      "quote": "Maharashtra is a plateau of plateaus, its western upturned rims rising to form the Sahyadri Range parallel to the sea-coast"
+    },
+    {
+      "id": "c22",
+      "source": "s11",
+      "quote": "Some important tourist centres are: Ajanta, Ellora, Elephanta, Kanheri and Karla caves, Mahabaleshwar, Matheran and Panchgani"
+    },
+    {
+      "id": "c23",
+      "source": "s12",
+      "quote": "14. Maharashtra 48 3 4 48 5 4"
+    },
+    {
+      "id": "c24",
+      "source": "s13",
+      "quote": "Maharashtra ...........................................................\n19]]"
+    },
+    {
+      "id": "c25",
+      "source": "s14",
+      "quote": "Maharashtra (6) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c26",
+      "source": "s14",
+      "quote": "47 Bor 2012 Maharashtra 2014"
+    },
+    {
+      "id": "c27",
+      "source": "s14",
+      "quote": "15 Melghat"
+    },
+    {
+      "id": "c28",
+      "source": "s14",
+      "quote": "16 Nawegaon Nagzira"
+    },
+    {
+      "id": "c29",
+      "source": "s14",
+      "quote": "17 Pench (MH)"
+    },
+    {
+      "id": "c30",
+      "source": "s14",
+      "quote": "18 Sahyadri"
+    },
+    {
+      "id": "c31",
+      "source": "s14",
+      "quote": "19 Tadoba-Andhari"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment, Ch.2 Structure and Physiography (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: Ellora Caves",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/243/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "UNESCO World Heritage Centre: Maratha Military Landscapes of India",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1739/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II, Ch.3 Water Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "Know India: States/UTs - Maharashtra (copy of the page archived by the Internet Archive)",
+      "publisher": "National Portal of India (Know India)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://knowindia.india.gov.in/states-uts/maharashtra.php",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s13",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s14",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "11 of 11 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/4/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 21; 31 of 31 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. High Court row left out (bombayhighcourt.nic.in could not be fetched). Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

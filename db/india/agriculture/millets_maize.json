@@ -9,6 +9,22 @@
     "bn": "মোটা দানাশস্য কিন্তু পুষ্টিতে ভরপুর: জোয়ার, বাজরা, রাগি আর ভুট্টা কোন জলবায়ু ও মাটিতে হয়, কোন ঋতুতে, কোন রাজ্যে, আর শুষ্ক অঞ্চলে এদের গুরুত্ব কেন।",
     "en": "Coarse grains rich in nutrition: the climate, soils, seasons and states of jowar, bajra, ragi and maize, and why they matter in dry regions."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Maize_crop_in_rural_India.jpg/960px-Maize_crop_in_rural_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maize_crop_in_rural_India.jpg",
+      "alt": {
+        "bn": "ছবি: ভুট্টার খেত",
+        "en": "Photo: a maize field"
+      },
+      "caption": {
+        "bn": "গ্রামীণ ভারতের ভুট্টার খেত।",
+        "en": "A maize field in rural India."
+      },
+      "credit": "Phil Bus",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
   "tags": ["millets", "coarse_grains", "kharif", "dryland"],
   "groups": [
     {
@@ -56,7 +72,7 @@
         }
       },
       "items": [
-        { "id": "jowar_rainfed", "level": 2,
+        { "id": "jowar_rainfed", "level": 3,
           "label": { "bn": "জল কতটা লাগে", "en": "Water needs" },
           "value": { "bn": "বৃষ্টিনির্ভর ফসল, মূলত আর্দ্র এলাকায় হয়; সেচ প্রায় লাগে না", "en": "Rain-fed, mostly in moist areas; hardly needs irrigation" },
           "claims": ["c02"] },
@@ -97,7 +113,7 @@
           "label": { "bn": "জলবায়ু", "en": "Climate" },
           "value": { "bn": "উত্তর-পশ্চিম ও পশ্চিম ভারতের গরম ও শুষ্ক জলবায়ুতে বোনা হয়; শক্তপোক্ত ফসল, বারবার শুকনো সময় আর খরা সহ্য করে", "en": "Sown in the hot, dry north-west and west; a hardy crop that withstands dry spells and drought" },
           "claims": ["c09"] },
-        { "id": "bajra_soil", "level": 2,
+        { "id": "bajra_soil", "level": 3,
           "label": { "bn": "মাটি", "en": "Soil" },
           "value": { "bn": "বালি মাটি ও অগভীর কৃষ্ণমৃত্তিকা", "en": "Sandy soils and shallow black soil" },
           "claims": ["c03"] },
@@ -163,7 +179,7 @@
           "label": { "bn": "ব্যবহার", "en": "Use" },
           "value": { "bn": "খাদ্য ও পশুখাদ্য দুইয়েই", "en": "Both food and fodder" },
           "claims": ["c05", "c11"] },
-        { "id": "maize_conditions", "level": 2,
+        { "id": "maize_conditions", "level": 3,
           "label": { "bn": "চাষের শর্ত", "en": "Growing conditions" },
           "value": { "bn": "খরিফ ফসল; তাপমাত্রা ২১° থেকে ২৭° সেলসিয়াস; পুরোনো পলি মাটিতে ভালো হয়", "en": "Kharif; 21°C to 27°C; grows well in old alluvial soil" },
           "claims": ["c05"] },
@@ -238,6 +254,6 @@
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings (e.g. jowar as third most important food crop) and changing shares." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings (e.g. jowar as third most important food crop) and changing shares. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (3 level changes; L1/L2/L3 4/14/9 -> 4/11/12); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

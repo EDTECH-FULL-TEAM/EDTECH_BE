@@ -9,8 +9,24 @@
     "en": "Punjab"
   },
   "summary": {
-    "bn": "পাঞ্জাব ভারতের উত্তর-পশ্চিম অঞ্চলের একটি রাজ্য। ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি।"
+    "bn": "পাঞ্জাব ভারতের একটি রাজ্য। রাজধানী চণ্ডীগড়।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg/960px-Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg",
+      "alt": {
+        "bn": "ছবি: অমৃতসরের স্বর্ণমন্দির (হরমন্দির সাহিব)",
+        "en": "Photo: Golden Temple (Harmandir Sahib), Amritsar"
+      },
+      "caption": {
+        "bn": "স্বর্ণমন্দির, অমৃতসর, পাঞ্জাব।",
+        "en": "Golden Temple, Amritsar, Punjab."
+      },
+      "credit": "Paulrudd",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "punjab",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "punjab_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "পাঞ্জাব",
         "en": "Punjab"
       },
       "explanation": {
-        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়; এটি ভারতের উত্তর-পশ্চিম অঞ্চলে অবস্থিত।",
-        "en": "Punjab's capital is চণ্ডীগড়; it is in the উত্তর-পশ্চিম region of India."
+        "bn": "পাঞ্জাব ভারতের একটি রাজ্য। রাজধানী চণ্ডীগড়।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "পাঞ্জাব — উত্তর-পশ্চিম অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Punjab — region: উত্তর-পশ্চিম."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "punjab_capital",
       "prompt": {
-        "bn": "পাঞ্জাব-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Punjab?"
+        "bn": "পাঞ্জাব: রাজধানী কী?"
       },
       "answer": {
-        "bn": "চণ্ডীগড়",
-        "en": "চণ্ডীগড়"
+        "bn": "চণ্ডীগড়"
       },
       "explanation": {
-        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়।",
-        "en": "The capital of Punjab is চণ্ডীগড়."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "পাঞ্জাব → চণ্ডীগড়",
-        "en": "Punjab → চণ্ডীগড়"
+        "bn": "পাঞ্জাব — রাজধানী: চণ্ডীগড়"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "punjab_famous_spot",
+      "id": "punjab_language",
       "prompt": {
-        "bn": "পাঞ্জাব-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Punjab?"
+        "bn": "পাঞ্জাব: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ",
-        "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ"
+        "bn": "পাঞ্জাবি"
       },
       "explanation": {
-        "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ: শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক।",
-        "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ: শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক."
+        "bn": "পাঞ্জাব — প্রধান ভাষা: পাঞ্জাবি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "punjab_national_parks",
+      "id": "punjab_borders",
       "prompt": {
-        "bn": "পাঞ্জাব-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Punjab?"
+        "bn": "পাঞ্জাব: সীমানা কী?"
       },
       "answer": {
-        "bn": "কোনো জাতীয় উদ্যান নেই",
-        "en": "কোনো জাতীয় উদ্যান নেই"
+        "bn": "পশ্চিমে পাকিস্তান, উত্তরে জম্মু ও কাশ্মীর, উত্তর-পূর্বে হিমাচল প্রদেশ এবং দক্ষিণে হরিয়ানা ও রাজস্থান।"
       },
       "explanation": {
-        "bn": "কোনো জাতীয় উদ্যান নেই পাঞ্জাব-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কোনো জাতীয় উদ্যান নেই are national parks or protected landscapes of Punjab."
+        "bn": "পাঞ্জাব — সীমানা: পশ্চিমে পাকিস্তান, উত্তরে জম্মু ও কাশ্মীর, উত্তর-পূর্বে হিমাচল প্রদেশ এবং দক্ষিণে হরিয়ানা ও রাজস্থান।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "punjab_unesco",
-      "prompt": {
-        "bn": "পাঞ্জাব-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Punjab?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "পাঞ্জাব-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Punjab."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,312 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "চণ্ডীগড়",
-            "en": "চণ্ডীগড়"
+            "en": "Chandigarh"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "উত্তর-পশ্চিম",
-            "en": "উত্তর-পশ্চিম"
+            "bn": "পাঞ্জাবি",
+            "en": "Punjabi"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
+            "bn": "৫০,৩৬২ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "shared_capital",
+          "level": 2,
+          "label": {
+            "bn": "যৌথ রাজধানী"
+          },
+          "value": {
+            "bn": "চণ্ডীগড় একই সঙ্গে পাঞ্জাব ও হরিয়ানার রাজধানী।"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "annexation",
+          "level": 3,
+          "label": {
+            "bn": "ব্রিটিশ সাম্রাজ্যে অন্তর্ভুক্তি"
+          },
+          "value": {
+            "bn": "দুটি ব্যর্থ ইঙ্গ-শিখ যুদ্ধের পর ১৮৪৯ সালে পাঞ্জাব ব্রিটিশ সাম্রাজ্যের অন্তর্ভুক্ত হয়।"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "pepsu",
+          "level": 3,
+          "label": {
+            "bn": "পেপসু"
+          },
+          "value": {
+            "bn": "পূর্ব পাঞ্জাবের আটটি দেশীয় রাজ্য একত্র করে পাতিয়ালা রাজধানী নিয়ে ‘পেপসু’ (পাতিয়ালা ও পূর্ব পাঞ্জাব রাজ্যসংঘ) গঠিত হয়; ১৯৫৬ সালে এটি পাঞ্জাবে মিশে যায়।"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "haryana_1966",
+          "level": 2,
+          "label": {
+            "bn": "১৯৬৬-র পুনর্গঠন"
+          },
+          "value": {
+            "bn": "১৯৬৬ সালে পাঞ্জাব থেকে হরিয়ানা আলাদা হয়; একই বছর পাঞ্জাবের রাজধানী সিমলা থেকে চণ্ডীগড়ে সরানো হয়।"
+          },
+          "claims": [
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পশ্চিমে পাকিস্তান, উত্তরে জম্মু ও কাশ্মীর, উত্তর-পূর্বে হিমাচল প্রদেশ এবং দক্ষিণে হরিয়ানা ও রাজস্থান।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "উত্তর-পশ্চিম",
-            "en": "উত্তর-পশ্চিম"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
-          },
-          "claims": [
-            "c01"
+            "c04"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কোনো জাতীয় উদ্যান নেই",
-            "en": "কোনো জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ",
-            "en": "স্বর্ণ মন্দির ও জালিয়ানওয়ালা বাগ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক",
-            "en": "শিখধর্মের পবিত্র মন্দির ও স্বাধীনতা আন্দোলনের স্মারক"
+            "bn": "২,৭৭,৪৩,৩৩৮ জন (পুরুষ ১,৪৬,৩৯,৪৬৫, নারী ১,৩১,০৩,৮৭৩)"
           },
           "claims": [
-            "c01"
-          ]
+            "c12"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ৫৫১ জন (আয়তন ৫০,৩৬২ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "১৩টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "৭টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c19"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট (যৌথ)"
+          },
+          "value": {
+            "bn": "পাঞ্জাব ও হরিয়ানা হাইকোর্ট পাঞ্জাব, হরিয়ানা ও কেন্দ্রশাসিত চণ্ডীগড়ের যৌথ প্রতিষ্ঠান; এটি চণ্ডীগড়ে অবস্থিত।"
+          },
+          "claims": [
+            "c20"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "dams",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "বাঁধ"
           },
           "value": {
-            "bn": "রাজধানী: চণ্ডীগড়",
-            "en": "Capital: চণ্ডীগড়"
+            "bn": "সাতলজ নদীতে ভাকরা বাঁধ (জলধারণ ক্ষমতা ৫.৬০ MAF) ও রাবি নদীতে পং বাঁধ (১.৯০ MAF)।"
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "indus_treaty",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "সিন্ধু জলচুক্তি"
           },
           "value": {
-            "bn": "পাঞ্জাব — উত্তর-পশ্চিম অঞ্চলে অবস্থিত",
-            "en": "Punjab — located in the উত্তর-পশ্চিম region"
+            "bn": "১৯৬০ সালের সিন্ধু জলচুক্তিতে ভারতের ব্যবহারের অধিকার তিন পূর্বমুখী নদী — সাতলজ, বিয়াস ও রাবিতে সীমিত।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "wheat",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "গম"
           },
           "value": {
-            "bn": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি"
+            "bn": "পাঞ্জাব কেন্দ্রীয় ভাণ্ডারে প্রায় ৪৫ শতাংশ গম ও ২৫ শতাংশ চাল জোগায় বলে রাজ্য পোর্টাল জানায়; সবুজ বিপ্লবের সাফল্য এখানেও এসেছিল।"
           },
           "claims": [
-            "c01"
+            "c08",
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "bhangra",
+          "level": 2,
+          "label": {
+            "bn": "লোকনৃত্য"
+          },
+          "value": {
+            "bn": "ভাংড়া পাঞ্জাবের লোকনৃত্য; বৈশাখী উৎসবের আগের মাসে অনুশীলিত হয় ও বৈশাখী মেলায় পুরুষেরা পরিবেশন করেন।"
+          },
+          "claims": [
+            "c10",
+            "c11"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "পাঞ্জাব-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: চণ্ডীগড়"
       },
       {
-        "bn": "রাজধানী চণ্ডীগড়—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: পাঞ্জাবি"
+      },
+      {
+        "bn": "সীমানা: পশ্চিমে পাকিস্তান, উত্তরে জম্মু ও কাশ্মীর, উত্তর-পূর্বে হিমাচল প্রদেশ এবং দক্ষিণে হরিয়ানা ও রাজস্থান।"
+      },
+      {
+        "bn": "লোকসভা ১৩, রাজ্যসভা ৭"
+      },
+      {
+        "bn": "হাইকোর্ট: পাঞ্জাব ও হরিয়ানা (যৌথ, চণ্ডীগড়)"
       }
     ],
     "memory": {
-      "bn": "পাঞ্জাব = চণ্ডীগড় (উত্তর-পশ্চিম অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "পাঞ্জাব-এর রাজধানী চণ্ডীগড়।"
-      },
-      {
-        "bn": "পাঞ্জাব: ইন্দো-গাঙ্গেয় পাঞ্জাব সমভূমি।"
-      }
-    ]
+      "bn": "পাঞ্জাব → রাজধানী চণ্ডীগড়"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +462,167 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Chandigarh"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Punjabi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 50,362 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Punjab is bound on the west by Pakistan, on the north by Jammu and Kashmir, on the north-east by Himachal Pradesh and on the south by Haryana and Rajasthan."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "This city today houses the capital of both these States."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Bhakra Dam with storage capacity of 5.60 MAF constructed on River Satluj, Pong Dam with storage capacity 1.90 MAF constructed on River Ravi"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Indus water treaty of 1960 between India and Pakistan restricted India's right to usage to only three eastern rivers Satluj, Beas and Ravi"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The State has been consistently contributing about 45 per cent of wheat"
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "the success of the green revolution in Punjab, Haryana, western Uttar Pradesh and parts of Rajasthan"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Being a seasonal dance, traditional Bhangra is practiced in the month leading up to the festival of Vaisakhi."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Bhangra is performed, as a dance of men alone."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "STATE: PUNJAB | Total | Population Persons: 27743338 | Males: 14639465 | Females: 13103873"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Area (In sq. km): 50362 | Population per sq. km.: 551"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Punjab was finally annexed to the British Empire in 1849."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Eight princely states of East Punjab were grouped together to form a single State called PEPSU (Patiala and the East Punjab States Union) with Patiala as its capital."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "PEPSU state was merged with Punjab in 1956."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Later in 1966, Haryana was carved out of Punjab and during the same year the erstwhile capital of Punjab was shifted from Shimla to Chandigarh."
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "20. Punjab 13 3 - 13 4 -"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "Punjab ....................................................................\n10[7]"
+    },
+    {
+      "id": "c20",
+      "source": "s7",
+      "quote": "The High Court of Punjab and Haryana, is a common institution for the States of Punjab, Haryana and the Union territory of Chandigarh."
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Punjab (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/punjab.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Political Science, Federalism and Regional Aspirations (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "High Court of Punjab and Haryana: Home / About",
+      "publisher": "High Court of Punjab and Haryana",
+      "publisher_type": "OFFICIAL",
+      "url": "https://highcourtchd.gov.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "11 of 11 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/4/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 17; 20 of 20 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

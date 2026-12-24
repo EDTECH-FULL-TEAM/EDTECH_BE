@@ -1,0 +1,516 @@
+{
+ "id": "transport",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 70,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "পশ্চিমবঙ্গের পরিবহন",
+  "en": "Transport of West Bengal"
+ },
+ "summary": {
+  "bn": "জাতীয় সড়ক, রেলপথ, কলকাতা মেট্রো (১৯৮৪), কলকাতা ও হলদিয়া বন্দর, বিমানবন্দর এবং জাতীয় জলপথ-১।",
+  "en": "National highways, railways, Kolkata Metro (1984), the ports of Kolkata and Haldia, airports and National Waterway 1."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Howrah_Bridge_02.jpg/960px-Howrah_Bridge_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Howrah_Bridge_02.jpg",
+   "alt": {
+    "bn": "ছবি: হাওড়া সেতু",
+    "en": "Photo: Howrah Bridge"
+   },
+   "caption": {
+    "bn": "হাওড়া সেতু, কলকাতা ও হাওড়া।",
+    "en": "Howrah Bridge, Kolkata and Howrah."
+   },
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "tags": [
+  "transport",
+  "nh",
+  "metro",
+  "port",
+  "railway"
+ ],
+ "groups": [
+  {
+   "id": "road",
+   "title": {
+    "bn": "সড়কপথ",
+    "en": "Roads"
+   },
+   "items": [
+    {
+     "id": "roads_total",
+     "level": 2,
+     "label": {
+      "bn": "রাজ্যের সড়ক",
+      "en": "Road lengths"
+     },
+     "value": {
+      "bn": "মোট সড়ক ২,৯৯,২০৯ কিমি; জাতীয় সড়ক ২,৯৮৬.৪৯ কিমি; রাজ্য সড়ক ৪,৫০৫ কিমি (২০১৫-১৬ তালিকা)",
+      "en": "Total roads 299,209 km; national highways 2,986.49 km; state highways 4,505 km (2015-16 profile)"
+     },
+     "claims": [
+      "c01"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "nh_main",
+     "level": 2,
+     "label": {
+      "bn": "গুরুত্বপূর্ণ জাতীয় সড়ক",
+      "en": "Most important NHs"
+     },
+     "value": {
+      "bn": "NH-2, NH-6, NH-34 ও NH-31 সবচেয়ে গুরুত্বপূর্ণ; NH-34 দক্ষিণবঙ্গকে উত্তরবঙ্গের সঙ্গে, NH-2 রাজ্যকে উত্তর ভারতের সঙ্গে এবং NH-6 রাজ্যকে মধ্য ও দক্ষিণ ভারতের সঙ্গে যুক্ত করে",
+      "en": "NH-2, NH-6, NH-34 and NH-31 are the most important; NH-34 links South and North Bengal, NH-2 links the state to the north of the country, NH-6 to the middle and south"
+     },
+     "claims": [
+      "c02"
+     ]
+    },
+    {
+     "id": "nh35",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় সড়ক ৩৫ (NH-35)",
+      "en": "NH 35"
+     },
+     "value": {
+      "bn": "NH-35 উত্তর ২৪ পরগনায়, দৈর্ঘ্য ৫৯.৪০ কিমি (২০১৫-১৬ সারণি)",
+      "en": "NH 35 runs in North 24 Parganas, 59.40 km (2015-16 table)"
+     },
+     "claims": [
+      "c03"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "nh34",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় সড়ক ৩৪ (NH-34)",
+      "en": "NH 34"
+     },
+     "value": {
+      "bn": "NH-34 উত্তর ২৪ পরগনা, মুর্শিদাবাদ, নদিয়া, মালদা ও উত্তর দিনাজপুর হয়ে যায়; দৈর্ঘ্য ৪০৪.৭০ কিমি",
+      "en": "NH 34 passes through North 24 Parganas, Murshidabad, Nadia, Malda and Uttar Dinajpur; 404.70 km"
+     },
+     "claims": [
+      "c04"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "nh41",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় সড়ক ৪১ (NH-41)",
+      "en": "NH 41"
+     },
+     "value": {
+      "bn": "NH-41 পূর্ব মেদিনীপুরে, দৈর্ঘ্য ৫২.৭ কিমি",
+      "en": "NH 41 in Purba Medinipur, 52.7 km"
+     },
+     "claims": [
+      "c05"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "nh2",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় সড়ক ২ (NH-2)",
+      "en": "NH 2"
+     },
+     "value": {
+      "bn": "NH-2 বর্ধমান, হুগলি, হাওড়া ও উত্তর ২৪ পরগনা হয়ে যায়; দৈর্ঘ্য ২২৫.৬৪ কিমি",
+      "en": "NH 2 passes through Burdwan, Hooghly, Howrah and North 24 Parganas; 225.64 km"
+     },
+     "claims": [
+      "c06"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "rail",
+   "title": {
+    "bn": "রেল ও মেট্রো",
+    "en": "Rail and Metro"
+   },
+   "items": [
+    {
+     "id": "rail_total",
+     "level": 2,
+     "label": {
+      "bn": "রেলপথ",
+      "en": "Railway track"
+     },
+     "value": {
+      "bn": "রাজ্যে মোট রেলপথ প্রায় ৮,৬৬৩.১১ কিমি; ৮০২টি রেলস্টেশন (২০১৫-১৬)",
+      "en": "About 8,663.11 km of track and 802 railway stations (2015-16)"
+     },
+     "claims": [
+      "c07"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "zones",
+     "level": 2,
+     "label": {
+      "bn": "রেল জোন",
+      "en": "Railway zones"
+     },
+     "value": {
+      "bn": "পূর্ব রেল, উত্তর-পূর্ব সীমান্ত রেল ও দক্ষিণ-পূর্ব রেল রাজ্যে চলে",
+      "en": "Eastern, North Eastern Frontier and South Eastern Railway operate in the state"
+     },
+     "claims": [
+      "c08"
+     ]
+    },
+    {
+     "id": "metro",
+     "level": 2,
+     "label": {
+      "bn": "কলকাতা মেট্রো",
+      "en": "Kolkata Metro"
+     },
+     "value": {
+      "bn": "কলকাতা মেট্রো রেলের যাত্রা ১৯৮৪ সাল থেকে",
+      "en": "Metro Railway Kolkata's journey began in 1984"
+     },
+     "claims": [
+      "c09"
+     ]
+    },
+    {
+     "id": "metro_route",
+     "level": 3,
+     "label": {
+      "bn": "প্রথম মেট্রো লাইন",
+      "en": "First Metro section"
+     },
+     "value": {
+      "bn": "দমদম জংশন থেকে টালিগঞ্জ পর্যন্ত; দমদম–কবি সুভাষ প্রায় ২৩ কিমি যেতে প্রায় ৩০ মিনিট",
+      "en": "From Dum Dum Junction to Tallygunj; about 30 minutes for about 23 km from Dum Dum to Kabi Subhas"
+     },
+     "claims": [
+      "c10"
+     ]
+    },
+    {
+     "id": "metro_rank",
+     "level": 3,
+     "label": {
+      "bn": "মেট্রো নেটওয়ার্ক",
+      "en": "Metro network rank"
+     },
+     "value": {
+      "bn": "রাজ্যের মেট্রো রেল নেটওয়ার্ক দেশের দ্বিতীয় বৃহত্তম",
+      "en": "The second largest metro rail network in the country"
+     },
+     "claims": [
+      "c11"
+     ],
+     "as_of": "2025",
+     "figure_status": "estimate",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "circular",
+     "level": 3,
+     "label": {
+      "bn": "সার্কুলার রেল",
+      "en": "Circular Rail"
+     },
+     "value": {
+      "bn": "দমদম বিমানবন্দর থেকে বাবুঘাট পর্যন্ত ১২ কিমি সার্কুলার রেল",
+      "en": "12 km Circular Rail from Dum Dum Airport to Babughat"
+     },
+     "claims": [
+      "c12"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "port",
+   "title": {
+    "bn": "বন্দর, জলপথ ও আকাশপথ",
+    "en": "Ports, waterways and air"
+   },
+   "items": [
+    {
+     "id": "ports",
+     "level": 1,
+     "label": {
+      "bn": "রাজ্যের বন্দর",
+      "en": "Ports"
+     },
+     "value": {
+      "bn": "কলকাতা ও হলদিয়া বন্দর",
+      "en": "Kolkata and Haldia ports"
+     },
+     "claims": [
+      "c13"
+     ]
+    },
+    {
+     "id": "kolkata_port",
+     "level": 2,
+     "label": {
+      "bn": "কলকাতা বন্দর",
+      "en": "Kolkata port"
+     },
+     "value": {
+      "bn": "শ্যামাপ্রসাদ মুখার্জি বন্দর, কলকাতা, অন্তর্দেশীয় নদীবন্দর; গঙ্গা-ব্রহ্মপুত্র অববাহিকার বিশাল পশ্চাদভূমি; জোয়ারের বন্দর বলে নিয়মিত ড্রেজিং",
+      "en": "Syama Prasad Mookerjee Port, Kolkata, an inland riverine port serving the Ganga-Brahmaputra hinterland; tidal, so constant dredging"
+     },
+     "claims": [
+      "c14"
+     ]
+    },
+    {
+     "id": "haldia_port",
+     "level": 2,
+     "label": {
+      "bn": "হলদিয়া বন্দর",
+      "en": "Haldia port"
+     },
+     "value": {
+      "bn": "কলকাতা বন্দরের চাপ কমাতে সহায়ক বন্দর হিসেবে গড়ে তোলা",
+      "en": "Developed as a subsidiary port to relieve pressure on the Kolkata port"
+     },
+     "claims": [
+      "c15"
+     ]
+    },
+    {
+     "id": "nw1",
+     "level": 3,
+     "label": {
+      "bn": "জাতীয় জলপথ-১",
+      "en": "National Waterway 1"
+     },
+     "value": {
+      "bn": "গঙ্গা নদীর এলাহাবাদ (প্রয়াগরাজ)–হলদিয়া অংশ, ১,৬২০ কিমি",
+      "en": "The Ganga between Prayagraj and Haldia, 1620 km"
+     },
+     "claims": [
+      "c16"
+     ]
+    },
+    {
+     "id": "airports",
+     "level": 2,
+     "label": {
+      "bn": "বিমানবন্দর",
+      "en": "Airports"
+     },
+     "value": {
+      "bn": "কলকাতার নেতাজি সুভাষচন্দ্র বসু আন্তর্জাতিক বিমানবন্দর (দমদম), বাগডোগরা, কোচবিহার এবং দুর্গাপুরের কাছে আন্দালের কাজী নজরুল ইসলাম বিমানবন্দর",
+      "en": "Netaji Subhas Chandra Bose International Airport (Dum Dum), Bagdogra, Cooch Behar and Kazi Nazrul Islam airport at Andal"
+     },
+     "claims": [
+      "c17"
+     ]
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Total Road length : 2,99,209 Km. b) National Highways : 2986.49 Km. c) State Highways : 4505 Km"
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "Among the National Highways (NHs) NH-2, NH-6, NH-34 and NH-31 are the most important. NH-34 connects South Bengal with North Bengal. NH-2 connects the State with northern part of the country and NH-6 connects the middle and southern part of the country with the State."
+  },
+  {
+   "id": "c03",
+   "source": "s1",
+   "quote": "NH 35 North 24 Parganas 59.40"
+  },
+  {
+   "id": "c04",
+   "source": "s1",
+   "quote": "NH 34 North 24 Parganas, Murshidabad, Nadia, Malda,Uttar Dinajpur 404.70"
+  },
+  {
+   "id": "c05",
+   "source": "s1",
+   "quote": "NH 41 Purba Midnapur 52.7"
+  },
+  {
+   "id": "c06",
+   "source": "s1",
+   "quote": "NH 2 Burdwan, Hooghly, Howrah, North 24 Parganas 225.64"
+  },
+  {
+   "id": "c07",
+   "source": "s1",
+   "quote": "There are 802 Railway Stations in West Bengal. The total railway track in West Bengal is about 8663.11 km so far."
+  },
+  {
+   "id": "c08",
+   "source": "s1",
+   "quote": "Railways : Eastern, North Eastern Frontier Railway and South Eastern Railway operate in the State."
+  },
+  {
+   "id": "c09",
+   "source": "s2",
+   "quote": "Metro Railway, albeit tiny in size, has carved a unique position in the hearts of the people of Kolkata through its journey commencing right from 1984."
+  },
+  {
+   "id": "c10",
+   "source": "s1",
+   "quote": "Metro rail is in operation in Kolkata from Dum Dum Junction to Tallygunj. It takes only about 30 minutes to travel 23 kms. from Dum Dum to Kabi Subhas Metro Station"
+  },
+  {
+   "id": "c11",
+   "source": "s3",
+   "quote": "The second largest metro rail network in the country."
+  },
+  {
+   "id": "c12",
+   "source": "s1",
+   "quote": "12 km. length of Circular Rail is also in operation from Dum Dum Airport to Babughat"
+  },
+  {
+   "id": "c13",
+   "source": "s1",
+   "quote": "Ports : Calcutta Port, Haldia Port"
+  },
+  {
+   "id": "c14",
+   "source": "s4",
+   "quote": "Shyama Prasad Mookerjee, Kolkata is an inland riverine port. This port serves a very large and rich hinterland of Ganga- Brahmaputra basin."
+  },
+  {
+   "id": "c15",
+   "source": "s4",
+   "quote": "Haldia port was developed as a subsidiary port, in order to relieve growing pressure on the Kolkata port."
+  },
+  {
+   "id": "c16",
+   "source": "s4",
+   "quote": "The Ganga river between Prayagraj and Haldia (1620 km)-N.W. No.1"
+  },
+  {
+   "id": "c17",
+   "source": "s1",
+   "quote": "i) Netaji Subhas Chandra Bose International Airport at Dum Dum, ii) Kazi Nazrul Islam domestic airport (A project under BAPL), at Andal, Durgapur, Dist.-Burdwan iii) Bagdogra Airport iv) Airport at Coochbehar"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "Metro Railway Kolkata (home page)",
+   "publisher": "Metro Railway, Kolkata, Ministry of Railways",
+   "publisher_type": "OFFICIAL",
+   "url": "https://mtp.indianrailways.gov.in/",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "State Profile: West Bengal, Ministry of Food Processing Industries",
+   "publisher": "Ministry of Food Processing Industries, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://mofpi.gov.in/api/documents/file/West_Bengal.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s4",
+   "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-14"
+   },
+   {
+    "book": "geography",
+    "chapter": "GEO-10"
+   }
+  ],
+  "facts": [
+   "GK-WBG-019"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "economy_industry"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "কলকাতা বন্দর নদীবন্দর, হলদিয়া সহায়ক বন্দর।"
+   },
+   {
+    "bn": "NH-34 উত্তর–দক্ষিণ যোগ করে; NH-35 ছোট (প্রায় ৫৯ কিমি), উত্তর ২৪ পরগনায়।"
+   }
+  ],
+  "memory": {
+   "bn": "কলকাতা মেট্রো ১৯৮৪; জাতীয় জলপথ-১ হলদিয়া–এলাহাবাদ ১,৬২০ কিমি।"
+  },
+  "quick": [
+   {
+    "bn": "রেল জোন: পূর্ব, দক্ষিণ-পূর্ব, উত্তর-পূর্ব সীমান্ত।"
+   },
+   {
+    "bn": "হলদিয়া = কলকাতা বন্দরের সহায়ক।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 17/17. Left out: first railway line 1854, dry port, CIWTC HQ, Kolkata port history, NH Bongaon-Kolkata NH-35 route text (only table row quoted): no official source reached."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

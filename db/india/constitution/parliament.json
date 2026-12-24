@@ -1,0 +1,807 @@
+{
+  "id": "parliament",
+  "section": "constitution",
+  "kind": "topic",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সংসদ: লোকসভা ও রাজ্যসভা",
+    "en": "Parliament: Lok Sabha and Rajya Sabha"
+  },
+  "summary": {
+    "bn": "সংসদের গঠন, দুই কক্ষের আকার, মেয়াদ ও যোগ্যতা, অধিবেশন, অর্থ বিল, যৌথ অধিবেশন, অধ্যাদেশ ও সংবিধান সংশোধনে ভূমিকা।",
+    "en": "Composition, size, terms and qualifications of the two Houses, sessions, Money Bills, joint sitting, Ordinances and the role in amendments."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/960px-Sansad_Bhavan%2C_New_Delhi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan%2C_New_Delhi.jpg",
+      "alt": {
+        "bn": "ছবি: নয়াদিল্লির সংসদ ভবনের গোলাকার ভবন",
+        "en": "Photo: the circular Sansad Bhavan building in New Delhi"
+      },
+      "caption": {
+        "bn": "সংসদ ভবন, নয়াদিল্লি।",
+        "en": "Sansad Bhavan, New Delhi."
+      },
+      "credit": "Nikhilb239",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "parliament"
+  ],
+  "groups": [
+    {
+      "id": "houses",
+      "title": {
+        "bn": "দুই কক্ষ",
+        "en": "The two Houses"
+      },
+      "visual": {
+        "type": "compare",
+        "alt": { "bn": "তুলনা-সারণি: রাজ্যসভা ও লোকসভার সদস্যসংখ্যা, নির্বাচন, মেয়াদ, ন্যূনতম বয়স, সভাপতি এবং অর্থ বিলে ভূমিকা।", "en": "Comparison table of the Rajya Sabha and the Lok Sabha: membership, election, term, minimum age, presiding officer and role in Money Bills." },
+        "caption": { "bn": "সংসদের দুই কক্ষ পাশাপাশি।", "en": "The two Houses of Parliament side by side." },
+        "claims": ["c02", "c05", "c06", "c04", "c07", "c08", "c09", "c10", "c11", "c14", "c15", "c22", "c23", "c33"],
+        "data": {
+          "corner": { "bn": "কক্ষ", "en": "House" },
+          "cols": [{ "label": { "bn": "রাজ্যসভা (Council of States)", "en": "Rajya Sabha (Council of States)" } }, { "label": { "bn": "লোকসভা (House of the People)", "en": "Lok Sabha (House of the People)" } }],
+          "rows": [
+            { "label": { "bn": "সদস্য", "en": "Members" }, "a": { "bn": "রাষ্ট্রপতি মনোনীত ১২ জন এবং রাজ্য ও কেন্দ্রশাসিত অঞ্চলের সর্বোচ্চ ২৩৮ জন (মোট সর্বোচ্চ ২৫০)", "en": "12 nominated by the President and not more than 238 from States and UTs (max 250)" }, "b": { "bn": "রাজ্য থেকে সরাসরি নির্বাচিত সর্বোচ্চ ৫৩০ জন; কেন্দ্রশাসিত অঞ্চল থেকে সর্বোচ্চ ২০ জন", "en": "Up to 530 directly elected from States; up to 20 from Union territories" } },
+            { "label": { "bn": "কীভাবে নির্বাচিত", "en": "How elected" }, "a": { "bn": "রাজ্য বিধানসভার নির্বাচিত সদস্যরা আনুপাতিক প্রতিনিধিত্ব ও একক হস্তান্তরযোগ্য ভোটে (STV)", "en": "Elected members of the State Legislative Assembly, by proportional representation with STV" }, "b": { "bn": "রাজ্যগুলি থেকে সরাসরি নির্বাচন", "en": "Direct election from the States" } },
+            { "label": { "bn": "মেয়াদ", "en": "Term" }, "a": { "bn": "সদস্যের মেয়াদ ছয় বছর; ভাঙে না, প্রতি দুই বছরে প্রায় এক-তৃতীয়াংশ অবসর নেন", "en": "Six years; not dissolved, about one-third retire every second year" }, "b": { "bn": "প্রথম বৈঠক থেকে পাঁচ বছর, আগে ভাঙা না হলে; জরুরি অবস্থায় একবারে সর্বোচ্চ এক বছর বাড়ানো যায়", "en": "Five years from first meeting unless sooner dissolved; Emergency extension up to one year at a time" } },
+            { "label": { "bn": "ন্যূনতম বয়স", "en": "Minimum age" }, "a": { "bn": "৩০ বছর", "en": "30 years" }, "b": { "bn": "২৫ বছর", "en": "25 years" } },
+            { "label": { "bn": "সভাপতি", "en": "Presiding officer" }, "a": { "bn": "উপরাষ্ট্রপতি পদাধিকারবলে সভাপতি", "en": "The Vice-President is ex officio Chairman" }, "b": { "bn": "নিজেদের মধ্য থেকে অধ্যক্ষ (Speaker) ও উপাধ্যক্ষ নির্বাচন", "en": "Chooses its Speaker and Deputy Speaker from among its members" } },
+            { "label": { "bn": "অর্থ বিলে ভূমিকা", "en": "Money Bills" }, "a": { "bn": "উত্থাপন, বাতিল বা সংশোধন করতে পারে না; ১৪ দিনে সুপারিশসহ ফেরত দেয়", "en": "Cannot initiate, reject or amend; returns it within 14 days with recommendations" }, "b": { "bn": "রাজ্যসভার সুপারিশ মানতে বা অগ্রাহ্য করতে পারে", "en": "May accept or reject the Rajya Sabha’s recommendations" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "a79",
+          "level": 1,
+          "label": {
+            "bn": "সংসদ কী নিয়ে গঠিত",
+            "en": "Constitution of Parliament"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি এবং দুই কক্ষ: রাজ্যসভা (Council of States) ও লোকসভা (House of the People)",
+            "en": "The President and two Houses: Council of States and House of the People"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "rs_size",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার সদস্য",
+            "en": "Rajya Sabha membership"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি মনোনীত ১২ জন এবং রাজ্য ও কেন্দ্রশাসিত অঞ্চলের সর্বোচ্চ ২৩৮ জন প্রতিনিধি, অর্থাৎ সর্বোচ্চ ২৫০",
+            "en": "12 nominated by the President and not more than 238 representatives of States and Union territories (max 250)"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "nominated",
+          "level": 2,
+          "label": {
+            "bn": "মনোনীত সদস্যদের ক্ষেত্র",
+            "en": "Nominated members"
+          },
+          "value": {
+            "bn": "সাহিত্য, বিজ্ঞান, শিল্প ও সমাজসেবায় বিশেষ জ্ঞান বা বাস্তব অভিজ্ঞতাসম্পন্ন ব্যক্তি",
+            "en": "Persons with special knowledge in literature, science, art and social service"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "rs_elect",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার নির্বাচন",
+            "en": "Election to Rajya Sabha"
+          },
+          "value": {
+            "bn": "রাজ্যের বিধানসভার নির্বাচিত সদস্যরা আনুপাতিক প্রতিনিধিত্ব ও একক হস্তান্তরযোগ্য ভোটে (STV) নির্বাচন করেন",
+            "en": "Elected members of the State Legislative Assembly by proportional representation with single transferable vote"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "ls_size",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার সদস্য",
+            "en": "Lok Sabha membership"
+          },
+          "value": {
+            "bn": "রাজ্যগুলি থেকে সরাসরি নির্বাচিত সর্বোচ্চ ৫৩০ জন এবং কেন্দ্রশাসিত অঞ্চল থেকে সর্বোচ্চ ২০ জন (সংবিধানের সীমা)",
+            "en": "Up to 530 directly elected from States and up to 20 from Union territories (the constitutional limit)"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "rs_term",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার সদস্যের মেয়াদ",
+            "en": "Rajya Sabha term"
+          },
+          "value": {
+            "bn": "ছয় বছর",
+            "en": "Six years"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "rs_dissolve",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভা ভাঙে না",
+            "en": "Not dissolved"
+          },
+          "value": {
+            "bn": "রাজ্যসভা ভেঙে দেওয়া যায় না; প্রতি দুই বছর অন্তর প্রায় এক-তৃতীয়াংশ সদস্য অবসর নেন",
+            "en": "Not subject to dissolution; about one-third of members retire every second year"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "ls_term",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার মেয়াদ",
+            "en": "Lok Sabha term"
+          },
+          "value": {
+            "bn": "প্রথম বৈঠকের দিন থেকে পাঁচ বছর, আগে ভেঙে না দিলে",
+            "en": "Five years from its first meeting, unless sooner dissolved"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "ls_em",
+          "level": 3,
+          "label": {
+            "bn": "জরুরি অবস্থায় মেয়াদ",
+            "en": "Term in emergency"
+          },
+          "value": {
+            "bn": "জরুরি অবস্থা চলাকালীন সংসদ আইন করে একবারে সর্বোচ্চ এক বছর মেয়াদ বাড়াতে পারে",
+            "en": "During a Proclamation of Emergency Parliament may extend the term by up to one year at a time"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "age",
+          "level": 1,
+          "label": {
+            "bn": "সদস্য হওয়ার বয়স",
+            "en": "Minimum age"
+          },
+          "value": {
+            "bn": "রাজ্যসভার জন্য ন্যূনতম ৩০ বছর, লোকসভার জন্য ২৫ বছর",
+            "en": "At least 30 years for Rajya Sabha, 25 years for Lok Sabha"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "chair",
+          "level": 1,
+          "label": {
+            "bn": "রাজ্যসভার সভাপতি",
+            "en": "Chairman of Rajya Sabha"
+          },
+          "value": {
+            "bn": "উপরাষ্ট্রপতি পদাধিকারবলে রাজ্যসভার সভাপতি",
+            "en": "The Vice-President is ex officio Chairman of the Council of States"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "speaker",
+          "level": 1,
+          "label": {
+            "bn": "লোকসভার অধ্যক্ষ",
+            "en": "Speaker"
+          },
+          "value": {
+            "bn": "লোকসভা নিজেদের মধ্য থেকে অধ্যক্ষ (Speaker) ও উপাধ্যক্ষ নির্বাচন করে",
+            "en": "The House of the People chooses its Speaker and Deputy Speaker from among its members"
+          },
+          "claims": [
+            "c15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "title": {
+        "bn": "অধিবেশন ও কার্যপ্রণালী",
+        "en": "Sessions and procedure"
+      },
+      "items": [
+        {
+          "id": "summon",
+          "level": 1,
+          "label": {
+            "bn": "অধিবেশন ডাকা",
+            "en": "Summoning"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি অধিবেশন ডাকেন; এক অধিবেশনের শেষ বৈঠক ও পরের প্রথম বৈঠকের মধ্যে ছয় মাসের বেশি ব্যবধান হবে না",
+            "en": "The President summons Parliament; no more than six months may intervene between sessions"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "prorogue",
+          "level": 2,
+          "label": {
+            "bn": "স্থগিত ও ভাঙা",
+            "en": "Prorogue and dissolve"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি কক্ষ (বা একটি কক্ষ) স্থগিত (prorogue) করতে এবং লোকসভা ভেঙে দিতে পারেন",
+            "en": "The President may prorogue the Houses and dissolve the House of the People"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "vote",
+          "level": 2,
+          "label": {
+            "bn": "ভোটের নিয়ম",
+            "en": "Voting"
+          },
+          "value": {
+            "bn": "উপস্থিত ও ভোটদানকারী সদস্যদের সাধারণ সংখ্যাগরিষ্ঠতায় সিদ্ধান্ত; সভাপতি বা অধ্যক্ষ প্রথমে ভোট দেন না",
+            "en": "Decisions by majority of members present and voting; the presiding officer does not vote first"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "casting",
+          "level": 3,
+          "label": {
+            "bn": "নির্ণায়ক ভোট",
+            "en": "Casting vote"
+          },
+          "value": {
+            "bn": "ভোট সমান হলে সভাপতি বা অধ্যক্ষ নির্ণায়ক (casting) ভোট দেন",
+            "en": "In a tie the Chairman or Speaker has a casting vote"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "quorum",
+          "level": 2,
+          "label": {
+            "bn": "কোরাম",
+            "en": "Quorum"
+          },
+          "value": {
+            "bn": "প্রতিটি কক্ষের মোট সদস্যের এক-দশমাংশ",
+            "en": "One-tenth of the total number of members of the House"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bills",
+      "title": {
+        "bn": "বিল, অর্থ বিল ও যৌথ অধিবেশন",
+        "en": "Bills, Money Bills and joint sitting"
+      },
+      "items": [
+        {
+          "id": "money_def",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ বিল (Money Bill)",
+            "en": "Money Bill"
+          },
+          "value": {
+            "bn": "যে বিলে শুধুই কর আরোপ-রদ-পরিবর্তন, ঋণ নিয়ন্ত্রণ, সঞ্চিত তহবিল সংক্রান্ত ইত্যাদি বিষয় থাকে (অনুচ্ছেদ ১১০)",
+            "en": "A Bill only on taxation, borrowing, Consolidated Fund etc. (Art 110)"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "money_ls",
+          "level": 1,
+          "label": {
+            "bn": "কোথায় উত্থাপিত",
+            "en": "Where introduced"
+          },
+          "value": {
+            "bn": "অর্থ বিল রাজ্যসভায় উত্থাপন করা যায় না",
+            "en": "A Money Bill cannot be introduced in the Council of States"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "money_rec",
+          "level": 2,
+          "label": {
+            "bn": "রাষ্ট্রপতির সুপারিশ",
+            "en": "President's recommendation"
+          },
+          "value": {
+            "bn": "কর-সংক্রান্ত এ ধরনের বিল রাষ্ট্রপতির সুপারিশ ছাড়া উত্থাপন বা সংশোধনী প্রস্তাব করা যায় না",
+            "en": "Such a Bill or amendment needs the President's recommendation"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "money_rs",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার ভূমিকা",
+            "en": "Role of Rajya Sabha"
+          },
+          "value": {
+            "bn": "রাজ্যসভা ১৪ দিনের মধ্যে সুপারিশসহ ফেরত দেয়; লোকসভা সেগুলি মানতে বা অগ্রাহ্য করতে পারে",
+            "en": "Rajya Sabha returns it within 14 days with recommendations; the House of the People may accept or reject them"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "money_nc",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভা কী পারে না",
+            "en": "What Rajya Sabha cannot do"
+          },
+          "value": {
+            "bn": "অর্থ বিল রাজ্যসভা উত্থাপন, বাতিল বা সংশোধন করতে পারে না",
+            "en": "Cannot initiate, reject or amend money bills"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "speaker_decide",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ বিল কিনা কে ঠিক করে",
+            "en": "Who decides"
+          },
+          "value": {
+            "bn": "কোনো বিল অর্থ বিল কিনা তা নিয়ে প্রশ্ন উঠলে লোকসভার অধ্যক্ষের সিদ্ধান্তই চূড়ান্ত",
+            "en": "The Speaker's decision on whether a Bill is a Money Bill is final"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "budget",
+          "level": 1,
+          "label": {
+            "bn": "বার্ষিক আর্থিক বিবরণ",
+            "en": "Annual financial statement"
+          },
+          "value": {
+            "bn": "প্রতি অর্থবছরে রাষ্ট্রপতি দুই কক্ষে আনুমানিক আয়-ব্যয়ের বিবরণ (বাজেট) পেশ করান",
+            "en": "Each year the President causes the estimated receipts and expenditure to be laid before both Houses"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "consolidated",
+          "level": 2,
+          "label": {
+            "bn": "সঞ্চিত তহবিল থেকে ব্যয়",
+            "en": "Spending from the Consolidated Fund"
+          },
+          "value": {
+            "bn": "আইনের (appropriation) অনুমোদন ছাড়া ভারতের সঞ্চিত তহবিল থেকে অর্থ তোলা যায় না",
+            "en": "No money may be withdrawn from the Consolidated Fund of India except under appropriation made by law"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "ordinary",
+          "level": 1,
+          "label": {
+            "bn": "সাধারণ বিল",
+            "en": "Ordinary Bills"
+          },
+          "value": {
+            "bn": "সম্মতির জন্য বিল রাষ্ট্রপতির কাছে যায়; তিনি সম্মতি দেন বা না দেন",
+            "en": "A Bill goes to the President, who assents or withholds assent"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "joint",
+          "level": 2,
+          "label": {
+            "bn": "যৌথ অধিবেশন",
+            "en": "Joint sitting"
+          },
+          "value": {
+            "bn": "এক কক্ষ বিল পাস করার পর অন্য কক্ষ তা বাতিল করলে, সংশোধনীতে চূড়ান্ত মতভেদ হলে বা ছয় মাসের বেশি আটকে রাখলে রাষ্ট্রপতি যৌথ অধিবেশন ডাকতে পারেন",
+            "en": "If the other House rejects, disagrees on amendments or sits on a Bill for over six months, the President may summon a joint sitting"
+          },
+          "claims": [
+            "c21",
+            "c19"
+          ]
+        },
+        {
+          "id": "joint_vote",
+          "level": 2,
+          "label": {
+            "bn": "যৌথ অধিবেশনে সিদ্ধান্ত",
+            "en": "Decision at a joint sitting"
+          },
+          "value": {
+            "bn": "দুই কক্ষের উপস্থিত ও ভোটদানকারী মোট সদস্যের সংখ্যাগরিষ্ঠতায় বিল পাস; অর্থ বিলে যৌথ অধিবেশন প্রযোজ্য নয়",
+            "en": "By a majority of the total members of both Houses present and voting; not applicable to a Money Bill"
+          },
+          "claims": [
+            "c20",
+            "c19"
+          ]
+        },
+        {
+          "id": "amend",
+          "level": 2,
+          "label": {
+            "bn": "সংবিধান সংশোধনে দুই কক্ষ সমান",
+            "en": "Amendment: equal powers"
+          },
+          "value": {
+            "bn": "সংশোধনী বিল প্রতিটি কক্ষে মোট সদস্যের সংখ্যাগরিষ্ঠতা এবং উপস্থিত-ভোটদানকারীদের দুই-তৃতীয়াংশে পাস হতে হয়",
+            "en": "Needs a majority of total membership and two-thirds of those present and voting in each House"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "ordinance",
+          "level": 2,
+          "label": {
+            "bn": "অধ্যাদেশ",
+            "en": "Ordinance"
+          },
+          "value": {
+            "bn": "সংসদের অধিবেশন না থাকলে প্রয়োজনে রাষ্ট্রপতি অধ্যাদেশ জারি করতে পারেন; সংসদ বসার ছয় সপ্তাহ পরে তা অকার্যকর হয়",
+            "en": "The President may promulgate Ordinances when Parliament is not in session; they lapse six weeks after reassembly"
+          },
+          "claims": [
+            "c29",
+            "c30"
+          ]
+        },
+        {
+          "id": "responsible",
+          "level": 2,
+          "label": {
+            "bn": "মন্ত্রিপরিষদ কার কাছে দায়ী",
+            "en": "Responsibility of ministers"
+          },
+          "value": {
+            "bn": "মন্ত্রিপরিষদ যৌথভাবে লোকসভার (House of the People) কাছে দায়ী, রাজ্যসভার কাছে নয়",
+            "en": "The Council of Ministers is collectively responsible to the House of the People"
+          },
+          "claims": [
+            "c35",
+            "c34"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "লোকসভার সদস্য হতে ন্যূনতম বয়স ২৫, রাজ্যসভার ৩০।"
+      },
+      {
+        "bn": "রাজ্যসভার সদস্যের মেয়াদ ৬ বছর; কিন্তু রাজ্যসভা কখনো ভাঙে না, প্রতি ২ বছরে এক-তৃতীয়াংশ অবসর নেয়।"
+      },
+      {
+        "bn": "অর্থ বিল শুধু লোকসভায় উত্থাপিত হয়; রাজ্যসভা তা আটকাতে পারে না; অর্থ বিল কিনা অধ্যক্ষ ঠিক করেন।"
+      },
+      {
+        "bn": "যৌথ অধিবেশন অর্থ বিল বা সংবিধান সংশোধনী বিলে হয় না; সংশোধনীতে দুই কক্ষ সমান ক্ষমতা পায়।"
+      },
+      {
+        "bn": "কোরাম এক-দশমাংশ।"
+      }
+    ],
+    "memory": {
+      "bn": "রাজ্যসভা: ৬ বছর, ১২ মনোনীত, ২৫০ সর্বোচ্চ; লোকসভা: ৫ বছর; ৩০-২৫ বয়স।"
+    },
+    "quick": [
+      {
+        "bn": "রাজ্যসভার সভাপতি: উপরাষ্ট্রপতি"
+      },
+      {
+        "bn": "অর্থ বিল: লোকসভায় প্রথম, অধ্যক্ষের সিদ্ধান্ত চূড়ান্ত"
+      },
+      {
+        "bn": "রাজ্যসভা অর্থ বিলে ১৪ দিন পায়"
+      },
+      {
+        "bn": "কোরাম: সদস্যের ১/১০"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-09"
+      },
+      {
+        "book": "polity",
+        "chapter": "POL-10"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "parliament"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "There shall be a Parliament for the Union which shall consist of the President and two Houses to be known respectively as the Council of States and the House of the People."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "twelve members to be nominated by the President in accordance with the provisions of clause (3); and (b) not more than two hundred and thirty-eight representatives of the States"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "persons having special knowledge or practical experience in respect of such matters as the following, namely:— Literature, science, art and social service."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "shall be elected by the elected members of the Legislative Assembly of the State in accordance with the system of proportional representation by means of the single transferable vote."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "not more than 6[five hundred and thirty members] chosen by direct election from territorial constituencies in the States, and"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "not more than 7[twenty members] to represent the Union territories"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "shall not be subject to dissolution, but as nearly as possible one-third of the members thereof shall retire as soon as may be on the expiration of every second year"
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Members of the Rajya Sabha are elected for a term of six years."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The House of the People, unless sooner dissolved, shall continue for 2[five years] from the date appointed for its first meeting and no longer"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "the said period may, while a Proclamation of Emergency is in operation, be extended by Parliament by law for a period not exceeding one year at a time"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "is, in the case of a seat in the Council of States, not less than thirty years of age and, in the case of a seat in the House of the People, not less than twenty-five years of age;"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The President shall from time to time summon each House of Parliament to meet at such time and place as he thinks fit, but six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "(a) prorogue the Houses or either House; (b) dissolve the House of the People."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "The Vice-President shall be ex officio Chairman of the Council of the States"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "The House of the People shall, as soon as may be, choose two members of the House to be respectively Speaker and Deputy Speaker thereof"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "all questions at any sitting of either House or joint sitting of the Houses shall be determined by a majority of votes of the members present and voting, other than the Speaker or person acting as Chairman or Speaker."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "shall have and exercise a casting vote in the case of an equality of votes."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "the quorum to constitute a meeting of either House of Parliament shall be one-tenth of the total number of members of the House."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "the President may, unless the Bill has elapsed by reason of a dissolution of the House of the People, notify to the Houses by message if they are sitting or by public notification if they are not sitting, his intention to summon them to meet in a joint sitting for the purpose of deliberating and voting on the Bill: Provided that nothing in this clause shall apply to a Money Bill."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "is passed by a majority of the total number of members of both Houses present and voting, it shall be deemed for the purposes of this Constitution to have been passed by both Houses"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "(c) more than six months elapse from the date of the reception of the Bill by the other House without the Bill being passed by it,"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "A Money Bill shall not be introduced in the Council of States."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "the Council of States shall within a period of fourteen days from the date of its receipt of the Bill return the Bill to the House of the People with its recommendations and the House of the People may thereupon either accept or reject all or any of the recommendations of the Council of States."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely:— (a) the imposition, abolition, remission, alteration or regulation of any tax;"
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the House of the People thereon shall be final."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "shall not be introduced or moved except on the recommendation of the President and a Bill making such provision shall not be introduced in the Council of States:"
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year, in this Part referred to as the \"annual financial statement''."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "no money shall be withdrawn from the Consolidated Fund of India except under appropriation made by law passed in accordance with the provisions of this article."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "he may promulgate such Ordinances as the circumstances appear to him to require."
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "shall be laid before both Houses of Parliament and shall cease to operate at the expiration of six weeks from the reassembly of Parliament"
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "when the Bill is passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "the President shall declare either that he assents to the Bill, or that he withholds assent therefrom:"
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "quote": "The Rajya Sabha cannot initiate, reject or amend money bills."
+    },
+    {
+      "id": "c34",
+      "source": "s2",
+      "quote": "The Council of Ministers is responsible to the Lok Sabha and not Rajya Sabha."
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "The Council of Ministers shall be collectively responsible to the House of the People."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Indian Constitution at Work (Class XI), Chapter 5: Legislature (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps205.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 35/35 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text) and NCERT Class XI ch.5. Left out: current membership counts (243/245/543) and Leader of the Opposition rank and Public Accounts Committee strength (no official source fetched; the Constitution text does not give them)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

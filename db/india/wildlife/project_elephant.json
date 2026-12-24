@@ -51,20 +51,20 @@
           "claims": ["c03"]
         },
         {
-          "id": "elephant_day", "level": 1,
+          "id": "elephant_day", "level": 2,
           "label": { "bn": "বিশ্ব হাতি দিবস", "en": "World Elephant Day" },
           "value": { "bn": "প্রতি বছর ১২ আগস্ট", "en": "12 August every year" },
           "claims": ["c04"]
         },
         {
-          "id": "india_share", "level": 1,
+          "id": "india_share", "level": 2,
           "label": { "bn": "এশীয় হাতির কত ভাগ ভারতে", "en": "India's share of Asian elephants" },
           "value": { "bn": "পৃথিবীর বুনো এশীয় হাতির প্রায় ৬০%", "en": "Nearly 60% of the world's wild Asian elephants" },
           "claims": ["c05"],
           "as_of": "2026-08-12", "figure_status": "estimate", "review_by": "2027-12-31"
         },
         {
-          "id": "keystone", "level": 2,
+          "id": "keystone", "level": 1,
           "label": { "bn": "কি-স্টোন প্রজাতি", "en": "Keystone species" },
           "value": {
             "bn": "হাতি 'কি-স্টোন' প্রজাতি: বন টিকিয়ে রাখে, জীববৈচিত্র্য ও বাস্তু-ভারসাম্য বজায় রাখে",
@@ -88,7 +88,7 @@
       "title": { "bn": "হাতি গণনা ও এলিফ্যান্ট রিজার্ভ", "en": "Elephant count and reserves" },
       "items": [
         {
-          "id": "saiee", "level": 1,
+          "id": "saiee", "level": 2,
           "label": { "bn": "সর্বশেষ হাতি গণনা", "en": "Latest elephant estimate" },
           "value": {
             "bn": "সিঙ্ক্রোনাস অল ইন্ডিয়া পপুলেশন এস্টিমেশন অফ এলিফ্যান্টস (SAIEE) ২০২১–২৫ অনুযায়ী ভারতে বুনো হাতি ২২,৪৪৬",
@@ -98,7 +98,7 @@
           "as_of": "2025", "figure_status": "estimate", "review_by": "2027-12-31"
         },
         {
-          "id": "dna_census", "level": 2,
+          "id": "dna_census", "level": 3,
           "label": { "bn": "প্রথম DNA-ভিত্তিক গণনা", "en": "First DNA-based census" },
           "value": {
             "bn": "SAIEE ২০২১–২৫ ছিল ভারতের প্রথম DNA-ভিত্তিক সমলয় (synchronised) হাতি গণনা; হাতির মলের নমুনা থেকে জিনগত 'আঙুলের ছাপ' দেখে আলাদা আলাদা হাতি চেনা হয়; সঙ্গে ব্লক কাউন্ট ও লাইন-ট্রানসেক্ট সমীক্ষা",
@@ -142,7 +142,7 @@
       "title": { "bn": "হাতি-করিডর", "en": "Elephant corridors" },
       "items": [
         {
-          "id": "what_corridor", "level": 2,
+          "id": "what_corridor", "level": 1,
           "label": { "bn": "করিডর কী", "en": "What a corridor is" },
           "value": {
             "bn": "মানুষের উন্নয়ন বা অন্য কারণে টুকরো হয়ে যাওয়া পুরোনো প্রাকৃতিক বাসস্থানগুলিকে জোড়ে; হাতির নিরাপদ যাতায়াত, জিনগত বৈচিত্র্য রক্ষা ও মানুষ-হাতি সংঘাত কমাতে জরুরি",
@@ -362,6 +362,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '18 states' (dated) and a PIB population series (26,786 to 29,964) that conflicts with the 22,446 figure used here."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '18 states' (dated) and a PIB population series (26,786 to 29,964) that conflicts with the 22,446 figure used here. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

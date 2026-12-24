@@ -29,20 +29,91 @@
       "bn": "মধ্য উচ্চভূমির প্রধান শ্রেণি, নদী ও মালভূমি",
       "en": "Main ranges, rivers and plateaus of the Central Highlands"
     },
-    "claims": ["c01", "c03", "c14", "c15", "c17", "c21"],
+    "claims": [
+      "c01",
+      "c03",
+      "c14",
+      "c15",
+      "c17",
+      "c21"
+    ],
     "data": {
       "ranges": [
-        { "id": "aravalli", "label": { "bn": "আরাবল্লী", "en": "Aravali" }, "tone": "amber" },
-        { "id": "vindhya", "label": { "bn": "বিন্ধ্য", "en": "Vindhya" }, "tone": "rose" },
-        { "id": "satpura", "label": { "bn": "সাতপুরা", "en": "Satpura" }, "tone": "violet" },
-        { "id": "chota_nagpur", "label": { "bn": "ছোটনাগপুর মালভূমি", "en": "Chotanagpur plateau" }, "tone": "emerald" }
+        {
+          "id": "aravalli",
+          "label": {
+            "bn": "আরাবল্লী",
+            "en": "Aravali"
+          },
+          "tone": "amber"
+        },
+        {
+          "id": "vindhya",
+          "label": {
+            "bn": "বিন্ধ্য",
+            "en": "Vindhya"
+          },
+          "tone": "rose"
+        },
+        {
+          "id": "satpura",
+          "label": {
+            "bn": "সাতপুরা",
+            "en": "Satpura"
+          },
+          "tone": "violet"
+        },
+        {
+          "id": "chota_nagpur",
+          "label": {
+            "bn": "ছোটনাগপুর মালভূমি",
+            "en": "Chotanagpur plateau"
+          },
+          "tone": "emerald"
+        }
       ],
       "rivers": [
-        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "খাম্বাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "sky" },
-        { "id": "son", "label": { "bn": "শোন", "en": "Son" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "গঙ্গা", "en": "Ganga" }, "tone": "emerald" }
+        {
+          "id": "narmada",
+          "label": {
+            "bn": "নর্মদা",
+            "en": "Narmada"
+          },
+          "source_label": {
+            "bn": "অমরকণ্টক",
+            "en": "Amarkantak"
+          },
+          "mouth_label": {
+            "bn": "খাম্বাত উপসাগর",
+            "en": "Gulf of Khambhat"
+          },
+          "tone": "sky"
+        },
+        {
+          "id": "son",
+          "label": {
+            "bn": "শোন",
+            "en": "Son"
+          },
+          "source_label": {
+            "bn": "অমরকণ্টক",
+            "en": "Amarkantak"
+          },
+          "mouth_label": {
+            "bn": "গঙ্গা",
+            "en": "Ganga"
+          },
+          "tone": "emerald"
+        }
       ],
       "peaks": [
-        { "id": "guru_shikhar", "label": { "bn": "মাউন্ট আবু / গুরু শিখর", "en": "Mount Abu / Guru Shikhar" } }
+        {
+          "id": "guru_shikhar",
+          "label": {
+            "bn": "মাউন্ট আবু / গুরু শিখর",
+            "en": "Mount Abu / Guru Shikhar"
+          }
+        }
       ]
     }
   },
@@ -50,16 +121,28 @@
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aravalli_Range.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Aravalli_Range.jpg",
-      "alt": { "bn": "আরাবল্লী পর্বতশ্রেণির দৃশ্য", "en": "View of the Aravali Range" },
-      "caption": { "bn": "পশ্চিম সীমার পুরোনো ভঙ্গিল পর্বত আরাবল্লী", "en": "The old fold-mountain Aravali on the western margin" },
+      "alt": {
+        "bn": "আরাবল্লী পর্বতশ্রেণির দৃশ্য",
+        "en": "View of the Aravali Range"
+      },
+      "caption": {
+        "bn": "পশ্চিম সীমার পুরোনো ভঙ্গিল পর্বত আরাবল্লী",
+        "en": "The old fold-mountain Aravali on the western margin"
+      },
       "credit": "Vibhijain",
       "license": "CC BY-SA 3.0"
     },
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Narmada_River.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Narmada_River.jpg",
-      "alt": { "bn": "নর্মদা নদীর দৃশ্য", "en": "View of the Narmada River" },
-      "caption": { "bn": "বিন্ধ্য ও সাতপুরার মাঝে প্রবাহিত নর্মদা", "en": "The Narmada flowing between Vindhya and Satpura" },
+      "alt": {
+        "bn": "নর্মদা নদীর দৃশ্য",
+        "en": "View of the Narmada River"
+      },
+      "caption": {
+        "bn": "বিন্ধ্য ও সাতপুরার মাঝে প্রবাহিত নর্মদা",
+        "en": "The Narmada flowing between Vindhya and Satpura"
+      },
       "credit": "Csheik",
       "license": "CC BY-SA 4.0"
     }
@@ -90,7 +173,7 @@
         },
         {
           "id": "height_slope",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উচ্চতা ও ঢাল",
             "en": "Height and slope"
@@ -105,7 +188,7 @@
         },
         {
           "id": "malwa_shape",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "মালব অঞ্চলের গড়ন",
             "en": "Shape of the Malwa region"
@@ -190,7 +273,7 @@
         },
         {
           "id": "direction",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বিস্তারের দিক",
             "en": "Alignment"
@@ -206,7 +289,7 @@
         },
         {
           "id": "abu",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মাউন্ট আবু",
             "en": "Mount Abu"
@@ -237,7 +320,7 @@
         },
         {
           "id": "aravali_rivers",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "আরাবল্লী থেকে নদী",
             "en": "Rivers from the Aravali"
@@ -253,7 +336,7 @@
         },
         {
           "id": "aravali_rain",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "বৃষ্টি কম কেন",
             "en": "Why little rain"
@@ -293,7 +376,7 @@
       "items": [
         {
           "id": "satpura",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "সাতপুরা শ্রেণি",
             "en": "Satpura range"
@@ -399,7 +482,7 @@
         },
         {
           "id": "yamuna_tribs",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "যমুনার উপনদীর উৎস",
             "en": "Source of Yamuna tributaries"
@@ -454,7 +537,7 @@
       "items": [
         {
           "id": "cn_where",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অবস্থান",
             "en": "Location"
@@ -470,7 +553,7 @@
         },
         {
           "id": "patland",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "প্যাট মালভূমি",
             "en": "Patland plateaus"
@@ -531,7 +614,7 @@
         },
         {
           "id": "minerals",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "খনিজের ভাণ্ডার",
             "en": "Storehouse of minerals"
@@ -846,7 +929,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kerala SCERT 'Mount Abu highest peak in Malwa Plateau', Bihar SCERT Hazaribagh 300 m and Aravalli average height, kegy104 'Chotanagpur gets 15 cm' line."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kerala SCERT 'Mount Abu highest peak in Malwa Plateau', Bihar SCERT Hazaribagh 300 m and Aravalli average height, kegy104 'Chotanagpur gets 15 cm' line. 2026-12-23 WBCS level audit: levels reset (Aravali direction and Mount Abu, Satpura, Amarkantak, Chotanagpur location and minerals level 2; exact heights and rain level 3). WBCS asked and not added (no official quote): Chotanagpur plateau as archaean granite and gneiss; Amarkantak source of Narmada and Mahanadi is NOT repeated (the page gives Narmada and Son, as the source says)."
   },
   "bengali_review": {
     "status": "PENDING"

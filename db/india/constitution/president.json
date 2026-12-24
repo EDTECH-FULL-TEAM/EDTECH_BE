@@ -1,0 +1,898 @@
+{
+  "id": "president",
+  "section": "constitution",
+  "kind": "topic",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "রাষ্ট্রপতি ও উপরাষ্ট্রপতি",
+    "en": "The President and Vice-President"
+  },
+  "summary": {
+    "bn": "রাষ্ট্রপতির নির্বাচন, যোগ্যতা, মেয়াদ, অভিশংসন, ক্ষমা-অধ্যাদেশ-জরুরি অবস্থার ক্ষমতা এবং উপরাষ্ট্রপতির পদ।",
+    "en": "Election, qualifications, term and impeachment of the President, powers of pardon, Ordinance and emergency, and the office of the Vice-President."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rashtrapati_Bhavan_1.jpg/960px-Rashtrapati_Bhavan_1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rashtrapati_Bhavan_1.jpg",
+      "alt": {
+        "bn": "ছবি: রাষ্ট্রপতি ভবনের সামনের ও বাগানের দিক",
+        "en": "Photo: the front and garden sides of Rashtrapati Bhavan"
+      },
+      "caption": {
+        "bn": "রাষ্ট্রপতি ভবন, নয়াদিল্লি।",
+        "en": "Rashtrapati Bhavan, New Delhi."
+      },
+      "credit": "President's Secretariat",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "president"
+  ],
+  "groups": [
+    {
+      "id": "office",
+      "title": {
+        "bn": "পদ, নির্বাচন ও যোগ্যতা",
+        "en": "Office, election and qualifications"
+      },
+      "items": [
+        {
+          "id": "a52",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ৫২",
+            "en": "Article 52"
+          },
+          "value": {
+            "bn": "ভারতের একজন রাষ্ট্রপতি থাকবেন",
+            "en": "There shall be a President of India"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "a53",
+          "level": 1,
+          "label": {
+            "bn": "শাসন ক্ষমতা",
+            "en": "Executive power"
+          },
+          "value": {
+            "bn": "ইউনিয়নের শাসন ক্ষমতা রাষ্ট্রপতির উপর ন্যস্ত; তিনি নিজে বা অধস্তন কর্মকর্তাদের মাধ্যমে প্রয়োগ করেন",
+            "en": "Executive power of the Union is vested in the President, exercised directly or through subordinate officers"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "a53_2",
+          "level": 2,
+          "label": {
+            "bn": "প্রতিরক্ষা বাহিনীর সর্বাধিনায়ক",
+            "en": "Supreme commander"
+          },
+          "value": {
+            "bn": "প্রতিরক্ষা বাহিনীর সর্বোচ্চ নেতৃত্ব রাষ্ট্রপতির হাতে, প্রয়োগ আইনের মাধ্যমে নিয়ন্ত্রিত",
+            "en": "Supreme command of the Defence Forces is vested in the President, regulated by law"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "elect",
+          "level": 1,
+          "label": {
+            "bn": "নির্বাচন (অনুচ্ছেদ ৫৪)",
+            "en": "Election (Art 54)"
+          },
+          "value": {
+            "bn": "সংসদের দুই কক্ষের নির্বাচিত সদস্য এবং রাজ্য বিধানসভাগুলির নির্বাচিত সদস্যদের নিয়ে গঠিত নির্বাচক মণ্ডলী (electoral college) রাষ্ট্রপতিকে নির্বাচিত করে",
+            "en": "Elected by an electoral college of the elected members of both Houses of Parliament and of the State Legislative Assemblies"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "delhi",
+          "level": 3,
+          "label": {
+            "bn": "দিল্লি ও পুদুচেরি",
+            "en": "Delhi and Puducherry"
+          },
+          "value": {
+            "bn": "নির্বাচক মণ্ডলীর ক্ষেত্রে \"রাজ্য\" বলতে জাতীয় রাজধানী অঞ্চল দিল্লি ও কেন্দ্রশাসিত অঞ্চল পুদুচেরিও ধরা হয়",
+            "en": "For the electoral college \"State\" includes NCT of Delhi and the Union territory of Puducherry"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "method",
+          "level": 2,
+          "label": {
+            "bn": "ভোটের পদ্ধতি",
+            "en": "Method"
+          },
+          "value": {
+            "bn": "আনুপাতিক প্রতিনিধিত্ব, একক হস্তান্তরযোগ্য ভোট (STV) ও গোপন ব্যালট",
+            "en": "Proportional representation by single transferable vote, secret ballot"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "qual",
+          "level": 1,
+          "label": {
+            "bn": "যোগ্যতা (অনুচ্ছেদ ৫৮)",
+            "en": "Qualifications (Art 58)"
+          },
+          "value": {
+            "bn": "ভারতের নাগরিক, ৩৫ বছর পূর্ণ এবং লোকসভার সদস্য হওয়ার যোগ্য",
+            "en": "Citizen of India, 35 years of age, qualified to be a member of the House of the People"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "profit",
+          "level": 2,
+          "label": {
+            "bn": "লাভজনক পদ",
+            "en": "Office of profit"
+          },
+          "value": {
+            "bn": "কেন্দ্র বা রাজ্য সরকারের অধীনে লাভজনক পদে থাকলে প্রার্থী হওয়া যায় না",
+            "en": "Not eligible if holding an office of profit under any Government"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "a59",
+          "level": 2,
+          "label": {
+            "bn": "অনুচ্ছেদ ৫৯",
+            "en": "Article 59"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি সংসদ বা রাজ্য আইনসভার সদস্য থাকতে পারেন না",
+            "en": "The President cannot be a member of Parliament or a State Legislature"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "term",
+          "level": 1,
+          "label": {
+            "bn": "মেয়াদ",
+            "en": "Term"
+          },
+          "value": {
+            "bn": "পাঁচ বছর, কার্যভার গ্রহণের দিন থেকে",
+            "en": "Five years from the date of entering office"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "reelect",
+          "level": 2,
+          "label": {
+            "bn": "পুনর্নির্বাচন",
+            "en": "Re-election"
+          },
+          "value": {
+            "bn": "পুনর্নির্বাচনের যোগ্য, সংখ্যার কোনো সীমা সংবিধানে নেই",
+            "en": "Eligible for re-election; no limit on number of terms is set"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "oath",
+          "level": 2,
+          "label": {
+            "bn": "শপথ",
+            "en": "Oath"
+          },
+          "value": {
+            "bn": "ভারতের প্রধান বিচারপতি বা তাঁর অনুপস্থিতিতে সুপ্রিম কোর্টের জ্যেষ্ঠতম বিচারপতির সামনে",
+            "en": "Before the Chief Justice of India or, in his absence, the senior-most Supreme Court Judge"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "resign",
+          "level": 2,
+          "label": {
+            "bn": "পদত্যাগ",
+            "en": "Resignation"
+          },
+          "value": {
+            "bn": "উপরাষ্ট্রপতিকে লিখিত পদত্যাগপত্র দিয়ে",
+            "en": "By writing addressed to the Vice-President"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "vacancy",
+          "level": 3,
+          "label": {
+            "bn": "শূন্যপদ পূরণ",
+            "en": "Filling a vacancy"
+          },
+          "value": {
+            "bn": "মৃত্যু, পদত্যাগ বা অপসারণে শূন্যতা হলে যত শীঘ্র সম্ভব, ছয় মাসের মধ্যে নির্বাচন",
+            "en": "Election as soon as possible and within six months of a vacancy"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "dispute",
+          "level": 3,
+          "label": {
+            "bn": "নির্বাচন বিরোধ",
+            "en": "Election disputes"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি বা উপরাষ্ট্রপতি নির্বাচন নিয়ে সব বিরোধ সুপ্রিম কোর্ট মীমাংসা করে; সিদ্ধান্ত চূড়ান্ত",
+            "en": "Disputes on the election of President or Vice-President are decided by the Supreme Court, final"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impeach",
+      "title": {
+        "bn": "অভিশংসন (অনুচ্ছেদ ৬১)",
+        "en": "Impeachment (Article 61)"
+      },
+      "items": [
+        {
+          "id": "either",
+          "level": 1,
+          "label": {
+            "bn": "কোন কক্ষে শুরু",
+            "en": "Which House"
+          },
+          "value": {
+            "bn": "সংবিধান লঙ্ঘনের অভিযোগে অভিশংসন সংসদের যেকোনো কক্ষে শুরু করা যায়",
+            "en": "Impeachment for violation of the Constitution may be initiated in either House"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "notice",
+          "level": 2,
+          "label": {
+            "bn": "নোটিশ ও সংখ্যা",
+            "en": "Notice"
+          },
+          "value": {
+            "bn": "অন্তত ১৪ দিনের লিখিত নোটিশ, কক্ষের মোট সদস্যের অন্তত এক-চতুর্থাংশের সই",
+            "en": "At least 14 days' written notice signed by one-fourth of the total members"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "twothirds",
+          "level": 2,
+          "label": {
+            "bn": "প্রস্তাব পাসের হার",
+            "en": "Majority required"
+          },
+          "value": {
+            "bn": "কক্ষের মোট সদস্যসংখ্যার দুই-তৃতীয়াংশের সংখ্যাগরিষ্ঠতা",
+            "en": "Two-thirds of the total membership of the House"
+          },
+          "claims": [
+            "c16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "powers",
+      "title": {
+        "bn": "ক্ষমতা",
+        "en": "Powers"
+      },
+      "items": [
+        {
+          "id": "pardon",
+          "level": 2,
+          "label": {
+            "bn": "ক্ষমার ক্ষমতা (অনুচ্ছেদ ৭২)",
+            "en": "Pardoning power (Art 72)"
+          },
+          "value": {
+            "bn": "কোর্ট মার্শালের দণ্ড, ইউনিয়নের আইনের বিষয়ে অপরাধ এবং মৃত্যুদণ্ডে ক্ষমা, লঘুকরণ, স্থগিত বা পরিবর্তন করার ক্ষমতা",
+            "en": "Pardons, reprieves, respites, remissions, suspension or commutation, in court-martial, Union-law offences and death sentences"
+          },
+          "claims": [
+            "c19",
+            "c21",
+            "c20"
+          ]
+        },
+        {
+          "id": "ordinance",
+          "level": 2,
+          "label": {
+            "bn": "অধ্যাদেশ (অনুচ্ছেদ ১২৩)",
+            "en": "Ordinance (Art 123)"
+          },
+          "value": {
+            "bn": "সংসদের অধিবেশন না থাকলে প্রয়োজনে অধ্যাদেশ জারি",
+            "en": "Promulgates Ordinances when Parliament is not in session"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "aid",
+          "level": 1,
+          "label": {
+            "bn": "মন্ত্রিপরিষদের পরামর্শ",
+            "en": "Advice of Ministers"
+          },
+          "value": {
+            "bn": "প্রধানমন্ত্রীর নেতৃত্বাধীন মন্ত্রিপরিষদ রাষ্ট্রপতিকে সাহায্য ও পরামর্শ দেয়; রাষ্ট্রপতি সেই পরামর্শ অনুযায়ী কাজ করেন",
+            "en": "The Council of Ministers headed by the PM aids and advises; the President acts in accordance with the advice"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "assent",
+          "level": 2,
+          "label": {
+            "bn": "বিলে সম্মতি",
+            "en": "Assent to Bills"
+          },
+          "value": {
+            "bn": "সংসদ-পাস বিলে সম্মতি দেন বা আটকে রাখেন",
+            "en": "Assents or withholds assent to Bills passed by Parliament"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "advice",
+          "level": 2,
+          "label": {
+            "bn": "সুপ্রিম কোর্টের পরামর্শ (অনুচ্ছেদ ১৪৩)",
+            "en": "Advisory jurisdiction (Art 143)"
+          },
+          "value": {
+            "bn": "আইন বা তথ্যঘটিত গুরুত্বপূর্ণ প্রশ্নে সুপ্রিম কোর্টের মত চাইতে পারেন",
+            "en": "May seek the Supreme Court's opinion on a question of law or fact of public importance"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "emerg",
+          "level": 2,
+          "label": {
+            "bn": "জরুরি অবস্থা",
+            "en": "Emergency powers"
+          },
+          "value": {
+            "bn": "অনুচ্ছেদ ৩৫২ (জাতীয়), ৩৫৬ (রাজ্য) ও ৩৬০ (আর্থিক) ঘোষণার ক্ষমতা",
+            "en": "Power to proclaim emergencies under 352, 356 and 360"
+          },
+          "claims": [
+            "c25",
+            "c26",
+            "c27"
+          ]
+        },
+        {
+          "id": "appoint",
+          "level": 2,
+          "label": {
+            "bn": "নিয়োগ",
+            "en": "Appointments"
+          },
+          "value": {
+            "bn": "প্রধানমন্ত্রী, অ্যাটর্নি জেনারেল, সুপ্রিম কোর্টের বিচারপতি, CAG, রাজ্যপাল, UPSC সদস্য, মুখ্য নির্বাচন কমিশনার ইত্যাদি",
+            "en": "Prime Minister, Attorney-General, Supreme Court Judges, CAG, Governors, UPSC members, Chief Election Commissioner"
+          },
+          "claims": [
+            "c36",
+            "c37",
+            "c38",
+            "c39",
+            "c40",
+            "c42",
+            "c43"
+          ]
+        },
+        {
+          "id": "fc",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ কমিশন গঠন",
+            "en": "Finance Commission"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি প্রতি পঞ্চম বছরের শেষে বা তার আগে আদেশ দিয়ে অর্থ কমিশন গঠন করেন",
+            "en": "The President constitutes a Finance Commission at the expiration of every fifth year or earlier"
+          },
+          "claims": [
+            "c44"
+          ]
+        },
+        {
+          "id": "isc",
+          "level": 2,
+          "label": {
+            "bn": "আন্তঃরাজ্য পরিষদ",
+            "en": "Inter-State Council"
+          },
+          "value": {
+            "bn": "জনস্বার্থ দাবি করলে রাষ্ট্রপতি আন্তঃরাজ্য পরিষদ গঠন করতে পারেন",
+            "en": "The President may establish an Inter-State Council when public interest requires"
+          },
+          "claims": [
+            "c41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vp",
+      "title": {
+        "bn": "উপরাষ্ট্রপতি",
+        "en": "Vice-President"
+      },
+      "visual": {
+        "type": "compare",
+        "alt": { "bn": "তুলনা-সারণি: রাষ্ট্রপতি ও উপরাষ্ট্রপতির ভূমিকা, নির্বাচন, যোগ্যতা, মেয়াদ ও অপসারণ।", "en": "Comparison table of the President and the Vice-President: role, election, qualifications, term and removal." },
+        "caption": { "bn": "রাষ্ট্রপতি ও উপরাষ্ট্রপতি পাশাপাশি।", "en": "The President and the Vice-President side by side." },
+        "claims": ["c02", "c03", "c29", "c30", "c04", "c06", "c31", "c09", "c32", "c07", "c34", "c14", "c15", "c16", "c33"],
+        "data": {
+          "corner": { "bn": "বিষয়", "en": "Point" },
+          "cols": [{ "label": { "bn": "রাষ্ট্রপতি", "en": "President" } }, { "label": { "bn": "উপরাষ্ট্রপতি", "en": "Vice-President" } }],
+          "rows": [
+            { "label": { "bn": "ভূমিকা", "en": "Role" }, "a": { "bn": "ইউনিয়নের শাসন ক্ষমতা ও প্রতিরক্ষা বাহিনীর সর্বোচ্চ নেতৃত্ব", "en": "Executive power of the Union; supreme command of the Defence Forces" }, "b": { "bn": "পদাধিকারবলে রাজ্যসভার সভাপতি; রাষ্ট্রপতির পদ শূন্য হলে দায়িত্ব পালন", "en": "Ex officio Chairman of the Council of States; acts as President in a vacancy" } },
+            { "label": { "bn": "নির্বাচক মণ্ডলী", "en": "Electoral college" }, "a": { "bn": "সংসদের দুই কক্ষ ও রাজ্য বিধানসভার নির্বাচিত সদস্য; STV, গোপন ব্যালট", "en": "Elected members of both Houses and State Assemblies; STV, secret ballot" }, "b": { "bn": "সংসদের দুই কক্ষের সদস্য (রাজ্য বিধানসভার নন); STV, গোপন ভোট", "en": "Members of both Houses of Parliament (not State Assemblies); STV, secret ballot" } },
+            { "label": { "bn": "যোগ্যতা", "en": "Qualifications" }, "a": { "bn": "নাগরিক, ৩৫ বছর, লোকসভার সদস্য হওয়ার যোগ্য", "en": "Citizen, 35 years, qualified for the House of the People" }, "b": { "bn": "নাগরিক, ৩৫ বছর, রাজ্যসভার সদস্য হওয়ার যোগ্য", "en": "Citizen, 35 years, qualified for the Council of States" } },
+            { "label": { "bn": "মেয়াদ", "en": "Term" }, "a": { "bn": "পাঁচ বছর", "en": "Five years" }, "b": { "bn": "পাঁচ বছর", "en": "Five years" } },
+            { "label": { "bn": "অপসারণ", "en": "Removal" }, "a": { "bn": "অভিশংসন: ১৪ দিনের নোটিশ, এক-চতুর্থাংশ সদস্যের সই, মোট সদস্যের দুই-তৃতীয়াংশ", "en": "Impeachment: 14 days’ notice, one-fourth of members, two-thirds of total membership" }, "b": { "bn": "রাজ্যসভার মোট সদস্যের সংখ্যাগরিষ্ঠতায় প্রস্তাব, লোকসভার সম্মতি; ১৪ দিনের নোটিশ", "en": "Council of States resolution by majority of all members, House of the People agrees; 14 days’ notice" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "a63",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ৬৩",
+            "en": "Article 63"
+          },
+          "value": {
+            "bn": "ভারতের একজন উপরাষ্ট্রপতি থাকবেন",
+            "en": "There shall be a Vice-President of India"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "vp_chair",
+          "level": 1,
+          "label": {
+            "bn": "রাজ্যসভার পদাধিকারী সভাপতি",
+            "en": "Ex officio Chairman"
+          },
+          "value": {
+            "bn": "উপরাষ্ট্রপতি পদাধিকারবলে রাজ্যসভার সভাপতি",
+            "en": "Ex officio Chairman of the Council of States"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "vp_elect",
+          "level": 2,
+          "label": {
+            "bn": "নির্বাচন",
+            "en": "Election"
+          },
+          "value": {
+            "bn": "সংসদের দুই কক্ষের সদস্যদের নির্বাচক মণ্ডল; আনুপাতিক প্রতিনিধিত্ব, STV ও গোপন ভোট (রাজ্য বিধানসভার সদস্যরা নন)",
+            "en": "Electoral college of the members of both Houses of Parliament; STV, secret ballot"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "vp_qual",
+          "level": 2,
+          "label": {
+            "bn": "যোগ্যতা",
+            "en": "Qualifications"
+          },
+          "value": {
+            "bn": "ভারতীয় নাগরিক, ৩৫ বছর, রাজ্যসভার সদস্য হওয়ার যোগ্য",
+            "en": "Citizen, 35 years, qualified for the Council of States"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "vp_term",
+          "level": 2,
+          "label": {
+            "bn": "মেয়াদ",
+            "en": "Term"
+          },
+          "value": {
+            "bn": "পাঁচ বছর",
+            "en": "Five years"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "vp_remove",
+          "level": 3,
+          "label": {
+            "bn": "অপসারণ",
+            "en": "Removal"
+          },
+          "value": {
+            "bn": "রাজ্যসভার মোট সদস্যের সংখ্যাগরিষ্ঠতায় প্রস্তাব পাস ও লোকসভার সম্মতি; অন্তত ১৪ দিনের নোটিশ",
+            "en": "Resolution of the Council of States by a majority of all members agreed to by the House of the People; 14 days' notice"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "vp_act",
+          "level": 2,
+          "label": {
+            "bn": "রাষ্ট্রপতির শূন্যপদে",
+            "en": "Acting as President"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতির পদ শূন্য হলে নতুন রাষ্ট্রপতি কার্যভার না নেওয়া পর্যন্ত উপরাষ্ট্রপতি রাষ্ট্রপতির দায়িত্ব পালন করেন",
+            "en": "The Vice-President acts as President until a new President enters office"
+          },
+          "claims": [
+            "c30"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "রাষ্ট্রপতি নির্বাচনে রাজ্য বিধানসভার নির্বাচিত সদস্যরা ভোট দেন; উপরাষ্ট্রপতি নির্বাচনে শুধু সংসদের দুই কক্ষের সদস্য।"
+      },
+      {
+        "bn": "অভিশংসন সংসদের যেকোনো কক্ষে শুরু করা যায়, দুই-তৃতীয়াংশ সংখ্যাগরিষ্ঠতা লাগে।"
+      },
+      {
+        "bn": "রাষ্ট্রপতি ও উপরাষ্ট্রপতি দুজনেরই ন্যূনতম বয়স ৩৫; মেয়াদ ৫ বছর।"
+      },
+      {
+        "bn": "অর্থ বিল রাষ্ট্রপতির সুপারিশ ছাড়া উত্থাপন করা যায় না (অনুচ্ছেদ ১১৭)।"
+      },
+      {
+        "bn": "৭২ অনুচ্ছেদে রাষ্ট্রপতি ও ১৬১ অনুচ্ছেদে রাজ্যপাল ক্ষমা করতে পারেন; মৃত্যুদণ্ডে ক্ষমা শুধু রাষ্ট্রপতি দিতে পারেন।"
+      }
+    ],
+    "memory": {
+      "bn": "রাষ্ট্রপতি: ৩৫ বছর, ৫ বছর, ৬১ = অভিশংসন, ৭২ = ক্ষমা, ৩৫২/৩৫৬/৩৬০ = জরুরি অবস্থা।"
+    },
+    "quick": [
+      {
+        "bn": "রাষ্ট্রপতি নির্বাচিত হন: সংসদ + বিধানসভার নির্বাচিত সদস্যদের ভোটে"
+      },
+      {
+        "bn": "অভিশংসন: ৬১"
+      },
+      {
+        "bn": "ক্ষমার ক্ষমতা: ৭২"
+      },
+      {
+        "bn": "উপরাষ্ট্রপতি: রাজ্যসভার সভাপতি"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-07"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "union_executive"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "There shall be a President of India."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "the supreme command of the Defence Forces of the Union shall be vested in the President and the exercise thereof shall be regulated by law."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The President shall be elected by the members of an electoral college consisting of— (a) the elected members of both Houses of Parliament; and (b)  the elected members of the Legislative Assemblies of the States."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "In this article and in article 55, “State” includes the National Capital Territory of Delhi and the Union territory of  *Pondicherry."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The election of the President shall be held in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The President shall hold office for a term of five years from the date on which he enters upon his office:"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "A person who holds, or who has held, office as President shall, subject to the other provisions of this Constitution, be eligible for re-election to that office."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "(a) is a citizen of India, (b) has completed the age of thirty-five years, and (c) is qualified for election as a member of the House of the People."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "A person shall not be eligible for election as President if he holds any office of profit under the Government of India or the Government of any State"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The President shall not be a member of either House of Parliament or of a House of the Legislature of any State"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "before entering upon his office, make and subscribe in the presence of the Chief Justice of India or, in his absence, the senior-most Judge of the Supreme Court available, an oath or affirmation"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "the President may, by writing under his hand addressed to the Vice-President, resign his office;"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "When a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "after at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members of the House has been given of their intention to move the resolution, and"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "such resolution has been passed by a majority of not less than two-thirds of the total membership of the House."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "shall be held as soon as possible after,  and in no case later than six months from, the date of occurrence of the vacancy;"
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "All doubts and disputes arising out of or in connection with the election of a President or Vice-President shall be inquired into and decided by the Supreme Court whose decision shall be final."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "The President shall have the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any offence—"
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "(c) in all cases where the sentence is a sentence of death."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "(a) in all cases where the punishment or sentence is by a Court Martial;"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "he may promulgate such Ordinances as the circumstances appear to him to require."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "the President shall declare either that he assents to the Bill, or that he withholds assent therefrom:"
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "he may refer the question to that Court for consideration and the Court may, after such hearing as it thinks fit, report to the President its opinion thereon."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "If the President is satisfied that a grave emergency exists whereby the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or 1[armed rebellion], he may, by Proclamation, make a declaration to that effect"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "(a) assume to himself all or any of the functions of the Government of the State and all or any of the powers vested in or exercisable by the Governor"
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "If the President is satisfied that a situation has arisen whereby the financial stability or credit of India or of any part of the territory thereof is threatened, he may by a Proclamation make a declaration to that effect."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "There shall be a Vice-President of India."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "The Vice-President shall be ex officio Chairman of the Council of the States"
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "the Vice-President shall act as President until the date on which a new President elected in accordance with the provisions of this Chapter to fill such vacancy enters upon his office."
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "The Vice-President shall be elected by the 1[members of an electoral college consisting of the members of both Houses of Parliament] in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot."
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "is qualified for election as a member of the Council of States."
+    },
+    {
+      "id": "c33",
+      "source": "s1",
+      "quote": "a Vice-President may be removed from his office by a resolution of the Council of States passed by a majority of all the then members of the Council and agreed to by the House of the People; but no resolution for the purpose of this clause shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution;"
+    },
+    {
+      "id": "c34",
+      "source": "s1",
+      "quote": "The Vice-President shall hold office for a term of five years from the date on which he enters upon his office:"
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice:"
+    },
+    {
+      "id": "c36",
+      "source": "s1",
+      "quote": "The Prime Minister shall be appointed by the President and the other Ministers shall be appointed by the President on the advice of the Prime Minister."
+    },
+    {
+      "id": "c37",
+      "source": "s1",
+      "quote": "The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney-General for India."
+    },
+    {
+      "id": "c38",
+      "source": "s1",
+      "quote": "Every Judge of the Supreme Court shall be appointed by the President by warrant under his hand and seal"
+    },
+    {
+      "id": "c39",
+      "source": "s1",
+      "quote": "There shall be a Comptroller and Auditor-General of India who shall be appointed by the President by warrant under his hand and seal"
+    },
+    {
+      "id": "c40",
+      "source": "s1",
+      "quote": "The Governor of a State shall be appointed by the President by warrant under his hand and seal."
+    },
+    {
+      "id": "c41",
+      "source": "s1",
+      "quote": "If at any time it appears to the President that the public interests would be served by the establishment of a Council charged with the duty of—"
+    },
+    {
+      "id": "c42",
+      "source": "s1",
+      "quote": "The Chairman and other members of  a Public Service Commission shall be appointed, in the case of the  Union Commission or a Joint Commission, by the President"
+    },
+    {
+      "id": "c43",
+      "source": "s1",
+      "quote": "the appointment of the Chief Election Commissioner and other Election Commissioners shall, subject to the provisions of any law made in that behalf by Parliament, be made by the President."
+    },
+    {
+      "id": "c44",
+      "source": "s1",
+      "quote": "The President shall, within two years from the commencement of this Constitution and thereafter at the expiration of every fifth year or at such earlier time as the President considers necessary, by order constitute a Finance Commission"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 44/44 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text). Left out: list of past Presidents and \"second-term President\" (presidentofindia.nic.in not reachable)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

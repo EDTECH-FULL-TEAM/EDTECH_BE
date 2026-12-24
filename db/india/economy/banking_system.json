@@ -1,0 +1,360 @@
+{
+  "id": "banking_system",
+  "section": "economy",
+  "kind": "topic",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতের ব্যাংকিং ব্যবস্থা",
+    "en": "Banking system of India"
+  },
+  "summary": {
+    "bn": "বাণিজ্যিক ব্যাংক কীভাবে কাজ করে, ব্যাংক-সংক্রান্ত প্রধান আইন (ব্যাংকিং রেগুলেশন ১৯৪৯, SBI আইন ১৯৫৫, ব্যাংক জাতীয়করণ আইন ১৯৭০ ও ১৯৮০, নাবার্ড আইন ১৯৮১) এবং ১৯৯১-র পর ব্যাংক সংস্কার।",
+    "en": "How commercial banks work, the main banking laws (Banking Regulation Act 1949, SBI Act 1955, bank nationalisation Acts 1970 and 1980, NABARD Act 1981) and bank reforms after 1991."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/State_Bank_of_India_Mumbai_Main_Branch.jpg/960px-State_Bank_of_India_Mumbai_Main_Branch.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India_Mumbai_Main_Branch.jpg",
+      "alt": {
+        "bn": "ছবি: মুম্বইয়ে স্টেট ব্যাংক অব ইন্ডিয়ার মেন ব্রাঞ্চ ভবন",
+        "en": "Photo: State Bank of India Main Branch building in Mumbai"
+      },
+      "caption": {
+        "bn": "স্টেট ব্যাংক অব ইন্ডিয়ার মেন ব্রাঞ্চ, মুম্বই।",
+        "en": "State Bank of India Main Branch, Mumbai."
+      },
+      "credit": "AroundTheGlobe",
+      "license": "CC0"
+    }
+  ],
+  "tags": [
+    "banking",
+    "commercial_banks",
+    "nationalisation",
+    "nabard",
+    "sbi"
+  ],
+  "groups": [
+    {
+      "id": "commercial",
+      "title": {
+        "bn": "বাণিজ্যিক ব্যাংক",
+        "en": "Commercial banks"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "কাজ",
+            "en": "What they do"
+          },
+          "value": {
+            "bn": "জনগণের আমানত নেয় এবং তার একটি অংশ ঋণপ্রার্থীদের ধার দেয়",
+            "en": "Accept deposits from the public and lend out part of these funds to borrowers"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "spread",
+          "level": 2,
+          "label": {
+            "bn": "স্প্রেড",
+            "en": "Spread"
+          },
+          "value": {
+            "bn": "আমানতের সুদের হার ঋণের সুদের হারের চেয়ে কম; দুইয়ের পার্থক্য \"স্প্রেড\", যা ব্যাংকের মুনাফা",
+            "en": "The interest paid to depositors is lower than that charged from borrowers; the difference is the spread, the bank's profit"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাংকের রিজার্ভ",
+            "en": "Bank reserves"
+          },
+          "value": {
+            "bn": "বাণিজ্যিক ব্যাংকগুলি আরবিআইয়ের কাছে যে আমানত রাখে এবং নিজেদের নগদ হল রিজার্ভ",
+            "en": "Deposits commercial banks keep with the RBI and their cash are reserves"
+          },
+          "claims": [
+            "c03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": {
+        "bn": "ব্যাংক-সংক্রান্ত আইন",
+        "en": "Banking laws"
+      },
+      "items": [
+        {
+          "id": "acts",
+          "level": 2,
+          "label": {
+            "bn": "আরবিআই-পরিচালিত আইন",
+            "en": "Acts administered by the RBI"
+          },
+          "value": {
+            "bn": "ব্যাংকিং রেগুলেশন আইন ১৯৪৯; আঞ্চলিক গ্রামীণ ব্যাংক আইন ১৯৭৬; জাতীয় কৃষি ও গ্রামোন্নয়ন ব্যাংক আইন ১৯৮১; জাতীয় আবাসন ব্যাংক আইন ১৯৮৭",
+            "en": "Banking Regulation Act 1949; Regional Rural Banks Act 1976; National Bank for Agriculture and Rural Development Act 1981; National Housing Bank Act 1987"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "sbi_acts",
+          "level": 2,
+          "label": {
+            "bn": "স্টেট ব্যাংক-সংক্রান্ত আইন",
+            "en": "State Bank laws"
+          },
+          "value": {
+            "bn": "স্টেট ব্যাংক অফ ইন্ডিয়া আইন, ১৯৫৫ এবং স্টেট ব্যাংক অফ ইন্ডিয়া (সাবসিডিয়ারি ব্যাংকস) আইন, ১৯৫৯",
+            "en": "State Bank of India Act, 1955 and State Bank of India (Subsidiary Banks) Act, 1959"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "nationalisation_acts",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাংক জাতীয়করণ আইন",
+            "en": "Bank nationalisation Acts"
+          },
+          "value": {
+            "bn": "ব্যাংকিং কোম্পানিজ (অধিগ্রহণ ও উদ্যোগ হস্তান্তর) আইন ১৯৭০ ও ১৯৮০",
+            "en": "Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "dicgc",
+          "level": 3,
+          "label": {
+            "bn": "আমানত বিমা",
+            "en": "Deposit insurance"
+          },
+          "value": {
+            "bn": "ডিপোজিট ইন্সুরেন্স অ্যান্ড ক্রেডিট গ্যারান্টি কর্পোরেশন আইন, ১৯৬১",
+            "en": "Deposit Insurance and Credit Guarantee Corporation Act, 1961"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "rbi_nationalised",
+          "level": 2,
+          "label": {
+            "bn": "আরবিআই জাতীয়করণ",
+            "en": "RBI nationalised"
+          },
+          "value": {
+            "bn": "১৯৪৯ সালে জাতীয়করণের পর থেকে রিজার্ভ ব্যাংক পুরোপুরি ভারত সরকারের মালিকানায়",
+            "en": "Since nationalisation in 1949 the Reserve Bank is fully owned by the Government of India"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reforms",
+      "title": {
+        "bn": "১৯৯১-পরবর্তী সংস্কার",
+        "en": "Reforms after 1991"
+      },
+      "items": [
+        {
+          "id": "private_banks",
+          "level": 2,
+          "label": {
+            "bn": "বেসরকারি ব্যাংক",
+            "en": "Private sector banks"
+          },
+          "value": {
+            "bn": "সংস্কার নীতির ফলে দেশি ও বিদেশি বেসরকারি ব্যাংক স্থাপিত হয়; ব্যাংকে বিদেশি বিনিয়োগের সীমা প্রায় ৭৪ শতাংশে ওঠে",
+            "en": "Reforms led to Indian and foreign private sector banks; the foreign investment limit in banks was raised to around 74 per cent"
+          },
+          "claims": [
+            "c10"
+          ],
+          "as_of": "2026",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "branches",
+          "level": 3,
+          "label": {
+            "bn": "শাখা খোলা",
+            "en": "Branch freedom"
+          },
+          "value": {
+            "bn": "শর্ত পূরণকারী ব্যাংক আরবিআইয়ের অনুমোদন ছাড়াই নতুন শাখা খুলতে পারে",
+            "en": "Banks fulfilling conditions can open new branches without RBI approval"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "আরবিআই জাতীয়করণ ১৯৪৯-এ এবং ব্যাংকিং রেগুলেশন আইনও ১৯৪৯-এর; দুটি আলাদা ঘটনা।",
+        "en": "The RBI was nationalised in 1949 and the Banking Regulation Act is also of 1949; they are separate events."
+      }
+    ],
+    "memory": {
+      "bn": "আইন: ৪৯ ব্যাংকিং, ৫৫ SBI, ৭০ ও ৮০ জাতীয়করণ, ৮১ নাবার্ড।",
+      "en": "Acts: 49 Banking, 55 SBI, 70 and 80 nationalisation, 81 NABARD."
+    },
+    "quick": [
+      {
+        "bn": "SBI আইন ১৯৫৫।",
+        "en": "SBI Act, 1955."
+      },
+      {
+        "bn": "নাবার্ড আইন ১৯৮১।",
+        "en": "NABARD Act, 1981."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-07"
+      },
+      {
+        "book": "economy",
+        "chapter": "ECO-08"
+      }
+    ],
+    "facts": [
+      "GK-ECO-012",
+      "GK-IGK-212"
+    ]
+  },
+  "practice": {
+    "topic": "economy",
+    "subtopic": "banking_operations"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s2",
+      "quote": "They accept deposits from the public and lend out part of these funds to those who want to borrow.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "The interest rate paid by the banks to depositors is lower than the rate charged from the borrowers. This difference between these two types of interest rates, called the ‘spread’ is the profit appropriated by the bank.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Reserves are deposits which commercial banks keep with the Central bank, Reserve Bank of India (RBI) and its cash.",
+      "page": "p. 39"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Banking Regulation Act, 1949 Foreign Exchange Management Act, 1999"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Regional Rural Banks Act, 1976 Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 National Bank for Agriculture and Rural Development Act, 1981 National Housing Bank Act, 1987"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "State Bank of India Act, 1955 Companies Act, 1956/ Companies Act, 2013 Securities Contract (Regulation) Act, 1956 State Bank of India (Subsidiary Banks) Act, 1959"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 Regional Rural Banks Act, 1976 Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Deposit Insurance and Credit Guarantee Corporation Act, 1961"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Though originally privately owned, since nationalisation in 1949, the Reserve Bank is fully owned by the Government of India."
+    },
+    {
+      "id": "c10",
+      "source": "s3",
+      "quote": "The reform policies led to the establishment of private sector banks, Indian as well as foreign. Foreign investment limit in banks was raised to around 74 per cent.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "Those banks which fulfil certain conditions have been given freedom to set up new branches without the approval of the RBI",
+      "page": "p. 42"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Us: Organisation and Functions (Legal Framework, Establishment)",
+      "publisher": "Reserve Bank of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Introductory Macroeconomics, Class XII, Chapter 3: Money and Banking",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Economic Development, Class XI, Chapter 3: Economic Reforms since 1991",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "11/11 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

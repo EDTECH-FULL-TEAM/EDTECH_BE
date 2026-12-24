@@ -9,6 +9,22 @@
     "bn": "শিল্পোন্নয়নের মেরুদণ্ড লোহা আকরিক: ম্যাগনেটাইট ও হেমাটাইট, চারটি প্রধান বলয় ও বিখ্যাত খনি, রপ্তানির বন্দর, লৌহ-ইস্পাত শিল্পের সঙ্গে যোগ, আর সাল-উল্লেখসহ মজুত, উৎপাদন ও রপ্তানির হিসাব।",
     "en": "Iron ore, the backbone of industry: magnetite and haematite, the four main belts and famous mines, export ports, the link with iron and steel, and dated reserve, production and export figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg/960px-Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg",
+      "alt": {
+        "bn": "ছবি: হেমাটাইট লৌহ আকরিকের নমুনা",
+        "en": "Photo: samples of hematite iron ore"
+      },
+      "caption": {
+        "bn": "হেমাটাইট লৌহ আকরিকের নমুনা।",
+        "en": "Samples of hematite iron ore."
+      },
+      "credit": "James St. John",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": ["ferrous", "metallic", "iron_steel", "odisha", "jharkhand", "chhattisgarh", "karnataka", "goa"],
   "groups": [
     {
@@ -133,7 +149,7 @@
           "claims": ["c09"]
         },
         {
-          "id": "bailadila_export", "level": 2,
+          "id": "bailadila_export", "level": 3,
           "label": { "bn": "বাইলাডিলার আকরিক কোথায় যায়", "en": "Where Bailadila ore goes" },
           "value": { "bn": "বিশাখাপত্তনম বন্দর দিয়ে জাপান ও দক্ষিণ কোরিয়ায় রপ্তানি", "en": "Exported to Japan and South Korea via Visakhapatnam port" },
           "claims": ["c09"]
@@ -225,7 +241,7 @@
       },
       "items": [
         {
-          "id": "haematite_reserves", "level": 2,
+          "id": "haematite_reserves", "level": 3,
           "label": { "bn": "হেমাটাইটের মোট মজুত/সম্পদ", "en": "Haematite reserves/resources" },
           "value": { "bn": "২৪,০৫৭ মিলিয়ন টন (১.৪.২০২০ অনুযায়ী)", "en": "24,057 million tonnes (as on 1.4.2020)" },
           "claims": ["c17"],
@@ -246,14 +262,14 @@
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "magnetite_states", "level": 2,
+          "id": "magnetite_states", "level": 3,
           "label": { "bn": "ম্যাগনেটাইট মজুতে প্রধান রাজ্য", "en": "Leading states for magnetite resources" },
           "value": { "bn": "কর্ণাটক (৬৯.৫০%), অন্ধ্রপ্রদেশ (১৩.১০%), রাজস্থান (৭.১০%), তামিলনাড়ু (৪.৭০%), গোয়া (২.৩০%)", "en": "Karnataka 69.50%, Andhra Pradesh 13.10%, Rajasthan 7.10%, Tamil Nadu 4.70%, Goa 2.30%" },
           "claims": ["c20"],
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "production", "level": 2,
+          "id": "production", "level": 3,
           "label": { "bn": "মোট উৎপাদন", "en": "Total production" },
           "value": { "bn": "২৭৭.৩৩২ মিলিয়ন টন (২০২৩-২৪)", "en": "277.332 million tonnes (2023-24)" },
           "claims": ["c21"],
@@ -297,6 +313,12 @@
           "label": { "bn": "ভারী শিল্প কেন", "en": "Why a heavy industry" },
           "value": { "bn": "কাঁচামাল ও তৈরি পণ্য দুটিই ভারী ও বিশাল, তাই পরিবহণের খরচ বেশি", "en": "Raw materials and finished goods are heavy and bulky, so transport costs are high" },
           "claims": ["c29"]
+        },
+        {
+          "id": "sail_plants", "level": 2,
+          "label": {"bn": "SAIL-এর সংহত ইস্পাত কারখানা", "en": "SAIL integrated steel plants"},
+          "value": {"bn": "পাঁচটি: ভিলাই (ছত্তিশগড়), বোকারো (ঝাড়খণ্ড), দুর্গাপুর ও বার্নপুর (পশ্চিমবঙ্গ) এবং রাউরকেলা (ওড়িশা)", "en": "Five: Bhilai (Chhattisgarh), Bokaro (Jharkhand), Durgapur and Burnpur (West Bengal) and Rourkela (Odisha)"},
+          "claims": ["c32"]
         },
         {
           "id": "chhotanagpur", "level": 2,
@@ -362,7 +384,8 @@
     { "id": "c28", "source": "s3", "page": "p. 551", "quote": "Exports of iron ore increased by 119 % to 46.37 million tonnes in 2023-24 from 21.16 million tonnes in the previous year. Exports were mainly to China (94%) and Indonesia (3 %)." },
     { "id": "c29", "source": "s4", "page": "p. 62", "quote": "Iron and steel is a heavy industry because all the raw materials as well as finished goods are heavy and bulky entailing heavy transportation costs. Iron ore, coking coal and lime stone are required in the ratio of approximately 4 : 2 : 1. Some quantities of manganese, are also required to harden the steel." },
     { "id": "c30", "source": "s4", "page": "p. 64", "quote": "Chhotanagpur plateau region has the maximum concentration of iron and steel industries. It is largely, because of the relative advantages this region has for the development of this industry. These include, low cost of iron ore, high grade raw materials in proximity, cheap labour and vast growth potential in the home market." },
-    { "id": "c31", "source": "s3", "page": "p. 532", "quote": "With the total resources of over 35.29 billion tonnes of haematite (Fe2O3) and magnetite (Fe3O4), India is one of the leading producers of iron ore in the world." }
+    { "id": "c31", "source": "s3", "page": "p. 532", "quote": "With the total resources of over 35.29 billion tonnes of haematite (Fe2O3) and magnetite (Fe3O4), India is one of the leading producers of iron ore in the world." },
+    { "id": "c32", "source": "s3", "page": "p. 89", "quote": "SAIL is a Public Sector Company that operates five integrated steel plants at Bhilai in Chhattisgarh, Bokaro in Jharkhand, Durgapur & Burnpur in West Bengal and Rourkela in Odisha." }
   ],
   "sources": [
     {
@@ -398,6 +421,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (4 level changes; L1/L2/L3 4/19/14 -> 4/16/18); added sail_plants with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

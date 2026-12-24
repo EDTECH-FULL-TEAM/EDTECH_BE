@@ -1,0 +1,376 @@
+{
+  "id": "vedic_period",
+  "section": "history",
+  "kind": "period",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "বৈদিক যুগ",
+    "en": "The Vedic Period"
+  },
+  "summary": {
+    "bn": "ঋগ্বেদীয় (আনু. ১৫০০–১০০০ খ্রিস্টপূর্ব) ও পরবর্তী বৈদিক (আনু. ১০০০–৬০০) যুগ: চার বেদ, ঋগ্বেদের গঠন, সভা-সমিতি, বর্ণব্যবস্থা।",
+    "en": "Early (c.1500-1000 BCE) and Later Vedic (c.1000-600 BCE) periods: the four Vedas, the Rig Veda, assemblies and varna."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Rigveda_palm_leaf%2C_Sanskrit_language%2C_Sharada_script%2C_Kashmir.jpg/960px-Rigveda_palm_leaf%2C_Sanskrit_language%2C_Sharada_script%2C_Kashmir.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rigveda_palm_leaf%2C_Sanskrit_language%2C_Sharada_script%2C_Kashmir.jpg",
+      "alt": {
+        "bn": "ছবি: শারদা লিপিতে লেখা ঋগ্বেদের পুঁথির পাতা",
+        "en": "Photo: a Rigveda manuscript leaf written in Sharada script"
+      },
+      "caption": {
+        "bn": "ঋগ্বেদের একটি পুঁথির পাতা।",
+        "en": "A leaf of a Rigveda manuscript."
+      },
+      "credit": "Ms Sarah Welch",
+      "license": "CC0"
+    }
+  ],
+  "tags": [
+    "ancient",
+    "vedic"
+  ],
+  "groups": [
+    {
+      "id": "periods",
+      "title": {
+        "bn": "কালবিভাগ ও গ্রন্থ",
+        "en": "Periods and texts"
+      },
+      "items": [
+        {
+          "id": "early",
+          "level": 1,
+          "label": {
+            "bn": "আদি বৈদিক যুগ",
+            "en": "Early Vedic"
+          },
+          "value": {
+            "bn": "আনু. ১৫০০–১০০০ খ্রিস্টপূর্ব; ঋগ্বেদের অধিকাংশ সূক্ত রচিত",
+            "en": "c. 1500-1000 BCE; most Rig Veda hymns composed"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "later",
+          "level": 1,
+          "label": {
+            "bn": "পরবর্তী বৈদিক যুগ",
+            "en": "Later Vedic"
+          },
+          "value": {
+            "bn": "আনু. ১০০০–৬০০ খ্রিস্টপূর্ব; বাকি বেদ ও শাখাগ্রন্থ",
+            "en": "c. 1000-600 BCE; the remaining Vedas and branches"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "four",
+          "level": 1,
+          "label": {
+            "bn": "চার বেদ",
+            "en": "The four Vedas"
+          },
+          "value": {
+            "bn": "ঋক, যজুঃ, সাম, অথর্ব",
+            "en": "Rig, Yajur, Sama, Atharva"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "rig",
+          "level": 2,
+          "label": {
+            "bn": "ঋগ্বেদ",
+            "en": "Rig Veda"
+          },
+          "value": {
+            "bn": "১০২৮টি সূক্ত, দশটি মণ্ডলে সাজানো",
+            "en": "1028 hymns in ten books"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "gods",
+          "level": 2,
+          "label": {
+            "bn": "ঋগ্বেদের দেবতা",
+            "en": "Rig Vedic gods"
+          },
+          "value": {
+            "bn": "অগ্নি, ইন্দ্র, মিত্র, বরুণ; সবিতার উদ্দেশে গায়ত্রী মন্ত্র",
+            "en": "Agni, Indra, Mitra, Varuna; Gayatri mantra to Savitri"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "brahmana",
+          "level": 2,
+          "label": {
+            "bn": "ব্রাহ্মণ গ্রন্থ",
+            "en": "Brahmanas"
+          },
+          "value": {
+            "bn": "পুরোহিতদের পথনির্দেশের ব্যাখ্যামূলক গ্রন্থ",
+            "en": "Explanatory treatises, manuals for priests"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "upanishad",
+          "level": 2,
+          "label": {
+            "bn": "উপনিষদ",
+            "en": "Upanishads"
+          },
+          "value": {
+            "bn": "\"উপনিষদ\" মানে গুরুর কাছে বসা",
+            "en": "Derived from \"to sit down near someone\""
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "pgw",
+          "level": 3,
+          "label": {
+            "bn": "চিত্রিত ধূসর মৃৎপাত্র (PGW)",
+            "en": "Painted Grey Ware"
+          },
+          "value": {
+            "bn": "ঊর্ধ্ব গঙ্গা উপত্যকা ও গঙ্গা-যমুনা দোয়াবে পাওয়া; পরবর্তী বৈদিক সাহিত্যের প্রত্নপ্রমাণ",
+            "en": "Found in the upper Ganga valley and doab; corroborates later Vedic texts"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "title": {
+        "bn": "সমাজ ও শাসন",
+        "en": "Society and polity"
+      },
+      "items": [
+        {
+          "id": "assemblies",
+          "level": 2,
+          "label": {
+            "bn": "সভা, সমিতি",
+            "en": "Sabha, Samiti"
+          },
+          "value": {
+            "bn": "রাজার ক্ষমতা সভা, সমিতি, বিদথ, গণ নামের উপজাতীয় সভা দিয়ে সীমিত",
+            "en": "King's authority limited by Sabha, Samiti, Vidatha, Gana"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "varna",
+          "level": 2,
+          "label": {
+            "bn": "চার বর্ণ",
+            "en": "Four varnas"
+          },
+          "value": {
+            "bn": "পরবর্তী বৈদিক সমাজে ব্রাহ্মণ, ক্ষত্রিয়, বৈশ্য, শূদ্র",
+            "en": "Brahmans, Kshatriyas, Vaisyas, Sudras in later Vedic society"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "purusha",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষসূক্ত",
+            "en": "Purushasukta"
+          },
+          "value": {
+            "bn": "ঋগ্বেদের দশম মণ্ডলে; চতুর্বর্ণের উল্লেখ",
+            "en": "In the 10th mandala; mentions the fourfold caste system"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "dasarajna",
+          "level": 3,
+          "label": {
+            "bn": "দাশরাজ্ঞ যুদ্ধ",
+            "en": "Dasarajna battle"
+          },
+          "value": {
+            "bn": "ভরতদের সঙ্গে দশ রাজার সংঘের যুদ্ধ",
+            "en": "Bharatas against a confederacy of ten chiefs"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "home",
+          "level": 3,
+          "label": {
+            "bn": "আদি বাসভূমি তর্ক",
+            "en": "Original home debate"
+          },
+          "value": {
+            "bn": "কেউ কেউ বলেন বৈদিক আর্যরা ভারতীয়, সপ্তসিন্ধুই আদি বাসভূমি",
+            "en": "Some argue they were indigenous, with Sapta Sindhu as home"
+          },
+          "claims": [
+            "c14"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "ঋগ্বেদে ১০২৮ সূক্ত, ১০ মণ্ডল।",
+        "en": "1028 hymns, ten books."
+      },
+      {
+        "bn": "চতুর্বর্ণের প্রথম উল্লেখ পুরুষসূক্তে (১০ম মণ্ডল)।",
+        "en": "Four varnas first in Purushasukta."
+      }
+    ],
+    "memory": {
+      "bn": "আদি ১৫০০–১০০০, পরবর্তী ১০০০–৬০০।",
+      "en": "Early 1500-1000, later 1000-600."
+    },
+    "quick": [
+      {
+        "bn": "চার বেদ: ঋক-যজুঃ-সাম-অথর্ব।",
+        "en": "Rig-Yajur-Sama-Atharva."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-03"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "vedic"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "the early Vedic (c. 1500 – 1000 BCE) when most of the hymns of Rig Veda were composed"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "the later Vedic (c.1000 – 600 BCE) which belong to the remaining Vedas and their branches"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The Vedas are four in number viz, (i) Rig Veda (ii) Yajur Veda (iii) Sama Veda (iv) Atharva Veda."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The Rig Veda contains 1028 hymns which are collected in ten books or cycles of songs."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Agni, Indra, Mitra, Varuna and other gods"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Savitri (the deity to whom the famous Gayatri mantra is addressed)"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The Brahmanas are the explanatory treatises meant as manuals for the guidance of priests."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The word Upanishad is derived from the root Upanish which means ‘to sit down near someone’"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The discovery of the Painted Grey ware (PGW) from the sites in the indo-Ganges divide, upper Ganga valley and the Ganga-Yamuna doab"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "His authority was curtailed by the tribal assemblies called Sabha, Samiti, Vidatha, Gana etc."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The later vedic society came to be divided into four varnas called the Brahmans, Rajanyas or Kshatriyas, Vaisyas, and Sudras."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The Purushasukta, xth mandala in the Rig Veda, refers to the fourfold caste system."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "The battle that was fought between Bharatas and confederacy of ten chiefs is known as famous “Dasarajna Yuddha” or the battle of ten kings."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "regarded Sapta Sindhu as their original home"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Vedic Culture",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "14/14 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out: Gayatri authorship, later Vedic political details."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

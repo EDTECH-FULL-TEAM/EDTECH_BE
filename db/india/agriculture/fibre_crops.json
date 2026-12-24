@@ -9,6 +9,22 @@
     "bn": "ভারতের চার তন্তু ফসল তুলা, পাট, শণ ও রেশম: কালো মাটির তুলা আর বন্যা-সমভূমির 'সোনালি তন্তু' পাটের শর্ত, অঞ্চল, ব্যবহার, আর দেশভাগে কী হারাল।",
     "en": "India's four fibres (cotton, jute, hemp and silk): growing conditions, regions and uses of black-soil cotton and the 'golden fibre' jute, and what partition cost."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Cotton_plants%2C_cotton_fields_of_Ramanathapuram_Tamilnadu.jpg/960px-Cotton_plants%2C_cotton_fields_of_Ramanathapuram_Tamilnadu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cotton_plants%2C_cotton_fields_of_Ramanathapuram_Tamilnadu.jpg",
+      "alt": {
+        "bn": "ছবি: তুলা গাছে ফুটে ওঠা তুলার বোল",
+        "en": "Photo: open cotton bolls on a cotton plant"
+      },
+      "caption": {
+        "bn": "তুলা গাছের বোল, রামনাথপুরম, তামিলনাড়ু।",
+        "en": "Cotton bolls on the plant, Ramanathapuram, Tamil Nadu."
+      },
+      "credit": "Karthik jeyaraman",
+      "license": "CC BY 4.0"
+    }
+  ],
   "tags": ["cotton", "jute", "silk", "fibre", "kharif"],
   "groups": [
     {
@@ -27,6 +43,12 @@
           "label": { "bn": "রেশম কোথা থেকে", "en": "Where silk comes from" },
           "value": { "bn": "প্রথম তিনটি মাটিতে জন্মানো গাছ থেকে; রেশম আসে সবুজ পাতা, বিশেষ করে তুঁত পাতা খাওয়া রেশমপোকার গুটি থেকে", "en": "The first three grow in soil; silk comes from cocoons of silkworms fed on green leaves, especially mulberry" },
           "claims": ["c01"] },
+        {
+          "id": "tasar", "level": 2,
+          "label": {"bn": "তসর (টাসার) রেশম", "en": "Tasar silk"},
+          "value": {"bn": "ক্রান্তীয় তসর রেশমপোকার বৈজ্ঞানিক নাম Antheraea mylitta; ভারতের পোকা; খাদ্যগাছ Shorea robusta, Terminalia tomentosa ও T. arjuna", "en": "The tropical tasar silkworm is Antheraea mylitta, native to India; food plants Shorea robusta, Terminalia tomentosa and T. arjuna"},
+          "claims": ["c15"]
+        },
         { "id": "sericulture", "level": 1,
           "label": { "bn": "রেশমচাষ (Sericulture)", "en": "Sericulture" },
           "value": { "bn": "রেশম তন্তুর জন্য রেশমপোকা পালন", "en": "Rearing silkworms for silk fibre" },
@@ -45,15 +67,15 @@
           "label": { "bn": "তুলার আদি বাসভূমি", "en": "Original home of cotton" },
           "value": { "bn": "ভারতকেই তুলাগাছের আদি বাসভূমি মনে করা হয়", "en": "India is believed to be the original home of the cotton plant" },
           "claims": ["c02"] },
-        { "id": "cotton_industry", "level": 1,
+        { "id": "cotton_industry", "level": 2,
           "label": { "bn": "শিল্পে ব্যবহার", "en": "Industrial use" },
           "value": { "bn": "সুতিবস্ত্র শিল্পের প্রধান কাঁচামালগুলির একটি", "en": "A main raw material of the cotton textile industry" },
           "claims": ["c02"] },
-        { "id": "cotton_soil", "level": 1,
+        { "id": "cotton_soil", "level": 2,
           "label": { "bn": "মাটি", "en": "Soil" },
           "value": { "bn": "দাক্ষিণাত্য মালভূমির কৃষ্ণমৃত্তিকার শুষ্কতর অংশে ভালো হয়; তুলার জন্য আদর্শ বলে কৃষ্ণমৃত্তিকাকে 'কালো তুলা মাটি' বলে", "en": "Drier parts of the Deccan's black soil, which is called black cotton soil for this reason" },
           "claims": ["c03", "c07"] },
-        { "id": "cotton_needs", "level": 2,
+        { "id": "cotton_needs", "level": 3,
           "label": { "bn": "জলবায়ু", "en": "Climate" },
           "value": { "bn": "উচ্চ তাপমাত্রা, অল্প বৃষ্টি বা সেচ, ২১০ দিন তুষারমুক্ত (frost-free) সময় ও উজ্জ্বল রোদ", "en": "High temperature, light rainfall or irrigation, 210 frost-free days and bright sunshine" },
           "claims": ["c03"] },
@@ -88,7 +110,7 @@
         }
       },
       "items": [
-        { "id": "three_areas", "level": 2,
+        { "id": "three_areas", "level": 3,
           "label": { "bn": "তিন তুলা-অঞ্চল", "en": "Three cotton areas" },
           "value": { "bn": "উত্তর-পশ্চিমে পাঞ্জাব, হরিয়ানা ও উত্তর রাজস্থানের অংশ; পশ্চিমে গুজরাত ও মহারাষ্ট্র; দক্ষিণে অন্ধ্রপ্রদেশ, কর্ণাটক ও তামিলনাড়ুর মালভূমি", "en": "Parts of Punjab, Haryana and northern Rajasthan (north-west); Gujarat and Maharashtra (west); plateaus of AP, Karnataka and TN (south)" },
           "claims": ["c05"] },
@@ -197,14 +219,23 @@
     { "id": "c11", "source": "s4", "page": "p. 35", "quote": "Nor Westers : These are dreaded evening thunderstorms in Bengal and Assam. Their notorious nature can be understood from the local nomenclature of ‘Kalbaisakhi’, a calamity of the month of Baisakh. These showers are useful for tea, jute and rice cultivation." },
     { "id": "c12", "source": "s2", "page": "p. 26", "quote": "In wetland farming, the rainfall is in excess of soil moisture requirement of plants during rainy season. Such regions may face flood and soil erosion hazards. These areas grow various water intensive crops such as rice, jute and sugarcane and practise aquaculture in the fresh water bodies." },
     { "id": "c13", "source": "s1", "page": "p. 32", "quote": "Kharif crops are grown with the onset of monsoon in different parts of the country and these are harvested in September-October. Important crops grown during this season are paddy, maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut and soyabean." },
-    { "id": "c14", "source": "s2", "page": "p. 25", "quote": "The kharif season largely coincides with Southwest Monsoon under which the cultivation of tropical crops, such as rice, cotton, jute, jowar, bajra and tur is possible." }
+    { "id": "c14", "source": "s2", "page": "p. 25", "quote": "The kharif season largely coincides with Southwest Monsoon under which the cultivation of tropical crops, such as rice, cotton, jute, jowar, bajra and tur is possible." },
+    { "id": "c15", "source": "s5", "page": "—", "quote": "Tropical Tasar Silkworm Antheraea mylitta India Shorea robusta Terminalia tomentosa T. arjuna" }
   ],
   "sources": [
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
+    { "id": "s4", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
+    {
+      "id": "s5",
+      "title": "Central Silk Board: Silks of India (silkworm species, origin and food plants)",
+      "publisher": "Central Silk Board, Ministry of Textiles, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://csb.gov.in/silk-sericulture/silk/",
+      "accessed_at": "2026-12-23"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, jess101.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and shares (cotton second after China, West Bengal three-fourths of jute, India three-fifth of jute)." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, jess101.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and shares (cotton second after China, West Bengal three-fourths of jute, India three-fifth of jute). 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (4 level changes; L1/L2/L3 7/11/7 -> 5/12/9); added tasar with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

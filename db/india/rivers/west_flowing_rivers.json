@@ -4,12 +4,38 @@
   "kind": "topic",
   "order": 11,
   "status": "PUBLISHED",
-  "name": { "bn": "পশ্চিমবাহী নদী: নর্মদা, তাপ্তী ও লুনি", "en": "West-flowing rivers: Narmada, Tapi and Luni" },
+  "name": {
+    "bn": "পশ্চিমবাহী নদী: নর্মদা, তাপ্তী ও লুনি",
+    "en": "West-flowing rivers: Narmada, Tapi and Luni"
+  },
   "summary": {
     "bn": "উপদ্বীপের বেশিরভাগ বড় নদী পূর্বে বয়; নর্মদা ও তাপ্তী ফাটল উপত্যকা ধরে আরব সাগরে পড়ে, বদ্বীপ গড়ে না। নর্মদা (১,৩১২ কিমি), সর্দার সরোবর, তাপ্তী (৭২৪ কিমি), উকাই-কাকরাপার, আর রাজস্থানের লুনি।",
     "en": "Most big Peninsular rivers flow east; the Narmada and Tapi follow rift valleys to the Arabian Sea and build no deltas. The Narmada, Sardar Sarovar, the Tapi, Ukai-Kakrapar, and the Luni of Rajasthan."
   },
-  "tags": ["peninsular_rivers", "west_flowing", "arabian_sea", "rift_valley", "narmada", "tapi"],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/River_Narmada_from_Maheshwar_Fort.jpg/960px-River_Narmada_from_Maheshwar_Fort.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:River_Narmada_from_Maheshwar_Fort.jpg",
+      "alt": {
+        "bn": "ছবি: মহেশ্বর দুর্গের খিলান থেকে নর্মদা নদী",
+        "en": "Photo: the Narmada river seen through arches of Maheshwar Fort"
+      },
+      "caption": {
+        "bn": "নর্মদা নদী, মহেশ্বর, মধ্যপ্রদেশ।",
+        "en": "The Narmada at Maheshwar, Madhya Pradesh."
+      },
+      "credit": "Sumit Surai",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "peninsular_rivers",
+    "west_flowing",
+    "arabian_sea",
+    "rift_valley",
+    "narmada",
+    "tapi"
+  ],
   "map": {
     "alt": {
       "bn": "ভারতের মানচিত্রে অমরকণ্টক থেকে নর্মদা এবং মুলতাই থেকে তাপ্তীর পশ্চিমমুখী পথ, আরব সাগর ও খাম্ভাত উপসাগর পর্যন্ত।",
@@ -19,269 +45,1012 @@
       "bn": "নর্মদা ও তাপ্তী—দুই নদীর উৎস, পশ্চিমমুখী গতিপথ ও আরব সাগরমুখী মোহনা। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; পথ সরলীকৃত।",
       "en": "The sources, westward courses and Arabian Sea outlets of the Narmada and Tapi. Educational map based on Natural Earth geography; routes are simplified."
     },
-    "claims": ["c08", "c09", "c19", "c20"],
+    "claims": [
+      "c08",
+      "c09",
+      "c19",
+      "c20"
+    ],
     "data": {
       "rivers": [
-        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "অমরকণ্টক", "en": "Amarkantak" }, "mouth_label": { "bn": "খাম্ভাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "amber" },
-        { "id": "tapi", "label": { "bn": "তাপ্তী", "en": "Tapi" }, "source_label": { "bn": "মুলতাই", "en": "Multai" }, "mouth_label": { "bn": "খাম্ভাত উপসাগর", "en": "Gulf of Khambhat" }, "tone": "violet" }
+        {
+          "id": "narmada",
+          "label": {
+            "bn": "নর্মদা",
+            "en": "Narmada"
+          },
+          "source_label": {
+            "bn": "অমরকণ্টক",
+            "en": "Amarkantak"
+          },
+          "mouth_label": {
+            "bn": "খাম্ভাত উপসাগর",
+            "en": "Gulf of Khambhat"
+          },
+          "tone": "amber"
+        },
+        {
+          "id": "tapi",
+          "label": {
+            "bn": "তাপ্তী",
+            "en": "Tapi"
+          },
+          "source_label": {
+            "bn": "মুলতাই",
+            "en": "Multai"
+          },
+          "mouth_label": {
+            "bn": "খাম্ভাত উপসাগর",
+            "en": "Gulf of Khambhat"
+          },
+          "tone": "violet"
+        }
       ]
     }
   },
   "groups": [
     {
       "id": "why_west",
-      "title": { "bn": "ব্যতিক্রম কেন", "en": "Why they are exceptions" },
+      "title": {
+        "bn": "ব্যতিক্রম কেন",
+        "en": "Why they are exceptions"
+      },      "visual": {
+        "type": "compare",
+        "alt": { "bn": "সারণি: নর্মদা ও তাপ্তীর তুলনা — ক্রম, উৎস, দৈর্ঘ্য, মোহনা ও অববাহিকা।", "en": "Table comparing the Narmada and the Tapi: rank, source, length, mouth and basin." },
+        "caption": { "bn": "উপদ্বীপের দুই বড় পশ্চিমবাহী নদী।", "en": "The two large west-flowing rivers of the Peninsula." },
+        "claims": ["c09", "c08", "c19", "c18", "c20"],
+        "data": {
+          "corner": { "bn": "বিষয়", "en": "Feature" },
+          "cols": [{ "label": { "bn": "নর্মদা", "en": "Narmada" } },{ "label": { "bn": "তাপ্তী", "en": "Tapi" } }],
+          "rows": [
+            { "label": { "bn": "ক্রম", "en": "Rank" }, "a": { "bn": "উপদ্বীপের বৃহত্তম পশ্চিমবাহী নদী", "en": "Largest west-flowing river of the Peninsula" }, "b": { "bn": "উপদ্বীপের দ্বিতীয় বৃহত্তম পশ্চিমবাহী নদী", "en": "Second largest west-flowing river of the Peninsula" } },
+            { "label": { "bn": "উৎস", "en": "Source" }, "a": { "bn": "অমরকণ্টক মালভূমির পশ্চিম ঢালে, প্রায় ১,০৫৭ মি উচ্চতায়", "en": "Western flank of the Amarkantak plateau, about 1,057 m" }, "b": { "bn": "মধ্যপ্রদেশের বেতুল জেলার মুলতাই, ৭৫২ মি উচ্চতায়", "en": "Multai, Betul district, MP, at 752 m" } },
+            { "label": { "bn": "দৈর্ঘ্য", "en": "Length" }, "a": { "bn": "প্রায় ১,৩১২ কিমি", "en": "About 1,312 km" }, "b": { "bn": "৭২৪ কিমি", "en": "724 km" } },
+            { "label": { "bn": "মোহনা", "en": "Mouth" }, "a": { "bn": "ভারুচের দক্ষিণে আরব সাগরে, ২৭ কিমি লম্বা চওড়া খাঁড়ি (এস্টুয়ারি); খাম্বাত উপসাগর দিয়ে", "en": "Arabian Sea south of Bharuch in a broad 27 km estuary, through the Gulf of Khambhat" }, "b": { "bn": "সুরাট শহর পেরিয়ে খাম্বাত উপসাগরে আরব সাগরে মেশে", "en": "Joins the Arabian Sea in the Gulf of Cambay past Surat" } },
+            { "label": { "bn": "অববাহিকা", "en": "Basin" }, "a": { "bn": "প্রায় ৯৮,৭৯৬ বর্গ কিমি, দেশের প্রায় ৩%", "en": "About 98,796 sq km, nearly 3%" }, "b": { "bn": "৬৫,১৪৫ বর্গ কিমি", "en": "65,145 sq km" } }
+          ]
+        }
+      },
+
       "items": [
-        { "id": "exceptions", "level": 1,
-          "label": { "bn": "দুই বড় ব্যতিক্রম", "en": "Two large exceptions" },
-          "value": { "bn": "উপদ্বীপের বড় নদীগুলি পশ্চিমঘাটে উৎপন্ন হয়ে বঙ্গোপসাগরে পড়ে; নর্মদা ও তাপ্তী দুই বড় ব্যতিক্রম, এরা অনেক ছোট নদীর সঙ্গে আরব সাগরে পড়ে", "en": "Large Peninsular rivers rise in the Western Ghats and drain to the Bay of Bengal; the Narmada and Tapi are the two large exceptions, draining with many small rivers to the Arabian Sea" },
-          "claims": ["c01"] },
-        { "id": "arabian_share", "level": 2,
-          "label": { "bn": "আরব সাগরমুখী নিকাশি", "en": "Arabian Sea drainage" },
-          "value": { "bn": "নিকাশি এলাকার প্রায় ২৩% (সিন্ধু, নর্মদা, তাপ্তী, মাহী ও পেরিয়ার প্রণালী) আরব সাগরে জল দেয়; প্রায় ৭৭% বঙ্গোপসাগরমুখী", "en": "About 23% of the drainage area (Indus, Narmada, Tapi, Mahi, Periyar) drains to the Arabian Sea; about 77% faces the Bay of Bengal" },
-          "claims": ["c02"] },
-        { "id": "rift_exception", "level": 1,
-          "label": { "bn": "ফাটল উপত্যকার নদী", "en": "Rift-valley rivers" },
-          "value": { "bn": "উপদ্বীপের নদীর বৈশিষ্ট্য নির্দিষ্ট গতিপথ, সর্পিল বাঁকের অভাব ও অবারোমাসি প্রবাহ; ফাটল উপত্যকা দিয়ে বয়ে যাওয়া নর্মদা ও তাপ্তী এর ব্যতিক্রম", "en": "Peninsular rivers have fixed courses, no meanders and non-perennial flow; the Narmada and Tapi, flowing through rift valleys, are exceptions" },
-          "claims": ["c03"] },
-        { "id": "no_delta", "level": 1,
-          "label": { "bn": "বদ্বীপ নেই কেন", "en": "Why no delta" },
-          "value": { "bn": "নর্মদা ও তাপ্তী গ্রস্ত-চ্যুতিতে (ট্রাফ ফল্ট) বয়ে মূল ফাটলগুলি নিজেদের বয়ে আনা পদার্থে ভরায়; তাই এদের পলি ও বদ্বীপ সঞ্চয়ের অভাব", "en": "They flow in trough faults and fill the original cracks with their detritus, hence the lack of alluvial and deltaic deposits" },
-          "claims": ["c04"] },
-        { "id": "block_faulting", "level": 3,
-          "label": { "bn": "খণ্ড-চ্যুতির উদাহরণ", "en": "Examples of block faulting" },
-          "value": { "bn": "উপদ্বীপের খণ্ড-চ্যুতির উদাহরণ হিসেবে নর্মদা, তাপ্তী ও মহানদীর ফাটল উপত্যকা এবং সাতপুরা স্তূপ পর্বতের নাম আসে", "en": "The rift valleys of the Narmada, Tapi and Mahanadi and the Satpura block mountains are examples of block faulting" },
-          "claims": ["c05", "c06"] },
-        { "id": "monsoon_corridor", "level": 3,
-          "label": { "bn": "মৌসুমি বায়ুর পথ", "en": "A monsoon corridor" },
-          "value": { "bn": "আরব সাগর শাখার একটি অংশ মুম্বইয়ের উত্তরে উপকূলে আঘাত করে নর্মদা ও তাপ্তী উপত্যকা ধরে এগিয়ে মধ্য ভারতের বিস্তীর্ণ অঞ্চলে বৃষ্টি ঘটায়", "en": "An Arabian Sea branch striking north of Mumbai moves along the Narmada and Tapi valleys and brings rain to much of central India" },
-          "claims": ["c07"] }
+        {
+          "id": "exceptions",
+          "level": 1,
+          "label": {
+            "bn": "দুই বড় ব্যতিক্রম",
+            "en": "Two large exceptions"
+          },
+          "value": {
+            "bn": "উপদ্বীপের বড় নদীগুলি পশ্চিমঘাটে উৎপন্ন হয়ে বঙ্গোপসাগরে পড়ে; নর্মদা ও তাপ্তী দুই বড় ব্যতিক্রম, এরা অনেক ছোট নদীর সঙ্গে আরব সাগরে পড়ে",
+            "en": "Large Peninsular rivers rise in the Western Ghats and drain to the Bay of Bengal; the Narmada and Tapi are the two large exceptions, draining with many small rivers to the Arabian Sea"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "arabian_share",
+          "level": 2,
+          "label": {
+            "bn": "আরব সাগরমুখী নিকাশি",
+            "en": "Arabian Sea drainage"
+          },
+          "value": {
+            "bn": "নিকাশি এলাকার প্রায় ২৩% (সিন্ধু, নর্মদা, তাপ্তী, মাহী ও পেরিয়ার প্রণালী) আরব সাগরে জল দেয়; প্রায় ৭৭% বঙ্গোপসাগরমুখী",
+            "en": "About 23% of the drainage area (Indus, Narmada, Tapi, Mahi, Periyar) drains to the Arabian Sea; about 77% faces the Bay of Bengal"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "rift_exception",
+          "level": 1,
+          "label": {
+            "bn": "ফাটল উপত্যকার নদী",
+            "en": "Rift-valley rivers"
+          },
+          "value": {
+            "bn": "উপদ্বীপের নদীর বৈশিষ্ট্য নির্দিষ্ট গতিপথ, সর্পিল বাঁকের অভাব ও অবারোমাসি প্রবাহ; ফাটল উপত্যকা দিয়ে বয়ে যাওয়া নর্মদা ও তাপ্তী এর ব্যতিক্রম",
+            "en": "Peninsular rivers have fixed courses, no meanders and non-perennial flow; the Narmada and Tapi, flowing through rift valleys, are exceptions"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "no_delta",
+          "level": 1,
+          "label": {
+            "bn": "বদ্বীপ নেই কেন",
+            "en": "Why no delta"
+          },
+          "value": {
+            "bn": "নর্মদা ও তাপ্তী গ্রস্ত-চ্যুতিতে (ট্রাফ ফল্ট) বয়ে মূল ফাটলগুলি নিজেদের বয়ে আনা পদার্থে ভরায়; তাই এদের পলি ও বদ্বীপ সঞ্চয়ের অভাব",
+            "en": "They flow in trough faults and fill the original cracks with their detritus, hence the lack of alluvial and deltaic deposits"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "block_faulting",
+          "level": 3,
+          "label": {
+            "bn": "খণ্ড-চ্যুতির উদাহরণ",
+            "en": "Examples of block faulting"
+          },
+          "value": {
+            "bn": "উপদ্বীপের খণ্ড-চ্যুতির উদাহরণ হিসেবে নর্মদা, তাপ্তী ও মহানদীর ফাটল উপত্যকা এবং সাতপুরা স্তূপ পর্বতের নাম আসে",
+            "en": "The rift valleys of the Narmada, Tapi and Mahanadi and the Satpura block mountains are examples of block faulting"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "monsoon_corridor",
+          "level": 3,
+          "label": {
+            "bn": "মৌসুমি বায়ুর পথ",
+            "en": "A monsoon corridor"
+          },
+          "value": {
+            "bn": "আরব সাগর শাখার একটি অংশ মুম্বইয়ের উত্তরে উপকূলে আঘাত করে নর্মদা ও তাপ্তী উপত্যকা ধরে এগিয়ে মধ্য ভারতের বিস্তীর্ণ অঞ্চলে বৃষ্টি ঘটায়",
+            "en": "An Arabian Sea branch striking north of Mumbai moves along the Narmada and Tapi valleys and brings rain to much of central India"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
       ]
     },
     {
       "id": "narmada",
-      "title": { "bn": "নর্মদা", "en": "The Narmada" },
+      "title": {
+        "bn": "নর্মদা",
+        "en": "The Narmada"
+      },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — নর্মদা বয়ে যায় বা সীমানা গড়ে: মধ্যপ্রদেশ, মহারাষ্ট্র, গুজরাত; অববাহিকার অন্য অংশ: ছত্তিশগড়।", "en": "Picture: map of India with states coloured — The Narmada flows through or along: Madhya Pradesh, Maharashtra, Gujarat; Rest of the basin: Chhattisgarh." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c09", "c08"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — নর্মদা বয়ে যায় বা সীমানা গড়ে: মধ্যপ্রদেশ, মহারাষ্ট্র, গুজরাত; অববাহিকার অন্য অংশ: ছত্তিশগড়।",
+          "en": "Picture: map of India with states coloured — The Narmada flows through or along: Madhya Pradesh, Maharashtra, Gujarat; Rest of the basin: Chhattisgarh."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c09",
+          "c08"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "নর্মদা বয়ে যায় বা সীমানা গড়ে", "en": "The Narmada flows through or along"}, "states": ["madhya_pradesh", "maharashtra", "gujarat"], "tone": "sky" },
-            { "label": {"bn": "অববাহিকার অন্য অংশ", "en": "Rest of the basin"}, "states": ["chhattisgarh"], "tone": "amber" }
+            {
+              "label": {
+                "bn": "নর্মদা বয়ে যায় বা সীমানা গড়ে",
+                "en": "The Narmada flows through or along"
+              },
+              "states": [
+                "madhya_pradesh",
+                "maharashtra",
+                "gujarat"
+              ],
+              "tone": "sky"
+            },
+            {
+              "label": {
+                "bn": "অববাহিকার অন্য অংশ",
+                "en": "Rest of the basin"
+              },
+              "states": [
+                "chhattisgarh"
+              ],
+              "tone": "amber"
+            }
           ]
         }
       },
       "items": [
-        { "id": "n_source", "level": 1,
-          "label": { "bn": "উৎস", "en": "Source" },
-          "value": { "bn": "অমরকণ্টক মালভূমির পশ্চিম ঢালে, প্রায় ১,০৫৭ মি উচ্চতায়; মধ্যপ্রদেশের অনুপপুর জেলায় অমরকণ্টকের কাছে মাইকাল পর্বতশ্রেণি থেকে", "en": "The western flank of the Amarkantak plateau at about 1,057 m; the Maikala range near Amarkantak, Anuppur district, MP" },
-          "claims": ["c08", "c09"] },
-        { "id": "n_largest", "level": 1,
-          "label": { "bn": "বৃহত্তম পশ্চিমবাহী নদী", "en": "Largest west-flowing river" },
-          "value": { "bn": "উপদ্বীপের বৃহত্তম পশ্চিমবাহী নদী", "en": "The largest west-flowing river of Peninsular India" },
-          "claims": ["c09"] },
-        { "id": "n_rift", "level": 1,
-          "label": { "bn": "ফাটল উপত্যকা, মার্বেল পাহাড়, ধুঁয়াধার", "en": "Rift valley, Marble Rocks, Dhuandhar" },
-          "value": { "bn": "দক্ষিণে সাতপুরা ও উত্তরে বিন্ধ্যের মাঝের ফাটল উপত্যকা দিয়ে বয়; জব্বলপুরের কাছে মার্বেল পাথরের মনোরম গিরিখাত ও ধুঁয়াধার জলপ্রপাত", "en": "Flows in a rift valley between the Satpura (south) and Vindhyas (north); forms a gorge in marble rocks and the Dhuandhar falls near Jabalpur" },
-          "claims": ["c08"] },
-        { "id": "n_mouth", "level": 1,
-          "label": { "bn": "দৈর্ঘ্য ও মোহনা", "en": "Length and mouth" },
-          "value": { "bn": "প্রায় ১,৩১২ কিমি বয়ে ভারুচের দক্ষিণে আরব সাগরে মেশে, ২৭ কিমি লম্বা চওড়া খাঁড়ি (এস্টুয়ারি) গড়ে; খাম্বাত উপসাগর দিয়ে সমুদ্রে পড়ে", "en": "After about 1,312 km it meets the Arabian Sea south of Bharuch in a broad 27 km estuary, through the Gulf of Khambhat" },
-          "claims": ["c08", "c09"] },
-        { "id": "n_states", "level": 2,
-          "label": { "bn": "কোন রাজ্যে কতটা", "en": "Length by state" },
-          "value": { "bn": "প্রথম ১,০৭৯ কিমি মধ্যপ্রদেশে; তারপর ৩৫ কিমি মধ্যপ্রদেশ-মহারাষ্ট্র সীমানা, ৩৯ কিমি মহারাষ্ট্র-গুজরাট সীমানা; গুজরাটে ১৫৯ কিমি", "en": "First 1,079 km in MP; 35 km on the MP-Maharashtra border, 39 km on the Maharashtra-Gujarat border; 159 km in Gujarat" },
-          "claims": ["c09"] },
-        { "id": "n_basin", "level": 2,
-          "label": { "bn": "অববাহিকা", "en": "Basin" },
-          "value": { "bn": "প্রায় ৯৮,৭৯৬ বর্গ কিমি, দেশের প্রায় ৩%; মধ্যপ্রদেশ, গুজরাট, মহারাষ্ট্র ও ছত্তিশগড়ে; উত্তরে বিন্ধ্য, পূর্বে মাইকাল, দক্ষিণে সাতপুরা, পশ্চিমে আরব সাগর", "en": "About 98,796 sq km, nearly 3%; in MP, Gujarat, Maharashtra and Chhattisgarh; Vindhyas (N), Maikala (E), Satpuras (S), Arabian Sea (W)" },
-          "claims": ["c08", "c09"] },
-        { "id": "n_tribs", "level": 2,
-          "label": { "bn": "উপনদী", "en": "Tributaries" },
-          "value": { "bn": "বাঁ তীরে বুড়হনার, বানজার, শের, শক্কর, দুধি, তাওয়া, গঞ্জাল, কুন্ডি, গোই ও কারজান; ডান তীরে হিরন, তেন্দোনি, বরনা, কোলার, মান, উরি, হাতনি ও ওরসাং", "en": "Left: Burhner, Banjar, Sher, Shakkar, Dudhi, Tawa, Ganjal, Kundi, Goi, Karjan; right: Hiran, Tendoni, Barna, Kolar, Man, Uri, Hatni, Orsang" },
-          "claims": ["c09"] },
-        { "id": "n_towns", "level": 3,
-          "label": { "bn": "শহর ও শিল্প", "en": "Towns and industry" },
-          "value": { "bn": "অববাহিকার একমাত্র গুরুত্বপূর্ণ শহর জব্বলপুর; অন্য শহর খান্ডোয়া ও ভারুচ", "en": "Jabalpur is the only important urban centre; other towns are Khandwa and Bharuch" },
-          "claims": ["c10"] },
-        { "id": "namami_devi", "level": 3,
-          "label": { "bn": "নমামি দেবী নর্মদে", "en": "Namami Devi Narmade" },
-          "value": { "bn": "নর্মদা নদী সংরক্ষণ মিশনের নাম 'নমামি দেবী নর্মদে'", "en": "The Narmada conservation mission is named 'Namami Devi Narmade'" },
-          "claims": ["c11"] }
+        {
+          "id": "n_source",
+          "level": 2,
+          "label": {
+            "bn": "উৎস",
+            "en": "Source"
+          },
+          "value": {
+            "bn": "অমরকণ্টক মালভূমির পশ্চিম ঢালে, প্রায় ১,০৫৭ মি উচ্চতায়; মধ্যপ্রদেশের অনুপপুর জেলায় অমরকণ্টকের কাছে মাইকাল পর্বতশ্রেণি থেকে",
+            "en": "The western flank of the Amarkantak plateau at about 1,057 m; the Maikala range near Amarkantak, Anuppur district, MP"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "n_largest",
+          "level": 2,
+          "label": {
+            "bn": "বৃহত্তম পশ্চিমবাহী নদী",
+            "en": "Largest west-flowing river"
+          },
+          "value": {
+            "bn": "উপদ্বীপের বৃহত্তম পশ্চিমবাহী নদী",
+            "en": "The largest west-flowing river of Peninsular India"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "n_rift",
+          "level": 2,
+          "label": {
+            "bn": "ফাটল উপত্যকা, মার্বেল পাহাড়, ধুঁয়াধার",
+            "en": "Rift valley, Marble Rocks, Dhuandhar"
+          },
+          "value": {
+            "bn": "দক্ষিণে সাতপুরা ও উত্তরে বিন্ধ্যের মাঝের ফাটল উপত্যকা দিয়ে বয়; জব্বলপুরের কাছে মার্বেল পাথরের মনোরম গিরিখাত ও ধুঁয়াধার জলপ্রপাত",
+            "en": "Flows in a rift valley between the Satpura (south) and Vindhyas (north); forms a gorge in marble rocks and the Dhuandhar falls near Jabalpur"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "n_mouth",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য ও মোহনা",
+            "en": "Length and mouth"
+          },
+          "value": {
+            "bn": "প্রায় ১,৩১২ কিমি বয়ে ভারুচের দক্ষিণে আরব সাগরে মেশে, ২৭ কিমি লম্বা চওড়া খাঁড়ি (এস্টুয়ারি) গড়ে; খাম্বাত উপসাগর দিয়ে সমুদ্রে পড়ে",
+            "en": "After about 1,312 km it meets the Arabian Sea south of Bharuch in a broad 27 km estuary, through the Gulf of Khambhat"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "n_states",
+          "level": 3,
+          "label": {
+            "bn": "কোন রাজ্যে কতটা",
+            "en": "Length by state"
+          },
+          "value": {
+            "bn": "প্রথম ১,০৭৯ কিমি মধ্যপ্রদেশে; তারপর ৩৫ কিমি মধ্যপ্রদেশ-মহারাষ্ট্র সীমানা, ৩৯ কিমি মহারাষ্ট্র-গুজরাট সীমানা; গুজরাটে ১৫৯ কিমি",
+            "en": "First 1,079 km in MP; 35 km on the MP-Maharashtra border, 39 km on the Maharashtra-Gujarat border; 159 km in Gujarat"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "n_basin",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকা",
+            "en": "Basin"
+          },
+          "value": {
+            "bn": "প্রায় ৯৮,৭৯৬ বর্গ কিমি, দেশের প্রায় ৩%; মধ্যপ্রদেশ, গুজরাট, মহারাষ্ট্র ও ছত্তিশগড়ে; উত্তরে বিন্ধ্য, পূর্বে মাইকাল, দক্ষিণে সাতপুরা, পশ্চিমে আরব সাগর",
+            "en": "About 98,796 sq km, nearly 3%; in MP, Gujarat, Maharashtra and Chhattisgarh; Vindhyas (N), Maikala (E), Satpuras (S), Arabian Sea (W)"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "n_tribs",
+          "level": 3,
+          "label": {
+            "bn": "উপনদী",
+            "en": "Tributaries"
+          },
+          "value": {
+            "bn": "বাঁ তীরে বুড়হনার, বানজার, শের, শক্কর, দুধি, তাওয়া, গঞ্জাল, কুন্ডি, গোই ও কারজান; ডান তীরে হিরন, তেন্দোনি, বরনা, কোলার, মান, উরি, হাতনি ও ওরসাং",
+            "en": "Left: Burhner, Banjar, Sher, Shakkar, Dudhi, Tawa, Ganjal, Kundi, Goi, Karjan; right: Hiran, Tendoni, Barna, Kolar, Man, Uri, Hatni, Orsang"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "n_towns",
+          "level": 3,
+          "label": {
+            "bn": "শহর ও শিল্প",
+            "en": "Towns and industry"
+          },
+          "value": {
+            "bn": "অববাহিকার একমাত্র গুরুত্বপূর্ণ শহর জব্বলপুর; অন্য শহর খান্ডোয়া ও ভারুচ",
+            "en": "Jabalpur is the only important urban centre; other towns are Khandwa and Bharuch"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "namami_devi",
+          "level": 3,
+          "label": {
+            "bn": "নমামি দেবী নর্মদে",
+            "en": "Namami Devi Narmade"
+          },
+          "value": {
+            "bn": "নর্মদা নদী সংরক্ষণ মিশনের নাম 'নমামি দেবী নর্মদে'",
+            "en": "The Narmada conservation mission is named 'Namami Devi Narmade'"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
       ]
     },
     {
       "id": "narmada_projects",
-      "title": { "bn": "সর্দার সরোবর ও নর্মদার প্রকল্প", "en": "Sardar Sarovar and Narmada projects" },
+      "title": {
+        "bn": "সর্দার সরোবর ও নর্মদার প্রকল্প",
+        "en": "Sardar Sarovar and Narmada projects"
+      },
       "items": [
-        { "id": "sardar_sarovar", "level": 1,
-          "label": { "bn": "সর্দার সরোবর", "en": "Sardar Sarovar" },
-          "value": { "bn": "গুজরাটে নর্মদার ওপর বাঁধ; দেশের বৃহত্তম জলসম্পদ প্রকল্পগুলির একটি, চার রাজ্য জুড়ে: মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট ও রাজস্থান; খরাপ্রবণ ও মরু অঞ্চলের জলের চাহিদা মেটাবে", "en": "A dam on the Narmada in Gujarat; one of India's largest water projects, covering Maharashtra, MP, Gujarat and Rajasthan; meant for drought-prone and desert areas" },
-          "claims": ["c12", "c08"] },
-        { "id": "ss_dam", "level": 2,
-          "label": { "bn": "সর্দার সরোবর বাঁধ", "en": "Sardar Sarovar dam" },
-          "value": { "bn": "গুজরাটের নর্মদা জেলায় রাজপিপলার কাছে; জলবিদ্যুৎ ও সেচ; ভিত থেকে সর্বোচ্চ উচ্চতা ১৬৩ মি", "en": "Near Rajpipla, Narmada district, Gujarat; hydro power and irrigation; 163 m above foundation" },
-          "claims": ["c13"] },
-        { "id": "n_projects", "level": 2,
-          "label": { "bn": "অন্যান্য প্রকল্প", "en": "Other projects" },
-          "value": { "bn": "পরিকল্পনা যুগে সম্পূর্ণ তাওয়া, বরনা ও সুখা; বড় প্রকল্প সর্দার সরোবর, ইন্দিরা সাগর, বর্গি ও ওঙ্কারেশ্বর; প্রধান জলবিদ্যুৎ প্রকল্প ইন্দিরা সাগর, সর্দার সরোবর, ওঙ্কারেশ্বর, বর্গি ও মহেশ্বর", "en": "Completed: Tawa, Barna, Sukha; major: Sardar Sarovar, Indira Sagar, Bargi, Omkareshwar; hydro: Indira Sagar, Sardar Sarovar, Omkareshwar, Bargi, Maheshwar" },
-          "claims": ["c14", "c15"] },
-        { "id": "nca", "level": 2,
-          "label": { "bn": "নর্মদা কন্ট্রোল অথরিটি", "en": "Narmada Control Authority" },
-          "value": { "bn": "১৯৮০ সালে কেন্দ্র গঠন করে, নর্মদা জলবিরোধ ট্রাইব্যুনালের সিদ্ধান্ত চার রাজ্য (গুজরাট, মহারাষ্ট্র, মধ্যপ্রদেশ, রাজস্থান) মানছে কি না দেখতে; একই বছর সর্দার সরোবর কনস্ট্রাকশন অ্যাডভাইজরি কমিটি; মধ্যপ্রদেশের নিজস্ব নর্মদা ভ্যালি ডেভেলপমেন্ট অথরিটি", "en": "Set up in 1980 to secure compliance with the Narmada Water Disputes Tribunal by Gujarat, Maharashtra, MP and Rajasthan; the Sardar Sarovar Construction Advisory Committee also in 1980; MP has a Narmada Valley Development Authority" },
-          "claims": ["c16", "c17"] }
+        {
+          "id": "sardar_sarovar",
+          "level": 2,
+          "label": {
+            "bn": "সর্দার সরোবর",
+            "en": "Sardar Sarovar"
+          },
+          "value": {
+            "bn": "গুজরাটে নর্মদার ওপর বাঁধ; দেশের বৃহত্তম জলসম্পদ প্রকল্পগুলির একটি, চার রাজ্য জুড়ে: মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট ও রাজস্থান; খরাপ্রবণ ও মরু অঞ্চলের জলের চাহিদা মেটাবে",
+            "en": "A dam on the Narmada in Gujarat; one of India's largest water projects, covering Maharashtra, MP, Gujarat and Rajasthan; meant for drought-prone and desert areas"
+          },
+          "claims": [
+            "c12",
+            "c08"
+          ]
+        },
+        {
+          "id": "ss_dam",
+          "level": 3,
+          "label": {
+            "bn": "সর্দার সরোবর বাঁধ",
+            "en": "Sardar Sarovar dam"
+          },
+          "value": {
+            "bn": "গুজরাটের নর্মদা জেলায় রাজপিপলার কাছে; জলবিদ্যুৎ ও সেচ; ভিত থেকে সর্বোচ্চ উচ্চতা ১৬৩ মি",
+            "en": "Near Rajpipla, Narmada district, Gujarat; hydro power and irrigation; 163 m above foundation"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "n_projects",
+          "level": 3,
+          "label": {
+            "bn": "অন্যান্য প্রকল্প",
+            "en": "Other projects"
+          },
+          "value": {
+            "bn": "পরিকল্পনা যুগে সম্পূর্ণ তাওয়া, বরনা ও সুখা; বড় প্রকল্প সর্দার সরোবর, ইন্দিরা সাগর, বর্গি ও ওঙ্কারেশ্বর; প্রধান জলবিদ্যুৎ প্রকল্প ইন্দিরা সাগর, সর্দার সরোবর, ওঙ্কারেশ্বর, বর্গি ও মহেশ্বর",
+            "en": "Completed: Tawa, Barna, Sukha; major: Sardar Sarovar, Indira Sagar, Bargi, Omkareshwar; hydro: Indira Sagar, Sardar Sarovar, Omkareshwar, Bargi, Maheshwar"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "nca",
+          "level": 3,
+          "label": {
+            "bn": "নর্মদা কন্ট্রোল অথরিটি",
+            "en": "Narmada Control Authority"
+          },
+          "value": {
+            "bn": "১৯৮০ সালে কেন্দ্র গঠন করে, নর্মদা জলবিরোধ ট্রাইব্যুনালের সিদ্ধান্ত চার রাজ্য (গুজরাট, মহারাষ্ট্র, মধ্যপ্রদেশ, রাজস্থান) মানছে কি না দেখতে; একই বছর সর্দার সরোবর কনস্ট্রাকশন অ্যাডভাইজরি কমিটি; মধ্যপ্রদেশের নিজস্ব নর্মদা ভ্যালি ডেভেলপমেন্ট অথরিটি",
+            "en": "Set up in 1980 to secure compliance with the Narmada Water Disputes Tribunal by Gujarat, Maharashtra, MP and Rajasthan; the Sardar Sarovar Construction Advisory Committee also in 1980; MP has a Narmada Valley Development Authority"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        }
       ]
     },
     {
       "id": "tapi",
-      "title": { "bn": "তাপ্তী", "en": "The Tapi" },
+      "title": {
+        "bn": "তাপ্তী",
+        "en": "The Tapi"
+      },
       "visual": {
         "type": "bars",
-        "alt": { "bn": "ছবি: তাপী অববাহিকার ভাগ: মহারাষ্ট্র ৭৯%, মধ্যপ্রদেশ ১৫%, গুজরাত ৬%।", "en": "Picture: Share of the Tapi basin: Maharashtra 79%, Madhya Pradesh 15%, Gujarat 6%." },
-        "caption": { "bn": "তাপী অববাহিকার ভাগ; দণ্ডের মাপ অনুপাতে।", "en": "Share of the Tapi basin; bars in proportion." },
-        "claims": ["c18"],
+        "alt": {
+          "bn": "ছবি: তাপী অববাহিকার ভাগ: মহারাষ্ট্র ৭৯%, মধ্যপ্রদেশ ১৫%, গুজরাত ৬%।",
+          "en": "Picture: Share of the Tapi basin: Maharashtra 79%, Madhya Pradesh 15%, Gujarat 6%."
+        },
+        "caption": {
+          "bn": "তাপী অববাহিকার ভাগ; দণ্ডের মাপ অনুপাতে।",
+          "en": "Share of the Tapi basin; bars in proportion."
+        },
+        "claims": [
+          "c18"
+        ],
         "data": {
-          "unit": { "bn": "শতাংশ", "en": "per cent" },
+          "unit": {
+            "bn": "শতাংশ",
+            "en": "per cent"
+          },
           "rows": [
-            { "label": {"bn": "মহারাষ্ট্র", "en": "Maharashtra"}, "value": 79, "value_text": {"bn": "৭৯%", "en": "79%"}, "mark": true },
-            { "label": {"bn": "মধ্যপ্রদেশ", "en": "Madhya Pradesh"}, "value": 15, "value_text": {"bn": "১৫%", "en": "15%"} },
-            { "label": {"bn": "গুজরাত", "en": "Gujarat"}, "value": 6, "value_text": {"bn": "৬%", "en": "6%"} }
+            {
+              "label": {
+                "bn": "মহারাষ্ট্র",
+                "en": "Maharashtra"
+              },
+              "value": 79,
+              "value_text": {
+                "bn": "৭৯%",
+                "en": "79%"
+              },
+              "mark": true
+            },
+            {
+              "label": {
+                "bn": "মধ্যপ্রদেশ",
+                "en": "Madhya Pradesh"
+              },
+              "value": 15,
+              "value_text": {
+                "bn": "১৫%",
+                "en": "15%"
+              }
+            },
+            {
+              "label": {
+                "bn": "গুজরাত",
+                "en": "Gujarat"
+              },
+              "value": 6,
+              "value_text": {
+                "bn": "৬%",
+                "en": "6%"
+              }
+            }
           ]
         }
       },
       "items": [
-        { "id": "t_source", "level": 1,
-          "label": { "bn": "উৎস", "en": "Source" },
-          "value": { "bn": "মধ্যপ্রদেশের বেতুল জেলার মুলতাই (মুলতাই সংরক্ষিত অরণ্যের কাছে), ৭৫২ মি উচ্চতায়", "en": "Multai, Betul district, MP (near the Multai reserve forest), at 752 m" },
-          "claims": ["c18", "c19"] },
-        { "id": "t_second", "level": 1,
-          "label": { "bn": "দ্বিতীয় বৃহত্তম পশ্চিমবাহী", "en": "Second largest west-flowing" },
-          "value": { "bn": "উপদ্বীপের দ্বিতীয় বৃহত্তম পশ্চিমবাহী নদী", "en": "The second largest westward-draining river of the Peninsula" },
-          "claims": ["c19"] },
-        { "id": "t_length", "level": 1,
-          "label": { "bn": "দৈর্ঘ্য ও অববাহিকা", "en": "Length and basin" },
-          "value": { "bn": "৭২৪ কিমি; অববাহিকা ৬৫,১৪৫ বর্গ কিমি: প্রায় ৭৯% মহারাষ্ট্রে, ১৫% মধ্যপ্রদেশে, ৬% গুজরাটে", "en": "724 km; basin 65,145 sq km: about 79% Maharashtra, 15% MP, 6% Gujarat" },
-          "claims": ["c18"] },
-        { "id": "t_course", "level": 2,
-          "label": { "bn": "পথ ও মোহনা", "en": "Course and mouth" },
-          "value": { "bn": "প্রথম ২৮২ কিমি মধ্যপ্রদেশে (৫৪ কিমি মহারাষ্ট্র সীমানায়), মহারাষ্ট্রে ২২৮ কিমি (খান্দেশ ও পূর্ব বিদর্ভ), গুজরাটে ২১৪ কিমি; সুরাট শহর পেরিয়ে খাম্বাত উপসাগরে আরব সাগরে মেশে", "en": "282 km in MP (54 km on the Maharashtra border), 228 km in Maharashtra (Khandesh, east Vidarbha), 214 km in Gujarat; joins the Arabian Sea in the Gulf of Cambay past Surat" },
-          "claims": ["c20"] },
-        { "id": "t_bounds", "level": 3,
-          "label": { "bn": "অববাহিকার সীমা", "en": "Bounds of the basin" },
-          "value": { "bn": "উত্তরে সাতপুরা, পূর্বে মহাদেব পাহাড়, দক্ষিণে অজন্তা পর্বতশ্রেণি ও সাতমালা পাহাড়, পশ্চিমে আরব সাগর", "en": "Satpura (N), Mahadev hills (E), Ajanta range and Satmala hills (S), Arabian Sea (W)" },
-          "claims": ["c19"] },
-        { "id": "t_tribs", "level": 2,
-          "label": { "bn": "উপনদী", "en": "Tributaries" },
-          "value": { "bn": "ডান তীরে সুকি, গোমাই, অরুণাবতী ও অনের; বাঁ তীরে বাঘুর, অমরাবতী, বুরাই, পাঞ্জরা, বোরি, গিরনা, পূর্ণা, মোনা ও সিপনা; বাঁ তীরের পূর্ণা ও গিরনা মিলে অববাহিকার প্রায় ৪৫%", "en": "Right: Suki, Gomai, Arunavati, Aner; left: Vaghur, Amravati, Buray, Panjhra, Bori, Girna, Purna, Mona, Sipna; the Purna and Girna cover about 45% of the basin" },
-          "claims": ["c19", "c21"] },
-        { "id": "purna", "level": 3,
-          "label": { "bn": "পূর্ণা", "en": "The Purna" },
-          "value": { "bn": "তাপ্তীর প্রধান উপনদী; ঊর্ধ্ব তাপ্তী অববাহিকায় একমাত্র বারোমাসি নদী; গাওয়িলগড় পাহাড়ে উৎপত্তি", "en": "The principal affluent; the only perennial river in the upper Tapi basin; rises in the Gawilgarh hills" },
-          "claims": ["c22"] },
-        { "id": "ukai_kakrapar", "level": 2,
-          "label": { "bn": "কাকরাপার ও উকাই", "en": "Kakrapar and Ukai" },
-          "value": { "bn": "গুজরাটের সুরাট জেলায় কাকরাপার ওয়েয়ার, ১৯৫৪-তে উকাই প্রকল্পের প্রথম পর্যায় হিসেবে চালু; দ্বিতীয় পর্যায় উকাই গ্রামের কাছে বহুমুখী উকাই বাঁধ; অববাহিকার জলবিদ্যুৎ কেন্দ্র উকাইতে", "en": "Kakrapar weir (Surat district) commissioned in 1954 as stage I of the Ukai project; stage II is the multipurpose Ukai dam; the basin's hydro station is at Ukai" },
-          "claims": ["c23", "c24", "c30", "c31"] },
-        { "id": "t_industry", "level": 3,
-          "label": { "bn": "শিল্প", "en": "Industry" },
-          "value": { "bn": "সুরাটে বস্ত্রশিল্প, নেপানগরে কাগজ ও নিউজপ্রিন্ট কারখানা", "en": "Textiles at Surat; paper and newsprint at Nepanagar" },
-          "claims": ["c25"] }
+        {
+          "id": "t_source",
+          "level": 2,
+          "label": {
+            "bn": "উৎস",
+            "en": "Source"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশের বেতুল জেলার মুলতাই (মুলতাই সংরক্ষিত অরণ্যের কাছে), ৭৫২ মি উচ্চতায়",
+            "en": "Multai, Betul district, MP (near the Multai reserve forest), at 752 m"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ]
+        },
+        {
+          "id": "t_second",
+          "level": 2,
+          "label": {
+            "bn": "দ্বিতীয় বৃহত্তম পশ্চিমবাহী",
+            "en": "Second largest west-flowing"
+          },
+          "value": {
+            "bn": "উপদ্বীপের দ্বিতীয় বৃহত্তম পশ্চিমবাহী নদী",
+            "en": "The second largest westward-draining river of the Peninsula"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "t_length",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য ও অববাহিকা",
+            "en": "Length and basin"
+          },
+          "value": {
+            "bn": "৭২৪ কিমি; অববাহিকা ৬৫,১৪৫ বর্গ কিমি: প্রায় ৭৯% মহারাষ্ট্রে, ১৫% মধ্যপ্রদেশে, ৬% গুজরাটে",
+            "en": "724 km; basin 65,145 sq km: about 79% Maharashtra, 15% MP, 6% Gujarat"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "t_course",
+          "level": 3,
+          "label": {
+            "bn": "পথ ও মোহনা",
+            "en": "Course and mouth"
+          },
+          "value": {
+            "bn": "প্রথম ২৮২ কিমি মধ্যপ্রদেশে (৫৪ কিমি মহারাষ্ট্র সীমানায়), মহারাষ্ট্রে ২২৮ কিমি (খান্দেশ ও পূর্ব বিদর্ভ), গুজরাটে ২১৪ কিমি; সুরাট শহর পেরিয়ে খাম্বাত উপসাগরে আরব সাগরে মেশে",
+            "en": "282 km in MP (54 km on the Maharashtra border), 228 km in Maharashtra (Khandesh, east Vidarbha), 214 km in Gujarat; joins the Arabian Sea in the Gulf of Cambay past Surat"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "t_bounds",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার সীমা",
+            "en": "Bounds of the basin"
+          },
+          "value": {
+            "bn": "উত্তরে সাতপুরা, পূর্বে মহাদেব পাহাড়, দক্ষিণে অজন্তা পর্বতশ্রেণি ও সাতমালা পাহাড়, পশ্চিমে আরব সাগর",
+            "en": "Satpura (N), Mahadev hills (E), Ajanta range and Satmala hills (S), Arabian Sea (W)"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "t_tribs",
+          "level": 3,
+          "label": {
+            "bn": "উপনদী",
+            "en": "Tributaries"
+          },
+          "value": {
+            "bn": "ডান তীরে সুকি, গোমাই, অরুণাবতী ও অনের; বাঁ তীরে বাঘুর, অমরাবতী, বুরাই, পাঞ্জরা, বোরি, গিরনা, পূর্ণা, মোনা ও সিপনা; বাঁ তীরের পূর্ণা ও গিরনা মিলে অববাহিকার প্রায় ৪৫%",
+            "en": "Right: Suki, Gomai, Arunavati, Aner; left: Vaghur, Amravati, Buray, Panjhra, Bori, Girna, Purna, Mona, Sipna; the Purna and Girna cover about 45% of the basin"
+          },
+          "claims": [
+            "c19",
+            "c21"
+          ]
+        },
+        {
+          "id": "purna",
+          "level": 3,
+          "label": {
+            "bn": "পূর্ণা",
+            "en": "The Purna"
+          },
+          "value": {
+            "bn": "তাপ্তীর প্রধান উপনদী; ঊর্ধ্ব তাপ্তী অববাহিকায় একমাত্র বারোমাসি নদী; গাওয়িলগড় পাহাড়ে উৎপত্তি",
+            "en": "The principal affluent; the only perennial river in the upper Tapi basin; rises in the Gawilgarh hills"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "ukai_kakrapar",
+          "level": 3,
+          "label": {
+            "bn": "কাকরাপার ও উকাই",
+            "en": "Kakrapar and Ukai"
+          },
+          "value": {
+            "bn": "গুজরাটের সুরাট জেলায় কাকরাপার ওয়েয়ার, ১৯৫৪-তে উকাই প্রকল্পের প্রথম পর্যায় হিসেবে চালু; দ্বিতীয় পর্যায় উকাই গ্রামের কাছে বহুমুখী উকাই বাঁধ; অববাহিকার জলবিদ্যুৎ কেন্দ্র উকাইতে",
+            "en": "Kakrapar weir (Surat district) commissioned in 1954 as stage I of the Ukai project; stage II is the multipurpose Ukai dam; the basin's hydro station is at Ukai"
+          },
+          "claims": [
+            "c23",
+            "c24",
+            "c30",
+            "c31"
+          ]
+        },
+        {
+          "id": "t_industry",
+          "level": 3,
+          "label": {
+            "bn": "শিল্প",
+            "en": "Industry"
+          },
+          "value": {
+            "bn": "সুরাটে বস্ত্রশিল্প, নেপানগরে কাগজ ও নিউজপ্রিন্ট কারখানা",
+            "en": "Textiles at Surat; paper and newsprint at Nepanagar"
+          },
+          "claims": [
+            "c25"
+          ]
+        }
       ]
     },
     {
       "id": "luni_others",
-      "title": { "bn": "লুনি ও অন্যান্য", "en": "The Luni and others" },
+      "title": {
+        "bn": "লুনি ও অন্যান্য",
+        "en": "The Luni and others"
+      },
       "items": [
-        { "id": "luni", "level": 1,
-          "label": { "bn": "লুনি", "en": "The Luni" },
-          "value": { "bn": "আরাবল্লির পশ্চিমে রাজস্থানের বৃহত্তম নদীপ্রণালী; পুষ্করের কাছে সরস্বতী ও সবরমতী দুই শাখায় উৎপত্তি, গোবিন্দগড়ে মিলে আরাবল্লি থেকে বেরিয়ে নাম লুনি; তেলওয়ারা পর্যন্ত পশ্চিমে, তারপর দক্ষিণ-পশ্চিমে কচ্ছের রণে মেশে; পুরো প্রণালী ক্ষণস্থায়ী", "en": "The largest river system of Rajasthan west of the Aravali; rises near Pushkar as the Saraswati and Sabarmati, which join at Govindgarh; west to Telwara, then south-west to the Rann of Kachchh; wholly ephemeral" },
-          "claims": ["c26"] },
-        { "id": "luni_desert", "level": 2,
-          "label": { "bn": "মরু অঞ্চলের নদী", "en": "Rivers of the desert" },
-          "value": { "bn": "মরু অঞ্চলের বেশিরভাগ নদী ক্ষণস্থায়ী; দক্ষিণ অংশে বয়ে যাওয়া লুনি কিছুটা গুরুত্বপূর্ণ; কিছু স্রোত কিছুদূর বয়ে হ্রদে মিশে অন্তর্বাহী নিকাশির উদাহরণ", "en": "Most desert rivers are ephemeral; the Luni in the southern part has some significance; some streams end in lakes, a case of inland drainage" },
-          "claims": ["c27"] },
-        { "id": "major_basins", "level": 2,
-          "label": { "bn": "প্রধান অববাহিকার তালিকায়", "en": "Among the major basins" },
-          "value": { "bn": "২০,০০০ বর্গ কিমির বেশি অববাহিকার ১৪টি প্রধান নদী-অববাহিকায় তাপ্তী, নর্মদা, মাহী ও সবরমতী আছে; পেরিয়ার মাঝারি অববাহিকা", "en": "The Tapi, Narmada, Mahi and Sabarmati are among the 14 major basins (over 20,000 sq km); the Periyar is a medium basin" },
-          "claims": ["c28"] },
-        { "id": "periyar_diversion", "level": 3,
-          "label": { "bn": "পেরিয়ার ডাইভারশন", "en": "Periyar Diversion Scheme" },
-          "value": { "bn": "আন্তঃঅববাহিকা জল সরবরাহের উদাহরণ হিসেবে পেরিয়ার ডাইভারশন স্কিম ও ইন্দিরা গান্ধী খাল প্রকল্প", "en": "The Periyar Diversion Scheme and the Indira Gandhi Canal Project as examples of inter-basin transfer" },
-          "claims": ["c29"] }
+        {
+          "id": "luni",
+          "level": 2,
+          "label": {
+            "bn": "লুনি",
+            "en": "The Luni"
+          },
+          "value": {
+            "bn": "আরাবল্লির পশ্চিমে রাজস্থানের বৃহত্তম নদীপ্রণালী; পুষ্করের কাছে সরস্বতী ও সবরমতী দুই শাখায় উৎপত্তি, গোবিন্দগড়ে মিলে আরাবল্লি থেকে বেরিয়ে নাম লুনি; তেলওয়ারা পর্যন্ত পশ্চিমে, তারপর দক্ষিণ-পশ্চিমে কচ্ছের রণে মেশে; পুরো প্রণালী ক্ষণস্থায়ী",
+            "en": "The largest river system of Rajasthan west of the Aravali; rises near Pushkar as the Saraswati and Sabarmati, which join at Govindgarh; west to Telwara, then south-west to the Rann of Kachchh; wholly ephemeral"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "luni_desert",
+          "level": 2,
+          "label": {
+            "bn": "মরু অঞ্চলের নদী",
+            "en": "Rivers of the desert"
+          },
+          "value": {
+            "bn": "মরু অঞ্চলের বেশিরভাগ নদী ক্ষণস্থায়ী; দক্ষিণ অংশে বয়ে যাওয়া লুনি কিছুটা গুরুত্বপূর্ণ; কিছু স্রোত কিছুদূর বয়ে হ্রদে মিশে অন্তর্বাহী নিকাশির উদাহরণ",
+            "en": "Most desert rivers are ephemeral; the Luni in the southern part has some significance; some streams end in lakes, a case of inland drainage"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "major_basins",
+          "level": 3,
+          "label": {
+            "bn": "প্রধান অববাহিকার তালিকায়",
+            "en": "Among the major basins"
+          },
+          "value": {
+            "bn": "২০,০০০ বর্গ কিমির বেশি অববাহিকার ১৪টি প্রধান নদী-অববাহিকায় তাপ্তী, নর্মদা, মাহী ও সবরমতী আছে; পেরিয়ার মাঝারি অববাহিকা",
+            "en": "The Tapi, Narmada, Mahi and Sabarmati are among the 14 major basins (over 20,000 sq km); the Periyar is a medium basin"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "periyar_diversion",
+          "level": 2,
+          "label": {
+            "bn": "পেরিয়ার ডাইভারশন",
+            "en": "Periyar Diversion Scheme"
+          },
+          "value": {
+            "bn": "আন্তঃঅববাহিকা জল সরবরাহের উদাহরণ হিসেবে পেরিয়ার ডাইভারশন স্কিম ও ইন্দিরা গান্ধী খাল প্রকল্প",
+            "en": "The Periyar Diversion Scheme and the Indira Gandhi Canal Project as examples of inter-basin transfer"
+          },
+          "claims": [
+            "c29"
+          ]
+        }
       ]
     }
   ],
   "exam": {
     "traps": [
-      { "bn": "নর্মদা ও তাপ্তী বদ্বীপ গড়ে না; নর্মদা ভারুচের দক্ষিণে ২৭ কিমি লম্বা খাঁড়ি (এস্টুয়ারি) গড়ে।" },
-      { "bn": "বৃহত্তম পশ্চিমবাহী নর্মদা, দ্বিতীয় তাপ্তী; দুজনেই খাম্বাত (ক্যাম্বে) উপসাগরে পড়ে।" },
-      { "bn": "নর্মদা বয় সাতপুরা (দক্ষিণে) ও বিন্ধ্যের (উত্তরে) মাঝে; উল্টো বললে ভুল।" },
-      { "bn": "তাপ্তীর উৎস মুলতাই (বেতুল, মধ্যপ্রদেশ), কিন্তু অববাহিকার সিংহভাগ (৭৯%) মহারাষ্ট্রে।" },
-      { "bn": "লুনি সমুদ্রে নয়, কচ্ছের রণে মেশে; উৎসের দুই শাখা সরস্বতী ও সবরমতী।" },
-      { "bn": "সর্দার সরোবর বাঁধ গুজরাটে, কিন্তু প্রকল্প চার রাজ্যের: মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট, রাজস্থান।" }
+      {
+        "bn": "নর্মদা ও তাপ্তী বদ্বীপ গড়ে না; নর্মদা ভারুচের দক্ষিণে ২৭ কিমি লম্বা খাঁড়ি (এস্টুয়ারি) গড়ে।"
+      },
+      {
+        "bn": "বৃহত্তম পশ্চিমবাহী নর্মদা, দ্বিতীয় তাপ্তী; দুজনেই খাম্বাত (ক্যাম্বে) উপসাগরে পড়ে।"
+      },
+      {
+        "bn": "নর্মদা বয় সাতপুরা (দক্ষিণে) ও বিন্ধ্যের (উত্তরে) মাঝে; উল্টো বললে ভুল।"
+      },
+      {
+        "bn": "তাপ্তীর উৎস মুলতাই (বেতুল, মধ্যপ্রদেশ), কিন্তু অববাহিকার সিংহভাগ (৭৯%) মহারাষ্ট্রে।"
+      },
+      {
+        "bn": "লুনি সমুদ্রে নয়, কচ্ছের রণে মেশে; উৎসের দুই শাখা সরস্বতী ও সবরমতী।"
+      },
+      {
+        "bn": "সর্দার সরোবর বাঁধ গুজরাটে, কিন্তু প্রকল্প চার রাজ্যের: মহারাষ্ট্র, মধ্যপ্রদেশ, গুজরাট, রাজস্থান।"
+      }
     ],
-    "memory": { "bn": "'নর্মদা ১৩১২, তাপ্তী ৭২৪'। নর্মদার রাজ্যভাগ: ১০৭৯ + ৩৫ + ৩৯ + ১৫৯ = ১৩১২। জব্বলপুরে 'মার্বেল + ধুঁয়াধার'।" },
+    "memory": {
+      "bn": "'নর্মদা ১৩১২, তাপ্তী ৭২৪'। নর্মদার রাজ্যভাগ: ১০৭৯ + ৩৫ + ৩৯ + ১৫৯ = ১৩১২। জব্বলপুরে 'মার্বেল + ধুঁয়াধার'।"
+    },
     "quick": [
-      { "bn": "নর্মদা: অমরকণ্টক (১,০৫৭ মি) → ভারুচের দক্ষিণে আরব সাগর; ১,৩১২ কিমি" },
-      { "bn": "তাপ্তী: মুলতাই (বেতুল) → সুরাট পেরিয়ে খাম্বাত উপসাগর; ৭২৪ কিমি" },
-      { "bn": "নর্মদা কন্ট্রোল অথরিটি: ১৯৮০" },
-      { "bn": "কাকরাপার ওয়েয়ার: ১৯৫৪ (উকাই প্রকল্পের প্রথম পর্যায়)" },
-      { "bn": "লুনি: পুষ্কর → কচ্ছের রণ; ক্ষণস্থায়ী" }
+      {
+        "bn": "নর্মদা: অমরকণ্টক (১,০৫৭ মি) → ভারুচের দক্ষিণে আরব সাগর; ১,৩১২ কিমি"
+      },
+      {
+        "bn": "তাপ্তী: মুলতাই (বেতুল) → সুরাট পেরিয়ে খাম্বাত উপসাগর; ৭২৪ কিমি"
+      },
+      {
+        "bn": "নর্মদা কন্ট্রোল অথরিটি: ১৯৮০"
+      },
+      {
+        "bn": "কাকরাপার ওয়েয়ার: ১৯৫৪ (উকাই প্রকল্পের প্রথম পর্যায়)"
+      },
+      {
+        "bn": "লুনি: পুষ্কর → কচ্ছের রণ; ক্ষণস্থায়ী"
+      }
     ]
   },
   "links": {
     "book": [
-      { "book": "geography", "chapter": "GEO-03", "section": "west_flowing" },
-      { "book": "geography", "chapter": "GEO-06", "section": "projects" },
-      { "book": "geography", "chapter": "GEO-02", "section": "desert" }
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "west_flowing"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-06",
+        "section": "projects"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-02",
+        "section": "desert"
+      }
     ],
-    "facts": ["GK-GEO-006", "GK-GEO-014"]
+    "facts": [
+      "GK-GEO-006",
+      "GK-GEO-014"
+    ]
   },
   "claims": [
-    { "id": "c01", "source": "s1", "page": "p. 19", "quote": "Large rivers flowing on the Peninsular plateau have their origin in the Western Ghats and discharge their waters in the Bay of Bengal. Identify these rivers of the South India. The Narmada and Tapi are two large rivers which are exceptions. They along with many small rivers discharge their waters in the Arabian Sea." },
-    { "id": "c02", "source": "s1", "page": "p. 19", "quote": "Nearly 77 per cent of the drainage area consisting of the Ganga, the Brahmaputra, the Mahanadi, the Krishna, etc. is oriented towards the Bay of Bengal while 23 per cent comprising the Indus, the Narmada, the Tapi, the Mahi and the Periyar systems discharge their waters in the Arabian Sea." },
-    { "id": "c03", "source": "s1", "page": "p. 23", "quote": "Peninsular rivers are characterised by fixed course, absence of meanders and non- perennial flow of water. The Narmada and the Tapi which flow through the rift valley are, however, exceptions." },
-    { "id": "c04", "source": "s1", "page": "p. 23", "quote": "The Narmada and The Tapi flow in trough faults and fill the original cracks with their detritus materials. Hence, there is a lack of alluvial and deltaic deposits in these rivers." },
-    { "id": "c05", "source": "s2", "page": "p. 8", "quote": "As a part of the Indo-Australian Plate, it has been subjected to various vertical movements and block faulting. The rift valleys of the Narmada, the Tapi and the Mahanadi and the Satpura block" },
-    { "id": "c06", "source": "s2", "page": "p. 9", "quote": "mountains are some examples of it." },
-    { "id": "c07", "source": "s3", "page": "p. 35", "quote": "Another branch of the Arabian sea monsoon strikes the coast north of Mumbai. Moving along the Narmada and Tapi river valleys, these winds cause rainfall in extensive areas of central India." },
-    { "id": "c08", "source": "s1", "page": "p. 24", "quote": "The Narmada originates on the western flank of the Amarkantak plateau at a height of about 1,057 m. Flowing in a rift valley between the Satpura in the south and the Vindhyan range in the north, it forms a picturesque gorge in marble rocks and Dhuandhar waterfall near Jabalpur. After flowing a distance of about 1,312 km, it meets the Arabian sea south of Bharuch, forming a broad 27 km long estuary. Its catchment area is about 98,796 sq. km. The Sardar Sarovar Project has been constructed on this river." },
-    { "id": "c09", "source": "s4", "quote": "Narmada basin extends over states of Madhya Pradesh, Gujarat, Maharashtra and Chhattisgarh having an area of 98,796 Sq.km which is nearly 3% of the total geographical area of the country with maximum length and width of 923 & 161 km. It lies between 72°38’ to 81°43’ east longitudes and 21°27’ to 23°37’ north latitudes. It is bounded by the Vindhyas on the north, by the Maikala range on the east, by the Satpuras on the south and by the Arabian Sea on the west. The hilly regions are in the upper part of the basin, and lower middle reaches are broad and fertile areas well suited for cultivation. Narmada is the largest west flowing river of the peninsular India. It rises from Maikala range near Amarkantak in Anuppur district of Madhya Pradesh, at an elevation of about 1057 m. The total length of the river is 1,312 km and for the first 1079 km it flows in Madhya Pradesh and thereafter forms the common boundary between Madhya Pradesh and Maharashtra for 35 km, and Maharashtra and Gujarat for 39 km. In Gujarat State it stretches for 159 km. Its important tributaries are the Burhner, the Banjar, the Sher, the Shakkar, the Dudhi, the Tawa , the Ganjal, the Kundi, the Goi and the Karjan which joins from left whereas the Hiran, the Tendoni, the Barna, the Kolar, the Man, the Uri, the Hatni and the Orsang joins from right. Narmada drains into the Arabian Sea through the Gulf of Khambhat." },
-    { "id": "c10", "source": "s4", "quote": "Jabalpur is the only important urban centre in the basin.Other important towns situated in the basin are Khandwa and Baruch." },
-    { "id": "c11", "source": "s1", "page": "p. 24", "quote": "Collect information about Narmada river conservation mission named “Namami Devi Narmade” and discuss with your peers." },
-    { "id": "c12", "source": "s5", "page": "p. 23", "quote": "Sardar Sarovar Dam has been built over the Narmada River in Gujarat. This is one of the largest water resource projects of India covering four states—Maharashtra, Madhya Pradesh, Gujarat and Rajasthan. The Sardar Sarovar project would meet the requirement of water in drought-prone and desert areas." },
-    { "id": "c13", "source": "s6", "quote": "Sardar Sarover Gujarat Dam Hydroelectric,Irrigation Narmada Rajpipla Narmada Gujarat Narmada Completed Gravity & Masonry 1210 163" },
-    { "id": "c14", "source": "s4", "quote": "Tawa, Barna and Sukha are the important projects completed during the plan period. With the award of the Narmada Water Disputes Tribunal, the basin is poised or all round development in the water resources front. Among the projects under construction in the basin, Sardar Sarovar, Indira Sagar, Bargi and Omkareshwar are the most important." },
-    { "id": "c15", "source": "s4", "quote": "The major Hydro Power Project in the basin are Indira Sagar, Sardar Sarovar, Omkareshwar, Bargi & Maheshwar." },
-    { "id": "c16", "source": "s4", "quote": "The Narmada Control Authority is an interstate high level administrative authority, set up by the Govt. of India, 1980 for the purpose of securing compliance with the implementation of the decisions of the Narmada Water Disputes Tribunal by the basin States. The Sardar Sarovar Construction Advisory Committee has been set up by the Government of India in 1980 for ensuring efficient, economical and early execution of the Sardar Sarovar project. The Government of Madhya Pradesh has formed a Narmada valley Development Authority to look after the all round development of the portion of Narmada basin lying in Madhya Pradesh." },
-    { "id": "c17", "source": "s7", "quote": "charged with the responsibility of securing compliance with the implementation of decisions and directions of the NWDT by the four party states of Gujarat, Maharashtra, Madhya Pradesh and Rajasthan." },
-    { "id": "c18", "source": "s1", "page": "p. 24", "quote": "The Tapi is the other important westward flowing river. It originates from Multai in the Betul district of Madhya Pradesh. It is 724 km long and drains an area of 65,145 sq. km. Nearly 79 per cent of its basin lies in Maharashtra, 15 per cent in Madhya Pradesh and the remaining 6 per cent in Gujarat." },
-    { "id": "c19", "source": "s8", "quote": "Situated in the Deccan plateau, the basin is bounded by the Satpura range on the north, by the Mahadev hills on the east, by the Ajanta Range and the Satmala hills on the south and by the Arabian Sea on the west. The hilly region of the basin is well forested while the plains are broad and fertile areas suitable for cultivation. The Tapi is the second largest westward draining river of the Peninsula. It originates near Multai reserve forest in Betul district of Madhya Pradesh at an elevation of 752 m. The total length of the river from origin to outfall into the Arabian Sea is 724 km and its important tributaries are the Suki, the Gomai, the Arunavati and the Aner which joins it from right, and those joining from left are the Vaghur, the Amravati, the Buray, the Panjhra, the Bori, the Girna, the Purna, the Mona and the Sipna." },
-    { "id": "c20", "source": "s8", "quote": "For the first 282 Km., the river flows in Madhya Pradesh, out of which 54 Km form the common boundary with Maharashtra State. It rises in the eastern Satpura Range of southern Madhya Pradesh state, and flows westward, draining Madhya Pradesh's historic Nimar region. It flows for 228 Km in Maharashtra draining historic Khandesh and east Vidarbha re-gions in the northwest corner of the Deccan Plateau before entering Gujarat. Traversing a length of 214 Km in Gujarat, the Tapi joins Arabian sea in Gulf of Cambay after flowing past the Surat city." },
-    { "id": "c21", "source": "s8", "quote": "The Purna and the Girna, the two important left bank tributaries together account for nearly 45 percent of the total catchment area of the Tapi." },
-    { "id": "c22", "source": "s8", "quote": "The Purna is the principal affluent of the Tapi. It is the main artery of a network of rivers and streams draining Akola, Amravati and Buldana districts of Maharashtra and Betul district of Madhya Pradesh. It is the only river in the upper Tapi Basin, which has a perennial flow. Rising in the Gawilgarh hills" },
-    { "id": "c23", "source": "s8", "quote": "The project comprises of an Ogee shaped masonry pick up weir constructed across the Tapi River near Kakrapar in Surat district of Gujarat." },
-    { "id": "c24", "source": "s8", "quote": "This project was commissioned in the year 1954 as stage – I of the Ukai project." },
-    { "id": "c25", "source": "s8", "quote": "Important industries in the basin are textile factories in Surat and paper and news print factory at Nepanagar." },
-    { "id": "c26", "source": "s1", "page": "p. 24", "quote": "Luni is the largest river system of Rajasthan, west of Aravali. It originates near Pushkar in two branches, i.e. the Saraswati and the Sabarmati, which join with each other at Govindgarh. From here, the river comes out of Aravali and is known as Luni. It flows towards the west till Telwara and then takes a southwest direction to join the Rann of Kuchchh. The entire river system is ephemeral." },
-    { "id": "c27", "source": "s2", "page": "p. 14", "quote": "Most of the rivers in this region are ephemeral. The Luni river flowing in the southern part of the desert is of some significance. Low precipitation and high evaporation makes it a water deficit region. There are some streams which disappear after flowing for some distance and present a typical case of inland drainage by joining a lake or" },
-    { "id": "c28", "source": "s1", "page": "p. 19", "quote": "It includes 14 drainage basins such as the Ganga, the Brahmaputra, the Krishna, the Tapi, the Narmada, the Mahi, the Pennar, the Sabarmati, the Barak, etc. (ii) Medium river basins with catchment area between 2,000-20,000 sq. km incorporating 44 river basins such as the Kalindi, the Periyar, the Meghna, etc." },
-    { "id": "c29", "source": "s1", "page": "p. 24", "quote": "Teachers may explain the following examples • Periyar Diversion Scheme • Indira Gandhi Canal Project" },
-    { "id": "c30", "source": "s8", "quote": "This is stage - II of the multipurpose Ukai Project. It consists of 4928 m long and 68.6 m high composite earth - cum - masonry dam across the Tapi River near Ukai village in Surat district of Gujarat State." },
-    { "id": "c31", "source": "s8", "quote": "At present Hydro Power station is located in Ukai Dam." }
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "Large rivers flowing on the Peninsular plateau have their origin in the Western Ghats and discharge their waters in the Bay of Bengal. Identify these rivers of the South India. The Narmada and Tapi are two large rivers which are exceptions. They along with many small rivers discharge their waters in the Arabian Sea."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "Nearly 77 per cent of the drainage area consisting of the Ganga, the Brahmaputra, the Mahanadi, the Krishna, etc. is oriented towards the Bay of Bengal while 23 per cent comprising the Indus, the Narmada, the Tapi, the Mahi and the Periyar systems discharge their waters in the Arabian Sea."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "Peninsular rivers are characterised by fixed course, absence of meanders and non- perennial flow of water. The Narmada and the Tapi which flow through the rift valley are, however, exceptions."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "The Narmada and The Tapi flow in trough faults and fill the original cracks with their detritus materials. Hence, there is a lack of alluvial and deltaic deposits in these rivers."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "page": "p. 8",
+      "quote": "As a part of the Indo-Australian Plate, it has been subjected to various vertical movements and block faulting. The rift valleys of the Narmada, the Tapi and the Mahanadi and the Satpura block"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "page": "p. 9",
+      "quote": "mountains are some examples of it."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "page": "p. 35",
+      "quote": "Another branch of the Arabian sea monsoon strikes the coast north of Mumbai. Moving along the Narmada and Tapi river valleys, these winds cause rainfall in extensive areas of central India."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "The Narmada originates on the western flank of the Amarkantak plateau at a height of about 1,057 m. Flowing in a rift valley between the Satpura in the south and the Vindhyan range in the north, it forms a picturesque gorge in marble rocks and Dhuandhar waterfall near Jabalpur. After flowing a distance of about 1,312 km, it meets the Arabian sea south of Bharuch, forming a broad 27 km long estuary. Its catchment area is about 98,796 sq. km. The Sardar Sarovar Project has been constructed on this river."
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "quote": "Narmada basin extends over states of Madhya Pradesh, Gujarat, Maharashtra and Chhattisgarh having an area of 98,796 Sq.km which is nearly 3% of the total geographical area of the country with maximum length and width of 923 & 161 km. It lies between 72°38’ to 81°43’ east longitudes and 21°27’ to 23°37’ north latitudes. It is bounded by the Vindhyas on the north, by the Maikala range on the east, by the Satpuras on the south and by the Arabian Sea on the west. The hilly regions are in the upper part of the basin, and lower middle reaches are broad and fertile areas well suited for cultivation. Narmada is the largest west flowing river of the peninsular India. It rises from Maikala range near Amarkantak in Anuppur district of Madhya Pradesh, at an elevation of about 1057 m. The total length of the river is 1,312 km and for the first 1079 km it flows in Madhya Pradesh and thereafter forms the common boundary between Madhya Pradesh and Maharashtra for 35 km, and Maharashtra and Gujarat for 39 km. In Gujarat State it stretches for 159 km. Its important tributaries are the Burhner, the Banjar, the Sher, the Shakkar, the Dudhi, the Tawa , the Ganjal, the Kundi, the Goi and the Karjan which joins from left whereas the Hiran, the Tendoni, the Barna, the Kolar, the Man, the Uri, the Hatni and the Orsang joins from right. Narmada drains into the Arabian Sea through the Gulf of Khambhat."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "Jabalpur is the only important urban centre in the basin.Other important towns situated in the basin are Khandwa and Baruch."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "Collect information about Narmada river conservation mission named “Namami Devi Narmade” and discuss with your peers."
+    },
+    {
+      "id": "c12",
+      "source": "s5",
+      "page": "p. 23",
+      "quote": "Sardar Sarovar Dam has been built over the Narmada River in Gujarat. This is one of the largest water resource projects of India covering four states—Maharashtra, Madhya Pradesh, Gujarat and Rajasthan. The Sardar Sarovar project would meet the requirement of water in drought-prone and desert areas."
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "Sardar Sarover Gujarat Dam Hydroelectric,Irrigation Narmada Rajpipla Narmada Gujarat Narmada Completed Gravity & Masonry 1210 163"
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "Tawa, Barna and Sukha are the important projects completed during the plan period. With the award of the Narmada Water Disputes Tribunal, the basin is poised or all round development in the water resources front. Among the projects under construction in the basin, Sardar Sarovar, Indira Sagar, Bargi and Omkareshwar are the most important."
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "The major Hydro Power Project in the basin are Indira Sagar, Sardar Sarovar, Omkareshwar, Bargi & Maheshwar."
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "The Narmada Control Authority is an interstate high level administrative authority, set up by the Govt. of India, 1980 for the purpose of securing compliance with the implementation of the decisions of the Narmada Water Disputes Tribunal by the basin States. The Sardar Sarovar Construction Advisory Committee has been set up by the Government of India in 1980 for ensuring efficient, economical and early execution of the Sardar Sarovar project. The Government of Madhya Pradesh has formed a Narmada valley Development Authority to look after the all round development of the portion of Narmada basin lying in Madhya Pradesh."
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "charged with the responsibility of securing compliance with the implementation of decisions and directions of the NWDT by the four party states of Gujarat, Maharashtra, Madhya Pradesh and Rajasthan."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "The Tapi is the other important westward flowing river. It originates from Multai in the Betul district of Madhya Pradesh. It is 724 km long and drains an area of 65,145 sq. km. Nearly 79 per cent of its basin lies in Maharashtra, 15 per cent in Madhya Pradesh and the remaining 6 per cent in Gujarat."
+    },
+    {
+      "id": "c19",
+      "source": "s8",
+      "quote": "Situated in the Deccan plateau, the basin is bounded by the Satpura range on the north, by the Mahadev hills on the east, by the Ajanta Range and the Satmala hills on the south and by the Arabian Sea on the west. The hilly region of the basin is well forested while the plains are broad and fertile areas suitable for cultivation. The Tapi is the second largest westward draining river of the Peninsula. It originates near Multai reserve forest in Betul district of Madhya Pradesh at an elevation of 752 m. The total length of the river from origin to outfall into the Arabian Sea is 724 km and its important tributaries are the Suki, the Gomai, the Arunavati and the Aner which joins it from right, and those joining from left are the Vaghur, the Amravati, the Buray, the Panjhra, the Bori, the Girna, the Purna, the Mona and the Sipna."
+    },
+    {
+      "id": "c20",
+      "source": "s8",
+      "quote": "For the first 282 Km., the river flows in Madhya Pradesh, out of which 54 Km form the common boundary with Maharashtra State. It rises in the eastern Satpura Range of southern Madhya Pradesh state, and flows westward, draining Madhya Pradesh's historic Nimar region. It flows for 228 Km in Maharashtra draining historic Khandesh and east Vidarbha re-gions in the northwest corner of the Deccan Plateau before entering Gujarat. Traversing a length of 214 Km in Gujarat, the Tapi joins Arabian sea in Gulf of Cambay after flowing past the Surat city."
+    },
+    {
+      "id": "c21",
+      "source": "s8",
+      "quote": "The Purna and the Girna, the two important left bank tributaries together account for nearly 45 percent of the total catchment area of the Tapi."
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "The Purna is the principal affluent of the Tapi. It is the main artery of a network of rivers and streams draining Akola, Amravati and Buldana districts of Maharashtra and Betul district of Madhya Pradesh. It is the only river in the upper Tapi Basin, which has a perennial flow. Rising in the Gawilgarh hills"
+    },
+    {
+      "id": "c23",
+      "source": "s8",
+      "quote": "The project comprises of an Ogee shaped masonry pick up weir constructed across the Tapi River near Kakrapar in Surat district of Gujarat."
+    },
+    {
+      "id": "c24",
+      "source": "s8",
+      "quote": "This project was commissioned in the year 1954 as stage – I of the Ukai project."
+    },
+    {
+      "id": "c25",
+      "source": "s8",
+      "quote": "Important industries in the basin are textile factories in Surat and paper and news print factory at Nepanagar."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "Luni is the largest river system of Rajasthan, west of Aravali. It originates near Pushkar in two branches, i.e. the Saraswati and the Sabarmati, which join with each other at Govindgarh. From here, the river comes out of Aravali and is known as Luni. It flows towards the west till Telwara and then takes a southwest direction to join the Rann of Kuchchh. The entire river system is ephemeral."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "page": "p. 14",
+      "quote": "Most of the rivers in this region are ephemeral. The Luni river flowing in the southern part of the desert is of some significance. Low precipitation and high evaporation makes it a water deficit region. There are some streams which disappear after flowing for some distance and present a typical case of inland drainage by joining a lake or"
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "It includes 14 drainage basins such as the Ganga, the Brahmaputra, the Krishna, the Tapi, the Narmada, the Mahi, the Pennar, the Sabarmati, the Barak, etc. (ii) Medium river basins with catchment area between 2,000-20,000 sq. km incorporating 44 river basins such as the Kalindi, the Periyar, the Meghna, etc."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "Teachers may explain the following examples • Periyar Diversion Scheme • Indira Gandhi Canal Project"
+    },
+    {
+      "id": "c30",
+      "source": "s8",
+      "quote": "This is stage - II of the multipurpose Ukai Project. It consists of 4928 m long and 68.6 m high composite earth - cum - masonry dam across the Tapi River near Ukai village in Surat district of Gujarat State."
+    },
+    {
+      "id": "c31",
+      "source": "s8",
+      "quote": "At present Hydro Power station is located in Ukai Dam."
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "India-WRIS Wiki: Narmada Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=narmada", "accessed_at": "2026-12-22" },
-    { "id": "s5", "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s6", "title": "India-WRIS Wiki: Large Dams in India", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india", "accessed_at": "2026-12-22" },
-    { "id": "s7", "title": "India-WRIS Wiki: River Basins", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins", "accessed_at": "2026-12-22" },
-    { "id": "s8", "title": "India-WRIS Wiki: Tapi Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=tapi", "accessed_at": "2026-12-22" }
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India-WRIS Wiki: Narmada Basin",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=narmada",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II (Class X), Chapter 3: Water Resources (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India-WRIS Wiki: Large Dams in India",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India-WRIS Wiki: River Basins",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "India-WRIS Wiki: Tapi Basin",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=tapi",
+      "accessed_at": "2026-12-22"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's second (900 m) Narmada source height, the Narmada tribunal allocations, Sardar Sarovar irrigation targets and the 'only three east-to-west rivers' claim." },
-  "bengali_review": { "status": "PENDING" }
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's second (900 m) Narmada source height, the Narmada tribunal allocations, Sardar Sarovar irrigation targets and the 'only three east-to-west rivers' claim. 2026-12-23 WBCS level audit: levels reset (Narmada source at Amarkantak and its rift valley, Tapi source at Multai, Luni level 2; length by state, tributaries and projects level 3). WBCS asked and not added (no official quote): Narmada Bachao Andolan leader; Mullaperiyar dam."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
 }

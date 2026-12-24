@@ -12,6 +12,22 @@
     "bn": "এশিয়ার দক্ষিণ-মধ্য অংশের দেশ ভারত। আয়তনে বিশ্বে সপ্তম, প্রমাণ দ্রাঘিমা ৮২°৩০´ পূর্ব। মানচিত্রে অক্ষাংশ-দ্রাঘিমা, কর্কটক্রান্তির ৮ রাজ্য, সময় ও প্রতিবেশী।",
     "en": "India lies in south-central Asia: seventh largest country, standard meridian 82°30' E. Latitudes and longitudes on the map, the Tropic of Cancer's 8 states, time and neighbours."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Tropic_of_cancer_nadia_wb_india.jpg/960px-Tropic_of_cancer_nadia_wb_india.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tropic_of_cancer_nadia_wb_india.jpg",
+      "alt": {
+        "bn": "ছবি: নদিয়ায় কর্কটক্রান্তি রেখার নির্দেশফলক",
+        "en": "Photo: Tropic of Cancer sign in Nadia"
+      },
+      "caption": {
+        "bn": "কর্কটক্রান্তি রেখার নির্দেশফলক, নদিয়া, পশ্চিমবঙ্গ।",
+        "en": "Tropic of Cancer sign, Nadia, West Bengal."
+      },
+      "credit": "Susantab",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "location",
     "size",
@@ -29,17 +45,42 @@
       "bn": "শেখার জন্য ভারতের মানচিত্র; কর্কটক্রান্তি ২৩°৩০´ উত্তর অক্ষাংশে",
       "en": "Learning map of India; the Tropic of Cancer is at 23°30' North"
     },
-    "claims": ["c15"],
+    "claims": [
+      "c15"
+    ],
     "data": {
       "highlight": [
         {
-          "label": { "bn": "কর্কটক্রান্তি অতিক্রমকারী রাজ্য", "en": "States crossed by the Tropic of Cancer" },
-          "states": ["gujarat", "rajasthan", "madhya_pradesh", "chhattisgarh", "jharkhand", "west_bengal", "tripura", "mizoram"],
+          "label": {
+            "bn": "কর্কটক্রান্তি অতিক্রমকারী রাজ্য",
+            "en": "States crossed by the Tropic of Cancer"
+          },
+          "states": [
+            "gujarat",
+            "rajasthan",
+            "madhya_pradesh",
+            "chhattisgarh",
+            "jharkhand",
+            "west_bengal",
+            "tripura",
+            "mizoram"
+          ],
           "tone": "amber"
         }
       ],
       "lines": [
-        { "lat": 23.5, "label": { "bn": "কর্কটক্রান্তি", "en": "Tropic of Cancer" }, "short": { "bn": "২৩°৩০´ উ", "en": "23°30' N" }, "tone": "amber" }
+        {
+          "lat": 23.5,
+          "label": {
+            "bn": "কর্কটক্রান্তি",
+            "en": "Tropic of Cancer"
+          },
+          "short": {
+            "bn": "২৩°৩০´ উ",
+            "en": "23°30' N"
+          },
+          "tone": "amber"
+        }
       ]
     }
   },
@@ -115,7 +156,7 @@
         },
         {
           "id": "mainland_extent",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মূল ভূখণ্ডের বিস্তার",
             "en": "Extent of the mainland"
@@ -185,7 +226,7 @@
         },
         {
           "id": "territorial_sea",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "সমুদ্রে আঞ্চলিক সীমা",
             "en": "Territorial limit at sea"
@@ -196,6 +237,21 @@
           },
           "claims": [
             "c01"
+          ]
+        },
+        {
+          "id": "three_sides",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের তিন দিকে জল",
+            "en": "Water on three sides"
+          },
+          "value": {
+            "bn": "পশ্চিমে আরব সাগর, পূর্বে বঙ্গোপসাগর ও দক্ষিণে ভারত মহাসাগর; তাই ভারত উপদ্বীপীয় দেশ",
+            "en": "Arabian Sea in the west, Bay of Bengal in the east and Indian Ocean in the south"
+          },
+          "claims": [
+            "c24"
           ]
         }
       ]
@@ -280,7 +336,7 @@
       "items": [
         {
           "id": "latitude_extent",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অক্ষাংশের বিস্তার (মূল ভূখণ্ড)",
             "en": "Latitudinal extent (mainland)"
@@ -295,7 +351,7 @@
         },
         {
           "id": "longitude_extent",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দ্রাঘিমার বিস্তার (মূল ভূখণ্ড)",
             "en": "Longitudinal extent (mainland)"
@@ -340,7 +396,7 @@
         },
         {
           "id": "south_country",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দেশের দক্ষিণতম বিন্দু",
             "en": "Southernmost point of the country"
@@ -449,7 +505,7 @@
       "items": [
         {
           "id": "tropic_states",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "কর্কটক্রান্তি রেখা যে রাজ্যগুলির ওপর দিয়ে গেছে",
             "en": "States the Tropic of Cancer crosses"
@@ -479,7 +535,7 @@
         },
         {
           "id": "meridian_states",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "৮২°৩০´ পূর্ব দ্রাঘিমা যে রাজ্যগুলির ওপর দিয়ে গেছে",
             "en": "States 82°30' E crosses"
@@ -494,7 +550,7 @@
         },
         {
           "id": "meridian_mirzapur",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "প্রমাণ দ্রাঘিমা কোন শহরের ওপর দিয়ে",
             "en": "Town on the standard meridian"
@@ -509,7 +565,7 @@
         },
         {
           "id": "both_lines",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দুটি রেখাই যায় যে রাজ্যে",
             "en": "States both lines cross"
@@ -607,7 +663,7 @@
         },
         {
           "id": "world_share",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "পৃথিবীর স্থলভাগের কত অংশ",
             "en": "Share of the world's land"
@@ -637,7 +693,7 @@
         },
         {
           "id": "ns_distance",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উত্তর-দক্ষিণে দূরত্ব",
             "en": "North–south distance"
@@ -652,7 +708,7 @@
         },
         {
           "id": "ew_distance",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "পূর্ব-পশ্চিমে দূরত্ব",
             "en": "East–west distance"
@@ -772,7 +828,7 @@
       "items": [
         {
           "id": "standard_meridian",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভারতের প্রমাণ দ্রাঘিমা",
             "en": "Standard meridian of India"
@@ -935,7 +991,7 @@
         },
         {
           "id": "sri_lanka_gap",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভারত ও শ্রীলঙ্কার মাঝে",
             "en": "Between India and Sri Lanka"
@@ -1260,6 +1316,12 @@
         "odisha",
         "andhra_pradesh"
       ]
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "page": "p. 195",
+      "quote": "India is surrounded by water from three sides. Arabian sea in west, Bay of Bengal in the east and Indian ocean in the south."
     }
   ],
   "sources": [
@@ -1292,7 +1354,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote found word for word (scripts/content/checkIndiaQuotes.py) in the NCERT PDFs and the NIOS lesson PDF downloaded on 2026-12-22; page numbers are the printed ones. The NCERT PDFs' text layer turns ° and — into U+FFFD; the glyphs were checked on the rendered page. c22 and c23 are MAP claims: measured on the hub map and checked by the validator. Left out on purpose: NIOS gives Indira Point as 6°4′ N, a misprint for NCERT's 6°45′ N (used here); the coastline (now in borders_coast); the box's 1 statute mile = 1.584 km (the true value is 1.609 km). Map points (Kanniyakumari, Indira Point, Mirzapur) are placed by their coordinates, not stated as facts."
+    "notes": "Every quote found word for word (scripts/content/checkIndiaQuotes.py) in the NCERT PDFs and the NIOS lesson PDF downloaded on 2026-12-22; page numbers are the printed ones. The NCERT PDFs' text layer turns ° and — into U+FFFD; the glyphs were checked on the rendered page. c22 and c23 are MAP claims: measured on the hub map and checked by the validator. Left out on purpose: NIOS gives Indira Point as 6°4′ N, a misprint for NCERT's 6°45′ N (used here); the coastline (now in borders_coast); the box's 1 statute mile = 1.584 km (the true value is 1.609 km). Map points (Kanniyakumari, Indira Point, Mirzapur) are placed by their coordinates, not stated as facts. 2026-12-23 WBCS level audit: levels reset to WBCS pattern (standard meridian, Tropic of Cancer states, 2.4% share, easternmost state, 82°30' E towns now level 2; exact distances and the 12-nautical-mile limit level 3); added the three-sided water fact. WBCS asked and not added (no official quote): Radcliffe Line (India-Pakistan), Tropic of Cancer through Nadia district."
   },
   "bengali_review": {
     "status": "PENDING"

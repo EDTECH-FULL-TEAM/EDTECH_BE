@@ -9,8 +9,24 @@
     "en": "Chhattisgarh"
   },
   "summary": {
-    "bn": "ছত্তিশগড় ভারতের মধ্য অঞ্চলের একটি রাজ্য। মাহানদী অববাহিকা ও মালভূমি।"
+    "bn": "ছত্তিশগড় ভারতের একটি রাজ্য। রাজধানী রায়পুর।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chitrakote_Falls.jpg/960px-Chitrakote_Falls.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chitrakote_Falls.jpg",
+      "alt": {
+        "bn": "ছবি: চিত্রকোট জলপ্রপাত",
+        "en": "Photo: Chitrakote Falls"
+      },
+      "caption": {
+        "bn": "চিত্রকোট জলপ্রপাত, ছত্তিশগড়।",
+        "en": "Chitrakote Falls, Chhattisgarh."
+      },
+      "credit": "Ksh85",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "chhattisgarh",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "chhattisgarh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "ছত্তিশগড়",
         "en": "Chhattisgarh"
       },
       "explanation": {
-        "bn": "ছত্তিশগড়-এর রাজধানী রায়পুর; এটি ভারতের মধ্য অঞ্চলে অবস্থিত।",
-        "en": "Chhattisgarh's capital is রায়পুর; it is in the মধ্য region of India."
+        "bn": "ছত্তিশগড় ভারতের একটি রাজ্য। রাজধানী রায়পুর।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "ছত্তিশগড় — মধ্য অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Chhattisgarh — region: মধ্য."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "chhattisgarh_capital",
       "prompt": {
-        "bn": "ছত্তিশগড়-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Chhattisgarh?"
+        "bn": "ছত্তিশগড়: রাজধানী কী?"
       },
       "answer": {
-        "bn": "রায়পুর",
-        "en": "রায়পুর"
+        "bn": "রায়পুর"
       },
       "explanation": {
-        "bn": "ছত্তিশগড়-এর রাজধানী রায়পুর।",
-        "en": "The capital of Chhattisgarh is রায়পুর."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "ছত্তিশগড় → রায়পুর",
-        "en": "Chhattisgarh → রায়পুর"
+        "bn": "ছত্তিশগড় — রাজধানী: রায়পুর"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "chhattisgarh_famous_spot",
+      "id": "chhattisgarh_language",
       "prompt": {
-        "bn": "ছত্তিশগড়-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Chhattisgarh?"
+        "bn": "ছত্তিশগড়: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "চিত্রকোট জলপ্রপাত",
-        "en": "চিত্রকোট জলপ্রপাত"
+        "bn": "হিন্দি"
       },
       "explanation": {
-        "bn": "চিত্রকোট জলপ্রপাত: ইন্দ্রাবতী নদীর প্রাকৃতিক জলপ্রপাত ও ছত্তিশগড়ের পর্যটন।",
-        "en": "চিত্রকোট জলপ্রপাত: ইন্দ্রাবতী নদীর প্রাকৃতিক জলপ্রপাত ও ছত্তিশগড়ের পর্যটন."
+        "bn": "ছত্তিশগড় — প্রধান ভাষা: হিন্দি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "chhattisgarh_national_parks",
+      "id": "chhattisgarh_borders",
       "prompt": {
-        "bn": "ছত্তিশগড়-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Chhattisgarh?"
+        "bn": "ছত্তিশগড়: সীমানা কী?"
       },
       "answer": {
-        "bn": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান",
-        "en": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান"
+        "bn": "পূর্বে ঝাড়খণ্ডের দক্ষিণাংশ ও ওড়িশা, পশ্চিমে মধ্যপ্রদেশ ও মহারাষ্ট্র, উত্তরে উত্তরপ্রদেশ ও ঝাড়খণ্ডের পশ্চিমাংশ এবং দক্ষিণে অন্ধ্রপ্রদেশ।"
       },
       "explanation": {
-        "bn": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান ছত্তিশগড়-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান are national parks or protected landscapes of Chhattisgarh."
+        "bn": "ছত্তিশগড় — সীমানা: পূর্বে ঝাড়খণ্ডের দক্ষিণাংশ ও ওড়িশা, পশ্চিমে মধ্যপ্রদেশ ও মহারাষ্ট্র, উত্তরে উত্তরপ্রদেশ ও ঝাড়খণ্ডের পশ্চিমাংশ এবং দক্ষিণে অন্ধ্রপ্রদেশ।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "chhattisgarh_unesco",
-      "prompt": {
-        "bn": "ছত্তিশগড়-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Chhattisgarh?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "ছত্তিশগড়-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Chhattisgarh."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,409 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "রায়পুর",
-            "en": "রায়পুর"
+            "en": "Raipur"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "মধ্য",
-            "en": "মধ্য"
+            "bn": "হিন্দি",
+            "en": "Hindi"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "মাহানদী অববাহিকা ও মালভূমি",
-            "en": "মাহানদী অববাহিকা ও মালভূমি"
+            "bn": "১,৩৬,০৩৪ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "formation",
+          "level": 3,
+          "label": {
+            "bn": "গঠন"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশ পুনর্গঠন আইন, ২০০০ অনুযায়ী ২০০০ সালের ১ নভেম্বর থেকে সংবিধানের প্রথম তফসিলে ছত্তিশগড় যুক্ত।"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "state26",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যের ক্রম",
+            "en": "Order of statehood"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশ থেকে আলাদা হয়ে ২০০০ সালের ১ নভেম্বর ছত্তিশগড় ভারতের ২৬তম রাজ্য হিসেবে গঠিত হয়।",
+            "en": "Came into being on 1 November 2000 as the 26th State"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "area_rank",
+          "level": 3,
+          "label": {
+            "bn": "আয়তনে স্থান",
+            "en": "Rank by area"
+          },
+          "value": {
+            "bn": "আয়তনে ছত্তিশগড় নবম বৃহত্তম রাজ্য।",
+            "en": "Ninth largest State by area"
+          },
+          "claims": [
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পূর্বে ঝাড়খণ্ডের দক্ষিণাংশ ও ওড়িশা, পশ্চিমে মধ্যপ্রদেশ ও মহারাষ্ট্র, উত্তরে উত্তরপ্রদেশ ও ঝাড়খণ্ডের পশ্চিমাংশ এবং দক্ষিণে অন্ধ্রপ্রদেশ।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "মধ্য",
-            "en": "মধ্য"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "state_geography_detail",
+          "id": "falls",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
+            "bn": "জলপ্রপাত",
+            "en": "Waterfalls"
           },
           "value": {
-            "bn": "মাহানদী অববাহিকা ও মালভূমি",
-            "en": "মাহানদী অববাহিকা ও মালভূমি"
+            "bn": "ইন্দ্রাবতী নদীর ওপর চিত্রকূট জলপ্রপাত (৯৬ ফুট উচ্চতা থেকে আকস্মিক পতন); কাঙ্গের নদীর তীরথগড় জলপ্রপাত (প্রায় ১০০ ফুট, ধাপে ধাপে)।",
+            "en": "Chitrakote Falls on the Indravati; Tirathgarh Falls on the Kanger"
           },
           "claims": [
-            "c01"
+            "c15",
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান",
-            "en": "ইন্দ্রাবতী, কাংগের ঘাটি, গুরু ঘাসিদাস জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "চিত্রকোট জলপ্রপাত",
-            "en": "চিত্রকোট জলপ্রপাত"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ইন্দ্রাবতী নদীর প্রাকৃতিক জলপ্রপাত ও ছত্তিশগড়ের পর্যটন",
-            "en": "ইন্দ্রাবতী নদীর প্রাকৃতিক জলপ্রপাত ও ছত্তিশগড়ের পর্যটন"
+            "bn": "২,৫৫,৪৫,১৯৮ জন",
+            "en": "25,545,198"
           },
           "claims": [
-            "c01"
+            "c17"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে প্রায় ১৮৯ জন",
+            "en": "189 per sq. km"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,২৮,৩২,৮৯৫ ও নারী ১,২৭,১২,৩০৩।",
+            "en": "Males 12,832,895; females 12,712,303"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী ছত্তিশগড়-এর রাজ্যসভায় ৫টি আসন।",
+            "en": "5 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c18"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "ছত্তিশগড় হাইকোর্ট ২০০০ সালের ১ নভেম্বর মধ্যপ্রদেশ পুনর্গঠন আইন, ২০০০ অনুযায়ী রাজ্যের জন্য পৃথক হাইকোর্ট হিসেবে স্থাপিত; আদালত বিলাসপুরে অবস্থিত।",
+            "en": "Chhattisgarh High Court, established 1 November 2000 under the Madhya Pradesh Reorganisation Act, 2000; located at Bilaspur"
           },
           "claims": [
-            "c01"
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় ছত্তিশগড়-এর আসন ১১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "11 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "minerals",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "খনিজ"
           },
           "value": {
-            "bn": "রাজধানী: রায়পুর",
-            "en": "Capital: রায়পুর"
+            "bn": "কয়লা, লৌহ আকরিক, চুনাপাথর, বক্সাইট ও ডলোমাইটের বড় মজুত রাজ্যের নানা অংশে।"
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "coal",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "কয়লা"
           },
           "value": {
-            "bn": "ছত্তিশগড় — মধ্য অঞ্চলে অবস্থিত",
-            "en": "Chhattisgarh — located in the মধ্য region"
+            "bn": "উত্তর ছত্তিশগড়ের সরগুজা, রায়গড়, কোরিয়া ও বিলাসপুর জেলা বিপুল কয়লা মজুতের জন্য পরিচিত; কোরবা গুরুত্বপূর্ণ কয়লা-খনি কেন্দ্র।"
           },
           "claims": [
-            "c01"
+            "c07",
+            "c08"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "bauxite",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "বক্সাইট"
           },
           "value": {
-            "bn": "মাহানদী অববাহিকা ও মালভূমি",
-            "en": "মাহানদী অববাহিকা ও মালভূমি"
+            "bn": "ছত্তিশগড়ে অমরকণ্টক মালভূমিতে বক্সাইট মজুত আছে।"
           },
           "claims": [
-            "c01"
+            "c09"
           ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
+          },
+          "value": {
+            "bn": "ছত্তিশগড়-এ ৪টি টাইগার রিজার্ভ: অচানকমার, গুরু ঘাসিদাস-তামোর পিংলা, ইন্দ্রাবতী, উদন্তি-সীতানদী।",
+            "en": "4 tiger reserve(s) listed by NTCA"
+          },
+          "claims": [
+            "c22",
+            "c23",
+            "c24",
+            "c25"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
+          },
+          "value": {
+            "bn": "অচানকমার-অমরকণ্টক জীবমণ্ডল সংরক্ষিত এলাকা — ২০০৫ সালে ঘোষিত; মধ্যপ্রদেশ ও ছত্তিশগড়ে বিস্তৃত।"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "ছত্তিশগড়-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: কোপরা জলাশয়।",
+            "en": "1 Ramsar site(s)"
+          },
+          "claims": [
+            "c26"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "ছত্তিশগড়-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: রায়পুর"
       },
       {
-        "bn": "রাজধানী রায়পুর—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি"
+      },
+      {
+        "bn": "সীমানা: পূর্বে ঝাড়খণ্ডের দক্ষিণাংশ ও ওড়িশা, পশ্চিমে মধ্যপ্রদেশ ও মহারাষ্ট্র, উত্তরে উত্তরপ্রদেশ ও ঝাড়খণ্ডের পশ্চিমাংশ এবং দক্ষিণে অন্ধ্রপ্রদেশ।"
+      },
+      {
+        "bn": "রাজ্যের ক্রম: মধ্যপ্রদেশ থেকে আলাদা হয়ে ২০০০ সালের ১ নভেম্বর ছত্তিশগড় ভারতের ২৬তম রাজ্য হিসেবে গঠিত হয়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ২,৫৫,৪৫,১৯৮ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী ছত্তিশগড়-এর রাজ্যসভায় ৫টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: ছত্তিশগড় হাইকোর্ট ২০০০ সালের ১ নভেম্বর মধ্যপ্রদেশ পুনর্গঠন আইন, ২০০০ অনুযায়ী রাজ্যের জন্য পৃথক হাইকোর্ট হিসেবে স্থাপিত; আদালত বিলাসপুরে অবস্থিত।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় ছত্তিশগড়-এর আসন ১১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): ছত্তিশগড়-এ ৪টি টাইগার রিজার্ভ: অচানকমার, গুরু ঘাসিদাস-তামোর পিংলা, ইন্দ্রাবতী, উদন্তি-সীতানদী।"
+      },
+      {
+        "bn": "রামসার সাইট: ছত্তিশগড়-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: কোপরা জলাশয়।"
       }
     ],
     "memory": {
-      "bn": "ছত্তিশগড় = রায়পুর (মধ্য অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "ছত্তিশগড়-এর রাজধানী রায়পুর।"
-      },
-      {
-        "bn": "ছত্তিশগড়: মাহানদী অববাহিকা ও মালভূমি।"
-      }
-    ]
+      "bn": "ছত্তিশগড় → রাজধানী রায়পুর"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +559,225 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Raipur"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 1,36,034 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Chhattisgarh is bounded by southern Jharkhand and Odisha in the east, Madhya Pradesh and Maharashtra in the west, Uttar Pradesh and western Jharkhand in the north and Andhra Pradesh in the south."
+    },
+    {
+      "id": "c05",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Large deposits of coal, iron ore, limestone, bauxite, and dolomite are found in various parts of the state."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Districts of North Chhattisgarh such as Surguja, Raigarh, Koriya and Bilaspur are known for huge coal deposits."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Korba in Chhattisgarh"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "Chhattisgarh has bauxite deposits in Amarkantak plateau"
+    },
+    {
+      "id": "c10",
+      "source": "s3",
+      "quote": "Achanakmar-Amarkantak 2005 Madhya Pradesh, Chhattisgarh"
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "quote": "Added by the Madhya Pradesh Reorganisation Act, 2000 (28 of 2000), s. 5 (w.e.f. 1-11-2000)."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "The territories specified in section 3 of the Madhya Pradesh Reorganisation Act, 2000."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Chhattisgarh, carved out of Madhya Pradesh came into being on 1 November 2000 as the 26"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Areawise Chhattisgarh is the ninth largest State"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Chitrakote Falls, a spot where the river Indravati has an abrupt fall of 96 ft"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Tirathgarh Falls, the picturesque waterfall of Kanger river from a height of 100 ft in the form of steps"
+    },
+    {
+      "id": "c17",
+      "source": "s5",
+      "quote": "STATE: CHHATTISGARH | Total | Population Persons: 25545198 | Males: 12832895 | Females: 12712303 | Area (In sq. km): 135192 | Population per sq. km.: 188.9549529557962"
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "Chhattisgarh ........................................................... 5]]"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "The Chhattisgarh High Court was established on 1st of November 2000 as a separate High Court for newly created State of Chhattisgarh under the Madhya Pradesh Reorganisation Act, 2000"
+    },
+    {
+      "id": "c20",
+      "source": "s6",
+      "quote": "Bodri, Bilaspur, Chhattisgarh 495220"
+    },
+    {
+      "id": "c21",
+      "source": "s7",
+      "quote": "5.Chhattisgarh 11 2 4 11 1 4"
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "Chhattisgarh (4) Sl No Tiger Reserve Website 1 Achanakmar"
+    },
+    {
+      "id": "c23",
+      "source": "s8",
+      "quote": "2 Guru Ghasidas- Tamor Pingla"
+    },
+    {
+      "id": "c24",
+      "source": "s8",
+      "quote": "3 Indravati"
+    },
+    {
+      "id": "c25",
+      "source": "s8",
+      "quote": "4 USTR (Udanti Sitanadi)"
+    },
+    {
+      "id": "c26",
+      "source": "s9",
+      "quote": "11. Chhattisgarh Kopra Jalashay Reservoir; resident and migratory waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Chhattisgarh (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/chhattisgarh.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "High Court of Chhattisgarh: home page",
+      "publisher": "High Court of Chhattisgarh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://highcourt.cg.gov.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "11 of 11 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/4/4); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 10 -> 21): 25 of 25 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: Know India area 1,36,034 sq km (existing item) vs Census A-1 135,192; only Know India figure shown. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

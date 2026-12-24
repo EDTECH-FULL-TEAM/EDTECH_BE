@@ -1,0 +1,457 @@
+{
+  "id": "padma_awards",
+  "section": "achievements",
+  "kind": "award",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "পদ্ম পুরস্কার",
+    "en": "Padma Awards"
+  },
+  "summary": {
+    "bn": "পদ্মবিভূষণ, পদ্মভূষণ ও পদ্মশ্রী: তিন স্তরের মানদণ্ড, আগের নাম (প্রথম/দ্বিতীয়/তৃতীয় বর্গ), কবে ঘোষণা, বাছাই কমিটি এবং ১৯৫৪-র প্রথম বিজ্ঞপ্তি।",
+    "en": "Padma Vibhushan, Padma Bhushan and Padma Shri: the criteria for each tier, the old class names, when announced, the selection committee and the first 1954 notification."
+  },
+  "tags": [
+    "padma_awards",
+    "civilian_honours"
+  ],
+  "groups": [
+    {
+      "id": "tiers",
+      "title": {
+        "bn": "তিনটি স্তর",
+        "en": "The three tiers"
+      },
+      "items": [
+        {
+          "id": "pv",
+          "level": 1,
+          "label": {
+            "bn": "পদ্মবিভূষণ",
+            "en": "Padma Vibhushan"
+          },
+          "value": {
+            "bn": "কোনো ক্ষেত্রে ব্যতিক্রমী ও বিশিষ্ট সেবার জন্য (সরকারি কর্মচারীদের সেবাও ধরা হয়)",
+            "en": "Exceptional and distinguished service in any field, including service by Government servants"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "pb",
+          "level": 1,
+          "label": {
+            "bn": "পদ্মভূষণ",
+            "en": "Padma Bhushan"
+          },
+          "value": {
+            "bn": "কোনো ক্ষেত্রে উচ্চ স্তরের বিশিষ্ট সেবার জন্য",
+            "en": "Distinguished service of a high order in any field"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "ps",
+          "level": 1,
+          "label": {
+            "bn": "পদ্মশ্রী",
+            "en": "Padma Shri"
+          },
+          "value": {
+            "bn": "কোনো ক্ষেত্রে বিশিষ্ট সেবার জন্য",
+            "en": "Distinguished service in any field"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "pv_old",
+          "level": 2,
+          "label": {
+            "bn": "পদ্মবিভূষণের আগের নাম",
+            "en": "Old name of Padma Vibhushan"
+          },
+          "value": {
+            "bn": "প্রথম বর্গ (পহেলা বর্গ), ২ জানুয়ারি ১৯৫৪-র বিজ্ঞপ্তি অনুযায়ী",
+            "en": "Pahela Varg (first class), under the notification of 2 January 1954"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "pb_old",
+          "level": 2,
+          "label": {
+            "bn": "পদ্মভূষণের আগের নাম",
+            "en": "Old name of Padma Bhushan"
+          },
+          "value": {
+            "bn": "দ্বিতীয় বর্গ (দুসরা বর্গ)",
+            "en": "Dusra Varg (second class)"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "ps_old",
+          "level": 2,
+          "label": {
+            "bn": "পদ্মশ্রীর আগের নাম",
+            "en": "Old name of Padma Shri"
+          },
+          "value": {
+            "bn": "তৃতীয় বর্গ (তিসরা বর্গ)",
+            "en": "Tisra Varg (third class)"
+          },
+          "claims": [
+            "c06"
+          ],
+          "note": {
+            "bn": "১৯৫৪-র নিয়মে তৃতীয় বর্গকেও “পদ্মবিভূষণ” বলা হত; ১৯৫৫-র নিয়মে সেটি পদ্মশ্রী।",
+            "en": "Under the 1954 rules the third class was also styled Padma Vibhushan; the 1955 rules call it Padma Shri."
+          }
+        },
+        {
+          "id": "posthumous",
+          "level": 2,
+          "label": {
+            "bn": "মরণোত্তর",
+            "en": "Posthumous"
+          },
+          "value": {
+            "bn": "তিন পদ্ম পুরস্কারের নিয়মেই মরণোত্তর দেওয়ার অনুমতি আছে (প্রতিটির ৭ নম্বর ধারা)",
+            "en": "All three Padma sets of rules allow posthumous award (rule 7 of each)"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": {
+        "bn": "ঘোষণা ও বাছাই",
+        "en": "Announcement and selection"
+      },
+      "items": [
+        {
+          "id": "announced",
+          "level": 1,
+          "label": {
+            "bn": "কখন ঘোষণা",
+            "en": "When announced"
+          },
+          "value": {
+            "bn": "প্রতি বছর প্রজাতন্ত্র দিবসের প্রাক্কালে",
+            "en": "On the eve of Republic Day every year"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "nominations",
+          "level": 2,
+          "label": {
+            "bn": "সুপারিশ নেওয়ার সময়",
+            "en": "Nomination window"
+          },
+          "value": {
+            "bn": "সাধারণত প্রতি বছর ১৫ মার্চ থেকে ৩১ জুলাই",
+            "en": "Usually 15 March to 31 July every year"
+          },
+          "claims": [
+            "c09"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "committee",
+          "level": 2,
+          "label": {
+            "bn": "পদ্ম পুরস্কার কমিটি",
+            "en": "Padma Awards Committee"
+          },
+          "value": {
+            "bn": "প্রতি বছর প্রধানমন্ত্রী গঠন করেন; নেতৃত্বে ক্যাবিনেট সচিব; সদস্য স্বরাষ্ট্র সচিব, রাষ্ট্রপতির সচিব ও চার থেকে ছয়জন বিশিষ্ট ব্যক্তি",
+            "en": "Constituted by the Prime Minister each year; headed by the Cabinet Secretary; members include the Home Secretary, Secretary to the President and four to six eminent persons"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "excellence_plus",
+          "level": 3,
+          "label": {
+            "bn": "নির্বাচনের মানদণ্ড",
+            "en": "Selection yardstick"
+          },
+          "value": {
+            "bn": "শুধু কোনো ক্ষেত্রে শ্রেষ্ঠত্ব নয়, “excellence plus”; পুরস্কার ‘বিশেষ সেবা’র জন্য, শুধু দীর্ঘ সেবার জন্য নয়",
+            "en": "Not merely excellence in a field but “excellence plus”; given for special services, not merely long service"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "approval",
+          "level": 3,
+          "label": {
+            "bn": "অনুমোদন",
+            "en": "Approval"
+          },
+          "value": {
+            "bn": "কমিটির সুপারিশ প্রধানমন্ত্রী ও রাষ্ট্রপতির অনুমোদনের জন্য যায়",
+            "en": "Committee recommendations go to the Prime Minister and the President for approval"
+          },
+          "claims": [
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": {
+        "bn": "ইতিহাস ও উল্লেখযোগ্য প্রাপক",
+        "en": "History and notable recipients"
+      },
+      "items": [
+        {
+          "id": "first_notice",
+          "level": 2,
+          "label": {
+            "bn": "১৯৫৪-র প্রথম বিজ্ঞপ্তি",
+            "en": "First 1954 notification"
+          },
+          "value": {
+            "bn": "১৩ জানুয়ারি ১৯৫৪: ভুটানের মহারাজা জিগমে দোর্জি ওয়াংচুককে পদ্মবিভূষণ (পহেলা বর্গ)",
+            "en": "13 January 1954: Padma Vibhushan (Pahela Varg) to Jigme Dorji Wangchuk, Maharaja of Bhutan"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "dilip_kumar",
+          "level": 2,
+          "label": {
+            "bn": "২০১৫-র পদ্মবিভূষণ",
+            "en": "Padma Vibhushan 2015"
+          },
+          "value": {
+            "bn": "৮ এপ্রিল ২০১৫-র বিজ্ঞপ্তির পদ্মবিভূষণ তালিকায় অমিতাভ বচ্চন, দিলীপ কুমার (মোহাম্মদ ইউসুফ খান) প্রমুখ",
+            "en": "The 8 April 2015 notification lists Amitabh Bachchan and Dilip Kumar (Mohammed Yusuf Khan) among the Padma Vibhushan"
+          },
+          "claims": [
+            "c16",
+            "c17",
+            "c18"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "pv_march_2015",
+          "level": 3,
+          "label": {
+            "bn": "৩০ মার্চ ২০১৫-র পদ্মবিভূষণ",
+            "en": "Padma Vibhushan, 30 March 2015"
+          },
+          "value": {
+            "bn": "লালকৃষ্ণ আডবাণী, প্রকাশ সিং বাদল, জগদ্গুরু স্বামী রামভদ্রাচার্য",
+            "en": "L. K. Advani, Parkash Singh Badal, Jagadguru Swami Rambhadracharya"
+          },
+          "claims": [
+            "c19"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The decoration shall be awarded for exceptional and distinguished service in any field including service rendered by Government servants."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The decoration shall be awarded for distinguished service of a high order in any field including service rendered by Government servants."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The decoration shall be awarded for distinguished service in any field including service rendered by Government servants."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "All persons upon whom the decoration of PADMA VIBHUSHAN (PAHELA VARG) was conferred under the Regulations issued with Notification No. 2-Pres/54"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "All persons upon whom the decoration of PADMA BHUSHAN (DUSRA VARG) was conferred under the Regulations issued with Notification No. 2-Pres/54"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "All persons upon whom the decoration of PADMA VIBHUSHAN (TISRA VARG) was conferred under the Regulations issued with Notification No. 2-Pres/54"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The decoration may be awarded posthumously."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "The Awards are announced on the eve of the Republic Day every year."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "invite recommendations every year from 15th March to 31st July"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The Padma Awards Committee is constituted by the Prime Minister every year. It is headed by the Cabinet Secretary and includes Home Secretary, Secretary to the President and four to six eminent persons as members."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "It should not be merely excellence in a particular field, but the criteria has to be “excellence plus”."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "The award is given for ‘special services’ and not merely for long service."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "The Padma Awards are conferred on the recommendations made by the Padma Awards Committee, which are submitted to the Prime Minister and the President for approval."
+    },
+    {
+      "id": "c14",
+      "source": "s3",
+      "quote": "The President is pleased to award the Padma Vibhushan, Pahela Varg, to His Highness Maharaja Sri Sri Sri Sri Sri Jigme Dorji Wangchuk"
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "quote": "New Delhi, the 13th January 1954"
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "New Delhi, the 8th April, 2015"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "4. Shri Mohammed Yusuf Khan alias Dilip Kumar, Art, Maharashtra."
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "Pa.dma Vibhushan 1. Shri Amitabh Bachchan, Art, Maharashtra."
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "quote": "1. Shri Lal Kishinchand Advani, Public Affairs, Gujarat. 2. Sardar Parkash Singh Badal, Public Affairs, Punjab. 3. Jagadguru Swami Rambhadracharya"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Statutes and Rules relating to the awards of Bharat Ratna and Padma awards (Notification Nos 1-Pres./55 to 4-Pres./55, 8 January 1955)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.mha.gov.in/files/acts_rules_documets/RulesBharatRatna-PadmaAwards001.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Selection Criteria",
+      "publisher": "Padma Awards portal, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.padmaawards.gov.in/Document/pdf/PDFS/SelectionCriteria.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Gazette of India Extraordinary, Padma notifications, 1954",
+      "publisher": "Padma Awards portal, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.padmaawards.gov.in/Document/pdf/notifications/PadmaAwards/1954.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Gazette notifications of 30 March and 8 April 2015 (Padma Awards 2015)",
+      "publisher": "Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.mha.gov.in/files/awards_medals_documents/Awards_2015_14042017_0.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "practice": {
+    "topic": "static_gk",
+    "subtopic": "awards_honours"
+  },
+  "exam": {
+    "traps": [
+      {
+        "bn": "পদ্মবিভূষণ সর্বোচ্চ, তারপর পদ্মভূষণ, তারপর পদ্মশ্রী। ভারতরত্ন আলাদা, পদ্ম পুরস্কারের অংশ নয়।"
+      }
+    ],
+    "memory": {
+      "bn": "পহেলা বর্গ = পদ্মবিভূষণ, দুসরা বর্গ = পদ্মভূষণ, তিসরা বর্গ = পদ্মশ্রী।"
+    },
+    "quick": [
+      {
+        "bn": "পদ্ম পুরস্কার ঘোষণা হয় প্রজাতন্ত্র দিবসের প্রাক্কালে।"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-SGK-101",
+      "GK-SGK-102",
+      "GK-SGK-103",
+      "GK-SGK-311"
+    ]
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "quotes checked 19/19; Not written because no fetched official text: yearly limit on number of awards (120), instituted-date wording, and recipient lists beyond 2015 (portal pages are scripts, PIB releases for 2025/2026 not found). 1955 rules are a hand transcription of a scanned PDF."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "id": "olympic_medals",
+  "section": "achievements",
+  "kind": "award",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "অলিম্পিকে ভারত",
+    "en": "India at the Olympics"
+  },
+  "summary": {
+    "bn": "১৯০০-এ প্রথম অংশগ্রহণ থেকে টোকিও ২০২০ পর্যন্ত অলিম্পিকে ভারতের যাত্রা: প্রথম স্বর্ণ ১৯২৮, হকির সোনা, প্রথম ব্যক্তিগত সোনা ২০০৮, টোকিওর সাতটি পদক।",
+    "en": "India's Olympic journey from the 1900 debut to Tokyo 2020: first gold 1928, hockey golds, first individual gold 2008, the seven medals of Tokyo."
+  },
+  "tags": [
+    "olympics",
+    "sports"
+  ],
+  "groups": [
+    {
+      "id": "early",
+      "title": {
+        "bn": "শুরুর অধ্যায়: ১৯০০–১৯৫২",
+        "en": "Early years: 1900 to 1952"
+      },
+      "items": [
+        {
+          "id": "debut",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম অংশগ্রহণ",
+            "en": "Debut"
+          },
+          "value": {
+            "bn": "প্যারিস ১৯০০, মাত্র একজন প্রতিযোগী নিয়ে",
+            "en": "Paris 1900, with just one participant"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "antwerp_1920",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম সরকারি দল",
+            "en": "First official contingent"
+          },
+          "value": {
+            "bn": "অ্যান্টওয়ার্প ১৯২০",
+            "en": "Antwerp 1920"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "gold_1928",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম অলিম্পিক সোনা",
+            "en": "First Olympic gold"
+          },
+          "value": {
+            "bn": "আমস্টারডাম ১৯২৮: পুরুষ হকি দল, নেতৃত্বে ধ্যানচাঁদ; ২৯ গোল করে, কোনো গোল খায়নি",
+            "en": "Amsterdam 1928: men's hockey team, led by Dhyan Chand; 29 goals scored, none conceded"
+          },
+          "claims": [
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "hat_trick",
+          "level": 2,
+          "label": {
+            "bn": "টানা তিন সোনা",
+            "en": "Three consecutive golds"
+          },
+          "value": {
+            "bn": "আমস্টারডাম ১৯২৮, লস অ্যাঞ্জেলেস ১৯৩২, বার্লিন ১৯৩৬",
+            "en": "Amsterdam 1928, Los Angeles 1932, Berlin 1936"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "london_1948",
+          "level": 2,
+          "label": {
+            "bn": "লন্ডন ১৯৪৮",
+            "en": "London 1948"
+          },
+          "value": {
+            "bn": "স্বাধীনতার পরে প্রথম অলিম্পিক: ৮৬ জন, ৯টি খেলা; হকিতে চতুর্থ সোনা",
+            "en": "First Games after independence: 86 athletes in nine sports; fourth hockey gold"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "jadhav_1952",
+          "level": 2,
+          "label": {
+            "bn": "কে. ডি. যাদব (হেলসিঙ্কি ১৯৫২)",
+            "en": "K. D. Jadhav (Helsinki 1952)"
+          },
+          "value": {
+            "bn": "কুস্তিগির কে. ডি. যাদবের ব্রোঞ্জ, বিজ্ঞপ্তির ভাষায় “ভারতের প্রথম ব্যক্তিগত অলিম্পিক পদক”",
+            "en": "Wrestler K. D. Jadhav's bronze, described in the release as India's first individual Olympic medal"
+          },
+          "claims": [
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "title": {
+        "bn": "১৯৬৮ থেকে ২০২০",
+        "en": "1968 to 2020"
+      },
+      "items": [
+        {
+          "id": "hockey_bronze",
+          "level": 3,
+          "label": {
+            "bn": "হকিতে ব্রোঞ্জ",
+            "en": "Hockey bronze"
+          },
+          "value": {
+            "bn": "মেক্সিকো সিটি ১৯৬৮ ও মিউনিখ ১৯৭২",
+            "en": "Mexico City 1968 and Munich 1972"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "paes_1996",
+          "level": 3,
+          "label": {
+            "bn": "লিয়েন্ডার পেজ (আটলান্টা ১৯৯৬)",
+            "en": "Leander Paes (Atlanta 1996)"
+          },
+          "value": {
+            "bn": "টেনিস, পুরুষদের সিঙ্গলসে ব্রোঞ্জ",
+            "en": "Bronze in men's singles tennis"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "malleswari_2000",
+          "level": 2,
+          "label": {
+            "bn": "কর্ণম মালেশ্বরী (২০০০)",
+            "en": "Karnam Malleswari (2000)"
+          },
+          "value": {
+            "bn": "ভারোত্তোলনে ব্রোঞ্জ; অলিম্পিক পদকজয়ী প্রথম ভারতীয় নারী",
+            "en": "Bronze in weightlifting; India's first woman Olympic medallist"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "bindra_2008",
+          "level": 1,
+          "label": {
+            "bn": "বেজিং ২০০৮",
+            "en": "Beijing 2008"
+          },
+          "value": {
+            "bn": "অভিনব বিন্দ্রা, ১০ মিটার এয়ার রাইফেলে ভারতের প্রথম ব্যক্তিগত সোনা; বিজেন্দর সিং (বক্সিং) ও সুশীল কুমার (কুস্তি) ব্রোঞ্জ",
+            "en": "Abhinav Bindra, India's first individual gold, 10 m air rifle; bronze for Vijender Singh (boxing) and Sushil Kumar (wrestling)"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "london_2012",
+          "level": 2,
+          "label": {
+            "bn": "লন্ডন ২০১২",
+            "en": "London 2012"
+          },
+          "value": {
+            "bn": "সাইনা নেহওয়াল ব্যাডমিন্টনে ভারতের প্রথম অলিম্পিক পদক; মোট ছয়টি পদক, তখনকার সর্বোচ্চ",
+            "en": "Saina Nehwal won India's first Olympic badminton medal; six medals in all, the highest at that time"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "rio_2016",
+          "level": 2,
+          "label": {
+            "bn": "রিও ২০১৬",
+            "en": "Rio 2016"
+          },
+          "value": {
+            "bn": "পি. ভি. সিন্ধু ও সাক্ষী মালিক ছিলেন একমাত্র পদকজয়ী; প্রথমবার সব পদক নারীদের",
+            "en": "P. V. Sindhu and Sakshi Malik were the only medallists; all medals won by women for the first time"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "tokyo_2020",
+          "level": 1,
+          "label": {
+            "bn": "টোকিও ২০২০",
+            "en": "Tokyo 2020"
+          },
+          "value": {
+            "bn": "মোট সাতটি পদক; পুরুষ হকিতে ৪১ বছর পর ব্রোঞ্জ; নীরজ চোপড়ার জ্যাভলিনে ভারতের প্রথম ট্র্যাক-অ্যান্ড-ফিল্ড সোনা",
+            "en": "Seven medals in all; hockey bronze after 41 years; Neeraj Chopra's javelin gold, India's first in track and field"
+          },
+          "claims": [
+            "c17",
+            "c18",
+            "c19"
+          ],
+          "as_of": "2024-07-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "totals",
+      "title": {
+        "bn": "সারসংক্ষেপ ও প্যারিস ২০২৪-এর প্রস্তুতি",
+        "en": "Summary and Paris 2024 build-up"
+      },
+      "items": [
+        {
+          "id": "hockey_record",
+          "level": 2,
+          "label": {
+            "bn": "হকিতে সোনার রেকর্ড",
+            "en": "Hockey gold record"
+          },
+          "value": {
+            "bn": "আটটি সোনা, তার মধ্যে টানা ছয়বার",
+            "en": "Eight golds, six of them consecutive"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2024-07-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "paris_contingent",
+          "level": 3,
+          "label": {
+            "bn": "প্যারিস ২০২৪-এর দল",
+            "en": "Paris 2024 contingent"
+          },
+          "value": {
+            "bn": "১১৭ জন ক্রীড়াবিদ, ১৬টি খেলায় (৭০ পুরুষ, ৪৭ নারী) — ভারতের বৃহত্তম দল",
+            "en": "117 athletes in 16 sports (70 men, 47 women), India's largest contingent"
+          },
+          "claims": [
+            "c21"
+          ],
+          "note": {
+            "bn": "প্যারিসের ফলাফল এই পাতায় নেই।",
+            "en": "Paris results are not on this page."
+          },
+          "as_of": "2024-07-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "India's Olympic journey has evolved significantly since its debut at the Paris Olympics in 1900 with just one participant."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "A landmark moment arrived at the Antwerp Games in 1920 when India sent its first official contingent"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "the remarkable performance of the Indian men's hockey team at the Amsterdam 1928 Olympics, where India secured its first Olympic gold medal, led by the iconic Dhyan Chand."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "the Hockey team scored 29 goals and did not concede any throughout the tournament"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "under legendary Dhyan Chand, who secured an unprecedented three consecutive gold medals in Amsterdam 1928, Los Angeles 1932, and Berlin 1936"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "India's Olympic journey post-independence began at the London 1948 Games, where the nation fielded its largest contingent yet - 86 athletes across nine sports. The Indian hockey team continued its dominance, securing its fourth Olympic gold"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "wrestler KD Jadhav made history by clinching India's first individual Olympic medal, a bronze."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "In Mexico City 1968, the hockey team settled for bronze"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "India repeated this achievement at the Munich 1972 Olympics."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "In Atlanta 1996, tennis ace Leander Paes won a long-awaited bronze in men's singles"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Karnam Malleswari made history four years later in 2000 by becoming India's first woman to win an Olympic medal with her bronze in weightlifting."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "shooter Abhinav Bindra secured the nation’s first individual gold medal in the 10m Air Rifle event"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Boxer Vijender Singh and wrestler Sushil Kumar also claimed bronze medals, marking India’s first multi-medal haul since 1952."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Saina Nehwal earned India’s inaugural badminton Olympic medal."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "reaching six medals, the highest at that time"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Rio 2016 saw PV Sindhu and Sakshi Malik as India’s sole medallists, marking the first instance where all medals were won by female athletes."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Tokyo 2020 proved historic for India with a total of seven medals."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "The men’s hockey team ended a 41-year medal drought with bronze"
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Neeraj Chopra clinched India’s first track-and-field gold in javelin throw"
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "a record eight gold medals in hockey, including six consecutive victories"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "India proudly announced its largest-ever contingent of 117 athletes across 16 diverse sports disciplines, comprising 70 men and 47 women."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tracing the Genesis: From Ancient Greek Olympics to Modern Olympic Games, A Look at India's Olympic Journey (PIB, 24 July 2024)",
+      "publisher": "Press Information Bureau, Ministry of Youth Affairs and Sports",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2036514",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "practice": {
+    "topic": "static_gk",
+    "subtopic": "sports_games"
+  },
+  "exam": {
+    "traps": [
+      {
+        "bn": "প্রথম অলিম্পিক সোনা (১৯২৮, হকি) আর প্রথম ব্যক্তিগত সোনা (২০০৮, অভিনব বিন্দ্রা) আলাদা।"
+      }
+    ],
+    "memory": {
+      "bn": "১৯২৮ হকি সোনা → ২০০৮ বিন্দ্রা → ২০২০ নীরজ (অ্যাথলেটিক্সে প্রথম সোনা)।"
+    },
+    "quick": [
+      {
+        "bn": "টোকিও ২০২০: ভারতের সর্বোচ্চ সাতটি পদক (এই সূত্র অনুযায়ী)।"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-SGK-414",
+      "GK-SGK-415",
+      "GK-SGK-411"
+    ]
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "quotes checked 21/21; Left out: Paris 2024 medal result (no fetched official release), full medal tally by gold/silver/bronze (not in the release), Norman Pritchard 1900 medals (not in the source; the release calls Jadhav 1952 first individual medal, which other records dispute - stated as the release words it); Vikas Krishnan WBCS question is a person fact not sourced."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

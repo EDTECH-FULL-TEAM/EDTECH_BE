@@ -1,0 +1,938 @@
+{
+  "id": "rbi",
+  "section": "economy",
+  "kind": "institution",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক (আরবিআই)",
+    "en": "Reserve Bank of India (RBI)"
+  },
+  "summary": {
+    "bn": "ভারতের কেন্দ্রীয় ব্যাংক: ১৯৩৪ সালের আইনে ১ এপ্রিল ১৯৩৫-এ প্রতিষ্ঠিত, ১৯৪৯ থেকে পুরোপুরি সরকারি মালিকানায়, কেন্দ্রীয় দপ্তর মুম্বই। নোট ছাপার দায়িত্ব, ঋণনীতির হাতিয়ার ও মুদ্রানীতি কমিটি (MPC) এক পাতায়।",
+    "en": "India's central bank: established 1 April 1935 under the RBI Act 1934, wholly government-owned since 1949, Central Office in Mumbai. Currency issue, policy tools and the Monetary Policy Committee on one page."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg/960px-Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+      "alt": {
+        "bn": "ছবি: মুম্বইয়ে রিজার্ভ ব্যাংক অব ইন্ডিয়ার প্রধান কার্যালয় ভবন",
+        "en": "Photo: Reserve Bank of India headquarters building in Mumbai"
+      },
+      "caption": {
+        "bn": "রিজার্ভ ব্যাংক অব ইন্ডিয়ার প্রধান কার্যালয়, মুম্বই।",
+        "en": "Reserve Bank of India headquarters, Mumbai."
+      },
+      "credit": "DesiBoy101",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "tags": [
+    "rbi",
+    "central_bank",
+    "monetary_policy"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: আরবিআই — ১৯৩৫-এ প্রতিষ্ঠা, ১৯৩৭-এ মুম্বইয়ে স্থানান্তর, ১৯৪৯-এ জাতীয়করণ, ১৯৯৪-এ আর্থিক তত্ত্বাবধান পর্ষদ এবং ২০১৬-র সংশোধনী, মূল্যস্ফীতি লক্ষ্য ও প্রথম MPC।", "en": "Timeline of the RBI: founded in 1935, moved to Mumbai in 1937, nationalised in 1949, the Board for Financial Supervision in 1994, and the 2016 amendment, inflation target and first MPC." },
+        "caption": { "bn": "আরবিআইয়ের গুরুত্বপূর্ণ সাল।", "en": "Key dates of the RBI." },
+        "claims": ["c01", "c02", "c03", "c04", "c12", "c13", "c32", "c35", "c39"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১ এপ্রিল ১৯৩৫", "en": "1 April 1935" }, "label": { "bn": "আরবিআই প্রতিষ্ঠা", "en": "RBI established" }, "note": { "bn": "রিজার্ভ ব্যাংক অফ ইন্ডিয়া আইন, ১৯৩৪ অনুযায়ী; শুরুতে কলকাতায়", "en": "Under the RBI Act, 1934; at first in Kolkata" }, "mark": true},
+            { "when": { "bn": "১৯৩৭", "en": "1937" }, "label": { "bn": "কেন্দ্রীয় দপ্তর স্থায়ীভাবে মুম্বইয়ে", "en": "Central office moved permanently to Mumbai" } },
+            { "when": { "bn": "১৯৪৯", "en": "1949" }, "label": { "bn": "জাতীয়করণ", "en": "Nationalisation" }, "note": { "bn": "এরপর থেকে পুরোপুরি ভারত সরকারের মালিকানায়", "en": "Fully owned by the Government of India since" }, "mark": true},
+            { "when": { "bn": "নভেম্বর ১৯৯৪", "en": "November 1994" }, "label": { "bn": "আর্থিক তত্ত্বাবধান পর্ষদ (BFS) গঠিত", "en": "Board for Financial Supervision (BFS) constituted" } },
+            { "when": { "bn": "মে ২০১৬", "en": "May 2016" }, "label": { "bn": "আরবিআই আইন সংশোধন", "en": "RBI Act amended" }, "note": { "bn": "নমনীয় মূল্যস্ফীতি লক্ষ্যমাত্রা কাঠামোকে আইনি ভিত্তি", "en": "Statutory basis for flexible inflation targeting" } },
+            { "when": { "bn": "৫ আগস্ট ২০১৬", "en": "5 August 2016" }, "label": { "bn": "৪ শতাংশ CPI মূল্যস্ফীতি লক্ষ্য শুরু", "en": "4 per cent CPI inflation target begins" }, "note": { "bn": "উপরের সীমা ৬ ও নিচের সীমা ২ শতাংশ; ৩১ মার্চ ২০২১ পর্যন্ত", "en": "Upper limit 6, lower 2 per cent; to 31 March 2021" } },
+            { "when": { "bn": "২৯ সেপ্টেম্বর ২০১৬", "en": "29 September 2016" }, "label": { "bn": "প্রথম মুদ্রানীতি কমিটি (MPC) গঠিত", "en": "First Monetary Policy Committee (MPC) constituted" }, "mark": true}
+          ]
+        }
+      },
+
+      "items": [
+        {
+          "id": "established",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠা",
+            "en": "Established"
+          },
+          "value": {
+            "bn": "১ এপ্রিল ১৯৩৫, রিজার্ভ ব্যাংক অফ ইন্ডিয়া আইন, ১৯৩৪-এর বিধান অনুযায়ী",
+            "en": "1 April 1935, under the Reserve Bank of India Act, 1934"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "first_office",
+          "level": 1,
+          "label": {
+            "bn": "কেন্দ্রীয় দপ্তর",
+            "en": "Central Office"
+          },
+          "value": {
+            "bn": "শুরুতে কলকাতায়; ১৯৩৭ সালে স্থায়ীভাবে মুম্বইয়ে সরানো হয়। গভর্নর এখানে বসেন, নীতিও এখানে ঠিক হয়",
+            "en": "At first Kolkata; permanently moved to Mumbai in 1937. The Governor sits here and policies are formulated here"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "ownership",
+          "level": 1,
+          "label": {
+            "bn": "মালিকানা",
+            "en": "Ownership"
+          },
+          "value": {
+            "bn": "শুরুতে বেসরকারি মালিকানা; ১৯৪৯ সালে জাতীয়করণের পর থেকে পুরোপুরি ভারত সরকারের",
+            "en": "Originally privately owned; fully owned by the Government of India since nationalisation in 1949"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "central_bank_year",
+          "level": 1,
+          "label": {
+            "bn": "ভারত কবে কেন্দ্রীয় ব্যাংক পেল",
+            "en": "When India got its central bank"
+          },
+          "value": {
+            "bn": "১৯৩৫; নাম রিজার্ভ ব্যাংক অফ ইন্ডিয়া",
+            "en": "1935; named the Reserve Bank of India"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "preamble",
+          "level": 2,
+          "label": {
+            "bn": "প্রস্তাবনায় মূল কাজ",
+            "en": "Functions in the Preamble"
+          },
+          "value": {
+            "bn": "নোট ইস্যু নিয়ন্ত্রণ ও রিজার্ভ রাখা, যাতে ভারতে মুদ্রা-স্থিতি আসে; মুদ্রা ও ঋণ ব্যবস্থা দেশের সুবিধায় চালানো; আধুনিক মুদ্রানীতি কাঠামো; বৃদ্ধির দিকে নজর রেখে দামের স্থিতি",
+            "en": "To regulate the issue of bank notes and keep reserves for monetary stability; to operate the currency and credit system to the country's advantage; a modern monetary policy framework; price stability keeping growth in mind"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "title": {
+        "bn": "পরিচালনা",
+        "en": "Governance"
+      },
+      "items": [
+        {
+          "id": "central_board",
+          "level": 2,
+          "label": {
+            "bn": "কেন্দ্রীয় পর্ষদ",
+            "en": "Central Board"
+          },
+          "value": {
+            "bn": "ব্যাংকের কাজকর্ম পরিচালনা করে কেন্দ্রীয় ডিরেক্টর পর্ষদ; ভারত সরকার নিয়োগ করে, মেয়াদ চার বছর",
+            "en": "The Reserve Bank's affairs are governed by a central board of directors, appointed by the Government of India for four years"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "board_members",
+          "level": 3,
+          "label": {
+            "bn": "পর্ষদের গঠন",
+            "en": "Constitution of the Board"
+          },
+          "value": {
+            "bn": "পূর্ণ সময়ের সরকারি ডিরেক্টর: গভর্নর ও সর্বাধিক চারজন ডেপুটি গভর্নর; সরকার-মনোনীত দশজন ডিরেক্টর ও দুজন সরকারি আধিকারিক; চারটি স্থানীয় পর্ষদ থেকে একজন করে চারজন",
+            "en": "Official directors (full-time): Governor and not more than four Deputy Governors; ten directors nominated by Government and two government officials; four directors, one from each local board"
+          },
+          "claims": [
+            "c09",
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "bfs",
+          "level": 3,
+          "label": {
+            "bn": "আর্থিক তত্ত্বাবধান পর্ষদ (BFS)",
+            "en": "Board for Financial Supervision"
+          },
+          "value": {
+            "bn": "১৯৯৪ সালের নভেম্বরে কেন্দ্রীয় পর্ষদের কমিটি হিসেবে গঠিত; বাণিজ্যিক ব্যাংক, আর্থিক প্রতিষ্ঠান ও ব্যাংক-বহির্ভূত আর্থিক মধ্যস্থদের সমন্বিত তত্ত্বাবধান করে",
+            "en": "Constituted in November 1994 as a committee of the Central Board; exercises integrated supervision over commercial banks, financial institutions and non-banking financial intermediaries"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "acts",
+          "level": 3,
+          "label": {
+            "bn": "আরবিআই যে আইনগুলি চালায়",
+            "en": "Acts administered by the RBI"
+          },
+          "value": {
+            "bn": "রিজার্ভ ব্যাংক অফ ইন্ডিয়া আইন ১৯৩৪, ব্যাংকিং রেগুলেশন আইন ১৯৪৯, ফরেন এক্সচেঞ্জ ম্যানেজমেন্ট আইন ১৯৯৯, পেমেন্ট অ্যান্ড সেটলমেন্ট সিস্টেমস আইন ২০০৭ ইত্যাদি",
+            "en": "Reserve Bank of India Act 1934, Banking Regulation Act 1949, Foreign Exchange Management Act 1999, Payment and Settlement Systems Act 2007 and others"
+          },
+          "claims": [
+            "c14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": {
+        "bn": "প্রধান কাজ",
+        "en": "Main functions"
+      },
+      "items": [
+        {
+          "id": "issue",
+          "level": 1,
+          "label": {
+            "bn": "মুদ্রা ইস্যু",
+            "en": "Issuing currency"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় ব্যাংক দেশের মুদ্রা ইস্যু করে; ভারতে কাগুজে নোট ইস্যু করে আরবিআই, কিন্তু কয়েন ইস্যু করে ভারত সরকার",
+            "en": "The central bank issues the country's currency; in India notes are issued by the RBI, but coins are issued by the Government of India"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "only_issuer",
+          "level": 2,
+          "label": {
+            "bn": "একমাত্র নোট-ইস্যুকারী",
+            "en": "Sole issuer"
+          },
+          "value": {
+            "bn": "রিজার্ভ ব্যাংকই একমাত্র প্রতিষ্ঠান যা মুদ্রা ইস্যু করতে পারে",
+            "en": "The Reserve Bank is the only institution which can issue currency"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "govt_banker",
+          "level": 1,
+          "label": {
+            "bn": "সরকারের ব্যাংকার",
+            "en": "Banker to the government"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় ব্যাংক সরকারের ব্যাংকার হিসেবে কাজ করে",
+            "en": "Acts as a banker to the government"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "forex",
+          "level": 1,
+          "label": {
+            "bn": "বিদেশি মুদ্রার ভান্ডারের রক্ষক",
+            "en": "Custodian of forex reserves"
+          },
+          "value": {
+            "bn": "অর্থনীতির বৈদেশিক মুদ্রা সঞ্চয়ের রক্ষক",
+            "en": "It is the custodian of the foreign exchange reserves of the economy"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "banks_bank",
+          "level": 1,
+          "label": {
+            "bn": "ব্যাংকগুলির ব্যাংক",
+            "en": "Bank to the banking system"
+          },
+          "value": {
+            "bn": "বাণিজ্যিক ব্যাংকগুলির জন্য ব্যাংকের ভূমিকা পালন করে",
+            "en": "Acts as a bank to the banking system"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "lender_last_resort",
+          "level": 2,
+          "label": {
+            "bn": "শেষ আশ্রয়দাতা ঋণদাতা",
+            "en": "Lender of last resort"
+          },
+          "value": {
+            "bn": "বাণিজ্যিক ব্যাংকের টাকা দরকার হলে সবসময় ধার দিতে প্রস্তুত থাকে বলে আরবিআই \"লেন্ডার অফ লাস্ট রিসর্ট\"",
+            "en": "Because it is ready to lend to banks at all times, the central bank is the lender of last resort"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "high_powered",
+          "level": 3,
+          "label": {
+            "bn": "উচ্চ-শক্তিসম্পন্ন অর্থ",
+            "en": "High-powered money"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় ব্যাংকের ইস্যু করা মুদ্রা \"হাই-পাওয়ার্ড মানি\", \"রিজার্ভ মানি\" বা \"মনিটারি বেস\" নামেও পরিচিত",
+            "en": "Currency issued by the central bank is called high-powered money, reserve money or monetary base"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "bn": "মুদ্রা সরবরাহ নিয়ন্ত্রণের হাতিয়ার",
+        "en": "Policy tools"
+      },
+      "items": [
+        {
+          "id": "crr",
+          "level": 1,
+          "label": {
+            "bn": "নগদ জমার অনুপাত (CRR)",
+            "en": "Cash Reserve Ratio (CRR)"
+          },
+          "value": {
+            "bn": "ব্যাংককে আমানতের যত শতাংশ নগদ রিজার্ভ হিসেবে রাখতে হয়",
+            "en": "Percentage of deposits which a bank must keep as cash reserves"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "slr",
+          "level": 1,
+          "label": {
+            "bn": "সংবিধিবদ্ধ তরলতা অনুপাত (SLR)",
+            "en": "Statutory Liquidity Ratio (SLR)"
+          },
+          "value": {
+            "bn": "CRR ছাড়াও ব্যাংকগুলিকে স্বল্পমেয়াদে কিছু রিজার্ভ তরল আকারে রাখতে হয়; এই অনুপাতই SLR",
+            "en": "Apart from the CRR, banks must keep some reserves in liquid form; this ratio is the SLR"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "omo",
+          "level": 2,
+          "label": {
+            "bn": "খোলা বাজার কারবার (OMO)",
+            "en": "Open Market Operations"
+          },
+          "value": {
+            "bn": "সরকারি বন্ড খোলা বাজারে কেনাবেচা; আরবিআই বন্ড কিনলে মুদ্রা সরবরাহ বাড়ে, বেচলে কমে",
+            "en": "Buying and selling of government bonds in the open market; RBI buying raises the money supply, selling reduces it"
+          },
+          "claims": [
+            "c25",
+            "c26"
+          ]
+        },
+        {
+          "id": "repo",
+          "level": 1,
+          "label": {
+            "bn": "রেপো রেট",
+            "en": "Repo rate"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় ব্যাংক সিকিউরিটি কিনে পরে নির্দিষ্ট দিনে নির্দিষ্ট দামে বেচার চুক্তি (repo) করলে যে সুদে টাকা ধার দেয়, সেটাই রেপো রেট",
+            "en": "The rate at which the central bank lends money by buying a security under an agreement to resell it"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "reverse_repo",
+          "level": 2,
+          "label": {
+            "bn": "রিভার্স রেপো রেট",
+            "en": "Reverse repo rate"
+          },
+          "value": {
+            "bn": "সিকিউরিটি বেচে পরে ফেরত কেনার চুক্তিতে যে সুদে টাকা তুলে নেওয়া হয়",
+            "en": "The rate at which money is withdrawn by selling securities under an agreement to repurchase them"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "main_tool",
+          "level": 2,
+          "label": {
+            "bn": "মুদ্রানীতির প্রধান হাতিয়ার",
+            "en": "Main tool of monetary policy"
+          },
+          "value": {
+            "bn": "রেপো ও রিভার্স রেপো কারবার এখন আরবিআইয়ের মুদ্রানীতির প্রধান হাতিয়ার",
+            "en": "Repo and reverse repo operations are now the main tool of RBI's monetary policy"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "bank_rate",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাংক রেট",
+            "en": "Bank Rate"
+          },
+          "value": {
+            "bn": "আরবিআই বাণিজ্যিক ব্যাংককে যে সুদে ঋণ দেয়; বাড়ালে মুদ্রা সরবরাহ কমে, কমালে বাড়তে পারে",
+            "en": "The rate at which the RBI gives loans to commercial banks; raising it reduces money supply, a fall can increase it"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "qualitative",
+          "level": 3,
+          "label": {
+            "bn": "গুণগত হাতিয়ার",
+            "en": "Qualitative tools"
+          },
+          "value": {
+            "bn": "নৈতিক চাপ (moral suasion), মার্জিন রিকোয়ারমেন্ট ইত্যাদি; পরিমাণগত হাতিয়ার: CRR, ব্যাংক রেট, OMO",
+            "en": "Moral suasion, margin requirement etc.; the quantitative tools are CRR, bank rate and open market operations"
+          },
+          "claims": [
+            "c31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpc",
+      "title": {
+        "bn": "মুদ্রানীতি কমিটি ও মূল্যস্ফীতি লক্ষ্য",
+        "en": "Monetary Policy Committee and inflation target"
+      },
+      "items": [
+        {
+          "id": "amendment_2016",
+          "level": 2,
+          "label": {
+            "bn": "২০১৬-র সংশোধনী",
+            "en": "2016 amendment"
+          },
+          "value": {
+            "bn": "মে ২০১৬-এ আরবিআই আইন সংশোধন করে নমনীয় মূল্যস্ফীতি লক্ষ্যমাত্রা কাঠামোকে আইনি ভিত্তি দেওয়া হয়",
+            "en": "In May 2016 the RBI Act was amended to give a statutory basis to the flexible inflation targeting framework"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "primary_objective",
+          "level": 1,
+          "label": {
+            "bn": "মুদ্রানীতির প্রধান লক্ষ্য",
+            "en": "Primary objective"
+          },
+          "value": {
+            "bn": "বৃদ্ধির লক্ষ্য মাথায় রেখে দামের স্থিতি বজায় রাখা",
+            "en": "Maintaining price stability while keeping in mind the objective of growth"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "target_setting",
+          "level": 2,
+          "label": {
+            "bn": "লক্ষ্যমাত্রা কে ঠিক করে",
+            "en": "Who sets the target"
+          },
+          "value": {
+            "bn": "ধারা ৪৫ZA: কেন্দ্রীয় সরকার আরবিআইয়ের সঙ্গে আলোচনা করে CPI-ভিত্তিক মূল্যস্ফীতির লক্ষ্য পাঁচ বছরে একবার ঠিক করে গেজেটে জানায়",
+            "en": "Section 45ZA: the Central Government, in consultation with the RBI, determines the CPI inflation target once in five years and notifies it in the Official Gazette"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "target_2016",
+          "level": 2,
+          "label": {
+            "bn": "২০১৬ সালের লক্ষ্য",
+            "en": "The 2016 target"
+          },
+          "value": {
+            "bn": "৫ আগস্ট ২০১৬ থেকে ৩১ মার্চ ২০২১: ৪ শতাংশ CPI মূল্যস্ফীতি, উপরের সীমা ৬ ও নিচের সীমা ২ শতাংশ",
+            "en": "5 August 2016 to 31 March 2021: 4 per cent CPI inflation, upper tolerance limit 6 per cent, lower 2 per cent"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "target_now",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান লক্ষ্যমাত্রা",
+            "en": "Current target period"
+          },
+          "value": {
+            "bn": "২৫ মার্চ ২০২৬-এর দ্বিতীয় পর্যালোচনায় ১ এপ্রিল ২০২৬ থেকে ৩১ মার্চ ২০৩১ পর্যন্ত একই লক্ষ্য ও সহনসীমা বহাল",
+            "en": "At the review of 25 March 2026 the same target and band were retained for 1 April 2026 to 31 March 2031"
+          },
+          "claims": [
+            "c36"
+          ],
+          "as_of": "2026-03-25",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "mpc_size",
+          "level": 1,
+          "label": {
+            "bn": "মুদ্রানীতি কমিটি (MPC)",
+            "en": "Monetary Policy Committee"
+          },
+          "value": {
+            "bn": "ধারা ৪৫ZB: কেন্দ্রীয় সরকার গেজেট বিজ্ঞপ্তিতে ছয় সদস্যের MPC গঠন করে; লক্ষ্য পূরণের জন্য নীতি রেপো রেট ঠিক করে এই কমিটি",
+            "en": "Section 45ZB: a six-member MPC constituted by the Central Government by notification; it determines the policy repo rate needed to meet the inflation target"
+          },
+          "claims": [
+            "c37",
+            "c38"
+          ]
+        },
+        {
+          "id": "first_mpc",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম MPC",
+            "en": "First MPC"
+          },
+          "value": {
+            "bn": "২৯ সেপ্টেম্বর ২০১৬-তে গঠিত",
+            "en": "Constituted on 29 September 2016"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "mpc_composition",
+          "level": 3,
+          "label": {
+            "bn": "MPC-র গঠন",
+            "en": "Composition"
+          },
+          "value": {
+            "bn": "তিনজন আরবিআইয়ের: গভর্নর (চেয়ারপার্সন), মুদ্রানীতির দায়িত্বে ডেপুটি গভর্নর, কেন্দ্রীয় পর্ষদ-মনোনীত একজন আধিকারিক; বাকি তিনজন বাইরের সদস্য, মেয়াদ চার বছর",
+            "en": "Three from the RBI: Governor (Chairperson), Deputy Governor in charge of Monetary Policy, one officer nominated by the Central Board; three other members who hold office for four years"
+          },
+          "claims": [
+            "c40",
+            "c41"
+          ]
+        },
+        {
+          "id": "mpc_rules",
+          "level": 2,
+          "label": {
+            "bn": "MPC-র সভা ও ভোট",
+            "en": "Meetings and voting"
+          },
+          "value": {
+            "bn": "বছরে অন্তত চারবার বসতে হয়; কোরাম চারজন; প্রত্যেকের একটি ভোট, ভোট সমান হলে গভর্নরের দ্বিতীয় বা নির্ণায়ক ভোট",
+            "en": "At least four meetings a year; quorum four; one vote each; the Governor has a casting vote on a tie"
+          },
+          "claims": [
+            "c42"
+          ]
+        },
+        {
+          "id": "operating_target",
+          "level": 3,
+          "label": {
+            "bn": "পরিচালন লক্ষ্য",
+            "en": "Operating target"
+          },
+          "value": {
+            "bn": "ওজনযুক্ত গড় কল রেট (WACR) যাতে নীতি রেপো রেটের সঙ্গে মেলে",
+            "en": "The weighted average call rate (WACR), aligned with the policy repo rate"
+          },
+          "claims": [
+            "c43"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "কয়েন ইস্যু করে ভারত সরকার, আরবিআই নয়; আরবিআই ছাপে/ইস্যু করে কাগুজে নোট।",
+        "en": "Coins are issued by the Government of India, not the RBI; the RBI issues notes."
+      },
+      {
+        "bn": "কেন্দ্রীয় দপ্তর প্রথমে কলকাতায় ছিল, ১৯৩৭-এ মুম্বই যায়; জাতীয়করণ ১৯৪৯, প্রতিষ্ঠা ১৯৩৫।",
+        "en": "The Central Office began in Kolkata and moved to Mumbai in 1937; nationalisation is 1949, establishment 1935."
+      }
+    ],
+    "memory": {
+      "bn": "প্রতিষ্ঠা ৩৫, জাতীয়করণ ৪৯, মুম্বই ৩৭, MPC ছয়জন, কোরাম চার।",
+      "en": "Established 35, nationalised 49, Mumbai 37, MPC six members, quorum four."
+    },
+    "quick": [
+      {
+        "bn": "আরবিআই প্রতিষ্ঠিত ১ এপ্রিল ১৯৩৫।",
+        "en": "RBI established on 1 April 1935."
+      },
+      {
+        "bn": "MPC-তে সদস্য ছয়জন, সমান ভোটে গভর্নরের নির্ণায়ক ভোট।",
+        "en": "MPC has six members; the Governor has the casting vote."
+      },
+      {
+        "bn": "মূল্যস্ফীতি লক্ষ্য ৪% (±২%)।",
+        "en": "Inflation target is 4% with a band of 2 to 6 per cent."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-06"
+      }
+    ],
+    "facts": [
+      "GK-ECO-002",
+      "GK-ORG-011"
+    ]
+  },
+  "practice": {
+    "topic": "economy",
+    "subtopic": "rbi_banking"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The Reserve Bank of India was established on April 1, 1935 in accordance with the provisions of the Reserve Bank of India Act, 1934"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The Central Office of the Reserve Bank was initially established in Kolkata but was permanently moved to Mumbai in 1937."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The Central Office is where the Governor sits and where policies are formulated."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Though originally privately owned, since nationalisation in 1949, the Reserve Bank is fully owned by the Government of India."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "India got its central bank in 1935. Its name is the ‘Reserve Bank of India’.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "\"to regulate the issue of Bank notes and keeping of reserves with a view to securing monetary stability in India and generally to operate the currency and credit system of the country to its advantage; to have a modern monetary policy framework to meet the challenge of an increasingly complex economy, to maintain price stability while keeping in mind the objective of growth.\""
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The Reserve Bank's affairs are governed by a central board of directors. The board is appointed by the Government of India in keeping with the Reserve Bank of India Act."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Appointed/nominated for a period of four years"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Official Directors Full-time : Governor and not more than four Deputy Governors"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Nominated by Government: ten Directors from various fields and two government officials"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Others: four Directors - one each from four local boards"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "The Board for Financial Supervision (BFS) was constituted in November 1994 as a committee of the Central Board of Directors of the Reserve Bank of India"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "The BFS exercises integrated supervision over commercial banks, financial institutions and non-banking financial intermediaries."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Reserve Bank of India Act, 1934 Public Debt Act, 1944 / Government Securities Act, 2006 Government Securities Regulations, 2007 Banking Regulation Act, 1949 Foreign Exchange Management Act, 1999"
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "quote": "It issues the currency of the country.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "quote": "In India currency notes are issued by the Reserve Bank of India (RBI), which is the monetary authority in India. However, coins are issued by the Government of India.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "quote": "Reserve Bank is the only institution which can issue currency.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "It acts as a banker to the government.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "It is the custodian of the foreign exchange reserves of the economy.",
+      "page": "p. 38"
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "It also acts as a bank to the banking system",
+      "page": "p. 38"
+    },
+    {
+      "id": "c21",
+      "source": "s3",
+      "quote": "that of being ready to lend to banks at all times is another important function of the central bank, and due to this central bank is said to be the lender of last resort.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "is called the ‘high-powered money’ or ‘reserve money’ or ‘monetary base’",
+      "page": "p. 38"
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "Cash Reserve Ratio (CRR) = Percentage of deposits which a bank must keep as cash reserves with the bank.",
+      "page": "p. 40"
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "quote": "Apart from the CRR, banks are also required to keep some reserves in liquid form in the short term. This ratio is called Statutory Liquidity Ratio or SLR.",
+      "page": "p. 40"
+    },
+    {
+      "id": "c25",
+      "source": "s3",
+      "quote": "Open Market Operations refers to buying and selling of bonds issued by the Government in the open market.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c26",
+      "source": "s3",
+      "quote": "When RBI buys a Government bond in the open market, it pays for it by giving a cheque. This cheque increases the total amount of reserves in the economy and thus increases the money supply.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c27",
+      "source": "s3",
+      "quote": "This type of agreement is called a repurchase agreement or repo. The interest rate at which the money is lent in this way is called the repo rate.",
+      "page": "p. 43"
+    },
+    {
+      "id": "c28",
+      "source": "s3",
+      "quote": "The rate at which the money is withdrawn in this manner is called the reverse repo rate.",
+      "page": "p. 43"
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "This type of operations have now become the main tool of monetary policy of the Reserve Bank of India.",
+      "page": "p. 43"
+    },
+    {
+      "id": "c30",
+      "source": "s3",
+      "quote": "This rate is called the Bank Rate in India. By increasing the bank rate, loans taken by commercial banks become more expensive; this reduces the reserves held by the commercial bank and hence decreases money supply. A fall in the bank rate can increase the money supply.",
+      "page": "p. 43"
+    },
+    {
+      "id": "c31",
+      "source": "s3",
+      "quote": "Quantitative tools, control the extent of money supply by changing the CRR, or bank rate or open market operations. Qualitative tools include persuasion by the Central bank in order to make commercial banks discourage or encourage lending which is done through moral suasion, margin requirement, etc.",
+      "page": "p. 42"
+    },
+    {
+      "id": "c32",
+      "source": "s2",
+      "quote": "In May 2016, the RBI Act, 1934 was amended to provide a statutory basis for the implementation of the flexible inflation targeting framework."
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "quote": "with the primary objective of maintaining price stability while keeping in mind the objective of growth."
+    },
+    {
+      "id": "c34",
+      "source": "s2",
+      "quote": "Under Section 45ZA, the Central Government, in consultation with the RBI, determines the inflation target in terms of the Consumer Price Index (CPI), once in five years and notifies it in the Official Gazette."
+    },
+    {
+      "id": "c35",
+      "source": "s2",
+      "quote": "4 per cent Consumer Price Index (CPI) inflation as the target for the period from August 5, 2016 to March 31, 2021 with the upper tolerance limit of 6 per cent and the lower tolerance limit of 2 per cent."
+    },
+    {
+      "id": "c36",
+      "source": "s2",
+      "quote": "In its second review, on March 25, 2026, the Central Government retained the inflation target and the tolerance band for the next 5-year period – April 1, 2026 to March 31, 2031."
+    },
+    {
+      "id": "c37",
+      "source": "s2",
+      "quote": "Section 45ZB of the RBI Act provides for the constitution of a six-member Monetary Policy Committee (MPC) to determine the policy rate required to achieve the inflation target."
+    },
+    {
+      "id": "c38",
+      "source": "s2",
+      "quote": "The MPC determines the policy repo rate required to achieve the inflation target."
+    },
+    {
+      "id": "c39",
+      "source": "s2",
+      "quote": "The first such MPC was constituted on September 29, 2016."
+    },
+    {
+      "id": "c40",
+      "source": "s2",
+      "quote": "Governor of the Reserve Bank of India—Chairperson, ex officio; 2. Deputy Governor of the Reserve Bank of India, in charge of Monetary Policy—Member, ex officio; 3. One officer of the Reserve Bank of India to be nominated by the Central Board—Member, ex officio;"
+    },
+    {
+      "id": "c41",
+      "source": "s2",
+      "quote": "will hold office for a period of four years or until further orders, whichever is earlier"
+    },
+    {
+      "id": "c42",
+      "source": "s2",
+      "quote": "The MPC is required to meet at least four times in a year. The quorum for the meeting of the MPC is four members. Each member of the MPC has one vote, and in the event of an equality of votes, the Governor has a second or casting vote."
+    },
+    {
+      "id": "c43",
+      "source": "s2",
+      "quote": "aligning the operating target – the weighted average call rate (WACR) – with the policy repo rate"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Us: Organisation and Functions (Establishment, Central Board, Legal Framework)",
+      "publisher": "Reserve Bank of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Monetary Policy: Overview (framework and Monetary Policy Committee)",
+      "publisher": "Reserve Bank of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Introductory Macroeconomics, Class XII, Chapter 3: Money and Banking",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "43/43 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

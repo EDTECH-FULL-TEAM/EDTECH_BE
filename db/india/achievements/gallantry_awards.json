@@ -1,0 +1,864 @@
+{
+  "id": "gallantry_awards",
+  "section": "achievements",
+  "kind": "award",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "বীরত্বের পুরস্কার",
+    "en": "Gallantry Awards"
+  },
+  "summary": {
+    "bn": "পরমবীর চক্র, মহাবীর চক্র, বীর চক্র এবং অশোক, কীর্তি ও শৌর্য চক্র: কবে চালু, ক্রমমর্যাদা, প্রাপকের সংখ্যা এবং প্রথম পরমবীর চক্র সহ ২১ জন প্রাপক।",
+    "en": "Param Vir, Maha Vir and Vir Chakra and the Ashoka, Kirti and Shaurya Chakra: when instituted, order of precedence, number of recipients and all 21 Param Vir Chakra recipients, starting with the first."
+  },
+  "tags": [
+    "gallantry_awards",
+    "param_vir_chakra",
+    "defence"
+  ],
+  "groups": [
+    {
+      "id": "basics",
+      "title": {
+        "bn": "মৌলিক তথ্য",
+        "en": "The basics"
+      },
+      "items": [
+        {
+          "id": "first_three",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম তিনটি পুরস্কার",
+            "en": "First three awards"
+          },
+          "value": {
+            "bn": "পরমবীর চক্র, মহাবীর চক্র ও বীর চক্র: চালু ২৬ জানুয়ারি ১৯৫০, কার্যকর ধরা হয় ১৫ আগস্ট ১৯৪৭ থেকে",
+            "en": "Param Vir Chakra, Maha Vir Chakra and Vir Chakra: instituted 26 January 1950, deemed effective from 15 August 1947"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "ashoka_classes",
+          "level": 2,
+          "label": {
+            "bn": "অশোক চক্র (তিন শ্রেণি)",
+            "en": "Ashoka Chakra classes"
+          },
+          "value": {
+            "bn": "অশোক চক্র ক্লাস-১, ক্লাস-২, ক্লাস-৩: চালু ৪ জানুয়ারি ১৯৫২, কার্যকর ধরা হয় ১৫ আগস্ট ১৯৪৭ থেকে",
+            "en": "Ashoka Chakra Class-I, II and III: instituted 4 January 1952, deemed effective from 15 August 1947"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "renamed",
+          "level": 2,
+          "label": {
+            "bn": "নতুন নাম (১৯৬৭)",
+            "en": "Renamed in 1967"
+          },
+          "value": {
+            "bn": "জানুয়ারি ১৯৬৭-তে ক্লাস-১, ২, ৩ যথাক্রমে অশোক চক্র, কীর্তি চক্র ও শৌর্য চক্র নামে পরিচিত হয়",
+            "en": "In January 1967 Class-I, II and III became the Ashoka Chakra, Kirti Chakra and Shaurya Chakra respectively"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "announced",
+          "level": 2,
+          "label": {
+            "bn": "কখন ঘোষণা",
+            "en": "When announced"
+          },
+          "value": {
+            "bn": "বছরে দুবার: প্রজাতন্ত্র দিবসে এবং স্বাধীনতা দিবসে",
+            "en": "Twice a year: on Republic Day and on Independence Day"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "precedence",
+          "level": 2,
+          "label": {
+            "bn": "ক্রমমর্যাদা",
+            "en": "Order of precedence"
+          },
+          "value": {
+            "bn": "পরমবীর চক্র, অশোক চক্র, মহাবীর চক্র, কীর্তি চক্র, বীর চক্র, শৌর্য চক্র",
+            "en": "Param Vir Chakra, Ashoka Chakra, Maha Vir Chakra, Kirti Chakra, Vir Chakra, Shaurya Chakra"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "war_peace",
+          "level": 2,
+          "label": {
+            "bn": "যুদ্ধকালীন ও শান্তিকালীন",
+            "en": "War time and peace time"
+          },
+          "value": {
+            "bn": "যুদ্ধকালীন: পরমবীর চক্র, মহাবীর চক্র, বীর চক্র; শান্তিকালীন: অশোক চক্র, কীর্তি চক্র, শৌর্য চক্র",
+            "en": "War time: Param Vir, Maha Vir, Vir Chakra; peace time: Ashoka, Kirti, Shaurya Chakra"
+          },
+          "claims": [
+            "c06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "counts",
+      "title": {
+        "bn": "প্রাপকের সংখ্যা",
+        "en": "Number of awardees"
+      },
+      "items": [
+        {
+          "id": "pvc_count",
+          "level": 2,
+          "label": {
+            "bn": "পরমবীর চক্র",
+            "en": "Param Vir Chakra"
+          },
+          "value": {
+            "bn": "২১ জন",
+            "en": "21"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "mvc_count",
+          "level": 3,
+          "label": {
+            "bn": "মহাবীর চক্র",
+            "en": "Maha Vir Chakra"
+          },
+          "value": {
+            "bn": "২২৯ জন",
+            "en": "229"
+          },
+          "claims": [
+            "c08"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "vc_count",
+          "level": 3,
+          "label": {
+            "bn": "বীর চক্র",
+            "en": "Vir Chakra"
+          },
+          "value": {
+            "bn": "১,৩৪৭ জন",
+            "en": "1,347"
+          },
+          "claims": [
+            "c09"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "ac_count",
+          "level": 3,
+          "label": {
+            "bn": "অশোক চক্র",
+            "en": "Ashoka Chakra"
+          },
+          "value": {
+            "bn": "৮৯ জন",
+            "en": "89"
+          },
+          "claims": [
+            "c10"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "kc_count",
+          "level": 3,
+          "label": {
+            "bn": "কীর্তি চক্র",
+            "en": "Kirti Chakra"
+          },
+          "value": {
+            "bn": "৪৭০ জন",
+            "en": "470"
+          },
+          "claims": [
+            "c11"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "sc_count",
+          "level": 3,
+          "label": {
+            "bn": "শৌর্য চক্র",
+            "en": "Shaurya Chakra"
+          },
+          "value": {
+            "bn": "২,১৩৬ জন",
+            "en": "2,136"
+          },
+          "claims": [
+            "c12"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "pvc",
+      "title": {
+        "bn": "পরমবীর চক্র প্রাপক (সবাই)",
+        "en": "All Param Vir Chakra recipients"
+      },
+      "items": [
+        {
+          "id": "somnath",
+          "level": 1,
+          "label": {
+            "bn": "সোমনাথ শর্মা",
+            "en": "Somnath Sharma"
+          },
+          "value": {
+            "bn": "মেজর, ১৯৪৭ (মরণোত্তর); পোর্টালের তালিকায় সবচেয়ে পুরোনো প্রাপক",
+            "en": "Major, 1947 (posthumous); the earliest entry in the portal list"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "jadunath",
+          "level": 3,
+          "label": {
+            "bn": "যদুনাথ সিং",
+            "en": "Jadunath Singh"
+          },
+          "value": {
+            "bn": "নায়েক, ১৯৪৮ (মরণোত্তর)",
+            "en": "Naik, 1948 (posthumous)"
+          },
+          "claims": [
+            "c14"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "rane",
+          "level": 3,
+          "label": {
+            "bn": "রামা রাঘোবা রানে",
+            "en": "Rama Raghoba Rane"
+          },
+          "value": {
+            "bn": "মেজর (তখন সেকেন্ড লেফটেন্যান্ট), ১৯৪৮",
+            "en": "Major (then Second Lieutenant), 1948"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "karam",
+          "level": 3,
+          "label": {
+            "bn": "করম সিং",
+            "en": "Karam Singh"
+          },
+          "value": {
+            "bn": "সুবেদার ও সম্মানসূচক ক্যাপ্টেন (তখন ল্যান্স নায়েক), ১৯৪৮",
+            "en": "Subedar and Hony Captain (then Lance Naik), 1948"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "piru",
+          "level": 3,
+          "label": {
+            "bn": "পিরু সিং",
+            "en": "Piru Singh"
+          },
+          "value": {
+            "bn": "কোম্পানি হাবিলদার মেজর, ১৯৫২ (মরণোত্তর)",
+            "en": "Company Havildar Major, 1952 (posthumous)"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "salaria",
+          "level": 3,
+          "label": {
+            "bn": "গুরবচন সিং সালারিয়া",
+            "en": "Gurbachan Singh Salaria"
+          },
+          "value": {
+            "bn": "ক্যাপ্টেন, ১৯৬১ (মরণোত্তর)",
+            "en": "Captain, 1961 (posthumous)"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "thapa",
+          "level": 3,
+          "label": {
+            "bn": "ধন সিং থাপা",
+            "en": "Dhan Singh Thapa"
+          },
+          "value": {
+            "bn": "লেফটেন্যান্ট কর্নেল (তখন মেজর), ১৯৬২",
+            "en": "Lieutenant Colonel (then Major), 1962"
+          },
+          "claims": [
+            "c19"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "joginder",
+          "level": 3,
+          "label": {
+            "bn": "যোগিন্দর সিং",
+            "en": "Joginder Singh"
+          },
+          "value": {
+            "bn": "সুবেদার, ১৯৬২",
+            "en": "Subedar, 1962"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "shaitan",
+          "level": 3,
+          "label": {
+            "bn": "শৈতান সিং",
+            "en": "Shaitan Singh"
+          },
+          "value": {
+            "bn": "মেজর, ১৯৬২ (মরণোত্তর)",
+            "en": "Major, 1962 (posthumous)"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "hamid",
+          "level": 2,
+          "label": {
+            "bn": "আবদুল হামিদ",
+            "en": "Abdul Hamid"
+          },
+          "value": {
+            "bn": "কোম্পানি কোয়ার্টার মাস্টার হাবিলদার, ১৯৬৫ (মরণোত্তর)",
+            "en": "Company Quarter Master Havildar, 1965 (posthumous)"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "tarapore",
+          "level": 3,
+          "label": {
+            "bn": "আর্দেশির বুর্জোরজি তারাপোর",
+            "en": "Ardeshir Burzorji Tarapore"
+          },
+          "value": {
+            "bn": "লেফটেন্যান্ট কর্নেল, ১৯৬৫ (মরণোত্তর)",
+            "en": "Lieutenant Colonel, 1965 (posthumous)"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "khetarpal",
+          "level": 2,
+          "label": {
+            "bn": "অরুণ খেতরপাল",
+            "en": "Arun Khetarpal"
+          },
+          "value": {
+            "bn": "সেকেন্ড লেফটেন্যান্ট, ১৯৭১ (মরণোত্তর)",
+            "en": "Second Lieutenant, 1971 (posthumous)"
+          },
+          "claims": [
+            "c24"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "sekhon",
+          "level": 2,
+          "label": {
+            "bn": "নির্মলজিৎ সিং শেখোঁ",
+            "en": "Nirmal Jit Singh Sekhon"
+          },
+          "value": {
+            "bn": "ফ্লাইং অফিসার, ১৯৭১ (মরণোত্তর)",
+            "en": "Flying Officer, 1971 (posthumous)"
+          },
+          "claims": [
+            "c25"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "hoshiar",
+          "level": 3,
+          "label": {
+            "bn": "হোশিয়ার সিং",
+            "en": "Hoshiar Singh"
+          },
+          "value": {
+            "bn": "মেজর, ১৯৭২",
+            "en": "Major, 1972"
+          },
+          "claims": [
+            "c26"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "ekka",
+          "level": 3,
+          "label": {
+            "bn": "অ্যালবার্ট এক্কা",
+            "en": "Albert Ekka"
+          },
+          "value": {
+            "bn": "ল্যান্স নায়েক, ১৯৭২ (মরণোত্তর)",
+            "en": "Lance Naik, 1972 (posthumous)"
+          },
+          "claims": [
+            "c27"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "banasingh",
+          "level": 3,
+          "label": {
+            "bn": "বানা সিং",
+            "en": "Bana Singh"
+          },
+          "value": {
+            "bn": "সুবেদার মেজর ও সম্মানসূচক ক্যাপ্টেন (তখন নায়েব সুবেদার), ১৯৮৭",
+            "en": "Subedar Major and Hony Captain (then Naib Subedar), 1987"
+          },
+          "claims": [
+            "c28"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "parameswaran",
+          "level": 3,
+          "label": {
+            "bn": "রামস্বামী পরমেশ্বরন",
+            "en": "Ramaswamy Parameswaran"
+          },
+          "value": {
+            "bn": "মেজর, ১৯৮৭ (মরণোত্তর)",
+            "en": "Major, 1987 (posthumous)"
+          },
+          "claims": [
+            "c29"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "pandey",
+          "level": 2,
+          "label": {
+            "bn": "মনোজ কুমার পাণ্ডে",
+            "en": "Manoj Kumar Pandey"
+          },
+          "value": {
+            "bn": "ক্যাপ্টেন, ১৯৯৯ (মরণোত্তর)",
+            "en": "Captain, 1999 (posthumous)"
+          },
+          "claims": [
+            "c30"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "yadav",
+          "level": 2,
+          "label": {
+            "bn": "যোগেন্দ্র সিং যাদব",
+            "en": "Yogendra Singh Yadav"
+          },
+          "value": {
+            "bn": "সুবেদার মেজর (অবসরপ্রাপ্ত, সম্মানসূচক ক্যাপ্টেন; তখন গ্রেনেডিয়ার), ১৯৯৯",
+            "en": "Subedar Major (Retd., honorary Captain; then Grenadier), 1999"
+          },
+          "claims": [
+            "c31"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "sanjay",
+          "level": 2,
+          "label": {
+            "bn": "সঞ্জয় কুমার",
+            "en": "Sanjay Kumar"
+          },
+          "value": {
+            "bn": "সুবেদার মেজর (তখন রাইফেলম্যান), ১৯৯৯",
+            "en": "Subedar Major (then Rifleman), 1999"
+          },
+          "claims": [
+            "c32"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "batra",
+          "level": 2,
+          "label": {
+            "bn": "বিক্রম বাত্রা",
+            "en": "Vikram Batra"
+          },
+          "value": {
+            "bn": "ক্যাপ্টেন, ১৯৯৯ (মরণোত্তর)",
+            "en": "Captain, 1999 (posthumous)"
+          },
+          "claims": [
+            "c33"
+          ],
+          "as_of": "2026-11-12",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s2",
+      "quote": "first three gallantry awards namely Param Vir Chakra, Maha Vir Chakra and Vir Chakra were instituted by the Government of India on 26th January, 1950 which were deemed to have effect from the 15th August, 1947."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Ashoka Chakra Class-I, Ashoka Chakra Class-II and Ashoka Chakra Class-III were instituted by the Government of India on 4th January, 1952, which were deemed to have effect from the 15th August, 1947."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "These awards were renamed as Ashoka Chakra, Kirti Chakra and Shaurya Chakra respectively in January, 1967."
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "These gallantry awards are announced twice in a year - first on the occasion of the Republic Day and then on the occasion of the Independence Day."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "Order of precedence of these awards is the Param Vir Chakra, the Ashoka Chakra, the Mahavir Chakra, the Kirti Chakra, the Vir Chakra and the Shaurya Chakra."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Gallantry Award War Time Param Vir Chakra 21 Maha Vir Chakra 229 Vir Chakra 1,347 Peace Time Ashoka Chakra 89 Kirti Chakra 470 Shaurya Chakra 2,136"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Param Vir Chakra 21"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Maha Vir Chakra 229"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Vir Chakra 1,347"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Ashoka Chakra 89"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Kirti Chakra 470"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Shaurya Chakra 2,136"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Somnath Sharma Major Param Vir Chakra 1947 (Posthumous)"
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "Jadunath Singh Naik Param Vir Chakra 1948 (Posthumous)"
+    },
+    {
+      "id": "c15",
+      "source": "s4",
+      "quote": "Rama Raghoba Rane Major(then Second Lieutenant) Param Vir Chakra 1948"
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "Karam Singh Subedar & Hony Captain(then Lance Naik) Param Vir Chakra 1948"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "Piru Singh Company Havildar Major Param Vir Chakra 1952 (Posthumous)"
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "Gurbachan Singh Salaria Captain Param Vir Chakra 1961 (Posthumous)"
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "quote": "Dhan Singh Thapa Lieutenant Colonel(then Major) Param Vir Chakra 1962"
+    },
+    {
+      "id": "c20",
+      "source": "s4",
+      "quote": "Joginder Singh Subedar Param Vir Chakra 1962"
+    },
+    {
+      "id": "c21",
+      "source": "s4",
+      "quote": "Shaitan Singh Major Param Vir Chakra 1962 (Posthumous)"
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "Abdul Hamid Company Quarter Master Havildar Param Vir Chakra 1965 (Posthumous)"
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "Ardeshir Burzorji Tarapore Lieutenant Colonel Param Vir Chakra 1965 (Posthumous)"
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "quote": "Arun Khetarpal Second Lieutenant Param Vir Chakra 1971 (Posthumous)"
+    },
+    {
+      "id": "c25",
+      "source": "s3",
+      "quote": "Nirmal Jit Singh Sekhon Flying Officer Param Vir Chakra 1971 (Posthumous)"
+    },
+    {
+      "id": "c26",
+      "source": "s3",
+      "quote": "Hoshiar Singh Major Param Vir Chakra 1972"
+    },
+    {
+      "id": "c27",
+      "source": "s3",
+      "quote": "Albert Ekka Lance Naik Param Vir Chakra 1972 (Posthumous)"
+    },
+    {
+      "id": "c28",
+      "source": "s3",
+      "quote": "Bana Singh Subedar Major & Hony Captain(then Naib Subedar) Param Vir Chakra 1987"
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "Ramaswamy Parameswaran Major Param Vir Chakra 1987 (Posthumous)"
+    },
+    {
+      "id": "c30",
+      "source": "s3",
+      "quote": "Manoj Kumar Pandey Captain Param Vir Chakra 1999 (Posthumous)"
+    },
+    {
+      "id": "c31",
+      "source": "s3",
+      "quote": "Yogendra Singh Yadav Subedar Major Retd. (honorary Captain) (then Grenadier) Param Vir Chakra 1999"
+    },
+    {
+      "id": "c32",
+      "source": "s3",
+      "quote": "Sanjay Kumar Subedar Major (then Rifleman) Param Vir Chakra 1999"
+    },
+    {
+      "id": "c33",
+      "source": "s3",
+      "quote": "Vikram Batra Captain Param Vir Chakra 1999 (Posthumous)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Gallantry Awards (portal home page)",
+      "publisher": "Gallantry Awards Portal, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gallantryawards.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "About Gallantry Awards",
+      "publisher": "Gallantry Awards Portal, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gallantryawards.gov.in/about-us",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Awardees: Param Vir Chakra (1 to 12 of 21)",
+      "publisher": "Gallantry Awards Portal, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gallantryawards.gov.in/awardees",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Awardees: Param Vir Chakra (13 to 21 of 21)",
+      "publisher": "Gallantry Awards Portal, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://gallantryawards.gov.in/awardees",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "practice": {
+    "topic": "static_gk",
+    "subtopic": "awards_honours"
+  },
+  "exam": {
+    "traps": [
+      {
+        "bn": "প্রথম তিনটি (পরমবীর, মহাবীর, বীর) চালু ১৯৫০-এ, অশোক চক্রের তিন শ্রেণি চালু ১৯৫২-তে; ১৯৬৭-তে নাম বদল।"
+      }
+    ],
+    "memory": {
+      "bn": "ক্রমমর্যাদা: পরমবীর – অশোক – মহাবীর – কীর্তি – বীর – শৌর্য।"
+    },
+    "quick": [
+      {
+        "bn": "পরমবীর চক্রের প্রাপক মোট ২১ জন (পোর্টাল অনুযায়ী)।"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-SGK-110",
+      "GK-SGK-111",
+      "GK-SGK-431",
+      "GK-SGK-432",
+      "GK-SGK-433",
+      "GK-SGK-439"
+    ]
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "quotes checked 33/33; portal lists the earliest Param Vir Chakra entry as year 1947; counts are the portal figures dated 12 Nov 2026 and change twice a year; portal text and awardee list are not statute text; individual MVC/VC/AC/KC/SC lists not written."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

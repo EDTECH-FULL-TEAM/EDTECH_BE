@@ -12,6 +12,22 @@
     "bn": "দাক্ষিণাত্যের পশ্চিম প্রান্তের পর্বতশ্রেণি: আঞ্চলিক নাম, দৈর্ঘ্য ও উচ্চতা, আনাইমুদি-ডোডাবেট্টা, নীলগিরি, গিরিপথ, নদীর উৎস ও জলবিভাজিকা, বৃষ্টিচ্ছায়া, শোলা অরণ্য, বাগিচা আর ধস।",
     "en": "The range on the Deccan's western edge: local names, length and height, Anaimudi and Dodabetta, the Nilgiris, passes, river sources and water divide, rain shadow, sholas, plantations and landslides."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Hills_of_Munnar_-_Western_Ghats.jpg/960px-Hills_of_Munnar_-_Western_Ghats.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hills_of_Munnar_-_Western_Ghats.jpg",
+      "alt": {
+        "bn": "ছবি: কুয়াশায় ঢাকা পশ্চিমঘাটের পাহাড় ও চা-বাগান",
+        "en": "Photo: misty Western Ghats hills with tea gardens"
+      },
+      "caption": {
+        "bn": "পশ্চিমঘাট পর্বতমালা, মুন্নার, কেরল।",
+        "en": "The Western Ghats at Munnar, Kerala."
+      },
+      "credit": "GowthamNR",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "western_ghats",
     "sahyadri",
@@ -28,21 +44,58 @@
       },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সহ্যাদ্রি: মহারাষ্ট্র; নীলগিরি: কর্ণাটক, তামিলনাড়ু; আনাইমালাই ও কার্ডামম পাহাড়: কেরল।", "en": "Picture: map of India with states coloured — Sahyadri: Maharashtra; Nilgiri hills: Karnataka, Tamil Nadu; Anaimalai & Cardamom hills: Kerala." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c01", "c05"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সহ্যাদ্রি: মহারাষ্ট্র; নীলগিরি: কর্ণাটক, তামিলনাড়ু; আনাইমালাই ও কার্ডামম পাহাড়: কেরল।",
+          "en": "Picture: map of India with states coloured — Sahyadri: Maharashtra; Nilgiri hills: Karnataka, Tamil Nadu; Anaimalai & Cardamom hills: Kerala."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c01",
+          "c05"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "সহ্যাদ্রি", "en": "Sahyadri"}, "states": ["maharashtra"], "tone": "emerald" },
-            { "label": {"bn": "নীলগিরি", "en": "Nilgiri hills"}, "states": ["karnataka", "tamil_nadu"], "tone": "amber" },
-            { "label": {"bn": "আনাইমালাই ও কার্ডামম পাহাড়", "en": "Anaimalai & Cardamom hills"}, "states": ["kerala"], "tone": "violet" }
+            {
+              "label": {
+                "bn": "সহ্যাদ্রি",
+                "en": "Sahyadri"
+              },
+              "states": [
+                "maharashtra"
+              ],
+              "tone": "emerald"
+            },
+            {
+              "label": {
+                "bn": "নীলগিরি",
+                "en": "Nilgiri hills"
+              },
+              "states": [
+                "karnataka",
+                "tamil_nadu"
+              ],
+              "tone": "amber"
+            },
+            {
+              "label": {
+                "bn": "আনাইমালাই ও কার্ডামম পাহাড়",
+                "en": "Anaimalai & Cardamom hills"
+              },
+              "states": [
+                "kerala"
+              ],
+              "tone": "violet"
+            }
           ]
         }
       },
       "items": [
         {
           "id": "local_names",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "আঞ্চলিক নাম",
             "en": "Local names"
@@ -58,7 +111,7 @@
         },
         {
           "id": "length",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দৈর্ঘ্য",
             "en": "Length"
@@ -88,7 +141,7 @@
         },
         {
           "id": "height",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উচ্চতা",
             "en": "Height"
@@ -143,7 +196,7 @@
       "items": [
         {
           "id": "anaimudi",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "সর্বোচ্চ শৃঙ্গ",
             "en": "Highest peak"
@@ -159,7 +212,7 @@
         },
         {
           "id": "dodabetta",
-          "level": 1,
+          "level": 3,
           "label": {
             "bn": "দ্বিতীয়: ডোডাবেট্টা",
             "en": "Next: Dodabetta"
@@ -175,7 +228,7 @@
         },
         {
           "id": "kudremukh",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কুদ্রেমুখ",
             "en": "Kudremukh"
@@ -190,7 +243,7 @@
         },
         {
           "id": "nilgiri",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "নীলগিরি পাহাড়",
             "en": "Nilgiri hills"
@@ -205,7 +258,7 @@
         },
         {
           "id": "ghats_meet",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দুই ঘাটের মিলন",
             "en": "Where the two Ghats meet"
@@ -323,7 +376,7 @@
         },
         {
           "id": "west_rivers",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "পশ্চিমবাহিনী ছোট নদী",
             "en": "Short west-flowing rivers"
@@ -392,7 +445,7 @@
         },
         {
           "id": "temperature",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "গ্রীষ্মে তাপমাত্রা",
             "en": "Hot-season temperature"
@@ -452,7 +505,7 @@
         },
         {
           "id": "laterite",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ল্যাটেরাইট মাটি",
             "en": "Laterite soil"
@@ -506,7 +559,7 @@
         },
         {
           "id": "iron_ore",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "লৌহ আকরিক",
             "en": "Iron ore"
@@ -521,7 +574,7 @@
         },
         {
           "id": "landslides",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ধসপ্রবণতা",
             "en": "Landslide risk"
@@ -904,7 +957,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kudremukh '100 per cent export unit' (outdated), Konkan Railway length (760 km, doubtful), Bihar SCERT heights."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: Kudremukh '100 per cent export unit' (outdated), Konkan Railway length (760 km, doubtful), Bihar SCERT heights. 2026-12-23 WBCS level audit: levels reset (names, highest peak, Nilgiri and the meeting point with the Eastern Ghats level 2; exact heights and temperatures level 3). WBCS asked and not added (no official quote): the word \"ghat\" meaning a pass or gap."
   },
   "bengali_review": {
     "status": "PENDING"

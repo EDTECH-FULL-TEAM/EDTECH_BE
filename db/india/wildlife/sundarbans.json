@@ -48,7 +48,7 @@
           "claims": ["c19", "c04", "c06"]
         },
         {
-          "id": "mangrove_nature", "level": 2,
+          "id": "mangrove_nature", "level": 1,
           "label": { "bn": "ম্যানগ্রোভ বন কেমন", "en": "What mangroves are like" },
           "value": {
             "bn": "উপকূলের লবণাক্ত জলা, জোয়ারের খাঁড়ি, কাদা-চর ও মোহনায় জন্মায়; লবণ-সহিষ্ণু উদ্ভিদ; খাঁড়ি ও জোয়ার-ভাটায় কাটাকুটি, বহু পাখির আশ্রয়",
@@ -63,7 +63,7 @@
           "claims": ["c11"]
         },
         {
-          "id": "wb_mangrove", "level": 2,
+          "id": "wb_mangrove", "level": 3,
           "label": { "bn": "পশ্চিমবঙ্গের ম্যানগ্রোভ আচ্ছাদন", "en": "West Bengal's mangrove cover" },
           "value": {
             "bn": "সুন্দরবন-সহ পশ্চিমবঙ্গে ISFR ২০১৩-য় ২,০৯৭ বর্গ কিমি, ISFR ২০২৩-এ ২,১১৯.১৬ বর্গ কিমি; এক দশকে ২২.১৬ বর্গ কিমি বৃদ্ধি, মূলত MISHTI ও CAMPA–MGNREGS-এর বনায়নে",
@@ -79,19 +79,35 @@
       "title": { "bn": "এক জঙ্গল, চার মর্যাদা", "en": "One forest, four designations" },
       "items": [
         {
-          "id": "world_heritage", "level": 1,
+          "id": "world_heritage", "level": 2,
           "label": { "bn": "বিশ্ব ঐতিহ্যস্থল", "en": "World Heritage site" },
           "value": { "bn": "সুন্দরবন জাতীয় উদ্যান, ১৯৮৭ সালে প্রাকৃতিক বিশ্ব ঐতিহ্যস্থল (পশ্চিমবঙ্গ)", "en": "Sundarbans National Park, a natural World Heritage site since 1987 (West Bengal)" },
           "claims": ["c02"]
         },
         {
-          "id": "biosphere", "level": 1,
+          "id": "why_heritage",
+          "level": 2,
+          "label": {
+            "bn": "বিশ্ব ঐতিহ্যস্থল কেন",
+            "en": "Why it is World Heritage"
+          },
+          "value": {
+            "bn": "এখানে পৃথিবীর বৃহত্তম ম্যানগ্রোভ অরণ্য; এই ম্যানগ্রোভ আবাসে পৃথিবীর বৃহত্তম একক বাঘ-জনসংখ্যা টিকে আছে",
+            "en": "The world's largest mangrove forests; the mangrove habitat supports the single largest population of tigers in the world"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "biosphere", "level": 2,
           "label": { "bn": "বায়োস্ফিয়ার রিজার্ভ", "en": "Biosphere reserve" },
           "value": { "bn": "১৯৮৯-এ ঘোষিত; ২০০১-এ ইউনেস্কোর বিশ্ব নেটওয়ার্কে; ৯,৬৩০ বর্গ কিমি", "en": "Designated 1989; in UNESCO's world network since 2001; 9,630 sq km" },
           "claims": ["c03"]
         },
         {
-          "id": "ramsar", "level": 1,
+          "id": "ramsar", "level": 2,
           "label": { "bn": "রামসার সাইট", "en": "Ramsar site" },
           "value": {
             "bn": "সুন্দরবন জলাভূমি, ৩০ জানুয়ারি ২০১৯ ঘোষিত; ৪,২৩,০০০ হেক্টর, ভারতের বৃহত্তম রামসার সাইট; ভারতের ম্যানগ্রোভ এলাকার ৬০%-এর বেশি",
@@ -211,7 +227,9 @@
     { "id": "c15", "source": "s8", "quote": "key initiatives taken include preparation of a comprehensive management plan for the long-term conservation of the Sundarbans biosphere, with integrated attention to biodiversity, disaster resilience, and community participation." },
     { "id": "c16", "source": "s8", "quote": "actively engage local communities in eco-development and mangrove stewardship through Joint Forest Management Committees (JFMCs)." },
     { "id": "c17", "source": "s10", "quote": "The 28th Meeting of the National Tiger Conservation Authority (NTCA) and the 22nd Steering Committee Meeting of Project Elephant were held on 21 December 2025 at the Sundarbans Tiger Reserve, West Bengal, under the chairmanship of the Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav." },
-    { "id": "c18", "source": "s9", "page": "p. 6", "quote": "India signed MoUs with Cambodia for tiger reintroduction and held bilateral discussions with Bangladesh for transboundary conservation in the Sundarbans." }
+    { "id": "c18", "source": "s9", "page": "p. 6", "quote": "India signed MoUs with Cambodia for tiger reintroduction and held bilateral discussions with Bangladesh for transboundary conservation in the Sundarbans." },
+    {"id": "c20", "source": "s11", "quote": "The Sundarbans contain the world's largest mangrove forests and one of the most biologically productive of all natural ecosystems."},
+    {"id": "c21", "source": "s11", "quote": "The mangrove habitat supports the single largest population of tigers in the world"}
   ],
   "sources": [
     {
@@ -293,8 +311,16 @@
       "publisher_type": "OFFICIAL",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207157",
       "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s11",
+      "title": "Sundarbans National Park (UNESCO World Heritage Centre, list no. 452)",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "OFFICIAL",
+      "url": "https://whc.unesco.org/en/list/452/",
+      "accessed_at": "2026-12-23"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: 'more than half of the Sundarbans in India' (doubtful)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-23", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: 'more than half of the Sundarbans in India' (doubtful). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3). Added why_heritage (UNESCO Outstanding Universal Value text, s11); UNESCO page now fetchable. Left out UNESCO's \"more than half of it in India\" (earlier audit judged it doubtful)."},
   "bengali_review": { "status": "PENDING" }
 }

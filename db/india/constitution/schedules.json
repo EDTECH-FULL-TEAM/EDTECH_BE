@@ -1,0 +1,616 @@
+{
+  "id": "schedules",
+  "section": "constitution",
+  "kind": "topic",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সংবিধানের বারোটি তফসিল",
+    "en": "The Twelve Schedules"
+  },
+  "summary": {
+    "bn": "প্রথম থেকে দ্বাদশ তফসিল কী নিয়ে, সপ্তম তফসিলের তিন তালিকা, অষ্টম তফসিলের ২২টি ভাষা এবং কোন তফসিল কোন সংশোধনীতে যোগ হয়েছে।",
+    "en": "What each of the twelve Schedules covers, the three Seventh Schedule lists, the 22 languages of the Eighth Schedule and which amendment added which Schedule."
+  },
+  "tags": [
+    "schedules"
+  ],
+  "groups": [
+    {
+      "id": "all",
+      "title": {
+        "bn": "বারোটি তফসিলের তালিকা",
+        "en": "The twelve Schedules"
+      },
+      "items": [
+        {
+          "id": "s1",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম তফসিল",
+            "en": "First Schedule"
+          },
+          "value": {
+            "bn": "রাজ্য ও কেন্দ্রশাসিত অঞ্চলের তালিকা (অনুচ্ছেদ ১ ও ৪)",
+            "en": "The States and the Union territories (Articles 1 and 4)"
+          },
+          "claims": [
+            "c01",
+            "c31"
+          ]
+        },
+        {
+          "id": "s2",
+          "level": 2,
+          "label": {
+            "bn": "দ্বিতীয় তফসিল",
+            "en": "Second Schedule"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি ও রাজ্যপাল, লোকসভা-রাজ্যসভা-বিধানসভা-বিধান পরিষদের অধ্যক্ষ ও সভাপতি, সুপ্রিম কোর্ট ও হাইকোর্টের বিচারপতি এবং CAG সংক্রান্ত বিধান (বেতন-ভাতা)",
+            "en": "Provisions on the President and Governors, presiding officers, Judges of the Supreme Court and High Courts and the CAG"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "s3",
+          "level": 2,
+          "label": {
+            "bn": "তৃতীয় তফসিল",
+            "en": "Third Schedule"
+          },
+          "value": {
+            "bn": "শপথ ও অঙ্গীকারের ফর্ম",
+            "en": "Forms of oaths or affirmations"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "s4",
+          "level": 2,
+          "label": {
+            "bn": "চতুর্থ তফসিল",
+            "en": "Fourth Schedule"
+          },
+          "value": {
+            "bn": "রাজ্যসভায় আসন বণ্টন",
+            "en": "Allocation of seats in the Council of States"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "s5",
+          "level": 2,
+          "label": {
+            "bn": "পঞ্চম তফসিল",
+            "en": "Fifth Schedule"
+          },
+          "value": {
+            "bn": "তফসিলি এলাকা ও তফসিলি উপজাতির প্রশাসন ও নিয়ন্ত্রণ (অনুচ্ছেদ ২৪৪(১))",
+            "en": "Administration and control of Scheduled Areas and Scheduled Tribes (Art 244(1))"
+          },
+          "claims": [
+            "c04",
+            "c29"
+          ]
+        },
+        {
+          "id": "s6",
+          "level": 2,
+          "label": {
+            "bn": "ষষ্ঠ তফসিল",
+            "en": "Sixth Schedule"
+          },
+          "value": {
+            "bn": "অসম, মেঘালয়, ত্রিপুরা ও মিজোরামের উপজাতি এলাকার প্রশাসন (অনুচ্ছেদ ২৪৪(২) ও ২৭৫(১))",
+            "en": "Administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram (Arts 244(2), 275(1))"
+          },
+          "claims": [
+            "c05",
+            "c30"
+          ]
+        },
+        {
+          "id": "s7",
+          "level": 1,
+          "label": {
+            "bn": "সপ্তম তফসিল",
+            "en": "Seventh Schedule"
+          },
+          "value": {
+            "bn": "কেন্দ্র ও রাজ্যের ক্ষমতা ভাগ: ইউনিয়ন তালিকা (List I), রাজ্য তালিকা (List II), যুগ্ম তালিকা (List III)",
+            "en": "Division of powers: Union List, State List, Concurrent List"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "s8",
+          "level": 1,
+          "label": {
+            "bn": "অষ্টম তফসিল",
+            "en": "Eighth Schedule"
+          },
+          "value": {
+            "bn": "ভাষা (অনুচ্ছেদ ৩৪৪(১) ও ৩৫১)",
+            "en": "Languages (Articles 344(1) and 351)"
+          },
+          "claims": [
+            "c07",
+            "c20"
+          ]
+        },
+        {
+          "id": "s9",
+          "level": 2,
+          "label": {
+            "bn": "নবম তফসিল",
+            "en": "Ninth Schedule"
+          },
+          "value": {
+            "bn": "কিছু আইন ও বিধির বৈধতা রক্ষা (অনুচ্ছেদ ৩১খ); প্রথম সংশোধনী ১৯৫১-এ যোগ",
+            "en": "Validation of certain Acts and Regulations (Art 31B); added by the First Amendment, 1951"
+          },
+          "claims": [
+            "c07",
+            "c21",
+            "c22"
+          ]
+        },
+        {
+          "id": "s10",
+          "level": 1,
+          "label": {
+            "bn": "দশম তফসিল",
+            "en": "Tenth Schedule"
+          },
+          "value": {
+            "bn": "দলত্যাগের কারণে অযোগ্যতার বিধান (দলত্যাগ বিরোধী আইন); ৫২তম সংশোধনী ১৯৮৫, কার্যকর ১-৩-১৯৮৫",
+            "en": "Anti-defection provisions; added by the 52nd Amendment, 1985 (w.e.f. 1-3-1985)"
+          },
+          "claims": [
+            "c07",
+            "c23",
+            "c24"
+          ]
+        },
+        {
+          "id": "s11",
+          "level": 2,
+          "label": {
+            "bn": "একাদশ তফসিল",
+            "en": "Eleventh Schedule"
+          },
+          "value": {
+            "bn": "পঞ্চায়েতের ক্ষমতা, কর্তৃত্ব ও দায়িত্ব (অনুচ্ছেদ ২৪৩ছ); ৭৩তম সংশোধনী ১৯৯২-এ যোগ; প্রথম বিষয় কৃষি ও কৃষি সম্প্রসারণ",
+            "en": "Powers and responsibilities of Panchayats (Art 243G); added by the 73rd Amendment, 1992; first item agriculture"
+          },
+          "claims": [
+            "c08",
+            "c25",
+            "c26"
+          ]
+        },
+        {
+          "id": "s12",
+          "level": 2,
+          "label": {
+            "bn": "দ্বাদশ তফসিল",
+            "en": "Twelfth Schedule"
+          },
+          "value": {
+            "bn": "পৌরসভা ইত্যাদির ক্ষমতা, কর্তৃত্ব ও দায়িত্ব (অনুচ্ছেদ ২৪৩ঢ); ৭৪তম সংশোধনী ১৯৯২-এ যোগ; প্রথম বিষয় নগর পরিকল্পনা",
+            "en": "Powers and responsibilities of Municipalities (Art 243W); added by the 74th Amendment, 1992; first item urban planning"
+          },
+          "claims": [
+            "c08",
+            "c27",
+            "c28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seventh",
+      "title": {
+        "bn": "সপ্তম তফসিল: ক্ষমতা বণ্টন",
+        "en": "Seventh Schedule: division of powers"
+      },
+      "items": [
+        {
+          "id": "union",
+          "level": 1,
+          "label": {
+            "bn": "ইউনিয়ন তালিকা",
+            "en": "Union List"
+          },
+          "value": {
+            "bn": "সংসদের একচ্ছত্র আইন প্রণয়নের ক্ষমতা (অনুচ্ছেদ ২৪৬(১))",
+            "en": "Parliament has exclusive power (Art 246(1))"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "state",
+          "level": 1,
+          "label": {
+            "bn": "রাজ্য তালিকা",
+            "en": "State List"
+          },
+          "value": {
+            "bn": "রাজ্য আইনসভার একচ্ছত্র ক্ষমতা (অনুচ্ছেদ ২৪৬(৩))",
+            "en": "State Legislature has exclusive power (Art 246(3))"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "conc",
+          "level": 1,
+          "label": {
+            "bn": "যুগ্ম তালিকা",
+            "en": "Concurrent List"
+          },
+          "value": {
+            "bn": "সংসদ এবং রাজ্য আইনসভা উভয়েরই আইন করার ক্ষমতা (অনুচ্ছেদ ২৪৬(২))",
+            "en": "Both Parliament and State Legislatures may legislate (Art 246(2))"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "education",
+          "level": 2,
+          "label": {
+            "bn": "শিক্ষা কোন তালিকায়",
+            "en": "Education"
+          },
+          "value": {
+            "bn": "শিক্ষা (প্রযুক্তি, চিকিৎসা ও বিশ্ববিদ্যালয় শিক্ষা-সহ) যুগ্ম তালিকার ২৫ নম্বর বিষয়",
+            "en": "Education is entry 25 of the Concurrent List"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eighth",
+      "title": {
+        "bn": "অষ্টম তফসিলের ২২টি ভাষা",
+        "en": "The 22 languages of the Eighth Schedule"
+      },
+      "items": [
+        {
+          "id": "langs1",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম ১৭টি",
+            "en": "Entries 1–17"
+          },
+          "value": {
+            "bn": "অসমিয়া, বাংলা, বোড়ো, ডোগরি, গুজরাতি, হিন্দি, কন্নড়, কাশ্মীরি, কোঙ্কণি, মৈথিলি, মালয়ালম, মণিপুরি, মারাঠি, নেপালি, ওড়িয়া, পাঞ্জাবি, সংস্কৃত",
+            "en": "Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "langs2",
+          "level": 2,
+          "label": {
+            "bn": "শেষ ৫টি",
+            "en": "Entries 18–22"
+          },
+          "value": {
+            "bn": "সাঁওতালি, সিন্ধি, তামিল, তেলুগু, উর্দু; মোট ২২টি",
+            "en": "Santhali, Sindhi, Tamil, Telugu, Urdu; 22 in all"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "l71",
+          "level": 3,
+          "label": {
+            "bn": "৭১তম সংশোধনী (১৯৯২)",
+            "en": "71st Amendment, 1992"
+          },
+          "value": {
+            "bn": "কোঙ্কণি, মণিপুরি ও নেপালি যোগ; কার্যকর ৩১-৮-১৯৯২",
+            "en": "Konkani, Manipuri and Nepali added; w.e.f. 31-8-1992"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "l21",
+          "level": 3,
+          "label": {
+            "bn": "২১তম সংশোধনী (১৯৬৭)",
+            "en": "21st Amendment, 1967"
+          },
+          "value": {
+            "bn": "সিন্ধি যোগ; কার্যকর ১০-৪-১৯৬৭",
+            "en": "Sindhi added; w.e.f. 10-4-1967"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "l92",
+          "level": 3,
+          "label": {
+            "bn": "৯২তম সংশোধনী (২০০৩)",
+            "en": "92nd Amendment, 2003"
+          },
+          "value": {
+            "bn": "বোড়ো, ডোগরি, মৈথিলি ও সাঁওতালি যোগ; কার্যকর ৭-১-২০০৪",
+            "en": "Bodo, Dogri, Maithili and Santhali added; w.e.f. 7-1-2004"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "l96",
+          "level": 3,
+          "label": {
+            "bn": "৯৬তম সংশোধনী (২০১১)",
+            "en": "96th Amendment, 2011"
+          },
+          "value": {
+            "bn": "\"Oriya\"-র জায়গায় \"Odia\"; কার্যকর ২৩-৯-২০১১",
+            "en": "\"Oriya\" replaced by \"Odia\"; w.e.f. 23-9-2011"
+          },
+          "claims": [
+            "c19"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "সপ্তম তফসিল = ক্ষমতা বণ্টন (ইউনিয়ন, রাজ্য, যুগ্ম); শিক্ষা যুগ্ম তালিকায়।"
+      },
+      {
+        "bn": "দশম তফসিল = দলত্যাগ বিরোধী (৫২তম, ১৯৮৫); একাদশ = পঞ্চায়েত (৭৩তম); দ্বাদশ = পৌরসভা (৭৪তম)।"
+      },
+      {
+        "bn": "অষ্টম তফসিল ভাষার, মোট ২২টি; বাংলা ২ নম্বরে।"
+      },
+      {
+        "bn": "পঞ্চম তফসিল: তফসিলি এলাকা; ষষ্ঠ তফসিল: অসম, মেঘালয়, ত্রিপুরা ও মিজোরামের উপজাতি এলাকা।"
+      }
+    ],
+    "memory": {
+      "bn": "ক্রম: ১ রাজ্য, ২ বেতন, ৩ শপথ, ৪ রাজ্যসভা, ৫-৬ উপজাতি, ৭ ক্ষমতা, ৮ ভাষা, ৯ আইন-সুরক্ষা, ১০ দলত্যাগ, ১১ পঞ্চায়েত, ১২ পৌরসভা।"
+    },
+    "quick": [
+      {
+        "bn": "ক্ষমতা বণ্টন: সপ্তম তফসিল"
+      },
+      {
+        "bn": "ভাষা: অষ্টম (২২টি)"
+      },
+      {
+        "bn": "দলত্যাগ: দশম"
+      },
+      {
+        "bn": "পঞ্চায়েত: একাদশ; পৌরসভা: দ্বাদশ"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-15"
+      },
+      {
+        "book": "polity",
+        "chapter": "POL-22"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "schedules_articles"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "SCHEDULES FIRST SCHEDULE I. —The States. II. —The Union territories. SECOND SCHEDULE PART A—Provisions as to the President and the Governors of States."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "PART D— Provisions as to the Judges of the Supreme Court and of the High Courts. PART E— Provisions as to the Comptroller and Auditor-General of India."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "THIRD  SCHEDULE— Forms of Oaths or Affirmations. FOURTH  SCHEDULE—Allocation of seats in the Council of States."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "FIFTH SCHEDULE— Provisions as to the Administration and Control of Scheduled  Areas and Scheduled Tribes"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "SIXTH SCHEDULE— Provisions as to the Administration of Tribal Areas in the States of Assam, Meghalaya, Tripura and Mizoram."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "SEVENTH SCHEDULE— List I — Union List. List II— State List.  List III— Concurrent List."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "EIGHTH SCHEDULE— Languages. NINTH SCHEDULE—Validation of certain Acts and Regulations. TENTH SCHEDULE— Provisions as to disqualification on ground of defection."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "ELEVENTH SCHEDULE— Powers, authority and responsibilities of Panchayats. TWELFTH SCHEDULE— Powers, authority and responsibilities of Municipalities, etc."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Parliament has exclusive power to make laws with respect to any of the matters enumerated in List I in the Seventh Schedule (in this Constitution referred to as the “Union List”)."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "has exclusive power to make laws for such State or any part thereof with respect to any of the matters enumerated in List II in the Seventh Schedule"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "have power to make laws with respect to any of the matters enumerated in List III in the Seventh Schedule (in this Constitution referred to as the “Concurrent List”)."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "List III—Concurrent List"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "25. Education, including technical education, medical education and universities, subject to the provisions of entries 63, 64, 65 and 66 of List I; vocational and technical training of labour."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "1.   Assamese. 2.   Bengali. 1[3.   Bodo. 4.  Dogri.] 2[5.]   Gujarati. 3[6.]   Hindi. 3[7.]   Kannada. 3[8.]  Kashmiri. 4[3[9.]   Konkani.] 1[10. Maithili.] 5[11.]  Malayalam. 4[6[12.]  Manipuri.] 6[13.]  Marathi. 4[6[14.] Nepali.] 6[15.] 7[Odia]. 6[16.]  Punjabi. 6[17.]  Sanskrit."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "1[18.  Santhali.] 2[3[19.]  Sindhi.] 4[20.]  Tamil. 4[21.]  Telugu. 4[22.]  Urdu."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Entries 3and 4 ins. by the Constitution (Ninety-second Amendment) Act, 2003, s. 2"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Ins. by the Constitution (Seventy-first Amendment) Act, 1992, s.2 (w.e.f. 31-8-1992)."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "Ins. by the Constitution (Twenty-first Amendment) Act, 1967, s. 2 (w.e.f. 10-4-1967)."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Subs. by the Constitution (Ninety-sixth Amendment) Act, 2011, s. 2, for \"Oriya\" (w.e.f. 23-9-2011)."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "EIGHTH SCHEDULE [Articles 344(1) and 351] Languages"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Ninth schedule (entries 1 to 13) added by the Constitution (First Amendment) Act, 1951, s. 14 (w.e.f. 18-6-1951)."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "NINTH SCHEDULE (Article 31B)"
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "Tenth Schedule added by the Constitution (Fifty-second Amendment) Act, 1985, s. 6"
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "TENTH SCHEDULE [Articles 102(2) and 191(2)] Provisions as to disqualification on ground of defection"
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "Eleventh Schedule added by the Constitution (Seventy-third Amendment) Act, 1992, s. 4"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "ELEVENTH SCHEDULE (Article 243G) 1. Agriculture, including agricultural extension."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "Twelfth Schedule added by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 4"
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "TWELFTH SCHEDULE (Article 243W) 1. Urban planning including town planning."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "FIFTH SCHEDULE [Article 244(1)] Provisions as to the Administration and Control of Scheduled Areas and Scheduled Tribes"
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "SIXTH SCHEDULE [Articles 244(2) and 275(1)]"
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "FIRST SCHEDULE [Articles 1 and 4] I. THE STATES"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 31/31 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text). Left out: contents of Fourth Schedule seat counts and Seventh Schedule entry counts (not needed)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

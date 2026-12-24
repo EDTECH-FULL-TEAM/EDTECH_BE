@@ -9,6 +9,36 @@
     "bn": "খনিজ ও আকরিকের সংজ্ঞা, খনিজ কোন কোন রূপে মেলে (শিরা, স্তর, অবশিষ্ট, প্লেসার, সমুদ্র), ধাতব-অধাতব শ্রেণিবিভাগ, খননের বিপদ, সংরক্ষণ, গুরুত্বপূর্ণ ও কৌশলগত খনিজ, এবং খনিজ নীতি ও অর্থনীতির সালসহ তথ্য।",
     "en": "What minerals and ores are, how minerals occur, metallic and non-metallic classes, mining hazards, conservation, critical and strategic minerals, and dated facts on mineral policy and the mineral economy."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg/960px-Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hematite_%28iron_ore%29_%28weathered_zone_in_the_Biwabik_Iron-Formation%2C_Whiteside_Mine%2C_Buhl%2C_Minnesota.jpg",
+      "alt": {
+        "bn": "ছবি: হেমাটাইট লৌহ আকরিকের নমুনা",
+        "en": "Photo: samples of hematite iron ore"
+      },
+      "caption": {
+        "bn": "ধাতব খনিজ: হেমাটাইট লৌহ আকরিকের নমুনা।",
+        "en": "A metallic mineral: samples of hematite iron ore."
+      },
+      "credit": "James St. John",
+      "license": "CC BY 2.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Mica%2C_feldspar.jpg/960px-Mica%2C_feldspar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mica%2C_feldspar.jpg",
+      "alt": {
+        "bn": "ছবি: ফেল্ডস্পারের উপর অভ্রের পাত",
+        "en": "Photo: mica flakes on feldspar"
+      },
+      "caption": {
+        "bn": "অধাতব খনিজ: অভ্র (মাইকা) ও ফেল্ডস্পারের নমুনা।",
+        "en": "A non-metallic mineral: a specimen of mica and feldspar."
+      },
+      "credit": "Géry PARENT",
+      "license": "Public domain"
+    }
+  ],
   "tags": ["minerals", "ore", "classification", "conservation", "mining", "policy"],
   "groups": [
     {
@@ -23,7 +53,7 @@
           "claims": ["c01"]
         },
         {
-          "id": "def_other", "level": 2,
+          "id": "def_other", "level": 1,
           "label": { "bn": "আরেকটি সংজ্ঞা", "en": "Another definition" },
           "value": { "bn": "জৈব বা অজৈব উৎসের প্রাকৃতিক পদার্থ, যার নির্দিষ্ট রাসায়নিক ও ভৌত ধর্ম আছে", "en": "A natural substance of organic or inorganic origin with definite chemical and physical properties" },
           "claims": ["c02"]
@@ -65,7 +95,7 @@
           "claims": ["c08"]
         },
         {
-          "id": "india_base", "level": 2,
+          "id": "india_base", "level": 3,
           "label": { "bn": "ভারতের খনিজ ভিত্তি", "en": "India's mineral base" },
           "value": { "bn": "বৈচিত্র্যময় ভূতাত্ত্বিক গঠনের জন্য খনিজে সমৃদ্ধ; মূল্যবান খনিজের বেশিরভাগ প্রাক-প্যালিওজোয়িক যুগের, উপদ্বীপের রূপান্তরিত ও আগ্নেয় শিলায়; উত্তরের পলিগঠিত সমভূমিতে অর্থনৈতিক খনিজ নেই", "en": "Rich due to varied geology; most valuable minerals are pre-Palaeozoic, in peninsular metamorphic and igneous rocks; the northern alluvial plain lacks them" },
           "claims": ["c09"]
@@ -83,7 +113,7 @@
           "claims": ["c10"]
         },
         {
-          "id": "veins_lodes", "level": 1,
+          "id": "veins_lodes", "level": 2,
           "label": { "bn": "শিরা ও লোড", "en": "Veins and lodes" },
           "value": { "bn": "আগ্নেয় ও রূপান্তরিত শিলার ফাটল, চ্যুতি বা সন্ধিতে; ছোটগুলি শিরা (vein), বড়গুলি লোড (lode); টিন, তামা, দস্তা, সিসা এভাবে মেলে", "en": "In cracks, faults or joints of igneous and metamorphic rocks; small ones are veins, large ones lodes; tin, copper, zinc, lead" },
           "claims": ["c11", "c12"]
@@ -95,13 +125,13 @@
           "claims": ["c13"]
         },
         {
-          "id": "residual", "level": 1,
+          "id": "residual", "level": 2,
           "label": { "bn": "অবশিষ্ট সঞ্চয়", "en": "Residual deposits" },
           "value": { "bn": "ভূপৃষ্ঠের শিলা ক্ষয়ে দ্রবণীয় অংশ ধুয়ে গিয়ে আকরিকযুক্ত অবশেষ থাকে — বক্সাইট এভাবেই তৈরি", "en": "Weathering removes soluble parts, leaving ore-bearing residue — bauxite forms this way" },
           "claims": ["c14"]
         },
         {
-          "id": "placer", "level": 1,
+          "id": "placer", "level": 2,
           "label": { "bn": "প্লেসার সঞ্চয়", "en": "Placer deposits" },
           "value": { "bn": "উপত্যকার তল ও পাহাড়ের পাদদেশের বালিতে পলি-সঞ্চয়; জলে ক্ষয় হয় না এমন খনিজ — সোনা, রুপো, টিন, প্ল্যাটিনাম", "en": "Alluvial deposits in valley-floor and foothill sands; minerals not corroded by water — gold, silver, tin, platinum" },
           "claims": ["c15"]
@@ -113,7 +143,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "ownership", "level": 2,
+          "id": "ownership", "level": 3,
           "label": { "bn": "খনিজের মালিকানা", "en": "Ownership of minerals" },
           "value": { "bn": "ভারতে বেশিরভাগ খনিজ জাতীয়কৃত, সরকারি অনুমতি ছাড়া তোলা যায় না; কিন্তু উত্তর-পূর্বের উপজাতি অঞ্চলে খনিজ ব্যক্তি বা গোষ্ঠীর মালিকানায়", "en": "Most minerals are nationalised and need government permission; in north-eastern tribal areas they are owned by individuals or communities" },
           "claims": ["c17"]
@@ -173,7 +203,7 @@
       "title": { "bn": "খননের বিপদ ও সংরক্ষণ", "en": "Mining hazards and conservation" },
       "items": [
         {
-          "id": "health", "level": 2,
+          "id": "health", "level": 1,
           "label": { "bn": "শ্রমিকের স্বাস্থ্য", "en": "Miners' health" },
           "value": { "bn": "ধুলো ও বিষাক্ত ধোঁয়ায় ফুসফুসের রোগ; খনির ছাদ ধস, প্লাবন ও কয়লাখনিতে আগুনের বিপদ", "en": "Dust and fumes cause lung disease; roof collapse, flooding and coal-mine fires" },
           "claims": ["c25", "c26"]
@@ -209,7 +239,7 @@
           "claims": ["c31"]
         },
         {
-          "id": "scrap", "level": 2,
+          "id": "scrap", "level": 3,
           "label": { "bn": "স্ক্র্যাপ কোথায় বেশি জরুরি", "en": "Where scrap matters most" },
           "value": { "bn": "তামা, সিসা ও দস্তা — যেগুলির মজুত ভারতে কম; দুষ্প্রাপ্য ও কৌশলগত খনিজের রপ্তানিও কমাতে হবে", "en": "Copper, lead and zinc, where India's reserves are meagre; exports of strategic, scarce minerals should fall" },
           "claims": ["c32"]
@@ -221,7 +251,7 @@
       "title": { "bn": "খনিজ নীতি ও অর্থনীতি (সালসহ)", "en": "Mineral policy and economy (dated)" },
       "items": [
         {
-          "id": "nmp_2019", "level": 2,
+          "id": "nmp_2019", "level": 3,
           "label": { "bn": "জাতীয় খনিজ নীতি, ২০১৯", "en": "National Mineral Policy, 2019" },
           "value": { "bn": "কেন্দ্রীয় মন্ত্রিসভার অনুমোদন ২৮ ফেব্রুয়ারি ২০১৯; লক্ষ্য স্বচ্ছতা, উন্নত নিয়ন্ত্রণ ও প্রয়োগ, সুষম সামাজিক-অর্থনৈতিক বৃদ্ধি ও টেকসই খনন", "en": "Approved by the Union Cabinet on 28 Feb 2019; aims at transparency, better regulation, balanced growth and sustainable mining" },
           "claims": ["c33", "c34"]
@@ -245,14 +275,14 @@
           "claims": ["c45"]
         },
         {
-          "id": "critical_def", "level": 2,
+          "id": "critical_def", "level": 3,
           "label": { "bn": "গুরুত্বপূর্ণ বনাম কৌশলগত খনিজ", "en": "Critical vs strategic minerals" },
           "value": { "bn": "গুরুত্বপূর্ণ (critical): জোগান-ঘাটতির ঝুঁকি ও অর্থনীতিতে তার প্রভাব অন্য কাঁচামালের চেয়ে বেশি; কৌশলগত (strategic): দেশে সম্পদ নগণ্য, জোগানের জন্য বাইরের ওপর নির্ভর", "en": "Critical: higher supply-risk and economic impact; strategic: negligible domestic resource, dependent on imports" },
           "note": { "bn": "জোগান-ঝুঁকি মাপতে দেখা হয় আমদানি-নির্ভরতা, পুনর্ব্যবহারের সম্ভাবনা ও বিকল্পযোগ্যতা", "en": "Supply risk reflects import dependence, recycling potential and substitutability" },
           "claims": ["c46"]
         },
         {
-          "id": "critical_30", "level": 2,
+          "id": "critical_30", "level": 3,
           "label": { "bn": "৩০টি গুরুত্বপূর্ণ খনিজ", "en": "30 critical minerals" },
           "value": { "bn": "খনি মন্ত্রক ০১.১১.২০২২-এ কমিটি গঠন করে; তিন-ধাপ মূল্যায়নে কমিটি ৩০টি গুরুত্বপূর্ণ খনিজ চিহ্নিত করে", "en": "Committee set up on 01.11.2022 identified 30 critical minerals through a three-stage assessment" },
           "claims": ["c47"]
@@ -428,6 +458,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (11 level changes; L1/L2/L3 11/18/14 -> 10/13/20); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

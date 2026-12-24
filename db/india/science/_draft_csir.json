@@ -1,0 +1,826 @@
+{
+  "id": "csir",
+  "section": "science",
+  "kind": "institution",
+  "order": 1,
+  "status": "DRAFT",
+  "name": {
+    "bn": "বৈজ্ঞানিক ও শিল্প গবেষণা পরিষদ (CSIR)",
+    "en": "Council of Scientific and Industrial Research (CSIR)"
+  },
+  "summary": {
+    "bn": "দেশের বৃহত্তম গবেষণা-উন্নয়ন সংস্থাগুলির একটি CSIR: ১৯৪২ সালে স্বশাসিত সংস্থা হিসেবে শুরু, নেটওয়ার্ক, প্রতিষ্ঠাতা-অধিকর্তা শান্তি স্বরূপ ভাটনগর ও জাতীয় গবেষণাগারগুলি কোথায়, কবে।",
+    "en": "CSIR, one of India's largest R&D organisations: an autonomous body since 1942, its network, founder-director Shanti Swarup Bhatnagar and where and when its national laboratories were set up."
+  },
+  "tags": [
+    "csir",
+    "research",
+    "laboratories",
+    "bhatnagar"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },
+      "items": [
+        {
+          "id": "what",
+          "level": 1,
+          "label": {
+            "bn": "CSIR কী",
+            "en": "What CSIR is"
+          },
+          "value": {
+            "bn": "বিজ্ঞান ও প্রযুক্তির নানা ক্ষেত্রে অত্যাধুনিক গবেষণা-জ্ঞানভান্ডারের জন্য পরিচিত একটি সমকালীন গবেষণা-উন্নয়ন সংস্থা",
+            "en": "A contemporary R&D organisation known for its cutting-edge R&D knowledge base in diverse S&T areas"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "est",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠা",
+            "en": "Established"
+          },
+          "value": {
+            "bn": "সেপ্টেম্বর ১৯৪২: স্বশাসিত সংস্থা হিসেবে",
+            "en": "September 1942, as an autonomous body"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "hq",
+          "level": 1,
+          "label": {
+            "bn": "সদর দপ্তর",
+            "en": "Headquarters"
+          },
+          "value": {
+            "bn": "অনুসন্ধান ভবন, নয়াদিল্লি",
+            "en": "Anusandhan Bhawan, New Delhi"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "network",
+          "level": 2,
+          "label": {
+            "bn": "নেটওয়ার্ক",
+            "en": "The network"
+          },
+          "value": {
+            "bn": "৩৭টি জাতীয় গবেষণাগার, ৩৯টি আউটরিচ কেন্দ্র, ১টি ইনোভেশন কমপ্লেক্স ও সারা ভারতে ছড়ানো তিনটি ইউনিট",
+            "en": "37 national laboratories, 39 outreach centres, 1 innovation complex and three units with a pan-India presence"
+          },
+          "claims": [
+            "c04"
+          ],
+          "as_of": "2026",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "staff",
+          "level": 3,
+          "label": {
+            "bn": "বিজ্ঞানী ও কর্মী",
+            "en": "Scientists and staff"
+          },
+          "value": {
+            "bn": "প্রায় ৩৪৭৬ জন সক্রিয় বিজ্ঞানী ও প্রায় ৪০০০ প্রযুক্তি ও সহায়ক কর্মী (৩১ মার্চ ২০২২ অনুযায়ী)",
+            "en": "About 3476 active scientists and about 4000 technical and support staff as of 31 March 2022"
+          },
+          "claims": [
+            "c05"
+          ],
+          "as_of": "2022-03-31",
+          "figure_status": "final",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "spectrum",
+          "level": 2,
+          "label": {
+            "bn": "কাজের পরিধি",
+            "en": "Range of work"
+          },
+          "value": {
+            "bn": "সমুদ্রবিজ্ঞান, ভূ-পদার্থবিদ্যা, রাসায়নিক, ওষুধ, জিনোমিক্স, জৈবপ্রযুক্তি ও ন্যানোপ্রযুক্তি থেকে খনি, বিমানবিদ্যা, যন্ত্রপাতি, পরিবেশ প্রকৌশল ও তথ্যপ্রযুক্তি",
+            "en": "From oceanography, geophysics, chemicals, drugs, genomics, biotechnology and nanotechnology to mining, aeronautics, instrumentation, environmental engineering and IT"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "ministry",
+          "level": 2,
+          "label": {
+            "bn": "কোন মন্ত্রকের অধীনে",
+            "en": "Ministry"
+          },
+          "value": {
+            "bn": "ভারত সরকারের বিজ্ঞান ও প্রযুক্তি মন্ত্রক",
+            "en": "Ministry of Science & Technology, Government of India"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "president",
+          "level": 2,
+          "label": {
+            "bn": "CSIR-এর সভাপতি",
+            "en": "President of CSIR"
+          },
+          "value": {
+            "bn": "প্রধানমন্ত্রী (পদাধিকার বলে); সহ-সভাপতি বিজ্ঞান ও প্রযুক্তির রাষ্ট্রমন্ত্রী",
+            "en": "The Prime Minister; the Vice President is the Minister of State for Science and Technology"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "tkdl",
+          "level": 3,
+          "label": {
+            "bn": "TKDL",
+            "en": "TKDL"
+          },
+          "value": {
+            "bn": "ঐতিহ্যগত জ্ঞানের ডিজিটাল গ্রন্থাগার (Traditional Knowledge Digital Library) CSIR-এর অধীনস্থ ইউনিট ও কেন্দ্রগুলির তালিকায়",
+            "en": "The Traditional Knowledge Digital Library is listed among CSIR's directorates, centres and units"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bhatnagar",
+      "title": {
+        "bn": "প্রতিষ্ঠাতা ও পুরস্কার",
+        "en": "Founder and prize"
+      },
+      "items": [
+        {
+          "id": "founder",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠাতা-অধিকর্তা",
+            "en": "Founder Director"
+          },
+          "value": {
+            "bn": "শান্তি স্বরূপ ভাটনগর: CSIR-এর প্রতিষ্ঠাতা-অধিকর্তা, পরে প্রথম মহানির্দেশক",
+            "en": "Shanti Swarup Bhatnagar: Founder Director and later first Director General"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "twelve",
+          "level": 2,
+          "label": {
+            "bn": "১২টি গবেষণাগার",
+            "en": "Twelve laboratories"
+          },
+          "value": {
+            "bn": "১২ বছরে ১২টি জাতীয় গবেষণাগার প্রতিষ্ঠার কৃতিত্ব ভাটনগরের",
+            "en": "Bhatnagar is credited with twelve national laboratories in twelve years"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "ssb",
+          "level": 2,
+          "label": {
+            "bn": "ভাটনগর পুরস্কার",
+            "en": "Bhatnagar Prize"
+          },
+          "value": {
+            "bn": "বিজ্ঞান ও প্রযুক্তির জন্য শান্তি স্বরূপ ভাটনগর পুরস্কার; তাঁর স্মৃতিতে",
+            "en": "The Shanti Swarup Bhatnagar Prize for Science & Technology, in his honour"
+          },
+          "claims": [
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "title": {
+        "bn": "জাতীয় গবেষণাগার: কোথায়, কবে",
+        "en": "National laboratories: where and when"
+      },
+      "items": [
+        {
+          "id": "npl",
+          "level": 2,
+          "label": {
+            "bn": "ন্যাশনাল ফিজিক্যাল ল্যাবরেটরি (NPL)",
+            "en": "National Physical Laboratory (NPL)"
+          },
+          "value": {
+            "bn": "নয়াদিল্লি (ডঃ কে. এস. কৃষ্ণন মার্গ); স্থাপিত ১৯৪৭; পরিমাপের মান নির্ধারণ ও রক্ষা তার মূল কাজ",
+            "en": "New Delhi (Dr. K.S. Krishnan Marg); established 1947; measurement standards"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "cecri",
+          "level": 3,
+          "label": {
+            "bn": "সেন্ট্রাল ইলেক্ট্রোকেমিক্যাল রিসার্চ ইনস্টিটিউট (CECRI)",
+            "en": "CECRI"
+          },
+          "value": {
+            "bn": "কারাইকুদি, তামিলনাড়ু; ১৯৪৮",
+            "en": "Karaikudi, Tamil Nadu; 1948"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "clri",
+          "level": 3,
+          "label": {
+            "bn": "সেন্ট্রাল লেদার রিসার্চ ইনস্টিটিউট (CLRI)",
+            "en": "CLRI"
+          },
+          "value": {
+            "bn": "অ্যাডিয়ার, চেন্নাই; ১৯৪৮",
+            "en": "Adyar, Chennai; 1948"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ]
+        },
+        {
+          "id": "ncl",
+          "level": 2,
+          "label": {
+            "bn": "ন্যাশনাল কেমিক্যাল ল্যাবরেটরি (NCL)",
+            "en": "NCL"
+          },
+          "value": {
+            "bn": "পুনে (ডঃ হোমি ভাবা রোড); ১৯৫০",
+            "en": "Pune (Dr. Homi Bhabha Road); 1950"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "nml",
+          "level": 2,
+          "label": {
+            "bn": "ন্যাশনাল মেটালার্জিক্যাল ল্যাবরেটরি (NML)",
+            "en": "NML"
+          },
+          "value": {
+            "bn": "জামশেদপুর, ঝাড়খণ্ড; ১৯৫০",
+            "en": "Jamshedpur, Jharkhand; 1950"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "cftri",
+          "level": 2,
+          "label": {
+            "bn": "সেন্ট্রাল ফুড টেকনোলজিক্যাল রিসার্চ ইনস্টিটিউট (CFTRI)",
+            "en": "CFTRI"
+          },
+          "value": {
+            "bn": "মাইসুরু (মহীশূর), কর্ণাটক; ১৯৫০",
+            "en": "Mysuru, Karnataka; 1950"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "cgcri",
+          "level": 2,
+          "label": {
+            "bn": "সেন্ট্রাল গ্লাস অ্যান্ড সেরামিক রিসার্চ ইনস্টিটিউট (CGCRI)",
+            "en": "CGCRI"
+          },
+          "value": {
+            "bn": "কলকাতা (রাজা এস. সি. মল্লিক রোড); ১৯৫০; কাচ ও সিরামিকে একমাত্র জাতীয় গবেষণাগার",
+            "en": "Kolkata (Raja S.C. Mullick Road); 1950; the only national lab with core competence in ceramics and glass"
+          },
+          "claims": [
+            "c26",
+            "c27"
+          ]
+        },
+        {
+          "id": "cdri",
+          "level": 2,
+          "label": {
+            "bn": "সেন্ট্রাল ড্রাগ রিসার্চ ইনস্টিটিউট (CDRI)",
+            "en": "CDRI"
+          },
+          "value": {
+            "bn": "লখনউ, উত্তরপ্রদেশ; ১৯৫১",
+            "en": "Lucknow, Uttar Pradesh; 1951"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "crri",
+          "level": 3,
+          "label": {
+            "bn": "সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট (CRRI)",
+            "en": "CRRI"
+          },
+          "value": {
+            "bn": "মথুরা রোড, নয়াদিল্লি; ১৯৫২",
+            "en": "Mathura Road, New Delhi; 1952"
+          },
+          "claims": [
+            "c30",
+            "c31"
+          ]
+        },
+        {
+          "id": "cmeri",
+          "level": 2,
+          "label": {
+            "bn": "সেন্ট্রাল মেকানিক্যাল ইঞ্জিনিয়ারিং রিসার্চ ইনস্টিটিউট (CMERI)",
+            "en": "CMERI"
+          },
+          "value": {
+            "bn": "দুর্গাপুর, পশ্চিমবঙ্গ; ১৯৫৮",
+            "en": "Durgapur, West Bengal; 1958"
+          },
+          "claims": [
+            "c32",
+            "c33"
+          ]
+        },
+        {
+          "id": "neeri",
+          "level": 3,
+          "label": {
+            "bn": "ন্যাশনাল এনভায়রনমেন্টাল ইঞ্জিনিয়ারিং রিসার্চ ইনস্টিটিউট (NEERI)",
+            "en": "NEERI"
+          },
+          "value": {
+            "bn": "নাগপুর, মহারাষ্ট্র; ১৯৫৮",
+            "en": "Nagpur, Maharashtra; 1958"
+          },
+          "claims": [
+            "c34",
+            "c35"
+          ]
+        },
+        {
+          "id": "nal",
+          "level": 2,
+          "label": {
+            "bn": "ন্যাশনাল এরোস্পেস ল্যাবরেটরিজ (NAL)",
+            "en": "NAL"
+          },
+          "value": {
+            "bn": "বেঙ্গালুরু, কর্ণাটক; ১৯৫৯",
+            "en": "Bengaluru, Karnataka; 1959"
+          },
+          "claims": [
+            "c36",
+            "c37"
+          ]
+        },
+        {
+          "id": "ngri",
+          "level": 3,
+          "label": {
+            "bn": "ন্যাশনাল জিওফিজিক্যাল রিসার্চ ইনস্টিটিউট (NGRI)",
+            "en": "NGRI"
+          },
+          "value": {
+            "bn": "হায়দরাবাদ; ১৯৬১",
+            "en": "Hyderabad; 1961"
+          },
+          "claims": [
+            "c38",
+            "c39"
+          ]
+        },
+        {
+          "id": "nio",
+          "level": 2,
+          "label": {
+            "bn": "ন্যাশনাল ইনস্টিটিউট অব ওশেনোগ্রাফি (NIO)",
+            "en": "NIO"
+          },
+          "value": {
+            "bn": "দোনা পাউলা, গোয়া; ১৯৬৬",
+            "en": "Dona Paula, Goa; 1966"
+          },
+          "claims": [
+            "c40",
+            "c41"
+          ]
+        },
+        {
+          "id": "iicb",
+          "level": 2,
+          "label": {
+            "bn": "ইন্ডিয়ান ইনস্টিটিউট অব কেমিক্যাল বায়োলজি (IICB)",
+            "en": "IICB"
+          },
+          "value": {
+            "bn": "কলকাতা (রাজা এস. সি. মল্লিক রোড); স্থাপিত ১৯৩৫, ১৯৫৬ সালে CSIR-এর ছত্রছায়ায় আসে",
+            "en": "Kolkata (Raja S.C. Mullick Road); established 1935, within CSIR's aegis from 1956"
+          },
+          "claims": [
+            "c42",
+            "c43"
+          ]
+        },
+        {
+          "id": "iict",
+          "level": 3,
+          "label": {
+            "bn": "ইন্ডিয়ান ইনস্টিটিউট অব কেমিক্যাল টেকনোলজি (IICT)",
+            "en": "IICT"
+          },
+          "value": {
+            "bn": "তারনাকা, হায়দরাবাদ; ১৯৪৪",
+            "en": "Tarnaka, Hyderabad; 1944"
+          },
+          "claims": [
+            "c44",
+            "c45"
+          ]
+        },
+        {
+          "id": "ccmb",
+          "level": 3,
+          "label": {
+            "bn": "সেন্টার ফর সেলুলার অ্যান্ড মলিকুলার বায়োলজি (CCMB)",
+            "en": "CCMB"
+          },
+          "value": {
+            "bn": "হায়দরাবাদ; ১৯৭৭",
+            "en": "Hyderabad; 1977"
+          },
+          "claims": [
+            "c46",
+            "c47"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "CSIR স্বশাসিত সংস্থা হিসেবে সেপ্টেম্বর ১৯৪২-এ প্রতিষ্ঠিত; তার প্রথম মহানির্দেশক শান্তি স্বরূপ ভাটনগর।"
+      },
+      {
+        "bn": "কলকাতার IICB ১৯৩৫-এ স্থাপিত হলেও CSIR-এর ছত্রছায়ায় আসে ১৯৫৬-য়; দুর্গাপুরের CMERI ১৯৫৮।"
+      },
+      {
+        "bn": "CSIR-এর সভাপতি প্রধানমন্ত্রী।"
+      }
+    ],
+    "memory": {
+      "bn": "৪২-এ CSIR; ৪৭ NPL; ৫০ NCL-NML-CFTRI-CGCRI।"
+    },
+    "quick": [
+      {
+        "bn": "CSIR-এর সদর দপ্তর নয়াদিল্লির অনুসন্ধান ভবন।"
+      },
+      {
+        "bn": "NPL-এর রাস্তার নাম ডঃ কে. এস. কৃষ্ণন মার্গ।"
+      }
+    ]
+  },
+  "links": {
+    "book": [],
+    "facts": [
+      "GK-IGK-282"
+    ]
+  },
+  "practice": {
+    "topic": "general_science",
+    "subtopic": "discoveries"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The Council of Scientific & Industrial Research (CSIR), known for its cutting edge R&D knowledge base in diverse S&T areas, is a contemporary R&D organization."
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Established as an autonomous body in September 1942."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Headquartered at Anusandhan Bhawan, New Delhi"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "CSIR has a dynamic network of 37 national laboratories, 39 outreach centres, 1 Innovation Complexes, and three units with a pan-India presence."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "CSIR’s R&D expertise and experience are embodied in about 3476 active Scientists supported by about 4000 technical and support personnel as of 31st March 2022."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "CSIR covers a wide spectrum of science and technology – from oceanography, geophysics, chemicals, drugs, genomics, biotechnology and nanotechnology to mining, aeronautics, instrumentation, environmental engineering and information technology."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Ministry of Science & Technology, Govt. of India"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "Shri Narendra Modi, Hon’ble Prime Minister President CSIR"
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "Honourable Minister of State for S & T and Earth Sciences Vice President, CSIR"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Traditional Knowledge Digital Library (TKDL)"
+    },
+    {
+      "id": "c11",
+      "source": "s4",
+      "quote": "Dr Shanti Swarup Bhatnagar was the Founder Director (and later first Director General) of Council of Scientific & Industrial Research (CSIR)"
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "who is credited with establishing twelve national laboratories in as many years"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "The prestigious award \"Shanti Swarup Bhatnagar (SSB) Prize for Science & Technology\" was instituted in his honour."
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "Dr. K.S. Krishnan Marg, New Delhi"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "Established in 1947. * Dedicated to scientific research, measurement standards, and technology"
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Karaikudi – 630003, Tamil Nadu"
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Established in 1948. * The largest research establishment for electrochemistry in South Asia."
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "Sardar Patel Road, Adyar, Chennai"
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "Established in 1948. * Specialises in the R&D and education at UG/PG levels in leather"
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "Dr. Homi Bhabha Road, Pune"
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "Established in 1950. * Dedicated to research and development in the field of chemistry and chemical"
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Jamshedpur- 831001, Jharkhand"
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Established in 1950. * Dedicated to metallurgical research and development."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "Mysuru - 570020, Karnataka"
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "Established in 1950. * Dedicated to research and development in the field of food science and technology"
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "quote": "196, Raja S.C. Mullick Road, Kolkata"
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "Established in 1950. * The only national lab with core competence in ceramics and glass"
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "Sitapur Road, Lucknow 226031, Uttar Pradesh"
+    },
+    {
+      "id": "c29",
+      "source": "s2",
+      "quote": "Established in 1951. * Basic and translational research in disease areas of national relevance."
+    },
+    {
+      "id": "c30",
+      "source": "s2",
+      "quote": "Mathura Road, New Delhi"
+    },
+    {
+      "id": "c31",
+      "source": "s2",
+      "quote": "Established in 1952. * Research activities encompass various aspects of road engineering"
+    },
+    {
+      "id": "c32",
+      "source": "s2",
+      "quote": "M. G. Avenue, Durgapur – 713209, West Bengal"
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "quote": "Established in 1958. * R&D in the field of mechanical engineering sciences and technologies."
+    },
+    {
+      "id": "c34",
+      "source": "s2",
+      "quote": "Nehru Marg, Nagpur-440020, Maharashtra"
+    },
+    {
+      "id": "c35",
+      "source": "s2",
+      "quote": "Established in in 1958. * Dedicated to environmental science and engineering research."
+    },
+    {
+      "id": "c36",
+      "source": "s2",
+      "quote": "HAL Airport Road, Bengaluru"
+    },
+    {
+      "id": "c37",
+      "source": "s2",
+      "quote": "Established in 1959. * Primary focus in the design, development, and testing of aerospace technologies"
+    },
+    {
+      "id": "c38",
+      "source": "s2",
+      "quote": "Uppal Road, Hyderabad-500007"
+    },
+    {
+      "id": "c39",
+      "source": "s2",
+      "quote": "Established in 1961. * Dedicated to geophysical research and exploration of the Earth"
+    },
+    {
+      "id": "c40",
+      "source": "s2",
+      "quote": "Dona Paula – 403004, Goa"
+    },
+    {
+      "id": "c41",
+      "source": "s2",
+      "quote": "Established in 1966. * Dedicated to oceanographic research and exploration."
+    },
+    {
+      "id": "c42",
+      "source": "s2",
+      "quote": "4, Raja S. C. Mullick Road, Kolkata - 700032, West Bengal"
+    },
+    {
+      "id": "c43",
+      "source": "s2",
+      "quote": "Established in 1935, included within the aegis of CSIR in 1956."
+    },
+    {
+      "id": "c44",
+      "source": "s2",
+      "quote": "Tarnaka, Hyderabad – 500007"
+    },
+    {
+      "id": "c45",
+      "source": "s2",
+      "quote": "Established in 1944. * Dedicated to chemical research and development."
+    },
+    {
+      "id": "c46",
+      "source": "s2",
+      "quote": "Habsiguda, Uppal Road, Hyderabad"
+    },
+    {
+      "id": "c47",
+      "source": "s2",
+      "quote": "Established in 1977. * The institute conducts exploratory research for advancements in healthcare"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About CSIR",
+      "publisher": "Council of Scientific & Industrial Research (CSIR)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.csir.res.in/en/about-us/about-csir",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "CSIR: A Profile (November 2026)",
+      "publisher": "Council of Scientific & Industrial Research (CSIR)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.csir.res.in/sites/default/files/2026-11/csir_a_profile_nov_0.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "CSIR Leader",
+      "publisher": "Council of Scientific & Industrial Research (CSIR)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.csir.res.in/en/about-us/csir-leader",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Dr Shanti Swarup Bhatnagar",
+      "publisher": "CSIR Human Resource Development Group (Shanti Swarup Bhatnagar Prize site)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ssbprize.gov.in/Content/SSBBio.aspx",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "UNVERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": null,
+    "notes": ""
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

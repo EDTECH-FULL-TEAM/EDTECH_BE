@@ -1,0 +1,853 @@
+{
+  "id": "world_heritage_cultural",
+  "section": "history",
+  "kind": "topic",
+  "order": 14,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতের সাংস্কৃতিক বিশ্ব ঐতিহ্য স্থান",
+    "en": "India's Cultural World Heritage Sites"
+  },
+  "summary": {
+    "bn": "ইউনেস্কোর তালিকায় ভারতের ৪৫টি স্থানের মধ্যে ৩৭টি সাংস্কৃতিক (২৩ ডিসেম্বর ২০২৬ অনুযায়ী); কোনটি কোন সালে তালিকাভুক্ত।",
+    "en": "Of India's 45 UNESCO World Heritage properties, 37 are cultural (as of 23 December 2026), each with its year of inscription."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ajanta_Caves_from_Cave_26.jpg/960px-Ajanta_Caves_from_Cave_26.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ajanta_Caves_from_Cave_26.jpg",
+      "alt": {
+        "bn": "ছবি: পাহাড়ের গায়ে খোদাই করা অজন্তা গুহা",
+        "en": "Photo: the Ajanta caves cut into the hillside"
+      },
+      "caption": {
+        "bn": "অজন্তা গুহা, মহারাষ্ট্র।",
+        "en": "The Ajanta Caves, Maharashtra."
+      },
+      "credit": "Shishirdasika",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Stupa_1%2C_Sanchi_02.jpg/960px-Stupa_1%2C_Sanchi_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stupa_1%2C_Sanchi_02.jpg",
+      "alt": {
+        "bn": "ছবি: তোরণসহ সাঁচীর মহাস্তূপ",
+        "en": "Photo: the Great Stupa at Sanchi with its gateway"
+      },
+      "caption": {
+        "bn": "সাঁচীর মহাস্তূপ, মধ্যপ্রদেশ।",
+        "en": "The Great Stupa, Sanchi, Madhya Pradesh."
+      },
+      "credit": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "tags": [
+    "culture",
+    "unesco",
+    "heritage"
+  ],
+  "groups": [
+    {
+      "id": "count",
+      "title": {
+        "bn": "সংখ্যা",
+        "en": "The count"
+      },
+      "items": [
+        {
+          "id": "total",
+          "level": 1,
+          "label": {
+            "bn": "মোট স্থান",
+            "en": "Total properties"
+          },
+          "value": {
+            "bn": "৪৫টি বিশ্ব ঐতিহ্য স্থান",
+            "en": "45 properties on the World Heritage List"
+          },
+          "claims": [
+            "c01"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "cultural",
+          "level": 1,
+          "label": {
+            "bn": "সাংস্কৃতিক",
+            "en": "Cultural"
+          },
+          "value": {
+            "bn": "৩৭টি",
+            "en": "37"
+          },
+          "claims": [
+            "c02"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "natural",
+          "level": 1,
+          "label": {
+            "bn": "প্রাকৃতিক",
+            "en": "Natural"
+          },
+          "value": {
+            "bn": "৭টি",
+            "en": "7"
+          },
+          "claims": [
+            "c03"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "mixed",
+          "level": 1,
+          "label": {
+            "bn": "মিশ্র",
+            "en": "Mixed"
+          },
+          "value": {
+            "bn": "১টি (খাংচেন্দজোঙ্গা জাতীয় উদ্যান, ২০১৬)",
+            "en": "1 (Khangchendzonga National Park, 2016)"
+          },
+          "claims": [
+            "c04"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "ratified",
+          "level": 2,
+          "label": {
+            "bn": "কনভেনশন অনুমোদন",
+            "en": "Ratification of the Convention"
+          },
+          "value": {
+            "bn": "১৪ নভেম্বর ১৯৭৭",
+            "en": "14 November 1977"
+          },
+          "claims": [
+            "c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earliest",
+      "title": {
+        "bn": "১৯৮৩–৮৪ সালের প্রথম তালিকা",
+        "en": "The early inscriptions"
+      },
+      "items": [
+        {
+          "id": "first_1983",
+          "level": 2,
+          "label": {
+            "bn": "১৯৮৩",
+            "en": "1983"
+          },
+          "value": {
+            "bn": "আগ্রা ফোর্ট, অজন্তা গুহা, ইলোরা গুহা, তাজমহল",
+            "en": "Agra Fort, Ajanta Caves, Ellora Caves, Taj Mahal"
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "y1984",
+          "level": 2,
+          "label": {
+            "bn": "১৯৮৪",
+            "en": "1984"
+          },
+          "value": {
+            "bn": "মহাবলীপুরম স্মারক-সমষ্টি ও কোনারকের সূর্য মন্দির",
+            "en": "Group of Monuments at Mahabalipuram; Sun Temple, Konarak"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "y1986",
+          "level": 2,
+          "label": {
+            "bn": "১৯৮৬",
+            "en": "1986"
+          },
+          "value": {
+            "bn": "গোয়ার গির্জা ও কনভেন্ট, ফতেপুর সিক্রি, হাম্পি স্মারক-সমষ্টি, খাজুরাহো",
+            "en": "Churches and Convents of Goa, Fatehpur Sikri, Hampi, Khajuraho"
+          },
+          "claims": [
+            "c11",
+            "c12",
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "y1987",
+          "level": 2,
+          "label": {
+            "bn": "১৯৮৭",
+            "en": "1987"
+          },
+          "value": {
+            "bn": "এলিফ্যান্টা গুহা, পট্টদকল স্মারক-সমষ্টি, চোল মন্দির (১৯৮৭, ২০০৪)",
+            "en": "Elephanta Caves, Pattadakal, Great Living Chola Temples (1987, 2004)"
+          },
+          "claims": [
+            "c15",
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "y1989",
+          "level": 3,
+          "label": {
+            "bn": "সাঁচীর বৌদ্ধ স্মারক",
+            "en": "Sanchi"
+          },
+          "value": {
+            "bn": "১৯৮৯",
+            "en": "1989"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "y1993",
+          "level": 2,
+          "label": {
+            "bn": "১৯৯৩",
+            "en": "1993"
+          },
+          "value": {
+            "bn": "দিল্লির হুমায়ুনের সমাধি ও কুতুব মিনার-সহ স্মারক",
+            "en": "Humayun's Tomb and Qutb Minar and its Monuments, Delhi"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "title": {
+        "bn": "১৯৯৯ থেকে ২০১৮",
+        "en": "1999 to 2018"
+      },
+      "items": [
+        {
+          "id": "rail",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের পার্বত্য রেল",
+            "en": "Mountain Railways"
+          },
+          "value": {
+            "bn": "১৯৯৯, ২০০৫, ২০০৮ সালে",
+            "en": "1999, 2005, 2008"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "bodh",
+          "level": 2,
+          "label": {
+            "bn": "বোধগয়ার মহাবোধি মন্দির",
+            "en": "Mahabodhi Temple"
+          },
+          "value": {
+            "bn": "২০০২",
+            "en": "2002"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "bhimbetka",
+          "level": 2,
+          "label": {
+            "bn": "ভীমবেটকার শিলাশ্রয়",
+            "en": "Bhimbetka"
+          },
+          "value": {
+            "bn": "২০০৩",
+            "en": "2003"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "champaner",
+          "level": 3,
+          "label": {
+            "bn": "চাম্পানের-পাভাগড়",
+            "en": "Champaner-Pavagadh"
+          },
+          "value": {
+            "bn": "২০০৪",
+            "en": "2004"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "cst",
+          "level": 2,
+          "label": {
+            "bn": "ছত্রপতি শিবাজি টার্মিনাস",
+            "en": "CST"
+          },
+          "value": {
+            "bn": "২০০৪ (আগে ভিক্টোরিয়া টার্মিনাস)",
+            "en": "2004, formerly Victoria Terminus"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "redfort",
+          "level": 2,
+          "label": {
+            "bn": "লালকেল্লা",
+            "en": "Red Fort Complex"
+          },
+          "value": {
+            "bn": "২০০৭",
+            "en": "2007"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "jantar",
+          "level": 2,
+          "label": {
+            "bn": "জন্তর মন্তর, জয়পুর",
+            "en": "Jantar Mantar"
+          },
+          "value": {
+            "bn": "২০১০",
+            "en": "2010"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "hill_forts",
+          "level": 2,
+          "label": {
+            "bn": "রাজস্থানের পাহাড়ি দুর্গ",
+            "en": "Hill Forts of Rajasthan"
+          },
+          "value": {
+            "bn": "২০১৩",
+            "en": "2013"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "ranikivav",
+          "level": 2,
+          "label": {
+            "bn": "রানি-কি-ভাভ (পটন)",
+            "en": "Rani-ki-Vav"
+          },
+          "value": {
+            "bn": "২০১৪",
+            "en": "2014"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "nalanda",
+          "level": 2,
+          "label": {
+            "bn": "নালন্দা মহাবিহার",
+            "en": "Nalanda Mahavihara"
+          },
+          "value": {
+            "bn": "২০১৬ (বিহার)",
+            "en": "2016, Bihar"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "corbusier",
+          "level": 3,
+          "label": {
+            "bn": "লে করবুজিয়ের স্থাপত্যকর্ম",
+            "en": "Le Corbusier"
+          },
+          "value": {
+            "bn": "২০১৬",
+            "en": "2016"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "ahmedabad",
+          "level": 2,
+          "label": {
+            "bn": "আহমেদাবাদ ঐতিহাসিক শহর",
+            "en": "Historic City of Ahmadabad"
+          },
+          "value": {
+            "bn": "২০১৭",
+            "en": "2017"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "mumbai",
+          "level": 3,
+          "label": {
+            "bn": "মুম্বইয়ের ভিক্টোরীয় গথিক ও আর্ট ডেকো",
+            "en": "Mumbai ensembles"
+          },
+          "value": {
+            "bn": "২০১৮",
+            "en": "2018"
+          },
+          "claims": [
+            "c33"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recent",
+      "title": {
+        "bn": "সাম্প্রতিক সংযোজন",
+        "en": "Recent inscriptions"
+      },
+      "items": [
+        {
+          "id": "jaipur",
+          "level": 2,
+          "label": {
+            "bn": "জয়পুর শহর",
+            "en": "Jaipur City"
+          },
+          "value": {
+            "bn": "২০১৯",
+            "en": "2019"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "dholavira",
+          "level": 2,
+          "label": {
+            "bn": "ধোলাভিরা",
+            "en": "Dholavira"
+          },
+          "value": {
+            "bn": "২০২১; হরপ্পা শহর",
+            "en": "2021; a Harappan city"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "ramappa",
+          "level": 2,
+          "label": {
+            "bn": "কাকতীয় রুদ্রেশ্বর (রামাপ্পা) মন্দির",
+            "en": "Ramappa Temple"
+          },
+          "value": {
+            "bn": "২০২১, তেলেঙ্গানা",
+            "en": "2021, Telangana"
+          },
+          "claims": [
+            "c36"
+          ]
+        },
+        {
+          "id": "santiniketan",
+          "level": 1,
+          "label": {
+            "bn": "শান্তিনিকেতন",
+            "en": "Santiniketan"
+          },
+          "value": {
+            "bn": "২০২৩",
+            "en": "2023"
+          },
+          "claims": [
+            "c37"
+          ]
+        },
+        {
+          "id": "hoysala",
+          "level": 2,
+          "label": {
+            "bn": "হোয়সলার পবিত্র সমাহার",
+            "en": "Hoysala ensembles"
+          },
+          "value": {
+            "bn": "২০২৩",
+            "en": "2023"
+          },
+          "claims": [
+            "c38"
+          ]
+        },
+        {
+          "id": "moidam",
+          "level": 2,
+          "label": {
+            "bn": "অহোম মৈদাম",
+            "en": "Moidams of the Ahom"
+          },
+          "value": {
+            "bn": "২০২৪",
+            "en": "2024"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "maratha",
+          "level": 2,
+          "label": {
+            "bn": "মারাঠা সামরিক ভূদৃশ্য",
+            "en": "Maratha Military Landscapes"
+          },
+          "value": {
+            "bn": "২০২৫",
+            "en": "2025"
+          },
+          "claims": [
+            "c40"
+          ]
+        },
+        {
+          "id": "sarnath",
+          "level": 2,
+          "label": {
+            "bn": "সারনাথের প্রাচীন বৌদ্ধ স্থান",
+            "en": "Ancient Buddhist Site of Sarnath"
+          },
+          "value": {
+            "bn": "২০২৬",
+            "en": "2026"
+          },
+          "claims": [
+            "c41"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "৩৭ সাংস্কৃতিক + ৭ প্রাকৃতিক + ১ মিশ্র = ৪৫; পরের তালিকায় সংখ্যা বদলাবে।",
+        "en": "37 + 7 + 1 = 45; counts change with each new inscription."
+      },
+      {
+        "bn": "তাজমহল, আগ্রা ফোর্ট, অজন্তা, ইলোরা সবই ১৯৮৩-র।",
+        "en": "Taj Mahal, Agra Fort, Ajanta, Ellora: all 1983."
+      }
+    ],
+    "memory": {
+      "bn": "১৯৮৩: আগ্রা-অজন্তা-ইলোরা-তাজ।",
+      "en": "1983: Agra, Ajanta, Ellora, Taj."
+    },
+    "quick": [
+      {
+        "bn": "শান্তিনিকেতন তালিকাভুক্ত ২০২৩-এ।",
+        "en": "Santiniketan was inscribed in 2023."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "art_culture",
+        "chapter": "ART-06"
+      },
+      {
+        "book": "art_culture",
+        "chapter": "ART-04"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "art_culture",
+    "subtopic": "unesco_sites"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "45 Properties inscribed on the World Heritage List"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Cultural 37"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Natural 7"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Mixed 1 Khangchendzonga National Park (2016)"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Ratification of the Convention: Monday, 14 November 1977"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Agra Fort (1983) Ajanta Caves (1983)"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Ellora Caves (1983)"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Taj Mahal (1983)"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Group of Monuments at Mahabalipuram (1984)"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "Sun Temple, Konârak (1984)"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Churches and Convents of Goa (1986)"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Fatehpur Sikri (1986)"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Group of Monuments at Hampi (1986)"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Khajuraho Group of Monuments (1986)"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Elephanta Caves (1987)"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Group of Monuments at Pattadakal (1987)"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "Great Living Chola Temples (1987, 2004)"
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "Buddhist Monuments at Sanchi (1989)"
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "Humayun's Tomb, Delhi (1993)"
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "Qutb Minar and its Monuments, Delhi (1993)"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Mountain Railways of India (1999, 2005, 2008)"
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "Mahabodhi Temple Complex at Bodh Gaya (2002)"
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "Rock Shelters of Bhimbetka (2003)"
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "Champaner-Pavagadh Archaeological Park (2004)"
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "quote": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus) (2004)"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "Red Fort Complex (2007)"
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "The Jantar Mantar, Jaipur (2010)"
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "Hill Forts of Rajasthan (2013)"
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat (2014)"
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar (2016)"
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement (2016)"
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "Historic City of Ahmadabad (2017)"
+    },
+    {
+      "id": "c33",
+      "source": "s1",
+      "quote": "Victorian Gothic and Art Deco Ensembles of Mumbai (2018)"
+    },
+    {
+      "id": "c34",
+      "source": "s1",
+      "quote": "Jaipur City, Rajasthan (2019)"
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "Dholavira: a Harappan City (2021)"
+    },
+    {
+      "id": "c36",
+      "source": "s1",
+      "quote": "Kakatiya Rudreshwara (Ramappa) Temple, Telangana (2021)"
+    },
+    {
+      "id": "c37",
+      "source": "s1",
+      "quote": "Santiniketan (2023)"
+    },
+    {
+      "id": "c38",
+      "source": "s1",
+      "quote": "Sacred Ensembles of the Hoysalas (2023)"
+    },
+    {
+      "id": "c39",
+      "source": "s1",
+      "quote": "Moidams – the Mound-Burial System of the Ahom Dynasty (2024)"
+    },
+    {
+      "id": "c40",
+      "source": "s1",
+      "quote": "Maratha Military Landscapes of India (2025)"
+    },
+    {
+      "id": "c41",
+      "source": "s1",
+      "quote": "Ancient Buddhist Site of Sarnath (2026)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "India - UNESCO World Heritage Convention (State Party page)",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "OFFICIAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "41/41 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Counts and the list come from the UNESCO State Party page fetched 2026-12-23 and change with each Committee session."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

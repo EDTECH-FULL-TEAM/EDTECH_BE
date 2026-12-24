@@ -4,12 +4,20 @@
   "kind": "river_system",
   "order": 4,
   "status": "PUBLISHED",
-  "name": { "bn": "গঙ্গা নদীপ্রণালী", "en": "The Ganga system" },
+  "name": {
+    "bn": "গঙ্গা নদীপ্রণালী",
+    "en": "The Ganga system"
+  },
   "summary": {
     "bn": "অববাহিকা ও সংস্কৃতি দুই দিক থেকে ভারতের সবচেয়ে গুরুত্বপূর্ণ নদী। গোমুখ থেকে সাগরদ্বীপ: পঞ্চপ্রয়াগ, ২,৫২৫ কিমি পথ, চার রাজ্যের ভাগ, দুই তীরের উপনদী, জাতীয় জলপথ ১ ও নমামি গঙ্গে।",
     "en": "India's most important river by basin and culture, from Gaumukh to Sagar Island: the prayags, 2,525 km, the four states, tributaries on both banks, National Waterway 1 and Namami Gange."
   },
-  "tags": ["himalayan_rivers", "ganga", "bay_of_bengal", "national_waterway"],
+  "tags": [
+    "himalayan_rivers",
+    "ganga",
+    "bay_of_bengal",
+    "national_waterway"
+  ],
   "map": {
     "alt": {
       "bn": "ছবি: ভারতের মানচিত্রে গঙ্গা নদীর উৎস গোমুখের আশপাশ, উত্তরাখণ্ড থেকে পশ্চিমবঙ্গ ও বাংলাদেশ, এবং সাগরদ্বীপের মোহনা",
@@ -19,10 +27,29 @@
       "bn": "গঙ্গা: গোমুখ/গঙ্গোত্রী থেকে সমভূমি হয়ে বঙ্গোপসাগর পর্যন্ত",
       "en": "Ganga: from Gaumukh/Gangotri through the plains to the Bay of Bengal"
     },
-    "claims": ["c01", "c03", "c11"],
+    "claims": [
+      "c01",
+      "c03",
+      "c11"
+    ],
     "data": {
       "rivers": [
-        { "id": "ganga", "label": { "bn": "গঙ্গা", "en": "Ganga" }, "source_label": { "bn": "গঙ্গোত্রী / গোমুখ", "en": "Gangotri / Gaumukh" }, "mouth_label": { "bn": "সাগরদ্বীপ / বঙ্গোপসাগর", "en": "Sagar Island / Bay of Bengal" }, "tone": "sky" }
+        {
+          "id": "ganga",
+          "label": {
+            "bn": "গঙ্গা",
+            "en": "Ganga"
+          },
+          "source_label": {
+            "bn": "গঙ্গোত্রী / গোমুখ",
+            "en": "Gangotri / Gaumukh"
+          },
+          "mouth_label": {
+            "bn": "সাগরদ্বীপ / বঙ্গোপসাগর",
+            "en": "Sagar Island / Bay of Bengal"
+          },
+          "tone": "sky"
+        }
       ]
     }
   },
@@ -30,8 +57,14 @@
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ganges_River.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Ganges_River.jpg",
-      "alt": { "bn": "গঙ্গা নদী", "en": "The Ganges River" },
-      "caption": { "bn": "ভারতের গঙ্গা নদীর প্রবাহ", "en": "Flow of the Ganges River in India" },
+      "alt": {
+        "bn": "গঙ্গা নদী",
+        "en": "The Ganges River"
+      },
+      "caption": {
+        "bn": "ভারতের গঙ্গা নদীর প্রবাহ",
+        "en": "Flow of the Ganges River in India"
+      },
       "credit": "Dan Ruth",
       "license": "CC BY 2.0"
     }
@@ -39,265 +72,990 @@
   "groups": [
     {
       "id": "source",
-      "title": { "bn": "উৎস ও প্রয়াগ", "en": "Source and the prayags" },
+      "title": {
+        "bn": "উৎস ও প্রয়াগ",
+        "en": "Source and the prayags"
+      },
       "items": [
-        { "id": "importance", "level": 1,
-          "label": { "bn": "গুরুত্ব", "en": "Importance" },
-          "value": { "bn": "অববাহিকা ও সাংস্কৃতিক গুরুত্ব, দুই দিক থেকেই ভারতের সবচেয়ে গুরুত্বপূর্ণ নদী", "en": "India's most important river both for its basin and its cultural significance" },
-          "claims": ["c01"] },
-        { "id": "source", "level": 1,
-          "label": { "bn": "উৎস", "en": "Source" },
-          "value": { "bn": "উত্তরাখণ্ডের উত্তরকাশী জেলায় গোমুখের কাছে গঙ্গোত্রী হিমবাহ (৩,৯০০ মি); এখানে নাম ভাগীরথী, মধ্য ও ক্ষুদ্র হিমালয় সংকীর্ণ গিরিখাতে কেটে নামে", "en": "Gangotri glacier near Gaumukh (3,900 m), Uttarkashi district, Uttarakhand; here called the Bhagirathi, it cuts the Central and Lesser Himalayas in narrow gorges" },
-          "claims": ["c01"] },
-        { "id": "devprayag", "level": 1,
-          "label": { "bn": "নাম 'গঙ্গা' কোথা থেকে", "en": "Where it becomes the Ganga" },
-          "value": { "bn": "দেবপ্রয়াগে ভাগীরথী অলকানন্দার সঙ্গে মেশে; এর পর থেকে নাম গঙ্গা", "en": "At Devprayag the Bhagirathi meets the Alaknanda; from here it is the Ganga" },
-          "claims": ["c02"] },
-        { "id": "alaknanda", "level": 2,
-          "label": { "bn": "অলকানন্দার উৎস", "en": "Source of the Alaknanda" },
-          "value": { "bn": "বদ্রীনাথের ওপরে সত্যপন্থ হিমবাহ", "en": "The Satopanth glacier above Badrinath" },
-          "claims": ["c02"] },
-        { "id": "vishnuprayag", "level": 2,
-          "label": { "bn": "বিষ্ণুপ্রয়াগ", "en": "Vishnu Prayag" },
-          "value": { "bn": "ধৌলি ও বিষ্ণুগঙ্গা যোশীমঠ বা বিষ্ণুপ্রয়াগে মিলে অলকানন্দা", "en": "The Dhauli and Vishnu Ganga meet at Joshimath or Vishnu Prayag to form the Alaknanda" },
-          "claims": ["c02"] },
-        { "id": "karna_rudra", "level": 2,
-          "label": { "bn": "কর্ণপ্রয়াগ ও রুদ্রপ্রয়াগ", "en": "Karna Prayag and Rudra Prayag" },
-          "value": { "bn": "পিন্ডার অলকানন্দায় মেশে কর্ণপ্রয়াগে; মন্দাকিনী (কালীগঙ্গা) মেশে রুদ্রপ্রয়াগে", "en": "The Pindar joins the Alaknanda at Karna Prayag; the Mandakini (Kali Ganga) at Rudra Prayag" },
-          "claims": ["c02"] },
-        { "id": "haridwar", "level": 1,
-          "label": { "bn": "সমভূমিতে প্রবেশ", "en": "Entry into the plains" },
-          "value": { "bn": "হরিদ্বারে; সেখান থেকে প্রথমে দক্ষিণে, পরে দক্ষিণ-পূর্বে ও পূর্বে বয়", "en": "At Haridwar; then south, south-east and east" },
-          "claims": ["c03"] }
+        {
+          "id": "importance",
+          "level": 1,
+          "label": {
+            "bn": "গুরুত্ব",
+            "en": "Importance"
+          },
+          "value": {
+            "bn": "অববাহিকা ও সাংস্কৃতিক গুরুত্ব, দুই দিক থেকেই ভারতের সবচেয়ে গুরুত্বপূর্ণ নদী",
+            "en": "India's most important river both for its basin and its cultural significance"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "source",
+          "level": 1,
+          "label": {
+            "bn": "উৎস",
+            "en": "Source"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ডের উত্তরকাশী জেলায় গোমুখের কাছে গঙ্গোত্রী হিমবাহ (৩,৯০০ মি); এখানে নাম ভাগীরথী, মধ্য ও ক্ষুদ্র হিমালয় সংকীর্ণ গিরিখাতে কেটে নামে",
+            "en": "Gangotri glacier near Gaumukh (3,900 m), Uttarkashi district, Uttarakhand; here called the Bhagirathi, it cuts the Central and Lesser Himalayas in narrow gorges"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "devprayag",
+          "level": 2,
+          "label": {
+            "bn": "নাম 'গঙ্গা' কোথা থেকে",
+            "en": "Where it becomes the Ganga"
+          },
+          "value": {
+            "bn": "দেবপ্রয়াগে ভাগীরথী অলকানন্দার সঙ্গে মেশে; এর পর থেকে নাম গঙ্গা",
+            "en": "At Devprayag the Bhagirathi meets the Alaknanda; from here it is the Ganga"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "alaknanda",
+          "level": 2,
+          "label": {
+            "bn": "অলকানন্দার উৎস",
+            "en": "Source of the Alaknanda"
+          },
+          "value": {
+            "bn": "বদ্রীনাথের ওপরে সত্যপন্থ হিমবাহ",
+            "en": "The Satopanth glacier above Badrinath"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "vishnuprayag",
+          "level": 3,
+          "label": {
+            "bn": "বিষ্ণুপ্রয়াগ",
+            "en": "Vishnu Prayag"
+          },
+          "value": {
+            "bn": "ধৌলি ও বিষ্ণুগঙ্গা যোশীমঠ বা বিষ্ণুপ্রয়াগে মিলে অলকানন্দা",
+            "en": "The Dhauli and Vishnu Ganga meet at Joshimath or Vishnu Prayag to form the Alaknanda"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "karna_rudra",
+          "level": 3,
+          "label": {
+            "bn": "কর্ণপ্রয়াগ ও রুদ্রপ্রয়াগ",
+            "en": "Karna Prayag and Rudra Prayag"
+          },
+          "value": {
+            "bn": "পিন্ডার অলকানন্দায় মেশে কর্ণপ্রয়াগে; মন্দাকিনী (কালীগঙ্গা) মেশে রুদ্রপ্রয়াগে",
+            "en": "The Pindar joins the Alaknanda at Karna Prayag; the Mandakini (Kali Ganga) at Rudra Prayag"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "haridwar",
+          "level": 1,
+          "label": {
+            "bn": "সমভূমিতে প্রবেশ",
+            "en": "Entry into the plains"
+          },
+          "value": {
+            "bn": "হরিদ্বারে; সেখান থেকে প্রথমে দক্ষিণে, পরে দক্ষিণ-পূর্বে ও পূর্বে বয়",
+            "en": "At Haridwar; then south, south-east and east"
+          },
+          "claims": [
+            "c03"
+          ]
+        }
       ]
     },
     {
       "id": "length_basin",
-      "title": { "bn": "দৈর্ঘ্য ও অববাহিকা", "en": "Length and basin" },
+      "title": {
+        "bn": "দৈর্ঘ্য ও অববাহিকা",
+        "en": "Length and basin"
+      },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — গঙ্গা বয়ে যায়: উত্তরাখণ্ড, উত্তরপ্রদেশ, বিহার, পশ্চিমবঙ্গ; অববাহিকার অন্য রাজ্য: মধ্যপ্রদেশ, রাজস্থান, ঝাড়খণ্ড, হরিয়ানা, ছত্তিশগড়, হিমাচলপ্রদেশ, দিল্লি।", "en": "Picture: map of India with states coloured — The Ganga flows through: Uttarakhand, Uttar Pradesh, Bihar, West Bengal; Rest of the basin: Madhya Pradesh, Rajasthan, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh, Delhi." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c04", "c08"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — গঙ্গা বয়ে যায়: উত্তরাখণ্ড, উত্তরপ্রদেশ, বিহার, পশ্চিমবঙ্গ; অববাহিকার অন্য রাজ্য: মধ্যপ্রদেশ, রাজস্থান, ঝাড়খণ্ড, হরিয়ানা, ছত্তিশগড়, হিমাচলপ্রদেশ, দিল্লি।",
+          "en": "Picture: map of India with states coloured — The Ganga flows through: Uttarakhand, Uttar Pradesh, Bihar, West Bengal; Rest of the basin: Madhya Pradesh, Rajasthan, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh, Delhi."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c04",
+          "c08"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "গঙ্গা বয়ে যায়", "en": "The Ganga flows through"}, "states": ["uttarakhand", "uttar_pradesh", "bihar", "west_bengal"], "tone": "sky" },
-            { "label": {"bn": "অববাহিকার অন্য রাজ্য", "en": "Rest of the basin"}, "states": ["madhya_pradesh", "rajasthan", "jharkhand", "haryana", "chhattisgarh", "himachal_pradesh", "delhi"], "tone": "amber" }
+            {
+              "label": {
+                "bn": "গঙ্গা বয়ে যায়",
+                "en": "The Ganga flows through"
+              },
+              "states": [
+                "uttarakhand",
+                "uttar_pradesh",
+                "bihar",
+                "west_bengal"
+              ],
+              "tone": "sky"
+            },
+            {
+              "label": {
+                "bn": "অববাহিকার অন্য রাজ্য",
+                "en": "Rest of the basin"
+              },
+              "states": [
+                "madhya_pradesh",
+                "rajasthan",
+                "jharkhand",
+                "haryana",
+                "chhattisgarh",
+                "himachal_pradesh",
+                "delhi"
+              ],
+              "tone": "amber"
+            }
           ]
         }
       },
       "items": [
-        { "id": "length", "level": 1,
-          "label": { "bn": "দৈর্ঘ্য", "en": "Length" },
-          "value": { "bn": "২,৫২৫ কিমি", "en": "2,525 km" },
-          "claims": ["c04"] },
-        { "id": "state_lengths", "level": 2,
-          "label": { "bn": "কোন রাজ্যে কতটা", "en": "Length by state" },
-          "value": { "bn": "উত্তরাখণ্ড ১১০ কিমি, উত্তরপ্রদেশ ১,৪৫০ কিমি, বিহার ৪৪৫ কিমি, পশ্চিমবঙ্গ ৫২০ কিমি", "en": "Uttarakhand 110 km, Uttar Pradesh 1,450 km, Bihar 445 km, West Bengal 520 km" },
-          "claims": ["c04"] },
-        { "id": "length_measured", "level": 3,
-          "label": { "bn": "দৈর্ঘ্য কোন পথে মাপা", "en": "Along which channel the length is measured" },
-          "value": { "bn": "ভাগীরথী ও হুগলি ধরে বঙ্গোপসাগরে পড়া পর্যন্ত ২,৫২৫ কিমি", "en": "2,525 km measured along the Bhagirathi and the Hooghly to the Bay of Bengal" },
-          "claims": ["c05"] },
-        { "id": "largest_system", "level": 1,
-          "label": { "bn": "ভারতের বৃহত্তম নদীপ্রণালী", "en": "India's largest river system" },
-          "value": { "bn": "উত্তরে হিমালয় থেকে আসা বারোমাসি আর দক্ষিণে উপদ্বীপ থেকে আসা অবারোমাসি বহু নদী নিয়ে", "en": "With many perennial rivers from the Himalayas and non-perennial ones from the Peninsula" },
-          "claims": ["c06"] },
-        { "id": "basin_area", "level": 1,
-          "label": { "bn": "অববাহিকা (ভারতে)", "en": "Basin within India" },
-          "value": { "bn": "প্রায় ৮.৬ লক্ষ বর্গ কিমি, দেশের মোট আয়তনের প্রায় ২৬%", "en": "About 8.6 lakh sq km, nearly 26% of the country" },
-          "claims": ["c04", "c08"] },
-        { "id": "basin_countries", "level": 2,
-          "label": { "bn": "অববাহিকা কোন কোন দেশে", "en": "Countries in the basin" },
-          "value": { "bn": "ভারত, তিব্বত (চীন), নেপাল ও বাংলাদেশ; মোট ১০,৮৬,০০০ বর্গ কিমি", "en": "India, Tibet (China), Nepal and Bangladesh; 10,86,000 sq km in all" },
-          "claims": ["c07"] },
-        { "id": "basin_states", "level": 2,
-          "label": { "bn": "অববাহিকার রাজ্য", "en": "States in the basin" },
-          "value": { "bn": "১০টি রাজ্য ও দিল্লি: উত্তরপ্রদেশ, মধ্যপ্রদেশ, রাজস্থান, বিহার, পশ্চিমবঙ্গ, উত্তরাখণ্ড, ঝাড়খণ্ড, হরিয়ানা, ছত্তিশগড়, হিমাচলপ্রদেশ এবং কেন্দ্রশাসিত দিল্লি", "en": "Ten states and Delhi: UP, MP, Rajasthan, Bihar, West Bengal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh, and Delhi" },
-          "claims": ["c08"] },
-        { "id": "basin_bounds", "level": 3,
-          "label": { "bn": "অববাহিকার সীমা", "en": "Bounds of the basin" },
-          "value": { "bn": "উত্তরে হিমালয়, পশ্চিমে আরাবল্লি, দক্ষিণে বিন্ধ্য ও ছোটনাগপুর মালভূমি, পূর্বে ব্রহ্মপুত্র শৈলশিরা", "en": "Himalayas (north), Aravalli (west), Vindhyas and Chhotanagpur plateau (south), Brahmaputra ridge (east)" },
-          "claims": ["c09"] },
-        { "id": "plain", "level": 1,
-          "label": { "bn": "উত্তর ভারতের সমভূমি", "en": "The northern plain" },
-          "value": { "bn": "গঙ্গা ও তার উপনদীগুলি উত্তর ভারতে বিশাল সমতল ও উর্বর সমভূমি গড়েছে", "en": "The Ganga and its tributaries built a vast flat, fertile plain in North India" },
-          "claims": ["c10"] }
+        {
+          "id": "length",
+          "level": 2,
+          "label": {
+            "bn": "দৈর্ঘ্য",
+            "en": "Length"
+          },
+          "value": {
+            "bn": "২,৫২৫ কিমি",
+            "en": "2,525 km"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "state_lengths",
+          "level": 3,
+          "label": {
+            "bn": "কোন রাজ্যে কতটা",
+            "en": "Length by state"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ড ১১০ কিমি, উত্তরপ্রদেশ ১,৪৫০ কিমি, বিহার ৪৪৫ কিমি, পশ্চিমবঙ্গ ৫২০ কিমি",
+            "en": "Uttarakhand 110 km, Uttar Pradesh 1,450 km, Bihar 445 km, West Bengal 520 km"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "length_measured",
+          "level": 3,
+          "label": {
+            "bn": "দৈর্ঘ্য কোন পথে মাপা",
+            "en": "Along which channel the length is measured"
+          },
+          "value": {
+            "bn": "ভাগীরথী ও হুগলি ধরে বঙ্গোপসাগরে পড়া পর্যন্ত ২,৫২৫ কিমি",
+            "en": "2,525 km measured along the Bhagirathi and the Hooghly to the Bay of Bengal"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "largest_system",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের বৃহত্তম নদীপ্রণালী",
+            "en": "India's largest river system"
+          },
+          "value": {
+            "bn": "উত্তরে হিমালয় থেকে আসা বারোমাসি আর দক্ষিণে উপদ্বীপ থেকে আসা অবারোমাসি বহু নদী নিয়ে",
+            "en": "With many perennial rivers from the Himalayas and non-perennial ones from the Peninsula"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "basin_area",
+          "level": 2,
+          "label": {
+            "bn": "অববাহিকা (ভারতে)",
+            "en": "Basin within India"
+          },
+          "value": {
+            "bn": "প্রায় ৮.৬ লক্ষ বর্গ কিমি, দেশের মোট আয়তনের প্রায় ২৬%",
+            "en": "About 8.6 lakh sq km, nearly 26% of the country"
+          },
+          "claims": [
+            "c04",
+            "c08"
+          ]
+        },
+        {
+          "id": "basin_countries",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকা কোন কোন দেশে",
+            "en": "Countries in the basin"
+          },
+          "value": {
+            "bn": "ভারত, তিব্বত (চীন), নেপাল ও বাংলাদেশ; মোট ১০,৮৬,০০০ বর্গ কিমি",
+            "en": "India, Tibet (China), Nepal and Bangladesh; 10,86,000 sq km in all"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "basin_states",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার রাজ্য",
+            "en": "States in the basin"
+          },
+          "value": {
+            "bn": "১০টি রাজ্য ও দিল্লি: উত্তরপ্রদেশ, মধ্যপ্রদেশ, রাজস্থান, বিহার, পশ্চিমবঙ্গ, উত্তরাখণ্ড, ঝাড়খণ্ড, হরিয়ানা, ছত্তিশগড়, হিমাচলপ্রদেশ এবং কেন্দ্রশাসিত দিল্লি",
+            "en": "Ten states and Delhi: UP, MP, Rajasthan, Bihar, West Bengal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh, and Delhi"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "basin_bounds",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার সীমা",
+            "en": "Bounds of the basin"
+          },
+          "value": {
+            "bn": "উত্তরে হিমালয়, পশ্চিমে আরাবল্লি, দক্ষিণে বিন্ধ্য ও ছোটনাগপুর মালভূমি, পূর্বে ব্রহ্মপুত্র শৈলশিরা",
+            "en": "Himalayas (north), Aravalli (west), Vindhyas and Chhotanagpur plateau (south), Brahmaputra ridge (east)"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "plain",
+          "level": 1,
+          "label": {
+            "bn": "উত্তর ভারতের সমভূমি",
+            "en": "The northern plain"
+          },
+          "value": {
+            "bn": "গঙ্গা ও তার উপনদীগুলি উত্তর ভারতে বিশাল সমতল ও উর্বর সমভূমি গড়েছে",
+            "en": "The Ganga and its tributaries built a vast flat, fertile plain in North India"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
       ]
     },
     {
       "id": "tributaries",
-      "title": { "bn": "উপনদী এক নজরে", "en": "Tributaries at a glance" },
+      "title": {
+        "bn": "উপনদী এক নজরে",
+        "en": "Tributaries at a glance"
+      },
       "items": [
-        { "id": "right_bank", "level": 1,
-          "label": { "bn": "ডান তীরের প্রধান উপনদী", "en": "Main right-bank tributaries" },
-          "value": { "bn": "যমুনা ও শোন; শোন প্রধান ডান-তীরের উপনদী", "en": "The Yamuna and the Son; the Son is the major right-bank tributary" },
-          "claims": ["c11", "c12"] },
-        { "id": "left_bank", "level": 1,
-          "label": { "bn": "বাঁ তীরের প্রধান উপনদী", "en": "Main left-bank tributaries" },
-          "value": { "bn": "রামগঙ্গা, গোমতী, ঘর্ঘরা, গণ্ডক, কোশী ও মহানন্দা", "en": "Ramganga, Gomati, Ghaghara, Gandak, Kosi and Mahananda" },
-          "claims": ["c11"] },
-        { "id": "yamuna", "level": 1,
-          "label": { "bn": "দীর্ঘতম উপনদী", "en": "The longest tributary" },
-          "value": { "bn": "যমুনা: গঙ্গার পশ্চিমতম ও দীর্ঘতম উপনদী; বান্দরপুঞ্চের পশ্চিম ঢালে যমুনোত্রী হিমবাহে উৎপত্তি, প্রয়াগে (এলাহাবাদ) গঙ্গায় মেশে", "en": "The Yamuna: westernmost and longest tributary; rises in the Yamunotri glacier on the Banderpunch, joins at Prayag (Allahabad)" },
-          "claims": ["c13"] },
-        { "id": "sub_tribs", "level": 3,
-          "label": { "bn": "গুরুত্বপূর্ণ উপ-উপনদী", "en": "Important sub-tributaries" },
-          "value": { "bn": "চম্বল ও বেতোয়া (দুটিই যমুনায় মেশে)", "en": "The Chambal and the Betwa" },
-          "claims": ["c12", "c13"] },
-        { "id": "mahananda_last", "level": 2,
-          "label": { "bn": "শেষ বাঁ-তীরের উপনদী", "en": "The last left-bank tributary" },
-          "value": { "bn": "মহানন্দা: দার্জিলিং পাহাড়ে উৎপত্তি, পশ্চিমবঙ্গে গঙ্গায় মেশে", "en": "The Mahananda, from the Darjiling hills, joins in West Bengal" },
-          "claims": ["c14"] }
+        {
+          "id": "right_bank",
+          "level": 2,
+          "label": {
+            "bn": "ডান তীরের প্রধান উপনদী",
+            "en": "Main right-bank tributaries"
+          },
+          "value": {
+            "bn": "যমুনা ও শোন; শোন প্রধান ডান-তীরের উপনদী",
+            "en": "The Yamuna and the Son; the Son is the major right-bank tributary"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "left_bank",
+          "level": 1,
+          "label": {
+            "bn": "বাঁ তীরের প্রধান উপনদী",
+            "en": "Main left-bank tributaries"
+          },
+          "value": {
+            "bn": "রামগঙ্গা, গোমতী, ঘর্ঘরা, গণ্ডক, কোশী ও মহানন্দা",
+            "en": "Ramganga, Gomati, Ghaghara, Gandak, Kosi and Mahananda"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "yamuna",
+          "level": 2,
+          "label": {
+            "bn": "দীর্ঘতম উপনদী",
+            "en": "The longest tributary"
+          },
+          "value": {
+            "bn": "যমুনা: গঙ্গার পশ্চিমতম ও দীর্ঘতম উপনদী; বান্দরপুঞ্চের পশ্চিম ঢালে যমুনোত্রী হিমবাহে উৎপত্তি, প্রয়াগে (এলাহাবাদ) গঙ্গায় মেশে",
+            "en": "The Yamuna: westernmost and longest tributary; rises in the Yamunotri glacier on the Banderpunch, joins at Prayag (Allahabad)"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "sub_tribs",
+          "level": 3,
+          "label": {
+            "bn": "গুরুত্বপূর্ণ উপ-উপনদী",
+            "en": "Important sub-tributaries"
+          },
+          "value": {
+            "bn": "চম্বল ও বেতোয়া (দুটিই যমুনায় মেশে)",
+            "en": "The Chambal and the Betwa"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "mahananda_last",
+          "level": 2,
+          "label": {
+            "bn": "শেষ বাঁ-তীরের উপনদী",
+            "en": "The last left-bank tributary"
+          },
+          "value": {
+            "bn": "মহানন্দা: দার্জিলিং পাহাড়ে উৎপত্তি, পশ্চিমবঙ্গে গঙ্গায় মেশে",
+            "en": "The Mahananda, from the Darjiling hills, joins in West Bengal"
+          },
+          "claims": [
+            "c14"
+          ]
+        }
       ]
     },
     {
       "id": "mouth",
-      "title": { "bn": "শাখানদী, মোহনা ও বদ্বীপ", "en": "Distributaries, mouth and delta" },
+      "title": {
+        "bn": "শাখানদী, মোহনা ও বদ্বীপ",
+        "en": "Distributaries, mouth and delta"
+      },
       "items": [
-        { "id": "distributaries", "level": 1,
-          "label": { "bn": "দুই শাখানদী", "en": "Two distributaries" },
-          "value": { "bn": "ভাগীরথী ও পদ্মা", "en": "The Bhagirathi and the Padma" },
-          "claims": ["c03"] },
-        { "id": "sagar", "level": 1,
-          "label": { "bn": "মোহনা", "en": "Mouth" },
-          "value": { "bn": "সাগরদ্বীপের কাছে বঙ্গোপসাগরে", "en": "The Bay of Bengal near Sagar Island" },
-          "claims": ["c11"] },
-        { "id": "padma_meghna", "level": 2,
-          "label": { "bn": "বাংলাদেশে গঙ্গা", "en": "The Ganga in Bangladesh" },
-          "value": { "bn": "বাংলাদেশে ব্রহ্মপুত্রের সঙ্গে মিলে পদ্মা (বা গঙ্গা) নামে চলে; শেষে মেঘনায় মিশে বঙ্গোপসাগরে", "en": "Joins the Brahmaputra in Bangladesh, runs on as the Padma, then joins the Meghna into the Bay of Bengal" },
-          "claims": ["c15"] },
-        { "id": "gbm", "level": 2,
-          "label": { "bn": "গঙ্গা-ব্রহ্মপুত্র-মেঘনা যৌথ অববাহিকা", "en": "The composite Ganga-Brahmaputra-Meghna basin" },
-          "value": { "bn": "দেশের স্থলভাগের প্রায় এক-তৃতীয়াংশ; গঙ্গা, ব্রহ্মপুত্র ও বরাক উপ-অববাহিকা নিয়ে গঠিত", "en": "Nearly one-third of India's land; made of the Ganga, Brahmaputra and Barak sub-basins" },
-          "claims": ["c15"] },
-        { "id": "sundarbans", "level": 2,
-          "label": { "bn": "সুন্দরবন বদ্বীপ", "en": "The Sundarbans delta" },
-          "value": { "bn": "বড় নদীগুলির মোহনায় বিশ্বের বৃহত্তম বদ্বীপগুলির একটি, বিখ্যাত সুন্দরবন বদ্বীপ", "en": "Among the world's largest deltas at the mouths of these rivers: the famous Sundarbans delta" },
-          "claims": ["c16"] },
-        { "id": "hooghly", "level": 3,
-          "label": { "bn": "হুগলি ও কলকাতা বন্দর", "en": "The Hooghly and Kolkata port" },
-          "value": { "bn": "হুগলির নাব্যতা ও কলকাতা বন্দরের কাজ ভাগীরথী দিয়ে গঙ্গার যথেষ্ট জলপ্রবাহের ওপর নির্ভর করে", "en": "Navigability of the Hooghly and working of Kolkata port depend on enough Ganga water through the Bhagirathi" },
-          "claims": ["c17"] }
+        {
+          "id": "distributaries",
+          "level": 2,
+          "label": {
+            "bn": "দুই শাখানদী",
+            "en": "Two distributaries"
+          },
+          "value": {
+            "bn": "ভাগীরথী ও পদ্মা",
+            "en": "The Bhagirathi and the Padma"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "sagar",
+          "level": 1,
+          "label": {
+            "bn": "মোহনা",
+            "en": "Mouth"
+          },
+          "value": {
+            "bn": "সাগরদ্বীপের কাছে বঙ্গোপসাগরে",
+            "en": "The Bay of Bengal near Sagar Island"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "padma_meghna",
+          "level": 2,
+          "label": {
+            "bn": "বাংলাদেশে গঙ্গা",
+            "en": "The Ganga in Bangladesh"
+          },
+          "value": {
+            "bn": "বাংলাদেশে ব্রহ্মপুত্রের সঙ্গে মিলে পদ্মা (বা গঙ্গা) নামে চলে; শেষে মেঘনায় মিশে বঙ্গোপসাগরে",
+            "en": "Joins the Brahmaputra in Bangladesh, runs on as the Padma, then joins the Meghna into the Bay of Bengal"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "gbm",
+          "level": 3,
+          "label": {
+            "bn": "গঙ্গা-ব্রহ্মপুত্র-মেঘনা যৌথ অববাহিকা",
+            "en": "The composite Ganga-Brahmaputra-Meghna basin"
+          },
+          "value": {
+            "bn": "দেশের স্থলভাগের প্রায় এক-তৃতীয়াংশ; গঙ্গা, ব্রহ্মপুত্র ও বরাক উপ-অববাহিকা নিয়ে গঠিত",
+            "en": "Nearly one-third of India's land; made of the Ganga, Brahmaputra and Barak sub-basins"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "sundarbans",
+          "level": 2,
+          "label": {
+            "bn": "সুন্দরবন বদ্বীপ",
+            "en": "The Sundarbans delta"
+          },
+          "value": {
+            "bn": "বড় নদীগুলির মোহনায় বিশ্বের বৃহত্তম বদ্বীপগুলির একটি, বিখ্যাত সুন্দরবন বদ্বীপ",
+            "en": "Among the world's largest deltas at the mouths of these rivers: the famous Sundarbans delta"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "hooghly",
+          "level": 2,
+          "label": {
+            "bn": "হুগলি ও কলকাতা বন্দর",
+            "en": "The Hooghly and Kolkata port"
+          },
+          "value": {
+            "bn": "হুগলির নাব্যতা ও কলকাতা বন্দরের কাজ ভাগীরথী দিয়ে গঙ্গার যথেষ্ট জলপ্রবাহের ওপর নির্ভর করে",
+            "en": "Navigability of the Hooghly and working of Kolkata port depend on enough Ganga water through the Bhagirathi"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "farakka_split",
+          "level": 2,
+          "label": {
+            "bn": "ফরাক্কা: গঙ্গার দুই ভাগ",
+            "en": "The split of the Ganga at Farakka"
+          },
+          "value": {
+            "bn": "ফরাক্কার কাছে গঙ্গা দুই ভাগ হয়: হুগলি শাখানদী রূপে ব-দ্বীপ পেরিয়ে বঙ্গোপসাগরে পড়ে",
+            "en": "Near Farakka the Ganga splits; the Hooghly flows through the delta region into the Bay of Bengal as a distributary"
+          },
+          "claims": [
+            "c28"
+          ]
+        }
       ]
     },
     {
       "id": "use",
-      "title": { "bn": "জলপথ, প্রকল্প ও সংরক্ষণ", "en": "Waterway, projects and conservation" },
+      "title": {
+        "bn": "জলপথ, প্রকল্প ও সংরক্ষণ",
+        "en": "Waterway, projects and conservation"
+      },
       "items": [
-        { "id": "nw1", "level": 1,
-          "label": { "bn": "জাতীয় জলপথ ১", "en": "National Waterway 1" },
-          "value": { "bn": "গঙ্গা: প্রয়াগরাজ থেকে হলদিয়া, ১,৬২০ কিমি", "en": "The Ganga from Prayagraj to Haldia, 1,620 km" },
-          "claims": ["c18"] },
-        { "id": "nw1_detail", "level": 2,
-          "label": { "bn": "জাতীয় জলপথ ১: নৌচলাচল ও তিন ভাগ", "en": "NW 1: navigation and its three parts" },
-          "value": { "bn": "যন্ত্রচালিত নৌকা পটনা পর্যন্ত, সাধারণ নৌকা হরিদ্বার পর্যন্ত চলে; উন্নয়নের জন্য তিন ভাগ: হলদিয়া–ফারাক্কা (৫৬০ কিমি), ফারাক্কা–পটনা (৪৬০ কিমি), পটনা–প্রয়াগরাজ (৬০০ কিমি)", "en": "Mechanical boats up to Patna, ordinary boats up to Haridwar; three parts: Haldia–Farakka 560 km, Farakka–Patna 460 km, Patna–Prayagraj 600 km" },
-          "claims": ["c19"] },
-        { "id": "canals", "level": 2,
-          "label": { "bn": "খাল সেচ", "en": "Canal irrigation" },
-          "value": { "bn": "গঙ্গা ও যমুনা খাল প্রণালী নদীর বারোমাসি প্রবাহ কাজে লাগিয়ে বিশাল এলাকায় সেচ দেয়", "en": "The Ganga and Yamuna canal systems irrigate vast areas using the perennial flow" },
-          "claims": ["c20"] },
-        { "id": "storages", "level": 3,
-          "label": { "bn": "অববাহিকার প্রধান জলাধার", "en": "Main storages in the basin" },
-          "value": { "bn": "মাতাটিলা, সারদা সাগর, রামগঙ্গা, বাণসাগর (মধ্যপ্রদেশ-উত্তরপ্রদেশ-বিহার), রাজঘাট (মধ্যপ্রদেশ-উত্তরপ্রদেশ), চম্বল উপত্যকার গান্ধীসাগর, রানাপ্রতাপ সাগর ও জওহর সাগর, কংসাবতী, তেহরি, ময়ূরাক্ষী, রিহান্দ ও ডিভিসি-র জলাধার", "en": "Matatila, Sarda Sagar, Ramganga, Bansagar, Rajghat, Gandhisagar, Ranapratap Sagar, Jawahar Sagar, Kangsabati, Tehri, Mayurakshi, Rihand and the DVC reservoirs" },
-          "claims": ["c20"] },
-        { "id": "tehri", "level": 2,
-          "label": { "bn": "তেহরি বাঁধ", "en": "Tehri dam" },
-          "value": { "bn": "উত্তরাখণ্ডের তেহরি গাড়োয়ালে ভাগীরথীর ওপর; জলবিদ্যুৎ ও সেচ; ২০০৫ সালে সম্পূর্ণ; ভিত থেকে সর্বোচ্চ উচ্চতা ২৬০.৫ মি", "en": "On the Bhagirathi in Tehri Garhwal, Uttarakhand; hydro power and irrigation; completed 2005; 260.5 m high above foundation" },
-          "claims": ["c21"] },
-        { "id": "floods", "level": 2,
-          "label": { "bn": "বন্যাপ্রবণ রাজ্য", "en": "Flood-affected states" },
-          "value": { "bn": "উত্তরপ্রদেশ, বিহার ও পশ্চিমবঙ্গ; বেশিরভাগ বন্যা ঘটায় উত্তরের উপনদী কোশী ও মহানন্দা, দক্ষিণের উপনদীও বন্যা আনে", "en": "UP, Bihar and West Bengal; most floods come from the northern tributaries Kosi and Mahananda, some from southern ones" },
-          "claims": ["c22"] },
-        { "id": "gfcc", "level": 3,
-          "label": { "bn": "গঙ্গা বন্যা নিয়ন্ত্রণ কমিশন", "en": "Ganga Flood Control Commission" },
-          "value": { "bn": "১৯৭২ সালে কেন্দ্রীয় জলসম্পদ মন্ত্রক গঠন করে: অববাহিকার বন্যা নিয়ন্ত্রণের সামগ্রিক পরিকল্পনা ও রাজ্যগুলিকে কারিগরি পরামর্শ", "en": "Set up in 1972 to plan flood control for the basin and guide the basin states" },
-          "claims": ["c23"] },
-        { "id": "namami_gange", "level": 1,
-          "label": { "bn": "নমামি গঙ্গে", "en": "Namami Gange" },
-          "value": { "bn": "সমন্বিত সংরক্ষণ মিশন; জুন ২০১৪-এ কেন্দ্রীয় সরকার 'ফ্ল্যাগশিপ প্রোগ্রাম' হিসেবে অনুমোদন করে; দুই লক্ষ্য: দূষণ কমানো এবং জাতীয় নদী গঙ্গার সংরক্ষণ ও পুনরুজ্জীবন", "en": "An integrated conservation mission approved as a flagship programme in June 2014: abate pollution and conserve and rejuvenate the National River Ganga" },
-          "claims": ["c24"] },
-        { "id": "national_river", "level": 2,
-          "label": { "bn": "জাতীয় নদী", "en": "National River" },
-          "value": { "bn": "গঙ্গাকে 'জাতীয় নদী' বলা হয়", "en": "The Ganga is called the National River" },
-          "claims": ["c24"] },
-        { "id": "namami_pillars", "level": 3,
-          "label": { "bn": "নমামি গঙ্গের স্তম্ভ", "en": "Pillars of Namami Gange" },
-          "value": { "bn": "নিকাশি পরিশোধন পরিকাঠামো, নদীতীর উন্নয়ন, নদীপৃষ্ঠ পরিষ্কার, জীববৈচিত্র্য, বনসৃজন, জনসচেতনতা, শিল্পবর্জ্য নজরদারি, গঙ্গা গ্রাম", "en": "Sewerage treatment, river-front development, river-surface cleaning, biodiversity, afforestation, public awareness, industrial effluent monitoring, Ganga Gram" },
-          "claims": ["c25"] },
-        { "id": "action_plans", "level": 3,
-          "label": { "bn": "আগের দুই কর্মপরিকল্পনা", "en": "Two earlier action plans" },
-          "value": { "bn": "জলের মানের সমস্যার জন্য কেন্দ্র গঙ্গা অ্যাকশন প্ল্যান ও যমুনা অ্যাকশন প্ল্যান চালু করে", "en": "The Ganga Action Plan and the Yamuna Action Plan" },
-          "claims": ["c26"] },
-        { "id": "industrial_centres", "level": 3,
-          "label": { "bn": "অববাহিকার শিল্পকেন্দ্র", "en": "Industrial centres in the basin" },
-          "value": { "bn": "ফরিদাবাদ, গাজিয়াবাদ, কানপুর, ধানবাদ, দুর্গাপুর, আর দিল্লি ও কলকাতা মহানগর", "en": "Faridabad, Ghaziabad, Kanpur, Dhanbad, Durgapur, and the metros of Delhi and Kolkata" },
-          "claims": ["c27"] }
+        {
+          "id": "nw1",
+          "level": 2,
+          "label": {
+            "bn": "জাতীয় জলপথ ১",
+            "en": "National Waterway 1"
+          },
+          "value": {
+            "bn": "গঙ্গা: প্রয়াগরাজ থেকে হলদিয়া, ১,৬২০ কিমি",
+            "en": "The Ganga from Prayagraj to Haldia, 1,620 km"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "nw1_detail",
+          "level": 3,
+          "label": {
+            "bn": "জাতীয় জলপথ ১: নৌচলাচল ও তিন ভাগ",
+            "en": "NW 1: navigation and its three parts"
+          },
+          "value": {
+            "bn": "যন্ত্রচালিত নৌকা পটনা পর্যন্ত, সাধারণ নৌকা হরিদ্বার পর্যন্ত চলে; উন্নয়নের জন্য তিন ভাগ: হলদিয়া–ফারাক্কা (৫৬০ কিমি), ফারাক্কা–পটনা (৪৬০ কিমি), পটনা–প্রয়াগরাজ (৬০০ কিমি)",
+            "en": "Mechanical boats up to Patna, ordinary boats up to Haridwar; three parts: Haldia–Farakka 560 km, Farakka–Patna 460 km, Patna–Prayagraj 600 km"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "canals",
+          "level": 2,
+          "label": {
+            "bn": "খাল সেচ",
+            "en": "Canal irrigation"
+          },
+          "value": {
+            "bn": "গঙ্গা ও যমুনা খাল প্রণালী নদীর বারোমাসি প্রবাহ কাজে লাগিয়ে বিশাল এলাকায় সেচ দেয়",
+            "en": "The Ganga and Yamuna canal systems irrigate vast areas using the perennial flow"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "storages",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার প্রধান জলাধার",
+            "en": "Main storages in the basin"
+          },
+          "value": {
+            "bn": "মাতাটিলা, সারদা সাগর, রামগঙ্গা, বাণসাগর (মধ্যপ্রদেশ-উত্তরপ্রদেশ-বিহার), রাজঘাট (মধ্যপ্রদেশ-উত্তরপ্রদেশ), চম্বল উপত্যকার গান্ধীসাগর, রানাপ্রতাপ সাগর ও জওহর সাগর, কংসাবতী, তেহরি, ময়ূরাক্ষী, রিহান্দ ও ডিভিসি-র জলাধার",
+            "en": "Matatila, Sarda Sagar, Ramganga, Bansagar, Rajghat, Gandhisagar, Ranapratap Sagar, Jawahar Sagar, Kangsabati, Tehri, Mayurakshi, Rihand and the DVC reservoirs"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "tehri",
+          "level": 2,
+          "label": {
+            "bn": "তেহরি বাঁধ",
+            "en": "Tehri dam"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ডের তেহরি গাড়োয়ালে ভাগীরথীর ওপর; জলবিদ্যুৎ ও সেচ; ২০০৫ সালে সম্পূর্ণ; ভিত থেকে সর্বোচ্চ উচ্চতা ২৬০.৫ মি",
+            "en": "On the Bhagirathi in Tehri Garhwal, Uttarakhand; hydro power and irrigation; completed 2005; 260.5 m high above foundation"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "floods",
+          "level": 2,
+          "label": {
+            "bn": "বন্যাপ্রবণ রাজ্য",
+            "en": "Flood-affected states"
+          },
+          "value": {
+            "bn": "উত্তরপ্রদেশ, বিহার ও পশ্চিমবঙ্গ; বেশিরভাগ বন্যা ঘটায় উত্তরের উপনদী কোশী ও মহানন্দা, দক্ষিণের উপনদীও বন্যা আনে",
+            "en": "UP, Bihar and West Bengal; most floods come from the northern tributaries Kosi and Mahananda, some from southern ones"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "gfcc",
+          "level": 3,
+          "label": {
+            "bn": "গঙ্গা বন্যা নিয়ন্ত্রণ কমিশন",
+            "en": "Ganga Flood Control Commission"
+          },
+          "value": {
+            "bn": "১৯৭২ সালে কেন্দ্রীয় জলসম্পদ মন্ত্রক গঠন করে: অববাহিকার বন্যা নিয়ন্ত্রণের সামগ্রিক পরিকল্পনা ও রাজ্যগুলিকে কারিগরি পরামর্শ",
+            "en": "Set up in 1972 to plan flood control for the basin and guide the basin states"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "namami_gange",
+          "level": 2,
+          "label": {
+            "bn": "নমামি গঙ্গে",
+            "en": "Namami Gange"
+          },
+          "value": {
+            "bn": "সমন্বিত সংরক্ষণ মিশন; জুন ২০১৪-এ কেন্দ্রীয় সরকার 'ফ্ল্যাগশিপ প্রোগ্রাম' হিসেবে অনুমোদন করে; দুই লক্ষ্য: দূষণ কমানো এবং জাতীয় নদী গঙ্গার সংরক্ষণ ও পুনরুজ্জীবন",
+            "en": "An integrated conservation mission approved as a flagship programme in June 2014: abate pollution and conserve and rejuvenate the National River Ganga"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "national_river",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় নদী",
+            "en": "National River"
+          },
+          "value": {
+            "bn": "গঙ্গাকে 'জাতীয় নদী' বলা হয়",
+            "en": "The Ganga is called the National River"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "namami_pillars",
+          "level": 3,
+          "label": {
+            "bn": "নমামি গঙ্গের স্তম্ভ",
+            "en": "Pillars of Namami Gange"
+          },
+          "value": {
+            "bn": "নিকাশি পরিশোধন পরিকাঠামো, নদীতীর উন্নয়ন, নদীপৃষ্ঠ পরিষ্কার, জীববৈচিত্র্য, বনসৃজন, জনসচেতনতা, শিল্পবর্জ্য নজরদারি, গঙ্গা গ্রাম",
+            "en": "Sewerage treatment, river-front development, river-surface cleaning, biodiversity, afforestation, public awareness, industrial effluent monitoring, Ganga Gram"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "action_plans",
+          "level": 3,
+          "label": {
+            "bn": "আগের দুই কর্মপরিকল্পনা",
+            "en": "Two earlier action plans"
+          },
+          "value": {
+            "bn": "জলের মানের সমস্যার জন্য কেন্দ্র গঙ্গা অ্যাকশন প্ল্যান ও যমুনা অ্যাকশন প্ল্যান চালু করে",
+            "en": "The Ganga Action Plan and the Yamuna Action Plan"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "industrial_centres",
+          "level": 3,
+          "label": {
+            "bn": "অববাহিকার শিল্পকেন্দ্র",
+            "en": "Industrial centres in the basin"
+          },
+          "value": {
+            "bn": "ফরিদাবাদ, গাজিয়াবাদ, কানপুর, ধানবাদ, দুর্গাপুর, আর দিল্লি ও কলকাতা মহানগর",
+            "en": "Faridabad, Ghaziabad, Kanpur, Dhanbad, Durgapur, and the metros of Delhi and Kolkata"
+          },
+          "claims": [
+            "c27"
+          ]
+        }
       ]
     }
   ],
   "exam": {
     "traps": [
-      { "bn": "গঙ্গা নাম শুরু দেবপ্রয়াগে (ভাগীরথী + অলকানন্দা), গঙ্গোত্রী বা হরিদ্বারে নয়। হরিদ্বারে গঙ্গা সমভূমিতে নামে।" },
-      { "bn": "প্রয়াগ মেলাও: বিষ্ণুপ্রয়াগ = ধৌলি + বিষ্ণুগঙ্গা; কর্ণপ্রয়াগ = পিন্ডার; রুদ্রপ্রয়াগ = মন্দাকিনী; দেবপ্রয়াগ = ভাগীরথী + অলকানন্দা।" },
-      { "bn": "গঙ্গার সবচেয়ে লম্বা অংশ উত্তরপ্রদেশে (১,৪৫০ কিমি); পশ্চিমবঙ্গে ৫২০, বিহারে ৪৪৫, উত্তরাখণ্ডে ১১০ কিমি।" },
-      { "bn": "ডান তীরে মাত্র দুটি প্রধান উপনদী: যমুনা ও শোন। কোশী, গণ্ডক, ঘর্ঘরা বাঁ তীরে।" },
-      { "bn": "জাতীয় জলপথ ১-এর দুই প্রান্ত প্রয়াগরাজ ও হলদিয়া (১,৬২০ কিমি); যন্ত্রচালিত নৌকা চলে পটনা পর্যন্ত।" }
+      {
+        "bn": "গঙ্গা নাম শুরু দেবপ্রয়াগে (ভাগীরথী + অলকানন্দা), গঙ্গোত্রী বা হরিদ্বারে নয়। হরিদ্বারে গঙ্গা সমভূমিতে নামে।"
+      },
+      {
+        "bn": "প্রয়াগ মেলাও: বিষ্ণুপ্রয়াগ = ধৌলি + বিষ্ণুগঙ্গা; কর্ণপ্রয়াগ = পিন্ডার; রুদ্রপ্রয়াগ = মন্দাকিনী; দেবপ্রয়াগ = ভাগীরথী + অলকানন্দা।"
+      },
+      {
+        "bn": "গঙ্গার সবচেয়ে লম্বা অংশ উত্তরপ্রদেশে (১,৪৫০ কিমি); পশ্চিমবঙ্গে ৫২০, বিহারে ৪৪৫, উত্তরাখণ্ডে ১১০ কিমি।"
+      },
+      {
+        "bn": "ডান তীরে মাত্র দুটি প্রধান উপনদী: যমুনা ও শোন। কোশী, গণ্ডক, ঘর্ঘরা বাঁ তীরে।"
+      },
+      {
+        "bn": "জাতীয় জলপথ ১-এর দুই প্রান্ত প্রয়াগরাজ ও হলদিয়া (১,৬২০ কিমি); যন্ত্রচালিত নৌকা চলে পটনা পর্যন্ত।"
+      }
     ],
-    "memory": { "bn": "দেবপ্রয়াগে 'দুই দেবী' মেলে: ভাগীরথী + অলকানন্দা = গঙ্গা। রাজ্যভাগ যোগ করে মেলাও: ১১০ + ১,৪৫০ + ৪৪৫ + ৫২০ = ২,৫২৫ কিমি।" },
+    "memory": {
+      "bn": "দেবপ্রয়াগে 'দুই দেবী' মেলে: ভাগীরথী + অলকানন্দা = গঙ্গা। রাজ্যভাগ যোগ করে মেলাও: ১১০ + ১,৪৫০ + ৪৪৫ + ৫২০ = ২,৫২৫ কিমি।"
+    },
     "quick": [
-      { "bn": "উৎস: গঙ্গোত্রী হিমবাহ, গোমুখ (৩,৯০০ মি), উত্তরকাশী" },
-      { "bn": "দৈর্ঘ্য ২,৫২৫ কিমি; অববাহিকা ভারতে ~৮.৬ লক্ষ বর্গ কিমি (~২৬%)" },
-      { "bn": "শাখা: ভাগীরথী ও পদ্মা; মোহনা: সাগরদ্বীপ" },
-      { "bn": "নমামি গঙ্গে: জুন ২০১৪" },
-      { "bn": "জাতীয় জলপথ ১: প্রয়াগরাজ–হলদিয়া, ১,৬২০ কিমি" }
+      {
+        "bn": "উৎস: গঙ্গোত্রী হিমবাহ, গোমুখ (৩,৯০০ মি), উত্তরকাশী"
+      },
+      {
+        "bn": "দৈর্ঘ্য ২,৫২৫ কিমি; অববাহিকা ভারতে ~৮.৬ লক্ষ বর্গ কিমি (~২৬%)"
+      },
+      {
+        "bn": "শাখা: ভাগীরথী ও পদ্মা; মোহনা: সাগরদ্বীপ"
+      },
+      {
+        "bn": "নমামি গঙ্গে: জুন ২০১৪"
+      },
+      {
+        "bn": "জাতীয় জলপথ ১: প্রয়াগরাজ–হলদিয়া, ১,৬২০ কিমি"
+      }
     ]
   },
   "links": {
     "book": [
-      { "book": "geography", "chapter": "GEO-03", "section": "ganga" },
-      { "book": "geography", "chapter": "GEO-12", "section": "ganga_bhagirathi" },
-      { "book": "geography", "chapter": "GEO-10", "section": "waterways_pipelines" }
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "ganga"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-12",
+        "section": "ganga_bhagirathi"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-10",
+        "section": "waterways_pipelines"
+      }
     ],
-    "facts": ["GK-GEO-004", "GK-GEO-101", "GK-GEO-018", "GK-IGK-007", "GK-IGK-008", "GK-WBG-204", "GK-WBG-202", "GK-WBG-193"]
+    "facts": [
+      "GK-GEO-004",
+      "GK-GEO-101",
+      "GK-GEO-018",
+      "GK-IGK-007",
+      "GK-IGK-008",
+      "GK-WBG-204",
+      "GK-WBG-202",
+      "GK-WBG-193"
+    ]
   },
   "claims": [
-    { "id": "c01", "source": "s1", "page": "p. 21", "quote": "The Ganga is the most important river of India both from the point of view of its basin and cultural significance. It rises in the Gangotri glacier near Gaumukh (3,900 m) in the Uttarkashi district of Uttarakhand. Here, it is known as the Bhagirathi. It cuts through the Central and the Lesser Himalayas in narrow gorges." },
-    { "id": "c02", "source": "s1", "page": "p. 21", "quote": "At Devprayag, the Bhagirathi meets the Alaknanda; hereafter, it is known as the Ganga. The Alaknanda has its source in the Satopanth glacier above Badrinath. The Alaknanda consists of the Dhauli and the Vishnu Ganga which meet at Joshimath or Vishnu Prayag. The other tributaries of Alaknanda such as the Pindar joins it at Karna Prayag while Mandakini or Kali Ganga meets it at Rudra Prayag." },
-    { "id": "c03", "source": "s1", "page": "p. 21", "quote": "The Ganga enters the plains at Haridwar. From here, it flows first to the south, then to the south-east and east before splitting into two distributaries, namely the Bhagirathi and the Padma." },
-    { "id": "c04", "source": "s1", "page": "p. 21", "quote": "The river has a length of 2,525 km. It is shared by Uttarakhand (110 km) and Uttar Pradesh (1,450 km), Bihar (445 km) and West Bengal (520 km). The Ganga basin covers about 8.6 lakh sq. km area in India alone." },
-    { "id": "c05", "source": "s2", "quote": "The total length of river Ganga (measured along the Bhagirathi and the Hooghly) up to its outfall into Bay of Bengal is 2,525 km." },
-    { "id": "c06", "source": "s1", "page": "p. 22", "quote": "river system is the largest in India having a number of perennial and non-perennial rivers originating in the Himalayas in the north and the Peninsula in the south, respectively." },
-    { "id": "c07", "source": "s2", "quote": "The Ganga basin outspreads in India, Tibet (China), Nepal and Bangladesh over an area of 10,86,000 Sq.km." },
-    { "id": "c08", "source": "s2", "quote": "In India, it covers states of Uttar Pradesh, Madhya Pradesh, Rajasthan, Bihar, West Bengal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh and Union Territory of Delhi draining an area of 8,61,452 Sq.km which is nearly 26% of the total geographical area of the country." },
-    { "id": "c09", "source": "s2", "quote": "The basin is bounded by the Himalayas on the north, by the Aravalli on the west, by the Vindhyas and Chhotanagpur plateau on the south and by the Brahmaputra Ridge on the east." },
-    { "id": "c10", "source": "s2", "quote": "The Ganga and its tributaries have formed a large flat and fertile plain in North India." },
-    { "id": "c11", "source": "s1", "page": "p. 22", "quote": "The Son is its major right bank tributary. The important left bank tributaries are the Ramganga, the Gomati, the Ghaghara, the Gandak, the Kosi and the Mahananda. The river finally discharges itself into the Bay of Bengal near the Sagar Island." },
-    { "id": "c12", "source": "s2", "quote": "The principal tributaries joining the river from right are the Yamuna and the Son. The Ramganga, the Ghaghra, the Gandak, the Kosi and the Mahananda join the river from left. The Chambal and the Betwa are the two other important sub- tributaries." },
-    { "id": "c13", "source": "s1", "page": "p. 22", "quote": "The Yamuna, the western most and the longest tributary of the Ganga, has its source in the Yamunotri glacier on the western slopes of Banderpunch range (6,316 m). It joins the Ganga at Prayag (Allahabad). It is joined by the Chambal, the Sind, the Betwa and the Ken on its right bank" },
-    { "id": "c14", "source": "s1", "page": "p. 22", "quote": "The Mahananda is another important tributary of the Ganga rising in the Darjiling hills. It joins the Ganga as its last left bank tributary in West Bengal." },
-    { "id": "c15", "source": "s2", "quote": "The composite Ganga – Brahmaputra –Meghna basin covers nearly one-third of the land area of Indian Union. This basin is composed of the Ganga, the Brahmaputra and the Barak sub-basins. The Ganga joins the Brahmaputra in Bangladesh and continues its run under the name Padma or Ganga. It finally joins the Meghna river which outfalls into the Bay of Bengal." },
-    { "id": "c16", "source": "s5", "page": "p. 12", "quote": "The mouths of these mighty rivers also form some of the largest deltas of the world, for example, the famous Sunderbans delta." },
-    { "id": "c17", "source": "s2", "quote": "The navigability of Hooghly river and the functioning of Calcutta port depends on adequate discharge of Ganga through the Bhagirathi." },
-    { "id": "c18", "source": "s3", "page": "p. 77", "quote": "The Ganga river between Prayagraj and Haldia (1620 km)-N.W. No.1" },
-    { "id": "c19", "source": "s4", "page": "p. 81", "quote": "It is one of the most important waterways in India, which is navigable by mechanical boats up to Patna and by ordinary boats up to Haridwar. It is divided into three parts for developmental purposes – (i) Haldia–Farakka (560 km), (ii) Farakka–Patna (460 km), (iii) Patna– Prayagraj (600 km)." },
-    { "id": "c20", "source": "s2", "quote": "The Ganga and Yamuna canal systems irrigate vast areas utilizing the perennial flow of the river. Important storages constructed in the basin include Matatial, Sarda Sagar, Ramganga, Bansagar dam (Interstate MP, UP, Bihar), Rajghat Dam (Interstate MP, UP), Chambal Valley dam (Gandhisagar, Ranapratap Sagar, Jawahar Sagar), Kangsabati, Tehri, Mayurakshi, Rihand and DVC reservoirs." },
-    { "id": "c21", "source": "s6", "quote": "Tehri Dam Hydroelectric,Irrigation Bhagirathi Pratapnagar Tehri Garhwal Uttarakhand Ganga Completed 2005 Earthen / Gravity & Masonry 575 260.5" },
-    { "id": "c22", "source": "s2", "quote": "Uttar Pradesh, Bihar and West Bengal are the States affected by floods. Many of the flood problems are caused by the northern tributaries of Ganga such Kosi and Mahananda though there are flood problems caused by Southern tributaries also." },
-    { "id": "c23", "source": "s2", "quote": "The Ganga Flood Control Commission (GFCC) was set up in 1972 by the Ministry of Water Resources, Govt. of India, for preparing a comprehensive plan of flood control for the sub-basin, monitoring important flood control projects in the sub-basin and providing technical guidance to the sub-basin States." },
-    { "id": "c24", "source": "s1", "page": "p. 21", "quote": "‘Namami Gange Programme’, is an Integrated Conservation Mission, approved as “Flagship Programme” by the Union Government in June 2014 with the twin objectives of effective abatement of pollution, conservation and rejuvenation of the National River Ganga." },
-    { "id": "c25", "source": "s1", "page": "p. 21", "quote": "Main pillars of the Namami Gange Programme are: • Sewerage Treatment Infrastructure • River-Front Development • River-Surface Cleaning • Bio-Diversity • Afforestation • Public Awareness • Industrial Effluent Monitoring • Ganga Gram" },
-    { "id": "c26", "source": "s2", "quote": "In view of the magnitude of water quality problems in the Ganga basin, two actions plans were launched by the government of India: the Ganga action plan and the Yamuna action plan." },
-    { "id": "c27", "source": "s2", "quote": "There are number of industrial centres located in the sub-basin such as Faridabad, Ghaziabad, Kanpur, Dhanbad, Durgapur etc., in addition to the metros of Delhi and Calcutta." }
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Ganga is the most important river of India both from the point of view of its basin and cultural significance. It rises in the Gangotri glacier near Gaumukh (3,900 m) in the Uttarkashi district of Uttarakhand. Here, it is known as the Bhagirathi. It cuts through the Central and the Lesser Himalayas in narrow gorges."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "At Devprayag, the Bhagirathi meets the Alaknanda; hereafter, it is known as the Ganga. The Alaknanda has its source in the Satopanth glacier above Badrinath. The Alaknanda consists of the Dhauli and the Vishnu Ganga which meet at Joshimath or Vishnu Prayag. The other tributaries of Alaknanda such as the Pindar joins it at Karna Prayag while Mandakini or Kali Ganga meets it at Rudra Prayag."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The Ganga enters the plains at Haridwar. From here, it flows first to the south, then to the south-east and east before splitting into two distributaries, namely the Bhagirathi and the Padma."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "The river has a length of 2,525 km. It is shared by Uttarakhand (110 km) and Uttar Pradesh (1,450 km), Bihar (445 km) and West Bengal (520 km). The Ganga basin covers about 8.6 lakh sq. km area in India alone."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "The total length of river Ganga (measured along the Bhagirathi and the Hooghly) up to its outfall into Bay of Bengal is 2,525 km."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 22",
+      "quote": "river system is the largest in India having a number of perennial and non-perennial rivers originating in the Himalayas in the north and the Peninsula in the south, respectively."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "The Ganga basin outspreads in India, Tibet (China), Nepal and Bangladesh over an area of 10,86,000 Sq.km."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "In India, it covers states of Uttar Pradesh, Madhya Pradesh, Rajasthan, Bihar, West Bengal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Himachal Pradesh and Union Territory of Delhi draining an area of 8,61,452 Sq.km which is nearly 26% of the total geographical area of the country."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "The basin is bounded by the Himalayas on the north, by the Aravalli on the west, by the Vindhyas and Chhotanagpur plateau on the south and by the Brahmaputra Ridge on the east."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The Ganga and its tributaries have formed a large flat and fertile plain in North India."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 22",
+      "quote": "The Son is its major right bank tributary. The important left bank tributaries are the Ramganga, the Gomati, the Ghaghara, the Gandak, the Kosi and the Mahananda. The river finally discharges itself into the Bay of Bengal near the Sagar Island."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "The principal tributaries joining the river from right are the Yamuna and the Son. The Ramganga, the Ghaghra, the Gandak, the Kosi and the Mahananda join the river from left. The Chambal and the Betwa are the two other important sub- tributaries."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 22",
+      "quote": "The Yamuna, the western most and the longest tributary of the Ganga, has its source in the Yamunotri glacier on the western slopes of Banderpunch range (6,316 m). It joins the Ganga at Prayag (Allahabad). It is joined by the Chambal, the Sind, the Betwa and the Ken on its right bank"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "page": "p. 22",
+      "quote": "The Mahananda is another important tributary of the Ganga rising in the Darjiling hills. It joins the Ganga as its last left bank tributary in West Bengal."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "The composite Ganga – Brahmaputra –Meghna basin covers nearly one-third of the land area of Indian Union. This basin is composed of the Ganga, the Brahmaputra and the Barak sub-basins. The Ganga joins the Brahmaputra in Bangladesh and continues its run under the name Padma or Ganga. It finally joins the Meghna river which outfalls into the Bay of Bengal."
+    },
+    {
+      "id": "c16",
+      "source": "s5",
+      "page": "p. 12",
+      "quote": "The mouths of these mighty rivers also form some of the largest deltas of the world, for example, the famous Sunderbans delta."
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "The navigability of Hooghly river and the functioning of Calcutta port depends on adequate discharge of Ganga through the Bhagirathi."
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "page": "p. 77",
+      "quote": "The Ganga river between Prayagraj and Haldia (1620 km)-N.W. No.1"
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "page": "p. 81",
+      "quote": "It is one of the most important waterways in India, which is navigable by mechanical boats up to Patna and by ordinary boats up to Haridwar. It is divided into three parts for developmental purposes – (i) Haldia–Farakka (560 km), (ii) Farakka–Patna (460 km), (iii) Patna– Prayagraj (600 km)."
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "The Ganga and Yamuna canal systems irrigate vast areas utilizing the perennial flow of the river. Important storages constructed in the basin include Matatial, Sarda Sagar, Ramganga, Bansagar dam (Interstate MP, UP, Bihar), Rajghat Dam (Interstate MP, UP), Chambal Valley dam (Gandhisagar, Ranapratap Sagar, Jawahar Sagar), Kangsabati, Tehri, Mayurakshi, Rihand and DVC reservoirs."
+    },
+    {
+      "id": "c21",
+      "source": "s6",
+      "quote": "Tehri Dam Hydroelectric,Irrigation Bhagirathi Pratapnagar Tehri Garhwal Uttarakhand Ganga Completed 2005 Earthen / Gravity & Masonry 575 260.5"
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Uttar Pradesh, Bihar and West Bengal are the States affected by floods. Many of the flood problems are caused by the northern tributaries of Ganga such Kosi and Mahananda though there are flood problems caused by Southern tributaries also."
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "The Ganga Flood Control Commission (GFCC) was set up in 1972 by the Ministry of Water Resources, Govt. of India, for preparing a comprehensive plan of flood control for the sub-basin, monitoring important flood control projects in the sub-basin and providing technical guidance to the sub-basin States."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "‘Namami Gange Programme’, is an Integrated Conservation Mission, approved as “Flagship Programme” by the Union Government in June 2014 with the twin objectives of effective abatement of pollution, conservation and rejuvenation of the National River Ganga."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "page": "p. 21",
+      "quote": "Main pillars of the Namami Gange Programme are: • Sewerage Treatment Infrastructure • River-Front Development • River-Surface Cleaning • Bio-Diversity • Afforestation • Public Awareness • Industrial Effluent Monitoring • Ganga Gram"
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "quote": "In view of the magnitude of water quality problems in the Ganga basin, two actions plans were launched by the government of India: the Ganga action plan and the Yamuna action plan."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "There are number of industrial centres located in the sub-basin such as Faridabad, Ghaziabad, Kanpur, Dhanbad, Durgapur etc., in addition to the metros of Delhi and Calcutta."
+    },
+    {
+      "id": "c28",
+      "source": "s7",
+      "page": "PDF p. 43",
+      "quote": "The Ganga river is divided into two parts near Farakka – first, Hoogly in the form of a distributary of Ganga, crosses the delta region and finally discharges into Bay of Bengal."
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "India-WRIS Wiki: Ganga Basin", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=ganga", "accessed_at": "2026-12-22" },
-    { "id": "s3", "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s5", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s6", "title": "India-WRIS Wiki: Large Dams in India", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india", "accessed_at": "2026-12-22" }
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India-WRIS Wiki: Ganga Basin",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=ganga",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II (Class X), Chapter 7: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: People and Economy (Class XII), Chapter 7: Transport and Communication (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "India-WRIS Wiki: Large Dams in India",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=large_dams_in_india",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "India: Land and People (Geography), Class IX",
+      "publisher": "SCERT Bihar",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://scert.bihar.gov.in/public/uploads/eresources/CLASS_9_INDIA_LAND_AND_PEOPLE_(GEO).pdf",
+      "accessed_at": "2026-12-23"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's 7,010 m source height and 631 km navigable length (conflict with NCERT) and pollution rankings." },
-  "bengali_review": { "status": "PENDING" }
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: WRIS's 7,010 m source height and 631 km navigable length (conflict with NCERT) and pollution rankings. 2026-12-23 WBCS level audit: levels reset (Devprayag, right-bank tributaries Yamuna and Son, Hooghly and Kolkata port, National Waterway 1 level 2; lengths by state and prayag detail level 3); added the Farakka split. WBCS asked and not added (no official quote): purpose of the Farakka Barrage (to improve the Hooghly flow and Kolkata port); Damodar as a \"right-bank tributary of the Ganga\" is NOT added: the page, quoting its source, has the Damodar join the Hugli."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
 }

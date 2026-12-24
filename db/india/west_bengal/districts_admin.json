@@ -1,0 +1,631 @@
+{
+ "id": "districts_admin",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 30,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "জেলা, বিভাগ ও প্রশাসন",
+  "en": "Districts, divisions and administration"
+ },
+ "summary": {
+  "bn": "পশ্চিমবঙ্গের জেলা ও প্রশাসনিক বিভাগ, সীমান্ত ও প্রতিবেশী রাজ্য, ২০১১ সালের জনগণনার মূল তথ্য এবং জেলাভিত্তিক আয়তন ও জনসংখ্যা।",
+  "en": "Districts and administrative divisions, borders and neighbouring states, Census 2011 headline figures, and district-wise area and population."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Facade_of_Writers_Building_-_Central_Kolkata.jpg/960px-Facade_of_Writers_Building_-_Central_Kolkata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Facade_of_Writers_Building_-_Central_Kolkata.jpg",
+   "alt": {
+    "bn": "ছবি: কলকাতার রাইটার্স বিল্ডিংয়ের সম্মুখভাগ",
+    "en": "Photo: Facade of the Writers Building, Kolkata"
+   },
+   "caption": {
+    "bn": "রাইটার্স বিল্ডিং, কলকাতা।",
+    "en": "Writers Building, Kolkata."
+   },
+   "credit": "Adam Jones",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "tags": [
+  "districts",
+  "divisions",
+  "census_2011",
+  "borders"
+ ],
+ "groups": [
+  {
+   "id": "borders",
+   "title": {
+    "bn": "সীমান্ত ও প্রতিবেশী",
+    "en": "Borders and neighbours"
+   },
+   "items": [
+    {
+     "id": "intl",
+     "level": 1,
+     "label": {
+      "bn": "আন্তর্জাতিক সীমান্ত",
+      "en": "International borders"
+     },
+     "value": {
+      "bn": "বাংলাদেশ (পূর্বে), নেপাল ও ভুটান (উত্তরে)",
+      "en": "Bangladesh in the east, Nepal and Bhutan in the north"
+     },
+     "claims": [
+      "c01"
+     ]
+    },
+    {
+     "id": "states_around",
+     "level": 1,
+     "label": {
+      "bn": "প্রতিবেশী রাজ্য",
+      "en": "Neighbouring states"
+     },
+     "value": {
+      "bn": "ওড়িশা, ঝাড়খণ্ড, বিহার, সিকিম ও অসম",
+      "en": "Odisha, Jharkhand, Bihar, Sikkim and Assam"
+     },
+     "claims": [
+      "c02"
+     ]
+    },
+    {
+     "id": "not_neighbour",
+     "level": 2,
+     "label": {
+      "bn": "যে রাজ্য প্রতিবেশী নয়",
+      "en": "States not on the list"
+     },
+     "value": {
+      "bn": "প্রতিবেশী রাজ্যের তালিকায় ছত্তিশগড় নেই; সিকিম, ঝাড়খণ্ড, বিহার, ওড়িশা ও অসম আছে",
+      "en": "Chhattisgarh is not among the bordering states; Sikkim, Jharkhand, Bihar, Odisha and Assam are"
+     },
+     "claims": [
+      "c03"
+     ]
+    },
+    {
+     "id": "bay",
+     "level": 1,
+     "label": {
+      "bn": "দক্ষিণের সীমা",
+      "en": "Southern limit"
+     },
+     "value": {
+      "bn": "দক্ষিণে বঙ্গোপসাগর",
+      "en": "Bay of Bengal in the south"
+     },
+     "claims": [
+      "c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "title": {
+    "bn": "জেলা ও বিভাগ",
+    "en": "Districts and divisions"
+   },
+   "items": [
+    {
+     "id": "districts_2015",
+     "level": 2,
+     "label": {
+      "bn": "২০১৫-১৬ সালের তালিকা: ২০টি জেলা",
+      "en": "The 2015-16 list: 20 districts"
+     },
+     "value": {
+      "bn": "রাজ্য শিল্প পরিচিতি (২০১৫-১৬) অনুযায়ী জেলা ২০টি, মহকুমা ৭২টি, উন্নয়ন ব্লক ৩৪১টি, পৌর নিগম ৬টি",
+      "en": "The State Industrial Profile 2015-16 gives 20 districts, 72 sub-divisions, 341 blocks and 6 municipal corporations"
+     },
+     "claims": [
+      "c05",
+      "c06"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "newer",
+     "level": 3,
+     "label": {
+      "bn": "২০১৫-র পরে যুক্ত জেলা",
+      "en": "Districts present in the newer list"
+     },
+     "value": {
+      "bn": "নির্বাচন কমিশনের রাজ্য দপ্তরের জেলাশাসক-তালিকায় কালিম্পং, ঝাড়গ্রাম, পূর্ব বর্ধমান ও পশ্চিম বর্ধমান আলাদা জেলা হিসেবে আছে—২০১৫-১৬-র ২০ জেলার তালিকায় এগুলি ছিল না",
+      "en": "The CEO West Bengal district-magistrate list shows Kalimpong, Jhargram, Purba Bardhaman and Paschim Bardhaman as separate districts; they are not in the 2015-16 list of 20"
+     },
+     "claims": [
+      "c07",
+      "c08",
+      "c09",
+      "c10"
+     ],
+     "as_of": "2026",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "divisions",
+     "level": 2,
+     "label": {
+      "bn": "২০১৫-১৬ সালের বিভাগ",
+      "en": "Divisions in the 2015-16 list"
+     },
+     "value": {
+      "bn": "বর্ধমান, জলপাইগুড়ি ও প্রেসিডেন্সি—এই তিন বিভাগে জেলাগুলি সাজানো; কলকাতা প্রেসিডেন্সি বিভাগের একটি জেলা, নিজে কোনো বিভাগ নয়",
+      "en": "Districts are grouped under the Burdwan, Jalpaiguri and Presidency divisions; Kolkata is a district within Presidency division, not a division itself"
+     },
+     "claims": [
+      "c11",
+      "c12"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "hq_chinsura",
+     "level": 3,
+     "label": {
+      "bn": "কয়েকটি সদর শহর",
+      "en": "Some district headquarters"
+     },
+     "value": {
+      "bn": "হুগলির সদর চুঁচুড়া, পূর্ব মেদিনীপুরের তমলুক, উত্তর ২৪ পরগনার বারাসত, দক্ষিণ ২৪ পরগনার আলিপুর, দক্ষিণ দিনাজপুরের বালুরঘাট, মুর্শিদাবাদের বহরমপুর",
+      "en": "Chinsura (Hooghly), Tamluk (East Midnapore), Barasat (North 24 Parganas), Alipore (South 24 Parganas), Balurghat (South Dinajpur), Baharampur (Murshidabad)"
+     },
+     "claims": [
+      "c13",
+      "c14",
+      "c15",
+      "c16",
+      "c17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "census",
+   "title": {
+    "bn": "জনগণনা ২০১১",
+    "en": "Census 2011"
+   },
+   "items": [
+    {
+     "id": "pop",
+     "level": 1,
+     "label": {
+      "bn": "মোট জনসংখ্যা",
+      "en": "Population"
+     },
+     "value": {
+      "bn": "৯,১৩,৪৭,৭৩৬ (জনগণনা ২০১১); ভারতে জনসংখ্যায় চতুর্থ ও আয়তনে ত্রয়োদশ বৃহত্তম রাজ্য",
+      "en": "91,347,736 (Census 2011); 4th largest state by population and 13th by area"
+     },
+     "claims": [
+      "c18"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "density",
+     "level": 2,
+     "label": {
+      "bn": "জনঘনত্ব",
+      "en": "Density"
+     },
+     "value": {
+      "bn": "প্রতি বর্গকিমিতে ১,০২৯ জন",
+      "en": "1,029 persons per sq km"
+     },
+     "claims": [
+      "c19"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "literacy",
+     "level": 2,
+     "label": {
+      "bn": "সাক্ষরতার হার",
+      "en": "Literacy rate"
+     },
+     "value": {
+      "bn": "৭৭.০৮% (পুরুষ ৮২.৬৭%, নারী ৭১.১৬%)",
+      "en": "77.08% (male 82.67%, female 71.16%)"
+     },
+     "claims": [
+      "c20"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "growth",
+     "level": 2,
+     "label": {
+      "bn": "দশকীয় জনসংখ্যা বৃদ্ধি ২০০১–১১",
+      "en": "Decadal growth 2001-11"
+     },
+     "value": {
+      "bn": "১৩.৯৩%",
+      "en": "13.93 per cent"
+     },
+     "claims": [
+      "c21"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "urban",
+     "level": 3,
+     "label": {
+      "bn": "নগরায়ণের হার",
+      "en": "Urbanisation"
+     },
+     "value": {
+      "bn": "৩৮.০৯% (ভারতের গড় ৩১.৩৬%)",
+      "en": "38.09% (India 31.36%)"
+     },
+     "claims": [
+      "c22"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "title": {
+    "bn": "জেলাভিত্তিক আয়তন ও জনসংখ্যা (২০১১)",
+    "en": "District area and population (2011)"
+   },
+   "items": [
+    {
+     "id": "kolkata",
+     "level": 2,
+     "label": {
+      "bn": "কলকাতা",
+      "en": "Kolkata"
+     },
+     "value": {
+      "bn": "আয়তন ১৮৫ বর্গকিমি; জনসংখ্যা ৪৪,৮৬,৬৭৯; ঘনত্ব প্রতি বর্গকিমিতে ২৪,২৫২",
+      "en": "185 sq km; population 4,486,679; density 24,252 per sq km"
+     },
+     "claims": [
+      "c23"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "s24",
+     "level": 3,
+     "label": {
+      "bn": "দক্ষিণ ২৪ পরগনা",
+      "en": "South 24 Parganas"
+     },
+     "value": {
+      "bn": "আয়তন ৯,৯৬০ বর্গকিমি; জনসংখ্যা ৮১,৫৩,১৭৬",
+      "en": "9,960 sq km; population 8,153,176"
+     },
+     "claims": [
+      "c24"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "n24",
+     "level": 3,
+     "label": {
+      "bn": "উত্তর ২৪ পরগনা",
+      "en": "North 24 Parganas"
+     },
+     "value": {
+      "bn": "আয়তন ৪,০৯৪ বর্গকিমি; জনসংখ্যা ১,০০,৮২,৮৫২; ঘনত্ব ২,৪৬৩",
+      "en": "4,094 sq km; population 10,082,852; density 2,463"
+     },
+     "claims": [
+      "c25"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "purulia",
+     "level": 3,
+     "label": {
+      "bn": "পুরুলিয়া",
+      "en": "Purulia"
+     },
+     "value": {
+      "bn": "আয়তন ৬,২৫৯ বর্গকিমি; জনসংখ্যা ২৯,২৭,৯৬৫; ঘনত্ব ৪৬৮",
+      "en": "6,259 sq km; population 2,927,965; density 468"
+     },
+     "claims": [
+      "c26"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "howrah",
+     "level": 3,
+     "label": {
+      "bn": "হাওড়া",
+      "en": "Howrah"
+     },
+     "value": {
+      "bn": "আয়তন ১,৪৬৭ বর্গকিমি; জনসংখ্যা ৪৮,৪১,৬৩৮",
+      "en": "1,467 sq km; population 4,841,638"
+     },
+     "claims": [
+      "c27"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "ddinajpur",
+     "level": 3,
+     "label": {
+      "bn": "দক্ষিণ দিনাজপুর",
+      "en": "South Dinajpur"
+     },
+     "value": {
+      "bn": "আয়তন ২,২১৯ বর্গকিমি; জনসংখ্যা ১৬,৭০,৯৩১",
+      "en": "2,219 sq km; population 1,670,931"
+     },
+     "claims": [
+      "c28"
+     ],
+     "as_of": "2011",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Strategic gateway to South-East Asia and North-East India, sharing international frontiers with Bangladesh, Nepal, and Bhutan."
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "it shares borders with Bangladesh to the east, as well as Nepal, Bhutan, Odisha, Jharkhand, Bihar, Sikkim, and Assam within India."
+  },
+  {
+   "id": "c03",
+   "source": "s1",
+   "quote": "it shares borders with Bangladesh to the east, as well as Nepal, Bhutan, Odisha, Jharkhand, Bihar, Sikkim, and Assam within India."
+  },
+  {
+   "id": "c04",
+   "source": "s2",
+   "quote": "by Bay of Bengal on the south."
+  },
+  {
+   "id": "c05",
+   "source": "s2",
+   "quote": "a) No. of districts : 20 b) No. of Sub-divisions : 72"
+  },
+  {
+   "id": "c06",
+   "source": "s2",
+   "quote": "c) No. of Development Blocks : 341 d) Municipal Corporation : 6"
+  },
+  {
+   "id": "c07",
+   "source": "s3",
+   "quote": "KALIMPONG"
+  },
+  {
+   "id": "c08",
+   "source": "s3",
+   "quote": "JHARGRAM"
+  },
+  {
+   "id": "c09",
+   "source": "s3",
+   "quote": "PURBA BARDHAMAN"
+  },
+  {
+   "id": "c10",
+   "source": "s3",
+   "quote": "PASCHIM BARDHAMAN"
+  },
+  {
+   "id": "c11",
+   "source": "s2",
+   "quote": "Burdwan division Jalpaiguri division Presidency division"
+  },
+  {
+   "id": "c12",
+   "source": "s2",
+   "quote": "• Howrah • Kolkata • Murshidabad • Nadia"
+  },
+  {
+   "id": "c13",
+   "source": "s2",
+   "quote": "South 24 Parganas Alipore"
+  },
+  {
+   "id": "c14",
+   "source": "s2",
+   "quote": "15 North 24 Parganas Barasat"
+  },
+  {
+   "id": "c15",
+   "source": "s2",
+   "quote": "19 South Dinajpur Balurghat"
+  },
+  {
+   "id": "c16",
+   "source": "s2",
+   "quote": "8 Hooghly Chinsura"
+  },
+  {
+   "id": "c17",
+   "source": "s2",
+   "quote": "7 East Midnapore Tamluk"
+  },
+  {
+   "id": "c18",
+   "source": "s2",
+   "quote": "It is the 4th largest state in terms of population having a total population of 91,347,736 and population density of 1,029/km2. The state is 13th in terms of area"
+  },
+  {
+   "id": "c19",
+   "source": "s2",
+   "quote": "population density of 1,029/km2"
+  },
+  {
+   "id": "c20",
+   "source": "s2",
+   "quote": "Persons 62,614,556 39,898,187 22,716,369 77.08 72.97 85.54 Males 34,508,159 22,298,022 12,.210,137 82.67 79.51 89.15 Females 28,106,397 17,600,165 10,506,232 71.16 66.08 81.70"
+  },
+  {
+   "id": "c21",
+   "source": "s2",
+   "quote": "Persons 11,171,539 4,464,730 6,706,809 13.93 7.73 29.90"
+  },
+  {
+   "id": "c22",
+   "source": "s2",
+   "quote": "Urbanization ratio (Census-2011) : 38.09 % (India-31.36%)"
+  },
+  {
+   "id": "c23",
+   "source": "s2",
+   "quote": "11 Kolkata Kolkata — 185 km2 (71 sq mi) 4,486,679 24,252/km2 (62,810/sq mi)"
+  },
+  {
+   "id": "c24",
+   "source": "s2",
+   "quote": "South 24 Parganas Alipore Baruipur Canning Diamond Harbour Kakdwip Alipore Sadar 9,960 km2 (3,850 sq mi) 8,153,176"
+  },
+  {
+   "id": "c25",
+   "source": "s2",
+   "quote": "4,094 km2 (1,581 sq mi) 10,082,852 2,463/km2 (6,380/sq mi)"
+  },
+  {
+   "id": "c26",
+   "source": "s2",
+   "quote": "6,259 km2 (2,417 sq mi) 2,927,965 468/km2 (1,210/sq mi)"
+  },
+  {
+   "id": "c27",
+   "source": "s2",
+   "quote": "1,467 km2 (566 sq mi) 4,841,638"
+  },
+  {
+   "id": "c28",
+   "source": "s2",
+   "quote": "2,219 km2 (857 sq mi) 1,670,931"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "State Profile: West Bengal, Ministry of Food Processing Industries",
+   "publisher": "Ministry of Food Processing Industries, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://mofpi.gov.in/api/documents/file/West_Bengal.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "District Magistrates and District Election Officers, Chief Electoral Officer, West Bengal",
+   "publisher": "Chief Electoral Officer, West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://ceowestbengal.wb.gov.in/Distlist",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-11"
+   }
+  ],
+  "facts": [
+   "GK-WBG-003",
+   "GK-WBG-018",
+   "GK-WBG-161",
+   "GK-WBG-162",
+   "GK-WBG-163"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "districts_admin"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "২০১৫-১৬-র তালিকায় ২০ জেলা; আজকের জেলা-তালিকায় আরও জেলা আছে—প্রশ্নে কোন সালের তালিকা চাওয়া হচ্ছে দেখুন।"
+   },
+   {
+    "bn": "প্রতিবেশী রাজ্যের তালিকায় ছত্তিশগড় নেই।"
+   },
+   {
+    "bn": "কলকাতা একটি জেলা, বিভাগ নয়।"
+   }
+  ],
+  "memory": {
+   "bn": "প্রতিবেশী পাঁচ রাজ্য: ঝাড়খণ্ড, বিহার, ওড়িশা, সিকিম, অসম; তিন দেশ: বাংলাদেশ, নেপাল, ভুটান।"
+  },
+  "quick": [
+   {
+    "bn": "জনঘনত্ব ২০১১: ১,০২৯; সাক্ষরতা: ৭৭.০৮%।"
+   },
+   {
+    "bn": "বিভাগ (২০১৫-১৬): বর্ধমান, জলপাইগুড়ি, প্রেসিডেন্সি।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 28/28. Left out: border length with Bangladesh (2272 km), Jharkhand longest state border, HDI/child sex ratio by district, Cooch Behar not a district in 1947, 1911-21 growth: no official source reached. District count is dated 2015-16 (20); newer districts shown only through the CEO list."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

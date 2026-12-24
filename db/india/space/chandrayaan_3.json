@@ -12,6 +12,36 @@
     "bn": "চাঁদের দক্ষিণ মেরু অঞ্চলের কাছে ভারতের প্রথম নরম অবতরণ: ১৪ জুলাই ২০২৩ এলভিএম৩-এম৪-এ উৎক্ষেপণ, ২৩ আগস্ট ২০২৩ বিক্রম ল্যান্ডারের অবতরণ, প্রজ্ঞান রোভারের পরীক্ষা; অবতরণস্থল শিবশক্তি পয়েন্ট।",
     "en": "India's first soft landing, near the lunar south pole: launched by LVM3-M4 on 14 July 2023, Vikram landed on 23 August 2023 and Pragyan roved; the site is Shiv Shakti point."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Chandrayaan-3_Integrated_Module_in_clean-room_01.webp/960px-Chandrayaan-3_Integrated_Module_in_clean-room_01.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_Integrated_Module_in_clean-room_01.webp",
+      "alt": {
+        "bn": "ছবি: ক্লিনরুমে চন্দ্রযান-৩-এর সংযুক্ত মডিউল",
+        "en": "Photo: Chandrayaan-3 integrated module in a clean room"
+      },
+      "caption": {
+        "bn": "চন্দ্রযান-৩-এর সংযুক্ত মডিউল।",
+        "en": "Chandrayaan-3 integrated module."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/LVM3_M4%2C_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR%2C_Sriharikota_(edit).jpg/960px-LVM3_M4%2C_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR%2C_Sriharikota_(edit).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:LVM3_M4%2C_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR%2C_Sriharikota_(edit).jpg",
+      "alt": {
+        "bn": "ছবি: শ্রীহরিকোটা থেকে চন্দ্রযান-৩ নিয়ে উড়ছে এলভিএম৩ এম৪ রকেট",
+        "en": "Photo: LVM3 M4 rocket lifting off from Sriharikota carrying Chandrayaan-3"
+      },
+      "caption": {
+        "bn": "এলভিএম৩ এম৪ রকেটে চন্দ্রযান-৩-এর উৎক্ষেপণ, শ্রীহরিকোটা।",
+        "en": "Launch of Chandrayaan-3 on LVM3 M4, Sriharikota."
+      },
+      "credit": "Indian Space Research Organisation (derivative work: UnpetitproleX)",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "moon",
     "lunar_mission",
@@ -74,7 +104,7 @@
         },
         {
           "id": "vehicle",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "উৎক্ষেপণ যান",
             "en": "Launch vehicle"
@@ -89,7 +119,7 @@
         },
         {
           "id": "launch_pad",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উৎক্ষেপণ মঞ্চ",
             "en": "Launch pad"
@@ -179,7 +209,7 @@
         },
         {
           "id": "india_rank",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভারতের স্থান",
             "en": "India's place"
@@ -194,7 +224,7 @@
         },
         {
           "id": "shiv_shakti",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অবতরণস্থলের নাম",
             "en": "Name of the landing point"
@@ -243,7 +273,7 @@
         },
         {
           "id": "space_day",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "জাতীয় মহাকাশ দিবস",
             "en": "National Space Day"
@@ -418,7 +448,7 @@
         },
         {
           "id": "lander_payloads",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ল্যান্ডারের যন্ত্র",
             "en": "Lander instruments"
@@ -433,7 +463,7 @@
         },
         {
           "id": "rover_payloads",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "রোভারের যন্ত্র",
             "en": "Rover instruments"
@@ -448,7 +478,7 @@
         },
         {
           "id": "pm_payload",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "প্রপালশন মডিউলের যন্ত্র",
             "en": "Propulsion module instrument"
@@ -994,7 +1024,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: PIB factsheet derived from NASA text (calls Vikram a rover); IAU approval date for Statio Shiv Shakti (not found on official pages); current officials; undated records."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: PIB factsheet derived from NASA text (calls Vikram a rover); IAU approval date for Statio Shiv Shakti (not found on official pages); current officials; undated records. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

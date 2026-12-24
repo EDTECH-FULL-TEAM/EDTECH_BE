@@ -24,7 +24,7 @@
       "title": { "bn": "রামসার কনভেনশন", "en": "The Ramsar Convention" },
       "items": [
         {
-          "id": "wetland_def", "level": 2,
+          "id": "wetland_def", "level": 1,
           "label": { "bn": "জলাভূমির সংজ্ঞা", "en": "Definition of wetland" },
           "value": {
             "bn": "জলা, ফেন, পিটভূমি বা জল, প্রাকৃতিক বা কৃত্রিম, স্থায়ী বা অস্থায়ী, স্থির বা প্রবহমান, মিঠা, ঈষৎ লবণাক্ত বা লবণাক্ত; ভাটার সময় যে সামুদ্রিক জলের গভীরতা ছয় মিটারের বেশি নয় তাও জলাভূমি",
@@ -46,7 +46,7 @@
           "as_of": "2026-10-25", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "india_party", "level": 1,
+          "id": "india_party", "level": 2,
           "label": { "bn": "ভারত কবে সদস্য", "en": "When India joined" },
           "value": { "bn": "১ ফেব্রুয়ারি ১৯৮২", "en": "1 February 1982" },
           "claims": ["c03"]
@@ -106,7 +106,7 @@
       "title": { "bn": "ভারতের রামসার নেটওয়ার্ক", "en": "India's Ramsar network" },
       "items": [
         {
-          "id": "count", "level": 1,
+          "id": "count", "level": 2,
           "label": { "bn": "কয়টি রামসার সাইট", "en": "How many sites" },
           "value": {
             "bn": "১০৩টি, ২৮টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলে, মোট ১৩.৮৭ লক্ষ হেক্টরের বেশি; ২০১৪-য় ছিল ২৬টি; সংখ্যায় এশিয়ায় প্রথম, বিশ্বে তৃতীয়",
@@ -159,7 +159,7 @@
           "claims": ["c15"]
         },
         {
-          "id": "largest", "level": 1,
+          "id": "largest", "level": 2,
           "label": { "bn": "বৃহত্তম রামসার সাইট", "en": "Largest Ramsar site" },
           "value": {
             "bn": "পশ্চিমবঙ্গের সুন্দরবন জলাভূমি: ৩০ জানুয়ারি ২০১৯ ঘোষিত, ৪,২৩,০০০ হেক্টর; ভারতের ম্যানগ্রোভ এলাকার ৬০%-এর বেশি",
@@ -168,7 +168,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "west_bengal", "level": 1,
+          "id": "west_bengal", "level": 2,
           "label": { "bn": "পশ্চিমবঙ্গের রামসার সাইট", "en": "Ramsar sites of West Bengal" },
           "value": { "bn": "দুটি: পূর্ব কলকাতা জলাভূমি (বর্জ্যজলে পুষ্ট মাছচাষ ও কৃষি) এবং সুন্দরবন জলাভূমি (ম্যানগ্রোভ; রয়্যাল বেঙ্গল টাইগার)", "en": "Two: East Kolkata Wetlands (wastewater-fed fisheries and farming) and Sundarban Wetland (mangroves; Royal Bengal tiger)" },
           "claims": ["c17"]
@@ -180,7 +180,7 @@
           "claims": ["c18"]
         },
         {
-          "id": "sundarban_shield", "level": 2,
+          "id": "sundarban_shield", "level": 3,
           "label": { "bn": "সুন্দরবন: প্রাকৃতিক ঢাল", "en": "Sundarban as a shield" },
           "value": { "bn": "ঝড়, ঘূর্ণিঝড়, জলোচ্ছ্বাস ও লবণজলের অনুপ্রবেশ থেকে ভেতরের এলাকা রক্ষা করে; মাছ ও খোলসযুক্ত প্রাণীর নার্সারি", "en": "Shields inland areas from storms, cyclones, tidal surges and saltwater intrusion and serves as a fish nursery" },
           "claims": ["c19"]
@@ -219,13 +219,28 @@
           "claims": ["c22"]
         },
         {
+          "id": "kolleru",
+          "level": 2,
+          "label": {
+            "bn": "কোলেরু হ্রদ (অন্ধ্রপ্রদেশ)",
+            "en": "Kolleru Lake (Andhra Pradesh)"
+          },
+          "value": {
+            "bn": "মিঠা জলের হ্রদ; ধূসর পেলিক্যান ও পরিযায়ী জলচর পাখির আশ্রয়",
+            "en": "Freshwater lake; grey pelican and migratory waterbirds"
+          },
+          "claims": [
+            "c41"
+          ]
+        },
+        {
           "id": "keoladeo_sambhar", "level": 2,
           "label": { "bn": "কেওলাদেও ও সম্বর (রাজস্থান)", "en": "Keoladeo and Sambhar (Rajasthan)" },
           "value": { "bn": "কেওলাদেও: জলচর পাখি, সাইবেরীয় সারসের ঐতিহাসিক শীতকালীন আবাস; সম্বর: বৃহৎ অন্তর্দেশীয় লবণাক্ত হ্রদ, ফ্লেমিঙ্গো", "en": "Keoladeo: historic wintering ground of the Siberian crane; Sambhar: large inland saline lake with flamingos" },
           "claims": ["c23"]
         },
         {
-          "id": "tsomoriri", "level": 2,
+          "id": "tsomoriri", "level": 3,
           "label": { "bn": "সোমোরিরি (লাদাখ)", "en": "Tsomoriri (Ladakh)" },
           "value": { "bn": "উচ্চ পার্বত্য হ্রদ; কালোগলা সারস (black-necked crane) ও দাগি-মাথা হাঁস (bar-headed goose)", "en": "High-altitude lake; black-necked crane and bar-headed goose" },
           "claims": ["c24"]
@@ -372,7 +387,8 @@
     { "id": "c37", "source": "s1", "quote": "Mission Sahbhagita promotes participatory conservation; its Save Wetlands Campaign began in Goa on 4 February 2023." },
     { "id": "c38", "source": "s1", "quote": "MISHTI targets mangrove restoration over 540 square kilometres in nine States and four UTs." },
     { "id": "c39", "source": "s1", "quote": "Inaugurated on 2 October 2021, the portal serves as a dynamic knowledge repository on India’s wetlands." },
-    { "id": "c40", "source": "s1", "quote": "Indore and Udaipur became India’s first Ramsar-accredited Wetland Cities in January 2025" }
+    { "id": "c40", "source": "s1", "quote": "Indore and Udaipur became India’s first Ramsar-accredited Wetland Cities in January 2025" },
+    {"id": "c41", "source": "s1", "quote": "Andhra Pradesh Kolleru Lake Freshwater lake; grey pelican and migratory waterbirds"}
   ],
   "sources": [
     {
@@ -400,6 +416,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Site counts are dated to the October 2026 PIB backgrounder."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-23", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Site counts are dated to the October 2026 PIB backgrounder. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3). Added Kolleru Lake (Andhra Pradesh) from the PIB Ramsar backgrounder (s1)."},
   "bengali_review": { "status": "PENDING" }
 }

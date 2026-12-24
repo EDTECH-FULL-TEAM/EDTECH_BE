@@ -1,0 +1,265 @@
+{
+  "id": "major_ports",
+  "section": "economy",
+  "kind": "infrastructure",
+  "order": 8,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "প্রধান বন্দর ও বন্দর আইন",
+    "en": "Major ports and the Major Port Authorities Act"
+  },
+  "summary": {
+    "bn": "কেন্দ্রীয় সরকারের অধীন প্রধান (মেজর) বন্দরের সংখ্যা, মেজর পোর্ট অথরিটিজ আইন ২০২১ (১৯৬৩-র মেজর পোর্ট ট্রাস্টস আইনের জায়গায়) এবং বন্দরের কর্মদক্ষতা মাপার সূচক।",
+    "en": "The number of Major Ports, the Major Port Authorities Act 2021 (replacing the Major Port Trusts Act 1963) and the indicators used to measure port performance."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/JNPT_Port_container_handling.jpg/960px-JNPT_Port_container_handling.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:JNPT_Port_container_handling.jpg",
+      "alt": {
+        "bn": "ছবি: জওহরলাল নেহরু বন্দরে কনটেইনার ধরার ক্রেন ও জাহাজ",
+        "en": "Photo: Container cranes and a ship at Jawaharlal Nehru Port"
+      },
+      "caption": {
+        "bn": "জওহরলাল নেহরু বন্দর (JNPT), মহারাষ্ট্র।",
+        "en": "Jawaharlal Nehru Port (JNPT), Maharashtra."
+      },
+      "credit": "Ccmarathe",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Loading_iron_ore_in_MV_Kingfisher_at_Berth_No._14_of_Haldia_Dock_Complex.jpg/960px-Loading_iron_ore_in_MV_Kingfisher_at_Berth_No._14_of_Haldia_Dock_Complex.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Loading_iron_ore_in_MV_Kingfisher_at_Berth_No._14_of_Haldia_Dock_Complex.jpg",
+      "alt": {
+        "bn": "ছবি: হলদিয়া ডক কমপ্লেক্সে লৌহ আকরিক বোঝাই হচ্ছে এমভি কিংফিশার জাহাজে",
+        "en": "Photo: Iron ore being loaded on MV Kingfisher at Haldia Dock Complex"
+      },
+      "caption": {
+        "bn": "হলদিয়া ডক কমপ্লেক্স, কলকাতা বন্দর, পশ্চিমবঙ্গ।",
+        "en": "Haldia Dock Complex, Port of Kolkata, West Bengal."
+      },
+      "credit": "Syama Prasad Mookerjee Port, Kolkata",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "ports",
+    "major_ports",
+    "shipping"
+  ],
+  "groups": [
+    {
+      "id": "ports",
+      "title": {
+        "bn": "প্রধান বন্দর",
+        "en": "Major ports"
+      },
+      "items": [
+        {
+          "id": "count",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান বন্দরের সংখ্যা",
+            "en": "Number of Major Ports"
+          },
+          "value": {
+            "bn": "বর্তমানে ১৪টি প্রধান বন্দর, যার মধ্যে ১২টি চালু",
+            "en": "Presently 14 Major Ports, of which 12 are operational"
+          },
+          "claims": [
+            "c01"
+          ],
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        },
+        {
+          "id": "ministry",
+          "level": 1,
+          "label": {
+            "bn": "কোন মন্ত্রক",
+            "en": "Ministry"
+          },
+          "value": {
+            "bn": "বন্দর, জাহাজ ও জলপথ মন্ত্রকের অধীন বন্দর বিভাগ প্রধান বন্দরগুলির উন্নয়ন, নিয়ন্ত্রণ ও আধুনিকীকরণে কাজ করে",
+            "en": "The Port Division under the Ministry of Ports, Shipping and Waterways handles the development, regulation and modernisation of the Major Ports"
+          },
+          "claims": [
+            "c02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": {
+        "bn": "আইন ও পরিচালনা",
+        "en": "Law and governance"
+      },
+      "items": [
+        {
+          "id": "act2021",
+          "level": 2,
+          "label": {
+            "bn": "মেজর পোর্ট অথরিটিজ আইন, ২০২১",
+            "en": "Major Port Authorities Act, 2021"
+          },
+          "value": {
+            "bn": "১৭ ফেব্রুয়ারি ২০২১-এর আইন; প্রধান বন্দরগুলির পরিচালনা-নিয়ন্ত্রণ বোর্ড অফ মেজর পোর্ট অথরিটির হাতে",
+            "en": "Act of 17 February 2021; administration, control and management of Major Ports vested in the Boards of Major Port Authorities"
+          },
+          "claims": [
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "replaced",
+          "level": 2,
+          "label": {
+            "bn": "কোন আইনের জায়গায়",
+            "en": "What it replaced"
+          },
+          "value": {
+            "bn": "শতাব্দী-প্রাচীন মেজর পোর্ট ট্রাস্টস আইন, ১৯৬৩-এর জায়গায়; বন্দরগুলি বেশি স্বায়ত্তশাসন পায়",
+            "en": "It replaces the century-old Major Port Trusts Act, 1963 and grants greater autonomy to Major Ports"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "kpi",
+          "level": 3,
+          "label": {
+            "bn": "কর্মদক্ষতার সূচক",
+            "en": "Key performance indicators"
+          },
+          "value": {
+            "bn": "গড় টার্নঅ্যারাউন্ড সময়, ওএসবিডি (Output per Ship Berth Day), প্রি-বার্থ ডিটেনশন টাইম, পোর্ট ডয়েল টাইম",
+            "en": "Average Turnaround Time, Output per Ship Berth Day, Pre-Berth Detention Time and Port Dwell Time"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "harit",
+          "level": 3,
+          "label": {
+            "bn": "হরিত সাগর নির্দেশিকা, ২০২৩",
+            "en": "Harit Sagar Guidelines, 2023"
+          },
+          "value": {
+            "bn": "সবুজ বন্দর উন্নয়নের কাঠামো; গ্রিন টাগ ট্রানজিশন প্রোগ্রাম ২০৩০-এর মধ্যে প্রধান বন্দরের অন্তত ৫০% টাগ সবুজ জ্বালানিতে",
+            "en": "Framework for green ports; the Green Tug Transition Programme aims to convert at least 50% of tugs in major ports to alternative fuels by 2030"
+          },
+          "claims": [
+            "c07",
+            "c08"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "ভারতে প্রধান বন্দরের সংখ্যা সময়ের সঙ্গে বদলায়; তারিখসহ মনে রাখুন (১৪টি, ১২টি চালু, ডিসেম্বর ২০২৬)।",
+        "en": "The number of major ports changes over time; learn it with its date (14, of which 12 operational, December 2026)."
+      }
+    ],
+    "memory": {
+      "bn": "আইন ১৯৬৩ থেকে ২০২১।",
+      "en": "Act: 1963 to 2021."
+    },
+    "quick": [
+      {
+        "bn": "প্রধান বন্দরের আইন ২০২১ এসেছে ১৯৬৩-র আইনের জায়গায়।",
+        "en": "The 2021 Act replaced the 1963 Act."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-09"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "economy"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Presently, there are 14 Major Ports out of which 12 Major Ports are operational."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The Port Division under the Ministry of Ports, Shipping, and Waterways plays a pivotal role in the strategic development, regulation, and modernization of India’s All Major Ports."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "THE MAJOR PORT AUTHORITIES ACT, 2021 NO. 1 OF 2021 [17th February, 2021.]",
+      "page": "p. 1"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "to vest the administration, control and management of such ports upon the Boards of Major Port Authorities",
+      "page": "p. 1"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "This Act replaces the century-old Major Port Trusts Act, 1963, with a more contemporary governance model that grants greater autonomy to major ports and promotes efficiency, transparency, and ease of doing business."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Key Performance Indicators (KPIs) such as Average Turnaround Time (TRT) , Output per Ship Berth Day (OSBD) , Pre-Berth Detention Time , and Port Dwell Time etc. are regularly tracked"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "A key milestone is the launch of the Harit Sagar Guidelines, 2023, which provide a comprehensive framework for green port development."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "This programme aims to convert at least 50% of all tugs in major ports into green tugs powered by alternative fuels like electricity, LNG, Green Methanol or green hydrogen by 2030."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ports Wing, Ministry of Ports, Shipping and Waterways",
+      "publisher": "Ministry of Ports, Shipping and Waterways",
+      "publisher_type": "OFFICIAL",
+      "url": "https://shipmin.gov.in/en/division/ports-wing",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Major Port Authorities Act, 2021",
+      "publisher": "Ministry of Ports, Shipping and Waterways",
+      "publisher_type": "OFFICIAL",
+      "url": "https://shipmin.gov.in/sites/default/files/The%20Major%20Port%20Authorities%20Act.%202021.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "8/8 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

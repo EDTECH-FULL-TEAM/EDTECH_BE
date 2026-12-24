@@ -9,13 +9,29 @@
     "bn": "স্বাধীনতার পরে ভারতের কৃষি কীভাবে বদলাল: ভূমিসংস্কার, IADP, সবুজ ও শ্বেত বিপ্লব, ভূদান-গ্রামদান, ফসল বিমা থেকে MSP, আর আজও যে সমস্যাগুলি রয়ে গেছে।",
     "en": "How Indian agriculture changed after Independence: land reform, IADP, the Green and White Revolutions, Bhoodan-Gramdan, crop insurance to MSP, and the problems that remain."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg/960px-Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg",
+      "alt": {
+        "bn": "ছবি: পাঞ্জাবে ট্রাক্টর দিয়ে খেত তৈরি",
+        "en": "Photo: a tractor preparing a field in Punjab"
+      },
+      "caption": {
+        "bn": "ট্রাক্টরে খেত তৈরি, পাঞ্জাব।",
+        "en": "A tractor preparing a field, Punjab."
+      },
+      "credit": "CIAT",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
   "tags": ["green_revolution", "land_reform", "bhoodan", "msp", "schemes"],
   "groups": [
     {
       "id": "history",
       "title": { "bn": "স্বাধীনতার আগে ও ঠিক পরে", "en": "Before and just after Independence" },
       "items": [
-        { "id": "pre_independence", "level": 2,
+        { "id": "pre_independence", "level": 1,
           "label": { "bn": "স্বাধীনতার আগের কৃষি", "en": "Agriculture before Independence" },
           "value": { "bn": "মূলত জীবিকাভিত্তিক; বিংশ শতকের প্রথমার্ধে ফল খারাপ, তীব্র খরা ও দুর্ভিক্ষ", "en": "Largely subsistence; dismal in the early 20th century, with severe droughts and famines" },
           "claims": ["c10"] },
@@ -27,7 +43,7 @@
           "label": { "bn": "স্বাধীনতার পরে প্রথম লক্ষ্য", "en": "First goal after Independence" },
           "value": { "bn": "খাদ্যশস্য বাড়ানো: অর্থকরী ফসল ছেড়ে খাদ্য ফসল, চাষের জমিতে নিবিড় চাষ, আর কৃষিযোগ্য ও পতিত জমিকে চাষে আনা", "en": "More foodgrains: switch from cash to food crops, intensify cropping, and bring cultivable and fallow land under the plough" },
           "claims": ["c11"] },
-        { "id": "iadp", "level": 3,
+        { "id": "iadp", "level": 2,
           "label": { "bn": "IADP ও IAAP", "en": "IADP and IAAP" },
           "value": { "bn": "১৯৫০-এর দশকের শেষে উৎপাদন থমকে গেলে নিবিড় কৃষি জেলা কর্মসূচি (IADP) ও নিবিড় কৃষি এলাকা কর্মসূচি (IAAP) চালু হয়; তবু ১৯৬০-এর দশকের মাঝামাঝি পরপর দুই খরায় খাদ্য সংকট, বিদেশ থেকে খাদ্যশস্য আমদানি", "en": "Launched when output stagnated in the late 1950s; still, two droughts in the mid-1960s caused a food crisis and imports" },
           "claims": ["c12"] }
@@ -37,10 +53,22 @@
       "id": "green_revolution",
       "title": { "bn": "সবুজ ও শ্বেত বিপ্লব", "en": "Green and White Revolutions" },
       "items": [
-        { "id": "hyv", "level": 1,
+        { "id": "hyv", "level": 2,
           "label": { "bn": "উচ্চফলনশীল (HYV) বীজ", "en": "High-yielding varieties" },
           "value": { "bn": "গমের নতুন জাত মেক্সিকো থেকে, ধানের ফিলিপিনস থেকে; ১৯৬০-এর দশকের মাঝামাঝি পাওয়া যায়", "en": "Wheat from Mexico, rice from the Philippines; available by the mid-1960s" },
           "claims": ["c13"] },
+        {
+          "id": "gr_first_phase", "level": 2,
+          "label": {"bn": "সবুজ বিপ্লবের প্রথম ধাপ", "en": "First phase of the green revolution"},
+          "value": {"bn": "প্রায় ১৯৬০-এর দশকের মাঝামাঝি থেকে ৭০-এর দশকের মাঝামাঝি: HYV বীজ সীমিত ছিল পাঞ্জাব, অন্ধ্রপ্রদেশ ও তামিলনাড়ুর মতো সচ্ছল রাজ্যে; সুফল পেয়েছে মূলত গম-অঞ্চল", "en": "About mid-1960s to mid-1970s: HYV seeds confined to affluent states such as Punjab, Andhra Pradesh and Tamil Nadu; mainly the wheat-growing regions gained"},
+          "claims": ["c28"]
+        },
+        {
+          "id": "gr_second_phase", "level": 3,
+          "label": {"bn": "সবুজ বিপ্লবের দ্বিতীয় ধাপ", "en": "Second phase of the green revolution"},
+          "value": {"bn": "মধ্য-১৯৭০ থেকে মধ্য-১৯৮০-র দশক: HYV প্রযুক্তি আরও বেশি রাজ্যে ছড়ায় এবং আরও নানা ফসলে সুফল আসে", "en": "Mid-1970s to mid-1980s: HYV technology spread to more states and benefited more crops"},
+          "claims": ["c29"]
+        },
         { "id": "package", "level": 2,
           "label": { "bn": "প্যাকেজ প্রযুক্তি", "en": "Package technology" },
           "value": { "bn": "HYV বীজ ও রাসায়নিক সার, সেচসেবিত এলাকায়: পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ, অন্ধ্রপ্রদেশ ও গুজরাত", "en": "HYVs with chemical fertilisers in irrigated Punjab, Haryana, western UP, Andhra Pradesh and Gujarat" },
@@ -61,11 +89,11 @@
           "label": { "bn": "সীমাবদ্ধতা", "en": "Limitation" },
           "value": { "bn": "প্রথমে শুধু সেচসেবিত এলাকায়, তাই ১৯৭০-এর দশক পর্যন্ত আঞ্চলিক বৈষম্য; তারপর প্রযুক্তি পূর্ব ও মধ্য ভারতে ছড়ায়", "en": "Confined at first to irrigated areas, causing regional disparity until the 1970s; then spread east and to central India" },
           "claims": ["c15"] },
-        { "id": "white_revolution", "level": 1,
+        { "id": "white_revolution", "level": 2,
           "label": { "bn": "শ্বেত বিপ্লব", "en": "White Revolution" },
           "value": { "bn": "অপারেশন ফ্লাড; সবুজ বিপ্লবের সঙ্গে ১৯৬০-৭০-এর দশকের কৃষি-সংস্কারের অন্যতম কৌশল", "en": "Operation Flood; with the Green Revolution, a strategy of the 1960s–70s reforms" },
           "claims": ["c03"] },
-        { "id": "irrigation_role", "level": 2,
+        { "id": "irrigation_role", "level": 3,
           "label": { "bn": "সেচের ভূমিকা", "en": "Role of irrigation" },
           "value": { "bn": "উৎপাদন বাড়ানোয় সেচের বিস্তার মুখ্য; HYV বীজ, রাসায়নিক সার, কীটনাশক ও কৃষিযন্ত্রের মতো আধুনিক প্রযুক্তির ভিত্তি", "en": "Crucial to higher output and the basis for HYVs, fertilisers, pesticides and machinery" },
           "claims": ["c17"] }
@@ -95,7 +123,7 @@
           "label": { "bn": "১৯৮০-৯০-এর দশকের কর্মসূচি", "en": "Programme of the 1980s–90s" },
           "value": { "bn": "সবুজ ও শ্বেত বিপ্লবেও উন্নয়ন কয়েকটি এলাকায় কেন্দ্রীভূত হয়, তাই প্রাতিষ্ঠানিক ও প্রযুক্তিগত সংস্কার মিলিয়ে ব্যাপক ভূমি উন্নয়ন কর্মসূচি", "en": "Since development had concentrated in a few areas, a comprehensive land development programme combining institutional and technical reforms" },
           "claims": ["c03"] },
-        { "id": "credit_insurance", "level": 2,
+        { "id": "credit_insurance", "level": 3,
           "label": { "bn": "বিমা ও ঋণ", "en": "Insurance and credit" },
           "value": { "bn": "খরা, বন্যা, ঘূর্ণিঝড়, আগুন ও রোগে ফসল বিমা; গ্রামীণ ব্যাংক, সমবায় সমিতি ও ব্যাংক থেকে কম সুদে ঋণ", "en": "Crop insurance against drought, flood, cyclone, fire and disease; Grameen banks, cooperatives and banks for cheap loans" },
           "claims": ["c04"] },
@@ -103,7 +131,7 @@
           "label": { "bn": "আরও কিছু প্রকল্প", "en": "Other schemes" },
           "value": { "bn": "কিষান ক্রেডিট কার্ড (KCC), ব্যক্তিগত দুর্ঘটনা বিমা প্রকল্প (PAIS); রেডিও-টিভিতে চাষিদের জন্য বিশেষ আবহাওয়া বুলেটিন ও কৃষি অনুষ্ঠান", "en": "Kisan Credit Card, Personal Accident Insurance Scheme; weather bulletins and farm programmes on radio and TV" },
           "claims": ["c05"] },
-        { "id": "msp", "level": 1,
+        { "id": "msp", "level": 2,
           "label": { "bn": "ন্যূনতম সহায়ক মূল্য (MSP)", "en": "Minimum support price" },
           "value": { "bn": "সরকার গুরুত্বপূর্ণ ফসলের ন্যূনতম সহায়ক, লাভজনক ও সংগ্রহ মূল্য ঘোষণা করে, যাতে ফড়ে ও মধ্যস্বত্বভোগীরা চাষিকে শোষণ না করে", "en": "Announced with remunerative and procurement prices to stop exploitation by speculators and middlemen" },
           "claims": ["c05"] },
@@ -129,19 +157,19 @@
           "label": { "bn": "বিনোবা ভাবে", "en": "Vinoba Bhave" },
           "value": { "bn": "গান্ধীজি তাঁকে নিজের আধ্যাত্মিক উত্তরসূরি ঘোষণা করেন; অগ্রণী সত্যাগ্রহী, গান্ধীজির গ্রাম স্বরাজের সমর্থক", "en": "Declared by Gandhi his spiritual heir; a foremost satyagrahi and votary of gram swarajya" },
           "claims": ["c06"] },
-        { "id": "pochampally", "level": 1,
+        { "id": "pochampally", "level": 2,
           "label": { "bn": "ভূদানের সূচনা কোথায়", "en": "Where Bhoodan began" },
           "value": { "bn": "তেলঙ্গানার পোচামপল্লিতে বিনোবা ভাবের সভায়, ভূমিহীন গ্রামবাসীরা জমি চাইলে", "en": "At Vinoba Bhave's lecture in Pochampally, Telangana, when landless villagers asked for land" },
           "claims": ["c07", "c08"] },
-        { "id": "ram_chandra_reddy", "level": 2,
+        { "id": "ram_chandra_reddy", "level": 3,
           "label": { "bn": "ভূদান", "en": "Bhoodan" },
           "value": { "bn": "রামচন্দ্র রেড্ডি ৮০ জন ভূমিহীন গ্রামবাসীর মধ্যে বিলির জন্য ৮০ একর জমি দান করেন; এই দানকেই বলে 'ভূদান'", "en": "Ram Chandra Reddy offered 80 acres for 80 landless villagers; this was Bhoodan" },
           "claims": ["c08"] },
-        { "id": "gramdan", "level": 2,
+        { "id": "gramdan", "level": 3,
           "label": { "bn": "গ্রামদান", "en": "Gramdan" },
           "value": { "bn": "বহু গ্রামের মালিক কয়েকজন জমিদার ভূমিহীনদের মধ্যে কিছু গোটা গ্রাম বিলি করতে চান", "en": "Zamindars owning many villages offered whole villages to the landless" },
           "claims": ["c09"] },
-        { "id": "bloodless", "level": 2,
+        { "id": "bloodless", "level": 3,
           "label": { "bn": "আন্দোলনের অন্য নাম", "en": "Another name for the movement" },
           "value": { "bn": "রক্তপাতহীন বিপ্লব; তবে অনেকে জমির ঊর্ধ্বসীমা আইনের ভয়েও জমির অংশ দান করেন", "en": "The Blood-less Revolution; some gave land fearing the land ceiling act" },
           "claims": ["c09"] }
@@ -232,12 +260,22 @@
     { "id": "c24", "source": "s2", "page": "p. 37", "quote": "Among the three revenue systems operational during British period, i.e., Mahalwari, Ryotwari and Zamindari, the last one was most exploitative for the peasants. After Independence, land reforms were accorded priority, but these reforms were not implemented effectively due to lack of strong political will." },
     { "id": "c25", "source": "s2", "page": "p. 38", "quote": "Furthermore, in India, the land holdings are mostly fragmented. There are some states where consolidation of holding has not been carried out even once. Even the states where it has been carried out once, second consolidation is required as land holdings have fragmented again in the process of division of land among the owners of next generations. The small size fragmented landholdings are uneconomic." },
     { "id": "c26", "source": "s2", "page": "p. 38", "quote": "A large number of farmers produce crops for self-consumption. These farmers do not have enough land resources to produce more than their requirement. Most of the small and marginal farmers grow foodgrains, which are meant for their own family consumption. Modernisation and commercialisation of agriculture have, however, taken place in the irrigated areas." },
-    { "id": "c27", "source": "s2", "page": "p. 38", "quote": "There is a massive underemployment in the agricultural sector in India, particularly in the unirrigated tracts. In these areas, there is a seasonal unemployment ranging from 4 to 8 months." }
+    { "id": "c27", "source": "s2", "page": "p. 38", "quote": "There is a massive underemployment in the agricultural sector in India, particularly in the unirrigated tracts. In these areas, there is a seasonal unemployment ranging from 4 to 8 months." },
+    { "id": "c28", "source": "s3", "page": "p. 24", "quote": "As a result, in the first phase of the green revolution (approximately mid 1960s upto mid 1970s), the use of HYV seeds was restricted to the more affluent states such as Punjab, Andhra Pradesh and Tamil Nadu. Further, the use of HYV seeds primarily benefited the wheat- growing regions only." },
+    { "id": "c29", "source": "s3", "page": "p. 24", "quote": "In the second phase of the green revolution (mid-1970s to mid-1980s), the HYV technology spread to a larger number of states and benefited more variety of crops." }
   ],
   "sources": [
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
+    { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
+    {
+      "id": "s3",
+      "title": "Indian Economic Development (Class XI), Chapter 2: Indian Economy 1950-1990 (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+      "accessed_at": "2026-12-23"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: the irrigated-area percentage and the 'Rashtriya Vikas Yojana (RKVY)' name as printed in legy203 p. 36 (missing 'Krishi')." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: the irrigated-area percentage and the 'Rashtriya Vikas Yojana (RKVY)' name as printed in legy203 p. 36 (missing 'Krishi'). 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (11 level changes; L1/L2/L3 6/17/12 -> 3/17/17); added gr_first_phase, gr_second_phase with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

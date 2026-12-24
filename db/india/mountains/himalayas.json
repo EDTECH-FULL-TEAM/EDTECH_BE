@@ -28,17 +28,59 @@
       "bn": "মানচিত্রে হিমালয়ের প্রধান শ্রেণি ও তিনটি উচ্চ শৃঙ্গ দেখানো হয়েছে",
       "en": "Main Himalayan ranges and three major peaks shown on the map"
     },
-    "claims": ["c02", "c03"],
+    "claims": [
+      "c02",
+      "c03"
+    ],
     "data": {
       "ranges": [
-        { "id": "karakoram", "label": { "bn": "কারাকোরাম", "en": "Karakoram" }, "tone": "violet" },
-        { "id": "himalayas", "label": { "bn": "হিমালয়", "en": "Himalayas" }, "tone": "amber" },
-        { "id": "siwalik", "label": { "bn": "সিয়ালিক", "en": "Siwalik" }, "tone": "emerald" }
+        {
+          "id": "karakoram",
+          "label": {
+            "bn": "কারাকোরাম",
+            "en": "Karakoram"
+          },
+          "tone": "violet"
+        },
+        {
+          "id": "himalayas",
+          "label": {
+            "bn": "হিমালয়",
+            "en": "Himalayas"
+          },
+          "tone": "amber"
+        },
+        {
+          "id": "siwalik",
+          "label": {
+            "bn": "সিয়ালিক",
+            "en": "Siwalik"
+          },
+          "tone": "emerald"
+        }
       ],
       "peaks": [
-        { "id": "k2", "label": { "bn": "K2", "en": "K2" } },
-        { "id": "kanchenjunga", "label": { "bn": "কাঞ্চনজঙ্ঘা", "en": "Kanchenjunga" } },
-        { "id": "everest", "label": { "bn": "এভারেস্ট", "en": "Everest" } }
+        {
+          "id": "k2",
+          "label": {
+            "bn": "K2",
+            "en": "K2"
+          }
+        },
+        {
+          "id": "kanchenjunga",
+          "label": {
+            "bn": "কাঞ্চনজঙ্ঘা",
+            "en": "Kanchenjunga"
+          }
+        },
+        {
+          "id": "everest",
+          "label": {
+            "bn": "এভারেস্ট",
+            "en": "Everest"
+          }
+        }
       ]
     }
   },
@@ -46,8 +88,14 @@
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Himalayas.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Himalayas.jpg",
-      "alt": { "bn": "হিমালয়ের উপগ্রহচিত্র", "en": "Satellite view of the Himalayas" },
-      "caption": { "bn": "উপগ্রহ থেকে দেখা হিমালয়ের বিশাল পর্বতভূমি", "en": "The vast Himalayan mountain system seen from satellite" },
+      "alt": {
+        "bn": "হিমালয়ের উপগ্রহচিত্র",
+        "en": "Satellite view of the Himalayas"
+      },
+      "caption": {
+        "bn": "উপগ্রহ থেকে দেখা হিমালয়ের বিশাল পর্বতভূমি",
+        "en": "The vast Himalayan mountain system seen from satellite"
+      },
       "credit": "NASA",
       "license": "Public domain"
     }
@@ -92,7 +140,7 @@
         },
         {
           "id": "great_himalaya_size",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দৈর্ঘ্য ও প্রস্থ",
             "en": "Length and width"
@@ -111,7 +159,7 @@
         },
         {
           "id": "orientation",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কোথায় কোন দিকে বিস্তৃত",
             "en": "Direction in different parts"
@@ -227,7 +275,7 @@
         },
         {
           "id": "tethys",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "টেথিস সাগর ও ভারতের যাত্রা",
             "en": "The Tethys and India's journey"
@@ -407,7 +455,7 @@
         },
         {
           "id": "sikkim_darjeeling",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "সিকিম-দার্জিলিং হিমালয়",
             "en": "Sikkim–Darjeeling Himalaya"
@@ -434,6 +482,21 @@
           "claims": [
             "c25",
             "c26"
+          ]
+        },
+        {
+          "id": "sikkim_orange",
+          "level": 2,
+          "label": {
+            "bn": "সিকিমের কমলালেবু বলয়",
+            "en": "Orange belt of Sikkim"
+          },
+          "value": {
+            "bn": "সিকিমের মাঝারি পাহাড়ি অঞ্চল (সমুদ্রতল থেকে ৮৮১–১৫০০ মিটার) মূলত কমলালেবু চাষের উপযোগী",
+            "en": "Sikkim's mid-hill zone, 881–1,500 m above sea level, is essentially an orange belt"
+          },
+          "claims": [
+            "c49"
           ]
         }
       ]
@@ -538,7 +601,7 @@
         },
         {
           "id": "indus_brahmaputra",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "সিন্ধু ও ব্রহ্মপুত্রের উৎস",
             "en": "Sources of the Indus and Brahmaputra"
@@ -578,12 +641,40 @@
       },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সবচেয়ে ভূমিকম্পপ্রবণ: জম্মু ও কাশ্মীর, লাদাখ, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, অরুণাচলপ্রদেশ, অসম, মেঘালয়, মণিপুর, মিজোরাম, নাগাল্যান্ড, ত্রিপুরা।", "en": "Picture: map of India with states coloured — Most earthquake-prone: Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Assam, Meghalaya, Manipur, Mizoram, Nagaland, Tripura." },
-        "caption": { "bn": "পশ্চিমবঙ্গের কেবল দার্জিলিং মহকুমা এই তালিকায়, তাই পশ্চিমবঙ্গ রং করা হয়নি। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Only the Darjeeling subdivision of West Bengal is in this list, so West Bengal is not coloured. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c38"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সবচেয়ে ভূমিকম্পপ্রবণ: জম্মু ও কাশ্মীর, লাদাখ, হিমাচলপ্রদেশ, উত্তরাখণ্ড, সিকিম, অরুণাচলপ্রদেশ, অসম, মেঘালয়, মণিপুর, মিজোরাম, নাগাল্যান্ড, ত্রিপুরা।",
+          "en": "Picture: map of India with states coloured — Most earthquake-prone: Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Assam, Meghalaya, Manipur, Mizoram, Nagaland, Tripura."
+        },
+        "caption": {
+          "bn": "পশ্চিমবঙ্গের কেবল দার্জিলিং মহকুমা এই তালিকায়, তাই পশ্চিমবঙ্গ রং করা হয়নি। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Only the Darjeeling subdivision of West Bengal is in this list, so West Bengal is not coloured. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c38"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "সবচেয়ে ভূমিকম্পপ্রবণ", "en": "Most earthquake-prone"}, "states": ["jammu_kashmir", "ladakh", "himachal_pradesh", "uttarakhand", "sikkim", "arunachal_pradesh", "assam", "meghalaya", "manipur", "mizoram", "nagaland", "tripura"], "tone": "rose" }
+            {
+              "label": {
+                "bn": "সবচেয়ে ভূমিকম্পপ্রবণ",
+                "en": "Most earthquake-prone"
+              },
+              "states": [
+                "jammu_kashmir",
+                "ladakh",
+                "himachal_pradesh",
+                "uttarakhand",
+                "sikkim",
+                "arunachal_pradesh",
+                "assam",
+                "meghalaya",
+                "manipur",
+                "mizoram",
+                "nagaland",
+                "tripura"
+              ],
+              "tone": "rose"
+            }
           ]
         }
       },
@@ -620,7 +711,7 @@
         },
         {
           "id": "landslides",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ধসের ঝুঁকি",
             "en": "Landslide risk"
@@ -1069,6 +1160,12 @@
       "source": "s9",
       "page": "p. 54",
       "quote": "The Himalayan belt is another mineral belt where copper, lead, zinc, cobalt and tungsten are known to occur. They occur on both the eastern and western parts."
+    },
+    {
+      "id": "c49",
+      "source": "s10",
+      "page": "p. iii",
+      "quote": "Mid hill type: Such climate is found between 881 metres and 1500 metres above the mean sea level. This is essentially an orange belt, most suited for cultivation of orange."
     }
   ],
   "sources": [
@@ -1143,13 +1240,21 @@
       "publisher_type": "TEXTBOOK",
       "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
       "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "District Census Handbook, Sikkim, Census of India 2011, Series-12, Part XII-B",
+      "publisher": "Directorate of Census Operations, Sikkim",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/13991/download/17114/DH_2011_1100_PART_B_DCHB_SIKKIM.pdf",
+      "accessed_at": "2026-12-23"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: kegy102 'southwest to the northwest' alignment for Arunachal (should be northeast), the garbled 'Greater Himalayan range ... includes the Shiwalik' line, and the 64-million-year plains date (conflicts with the 40–50 Ma collision in kegy204)."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: kegy102 'southwest to the northwest' alignment for Arunachal (should be northeast), the garbled 'Greater Himalayan range ... includes the Shiwalik' line, and the 64-million-year plains date (conflicts with the 40–50 Ma collision in kegy204). 2026-12-23 WBCS level audit: levels reset (regional ranges of the Kashmir Himalaya, Uttarakhand, Sikkim-Darjiling and the river sources level 2; exact length, width and direction level 3); added the Sikkim orange belt (Eastern Himalaya fruit). WBCS asked and not added (no official quote): Main Central Thrust as the Greater/Lesser Himalaya boundary, Manasarovar in the Kailas range, \"oldest\" Himalayan range, the Kashmir valley lying between Zaskar and Pir Panjal."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -39,7 +39,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "genetic_example", "level": 2,
+          "id": "genetic_example", "level": 3,
           "label": { "bn": "জিনগত বৈচিত্র্যের উদাহরণ", "en": "Example of genetic diversity" },
           "value": {
             "bn": "ভারতে ধানের ৫০,০০০-এর বেশি জিনগতভাবে আলাদা জাত আর আমের ১,০০০ জাত",
@@ -81,7 +81,7 @@
           "claims": ["c07"]
         },
         {
-          "id": "exotic", "level": 3,
+          "id": "exotic", "level": 2,
           "label": { "bn": "বহিরাগত (exotic) প্রজাতি", "en": "Exotic species" },
           "value": { "bn": "যে প্রজাতি স্থানীয় বাসস্থানের স্বাভাবিক বাসিন্দা নয়, বাইরে থেকে আনা হয়েছে", "en": "Species introduced into a habitat where they are not natural inhabitants" },
           "claims": ["c08"]
@@ -93,7 +93,7 @@
       "title": { "bn": "ভারতের জীববৈচিত্র্য", "en": "India's biodiversity" },
       "items": [
         {
-          "id": "india_share", "level": 1,
+          "id": "india_share", "level": 2,
           "label": { "bn": "বিশ্বে ভারতের ভাগ", "en": "India's share" },
           "value": {
             "bn": "পৃথিবীর স্থলভাগের মাত্র ২.৪%, কিন্তু বিশ্বের প্রজাতি-বৈচিত্র্যের ৮.১%; তাই ভারত মেগা-বৈচিত্র্যপূর্ণ দেশ",
@@ -120,7 +120,7 @@
           "claims": ["c11"]
         },
         {
-          "id": "species_count", "level": 2,
+          "id": "species_count", "level": 3,
           "label": { "bn": "নথিভুক্ত প্রজাতি", "en": "Recorded species" },
           "value": {
             "bn": "প্রায় ৪৫,০০০ উদ্ভিদ প্রজাতি এবং তার প্রায় দ্বিগুণ প্রাণী প্রজাতি (সরকারি হিসাবে ৪৫,০০০-এর বেশি উদ্ভিদ ও ৯১,০০০ প্রাণী)",
@@ -141,7 +141,7 @@
       "title": { "bn": "জীববৈচিত্র্যের হটস্পট", "en": "Biodiversity hotspots" },
       "items": [
         {
-          "id": "hotspot_meaning", "level": 2,
+          "id": "hotspot_meaning", "level": 1,
           "label": { "bn": "হটস্পট কী", "en": "What a hotspot is" },
           "value": {
             "bn": "যেখানে প্রজাতির প্রাচুর্য খুব বেশি আর স্থানিকতাও (endemism, অর্থাৎ শুধু সেখানেই পাওয়া যায় এমন প্রজাতি) খুব বেশি",
@@ -156,7 +156,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "hotspot_india_ncert", "level": 1,
+          "id": "hotspot_india_ncert", "level": 2,
           "label": { "bn": "ভারতের হটস্পট (পাঠ্যবই)", "en": "India's hotspots (textbook)" },
           "value": { "bn": "পশ্চিমঘাট ও শ্রীলঙ্কা, ইন্দো-বার্মা এবং হিমালয়", "en": "Western Ghats and Sri Lanka, Indo-Burma and Himalaya" },
           "claims": ["c17"]
@@ -198,7 +198,7 @@
           "claims": ["c21"]
         },
         {
-          "id": "recent_extinct", "level": 3,
+          "id": "recent_extinct", "level": 2,
           "label": { "bn": "সাম্প্রতিক বিলুপ্তির উদাহরণ", "en": "Recent extinctions" },
           "value": {
             "bn": "ডোডো (মরিশাস), কোয়াগা (আফ্রিকা), থাইলাসিন (অস্ট্রেলিয়া), স্টেলারের সামুদ্রিক গরু (রাশিয়া) এবং বাঘের তিন উপপ্রজাতি: বালি, জাভা ও কাস্পিয়ান",
@@ -207,13 +207,13 @@
           "claims": ["c22"]
         },
         {
-          "id": "rainforest_share", "level": 2,
+          "id": "rainforest_share", "level": 3,
           "label": { "bn": "ক্রান্তীয় বৃষ্টি-অরণ্যের গুরুত্ব", "en": "Weight of tropical rain forests" },
           "value": { "bn": "পৃথিবীর প্রজাতির ৫০% এই বনে, তাই এর ধ্বংস গোটা জীবমণ্ডলের পক্ষে বিপর্যয়", "en": "They hold 50% of the earth's species, so their destruction is disastrous" },
           "claims": ["c23"]
         },
         {
-          "id": "poaching", "level": 2,
+          "id": "poaching", "level": 3,
           "label": { "bn": "চোরাশিকার", "en": "Poaching" },
           "value": {
             "bn": "শিং, দাঁত, চামড়ার জন্য বাঘ, হাতি, গন্ডার, কুমির, মিংক ও পাখি নির্বিচারে মারা হয়েছে; ফলে কিছু প্রাণী বিপন্ন",
@@ -222,7 +222,7 @@
           "claims": ["c24"]
         },
         {
-          "id": "red_list", "level": 1,
+          "id": "red_list", "level": 2,
           "label": { "bn": "রেড লিস্ট", "en": "Red List" },
           "value": {
             "bn": "IUCN বিশ্বজুড়ে বিপন্ন প্রজাতির তথ্য 'রেড লিস্ট অফ থ্রেটেনড স্পিসিস' নামে প্রকাশ করে; বিপন্ন (endangered) মানে বিলুপ্তির বিপদে থাকা প্রজাতি",
@@ -240,7 +240,7 @@
           "claims": ["c26"]
         },
         {
-          "id": "red_panda", "level": 2,
+          "id": "red_panda", "level": 3,
           "label": { "bn": "রেড পান্ডা", "en": "Red panda" },
           "value": { "bn": "বিপন্ন (endangered) প্রজাতির উদাহরণ", "en": "An example of an endangered species" },
           "claims": ["c27"]
@@ -285,7 +285,7 @@
           "claims": ["c31"]
         },
         {
-          "id": "cbd_rio", "level": 1,
+          "id": "cbd_rio", "level": 2,
           "label": { "bn": "জীববৈচিত্র্য কনভেনশন (CBD)", "en": "Convention on Biological Diversity" },
           "value": {
             "bn": "১৯৯২ সালে রিও ডি জেনেইরোর 'বসুন্ধরা সম্মেলনে' (Earth Summit); সংরক্ষণ ও সুফলের টেকসই ব্যবহারের ডাক; ভারত ১৫৫টি দেশের সঙ্গে জুন ১৯৯২-এ স্বাক্ষর করে",
@@ -394,6 +394,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: textbook statements that IUCN identified the hotspots, its old IUCN category list, and that biosphere reserves are declared under the 1972 Act."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: textbook statements that IUCN identified the hotspots, its old IUCN category list, and that biosphere reserves are declared under the 1972 Act. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

@@ -9,8 +9,24 @@
     "en": "Jammu and Kashmir"
   },
   "summary": {
-    "bn": "জম্মু ও কাশ্মীর ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। উত্তর ভারতের পার্বত্য অঞ্চল।"
+    "bn": "জম্মু ও কাশ্মীর ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG/960px-Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG",
+      "alt": {
+        "bn": "ছবি: ডাল হ্রদে হাউসবোট",
+        "en": "Photo: Houseboat on Dal Lake"
+      },
+      "caption": {
+        "bn": "ডাল হ্রদের হাউসবোট, শ্রীনগর, জম্মু ও কাশ্মীর।",
+        "en": "Houseboat on Dal Lake, Srinagar, Jammu and Kashmir."
+      },
+      "credit": "Basharat Shah",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": [
     "jammu_kashmir",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "jammu_kashmir_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "জম্মু ও কাশ্মীর",
         "en": "Jammu and Kashmir"
       },
       "explanation": {
-        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত); এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Jammu and Kashmir's capital is শ্রীনগর (গ্রীষ্ম), জম্মু (শীত); it is in the ভারত region of India."
+        "bn": "জম্মু ও কাশ্মীর ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "জম্মু ও কাশ্মীর — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Jammu and Kashmir — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "jammu_kashmir_capital",
       "prompt": {
-        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Jammu and Kashmir?"
+        "bn": "জম্মু ও কাশ্মীর: রাজধানী কী?"
       },
       "answer": {
-        "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
-        "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+        "bn": "শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)"
       },
       "explanation": {
-        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)।",
-        "en": "The capital of Jammu and Kashmir is শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "জম্মু ও কাশ্মীর → শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
-        "en": "Jammu and Kashmir → শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+        "bn": "জম্মু ও কাশ্মীর — রাজধানী: শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "jammu_kashmir_famous_spot",
+      "id": "jammu_kashmir_uts_origin",
       "prompt": {
-        "bn": "জম্মু ও কাশ্মীর-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Jammu and Kashmir?"
+        "bn": "জম্মু ও কাশ্মীর: কেন্দ্রশাসিত অঞ্চল কী?"
       },
       "answer": {
-        "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ",
-        "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ"
+        "bn": "জম্মু ও কাশ্মীর পুনর্গঠন আইন, ২০১৯ অনুযায়ী ২০১৯ সালের ৩১ অক্টোবর থেকে জম্মু ও কাশ্মীর এবং লাদাখ আলাদা কেন্দ্রশাসিত অঞ্চল।"
       },
       "explanation": {
-        "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ: কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ।",
-        "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ: কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ."
+        "bn": "জম্মু ও কাশ্মীর — কেন্দ্রশাসিত অঞ্চল: জম্মু ও কাশ্মীর পুনর্গঠন আইন, ২০১৯ অনুযায়ী ২০১৯ সালের ৩১ অক্টোবর থেকে জম্মু ও কাশ্মীর এবং লাদাখ আলাদা কেন্দ্রশাসিত অঞ্চল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "jammu_kashmir_national_parks",
+      "id": "jammu_kashmir_jhelum",
       "prompt": {
-        "bn": "জম্মু ও কাশ্মীর-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Jammu and Kashmir?"
+        "bn": "জম্মু ও কাশ্মীর: ঝিলম নদী কী?"
       },
       "answer": {
-        "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান",
-        "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান"
+        "bn": "সিন্ধুর উপনদী ঝিলমের উৎস কাশ্মীর উপত্যকার দক্ষিণ-পূর্ব অংশে পির পাঞ্জাল পর্বতের পাদদেশে ভেরিনাগ ঝরনা।"
       },
       "explanation": {
-        "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান জম্মু ও কাশ্মীর-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান are national parks or protected landscapes of Jammu and Kashmir."
+        "bn": "জম্মু ও কাশ্মীর — ঝিলম নদী: সিন্ধুর উপনদী ঝিলমের উৎস কাশ্মীর উপত্যকার দক্ষিণ-পূর্ব অংশে পির পাঞ্জাল পর্বতের পাদদেশে ভেরিনাগ ঝরনা।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "jammu_kashmir_unesco",
-      "prompt": {
-        "bn": "জম্মু ও কাশ্মীর-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Jammu and Kashmir?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "জম্মু ও কাশ্মীর-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Jammu and Kashmir."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,276 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
-            "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+            "bn": "শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)",
+            "en": "Srinagar (summer), Jammu (winter)"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "uts_origin",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "কেন্দ্রশাসিত অঞ্চল"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "জম্মু ও কাশ্মীর পুনর্গঠন আইন, ২০১৯ অনুযায়ী ২০১৯ সালের ৩১ অক্টোবর থেকে জম্মু ও কাশ্মীর এবং লাদাখ আলাদা কেন্দ্রশাসিত অঞ্চল।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
-            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
-          },
-          "claims": [
-            "c01"
+            "c02",
+            "c03"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "jhelum",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "ঝিলম নদী"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "সিন্ধুর উপনদী ঝিলমের উৎস কাশ্মীর উপত্যকার দক্ষিণ-পূর্ব অংশে পির পাঞ্জাল পর্বতের পাদদেশে ভেরিনাগ ঝরনা।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "wular",
+          "level": 3,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "শ্রীনগর ও উলার হ্রদ"
           },
           "value": {
-            "bn": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
-            "en": "শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
+            "bn": "ঝিলম শ্রীনগর ও উলার হ্রদের মধ্য দিয়ে বয়ে পাকিস্তানে ঢোকে।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "ut_geography_detail",
-          "level": 1,
+          "id": "rail",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "রেললাইন"
           },
           "value": {
-            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
-            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
+            "bn": "বানিহাল থেকে বারামুল্লা পর্যন্ত রেললাইন কাশ্মীর উপত্যকায় প্রসারিত হয়েছে।"
           },
           "claims": [
-            "c01"
+            "c06"
+          ]
+        },
+        {
+          "id": "zoji",
+          "level": 2,
+          "label": {
+            "bn": "জোজি লা গিরিপথ"
+          },
+          "value": {
+            "bn": "জাতীয় সড়ক ১ জোজি লা গিরিপথ দিয়ে লেহ-কে কাশ্মীর উপত্যকার সঙ্গে যুক্ত করে।"
+          },
+          "claims": [
+            "c07"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান",
-            "en": "দাচিগাম, কিশতওয়ার, সেরিবাল জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ",
-            "en": "শঙ্করাচার্য মন্দির ও বৈষ্ণোদেবী, শ্রীনগর হ্রদ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১) (লাদাখসহ তৎকালীন রাজ্য)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ",
-            "en": "কাশ্মীরি তীর্থ, হ্রদ ও পার্বত্য পরিবেশ"
+            "bn": "১,২৫,৪১,৩০২ জন",
+            "en": "12,541,302"
           },
           "claims": [
-            "c01"
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১) (লাদাখসহ তৎকালীন রাজ্য)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ১২৪ জন",
+            "en": "124 per sq. km"
+          },
+          "claims": [
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১) (লাদাখসহ তৎকালীন রাজ্য)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৬৬,৪০,৬৬২ ও নারী ৫৯,০০,৬৪০।",
+            "en": "Males 6,640,662; females 5,900,640"
+          },
+          "claims": [
+            "c11"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী জম্মু ও কাশ্মীর-এর রাজ্যসভায় ৪টি আসন।",
+            "en": "4 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c08"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "জম্মু ও কাশ্মীর এবং লাদাখের যৌথ হাইকোর্ট — জম্মু ও শ্রীনগর (দুটি উইং) এবং লাদাখ বেঞ্চ; ১৯২৮ সালে (আদেশ নং ১, ২৬.৩.১৯২৮) পূর্ণাঙ্গ হাইকোর্ট স্থাপিত হয়।",
+            "en": "High Court of Jammu & Kashmir and Ladakh, with Jammu and Srinagar wings and a Ladakh bench; established in 1928"
           },
           "claims": [
-            "c01"
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় জম্মু ও কাশ্মীর-এর আসন ৫টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "5 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c12"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "ঐতিহ্য ও সংরক্ষিত এলাকা",
+        "en": "Heritage and protected areas"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
-          "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
-          },
-          "value": {
-            "bn": "প্রধান শহর / রাজধানী: শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)",
-            "en": "Capital: শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region_exam",
+          "id": "ramsar",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
           },
           "value": {
-            "bn": "জম্মু ও কাশ্মীর — ভারত অঞ্চলে অবস্থিত",
-            "en": "Jammu and Kashmir — located in the ভারত region"
+            "bn": "জম্মু ও কাশ্মীর-এ রামসার সম্মেলনে স্বীকৃত ৫টি জলাভূমি: উলার হ্রদ, সুরিনসার-মানসার হ্রদ, হোকেরা, হাইগাম ও শালবুগ জলাভূমি।",
+            "en": "5 Ramsar site(s)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "উত্তর ভারতের পার্বত্য অঞ্চল",
-            "en": "উত্তর ভারতের পার্বত্য অঞ্চল"
-          },
-          "claims": [
-            "c01"
-          ]
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "জম্মু ও কাশ্মীর-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "কেন্দ্রশাসিত অঞ্চল: জম্মু ও কাশ্মীর পুনর্গঠন আইন, ২০১৯ অনুযায়ী ২০১৯ সালের ৩১ অক্টোবর থেকে জম্মু ও কাশ্মীর এবং লাদাখ আলাদা কেন্দ্রশাসিত অঞ্চল।"
+      },
+      {
+        "bn": "ঝিলম নদী: সিন্ধুর উপনদী ঝিলমের উৎস কাশ্মীর উপত্যকার দক্ষিণ-পূর্ব অংশে পির পাঞ্জাল পর্বতের পাদদেশে ভেরিনাগ ঝরনা।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১) (লাদাখসহ তৎকালীন রাজ্য): ১,২৫,৪১,৩০২ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী জম্মু ও কাশ্মীর-এর রাজ্যসভায় ৪টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: জম্মু ও কাশ্মীর এবং লাদাখের যৌথ হাইকোর্ট — জম্মু ও শ্রীনগর (দুটি উইং) এবং লাদাখ বেঞ্চ; ১৯২৮ সালে (আদেশ নং ১, ২৬.৩.১৯২৮) পূর্ণাঙ্গ হাইকোর্ট স্থাপিত হয়।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় জম্মু ও কাশ্মীর-এর আসন ৫টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: জম্মু ও কাশ্মীর-এ রামসার সম্মেলনে স্বীকৃত ৫টি জলাভূমি: উলার হ্রদ, সুরিনসার-মানসার হ্রদ, হোকেরা, হাইগাম ও শালবুগ জলাভূমি।"
       }
     ],
     "memory": {
-      "bn": "জম্মু ও কাশ্মীর = শ্রীনগর (গ্রীষ্ম), জম্মু (শীত) (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "জম্মু ও কাশ্মীর-এর প্রধান শহর / রাজধানী শ্রীনগর (গ্রীষ্ম), জম্মু (শীত)।"
-      },
-      {
-        "bn": "জম্মু ও কাশ্মীর: উত্তর ভারতের পার্বত্য অঞ্চল।"
-      }
-    ]
+      "bn": "জম্মু ও কাশ্মীর → রাজধানী শ্রীনগর (গ্রীষ্মকালীন) ও জম্মু (শীতকালীন)"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +426,168 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Jammu & Kashmir (Srinagar -S * , Jammu -W *)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Jammu and Kashmir The territories specified in section 4 of the Jammu and Kashmir Reorganisation Act, 2019."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "The Jhelum, an important tributary of the Indus, rises from a spring at Verinag situated at the foot of the Pir Panjal in the south-eastern part of the valley of Kashmir."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "It flows through Srinagar and the Wular lake before entering Pakistan"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Railway line has been extended from Banihal to Baramula in the Kashmir Valley."
+    },
+    {
+      "id": "c07",
+      "source": "s5",
+      "quote": "The National Highway 1 connects Leh to Kashmir Valley through the Zoji La Pass."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Jammu and Kashmir ............................................... 4]"
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "High Court of Jammu & Kashmir and Ladakh The full-fledged High Court of Judicature for the Jammu and Kashmir State was established in the year 1928."
+    },
+    {
+      "id": "c10",
+      "source": "s6",
+      "quote": "Jammu Wing Srinagar Wing Ladakh Bench"
+    },
+    {
+      "id": "c11",
+      "source": "s7",
+      "quote": "STATE: JAMMU & KASHMIR @& | Total | Population Persons: 12541302 | Males: 6640662 | Females: 5900640 | Area (In sq. km): 222236 | Population per sq. km.: 124"
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "5 - - 5 - -] 6[7. Jammu and Kashmir"
+    },
+    {
+      "id": "c13",
+      "source": "s9",
+      "quote": "97. Jammu and Kashmir (UT) Wular Lake Large freshwater lake; fisheries"
+    },
+    {
+      "id": "c14",
+      "source": "s9",
+      "quote": "98. Surinsar-Mansar Lakes Twin freshwater lakes"
+    },
+    {
+      "id": "c15",
+      "source": "s9",
+      "quote": "99. Hokera Wetland Reedbeds; white-eyed pochard"
+    },
+    {
+      "id": "c16",
+      "source": "s9",
+      "quote": "100. Hygam Wetland Conservation Reserve Flood absorption basin; waterbirds"
+    },
+    {
+      "id": "c17",
+      "source": "s9",
+      "quote": "101. Shallbugh Wetland Conservation Reserve Waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment, Ch.3 Drainage System (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II, Ch.7 Lifelines of National Economy (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Our Environment, Ch.7 Life in the Deserts (NCERT Class VII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/gess207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "High Court of Jammu & Kashmir and Ladakh: home page",
+      "publisher": "High Court of Jammu & Kashmir and Ladakh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://jkhighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "7 of 7 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/3/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 6 -> 13): 17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Census 2011 figures are for the former State (which included Ladakh) and are labelled so. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

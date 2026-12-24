@@ -9,6 +9,22 @@
     "bn": "ধানের পরে ভারতের দ্বিতীয় গুরুত্বপূর্ণ দানাশস্য, উত্তর ও উত্তর-পশ্চিমের প্রধান খাদ্য। শীতল ঋতু, বৃষ্টি, দুই গম-অঞ্চল, সেচ ও সবুজ বিপ্লবে মেক্সিকোর উচ্চফলনশীল বীজ।",
     "en": "India's second cereal after rice and the main food of the north and north-west: cool season, rainfall, the two wheat zones, irrigation and the Mexican HYV seeds of the Green Revolution."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg/960px-Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wheat_crops_in_the_farms_of_village_Mehra%2C_in_the_backdrop_-_Aravali_hill.jpg",
+      "alt": {
+        "bn": "ছবি: আরাবল্লী পাহাড়ের পটভূমিতে গমের খেত",
+        "en": "Photo: a wheat field with Aravali hills behind"
+      },
+      "caption": {
+        "bn": "গমের খেত, মেহরা গ্রাম।",
+        "en": "A wheat field at Mehra village."
+      },
+      "credit": "Drishtikaran",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["rabi", "foodgrain", "cereal", "green_revolution"],
   "groups": [
     {
@@ -27,7 +43,7 @@
           "label": { "bn": "শীতে চাষ কেন", "en": "Why a winter crop" },
           "value": { "bn": "মূলত নাতিশীতোষ্ণ মণ্ডলের ফসল, তাই ভারতে শীতে অর্থাৎ রবি ঋতুতে চাষ হয়", "en": "Primarily a temperate crop, so grown in India's winter (rabi)" },
           "claims": ["c03"] },
-        { "id": "fine_grain", "level": 2,
+        { "id": "fine_grain", "level": 3,
           "label": { "bn": "দানাশস্যের কোন ভাগে", "en": "Which class of cereal" },
           "value": { "bn": "সূক্ষ্ম দানাশস্য (fine grain), ধানের সঙ্গে", "en": "A fine grain, with rice" },
           "claims": ["c13"] }
@@ -41,7 +57,7 @@
           "label": { "bn": "আবহাওয়া", "en": "Weather" },
           "value": { "bn": "শীতল বৃদ্ধির ঋতু, আর পাকার সময় উজ্জ্বল রোদ", "en": "A cool growing season and bright sunshine at ripening" },
           "claims": ["c01"] },
-        { "id": "rainfall", "level": 1,
+        { "id": "rainfall", "level": 2,
           "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
           "value": { "bn": "বছরে ৫০ থেকে ৭৫ সেমি, বৃদ্ধির ঋতু জুড়ে সমানভাবে ছড়ানো", "en": "50 to 75 cm a year, evenly spread over the growing season" },
           "claims": ["c01"] },
@@ -78,7 +94,7 @@
         }
       },
       "items": [
-        { "id": "two_zones", "level": 1,
+        { "id": "two_zones", "level": 2,
           "label": { "bn": "দুটি প্রধান গম-অঞ্চল", "en": "Two main wheat zones" },
           "value": { "bn": "উত্তর-পশ্চিমের গঙ্গা-শতদ্রু সমভূমি এবং দাক্ষিণাত্যের কৃষ্ণমৃত্তিকা অঞ্চল", "en": "The Ganga-Satluj plains in the north-west and the black soil region of the Deccan" },
           "claims": ["c02"] },
@@ -86,7 +102,7 @@
           "label": { "bn": "প্রধান গম উৎপাদক রাজ্য", "en": "Major wheat-producing states" },
           "value": { "bn": "পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, বিহার ও রাজস্থান", "en": "Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan" },
           "claims": ["c02"] },
-        { "id": "rabi_states", "level": 2,
+        { "id": "rabi_states", "level": 3,
           "label": { "bn": "গম ও রবি ফসলে গুরুত্বপূর্ণ উত্তরের রাজ্য", "en": "Northern states important for wheat and rabi" },
           "value": { "bn": "পাঞ্জাব, হরিয়ানা, হিমাচলপ্রদেশ, জম্মু ও কাশ্মীর, উত্তরাখণ্ড ও উত্তরপ্রদেশ", "en": "Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir, Uttarakhand and Uttar Pradesh" },
           "claims": ["c09"] },
@@ -104,7 +120,13 @@
           "label": { "bn": "উচ্চফলনশীল (HYV) গম কোথা থেকে", "en": "Where HYV wheat came from" },
           "value": { "bn": "মেক্সিকো; ১৯৬০-এর দশকের মাঝামাঝি চাষের জন্য পাওয়া যায়", "en": "Mexico; available by the mid-1960s" },
           "claims": ["c07"] },
-        { "id": "package_areas", "level": 3,
+        {
+          "id": "hyv_wheat_gain", "level": 2,
+          "label": {"bn": "সবুজ বিপ্লবে কোন ফসলের লাভ বেশি", "en": "Which crop gained most in the green revolution"},
+          "value": {"bn": "প্রথম ধাপে HYV বীজের সুফল মূলত গম-অঞ্চলই পায়; বীজের ব্যবহার সীমিত ছিল পাঞ্জাব, অন্ধ্রপ্রদেশ ও তামিলনাড়ুর মতো সচ্ছল রাজ্যে", "en": "In the first phase the gains of HYV seeds went mainly to the wheat-growing regions; use was confined to affluent states such as Punjab, Andhra Pradesh and Tamil Nadu"},
+          "claims": ["c15"]
+        },
+        { "id": "package_areas", "level": 2,
           "label": { "bn": "প্যাকেজ প্রযুক্তি প্রথম কোথায়", "en": "Where package technology began" },
           "value": { "bn": "HYV বীজ ও রাসায়নিক সারের প্যাকেজ চালু হয় পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ, অন্ধ্রপ্রদেশ ও গুজরাতের সেচসেবিত এলাকায়", "en": "Irrigated areas of Punjab, Haryana, western UP, Andhra Pradesh and Gujarat" },
           "claims": ["c07"] },
@@ -165,14 +187,23 @@
     { "id": "c11", "source": "s3", "page": "p. 33", "quote": "In northwestern India, some weak temperate cyclones from the Mediterranean sea cause rainfall in Punjab, Haryana, Delhi and western Uttar Pradesh. Although the amount is meagre, it is highly beneficial for rabi crops." },
     { "id": "c12", "source": "s2", "page": "p. 30", "quote": "It has been displaced from the cropping pattern by wheat in Haryana, Punjab and northern Rajasthan following the green revolution." },
     { "id": "c13", "source": "s2", "page": "p. 26", "quote": "India produces a variety of cereals, which are classified as fine grains (rice, wheat) and coarse grains (jowar, bajra, maize, ragi), etc." },
-    { "id": "c14", "source": "s4", "page": "p. 7", "quote": "Mostly these soils contain adequate proportion of potash, phosphoric acid and lime which are ideal for the growth of sugarcane, paddy, wheat and other cereal and pulse crops." }
+    { "id": "c14", "source": "s4", "page": "p. 7", "quote": "Mostly these soils contain adequate proportion of potash, phosphoric acid and lime which are ideal for the growth of sugarcane, paddy, wheat and other cereal and pulse crops." },
+    { "id": "c15", "source": "s5", "page": "p. 24", "quote": "As a result, in the first phase of the green revolution (approximately mid 1960s upto mid 1970s), the use of HYV seeds was restricted to the more affluent states such as Punjab, Andhra Pradesh and Tamil Nadu. Further, the use of HYV seeds primarily benefited the wheat- growing regions only." }
   ],
   "sources": [
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" }
+    { "id": "s4", "title": "Contemporary India II (Class X), Chapter 1: Resources and Development (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf", "accessed_at": "2026-12-22" },
+    {
+      "id": "s5",
+      "title": "Indian Economic Development (Class XI), Chapter 2: Indian Economy 1950-1990 (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+      "accessed_at": "2026-12-23"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2017)." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf, jess101.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2017). 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (5 level changes; L1/L2/L3 5/9/6 -> 3/11/7); added hyv_wheat_gain with quoted official sources." },
   "bengali_review": { "status": "PENDING" }
 }

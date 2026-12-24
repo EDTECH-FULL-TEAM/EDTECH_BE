@@ -12,6 +12,22 @@
     "bn": "দাক্ষিণাত্যের পূর্ব প্রান্তের নিচু, ছাড়া-ছাড়া পাহাড়: বিস্তার, প্রধান পাহাড় (জাভাদি, পালকোন্ডা, নল্লামালা, মহেন্দ্রগিরি), নদীর কাটা, পশ্চিমঘাটের সঙ্গে তুলনা, মাটি ও ধস।",
     "en": "The low, broken hills on the Deccan's eastern edge: extent, main hills, how rivers cut them, comparison with the Western Ghats, soils and landslides."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sunrise_over_the_Eastern_Ghats.jpg/960px-Sunrise_over_the_Eastern_Ghats.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Eastern_Ghats.jpg",
+      "alt": {
+        "bn": "ছবি: সূর্যোদয়ের সময় পূর্বঘাট পর্বতমালার পাহাড়",
+        "en": "Photo: hills of the Eastern Ghats at sunrise"
+      },
+      "caption": {
+        "bn": "পূর্বঘাট পর্বতমালা, সূর্যোদয়।",
+        "en": "The Eastern Ghats at sunrise."
+      },
+      "credit": "Drashokk",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "eastern_ghats",
     "deccan",
@@ -43,7 +59,7 @@
         },
         {
           "id": "extent",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বিস্তার",
             "en": "Extent"
@@ -88,7 +104,7 @@
         },
         {
           "id": "meet",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দুই ঘাটের মিলন",
             "en": "Where the Ghats meet"
@@ -113,7 +129,7 @@
       "items": [
         {
           "id": "ranges",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "গুরুত্বপূর্ণ শ্রেণি",
             "en": "Important ranges"
@@ -144,7 +160,7 @@
         },
         {
           "id": "relict",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ক্ষয়ে যাওয়া অবশিষ্ট পাহাড়",
             "en": "Relict and residual hills"
@@ -198,7 +214,7 @@
         },
         {
           "id": "laterite",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ল্যাটেরাইট মাটি",
             "en": "Laterite soil"
@@ -213,7 +229,7 @@
         },
         {
           "id": "mountain_soil",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "পার্বত্য মাটি",
             "en": "Mountain soil"
@@ -385,7 +401,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Length left out (Kerala SCERT ~800 km vs Bihar SCERT 1,800 km); highest peak left out (no official source, figures conflict)."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Length left out (Kerala SCERT ~800 km vs Bihar SCERT 1,800 km); highest peak left out (no official source, figures conflict). 2026-12-23 WBCS level audit: levels reset (extent, Nilgiri meeting point and ranges level 2; relict hills, laterite and mountain soil level 3). WBCS asked and not added (no official quote): Jindhagada as the highest peak of the Eastern Ghats."
   },
   "bengali_review": {
     "status": "PENDING"

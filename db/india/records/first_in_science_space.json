@@ -1,0 +1,461 @@
+{
+  "id": "first_in_science_space",
+  "section": "records",
+  "kind": "topic",
+  "order": 6,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "বিজ্ঞান ও মহাকাশে প্রথম",
+    "en": "Firsts in science and space"
+  },
+  "summary": {
+    "bn": "প্রথম রকেট, উপগ্রহ, উৎক্ষেপণ যান, মহাকাশচারী, চন্দ্র-মঙ্গল-সূর্য অভিযান ও পরমাণু বিদ্যুৎ কেন্দ্র: তারিখসহ।",
+    "en": "First rocket, satellite, launch vehicle, astronaut, Moon, Mars and Sun missions and nuclear power station, with dates."
+  },
+  "tags": [
+    "firsts",
+    "isro",
+    "space",
+    "nuclear"
+  ],
+  "groups": [
+    {
+      "id": "early",
+      "title": {
+        "bn": "শুরুর দিন (১৯৬৩-১৯৮৪)",
+        "en": "The early years (1963-1984)"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯৬৩-র প্রথম সাউন্ডিং রকেট, ১৯৭৫-এর আর্যভট, ১৯৮০-র রোহিণী RS-1 ও ১৯৮৪-র ভারতীয় মহাকাশযাত্রী।", "en": "Timeline: the first sounding rocket in 1963, Aryabhata in 1975, Rohini RS-1 in 1980 and the first Indian in space in 1984." },
+        "caption": { "bn": "ভারতের মহাকাশের প্রথমগুলি, তারিখ অনুযায়ী।", "en": "India’s space firsts, in date order." },
+        "claims": ["c01", "c02", "c03", "c05", "c06", "c07"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "২১ নভেম্বর ১৯৬৩", "en": "21 November 1963" }, "label": { "bn": "প্রথম সাউন্ডিং রকেট", "en": "First sounding rocket" }, "note": { "bn": "থুম্বা, কেরল; মহাকাশ কর্মসূচির সূচনা", "en": "Thumba, Kerala; the beginning of the space programme" }, "mark": true },
+            { "when": { "bn": "১৯ এপ্রিল ১৯৭৫", "en": "19 April 1975" }, "label": { "bn": "আর্যভট: প্রথম উপগ্রহ", "en": "Aryabhata: first satellite" }, "note": { "bn": "সোভিয়েত কসমস-৩এম রকেটে কাপুস্তিন ইয়ার থেকে", "en": "By a Soviet Kosmos-3M rocket from Kapustin Yar" }, "mark": true },
+            { "when": { "bn": "১৮ জুলাই ১৯৮০", "en": "18 July 1980" }, "label": { "bn": "নিজস্ব রকেটে প্রথম সফল উপগ্রহ উৎক্ষেপণ", "en": "First successful launch on India’s own rocket" }, "note": { "bn": "SLV-3-এ রোহিণী RS-1; ভারত ষষ্ঠ সদস্য", "en": "Rohini RS-1 on SLV-3; India the sixth member" } },
+            { "when": { "bn": "২ এপ্রিল ১৯৮৪", "en": "2 April 1984" }, "label": { "bn": "মহাকাশে প্রথম ভারতীয়", "en": "First Indian in space" }, "note": { "bn": "রাকেশ শর্মা, সোভিয়েত সয়ুজ-এ", "en": "Rakesh Sharma, aboard the Soviet Soyuz" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "first_rocket",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম সাউন্ডিং রকেট উৎক্ষেপণ",
+            "en": "First sounding rocket launch"
+          },
+          "value": {
+            "bn": "২১ নভেম্বর ১৯৬৩, থুম্বা (তিরুবনন্তপুরমের কাছে, কেরল): ভারতের মহাকাশ কর্মসূচির সূচনা",
+            "en": "21 November 1963 from Thumba near Thiruvananthapuram, Kerala: the beginning of the Indian space programme"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "aryabhata",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম উপগ্রহ",
+            "en": "India's first satellite"
+          },
+          "value": {
+            "bn": "আর্যভট: পুরোপুরি ভারতে নকশা ও তৈরি; ১৯ এপ্রিল ১৯৭৫ সোভিয়েত কসমস-৩এম রকেটে কাপুস্তিন ইয়ার থেকে উৎক্ষেপণ",
+            "en": "Aryabhata: designed and built in India; launched 19 April 1975 by a Soviet Kosmos-3M rocket from Kapustin Yar"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "slv3",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম পরীক্ষামূলক উৎক্ষেপণ যান",
+            "en": "India's first experimental launch vehicle"
+          },
+          "value": {
+            "bn": "SLV-3: চার পর্যায়ের, পুরোটাই কঠিন জ্বালানির; ওজন ১৭ টন, উচ্চতা ২২ মি",
+            "en": "SLV-3: four stages, all solid; 17 tonnes, 22 m tall"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "rohini",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের নিজস্ব রকেটে প্রথম সফল উপগ্রহ উৎক্ষেপণ",
+            "en": "First successful satellite launch by India's own rocket"
+          },
+          "value": {
+            "bn": "১৮ জুলাই ১৯৮০, শ্রীহরিকোটা থেকে SLV-3-এ রোহিণী RS-1; ভারত মহাকাশযাত্রী দেশগুলির ষষ্ঠ সদস্য",
+            "en": "18 July 1980, Rohini RS-1 on SLV-3 from Sriharikota; India became the sixth member of the space-faring club"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "astronaut",
+          "level": 1,
+          "label": {
+            "bn": "মহাকাশে প্রথম ভারতীয়",
+            "en": "First Indian in space"
+          },
+          "value": {
+            "bn": "রাকেশ শর্মা, ১৯৮৪, সোভিয়েত সয়ুজ-এ (ভারত-সোভিয়েত অভিযান, ২ এপ্রিল ১৯৮৪)",
+            "en": "Rakesh Sharma, 1984, aboard the Soviet Soyuz (India-Soviet mission of 2 April 1984)"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": {
+        "bn": "অভিযান (২০০৮ থেকে)",
+        "en": "Missions (2008 onwards)"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ২০০৮-এর চন্দ্রযান-১, ২০১৩-র মঙ্গলযান, ২০১৫-র অ্যাস্ট্রোস্যাট ও ২০২৩-এর চন্দ্রযান-৩।", "en": "Timeline: Chandrayaan-1 in 2008, the Mars Orbiter Mission in 2013, AstroSat in 2015 and Chandrayaan-3 in 2023." },
+        "caption": { "bn": "ভারতের অভিযানের প্রথমগুলি, তারিখ অনুযায়ী।", "en": "India’s mission firsts, in date order." },
+        "claims": ["c08", "c09", "c10", "c11", "c13"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "২২ অক্টোবর ২০০৮", "en": "22 October 2008" }, "label": { "bn": "চন্দ্রযান-১", "en": "Chandrayaan-1" }, "note": { "bn": "প্রথম চন্দ্র অভিযান; শ্রীহরিকোটা থেকে", "en": "India’s first Moon mission; from Sriharikota" } },
+            { "when": { "bn": "৫ নভেম্বর ২০১৩", "en": "5 November 2013" }, "label": { "bn": "মঙ্গলযান (Mars Orbiter Mission)", "en": "Mars Orbiter Mission" }, "note": { "bn": "প্রথম আন্তঃগ্রহ অভিযান; প্রথম চেষ্টাতেই সফল", "en": "First interplanetary mission; succeeded at the first attempt" }, "mark": true },
+            { "when": { "bn": "২৮ সেপ্টেম্বর ২০১৫", "en": "28 September 2015" }, "label": { "bn": "অ্যাস্ট্রোস্যাট", "en": "AstroSat" }, "note": { "bn": "প্রথম মহাকাশ জ্যোতির্বিজ্ঞান মানমন্দির", "en": "India’s first space astronomy observatory" } },
+            { "when": { "bn": "২৩ আগস্ট ২০২৩", "en": "23 August 2023" }, "label": { "bn": "চন্দ্রযান-৩", "en": "Chandrayaan-3" }, "note": { "bn": "দক্ষিণ মেরুতে প্রথম নরম অবতরণ; চাঁদে নরম অবতরণে চতুর্থ দেশ", "en": "First soft landing at the south pole; fourth country to soft-land on the Moon" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "chandrayaan1",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম চন্দ্র অভিযান",
+            "en": "India's first Moon mission"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-১: ২২ অক্টোবর ২০০৮, SDSC SHAR, শ্রীহরিকোটা থেকে",
+            "en": "Chandrayaan-1: 22 October 2008 from SDSC SHAR, Sriharikota"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "mom",
+          "level": 1,
+          "label": {
+            "bn": "ভারতের প্রথম আন্তঃগ্রহ অভিযান",
+            "en": "India's first interplanetary mission"
+          },
+          "value": {
+            "bn": "মঙ্গলযান (Mars Orbiter Mission): ৫ নভেম্বর ২০১৩, PSLV-C25-এ; প্রথম চেষ্টাতেই সফল",
+            "en": "Mars Orbiter Mission: launched 5 November 2013 on PSLV-C25; succeeded at the first attempt"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "astrosat",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের প্রথম মহাকাশ জ্যোতির্বিজ্ঞান মানমন্দির",
+            "en": "India's first space astronomy observatory"
+          },
+          "value": {
+            "bn": "অ্যাস্ট্রোস্যাট: ২৮ সেপ্টেম্বর ২০১৫, PSLV-C30 (XL)-এ",
+            "en": "AstroSat: 28 September 2015 on PSLV-C30 (XL)"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "aditya",
+          "level": 2,
+          "label": {
+            "bn": "ভারতের প্রথম সৌর মানমন্দির",
+            "en": "India's first solar observatory"
+          },
+          "value": {
+            "bn": "আদিত্য-L1: সূর্য-পৃথিবী L1 বিন্দুর হ্যালো কক্ষপথে",
+            "en": "Aditya-L1: in a halo orbit around the Sun-Earth L1 point"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "ch3",
+          "level": 2,
+          "label": {
+            "bn": "চাঁদের দক্ষিণ মেরুতে প্রথম নরম অবতরণ",
+            "en": "First soft landing near the lunar south pole"
+          },
+          "value": {
+            "bn": "চন্দ্রযান-৩: চাঁদে নরম অবতরণে ভারত চতুর্থ দেশ এবং দক্ষিণ মেরুতে প্রথম দেশ (২৩ আগস্ট ২০২৩)",
+            "en": "Chandrayaan-3: India became the fourth country to soft-land on the Moon and the first at the south pole (23 August 2023)"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2023-08-23",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "nuclear",
+      "title": {
+        "bn": "পরমাণু শক্তি",
+        "en": "Nuclear power"
+      },
+      "items": [
+        {
+          "id": "tarapur",
+          "level": 2,
+          "label": {
+            "bn": "তারাপুর পরমাণু বিদ্যুৎ কেন্দ্র",
+            "en": "Tarapur Atomic Power Station"
+          },
+          "value": {
+            "bn": "NPCIL-এর তালিকার প্রথম সারিতে: তারাপুর (মহারাষ্ট্র) TAPS-১ ও ২, BWR, প্রতিটি ১৬০ MWe, বাণিজ্যিক উৎপাদন ২৮ অক্টোবর ১৯৬৯",
+            "en": "First row of the NPCIL list: Tarapur (Maharashtra) TAPS Units 1 and 2, BWR, 160 MWe each, commercial operation 28 October 1969"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "আর্যভট ভারতে তৈরি, কিন্তু উৎক্ষেপণ সোভিয়েত রকেটে (১৯৭৫); ভারতের রকেটে প্রথম সফল উপগ্রহ রোহিণী RS-1 (SLV-3, ১৯৮০)।"
+      },
+      {
+        "bn": "চন্দ্রযান-১ ভারতের প্রথম চন্দ্র অভিযান (২০০৮); চন্দ্রযান-৩-এ নরম অবতরণ (২০২৩), ভারত চতুর্থ দেশ ও দক্ষিণ মেরুতে প্রথম।"
+      },
+      {
+        "bn": "রাকেশ শর্মা ১৯৮৪-তে সোভিয়েত সয়ুজ-এ গিয়েছিলেন, ভারতীয় যানে নয়।"
+      }
+    ],
+    "memory": {
+      "bn": "৬৩ রকেট, ৭৫ আর্যভট, ৮০ রোহিণী, ৮৪ রাকেশ শর্মা, ০৮ চন্দ্রযান-১, ১৩ মঙ্গলযান, ১৫ অ্যাস্ট্রোস্যাট, ২৩ চন্দ্রযান-৩।"
+    },
+    "quick": [
+      {
+        "bn": "প্রথম উপগ্রহ: আর্যভট, ১৯ এপ্রিল ১৯৭৫"
+      },
+      {
+        "bn": "প্রথম আন্তঃগ্রহ অভিযান: মঙ্গলযান, ২০১৩"
+      },
+      {
+        "bn": "প্রথম সৌর মানমন্দির: আদিত্য-L1"
+      }
+    ]
+  },
+  "links": {
+    "facts": [
+      "GK-IGK-014",
+      "GK-IGK-016",
+      "GK-IGK-018",
+      "GK-IGK-271"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The launch of the first sounding rocket from Thumba near Thiruvananthapuram, Kerala on 21 November 1963, marked the beginning of the Indian Space Programme ."
+    },
+    {
+      "id": "c02",
+      "source": "s11",
+      "quote": "21 November 1963 - First sounding rocket launch"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "The Aryabhata spacecraft, named after the famous Indian astronomer, was India's first satellite; it was completely designed and fabricated in India and launched by a Soviet Kosmos-3M rocket from Kapustin Yar on April 19, 1975."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Satellite Launch Vehicle-3 (SLV-3) was India's first experimental satellite launch vehicle, which was an all solid, four stage vehicle weighing 17 tonnes with a height of 22m and capable of placing 40 kg class payloads in Low Earth Orbit (LEO (Low Earth Orbit) )."
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "SLV-3 was successfully launched on July 18, 1980 from Sriharikota Range (SHAR), when Rohini satellite, RS-1, was placed in orbit, thereby making India the sixth member of an exclusive club of space-faring nations ."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "The first Indian to travel to space, Wing Commander (Retd.) Rakesh Sharma undertook his iconic mission in 1984 through such a collaborative effort."
+    },
+    {
+      "id": "c07",
+      "source": "s11",
+      "quote": "02 April 1984 India-Soviet manned space mission"
+    },
+    {
+      "id": "c08",
+      "source": "s5",
+      "quote": "Chandrayaan-1, India's first mission to Moon, was launched successfully on October 22, 2008 from SDSC SHAR, Sriharikota."
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "Mars Orbiter Mission (MOM), India's first interplanetary mission to planet Mars was launchedonboard PSLV-C25 on November 05, 2013."
+    },
+    {
+      "id": "c10",
+      "source": "s6",
+      "quote": "India’s ability to successfully realize the complex mission to Mars in its first attempt"
+    },
+    {
+      "id": "c11",
+      "source": "s7",
+      "quote": "AstroSat is India’s first dedicated Space Astronomy Observatory launched into a 650-km, 6° inclination orbit on September 28, 2015, with a lift-off mass of 1515 kg, by PSLV-C30 (XL) rocket from Satish Dhawan Space Centre Sriharikota."
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "India's first solar observatory has begun its journey to the destination of Sun-Earth L1 point"
+    },
+    {
+      "id": "c13",
+      "source": "s9",
+      "quote": "With the successful landing of Chandrayaan-3, India has become the fourth country to accomplish a soft landing on the lunar surface, and the very first country to achieve this endeavour on the south pole of the Moon."
+    },
+    {
+      "id": "c14",
+      "source": "s10",
+      "quote": "01 Tarapur, Maharashtra TAPS Unit-1 BWR 160 October 28, 1969"
+    },
+    {
+      "id": "c15",
+      "source": "s10",
+      "quote": "Date of Commercial Operation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sounding Rockets",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/soundingRockets.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Aryabhata",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/aryabhata_1.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "SLV",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/SLV.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Indian Microgravity Research Portfolio in upcoming Axiom-4 Mission",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Indian_microgravity_research_Axiom4_mission.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Chandrayaan-1",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Chandrayaan_1.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Mars Orbiter Mission Spacecraft",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "AstroSat Spacecraft",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Astrosat_Spacecraft.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Aditya-L1",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Aditya_L1.html",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Chandrayaan-3 lands on the Moon",
+      "publisher": "Press Information Bureau (PIB), Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1951522",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Tarapur Atomic Power Station (NPCIL plants and capacity)",
+      "publisher": "Nuclear Power Corporation of India Limited (NPCIL)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://npcil.nic.in/content/302_1_TarapurAtomicPowerStation.aspx",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "Timeline",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Timeline.html",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 15/15 with scripts/content/checkIndiaQuotes.py against the saved official pages. Left out for want of an allowed source: first test-tube baby (1978), first nuclear reactor Apsara (the BARC page shows criticality dates in separate tables whose reactor names cannot be tied to a date by quote), first nuclear test, Tarapur called 'first nuclear power plant' (the NPCIL page lists it first; the quote does not say 'first'), first Indian Nobel laureate (nobelprize.org is not an allowed site), PSLV first liquid stage and Skyroot Vikram-I. Mars Orbiter first attempt quoted from ISRO."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -12,6 +12,22 @@
     "bn": "জ্যোতির্বিজ্ঞানের জন্য ভারতের প্রথম নিবেদিত মহাকাশ মানমন্দির: ২৮ সেপ্টেম্বর ২০১৫ PSLV-C30-এ ৬৫০ কিমি কক্ষপথে উৎক্ষেপণ; পাঁচটি যন্ত্রে অতিবেগুনি থেকে এক্স-রে পর্যন্ত একসঙ্গে বহু-তরঙ্গদৈর্ঘ্যে পর্যবেক্ষণ।",
     "en": "India's first dedicated space astronomy observatory: launched by PSLV-C30 into a 650 km orbit on 28 September 2015; five instruments observe from ultraviolet to X-rays at the same time."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Astrosat-1_prelaunch_preparation_in_cleanroom_03.jpg/960px-Astrosat-1_prelaunch_preparation_in_cleanroom_03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Astrosat-1_prelaunch_preparation_in_cleanroom_03.jpg",
+      "alt": {
+        "bn": "ছবি: ক্লিনরুমে উৎক্ষেপণ-পূর্ব প্রস্তুতির সময় অ্যাস্ট্রোস্যাট-১",
+        "en": "Photo: Astrosat-1 in a cleanroom during pre-launch preparation"
+      },
+      "caption": {
+        "bn": "উৎক্ষেপণ-পূর্ব প্রস্তুতির সময় অ্যাস্ট্রোস্যাট-১।",
+        "en": "Astrosat-1 during pre-launch preparation."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "astronomy",
     "observatory",
@@ -75,7 +91,7 @@
         },
         {
           "id": "launch_pad",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উৎক্ষেপণ মঞ্চ",
             "en": "Launch pad"
@@ -142,7 +158,7 @@
         },
         {
           "id": "co_passengers",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "সহযাত্রী উপগ্রহ",
             "en": "Co-passenger satellites"
@@ -181,7 +197,7 @@
       "items": [
         {
           "id": "five",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "যন্ত্রের সংখ্যা ও কাজ",
             "en": "Instruments and their job"
@@ -341,7 +357,7 @@
         },
         {
           "id": "proposal_based",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কারা ব্যবহার করতে পারেন",
             "en": "Who can use it"
@@ -696,7 +712,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: UVIT 'best resolution operational today' (undated record); 'operational' status (changing). Mass differs across ISRO pages (1515 kg vs 1513 kg) and is shown in the item note. User count dated as_of 2025-09-28."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: UVIT 'best resolution operational today' (undated record); 'operational' status (changing). Mass differs across ISRO pages (1515 kg vs 1513 kg) and is shown in the item note. User count dated as_of 2025-09-28. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

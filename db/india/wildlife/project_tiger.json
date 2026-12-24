@@ -24,7 +24,7 @@
       "title": { "bn": "পটভূমি ও সূচনা", "en": "Background and launch" },
       "items": [
         {
-          "id": "decline", "level": 1,
+          "id": "decline", "level": 2,
           "label": { "bn": "বাঘ কতটা কমে গিয়েছিল", "en": "How far tigers had fallen" },
           "value": {
             "bn": "১৯৭৩-এ দেখা গেল, শতাব্দীর শুরুতে আনুমানিক ৫৫,০০০ থেকে বাঘ কমে মাত্র ১,৮২৭-এ দাঁড়িয়েছে",
@@ -42,7 +42,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "india_nepal", "level": 2,
+          "id": "india_nepal", "level": 3,
           "label": { "bn": "ভারত ও নেপাল কেন লক্ষ্য", "en": "Why India and Nepal were targeted" },
           "value": {
             "bn": "পৃথিবীর টিকে থাকা বাঘের প্রায় দুই-তৃতীয়াংশের বাসস্থান ভারত ও নেপালে, তাই এই দুই দেশ চোরাশিকার ও অবৈধ ব্যবসার প্রধান লক্ষ্য হয়ে ওঠে",
@@ -117,7 +117,7 @@
           "claims": ["c11"]
         },
         {
-          "id": "task_force", "level": 2,
+          "id": "task_force", "level": 3,
           "label": { "bn": "টাইগার টাস্ক ফোর্স ও ২০০৬", "en": "Tiger Task Force and 2006" },
           "value": {
             "bn": "সংরক্ষণ-নীতি নতুন করে খতিয়ে দেখতে কেন্দ্র টাইগার টাস্ক ফোর্স গঠন করে; তার সুপারিশে ২০০৬-এ বন্যপ্রাণ (সুরক্ষা) আইন সংশোধন হয় এবং NTCA ও বন্যপ্রাণ অপরাধ নিয়ন্ত্রণ ব্যুরো (WCCB) বিধিবদ্ধ সংস্থা হয়",
@@ -204,7 +204,7 @@
           "claims": ["c20"]
         },
         {
-          "id": "aite_2022", "level": 1,
+          "id": "aite_2022", "level": 2,
           "label": { "bn": "বাঘ গণনা ২০২২-এর ফল", "en": "Result of the 2022 estimate" },
           "value": {
             "bn": "গড়ে ৩,৬৮২টি বাঘ (সর্বনিম্ন ৩,১৬৭, ঊর্ধ্বসীমা ৩,৯২৫); এটি AITE-র পঞ্চম চক্র; ভারতে পৃথিবীর বুনো বাঘের ৭০%-এর বেশি",
@@ -380,7 +380,7 @@
           "claims": ["c45"]
         },
         {
-          "id": "umbrella", "level": 2,
+          "id": "umbrella", "level": 1,
           "label": { "bn": "শীর্ষ শিকারি ও 'আমব্রেলা' প্রজাতি", "en": "Apex predator and umbrella species" },
           "value": {
             "bn": "বাঘ শীর্ষ শিকারি ও 'আমব্রেলা' প্রজাতি; বাঘের বাসস্থান রক্ষা করলে বন, নদী ও অসংখ্য অন্য প্রজাতিও রক্ষা পায়",
@@ -389,7 +389,7 @@
           "claims": ["c46"]
         },
         {
-          "id": "tiger_day", "level": 1,
+          "id": "tiger_day", "level": 2,
           "label": { "bn": "আন্তর্জাতিক ব্যাঘ্র দিবস", "en": "International Tiger Day" },
           "value": {
             "bn": "প্রতি বছর ২৯ জুলাই; সূচনা নভেম্বর ২০১০-এর সেন্ট পিটার্সবার্গ টাইগার সামিট থেকে, যেখানে ভারত-সহ ১৩টি বাঘ-থাকা দেশ ২০২২-এর মধ্যে বুনো বাঘ দ্বিগুণ করার 'Tx2' লক্ষ্য নেয়",
@@ -567,6 +567,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: initial Project Tiger area (16,339 vs 18,278 sq km in two sources), 'Rani Durgavati the latest reserve' (outdated), the 1972 national-animal year, and the IBCA Cabinet date (sources differ). The 58 reserves are dated to the 2026 PIB page because its 'NTCA Report (2023)' label predates the 58th reserve."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: initial Project Tiger area (16,339 vs 18,278 sq km in two sources), 'Rani Durgavati the latest reserve' (outdated), the 1972 national-animal year, and the IBCA Cabinet date (sources differ). The 58 reserves are dated to the 2026 PIB page because its 'NTCA Report (2023)' label predates the 58th reserve. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

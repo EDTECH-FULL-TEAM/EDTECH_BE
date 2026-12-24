@@ -1,0 +1,430 @@
+{
+  "id": "highest_places",
+  "section": "records",
+  "kind": "topic",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সর্বোচ্চ: শৃঙ্গ, উদ্যান, বৃষ্টিপাত ও সুড়ঙ্গ",
+    "en": "Highest places: peaks, parks, rainfall and tunnel"
+  },
+  "summary": {
+    "bn": "এভারেস্ট, কে২ ও কাঞ্চনজঙ্ঘার উচ্চতা, উপদ্বীপের উচ্চতম শৃঙ্গ আনাইমুদি, আন্দামানের শৃঙ্গ, পশ্চিমবঙ্গের উচ্চতম জাতীয় উদ্যান সিঙ্গালিলা এবং মাওসিনরাম (উৎসের বছরসহ)।",
+    "en": "Heights of Everest, K2 and Kanchenjunga, Anaimudi, Andaman peaks, West Bengal's highest national park Singalila and Mawsynram rainfall, with years."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kangchenjunga_Mountain_view_from_Darjeeling.jpg/960px-Kangchenjunga_Mountain_view_from_Darjeeling.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_Mountain_view_from_Darjeeling.jpg",
+      "alt": {
+        "bn": "ছবি: দার্জিলিং থেকে বরফে ঢাকা কাঞ্চনজঙ্ঘা",
+        "en": "Photo: snow-covered Kanchenjunga seen from Darjeeling"
+      },
+      "caption": {
+        "bn": "দার্জিলিং থেকে কাঞ্চনজঙ্ঘা।",
+        "en": "Kanchenjunga seen from Darjeeling."
+      },
+      "credit": "Samakhtar",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "highest",
+    "peaks",
+    "records"
+  ],
+  "groups": [
+    {
+      "id": "peaks",
+      "title": {
+        "bn": "হিমালয়ের শৃঙ্গ",
+        "en": "Himalayan peaks"
+      },
+      "items": [
+        {
+          "id": "everest",
+          "level": 1,
+          "label": {
+            "bn": "বিশ্বের সর্বোচ্চ শৃঙ্গ",
+            "en": "World's highest peak"
+          },
+          "value": {
+            "bn": "মাউন্ট এভারেস্ট, নেপালে",
+            "en": "Mount Everest, in Nepal"
+          },
+          "claims": [
+            "c01"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "k2",
+          "level": 2,
+          "label": {
+            "bn": "কে২ (গডউইন অস্টিন)",
+            "en": "K2 (Godwin Austin)"
+          },
+          "value": {
+            "bn": "৮,৬১১ মিটার; কারাকোরাম পর্বতশ্রেণিতে; বিশ্বের দ্বিতীয় উচ্চতম",
+            "en": "8,611 m; in the Karakoram range; second highest in the world"
+          },
+          "claims": [
+            "c02"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "kanchenjunga",
+          "level": 2,
+          "label": {
+            "bn": "কাঞ্চনজঙ্ঘা",
+            "en": "Kanchenjunga"
+          },
+          "value": {
+            "bn": "৮,৫৮৬ মিটার (২৮,১৬৯ ফুট); বিশ্বের তৃতীয় উচ্চতম; পূর্ব হিমালয়ে সিকিম ও পূর্ব নেপালের সীমান্তে",
+            "en": "8,586 m (28,169 ft); third highest in the world; in the eastern Himalayas on the Sikkim-Nepal border"
+          },
+          "claims": [
+            "c03"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "himadri",
+          "level": 3,
+          "label": {
+            "bn": "হিমাদ্রি",
+            "en": "Himadri"
+          },
+          "value": {
+            "bn": "গড় উচ্চতা প্রায় ৬,১০০ মিটার; বিশ্বের বেশির ভাগ সর্বোচ্চ শৃঙ্গ এই শ্রেণিতে",
+            "en": "Average elevation about 6,100 m; most of the world's highest peaks lie in this range"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "siachen",
+          "level": 3,
+          "label": {
+            "bn": "সিয়াচেন হিমবাহ",
+            "en": "Siachen Glacier"
+          },
+          "value": {
+            "bn": "\"বিশ্বের সর্বোচ্চ রণক্ষেত্র\" নামে পরিচিত",
+            "en": "Known as the world's highest battlefield"
+          },
+          "claims": [
+            "c06"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "title": {
+        "bn": "উপদ্বীপ, দ্বীপ ও পশ্চিমবঙ্গ",
+        "en": "Peninsula, islands and West Bengal"
+      },
+      "items": [
+        {
+          "id": "anaimudi",
+          "level": 2,
+          "label": {
+            "bn": "উপদ্বীপীয় মালভূমির উচ্চতম শৃঙ্গ",
+            "en": "Highest peak of the Peninsular plateau"
+          },
+          "value": {
+            "bn": "আনাইমুদি ২,৬৯৫ মি (পশ্চিমঘাটের আনাইমালাই পাহাড়ে); তারপর দোদাবেত্তা ২,৬৩৭ মি (নীলগিরি)",
+            "en": "Anaimudi 2,695 m (Anaimalai hills, Western Ghats); followed by Dodabetta 2,637 m (Nilgiri hills)"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "andaman",
+          "level": 2,
+          "label": {
+            "bn": "আন্দামান-নিকোবরের উল্লেখযোগ্য শৃঙ্গ",
+            "en": "Peaks of Andaman and Nicobar"
+          },
+          "value": {
+            "bn": "স্যাডল পিক (উত্তর আন্দামান) ৭৩৮ মি, মাউন্ট থুইলার (গ্রেট নিকোবর) ৬৪২ মি, মাউন্ট ডিয়াভোলো ৫১৫ মি, মাউন্ট কোয়ব ৪৬০ মি; তালিকার মধ্যে স্যাডল পিক সর্বোচ্চ",
+            "en": "Saddle Peak (North Andaman) 738 m, Mount Thuiller (Great Nicobar) 642 m, Mount Diavolo 515 m, Mount Koyob 460 m; Saddle Peak is the highest of those listed"
+          },
+          "claims": [
+            "c08"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "barren",
+          "level": 3,
+          "label": {
+            "bn": "ভারতের একমাত্র সক্রিয় আগ্নেয়গিরি",
+            "en": "India's only active volcano"
+          },
+          "value": {
+            "bn": "বারেন দ্বীপ, আন্দামান ও নিকোবর দ্বীপপুঞ্জে",
+            "en": "Barren Island, in the Andaman and Nicobar Islands"
+          },
+          "claims": [
+            "c09"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "singalila",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিমবঙ্গের উচ্চতম জাতীয় উদ্যান",
+            "en": "Highest national park of West Bengal"
+          },
+          "value": {
+            "bn": "সিঙ্গালিলা: ৭,০০০ ফুটের বেশি উচ্চতায়; ক্ষেত্রফল ৭৮.৬০ বর্গ কিমি; পশ্চিমবঙ্গের সবচেয়ে উঁচু শৃঙ্গগুলির দুটি, সান্দাকফু ও ফালুট, এর ভেতরেই",
+            "en": "Singalila: above 7,000 ft; 78.60 sq km; Sandakphu and Phalut, two of the highest peaks of West Bengal, lie inside it"
+          },
+          "claims": [
+            "c10",
+            "c11",
+            "c12"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": {
+        "bn": "বৃষ্টিপাত ও সুড়ঙ্গ",
+        "en": "Rainfall and tunnel"
+      },
+      "items": [
+        {
+          "id": "mawsynram",
+          "level": 2,
+          "label": {
+            "bn": "বিশ্বের সর্বাধিক গড় বার্ষিক বৃষ্টি",
+            "en": "Highest average annual rainfall in the world"
+          },
+          "value": {
+            "bn": "মাওসিনরাম, খাসি পাহাড়ের শীর্ষে (মেঘালয়)",
+            "en": "Mawsynram, on the crest of the Khasi hills (Meghalaya)"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2026",
+          "figure_status": "estimate",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "atal_altitude",
+          "level": 3,
+          "label": {
+            "bn": "অটল সুড়ঙ্গের উচ্চতা",
+            "en": "Altitude of the Atal Tunnel"
+          },
+          "value": {
+            "bn": "পীর পাঞ্জাল পর্বতে সমুদ্রতল থেকে ৩০০০ মিটার; দৈর্ঘ্য ৯.০২ কিমি",
+            "en": "3000 m above sea level in the Pir Panjal; length 9.02 km"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ],
+          "as_of": "2020",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "বিশ্বের সর্বোচ্চ শৃঙ্গ এভারেস্ট নেপালে; কে২ দ্বিতীয় (৮,৬১১ মি), কাঞ্চনজঙ্ঘা তৃতীয় (৮,৫৮৬ মি)। কে২-র আরেক নাম গডউইন অস্টিন।"
+      },
+      {
+        "bn": "আনাইমুদি উপদ্বীপীয় মালভূমির উচ্চতম শৃঙ্গ (২,৬৯৫ মি), দোদাবেত্তা নয়।"
+      },
+      {
+        "bn": "সিঙ্গালিলা পশ্চিমবঙ্গের উচ্চতম জাতীয় উদ্যান; সান্দাকফু ও ফালুট এর মধ্যে, পশ্চিমবঙ্গের উচ্চতম শৃঙ্গগুলির দুটি।"
+      }
+    ],
+    "memory": {
+      "bn": "কে২ ৮৬১১ > কাঞ্চনজঙ্ঘা ৮৫৮৬; আনাইমুদি ২৬৯৫ > দোদাবেত্তা ২৬৩৭।"
+    },
+    "quick": [
+      {
+        "bn": "কে২ (গডউইন অস্টিন): ৮,৬১১ মি, কারাকোরাম"
+      },
+      {
+        "bn": "আন্দামানের স্যাডল পিক: ৭৩৮ মি"
+      },
+      {
+        "bn": "মাওসিনরামে বিশ্বের সর্বাধিক গড় বৃষ্টি"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The world's highest peak – Mount Everest-is in Nepal."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Mount K2 (Godwin Austin - 8611 metres), the second highest peak in the world, is situated in the Karakoram range."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Mount Kanchenjunga positions the third highest mountain in the world with an elevation of 28,169 feet (8,586 metres). It is situated in the eastern Himalayas on the border between Sikkim and eastern Nepal. The mountain is part of the Great Himalaya Range."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The Himadri, which is also known as the Greater Himalayas or the Inner Himalayas, is the mountain range that lies at an average elevation of about 6100 metres above the mean sea level."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Most of the world's highest peaks are situated in this range."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Siachen Glacier is known as the world's highest battlefield."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "‘Anaimudi’ (2,695 m), the highest peak of Peninsular plateau is located on the Anaimalai hills of the Western Ghats followed by Dodabetta (2,637 m) on the Nilgiri hills."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "Saddle peak (North Andaman – 738 m), Mount Diavolo (Middle Andaman – 515 m), Mount Koyob (South Andaman – 460 m) and Mount Thuiller (Great Nicobar – 642 m)."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "Barren island, the only active volcano in India is also situated in the Andaman and Nicobar islands."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Singalila National Park is located at an altitude of more than 7000 feet above the sea and is the highest national park in West Bengal."
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Sandakphu and Phalut, two of the highest peaks in West Bengal, are located right inside the park."
+    },
+    {
+      "id": "c12",
+      "source": "s5",
+      "quote": "The national park encompasses a beautiful, 78.60 sq km"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Mawsynram, located on the crest of Khasi hills, receives the highest average annual rainfall in the world."
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "quote": "The tunnel is buit with ultra-modern specifications in the Pir Panjal range of Himalayas at an altitude of 3000 metres from the Mean Sea Level (MSL)."
+    },
+    {
+      "id": "c15",
+      "source": "s6",
+      "quote": "The World’s longest Highway tunnel-Atal Tunnel (9.02 Km) has been built by Border Road Organisation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "On the Roof of the World: Social Science II, Standard IX, Part 1 (2024)",
+      "publisher": "SCERT Kerala",
+      "publisher_type": "OFFICIAL",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class%209/SocialScience_II_9_E_Vol_1/SocialScience_II_9_E_Vol_1.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "District Census Handbook, Sikkim, Census of India 2011, Series-12, Part XII-B",
+      "publisher": "Directorate of Census Operations, Sikkim",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/13991/download/17114/DH_2011_1100_PART_B_DCHB_SIKKIM.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Singalila National Park",
+      "publisher": "West Bengal Tourism, Government of West Bengal",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.wbtourism.gov.in/Wildlife/details?template_id=1&id=63d80f25e4bbd858c20633c6",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Contemporary India II: Lifelines of National Economy (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 15/15 with scripts/content/checkIndiaQuotes.py against the saved official pages. Heights are from the Kerala SCERT textbook (K2), Census of India Sikkim handbook (Kanchenjunga) and NCERT; none of them says 'highest peak in India', so that phrase is not used and K2 and Kanchenjunga are given with world ranks. WBCS asked 'highest peak in India, K2' (2018), 'highest peak of West Bengal / Singalila range' (2016), 'highest peak of South Bengal: Gorgaburu' (2022), 'highest peak of Eastern Ghats: Jindhagada' (2021), 'highest peak in Andaman: Saddle Peak' (2018), 'largest glacier of India: Siachen' (2021): the Gorgaburu, Jindhagada, 'Sandakphu is the single highest peak of West Bengal' and 'Siachen is the largest glacier' statements could not be sourced and are left out; Saddle Peak is shown as the highest of the four peaks the source lists. Left out: highest waterfall, highest motorable road or pass (no allowed page fetched)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

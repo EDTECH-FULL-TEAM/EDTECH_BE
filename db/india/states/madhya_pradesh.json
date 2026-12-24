@@ -9,8 +9,24 @@
     "en": "Madhya Pradesh"
   },
   "summary": {
-    "bn": "মধ্যপ্রদেশ ভারতের মধ্য অঞ্চলের একটি রাজ্য। মধ্য ভারত ও মালব মালভূমি।"
+    "bn": "মধ্যপ্রদেশ ভারতের একটি রাজ্য। রাজধানী ভোপাল।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/003_Front_View_(33709016166).jpg/960px-003_Front_View_(33709016166).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:003_Front_View_(33709016166).jpg",
+      "alt": {
+        "bn": "ছবি: সাঁচীর একটি স্তূপ ও তোরণ",
+        "en": "Photo: A stupa and gateway at Sanchi"
+      },
+      "caption": {
+        "bn": "সাঁচীর স্তূপ, মধ্যপ্রদেশ।",
+        "en": "Stupa at Sanchi, Madhya Pradesh."
+      },
+      "credit": "Photo Dharma",
+      "license": "CC BY 2.0"
+    }
+  ],
   "tags": [
     "madhya_pradesh",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "madhya_pradesh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "মধ্যপ্রদেশ",
         "en": "Madhya Pradesh"
       },
       "explanation": {
-        "bn": "মধ্যপ্রদেশ-এর রাজধানী ভোপাল; এটি ভারতের মধ্য অঞ্চলে অবস্থিত।",
-        "en": "Madhya Pradesh's capital is ভোপাল; it is in the মধ্য region of India."
+        "bn": "মধ্যপ্রদেশ ভারতের একটি রাজ্য। রাজধানী ভোপাল।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "মধ্যপ্রদেশ — মধ্য অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Madhya Pradesh — region: মধ্য."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "madhya_pradesh_capital",
       "prompt": {
-        "bn": "মধ্যপ্রদেশ-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Madhya Pradesh?"
+        "bn": "মধ্যপ্রদেশ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "ভোপাল",
-        "en": "ভোপাল"
+        "bn": "ভোপাল"
       },
       "explanation": {
-        "bn": "মধ্যপ্রদেশ-এর রাজধানী ভোপাল।",
-        "en": "The capital of Madhya Pradesh is ভোপাল."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "মধ্যপ্রদেশ → ভোপাল",
-        "en": "Madhya Pradesh → ভোপাল"
+        "bn": "মধ্যপ্রদেশ — রাজধানী: ভোপাল"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "madhya_pradesh_famous_spot",
+      "id": "madhya_pradesh_language",
       "prompt": {
-        "bn": "মধ্যপ্রদেশ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Madhya Pradesh?"
+        "bn": "মধ্যপ্রদেশ: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "খাজুরাহো মন্দির ও সাঁচি স্তূপ",
-        "en": "খাজুরাহো মন্দির ও সাঁচি স্তূপ"
+        "bn": "হিন্দি"
       },
       "explanation": {
-        "bn": "খাজুরাহো মন্দির ও সাঁচি স্তূপ: চন্দেলা স্থাপত্য ও বৌদ্ধ স্মারক।",
-        "en": "খাজুরাহো মন্দির ও সাঁচি স্তূপ: চন্দেলা স্থাপত্য ও বৌদ্ধ স্মারক."
+        "bn": "মধ্যপ্রদেশ — প্রধান ভাষা: হিন্দি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "madhya_pradesh_national_parks",
+      "id": "madhya_pradesh_borders",
       "prompt": {
-        "bn": "মধ্যপ্রদেশ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Madhya Pradesh?"
+        "bn": "মধ্যপ্রদেশ: সীমানা কী?"
       },
       "answer": {
-        "bn": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান",
-        "en": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান"
+        "bn": "উত্তরে উত্তরপ্রদেশ, পূর্বে ছত্তিশগড়, দক্ষিণে মহারাষ্ট্র এবং পশ্চিমে গুজরাট ও রাজস্থান।"
       },
       "explanation": {
-        "bn": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান মধ্যপ্রদেশ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান are national parks or protected landscapes of Madhya Pradesh."
+        "bn": "মধ্যপ্রদেশ — সীমানা: উত্তরে উত্তরপ্রদেশ, পূর্বে ছত্তিশগড়, দক্ষিণে মহারাষ্ট্র এবং পশ্চিমে গুজরাট ও রাজস্থান।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "madhya_pradesh_unesco",
-      "prompt": {
-        "bn": "মধ্যপ্রদেশ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Madhya Pradesh?"
-      },
-      "answer": {
-        "bn": "খাজুরাহো স্মারক; ভীমবেটকা শিলা আশ্রয়; সাঁচি বৌদ্ধ স্মারক",
-        "en": "খাজুরাহো স্মারক; ভীমবেটকা শিলা আশ্রয়; সাঁচি বৌদ্ধ স্মারক"
-      },
-      "explanation": {
-        "bn": "মধ্যপ্রদেশ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Madhya Pradesh."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,369 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "ভোপাল",
-            "en": "ভোপাল"
+            "en": "Bhopal"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "মধ্য",
-            "en": "মধ্য"
+            "bn": "হিন্দি",
+            "en": "Hindi"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "মধ্য ভারত ও মালব মালভূমি",
-            "en": "মধ্য ভারত ও মালব মালভূমি"
+            "bn": "৩,০৮,০০০ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "size",
+          "level": 3,
+          "label": {
+            "bn": "আয়তনে স্থান"
+          },
+          "value": {
+            "bn": "পোর্টালের তথ্য অনুযায়ী মধ্যপ্রদেশ আয়তনে দ্বিতীয় বৃহত্তম রাজ্য (৩,০৮,০০০ বর্গকিমি)।"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "formation",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য গঠন"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশ গঠিত হয় ১ নভেম্বর ১৯৫৬; ১ নভেম্বর ২০০০ সালে পুনর্গঠনে নতুন রাজ্য ছত্তিশগড় তৈরি হয়।"
+          },
+          "claims": [
+            "c21",
+            "c22"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "উত্তরে উত্তরপ্রদেশ, পূর্বে ছত্তিশগড়, দক্ষিণে মহারাষ্ট্র এবং পশ্চিমে গুজরাট ও রাজস্থান।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "মধ্য",
-            "en": "মধ্য"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "মধ্য ভারত ও মালব মালভূমি",
-            "en": "মধ্য ভারত ও মালব মালভূমি"
-          },
-          "claims": [
-            "c01"
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান",
-            "en": "কানহা, বান্ধবগড়, পঞ্চ, সাটপুরা, মাধব জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "খাজুরাহো মন্দির ও সাঁচি স্তূপ",
-            "en": "খাজুরাহো মন্দির ও সাঁচি স্তূপ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "চন্দেলা স্থাপত্য ও বৌদ্ধ স্মারক",
-            "en": "চন্দেলা স্থাপত্য ও বৌদ্ধ স্মারক"
+            "bn": "৭,২৬,২৬,৮০৯ জন (পুরুষ ৩,৭৬,১২,৩০৬, নারী ৩,৫০,১৪,৫০৩)"
           },
           "claims": [
-            "c01"
-          ]
+            "c19"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "খাজুরাহো স্মারক; ভীমবেটকা শিলা আশ্রয়; সাঁচি বৌদ্ধ স্মারক",
-            "en": "খাজুরাহো স্মারক; ভীমবেটকা শিলা আশ্রয়; সাঁচি বৌদ্ধ স্মারক"
+            "bn": "প্রতি বর্গকিমিতে ২৩৫.৬ জন (আয়তন ৩,০৮,২৫২ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "২৯টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১১টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c24"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশ হাইকোর্টের প্রধান আসন জবলপুরে।"
+          },
+          "claims": [
+            "c35",
+            "c36"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "manganese",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "ম্যাঙ্গানিজ"
           },
           "value": {
-            "bn": "রাজধানী: ভোপাল",
-            "en": "Capital: ভোপাল"
+            "bn": "মধ্যপ্রদেশ ও ওড়িশা ম্যাঙ্গানিজের প্রধান উৎপাদক।"
           },
           "claims": [
-            "c01"
+            "c13"
           ]
         },
         {
-          "id": "region_exam",
-          "level": 2,
+          "id": "copper",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "তামা"
           },
           "value": {
-            "bn": "মধ্যপ্রদেশ — মধ্য অঞ্চলে অবস্থিত",
-            "en": "Madhya Pradesh — located in the মধ্য region"
+            "bn": "বালাঘাট খনি (মধ্যপ্রদেশ) তামার প্রধান উৎপাদকের একটি।"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "tiger_reserves",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
           },
           "value": {
-            "bn": "মধ্য ভারত ও মালব মালভূমি",
-            "en": "মধ্য ভারত ও মালব মালভূমি"
+            "bn": "৯টি: বান্ধবগড়, কানহা, মাধব, পান্না, পেঞ্চ (মধ্যপ্রদেশ), রাতাপানি, সঞ্জয়-দুবরি, সাতপুরা, বীরাঙ্গনা দুর্গাবতী।"
           },
           "claims": [
-            "c01"
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31",
+            "c32",
+            "c33",
+            "c34"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "wildlife",
+          "level": 2,
+          "label": {
+            "bn": "বিখ্যাত জাতীয় উদ্যান"
+          },
+          "value": {
+            "bn": "কানহা জাতীয় উদ্যান বারাসিঙ্গার জন্য এবং বান্ধবগড় জাতীয় উদ্যান প্রাগৈতিহাসিক গুহার জন্য বিখ্যাত।"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "ভীমবেটকার শিলাশ্রয় (২০০৩), সাঁচীর বৌদ্ধ স্মারক (১৯৮৯) ও খাজুরাহো স্মারকসমূহ (১৯৮৬) মধ্যপ্রদেশের বিশ্ব ঐতিহ্যস্থল।"
+          },
+          "claims": [
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "biosphere",
+          "level": 2,
+          "label": {
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা"
+          },
+          "value": {
+            "bn": "পাচমারি (১৯৯৯) ও পান্না (২০১১) জীবমণ্ডল সংরক্ষিত এলাকা মধ্যপ্রদেশে; অচানকমার-অমরকণ্টক (২০০৫) মধ্যপ্রদেশ ও ছত্তিশগড়ে বিস্তৃত।"
+          },
+          "claims": [
+            "c15",
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "bhagoriya",
+          "level": 3,
+          "label": {
+            "bn": "আদিবাসী উৎসব"
+          },
+          "value": {
+            "bn": "ভগোরিয়া মধ্যপ্রদেশের একটি গুরুত্বপূর্ণ আদিবাসী উৎসব।"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "art_festivals",
+          "level": 3,
+          "label": {
+            "bn": "শিল্প-উৎসব"
+          },
+          "value": {
+            "bn": "গোয়ালিয়রে তানসেন সংগীত উৎসব, মাইহারে ওস্তাদ আলাউদ্দিন খান সংগীত উৎসব, উজ্জয়িনীতে কালিদাস সমারোহ ও খাজুরাহো নৃত্য উৎসব মধ্যপ্রদেশের পরিচিত শিল্প-উৎসব।"
+          },
+          "claims": [
+            "c37"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "মধ্যপ্রদেশ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: ভোপাল"
       },
       {
-        "bn": "রাজধানী ভোপাল—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি"
+      },
+      {
+        "bn": "সীমানা: উত্তরে উত্তরপ্রদেশ, পূর্বে ছত্তিশগড়, দক্ষিণে মহারাষ্ট্র এবং পশ্চিমে গুজরাট ও রাজস্থান।"
+      },
+      {
+        "bn": "লোকসভা ২৯, রাজ্যসভা ১১"
+      },
+      {
+        "bn": "হাইকোর্ট: জবলপুর"
       }
     ],
     "memory": {
-      "bn": "মধ্যপ্রদেশ = ভোপাল (মধ্য অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "মধ্যপ্রদেশ-এর রাজধানী ভোপাল।"
-      },
-      {
-        "bn": "মধ্যপ্রদেশ: মধ্য ভারত ও মালব মালভূমি।"
-      }
-    ]
+      "bn": "মধ্যপ্রদেশ → রাজধানী ভোপাল"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +519,288 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Bhopal"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 3,08,000 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The successive state, now, is bounded in north by Uttar Pradesh, east by Chhattisgarh, south by Maharashtra and west by Gujarat and Rajasthan."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Madhya Pradesh is the second largest Indian Sate in size with an area of 3,08,000 sq.km."
+    },
+    {
+      "id": "c06",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Kanha National Park, with its unique Barasingha and Bandhavgarh National Park with its prehistoric caves"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Sanchi, Vidisha, Udaygiri, Bhimbetika, Indore and Bhopal are the places well-known for their historical monuments"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Festival of Dances at Khajuraho are some of the well known art festivals of Madhya Pradesh"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Rock Shelters of Bhimbetka (2003)"
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "Buddhist Monuments at Sanchi (1989)"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "Khajuraho Group of Monuments (1986)"
+    },
+    {
+      "id": "c13",
+      "source": "s3",
+      "quote": "Madhya Pradesh and Odisha are the leading producers of Manganese."
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "The Balaghat mines in Madhya Pradesh, Khetri mines in Rajasthan and Singhbhum district of Jharkhand are leading producers of copper."
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "quote": "Pachmarhi 1999 Madhya Pradesh"
+    },
+    {
+      "id": "c16",
+      "source": "s5",
+      "quote": "Panna 2011 Madhya Pradesh"
+    },
+    {
+      "id": "c17",
+      "source": "s5",
+      "quote": "Achanakmar-Amarkantak 2005 Madhya Pradesh, Chhattisgarh"
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "An important tribal festival is Bhagoriya"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "STATE: MADHYA PRADESH | Total | Population Persons: 72626809 | Males: 37612306 | Females: 35014503"
+    },
+    {
+      "id": "c20",
+      "source": "s6",
+      "quote": "Area (In sq. km): 308252 | Population per sq. km.: 235.60855728429985"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Madhya Pradesh came into being on 1 November 1956."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "It was reorganised on 1 November 2000 to create a new Chhattisgarh state."
+    },
+    {
+      "id": "c23",
+      "source": "s7",
+      "quote": "13. Madhya Pradesh 29 4 5 29 4 6"
+    },
+    {
+      "id": "c24",
+      "source": "s8",
+      "quote": "Madhya Pradesh ....................................................\n3[11]"
+    },
+    {
+      "id": "c25",
+      "source": "s9",
+      "quote": "Madhya Pradesh (9) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c26",
+      "source": "s9",
+      "quote": "5 Bandhavgarh"
+    },
+    {
+      "id": "c27",
+      "source": "s9",
+      "quote": "3 Kanha 1973-74 Madhya Pradesh 2007"
+    },
+    {
+      "id": "c28",
+      "source": "s9",
+      "quote": "7 Madhav"
+    },
+    {
+      "id": "c29",
+      "source": "s9",
+      "quote": "22 Panna 1993-94 Madhy Pradesh 2007"
+    },
+    {
+      "id": "c30",
+      "source": "s9",
+      "quote": "9 Pench (MP)"
+    },
+    {
+      "id": "c31",
+      "source": "s9",
+      "quote": "10 Ratapani"
+    },
+    {
+      "id": "c32",
+      "source": "s9",
+      "quote": "11 Sanjay-Dubri"
+    },
+    {
+      "id": "c33",
+      "source": "s9",
+      "quote": "12 Satpura"
+    },
+    {
+      "id": "c34",
+      "source": "s9",
+      "quote": "13 Veerangana Durgavati"
+    },
+    {
+      "id": "c35",
+      "source": "s10",
+      "quote": "at Principal Seat, Jabalpur"
+    },
+    {
+      "id": "c36",
+      "source": "s10",
+      "quote": "High Court of Madhya Pradesh"
+    },
+    {
+      "id": "c37",
+      "source": "s1",
+      "quote": "Tansen Music Festival, Gwalior, Ustad Allauddin Khan Music Festival of Maihar, Kalidas Samaroh, Ujjain and Festival of Dances at Khajuraho are some of the well known art festivals of Madhya Pradesh."
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Madhya Pradesh (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/madhya-pradesh.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "High Court of Madhya Pradesh: Home",
+      "publisher": "High Court of Madhya Pradesh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://mphc.gov.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/5/5); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 20; 36 of 36 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Area: Know India 3,08,000 sq km vs Census A-1 308252 (existing item kept). Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -63,19 +63,19 @@
       "id": "conditions",
       "title": { "bn": "চাষের শর্ত", "en": "Growing conditions" },
       "items": [
-        { "id": "temperature", "level": 1,
+        { "id": "temperature", "level": 2,
           "label": { "bn": "তাপমাত্রা", "en": "Temperature" },
           "value": { "bn": "উচ্চ, ২৫° সেলসিয়াসের বেশি", "en": "High, above 25°C" },
           "claims": ["c02"] },
-        { "id": "rain_humidity", "level": 1,
+        { "id": "rain_humidity", "level": 2,
           "label": { "bn": "বৃষ্টি ও আর্দ্রতা", "en": "Rainfall and humidity" },
           "value": { "bn": "উচ্চ আর্দ্রতা; বছরে ১০০ সেমির বেশি বৃষ্টি", "en": "High humidity; annual rainfall above 100 cm" },
           "claims": ["c02"] },
-        { "id": "irrigation", "level": 2,
+        { "id": "irrigation", "level": 1,
           "label": { "bn": "কম বৃষ্টির এলাকায়", "en": "In low-rainfall areas" },
           "value": { "bn": "সেচের সাহায্যে চাষ হয়", "en": "Grown with the help of irrigation" },
           "claims": ["c02"] },
-        { "id": "many_varieties", "level": 2,
+        { "id": "many_varieties", "level": 3,
           "label": { "bn": "কোন অঞ্চলের ফসল", "en": "A crop of which region" },
           "value": { "bn": "ক্রান্তীয় আর্দ্র অঞ্চলের ফসল বলে ধরা হয়, তবে বহু জাত থাকায় নানা কৃষি-জলবায়ু অঞ্চলে চাষ হয়", "en": "Considered a tropical humid crop, but its many varieties grow in different agro-climatic regions" },
           "claims": ["c07"] },
@@ -83,7 +83,7 @@
           "label": { "bn": "উচ্চতা ও এলাকার বিস্তার", "en": "Range of altitude and area" },
           "value": { "bn": "সমুদ্রতল থেকে প্রায় ২,০০০ মিটার পর্যন্ত; পূর্ব ভারতের আর্দ্র এলাকা থেকে পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও উত্তর রাজস্থানের শুষ্ক কিন্তু সেচসেবিত এলাকা পর্যন্ত", "en": "Sea level to about 2,000 m; from humid eastern India to dry but irrigated Punjab, Haryana, western UP and northern Rajasthan" },
           "claims": ["c07"] },
-        { "id": "wetland_crop", "level": 2,
+        { "id": "wetland_crop", "level": 3,
           "label": { "bn": "কোন ধরনের চাষের ফসল", "en": "Which farming type" },
           "value": { "bn": "আর্দ্র চাষের (wetland farming) বেশি জলের ফসল, পাট ও আখের মতো", "en": "A water-intensive crop of wetland farming, like jute and sugarcane" },
           "claims": ["c15"] },
@@ -117,7 +117,7 @@
           "label": { "bn": "গুরুত্বপূর্ণ ধান-অঞ্চল", "en": "Important rice regions" },
           "value": { "bn": "অসম, পশ্চিমবঙ্গ, ওড়িশার উপকূল, অন্ধ্রপ্রদেশ, তেলঙ্গানা, তামিলনাড়ু, কেরল, মহারাষ্ট্র (বিশেষ করে কোঙ্কণ উপকূল), সঙ্গে উত্তরপ্রদেশ ও বিহার", "en": "Assam, West Bengal, coastal Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Kerala, Maharashtra (Konkan coast), Uttar Pradesh and Bihar" },
           "claims": ["c04"] },
-        { "id": "less_rain_areas", "level": 2,
+        { "id": "less_rain_areas", "level": 3,
           "label": { "bn": "কম বৃষ্টির এলাকায় ধান", "en": "Rice in low-rainfall areas" },
           "value": { "bn": "খাল ও নলকূপের ঘন জালের জন্য পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও রাজস্থানের কিছু অংশেও ধান হয়; সম্প্রতি পাঞ্জাব-হরিয়ানায় ধান গুরুত্বপূর্ণ ফসল", "en": "Dense canal and tubewell irrigation lets rice grow in Punjab, Haryana, western UP and parts of Rajasthan" },
           "claims": ["c03", "c04"] }
@@ -127,7 +127,7 @@
       "id": "crops_a_year",
       "title": { "bn": "বছরে কয় ফসল", "en": "Crops a year" },
       "items": [
-        { "id": "aus_aman_boro", "level": 1,
+        { "id": "aus_aman_boro", "level": 2,
           "label": { "bn": "আউশ, আমন, বোরো", "en": "Aus, Aman, Boro" },
           "value": { "bn": "অসম, পশ্চিমবঙ্গ ও ওড়িশায় বছরে ধানের তিন ফসল", "en": "Three paddy crops a year in Assam, West Bengal and Odisha" },
           "claims": ["c05", "c08"] },
@@ -145,7 +145,7 @@
       "id": "green_revolution",
       "title": { "bn": "সেচ, সবুজ বিপ্লব ও বাণিজ্যিক ধান", "en": "Irrigation, Green Revolution and commercial rice" },
       "items": [
-        { "id": "commercial_subsistence", "level": 2,
+        { "id": "commercial_subsistence", "level": 3,
           "label": { "bn": "বাণিজ্যিক না জীবিকার ফসল", "en": "Commercial or subsistence" },
           "value": { "bn": "হরিয়ানা ও পাঞ্জাবে বাণিজ্যিক ফসল, ওড়িশায় জীবিকার ফসল", "en": "Commercial in Haryana and Punjab, subsistence in Odisha" },
           "claims": ["c06"] },
@@ -218,6 +218,6 @@
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2018)." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. Left out: undated rankings and leading-state shares; the one world-share item keeps its year (as_of 2018). 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (8 level changes; L1/L2/L3 6/10/6 -> 4/8/10); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

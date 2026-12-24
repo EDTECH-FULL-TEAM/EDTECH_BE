@@ -24,7 +24,7 @@
       "title": { "bn": "জাতীয় বননীতি", "en": "National forest policy" },
       "items": [
         {
-          "id": "policy_years", "level": 1,
+          "id": "policy_years", "level": 2,
           "label": { "bn": "বননীতি কবে", "en": "When the policy came" },
           "value": { "bn": "১৯৫২ সালে গৃহীত, ১৯৮৮ সালে সংশোধিত", "en": "Adopted in 1952, modified in 1988" },
           "claims": ["c01"]
@@ -39,7 +39,7 @@
           "claims": ["c01"]
         },
         {
-          "id": "target_33", "level": 1,
+          "id": "target_33", "level": 2,
           "label": { "bn": "বনের লক্ষ্যমাত্রা", "en": "Forest target" },
           "value": { "bn": "দেশের ভৌগোলিক এলাকার ৩৩ শতাংশ বনের আওতায় আনা", "en": "33 per cent of the geographical area under forest cover" },
           "claims": ["c02"]
@@ -120,7 +120,7 @@
           "claims": ["c09"]
         },
         {
-          "id": "mp_permanent", "level": 2,
+          "id": "mp_permanent", "level": 3,
           "label": { "bn": "স্থায়ী বনে শীর্ষ রাজ্য", "en": "Top state for permanent forests" },
           "value": { "bn": "মধ্যপ্রদেশ; তার মোট বনের ৭৫ শতাংশ স্থায়ী বন", "en": "Madhya Pradesh; 75 per cent of its forest area" },
           "claims": ["c09"]
@@ -168,7 +168,7 @@
           "claims": ["c13", "c14"]
         },
         {
-          "id": "urban", "level": 2,
+          "id": "urban", "level": 3,
           "label": { "bn": "নগর বনায়ন", "en": "Urban forestry" },
           "value": {
             "bn": "শহরে ও শহরের আশেপাশে সরকারি-বেসরকারি জমিতে গাছ: সবুজ বলয়, পার্ক, রাস্তার ধারের সারি, শিল্প ও বাণিজ্যিক সবুজ বলয়",
@@ -177,7 +177,7 @@
           "claims": ["c14"]
         },
         {
-          "id": "rural", "level": 2,
+          "id": "rural", "level": 3,
           "label": { "bn": "গ্রামীণ বনায়ন", "en": "Rural forestry" },
           "value": { "bn": "কৃষি-বনায়ন ও সম্প্রদায় বনায়নে জোর", "en": "Promotes agro-forestry and community forestry" },
           "claims": ["c15"]
@@ -201,7 +201,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "farm", "level": 2,
+          "id": "farm", "level": 3,
           "label": { "bn": "খামার বনায়ন", "en": "Farm forestry" },
           "value": {
             "bn": "কৃষক নিজের জমিতে বাণিজ্যিক বা অবাণিজ্যিক কারণে গাছ লাগান; রাজ্যের বন দপ্তর ছোট ও মাঝারি চাষিকে বিনামূল্যে চারা দেয়",
@@ -225,7 +225,7 @@
           "claims": ["c20"]
         },
         {
-          "id": "jfm_start", "level": 1,
+          "id": "jfm_start", "level": 2,
           "label": { "bn": "যৌথ বন ব্যবস্থাপনা (JFM)", "en": "Joint forest management (JFM)" },
           "value": { "bn": "১৯৮৮ থেকে আনুষ্ঠানিকভাবে চালু; প্রথম প্রস্তাব পাস করে ওড়িশা", "en": "Formally since 1988, when Odisha passed the first resolution" },
           "claims": ["c22"]
@@ -240,7 +240,7 @@
           "claims": ["c22"]
         },
         {
-          "id": "sariska_villagers", "level": 2,
+          "id": "sariska_villagers", "level": 3,
           "label": { "bn": "সরিস্কার গ্রামবাসী", "en": "Villagers of Sariska" },
           "value": { "bn": "রাজস্থানের সরিস্কা ব্যাঘ্র প্রকল্পে বন্যপ্রাণ সুরক্ষা আইন দেখিয়ে খনির বিরুদ্ধে লড়েছেন", "en": "In Sariska Tiger Reserve, Rajasthan, they fought mining by citing the Wildlife Protection Act" },
           "claims": ["c18"]
@@ -255,7 +255,7 @@
           "claims": ["c19"]
         },
         {
-          "id": "beej_bachao", "level": 2,
+          "id": "beej_bachao", "level": 3,
           "label": { "bn": "বীজ বাঁচাও আন্দোলন ও নবধান্য", "en": "Beej Bachao Andolan and Navdanya" },
           "value": {
             "bn": "তেহরির বীজ বাঁচাও আন্দোলন ও নবধান্য দেখিয়েছে, কৃত্রিম রাসায়নিক ছাড়াই পর্যাপ্ত ও বৈচিত্র্যময় ফসল সম্ভব ও লাভজনক",
@@ -273,7 +273,7 @@
           "claims": ["c23"]
         },
         {
-          "id": "sacred_grove_places", "level": 2,
+          "id": "sacred_grove_places", "level": 3,
           "label": { "bn": "পবিত্র বন কোথায়", "en": "Where sacred groves are" },
           "value": {
             "bn": "মেঘালয়ের খাসি ও জয়ন্তিয়া পাহাড়, রাজস্থানের আরাবল্লি পাহাড়, কর্ণাটক ও মহারাষ্ট্রের পশ্চিমঘাট অঞ্চল",
@@ -297,7 +297,7 @@
           "claims": ["c24"]
         },
         {
-          "id": "bishnoi", "level": 2,
+          "id": "bishnoi", "level": 3,
           "label": { "bn": "বিষ্ণোই গ্রাম", "en": "Bishnoi villages" },
           "value": {
             "bn": "রাজস্থানের বিষ্ণোই গ্রামে ও আশেপাশে কৃষ্ণসার, নীলগাই ও ময়ূরের দল সম্প্রদায়ের অংশ; কেউ তাদের ক্ষতি করে না",
@@ -384,6 +384,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: dated textbook counts and old place names."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: dated textbook counts and old place names. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

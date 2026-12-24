@@ -13,6 +13,7 @@ const path = require('node:path');
 const REAL = path.join(__dirname, '../db/india');
 const FIXTURE = fs.mkdtempSync(path.join(os.tmpdir(), 'india-'));
 process.env.INDIA_DIR = FIXTURE;
+process.env.PYQ_DIR = path.join(FIXTURE, 'pyq');
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -202,6 +203,22 @@ test('bars and india_map visuals: rows, state ids from names.json, lines inside 
   assert.ok(codes(map({ points: [{ lat: 51.5, lon: 0, label: { bn: 'লন্ডন' } }] })).includes('NUMBER'));
 });
 
+test('compare and timeline visuals: one cell per column; dated rows', () => {
+  const t = (x) => ({ bn: x });
+  const compare = (cols, rows) => withVisual({ type: 'compare', data: { cols: cols.map((c) => ({ label: t(c) })), rows } });
+  const two = [{ label: t('সদস্য'), a: t('৫৪৩'), b: t('২৪৫') }, { label: t('মেয়াদ'), a: t('৫ বছর'), b: t('স্থায়ী') }];
+  assert.deepEqual(codes(compare(['লোকসভা', 'রাজ্যসভা'], two)), []);
+  assert.ok(codes(compare(['লোকসভা', 'রাজ্যসভা', 'বিধানসভা'], two)).includes('REQUIRED'));
+  assert.ok(codes(compare(['লোকসভা', 'রাজ্যসভা'], [{ ...two[0], c: t('x') }, two[1]])).includes('UNKNOWN_KEY'));
+  assert.ok(codes(compare(['লোকসভা'], two)).includes('LIST_SIZE'));
+
+  const timeline = (rows) => withVisual({ type: 'timeline', data: { rows } });
+  const r = (when, label) => ({ when: t(when), label: t(label) });
+  assert.deepEqual(codes(timeline([r('১৮৮৫', 'কংগ্রেস'), { ...r('১৯০৫', 'বঙ্গভঙ্গ'), mark: true }, r('১৯২০', 'অসহযোগ')])), []);
+  assert.ok(codes(timeline([r('১৮৮৫', 'কংগ্রেস'), r('১৯০৫', 'বঙ্গভঙ্গ')])).includes('LIST_SIZE'));
+  assert.ok(codes(timeline([r('১৮৮৫', 'কংগ্রেস'), { label: t('বঙ্গভঙ্গ') }, r('১৯২০', 'অসহযোগ')])).includes('REQUIRED'));
+});
+
 test('MAP claims: the states a line crosses must equal what the hub map gives', () => {
   const mapStates = new Map([
     ['gujarat', [[68.1, 20.1, 74.5, 24.7]]],
@@ -258,7 +275,7 @@ test('a MAP claim is shown with the map as its source and a measured sentence, n
 test('the real hub folder is valid: sections, names and every entity file', () => {
   const loaded = india.loadHub({ dir: REAL, fresh: true });
   assert.deepEqual(loaded.errors, []);
-  assert.equal(loaded.sections.length, 15);
+  assert.equal(loaded.sections.length, 16);
   assert.deepEqual(validateSections(SECTIONS, { chapters: new Map([...['geography', 'science', 'economy', 'history', 'polity'].map((b) => [b, new Set(require(`../db/books/${b}/toc.js`).CHAPTERS.map((c) => c.code))])]) }), []);
 });
 
@@ -334,6 +351,21 @@ test.before(async () => {
     id: 'bihar', name: { bn: 'বিহার', en: 'Bihar' }, status: 'DRAFT', verification: { status: 'UNVERIFIED' },
   })));
   fs.writeFileSync(path.join(FIXTURE, 'states', 'broken.json'), '{ not json');
+  // "Asked in WBCS": one real link, one to a question that does not exist (reported, not shown).
+  fs.mkdirSync(path.join(FIXTURE, 'pyq'));
+  const opt = (id, text) => ({ id, text });
+  fs.writeFileSync(path.join(FIXTURE, 'pyq', 'wbcs-prelims-2022.json'), JSON.stringify([{
+    category: 'WBPSC_WBCS', subject_code: 'gs', topic_code: 'west_bengal_gk', difficulty: 'Medium',
+    pyq: { exam_name: 'WBCS (Exe.) Prelims', tier: 'PRELIMS', year: 2022, question_no: 41, paper_url: 'https://wbpsc.gov.in/p.pdf', answer_key_url: 'https://wbpsc.gov.in/k.pdf' },
+    content: {
+      en: { question_text: 'The capital of West Bengal is', options: [opt('A', 'Kolkata'), opt('B', 'Siliguri')], explanation: 'Kolkata.' },
+      bn: { question_text: 'পশ্চিমবঙ্গের রাজধানী', options: [opt('A', 'কলকাতা'), opt('B', 'শিলিগুড়ি')], explanation: 'কলকাতা।' },
+    },
+    correct_option_id: 'A',
+  }]));
+  fs.writeFileSync(path.join(FIXTURE, 'pyq_links.json'), JSON.stringify({
+    'states/west_bengal': ['wbcs-prelims-2022#41', 'wbcs-prelims-2022#99'],
+  }));
 
   mongod = await MongoMemoryServer.create();
   await mongoose.connect(mongod.getUri('india_test'));
@@ -358,17 +390,28 @@ test.after(async () => {
   fs.rmSync(FIXTURE, { recursive: true, force: true });
 });
 
-test('hub home lists all 15 sections with published counts; a broken file is reported, not shown', async () => {
+test('hub home lists all 16 sections with published counts; a broken file is reported, not shown', async () => {
   const { status, body, cache } = await api('GET', '/');
   assert.equal(status, 200);
   assert.match(cache, /public/);
-  assert.equal(body.data.sections.length, 15);
+  assert.equal(body.data.sections.length, 16);
   const states = body.data.sections.find((s) => s.id === 'states');
   assert.equal(states.entityCount, 2);
   assert.equal(states.live, true);
   assert.equal(body.data.sections.find((s) => s.id === 'rivers').live, false);
-  assert.deepEqual(body.data.totals, { sections: 15, live: 1, entities: 2 });
+  assert.deepEqual(body.data.totals, { sections: 16, live: 1, entities: 2 });
   assert.ok(india.loadHub().errors.some((e) => e.file === 'states/broken.json'));
+});
+
+test('search finds pages across sections by name or fact, numbers as whole numbers; too-short queries are refused', async () => {
+  const { status, body } = await api('GET', `/search?q=${encodeURIComponent('কলকাতা')}`);
+  assert.equal(status, 200);
+  assert.deepEqual(body.data.results.map((r) => r.id), ['odisha', 'west_bengal']);
+  assert.deepEqual(body.data.results[0].fact.label, { bn: 'রাজধানী' });
+  assert.equal((await api('GET', `/search?q=${encodeURIComponent('23')}`)).body.data.results.length, 2);
+  assert.equal((await api('GET', '/search?q=2')).body.data?.results.length ?? 0, 0);
+  assert.equal((await api('GET', '/search?q=bihar')).body.data.results.length, 0); // drafts are never found
+  assert.equal((await api('GET', '/search?q=x')).status, 400);
 });
 
 test('the India map is public and cacheable, without the bounds used for checking', async () => {
@@ -402,6 +445,15 @@ test('an entity page: groups with levels and dates, sources, exam box, resolved 
   assert.ok(Array.isArray(links.book));
   assert.deepEqual(neighbours, { prev: { id: 'odisha', name: { bn: 'ওড়িশা', en: 'Odisha' } }, next: null });
   assert.deepEqual(e.practice, { topic: 'geography', subtopic: 'states_capitals' });
+  // Asked in WBCS: the official question with its key and paper; a link to a missing question is reported.
+  assert.equal(e.asked.length, 1);
+  assert.deepEqual(
+    { id: e.asked[0].id, year: e.asked[0].year, no: e.asked[0].no, answer: e.asked[0].answer, q: e.asked[0].question.bn, a: e.asked[0].options[0].text },
+    { id: 'wbcs-prelims-2022#41', year: 2022, no: 41, answer: 'A', q: 'পশ্চিমবঙ্গের রাজধানী', a: { bn: 'কলকাতা', en: 'Kolkata' } },
+  );
+  assert.equal(e.asked[0].answerKeyUrl, 'https://wbpsc.gov.in/k.pdf');
+  assert.ok(india.loadHub().errors.some((x) => x.file === 'pyq_links.json' && x.errors[0].code === 'UNKNOWN_QUESTION'));
+  assert.deepEqual((await api('GET', '/states/odisha')).body.data.entity.asked, []);
 });
 
 test('smart flashcard SM-2 schedule gives Again short, Good longer and Easy the longest interval', () => {
@@ -436,4 +488,43 @@ test('progress: sign-in required; studied, bookmark and last viewed are saved pe
   assert.equal((await api('PUT', '/progress/states/bihar', { user, body: { studied: true } })).status, 404);
   assert.equal((await api('PUT', '/progress/states/west_bengal', { user, body: {} })).status, 400);
   assert.equal((await api('PUT', '/progress/states/west_bengal', { user, body: { score: 5 } })).status, 400);
+});
+
+test('hub home: start-here pages exist and are published; today\'s fact is an exam-level fact that changes by day; covers come from the pages', () => {
+  const loaded = india.loadHub({ dir: REAL, fresh: true });
+  for (const { section, id } of SECTIONS.START_HERE) {
+    assert.ok(loaded.entities.get(section)?.get(id), `START_HERE ${section}/${id} must be a real page`);
+  }
+  const day = 86400000;
+  const a = india.hubView(loaded, Date.UTC(2026, 11, 24, 6));
+  const b = india.hubView(loaded, Date.UTC(2026, 11, 24, 6) + day);
+  assert.equal(a.startHere.length, SECTIONS.START_HERE.length);
+  for (const s of a.startHere) assert.ok(s.name?.bn && s.emoji);
+  assert.ok(a.today && a.today.label.bn && a.today.value.bn);
+  const page = loaded.entities.get(a.today.section).get(a.today.entity);
+  const item = page.groups.flatMap((g) => g.items).find((it) => it.label.bn === a.today.label.bn && it.value.bn === a.today.value.bn);
+  assert.equal(item?.level, 2, 'today\'s fact is a level-2 fact from its page');
+  assert.deepEqual(india.hubView(loaded, Date.UTC(2026, 11, 24, 6)).today, a.today, 'same fact all day');
+  assert.notDeepEqual(b.today, a.today, 'a different fact the next day');
+  for (const s of a.sections) {
+    if (!s.cover) continue;
+    const pages = [...loaded.entities.get(s.id).values()].filter(india.isPublished);
+    assert.ok(pages.some((e) => e.images?.[0]?.src === s.cover.src), `${s.id} cover comes from one of its pages`);
+  }
+});
+
+test('pages without written flashcards get cards from their own facts (same claims); written cards are kept', () => {
+  const real = india.loadHub({ dir: REAL, fresh: true });
+  const godavari = india.entityView('rivers', 'godavari', real).entity;
+  const facts = new Map(godavari.groups.flatMap((g) => g.items).map((it) => [`f_${it.id}`, it]));
+  assert.ok(godavari.flashcards.length >= 3 && godavari.flashcards.length <= 12);
+  for (const card of godavari.flashcards) {
+    const it = facts.get(card.id);
+    assert.ok(it, card.id);
+    assert.deepEqual(card.answer, it.value);
+    assert.deepEqual(card.claims, it.claims);
+    assert.match(card.id, /^[a-z][a-z0-9_]{1,60}$/);
+  }
+  const wb = real.entities.get('states').get('west_bengal');
+  assert.deepEqual(india.entityView('states', 'west_bengal', real).entity.flashcards.map((c) => c.id), wb.flashcards.map((c) => c.id));
 });

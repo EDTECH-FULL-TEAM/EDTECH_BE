@@ -12,6 +12,22 @@
     "bn": "পশ্চিম ও পূর্ব উপকূলীয় সমভূমি: নিমজ্জিত বনাম উত্থিত উপকূল, আঞ্চলিক ভাগ, কায়াল, বদ্বীপ, চিলকা ও সুন্দরবন, বন্দর, আর দুই উপকূলের বৃষ্টির তফাত।",
     "en": "The western and eastern coastal plains: submerged vs emergent coasts, regional divisions, kayals, deltas, Chilika and the Sundarbans, ports, and the two coasts' different rains."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cloudy_Marina_beach.jpg/960px-Cloudy_Marina_beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cloudy_Marina_beach.jpg",
+      "alt": {
+        "bn": "ছবি: মেরিনা সৈকতে সমুদ্রের ঢেউ",
+        "en": "Photo: waves on Marina Beach"
+      },
+      "caption": {
+        "bn": "মেরিনা সৈকত, চেন্নাই, তামিলনাড়ু।",
+        "en": "Marina Beach, Chennai, Tamil Nadu."
+      },
+      "credit": "Srini297",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "coast",
     "western_coast",
@@ -44,7 +60,7 @@
         },
         {
           "id": "submerged",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "নিমজ্জিত উপকূল",
             "en": "A submerged coast"
@@ -74,7 +90,7 @@
         },
         {
           "id": "divisions",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "আঞ্চলিক ভাগ",
             "en": "Regional divisions"
@@ -89,7 +105,7 @@
         },
         {
           "id": "width_delta",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "চওড়া ও বদ্বীপ",
             "en": "Width and deltas"
@@ -104,7 +120,7 @@
         },
         {
           "id": "kayal",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "কায়াল (ব্যাকওয়াটার)",
             "en": "Kayals (backwaters)"
@@ -120,7 +136,7 @@
         },
         {
           "id": "lagoons",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উপহ্রদ ও হ্রদের জল",
             "en": "Lagoon water"
@@ -253,7 +269,7 @@
         },
         {
           "id": "sundarbans",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "সুন্দরবন",
             "en": "The Sundarbans"
@@ -293,7 +309,7 @@
       "items": [
         {
           "id": "equable",
-          "level": 2,
+          "level": 1,
           "label": {
             "bn": "সমভাবাপন্ন জলবায়ু",
             "en": "Equable climate"
@@ -620,7 +636,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: eastern continental shelf 'up to 500 km', coastline lengths, port counts and trade shares."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Left out: eastern continental shelf 'up to 500 km', coastline lengths, port counts and trade shares. 2026-12-23 WBCS level audit: levels reset (Konkan-Malabar divisions, kayals, Sundarbans level 2; width, lagoons level 3). WBCS asked and not added (no official quote): why Tamil Nadu has more than one major port (inlets and bays), Kolleru lake between Godavari and Krishna, Hudhud cyclone coast."
   },
   "bengali_review": {
     "status": "PENDING"

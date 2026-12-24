@@ -12,6 +12,22 @@
     "bn": "মূল উপদ্বীপীয় মালভূমি থেকে বিচ্ছিন্ন অংশ: মালদা চ্যুতি কীভাবে আলাদা করল, গারো-খাসি-জয়ন্তিয়া, কার্বি অ্যাংলং, চেরাপুঞ্জি-মৌসিনরামের বিশ্বরেকর্ড বৃষ্টি ও ক্ষয়, আর কয়লা-চুনাপাথরের মতো খনিজ।",
     "en": "The detached part of the Peninsular plateau: how the Malda fault cut it off, Garo–Khasi–Jaintia, Karbi Anglong, the record rain of Cherrapunji and Mawsynram, erosion, and minerals such as coal and limestone."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Shillong_from_Shillong_Peak.jpg/960px-Shillong_from_Shillong_Peak.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shillong_from_Shillong_Peak.jpg",
+      "alt": {
+        "bn": "ছবি: শিলং শৃঙ্গ থেকে শিলং শহর ও পাহাড়",
+        "en": "Photo: Shillong town and hills seen from Shillong Peak"
+      },
+      "caption": {
+        "bn": "শিলং শৃঙ্গ থেকে শিলং, মেঘালয়।",
+        "en": "Shillong seen from Shillong Peak, Meghalaya."
+      },
+      "credit": "Aadri",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "meghalaya",
     "shillong_plateau",
@@ -45,7 +61,7 @@
         },
         {
           "id": "names",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "অন্য নাম",
             "en": "Other names"
@@ -60,7 +76,7 @@
         },
         {
           "id": "fault",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কীভাবে আলাদা হল",
             "en": "How it got separated"
@@ -105,7 +121,7 @@
         },
         {
           "id": "block",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উপদ্বীপীয় ভূখণ্ডের প্রসার",
             "en": "Extension of the Peninsular Block"
@@ -129,7 +145,7 @@
       "items": [
         {
           "id": "three_hills",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মেঘালয় মালভূমির তিন ভাগ",
             "en": "Three parts of the Meghalaya plateau"
@@ -159,7 +175,7 @@
         },
         {
           "id": "brahmaputra_border",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ব্রহ্মপুত্র সমভূমির দক্ষিণ সীমা",
             "en": "Southern edge of the Brahmaputra plain"
@@ -199,7 +215,7 @@
         },
         {
           "id": "mawsynram",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "মৌসিনরাম",
             "en": "Mawsynram"
@@ -214,7 +230,7 @@
         },
         {
           "id": "cherrapunji",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "চেরাপুঞ্জি ও মৌসিনরাম বনাম জয়সলমের",
             "en": "Cherrapunji and Mawsynram vs Jaisalmer"
@@ -229,7 +245,7 @@
         },
         {
           "id": "tura",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "তুরা (গারো পাহাড়)",
             "en": "Tura (Garo Hills)"
@@ -244,7 +260,7 @@
         },
         {
           "id": "khasi_jaintia",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "খাসি ও জয়ন্তিয়া",
             "en": "Khasi and Jaintia"
@@ -328,7 +344,7 @@
         },
         {
           "id": "tertiary_coal",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "টার্শিয়ারি কয়লা",
             "en": "Tertiary coal"
@@ -552,7 +568,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. 2026-12-23 WBCS level audit: levels reset (Garo-Khasi-Jaintia hills, Cherrapunji and Mawsynram level 2; fault, block and exact rain figures level 3). WBCS asked and not added (no official quote): Shillong lies in the Khasi Hills, plateau name \"Meghalaya\" given by S. P. Chatterjee; the Mikir Hills placement (official sources disagree, see roadmap K-13)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -12,6 +12,22 @@
     "bn": "হিমালয়ের নদীগুলির মধ্যে ভারতে পশ্চিমতম সিন্ধু: তিব্বতের কৈলাস থেকে করাচির কাছে আরব সাগর। পঞ্জনদের পাঁচ নদী ঝিলম, চেনাব, ইরাবতী, বিপাশা, শতদ্রু; ভাকরা-নাঙ্গাল ও ১৯৬০-এর জলচুক্তি।",
     "en": "The westernmost Himalayan river in India, from the Kailash range in Tibet to the Arabian Sea near Karachi; the five rivers of the Panjnad, Bhakra-Nangal and the 1960 treaty."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Indus_River_in_Ladakh_01.jpg/960px-Indus_River_in_Ladakh_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Indus_River_in_Ladakh_01.jpg",
+      "alt": {
+        "bn": "ছবি: লাদাখের পাহাড়ের মাঝে সিন্ধু নদ",
+        "en": "Photo: the Indus river between mountains in Ladakh"
+      },
+      "caption": {
+        "bn": "সিন্ধু নদ, লাদাখ।",
+        "en": "The Indus in Ladakh."
+      },
+      "credit": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "himalayan_rivers",
     "indus",
@@ -27,10 +43,29 @@
       "bn": "উৎস: কৈলাস পর্বতশ্রেণির কাছে তিব্বত; শেষপ্রান্ত: করাচির পূর্বে আরব সাগর। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
       "en": "Source: Tibet near the Kailash range; outlet: Arabian Sea east of Karachi. Educational map based on Natural Earth geography; river path is simplified."
     },
-    "claims": ["c02", "c03", "c06"],
+    "claims": [
+      "c02",
+      "c03",
+      "c06"
+    ],
     "data": {
       "rivers": [
-        { "id": "indus", "label": { "bn": "সিন্ধু", "en": "Indus" }, "source_label": { "bn": "বোখার ছু, কৈলাসশ্রেণি", "en": "Bokhar Chu, Kailash range" }, "mouth_label": { "bn": "করাচির পূর্বে আরব সাগর", "en": "Arabian Sea east of Karachi" }, "tone": "violet" }
+        {
+          "id": "indus",
+          "label": {
+            "bn": "সিন্ধু",
+            "en": "Indus"
+          },
+          "source_label": {
+            "bn": "বোখার ছু, কৈলাসশ্রেণি",
+            "en": "Bokhar Chu, Kailash range"
+          },
+          "mouth_label": {
+            "bn": "করাচির পূর্বে আরব সাগর",
+            "en": "Arabian Sea east of Karachi"
+          },
+          "tone": "violet"
+        }
       ]
     }
   },
@@ -43,13 +78,45 @@
       },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সিন্ধু নদ বয়ে যায়: লাদাখ, জম্মু ও কাশ্মীর; অববাহিকার অন্য অংশ: হিমাচলপ্রদেশ, পাঞ্জাব, রাজস্থান, হরিয়ানা, চণ্ডীগড়।", "en": "Picture: map of India with states coloured — The Indus flows through: Ladakh, Jammu and Kashmir; Rest of the basin: Himachal Pradesh, Punjab, Rajasthan, Haryana, Chandigarh." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c05", "c06"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — সিন্ধু নদ বয়ে যায়: লাদাখ, জম্মু ও কাশ্মীর; অববাহিকার অন্য অংশ: হিমাচলপ্রদেশ, পাঞ্জাব, রাজস্থান, হরিয়ানা, চণ্ডীগড়।",
+          "en": "Picture: map of India with states coloured — The Indus flows through: Ladakh, Jammu and Kashmir; Rest of the basin: Himachal Pradesh, Punjab, Rajasthan, Haryana, Chandigarh."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c05",
+          "c06"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "সিন্ধু নদ বয়ে যায়", "en": "The Indus flows through"}, "states": ["ladakh", "jammu_kashmir"], "tone": "sky" },
-            { "label": {"bn": "অববাহিকার অন্য অংশ", "en": "Rest of the basin"}, "states": ["himachal_pradesh", "punjab", "rajasthan", "haryana", "chandigarh"], "tone": "amber" }
+            {
+              "label": {
+                "bn": "সিন্ধু নদ বয়ে যায়",
+                "en": "The Indus flows through"
+              },
+              "states": [
+                "ladakh",
+                "jammu_kashmir"
+              ],
+              "tone": "sky"
+            },
+            {
+              "label": {
+                "bn": "অববাহিকার অন্য অংশ",
+                "en": "Rest of the basin"
+              },
+              "states": [
+                "himachal_pradesh",
+                "punjab",
+                "rajasthan",
+                "haryana",
+                "chandigarh"
+              ],
+              "tone": "amber"
+            }
           ]
         }
       },
@@ -87,7 +154,7 @@
         },
         {
           "id": "tibet_name",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "তিব্বতে নাম",
             "en": "Name in Tibet"
@@ -102,7 +169,7 @@
         },
         {
           "id": "length",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "দৈর্ঘ্য",
             "en": "Length"
@@ -118,7 +185,7 @@
         },
         {
           "id": "basin",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "অববাহিকা",
             "en": "Basin"
@@ -134,7 +201,7 @@
         },
         {
           "id": "basin_countries",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "অববাহিকা কোন কোন দেশে",
             "en": "Countries in the basin"
@@ -149,7 +216,7 @@
         },
         {
           "id": "basin_states",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ভারতে অববাহিকার অংশ",
             "en": "Basin within India"
@@ -263,7 +330,7 @@
         },
         {
           "id": "himalayan_tribs",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "হিমালয়ের উপনদী",
             "en": "Himalayan tributaries"
@@ -278,7 +345,7 @@
         },
         {
           "id": "attock_kabul",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "আটক ও কাবুল নদী",
             "en": "Attock and the Kabul river"
@@ -293,7 +360,7 @@
         },
         {
           "id": "right_bank",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ডান তীরের অন্য উপনদী",
             "en": "Other right-bank tributaries"
@@ -308,7 +375,7 @@
         },
         {
           "id": "panjnad",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "পঞ্জনদ",
             "en": "The Panjnad"
@@ -347,7 +414,7 @@
       "items": [
         {
           "id": "jhelum_source",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ঝিলমের উৎস",
             "en": "Source of the Jhelum"
@@ -407,7 +474,7 @@
         },
         {
           "id": "chenab",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "চেনাব",
             "en": "The Chenab"
@@ -498,7 +565,7 @@
         },
         {
           "id": "satluj_source",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "শতদ্রুর উৎস",
             "en": "Source of the Satluj"
@@ -513,7 +580,7 @@
         },
         {
           "id": "satluj_course",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "শতদ্রুর পথ",
             "en": "Course of the Satluj"
@@ -552,7 +619,7 @@
       "items": [
         {
           "id": "bhakra_nangal",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "ভাকরা-নাঙ্গাল",
             "en": "Bhakra-Nangal"
@@ -646,7 +713,7 @@
         },
         {
           "id": "treaty_abeyance",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "সিন্ধু জলচুক্তির বর্তমান অবস্থা",
             "en": "Indus Waters Treaty: current status"
@@ -976,7 +1043,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: NCERT's 1,180 km Chenab figure (conflicts with WRIS), WRIS's 5,182 m source height and 800.75 km Indian length, and the Bhakra height; the Indus Waters Treaty is given only as its 1960 provisions. Added 2026-12-22 (main session): the treaty's abeyance since 23 April 2025 (MEA briefing transcript, Embassy of India Hanoi page) and its status on 3 July 2026 (News On AIR); quotes checked with checkIndiaQuotes.py on the saved pages."
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: NCERT's 1,180 km Chenab figure (conflicts with WRIS), WRIS's 5,182 m source height and 800.75 km Indian length, and the Bhakra height; the Indus Waters Treaty is given only as its 1960 provisions. Added 2026-12-22 (main session): the treaty's abeyance since 23 April 2025 (MEA briefing transcript, Embassy of India Hanoi page) and its status on 3 July 2026 (News On AIR); quotes checked with checkIndiaQuotes.py on the saved pages. 2026-12-23 WBCS level audit: levels reset (Chenab largest tributary, Jhelum source, Satluj source and antecedent course, Bhakra-Nangal level 2; basin detail level 3). WBCS asked and not added (no official quote): Dulhasti hydro project in Jammu and Kashmir."
   },
   "bengali_review": {
     "status": "PENDING"

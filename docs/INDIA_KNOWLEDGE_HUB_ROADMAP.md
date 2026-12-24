@@ -600,6 +600,30 @@ purvachal; minerals/mica; wildlife/kaziranga, natural_world_heritage, sundarbans
 
 ## 13. Session log (latest first)
 
+### 2026-12-23 — Session 4: empty sections filled, West Bengal section, WBCS levels
+- **Owner asked:** complete the "coming soon" sections; levels must follow WBCS ("label must follow wbsc"); add any
+  missing section; a student-perspective report (`docs/INDIA_HUB_STUDENT_REPORT_2026-12-23.md`).
+- **Done (12 gk-researcher agents, brief `E:\EDTECH\india_sources\BRIEF.md`, sources saved in `E:\EDTECH\india_sources\<section>\`):**
+  new 16th section `west_bengal` (group `bengal`, first on the hub; WBCS asked 73 WB questions 2015–2024);
+  pages published: defence 14, science 8, economy 8, history 14, constitution 17, achievements 7, records 7,
+  west_bengal 9. Level audit against `db/pyq/wbcs-prelims-20*.json` of all older sections (level 2 = WBCS-prelims
+  type, 3 = harder); ~25 WBCS facts added with quotes.
+- **States rewritten:** the 36 old state pages carried one generic claim ("28 States and 8 UTs") for every item and
+  at least one wrong value (Odisha "no UNESCO site"; Konark is listed). All 36 rebuilt from quoted items only
+  (558 → 317 items, levels 59/151/107). `scripts/content/generateIndiaStateEntities.js` still holds the old
+  unsourced table: **do not rerun it** (it would overwrite the sourced pages).
+- **Checked:** `validateIndia.js` no problems, 204 pages (all published); BE india + contentFiles 27/27; quotes
+  re-run independently on constitution fundamental_rights 36/36, important_amendments 49/49, parliament 35/35,
+  states/odisha 18/18; four image-only gazettes compared with the agents' transcriptions by eye (match); sample
+  values read against quotes (odisha, west_bengal/rivers, defence/bsf; BSF HQ rests on a tender notice: weak).
+- **Blocked / open:** source allow-list excludes icar.org.in, *.res.in, *.ac.in, PSU sites (6 science drafts
+  `science/_draft_*.json` ready; WBIDC 1967, NHPC Dulhasti, NRRI Cuttack); WBBSE geography PDFs are scans (OCR
+  needed for many WB facts); economy transport/power pages, Phalke, Jnanpith, rank chart, DST, Kalam, S.N. Bose,
+  WB tribes/culture not written; Know India pages used via 2024 Internet Archive copies (live site unreachable).
+  WBCS keys vs sources: WB vs Bihar density (2015 key), Telangana 1 vs 2 June 2014, Amarkantak, Damodar,
+  manganese leader, coal 80% — pages follow the official sources. GK-GEO-018 (Bhakra 226 m) needs review.
+- **Nothing committed.**
+
 ### 2026-12-22 — Session 3: WBCS depth, the India map, same content everywhere
 - **Owner asked:** sources closed by default; a real India map "bojabar jonno, tobe to mone thakbe"; finish the rest
   without waiting; content at WBCS / higher-exam depth using our own knowledge of what is asked; and "sob system a
@@ -733,3 +757,14 @@ purvachal; minerals/mica; wildlife/kaziranga, natural_world_heritage, sundarbans
 | K-10 | The national flag and State Emblem are protected (Emblems and Names Act 1950; State Emblem of India Act 2005); flag emoji also render as "IN" on Windows | V-05 symbols gallery | Check usage rules before P3-03; no flag emoji in the UI |
 | K-12 | Textbook lines the hub leaves out as wrong or outdated: kegy102 Arunachal Himalaya "southwest to the northwest" (should be northeast) and Minicoy "453 sq km"; "Potwar Plateau (Delhi Ridge)"; Sarda source "Milam glacier in Nepal" (Milam is in Uttarakhand); Atal Tunnel "world's longest highway tunnel"; legy203 Assam "53.2% of total cropped area" and RKVY printed without "Krishi"; El Niño line that reads reversed; jess105 Gaya (Bihar) inside a "Jharkhand" mica belt; legy205 monazite "in Palakkad", "coastal" J&K lignite, "Pandur, AP" coalfield, "COD" for CGD; wildlife books: biosphere reserves "declared under the 1972 Act", "twelve" reserves in the UNESCO network (now 13), "7% of world's mangroves", "black buck (chinkara)" | Hub page `verification.notes` name each one | Book chapters and GK facts may repeat them: check before the next book review |
 | K-13 | Official sources that disagree (hub gives neither value): India-WRIS vs NCERT (Lohit/Dibang bank, Chenab length, Bhakra height 167.64 vs 226 m, "Dakshin Ganga" for Kaveri vs Godavari); PIB Keoladeo park date (10 Mar 1982 vs 26 Aug 1981) and Project Tiger first area (16,339 vs 18,278 sq km); PPAC FY2025-26 crude 27.9 vs 28.0 MMT and LNG 52.7 vs 53.5 MMTPA; IMYB puts the Mikir Hills (Assam) under Meghalaya; coal.gov.in coking-coal table does not add up; ISRO pages (Chandrayaan-1 MIP "2009", MOM date month/day swapped, LVM3 GTO 4,200 vs 4,000 kg, AstroSat 1513 vs 1515 kg); NCERT X vs XII on nuclear power (non-conventional vs conventional); manganese leaders legy205 (MP, Odisha) vs IMYB 2023-24 (MP, Maharashtra: hub uses IMYB, dated) | rivers, wildlife, minerals, space pages | Re-check when a newer edition or release appears |
+
+### 2026-12-24 — Session 5
+
+- "Asked in WBCS": `db/india/pyq_links.json` maps a page ("section/id") to official prelims questions ("<db/pyq file>#<question_no>"); `india.js` loadAsked resolves them (unknown page/question is a reported error) and `entityView` returns `asked` (question, options, official answer, our explanation, paper and key links). Frontend `components/india/AskedInExam.jsx`: tap to check. 109 pages, 456 links, matched by an agent reading each question against the page. Dropped for doubtful keys: 2016#141, 2015#51, 2021#150, 2016#38, 2018#194. Gaps: `india_sources/PYQ_MISSING_FACTS.md`.
+- Whole-hub search: `GET /india/search?q=` (`searchView`), `components/india/HubSearch.jsx` on the hub home.
+- Flashcards from facts (`factCards`): pages without written cards get up to 12 from level-2 then level-1 facts with values ≤140 chars; card id `f_<item id>`; claims kept.
+- Hub home "My revision" (`revisionList` in lib/indiaProgress.js; hub data now carries `names`), print / save PDF on topic pages (print CSS in index.css, scoped by `#india-print-scope`).
+- Photos: rivers, mountains, minerals, agriculture complete (one agent at a time, 6.5 s pacing, no 429).
+- Map quiz (`components/india/MapQuiz.jsx`, on the map page): by name or by capital, 10 a round; TOO_SMALL ids left out.
+- New visual types `compare` (cols 2–4, rows with a..d, one cell per column) and `timeline` (rows when/label/note/mark, 3–20): validator VISUALS + frontend CompareVisual/TimelineVisual. Content added only from facts already on the page.
+- Removed weak photos: space/vssc (uploader-claimed CC0 on an ISRO picture), space/sac (signboard).

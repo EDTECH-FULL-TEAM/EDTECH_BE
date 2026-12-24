@@ -1,0 +1,401 @@
+{
+ "id": "minerals_power",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 60,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "পশ্চিমবঙ্গের খনিজ ও বিদ্যুৎ",
+  "en": "Minerals and power of West Bengal"
+ },
+ "summary": {
+  "bn": "রানিগঞ্জ-দামোদর উপত্যকার কয়লা, রাজ্যের খনিজ, তাপ ও জলবিদ্যুৎ কেন্দ্র, রামাম ও জলঢাকা জলবিদ্যুৎ এবং ক্ষমতার তথ্য।",
+  "en": "Coal of the Damodar valley and Raniganj, the state's minerals, thermal and hydel power stations, Rammam and Jaldhaka, and capacities."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kolaghat_Thermal_Power_Station_-_WBPDCL_-_East_Midnapore_2015-05-01_8581.JPG/960px-Kolaghat_Thermal_Power_Station_-_WBPDCL_-_East_Midnapore_2015-05-01_8581.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolaghat_Thermal_Power_Station_-_WBPDCL_-_East_Midnapore_2015-05-01_8581.JPG",
+   "alt": {
+    "bn": "ছবি: কোলাঘাট তাপবিদ্যুৎ কেন্দ্রের চিমনি",
+    "en": "Photo: the chimneys of Kolaghat Thermal Power Station"
+   },
+   "caption": {
+    "bn": "কোলাঘাট তাপবিদ্যুৎ কেন্দ্র, পূর্ব মেদিনীপুর।",
+    "en": "Kolaghat Thermal Power Station, Purba Medinipur."
+   },
+   "credit": "Biswarup Ganguly",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "tags": [
+  "coal",
+  "raniganj",
+  "power",
+  "hydel",
+  "thermal"
+ ],
+ "groups": [
+  {
+   "id": "minerals",
+   "title": {
+    "bn": "খনিজ",
+    "en": "Minerals"
+   },
+   "items": [
+    {
+     "id": "minerals_list",
+     "level": 1,
+     "label": {
+      "bn": "রাজ্যের প্রধান খনিজ",
+      "en": "Principal minerals"
+     },
+     "value": {
+      "bn": "চীনামাটি, কয়লা, চুনাপাথর, টাংস্টেন, অগ্নিসহ মাটি (ফায়ার ক্লে), ডলোমাইট",
+      "en": "China clay, coal, limestone, tungsten, fire-clay, dolomite"
+     },
+     "claims": [
+      "c01"
+     ]
+    },
+    {
+     "id": "other_minerals",
+     "level": 3,
+     "label": {
+      "bn": "অন্যান্য খনিজ",
+      "en": "Other minerals"
+     },
+     "value": {
+      "bn": "কয়লা, চুনাপাথর, ডলোমাইট, গ্রানাইট ও চীনামাটির বড় ভাণ্ডারের পাশাপাশি কিছু দস্তা, তামা, পাইরাইট, সীসা ও লোহা আকরিক উত্তোলিত হয়",
+      "en": "Besides large deposits of coal, limestone, dolomite, granite and china clay, some zinc, copper, pyrites, lead and iron ore is mined"
+     },
+     "claims": [
+      "c02"
+     ]
+    },
+    {
+     "id": "gondwana",
+     "level": 2,
+     "label": {
+      "bn": "গন্ডোয়ানা কয়লা",
+      "en": "Gondwana coal"
+     },
+     "value": {
+      "bn": "ধাতুবিদ্যায় ব্যবহারযোগ্য গন্ডোয়ানা কয়লার প্রধান ভাণ্ডার দামোদর উপত্যকায় (পশ্চিমবঙ্গ-ঝাড়খণ্ড)",
+      "en": "The major Gondwana (metallurgical) coal resources are in the Damodar valley"
+     },
+     "claims": [
+      "c03"
+     ]
+    },
+    {
+     "id": "raniganj",
+     "level": 2,
+     "label": {
+      "bn": "রানিগঞ্জ কয়লাখনি",
+      "en": "Raniganj coalfield"
+     },
+     "value": {
+      "bn": "ঝাড়খণ্ড-বাংলা কয়লা বেল্টের রানিগঞ্জ, ঝরিয়া, বোকারো, গিরিডি, করণপুরা প্রধান কয়লাখনি; ঝরিয়া বৃহত্তম, তার পরেই রানিগঞ্জ",
+      "en": "Raniganj, Jharia, Bokaro, Giridih and Karanpura are the important coalfields of the Jharkhand-Bengal belt; Jharia is the largest, followed by Raniganj"
+     },
+     "claims": [
+      "c04"
+     ]
+    },
+    {
+     "id": "wbmdc",
+     "level": 3,
+     "label": {
+      "bn": "পশ্চিমবঙ্গ খনিজ উন্নয়ন নিগম",
+      "en": "WB Mineral Development Corporation"
+     },
+     "value": {
+      "bn": "ওয়েস্ট বেঙ্গল মিনারেল ডেভেলপমেন্ট কর্পোরেশন লিমিটেড ১৯৭৩ সালে গঠিত রাজ্য সরকারি সংস্থা",
+      "en": "The West Bengal Mineral Development Corporation Ltd. was set up in 1973"
+     },
+     "claims": [
+      "c05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": {
+    "bn": "বিদ্যুৎ",
+    "en": "Power"
+   },
+   "items": [
+    {
+     "id": "wbpdcl",
+     "level": 2,
+     "label": {
+      "bn": "WBPDCL-এর তাপবিদ্যুৎ",
+      "en": "WBPDCL thermal stations"
+     },
+     "value": {
+      "bn": "ব্যান্ডেল, সাঁওতালডিহি, কোলাঘাট ও বক্রেশ্বর তাপবিদ্যুৎ কেন্দ্র",
+      "en": "WBPDCL generates thermal power at Bandel, Kolaghat, Santhaldihi and Bakreshwar"
+     },
+     "claims": [
+      "c06"
+     ]
+    },
+    {
+     "id": "capacities",
+     "level": 3,
+     "label": {
+      "bn": "কেন্দ্রভিত্তিক ক্ষমতা (MW)",
+      "en": "Station capacities (MW)"
+     },
+     "value": {
+      "bn": "কোলাঘাট ১,২৬০; বক্রেশ্বর ১,০৫০; সাগরদিঘি ৬০০; সাঁওতালডিহি ৫০০; ব্যান্ডেল ৪৫০",
+      "en": "Kolaghat 1260, Bakreswar 1050, Sagardighi 600, Santaldhi 500, Bandel 450"
+     },
+     "claims": [
+      "c07"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "rammam",
+     "level": 2,
+     "label": {
+      "bn": "রামাম জলবিদ্যুৎ",
+      "en": "Rammam hydel"
+     },
+     "value": {
+      "bn": "WBSEDCL-এর জলঢাকা (৩৫ MW) ও রামাম (৫১ MW) জলবিদ্যুৎ কেন্দ্র",
+      "en": "WBSEDCL's Jaldhaka (35 MW) and Rammam (51 MW) hydel stations"
+     },
+     "claims": [
+      "c08"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "dvc_cap",
+     "level": 3,
+     "label": {
+      "bn": "DVC-র ক্ষমতা",
+      "en": "DVC capacity"
+     },
+     "value": {
+      "bn": "কেন্দ্রীয় ক্ষেত্রে DVC-র তাপবিদ্যুৎ ১,৩৪০ MW, জলবিদ্যুৎ ৬০ MW; NTPC ২,১০০ MW",
+      "en": "Under the central sector DVC has thermal 1340 MW and hydel 60 MW; NTPC 2100 MW"
+     },
+     "claims": [
+      "c09",
+      "c10"
+     ],
+     "as_of": "2015",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    },
+    {
+     "id": "gas",
+     "level": 3,
+     "label": {
+      "bn": "গ্যাস টারবাইন",
+      "en": "Gas turbine units"
+     },
+     "value": {
+      "bn": "WBSEB-র পাঁচটি গ্যাস টারবাইন ইউনিট—কসবায় দুটি, হলদিয়ায় দুটি, শিলিগুড়িতে একটি; প্রতিটির ক্ষমতা ২০ MW",
+      "en": "Five gas turbine units: two at Kasba, two at Haldia, one at Siliguri; each 20 MW"
+     },
+     "claims": [
+      "c11"
+     ]
+    },
+    {
+     "id": "tidal",
+     "level": 3,
+     "label": {
+      "bn": "জোয়ার-ভাটার শক্তি",
+      "en": "Tidal energy"
+     },
+     "value": {
+      "bn": "সুন্দরবন অঞ্চলের গাঙ্গেয় ব-দ্বীপ জোয়ার-ভাটার বিদ্যুতের আদর্শ পরিস্থিতি দেয়",
+      "en": "The Gangetic delta in the Sunderban regions offers ideal conditions for tidal energy"
+     },
+     "claims": [
+      "c12"
+     ]
+    },
+    {
+     "id": "installed",
+     "level": 2,
+     "label": {
+      "bn": "রাজ্যের মোট স্থাপিত ক্ষমতা",
+      "en": "Installed power"
+     },
+     "value": {
+      "bn": "১০,৮০০.২৭ MW (মার্চ ২০২৪)",
+      "en": "10,800.27 MW (March 2024)"
+     },
+     "claims": [
+      "c13"
+     ],
+     "as_of": "2024-03-31",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Principal minerals produced in : China clay, Coal, the State Limestone Tungsten, Fire-clay dolomite, etc."
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "deposits of coal, limestone, dolomite, granite and china clay, some zinc, copper, pyrites, lead and iron ore is mined."
+  },
+  {
+   "id": "c03",
+   "source": "s2",
+   "quote": "The major resources of Gondwana coal, which are metallurgical coal, are located in Damodar valley (West Bengal-"
+  },
+  {
+   "id": "c04",
+   "source": "s3",
+   "quote": "They lie in Jharkhand-Bengal coal belt and the important coal fields in this region are Raniganj, Jharia, Bokaro, Giridih, Karanpura. Jharia is the largest coal field followed by Raniganj."
+  },
+  {
+   "id": "c05",
+   "source": "s1",
+   "quote": "West Bengal Mineral Development Corporation Ltd. 1973"
+  },
+  {
+   "id": "c06",
+   "source": "s1",
+   "quote": "WBPDCL generates thermal power in its different thermal power stations at Bandel, Kolaghat, Santhaldihi and Bakreshwar."
+  },
+  {
+   "id": "c07",
+   "source": "s1",
+   "quote": "Bandel TPS 450 Santaldhi TPS 500 Kolaghat TPS 1260 Bakreswar TPS 1050 Sagardighi TPS 600"
+  },
+  {
+   "id": "c08",
+   "source": "s1",
+   "quote": "Jaldhaka 35 Rammam 51"
+  },
+  {
+   "id": "c09",
+   "source": "s1",
+   "quote": "Damodar Valley Corporation (DVC) Thermal- 1340 Hydel- 60"
+  },
+  {
+   "id": "c10",
+   "source": "s1",
+   "quote": "National Thermal Power Corporation (NTPC) 2100"
+  },
+  {
+   "id": "c11",
+   "source": "s1",
+   "quote": "WBSEB has five gas turbine units - two units at kasba, two units at Haldia and one unit at Siliguri. The capacity of each unit is 20 MW."
+  },
+  {
+   "id": "c12",
+   "source": "s2",
+   "quote": "Gangetic delta in Sunderban regions of West Bengal provide ideal conditions for utilising tidal energy."
+  },
+  {
+   "id": "c13",
+   "source": "s4",
+   "quote": "Installed Power13 10,800.27 MW"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "Contemporary India II (Class X), Chapter 5: Minerals and Energy Resources",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "India: People and Economy (Class XII), Chapter 5: Mineral and Energy Resources",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s4",
+   "title": "State Profile: West Bengal, Ministry of Food Processing Industries",
+   "publisher": "Ministry of Food Processing Industries, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://mofpi.gov.in/api/documents/file/West_Bengal.pdf",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-14"
+   },
+   {
+    "book": "geography",
+    "chapter": "GEO-08"
+   }
+  ],
+  "facts": [
+   "GK-WBG-014"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "economy_industry"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "কয়লায় ঝরিয়া বৃহত্তম, রানিগঞ্জ দ্বিতীয়।"
+   },
+   {
+    "bn": "রামাম ও জলঢাকা WBSEDCL-এর জলবিদ্যুৎ কেন্দ্র; DVC-র কেন্দ্রীয়-ক্ষেত্রের ক্ষমতা আলাদা সারণিতে।"
+   }
+  ],
+  "memory": {
+   "bn": "দামোদর উপত্যকা = গন্ডোয়ানা কয়লা = রানিগঞ্জ-ঝরিয়া।"
+  },
+  "quick": [
+   {
+    "bn": "তাপবিদ্যুৎ: কোলাঘাট ১,২৬০ MW (২০১৫-র তালিকায় বৃহত্তম)।"
+   },
+   {
+    "bn": "প্রধান খনিজ: কয়লা, চীনামাটি, চুনাপাথর।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 13/13. Left out: mica Purulia, Frazerganj wind project, Rammam district (Darjeeling): no official source reached."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

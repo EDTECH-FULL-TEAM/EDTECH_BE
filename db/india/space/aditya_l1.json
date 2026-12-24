@@ -12,6 +12,22 @@
     "bn": "সূর্য পর্যবেক্ষণে ভারতের প্রথম মহাকাশ-মানমন্দির: ২ সেপ্টেম্বর ২০২৩ PSLV-C57-এ উৎক্ষেপণ, ৬ জানুয়ারি ২০২৪ পৃথিবী থেকে প্রায় ১৫ লক্ষ কিমি দূরে সূর্য-পৃথিবী L1 বিন্দুর হ্যালো কক্ষপথে; সাতটি দেশীয় যন্ত্র।",
     "en": "India's first space observatory for the Sun: launched by PSLV-C57 on 2 September 2023, in a halo orbit around Sun-Earth L1, about 1.5 million km away, since 6 January 2024; seven indigenous instruments."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Aditya_L1_during_pre_launch_assembley.jpg/960px-Aditya_L1_during_pre_launch_assembley.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aditya_L1_during_pre_launch_assembley.jpg",
+      "alt": {
+        "bn": "ছবি: উৎক্ষেপণের আগে রকেটের সঙ্গে যুক্ত করার সময় আদিত্য-এল১ মহাকাশযান",
+        "en": "Photo: Aditya-L1 spacecraft during pre-launch assembly"
+      },
+      "caption": {
+        "bn": "উৎক্ষেপণের আগে আদিত্য-এল১ মহাকাশযানের সংযোজন।",
+        "en": "Aditya-L1 during pre-launch assembly."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "sun",
     "solar_observatory",
@@ -74,7 +90,7 @@
         },
         {
           "id": "distance",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "পৃথিবী থেকে দূরত্ব",
             "en": "Distance from Earth"
@@ -233,7 +249,7 @@
         },
         {
           "id": "hoi",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "হ্যালো কক্ষপথে প্রবেশ (HOI)",
             "en": "Halo-orbit insertion (HOI)"
@@ -348,7 +364,7 @@
       "items": [
         {
           "id": "seven",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "যন্ত্রের সংখ্যা",
             "en": "Number of instruments"
@@ -363,7 +379,7 @@
         },
         {
           "id": "institutes",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "সহযোগী প্রতিষ্ঠান",
             "en": "Partner institutes"
@@ -378,7 +394,7 @@
         },
         {
           "id": "split",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "যন্ত্রের ভাগ",
             "en": "How they divide"
@@ -722,7 +738,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: pre-launch press-release plan ('four earth-bound maneuvers', '127 days'); the post-event halo-orbit page is used instead. 'Operational' status (changing) and current officials not stated."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: pre-launch press-release plan ('four earth-bound maneuvers', '127 days'); the post-event halo-orbit page is used instead. 'Operational' status (changing) and current officials not stated. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

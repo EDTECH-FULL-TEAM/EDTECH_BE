@@ -9,8 +9,24 @@
     "en": "Ladakh"
   },
   "summary": {
-    "bn": "লাদাখ ভারতের উত্তর অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। ট্রান্স-হিমালয় ও লাদাখ মালভূমি।"
+    "bn": "লাদাখ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী লেহ।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pangong_Tso_in_eastern_Ladakh(Changthang).jpg/960px-Pangong_Tso_in_eastern_Ladakh(Changthang).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg",
+      "alt": {
+        "bn": "ছবি: চাংথাং অঞ্চলে প্যাংগং হ্রদ",
+        "en": "Photo: Pangong Tso in Changthang"
+      },
+      "caption": {
+        "bn": "প্যাংগং ত্সো হ্রদ, লাদাখ।",
+        "en": "Pangong Tso, Ladakh."
+      },
+      "credit": "Stanzin1945",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "ladakh",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "ladakh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "লাদাখ",
         "en": "Ladakh"
       },
       "explanation": {
-        "bn": "লাদাখ-এর প্রধান শহর / রাজধানী লেহ; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Ladakh's capital is লেহ; it is in the উত্তর region of India."
+        "bn": "লাদাখ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী লেহ।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "লাদাখ — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Ladakh — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "ladakh_capital",
       "prompt": {
-        "bn": "লাদাখ-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Ladakh?"
+        "bn": "লাদাখ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "লেহ",
-        "en": "লেহ"
+        "bn": "লেহ"
       },
       "explanation": {
-        "bn": "লাদাখ-এর প্রধান শহর / রাজধানী লেহ।",
-        "en": "The capital of Ladakh is লেহ."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "লাদাখ → লেহ",
-        "en": "Ladakh → লেহ"
+        "bn": "লাদাখ — রাজধানী: লেহ"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "ladakh_famous_spot",
+      "id": "ladakh_cold_desert",
       "prompt": {
-        "bn": "লাদাখ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Ladakh?"
+        "bn": "লাদাখ: ঠান্ডা মরুভূমি কী?"
       },
       "answer": {
-        "bn": "হেমিস ও থিক্সে মঠ",
-        "en": "হেমিস ও থিক্সে মঠ"
+        "bn": "লাদাখ মহা হিমালয়ে অবস্থিত একটি ঠান্ডা মরুভূমি; উত্তরে কারাকোরাম পর্বতশ্রেণি ও দক্ষিণে জাস্কর পর্বত এটিকে ঘিরে রেখেছে।"
       },
       "explanation": {
-        "bn": "হেমিস ও থিক্সে মঠ: ট্রান্স-হিমালয় ও বৌদ্ধ স্থাপত্য।",
-        "en": "হেমিস ও থিক্সে মঠ: ট্রান্স-হিমালয় ও বৌদ্ধ স্থাপত্য."
+        "bn": "লাদাখ — ঠান্ডা মরুভূমি: লাদাখ মহা হিমালয়ে অবস্থিত একটি ঠান্ডা মরুভূমি; উত্তরে কারাকোরাম পর্বতশ্রেণি ও দক্ষিণে জাস্কর পর্বত এটিকে ঘিরে রেখেছে।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "ladakh_national_parks",
+      "id": "ladakh_indus",
       "prompt": {
-        "bn": "লাদাখ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Ladakh?"
+        "bn": "লাদাখ: নদী কী?"
       },
       "answer": {
-        "bn": "হেমিস জাতীয় উদ্যান",
-        "en": "হেমিস জাতীয় উদ্যান"
+        "bn": "লাদাখের মধ্য দিয়ে বহু নদী বইলেও সিন্ধু সবচেয়ে গুরুত্বপূর্ণ।"
       },
       "explanation": {
-        "bn": "হেমিস জাতীয় উদ্যান লাদাখ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "হেমিস জাতীয় উদ্যান are national parks or protected landscapes of Ladakh."
+        "bn": "লাদাখ — নদী: লাদাখের মধ্য দিয়ে বহু নদী বইলেও সিন্ধু সবচেয়ে গুরুত্বপূর্ণ।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "ladakh_unesco",
-      "prompt": {
-        "bn": "লাদাখ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Ladakh?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "লাদাখ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Ladakh."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,315 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "লেহ",
-            "en": "লেহ"
+            "en": "Leh"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "uts_origin",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "কেন্দ্রশাসিত অঞ্চল"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "জম্মু ও কাশ্মীর পুনর্গঠন আইন, ২০১৯ অনুযায়ী (কার্যকর ৩১ অক্টোবর ২০১৯) লাদাখ আলাদা কেন্দ্রশাসিত অঞ্চল।"
           },
           "claims": [
-            "c01"
+            "c08",
+            "c09"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "uts_date",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "কেন্দ্রশাসিত অঞ্চল হওয়ার তারিখ",
+            "en": "Date it became a UT"
           },
           "value": {
-            "bn": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি",
-            "en": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি"
+            "bn": "২০১৯ সালের ৩১ অক্টোবর লাদাখ কেন্দ্রশাসিত অঞ্চল হয়।",
+            "en": "Ladakh became a Union Territory on 31 October 2019"
           },
           "claims": [
-            "c01"
+            "c11"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "cold_desert",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "ঠান্ডা মরুভূমি"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "লাদাখ মহা হিমালয়ে অবস্থিত একটি ঠান্ডা মরুভূমি; উত্তরে কারাকোরাম পর্বতশ্রেণি ও দক্ষিণে জাস্কর পর্বত এটিকে ঘিরে রেখেছে।"
           },
           "claims": [
-            "c01"
+            "c02",
+            "c03"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "indus",
+          "level": 2,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "নদী"
           },
           "value": {
-            "bn": "লেহ",
-            "en": "লেহ"
+            "bn": "লাদাখের মধ্য দিয়ে বহু নদী বইলেও সিন্ধু সবচেয়ে গুরুত্বপূর্ণ।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "ut_geography_detail",
-          "level": 1,
+          "id": "altitude",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "উচ্চতা"
           },
           "value": {
-            "bn": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি",
-            "en": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি"
+            "bn": "লাদাখের উচ্চতা কার্গিলে প্রায় ৩,০০০ মিটার থেকে কারাকোরামে ৮,০০০ মিটারের বেশি।"
           },
           "claims": [
-            "c01"
+            "c05"
+          ]
+        },
+        {
+          "id": "rainfall",
+          "level": 3,
+          "label": {
+            "bn": "বৃষ্টিপাত"
+          },
+          "value": {
+            "bn": "হিমালয়ের বৃষ্টিছায়া অঞ্চলে থাকায় বার্ষিক বৃষ্টিপাত মাত্র ১০ সেমি-র মতো।"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "drass",
+          "level": 3,
+          "label": {
+            "bn": "দ্রাস"
+          },
+          "value": {
+            "bn": "পৃথিবীর অন্যতম শীতলতম বসতিপূর্ণ জায়গা দ্রাস লাদাখে অবস্থিত।"
+          },
+          "claims": [
+            "c07"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "হেমিস জাতীয় উদ্যান",
-            "en": "হেমিস জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "হেমিস ও থিক্সে মঠ",
-            "en": "হেমিস ও থিক্সে মঠ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "leh_population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১) — লেহ জেলা",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "ট্রান্স-হিমালয় ও বৌদ্ধ স্থাপত্য",
-            "en": "ট্রান্স-হিমালয় ও বৌদ্ধ স্থাপত্য"
+            "bn": "১,৩৩,৪৮৭ জন",
+            "en": "133,487"
           },
           "claims": [
-            "c01"
+            "c14"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "leh_density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১) — লেহ জেলা",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ৩ জন",
+            "en": "3 per sq. km"
+          },
+          "claims": [
+            "c14"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "kargil_population",
+          "level": 2,
+          "label": {
+            "bn": "জনসংখ্যা (২০১১) — কার্গিল জেলা",
+            "en": "Population (2011)"
+          },
+          "value": {
+            "bn": "১,৪০,৮০২ জন",
+            "en": "140,802"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "kargil_density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১) — কার্গিল জেলা",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ১০ জন",
+            "en": "10 per sq. km"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "high_court",
+          "level": 3,
+          "label": {
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
+          },
+          "value": {
+            "bn": "লাদাখ জম্মু ও কাশ্মীর এবং লাদাখ হাইকোর্টের অধীন (যৌথ হাইকোর্ট); হাইকোর্টের একটি লাদাখ বেঞ্চ আছে।",
+            "en": "Ladakh is under the common High Court of Jammu & Kashmir and Ladakh, which has a Ladakh bench"
+          },
+          "claims": [
+            "c12",
+            "c13"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "লোকসভায় লাদাখ-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "1 seats in the House of the People (Delimitation Order, 2008)"
           },
           "claims": [
-            "c01"
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "people",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "মানুষ ও ধর্ম"
           },
           "value": {
-            "bn": "প্রধান শহর / রাজধানী: লেহ",
-            "en": "Capital: লেহ"
+            "bn": "লাদাখের মানুষ মুসলিম বা বৌদ্ধ; বহু বৌদ্ধ মঠ (গোম্পা) এখানে ছড়িয়ে আছে।"
           },
           "claims": [
-            "c01"
+            "c10"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "ramsar",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
           },
           "value": {
-            "bn": "লাদাখ — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Ladakh — located in the উত্তর region"
+            "bn": "লাদাখ-এ রামসার সম্মেলনে স্বীকৃত ২টি জলাভূমি: সো মোরিরি ও সো কার জলাভূমি।",
+            "en": "2 Ramsar site(s)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি",
-            "en": "ট্রান্স-হিমালয় ও লাদাখ মালভূমি"
-          },
-          "claims": [
-            "c01"
-          ]
+            "c17",
+            "c18"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "লাদাখ-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: লেহ"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী লেহ—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "ঠান্ডা মরুভূমি: লাদাখ মহা হিমালয়ে অবস্থিত একটি ঠান্ডা মরুভূমি; উত্তরে কারাকোরাম পর্বতশ্রেণি ও দক্ষিণে জাস্কর পর্বত এটিকে ঘিরে রেখেছে।"
+      },
+      {
+        "bn": "নদী: লাদাখের মধ্য দিয়ে বহু নদী বইলেও সিন্ধু সবচেয়ে গুরুত্বপূর্ণ।"
+      },
+      {
+        "bn": "কেন্দ্রশাসিত অঞ্চল হওয়ার তারিখ: ২০১৯ সালের ৩১ অক্টোবর লাদাখ কেন্দ্রশাসিত অঞ্চল হয়।"
+      },
+      {
+        "bn": "হাইকোর্ট: লাদাখ জম্মু ও কাশ্মীর এবং লাদাখ হাইকোর্টের অধীন (যৌথ হাইকোর্ট); হাইকোর্টের একটি লাদাখ বেঞ্চ আছে।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় লাদাখ-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: লাদাখ-এ রামসার সম্মেলনে স্বীকৃত ২টি জলাভূমি: সো মোরিরি ও সো কার জলাভূমি।"
       }
     ],
     "memory": {
-      "bn": "লাদাখ = লেহ (উত্তর অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "লাদাখ-এর প্রধান শহর / রাজধানী লেহ।"
-      },
-      {
-        "bn": "লাদাখ: ট্রান্স-হিমালয় ও লাদাখ মালভূমি।"
-      }
-    ]
+      "bn": "লাদাখ → রাজধানী লেহ"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +465,157 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Leh, the capital of Ladakh is well connected both by road and air."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Ladakh is a cold desert lying in the Great Himalayas"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The Karakoram Range in the north and the Zanskar mountains in the south enclose it."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Several rivers flow through Ladakh, Indus being the most important among them."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "The altitude in Ladakh varies from about 3000m in Kargil to more than 8,000m in the Karakoram."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "in the rain shadow of the Himalayas, there is little rainfall, as low as 10 cm every year"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "Drass, one of the coldest inhabited places on earth is located in Ladakh."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Ladakh The territories specified in section 3 of the Jammu and Kashmir Reorganisation Act, 2019."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "The people here are either Muslims or Buddhists."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "Ladakh became a Union Territory on 31st of October 2019."
+    },
+    {
+      "id": "c12",
+      "source": "s4",
+      "quote": "High Court of Jammu & Kashmir and Ladakh The full-fledged High Court of Judicature for the Jammu and Kashmir State was established in the year 1928."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "Jammu Wing Srinagar Wing Ladakh Bench"
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "DISTRICT: Leh(Ladakh) | Total | Population Persons: 133487 | Area (In sq. km): 45110 | Population per sq. km.: 3"
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "quote": "DISTRICT: Kargil | Total | Population Persons: 140802 | Area (In sq. km): 14036 | Population per sq. km.: 10"
+    },
+    {
+      "id": "c16",
+      "source": "s6",
+      "quote": "1 - - 1 - - 8. Ladakh"
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "102. Ladakh (UT) Tsomoriri High-altitude lake; black-necked crane and bar- headed goose"
+    },
+    {
+      "id": "c18",
+      "source": "s7",
+      "quote": "103. Tso Kar Wetland Complex High-altitude lakes; black-necked crane breeding"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Our Environment, Ch.7 Life in the Deserts (NCERT Class VII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/gess207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Administration of Union Territory of Ladakh: About UT, Introduction",
+      "publisher": "Administration of Union Territory of Ladakh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ladakh.gov.in/about-department/introduction/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "title": "High Court of Jammu & Kashmir and Ladakh: home page",
+      "publisher": "High Court of Jammu & Kashmir and Ladakh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://jkhighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "10 of 10 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/4/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 8 -> 16): 18 of 18 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Ladakh had no separate 2011 Census row (part of J&K), so only the Leh and Kargil district rows are given. Area, language, district count (recently changed) not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

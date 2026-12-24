@@ -9,6 +9,22 @@
     "bn": "মৃত্তিকা ক্ষয় কাকে বলে, কেন হয়, নালি-চাদর-বায়ু ক্ষয় ও চম্বলের র‍্যাভাইন; সেচ এলাকার লবণাক্ততা ও জলাবদ্ধতা; আর সমোন্নতিরেখা চাষ, ধাপ চাষ, ফালি চাষ ও রক্ষাবেষ্টনী দিয়ে সংরক্ষণ।",
     "en": "What soil erosion is and why it happens, gully, sheet and wind erosion, Chambal ravines; salinity and waterlogging in irrigated areas; and conservation by contour, terrace and strip farming and shelter belts."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chambal_Ravines_-_Rajasthan_-_2013-02-22_4603.JPG/960px-Chambal_Ravines_-_Rajasthan_-_2013-02-22_4603.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Chambal_Ravines_-_Rajasthan_-_2013-02-22_4603.JPG",
+      "alt": {
+        "bn": "ছবি: চম্বলের খাদ ও গিরিখাত",
+        "en": "Photo: the Chambal ravines"
+      },
+      "caption": {
+        "bn": "চম্বলের খাদ (র‍্যাভাইন), রাজস্থান।",
+        "en": "The Chambal ravines, Rajasthan."
+      },
+      "credit": "Biswarup Ganguly",
+      "license": "CC BY 3.0"
+    }
+  ],
   "tags": ["soil_erosion", "ravines", "land_degradation", "conservation"],
   "groups": [
     {
@@ -27,7 +43,7 @@
           "label": { "bn": "মানুষের কারণ", "en": "Human causes" },
           "value": { "bn": "অরণ্য ধ্বংস, অতিচারণ, নির্মাণকাজ ও খনন", "en": "Deforestation, over-grazing, construction and mining" },
           "claims": ["c01"] },
-        { "id": "natural_causes", "level": 2,
+        { "id": "natural_causes", "level": 1,
           "label": { "bn": "প্রাকৃতিক শক্তি", "en": "Natural forces" },
           "value": { "bn": "বায়ু, হিমবাহ ও জল", "en": "Wind, glacier and water" },
           "claims": ["c01"] },
@@ -61,7 +77,7 @@
           "label": { "bn": "ব্যাডল্যান্ড", "en": "Bad land" },
           "value": { "bn": "গালি-ক্ষয়ে চাষের অযোগ্য হয়ে যাওয়া জমি", "en": "Land made unfit for cultivation by gullies" },
           "claims": ["c02"] },
-        { "id": "ravines", "level": 1,
+        { "id": "ravines", "level": 2,
           "label": { "bn": "চম্বল অববাহিকায় এমন জমির নাম", "en": "Name for such land in the Chambal basin" },
           "value": { "bn": "র‍্যাভাইন (খাত)", "en": "Ravines" },
           "claims": ["c02"] },
@@ -69,7 +85,7 @@
           "label": { "bn": "চাদর ক্ষয় (শিট)", "en": "Sheet erosion" },
           "value": { "bn": "ঢাল বেয়ে বিস্তীর্ণ এলাকায় জল চাদরের মতো বয়ে ওপরের মাটি ধুয়ে নেয়", "en": "Water flowing as a sheet down a slope washes away the topsoil" },
           "claims": ["c03", "c04"] },
-        { "id": "wind", "level": 2,
+        { "id": "wind", "level": 1,
           "label": { "bn": "বায়ু ক্ষয়", "en": "Wind erosion" },
           "value": { "bn": "সমতল বা ঢালু জমির আলগা মাটি বাতাসে উড়ে যায়", "en": "Wind blows loose soil off flat or sloping land" },
           "claims": ["c04"] }
@@ -95,7 +111,7 @@
           "label": { "bn": "রক্ষাবেষ্টনী (শেল্টার বেল্ট)", "en": "Shelter belts" },
           "value": { "bn": "আড়াল তৈরির জন্য সারি সারি গাছ লাগানো", "en": "Rows of trees planted to create shelter" },
           "claims": ["c06"] },
-        { "id": "shelter_desert", "level": 2,
+        { "id": "shelter_desert", "level": 3,
           "label": { "bn": "রক্ষাবেষ্টনীর সাফল্য", "en": "What shelter belts achieved" },
           "value": { "bn": "পশ্চিম ভারতে বালিয়াড়ি ও মরুভূমিকে স্থিতিশীল করা", "en": "Stabilised sand dunes and the desert in western India" },
           "claims": ["c06"] },
@@ -195,6 +211,6 @@
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" },
     { "id": "s3", "title": "India: Physical Environment (Class XI), Chapter 4: Climate (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy104.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess101.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. jess101 PDF pages 1-6 have no text layer, so only printed pp. 9 and 10 were quoted. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess101.pdf, legy203.pdf, kegy104.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. jess101 PDF pages 1-6 have no text layer, so only printed pp. 9 and 10 were quoted. The kegy104 text layer doubles every degree sign, so quotes from it that carry degrees were avoided. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (4 level changes; L1/L2/L3 7/12/9 -> 8/10/10); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

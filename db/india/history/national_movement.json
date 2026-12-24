@@ -1,0 +1,995 @@
+{
+  "id": "national_movement",
+  "section": "history",
+  "kind": "period",
+  "order": 10,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "জাতীয় আন্দোলন: ১৮৮৫–১৯৪৭",
+    "en": "The National Movement 1885-1947"
+  },
+  "summary": {
+    "bn": "কংগ্রেসের জন্ম (১৮৮৫) থেকে স্বাধীনতা ও দেশভাগ (১৯৪৭) পর্যন্ত সময়রেখা: বঙ্গভঙ্গ (১৯০৫), সুরাট ভাঙন, হোম রুল, অসহযোগ, আইন অমান্য, ভারত ছাড়ো, আইএনএ ও ক্ষমতা হস্তান্তর।",
+    "en": "Timeline from the founding of Congress (1885) to independence (1947): Partition of Bengal, Non-Cooperation, Civil Disobedience, Quit India, INA, transfer of power."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Gandhi_at_Dandi%2C_5_April_1930.jpg/960px-Gandhi_at_Dandi%2C_5_April_1930.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi%2C_5_April_1930.jpg",
+      "alt": {
+        "bn": "ছবি: ডান্ডির সমুদ্রতটে লবণ তুলছেন গান্ধীজি",
+        "en": "Photo: Gandhi picking up salt on the beach at Dandi"
+      },
+      "caption": {
+        "bn": "ডান্ডিতে গান্ধীজি, ১৯৩০।",
+        "en": "Gandhi at Dandi, 1930."
+      },
+      "credit": "Unknown author",
+      "license": "Public domain"
+    }
+  ],
+  "tags": [
+    "modern",
+    "freedom_struggle",
+    "timeline"
+  ],
+  "groups": [
+    {
+      "id": "early",
+      "title": {
+        "bn": "কংগ্রেসের জন্ম ও বঙ্গভঙ্গ (১৮৮৫–১৯১১)",
+        "en": "Congress and Partition of Bengal"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৮৮৫-র কংগ্রেস প্রতিষ্ঠা থেকে ১৯০৫-এর বঙ্গভঙ্গ ও স্বদেশি আন্দোলন, ১৯০৬-এর মুসলিম লিগ, ১৯০৭-এর সুরাট ভাঙন এবং ১৯১১-তে বঙ্গভঙ্গ রদ পর্যন্ত।", "en": "Timeline from the founding of the Congress in 1885, through the Partition of Bengal and Swadeshi in 1905, the Muslim League in 1906 and the Surat split in 1907, to the annulment of the partition in 1911." },
+        "caption": { "bn": "কংগ্রেসের জন্ম থেকে বঙ্গভঙ্গ রদ, তারিখ অনুযায়ী।", "en": "From the birth of the Congress to the annulment of the partition, in date order." },
+        "claims": ["c01", "c04", "c05", "c08", "c06", "c07", "c09", "c10", "c11", "c12"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "ডিসেম্বর ১৮৮৫", "en": "December 1885" }, "label": { "bn": "কংগ্রেস প্রতিষ্ঠা", "en": "Founding of the INC" }, "note": { "bn": "বোম্বাইয়ে ৭২ জন প্রতিনিধি", "en": "72 delegates at Bombay" }, "mark": true },
+            { "when": { "bn": "১৯ জুলাই ১৯০৫", "en": "19 July 1905" }, "label": { "bn": "বঙ্গভঙ্গের সরকারি সিদ্ধান্ত", "en": "Government decision on the partition of Bengal" }, "note": { "bn": "কার্জন ১৯০৫-এ বঙ্গভঙ্গ ঘোষণা করেন", "en": "Curzon announced it in 1905" } },
+            { "when": { "bn": "৭ আগস্ট ১৯০৫", "en": "7 August 1905" }, "label": { "bn": "স্বদেশি আন্দোলন ঘোষণা", "en": "Swadeshi proclaimed" }, "note": { "bn": "কলকাতা টাউন হলের সভায়", "en": "At Calcutta Town Hall" } },
+            { "when": { "bn": "১৬ অক্টোবর ১৯০৫", "en": "16 October 1905" }, "label": { "bn": "বঙ্গভঙ্গ কার্যকর", "en": "Partition takes effect" }, "note": { "bn": "রাজধানী ঢাকা", "en": "Capital Dacca" }, "mark": true },
+            { "when": { "bn": "১৯০৬", "en": "1906" }, "label": { "bn": "মুসলিম লিগ প্রতিষ্ঠা", "en": "Muslim League founded" }, "note": { "bn": "ঢাকায়, নওয়াব সলিমুল্লার নেতৃত্বে", "en": "At Dhaka under Nawab Salimullah" } },
+            { "when": { "bn": "১৯০৭", "en": "1907" }, "label": { "bn": "সুরাট ভাঙন", "en": "Surat split" }, "note": { "bn": "নরমপন্থী ও জাতীয়তাবাদীদের মধ্যে কংগ্রেস ভাঙে", "en": "Congress split between Moderates and Nationalists" } },
+            { "when": { "bn": "১৯১১", "en": "1911" }, "label": { "bn": "বঙ্গভঙ্গ রদ", "en": "Partition annulled" }, "note": { "bn": "রাজধানী কলকাতা থেকে দিল্লি", "en": "Capital shifted from Calcutta to Delhi" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "inc",
+          "level": 1,
+          "label": {
+            "bn": "কংগ্রেস প্রতিষ্ঠা (১৮৮৫)",
+            "en": "Founding of the INC"
+          },
+          "value": {
+            "bn": "১৮৮৫-র ডিসেম্বরে বোম্বাইয়ে ৭২ জন প্রতিনিধি",
+            "en": "72 delegates at Bombay, December 1885"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "hume",
+          "level": 2,
+          "label": {
+            "bn": "হিউম ও প্রথম সভাপতি",
+            "en": "Hume and first president"
+          },
+          "value": {
+            "bn": "প্রথম অধিবেশন সংগঠনের কৃতিত্ব এ. ও. হিউমের; প্রথম সভাপতি ডব্লিউ. সি. বন্দ্যোপাধ্যায়",
+            "en": "Credit for the first meeting: A.O. Hume; first president W.C. Bonnerjee"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "partition_announced",
+          "level": 2,
+          "label": {
+            "bn": "বঙ্গভঙ্গ ঘোষণা (১৯০৫)",
+            "en": "Partition announced"
+          },
+          "value": {
+            "bn": "কার্জন ১৯০৫-এ বঙ্গভঙ্গ ঘোষণা করেন; সরকারি সিদ্ধান্ত ১৯ জুলাই",
+            "en": "Curzon announced it in 1905; Government decision on 19 July"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "partition_effect",
+          "level": 1,
+          "label": {
+            "bn": "বঙ্গভঙ্গ কার্যকর",
+            "en": "Partition takes effect"
+          },
+          "value": {
+            "bn": "১৬ অক্টোবর ১৯০৫; রাজধানী ঢাকা",
+            "en": "16 October 1905; capital Dacca"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "swadeshi",
+          "level": 1,
+          "label": {
+            "bn": "স্বদেশি আন্দোলন ঘোষণা",
+            "en": "Swadeshi proclaimed"
+          },
+          "value": {
+            "bn": "৭ আগস্ট ১৯০৫, কলকাতা টাউন হলের সভায়",
+            "en": "7 August 1905, Calcutta Town Hall"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "ml",
+          "level": 2,
+          "label": {
+            "bn": "মুসলিম লিগ (১৯০৬)",
+            "en": "Muslim League"
+          },
+          "value": {
+            "bn": "১৯০৬-এ ঢাকায় (নওয়াব সলিমুল্লার নেতৃত্বে)",
+            "en": "Founded 1906 at Dhaka under Nawab Salimullah"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "surat",
+          "level": 2,
+          "label": {
+            "bn": "সুরাট ভাঙন (১৯০৭)",
+            "en": "Surat split"
+          },
+          "value": {
+            "bn": "নরমপন্থী ও জাতীয়তাবাদীদের মধ্যে কংগ্রেস ভাঙে",
+            "en": "Congress split between Moderates and Nationalists"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "annulled",
+          "level": 1,
+          "label": {
+            "bn": "বঙ্গভঙ্গ রদ (১৯১১)",
+            "en": "Partition annulled"
+          },
+          "value": {
+            "bn": "১৯১১-তে রদ; রাজধানী কলকাতা থেকে দিল্লি",
+            "en": "Annulled in 1911; capital shifted from Calcutta to Delhi"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gandhi1",
+      "title": {
+        "bn": "গান্ধি যুগের শুরু (১৯১৫–১৯২২)",
+        "en": "Early Gandhian phase"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯১৫-য় গান্ধির প্রত্যাবর্তন থেকে ১৯১৬-র হোম রুল ও লখনউ চুক্তি, ১৯১৯-এর রাওলাট আইন, খিলাফত ও অসহযোগ আন্দোলন এবং ১৯২২-এর চৌরীচৌরা পর্যন্ত।", "en": "Timeline from Gandhi’s return in 1915, through Home Rule and the Lucknow Pact of 1916, the Rowlatt Act, Khilafat and Non-cooperation, to Chauri Chaura in 1922." },
+        "caption": { "bn": "গান্ধি যুগের শুরুর বছরগুলি, তারিখ অনুযায়ী।", "en": "The early Gandhian years, in date order." },
+        "claims": ["c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৯১৫", "en": "1915" }, "label": { "bn": "গান্ধির প্রত্যাবর্তন", "en": "Gandhi returns" }, "note": { "bn": "দক্ষিণ আফ্রিকা থেকে", "en": "From South Africa" }, "mark": true },
+            { "when": { "bn": "১৯১৬", "en": "1916" }, "label": { "bn": "হোম রুল ও লখনউ চুক্তি", "en": "Home Rule and Lucknow Pact" }, "note": { "bn": "তিলকের লিগ ২৩ এপ্রিল ১৯১৬", "en": "Tilak’s League on 23 April 1916" } },
+            { "when": { "bn": "১৯১৯", "en": "1919" }, "label": { "bn": "রাওলাট আইন, জালিয়ানওয়ালাবাগ", "en": "Rowlatt Act, Jallianwala Bagh" } },
+            { "when": { "bn": "১৯১৯–১৯২২", "en": "1919-1922" }, "label": { "bn": "খিলাফত আন্দোলন", "en": "Khilafat Movement" }, "note": { "bn": "প্রথম বিশ্বযুদ্ধে তুরস্ক ব্রিটিশের বিরুদ্ধে জার্মানির পক্ষে ছিল", "en": "Turkey allied with Germany against Britain in WWI" } },
+            { "when": { "bn": "১৯২০–২২", "en": "1920-22" }, "label": { "bn": "অসহযোগ আন্দোলন", "en": "Non-cooperation" }, "note": { "bn": "চৌরীচৌরার পর প্রত্যাহৃত", "en": "Withdrawn after Chauri Chaura" }, "mark": true },
+            { "when": { "bn": "৫ ফেব্রুয়ারি ১৯২২", "en": "5 February 1922" }, "label": { "bn": "চৌরীচৌরা", "en": "Chauri Chaura" }, "note": { "bn": "গোরখপুর জেলায়, থানায় আক্রমণ", "en": "Gorakhpur district; police station attacked" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "gandhi_return",
+          "level": 1,
+          "label": {
+            "bn": "গান্ধির প্রত্যাবর্তন (১৯১৫)",
+            "en": "Gandhi returns"
+          },
+          "value": {
+            "bn": "১৯১৫-তে দক্ষিণ আফ্রিকা থেকে",
+            "en": "From South Africa in 1915"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "home_rule",
+          "level": 2,
+          "label": {
+            "bn": "হোম রুল ও লখনউ চুক্তি (১৯১৬)",
+            "en": "Home Rule and Lucknow Pact"
+          },
+          "value": {
+            "bn": "তিলক ও অ্যানি বেসান্তের হোম রুল; কংগ্রেস-লিগ সহযোগিতা; তিলকের লিগ ২৩ এপ্রিল ১৯১৬",
+            "en": "Home Rule by Tilak and Annie Besant; Lucknow Pact; Tilak's League on 23 April 1916"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "rowlatt",
+          "level": 1,
+          "label": {
+            "bn": "রাওলাট আইন ও জালিয়ানওয়ালাবাগ (১৯১৯)",
+            "en": "Rowlatt Act, Jallianwala Bagh"
+          },
+          "value": {
+            "bn": "১৯১৯",
+            "en": "1919"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "khilafat",
+          "level": 2,
+          "label": {
+            "bn": "খিলাফত আন্দোলন",
+            "en": "Khilafat Movement"
+          },
+          "value": {
+            "bn": "১৯১৯–১৯২২; প্রথম বিশ্বযুদ্ধে তুরস্ক ব্রিটিশের বিরুদ্ধে জার্মানির পক্ষে ছিল",
+            "en": "1919-1922; Turkey allied with Germany against Britain in WWI"
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "noncoop",
+          "level": 1,
+          "label": {
+            "bn": "অসহযোগ আন্দোলন",
+            "en": "Non-cooperation"
+          },
+          "value": {
+            "bn": "১৯২০–২২; চৌরীচৌরার পর প্রত্যাহৃত",
+            "en": "1920-22; withdrawn after Chauri Chaura"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "chauri",
+          "level": 2,
+          "label": {
+            "bn": "চৌরীচৌরা",
+            "en": "Chauri Chaura"
+          },
+          "value": {
+            "bn": "৫ ফেব্রুয়ারি ১৯২২, গোরখপুর জেলায়, থানায় আক্রমণ",
+            "en": "5 February 1922, Gorakhpur district; police station attacked"
+          },
+          "claims": [
+            "c20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gandhi2",
+      "title": {
+        "bn": "আইন অমান্য থেকে ১৯৩৯",
+        "en": "Swaraj Party to 1939"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯২৫-এর স্বরাজ্য দল থেকে সাইমন কমিশন, ১৯২৯-এর পূর্ণ স্বরাজ প্রস্তাব, ১৯৩০-এর লবণ আইন ভঙ্গ, ১৯৩১-এর গান্ধি–আরউইন চুক্তি, ১৯৩২-এর পুনা চুক্তি ও ১৯৩৫-এর ভারত শাসন আইন পর্যন্ত।", "en": "Timeline from the Swaraj Party in 1925, through the Simon Commission, the Purna Swaraj resolution of 1929, the breaking of the salt law in 1930, the Gandhi-Irwin Pact of 1931 and the Poona Pact of 1932, to the Government of India Act 1935." },
+        "caption": { "bn": "পূর্ণ স্বরাজ থেকে ১৯৩৫-এর আইন, তারিখ অনুযায়ী।", "en": "From Purna Swaraj to the 1935 Act, in date order." },
+        "claims": ["c21", "c22", "c23", "c24", "c25", "c26", "c27", "c28", "c29", "c30"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৯২৫", "en": "1925" }, "label": { "bn": "স্বরাজ্য দল স্বল্পায়ু", "en": "Swaraj Party short-lived" }, "note": { "bn": "দাশের মৃত্যু (১৯২৫)-র কারণে", "en": "Owing to Das’s death in 1925" } },
+            { "when": { "bn": "১৯২৭–২৮", "en": "1927-28" }, "label": { "bn": "সাইমন কমিশন", "en": "Simon Commission" }, "note": { "bn": "বয়কট; লাজপত রায় লাঠিচার্জে আহত হয়ে মারা যান", "en": "Boycotted; Lajpat Rai died after lathi charge" } },
+            { "when": { "bn": "৩১ ডিসেম্বর ১৯২৯", "en": "31 December 1929" }, "label": { "bn": "পূর্ণ স্বরাজের প্রস্তাব, লাহোর", "en": "Purna Swaraj resolution, Lahore" }, "note": { "bn": "জওহরলাল সভাপতি", "en": "Jawaharlal presiding" }, "mark": true },
+            { "when": { "bn": "৬ এপ্রিল ১৯৩০", "en": "6 April 1930" }, "label": { "bn": "ডান্ডিতে লবণ আইন ভঙ্গ", "en": "Salt law broken at Dandi" }, "note": { "bn": "আইন অমান্য আন্দোলন লবণ মার্চ দিয়ে শুরু", "en": "Civil Disobedience began with the Salt March" }, "mark": true },
+            { "when": { "bn": "১৯৩১", "en": "1931" }, "label": { "bn": "গান্ধি–আরউইন চুক্তি", "en": "Gandhi-Irwin Pact" }, "note": { "bn": "একই বছর ভগৎ সিং, রাজগুরু, সুখদেবের ফাঁসি", "en": "Bhagat Singh, Rajguru, Sukhdev executed the same year" } },
+            { "when": { "bn": "১০ আগস্ট ১৯৩২", "en": "10 August 1932" }, "label": { "bn": "সাম্প্রদায়িক রোয়েদাদ", "en": "Communal Award" }, "note": { "bn": "ম্যাকডোনাল্ড ঘোষণা করেন", "en": "Announced by MacDonald" } },
+            { "when": { "bn": "২৪ সেপ্টেম্বর ১৯৩২", "en": "24 September 1932" }, "label": { "bn": "পুনা চুক্তি", "en": "Poona Pact" }, "note": { "bn": "পৃথক নির্বাচকমণ্ডলীর বদলে সংরক্ষিত আসন", "en": "Reserved seats instead of separate electorates" }, "mark": true },
+            { "when": { "bn": "১৯৩৫", "en": "1935" }, "label": { "bn": "ভারত শাসন আইন", "en": "Government of India Act 1935" }, "note": { "bn": "প্রদেশে স্বায়ত্তশাসন; ১৯৩৭-এ প্রাদেশিক নির্বাচন", "en": "Provincial autonomy; elections in 1937" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "swaraj_party",
+          "level": 2,
+          "label": {
+            "bn": "স্বরাজ্য দল",
+            "en": "Swaraj Party"
+          },
+          "value": {
+            "bn": "দাশের মৃত্যু (১৯২৫)-র কারণে স্বল্পায়ু",
+            "en": "Short-lived owing to Das's death in 1925"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "simon",
+          "level": 2,
+          "label": {
+            "bn": "সাইমন কমিশন (১৯২৭–২৮)",
+            "en": "Simon Commission"
+          },
+          "value": {
+            "bn": "বয়কট; লালা লাজপত রায় লাঠিচার্জে আহত হয়ে মারা যান",
+            "en": "Boycotted; Lajpat Rai died after lathi charge"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "lahore",
+          "level": 1,
+          "label": {
+            "bn": "পূর্ণ স্বরাজ, লাহোর (১৯২৯)",
+            "en": "Purna Swaraj, Lahore"
+          },
+          "value": {
+            "bn": "জওহরলাল সভাপতি; ৩১ ডিসেম্বর ১৯২৯ পূর্ণ স্বরাজের দাবির প্রস্তাব",
+            "en": "Jawaharlal presiding; resolution of 31 December 1929"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "cdm",
+          "level": 1,
+          "label": {
+            "bn": "আইন অমান্য আন্দোলন (১৯৩০)",
+            "en": "Civil Disobedience"
+          },
+          "value": {
+            "bn": "লবণ মার্চ দিয়ে শুরু; ডান্ডিতে ৬ এপ্রিল ১৯৩০ লবণ আইন ভঙ্গ",
+            "en": "Began with the Salt March; salt law broken at Dandi, 6 April 1930"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "gi_pact",
+          "level": 2,
+          "label": {
+            "bn": "গান্ধি–আরউইন চুক্তি (১৯৩১)",
+            "en": "Gandhi-Irwin Pact"
+          },
+          "value": {
+            "bn": "১৯৩১; একই বছর ভগৎ সিং, রাজগুরু, সুখদেবের ফাঁসি",
+            "en": "1931; Bhagat Singh, Rajguru, Sukhdev executed"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "communal_award",
+          "level": 2,
+          "label": {
+            "bn": "সাম্প্রদায়িক রোয়েদাদ (১৯৩২)",
+            "en": "Communal Award"
+          },
+          "value": {
+            "bn": "ম্যাকডোনাল্ড ১০ আগস্ট ১৯৩২ ঘোষণা করেন",
+            "en": "Announced by MacDonald on 10 August 1932"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "poona",
+          "level": 2,
+          "label": {
+            "bn": "পুনা চুক্তি (১৯৩২)",
+            "en": "Poona Pact"
+          },
+          "value": {
+            "bn": "২৪ সেপ্টেম্বর ১৯৩২; আম্বেদকর ও অন্যদের সঙ্গে; পৃথক নির্বাচকমণ্ডলীর বদলে সংরক্ষিত আসন",
+            "en": "24 September 1932; reserved seats instead of separate electorates"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "act1935",
+          "level": 2,
+          "label": {
+            "bn": "ভারত শাসন আইন (১৯৩৫)",
+            "en": "Government of India Act 1935"
+          },
+          "value": {
+            "bn": "প্রদেশে স্বায়ত্তশাসন; ১৯৩৭-এ প্রাদেশিক নির্বাচন",
+            "en": "Provincial autonomy; elections in 1937"
+          },
+          "claims": [
+            "c30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "title": {
+        "bn": "যুদ্ধ ও স্বাধীনতা (১৯৪০–১৯৪৭)",
+        "en": "War and independence"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯৪০-এর লাহোর প্রস্তাব থেকে ভারত ছাড়ো আন্দোলন, আজাদ হিন্দ ফৌজ, ১৯৪৬-এর অন্তর্বর্তী সরকার ও র‍্যাডক্লিফ রেখা হয়ে ১৯৪৭-এর স্বাধীনতা ও দেশভাগ পর্যন্ত।", "en": "Timeline from the Lahore Resolution of 1940, through Quit India, the INA, the Interim Government of 1946 and the Radcliffe Line, to Independence and Partition in 1947." },
+        "caption": { "bn": "স্বাধীনতার আগের শেষ কয়েক বছর, তারিখ অনুযায়ী।", "en": "The last years before independence, in date order." },
+        "claims": ["c31", "c32", "c33", "c34", "c35", "c37", "c38", "c39", "c40", "c41", "c42"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৯৪০", "en": "1940" }, "label": { "bn": "লাহোর প্রস্তাব", "en": "Lahore Resolution" }, "note": { "bn": "জিন্নার নেতৃত্বে মুসলিম-সংখ্যাগরিষ্ঠ পৃথক রাষ্ট্রের দাবি", "en": "Led by Jinnah; demanded separate Muslim-majority states" } },
+            { "when": { "bn": "১৯৪১", "en": "1941" }, "label": { "bn": "সুভাষ বসুর পলায়ন", "en": "Bose escapes" }, "note": { "bn": "অক্ষশক্তির সমর্থন চাইতে ভারত ছাড়েন", "en": "Left India to seek Axis support" } },
+            { "when": { "bn": "১৯৪২", "en": "1942" }, "label": { "bn": "ক্রিপস মিশন", "en": "Cripps Mission" }, "note": { "bn": "ডোমিনিয়ন মর্যাদার প্রস্তাব; ভারতীয় নেতারা প্রত্যাখ্যান করেন", "en": "Post-war dominion status; rejected" } },
+            { "when": { "bn": "৮ আগস্ট ১৯৪২", "en": "8 August 1942" }, "label": { "bn": "ভারত ছাড়ো আন্দোলন", "en": "Quit India" }, "note": { "bn": "গান্ধির \"do or die\" স্লোগান", "en": "Gandhi’s \"do or die\"" }, "mark": true },
+            { "when": { "bn": "১৯৪৩", "en": "1943" }, "label": { "bn": "আজাদ হিন্দ ফৌজ", "en": "INA" }, "note": { "bn": "বসুর নেতৃত্বে পুনর্গঠন; অস্থায়ী সরকার ঘোষিত", "en": "Reorganised under Bose; provisional government proclaimed" } },
+            { "when": { "bn": "১৯৪৬", "en": "1946" }, "label": { "bn": "ক্যাবিনেট মিশন, প্রত্যক্ষ সংগ্রাম দিবস", "en": "Cabinet Mission, Direct Action Day" }, "note": { "bn": "আইএনএ বিচার, নৌ-বিদ্রোহও; প্রত্যক্ষ সংগ্রাম দিবস জিন্নার ডাকে", "en": "INA trials and Navy Mutiny too; Direct Action Day called by Jinnah" } },
+            { "when": { "bn": "সেপ্টেম্বর ১৯৪৬", "en": "September 1946" }, "label": { "bn": "অন্তর্বর্তী সরকার", "en": "Interim Government" }, "note": { "bn": "জওহরলাল নেহরুর নেতৃত্বে", "en": "Led by Nehru" }, "mark": true },
+            { "when": { "bn": "১৯৪৭", "en": "1947" }, "label": { "bn": "র‍্যাডক্লিফ রেখা", "en": "Radcliffe Line" }, "note": { "bn": "পাঁচ সপ্তাহে পাঞ্জাব ও বাংলা ভাগ", "en": "Five weeks to split Punjab and Bengal" } },
+            { "when": { "bn": "১৯৪৭", "en": "1947" }, "label": { "bn": "স্বাধীনতা ও দেশভাগ", "en": "Independence and Partition" }, "note": { "bn": "ভারতীয় স্বাধীনতা আইনে উপমহাদেশ ভাগ", "en": "The Indian Independence Act divided the sub-continent" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "lahore_res",
+          "level": 2,
+          "label": {
+            "bn": "লাহোর প্রস্তাব (১৯৪০)",
+            "en": "Lahore Resolution"
+          },
+          "value": {
+            "bn": "জিন্নার নেতৃত্বে মুসলিম-সংখ্যাগরিষ্ঠ পৃথক রাষ্ট্রের দাবি",
+            "en": "Led by Jinnah; demanded separate Muslim-majority states"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "bose_escape",
+          "level": 2,
+          "label": {
+            "bn": "সুভাষ বসুর পলায়ন (১৯৪১)",
+            "en": "Bose escapes"
+          },
+          "value": {
+            "bn": "১৯৪১-এ ভারত ছেড়ে অক্ষশক্তির সমর্থন চাইতে",
+            "en": "Left India in 1941 to seek Axis support"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "cripps",
+          "level": 2,
+          "label": {
+            "bn": "ক্রিপস মিশন (১৯৪২)",
+            "en": "Cripps Mission"
+          },
+          "value": {
+            "bn": "যুদ্ধের পর ডোমিনিয়ন মর্যাদার প্রস্তাব; ভারতীয় নেতারা প্রত্যাখ্যান করেন",
+            "en": "Post-war dominion status; rejected"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "quit_india",
+          "level": 1,
+          "label": {
+            "bn": "ভারত ছাড়ো আন্দোলন (১৯৪২)",
+            "en": "Quit India"
+          },
+          "value": {
+            "bn": "৮ আগস্ট ১৯৪২ গান্ধির \"do or die\" স্লোগান",
+            "en": "8 August 1942: Gandhi's \"do or die\""
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "ina",
+          "level": 2,
+          "label": {
+            "bn": "আজাদ হিন্দ ফৌজ (১৯৪৩)",
+            "en": "INA"
+          },
+          "value": {
+            "bn": "বসুর নেতৃত্বে পুনর্গঠন; আজাদ হিন্দের অস্থায়ী সরকার ঘোষিত",
+            "en": "Reorganised under Bose; provisional government of Azad Hind proclaimed"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "ina_trials",
+          "level": 2,
+          "label": {
+            "bn": "আইএনএ বিচার",
+            "en": "INA trials"
+          },
+          "value": {
+            "bn": "দিল্লির লালকেল্লায় বিচার জনমনে প্রবল আবেগ জাগায়",
+            "en": "Red Fort trials aroused strong sentiment"
+          },
+          "claims": [
+            "c36"
+          ]
+        },
+        {
+          "id": "y1946",
+          "level": 2,
+          "label": {
+            "bn": "১৯৪৬: ক্যাবিনেট মিশন ও প্রত্যক্ষ সংগ্রাম",
+            "en": "1946"
+          },
+          "value": {
+            "bn": "আইএনএ বিচার, নৌ-বিদ্রোহ ও ক্যাবিনেট মিশন; জিন্নার ডাকে প্রত্যক্ষ সংগ্রাম দিবস",
+            "en": "INA trials, Navy Mutiny, Cabinet Mission; Direct Action Day called by Jinnah"
+          },
+          "claims": [
+            "c37",
+            "c38"
+          ]
+        },
+        {
+          "id": "interim",
+          "level": 2,
+          "label": {
+            "bn": "অন্তর্বর্তী সরকার",
+            "en": "Interim Government"
+          },
+          "value": {
+            "bn": "১৯৪৬-এর সেপ্টেম্বরে জওহরলাল নেহরুর নেতৃত্বে",
+            "en": "Led by Nehru, September 1946"
+          },
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "id": "radcliffe",
+          "level": 2,
+          "label": {
+            "bn": "র‍্যাডক্লিফ রেখা",
+            "en": "Radcliffe Line"
+          },
+          "value": {
+            "bn": "জুলাই ১৯৪৭; মাউন্টব্যাটেন সিরিল র‍্যাডক্লিফকে বেছে নেন; পাঁচ সপ্তাহে পাঞ্জাব ও বাংলা ভাগ",
+            "en": "Mountbatten chose Cyril Radcliffe; five weeks to split Punjab and Bengal"
+          },
+          "claims": [
+            "c40"
+          ]
+        },
+        {
+          "id": "independence",
+          "level": 1,
+          "label": {
+            "bn": "স্বাধীনতা ও দেশভাগ (১৯৪৭)",
+            "en": "Independence and Partition"
+          },
+          "value": {
+            "bn": "১৯৪৭-এর ভারতীয় স্বাধীনতা আইনে উপমহাদেশ ভারত ও পাকিস্তানে ভাগ",
+            "en": "The Indian Independence Act of 1947 divided the sub-continent"
+          },
+          "claims": [
+            "c41",
+            "c42"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "কংগ্রেস ১৮৮৫ বোম্বাইয়ে; প্রথম সভাপতি ডব্লিউ. সি. বন্দ্যোপাধ্যায়, হিউম নন।",
+        "en": "First president was W.C. Bonnerjee, not Hume."
+      },
+      {
+        "bn": "বঙ্গভঙ্গ ঘোষণা ১৯০৫ (জুলাই), কার্যকর ১৬ অক্টোবর ১৯০৫, রদ ১৯১১।",
+        "en": "Announced July 1905, effective 16 Oct 1905, annulled 1911."
+      },
+      {
+        "bn": "লাহোর কংগ্রেস (১৯২৯) পূর্ণ স্বরাজ; লাহোর প্রস্তাব (১৯৪০) মুসলিম লিগের।",
+        "en": "Lahore 1929 Congress vs Lahore Resolution 1940 (Muslim League)."
+      }
+    ],
+    "memory": {
+      "bn": "১৮৮৫-১৯০৫-১৯১১-১৯২০-১৯৩০-১৯৪২-১৯৪৭।",
+      "en": "1885, 1905, 1911, 1920, 1930, 1942, 1947."
+    },
+    "quick": [
+      {
+        "bn": "ডান্ডি: ৬ এপ্রিল ১৯৩০।",
+        "en": "Dandi: 6 April 1930."
+      },
+      {
+        "bn": "ভারত ছাড়ো: ৮ আগস্ট ১৯৪২।",
+        "en": "Quit India: 8 Aug 1942."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-21"
+      },
+      {
+        "book": "history",
+        "chapter": "HIS-22"
+      },
+      {
+        "book": "history",
+        "chapter": "HIS-24"
+      },
+      {
+        "book": "history",
+        "chapter": "HIS-25"
+      },
+      {
+        "book": "history",
+        "chapter": "HIS-26"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "freedom_movement"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s2",
+      "quote": "The Indian National Congress was established when 72 delegates from all over the country met at Bombay in December 1885."
+    },
+    {
+      "id": "c02",
+      "source": "s3",
+      "quote": "The credit for organizing the first meeting of the Indian National Congress goes to A.O. Hume."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "The honour of being the first ever Congress President belonged to W.C. Bonnerjee of Bengal."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Despite strong objections, Curzon announced the partition of Bengal in 1905."
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "On 19 July, 1905 the Government of India announced its decision to form the new province of “Eastern Bengal and Assam”"
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "The province came into existence on 16 October, 1905"
+    },
+    {
+      "id": "c07",
+      "source": "s4",
+      "quote": "form a new province with Dacca as its Capital"
+    },
+    {
+      "id": "c08",
+      "source": "s9",
+      "quote": "The formal proclamation of the Swadeshi Movement was made on 7th August 1905 in a meeting held at the Calcutta Town Hall."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "All-India Muslim League founded at Dhaka"
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "form in October, 1906 the Muslim League, under the leadership of Nawab Salimullah of Dacca"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "1907: Congress split at Surat between Moderates and Nationalists"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "1911: Partition of Bengal annulled; capital shifted from Calcutta to Delhi"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "1915: M.K. Gandhi returns to India from South Africa"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "1916: Home Rule movement by Tilak and Annie Besant; Lucknow Pact promotes Congress– League cooperation"
+    },
+    {
+      "id": "c15",
+      "source": "s8",
+      "quote": "Balagangadhar Tilak also started his Home Rule League on 23 April 1916."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "1919: Rowlatt Act; Jallianwala Bagh massacre; Lala Lajpat Rai leads protests"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "1919–1922: Khilafat Movement"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "During the First World War Turkey allied with Germany and Austria against the British."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "1920–22: Non- cooperation movement launched; withdrawn after Chauri Chaura"
+    },
+    {
+      "id": "c20",
+      "source": "s5",
+      "quote": "the attack on a local police station by angry peasants at Chauri Chaura, in Gorakhpur district of U.P., on 5th February 1922"
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Swaraj Party, which attempted a different strategy; owing to Das’s death in 1925, it was short-lived."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "1927–28: Simon Commission boycotted; Lala Lajpat Rai dies after police lathi charge"
+    },
+    {
+      "id": "c23",
+      "source": "s6",
+      "quote": "The Congress therefore met at Lahore on December 29, 1929 under the Presidentship of Jawaharlal and resolved on December 31, 1929 to demand for Purna Swaraj or complete independence."
+    },
+    {
+      "id": "c24",
+      "source": "s1",
+      "quote": "1930: Civil Disobedience Movement begins with the Salt March"
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "Mahatma Gandhi breaking the salt law by picking up a lump of natural salt, Dandi, 6 April 1930"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "1931: Bhagat Singh, Rajguru, and Sukhdev executed; Gandhi–Irwin Pact signed"
+    },
+    {
+      "id": "c27",
+      "source": "s6",
+      "quote": "the Premier of Britain Mc Donald announced on 10 August 1932 the Communal Award"
+    },
+    {
+      "id": "c28",
+      "source": "s6",
+      "quote": "Ambedkar and others, a settlement called Poona Pact was arrived at on 24 September 1932."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "A compromise was reached in the so-called ‘Poona Pact’, which, instead of separate electorates, increased the number of reserved seats for the Depressed Classes in the legislatures."
+    },
+    {
+      "id": "c30",
+      "source": "s2",
+      "quote": "the Government of India Act of 1935 prescribed provincial autonomy and the government announced elections to the provincial legislatures in 1937"
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "1940: Lahore Resolution, led by Muhammad Ali Jinnah, demands separate Muslim- majority states"
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "1941: Subhas Chandra Bose escapes from India to seek support from the Axis powers against British rule"
+    },
+    {
+      "id": "c33",
+      "source": "s1",
+      "quote": "1942: Cripps Mission proposes post-war dominion status; rejected by Indian leaders"
+    },
+    {
+      "id": "c34",
+      "source": "s7",
+      "quote": "On 8 August 1942, Gandhi gave the slogan of ‘do or die’ for the Indians and asked the British to immediately ‘quit India’"
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "1943: Indian National Army reorganised under Bose; provisional government of Azad Hind proclaimed"
+    },
+    {
+      "id": "c36",
+      "source": "s7",
+      "quote": "The trial of INA officers and soldiers at Delhi’s Red Fort aroused such strong sentiments among the Indians against the British"
+    },
+    {
+      "id": "c37",
+      "source": "s1",
+      "quote": "1946: INA trials, Royal Indian Navy Mutiny, and Cabinet Mission Plan weaken British authority"
+    },
+    {
+      "id": "c38",
+      "source": "s1",
+      "quote": "1946: Direct Action Day, called by Jinnah and the Muslim League, triggers widespread communal violence"
+    },
+    {
+      "id": "c39",
+      "source": "s1",
+      "quote": "an Interim Government led by Jawaharlal Nehru took charge in September 1946"
+    },
+    {
+      "id": "c40",
+      "source": "s1",
+      "quote": "chose Cyril Radcliffe, a British lawyer unfamiliar with India, and gave him just five weeks to draw new borders"
+    },
+    {
+      "id": "c41",
+      "source": "s1",
+      "quote": "1947: India’s Independence and Partition"
+    },
+    {
+      "id": "c42",
+      "source": "s10",
+      "quote": "According to this Indian Independence Act of 1947, the Indian sub-continent was divided into India and Pakistan."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Exploring Society: India and Beyond, Grade 8 Part 2, Chapter 2: India's Long Road to Independence",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hees202.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Our Pasts III, Class VIII, Chapter 8: The Making of the National Movement 1870s-1947",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess208.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Formation of the Indian National Congress (Unit 4)",
+      "publisher": "IGNOU (eGyanKosh)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89545/3/Unit-4.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Swadeshi Movement (Unit 6)",
+      "publisher": "IGNOU (eGyanKosh)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89549/3/Unit-6.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Non-Cooperation and Khilafat Movements 1919-1922 (Unit 7)",
+      "publisher": "IGNOU (eGyanKosh)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89550/3/Unit-7.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Salt Satyagraha and Civil Disobedience Movement",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/salt-satyagraha-and-civil-disobedience-movement/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Subhas Chandra Bose and Azad Hind Fauj (Unit 22)",
+      "publisher": "IGNOU (eGyanKosh)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/106121/1/Unit-22.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Home Rule Movement",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/home-rule-movement/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Nationalist Movement 1905-1911: Vande Mataram and Swadeshi Movements",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/ndian-national-movement-1905-1911-vandemataram-and-swadeshi-movements/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Individual Satyagraha and Quit India Movement",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/individual-satyagraha-and-quit-india-movement/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "42/42 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out for want of a sourced quote: Dandi March date of 12 March, Gandhi-Irwin Pact year beyond 1931, Gadar Party, Anushilan founders, Individual Satyagraha first satyagrahi, Poorna Swaraj president beyond Lahore, Tripuri session, Congress presidents list."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

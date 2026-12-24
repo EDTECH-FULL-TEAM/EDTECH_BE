@@ -9,8 +9,24 @@
     "en": "West Bengal"
   },
   "summary": {
-    "bn": "পশ্চিমবঙ্গ ভারতের পূর্ব অঞ্চলের একটি রাজ্য। হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ।"
+    "bn": "পশ্চিমবঙ্গ ভারতের একটি রাজ্য। রাজধানী কলকাতা।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Victoria_Memorial_Hall,_Kolkata.jpg/960px-Victoria_Memorial_Hall,_Kolkata.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Hall,_Kolkata.jpg",
+      "alt": {
+        "bn": "ছবি: ভিক্টোরিয়া মেমোরিয়াল হল",
+        "en": "Photo: Victoria Memorial Hall"
+      },
+      "caption": {
+        "bn": "ভিক্টোরিয়া মেমোরিয়াল, কলকাতা, পশ্চিমবঙ্গ।",
+        "en": "Victoria Memorial, Kolkata, West Bengal."
+      },
+      "credit": "Samitkumarsinha",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "west_bengal",
     "state"
@@ -42,44 +58,22 @@
       ]
     }
   },
-  "images": [
-    {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Darjeeling_Himalayan_Railway.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway.jpg",
-      "alt": {
-        "bn": "দার্জিলিং হিমালয়ান রেলওয়ের ছোট টয় ট্রেন",
-        "en": "Darjeeling Himalayan Railway toy train"
-      },
-      "caption": {
-        "bn": "UNESCO বিশ্ব ঐতিহ্য দার্জিলিং হিমালয়ান রেলওয়ে",
-        "en": "UNESCO World Heritage Darjeeling Himalayan Railway"
-      },
-      "credit": "Mjanich",
-      "license": "CC BY-SA 3.0"
-    }
-  ],
   "flashcards": [
     {
       "id": "west_bengal_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "পশ্চিমবঙ্গ",
         "en": "West Bengal"
       },
       "explanation": {
-        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা; এটি ভারতের পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "West Bengal's capital is কলকাতা; it is in the পূর্ব region of India."
+        "bn": "পশ্চিমবঙ্গ ভারতের একটি রাজ্য। রাজধানী কলকাতা।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "পশ্চিমবঙ্গ — পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "West Bengal — region: পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -89,24 +83,13 @@
     {
       "id": "west_bengal_capital",
       "prompt": {
-        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কোনটি?",
-        "en": "What is the capital of West Bengal?"
+        "bn": "পশ্চিমবঙ্গ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "কলকাতা",
-        "en": "কলকাতা"
+        "bn": "কলকাতা"
       },
       "explanation": {
-        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা।",
-        "en": "The capital of West Bengal is কলকাতা."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "পশ্চিমবঙ্গ → কলকাতা",
-        "en": "West Bengal → কলকাতা"
+        "bn": "পশ্চিমবঙ্গ — রাজধানী: কলকাতা"
       },
       "difficulty": "basic",
       "claims": [
@@ -114,57 +97,35 @@
       ]
     },
     {
-      "id": "west_bengal_famous_spot",
+      "id": "west_bengal_language",
       "prompt": {
-        "bn": "পশ্চিমবঙ্গ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in West Bengal?"
+        "bn": "পশ্চিমবঙ্গ: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং",
-        "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং"
+        "bn": "বাংলা"
       },
       "explanation": {
-        "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং: ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল।",
-        "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং: ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল."
+        "bn": "পশ্চিমবঙ্গ — প্রধান ভাষা: বাংলা"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "west_bengal_national_parks",
+      "id": "west_bengal_borders",
       "prompt": {
-        "bn": "পশ্চিমবঙ্গ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of West Bengal?"
+        "bn": "পশ্চিমবঙ্গ: সীমানা কী?"
       },
       "answer": {
-        "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান",
-        "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান"
+        "bn": "পূর্বে বাংলাদেশ; উত্তর-পূর্বে ভুটান; উত্তরে সিকিম; পশ্চিমে বিহার ও ঝাড়খণ্ড; দক্ষিণে ওড়িশা এবং দক্ষিণ সীমানায় বঙ্গোপসাগর।"
       },
       "explanation": {
-        "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান পশ্চিমবঙ্গ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান are national parks or protected landscapes of West Bengal."
+        "bn": "পশ্চিমবঙ্গ — সীমানা: পূর্বে বাংলাদেশ; উত্তর-পূর্বে ভুটান; উত্তরে সিকিম; পশ্চিমে বিহার ও ঝাড়খণ্ড; দক্ষিণে ওড়িশা এবং দক্ষিণ সীমানায় বঙ্গোপসাগর।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "west_bengal_unesco",
-      "prompt": {
-        "bn": "পশ্চিমবঙ্গ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in West Bengal?"
-      },
-      "answer": {
-        "bn": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন",
-        "en": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন"
-      },
-      "explanation": {
-        "bn": "পশ্চিমবঙ্গ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of West Bengal."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -177,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "কলকাতা",
-            "en": "কলকাতা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "পূর্ব",
-            "en": "পূর্ব"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ",
-            "en": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "১৯৪৭-তে ভারত স্বাধীনতার সময় পশ্চিমবঙ্গ সৃষ্টি"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "২৩ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "এককক্ষীয় বিধানসভা"
+            "en": "Kolkata"
           },
           "claims": [
             "c01"
@@ -291,265 +155,465 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "বাংলা ও ইংরেজি"
+            "bn": "বাংলা",
+            "en": "Bengali"
           },
           "claims": [
-            "c01"
+            "c02"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "৮৮,৭৫২ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "density",
+          "level": 3,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)"
+          },
+          "value": {
+            "bn": "পশ্চিমবঙ্গের জনঘনত্ব প্রতি বর্গকিমিতে ১,০২৯ জন; বিহারে ১,১০২, উত্তরপ্রদেশে ৮২৮।"
+          },
+          "claims": [
+            "c07"
+          ],
+          "as_of": "2011",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "partition",
+          "level": 2,
+          "label": {
+            "bn": "বঙ্গভঙ্গ ও পুনর্মিলন"
+          },
+          "value": {
+            "bn": "১৯০৫ সালে বাংলা ভাগ হয়; কংগ্রেসের নেতৃত্বে জনগণের আন্দোলনে ১৯১১ সালে পুনর্মিলন ঘটে।"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "plassey",
+          "level": 2,
+          "label": {
+            "bn": "পলাশির যুদ্ধ"
+          },
+          "value": {
+            "bn": "১৭৫৭ সালের পলাশির যুদ্ধে ইংরেজরা প্রথম বাংলা ও ভারতে শক্ত ঘাঁটি গড়ে।"
+          },
+          "claims": [
+            "c29"
+          ]
+        },
+        {
+          "id": "reorg1956",
+          "level": 3,
+          "label": {
+            "bn": "১৯৫৬-র পুনর্গঠন"
+          },
+          "value": {
+            "bn": "রাজ্য পুনর্গঠন আইন, ১৯৫৬ অনুযায়ী প্রতিবেশী রাজ্যের কিছু বাংলাভাষী এলাকা পশ্চিমবঙ্গে যুক্ত হয়।"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "chandernagore",
+          "level": 3,
+          "label": {
+            "bn": "চন্দননগর"
+          },
+          "value": {
+            "bn": "সংবিধান অনুযায়ী পশ্চিমবঙ্গের এলাকার মধ্যে চন্দননগর (চন্দননগর মার্জার আইন, ১৯৫৪ অনুযায়ী) অন্তর্ভুক্ত।"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "name_origin",
+          "level": 3,
+          "label": {
+            "bn": "নামের উৎস"
+          },
+          "value": {
+            "bn": "বাংলা নামটি প্রাচীন বঙ্গ রাজ্য থেকে এসেছে।"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "pala",
+          "level": 3,
+          "label": {
+            "bn": "পাল বংশ"
+          },
+          "value": {
+            "bn": "বৌদ্ধ পাল বংশ চারশো বছর বাংলা শাসন করে।"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "independence_partition",
+          "level": 2,
+          "label": {
+            "bn": "স্বাধীনতা ও দেশভাগ"
+          },
+          "value": {
+            "bn": "১৯৪৭ সালে স্বাধীনতার সঙ্গে দেশভাগ হয়।"
+          },
+          "claims": [
+            "c36"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "neighbours",
-          "level": 1,
-          "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
-          },
-          "value": {
-            "bn": "ভূভাগে বিহার, ঝাড়খণ্ড, উড়িষ্যা, সিকিম, আসাম; আন্তর্জাতিক সীমায় বাংলাদেশ, ভুটান, নেপাল"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
+            "bn": "পূর্বে বাংলাদেশ; উত্তর-পূর্বে ভুটান; উত্তরে সিকিম; পশ্চিমে বিহার ও ঝাড়খণ্ড; দক্ষিণে ওড়িশা এবং দক্ষিণ সীমানায় বঙ্গোপসাগর।"
           },
           "claims": [
-            "c01"
+            "c04",
+            "c05"
           ]
         },
         {
-          "id": "special",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "হিমালয় থেকে সুন্দরবন পর্যন্ত উষ্ণ ভৌগোলিক বৈচিত্র্য"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "ধান, পাট, চা; হালদিয়া ও কলকাতা বন্দর"
+            "bn": "৯,১২,৭৬,১১৫ জন (পুরুষ ৪,৬৮,০৯,০২৭, নারী ৪,৪৪,৬৭,০৮৮)"
           },
           "claims": [
-            "c01"
+            "c33"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "৪২টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c37"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১৬টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c38"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট (যৌথ)"
+          },
+          "value": {
+            "bn": "কলকাতা হাইকোর্ট দেশের প্রাচীনতম হাইকোর্ট; এর এখতিয়ার পশ্চিমবঙ্গ ও কেন্দ্রশাসিত আন্দামান ও নিকোবর দ্বীপপুঞ্জে।"
+          },
+          "claims": [
+            "c42"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "resources",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
+          "id": "damodar",
+          "level": 3,
           "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
+            "bn": "দামোদর ও ডিভিসি"
           },
           "value": {
-            "bn": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান",
-            "en": "সুন্দরবন, গোরুমারা, নেওড়া ভ্যালি, বক্সা জাতীয় উদ্যান"
+            "bn": "দামোদর ছোটনাগপুর মালভূমির পূর্বপ্রান্তে ফাটল-উপত্যকা দিয়ে বয়ে হুগলিতে মেশে; একসময় \"বাংলার দুঃখ\" নামে পরিচিত নদীটিকে দামোদর ভ্যালি কর্পোরেশনের বহুমুখী প্রকল্পে নিয়ন্ত্রণ করা হয়েছে।"
           },
           "claims": [
-            "c01"
+            "c08",
+            "c09"
           ]
         },
         {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং",
-            "en": "দক্ষিণেশ্বর-কালী মন্দির ও দার্জিলিং"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "jute",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "পাট"
           },
           "value": {
-            "bn": "ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল",
-            "en": "ভক্তিমূলক তীর্থ, হিমালয় ও সুন্দরবন বনাঞ্চল"
+            "bn": "পশ্চিমবঙ্গ প্রধান পাট-উৎপাদক রাজ্য; পাটকলের বেশিরভাগ হুগলি নদীর তীরে সরু বলয়ে।"
           },
           "claims": [
-            "c01"
+            "c16",
+            "c17"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "tea",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "চা"
           },
           "value": {
-            "bn": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন",
-            "en": "সুন্দরবন জাতীয় উদ্যান; দার্জিলিং হিমালয়ান রেলওয়ে; শান্তিনিকেতন"
+            "bn": "দার্জিলিং পাহাড় ও জলপাইগুড়ি জেলা (পশ্চিমবঙ্গ) প্রধান চা-উৎপাদক অঞ্চল; চা চাষ কোচবিহার জেলাতেও প্রবর্তিত।"
           },
           "claims": [
-            "c01"
+            "c18",
+            "c19"
           ]
+        },
+        {
+          "id": "kolkata_port",
+          "level": 2,
+          "label": {
+            "bn": "কলকাতা ও হলদিয়া বন্দর"
+          },
+          "value": {
+            "bn": "কলকাতা হুগলি নদীর ওপর গুরুত্বপূর্ণ নদীবন্দর; জোয়ারভাটার কারণে নিয়মিত ড্রেজিং লাগে। কলকাতা বন্দরের চাপ কমাতে হলদিয়া সহায়ক বন্দর হিসেবে গড়া।"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "coal",
+          "level": 3,
+          "label": {
+            "bn": "কয়লা"
+          },
+          "value": {
+            "bn": "রানিগঞ্জ ঝাড়খণ্ড–বঙ্গ কয়লা বলয়ের গুরুত্বপূর্ণ কয়লাখনি; ঝরিয়ার পরেই এর স্থান।"
+          },
+          "claims": [
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "nw1",
+          "level": 3,
+          "label": {
+            "bn": "জাতীয় জলপথ-১"
+          },
+          "value": {
+            "bn": "গঙ্গার প্রয়াগরাজ–হলদিয়া অংশ (১,৬২০ কিমি) জাতীয় জলপথ ১; হলদিয়া–ফারাক্কা অংশ ৫৬০ কিমি।"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "crops",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান ফসল"
+          },
+          "value": {
+            "bn": "পাট ও ধান রাজ্যের প্রধান ফসল; সঙ্গে চা, ভুট্টা, তামাক ও আখ।"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "saltlake",
+          "level": 3,
+          "label": {
+            "bn": "সল্টলেক আইটি হাব"
+          },
+          "value": {
+            "bn": "কলকাতার সল্টলেকের আইটি হাব ভারতের প্রথম পূর্ণাঙ্গ সমন্বিত ইলেকট্রনিক কমপ্লেক্স (১৫০ একর)।"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
+          },
+          "value": {
+            "bn": "২টি: বক্সা, সুন্দরবন।"
+          },
+          "claims": [
+            "c39",
+            "c40",
+            "c41"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "sundarbans",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "সুন্দরবন"
           },
           "value": {
-            "bn": "রাজধানী: কলকাতা",
-            "en": "Capital: কলকাতা"
+            "bn": "সুন্দরবন জাতীয় উদ্যান (১৯৮৭) বিশ্ব ঐতিহ্যস্থল ও ১৯৮৯ সালে ঘোষিত জীবমণ্ডল সংরক্ষিত এলাকা; ভারতের ব্যাঘ্র সংরক্ষিত এলাকাগুলির একটি।"
           },
           "claims": [
-            "c01"
+            "c10",
+            "c11",
+            "c12",
+            "c13"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "santiniketan",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "শান্তিনিকেতন"
           },
           "value": {
-            "bn": "পশ্চিমবঙ্গ — পূর্ব অঞ্চলে অবস্থিত",
-            "en": "West Bengal — located in the পূর্ব region"
+            "bn": "রবীন্দ্রনাথ ঠাকুর ১৯০১ সালে পশ্চিমবঙ্গের গ্রামাঞ্চলে শান্তিনিকেতন প্রতিষ্ঠা করেন; এটি ২০২৩ সালে বিশ্ব ঐতিহ্য তালিকাভুক্ত।"
           },
           "claims": [
-            "c01"
+            "c14",
+            "c15"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "mangrove",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "ম্যানগ্রোভ"
           },
           "value": {
-            "bn": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ",
-            "en": "হিমালয় থেকে সুন্দরবন ও গঙ্গা বদ্বীপ"
+            "bn": "বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবন পশ্চিমবঙ্গে।"
           },
           "claims": [
-            "c01"
+            "c27"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "পশ্চিমবঙ্গ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: কলকাতা"
       },
       {
-        "bn": "রাজধানী কলকাতা—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: বাংলা"
       },
       {
-        "bn": "পশ্চিমবঙ্গ-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "সীমানা: পূর্বে বাংলাদেশ; উত্তর-পূর্বে ভুটান; উত্তরে সিকিম; পশ্চিমে বিহার ও ঝাড়খণ্ড; দক্ষিণে ওড়িশা এবং দক্ষিণ সীমানায় বঙ্গোপসাগর।"
       },
       {
-        "bn": "পশ্চিমবঙ্গ-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "লোকসভা ৪২, রাজ্যসভা ১৬"
+      },
+      {
+        "bn": "হাইকোর্ট: কলকাতা (পশ্চিমবঙ্গ + আন্দামান ও নিকোবর)"
       }
     ],
     "memory": {
-      "bn": "পশ্চিমবঙ্গ: কলকাতা | বাংলা ও ইংরেজি | ২৩ জেলা | গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা"
-    },
-    "quick": [
-      {
-        "bn": "পশ্চিমবঙ্গ-এর রাজধানী কলকাতা।"
-      },
-      {
-        "bn": "গঠন: ১৯৪৭-তে ভারত স্বাধীনতার সময় পশ্চিমবঙ্গ সৃষ্টি।"
-      },
-      {
-        "bn": "প্রধান নদী: গঙ্গা, ভাগীরথী, দামোদর, মহানন্দা।"
-      },
-      {
-        "bn": "সীমানা: ভূভাগে বিহার, ঝাড়খণ্ড, উড়িষ্যা, সিকিম, আসাম; আন্তর্জাতিক সীমায় বাংলাদেশ, ভুটান, নেপাল।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ২৩ জেলা; বাংলা ও ইংরেজি।"
-      }
-    ]
+      "bn": "পশ্চিমবঙ্গ → রাজধানী কলকাতা"
+    }
   },
   "links": {
     "book": [
@@ -568,23 +632,393 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Kolkata"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Bengali"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 88,752 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The land frontiers of the State touch Bangladesh in the east and are separated from Nepal in the west, Bhutan lies in the north-east, while Sikkim is on the north."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "On the west are the States of Bihar and Jharkhand, while on the South lies Odisha and the Bay of Bengal washes its southern frontiers."
+    },
+    {
+      "id": "c06",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Bihar (1102), West Bengal (1029) and and Uttar Pradesh (828) have higher densities"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "The Damodar occupies the eastern margins of the Chotanagpur Plateau where it flows through a rift valley and finally joins the Hugli."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "Once known as the ‘sorrow of Bengal’, the Damodar has been now tamed by the Damodar Valley corporation, a multipurpose project."
+    },
+    {
+      "id": "c10",
+      "source": "s4",
+      "quote": "Dossier: 452 West Bengal"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Sundarbans National Park (1987)"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "Sunderban 1989 West Bengal"
+    },
+    {
+      "id": "c13",
+      "source": "s7",
+      "quote": "Corbett National Park in Uttarakhand, Sunderbans National Park in West Bengal"
+    },
+    {
+      "id": "c14",
+      "source": "s8",
+      "quote": "Established in rural West Bengal in 1901 by the renowned poet and philosopher Rabindranath Tagore, Santiniketan"
+    },
+    {
+      "id": "c15",
+      "source": "s5",
+      "quote": "Santiniketan (2023)"
+    },
+    {
+      "id": "c16",
+      "source": "s9",
+      "quote": "West Bengal, Bihar, Assam, Odisha and Meghalaya are the major jute producing states."
+    },
+    {
+      "id": "c17",
+      "source": "s10",
+      "quote": "Most of the mills are located in West Bengal, mainly along the banks of the Hugli river, in a narrow belt."
+    },
+    {
+      "id": "c18",
+      "source": "s9",
+      "quote": "Major tea- producing states are Assam, hills of Darjeeling and Jalpaiguri districts, West Bengal, Tamil Nadu and Kerala."
+    },
+    {
+      "id": "c19",
+      "source": "s11",
+      "quote": "its plantation was introduced in the sub-Himalayan region of West Bengal (Darjeeling, Jalpaiguri and Cooch Behar districts)"
+    },
+    {
+      "id": "c20",
+      "source": "s12",
+      "quote": "Kolkata is an important port on the River Hooghly."
+    },
+    {
+      "id": "c21",
+      "source": "s13",
+      "quote": "Being a tidal port, it requires constant dredging of Hoogly. Haldia port was developed as a subsidiary port, in order to relieve growing pressure on the Kolkata port."
+    },
+    {
+      "id": "c22",
+      "source": "s14",
+      "quote": "They lie in Jharkhand-Bengal coal belt and the important coal fields in this region are Raniganj, Jharia, Bokaro, Giridih, Karanpura."
+    },
+    {
+      "id": "c23",
+      "source": "s14",
+      "quote": "Jharia is the largest coal field followed by Raniganj."
+    },
+    {
+      "id": "c24",
+      "source": "s13",
+      "quote": "The Ganga river between Prayagraj and Haldia (1620 km)-N.W. No.1"
+    },
+    {
+      "id": "c25",
+      "source": "s15",
+      "quote": "Haldia–Farakka (560 km)"
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "quote": "Jute and rice are the principle crops grown in the State, along with the tea, maize tobacco and sugarcane."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "quote": "the world's largest mangrove forests, the Sunderbans"
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "quote": "In 1905 it was partitioned to achieve some political returns but people's growing movement under the auspices of Congress led to the reunion in 1911."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "quote": "Battle of Plassey in 1757 changed the course of history when the English first gained a strong foothold in Bengal and India."
+    },
+    {
+      "id": "c30",
+      "source": "s1",
+      "quote": "as per Recommendations of the States Reorganisation Act, 1956) when some Bengali speaking areas of a neighbouring State were transferred to West Bengal"
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "The IT Hub at Salt Lake in Kolkata is India's first fully integrated electronic complex spread over 150 acres"
+    },
+    {
+      "id": "c32",
+      "source": "s16",
+      "quote": "the territory of Chandernagore as defined in clause (c) of section 2 of the Chandernagore (Merger) Act, 1954"
+    },
+    {
+      "id": "c33",
+      "source": "s17",
+      "quote": "STATE: WEST BENGAL | Total | Population Persons: 91276115 | Males: 46809027 | Females: 44467088"
+    },
+    {
+      "id": "c34",
+      "source": "s1",
+      "quote": "The name of Bengal or Bangla is derived from the ancient kingdom of Vanga, or Banga."
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "the Buddhist Pala dynasty ruled the region for four hundred years"
+    },
+    {
+      "id": "c36",
+      "source": "s1",
+      "quote": "culminated with Independence in 1947, and partition."
+    },
+    {
+      "id": "c37",
+      "source": "s18",
+      "quote": "28. West Bengal 42 8 2 42 10 2"
+    },
+    {
+      "id": "c38",
+      "source": "s16",
+      "quote": "West Bengal ...........................................................\n16]"
+    },
+    {
+      "id": "c39",
+      "source": "s19",
+      "quote": "West Bengal (2) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c40",
+      "source": "s19",
+      "quote": "12 Buxa 1982-83 West Bengal 2009"
+    },
+    {
+      "id": "c41",
+      "source": "s19",
+      "quote": "58 Sundarban"
+    },
+    {
+      "id": "c42",
+      "source": "s20",
+      "quote": "The Calcutta High Court is the oldest High Court in India. It has jurisdiction over the State of West Bengal and the Union Territory of the Andaman and Nicobar Islands."
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - West Bengal (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/west-bengal.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy, Ch.1 Population (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment, Ch.3 Drainage System (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Sundarbans National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/452/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II, Ch.2 Forest and Wildlife Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "UNESCO World Heritage Centre: Santiniketan",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1375/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Contemporary India II, Ch.6 Manufacturing Industries (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "India: People and Economy, Ch.3 Land Resources and Agriculture (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s12",
+      "title": "Our Environment, Ch.6 Human Environment Interaction (NCERT Class VII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/gess206.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s13",
+      "title": "Contemporary India II, Ch.7 Lifelines of National Economy (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s14",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s15",
+      "title": "India: People and Economy, Ch.7 Transport and Communication (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s16",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s17",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s18",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s19",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s20",
+      "title": "Calcutta High Court: About",
+      "publisher": "Calcutta High Court",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.calcuttahighcourt.gov.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "31 of 31 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 3/10/8); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. Source note: NCERT (Census 2011) gives West Bengal 1029 and Bihar 1102 persons per sq km; some printed keys call West Bengal the most densely populated State. 2026-12-24 profile fill: items now 29; 41 of 41 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Density: Census 2011 Table A-1 gives 1028.4 per sq km while NCERT (provisional Census) gives 1029; the NCERT item is kept and no second density item added. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

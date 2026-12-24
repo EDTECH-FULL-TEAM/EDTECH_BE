@@ -4,12 +4,36 @@
   "kind": "topic",
   "order": 1,
   "status": "PUBLISHED",
-  "name": { "bn": "ভারতের জলনির্গম প্রণালী: মূল ধারণা", "en": "India's drainage system: the basics" },
+  "name": {
+    "bn": "ভারতের জলনির্গম প্রণালী: মূল ধারণা",
+    "en": "India's drainage system: the basics"
+  },
   "summary": {
     "bn": "নদী অববাহিকা, জলবিভাজিকা, জলনির্গমের নকশা, কোন সাগরে কত জল যায় আর অববাহিকার শ্রেণিভাগ। নদী পড়ার আগে যে শব্দ আর হিসেবগুলো জানা দরকার।",
     "en": "Basins, watersheds, drainage patterns, which sea gets how much drainage and how basins are classed: the terms and numbers to know before the rivers."
   },
-  "tags": ["drainage", "basins", "patterns", "classification"],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg/960px-Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg",
+      "alt": {
+        "bn": "ছবি: বারাণসীতে গঙ্গা নদীর ঘাট",
+        "en": "Photo: ghats on the Ganga river at Varanasi"
+      },
+      "caption": {
+        "bn": "গঙ্গা নদী ও ঘাট, বারাণসী, উত্তরপ্রদেশ।",
+        "en": "The Ganga and its ghats, Varanasi, Uttar Pradesh."
+      },
+      "credit": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "tags": [
+    "drainage",
+    "basins",
+    "patterns",
+    "classification"
+  ],
   "map": {
     "alt": {
       "bn": "ভারতের মানচিত্রে গঙ্গা, মহানদী ও নর্মদার প্রবাহপথ; উৎসবিন্দু এবং বঙ্গোপসাগর বা আরব সাগরে শেষপ্রান্ত দেখানো হয়েছে।",
@@ -19,230 +43,845 @@
       "bn": "পূর্বমুখী ও পশ্চিমমুখী জলনির্গমের উদাহরণ। Natural Earth-এর ভূ-রেখা-ভিত্তিক শিক্ষামূলক মানচিত্র; নদীপথ সরলীকৃত।",
       "en": "Examples of east- and west-draining rivers. Educational map based on Natural Earth geography; river paths are simplified."
     },
-    "claims": ["c14", "c24", "c25"],
+    "claims": [
+      "c14",
+      "c24",
+      "c25"
+    ],
     "data": {
       "rivers": [
-        { "id": "ganga", "label": { "bn": "গঙ্গা", "en": "Ganga" }, "source_label": { "bn": "হিমালয়", "en": "Himalaya" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "sky" },
-        { "id": "mahanadi", "label": { "bn": "মহানদী", "en": "Mahanadi" }, "source_label": { "bn": "ছত্তিশগড়", "en": "Chhattisgarh" }, "mouth_label": { "bn": "বঙ্গোপসাগর", "en": "Bay of Bengal" }, "tone": "emerald" },
-        { "id": "narmada", "label": { "bn": "নর্মদা", "en": "Narmada" }, "source_label": { "bn": "মধ্য ভারতের মালভূমি", "en": "Central Indian plateau" }, "mouth_label": { "bn": "আরব সাগর", "en": "Arabian Sea" }, "tone": "amber" }
+        {
+          "id": "ganga",
+          "label": {
+            "bn": "গঙ্গা",
+            "en": "Ganga"
+          },
+          "source_label": {
+            "bn": "হিমালয়",
+            "en": "Himalaya"
+          },
+          "mouth_label": {
+            "bn": "বঙ্গোপসাগর",
+            "en": "Bay of Bengal"
+          },
+          "tone": "sky"
+        },
+        {
+          "id": "mahanadi",
+          "label": {
+            "bn": "মহানদী",
+            "en": "Mahanadi"
+          },
+          "source_label": {
+            "bn": "ছত্তিশগড়",
+            "en": "Chhattisgarh"
+          },
+          "mouth_label": {
+            "bn": "বঙ্গোপসাগর",
+            "en": "Bay of Bengal"
+          },
+          "tone": "emerald"
+        },
+        {
+          "id": "narmada",
+          "label": {
+            "bn": "নর্মদা",
+            "en": "Narmada"
+          },
+          "source_label": {
+            "bn": "মধ্য ভারতের মালভূমি",
+            "en": "Central Indian plateau"
+          },
+          "mouth_label": {
+            "bn": "আরব সাগর",
+            "en": "Arabian Sea"
+          },
+          "tone": "amber"
+        }
       ]
     }
   },
   "groups": [
     {
       "id": "basics",
-      "title": { "bn": "মৌলিক ধারণা", "en": "Basic ideas" },
+      "title": {
+        "bn": "মৌলিক ধারণা",
+        "en": "Basic ideas"
+      },
       "items": [
-        { "id": "drainage", "level": 1,
-          "label": { "bn": "জলনির্গম ও জলনির্গম প্রণালী", "en": "Drainage and drainage system" },
-          "value": { "bn": "সুনির্দিষ্ট খাত দিয়ে জলের প্রবাহ হলো জলনির্গম (drainage); এমন খাতের জাল হলো জলনির্গম প্রণালী (drainage system)", "en": "Flow of water through well-defined channels is drainage; the network of such channels is a drainage system" },
-          "claims": ["c01"] },
-        { "id": "perennial_ephemeral", "level": 1,
-          "label": { "bn": "বারোমাসি ও মরসুমি নদী", "en": "Perennial and ephemeral rivers" },
-          "value": { "bn": "বারোমাসি নদীতে সারা বছর জল থাকে; মরসুমি নদীতে শুধু বর্ষায় জল, বাকি সময় শুকনো", "en": "Perennial: water all year; ephemeral: water only in the rainy season" },
-          "claims": ["c03"] },
-        { "id": "catchment", "level": 1,
-          "label": { "bn": "জলগ্রহণ অঞ্চল (catchment area)", "en": "Catchment area" },
-          "value": { "bn": "যে নির্দিষ্ট এলাকার জল একটি নদী বয়ে নিয়ে যায়", "en": "The specific area whose water a river drains" },
-          "claims": ["c04"] },
-        { "id": "watershed", "level": 1,
-          "label": { "bn": "জলবিভাজিকা (watershed)", "en": "Watershed (water divide)" },
-          "value": { "bn": "যে সীমারেখা একটি নদী অববাহিকাকে আরেকটি থেকে আলাদা করে", "en": "The boundary line separating one drainage basin from another" },
-          "claims": ["c05"] },
-        { "id": "basin_vs_watershed", "level": 2,
-          "label": { "bn": "নদী অববাহিকা বনাম ছোট জলবিভাজিকা-এলাকা", "en": "River basin versus watershed" },
-          "value": { "bn": "বড় নদীর জলগ্রহণ অঞ্চলকে নদী অববাহিকা বলে, ছোট নদী-নালার জলগ্রহণ অঞ্চলকে watershed; watershed আয়তনে ছোট, অববাহিকা বড়", "en": "Large rivers have river basins, small rivulets have watersheds; watersheds are small, basins large" },
-          "claims": ["c05"] },
-        { "id": "planning_unit", "level": 3,
-          "label": { "bn": "পরিকল্পনার একক হিসেবে অববাহিকা", "en": "The basin as a planning unit" },
-          "value": { "bn": "অববাহিকার এক অংশে যা ঘটে তা গোটা অববাহিকায় প্রভাব ফেলে; তাই অববাহিকা ও watershed-কে ক্ষুদ্র, মাঝারি ও বৃহৎ স্তরের পরিকল্পনার সবচেয়ে উপযুক্ত অঞ্চল ধরা হয়; জলসম্পদ পরিকল্পনার মূল জলতাত্ত্বিক একক নদী অববাহিকা", "en": "What happens in one part affects the whole, so basins and watersheds are the best micro, meso and macro planning regions; the river basin is the basic hydrological unit for water planning" },
-          "claims": ["c06", "c07"] },
-        { "id": "pattern_factors", "level": 3,
-          "label": { "bn": "জলনির্গম নকশা কী কী দিয়ে ঠিক হয়", "en": "What shapes a drainage pattern" },
-          "value": { "bn": "ভূতাত্ত্বিক সময়কাল, শিলার প্রকৃতি ও গঠন, ভূপ্রকৃতি, ঢাল, প্রবাহিত জলের পরিমাণ ও প্রবাহের পর্যায়ক্রম", "en": "Geological time, nature and structure of rocks, topography, slope, amount of water and periodicity of flow" },
-          "claims": ["c02"] },
-        { "id": "origin_classes", "level": 2,
-          "label": { "bn": "উৎপত্তি অনুযায়ী দুই ভাগ", "en": "Two classes by origin" },
-          "value": { "bn": "উৎপত্তি, প্রকৃতি ও বৈশিষ্ট্য অনুযায়ী হিমালয়ের জলনির্গম ও উপদ্বীপের জলনির্গম; এটিই সবচেয়ে স্বীকৃত ভাগ, যদিও চম্বল, বেতোয়া, শোন হিমালয়ের নদীর চেয়ে অনেক পুরোনো হয়েও প্রথম দলে পড়ে", "en": "Himalayan and Peninsular drainage, by origin, nature and character: the most accepted scheme, though the much older Chambal, Betwa and Son fall in the first group" },
-          "claims": ["c21"] },
-        { "id": "three_units", "level": 3,
-          "label": { "bn": "এত নদী কেন", "en": "Why so many rivers" },
-          "value": { "bn": "তিনটি প্রধান প্রাকৃতিক বিভাগের বিবর্তন আর বৃষ্টিপাতের প্রকৃতির ফল ভারতের জলনির্গম প্রণালী", "en": "The drainage system results from the evolution of three major physiographic units and the nature of precipitation" },
-          "claims": ["c22"] }
+        {
+          "id": "drainage",
+          "level": 1,
+          "label": {
+            "bn": "জলনির্গম ও জলনির্গম প্রণালী",
+            "en": "Drainage and drainage system"
+          },
+          "value": {
+            "bn": "সুনির্দিষ্ট খাত দিয়ে জলের প্রবাহ হলো জলনির্গম (drainage); এমন খাতের জাল হলো জলনির্গম প্রণালী (drainage system)",
+            "en": "Flow of water through well-defined channels is drainage; the network of such channels is a drainage system"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "perennial_ephemeral",
+          "level": 1,
+          "label": {
+            "bn": "বারোমাসি ও মরসুমি নদী",
+            "en": "Perennial and ephemeral rivers"
+          },
+          "value": {
+            "bn": "বারোমাসি নদীতে সারা বছর জল থাকে; মরসুমি নদীতে শুধু বর্ষায় জল, বাকি সময় শুকনো",
+            "en": "Perennial: water all year; ephemeral: water only in the rainy season"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "catchment",
+          "level": 1,
+          "label": {
+            "bn": "জলগ্রহণ অঞ্চল (catchment area)",
+            "en": "Catchment area"
+          },
+          "value": {
+            "bn": "যে নির্দিষ্ট এলাকার জল একটি নদী বয়ে নিয়ে যায়",
+            "en": "The specific area whose water a river drains"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "watershed",
+          "level": 1,
+          "label": {
+            "bn": "জলবিভাজিকা (watershed)",
+            "en": "Watershed (water divide)"
+          },
+          "value": {
+            "bn": "যে সীমারেখা একটি নদী অববাহিকাকে আরেকটি থেকে আলাদা করে",
+            "en": "The boundary line separating one drainage basin from another"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "basin_vs_watershed",
+          "level": 2,
+          "label": {
+            "bn": "নদী অববাহিকা বনাম ছোট জলবিভাজিকা-এলাকা",
+            "en": "River basin versus watershed"
+          },
+          "value": {
+            "bn": "বড় নদীর জলগ্রহণ অঞ্চলকে নদী অববাহিকা বলে, ছোট নদী-নালার জলগ্রহণ অঞ্চলকে watershed; watershed আয়তনে ছোট, অববাহিকা বড়",
+            "en": "Large rivers have river basins, small rivulets have watersheds; watersheds are small, basins large"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "planning_unit",
+          "level": 3,
+          "label": {
+            "bn": "পরিকল্পনার একক হিসেবে অববাহিকা",
+            "en": "The basin as a planning unit"
+          },
+          "value": {
+            "bn": "অববাহিকার এক অংশে যা ঘটে তা গোটা অববাহিকায় প্রভাব ফেলে; তাই অববাহিকা ও watershed-কে ক্ষুদ্র, মাঝারি ও বৃহৎ স্তরের পরিকল্পনার সবচেয়ে উপযুক্ত অঞ্চল ধরা হয়; জলসম্পদ পরিকল্পনার মূল জলতাত্ত্বিক একক নদী অববাহিকা",
+            "en": "What happens in one part affects the whole, so basins and watersheds are the best micro, meso and macro planning regions; the river basin is the basic hydrological unit for water planning"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "pattern_factors",
+          "level": 3,
+          "label": {
+            "bn": "জলনির্গম নকশা কী কী দিয়ে ঠিক হয়",
+            "en": "What shapes a drainage pattern"
+          },
+          "value": {
+            "bn": "ভূতাত্ত্বিক সময়কাল, শিলার প্রকৃতি ও গঠন, ভূপ্রকৃতি, ঢাল, প্রবাহিত জলের পরিমাণ ও প্রবাহের পর্যায়ক্রম",
+            "en": "Geological time, nature and structure of rocks, topography, slope, amount of water and periodicity of flow"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "origin_classes",
+          "level": 1,
+          "label": {
+            "bn": "উৎপত্তি অনুযায়ী দুই ভাগ",
+            "en": "Two classes by origin"
+          },
+          "value": {
+            "bn": "উৎপত্তি, প্রকৃতি ও বৈশিষ্ট্য অনুযায়ী হিমালয়ের জলনির্গম ও উপদ্বীপের জলনির্গম; এটিই সবচেয়ে স্বীকৃত ভাগ, যদিও চম্বল, বেতোয়া, শোন হিমালয়ের নদীর চেয়ে অনেক পুরোনো হয়েও প্রথম দলে পড়ে",
+            "en": "Himalayan and Peninsular drainage, by origin, nature and character: the most accepted scheme, though the much older Chambal, Betwa and Son fall in the first group"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "three_units",
+          "level": 3,
+          "label": {
+            "bn": "এত নদী কেন",
+            "en": "Why so many rivers"
+          },
+          "value": {
+            "bn": "তিনটি প্রধান প্রাকৃতিক বিভাগের বিবর্তন আর বৃষ্টিপাতের প্রকৃতির ফল ভারতের জলনির্গম প্রণালী",
+            "en": "The drainage system results from the evolution of three major physiographic units and the nature of precipitation"
+          },
+          "claims": [
+            "c22"
+          ]
+        }
       ]
     },
     {
       "id": "patterns",
-      "title": { "bn": "জলনির্গমের নকশা", "en": "Drainage patterns" },
+      "title": {
+        "bn": "জলনির্গমের নকশা",
+        "en": "Drainage patterns"
+      },
       "items": [
-        { "id": "dendritic", "level": 2,
-          "label": { "bn": "বৃক্ষরূপী (dendritic)", "en": "Dendritic" },
-          "value": { "bn": "গাছের ডালপালার মতো; উদাহরণ উত্তর ভারতের সমভূমির নদী", "en": "Like the branches of a tree; e.g. the rivers of the northern plain" },
-          "claims": ["c08"] },
-        { "id": "radial", "level": 2,
-          "label": { "bn": "অরীয় (radial)", "en": "Radial" },
-          "value": { "bn": "একটি পাহাড় থেকে নদী চারদিকে ছড়িয়ে বয়; ভালো উদাহরণ অমরকণ্টক থেকে বেরোনো নদীগুলি", "en": "Rivers flow out in all directions from a hill; e.g. the rivers of the Amarkantak range" },
-          "claims": ["c09"] },
-        { "id": "trellis", "level": 3,
-          "label": { "bn": "জাফরিকাটা (trellis)", "en": "Trellis" },
-          "value": { "bn": "প্রধান উপনদীগুলি পরস্পরের সমান্তরালে বয়, আর গৌণ উপনদীগুলি তাদের সঙ্গে সমকোণে মেশে", "en": "Primary tributaries run parallel; secondary ones join them at right angles" },
-          "claims": ["c10"] },
-        { "id": "centripetal", "level": 3,
-          "label": { "bn": "কেন্দ্রমুখী (centripetal)", "en": "Centripetal" },
-          "value": { "bn": "চারদিক থেকে নদী এসে একটি হ্রদ বা নিচু জায়গায় জল ঢালে", "en": "Rivers from all sides drain into a lake or depression" },
-          "claims": ["c11"] },
-        { "id": "inland_drainage", "level": 3,
-          "label": { "bn": "অন্তর্বাহী জলনির্গম (inland drainage)", "en": "Inland drainage" },
-          "value": { "bn": "মরু অঞ্চলের কিছু স্রোত খানিক বয়ে হারিয়ে যায় বা হ্রদ/প্লায়ায় মেশে, সাগরে পৌঁছায় না; এসব হ্রদের লোনা জল থেকে লবণ মেলে", "en": "Some desert streams vanish or end in a lake or playa, never reaching the sea; their brackish water yields salt" },
-          "claims": ["c12"] }
+        {
+          "id": "dendritic",
+          "level": 2,
+          "label": {
+            "bn": "বৃক্ষরূপী (dendritic)",
+            "en": "Dendritic"
+          },
+          "value": {
+            "bn": "গাছের ডালপালার মতো; উদাহরণ উত্তর ভারতের সমভূমির নদী",
+            "en": "Like the branches of a tree; e.g. the rivers of the northern plain"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "radial",
+          "level": 2,
+          "label": {
+            "bn": "অরীয় (radial)",
+            "en": "Radial"
+          },
+          "value": {
+            "bn": "একটি পাহাড় থেকে নদী চারদিকে ছড়িয়ে বয়; ভালো উদাহরণ অমরকণ্টক থেকে বেরোনো নদীগুলি",
+            "en": "Rivers flow out in all directions from a hill; e.g. the rivers of the Amarkantak range"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "trellis",
+          "level": 3,
+          "label": {
+            "bn": "জাফরিকাটা (trellis)",
+            "en": "Trellis"
+          },
+          "value": {
+            "bn": "প্রধান উপনদীগুলি পরস্পরের সমান্তরালে বয়, আর গৌণ উপনদীগুলি তাদের সঙ্গে সমকোণে মেশে",
+            "en": "Primary tributaries run parallel; secondary ones join them at right angles"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "centripetal",
+          "level": 3,
+          "label": {
+            "bn": "কেন্দ্রমুখী (centripetal)",
+            "en": "Centripetal"
+          },
+          "value": {
+            "bn": "চারদিক থেকে নদী এসে একটি হ্রদ বা নিচু জায়গায় জল ঢালে",
+            "en": "Rivers from all sides drain into a lake or depression"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "inland_drainage",
+          "level": 3,
+          "label": {
+            "bn": "অন্তর্বাহী জলনির্গম (inland drainage)",
+            "en": "Inland drainage"
+          },
+          "value": {
+            "bn": "মরু অঞ্চলের কিছু স্রোত খানিক বয়ে হারিয়ে যায় বা হ্রদ/প্লায়ায় মেশে, সাগরে পৌঁছায় না; এসব হ্রদের লোনা জল থেকে লবণ মেলে",
+            "en": "Some desert streams vanish or end in a lake or playa, never reaching the sea; their brackish water yields salt"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
       ]
     },
     {
       "id": "by_sea",
-      "title": { "bn": "কোন সাগরে জল যায়", "en": "Which sea the water goes to" },
+      "title": {
+        "bn": "কোন সাগরে জল যায়",
+        "en": "Which sea the water goes to"
+      },
       "items": [
-        { "id": "two_seas", "level": 1,
-          "label": { "bn": "সাগর অনুযায়ী দুই ভাগ", "en": "Two groups by sea" },
-          "value": { "bn": "আরব সাগরের জলনির্গম ও বঙ্গোপসাগরের জলনির্গম", "en": "Arabian Sea drainage and Bay of Bengal drainage" },
-          "claims": ["c13"] },
-        { "id": "sea_divide", "level": 2,
-          "label": { "bn": "দুই ভাগের মাঝে জলবিভাজিকা", "en": "The divide between them" },
-          "value": { "bn": "দিল্লি শৈলশিরা, আরাবল্লি ও সহ্যাদ্রি", "en": "The Delhi ridge, the Aravalis and the Sahyadris" },
-          "claims": ["c13"] },
-        { "id": "bay_share", "level": 1,
-          "label": { "bn": "বঙ্গোপসাগরমুখী অংশ", "en": "Share draining to the Bay of Bengal" },
-          "value": { "bn": "প্রায় ৭৭% জলনির্গম এলাকা: গঙ্গা, ব্রহ্মপুত্র, মহানদী, কৃষ্ণা ইত্যাদি", "en": "Nearly 77 per cent: the Ganga, Brahmaputra, Mahanadi, Krishna etc." },
-          "claims": ["c14"] },
-        { "id": "arabian_share", "level": 1,
-          "label": { "bn": "আরব সাগরমুখী অংশ", "en": "Share draining to the Arabian Sea" },
-          "value": { "bn": "প্রায় ২৩%: সিন্ধু, নর্মদা, তাপ্তী, মাহি ও পেরিয়ার নদীপ্রণালী", "en": "23 per cent: the Indus, Narmada, Tapi, Mahi and Periyar systems" },
-          "claims": ["c14"] },
-        { "id": "indus_ganga_divide", "level": 2,
-          "label": { "bn": "সিন্ধু ও গঙ্গা প্রণালীর মাঝে জলবিভাজিকা", "en": "Divide between the Indus and Ganga systems" },
-          "value": { "bn": "হরিয়ানা ও দিল্লি", "en": "Haryana and Delhi" },
-          "claims": ["c15"] },
-        { "id": "why_east", "level": 3,
-          "label": { "bn": "বেশিরভাগ নদী বঙ্গোপসাগরমুখী কেন", "en": "Why most rivers face the Bay of Bengal" },
-          "value": { "bn": "উপদ্বীপের ভূখণ্ড উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে সামান্য হেলে যাওয়ায় গোটা জলনির্গম প্রণালী বঙ্গোপসাগরের দিকে মুখ করেছে", "en": "A slight tilt of the Peninsular block from north-west to south-east turned the whole drainage towards the Bay of Bengal" },
-          "claims": ["c26"] }
+        {
+          "id": "two_seas",
+          "level": 1,
+          "label": {
+            "bn": "সাগর অনুযায়ী দুই ভাগ",
+            "en": "Two groups by sea"
+          },
+          "value": {
+            "bn": "আরব সাগরের জলনির্গম ও বঙ্গোপসাগরের জলনির্গম",
+            "en": "Arabian Sea drainage and Bay of Bengal drainage"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "sea_divide",
+          "level": 2,
+          "label": {
+            "bn": "দুই ভাগের মাঝে জলবিভাজিকা",
+            "en": "The divide between them"
+          },
+          "value": {
+            "bn": "দিল্লি শৈলশিরা, আরাবল্লি ও সহ্যাদ্রি",
+            "en": "The Delhi ridge, the Aravalis and the Sahyadris"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "bay_share",
+          "level": 2,
+          "label": {
+            "bn": "বঙ্গোপসাগরমুখী অংশ",
+            "en": "Share draining to the Bay of Bengal"
+          },
+          "value": {
+            "bn": "প্রায় ৭৭% জলনির্গম এলাকা: গঙ্গা, ব্রহ্মপুত্র, মহানদী, কৃষ্ণা ইত্যাদি",
+            "en": "Nearly 77 per cent: the Ganga, Brahmaputra, Mahanadi, Krishna etc."
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "arabian_share",
+          "level": 2,
+          "label": {
+            "bn": "আরব সাগরমুখী অংশ",
+            "en": "Share draining to the Arabian Sea"
+          },
+          "value": {
+            "bn": "প্রায় ২৩%: সিন্ধু, নর্মদা, তাপ্তী, মাহি ও পেরিয়ার নদীপ্রণালী",
+            "en": "23 per cent: the Indus, Narmada, Tapi, Mahi and Periyar systems"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "indus_ganga_divide",
+          "level": 2,
+          "label": {
+            "bn": "সিন্ধু ও গঙ্গা প্রণালীর মাঝে জলবিভাজিকা",
+            "en": "Divide between the Indus and Ganga systems"
+          },
+          "value": {
+            "bn": "হরিয়ানা ও দিল্লি",
+            "en": "Haryana and Delhi"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "why_east",
+          "level": 3,
+          "label": {
+            "bn": "বেশিরভাগ নদী বঙ্গোপসাগরমুখী কেন",
+            "en": "Why most rivers face the Bay of Bengal"
+          },
+          "value": {
+            "bn": "উপদ্বীপের ভূখণ্ড উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে সামান্য হেলে যাওয়ায় গোটা জলনির্গম প্রণালী বঙ্গোপসাগরের দিকে মুখ করেছে",
+            "en": "A slight tilt of the Peninsular block from north-west to south-east turned the whole drainage towards the Bay of Bengal"
+          },
+          "claims": [
+            "c26"
+          ]
+        }
       ]
     },
     {
       "id": "by_size",
-      "title": { "bn": "আয়তন অনুযায়ী অববাহিকা", "en": "Basins by size" },
+      "title": {
+        "bn": "আয়তন অনুযায়ী অববাহিকা",
+        "en": "Basins by size"
+      },
       "items": [
-        { "id": "major_basins", "level": 2,
-          "label": { "bn": "বড় নদী অববাহিকা", "en": "Major river basins" },
-          "value": { "bn": "জলগ্রহণ অঞ্চল ২০,০০০ বর্গ কিমির বেশি; এমন ১৪টি, যেমন গঙ্গা, ব্রহ্মপুত্র, কৃষ্ণা, তাপ্তী, নর্মদা, মাহি, পেন্নার, সবরমতী, বরাক", "en": "Catchment over 20,000 sq km; 14 such basins, e.g. Ganga, Brahmaputra, Krishna, Tapi, Narmada, Mahi, Pennar, Sabarmati, Barak" },
-          "claims": ["c16"] },
-        { "id": "medium_basins", "level": 2,
-          "label": { "bn": "মাঝারি নদী অববাহিকা", "en": "Medium river basins" },
-          "value": { "bn": "২,০০০ থেকে ২০,০০০ বর্গ কিমি; ৪৪টি, যেমন কালিন্দী, পেরিয়ার, মেঘনা", "en": "2,000 to 20,000 sq km; 44 basins, e.g. Kalindi, Periyar, Meghna" },
-          "claims": ["c17"] },
-        { "id": "minor_basins", "level": 3,
-          "label": { "bn": "ছোট নদী অববাহিকা", "en": "Minor river basins" },
-          "value": { "bn": "২,০০০ বর্গ কিমির কম; কম বৃষ্টির এলাকায় এমন নদী অনেক", "en": "Under 2,000 sq km; many such rivers in low-rainfall areas" },
-          "claims": ["c17"] },
-        { "id": "wris_count", "level": 3,
-          "label": { "bn": "অন্য সরকারি হিসেবে সংখ্যা", "en": "The count in another official reckoning" },
-          "value": { "bn": "India-WRIS-এর হিসেবে ২০,০০০ বর্গ কিমি বা তার বেশি জলগ্রহণ অঞ্চলের বড় অববাহিকা ১২টি, আর ২,০০০–২০,০০০ বর্গ কিমির মাঝারি অববাহিকা ৪৬টি", "en": "India-WRIS counts 12 major basins (20,000 sq km and above) and 46 medium basins (2,000–20,000 sq km)" },
-          "note": { "bn": "সংখ্যা সূত্রভেদে আলাদা (১৪/৪৪ বনাম ১২/৪৬); প্রশ্নে কোন সূত্র ধরা হয়েছে দেখে উত্তর দাও।", "en": "The counts differ by source (14/44 versus 12/46)." },
-          "claims": ["c18", "c20", "c16", "c17"] },
-        { "id": "gbm_largest", "level": 2,
-          "label": { "bn": "বৃহত্তম অববাহিকা", "en": "The largest basin" },
-          "value": { "bn": "গঙ্গা-ব্রহ্মপুত্র-মেঘনা: প্রায় ১১ লক্ষ বর্গ কিমি, দেশের সব বড় নদীর মোট জলগ্রহণ অঞ্চলের ৪৩%-এর বেশি", "en": "Ganga-Brahmaputra-Meghna: about 11 lakh sq km, over 43% of the catchment of all major rivers" },
-          "claims": ["c19"] },
-        { "id": "over_one_lakh", "level": 3,
-          "label": { "bn": "১ লক্ষ বর্গ কিমির বেশি আর যে অববাহিকা", "en": "Other basins over 1 lakh sq km" },
-          "value": { "bn": "সিন্ধু, মহানদী, গোদাবরী ও কৃষ্ণা", "en": "Indus, Mahanadi, Godavari and Krishna" },
-          "claims": ["c19"] }
+        {
+          "id": "major_basins",
+          "level": 3,
+          "label": {
+            "bn": "বড় নদী অববাহিকা",
+            "en": "Major river basins"
+          },
+          "value": {
+            "bn": "জলগ্রহণ অঞ্চল ২০,০০০ বর্গ কিমির বেশি; এমন ১৪টি, যেমন গঙ্গা, ব্রহ্মপুত্র, কৃষ্ণা, তাপ্তী, নর্মদা, মাহি, পেন্নার, সবরমতী, বরাক",
+            "en": "Catchment over 20,000 sq km; 14 such basins, e.g. Ganga, Brahmaputra, Krishna, Tapi, Narmada, Mahi, Pennar, Sabarmati, Barak"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "medium_basins",
+          "level": 3,
+          "label": {
+            "bn": "মাঝারি নদী অববাহিকা",
+            "en": "Medium river basins"
+          },
+          "value": {
+            "bn": "২,০০০ থেকে ২০,০০০ বর্গ কিমি; ৪৪টি, যেমন কালিন্দী, পেরিয়ার, মেঘনা",
+            "en": "2,000 to 20,000 sq km; 44 basins, e.g. Kalindi, Periyar, Meghna"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "minor_basins",
+          "level": 3,
+          "label": {
+            "bn": "ছোট নদী অববাহিকা",
+            "en": "Minor river basins"
+          },
+          "value": {
+            "bn": "২,০০০ বর্গ কিমির কম; কম বৃষ্টির এলাকায় এমন নদী অনেক",
+            "en": "Under 2,000 sq km; many such rivers in low-rainfall areas"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "wris_count",
+          "level": 3,
+          "label": {
+            "bn": "অন্য সরকারি হিসেবে সংখ্যা",
+            "en": "The count in another official reckoning"
+          },
+          "value": {
+            "bn": "India-WRIS-এর হিসেবে ২০,০০০ বর্গ কিমি বা তার বেশি জলগ্রহণ অঞ্চলের বড় অববাহিকা ১২টি, আর ২,০০০–২০,০০০ বর্গ কিমির মাঝারি অববাহিকা ৪৬টি",
+            "en": "India-WRIS counts 12 major basins (20,000 sq km and above) and 46 medium basins (2,000–20,000 sq km)"
+          },
+          "note": {
+            "bn": "সংখ্যা সূত্রভেদে আলাদা (১৪/৪৪ বনাম ১২/৪৬); প্রশ্নে কোন সূত্র ধরা হয়েছে দেখে উত্তর দাও।",
+            "en": "The counts differ by source (14/44 versus 12/46)."
+          },
+          "claims": [
+            "c18",
+            "c20",
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "gbm_largest",
+          "level": 2,
+          "label": {
+            "bn": "বৃহত্তম অববাহিকা",
+            "en": "The largest basin"
+          },
+          "value": {
+            "bn": "গঙ্গা-ব্রহ্মপুত্র-মেঘনা: প্রায় ১১ লক্ষ বর্গ কিমি, দেশের সব বড় নদীর মোট জলগ্রহণ অঞ্চলের ৪৩%-এর বেশি",
+            "en": "Ganga-Brahmaputra-Meghna: about 11 lakh sq km, over 43% of the catchment of all major rivers"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "over_one_lakh",
+          "level": 3,
+          "label": {
+            "bn": "১ লক্ষ বর্গ কিমির বেশি আর যে অববাহিকা",
+            "en": "Other basins over 1 lakh sq km"
+          },
+          "value": {
+            "bn": "সিন্ধু, মহানদী, গোদাবরী ও কৃষ্ণা",
+            "en": "Indus, Mahanadi, Godavari and Krishna"
+          },
+          "claims": [
+            "c19"
+          ]
+        }
       ]
     },
     {
       "id": "mouths_use",
-      "title": { "bn": "মোহনা ও নদীজলের ব্যবহার", "en": "River mouths and use of river water" },
+      "title": {
+        "bn": "মোহনা ও নদীজলের ব্যবহার",
+        "en": "River mouths and use of river water"
+      },
       "items": [
-        { "id": "delta", "level": 1,
-          "label": { "bn": "বদ্বীপ গড়ে যে নদী", "en": "Rivers that form deltas" },
-          "value": { "bn": "বেশিরভাগ পূর্ববাহিনী নদী বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে: মহানদী, কৃষ্ণা, কাবেরী ও গোদাবরীর বদ্বীপ উল্লেখযোগ্য", "en": "Most east-flowing rivers build deltas before the Bay of Bengal: the Mahanadi, Krishna, Kaveri and Godavari deltas" },
-          "claims": ["c24"] },
-        { "id": "estuary", "level": 2,
-          "label": { "bn": "খাঁড়ি-মোহনা (estuary)", "en": "Estuary" },
-          "value": { "bn": "নদীর জোয়ার-ভাটার মোহনা, যেখানে মিঠা ও লোনা জল মেশে; যেমন নর্মদা ভারুচের দক্ষিণে আরব সাগরে ২৭ কিমি লম্বা চওড়া খাঁড়ি-মোহনা গড়েছে", "en": "The tidal mouth where fresh and saline water mix; e.g. the Narmada's broad 27 km estuary south of Bharuch" },
-          "claims": ["c23", "c25"] },
-        { "id": "uneven", "level": 2,
-          "label": { "bn": "নদীর জল অসমভাবে বণ্টিত", "en": "River water is unevenly spread" },
-          "value": { "bn": "সময় ও স্থান দুই দিক থেকেই অসম: বর্ষায় অনেক জল বন্যায় নষ্ট হয়ে সাগরে যায়; দেশের এক অংশে বন্যা হলে অন্য অংশে খরা", "en": "Uneven in time and space: much monsoon water is lost in floods; one region floods while another suffers drought" },
-          "claims": ["c27"] },
-        { "id": "use_problems", "level": 3,
-          "label": { "bn": "নদীজল ব্যবহারের প্রধান সমস্যা", "en": "Problems in using river water" },
-          "value": { "bn": "যথেষ্ট পরিমাণে না পাওয়া, দূষণ, পলির বোঝা, ঋতুভেদে অসম প্রবাহ, রাজ্যে রাজ্যে জলবিরোধ, বসতি বাড়ায় খাত সংকুচিত হওয়া", "en": "Insufficient quantity, pollution, silt load, uneven seasonal flow, inter-state disputes, channels shrinking under settlement" },
-          "claims": ["c28"] },
-        { "id": "pollution_causes", "level": 3,
-          "label": { "bn": "নদী দূষণের কিছু কারণ", "en": "Some causes of river pollution" },
-          "value": { "bn": "নদীর পাড়ে শ্মশান ও মৃতদেহ ফেলা, উৎসবে ফুল ও মূর্তি বিসর্জন, ব্যাপক স্নান ও কাপড় কাচা", "en": "Riverside cremation and bodies thrown in, immersion of flowers and idols, mass bathing and washing" },
-          "claims": ["c29"] }
+        {
+          "id": "delta",
+          "level": 1,
+          "label": {
+            "bn": "বদ্বীপ গড়ে যে নদী",
+            "en": "Rivers that form deltas"
+          },
+          "value": {
+            "bn": "বেশিরভাগ পূর্ববাহিনী নদী বঙ্গোপসাগরে পড়ার আগে বদ্বীপ গড়ে: মহানদী, কৃষ্ণা, কাবেরী ও গোদাবরীর বদ্বীপ উল্লেখযোগ্য",
+            "en": "Most east-flowing rivers build deltas before the Bay of Bengal: the Mahanadi, Krishna, Kaveri and Godavari deltas"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "estuary",
+          "level": 2,
+          "label": {
+            "bn": "খাঁড়ি-মোহনা (estuary)",
+            "en": "Estuary"
+          },
+          "value": {
+            "bn": "নদীর জোয়ার-ভাটার মোহনা, যেখানে মিঠা ও লোনা জল মেশে; যেমন নর্মদা ভারুচের দক্ষিণে আরব সাগরে ২৭ কিমি লম্বা চওড়া খাঁড়ি-মোহনা গড়েছে",
+            "en": "The tidal mouth where fresh and saline water mix; e.g. the Narmada's broad 27 km estuary south of Bharuch"
+          },
+          "claims": [
+            "c23",
+            "c25"
+          ]
+        },
+        {
+          "id": "uneven",
+          "level": 1,
+          "label": {
+            "bn": "নদীর জল অসমভাবে বণ্টিত",
+            "en": "River water is unevenly spread"
+          },
+          "value": {
+            "bn": "সময় ও স্থান দুই দিক থেকেই অসম: বর্ষায় অনেক জল বন্যায় নষ্ট হয়ে সাগরে যায়; দেশের এক অংশে বন্যা হলে অন্য অংশে খরা",
+            "en": "Uneven in time and space: much monsoon water is lost in floods; one region floods while another suffers drought"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "use_problems",
+          "level": 3,
+          "label": {
+            "bn": "নদীজল ব্যবহারের প্রধান সমস্যা",
+            "en": "Problems in using river water"
+          },
+          "value": {
+            "bn": "যথেষ্ট পরিমাণে না পাওয়া, দূষণ, পলির বোঝা, ঋতুভেদে অসম প্রবাহ, রাজ্যে রাজ্যে জলবিরোধ, বসতি বাড়ায় খাত সংকুচিত হওয়া",
+            "en": "Insufficient quantity, pollution, silt load, uneven seasonal flow, inter-state disputes, channels shrinking under settlement"
+          },
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "id": "pollution_causes",
+          "level": 3,
+          "label": {
+            "bn": "নদী দূষণের কিছু কারণ",
+            "en": "Some causes of river pollution"
+          },
+          "value": {
+            "bn": "নদীর পাড়ে শ্মশান ও মৃতদেহ ফেলা, উৎসবে ফুল ও মূর্তি বিসর্জন, ব্যাপক স্নান ও কাপড় কাচা",
+            "en": "Riverside cremation and bodies thrown in, immersion of flowers and idols, mass bathing and washing"
+          },
+          "claims": [
+            "c29"
+          ]
+        }
       ]
     }
   ],
   "exam": {
     "traps": [
-      { "bn": "বড় ও মাঝারি অববাহিকার সংখ্যা সূত্রভেদে আলাদা: একটি হিসেবে ১৪টি বড় ও ৪৪টি মাঝারি, India-WRIS-এর হিসেবে ১২টি বড় ও ৪৬টি মাঝারি। সীমারেখা দুই হিসেবেই ২০,০০০ ও ২,০০০ বর্গ কিমি।" },
-      { "bn": "watershed কথাটা দুই অর্থে আসে: দুই অববাহিকার মাঝের সীমারেখা (জলবিভাজিকা), আবার ছোট নদী-নালার জলগ্রহণ এলাকা। অববাহিকা বড়, watershed ছোট।" },
-      { "bn": "আরব সাগর ও বঙ্গোপসাগর জলনির্গমের বিভাজিকা তিনটি: দিল্লি শৈলশিরা, আরাবল্লি ও সহ্যাদ্রি। সিন্ধু আর গঙ্গার মাঝে বিভাজিকা হরিয়ানা ও দিল্লি।" },
-      { "bn": "অরীয় নকশা = এক পাহাড় থেকে চারদিকে (অমরকণ্টক); কেন্দ্রমুখী = চারদিক থেকে এক হ্রদে। দুটো উল্টো, গুলিয়ো না।" }
+      {
+        "bn": "বড় ও মাঝারি অববাহিকার সংখ্যা সূত্রভেদে আলাদা: একটি হিসেবে ১৪টি বড় ও ৪৪টি মাঝারি, India-WRIS-এর হিসেবে ১২টি বড় ও ৪৬টি মাঝারি। সীমারেখা দুই হিসেবেই ২০,০০০ ও ২,০০০ বর্গ কিমি।"
+      },
+      {
+        "bn": "watershed কথাটা দুই অর্থে আসে: দুই অববাহিকার মাঝের সীমারেখা (জলবিভাজিকা), আবার ছোট নদী-নালার জলগ্রহণ এলাকা। অববাহিকা বড়, watershed ছোট।"
+      },
+      {
+        "bn": "আরব সাগর ও বঙ্গোপসাগর জলনির্গমের বিভাজিকা তিনটি: দিল্লি শৈলশিরা, আরাবল্লি ও সহ্যাদ্রি। সিন্ধু আর গঙ্গার মাঝে বিভাজিকা হরিয়ানা ও দিল্লি।"
+      },
+      {
+        "bn": "অরীয় নকশা = এক পাহাড় থেকে চারদিকে (অমরকণ্টক); কেন্দ্রমুখী = চারদিক থেকে এক হ্রদে। দুটো উল্টো, গুলিয়ো না।"
+      }
     ],
-    "memory": { "bn": "৭৭ পুবে, ২৩ পশ্চিমে: বঙ্গোপসাগর ৭৭%, আরব সাগর ২৩%। আরব সাগরের পাঁচ: সিন্ধু-নর্মদা-তাপ্তী-মাহি-পেরিয়ার।" },
+    "memory": {
+      "bn": "৭৭ পুবে, ২৩ পশ্চিমে: বঙ্গোপসাগর ৭৭%, আরব সাগর ২৩%। আরব সাগরের পাঁচ: সিন্ধু-নর্মদা-তাপ্তী-মাহি-পেরিয়ার।"
+    },
     "quick": [
-      { "bn": "বড় অববাহিকা: > ২০,০০০ বর্গ কিমি; মাঝারি: ২,০০০–২০,০০০; ছোট: < ২,০০০" },
-      { "bn": "বৃহত্তম অববাহিকা: গঙ্গা-ব্রহ্মপুত্র-মেঘনা (প্রায় ১১ লক্ষ বর্গ কিমি)" },
-      { "bn": "বৃক্ষরূপী: উত্তরের সমভূমি; অরীয়: অমরকণ্টক" },
-      { "bn": "বদ্বীপ: মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী; খাঁড়ি-মোহনা: নর্মদা (২৭ কিমি)" }
+      {
+        "bn": "বড় অববাহিকা: > ২০,০০০ বর্গ কিমি; মাঝারি: ২,০০০–২০,০০০; ছোট: < ২,০০০"
+      },
+      {
+        "bn": "বৃহত্তম অববাহিকা: গঙ্গা-ব্রহ্মপুত্র-মেঘনা (প্রায় ১১ লক্ষ বর্গ কিমি)"
+      },
+      {
+        "bn": "বৃক্ষরূপী: উত্তরের সমভূমি; অরীয়: অমরকণ্টক"
+      },
+      {
+        "bn": "বদ্বীপ: মহানদী, গোদাবরী, কৃষ্ণা, কাবেরী; খাঁড়ি-মোহনা: নর্মদা (২৭ কিমি)"
+      }
     ]
   },
   "links": {
     "book": [
-      { "book": "geography", "chapter": "GEO-03", "section": "basics" },
-      { "book": "geography", "chapter": "GEO-03", "section": "two_systems" }
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "basics"
+      },
+      {
+        "book": "geography",
+        "chapter": "GEO-03",
+        "section": "two_systems"
+      }
     ]
   },
   "claims": [
-    { "id": "c01", "source": "s1", "page": "p. 17", "quote": "The flow of water through well-defined channels is known as ‘drainage’ and the network of such channels is called a ‘drainage system’." },
-    { "id": "c02", "source": "s1", "page": "p. 17", "quote": "The drainage pattern of an area is the outcome of the geological time period, nature and structure of rocks, topography, slope, amount of water flowing and the periodicity of the flow." },
-    { "id": "c03", "source": "s1", "page": "p. 17", "quote": "Is it perennial (always with water) or ephemeral (water during rainy season, and dry, otherwise)?" },
-    { "id": "c04", "source": "s1", "page": "p. 17", "quote": "A river drains the water collected from a specific area, which is called its ‘catchment area’." },
-    { "id": "c05", "source": "s1", "page": "p. 19", "quote": "The boundary line separating one drainage basin from the other is known as the watershed. The catchments of large rivers are called river basins while those of small rivulets and rills are often referred to as watersheds. There is, however, a slight difference between a river basin and a watershed. Watersheds are small in area while the basins cover larger areas." },
-    { "id": "c06", "source": "s1", "page": "p. 19", "quote": "River basins and watersheds are marked by unity. What happens in one part of the basin or watershed directly affects the other parts and the unit as a whole. That is why, they are accepted as the most appropriate micro, meso or macro planning regions." },
-    { "id": "c07", "source": "s3", "quote": "River basin is considered as the basic hydrological unit for planning and development of water resources." },
-    { "id": "c08", "source": "s1", "page": "p. 17", "quote": "The drainage pattern resembling the branches of a tree is known as “dendritic” the examples of which are the rivers of northern plain." },
-    { "id": "c09", "source": "s1", "page": "p. 17", "quote": "When the rivers originate from a hill and flow in all directions, the drainage pattern is known as ‘radial’. The rivers originating from the Amarkantak range present a good example of it." },
-    { "id": "c10", "source": "s1", "page": "p. 17", "quote": "When the primary tributaries of rivers flow parallel to each other and secondary tributaries join them at right angles, the pattern is known as ‘trellis’." },
-    { "id": "c11", "source": "s1", "page": "p. 17", "quote": "When the rivers discharge their waters from all directions in a lake or depression, the pattern is know as ‘centripetal’." },
-    { "id": "c12", "source": "s2", "page": "p. 14", "quote": "There are some streams which disappear after flowing for some distance and present a typical case of inland drainage by joining a lake or playa. The lakes and the playas have brackish water which is the main source of obtaining salt." },
-    { "id": "c13", "source": "s1", "page": "p. 19", "quote": "On the basis of discharge of water (orientations to the sea), it may be grouped into: (i) the Arabian Sea drainage; and (ii) the Bay of Bengal drainage. They are separated from each other through the Delhi ridge, the Aravalis and the Sahyadris" },
-    { "id": "c14", "source": "s1", "page": "p. 19", "quote": "Nearly 77 per cent of the drainage area consisting of the Ganga, the Brahmaputra, the Mahanadi, the Krishna, etc. is oriented towards the Bay of Bengal while 23 per cent comprising the Indus, the Narmada, the Tapi, the Mahi and the Periyar systems discharge their waters in the Arabian Sea." },
-    { "id": "c15", "source": "s2", "page": "p. 12", "quote": "The states of Haryana and Delhi form a water divide between the Indus and the Ganga river systems." },
-    { "id": "c16", "source": "s1", "page": "p. 19", "quote": "On the basis of the size of the watershed, the drainage basins of India are grouped into three categories: (i) Major river basins with more than 20,000 sq. km of catchment area. It includes 14 drainage basins such as the Ganga, the Brahmaputra, the Krishna, the Tapi, the Narmada, the Mahi, the Pennar, the Sabarmati, the Barak, etc." },
-    { "id": "c17", "source": "s1", "page": "p. 19", "quote": "(ii) Medium river basins with catchment area between 2,000-20,000 sq. km incorporating 44 river basins such as the Kalindi, the Periyar, the Meghna, etc. (iii) Minor river basins with catchment area of less than 2,000 sq. km include fairly good number of rivers flowing in the area of low rainfall." },
-    { "id": "c18", "source": "s3", "quote": "There are 12 major river basins with catchment area of 20000 km 2 and above." },
-    { "id": "c19", "source": "s3", "quote": "The major river basin is the Ganga-Brahmaputra-Meghna , which is the largest with catchment area of about 11.0 lakh km 2 (more than 43% of the catchment area of all the major rivers in the country). The other major river basins with catchment area more than 1.0 lakh km 2 are Indus, Mahanadi, Godavari and Krishna." },
-    { "id": "c20", "source": "s3", "quote": "There are 46 medium river basins with catchment area between 2000 and 20000 km 2 ." },
-    { "id": "c21", "source": "s1", "page": "p. 19", "quote": "On the basis of the mode of origin, nature and characteristics, the Indian drainage may also be classified into the Himalayan drainage and the Peninsular drainage. Although it has the problem of including the Chambal, the Betwa, the Son, etc. which are much older in age and origin than other rivers that have their origin in the Himalayas, it is the most accepted basis of classification." },
-    { "id": "c22", "source": "s1", "page": "p. 19", "quote": "Indian drainage system consists of a large number of small and big rivers. It is the outcome of the evolutionary process of the three major physiographic units and the nature and characteristics of precipitation." },
-    { "id": "c23", "source": "s4", "page": "p. 70", "quote": "Estuary : The tidal mouth of a river where fresh and saline water get mixed." },
-    { "id": "c24", "source": "s2", "page": "p. 9", "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples." },
-    { "id": "c25", "source": "s1", "page": "p. 24", "quote": "After flowing a distance of about 1,312 km, it meets the Arabian sea south of Bharuch, forming a broad 27 km long estuary." },
-    { "id": "c26", "source": "s1", "page": "p. 23", "quote": "(iii) Slight tilting of the Peninsular block from northwest to the southeastern direction gave orientation to the entire drainage system towards the Bay of Bengal during the same period." },
-    { "id": "c27", "source": "s1", "page": "p. 24", "quote": "The rivers of India carry huge volumes of water per year but it is unevenly distributed both in time and space. There are perennial rivers carrying water throughout the year while the non-perennial rivers have very little water during the dry season. During the rainy season, much of the water is wasted in floods and flows down to the sea. Similarly, when there is a flood in one part of the country, the other area suffers from drought." },
-    { "id": "c28", "source": "s1", "page": "p. 25", "quote": "(i) No availability in sufficient quantity (ii) River water pollution (iii) Load of silt in the river water (iv) Uneven seasonal flow of water (v) River water disputes between states (vi) Shrinking of channels due to the extension of settlements towards the thalweg." },
-    { "id": "c29", "source": "s1", "page": "p. 25", "quote": "Most of the cremation grounds are on the banks of rivers and the dead bodies are sometimes thrown in the rivers. On the occasion of some festivals, the flowers and statues are immersed in the rivers. Large scale bathing and washing of clothes also pollute river waters." }
+    {
+      "id": "c01",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "The flow of water through well-defined channels is known as ‘drainage’ and the network of such channels is called a ‘drainage system’."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "The drainage pattern of an area is the outcome of the geological time period, nature and structure of rocks, topography, slope, amount of water flowing and the periodicity of the flow."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "Is it perennial (always with water) or ephemeral (water during rainy season, and dry, otherwise)?"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "A river drains the water collected from a specific area, which is called its ‘catchment area’."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "The boundary line separating one drainage basin from the other is known as the watershed. The catchments of large rivers are called river basins while those of small rivulets and rills are often referred to as watersheds. There is, however, a slight difference between a river basin and a watershed. Watersheds are small in area while the basins cover larger areas."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "River basins and watersheds are marked by unity. What happens in one part of the basin or watershed directly affects the other parts and the unit as a whole. That is why, they are accepted as the most appropriate micro, meso or macro planning regions."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "River basin is considered as the basic hydrological unit for planning and development of water resources."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "The drainage pattern resembling the branches of a tree is known as “dendritic” the examples of which are the rivers of northern plain."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "When the rivers originate from a hill and flow in all directions, the drainage pattern is known as ‘radial’. The rivers originating from the Amarkantak range present a good example of it."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "When the primary tributaries of rivers flow parallel to each other and secondary tributaries join them at right angles, the pattern is known as ‘trellis’."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "page": "p. 17",
+      "quote": "When the rivers discharge their waters from all directions in a lake or depression, the pattern is know as ‘centripetal’."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "page": "p. 14",
+      "quote": "There are some streams which disappear after flowing for some distance and present a typical case of inland drainage by joining a lake or playa. The lakes and the playas have brackish water which is the main source of obtaining salt."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "On the basis of discharge of water (orientations to the sea), it may be grouped into: (i) the Arabian Sea drainage; and (ii) the Bay of Bengal drainage. They are separated from each other through the Delhi ridge, the Aravalis and the Sahyadris"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "Nearly 77 per cent of the drainage area consisting of the Ganga, the Brahmaputra, the Mahanadi, the Krishna, etc. is oriented towards the Bay of Bengal while 23 per cent comprising the Indus, the Narmada, the Tapi, the Mahi and the Periyar systems discharge their waters in the Arabian Sea."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "page": "p. 12",
+      "quote": "The states of Haryana and Delhi form a water divide between the Indus and the Ganga river systems."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "On the basis of the size of the watershed, the drainage basins of India are grouped into three categories: (i) Major river basins with more than 20,000 sq. km of catchment area. It includes 14 drainage basins such as the Ganga, the Brahmaputra, the Krishna, the Tapi, the Narmada, the Mahi, the Pennar, the Sabarmati, the Barak, etc."
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "(ii) Medium river basins with catchment area between 2,000-20,000 sq. km incorporating 44 river basins such as the Kalindi, the Periyar, the Meghna, etc. (iii) Minor river basins with catchment area of less than 2,000 sq. km include fairly good number of rivers flowing in the area of low rainfall."
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "There are 12 major river basins with catchment area of 20000 km 2 and above."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "The major river basin is the Ganga-Brahmaputra-Meghna , which is the largest with catchment area of about 11.0 lakh km 2 (more than 43% of the catchment area of all the major rivers in the country). The other major river basins with catchment area more than 1.0 lakh km 2 are Indus, Mahanadi, Godavari and Krishna."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "There are 46 medium river basins with catchment area between 2000 and 20000 km 2 ."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "On the basis of the mode of origin, nature and characteristics, the Indian drainage may also be classified into the Himalayan drainage and the Peninsular drainage. Although it has the problem of including the Chambal, the Betwa, the Son, etc. which are much older in age and origin than other rivers that have their origin in the Himalayas, it is the most accepted basis of classification."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "page": "p. 19",
+      "quote": "Indian drainage system consists of a large number of small and big rivers. It is the outcome of the evolutionary process of the three major physiographic units and the nature and characteristics of precipitation."
+    },
+    {
+      "id": "c23",
+      "source": "s4",
+      "page": "p. 70",
+      "quote": "Estuary : The tidal mouth of a river where fresh and saline water get mixed."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "page": "p. 9",
+      "quote": "Most of the east flowing rivers form deltas before entering into the Bay of Bengal. The deltas formed by the Mahanadi, the Krishna, the Kaveri and the Godavari are important examples."
+    },
+    {
+      "id": "c25",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "After flowing a distance of about 1,312 km, it meets the Arabian sea south of Bharuch, forming a broad 27 km long estuary."
+    },
+    {
+      "id": "c26",
+      "source": "s1",
+      "page": "p. 23",
+      "quote": "(iii) Slight tilting of the Peninsular block from northwest to the southeastern direction gave orientation to the entire drainage system towards the Bay of Bengal during the same period."
+    },
+    {
+      "id": "c27",
+      "source": "s1",
+      "page": "p. 24",
+      "quote": "The rivers of India carry huge volumes of water per year but it is unevenly distributed both in time and space. There are perennial rivers carrying water throughout the year while the non-perennial rivers have very little water during the dry season. During the rainy season, much of the water is wasted in floods and flows down to the sea. Similarly, when there is a flood in one part of the country, the other area suffers from drought."
+    },
+    {
+      "id": "c28",
+      "source": "s1",
+      "page": "p. 25",
+      "quote": "(i) No availability in sufficient quantity (ii) River water pollution (iii) Load of silt in the river water (iv) Uneven seasonal flow of water (v) River water disputes between states (vi) Shrinking of channels due to the extension of settlements towards the thalweg."
+    },
+    {
+      "id": "c29",
+      "source": "s1",
+      "page": "p. 25",
+      "quote": "Most of the cremation grounds are on the banks of rivers and the dead bodies are sometimes thrown in the rivers. On the occasion of some festivals, the flowers and statues are immersed in the rivers. Large scale bathing and washing of clothes also pollute river waters."
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s3", "title": "India-WRIS Wiki: River Basins", "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India", "publisher_type": "OFFICIAL", "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters, Glossary (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf", "accessed_at": "2026-12-22" }
+    {
+      "id": "s1",
+      "title": "India: Physical Environment (Class XI), Chapter 3: Drainage System (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "India: Physical Environment (Class XI), Chapter 2: Structure and Physiography (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "India-WRIS Wiki: River Basins",
+      "publisher": "India-WRIS, Ministry of Jal Shakti, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiawris.gov.in/wiki/doku.php?id=river_basins",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment (Class XI), Chapter 6: Natural Hazards and Disasters, Glossary (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-22"
+    }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: the count of rivers, the 25-basin/103-sub-basin DEM count and water-volume estimates (changeable); NCERT (14 major/44 medium) and WRIS (12/46) basin counts are both shown and labelled." },
-  "bengali_review": { "status": "PENDING" }
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every claim quote checked verbatim with scripts/content/checkIndiaQuotes.py against local copies of the cited NCERT PDFs and India-WRIS/NWDA pages fetched 2026-12-22; NCERT page numbers are the printed numbers from the page headers. Left out: the count of rivers, the 25-basin/103-sub-basin DEM count and water-volume estimates (changeable); NCERT (14 major/44 medium) and WRIS (12/46) basin counts are both shown and labelled. 2026-12-23 WBCS level audit: levels reset (named drainage patterns such as radial rivers of the Amarkantak range, the 77%/23% split level 2; basin counts level 3)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
 }

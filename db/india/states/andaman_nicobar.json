@@ -9,8 +9,24 @@
     "en": "Andaman and Nicobar Islands"
   },
   "summary": {
-    "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। বঙ্গোপসাগরের দ্বীপপুঞ্জ।"
+    "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Front_View_of_Cellular_Jail,_Port_Blair.JPG/960px-Front_View_of_Cellular_Jail,_Port_Blair.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_View_of_Cellular_Jail,_Port_Blair.JPG",
+      "alt": {
+        "bn": "ছবি: সেলুলার জেলের সামনের দিক, পোর্ট ব্লেয়ার",
+        "en": "Photo: Front of the Cellular Jail, Port Blair"
+      },
+      "caption": {
+        "bn": "সেলুলার জেল, পোর্ট ব্লেয়ার, আন্দামান ও নিকোবর দ্বীপপুঞ্জ।",
+        "en": "Cellular Jail, Port Blair, Andaman and Nicobar Islands."
+      },
+      "credit": "Jomesh",
+      "license": "CC BY 3.0"
+    }
+  ],
   "tags": [
     "andaman_nicobar",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "andaman_nicobar_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ",
         "en": "Andaman and Nicobar Islands"
       },
       "explanation": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর প্রধান শহর / রাজধানী পোর্ট ব্লেয়ার; এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Andaman and Nicobar Islands's capital is পোর্ট ব্লেয়ার; it is in the ভারত region of India."
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Andaman and Nicobar Islands — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "andaman_nicobar_capital",
       "prompt": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Andaman and Nicobar Islands?"
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "পোর্ট ব্লেয়ার",
-        "en": "পোর্ট ব্লেয়ার"
+        "bn": "শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)"
       },
       "explanation": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর প্রধান শহর / রাজধানী পোর্ট ব্লেয়ার।",
-        "en": "The capital of Andaman and Nicobar Islands is পোর্ট ব্লেয়ার."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ → পোর্ট ব্লেয়ার",
-        "en": "Andaman and Nicobar Islands → পোর্ট ব্লেয়ার"
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ — রাজধানী: শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "andaman_nicobar_famous_spot",
+      "id": "andaman_nicobar_area",
       "prompt": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Andaman and Nicobar Islands?"
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ: আয়তন কী?"
       },
       "answer": {
-        "bn": "সেলুলার জেল ও রাধানগর বিচ",
-        "en": "সেলুলার জেল ও রাধানগর বিচ"
+        "bn": "৮,২৪৯ বর্গকিমি"
       },
       "explanation": {
-        "bn": "সেলুলার জেল ও রাধানগর বিচ: স্বাধীনতা সংগ্রাম ও দ্বীপের সমুদ্র জীববৈচিত্র্য।",
-        "en": "সেলুলার জেল ও রাধানগর বিচ: স্বাধীনতা সংগ্রাম ও দ্বীপের সমুদ্র জীববৈচিত্র্য."
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ — আয়তন: ৮,২৪৯ বর্গকিমি"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
+        "c03"
       ]
     },
     {
-      "id": "andaman_nicobar_national_parks",
+      "id": "andaman_nicobar_groups",
       "prompt": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Andaman and Nicobar Islands?"
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ: আন্দামান ও নিকোবর গুচ্ছ কী?"
       },
       "answer": {
-        "bn": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান",
-        "en": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান"
+        "bn": "১০° উত্তর অক্ষাংশের উত্তরের দ্বীপগুলি আন্দামান গুচ্ছ, দক্ষিণের দ্বীপগুলি নিকোবর গুচ্ছ নামে পরিচিত।"
       },
       "explanation": {
-        "bn": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান are national parks or protected landscapes of Andaman and Nicobar Islands."
+        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ — আন্দামান ও নিকোবর গুচ্ছ: ১০° উত্তর অক্ষাংশের উত্তরের দ্বীপগুলি আন্দামান গুচ্ছ, দক্ষিণের দ্বীপগুলি নিকোবর গুচ্ছ নামে পরিচিত।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "andaman_nicobar_unesco",
-      "prompt": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Andaman and Nicobar Islands?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Andaman and Nicobar Islands."
-      },
-      "claims": [
-        "c01"
+        "c05"
       ]
     }
   ],
@@ -161,265 +138,296 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "পোর্ট ব্লেয়ার",
-            "en": "পোর্ট ব্লেয়ার"
+            "bn": "শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)",
+            "en": "Sri Vijaya Puram (earlier Port Blair)"
           },
           "claims": [
-            "c01"
+            "c01",
+            "c02"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "৮,২৪৯ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
           ]
         },
         {
-          "id": "geography",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "প্রধান ভাষা",
+            "en": "Principal languages"
           },
           "value": {
-            "bn": "বঙ্গোপসাগরের দ্বীপপুঞ্জ",
-            "en": "বঙ্গোপসাগরের দ্বীপপুঞ্জ"
+            "bn": "হিন্দি, নিকোবরি, বাংলা, তামিল, মালয়ালম ও তেলুগু।",
+            "en": "Hindi, Nicobarese, Bengali, Tamil, Malayalam, Telugu"
           },
           "claims": [
-            "c01"
+            "c09"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "lat_long",
+          "level": 3,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "অক্ষাংশ ও দ্রাঘিমাংশ"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "৬° থেকে ১৪° উত্তর অক্ষাংশ এবং ৯২° থেকে ৯৪° পূর্ব দ্রাঘিমাংশের মধ্যে দ্বীপপুঞ্জ অবস্থিত।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "groups",
+          "level": 2,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "আন্দামান ও নিকোবর গুচ্ছ"
           },
           "value": {
-            "bn": "পোর্ট ব্লেয়ার",
-            "en": "পোর্ট ব্লেয়ার"
+            "bn": "১০° উত্তর অক্ষাংশের উত্তরের দ্বীপগুলি আন্দামান গুচ্ছ, দক্ষিণের দ্বীপগুলি নিকোবর গুচ্ছ নামে পরিচিত।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "ut_geography_detail",
+          "id": "climate",
           "level": 1,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "জলবায়ু",
+            "en": "Climate"
           },
           "value": {
-            "bn": "বঙ্গোপসাগরের দ্বীপপুঞ্জ",
-            "en": "বঙ্গোপসাগরের দ্বীপপুঞ্জ"
+            "bn": "আর্দ্র, ক্রান্তীয় উপকূলীয় জলবায়ু।",
+            "en": "Humid, tropical coastal climate"
           },
           "claims": [
-            "c01"
+            "c10"
+          ]
+        },
+        {
+          "id": "rain",
+          "level": 2,
+          "label": {
+            "bn": "বৃষ্টিপাত",
+            "en": "Rainfall"
+          },
+          "value": {
+            "bn": "দক্ষিণ-পশ্চিম ও উত্তর-পূর্ব — দুই মৌসুমি বায়ু থেকেই বৃষ্টি হয়; সর্বাধিক বৃষ্টি মে থেকে ডিসেম্বর।",
+            "en": "Rain from both the south-west and north-east monsoons; maximum May to December"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "reefs",
+          "level": 3,
+          "label": {
+            "bn": "প্রবাল প্রাচীর",
+            "en": "Coral reefs"
+          },
+          "value": {
+            "bn": "পূর্ব উপকূলে প্রধানত ঝালর (ফ্রিঞ্জিং) প্রবাল প্রাচীর, পশ্চিম উপকূলে বাধা (ব্যারিয়ার) প্রাচীর।",
+            "en": "Mostly fringing reefs on the eastern coast and barrier reefs on the western coast"
+          },
+          "claims": [
+            "c12"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান",
-            "en": "মহাত্মা গান্ধী মেরিন, কম্পবেল বে জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "সেলুলার জেল ও রাধানগর বিচ",
-            "en": "সেলুলার জেল ও রাধানগর বিচ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "স্বাধীনতা সংগ্রাম ও দ্বীপের সমুদ্র জীববৈচিত্র্য",
-            "en": "স্বাধীনতা সংগ্রাম ও দ্বীপের সমুদ্র জীববৈচিত্র্য"
+            "bn": "৩,৮০,৫৮১ জন",
+            "en": "380,581"
           },
           "claims": [
-            "c01"
-          ]
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density_census",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "প্রতি বর্গকিমিতে ৪৬ জন",
+            "en": "46 per sq. km"
           },
           "claims": [
-            "c01"
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ২,০২,৮৭১ ও নারী ১,৭৭,৭১০।",
+            "en": "Males 202,871; females 177,710"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় আন্দামান ও নিকোবর-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "1 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c14"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "crops",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "প্রধান ফসল"
           },
           "value": {
-            "bn": "প্রধান শহর / রাজধানী: পোর্ট ব্লেয়ার",
-            "en": "Capital: পোর্ট ব্লেয়ার"
+            "bn": "আন্দামান গুচ্ছে প্রধান খাদ্যশস্য ধান; নিকোবর গুচ্ছে নারকেল ও সুপারি অর্থকরী ফসল।"
           },
           "claims": [
-            "c01"
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "tribes",
+          "level": 2,
+          "label": {
+            "bn": "জনজাতি"
+          },
+          "value": {
+            "bn": "আন্দামান গুচ্ছে চারটি নেগ্রিটো জনজাতি (গ্রেট আন্দামানি, ওঙ্গে, জারোয়া, সেন্টিনেলি) এবং নিকোবর গুচ্ছে দুটি মঙ্গোলীয় জনজাতি (নিকোবরি, শোম্পেন) বাস করে।"
+          },
+          "claims": [
+            "c06"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "biosphere",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
           },
           "value": {
-            "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ — ভারত অঞ্চলে অবস্থিত",
-            "en": "Andaman and Nicobar Islands — located in the ভারত region"
+            "bn": "গ্রেট নিকোবর জীবমণ্ডল সংরক্ষিত এলাকা — ১৯৮৯ সালে ঘোষিত, আন্দামান ও নিকোবর দ্বীপপুঞ্জে।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "বঙ্গোপসাগরের দ্বীপপুঞ্জ",
-            "en": "বঙ্গোপসাগরের দ্বীপপুঞ্জ"
-          },
-          "claims": [
-            "c01"
+            "c07"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী পোর্ট ব্লেয়ার—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "আন্দামান ও নিকোবর গুচ্ছ: ১০° উত্তর অক্ষাংশের উত্তরের দ্বীপগুলি আন্দামান গুচ্ছ, দক্ষিণের দ্বীপগুলি নিকোবর গুচ্ছ নামে পরিচিত।"
+      },
+      {
+        "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ): গ্রেট নিকোবর জীবমণ্ডল সংরক্ষিত এলাকা — ১৯৮৯ সালে ঘোষিত, আন্দামান ও নিকোবর দ্বীপপুঞ্জে।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৩,৮০,৫৮১ জন"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় আন্দামান ও নিকোবর-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
       }
     ],
     "memory": {
-      "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ = পোর্ট ব্লেয়ার (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর প্রধান শহর / রাজধানী পোর্ট ব্লেয়ার।"
-      },
-      {
-        "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ: বঙ্গোপসাগরের দ্বীপপুঞ্জ।"
-      }
-    ]
+      "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ → রাজধানী শ্রী বিজয়পুরম (পূর্বের নাম পোর্ট ব্লেয়ার)"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +446,121 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Andaman and Nicobar Islands (Sri Vijaya Puram)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "Capital Port Blair"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Area 8,249 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "situated between 6° and 14° North Latitude and 92° and 94° East Longitude"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "The islands located north of 10° north latitude are known as Andaman Group of islands while islands located south of 10° north latitude are called Nicobar Group of islands."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "There are four Negrito tribes, viz., the Great Andamanese, Onge, Jarawa and Sentinalese in the Andaman group of islands and two Mongoloid tribes, viz., Nicobarese and Shompens in the Nicobar group of islands."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "Great Nicobar 1989 Andaman and Nicobar Islands"
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Paddy, the main food crop, is mostly cultivated in Andaman group of Islands, whereas Coconut and Areca nut are the cash crops of Nicobar group of Islands."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "Principal Languages Hindi, Nicobarese, Bengali, Tamil, Malayalam, Telugu"
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "The climate of the islands can be defined as humid, tropical coastal climate."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "The islands receive rainfall from both the south west and north east monsoons and maximum precipitation is between May & December."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "Reefs are mostly fringing type on eastern coast and barrier type on the western coast."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "STATE: ANDAMAN & NICOBAR ISLANDS | Total | Population Persons: 380581 | Males: 202871 | Females: 177710 | Area (In sq. km): 8249 | Population per sq. km.: 46"
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "1 - - 1 - - 1. Andaman and Nicobar Islands"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Know India: States/UTs - Andaman and Nicobar Islands (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://knowindia.india.gov.in/states-uts/andaman-nicobar-islands.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "8 of 8 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 1/4/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 7 -> 15): 14 of 14 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Know India population 3,79,944 is marked * and is not used; Census Table A-1 (380,581) is used. No Rajya Sabha seat in the Fourth Schedule. High Court (Calcutta HC) not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

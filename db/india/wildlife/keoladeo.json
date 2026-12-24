@@ -39,7 +39,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "first_ramsar", "level": 1,
+          "id": "first_ramsar", "level": 2,
           "label": { "bn": "ভারতের প্রথম রামসার স্থল", "en": "India's first Ramsar site" },
           "value": { "bn": "১ অক্টোবর ১৯৮১: ওড়িশার চিলিকা হ্রদের সঙ্গে ভারতের প্রথম দুটি রামসার স্থলের একটি", "en": "1 October 1981: with Chilika Lake in Odisha, one of India's first two Ramsar sites" },
           "claims": ["c03", "c04"]
@@ -81,7 +81,7 @@
       "title": { "bn": "পাখি ও প্রাণী", "en": "Birds and animals" },
       "items": [
         {
-          "id": "bird_species", "level": 1,
+          "id": "bird_species", "level": 2,
           "label": { "bn": "পাখির প্রজাতি", "en": "Bird species" },
           "value": { "bn": "প্রায় ৩৬৪ প্রজাতির পাখি নথিভুক্ত, বিরল সাইবেরীয় সারস সমেত", "en": "Some 364 bird species recorded, including the rare Siberian crane" },
           "claims": ["c02"],
@@ -130,7 +130,7 @@
       "title": { "bn": "সাইবেরীয় সারস", "en": "The Siberian crane" },
       "items": [
         {
-          "id": "only_wintering", "level": 1,
+          "id": "only_wintering", "level": 2,
           "label": { "bn": "ভারতে একমাত্র শীতের আবাস", "en": "Only wintering ground in India" },
           "value": { "bn": "১৯৪০-এর দশক থেকে কেওলাদেও ঘানা জাতীয় উদ্যানই ভারতে সাইবেরীয় সারসের একমাত্র জানা শীতকালীন আবাস", "en": "Since the 1940s Keoladeo Ghana National Park has been the only known wintering ground of the Siberian crane in India" },
           "claims": ["c15"]
@@ -172,7 +172,7 @@
           "claims": ["c19"]
         },
         {
-          "id": "water_shortage", "level": 1,
+          "id": "water_shortage", "level": 3,
           "label": { "bn": "পাখি কমার প্রধান কারণ", "en": "Main reason birds declined" },
           "value": { "bn": "জলের অভাব; প্রধান জল-উৎস অস্থায়ী জলাধার অজন বাঁধ, যা গম্ভীর নদী থেকে জল পায়; গম্ভীরের ওপর পাঁচনা বাঁধ সমস্যা বাড়িয়েছে", "en": "Shortage of water; the main source, the temporary Ajan dam, is fed by the Gambhir, and the Panchana dam across the Gambhir worsened matters" },
           "claims": ["c20"]
@@ -343,6 +343,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the national-park date (10 March 1982 vs 26 August 1981 in two PIB texts), the Siberian crane population label (western vs central), the last-sighting year (2000-01 vs 2001-02), 375 vs 364 bird species, and the 2010 water-volume figures (internally inconsistent)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the national-park date (10 March 1982 vs 26 August 1981 in two PIB texts), the Siberian crane population label (western vs central), the last-sighting year (2000-01 vs 2001-02), 375 vs 364 bird species, and the 2010 water-volume figures (internally inconsistent). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

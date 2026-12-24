@@ -12,7 +12,7 @@ that fails the check is reported and shown to no one. Only `PUBLISHED` + `VERIFI
 
 ```
 db/india/
-  sections.js            the hub's table of contents: 15 sections, order, groups, kinds, default links
+  sections.js            the hub's table of contents: 16 sections, order, groups, kinds, default links
   names.json             Bengali/English spelling of every place name used by the hub (one spelling everywhere)
   <section>/<id>.json    one entity; file name = entity id (e.g. states/west_bengal.json)
   <section>/_*.json      reserved for section data (ignored by the entity loader)

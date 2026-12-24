@@ -12,6 +12,22 @@
     "bn": "গিরিপথ কী, আর হিমালয়ের কোন গিরিপথ কোন দুই জায়গা জোড়ে: বানিহাল, রোহতাং, বারালাচা লা, শিপকি লা, নাথুলা, বমডিলা প্রভৃতি; পশ্চিমঘাটের ঘাট, সীমান্ত সড়ক ও অটল টানেল।",
     "en": "What a pass is and what each Himalayan pass connects: Banihal, Rohtang, Baralacha La, Shipki La, Nathula, Bomdila and more; the Western Ghats passes, border roads and the Atal Tunnel."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Rohtang_Pass_from_Manali_vrtmrgmpksk_%281237%29.jpg/960px-Rohtang_Pass_from_Manali_vrtmrgmpksk_%281237%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rohtang_Pass_from_Manali_vrtmrgmpksk_%281237%29.jpg",
+      "alt": {
+        "bn": "ছবি: রোটাং পাস ও তুষারঢাকা শৃঙ্গ",
+        "en": "Photo: Rohtang Pass with snow-capped peaks"
+      },
+      "caption": {
+        "bn": "রোটাং গিরিপথ, হিমাচল প্রদেশ।",
+        "en": "Rohtang Pass, Himachal Pradesh."
+      },
+      "credit": "Vinayaraj",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "passes",
     "himalaya",
@@ -83,7 +99,7 @@
       "items": [
         {
           "id": "banihal",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বানিহাল",
             "en": "Banihal"
@@ -128,7 +144,7 @@
         },
         {
           "id": "rohtang",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "রোহতাং",
             "en": "Rohtang"
@@ -165,7 +181,7 @@
         },
         {
           "id": "shipki",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "শিপকি লা",
             "en": "Shipki La"
@@ -182,7 +198,7 @@
         },
         {
           "id": "satluj_antecedent",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "শিপকি লা দিয়ে আসা নদীর বৈশিষ্ট্য",
             "en": "The river through Shipki La"
@@ -268,7 +284,7 @@
         },
         {
           "id": "nathula",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "নাথুলা",
             "en": "Nathula"
@@ -299,7 +315,7 @@
         },
         {
           "id": "bomdila",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "বমডিলা",
             "en": "Bomdila"
@@ -314,7 +330,7 @@
         },
         {
           "id": "diphu",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দিফু",
             "en": "Diphu"
@@ -368,7 +384,7 @@
         },
         {
           "id": "ghats_passes",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "পশ্চিমঘাটের তিন গিরিপথ",
             "en": "Three passes of the Western Ghats"
@@ -639,7 +655,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. kegy106 glossary page is unnumbered; p. 71 by page sequence. The 'world's longest highway tunnel' wording for Atal Tunnel left out."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. kegy106 glossary page is unnumbered; p. 71 by page sequence. The 'world's longest highway tunnel' wording for Atal Tunnel left out. 2026-12-23 WBCS level audit: levels reset (named passes level 2; exact BRO and road figures stay level 3). No WBCS-asked passes fact was missing."
   },
   "bengali_review": {
     "status": "PENDING"

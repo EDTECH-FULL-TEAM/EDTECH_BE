@@ -1,0 +1,492 @@
+{
+  "id": "making_of_constitution",
+  "section": "constitution",
+  "kind": "topic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সংবিধান প্রণয়ন",
+    "en": "Making of the Constitution"
+  },
+  "summary": {
+    "bn": "গণপরিষদ গঠন, সদস্যসংখ্যা, কমিটি, সংবিধান গৃহীত হওয়ার (২৬ নভেম্বর ১৯৪৯) ও কার্যকর হওয়ার (২৬ জানুয়ারি ১৯৫০) তারিখ।",
+    "en": "Constituent Assembly, committees, adoption on 26 November 1949 and commencement on 26 January 1950."
+  },
+  "tags": [
+    "making_of_constitution"
+  ],
+  "groups": [
+    {
+      "id": "assembly",
+      "title": {
+        "bn": "গণপরিষদ গঠন ও কাজ",
+        "en": "Formation and work of the Constituent Assembly"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৯২৮-এর মোতিলাল নেহরু কমিটির অধিকারের দাবি, ৯ ডিসেম্বর ১৯৪৬-এ গণপরিষদের প্রথম বৈঠক এবং ১৪ আগস্ট ১৯৪৭-এ বিভক্ত ভারতের জন্য নতুন করে বৈঠক।", "en": "Timeline: the Motilal Nehru committee’s demand for a bill of rights in 1928, the first sitting of the Constituent Assembly on 9 December 1946, and its reassembling for divided India on 14 August 1947." },
+        "caption": { "bn": "গণপরিষদের পথচলা, তারিখ অনুযায়ী।", "en": "The road to the Assembly, in date order." },
+        "claims": ["c20", "c02", "c03"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৯২৮", "en": "1928" }, "label": { "bn": "মোতিলাল নেহরু কমিটি", "en": "Motilal Nehru committee" }, "note": { "bn": "অধিকারের সনদ (bill of rights) দাবি", "en": "Demanded a bill of rights" } },
+            { "when": { "bn": "৯ ডিসেম্বর ১৯৪৬", "en": "9 December 1946" }, "label": { "bn": "গণপরিষদের প্রথম বৈঠক", "en": "First sitting of the Constituent Assembly" }, "mark": true },
+            { "when": { "bn": "১৪ আগস্ট ১৯৪৭", "en": "14 August 1947" }, "label": { "bn": "বিভক্ত ভারতের জন্য নতুন করে বৈঠক", "en": "Reassembled for divided India" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "period",
+          "level": 1,
+          "label": {
+            "bn": "সংবিধান কে তৈরি করে, কবে",
+            "en": "Who made it and when"
+          },
+          "value": {
+            "bn": "গণপরিষদ (Constituent Assembly) ১৯৪৬ সালের ডিসেম্বর থেকে ১৯৪৯ সালের নভেম্বরের মধ্যে সংবিধান তৈরি করে",
+            "en": "The Constituent Assembly created the Constitution between December 1946 and November 1949"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "first",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম বৈঠক",
+            "en": "First sitting"
+          },
+          "value": {
+            "bn": "৯ ডিসেম্বর ১৯৪৬; বিভক্ত ভারতের জন্য ১৪ আগস্ট ১৯৪৭ নতুন করে বসে",
+            "en": "9 December 1946; reassembled for divided India on 14 August 1947"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "election",
+          "level": 2,
+          "label": {
+            "bn": "সদস্যরা কীভাবে নির্বাচিত",
+            "en": "How members were chosen"
+          },
+          "value": {
+            "bn": "১৯৩৫ সালের ভারত শাসন আইনে গঠিত প্রাদেশিক আইনসভার সদস্যদের পরোক্ষ নির্বাচনে",
+            "en": "By indirect election by members of the Provincial Legislative Assemblies set up under the Government of India Act, 1935"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "seats",
+          "level": 3,
+          "label": {
+            "bn": "ক্যাবিনেট মিশন পরিকল্পনা অনুযায়ী আসন",
+            "en": "Seats under the Cabinet Mission plan"
+          },
+          "value": {
+            "bn": "ব্রিটিশ শাসিত প্রদেশ থেকে ২৯২ জন; দেশীয় রাজ্যের জন্য ন্যূনতম ৯৩টি আসন",
+            "en": "Provinces elected 292 members; Princely States a minimum of 93 seats"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "k299",
+          "level": 2,
+          "label": {
+            "bn": "দেশভাগের পর সদস্যসংখ্যা",
+            "en": "Members after Partition"
+          },
+          "value": {
+            "bn": "৩ জুন ১৯৪৭-এর পরিকল্পনায় দেশভাগের ফলে সদস্যসংখ্যা কমে ২৯৯ হয়",
+            "en": "After Partition the membership fell to 299"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "days",
+          "level": 3,
+          "label": {
+            "bn": "বৈঠকের দিন",
+            "en": "Days of sittings"
+          },
+          "value": {
+            "bn": "মোট ১৬৬ দিন বৈঠক, দুই বছর এগারো মাস জুড়ে",
+            "en": "166 days of sittings spread over two years and eleven months"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "committees",
+          "level": 2,
+          "label": {
+            "bn": "প্রধান কমিটি",
+            "en": "Major committees"
+          },
+          "value": {
+            "bn": "আটটি প্রধান কমিটি; সভাপতিত্ব করতেন জওহরলাল নেহরু, রাজেন্দ্র প্রসাদ, সর্দার প্যাটেল বা বি. আর. আম্বেদকর",
+            "en": "Eight major committees chaired mostly by Nehru, Rajendra Prasad, Sardar Patel or B.R. Ambedkar"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "officers",
+          "level": 2,
+          "label": {
+            "bn": "সভাপতি ও খসড়া কমিটির সভাপতি",
+            "en": "President and Drafting Committee chairman"
+          },
+          "value": {
+            "bn": "গণপরিষদের সভাপতি ড. রাজেন্দ্র প্রসাদ; খসড়া কমিটির সভাপতি ড. বি. আর. আম্বেদকর",
+            "en": "Constituent Assembly President: Dr Rajendra Prasad; Drafting Committee Chairman: Dr B.R. Ambedkar"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "objres",
+          "level": 2,
+          "label": {
+            "bn": "উদ্দেশ্য প্রস্তাব (Objectives Resolution)",
+            "en": "Objectives Resolution"
+          },
+          "value": {
+            "bn": "১৯৪৬ সালে নেহরুর উত্থাপিত প্রস্তাবে গণপরিষদের লক্ষ্য স্থির হয়; ভারত স্বাধীন সার্বভৌম প্রজাতন্ত্র; সব ক্ষমতা জনগণ থেকে উৎসারিত",
+            "en": "Moved by Nehru in 1946: India an independent sovereign republic; all power flows from the people"
+          },
+          "claims": [
+            "c12",
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "motilal",
+          "level": 3,
+          "label": {
+            "bn": "মোতিলাল নেহরু কমিটি ও অধিকারের দাবি",
+            "en": "Motilal Nehru committee"
+          },
+          "value": {
+            "bn": "১৯২৮ সালে মোতিলাল নেহরু কমিটি অধিকারের সনদ (bill of rights) দাবি করে",
+            "en": "The Motilal Nehru committee demanded a bill of rights in 1928"
+          },
+          "claims": [
+            "c20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adoption",
+      "title": {
+        "bn": "গৃহীত হওয়া ও কার্যকর হওয়া",
+        "en": "Adoption and commencement"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ২৬ নভেম্বর ১৯৪৯-এ সংবিধান গৃহীত, ২৪ জানুয়ারি ১৯৫০-এ স্বাক্ষর এবং ২৬ জানুয়ারি ১৯৫০-এ কার্যকর।", "en": "Timeline: the Constitution adopted on 26 November 1949, signed on 24 January 1950 and in force from 26 January 1950." },
+        "caption": { "bn": "গ্রহণ থেকে কার্যকর, তারিখ অনুযায়ী।", "en": "From adoption to commencement, in date order." },
+        "claims": ["c07", "c15", "c16"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "২৬ নভেম্বর ১৯৪৯", "en": "26 November 1949" }, "label": { "bn": "সংবিধান গৃহীত", "en": "Constitution adopted" }, "note": { "bn": "প্রস্তাবনায়ও এই তারিখ লেখা", "en": "Also the date written in the Preamble" }, "mark": true },
+            { "when": { "bn": "২৪ জানুয়ারি ১৯৫০", "en": "24 January 1950" }, "label": { "bn": "স্বাক্ষর", "en": "Signing" }, "note": { "bn": "২৮৪ জন সদস্য উপস্থিত থেকে স্বাক্ষর করেন", "en": "284 members present signed it" } },
+            { "when": { "bn": "২৬ জানুয়ারি ১৯৫০", "en": "26 January 1950" }, "label": { "bn": "সংবিধান কার্যকর", "en": "Constitution comes into force" }, "note": { "bn": "সংবিধানে একেই \"commencement\" বলা হয়েছে", "en": "Called the \"commencement of this Constitution\"" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "adopted",
+          "level": 1,
+          "label": {
+            "bn": "সংবিধান গৃহীত হয়",
+            "en": "Adopted"
+          },
+          "value": {
+            "bn": "২৬ নভেম্বর ১৯৪৯ (প্রস্তাবনায়ও এই তারিখ লেখা)",
+            "en": "26 November 1949 (also the date written in the Preamble)"
+          },
+          "claims": [
+            "c07",
+            "c15"
+          ]
+        },
+        {
+          "id": "signed",
+          "level": 2,
+          "label": {
+            "bn": "স্বাক্ষর",
+            "en": "Signing"
+          },
+          "value": {
+            "bn": "২৪ জানুয়ারি ১৯৫০ তারিখে ২৮৪ জন সদস্য উপস্থিত থেকে স্বাক্ষর করেন",
+            "en": "284 members present on 24 January 1950 signed it"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "inforce",
+          "level": 1,
+          "label": {
+            "bn": "কার্যকর হয়",
+            "en": "Came into force"
+          },
+          "value": {
+            "bn": "২৬ জানুয়ারি ১৯৫০; এই দিনটিকেই সংবিধানে \"commencement\" বলা হয়েছে",
+            "en": "26 January 1950, called the \"commencement of this Constitution\""
+          },
+          "claims": [
+            "c07",
+            "c16"
+          ]
+        },
+        {
+          "id": "early",
+          "level": 3,
+          "label": {
+            "bn": "আগে থেকে চালু ধারা",
+            "en": "Articles in force at once"
+          },
+          "value": {
+            "bn": "অনুচ্ছেদ ৫, ৬, ৭, ৮, ৯, ৬০, ৩২৪, ৩৬৬, ৩৬৭, ৩৭৯, ৩৮০, ৩৮৮, ৩৯১, ৩৯২ ও ৩৯৩ (এবং ৩৯৪) তখনই কার্যকর হয়; বাকি ধারা ২৬ জানুয়ারি ১৯৫০ থেকে",
+            "en": "Article 394 and articles 5–9, 60, 324, 366, 367, 379, 380, 388, 391–393 came into force at once; the rest on 26 January 1950"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "repeal",
+          "level": 2,
+          "label": {
+            "bn": "বাতিল হওয়া আইন",
+            "en": "Laws repealed"
+          },
+          "value": {
+            "bn": "অনুচ্ছেদ ৩৯৫ বাতিল করে ভারত স্বাধীনতা আইন ১৯৪৭ ও ভারত শাসন আইন ১৯৩৫ (প্রিভি কাউন্সিল বিলোপ আইন ১৯৪৯ বাদে)",
+            "en": "Article 395 repealed the Indian Independence Act, 1947 and the Government of India Act, 1935 (except the Abolition of Privy Council Jurisdiction Act, 1949)"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "amend",
+          "level": 2,
+          "label": {
+            "bn": "সংশোধনের ক্ষমতা",
+            "en": "Power to amend"
+          },
+          "value": {
+            "bn": "অনুচ্ছেদ ৩৬৮: সংসদ সংযোজন, পরিবর্তন বা রদের মাধ্যমে সংবিধানের যেকোনো বিধান সংশোধন করতে পারে (নির্দিষ্ট পদ্ধতিতে)",
+            "en": "Article 368: Parliament may amend by addition, variation or repeal, following the procedure"
+          },
+          "claims": [
+            "c19"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "গণপরিষদ প্রথম বসে ৯ ডিসেম্বর ১৯৪৬, সংবিধান গৃহীত ২৬ নভেম্বর ১৯৪৯, কার্যকর ২৬ জানুয়ারি ১৯৫০; তিনটি তারিখ গুলিয়ে ফেলো না।"
+      },
+      {
+        "bn": "২৬ নভেম্বর ১৯৪৯-এ গৃহীত হলেও সংবিধান কার্যকর হয়েছে ২৬ জানুয়ারি ১৯৫০; আবার সদস্যরা সই করেছেন ২৪ জানুয়ারি ১৯৫০।"
+      },
+      {
+        "bn": "গণপরিষদের সদস্যরা সরাসরি জনগণের ভোটে নয়, প্রাদেশিক আইনসভার সদস্যদের পরোক্ষ ভোটে নির্বাচিত।"
+      },
+      {
+        "bn": "সভাপতি রাজেন্দ্র প্রসাদ, খসড়া কমিটির সভাপতি আম্বেদকর, উদ্দেশ্য প্রস্তাব উত্থাপন নেহরু।"
+      }
+    ],
+    "memory": {
+      "bn": "তারিখ-ক্রম: ৪৬ (৯ ডিসেম্বর) → ৪৯ (২৬ নভেম্বর) → ৫০ (২৬ জানুয়ারি)।"
+    },
+    "quick": [
+      {
+        "bn": "গণপরিষদের প্রথম বৈঠক: ৯ ডিসেম্বর ১৯৪৬"
+      },
+      {
+        "bn": "সংবিধান গৃহীত: ২৬ নভেম্বর ১৯৪৯"
+      },
+      {
+        "bn": "কার্যকর: ২৬ জানুয়ারি ১৯৫০"
+      },
+      {
+        "bn": "সদস্য: ২৯৯ (দেশভাগের পর)"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-01"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "preamble"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Constitution was formally created by a Constituent Assembly between December 1946 and November 1949"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "It held its first sitting on"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "9 December1946 and reassembled as Constituent Assembly for divided India on 14 August 1947."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Its members were chosen by indirect election by the members of the Provincial Legislative Assemblies that had been established under the Government of India Act, 1935."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "the Provinces (that were under direct British rule) were to elect 292 members while the Princely States were allotted a minimum of 93 seats."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "The number of members in the Assembly was reduced to 299."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The Constitution was adopted on 26 November 1949. 284 members were actually present on 24 January 1950 and appended their signature to the Constitution as finally passed. The Constitution came into force on 26 January 1950."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The Constituent Assembly had eight major Committees on different subjects."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Usually, Jawaharlal Nehru, Rajendra Prasad, Sardar Patel or B.R. Ambedkar chaired these Committees."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "The President of the Constituent Assembly, Dr. Rajendra Prasad and the Chairman of the Drafting Committee, Dr. B.R. Ambedkar greeting each other"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The Assembly met for one hundred and sixty six days, spread over two years and eleven months."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Objective Resolution (the resolution that defined the aims of the Assembly) moved by Nehru in 1946."
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "India is an independent, sovereign, republic;"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "All powers and authority of sovereign and independent India and its constitution shall flow from the people;"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION."
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "shall come into force at once, and the remaining provisions of this Constitution shall come into force on the twenty-sixth day of January, 1950, which day is referred to in this Constitution as the commencement of this Constitution."
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "394.  Commencement.—This article and articles 5, 6, 7, 8, 9, 60,  324, 366, 367, 379, 380, 388, 391, 392 and 393"
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed."
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "The Motilal Nehru committee had demanded a bill of rights as far back as in 1928."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Indian Constitution at Work (Class XI), Chapter 1: Constitution: Why and How? (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Constitution at Work (Class XI), Chapter 2: Rights in the Indian Constitution (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps202.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 20/20 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes checked against the Constitution of India (May 2022 text) and NCERT Class XI chapter 1 and 2. Left out (no official source fetched): Drafting Committee formation date, total articles/schedules at adoption, Congress demand for Constituent Assembly in 1936, Karachi 1931 resolution."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -12,6 +12,22 @@
     "bn": "অরবিটার, বিক্রম ল্যান্ডার ও প্রজ্ঞান রোভার নিয়ে চাঁদের দক্ষিণ মেরু অঞ্চলের অভিযান: ২২ জুলাই ২০১৯ জিএসএলভি মার্ক-III-এ উৎক্ষেপণ; ল্যান্ডারের সঙ্গে ২.১ কিমি উচ্চতায় যোগাযোগ বিচ্ছিন্ন, অরবিটার চাঁদের কক্ষপথে।",
     "en": "Orbiter, Vikram lander and Pragyan rover for the lunar south pole: launched by GSLV Mk III on 22 July 2019; contact with the lander was lost at 2.1 km, the orbiter reached lunar orbit."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/A_view_of_Mission_Operations_Complex_1_(MOX-1)_at_ISTRAC%2C_Peenya_before_commencement_of_fourth_orbit_raising_burn_for_Chandrayaan-2.jpg/960px-A_view_of_Mission_Operations_Complex_1_(MOX-1)_at_ISTRAC%2C_Peenya_before_commencement_of_fourth_orbit_raising_burn_for_Chandrayaan-2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Mission_Operations_Complex_1_(MOX-1)_at_ISTRAC%2C_Peenya_before_commencement_of_fourth_orbit_raising_burn_for_Chandrayaan-2.jpg",
+      "alt": {
+        "bn": "ছবি: চন্দ্রযান-২-এর কক্ষপথ বাড়ানোর আগে মিশন অপারেশনস কমপ্লেক্সের নিয়ন্ত্রণকক্ষ",
+        "en": "Photo: Mission control room before an orbit-raising burn of Chandrayaan-2"
+      },
+      "caption": {
+        "bn": "পেনিয়া (বেঙ্গালুরু), ইসট্র্যাকের মিশন অপারেশনস কমপ্লেক্স-১ (MOX-1)।",
+        "en": "Mission Operations Complex-1 (MOX-1), ISTRAC, Peenya."
+      },
+      "credit": "Indian Space Research Organization",
+      "license": "GODL-India"
+    }
+  ],
   "tags": [
     "moon",
     "lunar_mission",
@@ -73,7 +89,7 @@
         },
         {
           "id": "launch_vehicle",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "উৎক্ষেপণ যান",
             "en": "Launch vehicle"
@@ -88,7 +104,7 @@
         },
         {
           "id": "launch_pad",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উৎক্ষেপণ মঞ্চ",
             "en": "Launch pad"
@@ -118,7 +134,7 @@
         },
         {
           "id": "mass",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "মোট ভর",
             "en": "Total mass"
@@ -497,7 +513,7 @@
         },
         {
           "id": "tiranga",
-          "level": 1,
+          "level": 2,
           "label": {
             "bn": "চন্দ্রযান-২-এর ছাপের জায়গার নাম",
             "en": "Name of the Chandrayaan-2 spot"
@@ -526,7 +542,7 @@
       "items": [
         {
           "id": "orbiter_camera",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "অরবিটারের ক্যামেরা",
             "en": "Orbiter camera"
@@ -848,7 +864,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: 'highest-resolution camera so far' and 'most powerful launcher to date' (undated records); orbiter 'operational' status except the dated item (as_of 2025-11-08); current officials."
+    "notes": "Every quote checked word for word against official ISRO/PIB pages saved on 2026-12-22, using scripts/content/checkIndiaQuotes.py (all found). Left out: 'highest-resolution camera so far' and 'most powerful launcher to date' (undated records); orbiter 'operational' status except the dated item (as_of 2025-11-08); current officials. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
   },
   "bengali_review": {
     "status": "PENDING"

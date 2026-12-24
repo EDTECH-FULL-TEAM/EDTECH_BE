@@ -9,6 +9,22 @@
     "bn": "বিদ্যুৎ শিল্পের অপরিহার্য অলৌহঘটিত ধাতু তামা: গুণ ও ব্যবহার, খেতড়ি-বালাঘাট-সিংভূমের মতো খনি অঞ্চল, হিন্দুস্তান কপারের কারখানা, আর সাল-উল্লেখসহ মজুত ও উৎপাদনের হিসাব।",
     "en": "Copper, the non-ferrous metal the electrical industry needs: properties and uses, mining areas such as Khetri, Balaghat and Singhbhum, Hindustan Copper's units, and dated reserve and production figures."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Cuivre_Michigan.jpg/960px-Cuivre_Michigan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuivre_Michigan.jpg",
+      "alt": {
+        "bn": "ছবি: খাঁটি তামার স্ফটিকের নমুনা",
+        "en": "Photo: a specimen of native copper crystals"
+      },
+      "caption": {
+        "bn": "খাঁটি (স্বাভাবিক) তামার নমুনা।",
+        "en": "A specimen of native copper."
+      },
+      "credit": "Didier Descouens",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["non_ferrous", "metallic", "electrical", "rajasthan", "madhya_pradesh", "jharkhand"],
   "groups": [
     {
@@ -52,7 +68,7 @@
           "claims": ["c05"]
         },
         {
-          "id": "deficient", "level": 1,
+          "id": "deficient", "level": 2,
           "label": { "bn": "ভারতের অবস্থা", "en": "India's position" },
           "value": { "bn": "মজুত ও উৎপাদনে ভারতের গুরুতর ঘাটতি; আকরিকে স্বয়ংসম্পূর্ণ নয়, স্মেল্টারের জন্য তামার ঘনীভূত আকরিক আমদানি হয়", "en": "India is critically deficient in copper; not self-sufficient in ore, it imports concentrates for its smelters" },
           "claims": ["c06", "c07"]
@@ -124,7 +140,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "hcl_units", "level": 2,
+          "id": "hcl_units", "level": 3,
           "label": { "bn": "HCL-এর পাঁচটি ইউনিট", "en": "HCL's five units" },
           "value": { "bn": "ঘাটশিলায় ইন্ডিয়ান কপার কমপ্লেক্স (ঝাড়খণ্ড), খেতড়িনগরে খেতড়ি কপার কমপ্লেক্স (রাজস্থান), মালাঞ্জখন্ড কপার প্রজেক্ট (মধ্যপ্রদেশ), তালোজা কপার প্রজেক্ট (মহারাষ্ট্র) ও ঝাগাড়িয়ায় গুজরাত কপার প্রজেক্ট", "en": "Indian Copper Complex at Ghatsila (Jharkhand), Khetri Copper Complex (Rajasthan), Malanjkhand Copper Project (MP), Taloja Copper Project (Maharashtra) and Gujarat Copper Project at Jhagadia" },
           "claims": ["c17"]
@@ -162,7 +178,7 @@
       },
       "items": [
         {
-          "id": "ore_reserves", "level": 2,
+          "id": "ore_reserves", "level": 3,
           "label": { "bn": "তামার আকরিকের মোট মজুত/সম্পদ", "en": "Copper ore reserves/resources" },
           "value": { "bn": "প্রায় ১.৬৬ বিলিয়ন টন (০১.০৪.২০২০ অনুযায়ী)", "en": "About 1.66 billion tonnes (as on 01.04.2020)" },
           "claims": ["c20"],
@@ -183,14 +199,14 @@
           "as_of": "2020-04-01", "figure_status": "final", "review_by": "2027-12-31"
         },
         {
-          "id": "ore_production", "level": 2,
+          "id": "ore_production", "level": 3,
           "label": { "bn": "আকরিক উৎপাদন", "en": "Ore production" },
           "value": { "bn": "৩.৭৮ মিলিয়ন টন (২০২৩-২৪)", "en": "3.78 million tonnes (2023-24)" },
           "claims": ["c23"],
           "as_of": "FY2023-24", "figure_status": "provisional", "review_by": "2027-12-31"
         },
         {
-          "id": "concentrate_states", "level": 2,
+          "id": "concentrate_states", "level": 3,
           "label": { "bn": "ঘনীভূত আকরিক উৎপাদনে রাজ্য", "en": "States producing concentrates" },
           "value": { "bn": "মধ্যপ্রদেশ প্রায় ৫৬%, রাজস্থান ৪৪% (২০২৩-২৪)", "en": "Madhya Pradesh about 56%, Rajasthan 44% (2023-24)" },
           "claims": ["c24"],
@@ -270,6 +286,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim checked verbatim with scripts/content/checkIndiaQuotes.py against the saved source PDFs/HTML (NCERT jess103/105/106, legy205; IMYB 2024; PPAC Ready Reckoner FY2025-26; coal.gov.in, dae.gov.in, npcil.nic.in pages fetched 2026-12-22); printed page numbers matched to page headers/footers by offset check; dated official figures carry as_of, figure_status and review_by. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (5 level changes; L1/L2/L3 4/11/9 -> 3/8/13); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

@@ -9,6 +9,22 @@
     "bn": "নিরামিষ খাবারের প্রোটিন আর রান্নার তেল: ছোলা, তুর-সহ ডাল কেন মাটির উর্বরতা বাড়ায়, চিনাবাদাম, সরিষা, সয়াবিন, সূর্যমুখী কোন ঋতুতে ও কোন শুষ্ক অঞ্চলে হয়।",
     "en": "Protein and cooking oil: why pulses such as gram and tur enrich soil, and the seasons and dryland regions of groundnut, mustard, soyabean and sunflower."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mustard_field_near_Chandigarh.jpg/960px-Mustard_field_near_Chandigarh.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mustard_field_near_Chandigarh.jpg",
+      "alt": {
+        "bn": "ছবি: হলুদ ফুলে ভরা সরষের খেত",
+        "en": "Photo: a mustard field in yellow bloom"
+      },
+      "caption": {
+        "bn": "সরষের খেত, চণ্ডীগড়ের কাছে।",
+        "en": "A mustard field near Chandigarh."
+      },
+      "credit": "UnpetitproleX",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["pulses", "oilseeds", "legumes", "dryland"],
   "groups": [
     {
@@ -42,11 +58,11 @@
           "label": { "bn": "মাটির উর্বরতায় ভূমিকা", "en": "Role in soil fertility" },
           "value": { "bn": "শিম্বজাতীয় (leguminous) ফসল: বাতাসের নাইট্রোজেন বেঁধে মাটির উর্বরতা ফেরায়; ব্যতিক্রম অড়হর", "en": "Leguminous: fix nitrogen from the air and restore fertility, except arhar" },
           "claims": ["c02", "c03"] },
-        { "id": "rotation", "level": 2,
+        { "id": "rotation", "level": 3,
           "label": { "bn": "কীভাবে চাষ হয়", "en": "How they are grown" },
           "value": { "bn": "বেশিরভাগই অন্য ফসলের সঙ্গে পালা করে (ফসল-আবর্তনে)", "en": "Mostly in rotation with other crops" },
           "claims": ["c02"] },
-        { "id": "pulse_regions", "level": 2,
+        { "id": "pulse_regions", "level": 3,
           "label": { "bn": "কোথায় কেন্দ্রীভূত", "en": "Where concentrated" },
           "value": { "bn": "দাক্ষিণাত্য ও মধ্য মালভূমির শুষ্ক অঞ্চল এবং উত্তর-পশ্চিম ভারত", "en": "Drylands of the Deccan and central plateaus and the north-west" },
           "claims": ["c03"] },
@@ -110,11 +126,11 @@
           "label": { "bn": "ভারতের তৈলবীজ", "en": "Oilseeds of India" },
           "value": { "bn": "চিনাবাদাম, সরিষা, নারকেল, তিল, সয়াবিন, রেড়ি, তুলাবীজ, তিসি ও সূর্যমুখী", "en": "Groundnut, mustard, coconut, sesamum, soyabean, castor, cotton seed, linseed and sunflower" },
           "claims": ["c09"] },
-        { "id": "oil_uses", "level": 2,
+        { "id": "oil_uses", "level": 1,
           "label": { "bn": "ব্যবহার", "en": "Uses" },
           "value": { "bn": "বেশিরভাগ ভোজ্য, রান্নার মাধ্যম; কিছু সাবান, প্রসাধনী ও মলম তৈরির কাঁচামাল", "en": "Mostly edible cooking oils; some used for soap, cosmetics and ointments" },
           "claims": ["c09"] },
-        { "id": "oil_regions", "level": 2,
+        { "id": "oil_regions", "level": 3,
           "label": { "bn": "তৈলবীজের অঞ্চল", "en": "Oilseed regions" },
           "value": { "bn": "মালব মালভূমি, মারাঠওয়াড়া, গুজরাত, রাজস্থান, তেলঙ্গানা, অন্ধ্রপ্রদেশের রায়লসীমা ও কর্ণাটক মালভূমির শুষ্ক অঞ্চল", "en": "Drylands of Malwa, Marathwada, Gujarat, Rajasthan, Telangana, Rayalseema and the Karnataka plateau" },
           "claims": ["c13"] },
@@ -132,7 +148,7 @@
       "id": "groundnut",
       "title": { "bn": "চিনাবাদাম", "en": "Groundnut" },
       "items": [
-        { "id": "gn_season", "level": 1,
+        { "id": "gn_season", "level": 2,
           "label": { "bn": "ঋতু", "en": "Season" },
           "value": { "bn": "খরিফ ফসল, মূলত শুষ্ক অঞ্চলের বৃষ্টিনির্ভর; দক্ষিণ ভারতে রবিতেও", "en": "Kharif, largely rainfed in drylands; also rabi in the south" },
           "claims": ["c10", "c15"] },
@@ -161,7 +177,7 @@
       "id": "other_oilseeds",
       "title": { "bn": "সরিষা, সয়াবিন ও সূর্যমুখী", "en": "Mustard, soyabean and sunflower" },
       "items": [
-        { "id": "mustard_types", "level": 2,
+        { "id": "mustard_types", "level": 3,
           "label": { "bn": "রেপসিড ও সরিষা গোষ্ঠী", "en": "Rapeseed and mustard group" },
           "value": { "bn": "রাই, সরষে, তোরিয়া ও তারামিরা", "en": "Rai, sarson, toria and taramira" },
           "claims": ["c17"] },
@@ -234,6 +250,6 @@
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings and shares (largest producer of pulses, groundnut about half of oilseeds, oilseed area share); dated items keep as_of." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: undated rankings and shares (largest producer of pulses, groundnut about half of oilseeds, oilseed area share); dated items keep as_of. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (6 level changes; L1/L2/L3 4/16/12 -> 4/12/16); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

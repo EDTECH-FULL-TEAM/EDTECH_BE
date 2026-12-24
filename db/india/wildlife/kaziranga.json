@@ -24,7 +24,7 @@
       "title": { "bn": "পরিচয়", "en": "Identity" },
       "items": [
         {
-          "id": "world_heritage", "level": 1,
+          "id": "world_heritage", "level": 2,
           "label": { "bn": "বিশ্ব ঐতিহ্যস্থল", "en": "World Heritage site" },
           "value": { "bn": "১৯৮৫ সালে, অসম, প্রাকৃতিক শ্রেণিতে", "en": "Inscribed in 1985, Assam, natural category" },
           "claims": ["c01"]
@@ -39,7 +39,7 @@
           "claims": ["c02"]
         },
         {
-          "id": "brahmaputra", "level": 2,
+          "id": "brahmaputra", "level": 1,
           "label": { "bn": "ব্রহ্মপুত্রের পাশে", "en": "Beside the Brahmaputra" },
           "value": {
             "bn": "উদ্যানের উত্তরে ব্রহ্মপুত্র; বার্ষিক বন্যার জল উর্বরতা ও বিপুল জৈবভর আনে, আবার ভাঙনে মূল্যবান বাসস্থানও হারায়",
@@ -66,7 +66,7 @@
       "title": { "bn": "ইতিহাস: ১৯০৫ থেকে", "en": "History since 1905" },
       "items": [
         {
-          "id": "origin", "level": 2,
+          "id": "origin", "level": 3,
           "label": { "bn": "শুরু", "en": "Beginning" },
           "value": {
             "bn": "১৯০৫-এ প্রথম বিজ্ঞাপিত; ১৯০৮-এ ২২৮.৮২৫ বর্গ কিমির সংরক্ষিত বন, বিশেষভাবে একশৃঙ্গ গন্ডার রক্ষার জন্য; তখন গন্ডার ছিল আনুমানিক কুড়ি জোড়া",
@@ -90,7 +90,7 @@
           "claims": ["c07"]
         },
         {
-          "id": "rhino_project", "level": 2,
+          "id": "rhino_project", "level": 3,
           "label": { "bn": "গন্ডারের জন্য কেন্দ্রীয় প্রকল্প", "en": "Central project for the rhino" },
           "value": { "bn": "গুরুতর বিপন্ন প্রাণীদের মধ্যে একশৃঙ্গ গন্ডারের জন্যও কেন্দ্র বিশেষ প্রকল্প ঘোষণা করে", "en": "The one-horned rhinoceros was among the gravely threatened animals for which the Centre announced projects" },
           "claims": ["c08"]
@@ -145,7 +145,7 @@
       "title": { "bn": "গন্ডার সংরক্ষণ ও চোরাশিকার রোধ", "en": "Rhino conservation and anti-poaching" },
       "items": [
         {
-          "id": "ncs_rhino", "level": 2,
+          "id": "ncs_rhino", "level": 3,
           "label": { "bn": "গন্ডার সংরক্ষণের জাতীয় কৌশল", "en": "National rhino strategy" },
           "value": { "bn": "২০১৯-এ কেন্দ্রীয় পরিবেশ মন্ত্রক 'ভারতীয় একশৃঙ্গ গন্ডার সংরক্ষণের জাতীয় কৌশল' চালু করে; লক্ষ্য আগে যেখানে গন্ডার ছিল সেখানে আবার গন্ডার ফেরানো", "en": "The National Conservation Strategy for the Indian One-Horned Rhinoceros (2019) aims to repopulate areas where rhinos once lived" },
           "claims": ["c12"]
@@ -274,6 +274,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the 2017 counts (2,401 rhinos, 116 tigers), superseded by the 2022 counts."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the 2017 counts (2,401 rhinos, 116 tigers), superseded by the 2022 counts. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

@@ -9,6 +9,22 @@
     "bn": "যোগাযোগ উপগ্রহকে জিওসিনক্রোনাস ট্রান্সফার অরবিটে পাঠানোর তিন পর্যায়ের যান (GSLV Mk II); তৃতীয় পর্যায় ক্রায়োজেনিক। প্রথম উড়ান ২০০১, দেশি ক্রায়োজেনিক পর্যায় নিয়ে প্রথম উড়ান ২০১৪।",
     "en": "The three-stage GSLV Mk II carries communication satellites to geosynchronous transfer orbit with a cryogenic third stage. First flight 2001; first flight with the Indian cryogenic stage 2014."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/GSLV-F12%2C_NVS-01_-_Lift-off_03.webp/960px-GSLV-F12%2C_NVS-01_-_Lift-off_03.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:GSLV-F12%2C_NVS-01_-_Lift-off_03.webp",
+      "alt": {
+        "bn": "ছবি: শ্রীহরিকোটার উৎক্ষেপণ কেন্দ্র থেকে উড়ছে জিএসএলভি-এফ১২ রকেট",
+        "en": "Photo: GSLV-F12 rocket lifting off from the launch pad at Sriharikota"
+      },
+      "caption": {
+        "bn": "জিএসএলভি-এফ১২-এর উৎক্ষেপণ, শ্রীহরিকোটা।",
+        "en": "Lift-off of GSLV-F12, Sriharikota."
+      },
+      "credit": "Indian Space Research Organisation",
+      "license": "GODL-India"
+    }
+  ],
   "tags": ["launch_vehicle", "gslv", "cryogenic", "sriharikota"],
   "groups": [
     {
@@ -46,7 +62,7 @@
           "claims": ["c16"]
         },
         {
-          "id": "launch_pad", "level": 2,
+          "id": "launch_pad", "level": 3,
           "label": { "bn": "লঞ্চ প্যাড", "en": "Launch pad" },
           "value": { "bn": "শ্রীহরিকোটার দ্বিতীয় লঞ্চ প্যাড (SLP), যা মূলত জিএসএলভি ও এলভিএম৩-এর জন্য তৈরি", "en": "The Second Launch Pad at Sriharikota, built mainly for GSLV and LVM3" },
           "claims": ["c34", "c21"]
@@ -70,7 +86,7 @@
           "claims": ["c03", "c07"]
         },
         {
-          "id": "ce_7_5", "level": 1,
+          "id": "ce_7_5", "level": 2,
           "label": { "bn": "ক্রায়োজেনিক ইঞ্জিন", "en": "Cryogenic engine" },
           "value": { "bn": "CE-7.5: ভারতের প্রথম ক্রায়োজেনিক ইঞ্জিন, তৈরি করেছে লিকুইড প্রপালশন সিস্টেমস সেন্টার (LPSC)", "en": "CE-7.5, India's first cryogenic engine, developed by LPSC" },
           "claims": ["c07"]
@@ -118,19 +134,19 @@
           "claims": ["c04", "c02"]
         },
         {
-          "id": "dimensions", "level": 2,
+          "id": "dimensions", "level": 3,
           "label": { "bn": "উচ্চতা ও ভর", "en": "Height and mass" },
           "value": { "bn": "উচ্চতা ৫১.৭৩ মি (ওজাইভ পেলোড ফেয়ারিং-সহ), উৎক্ষেপণ-ভর ৪২০ টন", "en": "51.73 m with the ogive fairing; 420 tonnes at lift-off" },
           "claims": ["c04"]
         },
         {
-          "id": "gs1", "level": 2,
+          "id": "gs1", "level": 3,
           "label": { "bn": "প্রথম পর্যায় (GS1)", "en": "First stage (GS1)" },
           "value": { "bn": "পিএসএলভি-র PS1 থেকে নেওয়া S139 কঠিন রকেট মোটর (জ্বালানি HTPB), সঙ্গে চারটি তরল স্ট্র্যাপ-অন", "en": "The S139 solid motor (HTPB) taken from PSLV's PS1, with four liquid strap-ons" },
           "claims": ["c09"]
         },
         {
-          "id": "strap_ons", "level": 2,
+          "id": "strap_ons", "level": 3,
           "label": { "bn": "স্ট্র্যাপ-অন (L40)", "en": "Strap-ons (L40)" },
           "value": { "bn": "৪টি তরল স্ট্র্যাপ-অন মোটর, প্রত্যেকটিতে একটি করে বিকাস ইঞ্জিন", "en": "Four liquid strap-on motors, each with one Vikas engine" },
           "claims": ["c10"]
@@ -172,7 +188,7 @@
       "title": { "bn": "বহনক্ষমতা", "en": "Payload capability" },
       "items": [
         {
-          "id": "gto", "level": 1,
+          "id": "gto", "level": 2,
           "label": { "bn": "জিওসিনক্রোনাস ট্রান্সফার অরবিটে (GTO)", "en": "To GTO" },
           "value": { "bn": "২,২৫০ কেজি; প্রধান পেলোড INSAT শ্রেণির যোগাযোগ উপগ্রহ", "en": "2,250 kg; mainly INSAT-class communication satellites" },
           "claims": ["c05"]
@@ -196,7 +212,7 @@
       "title": { "bn": "ইতিহাস ও উল্লেখযোগ্য উড়ান", "en": "History and notable flights" },
       "items": [
         {
-          "id": "first_flight", "level": 1,
+          "id": "first_flight", "level": 2,
           "label": { "bn": "প্রথম উড়ান", "en": "First flight" },
           "value": { "bn": "১৮ এপ্রিল ২০০১, GSLV-D1 (প্রথম উন্নয়নমূলক উড়ান); পরীক্ষামূলক যোগাযোগ উপগ্রহ GSAT-1", "en": "18 April 2001, GSLV-D1 (first developmental flight), carrying the experimental communication satellite GSAT-1" },
           "claims": ["c04", "c18", "c28"]
@@ -312,6 +328,6 @@
     { "id": "s7", "title": "GSLV-F15 / NVS-02 Mission", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html", "accessed_at": "2026-12-22" },
     { "id": "s8", "title": "Cabinet approves the establishment of \"Third Launch Pad\" (PIB, 16 January 2025)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. NISAR's orbit is the pre-launch target (launch date confirmed by the launch list). Left out on purpose: 'six consecutive successes' since January 2014 (undated running count), the 138 t first-stage figure, and upcoming missions (GSLV-F19/NVS-04). Officials not named." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the ISRO pages saved on 2026-12-22, checked with scripts/content/checkIndiaQuotes.py; launch-list rows are quoted as their table cells read. NISAR's orbit is the pre-launch target (launch date confirmed by the launch list). Left out on purpose: 'six consecutive successes' since January 2014 (undated running count), the 138 t first-stage figure, and upcoming missions (GSLV-F19/NVS-04). Officials not named. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)." },
   "bengali_review": { "status": "PENDING" }
 }

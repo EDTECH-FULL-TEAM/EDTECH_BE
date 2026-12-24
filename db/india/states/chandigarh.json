@@ -9,8 +9,24 @@
     "en": "Chandigarh"
   },
   "summary": {
-    "bn": "চণ্ডীগড় ভারতের ভারত অঞ্চলের একটি কেন্দ্রশাসিত অঞ্চল। পঞ্জাব ও হরিয়ানার রাজধানী।"
+    "bn": "চণ্ডীগড় ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী চণ্ডীগড়।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Palace_of_Assembly.jpg/960px-The_Palace_of_Assembly.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Palace_of_Assembly.jpg",
+      "alt": {
+        "bn": "ছবি: ক্যাপিটল কমপ্লেক্সের বিধানসভা ভবন",
+        "en": "Photo: Palace of Assembly in the Capitol Complex"
+      },
+      "caption": {
+        "bn": "ক্যাপিটল কমপ্লেক্সের বিধানসভা ভবন, চণ্ডীগড়।",
+        "en": "Palace of Assembly, Capitol Complex, Chandigarh."
+      },
+      "credit": "Lillottama",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "chandigarh",
     "union_territory"
@@ -46,24 +62,18 @@
     {
       "id": "chandigarh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন কেন্দ্রশাসিত অঞ্চল?",
-        "en": "Which union territory is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "চণ্ডীগড়",
         "en": "Chandigarh"
       },
       "explanation": {
-        "bn": "চণ্ডীগড়-এর প্রধান শহর / রাজধানী চণ্ডীগড়; এটি ভারতের ভারত অঞ্চলে অবস্থিত।",
-        "en": "Chandigarh's capital is চণ্ডীগড়; it is in the ভারত region of India."
+        "bn": "চণ্ডীগড় ভারতের একটি কেন্দ্রশাসিত অঞ্চল। রাজধানী চণ্ডীগড়।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "চণ্ডীগড় — ভারত অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Chandigarh — region: ভারত."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "chandigarh_capital",
       "prompt": {
-        "bn": "চণ্ডীগড়-এর প্রধান শহর / রাজধানী কোনটি?",
-        "en": "What is the capital of Chandigarh?"
+        "bn": "চণ্ডীগড়: রাজধানী কী?"
       },
       "answer": {
-        "bn": "চণ্ডীগড়",
-        "en": "চণ্ডীগড়"
+        "bn": "চণ্ডীগড়"
       },
       "explanation": {
-        "bn": "চণ্ডীগড়-এর প্রধান শহর / রাজধানী চণ্ডীগড়।",
-        "en": "The capital of Chandigarh is চণ্ডীগড়."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "চণ্ডীগড় → চণ্ডীগড়",
-        "en": "Chandigarh → চণ্ডীগড়"
+        "bn": "চণ্ডীগড় — রাজধানী: চণ্ডীগড়"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "chandigarh_famous_spot",
+      "id": "chandigarh_capital_both",
       "prompt": {
-        "bn": "চণ্ডীগড়-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Chandigarh?"
+        "bn": "চণ্ডীগড়: দুই রাজ্যের রাজধানী কী?"
       },
       "answer": {
-        "bn": "সুখনা হ্রদ ও রক গার্ডেন",
-        "en": "সুখনা হ্রদ ও রক গার্ডেন"
+        "bn": "চণ্ডীগড় শহরে পাঞ্জাব ও হরিয়ানা — দুই রাজ্যেরই রাজধানী রয়েছে।"
       },
       "explanation": {
-        "bn": "সুখনা হ্রদ ও রক গার্ডেন: আধুনিক নগর পরিকল্পনা ও লে করবুজি স্থাপত্য।",
-        "en": "সুখনা হ্রদ ও রক গার্ডেন: আধুনিক নগর পরিকল্পনা ও লে করবুজি স্থাপত্য."
+        "bn": "চণ্ডীগড় — দুই রাজ্যের রাজধানী: চণ্ডীগড় শহরে পাঞ্জাব ও হরিয়ানা — দুই রাজ্যেরই রাজধানী রয়েছে।"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "chandigarh_national_parks",
+      "id": "chandigarh_hq",
       "prompt": {
-        "bn": "চণ্ডীগড়-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Chandigarh?"
+        "bn": "চণ্ডীগড়: প্রশাসনিক সদর কী?"
       },
       "answer": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
+        "bn": "চণ্ডীগড়, ভুবনেশ্বর, গান্ধীনগর, দিসপুর প্রভৃতি প্রশাসনিক সদর শহরের উদাহরণ।"
       },
       "explanation": {
-        "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই চণ্ডীগড়-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই are national parks or protected landscapes of Chandigarh."
+        "bn": "চণ্ডীগড় — প্রশাসনিক সদর: চণ্ডীগড়, ভুবনেশ্বর, গান্ধীনগর, দিসপুর প্রভৃতি প্রশাসনিক সদর শহরের উদাহরণ।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "chandigarh_unesco",
-      "prompt": {
-        "bn": "চণ্ডীগড়-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Chandigarh?"
-      },
-      "answer": {
-        "bn": "ক্যাপিটল কমপ্লেক্স (লে করবুজিয়েরের স্থাপত্য)",
-        "en": "ক্যাপিটল কমপ্লেক্স (লে করবুজিয়েরের স্থাপত্য)"
-      },
-      "explanation": {
-        "bn": "চণ্ডীগড়-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Chandigarh."
-      },
-      "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,402 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "চণ্ডীগড়",
-            "en": "চণ্ডীগড়"
+            "en": "Chandigarh"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "capital_both",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "দুই রাজ্যের রাজধানী"
           },
           "value": {
-            "bn": "ভারত",
-            "en": "ভারত"
+            "bn": "চণ্ডীগড় শহরে পাঞ্জাব ও হরিয়ানা — দুই রাজ্যেরই রাজধানী রয়েছে।"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "hq",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "প্রশাসনিক সদর"
           },
           "value": {
-            "bn": "পঞ্জাব ও হরিয়ানার রাজধানী",
-            "en": "পঞ্জাব ও হরিয়ানার রাজধানী"
+            "bn": "চণ্ডীগড়, ভুবনেশ্বর, গান্ধীনগর, দিসপুর প্রভৃতি প্রশাসনিক সদর শহরের উদাহরণ।"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "uts_origin",
+          "level": 3,
+          "label": {
+            "bn": "কেন্দ্রশাসিত অঞ্চল গঠন"
+          },
+          "value": {
+            "bn": "পাঞ্জাব পুনর্গঠন আইন, ১৯৬৬-র ধারা ৭ অনুযায়ী ১৯৬৬ সালের ১ নভেম্বর থেকে সংবিধানের প্রথম তফসিলে চণ্ডীগড় কেন্দ্রশাসিত অঞ্চল হিসেবে যুক্ত।"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন",
+            "en": "Area"
+          },
+          "value": {
+            "bn": "১১৪ বর্গকিমি",
+            "en": "114 sq. km"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "name_origin",
+          "level": 2,
+          "label": {
+            "bn": "নামের উৎপত্তি",
+            "en": "Origin of the name"
+          },
+          "value": {
+            "bn": "\"চণ্ডী মন্দির\" থেকে চণ্ডীগড় নাম — শক্তির দেবী চণ্ডী এবং ‘গড়’ (দুর্গ) মিলে \"চণ্ডীগড় — দ্য সিটি বিউটিফুল\"।",
+            "en": "Chandigarh is named after the temple of Chandi Mandir; Chandi is the goddess of power and \"garh\" is a fort"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "planner",
+          "level": 2,
+          "label": {
+            "bn": "নকশাকার",
+            "en": "Planner"
+          },
+          "value": {
+            "bn": "ফরাসি স্থপতি লে কর্বুসিয়ে চণ্ডীগড় শহরের নকশা করেন; এটি ভারতের প্রথম প্রধানমন্ত্রী জওহরলাল নেহরুর স্বপ্নের শহর।",
+            "en": "Planned by the French architect Le Corbusier"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "foundation",
+          "level": 3,
+          "label": {
+            "bn": "ভিত্তিপ্রস্তর",
+            "en": "Foundation stone"
+          },
+          "value": {
+            "bn": "১৯৫২ সালে শহরের ভিত্তিপ্রস্তর স্থাপিত হয়; ১৯৪৮ সালের মার্চে পাঞ্জাব সরকার শিবালিক পাদদেশের এলাকাকে নতুন রাজধানীর স্থান হিসেবে অনুমোদন করে।",
+            "en": "Foundation stone laid in 1952"
+          },
+          "claims": [
+            "c12",
+            "c13"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান",
+        "en": "Location"
       },
       "items": [
         {
-          "id": "ut_type_detail",
-          "level": 1,
+          "id": "foothills",
+          "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "অবস্থান",
+            "en": "Location"
           },
           "value": {
-            "bn": "কেন্দ্রশাসিত অঞ্চল",
-            "en": "Union Territory"
+            "bn": "শিবালিক পাহাড়ের পাদদেশে অবস্থিত।",
+            "en": "At the foothills of the Shivaliks"
           },
           "claims": [
-            "c01"
+            "c14"
           ]
         },
         {
-          "id": "ut_capital_detail",
-          "level": 1,
+          "id": "lat_long",
+          "level": 3,
           "label": {
-            "bn": "প্রধান শহর / রাজধানী",
-            "en": "Capital"
+            "bn": "অক্ষাংশ ও দ্রাঘিমাংশ",
+            "en": "Latitude and longitude"
           },
           "value": {
-            "bn": "চণ্ডীগড়",
-            "en": "চণ্ডীগড়"
+            "bn": "প্রায় ৩০°৪৪′ উত্তর অক্ষাংশ ও ৭৬°৪৭′ পূর্ব দ্রাঘিমাংশ; উচ্চতা সমুদ্রপৃষ্ঠ থেকে ৩০৪–৩৬৫ মিটার।",
+            "en": "About 30°44′ N, 76°47′ E; altitude 304-365 m"
           },
           "claims": [
-            "c01"
+            "c15"
           ]
         },
         {
-          "id": "ut_geography_detail",
-          "level": 1,
+          "id": "capitol",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "ক্যাপিটল কমপ্লেক্স",
+            "en": "Capitol Complex"
           },
           "value": {
-            "bn": "পঞ্জাব ও হরিয়ানার রাজধানী",
-            "en": "পঞ্জাব ও হরিয়ানার রাজধানী"
+            "bn": "ক্যাপিটল কমপ্লেক্সে তিনটি স্থাপত্য-শ্রেষ্ঠকর্ম: সচিবালয়, হাইকোর্ট ও বিধানসভা। কমপ্লেক্সের কেন্দ্রে বিশাল ধাতব ভাস্কর্য \"ওপেন হ্যান্ড\" চণ্ডীগড়ের সরকারি প্রতীক।",
+            "en": "Secretariat, High Court and Legislative Assembly; the Open Hand is the emblem"
           },
           "claims": [
-            "c01"
+            "c16",
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই",
-            "en": "নির্দিষ্ট প্রধান জাতীয় উদ্যান নেই"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "সুখনা হ্রদ ও রক গার্ডেন",
-            "en": "সুখনা হ্রদ ও রক গার্ডেন"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "আধুনিক নগর পরিকল্পনা ও লে করবুজি স্থাপত্য",
-            "en": "আধুনিক নগর পরিকল্পনা ও লে করবুজি স্থাপত্য"
+            "bn": "১০,৫৫,৪৫০ জন",
+            "en": "10,55,450"
           },
           "claims": [
-            "c01"
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ৯,২৫৮ জন",
+            "en": "9,258 per sq. km"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sex_ratio",
+          "level": 2,
+          "label": {
+            "bn": "লিঙ্গানুপাত (২০১১)",
+            "en": "Sex ratio (2011)"
+          },
+          "value": {
+            "bn": "প্রতি ১,০০০ পুরুষে ৮১৮ জন নারী।",
+            "en": "818 females per 1,000 males"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "literacy",
+          "level": 2,
+          "label": {
+            "bn": "সাক্ষরতার হার",
+            "en": "Literacy rate"
+          },
+          "value": {
+            "bn": "৮৬.০%",
+            "en": "86.0%"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ৫,৮০,৬৬৩ ও নারী ৪,৭৪,৭৮৭।",
+            "en": "Males 5,80,663; females 4,74,787"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "hc_complex",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
+          },
+          "value": {
+            "bn": "চণ্ডীগড়ের ক্যাপিটল কমপ্লেক্সে হাইকোর্ট অবস্থিত।",
+            "en": "The High Court is in the Capitol Complex, Chandigarh"
+          },
+          "claims": [
+            "c16"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট (পাঞ্জাব ও হরিয়ানা)",
+            "en": "High Court (Punjab and Haryana)"
           },
           "value": {
-            "bn": "ক্যাপিটল কমপ্লেক্স (লে করবুজিয়েরের স্থাপত্য)",
-            "en": "ক্যাপিটল কমপ্লেক্স (লে করবুজিয়েরের স্থাপত্য)"
+            "bn": "পাঞ্জাব ও হরিয়ানা হাইকোর্ট — দুই রাজ্যের যৌথ হাইকোর্ট; এর সদর চণ্ডীগড়ের ১ নম্বর সেক্টরে।",
+            "en": "Common High Court of Punjab and Haryana, seated at Chandigarh (Sector 1)"
           },
           "claims": [
-            "c01"
+            "c22",
+            "c23"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় চণ্ডীগড়-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "1 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c24"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "heritage",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "unesco",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
           },
           "value": {
-            "bn": "প্রধান শহর / রাজধানী: চণ্ডীগড়",
-            "en": "Capital: চণ্ডীগড়"
+            "bn": "লে কর্বুসিয়ে-র স্থাপত্যকর্মের অংশ হিসেবে চণ্ডীগড়ের ক্যাপিটল কমপ্লেক্স বিশ্ব ঐতিহ্য তালিকাভুক্ত (২০১৬)।"
           },
           "claims": [
-            "c01"
+            "c04",
+            "c05"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "ramsar",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
           },
           "value": {
-            "bn": "চণ্ডীগড় — ভারত অঞ্চলে অবস্থিত",
-            "en": "Chandigarh — located in the ভারত region"
+            "bn": "চণ্ডীগড়-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: সুখনা জলাভূমি।",
+            "en": "1 Ramsar site(s)"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography_exam",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
-          },
-          "value": {
-            "bn": "পঞ্জাব ও হরিয়ানার রাজধানী",
-            "en": "পঞ্জাব ও হরিয়ানার রাজধানী"
-          },
-          "claims": [
-            "c01"
-          ]
+            "c25"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "চণ্ডীগড়-কে রাজ্য মনে করবেন না।"
+        "bn": "রাজধানী: চণ্ডীগড়"
       },
       {
-        "bn": "প্রধান শহর / রাজধানী চণ্ডীগড়—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "দুই রাজ্যের রাজধানী: চণ্ডীগড় শহরে পাঞ্জাব ও হরিয়ানা — দুই রাজ্যেরই রাজধানী রয়েছে।"
+      },
+      {
+        "bn": "প্রশাসনিক সদর: চণ্ডীগড়, ভুবনেশ্বর, গান্ধীনগর, দিসপুর প্রভৃতি প্রশাসনিক সদর শহরের উদাহরণ।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ১০,৫৫,৪৫০ জন"
+      },
+      {
+        "bn": "হাইকোর্ট (পাঞ্জাব ও হরিয়ানা): পাঞ্জাব ও হরিয়ানা হাইকোর্ট — দুই রাজ্যের যৌথ হাইকোর্ট; এর সদর চণ্ডীগড়ের ১ নম্বর সেক্টরে।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় চণ্ডীগড়-এর আসন ১টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: চণ্ডীগড়-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: সুখনা জলাভূমি।"
       }
     ],
     "memory": {
-      "bn": "চণ্ডীগড় = চণ্ডীগড় (ভারত অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "চণ্ডীগড়-এর প্রধান শহর / রাজধানী চণ্ডীগড়।"
-      },
-      {
-        "bn": "চণ্ডীগড়: পঞ্জাব ও হরিয়ানার রাজধানী।"
-      }
-    ]
+      "bn": "চণ্ডীগড় → রাজধানী চণ্ডীগড়"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +552,232 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Chandigarh (Chandigarh)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "This city today houses the capital of both these States."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "administrative headquarters, e.g., Chandigarh, Bhubaneswar, Gandhinagar, Dispur, etc."
+    },
+    {
+      "id": "c04",
+      "source": "s4",
+      "quote": "The Complexe du Capitole in Chandigarh (India)"
+    },
+    {
+      "id": "c05",
+      "source": "s5",
+      "quote": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement (2016)"
+    },
+    {
+      "id": "c06",
+      "source": "s6",
+      "quote": "Chandigarh The territories specified in section 4 of the Punjab Reorganisation Act, 1966."
+    },
+    {
+      "id": "c07",
+      "source": "s6",
+      "quote": "Ins. by the Punjab Reorganisation Act, 1966 (31 of 1966), s. 7 (w.e.f. 1-11-1966)."
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "Area 114 sq kms"
+    },
+    {
+      "id": "c09",
+      "source": "s7",
+      "quote": "Chandigarh derives its name from the temple of \"Chandi Mandir\""
+    },
+    {
+      "id": "c10",
+      "source": "s7",
+      "quote": "The deity 'Chandi', the goddess of power and a fort of 'garh' laying beyond the temple gave the city its name \"Chandigarh-The City Beautiful\""
+    },
+    {
+      "id": "c11",
+      "source": "s7",
+      "quote": "the dream city of India's first Prime Minister, Sh. Jawahar Lal Nehru, was planned by the famous French architect Le Corbusier"
+    },
+    {
+      "id": "c12",
+      "source": "s7",
+      "quote": "The foundation stone of the city was laid in 1952."
+    },
+    {
+      "id": "c13",
+      "source": "s7",
+      "quote": "In March, 1948, the Government of Punjab, in consultation with the Government of India, approved the area of the foothills of the Shivaliks as the site for the new capital."
+    },
+    {
+      "id": "c14",
+      "source": "s7",
+      "quote": "Picturesquely located at the foothills of Shivaliks"
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "Longitude 76 0 47' 14E Latitude 30 0 44' 14N Altitude 304-365 meters above MSL"
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "quote": "The Capital complex comprises three architectural masterpieces: the \"Secretariat\", the \"High Court\" and the \"Legislative Assembly\", separated by large piazzas."
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "the giant metallic sculpture of The Open Hand, the official emblem of Chandigarh"
+    },
+    {
+      "id": "c18",
+      "source": "s8",
+      "quote": "STATE: CHANDIGARH | Total | Population Persons: 1055450 | Males: 580663 | Females: 474787 | Area (In sq. km): 114 | Population per sq. km.: 9258"
+    },
+    {
+      "id": "c19",
+      "source": "s7",
+      "quote": "Density of population/sq. km. 9,258"
+    },
+    {
+      "id": "c20",
+      "source": "s7",
+      "quote": "Sex Ratio (2011) (females per 1000 males) 818"
+    },
+    {
+      "id": "c21",
+      "source": "s7",
+      "quote": "Literacy Rate 86.0%"
+    },
+    {
+      "id": "c22",
+      "source": "s9",
+      "quote": "Punjab and Haryana share a common High Court at Chandigarh"
+    },
+    {
+      "id": "c23",
+      "source": "s10",
+      "quote": "It is also the seat of the High Court of the Punjab and Haryana. The High Court is located in Sector 1 of Chandigarh."
+    },
+    {
+      "id": "c24",
+      "source": "s11",
+      "quote": "1 - - 1 - - 2. Chandigarh"
+    },
+    {
+      "id": "c25",
+      "source": "s12",
+      "quote": "10. Chandigarh Sukhna Wetland Rain-fed, peri-urban reservoir; migratory and resident birds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Political Science, Federalism and Regional Aspirations (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "India: People and Economy, Ch.2 Human Settlements (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1321/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Chandigarh Administration: About Us (profile and fact file)",
+      "publisher": "Chandigarh Administration, Union Territory of Chandigarh",
+      "publisher_type": "OFFICIAL",
+      "url": "https://chandigarh.gov.in/about-us",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "Social and Political Life III, Ch.4 Judiciary (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess304.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "High Court of Punjab and Haryana, Chandigarh: History",
+      "publisher": "High Court of Punjab and Haryana",
+      "publisher_type": "OFFICIAL",
+      "url": "https://highcourtchd.gov.in/?mod=history",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "7 of 7 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 11/3/0, after 2/2/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 5 -> 21): 25 of 25 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Official language and district count not sourced. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

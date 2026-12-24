@@ -9,8 +9,24 @@
     "en": "Uttarakhand"
   },
   "summary": {
-    "bn": "উত্তরাখণ্ড ভারতের উত্তর অঞ্চলের একটি রাজ্য। হিমালয় ও শিবালিক।"
+    "bn": "উত্তরাখণ্ড ভারতের একটি রাজ্য। রাজধানী দেহরাদুন।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Kedarnath_Temple.jpg/960px-Kedarnath_Temple.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg",
+      "alt": {
+        "bn": "ছবি: কেদারনাথ মন্দির",
+        "en": "Photo: Kedarnath Temple"
+      },
+      "caption": {
+        "bn": "কেদারনাথ মন্দির, উত্তরাখণ্ড।",
+        "en": "Kedarnath Temple, Uttarakhand."
+      },
+      "credit": "Shaq774 at en.wikipedia",
+      "license": "Public domain"
+    }
+  ],
   "tags": [
     "uttarakhand",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "uttarakhand_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "উত্তরাখণ্ড",
         "en": "Uttarakhand"
       },
       "explanation": {
-        "bn": "উত্তরাখণ্ড-এর রাজধানী দেহরাদুন; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Uttarakhand's capital is দেহরাদুন; it is in the উত্তর region of India."
+        "bn": "উত্তরাখণ্ড ভারতের একটি রাজ্য। রাজধানী দেহরাদুন।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "উত্তরাখণ্ড — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Uttarakhand — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "uttarakhand_capital",
       "prompt": {
-        "bn": "উত্তরাখণ্ড-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Uttarakhand?"
+        "bn": "উত্তরাখণ্ড: রাজধানী কী?"
       },
       "answer": {
-        "bn": "দেহরাদুন",
-        "en": "দেহরাদুন"
+        "bn": "দেহরাদুন"
       },
       "explanation": {
-        "bn": "উত্তরাখণ্ড-এর রাজধানী দেহরাদুন।",
-        "en": "The capital of Uttarakhand is দেহরাদুন."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "উত্তরাখণ্ড → দেহরাদুন",
-        "en": "Uttarakhand → দেহরাদুন"
+        "bn": "উত্তরাখণ্ড — রাজধানী: দেহরাদুন"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "uttarakhand_famous_spot",
+      "id": "uttarakhand_area",
       "prompt": {
-        "bn": "উত্তরাখণ্ড-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Uttarakhand?"
+        "bn": "উত্তরাখণ্ড: আয়তন কী?"
       },
       "answer": {
-        "bn": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার",
-        "en": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার"
+        "bn": "৫৩,৪৮৪ বর্গকিমি"
       },
       "explanation": {
-        "bn": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার: পঞ্চপ্রয়াগ, হিমালয় তীর্থ ও জীববৈচিত্র্য।",
-        "en": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার: পঞ্চপ্রয়াগ, হিমালয় তীর্থ ও জীববৈচিত্র্য."
+        "bn": "উত্তরাখণ্ড — আয়তন: ৫৩,৪৮৪ বর্গকিমি"
       },
+      "difficulty": "advanced",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "uttarakhand_national_parks",
+      "id": "uttarakhand_borders",
       "prompt": {
-        "bn": "উত্তরাখণ্ড-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Uttarakhand?"
+        "bn": "উত্তরাখণ্ড: সীমানা কী?"
       },
       "answer": {
-        "bn": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান",
-        "en": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান"
+        "bn": "উত্তরে চীন (তিব্বত) ও পূর্বে নেপালের সঙ্গে আন্তর্জাতিক সীমানা; উত্তর-পশ্চিমে হিমাচল প্রদেশ ও দক্ষিণে উত্তরপ্রদেশ।"
       },
       "explanation": {
-        "bn": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান উত্তরাখণ্ড-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান are national parks or protected landscapes of Uttarakhand."
+        "bn": "উত্তরাখণ্ড — সীমানা: উত্তরে চীন (তিব্বত) ও পূর্বে নেপালের সঙ্গে আন্তর্জাতিক সীমানা; উত্তর-পশ্চিমে হিমাচল প্রদেশ ও দক্ষিণে উত্তরপ্রদেশ।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "uttarakhand_unesco",
-      "prompt": {
-        "bn": "উত্তরাখণ্ড-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Uttarakhand?"
-      },
-      "answer": {
-        "bn": "নন্দা দেবী ও ভ্যালি অব ফ্লাওয়ার্স জাতীয় উদ্যান",
-        "en": "নন্দা দেবী ও ভ্যালি অব ফ্লাওয়ার্স জাতীয় উদ্যান"
-      },
-      "explanation": {
-        "bn": "উত্তরাখণ্ড-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Uttarakhand."
-      },
-      "claims": [
-        "c01"
+        "c03"
       ]
     }
   ],
@@ -161,265 +138,329 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "দেহরাদুন",
-            "en": "দেহরাদুন"
+            "en": "Dehradun"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "৫৩,৪৮৪ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "formation",
+          "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "গঠন"
           },
           "value": {
-            "bn": "হিমালয় ও শিবালিক",
-            "en": "হিমালয় ও শিবালিক"
+            "bn": "উত্তরপ্রদেশ থেকে ২০০০ সালের ৯ নভেম্বর আলাদা হয়ে উত্তরাখণ্ড গঠিত।"
           },
           "claims": [
-            "c01"
+            "c05",
+            "c06"
+          ]
+        },
+        {
+          "id": "rename",
+          "level": 3,
+          "label": {
+            "bn": "নাম পরিবর্তন"
+          },
+          "value": {
+            "bn": "\"উত্তরাঞ্চল\" নাম বদলে \"উত্তরাখণ্ড\" হয় ২০০৬ সালের আইনে, কার্যকর ১ জানুয়ারি ২০০৭।"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "language",
+          "level": 1,
+          "label": {
+            "bn": "প্রধান ভাষা"
+          },
+          "value": {
+            "bn": "হিন্দি, গাড়োয়ালি ও কুমায়ুনি"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "dev_bhoomi",
+          "level": 2,
+          "label": {
+            "bn": "দেবভূমি"
+          },
+          "value": {
+            "bn": "বহু পবিত্র তীর্থ ও মন্দিরের জন্য উত্তরাখণ্ডকে ‘দেবভূমি’ (দেবতাদের ভূমি) বলা হয়।"
+          },
+          "claims": [
+            "c16"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "উত্তরে চীন (তিব্বত) ও পূর্বে নেপালের সঙ্গে আন্তর্জাতিক সীমানা; উত্তর-পশ্চিমে হিমাচল প্রদেশ ও দক্ষিণে উত্তরপ্রদেশ।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "হিমালয় ও শিবালিক",
-            "en": "হিমালয় ও শিবালিক"
-          },
-          "claims": [
-            "c01"
+            "c03",
+            "c04"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান",
-            "en": "জিম করবেট, রাজাজি, ভ্যালি অব ফ্লাওয়ার্স, নন্দা দেবী জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার",
-            "en": "বদ্রীনাথ-কেদারনাথ ও হরিদ্বার"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "পঞ্চপ্রয়াগ, হিমালয় তীর্থ ও জীববৈচিত্র্য",
-            "en": "পঞ্চপ্রয়াগ, হিমালয় তীর্থ ও জীববৈচিত্র্য"
+            "bn": "১,০০,৮৬,২৯২ জন (পুরুষ ৫১,৩৭,৭৭৩, নারী ৪৯,৪৮,৫১৯)"
           },
           "claims": [
-            "c01"
-          ]
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "নন্দা দেবী ও ভ্যালি অব ফ্লাওয়ার্স জাতীয় উদ্যান",
-            "en": "নন্দা দেবী ও ভ্যালি অব ফ্লাওয়ার্স জাতীয় উদ্যান"
+            "bn": "প্রতি বর্গকিমিতে ১৮৯ জন (আয়তন ৫৩,৪৮৩ বর্গকিমি)"
           },
           "claims": [
-            "c01"
+            "c14"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন"
+          },
+          "value": {
+            "bn": "৫টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "৩টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c19"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "high_court",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্ট"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ড হাইকোর্ট দেশের ১৮তম হাইকোর্ট; এটি নৈনিতালে অবস্থিত।"
+          },
+          "claims": [
+            "c23"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "rivers",
+          "level": 3,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "জলবিদ্যুৎ"
           },
           "value": {
-            "bn": "রাজধানী: দেহরাদুন",
-            "en": "Capital: দেহরাদুন"
+            "bn": "যমুনা, ভাগীরথী, ভিলাঙ্গনা, অলকানন্দা, মন্দাকিনী, সরযূ, গৌরী, কোসী ও কালী নদীতে জলবিদ্যুৎ প্রকল্প আছে।"
           },
           "claims": [
-            "c01"
+            "c12"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "minerals",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "খনিজ সম্পদ"
           },
           "value": {
-            "bn": "উত্তরাখণ্ড — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Uttarakhand — located in the উত্তর region"
+            "bn": "চুনাপাথর, মার্বেল, রক ফসফেট, ডলোমাইট, ম্যাগনেসাইট, তামা, গ্রাফাইট ও জিপসাম উত্তরাখণ্ডের খনিজ।"
           },
           "claims": [
-            "c01"
+            "c17"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "tiger_reserves",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
           },
           "value": {
-            "bn": "হিমালয় ও শিবালিক",
-            "en": "হিমালয় ও শিবালিক"
+            "bn": "২টি: করবেট, রাজাজি।"
           },
           "claims": [
-            "c01"
+            "c20",
+            "c21",
+            "c22"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য ও জীবমণ্ডল"
+          },
+          "value": {
+            "bn": "নন্দাদেবী ও ফুলের উপত্যকা জাতীয় উদ্যান (১৯৮৮, ২০০৫) বিশ্ব ঐতিহ্যস্থল; নন্দাদেবী (১৯৮৮) জীবমণ্ডল সংরক্ষিত এলাকাও উত্তরাখণ্ডে।"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "tiger",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা"
+          },
+          "value": {
+            "bn": "উত্তরাখণ্ডের করবেট জাতীয় উদ্যান ভারতের ব্যাঘ্র সংরক্ষিত এলাকাগুলির একটি; অন্যগুলি সুন্দরবন (পশ্চিমবঙ্গ), বান্ধবগড় (মধ্যপ্রদেশ), সরিস্কা (রাজস্থান), মানস (আসাম) ও পেরিয়ার (কেরল)।"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "kumbh",
+          "level": 2,
+          "label": {
+            "bn": "কুম্ভমেলা"
+          },
+          "value": {
+            "bn": "হরিদ্বারে প্রতি দ্বাদশ বছরে কুম্ভমেলা ও প্রতি ষষ্ঠ বছরে অর্ধকুম্ভ হয়।"
+          },
+          "claims": [
+            "c11"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "উত্তরাখণ্ড-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: দেহরাদুন"
       },
       {
-        "bn": "রাজধানী দেহরাদুন—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "সীমানা: উত্তরে চীন (তিব্বত) ও পূর্বে নেপালের সঙ্গে আন্তর্জাতিক সীমানা; উত্তর-পশ্চিমে হিমাচল প্রদেশ ও দক্ষিণে উত্তরপ্রদেশ।"
+      },
+      {
+        "bn": "গঠন: উত্তরপ্রদেশ থেকে ২০০০ সালের ৯ নভেম্বর আলাদা হয়ে উত্তরাখণ্ড গঠিত।"
+      },
+      {
+        "bn": "লোকসভা ৫, রাজ্যসভা ৩"
+      },
+      {
+        "bn": "হাইকোর্ট: নৈনিতাল (১৮তম)"
       }
     ],
     "memory": {
-      "bn": "উত্তরাখণ্ড = দেহরাদুন (উত্তর অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "উত্তরাখণ্ড-এর রাজধানী দেহরাদুন।"
-      },
-      {
-        "bn": "উত্তরাখণ্ড: হিমালয় ও শিবালিক।"
-      }
-    ]
+      "bn": "উত্তরাখণ্ড → রাজধানী দেহরাদুন"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +479,198 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Dehradun"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Area 53,484 sq. km"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "the State has international boundaries with China (Tibet) in the north and Nepal in the east"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "On its North-West lies Himachal Pradesh, while on the south is Uttar Pradesh."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Uttaranchal remained a part of Uttar Pradesh before it was carved out of Uttar Pradesh on 09 November 2000"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "Ins. by the Uttar Pradesh Reorganisation Act, 2000 (29 of 2000), s. 5 (w.e.f. 9-11-2000)."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Subs. by the Uttaranchal (Alteration of Name) Act, 2006 (52 of 2006), s. 4, for the word \"Uttaranchal\" (w.e.f. 1-1-2007)."
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "Nanda Devi and Valley of Flowers National Parks (1988, 2005)"
+    },
+    {
+      "id": "c09",
+      "source": "s4",
+      "quote": "Nanda Devi 1988 Uttarakhand"
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Corbett National Park in Uttarakhand, Sunderbans National Park in West Bengal, Bandhavgarh National Park in Madhya Pradesh, Sariska Wildlife Sanctuary in Rajasthan, Manas Tiger Reserve in Assam and Periyar Tiger Reserve in Kerala are some of the tiger reserves of India."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The world-famous Kumbh Mela/Ardh Kumbh Mela is held at Hardwar at every twelfth/sixth year interval."
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "There are a number of hydro-electric projects on the rivers Yamuna, Bhagirathi, Bhilangana, Alaknanda, Mandakini, Saryu Gauri, Kosi and Kali"
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "STATE: UTTARAKHAND | Total | Population Persons: 10086292 | Males: 5137773 | Females: 4948519"
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "quote": "Area (In sq. km): 53483 | Population per sq. km.: 189"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Principal Languages Hindi, Garhwali, Kumaoni"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "It is often called the Land of the Gods ( Dev Bhoomi )"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "The State is rich in mineral deposits like limestone, marble, rock phosphate, dolomite, magnesite, copper graphite, gypsum, etc."
+    },
+    {
+      "id": "c18",
+      "source": "s7",
+      "quote": "26. Uttarakhand 5 - - 5 1 -"
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "Uttarakhand].......................................................\n3]]"
+    },
+    {
+      "id": "c20",
+      "source": "s8",
+      "quote": "Uttarakhand (2) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c21",
+      "source": "s8",
+      "quote": "30 Corbett"
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "31 Rajaji"
+    },
+    {
+      "id": "c23",
+      "source": "s9",
+      "quote": "it became 18 th High Court in the country. The Uttarakhand High Court is located in Nainital"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Uttarakhand (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/uttarakhand.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Contemporary India II, Ch.2 Forest and Wildlife Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "High Court of Uttarakhand: About Us",
+      "publisher": "High Court of Uttarakhand",
+      "publisher_type": "OFFICIAL",
+      "url": "https://highcourtofuttarakhand.gov.in/",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "12 of 12 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/5/3); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 18; 23 of 23 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Area: Know India 53,484 vs Census A-1 53483. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

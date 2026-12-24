@@ -1,0 +1,770 @@
+{
+  "id": "indian_navy",
+  "section": "defence",
+  "kind": "force",
+  "order": 2,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় নৌসেনা",
+    "en": "Indian Navy"
+  },
+  "summary": {
+    "bn": "ভারতের নৌবাহিনী: ১৬১২ থেকে নামের পরিবর্তন, নৌসেনা দিবস, চার ভূমিকা, তিন কমান্ড, নৌসেনাপ্রধানের পদ ও প্রশিক্ষণ কেন্দ্র।",
+    "en": "The Indian Navy: its origin from 1612 and changes of name, Navy Day, the four roles, three commands, the chief's post and training centres."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/INS_Vikrant_(R11)_with_INAS_303_The_Black_Panthers.jpg/960px-INS_Vikrant_(R11)_with_INAS_303_The_Black_Panthers.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:INS_Vikrant_(R11)_with_INAS_303_The_Black_Panthers.jpg",
+      "alt": {
+        "bn": "ছবি: সমুদ্রে বিমানবাহী রণতরী আইএনএস বিক্রান্ত",
+        "en": "Photo: Aircraft carrier INS Vikrant at sea"
+      },
+      "caption": {
+        "bn": "বিমানবাহী রণতরী আইএনএস বিক্রান্ত (R11)।",
+        "en": "Aircraft carrier INS Vikrant (R11)."
+      },
+      "credit": "Indian Navy Western Fleet",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "navy",
+    "navy_day"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ভারতীয় নৌবাহিনীর নামের ইতিহাস — ১৬১২ থেকে বোম্বে মেরিন (১৬৮৬), ১৮৩০, ১৮৯২, ১৯৩৪-এর নাম, ১৯৫০-এ \"রয়্যাল\" বাদ, ১৯৫৫ ও ১৯৫৮-র নৌসেনাপ্রধান।", "en": "Timeline of the Indian Navy: from 1612 and the Bombay Marine (1686), the names of 1830, 1892 and 1934, \"Royal\" dropped in 1950, and the chiefs of 1955 and 1958." },
+        "caption": { "bn": "নৌবাহিনীর নাম ও পদের ধারাবাহিকতা।", "en": "How the Navy's names and chief's post changed." },
+        "claims": ["c01", "c02", "c04", "c05", "c06", "c07", "c08", "c09", "c11", "c10"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "৫ সেপ্টেম্বর ১৬১২", "en": "5 September 1612" }, "label": { "bn": "প্রথম যুদ্ধজাহাজের স্কোয়াড্রন; নাম অনারেবল ইস্ট ইন্ডিয়া কোম্পানির মেরিন", "en": "First squadron arrives; named the Honourable East India Company's Marine" } },
+            { "when": { "bn": "১৬৮৬", "en": "1686" }, "label": { "bn": "বোম্বে মেরিন", "en": "Bombay Marine" } },
+            { "when": { "bn": "১৮৩০", "en": "1830" }, "label": { "bn": "হার ম্যাজেস্টিজ ইন্ডিয়ান নেভি", "en": "Her Majesty's Indian Navy" } },
+            { "when": { "bn": "১৮৯২", "en": "1892" }, "label": { "bn": "রয়্যাল ইন্ডিয়ান মেরিন", "en": "Royal Indian Marine" } },
+            { "when": { "bn": "১৯২৮", "en": "1928" }, "label": { "bn": "প্রথম ভারতীয় কমিশনপ্রাপ্ত অফিসার", "en": "First Indian commissioned officer" }, "note": { "bn": "সাব-লেফটেন্যান্ট ডি এন মুখার্জি, রয়্যাল ইন্ডিয়ান মেরিনে", "en": "Sub Lieutenant D N Mukherji in the Royal Indian Marine" } },
+            { "when": { "bn": "১৯৩৪", "en": "1934" }, "label": { "bn": "রয়্যাল ইন্ডিয়ান নেভি", "en": "Royal Indian Navy" } },
+            { "when": { "bn": "২৬ জানুয়ারি ১৯৫০", "en": "26 January 1950" }, "label": { "bn": "\"রয়্যাল\" শব্দ বাদ", "en": "\"Royal\" dropped" }, "note": { "bn": "ভারত প্রজাতন্ত্র হওয়ার দিন", "en": "The day India became a Republic" }, "mark": true},
+            { "when": { "bn": "১৯৫৫", "en": "1955" }, "label": { "bn": "প্রথম চিফ অফ দ্য নেভাল স্টাফ (পদনাম অনুযায়ী)", "en": "First Chief of the Naval Staff by designation" }, "note": { "bn": "অ্যাডমিরাল স্যার মার্ক পিজি", "en": "Admiral Sir Mark Pizey" } },
+            { "when": { "bn": "২২ এপ্রিল ১৯৫৮", "en": "22 April 1958" }, "label": { "bn": "প্রথম ভারতীয় নৌসেনাপ্রধান", "en": "First Indian Chief of the Naval Staff" }, "note": { "bn": "ভাইস অ্যাডমিরাল আর ডি কাটারি", "en": "Vice Admiral R D Katari" }, "mark": true}
+          ]
+        }
+      },
+
+      "items": [
+        {
+          "id": "origin",
+          "level": 1,
+          "label": {
+            "bn": "ইতিহাসের শুরু",
+            "en": "Where the story starts"
+          },
+          "value": {
+            "bn": "১৬১২: ক্যাপ্টেন বেস্ট পর্তুগিজদের হারান; ৫ সেপ্টেম্বর ১৬১২ প্রথম যুদ্ধজাহাজের স্কোয়াড্রন আসে, নাম হয় অনারেবল ইস্ট ইন্ডিয়া কোম্পানির মেরিন",
+            "en": "1612: Captain Best defeats the Portuguese; the First Squadron arrived on 5 September 1612 as the Honourable East India Company's Marine"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "lothal",
+          "level": 3,
+          "label": {
+            "bn": "লোথালের ডক",
+            "en": "The dock at Lothal"
+          },
+          "value": {
+            "bn": "বিশ্বের প্রথম জোয়ার-ডক সম্ভবত খ্রিষ্টপূর্ব প্রায় ২৩০০ সালে হরপ্পা সভ্যতার লোথালে তৈরি, গুজরাত উপকূলে",
+            "en": "The world's first tidal dock is believed to have been built at Lothal around 2300 BC in the Harappan Civilisation, on the Gujarat coast"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "bombay_marine",
+          "level": 2,
+          "label": {
+            "bn": "বোম্বে মেরিন",
+            "en": "Bombay Marine"
+          },
+          "value": {
+            "bn": "১৬৮৬ সালে নাম হয় বোম্বে মেরিন",
+            "en": "Renamed Bombay Marine by 1686"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "names_1830_1892",
+          "level": 2,
+          "label": {
+            "bn": "নামের পরিবর্তন",
+            "en": "Changes of name"
+          },
+          "value": {
+            "bn": "১৮৩০: হার ম্যাজেস্টিজ ইন্ডিয়ান নেভি; ১৮৯২: রয়্যাল ইন্ডিয়ান মেরিন; ১৯৩৪: রয়্যাল ইন্ডিয়ান নেভি",
+            "en": "1830 Her Majesty's Indian Navy; 1892 Royal Indian Marine; 1934 Royal Indian Navy"
+          },
+          "claims": [
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "first_indian_officer",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম ভারতীয় কমিশনপ্রাপ্ত",
+            "en": "First Indian commissioned"
+          },
+          "value": {
+            "bn": "সাব-লেফটেন্যান্ট ডি এন মুখার্জি, ১৯২৮ সালে রয়্যাল ইন্ডিয়ান মেরিনে ইঞ্জিনিয়ার অফিসার",
+            "en": "Sub Lieutenant D N Mukherji, an engineer officer in the Royal Indian Marine in 1928"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "royal_dropped",
+          "level": 2,
+          "label": {
+            "bn": "\"রয়্যাল\" শব্দ বাদ",
+            "en": "\"Royal\" dropped"
+          },
+          "value": {
+            "bn": "২৬ জানুয়ারি ১৯৫০, ভারত প্রজাতন্ত্র হওয়ার দিন",
+            "en": "26 January 1950, when India became a Republic"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "first_cns",
+          "level": 2,
+          "label": {
+            "bn": "প্রথম ভারতীয় নৌসেনাপ্রধান",
+            "en": "First Indian Chief of the Naval Staff"
+          },
+          "value": {
+            "bn": "ভাইস অ্যাডমিরাল আর ডি কাটারি, ২২ এপ্রিল ১৯৫৮",
+            "en": "Vice Admiral R D Katari, 22 April 1958"
+          },
+          "note": {
+            "bn": "১৯৫৫ সালে অ্যাডমিরাল পিজি-কে প্রথম \"চিফ অফ দ্য নেভাল স্টাফ\" করা হয়, তিনি ভারতীয় ছিলেন না।",
+            "en": "Adm Pizey became the first Chief of the Naval Staff in 1955 but was not Indian."
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "pizey",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম চিফ অফ দ্য নেভাল স্টাফ (পদনাম অনুযায়ী)",
+            "en": "First Chief of the Naval Staff by title"
+          },
+          "value": {
+            "bn": "অ্যাডমিরাল স্যার মার্ক পিজি, ১৯৫৫",
+            "en": "Admiral Sir Mark Pizey, 1955"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "independence_strength",
+          "level": 3,
+          "label": {
+            "bn": "স্বাধীনতার সময়ের শক্তি",
+            "en": "Strength at independence"
+          },
+          "value": {
+            "bn": "৩২টি পুরনো জাহাজ ও ১১,০০০ অফিসার-নাবিক",
+            "en": "32 ageing vessels and 11,000 officers and men"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "navy_day",
+          "level": 1,
+          "label": {
+            "bn": "নৌসেনা দিবস",
+            "en": "Navy Day"
+          },
+          "value": {
+            "bn": "৪ ডিসেম্বর (১৯৭২ থেকে); ইন্দো-পাক যুদ্ধে আরব সাগর ও বঙ্গোপসাগরের সফল নৌ-অভিযানের স্মরণে; নৌসেনা সপ্তাহ ১-৭ ডিসেম্বর",
+            "en": "4 December (since 1972), commemorating naval actions in the Arabian Sea and Bay of Bengal in the Indo-Pak War; Navy Week 1-7 December"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "navy_day_earlier",
+          "level": 3,
+          "label": {
+            "bn": "নৌসেনা দিবসের আগের তারিখ",
+            "en": "Earlier Navy Days"
+          },
+          "value": {
+            "bn": "প্রথম পালন ২১ অক্টোবর ১৯৪৪ (রয়্যাল ইন্ডিয়ান নেভি); ১৯৭২ পর্যন্ত ১৫ ডিসেম্বর",
+            "en": "First celebrated 21 October 1944 by the Royal Indian Navy; until 1972 on 15 December"
+          },
+          "claims": [
+            "c14",
+            "c15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "bn": "গঠন ও দায়িত্ব",
+        "en": "Structure and roles"
+      },
+      "items": [
+        {
+          "id": "hierarchy",
+          "level": 2,
+          "label": {
+            "bn": "নিয়ন্ত্রণের ধাপ",
+            "en": "Hierarchical setup"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি (সর্বোচ্চ অধিনায়ক) → প্রতিরক্ষামন্ত্রী → নৌসেনাপ্রধান (অ্যাডমিরাল পদ) → নৌসদর দপ্তর → কমান্ড",
+            "en": "President (Supreme Commander) → Defence Minister → Chief of the Naval Staff (an Admiral) → Naval Headquarters → Commands"
+          },
+          "claims": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "commands",
+          "level": 1,
+          "label": {
+            "bn": "তিনটি নৌ কমান্ড",
+            "en": "Three Naval Commands"
+          },
+          "value": {
+            "bn": "পশ্চিম নৌ কমান্ড, পূর্ব নৌ কমান্ড ও দক্ষিণ নৌ কমান্ড",
+            "en": "Western, Eastern and Southern Naval Commands"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "four_roles",
+          "level": 2,
+          "label": {
+            "bn": "নৌবাহিনীর চারটি ভূমিকা",
+            "en": "The four roles"
+          },
+          "value": {
+            "bn": "সামরিক (military), কূটনৈতিক (diplomatic), রক্ষী/আইন-প্রয়োগ (constabulary) ও সহায়ক (benign)",
+            "en": "Military, diplomatic, constabulary and benign roles"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "role_military",
+          "level": 2,
+          "label": {
+            "bn": "সামরিক ভূমিকা",
+            "en": "Military role"
+          },
+          "value": {
+            "bn": "সমুদ্র থেকে বা সমুদ্রে শক্তি প্রয়োগের হুমকি বা প্রয়োগ; আক্রমণ ও প্রতিরক্ষা দুই-ই",
+            "en": "Threat or use of force at and/or from the sea, both offensive and defensive"
+          },
+          "claims": [
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "role_diplomatic",
+          "level": 2,
+          "label": {
+            "bn": "কূটনৈতিক ভূমিকা",
+            "en": "Diplomatic role"
+          },
+          "value": {
+            "bn": "পররাষ্ট্রনীতির সমর্থনে নৌশক্তির ব্যবহার",
+            "en": "Use of naval forces in support of foreign policy"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "role_constabulary",
+          "level": 2,
+          "label": {
+            "bn": "রক্ষী (কনস্টেবুলারি) ভূমিকা",
+            "en": "Constabulary role"
+          },
+          "value": {
+            "bn": "সামুদ্রিক অপরাধের ক্রমবর্ধমান ঘটনা মোকাবিলা",
+            "en": "Dealing with the increasing incidence of maritime crime"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "role_benign",
+          "level": 2,
+          "label": {
+            "bn": "সহায়ক (বিনাইন) ভূমিকা",
+            "en": "Benign role"
+          },
+          "value": {
+            "bn": "এই ভূমিকায় সহিংসতার স্থান নেই; ত্রাণ ও মানবিক সহায়তা এর অন্তর্গত",
+            "en": "No violence is involved; includes humanitarian assistance and disaster relief"
+          },
+          "claims": [
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "vision",
+          "level": 3,
+          "label": {
+            "bn": "লক্ষ্য",
+            "en": "Vision"
+          },
+          "value": {
+            "bn": "ভারতের সামুদ্রিক স্বার্থ রক্ষা, সমুদ্রপথের সীমান্ত সুরক্ষিত রাখা ও সব সামুদ্রিক হুমকি প্রতিহত করা",
+            "en": "Protect India's maritime interests, safeguard her seaward frontiers and defeat all maritime threats"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "cns_now",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান নৌসেনাপ্রধান",
+            "en": "Current Chief of the Naval Staff"
+          },
+          "value": {
+            "bn": "অ্যাডমিরাল কৃষ্ণ স্বামীনাথন, ২৭তম CNS, ৩১ মে ২০২৬ থেকে",
+            "en": "Admiral Krishna Swaminathan, 27th CNS, since 31 May 2026"
+          },
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-05-31",
+          "claims": [
+            "c27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": {
+        "bn": "প্রশিক্ষণ",
+        "en": "Training"
+      },
+      "items": [
+        {
+          "id": "ina",
+          "level": 1,
+          "label": {
+            "bn": "ভারতীয় নৌ অ্যাকাডেমি, এঝিমালা",
+            "en": "Indian Naval Academy, Ezhimala"
+          },
+          "value": {
+            "bn": "অফিসারদের প্রশিক্ষণ এখানে শুরু; ২২ সপ্তাহের নৌ-পরিচিতি (Naval Orientation) কোর্স, বছরে দুটি ব্যাচ",
+            "en": "Officer training starts here: a 22-week Naval Orientation course, two batches a year"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "inter_services",
+          "level": 2,
+          "label": {
+            "bn": "তিন বাহিনীর যৌথ প্রতিষ্ঠান",
+            "en": "Inter-services institutions"
+          },
+          "value": {
+            "bn": "NDA (খাদাকওয়াসলা), ডিফেন্স সার্ভিসেস স্টাফ কলেজ (DSSC, ওয়েলিংটন) ও ন্যাশনাল ডিফেন্স কলেজ (NDC, নতুন দিল্লি)",
+            "en": "NDA (Khadakwasla), Defence Services Staff College (DSSC, Wellington) and National Defence College (NDC, New Delhi)"
+          },
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "id": "te_names",
+          "level": 3,
+          "label": {
+            "bn": "কয়েকটি নৌ প্রশিক্ষণ কেন্দ্র",
+            "en": "Some naval training establishments"
+          },
+          "value": {
+            "bn": "INS চিলকা (নাবিক প্রশিক্ষণ), INS সাতবাহন (সাবমেরিন), INS দ্রোণাচার্য (গানারি), INS গরুড় (বিমান-সংক্রান্ত), INS হামলা (লজিস্টিকস), INS ভেন্দুরুথি (সিম্যান), INS শিবাজি (ইঞ্জিনিয়ারিং), INS বালসুরা (বৈদ্যুতিক)",
+            "en": "INS Chilka (sailors), INS Satavahana (submarines), INS Dronacharya (gunnery), INS Garuda (aviation), INS Hamla (logistics), INS Venduruthy (seamen), INS Shivaji (engineering), INS Valsura (electrical)"
+          },
+          "claims": [
+            "c31",
+            "c32",
+            "c33",
+            "c34",
+            "c35",
+            "c36",
+            "c37",
+            "c38"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "নৌসেনা দিবস ৪ ডিসেম্বর (১৯৭১-র যুদ্ধের স্মরণে, ১৯৭২ থেকে); ২১ অক্টোবর ১৯৪৪ ছিল রয়্যাল ইন্ডিয়ান নেভির প্রথম নৌসেনা দিবস।"
+      },
+      {
+        "bn": "প্রথম নৌসেনাপ্রধান (CNS পদনামে) মার্ক পিজি, ১৯৫৫; প্রথম ভারতীয় ভাইস অ্যাডমিরাল আর ডি কাটারি, ১৯৫৮।"
+      },
+      {
+        "bn": "নৌবাহিনীর চারটি ভূমিকা: military, diplomatic, constabulary, benign।"
+      }
+    ],
+    "memory": {
+      "bn": "১৬১২-১৬৮৬-১৮৩০-১৮৯২-১৯৩৪-১৯৫০: বেস্টের জয় → বোম্বে মেরিন → HM ইন্ডিয়ান নেভি → রয়্যাল ইন্ডিয়ান মেরিন → রয়্যাল ইন্ডিয়ান নেভি → \"রয়্যাল\" বাদ।"
+    },
+    "quick": [
+      {
+        "bn": "তিন নৌ কমান্ড: পশ্চিম, পূর্ব, দক্ষিণ"
+      },
+      {
+        "bn": "নৌসেনাপ্রধান অ্যাডমিরাল পদের"
+      },
+      {
+        "bn": "নৌসেনা দিবস: ৪ ডিসেম্বর"
+      },
+      {
+        "bn": "'রয়্যাল' বাদ: ২৬ জানুয়ারি ১৯৫০"
+      },
+      {
+        "bn": "প্রথম ভারতীয় কমিশন (১৯২৮): ডি এন মুখার্জি"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The history of the Indian Navy can be traced back to 1612 when Captain Best encountered and defeated the Portuguese."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "The First Squadron of fighting ships arrived on 5 September 1612, forming what was then called the Honourable East India Company's Marine."
+    },
+    {
+      "id": "c03",
+      "source": "s7",
+      "quote": "The world's first tidal dock is believed to have been built at Lothal around 2300 BC during the Harappan Civilisation, near the present day Mangrol harbour on the Gujarat coast"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "By 1686, with British commerce having shifted predominantly to Bombay, the name of this force was changed to Bombay Marine."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "In 1830, the Bombay Marine was renamed Her Majesty's Indian Navy."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "its title was changed to Royal Indian Marine in 1892"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "In 1934, the Royal Indian Marine was re-organised into the Royal Indian Navy"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The first Indian to be granted a commission was Sub Lieutenant D.N Mukherji who joined the Royal Indian Marine as an engineer officer in 1928."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The prefix 'Royal' was dropped on 26 January 1950 with India being constituted as a Republic."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "On 22 April 1958 V Adm RD Katari assumed office as the first Indian Chief of the Naval Staff."
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Adm Pizey also became the first Chief of the Naval Staff in 1955"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "On India attaining Independence, the Royal Indian Navy consisted of 32 ageing vessels suitable only for coastal patrol, along with 11,000 officers and men."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "Navy Day would be celebrated on 04 December to commemorate the very successful naval actions in the Arabian Sea and the Bay of Bengal during the Indo Pakistan War and Navy Week would be observed from 01 to 07 December."
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "On 21 October 1944, the Royal Indian Navy celebrated Navy Day for the first time."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "until 1972, Navy Day came to be celebrated on 15 December"
+    },
+    {
+      "id": "c16",
+      "source": "s4",
+      "quote": "President (Supreme Commander of Armed Forces of India)"
+    },
+    {
+      "id": "c17",
+      "source": "s4",
+      "quote": "The Chief of the Naval Staff (An Admiral Rank Officer)"
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "Western Naval Command Eastern Naval Command Southern Naval Command"
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "the four main roles envisaged for the Indian Navy are as follows"
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "The essence of all navies is their military character."
+    },
+    {
+      "id": "c21",
+      "source": "s10",
+      "quote": "The navy's military role is characterised by threat or use of force at and / or from the sea. This includes application of maritime power in both - offensive operations against enemy forces, territory and trade, and defensive operations to protect own forces, territory and trade."
+    },
+    {
+      "id": "c22",
+      "source": "s3",
+      "quote": "Naval diplomacy entails the use of naval forces in support of foreign policy"
+    },
+    {
+      "id": "c23",
+      "source": "s3",
+      "quote": "The increasing incidences of maritime crime has brought into sharp focus"
+    },
+    {
+      "id": "c24",
+      "source": "s3",
+      "quote": "The ‘benign’ role is so named because violence has no part to play in its execution"
+    },
+    {
+      "id": "c25",
+      "source": "s3",
+      "quote": "humanitarian assistance and disaster relief operations"
+    },
+    {
+      "id": "c26",
+      "source": "s8",
+      "quote": "protect India's maritime interests, safeguard her seaward frontiers and defeat all maritime threats"
+    },
+    {
+      "id": "c27",
+      "source": "s6",
+      "quote": "Admiral Krishna Swaminathan, PVSM, AVSM, VSM assumed command as 27th Chief of the Naval Staff on 31 May 26."
+    },
+    {
+      "id": "c28",
+      "source": "s9",
+      "quote": "The Officers training commences at Indian Naval Academy Ezhimala, where Naval Orientation is conducted for a duration of 22 weeks."
+    },
+    {
+      "id": "c29",
+      "source": "s9",
+      "quote": "The training at Indian Naval Academy is conducted for two batches in a year."
+    },
+    {
+      "id": "c30",
+      "source": "s5",
+      "quote": "Inter Services - NDA, Khadakwasla Inter Services - DSSC, Wellington Inter Services - NDC, New Delhi"
+    },
+    {
+      "id": "c31",
+      "source": "s5",
+      "quote": "INS Chilka (Sailors Training)"
+    },
+    {
+      "id": "c32",
+      "source": "s5",
+      "quote": "INS Satavahana (Submarine Training School)"
+    },
+    {
+      "id": "c33",
+      "source": "s5",
+      "quote": "INS Dronacharya (Gunnery School)"
+    },
+    {
+      "id": "c34",
+      "source": "s5",
+      "quote": "INS Garuda (Aviation)"
+    },
+    {
+      "id": "c35",
+      "source": "s5",
+      "quote": "INS Hamla (Logistics Training)"
+    },
+    {
+      "id": "c36",
+      "source": "s5",
+      "quote": "INS Venduruthy (Seamen Training)"
+    },
+    {
+      "id": "c37",
+      "source": "s5",
+      "quote": "INS Shivaji (Engineering Training)"
+    },
+    {
+      "id": "c38",
+      "source": "s5",
+      "quote": "INS Valsura (Electrical Training)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Genesis of the Indian Navy",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/genesis-indian-navy",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Brief History of Navy Day",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/brief-history-navy-day",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Role of the Navy",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/role-navy",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Organisation (hierarchical setup)",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/organisation",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Training Establishments",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/training-establishments",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Leadership",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/leadership",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "History",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/history",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "Vision",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/vision",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Overview (training)",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/overview",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "Military role",
+      "publisher": "Indian Navy",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiannavy.gov.in/content/military-role",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 38/38 by scripts/content/checkIndiaQuotes.py against the pages saved in india_sources/defence. Left out: Naval HQ city, HQ city of each Naval Command, the Navy motto and Indian Naval Academy location (no fetched official page states them); the current chief is dated."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  },
+  "practice": {
+    "topic": "indian_gk",
+    "subtopic": "institutions_hq"
+  }
+}

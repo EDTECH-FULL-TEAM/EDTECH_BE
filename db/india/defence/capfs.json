@@ -1,0 +1,564 @@
+{
+  "id": "capfs",
+  "section": "defence",
+  "kind": "topic",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "কেন্দ্রীয় সশস্ত্র পুলিশ বাহিনী (CAPF) তুলনা",
+    "en": "Central Armed Police Forces compared"
+  },
+  "summary": {
+    "bn": "স্বরাষ্ট্র মন্ত্রকের অধীন বাহিনীগুলি এক পাতায়: BSF, CRPF, CISF, ITBP, SSB, অসম রাইফেলস ও NSG কবে গঠিত, কী কাজ, কোন সীমান্ত পাহারা দেয়।",
+    "en": "The forces under the Ministry of Home Affairs on one page: BSF, CRPF, CISF, ITBP, SSB, Assam Rifles and NSG, when each was raised, its role and the border it guards."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Wagah_border_indian_bsf.jpg/960px-Wagah_border_indian_bsf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wagah_border_indian_bsf.jpg",
+      "alt": {
+        "bn": "ছবি: ওয়াঘা সীমান্তে সারিবদ্ধ বিএসএফ জওয়ান",
+        "en": "Photo: BSF personnel in line at the Wagah border"
+      },
+      "caption": {
+        "bn": "ওয়াঘা সীমান্তে বিএসএফ।",
+        "en": "BSF at the Wagah border."
+      },
+      "credit": "appaji / Giridhar Appaji Nag Y",
+      "license": "CC BY 2.0"
+    }
+  ],
+  "tags": [
+    "capf",
+    "mha",
+    "borders"
+  ],
+  "groups": [
+    {
+      "id": "compare",
+      "title": {
+        "bn": "এক নজরে তুলনা",
+        "en": "Side-by-side"
+      },
+      "items": [
+        {
+          "id": "bsf",
+          "level": 1,
+          "label": {
+            "bn": "বিএসএফ (BSF)",
+            "en": "BSF"
+          },
+          "value": {
+            "bn": "গঠন ১ ডিসেম্বর ১৯৬৫; পাকিস্তান ও বাংলাদেশ সীমান্তে",
+            "en": "Raised 1 December 1965; Pakistan and Bangladesh borders"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "crpf",
+          "level": 1,
+          "label": {
+            "bn": "সিআরপিএফ (CRPF)",
+            "en": "CRPF"
+          },
+          "value": {
+            "bn": "২৭ জুলাই ১৯৩৯ (ক্রাউন রিপ্রেজেন্টেটিভস পুলিশ), বর্তমান নাম ২৮ ডিসেম্বর ১৯৪৯; অভ্যন্তরীণ নিরাপত্তা ও নির্বাচন",
+            "en": "27 July 1939 (Crown Representative's Police), present name 28 December 1949; internal security and elections"
+          },
+          "claims": [
+            "c03",
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "cisf",
+          "level": 1,
+          "label": {
+            "bn": "সিআইএসএফ (CISF)",
+            "en": "CISF"
+          },
+          "value": {
+            "bn": "১৯৬৯ (১৯৬৮-র আইনে); বিমানবন্দর, মেট্রো, পরমাণু ও মহাকাশ স্থাপনার নিরাপত্তা",
+            "en": "1969 (under the 1968 Act); airports, metro, atomic and space installations"
+          },
+          "claims": [
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "id": "itbp",
+          "level": 1,
+          "label": {
+            "bn": "আইটিবিপি (ITBP)",
+            "en": "ITBP"
+          },
+          "value": {
+            "bn": "২৪ অক্টোবর ১৯৬২; ভারত-চিন সীমান্ত ৩,৪৮৮ কিমি",
+            "en": "24 October 1962; India-China border, 3,488 km"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "ssb",
+          "level": 1,
+          "label": {
+            "bn": "এসএসবি (SSB)",
+            "en": "SSB"
+          },
+          "value": {
+            "bn": "মার্চ ১৯৬৩ (স্পেশাল সার্ভিস বডি); ভারত-নেপাল ১,৭৫১ কিমি ও ভারত-ভুটান ৬৯৯ কিমি",
+            "en": "March 1963 (Special Service Body); Indo-Nepal 1,751 km and Indo-Bhutan 699 km"
+          },
+          "claims": [
+            "c10",
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "assam_rifles",
+          "level": 1,
+          "label": {
+            "bn": "অসম রাইফেলস",
+            "en": "Assam Rifles"
+          },
+          "value": {
+            "bn": "১৮৩৫ (কাছার লেভি); প্রাথমিক দায়িত্ব ভারত-মিয়ানমার সীমান্ত",
+            "en": "1835 (Cachar Levy); primary duty the Indo-Myanmar border"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "nsg",
+          "level": 1,
+          "label": {
+            "bn": "এনএসজি (NSG)",
+            "en": "NSG"
+          },
+          "value": {
+            "bn": "সিদ্ধান্ত ১৯৮৪, আনুষ্ঠানিক জন্ম ২২ সেপ্টেম্বর ১৯৮৬; সন্ত্রাসবাদ-বিরোধী জাতীয় বাহিনী",
+            "en": "Decided 1984, formally born 22 September 1986; national counter-terrorism force"
+          },
+          "claims": [
+            "c15",
+            "c16",
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "title": {
+        "bn": "সীমান্ত অনুযায়ী মেলানো",
+        "en": "Matching force to border"
+      },
+      "items": [
+        {
+          "id": "pak_ban",
+          "level": 2,
+          "label": {
+            "bn": "পাকিস্তান ও বাংলাদেশ",
+            "en": "Pakistan and Bangladesh"
+          },
+          "value": {
+            "bn": "BSF",
+            "en": "BSF"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "china",
+          "level": 2,
+          "label": {
+            "bn": "চিন",
+            "en": "China"
+          },
+          "value": {
+            "bn": "ITBP (সমগ্র ৩,৪৮৮ কিমি ২০০৪ থেকে)",
+            "en": "ITBP (the whole 3,488 km since 2004)"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "nepal_bhutan",
+          "level": 2,
+          "label": {
+            "bn": "নেপাল ও ভুটান",
+            "en": "Nepal and Bhutan"
+          },
+          "value": {
+            "bn": "SSB",
+            "en": "SSB"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "myanmar",
+          "level": 2,
+          "label": {
+            "bn": "মিয়ানমার",
+            "en": "Myanmar"
+          },
+          "value": {
+            "bn": "অসম রাইফেলস",
+            "en": "Assam Rifles"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "no_border",
+          "level": 2,
+          "label": {
+            "bn": "সীমান্ত নয়, অভ্যন্তরীণ কাজ",
+            "en": "Not border forces"
+          },
+          "value": {
+            "bn": "CRPF (অভ্যন্তরীণ নিরাপত্তা), CISF (শিল্প ও গুরুত্বপূর্ণ স্থাপনা), NSG (সন্ত্রাস-বিরোধী)",
+            "en": "CRPF (internal security), CISF (industrial and key installations), NSG (counter-terrorism)"
+          },
+          "claims": [
+            "c05",
+            "c07",
+            "c17"
+          ]
+        },
+        {
+          "id": "one_border",
+          "level": 3,
+          "label": {
+            "bn": "\"এক সীমান্ত, এক বাহিনী\"",
+            "en": "\"One Border One Force\""
+          },
+          "value": {
+            "bn": "কারগিল পর্যালোচনার পর মন্ত্রী গোষ্ঠীর (২৯ জুলাই ১৯৯৯) সুপারিশ; ২০০৪-এ চিন সীমান্ত ITBP-কে, ভুটান সীমান্ত SSB-কে",
+            "en": "Recommended by the Group of Ministers (29 July 1999) after the Kargil Review; China border to ITBP and Bhutan border to SSB in 2004"
+          },
+          "claims": [
+            "c19",
+            "c18",
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "title": {
+        "bn": "কে কত পুরনো",
+        "en": "Which is older"
+      },
+      "items": [
+        {
+          "id": "order",
+          "level": 2,
+          "label": {
+            "bn": "গঠনের ক্রম",
+            "en": "Order of raising"
+          },
+          "value": {
+            "bn": "অসম রাইফেলস (১৮৩৫) → CRPF (১৯৩৯) → ITBP (১৯৬২) → SSB (১৯৬৩) → BSF (১৯৬৫) → CISF (১৯৬৯) → NSG (১৯৮৬)",
+            "en": "Assam Rifles (1835) → CRPF (1939) → ITBP (1962) → SSB (1963) → BSF (1965) → CISF (1969) → NSG (1986)"
+          },
+          "claims": [
+            "c13",
+            "c03",
+            "c08",
+            "c10",
+            "c01",
+            "c06",
+            "c16"
+          ]
+        },
+        {
+          "id": "home_ministry",
+          "level": 1,
+          "label": {
+            "bn": "কোন মন্ত্রকের অধীনে",
+            "en": "Which ministry"
+          },
+          "value": {
+            "bn": "CISF স্বরাষ্ট্র মন্ত্রকের (MHA) অধীন; NSG মন্ত্রকের নোডাল সন্ত্রাস-বিরোধী বাহিনী; SSB নিজেকে \"কেন্দ্রের সশস্ত্র বাহিনী\" (Armed Force of the Union) বলে",
+            "en": "CISF is under the Ministry of Home Affairs; NSG is the MHA's nodal counter-terrorism force; SSB calls itself an Armed Force of the Union"
+          },
+          "claims": [
+            "c20",
+            "c17",
+            "c21"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "BSF = পাকিস্তান-বাংলাদেশ; ITBP = চিন; SSB = নেপাল-ভুটান; অসম রাইফেলস = মিয়ানমার। CRPF, CISF ও NSG সীমান্ত বাহিনী নয়।"
+      },
+      {
+        "bn": "অসম রাইফেলস সবচেয়ে পুরনো (১৮৩৫), কিন্তু CRPF পুরনো (১৯৩৯) অন্য কেন্দ্রীয় বাহিনীর মধ্যে; CRPF-এর দুটি সাল (১৯৩৯, ১৯৪৯) গুলিও না।"
+      },
+      {
+        "bn": "এই পাতার বাহিনীগুলি স্বরাষ্ট্র মন্ত্রকের; সেনা, নৌসেনা, বিমানবাহিনী ও উপকূলরক্ষী প্রতিরক্ষা মন্ত্রকের।"
+      }
+    ],
+    "memory": {
+      "bn": "ক্রম: ৩৫-৩৯-৬২-৬৩-৬৫-৬৯-৮৬ (অসম রাইফেলস, CRPF, ITBP, SSB, BSF, CISF, NSG)।"
+    },
+    "quick": [
+      {
+        "bn": "BSF: ১৯৬৫, পাকিস্তান-বাংলাদেশ"
+      },
+      {
+        "bn": "ITBP: ১৯৬২, চিন ৩,৪৮৮ কিমি"
+      },
+      {
+        "bn": "SSB: ১৯৬৩, নেপাল ও ভুটান"
+      },
+      {
+        "bn": "CISF: ১৯৬৯ (আইন ১৯৬৮)"
+      },
+      {
+        "bn": "NSG: ১৯৮৬, সন্ত্রাস-বিরোধী"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Border Security Force was raised on 01 December 1965 with Shri K F Rustamji, IP as its first Director General."
+    },
+    {
+      "id": "c02",
+      "source": "s13",
+      "quote": "BSF is deployed at various ICP and LCS on Borders with Pakistan and Bangladesh."
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "initially established as the Crown Representatives Police on July 27, 1939"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "assumed its current name when the CRPF Act was passed on December 28, 1949"
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "The CRPF has played a crucial role in the conduct of General Elections over the past few years."
+    },
+    {
+      "id": "c06",
+      "source": "s4",
+      "quote": "Established in the year 1969 under the Central Industrial Security Force act, 1968 (50 of 1968), with just 3129 personnel"
+    },
+    {
+      "id": "c07",
+      "source": "s12",
+      "quote": "यह बल 70 हवाई अड्डों, परमाणु एवं अंतरिक्ष प्रतिष्ठानों, बंदरगाहों, विद्युत संयंत्रों, संवेदनशील सरकारी भवनों और दिल्ली मेट्रो सहित 361 महत्वपूर्ण राष्ट्रीय प्रतिष्ठानों को सुरक्षा कवच प्रदान करता है।"
+    },
+    {
+      "id": "c08",
+      "source": "s6",
+      "quote": "The Indo-Tibetan Border Police (ITBP) Force was raised on 24 October, 1962."
+    },
+    {
+      "id": "c09",
+      "source": "s6",
+      "quote": "At present, the ITBP guards 3,488 km long India-China borders ranging from the Karakoram Pass in Ladakh to Jachep La in Arunachal Pradesh."
+    },
+    {
+      "id": "c10",
+      "source": "s7",
+      "quote": "The Special Service Body (now Sashastra Seema Bal) was thus conceived in November 1962 and eventually created in March 1963 under the Cabinet Secretariat"
+    },
+    {
+      "id": "c11",
+      "source": "s7",
+      "quote": "SSB was given the mandate to guard the Indo-Nepal border on June 19, 2001 and assigned the task of guarding 1751 Kms long Indo-Nepal border."
+    },
+    {
+      "id": "c12",
+      "source": "s7",
+      "quote": "On March 12, 2004, SSB was mandated as Border Guarding Force and Lead Intelligence Agency for 699 Kms long Indo-Bhutan border."
+    },
+    {
+      "id": "c13",
+      "source": "s9",
+      "quote": "The Assam Rifles came into being in 1835, as a militia called the 'Cachar Levy'."
+    },
+    {
+      "id": "c14",
+      "source": "s9",
+      "quote": "Its primary duty involves guarding the Indo-Myanmar border."
+    },
+    {
+      "id": "c15",
+      "source": "s10",
+      "quote": "1984 में केंद्रीय मंत्रिमंडल ने गृह मंत्रालय का नोडल राष्ट्रीय आतंकवाद विरोधी बल बनाने का निर्णय लिया"
+    },
+    {
+      "id": "c16",
+      "source": "s10",
+      "quote": "इसे 22 सितंबर, 1986 को राष्ट्रपति की सहमति मिली"
+    },
+    {
+      "id": "c17",
+      "source": "s11",
+      "quote": "एनएसजी अपनी सभी अभिव्यक्तियों में आतंकवाद विरोधी गतिविधियों से निपटने के लिए गृह मंत्रालय का नोडल राष्ट्रीय आतंकवाद विरोधी बल है।"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "In the year 2004, in pursuance of GoM recommendations on “One Border One Force”, the entire stretch of the India-China Border comprising 3488 Kms was assigned to the ITBP for Border Guarding duty"
+    },
+    {
+      "id": "c19",
+      "source": "s7",
+      "quote": "Group of Ministers, constituted on 29, July-1999 in the wake of Kargil Review Committee Report, recommended the principle of “One Border, One Force” for better accountability."
+    },
+    {
+      "id": "c20",
+      "source": "s12",
+      "quote": "गृह मंत्रालय के अधीन एक बहुआयामी केंद्रीय सशस्त्र पुलिस बल के रूप में खड़ा है"
+    },
+    {
+      "id": "c21",
+      "source": "s8",
+      "quote": "Sashastra Seema Bal is an Armed Force of the Union responsible for ensuring the security of the Union along with its borders"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Home page",
+      "publisher": "Border Security Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://bsf.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Role of CRPF",
+      "publisher": "Central Reserve Police Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://crpf.mha.gov.in/About-Us/Role-of-CRPF",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Our Organisations",
+      "publisher": "Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.mha.gov.in/our-organisations",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Origin of ITBP",
+      "publisher": "Indo-Tibetan Border Police Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.itbp.mha.gov.in/Home/history_role",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "ITBP home page",
+      "publisher": "Indo-Tibetan Border Police Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.itbp.mha.gov.in/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "SSB History",
+      "publisher": "Sashastra Seema Bal, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ssb.mha.gov.in/history",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "SSB Role and mandate",
+      "publisher": "Sashastra Seema Bal, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ssb.mha.gov.in/role-mandate",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "History of Assam Rifles",
+      "publisher": "Assam Rifles, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://assamrifles.gov.in/history",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "title": "History of NSG",
+      "publisher": "National Security Guard, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://nsg.mha.gov.in/about-us/history-of-nsg",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s11",
+      "title": "About NSG",
+      "publisher": "National Security Guard, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://nsg.mha.gov.in/about-us/about-nsg",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s12",
+      "title": "CISF home page",
+      "publisher": "Central Industrial Security Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cisf.gov.in/cisf_dbim/index.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s13",
+      "title": "BSF History",
+      "publisher": "Border Security Force, Ministry of Home Affairs",
+      "publisher_type": "OFFICIAL",
+      "url": "https://bsf.mha.gov.in/bsf-history.html",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 21/21 by scripts/content/checkIndiaQuotes.py against the pages saved in india_sources/defence. Every fact is quoted again from the force pages. Left out: the official count of CAPFs (no fetched page states one); strengths (CISF figures differ between the MHA page and the CISF page)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  },
+  "practice": {
+    "topic": "indian_gk",
+    "subtopic": "institutions_hq"
+  }
+}

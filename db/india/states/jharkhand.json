@@ -9,8 +9,24 @@
     "en": "Jharkhand"
   },
   "summary": {
-    "bn": "ঝাড়খণ্ড ভারতের পূর্ব অঞ্চলের একটি রাজ্য। ছোটনাগপুর মালভূমি।"
+    "bn": "ঝাড়খণ্ড ভারতের একটি রাজ্য। রাজধানী রাঁচি।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Hundru_Falls,_Jharkhand,_India_4.jpg/960px-Hundru_Falls,_Jharkhand,_India_4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hundru_Falls,_Jharkhand,_India_4.jpg",
+      "alt": {
+        "bn": "ছবি: হুডরু জলপ্রপাত",
+        "en": "Photo: Hundru Falls"
+      },
+      "caption": {
+        "bn": "হুডরু জলপ্রপাত, ঝাড়খণ্ড।",
+        "en": "Hundru Falls, Jharkhand."
+      },
+      "credit": "Kingshuk Mondal",
+      "license": "CC BY 4.0"
+    }
+  ],
   "tags": [
     "jharkhand",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "jharkhand_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "ঝাড়খণ্ড",
         "en": "Jharkhand"
       },
       "explanation": {
-        "bn": "ঝাড়খণ্ড-এর রাজধানী রাঁচি; এটি ভারতের পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Jharkhand's capital is রাঁচি; it is in the পূর্ব region of India."
+        "bn": "ঝাড়খণ্ড ভারতের একটি রাজ্য। রাজধানী রাঁচি।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "ঝাড়খণ্ড — পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Jharkhand — region: পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "jharkhand_capital",
       "prompt": {
-        "bn": "ঝাড়খণ্ড-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Jharkhand?"
+        "bn": "ঝাড়খণ্ড: রাজধানী কী?"
       },
       "answer": {
-        "bn": "রাঁচি",
-        "en": "রাঁচি"
+        "bn": "রাঁচি"
       },
       "explanation": {
-        "bn": "ঝাড়খণ্ড-এর রাজধানী রাঁচি।",
-        "en": "The capital of Jharkhand is রাঁচি."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "ঝাড়খণ্ড → রাঁচি",
-        "en": "Jharkhand → রাঁচি"
+        "bn": "ঝাড়খণ্ড — রাজধানী: রাঁচি"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "jharkhand_famous_spot",
+      "id": "jharkhand_language",
       "prompt": {
-        "bn": "ঝাড়খণ্ড-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Jharkhand?"
+        "bn": "ঝাড়খণ্ড: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "বৈজনাথ ধাম, দেউঘর",
-        "en": "বৈজনাথ ধাম, দেউঘর"
+        "bn": "হিন্দি"
       },
       "explanation": {
-        "bn": "বৈজনাথ ধাম, দেউঘর: জ্যোতির্লিঙ্গ তীর্থ ও শিবভক্তদের প্রধান গন্তব্য।",
-        "en": "বৈজনাথ ধাম, দেউঘর: জ্যোতির্লিঙ্গ তীর্থ ও শিবভক্তদের প্রধান গন্তব্য."
+        "bn": "ঝাড়খণ্ড — প্রধান ভাষা: হিন্দি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "jharkhand_national_parks",
+      "id": "jharkhand_borders",
       "prompt": {
-        "bn": "ঝাড়খণ্ড-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Jharkhand?"
+        "bn": "ঝাড়খণ্ড: সীমানা কী?"
       },
       "answer": {
-        "bn": "বেতলা জাতীয় উদ্যান",
-        "en": "বেতলা জাতীয় উদ্যান"
+        "bn": "পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও ছত্তিশগড়, উত্তরে বিহার এবং দক্ষিণে ওড়িশা।"
       },
       "explanation": {
-        "bn": "বেতলা জাতীয় উদ্যান ঝাড়খণ্ড-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "বেতলা জাতীয় উদ্যান are national parks or protected landscapes of Jharkhand."
+        "bn": "ঝাড়খণ্ড — সীমানা: পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও ছত্তিশগড়, উত্তরে বিহার এবং দক্ষিণে ওড়িশা।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "jharkhand_unesco",
-      "prompt": {
-        "bn": "ঝাড়খণ্ড-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Jharkhand?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "ঝাড়খণ্ড-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Jharkhand."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,430 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "রাঁচি",
-            "en": "রাঁচি"
+            "en": "Ranchi"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "পূর্ব",
-            "en": "পূর্ব"
+            "bn": "হিন্দি",
+            "en": "Hindi"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "ছোটনাগপুর মালভূমি",
-            "en": "ছোটনাগপুর মালভূমি"
+            "bn": "৭৯,৭১৪ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "formation",
+          "level": 3,
+          "label": {
+            "bn": "গঠন"
+          },
+          "value": {
+            "bn": "বিহার পুনর্গঠন আইন, ২০০০ অনুযায়ী ২০০০ সালের ১৫ নভেম্বর থেকে ঝাড়খণ্ড সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "state28",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যের ক্রম",
+            "en": "Order of statehood"
+          },
+          "value": {
+            "bn": "২০০০ সালের ১৫ নভেম্বর ঝাড়খণ্ড ভারতের ২৮তম রাজ্য হিসেবে গঠিত হয়।",
+            "en": "Came into being on 15 November 2000 as the 28th State"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "jmm",
+          "level": 3,
+          "label": {
+            "bn": "ঝাড়খণ্ড আন্দোলন",
+            "en": "Jharkhand movement"
+          },
+          "value": {
+            "bn": "ঝাড়খণ্ড মুক্তি মোর্চার আন্দোলনের ফলে ১৯৯৫ সালে ঝাড়খণ্ড এরিয়া অটোনোমাস কাউন্সিল গঠিত হয়, শেষে পূর্ণ রাজ্য।",
+            "en": "Jharkhand Area Autonomous Council set up in 1995, then a full-fledged State"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "land",
+          "level": 2,
+          "label": {
+            "bn": "ভূপ্রকৃতির পরিচয়",
+            "en": "Landscape"
+          },
+          "value": {
+            "bn": "রাজ্যটি মূলত ছোটনাগপুর মালভূমি ও সাঁওতাল পরগনার বনভূমি নিয়ে গঠিত।",
+            "en": "Largely forest tracts of the Chhotanagpur plateau and Santhal Pargana"
+          },
+          "claims": [
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও ছত্তিশগড়, উত্তরে বিহার এবং দক্ষিণে ওড়িশা।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "state_region_detail",
+          "id": "plateau",
           "level": 2,
           "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
+            "bn": "ভূপ্রকৃতি"
           },
           "value": {
-            "bn": "পূর্ব",
-            "en": "পূর্ব"
+            "bn": "রাজ্যের বড় অংশ ছোটনাগপুর মালভূমি ও সাঁওতাল পরগনার বনভূমি।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         },
         {
-          "id": "state_geography_detail",
+          "id": "tropic",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
+            "bn": "কর্কটক্রান্তি রেখা"
           },
           "value": {
-            "bn": "ছোটনাগপুর মালভূমি",
-            "en": "ছোটনাগপুর মালভূমি"
+            "bn": "কর্কটক্রান্তি রেখা (২৩°৩০′ উত্তর) ভারতের আটটি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা ও মিজোরাম।",
+            "en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "বেতলা জাতীয় উদ্যান",
-            "en": "বেতলা জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "বৈজনাথ ধাম, দেউঘর",
-            "en": "বৈজনাথ ধাম, দেউঘর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "জ্যোতির্লিঙ্গ তীর্থ ও শিবভক্তদের প্রধান গন্তব্য",
-            "en": "জ্যোতির্লিঙ্গ তীর্থ ও শিবভক্তদের প্রধান গন্তব্য"
+            "bn": "৩,২৯,৮৮,১৩৪ জন",
+            "en": "32,988,134"
           },
           "claims": [
-            "c01"
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে প্রায় ৪১৪ জন",
+            "en": "414 per sq. km"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,৬৯,৩০,৩১৫ ও নারী ১,৬০,৫৭,৮১৯।",
+            "en": "Males 16,930,315; females 16,057,819"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী ঝাড়খণ্ড-এর রাজ্যসভায় ৬টি আসন।",
+            "en": "6 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c19"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "ঝাড়খণ্ড হাইকোর্ট (হাই কোর্ট অব ঝাড়খণ্ড)।",
+            "en": "High Court of Jharkhand"
           },
           "claims": [
-            "c01"
+            "c20"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় ঝাড়খণ্ড-এর আসন ১৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "14 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "minerals",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "খনিজ"
           },
           "value": {
-            "bn": "রাজধানী: রাঁচি",
-            "en": "Capital: রাঁচি"
+            "bn": "কয়লা, লৌহ আকরিক, চুনাপাথর, তামা, বক্সাইট, পাইরাইট, চিনামাটি, কায়ানাইট, ডলোমাইট, গ্র্যাফাইট ইত্যাদি।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "steel",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "ইস্পাত কারখানা"
           },
           "value": {
-            "bn": "ঝাড়খণ্ড — পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Jharkhand — located in the পূর্ব region"
+            "bn": "বোকারো ইস্পাত কারখানা (সরকারি) এবং জামশেদপুরে টাটা আয়রন অ্যান্ড স্টিল (বেসরকারি)।"
           },
           "claims": [
-            "c01"
+            "c08"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "coal",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "কয়লাখনি"
           },
           "value": {
-            "bn": "ছোটনাগপুর মালভূমি",
-            "en": "ছোটনাগপুর মালভূমি"
+            "bn": "ঝাড়খণ্ড–বঙ্গ কয়লা বলয়ের প্রধান কয়লাখনি রানিগঞ্জ, ঝরিয়া, বোকারো, গিরিডি, করণপুরা; ঝরিয়া বৃহত্তম, তারপর রানিগঞ্জ।"
           },
           "claims": [
-            "c01"
+            "c09",
+            "c10"
           ]
+        },
+        {
+          "id": "mica",
+          "level": 3,
+          "label": {
+            "bn": "অভ্র (মাইকা)"
+          },
+          "value": {
+            "bn": "কোডারমা–গয়া–হাজারিবাগ বেল্ট ঝাড়খণ্ডে অভ্রের প্রধান উৎপাদক অঞ্চল।"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "copper",
+          "level": 3,
+          "label": {
+            "bn": "তামা"
+          },
+          "value": {
+            "bn": "মধ্যপ্রদেশের বালাঘাট, রাজস্থানের খেতড়ি ও ঝাড়খণ্ডের সিংভূম জেলা তামার প্রধান উৎপাদক।"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "tiger_reserves",
+          "level": 2,
+          "label": {
+            "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ)",
+            "en": "Tiger reserves"
+          },
+          "value": {
+            "bn": "ঝাড়খণ্ড-এ ১টি টাইগার রিজার্ভ: পালামৌ।",
+            "en": "1 tiger reserve(s) listed by NTCA"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "ঐতিহ্য ও সংরক্ষিত এলাকা",
+        "en": "Heritage and protected areas"
+      },
+      "items": [
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "ঝাড়খণ্ড-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: উধওয়া হ্রদ পাখিরালয়।",
+            "en": "1 Ramsar site(s)"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "ঝাড়খণ্ড-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: রাঁচি"
       },
       {
-        "bn": "রাজধানী রাঁচি—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি"
+      },
+      {
+        "bn": "সীমানা: পূর্বে পশ্চিমবঙ্গ, পশ্চিমে উত্তরপ্রদেশ ও ছত্তিশগড়, উত্তরে বিহার এবং দক্ষিণে ওড়িশা।"
+      },
+      {
+        "bn": "রাজ্যের ক্রম: ২০০০ সালের ১৫ নভেম্বর ঝাড়খণ্ড ভারতের ২৮তম রাজ্য হিসেবে গঠিত হয়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ৩,২৯,৮৮,১৩৪ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী ঝাড়খণ্ড-এর রাজ্যসভায় ৬টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: ঝাড়খণ্ড হাইকোর্ট (হাই কোর্ট অব ঝাড়খণ্ড)।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় ঝাড়খণ্ড-এর আসন ১৪টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "ব্যাঘ্র সংরক্ষণ প্রকল্প এলাকা (টাইগার রিজার্ভ): ঝাড়খণ্ড-এ ১টি টাইগার রিজার্ভ: পালামৌ।"
+      },
+      {
+        "bn": "রামসার সাইট: ঝাড়খণ্ড-এ রামসার সম্মেলনে স্বীকৃত ১টি জলাভূমি: উধওয়া হ্রদ পাখিরালয়।"
       }
     ],
     "memory": {
-      "bn": "ঝাড়খণ্ড = রাঁচি (পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "ঝাড়খণ্ড-এর রাজধানী রাঁচি।"
-      },
-      {
-        "bn": "ঝাড়খণ্ড: ছোটনাগপুর মালভূমি।"
-      }
-    ]
+      "bn": "ঝাড়খণ্ড → রাজধানী রাঁচি"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +580,210 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Ranchi"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 79,714 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Jharkhand is bound by West Bengal in the east, Uttar Pradesh and Chhattisgarh in the west, Bihar in the north and Odisha in the south."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "It largely comprises forest tracks of Chhotanagpur plateau and Santhal Pargana"
+    },
+    {
+      "id": "c06",
+      "kind": "MAP",
+      "check": {
+        "lat": 23.5
+      },
+      "states": [
+        "gujarat",
+        "rajasthan",
+        "madhya_pradesh",
+        "chhattisgarh",
+        "jharkhand",
+        "west_bengal",
+        "tripura",
+        "mizoram"
+      ]
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The important available minerals are coal, iron ore, lime stone, copper ore, bauxite, pyrite, china clay, kyanite, fine clay, dolomite, graphite, bentonite, soap stone, quartz sand and silica sand."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "Bokaro Steel Plant in the public sector, Tata Iron and Steel Company (TISCO) in Jamshedpur in the private sector."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "They lie in Jharkhand-Bengal coal belt and the important coal fields in this region are Raniganj, Jharia, Bokaro, Giridih, Karanpura."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Jharia is the largest coal field followed by Raniganj."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "quote": "Koderma Gaya – Hazaribagh belt of Jharkhand is the leading producer."
+    },
+    {
+      "id": "c12",
+      "source": "s3",
+      "quote": "The Balaghat mines in Madhya Pradesh, Khetri mines in Rajasthan and Singhbhum district of Jharkhand are leading producers of copper."
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "The territories specified in section 3 of the Bihar Reorganisation Act, 2000."
+    },
+    {
+      "id": "c14",
+      "source": "s4",
+      "quote": "Added by the Bihar Reorganisation Act, 2000 (30 of 2000), s. 5 (w.e.f. 15-11- 2000)."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Jharkhand which came into being on 15 November 2000 as the 28"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "the Jharkhand Mukti Morcha started a regular agitation which impelled the government to establish the Jharkhand Area Autonomous Council in 1995 and finally a full-fledged State"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "It largely comprises forest tracks of Chhotanagpur plateau and Santhal Pargana"
+    },
+    {
+      "id": "c18",
+      "source": "s5",
+      "quote": "STATE: JHARKHAND | Total | Population Persons: 32988134 | Males: 16930315 | Females: 16057819 | Area (In sq. km): 79716 | Population per sq. km.: 413.8207386221085"
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "quote": "Jharkhand ............................................................... 6]"
+    },
+    {
+      "id": "c20",
+      "source": "s6",
+      "quote": "High Court of Jharkhand"
+    },
+    {
+      "id": "c21",
+      "source": "s7",
+      "quote": "10. Jharkhand 14 1 5 14 1 5"
+    },
+    {
+      "id": "c22",
+      "source": "s8",
+      "quote": "Jharkhand (1) Sl No Tiger Reserve Website 55 Palamau"
+    },
+    {
+      "id": "c23",
+      "source": "s9",
+      "quote": "23. Jharkhand Udhwa Lake Bird Sanctuary Twin Ganga-linked lakes; migratory and resident waterbirds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Jharkhand (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/jharkhand.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "India: People and Economy, Ch.5 Mineral and Energy Resources (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.5 Minerals and Energy Resources (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "High Court of Jharkhand: home page",
+      "publisher": "High Court of Jharkhand",
+      "publisher_type": "OFFICIAL",
+      "url": "https://jharkhandhighcourt.nic.in/",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "13 of 13 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/5/5); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 12 -> 23): 22 of 22 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Source difference: Know India area 79,714 sq km (existing item) vs Census A-1 79,716; only Know India figure shown. High Court seat not stated on the saved page. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

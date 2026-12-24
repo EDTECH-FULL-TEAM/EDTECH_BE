@@ -1,0 +1,545 @@
+{
+ "id": "forests_wildlife",
+ "section": "west_bengal",
+ "kind": "topic",
+ "order": 40,
+ "status": "PUBLISHED",
+ "name": {
+  "bn": "পশ্চিমবঙ্গের বন ও বন্যপ্রাণ",
+  "en": "Forests and wildlife of West Bengal"
+ },
+ "summary": {
+  "bn": "সুন্দরবন (বিশ্ব ঐতিহ্য ও রামসার স্থান), পূর্ব কলকাতা জলাভূমি, জলদাপাড়া, গরুমারা, সিঙ্গালিলা, বক্সা, নেওড়া ভ্যালি ও অন্যান্য সংরক্ষিত এলাকার মূল তথ্য।",
+  "en": "Sundarban (World Heritage and Ramsar), East Kolkata Wetlands, Jaldapara, Gorumara, Singalila, Buxa, Neora Valley and other protected areas."
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Jaldapara_Wildlife_Sanctuary_at_Jaldapara_09.jpg/960px-Jaldapara_Wildlife_Sanctuary_at_Jaldapara_09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaldapara_Wildlife_Sanctuary_at_Jaldapara_09.jpg",
+   "alt": {
+    "bn": "ছবি: জলদাপাড়া জাতীয় উদ্যানের প্রবেশদ্বার",
+    "en": "Photo: the entrance gate of Jaldapara National Park"
+   },
+   "caption": {
+    "bn": "জলদাপাড়া জাতীয় উদ্যানের প্রবেশদ্বার, আলিপুরদুয়ার।",
+    "en": "Entrance gate of Jaldapara National Park, Alipurduar."
+   },
+   "credit": "Pinakpani",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "tags": [
+  "sundarban",
+  "ramsar",
+  "jaldapara",
+  "gorumara",
+  "buxa",
+  "singalila"
+ ],
+ "groups": [
+  {
+   "id": "sundarban",
+   "title": {
+    "bn": "সুন্দরবন",
+    "en": "Sundarban"
+   },
+   "items": [
+    {
+     "id": "whs",
+     "level": 1,
+     "label": {
+      "bn": "বিশ্ব ঐতিহ্য স্থান",
+      "en": "World Heritage Site"
+     },
+     "value": {
+      "bn": "সুন্দরবন ১৯৮৭ সালে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় (ক্রমিক ৪৫২); এলাকা ১,৩৩,০১০ হেক্টর; নির্ণায়ক (ix) ও (x)",
+      "en": "Inscribed on the UNESCO World Heritage List in 1987 (no. 452); 133,010 ha; criteria (ix) and (x)"
+     },
+     "claims": [
+      "c01"
+     ]
+    },
+    {
+     "id": "whs_why",
+     "level": 2,
+     "label": {
+      "bn": "কেন বিশ্ব ঐতিহ্য",
+      "en": "Why a World Heritage Site"
+     },
+     "value": {
+      "bn": "পৃথিবীর বৃহত্তম ম্যানগ্রোভ বন এবং বাঘ বাস করে এমন একমাত্র ম্যানগ্রোভ অঞ্চল; ম্যানগ্রোভের ৭৮টি প্রজাতি নথিভুক্ত",
+      "en": "The largest area of mangrove forest in the world and the only one inhabited by the tiger; 78 mangrove species recorded"
+     },
+     "claims": [
+      "c02",
+      "c03"
+     ]
+    },
+    {
+     "id": "ramsar",
+     "level": 2,
+     "label": {
+      "bn": "রামসার স্থান",
+      "en": "Ramsar site"
+     },
+     "value": {
+      "bn": "সুন্দরবন ওয়েটল্যান্ড ৩০ জানুয়ারি ২০১৯-এ রামসার স্থান ঘোষিত; ৪,২৩,০০০ হেক্টর নিয়ে ভারতের বৃহত্তম রামসার স্থান",
+      "en": "Sundarban Wetland was designated on 30 January 2019; at 4,23,000 hectares it is India's largest Ramsar site"
+     },
+     "claims": [
+      "c04"
+     ]
+    },
+    {
+     "id": "mangrove_share",
+     "level": 3,
+     "label": {
+      "bn": "ভারতের ম্যানগ্রোভের অংশ",
+      "en": "Share of India's mangroves"
+     },
+     "value": {
+      "bn": "সুন্দরবন ওয়েটল্যান্ডে ভারতের ম্যানগ্রোভ এলাকার ৬০ শতাংশেরও বেশি",
+      "en": "Over 60 per cent of India's mangrove area"
+     },
+     "claims": [
+      "c05"
+     ]
+    },
+    {
+     "id": "biosphere",
+     "level": 2,
+     "label": {
+      "bn": "জীবমণ্ডল সংরক্ষিত এলাকা",
+      "en": "Biosphere reserve"
+     },
+     "value": {
+      "bn": "সুন্দরবন জীবমণ্ডল সংরক্ষিত এলাকা ১৯৮৯ সালে ঘোষিত (পশ্চিমবঙ্গ)",
+      "en": "Sunderban biosphere reserve designated in 1989, West Bengal"
+     },
+     "claims": [
+      "c06"
+     ]
+    },
+    {
+     "id": "mangrove_india",
+     "level": 2,
+     "label": {
+      "bn": "ম্যানগ্রোভের অঞ্চল",
+      "en": "Where mangroves flourish"
+     },
+     "value": {
+      "bn": "ভারতে ম্যানগ্রোভ সবচেয়ে বিকশিত আন্দামান-নিকোবর দ্বীপপুঞ্জ ও পশ্চিমবঙ্গের সুন্দরবনে",
+      "en": "Mangroves are best developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal"
+     },
+     "claims": [
+      "c07"
+     ]
+    },
+    {
+     "id": "tiger",
+     "level": 2,
+     "label": {
+      "bn": "ব্যাঘ্র প্রকল্প",
+      "en": "Tiger reserves"
+     },
+     "value": {
+      "bn": "জাতীয় বাঘ সংরক্ষণ কর্তৃপক্ষের তালিকায় পশ্চিমবঙ্গের দুটি ব্যাঘ্র প্রকল্প—বক্সা ও সুন্দরবন",
+      "en": "NTCA lists two tiger reserves for West Bengal, Buxa and Sundarban"
+     },
+     "claims": [
+      "c08"
+     ]
+    },
+    {
+     "id": "mouth_sagar",
+     "level": 3,
+     "label": {
+      "bn": "সুন্দরবন ও পরিবেশ-সমস্যা",
+      "en": "Salinity concern"
+     },
+     "value": {
+      "bn": "ভারতীয় সুন্দরবনের লবণাক্ততা বাড়ছে—গঙ্গার মোহনার পূর্বে সরে যাওয়া এবং উজানে শুকনো মরশুমের প্রবাহের ৪০% পর্যন্ত সরিয়ে নেওয়া এর কারণ",
+      "en": "Salinity in the Indian Sundarbans is influenced by the eastward shift of the Ganges mouth and upstream diversion of up to 40% of dry-season flow"
+     },
+     "claims": [
+      "c09"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "north",
+   "title": {
+    "bn": "উত্তরবঙ্গ: ডুয়ার্স ও পাহাড়",
+    "en": "North Bengal: Dooars and hills"
+   },
+   "items": [
+    {
+     "id": "jaldapara",
+     "level": 2,
+     "label": {
+      "bn": "জলদাপাড়া",
+      "en": "Jaldapara"
+     },
+     "value": {
+      "bn": "উত্তরবঙ্গে পূর্ব হিমালয়ের পাদদেশে; ১৯৪১-এ অভয়ারণ্য ঘোষিত; রাজ্যের সবচেয়ে বেশি একশৃঙ্গ গন্ডারের বাস",
+      "en": "At the foothills of the eastern Himalayas in North Bengal; declared a sanctuary in 1941; the state's largest population of the Indian one-horned rhinoceros"
+     },
+     "claims": [
+      "c10",
+      "c11"
+     ]
+    },
+    {
+     "id": "gorumara",
+     "level": 2,
+     "label": {
+      "bn": "গরুমারা",
+      "en": "Gorumara"
+     },
+     "value": {
+      "bn": "ডুয়ার্সে অবস্থিত; ২০০৯ সালে কেন্দ্রীয় পরিবেশ ও বন মন্ত্রক একে এক নম্বর জাতীয় উদ্যান ঘোষণা করে; রাজ্যের সবচেয়ে বেশি দর্শক-আসা জাতীয় উদ্যান",
+      "en": "In the Dooars; declared the no.1 national park by the environment ministry in 2009; the most visited national park in the state"
+     },
+     "claims": [
+      "c12"
+     ]
+    },
+    {
+     "id": "buxa",
+     "level": 2,
+     "label": {
+      "bn": "বক্সা ব্যাঘ্র প্রকল্প",
+      "en": "Buxa Tiger Reserve"
+     },
+     "value": {
+      "bn": "ভুটান সীমান্তের কাছে; তরাই বাস্তুতন্ত্রের অংশ; ১১৭ বর্গকিমি, আটটি অরণ্য-প্রকার",
+      "en": "Close to the Bhutan border, part of the Terai ecosystem; 117 sq km with eight forest types"
+     },
+     "claims": [
+      "c13"
+     ]
+    },
+    {
+     "id": "neora",
+     "level": 2,
+     "label": {
+      "bn": "নেওড়া ভ্যালি জাতীয় উদ্যান",
+      "en": "Neora Valley National Park"
+     },
+     "value": {
+      "bn": "কালিম্পং জেলায়; নেওড়া নদী এর মধ্য দিয়ে বয়ে গেছে; আয়তন ৮৮ বর্গকিমি; রেড পান্ডা পাওয়া যায়",
+      "en": "In Kalimpong; the Neora River runs through it; 88 sq km; red panda found"
+     },
+     "claims": [
+      "c14",
+      "c15",
+      "c16"
+     ]
+    },
+    {
+     "id": "singalila",
+     "level": 2,
+     "label": {
+      "bn": "সিঙ্গালিলা",
+      "en": "Singalila"
+     },
+     "value": {
+      "bn": "দার্জিলিং জেলার সিঙ্গালিলা অঞ্চলে; সমুদ্রতল থেকে ৭০০০ ফুটের বেশি উচ্চতায় রাজ্যের সবচেয়ে উঁচু জাতীয় উদ্যান (১৯৮৬ অভয়ারণ্য, ১৯৯২ জাতীয় উদ্যান)",
+      "en": "In the Singalila region of Darjeeling; the highest national park of the state (sanctuary 1986, national park 1992)"
+     },
+     "claims": [
+      "c17",
+      "c18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": {
+    "bn": "অন্যান্য",
+    "en": "Others"
+   },
+   "items": [
+    {
+     "id": "raiganj",
+     "level": 3,
+     "label": {
+      "bn": "রায়গঞ্জ পক্ষী-অভয়ারণ্য",
+      "en": "Raiganj bird sanctuary"
+     },
+     "value": {
+      "bn": "১৬৪ প্রজাতির পাখি; বছরে ৮০,০০০–১,০০,০০০ পরিযায়ী পাখি আসে",
+      "en": "164 bird species; 80,000-100,000 migratory birds visit each year"
+     },
+     "claims": [
+      "c19"
+     ]
+    },
+    {
+     "id": "ekw",
+     "level": 2,
+     "label": {
+      "bn": "পূর্ব কলকাতা জলাভূমি",
+      "en": "East Kolkata Wetlands"
+     },
+     "value": {
+      "bn": "ভারতের রামসার স্থানের তালিকায় পশ্চিমবঙ্গের পূর্ব কলকাতা জলাভূমি; বর্জ্যজল-নির্ভর মাছচাষ ও কৃষির জন্য পরিচিত",
+      "en": "Listed among India's Ramsar sites in West Bengal; known for wastewater-fed fisheries and agriculture"
+     },
+     "claims": [
+      "c20"
+     ]
+    },
+    {
+     "id": "forest_area",
+     "level": 3,
+     "label": {
+      "bn": "রাজ্যের বনভূমি",
+      "en": "Forest area"
+     },
+     "value": {
+      "bn": "২০১৩ সালের ৩১ মার্চ অনুযায়ী মোট বনভূমি ১১,৭৩,৬৬৯ হেক্টর; প্রধান বনজ সম্পদ কাঠ, জ্বালানি কাঠ, বাঁশ, কেন্দু পাতা",
+      "en": "Total forest area 1,173,669 ha (31 March 2013); main products timber, fire-wood, bamboo, kendu leaves"
+     },
+     "claims": [
+      "c21"
+     ],
+     "as_of": "2013",
+     "figure_status": "final",
+     "review_by": "2027-12-31"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c01",
+   "source": "s1",
+   "quote": "Date of Inscription: 1987 Criteria: (ix)(x) Property : 133,010 ha"
+  },
+  {
+   "id": "c02",
+   "source": "s1",
+   "quote": "The Sundarbans is the largest area of mangrove forest in the world and the only one that is inhabited by the tiger."
+  },
+  {
+   "id": "c03",
+   "source": "s1",
+   "quote": "Some 78 species of mangroves have been recorded in the area"
+  },
+  {
+   "id": "c04",
+   "source": "s2",
+   "quote": "Sundarban Wetland in West Bengal, designated on 30 January 2019, is India’s largest Ramsar Site at 4,23,000 hectares."
+  },
+  {
+   "id": "c05",
+   "source": "s2",
+   "quote": "It holds over 60 per cent of India’s mangrove area"
+  },
+  {
+   "id": "c06",
+   "source": "s3",
+   "quote": "5. Sunderban 1989 West Bengal."
+  },
+  {
+   "id": "c07",
+   "source": "s3",
+   "quote": "They are highly developed in the Andaman and Nicobar Islands and the Sunderbans of West Bengal."
+  },
+  {
+   "id": "c08",
+   "source": "s4",
+   "quote": "West Bengal (2) Sl No Tiger Reserve Website 57 Buxa Website coming soon 58 Sundarban"
+  },
+  {
+   "id": "c09",
+   "source": "s1",
+   "quote": "the salinity of the Indian Sundarbans, largely due to the eastward shift of the mouth of the Ganges, is being influenced by upstream diversion of up to 40% of the dry season flow of the Ganges"
+  },
+  {
+   "id": "c10",
+   "source": "s5",
+   "quote": "Jaldapara national park is a National Park situated at the foothills of the eastern Himalayas of North Bengal."
+  },
+  {
+   "id": "c11",
+   "source": "s5",
+   "quote": "It was declared a sanctuary in 1941 to protect its abundant flora and fauna and it holds the largest population of the Indian one horned rhinoceros in the state"
+  },
+  {
+   "id": "c12",
+   "source": "s5",
+   "quote": "Declared the no.1 national park by the Indian ministry of Environment and Forests in 2009, Gorumara is the most visited National park in the state. Located in the Dooars region of the Himalayan foothills"
+  },
+  {
+   "id": "c13",
+   "source": "s5",
+   "quote": "Lying close to the international border and sharing the border with Bhutan, the Buxa Tiger Reserve has an extremely rich bio diverse ecosystem representing the highly endemic Indo-Malayan region and comprising a part of the Terai Eco system. It encompasses eight forest types and covers 117 square kilometres"
+  },
+  {
+   "id": "c14",
+   "source": "s5",
+   "quote": "Neora valley National Park in Kalimpong comprises of an ecosystem rich in abundance of flora and fauna"
+  },
+  {
+   "id": "c15",
+   "source": "s5",
+   "quote": "Spread across eighty eight square kilometres"
+  },
+  {
+   "id": "c16",
+   "source": "s5",
+   "quote": "Red Panda"
+  },
+  {
+   "id": "c17",
+   "source": "s6",
+   "quote": "Singalila National Park is located at an altitude of more than 7000 feet above the sea and is the highest national park in West Bengal."
+  },
+  {
+   "id": "c18",
+   "source": "s7",
+   "quote": "Sandakphu is the highest mountain peak situated in the Singalila region of Darjeeling district."
+  },
+  {
+   "id": "c19",
+   "source": "s5",
+   "quote": "Home to a hundred and sixty four species of birds, a further 80,000-100,000 migratory birds visit the sanctuary every year."
+  },
+  {
+   "id": "c20",
+   "source": "s2",
+   "quote": "West Bengal East Kolkata Wetlands Wastewater-fed fisheries and agriculture"
+  },
+  {
+   "id": "c21",
+   "source": "s8",
+   "quote": "Total area under forest : 1173669 Hectares (as on 31st March, 2013)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Sundarbans National Park, UNESCO World Heritage List (no. 452)",
+   "publisher": "UNESCO World Heritage Centre",
+   "publisher_type": "INSTITUTIONAL",
+   "url": "https://whc.unesco.org/en/list/452/",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s2",
+   "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+   "publisher": "Press Information Bureau, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s3",
+   "title": "India: Physical Environment (Class XI), Chapter 5: Natural Vegetation and Wildlife",
+   "publisher": "NCERT",
+   "publisher_type": "TEXTBOOK",
+   "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s4",
+   "title": "Tiger Reserves, National Tiger Conservation Authority",
+   "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+   "publisher_type": "OFFICIAL",
+   "url": "https://ntca.gov.in/tiger-reserves/",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s5",
+   "title": "Forests (areas to visit), Government of West Bengal state portal",
+   "publisher": "Government of West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://wb.gov.in/visitors-areas-to-visit-Forests.aspx",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s6",
+   "title": "Singalila National Park, West Bengal Tourism",
+   "publisher": "Department of Tourism, Government of West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://www.wbtourism.gov.in/Wildlife/details?template_id=1&id=63d80f25e4bbd858c20633c6",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s7",
+   "title": "Sandakphu, West Bengal Tourism",
+   "publisher": "Department of Tourism, Government of West Bengal",
+   "publisher_type": "OFFICIAL",
+   "url": "https://wbtourism.gov.in/Adventure/details?template_id=1&id=63d80f25e4bbd858c20633c6",
+   "accessed_at": "2026-12-23"
+  },
+  {
+   "id": "s8",
+   "title": "State Industrial Profile of West Bengal 2015-16, Development Commissioner (MSME), Government of India",
+   "publisher": "Ministry of MSME, Government of India",
+   "publisher_type": "OFFICIAL",
+   "url": "https://dcmsme.gov.in/dips/state_wise_profile_16-17/SIP,%20WB%202015-16.pdf",
+   "accessed_at": "2026-12-23"
+  }
+ ],
+ "links": {
+  "book": [
+   {
+    "book": "geography",
+    "chapter": "GEO-13"
+   },
+   {
+    "book": "geography",
+    "chapter": "GEO-05"
+   }
+  ],
+  "facts": [
+   "GK-WBG-192",
+   "GK-WBG-022"
+  ]
+ },
+ "practice": {
+  "topic": "west_bengal_gk",
+  "subtopic": "heritage_tourism"
+ },
+ "exam": {
+  "traps": [
+   {
+    "bn": "সুন্দরবন বিশ্ব ঐতিহ্য স্থান ম্যানগ্রোভ বনের জন্য (১৯৮৭), আর রামসার স্থান ২০১৯-এ।"
+   },
+   {
+    "bn": "পূর্ব কলকাতা জলাভূমি রামসার স্থান—বিশ্ব ঐতিহ্য স্থান নয়।"
+   },
+   {
+    "bn": "জলদাপাড়া উত্তরবঙ্গের ডুয়ার্সে; নেওড়া ভ্যালি কালিম্পংয়ে; সিঙ্গালিলা দার্জিলিংয়ে।"
+   }
+  ],
+  "memory": {
+   "bn": "সুন্দরবন: ১৯৮৭ বিশ্ব ঐতিহ্য, ১৯৮৯ বায়োস্ফিয়ার, ২০১৯ রামসার।"
+  },
+  "quick": [
+   {
+    "bn": "ব্যাঘ্র প্রকল্প: বক্সা ও সুন্দরবন।"
+   },
+   {
+    "bn": "ভারতের বৃহত্তম রামসার স্থান: সুন্দরবন (৪,২৩,০০০ হেক্টর)।"
+   },
+   {
+    "bn": "গরুমারা ২০০৯: ১ নম্বর জাতীয় উদ্যান।"
+   }
+  ]
+ },
+ "verification": {
+  "status": "VERIFIED",
+  "method": "SOURCE_QUOTE",
+  "verified_at": "2026-12-23",
+  "notes": "Quotes checked 21/21. Left out: Jaldapara/Gorumara district names, EKW Ramsar designation year 2002 (PIB list gives no year), Sundarban Ramsar via PIB; ramsar.org and wbforest.gov.in unreachable."
+ },
+ "bengali_review": {
+  "status": "PENDING"
+ }
+}

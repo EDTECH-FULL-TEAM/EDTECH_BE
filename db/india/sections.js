@@ -9,12 +9,21 @@
 const T = (bn, en) => ({ bn, en });
 
 const GROUPS = [
+  { id: 'bengal', title: T('আমাদের রাজ্য', 'Our state') },
   { id: 'land', title: T('ভূগোল ও প্রকৃতি', 'Land and nature') },
   { id: 'nation', title: T('দেশ, প্রতিরক্ষা ও বিজ্ঞান', 'Nation, defence and science') },
   { id: 'heritage', title: T('ইতিহাস, সংবিধান ও সাফল্য', 'History, constitution and achievements') },
 ];
 
 const SECTIONS = [
+  {
+    id: 'west_bengal', group: 'bengal', emoji: '🐯',
+    title: T('পশ্চিমবঙ্গ', 'West Bengal'),
+    blurb: T('ভূপ্রকৃতি, নদী, জেলা, শিল্প, জনজাতি, রাজ্য প্রকল্প ও বাংলার প্রথম', 'Physiography, rivers, districts, industry, tribes, state schemes and Bengal firsts'),
+    kinds: ['topic'],
+    book: { book: 'geography', chapters: ['GEO-11'] },
+    practice: { topic: 'west_bengal_gk' },
+  },
   {
     id: 'at_a_glance', group: 'land', emoji: '🌏',
     title: T('এক নজরে ভারত', 'India at a Glance'),
@@ -137,4 +146,14 @@ const SECTIONS = [
   },
 ];
 
-module.exports = { GROUPS, SECTIONS };
+/** "Start here" on the hub home: the pages every student should read first (shown only when published). */
+const START_HERE = [
+  { section: 'at_a_glance', id: 'location' },
+  { section: 'west_bengal', id: 'physiography' },
+  { section: 'rivers', id: 'ganga_system' },
+  { section: 'mountains', id: 'himalayas' },
+  { section: 'constitution', id: 'fundamental_rights' },
+  { section: 'history', id: 'national_movement' },
+];
+
+module.exports = { GROUPS, SECTIONS, START_HERE };

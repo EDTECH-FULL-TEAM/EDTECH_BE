@@ -1,0 +1,908 @@
+{
+  "id": "supreme_court",
+  "section": "constitution",
+  "kind": "topic",
+  "order": 10,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সুপ্রিম কোর্ট ও হাইকোর্ট",
+    "en": "Supreme Court and High Courts"
+  },
+  "summary": {
+    "bn": "সুপ্রিম কোর্টের গঠন, নিয়োগ, অপসারণ, মূল-আপিল-পরামর্শমূলক এখতিয়ার, অনুচ্ছেদ ৩২ ও ২২৬-এর রিট, জনস্বার্থ মামলা এবং হাইকোর্ট ও জেলা বিচারক।",
+    "en": "Composition, appointment and removal of Supreme Court Judges, its original, appellate and advisory jurisdiction, writs under Articles 32 and 226, PIL, High Courts and district judges."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/960px-Supreme_Court_of_India_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+      "alt": {
+        "bn": "ছবি: সুপ্রিম কোর্ট ভবনের কেন্দ্রীয় অংশ ও গম্বুজ",
+        "en": "Photo: the central wing and dome of the Supreme Court building"
+      },
+      "caption": {
+        "bn": "সুপ্রিম কোর্ট, নয়াদিল্লি।",
+        "en": "The Supreme Court of India, New Delhi."
+      },
+      "credit": "Subhashish Panigrahi",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "supreme_court"
+  ],
+  "groups": [
+    {
+      "id": "court",
+      "title": {
+        "bn": "গঠন ও নিয়োগ (অনুচ্ছেদ ১২৪ থেকে)",
+        "en": "Composition and appointment (from Article 124)"
+      },
+      "items": [
+        {
+          "id": "a124",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ১২৪(১)",
+            "en": "Article 124(1)"
+          },
+          "value": {
+            "bn": "ভারতের সুপ্রিম কোর্ট গঠিত ভারতের প্রধান বিচারপতি এবং (সংসদ আইন করে বেশি সংখ্যা ঠিক না করা পর্যন্ত) সর্বোচ্চ সাতজন অন্য বিচারপতিকে নিয়ে",
+            "en": "Chief Justice of India and, until Parliament prescribes a larger number, not more than seven other Judges"
+          },
+          "claims": [
+            "c01",
+            "c02"
+          ]
+        },
+        {
+          "id": "a124_33",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান সংখ্যা",
+            "en": "Present strength"
+          },
+          "value": {
+            "bn": "সুপ্রিম কোর্ট (বিচারপতি সংখ্যা) সংশোধনী আইন ২০১৯ অনুযায়ী প্রধান বিচারপতি ছাড়া ৩৩ জন বিচারপতি (কার্যকর ৯-৮-২০১৯)",
+            "en": "33 other Judges under the Supreme Court (Number of Judges) Amendment Act, 2019 (w.e.f. 9-8-2019)"
+          },
+          "claims": [
+            "c03"
+          ],
+          "as_of": "2019",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "parl_incr",
+          "level": 2,
+          "label": {
+            "bn": "সংখ্যা বাড়ানোর ক্ষমতা কার",
+            "en": "Who can increase the number"
+          },
+          "value": {
+            "bn": "বিচারপতির সংখ্যা সংসদ আইন করে বাড়াতে পারে",
+            "en": "Parliament may by law increase the number"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "retire",
+          "level": 1,
+          "label": {
+            "bn": "অবসরের বয়স",
+            "en": "Retirement age"
+          },
+          "value": {
+            "bn": "৬৫ বছর পর্যন্ত পদে থাকেন",
+            "en": "Holds office until the age of 65"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "qual",
+          "level": 2,
+          "label": {
+            "bn": "যোগ্যতা",
+            "en": "Qualifications"
+          },
+          "value": {
+            "bn": "হাইকোর্টের অন্তত ৫ বছরের বিচারপতি, অথবা হাইকোর্টের অন্তত ১০ বছরের আইনজীবী, অথবা রাষ্ট্রপতির মতে বিশিষ্ট আইনবিদ",
+            "en": "At least 5 years a High Court Judge, or 10 years a High Court advocate, or a distinguished jurist in the President's opinion"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "appoint",
+          "level": 2,
+          "label": {
+            "bn": "নিয়োগ",
+            "en": "Appointment"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি নিজের হাতে সই ও সিলমোহরযুক্ত পরোয়ানায় নিয়োগ করেন",
+            "en": "Appointed by the President by warrant under his hand and seal"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "njac",
+          "level": 3,
+          "label": {
+            "bn": "জাতীয় বিচারপতি নিয়োগ কমিশন (NJAC)",
+            "en": "NJAC"
+          },
+          "value": {
+            "bn": "৯৯তম সংশোধনী (২০১৪) আনা জাতীয় বিচারপতি নিয়োগ কমিশন সংক্রান্ত বিধান সুপ্রিম কোর্ট ১৬-১০-২০১৫ রায়ে বাতিল করে",
+            "en": "The NJAC provision of the 99th Amendment was struck down by the Supreme Court on 16-10-2015"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "remove",
+          "level": 2,
+          "label": {
+            "bn": "অপসারণ",
+            "en": "Removal"
+          },
+          "value": {
+            "bn": "সংসদের প্রতিটি কক্ষের মোট সদস্যের সংখ্যাগরিষ্ঠতা ও উপস্থিত-ভোটদানকারীদের দুই-তৃতীয়াংশের সমর্থিত ভাষণের পর রাষ্ট্রপতির আদেশে, প্রমাণিত অসদাচরণ বা অক্ষমতার কারণে",
+            "en": "By order of the President after an address by each House supported by a majority of total membership and two-thirds present and voting, for proved misbehaviour or incapacity"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "record",
+          "level": 1,
+          "label": {
+            "bn": "কোর্ট অফ রেকর্ড",
+            "en": "Court of record"
+          },
+          "value": {
+            "bn": "সুপ্রিম কোর্ট \"কোর্ট অফ রেকর্ড\", নিজের অবমাননার জন্য শাস্তি দেওয়ার ক্ষমতা সহ (অনুচ্ছেদ ১২৯)",
+            "en": "A court of record with power to punish contempt of itself (Art 129)"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "seat",
+          "level": 2,
+          "label": {
+            "bn": "আসন",
+            "en": "Seat"
+          },
+          "value": {
+            "bn": "দিল্লিতে বসে; প্রধান বিচারপতি রাষ্ট্রপতির অনুমোদনে অন্য স্থান ঠিক করতে পারেন (অনুচ্ছেদ ১৩০)",
+            "en": "Sits in Delhi or elsewhere as the CJI appoints with the President's approval (Art 130)"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jurisdiction",
+      "title": {
+        "bn": "এখতিয়ার",
+        "en": "Jurisdiction"
+      },
+      "items": [
+        {
+          "id": "original",
+          "level": 1,
+          "label": {
+            "bn": "মূল এখতিয়ার (অনুচ্ছেদ ১৩১)",
+            "en": "Original jurisdiction (Art 131)"
+          },
+          "value": {
+            "bn": "কেন্দ্র ও রাজ্যের, বা রাজ্যে-রাজ্যে বিরোধে একমাত্র সুপ্রিম কোর্টের এখতিয়ার",
+            "en": "Exclusive jurisdiction in disputes between the Union and States, or between States"
+          },
+          "claims": [
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "appellate",
+          "level": 2,
+          "label": {
+            "bn": "আপিল এখতিয়ার (অনুচ্ছেদ ১৩২)",
+            "en": "Appellate jurisdiction (Art 132)"
+          },
+          "value": {
+            "bn": "সংবিধানের ব্যাখ্যা-সংক্রান্ত গুরুত্বপূর্ণ আইনি প্রশ্নের ক্ষেত্রে হাইকোর্টের রায়ের বিরুদ্ধে আপিল",
+            "en": "Appeals from High Court judgments involving a substantial question of law on the Constitution"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "slp",
+          "level": 2,
+          "label": {
+            "bn": "বিশেষ অনুমতি (অনুচ্ছেদ ১৩৬)",
+            "en": "Special leave (Art 136)"
+          },
+          "value": {
+            "bn": "যেকোনো আদালত বা ট্রাইব্যুনালের রায়ের বিরুদ্ধে সুপ্রিম কোর্ট নিজের ইচ্ছামতো আপিলের বিশেষ অনুমতি দিতে পারে (সশস্ত্র বাহিনীর আদালত বাদে)",
+            "en": "May grant special leave to appeal from any court or tribunal (except Armed Forces tribunals)"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "review",
+          "level": 2,
+          "label": {
+            "bn": "পুনর্বিবেচনা (অনুচ্ছেদ ১৩৭)",
+            "en": "Review (Art 137)"
+          },
+          "value": {
+            "bn": "নিজের রায় বা আদেশ পুনর্বিবেচনার ক্ষমতা",
+            "en": "Power to review its own judgments or orders"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "advisory",
+          "level": 2,
+          "label": {
+            "bn": "পরামর্শমূলক এখতিয়ার (অনুচ্ছেদ ১৪৩)",
+            "en": "Advisory jurisdiction (Art 143)"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি গুরুত্বপূর্ণ আইনি বা তথ্যগত প্রশ্ন সুপ্রিম কোর্টের মতামতের জন্য পাঠাতে পারেন",
+            "en": "The President may refer a question of public importance for the Court's opinion"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "binding",
+          "level": 2,
+          "label": {
+            "bn": "রায়ের বাধ্যতা (অনুচ্ছেদ ১৪১)",
+            "en": "Binding law (Art 141)"
+          },
+          "value": {
+            "bn": "সুপ্রিম কোর্টের ঘোষিত আইন ভারতের সব আদালতের উপর বাধ্যতামূলক",
+            "en": "Law declared by the Supreme Court binds all courts in India"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "justice",
+          "level": 3,
+          "label": {
+            "bn": "সম্পূর্ণ ন্যায়বিচার (অনুচ্ছেদ ১৪২)",
+            "en": "Complete justice (Art 142)"
+          },
+          "value": {
+            "bn": "বিচারাধীন মামলায় \"সম্পূর্ণ ন্যায়বিচারের\" জন্য প্রয়োজনীয় আদেশ দিতে পারে",
+            "en": "May pass such orders as are necessary for doing complete justice"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "aid",
+          "level": 3,
+          "label": {
+            "bn": "অনুচ্ছেদ ১৪৪",
+            "en": "Article 144"
+          },
+          "value": {
+            "bn": "ভারতের সব দেওয়ানি ও বিচারবিভাগীয় কর্তৃপক্ষ সুপ্রিম কোর্টকে সাহায্য করতে বাধ্য",
+            "en": "All civil and judicial authorities must act in aid of the Supreme Court"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "guardian",
+          "level": 2,
+          "label": {
+            "bn": "সংবিধানের রক্ষক",
+            "en": "Protector of the Constitution"
+          },
+          "value": {
+            "bn": "১৯৫০ থেকে বিচারবিভাগ সংবিধানের ব্যাখ্যা ও সুরক্ষায় গুরুত্বপূর্ণ ভূমিকা পালন করছে",
+            "en": "Since 1950 the judiciary has played an important role in interpreting and protecting the Constitution"
+          },
+          "claims": [
+            "c27"
+          ]
+        },
+        {
+          "id": "kesav",
+          "level": 3,
+          "label": {
+            "bn": "কেশবানন্দ ভারতী মামলা (১৯৭৩)",
+            "en": "Kesavananda Bharati case (1973)"
+          },
+          "value": {
+            "bn": "সংবিধানের একটি মৌলিক কাঠামো আছে, সংসদও সংশোধনের মাধ্যমে তা ক্ষুণ্ণ করতে পারে না",
+            "en": "The Court ruled there is a basic structure of the Constitution that even Parliament cannot violate by amendment"
+          },
+          "claims": [
+            "c28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writs",
+      "title": {
+        "bn": "রিট (অনুচ্ছেদ ৩২ ও ২২৬)",
+        "en": "Writs (Articles 32 and 226)"
+      },
+      "items": [
+        {
+          "id": "a32",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ৩২",
+            "en": "Article 32"
+          },
+          "value": {
+            "bn": "মৌলিক অধিকার প্রয়োগের জন্য সরাসরি সুপ্রিম কোর্টে যাওয়ার অধিকার নিশ্চিত",
+            "en": "The right to move the Supreme Court for enforcement of fundamental rights is guaranteed"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "writs",
+          "level": 1,
+          "label": {
+            "bn": "পাঁচ রিট",
+            "en": "Five writs"
+          },
+          "value": {
+            "bn": "হেবিয়াস কর্পাস, ম্যান্ডামাস, প্রোহিবিশন, কো-ওয়ারান্টো, সার্সিওরারি",
+            "en": "Habeas corpus, mandamus, prohibition, quo warranto, certiorari"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "hc",
+          "level": 1,
+          "label": {
+            "bn": "হেবিয়াস কর্পাস",
+            "en": "Habeas corpus"
+          },
+          "value": {
+            "bn": "আদালত গ্রেপ্তার ব্যক্তিকে তার সামনে হাজির করার আদেশ দেয়; গ্রেপ্তার বেআইনি হলে মুক্তিও দিতে পারে",
+            "en": "The court orders the arrested person to be presented; may order release if the arrest is unlawful"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "mand",
+          "level": 2,
+          "label": {
+            "bn": "ম্যান্ডামাস",
+            "en": "Mandamus"
+          },
+          "value": {
+            "bn": "কোনো পদাধিকারী আইনি কর্তব্য পালন না করে কারও অধিকার ক্ষুণ্ণ করলে এই রিট",
+            "en": "Issued when an office holder is not doing his legal duty and infringes someone's right"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "proh",
+          "level": 2,
+          "label": {
+            "bn": "প্রোহিবিশন",
+            "en": "Prohibition"
+          },
+          "value": {
+            "bn": "নিম্ন আদালত এখতিয়ারের বাইরে গেলে উচ্চ আদালত এই রিট দেয়",
+            "en": "Issued by a higher court when a lower court goes beyond its jurisdiction"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "quo",
+          "level": 2,
+          "label": {
+            "bn": "কো-ওয়ারান্টো",
+            "en": "Quo warranto"
+          },
+          "value": {
+            "bn": "অযোগ্য ব্যক্তি পদে থাকলে তাঁকে কাজ করা থেকে আটকায়",
+            "en": "Restricts a person from acting in an office he is not entitled to hold"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "cert",
+          "level": 2,
+          "label": {
+            "bn": "সার্সিওরারি",
+            "en": "Certiorari"
+          },
+          "value": {
+            "bn": "নিম্ন আদালত বা কর্তৃপক্ষের বিচারাধীন বিষয় উচ্চ আদালতে স্থানান্তরের আদেশ",
+            "en": "Orders transfer of a pending matter from a lower court or authority to a higher one"
+          },
+          "claims": [
+            "c26"
+          ]
+        },
+        {
+          "id": "a32_3",
+          "level": 3,
+          "label": {
+            "bn": "অন্য আদালতকে ক্ষমতা",
+            "en": "Other courts"
+          },
+          "value": {
+            "bn": "সংসদ আইন করে অন্য আদালতকে স্থানীয় সীমার মধ্যে এই ক্ষমতা দিতে পারে",
+            "en": "Parliament may by law empower other courts to issue such writs within local limits"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "a226",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্টের রিট (অনুচ্ছেদ ২২৬)",
+            "en": "High Court writs (Art 226)"
+          },
+          "value": {
+            "bn": "প্রতিটি হাইকোর্ট নিজের অধিক্ষেত্রে যেকোনো ব্যক্তি বা কর্তৃপক্ষকে (সরকার-সহ) রিট ও নির্দেশ দিতে পারে; মৌলিক অধিকার ছাড়াও অন্য উদ্দেশ্যে",
+            "en": "Every High Court may issue directions, orders or writs to any person or authority, including Governments, within its territories"
+          },
+          "claims": [
+            "c31"
+          ]
+        },
+        {
+          "id": "pil",
+          "level": 2,
+          "label": {
+            "bn": "জনস্বার্থ মামলা (PIL)",
+            "en": "Public Interest Litigation"
+          },
+          "value": {
+            "bn": "বিচারবিভাগীয় সক্রিয়তার (judicial activism) প্রধান হাতিয়ার জনস্বার্থ মামলা; ১৯৭৯ থেকে ক্ষতিগ্রস্ত নন এমন ব্যক্তির দায়ের করা মামলাও শোনা শুরু",
+            "en": "PIL is the chief instrument of judicial activism; since 1979 cases filed by others on behalf of the aggrieved are heard"
+          },
+          "claims": [
+            "c29",
+            "c30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hc",
+      "title": {
+        "bn": "হাইকোর্ট ও জেলা বিচারক",
+        "en": "High Courts and district judges"
+      },
+      "visual": {
+        "type": "compare",
+        "alt": { "bn": "তুলনা-সারণি: সুপ্রিম কোর্ট ও হাইকোর্টের অনুচ্ছেদ, বিচারপতি নিয়োগ, অবসরের বয়স ও কোর্ট অফ রেকর্ড মর্যাদা।", "en": "Comparison table of the Supreme Court and the High Courts: articles, appointment of Judges, retirement age and court-of-record status." },
+        "caption": { "bn": "সুপ্রিম কোর্ট ও হাইকোর্ট পাশাপাশি।", "en": "The Supreme Court and High Courts side by side." },
+        "claims": ["c01", "c32", "c04", "c34", "c35", "c08", "c33"],
+        "data": {
+          "corner": { "bn": "বিষয়", "en": "Point" },
+          "cols": [{ "label": { "bn": "সুপ্রিম কোর্ট", "en": "Supreme Court" } }, { "label": { "bn": "হাইকোর্ট", "en": "High Court" } }],
+          "rows": [
+            { "label": { "bn": "গঠন", "en": "Constitution" }, "a": { "bn": "প্রধান বিচারপতি ও অন্য বিচারপতিদের নিয়ে (অনুচ্ছেদ ১২৪)", "en": "Chief Justice of India and other Judges (Art 124)" }, "b": { "bn": "প্রতিটি রাজ্যের একটি হাইকোর্ট (অনুচ্ছেদ ২১৪)", "en": "A High Court for each State (Art 214)" } },
+            { "label": { "bn": "বিচারপতি নিয়োগ", "en": "Appointment of Judges" }, "a": { "bn": "রাষ্ট্রপতি নিজের হাতে সই ও সিলমোহরযুক্ত পরোয়ানায়", "en": "The President, by warrant under his hand and seal" }, "b": { "bn": "রাষ্ট্রপতি নিজের হাতে সই ও সিলমোহরযুক্ত পরোয়ানায়", "en": "The President, by warrant under his hand and seal" } },
+            { "label": { "bn": "অবসরের বয়স", "en": "Retirement age" }, "a": { "bn": "৬৫ বছর পর্যন্ত", "en": "Until 65" }, "b": { "bn": "৬২ বছর পর্যন্ত", "en": "Until 62" } },
+            { "label": { "bn": "কোর্ট অফ রেকর্ড", "en": "Court of record" }, "a": { "bn": "হ্যাঁ, অবমাননার শাস্তির ক্ষমতা (অনুচ্ছেদ ১২৯)", "en": "Yes, can punish contempt (Art 129)" }, "b": { "bn": "হ্যাঁ, অবমাননার শাস্তির ক্ষমতা (অনুচ্ছেদ ২১৫)", "en": "Yes, can punish contempt (Art 215)" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "a214",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ২১৪",
+            "en": "Article 214"
+          },
+          "value": {
+            "bn": "প্রতিটি রাজ্যের একটি হাইকোর্ট থাকবে",
+            "en": "There shall be a High Court for each State"
+          },
+          "claims": [
+            "c32"
+          ]
+        },
+        {
+          "id": "a215",
+          "level": 2,
+          "label": {
+            "bn": "অনুচ্ছেদ ২১৫",
+            "en": "Article 215"
+          },
+          "value": {
+            "bn": "হাইকোর্টও \"কোর্ট অফ রেকর্ড\", অবমাননার শাস্তির ক্ষমতা আছে",
+            "en": "A court of record with power to punish contempt"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "a217",
+          "level": 2,
+          "label": {
+            "bn": "হাইকোর্টের বিচারপতি নিয়োগ",
+            "en": "Appointment of High Court Judges"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি নিজের হাতে সই ও সিলমোহরযুক্ত পরোয়ানায় নিয়োগ করেন; প্রধান বিচারপতিও রাষ্ট্রপতি নিয়োগ করেন",
+            "en": "Appointed by the President by warrant under his hand and seal"
+          },
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "id": "hc_age",
+          "level": 2,
+          "label": {
+            "bn": "অবসরের বয়স",
+            "en": "Retirement age"
+          },
+          "value": {
+            "bn": "হাইকোর্টের বিচারপতি ৬২ বছর পর্যন্ত",
+            "en": "High Court Judges hold office until 62"
+          },
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "id": "district",
+          "level": 2,
+          "label": {
+            "bn": "জেলা বিচারক (অনুচ্ছেদ ২৩৩)",
+            "en": "District judges (Art 233)"
+          },
+          "value": {
+            "bn": "রাজ্যের রাজ্যপাল হাইকোর্টের সঙ্গে পরামর্শ করে জেলা বিচারক নিয়োগ, পদায়ন ও পদোন্নতি দেন",
+            "en": "Appointed, posted and promoted by the Governor in consultation with the High Court"
+          },
+          "claims": [
+            "c36"
+          ]
+        },
+        {
+          "id": "district_q",
+          "level": 3,
+          "label": {
+            "bn": "জেলা বিচারকের যোগ্যতা",
+            "en": "Qualification"
+          },
+          "value": {
+            "bn": "সরকারি চাকরিতে নেই এমন ব্যক্তির জন্য অন্তত সাত বছর আইনজীবী ও হাইকোর্টের সুপারিশ",
+            "en": "A person not in service needs seven years as an advocate and the High Court's recommendation"
+          },
+          "claims": [
+            "c37"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "সুপ্রিম কোর্টের বিচারপতির অবসর ৬৫, হাইকোর্টের ৬২; সংখ্যা বাড়ানোর ক্ষমতা সংসদের।"
+      },
+      {
+        "bn": "অনুচ্ছেদ ৩২ সুপ্রিম কোর্টে, ২২৬ হাইকোর্টে রিটের ক্ষমতা; ২২৬ মৌলিক অধিকারের বাইরেও প্রযোজ্য।"
+      },
+      {
+        "bn": "জেলা বিচারক নিয়োগ করেন রাজ্যপাল (হাইকোর্টের পরামর্শে), হাইকোর্টের প্রধান বিচারপতি নিয়োগ করেন রাষ্ট্রপতি।"
+      },
+      {
+        "bn": "সংবিধানের মৌলিক কাঠামো ধারণা কেশবানন্দ ভারতী মামলা ১৯৭৩-এর।"
+      },
+      {
+        "bn": "সুপ্রিম কোর্টের সংখ্যা: সংবিধানের মূল ধারায় সাত জন, এখন ৩৩ জন (২০১৯)।"
+      }
+    ],
+    "memory": {
+      "bn": "৬৫ (SC), ৬২ (HC); ১২৪ SC, ১৩১ মূল, ১৩৬ বিশেষ অনুমতি, ১৪৩ পরামর্শ, ৩২ রিট।"
+    },
+    "quick": [
+      {
+        "bn": "সুপ্রিম কোর্ট: অনুচ্ছেদ ১২৪ থেকে"
+      },
+      {
+        "bn": "মূল এখতিয়ার: ১৩১"
+      },
+      {
+        "bn": "পরামর্শমূলক: ১৪৩"
+      },
+      {
+        "bn": "সংবিধানের রক্ষক: বিচারবিভাগ"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-11"
+      },
+      {
+        "book": "polity",
+        "chapter": "POL-12"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "judiciary"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "seven] other Judges."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Now “thirty-three” vide the Supreme Court (Number of Judges) Amendment Act, 2019 (37 of  2019), s. 2  (w.e.f. 9-8-2019)."
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "shall hold office until he attains the age of sixty-five years:"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "(a) has been for at least five years a Judge of a High Court or of two or more such Courts in succession; or (b) has been for at least ten years an advocate of a High Court or of two or more such Courts in succession; or (c) is, in the opinion of the President, a distinguished jurist."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "A Judge of the Supreme Court shall not be removed from his office except by an order of the President passed after an address by each House of Parliament supported by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates-on-Record Association and another Vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "The Supreme Court shall be a court of record and shall have all the powers of such a court including the power to punish for contempt of itself."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The Supreme Court shall sit in Delhi or in such other place or places, as the Chief Justice of India may, with the approval of the President, from time to time, appoint."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "the Supreme Court shall, to the exclusion of any other court, have original jurisdiction in any dispute— (a) between the Government of India and one or more States; or"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "(c) between two or more States,"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "An appeal shall lie to the Supreme Court from any judgment, decree or final order of a High Court in the territory of India, whether in a civil, criminal or other proceeding"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "the Supreme Court may, in its discretion, grant special leave to appeal from any judgment, decree, determination, sentence or order in any cause or matter passed or made by any court or tribunal in the territory of India."
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "the Supreme Court shall have power to review any judgment pronounced or order made by it."
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "The law declared by the Supreme Court shall be binding on all courts within the territory of India."
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "The Supreme Court in the exercise of its jurisdiction may pass such decree or make such order as is necessary for doing complete justice in any cause or matter pending before it"
+    },
+    {
+      "id": "c17",
+      "source": "s1",
+      "quote": "he may refer the question to that Court for consideration and the Court may, after such hearing as it thinks fit, report to the President its opinion thereon."
+    },
+    {
+      "id": "c18",
+      "source": "s1",
+      "quote": "All authorities, civil and judicial, in the territory of India shall act in aid of the Supreme Court."
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "Parliament may by law empower any other court to exercise within the local limits of its jurisdiction all or any of the powers exercisable by the Supreme Court under clause (2)."
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Habeas corpus: A writ of habeas corpus means that the court orders that the arrested person should be presented before it."
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Mandamus: This writ is issued when the court finds that a particular office holder is not doing legal duty and thereby is infringing on the right of an individual."
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "Prohibition: This writ is issued by a higher court (High Court or Supreme Court) when a lower court has considered a case going beyond its jurisdiction."
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "Quo Warranto: If the court finds that a person is holding office but is not entitled to hold that office, it issues the writ of quo warranto and restricts that person from acting as an office holder."
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "quote": "Certiorari: Under this writ, the court orders a lower court or another authority to transfer a matter pending before it to the higher authority or court."
+    },
+    {
+      "id": "c27",
+      "source": "s3",
+      "quote": "Right from 1950 the judiciary has played an important role in interpreting and in protecting the Constitution."
+    },
+    {
+      "id": "c28",
+      "source": "s3",
+      "quote": "In 1973, the Supreme Court gave a decision that has become very important in regulating the relations between the Parliament and the Judiciary since then. This case is famous as the Kesavananda Bharati case. In this case, the Court ruled that there is a basic structure of the Constitution and nobody—not even the Parliament (through amendment)—can violate the basic structure."
+    },
+    {
+      "id": "c29",
+      "source": "s3",
+      "quote": "The chief instrument through which judicial activism has flourished in India is Public Interest Litigation (PIL) or Social Action Litigation (SAL)."
+    },
+    {
+      "id": "c30",
+      "source": "s3",
+      "quote": "In 1979, the Court set the trend when it decided to hear a case where the case was filed not by the aggrieved persons but by others on their behalf."
+    },
+    {
+      "id": "c31",
+      "source": "s1",
+      "quote": "every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases, any Government, within those territories directions, orders or writs"
+    },
+    {
+      "id": "c32",
+      "source": "s1",
+      "quote": "There shall be a High Court for each State."
+    },
+    {
+      "id": "c33",
+      "source": "s1",
+      "quote": "Every High Court shall be a court of record and shall have all the powers of such a court including the power to punish for contempt of itself."
+    },
+    {
+      "id": "c34",
+      "source": "s1",
+      "quote": "Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal"
+    },
+    {
+      "id": "c35",
+      "source": "s1",
+      "quote": "in any other case, until he attains the age of 4[sixty-two years:]]"
+    },
+    {
+      "id": "c36",
+      "source": "s1",
+      "quote": "Appointments of persons to be, and the posting and promotion of, district judges in any State shall be made by the Governor of the State in consultation with the High Court exercising jurisdiction in relation to such State."
+    },
+    {
+      "id": "c37",
+      "source": "s1",
+      "quote": "has been for not less than seven years an advocate or a pleader and is recommended by the High Court"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Indian Constitution at Work (Class XI), Chapter 2: Rights in the Indian Constitution (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps202.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Indian Constitution at Work (Class XI), Chapter 6: Judiciary (2026-27 reprint)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps206.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 37/37 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text) and NCERT Class XI ch.2 and 6. Strength of 33 is from an official footnote to Art 124 (2019 Act). Left out: collegium system (no official text fetched)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

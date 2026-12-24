@@ -9,6 +9,22 @@
     "bn": "ঝুম থেকে বাগিচা: ভারতে কত রকম চাষ হয়, কোন রাজ্যে স্থানান্তর কৃষির কী নাম, সেচ ও বৃষ্টিনির্ভর চাষ, শুষ্ক ও আর্দ্র চাষ, আর নিট বপন এলাকা ও পতিত জমির মানে।",
     "en": "From jhum to plantations: India's farming systems, regional names of shifting cultivation, irrigated and rainfed farming, dryland and wetland farming, and land-use terms."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Apatani_Rice_Paddies.jpg/960px-Apatani_Rice_Paddies.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apatani_Rice_Paddies.jpg",
+      "alt": {
+        "bn": "ছবি: আলে ঘেরা জলভরা ধানখেত",
+        "en": "Photo: bunded, flooded rice fields"
+      },
+      "caption": {
+        "bn": "আলে ঘেরা জলসেচিত ধানখেত।",
+        "en": "Bunded, flooded rice fields."
+      },
+      "credit": "Kuntal Narayan Chaudhuri",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": ["jhum", "plantation", "dryland", "land_use"],
   "groups": [
     {
@@ -45,15 +61,15 @@
           "label": { "bn": "জমি বদলের সুফল", "en": "What shifting achieves" },
           "value": { "bn": "প্রকৃতি স্বাভাবিক প্রক্রিয়ায় পুরোনো জমির উর্বরতা ফিরিয়ে আনার সময় পায়", "en": "Nature gets time to restore the soil's fertility" },
           "claims": ["c05"] },
-        { "id": "low_productivity", "level": 2,
+        { "id": "low_productivity", "level": 1,
           "label": { "bn": "ফলন কেমন", "en": "Productivity" },
           "value": { "bn": "কম, কারণ চাষি সার বা আধুনিক উপকরণ ব্যবহার করেন না", "en": "Low, as no fertilisers or modern inputs are used" },
           "claims": ["c05"] },
-        { "id": "jhum_ne", "level": 1,
+        { "id": "jhum_ne", "level": 2,
           "label": { "bn": "ঝুম (Jhumming)", "en": "Jhumming" },
           "value": { "bn": "উত্তর-পূর্বের অসম, মেঘালয়, মিজোরাম ও নাগাল্যান্ডে এই চাষের নাম", "en": "The name in the north-eastern states such as Assam, Meghalaya, Mizoram and Nagaland" },
           "claims": ["c06", "c07"] },
-        { "id": "pamlou_dipa", "level": 2,
+        { "id": "pamlou_dipa", "level": 3,
           "label": { "bn": "পামলু ও দিপা", "en": "Pamlou and Dipa" },
           "value": { "bn": "পামলু: মণিপুরে; দিপা: ছত্তিশগড়ের বস্তার জেলায় এবং আন্দামান ও নিকোবর দ্বীপপুঞ্জে", "en": "Pamlou in Manipur; Dipa in Bastar (Chhattisgarh) and the Andaman and Nicobar Islands" },
           "claims": ["c06"] },
@@ -106,7 +122,7 @@
       "id": "moisture",
       "title": { "bn": "সেচ ও বৃষ্টিনির্ভর চাষ", "en": "Irrigated and rainfed farming" },
       "items": [
-        { "id": "irrigated_rainfed", "level": 2,
+        { "id": "irrigated_rainfed", "level": 1,
           "label": { "bn": "আর্দ্রতার উৎস অনুযায়ী ভাগ", "en": "Division by source of moisture" },
           "value": { "bn": "সেচসেবিত ও বৃষ্টিনির্ভর (বারানি)", "en": "Irrigated and rainfed (barani)" },
           "claims": ["c14"] },
@@ -144,11 +160,11 @@
           "label": { "bn": "চলতি পতিত (Current Fallow)", "en": "Current fallow" },
           "value": { "bn": "এক কৃষিবর্ষ বা তার কম সময় চাষ না করে রাখা জমি; বিশ্রামে জমি স্বাভাবিক প্রক্রিয়ায় হারানো উর্বরতা ফিরে পায়", "en": "Left uncultivated for one agricultural year or less; resting restores fertility" },
           "claims": ["c20"] },
-        { "id": "other_fallow", "level": 2,
+        { "id": "other_fallow", "level": 3,
           "label": { "bn": "চলতি পতিত ছাড়া অন্য পতিত", "en": "Fallow other than current fallow" },
           "value": { "bn": "এক বছরের বেশি কিন্তু পাঁচ বছরের কম চাষ হয়নি এমন কৃষিযোগ্য জমি", "en": "Cultivable land left uncultivated for over a year but under five years" },
           "claims": ["c21"] },
-        { "id": "culturable_waste", "level": 2,
+        { "id": "culturable_waste", "level": 3,
           "label": { "bn": "কৃষিযোগ্য পতিত জমি (Culturable Wasteland)", "en": "Culturable wasteland" },
           "value": { "bn": "পাঁচ বছরের বেশি চাষ হয়নি; উন্নত করে আবার চাষে আনা যায়", "en": "Fallow for more than five years; can be reclaimed for cultivation" },
           "claims": ["c19"] },
@@ -225,6 +241,6 @@
     { "id": "s1", "title": "Contemporary India II (Class X), Chapter 4: Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf", "accessed_at": "2026-12-22" },
     { "id": "s2", "title": "India: People and Economy (Class XII), Chapter 3: Land Resources and Agriculture (2026-27 reprint)", "publisher": "NCERT", "publisher_type": "TEXTBOOK", "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf", "accessed_at": "2026-12-22" }
   ],
-  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: the cropping-intensity formula (garbled text layer) and undated land-use percentages." },
+  "verification": { "status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in the NCERT PDFs downloaded 2026-12-22 (jess104.pdf, legy203.pdf); page values are printed page numbers, cross-checked against each PDF's page offset. Left out: the cropping-intensity formula (garbled text layer) and undated land-use percentages. 2026-12-23 WBCS level audit: items re-levelled against WBCS prelims 2015-2024 (6 level changes; L1/L2/L3 7/14/11 -> 8/10/14); no claim added or changed." },
   "bengali_review": { "status": "PENDING" }
 }

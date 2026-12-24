@@ -1,0 +1,695 @@
+{
+  "id": "mughal_empire",
+  "section": "history",
+  "kind": "period",
+  "order": 7,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "মুঘল সাম্রাজ্য (১৫২৬–১৭০৭ ও পরে)",
+    "en": "Mughal Empire"
+  },
+  "summary": {
+    "bn": "১৫২৬-এর প্রথম পানিপথ থেকে ঔরঙ্গজেবের মৃত্যু (১৭০৭) ও নাদির শাহের আক্রমণ (১৭৩৯) পর্যন্ত মুঘল সম্রাটদের সন-তারিখ, আকবরের নীতি ও শাসনব্যবস্থা এক পাতায়।",
+    "en": "Mughal emperors from Panipat (1526) to Aurangzeb's death (1707) and Nadir Shah (1739): dates, Akbar's policies and administration."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/960px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+      "alt": {
+        "bn": "ছবি: সামনের জলাধারসহ তাজমহল",
+        "en": "Photo: the Taj Mahal with its water channel in front"
+      },
+      "caption": {
+        "bn": "তাজমহল, আগ্রা।",
+        "en": "The Taj Mahal, Agra."
+      },
+      "credit": "Yann; edited by King of Hearts",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "tags": [
+    "medieval",
+    "mughal"
+  ],
+  "groups": [
+    {
+      "id": "founders",
+      "title": {
+        "bn": "বাবর, হুমায়ুন ও শের শাহ",
+        "en": "Babur, Humayun and Sher Shah"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৫২৬-এর প্রথম পানিপথ, ১৫৩০-এ হুমায়ুনের সিংহাসন, ১৫৩৯-এর চৌসা ও ১৫৪০-এর কনৌজের যুদ্ধ।", "en": "Timeline: First Panipat in 1526, Humayun’s accession in 1530, and the battles of Chausa (1539) and Kannauj (1540)." },
+        "caption": { "bn": "মুঘল সাম্রাজ্যের শুরু, তারিখ অনুযায়ী।", "en": "The start of the Mughal empire, in date order." },
+        "claims": ["c01", "c02", "c03", "c04"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "২১ এপ্রিল ১৫২৬", "en": "21 April 1526" }, "label": { "bn": "প্রথম পানিপথ", "en": "First Panipat" }, "note": { "bn": "বাবর দিল্লির দিকে এগিয়ে পানিপথে", "en": "Babur marched on Delhi and reached Panipat" }, "mark": true },
+            { "when": { "bn": "৩০ ডিসেম্বর ১৫৩০", "en": "30 December 1530" }, "label": { "bn": "হুমায়ুনের সিংহাসন", "en": "Humayun’s accession" }, "note": { "bn": "আগ্রায়, বাবরের মৃত্যুর চার দিন পরে", "en": "At Agra, four days after Babur’s death" } },
+            { "when": { "bn": "২৬ জুন ১৫৩৯", "en": "26 June 1539" }, "label": { "bn": "চৌসার যুদ্ধ", "en": "Battle of Chausa" }, "note": { "bn": "শের শাহ বনাম হুমায়ুন", "en": "Sher Shah against Humayun" } },
+            { "when": { "bn": "১৭ মে ১৫৪০", "en": "17 May 1540" }, "label": { "bn": "কনৌজের যুদ্ধ", "en": "Battle of Kannauj" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "panipat",
+          "level": 1,
+          "label": {
+            "bn": "প্রথম পানিপথ",
+            "en": "First Panipat"
+          },
+          "value": {
+            "bn": "২১ এপ্রিল ১৫২৬; বাবর দিল্লির দিকে এগিয়ে পানিপথে",
+            "en": "21 April 1526; Babur marched on Delhi and reached Panipat"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "humayun",
+          "level": 1,
+          "label": {
+            "bn": "হুমায়ুনের সিংহাসন",
+            "en": "Humayun's accession"
+          },
+          "value": {
+            "bn": "আগ্রায়, ৩০ ডিসেম্বর ১৫৩০, বাবরের মৃত্যুর চার দিন পরে",
+            "en": "At Agra, 30 December 1530, four days after Babur's death"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "chausa",
+          "level": 2,
+          "label": {
+            "bn": "চৌসার যুদ্ধ",
+            "en": "Battle of Chausa"
+          },
+          "value": {
+            "bn": "২৬ জুন ১৫৩৯; শের শাহ বনাম হুমায়ুন",
+            "en": "26 June 1539; Sher Shah against Humayun"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "kannauj",
+          "level": 2,
+          "label": {
+            "bn": "কনৌজের যুদ্ধ",
+            "en": "Battle of Kannauj"
+          },
+          "value": {
+            "bn": "১৭ মে ১৫৪০",
+            "en": "17 May 1540"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "suri",
+          "level": 2,
+          "label": {
+            "bn": "শের শাহ সুর",
+            "en": "Sher Shah Suri"
+          },
+          "value": {
+            "bn": "আসল নাম ফরিদ; সুর বংশের প্রতিষ্ঠাতা",
+            "en": "Original name Farid; founder of the Suri dynasty"
+          },
+          "claims": [
+            "c05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "akbar",
+      "title": {
+        "bn": "আকবর",
+        "en": "Akbar"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৫৪২-এ আকবরের জন্ম থেকে ১৫৫৬-র রাজ্যাভিষেক, ১৫৬২-র রাজপুত বিয়ে, ১৫৬৯-এ ফতেহপুর সিক্রির ভিত, ১৫৭৫-এর ইবাদত খানা ও ১৫৮০-র দহসালা ব্যবস্থা পর্যন্ত।", "en": "Timeline of Akbar: born 1542, crowned 1556, the Rajput marriage of 1562, Fatehpur Sikri founded in 1569, the Ibadat Khana in 1575 and the dahsala in 1580." },
+        "caption": { "bn": "আকবরের জীবন ও রাজত্বের মূল সাল।", "en": "Key years of Akbar’s life and reign." },
+        "claims": ["c06", "c07", "c09", "c18", "c10", "c15", "c16"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৫ অক্টোবর ১৫৪২", "en": "15 October 1542" }, "label": { "bn": "আকবরের জন্ম", "en": "Akbar born" }, "note": { "bn": "সিন্ধুর অমরকোটে; হুমায়ুনের পুত্র", "en": "At Amarkot, Sind; son of Humayun" } },
+            { "when": { "bn": "১৪ ফেব্রুয়ারি ১৫৫৬", "en": "14 February 1556" }, "label": { "bn": "রাজ্যাভিষেক", "en": "Coronation" }, "note": { "bn": "অভিভাবক বৈরাম খান", "en": "Guardian Bairam Khan" }, "mark": true },
+            { "when": { "bn": "১৫৬২", "en": "1562" }, "label": { "bn": "রাজপুত নীতি", "en": "Rajput policy" }, "note": { "bn": "অম্বরের রাজপুত রাজকন্যাকে বিয়ে", "en": "Married the Rajput princess of Amber" } },
+            { "when": { "bn": "১৫৬৯", "en": "1569" }, "label": { "bn": "ফতেহপুর সিক্রির ভিত", "en": "Fatehpur Sikri founded" }, "note": { "bn": "চিতোর ও রণথম্ভোর জয়ের পর", "en": "After Chittor and Ranthambore" } },
+            { "when": { "bn": "১৫৭৩", "en": "1573" }, "label": { "bn": "গুজরাট জয়", "en": "Gujarat victory" }, "note": { "bn": "এরপর নাম হয় ফতেহপুর", "en": "The place was then named Fatehpur" } },
+            { "when": { "bn": "১৫৭৫", "en": "1575" }, "label": { "bn": "ইবাদত খানা", "en": "Ibadat Khana" }, "note": { "bn": "ফতেহপুর সিক্রিতে, প্রতি শুক্রবার সন্ধ্যায় ধর্মালোচনা", "en": "Fatehpur Sikri; religious discussions every Friday evening" }, "mark": true },
+            { "when": { "bn": "১৫৮০", "en": "1580" }, "label": { "bn": "দহসালা ব্যবস্থা", "en": "The dahsala" }, "note": { "bn": "বার্ষিক নির্ধারণ বাতিল; কৃতিত্ব রাজস্বমন্ত্রী টোডরমলের", "en": "Annual assessment dropped; credited to Todar Mal" }, "mark": true }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "birth",
+          "level": 1,
+          "label": {
+            "bn": "জন্ম",
+            "en": "Birth"
+          },
+          "value": {
+            "bn": "১৫ অক্টোবর ১৫৪২, সিন্ধুর অমরকোটে; হুমায়ুনের পুত্র",
+            "en": "15 October 1542 at Amarkot, Sind; son of Humayun"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "accession",
+          "level": 1,
+          "label": {
+            "bn": "রাজ্যাভিষেক",
+            "en": "Coronation"
+          },
+          "value": {
+            "bn": "১৪ ফেব্রুয়ারি ১৫৫৬; অভিভাবক বৈরাম খান",
+            "en": "14 February 1556; guardian Bairam Khan"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "hemu",
+          "level": 2,
+          "label": {
+            "bn": "হেমু",
+            "en": "Hemu"
+          },
+          "value": {
+            "bn": "মুহম্মদ আদিল শাহের প্রধানমন্ত্রী; মুঘলদের তাড়াতে চেয়ে দিল্লি-আগ্রা দখল করেন",
+            "en": "Adil Shah's Hindu prime minister who occupied Delhi and Agra"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "rajput",
+          "level": 2,
+          "label": {
+            "bn": "রাজপুত নীতি",
+            "en": "Rajput policy"
+          },
+          "value": {
+            "bn": "১৫৬২ সালে আকবর অম্বরের রাজপুত রাজকন্যাকে বিয়ে করেন",
+            "en": "Akbar married the Rajput princess of Amber in 1562"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "ibadat",
+          "level": 2,
+          "label": {
+            "bn": "ইবাদত খানা (১৫৭৫)",
+            "en": "Ibadat Khana (1575)"
+          },
+          "value": {
+            "bn": "ফতেহপুর সিক্রিতে, প্রতি শুক্রবার সন্ধ্যায় ধর্মালোচনা",
+            "en": "Fatehpur Sikri; religious discussions every Friday evening"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "din_i_ilahi",
+          "level": 2,
+          "label": {
+            "bn": "দীন-ই-ইলাহি",
+            "en": "Din-i-Ilahi"
+          },
+          "value": {
+            "bn": "আকবর প্রতিষ্ঠিত; বিভিন্ন ধর্মের মধ্যে সম্প্রীতির চেষ্টা",
+            "en": "Founded by Akbar to bring harmony among religions"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "sulh",
+          "level": 2,
+          "label": {
+            "bn": "সুলহ-ই-কুল",
+            "en": "Sulh-i kul"
+          },
+          "value": {
+            "bn": "সর্বজনীন শান্তি বা সহনশীলতার নীতি; সব ধর্মের জন্য স্থান",
+            "en": "Policy of universal peace; room for all creeds"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "buland",
+          "level": 2,
+          "label": {
+            "bn": "বুলন্দ দরওয়াজা",
+            "en": "Buland Darwaza"
+          },
+          "value": {
+            "bn": "আসিরগড় জয়ের স্মারক হিসেবে ফতেহপুর সিক্রিতে",
+            "en": "Built at Fatehpur Sikri as a memorial of the victory over Asirgarh"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "mansab",
+          "level": 2,
+          "label": {
+            "bn": "মনসবদারি",
+            "en": "Mansabdari"
+          },
+          "value": {
+            "bn": "প্রতিটি অফিসারকে মনসব (পদ) ও যোগানের জন্য অশ্বারোহী সংখ্যা ঠিক করে দেওয়া",
+            "en": "Each officer got a rank and a number of cavalry to supply"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "revenue",
+          "level": 2,
+          "label": {
+            "bn": "রাজস্ব: টোডরমল ও দহসালা",
+            "en": "Revenue: Todar Mal and dahsala"
+          },
+          "value": {
+            "bn": "১৫৮০ সালে বার্ষিক নির্ধারণ বাতিল করে দহসালা; কৃতিত্ব রাজস্বমন্ত্রী টোডরমলের",
+            "en": "Annual assessment dropped in 1580 for the dahsala, credited to Todar Mal"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "akbarnama",
+          "level": 2,
+          "label": {
+            "bn": "আকবরনামা",
+            "en": "Akbar Nama"
+          },
+          "value": {
+            "bn": "লেখক আবুল ফজল; তিন খণ্ডে আকবরের রাজত্বের ইতিহাস",
+            "en": "By Abul Fazl, a three-volume history of Akbar's reign"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "fatehpur",
+          "level": 3,
+          "label": {
+            "bn": "ফতেহপুর সিক্রি",
+            "en": "Fatehpur Sikri"
+          },
+          "value": {
+            "bn": "চিতোর ও রণথম্ভোর জয়ের পর ১৫৬৯-এ নতুন রাজধানীর ভিত; গুজরাট জয়ের (১৫৭৩) পরে নাম ফতেহপুর",
+            "en": "Founded 1569 after Chittor and Ranthambore; named Fatehpur after Gujarat (1573)"
+          },
+          "claims": [
+            "c18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "title": {
+        "bn": "জাহাঙ্গির থেকে ঔরঙ্গজেব",
+        "en": "Jahangir to Aurangzeb"
+      },
+      "visual": {
+        "type": "timeline",
+        "alt": { "bn": "সময়রেখা: ১৬১১-তে নূরজাহান, ১৬২৮-এ শাহজাহানের সিংহাসন, ১৬৬৬-তে আগ্রায় শিবাজি, ১৭০৭-এ ঔরঙ্গজেবের মৃত্যু ও ১৭৩৯-এ নাদির শাহের দিল্লি লুট।", "en": "Timeline: Nur Jahan in 1611, Shah Jahan’s accession in 1628, Shivaji at Agra in 1666, Aurangzeb’s death in 1707 and Nadir Shah’s sack of Delhi in 1739." },
+        "caption": { "bn": "পরবর্তী মুঘলদের মূল সাল।", "en": "Key years of the later Mughals." },
+        "claims": ["c19", "c20", "c22", "c24", "c25"],
+        "data": {
+          "rows": [
+            { "when": { "bn": "১৬১১", "en": "1611" }, "label": { "bn": "নূরজাহান", "en": "Nur Jahan" }, "note": { "bn": "মেহেরুন্নিসা জাহাঙ্গিরকে বিয়ে করে এই উপাধি পান", "en": "Mehrunnisa married Jahangir and received the title" } },
+            { "when": { "bn": "ফেব্রুয়ারি ১৬২৮", "en": "February 1628" }, "label": { "bn": "শাহজাহানের সিংহাসন", "en": "Shah Jahan’s accession" }, "note": { "bn": "আগ্রায়", "en": "At Agra" }, "mark": true },
+            { "when": { "bn": "১৬৬৬", "en": "1666" }, "label": { "bn": "শিবাজি আগ্রায়", "en": "Shivaji at Agra" }, "note": { "bn": "ঔরঙ্গজেব তাঁকে বন্দি করেন", "en": "Confined by Aurangzeb" } },
+            { "when": { "bn": "১৭০৭", "en": "1707" }, "label": { "bn": "ঔরঙ্গজেবের মৃত্যু", "en": "Aurangzeb’s death" }, "note": { "bn": "তখনও মারাঠা শক্তি দমিত হয়নি", "en": "Maratha power still uncrushed" }, "mark": true },
+            { "when": { "bn": "১৭৩৯", "en": "1739" }, "label": { "bn": "নাদির শাহ", "en": "Nadir Shah" }, "note": { "bn": "দিল্লি লুট ও গণহত্যা", "en": "Plundered Delhi and ordered a massacre" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "nur_jahan",
+          "level": 2,
+          "label": {
+            "bn": "নূরজাহান",
+            "en": "Nur Jahan"
+          },
+          "value": {
+            "bn": "মেহেরুন্নিসা ১৬১১ সালে জাহাঙ্গিরকে বিয়ে করে নূরজাহান উপাধি পান",
+            "en": "Mehrunnisa married Jahangir in 1611 and received the title Nur Jahan"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "shah_jahan",
+          "level": 1,
+          "label": {
+            "bn": "শাহজাহানের সিংহাসন",
+            "en": "Shah Jahan's accession"
+          },
+          "value": {
+            "bn": "ফেব্রুয়ারি ১৬২৮, আগ্রায়",
+            "en": "February 1628 at Agra"
+          },
+          "claims": [
+            "c20"
+          ]
+        },
+        {
+          "id": "taj",
+          "level": 1,
+          "label": {
+            "bn": "তাজমহল",
+            "en": "Taj Mahal"
+          },
+          "value": {
+            "bn": "আকবরের নাতি শাহজাহান নকশা করিয়ে গড়েন",
+            "en": "Designed and built by Akbar's grandson Shah Jahan"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "shivaji_agra",
+          "level": 3,
+          "label": {
+            "bn": "শিবাজি আগ্রায় (১৬৬৬)",
+            "en": "Shivaji at Agra (1666)"
+          },
+          "value": {
+            "bn": "আগ্রা দরবারে গেলে ঔরঙ্গজেব তাঁকে বন্দি করেন",
+            "en": "Confined by Aurangzeb at Agra"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "jats",
+          "level": 3,
+          "label": {
+            "bn": "মথুরার জাঠ বিদ্রোহ",
+            "en": "Jat revolt of Mathura"
+          },
+          "value": {
+            "bn": "ঔরঙ্গজেবের বিরুদ্ধে প্রথম সংগঠিত বিদ্রোহ",
+            "en": "The first organised rebellion against Aurangzeb"
+          },
+          "claims": [
+            "c23"
+          ]
+        },
+        {
+          "id": "death",
+          "level": 1,
+          "label": {
+            "bn": "ঔরঙ্গজেবের মৃত্যু",
+            "en": "Aurangzeb's death"
+          },
+          "value": {
+            "bn": "১৭০৭; তখনও মারাঠা শক্তি দমিত হয়নি",
+            "en": "1707, with Maratha power still uncrushed"
+          },
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "id": "nadir",
+          "level": 2,
+          "label": {
+            "bn": "নাদির শাহ (১৭৩৯)",
+            "en": "Nadir Shah (1739)"
+          },
+          "value": {
+            "bn": "দিল্লি লুট ও গণহত্যা",
+            "en": "Plundered Delhi and ordered a massacre"
+          },
+          "claims": [
+            "c25"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "আকবরের মা ছিলেন পারসি শিয়া, পিতা হুমায়ুন সুন্নি।",
+        "en": "Akbar's mother was a Persian Shia."
+      },
+      {
+        "bn": "দহসালা ও জাবতি টোডরমলের নামে জড়িত, কিন্তু দহসালা চালু ১৫৮০-তে।",
+        "en": "Dahsala dates from 1580."
+      }
+    ],
+    "memory": {
+      "bn": "পানিপথ ১৫২৬, চৌসা ১৫৩৯, কনৌজ ১৫৪০, আকবর ১৫৫৬।",
+      "en": "Panipat 1526, Chausa 1539, Kannauj 1540, Akbar 1556."
+    },
+    "quick": [
+      {
+        "bn": "শের শাহের আসল নাম ফরিদ।",
+        "en": "Sher Shah was originally Farid."
+      },
+      {
+        "bn": "ইবাদত খানা ১৫৭৫।",
+        "en": "Ibadat Khana 1575."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "history",
+        "chapter": "HIS-13"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "indian_history",
+    "subtopic": "mughal"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The Battle of Panipat (21 April,1526) Babur marched upon Delhi via Sirhind and reached Panipat"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "ascended the throne at Agra on December 30, 1530 four days after the death of Babur"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Battle of Chausa (June 26,1539)"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "Thus on 17 May,1540 the battle of Kannauj was fought."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Sher Shah Suri, whose original name was Farid was the founder of the Suri dynasty."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "Akbar, son of Humayun was born at Amarkot (in Sind) on 15 October, 1542"
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "His guardian Bairam khan took immediate steps to enthrone him on brick-platform and performed the ceremony thereby proclaiming him the emperor on February 14, 1556."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Hemu the Hindus Prime Minister of Muhammed Adil Shah"
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "quote": "His mother was the Rajput princess of Amber whom Akbar married in 1562."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "In 1575, Akbar constructed a new building at Fatehpur Sikri, called the Ibadat Khana (House of Worship), where religious discussions were held every Friday evening."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "The establishment of the Din-i-Ilahi (Din-e-Ilahi) by Akbar"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "Jahangir, Akbar’s son, described his father’s policy of sulh-i kul"
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "ordered to build the famous Buland Darwaza as a memorial of his victory over Asirgarh"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "Akbar organized his army as well as the nobility by means of a system called the mansabdari"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "was abandoned in 1580, to be replaced by a system called the dahsala"
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Akbar’s dahsala system is credited to Raja Todar Mal"
+    },
+    {
+      "id": "c17",
+      "source": "s6",
+      "quote": "Abul Fazl wrote a three-volume history of Akbar’s reign, titled Akbar Nama."
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "laying the foundation of a new walled capital, 23 miles (37 km) west of Agra in 1569"
+    },
+    {
+      "id": "c19",
+      "source": "s6",
+      "quote": "Mehrunnisa married the Emperor Jahangir in 1611 and received the title Nur Jahan."
+    },
+    {
+      "id": "c20",
+      "source": "s3",
+      "quote": "Shah Jahan marched to Agra and ascended the throne in February 1628."
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "Akbar’s grandson, Shah Jahan , who designed and had built the world-famous Taj Mahal"
+    },
+    {
+      "id": "c22",
+      "source": "s4",
+      "quote": "In 1666 Shivaji visited the imperial court at Agra but was put under confinement by Aurangzeb."
+    },
+    {
+      "id": "c23",
+      "source": "s4",
+      "quote": "The first organized rebellion occurred among the Jats of Mathura."
+    },
+    {
+      "id": "c24",
+      "source": "s5",
+      "quote": "When Aurangzeb died in 1707, the power of the Marathas was still not crushed."
+    },
+    {
+      "id": "c25",
+      "source": "s5",
+      "quote": "In 1739, Nadir Shah not only plundered the whole of Delhi but also ordered wholesale massacre."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Origin and Foundation of Mughal Empire: Babar, Humayun and Sher Shah Interregnum",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/origin-and-foundation-of-mughal-empire-babar-humayun-and-sher-shah-interregnum/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Akbar: Achievements, Policies and Contributions",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/akbar-achievements-policies-and-contributions/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Jahangir, Shah Jahan: Policies and their Achievements",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/jahangir-shahjahan-policies-and-their-achievements/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Aurangzeb: Life, Politics, Achievements",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/aurangzeb-life-politics-achievements/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "The Decline of Mughal Empire and their Contribution",
+      "publisher": "INFLIBNET Centre, e-PG Pathshala (UGC)",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-decline-of-mughal-empire-and-their-contribution/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "Our Pasts II, Class VII, Chapter 4: The Mughal Empire",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/gess104.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "25/25 quotes found word for word by scripts/content/checkIndiaQuotes.py in the pages saved under india_sources/history; each value re-read against its quote. Left out for want of a sourced quote: Babur's Baburnama translation, Tulughma tactic, Farrukhsiyar farman 1717, Dara Shukoh Upanishad translations, Kohinoor/Mir Jumla, Sadak-e-Azam, Buland Darwaza builder year, Persian as official language."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

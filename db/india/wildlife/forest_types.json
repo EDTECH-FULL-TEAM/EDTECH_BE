@@ -63,7 +63,7 @@
       "title": { "bn": "ক্রান্তীয় চিরসবুজ ও আধা-চিরসবুজ বন", "en": "Tropical evergreen and semi-evergreen forests" },
       "items": [
         {
-          "id": "evergreen_where", "level": 1,
+          "id": "evergreen_where", "level": 2,
           "label": { "bn": "কোথায়", "en": "Where" },
           "value": {
             "bn": "পশ্চিমঘাটের পশ্চিম ঢাল, উত্তর-পূর্বের পাহাড় এবং আন্দামান ও নিকোবর দ্বীপপুঞ্জ",
@@ -72,7 +72,7 @@
           "claims": ["c04"]
         },
         {
-          "id": "evergreen_climate", "level": 1,
+          "id": "evergreen_climate", "level": 2,
           "label": { "bn": "বৃষ্টি ও উষ্ণতা", "en": "Rainfall and temperature" },
           "value": {
             "bn": "উষ্ণ ও আর্দ্র অঞ্চল; বার্ষিক বৃষ্টি ২০০ সেমির বেশি, গড় বার্ষিক উষ্ণতা ২২° সে.-এর বেশি",
@@ -105,7 +105,7 @@
           "claims": ["c06"]
         },
         {
-          "id": "semi_evergreen", "level": 2,
+          "id": "semi_evergreen", "level": 3,
           "label": { "bn": "আধা-চিরসবুজ বন", "en": "Semi-evergreen forests" },
           "value": {
             "bn": "একই অঞ্চলের কম বৃষ্টির অংশে; চিরসবুজ ও আর্দ্র পর্ণমোচী গাছের মিশ্রণ, নিচের লতা চিরসবুজ ভাব দেয়; প্রধান গাছ হোয়াইট সিডার, হোলক ও কাইল",
@@ -120,7 +120,7 @@
       "title": { "bn": "ক্রান্তীয় পর্ণমোচী (মৌসুমি) বন", "en": "Tropical deciduous (monsoon) forests" },
       "items": [
         {
-          "id": "deciduous_widespread", "level": 1,
+          "id": "deciduous_widespread", "level": 2,
           "label": { "bn": "বিস্তার", "en": "Extent" },
           "value": {
             "bn": "ভারতের সবচেয়ে বিস্তৃত বন; এর আরেক নাম মৌসুমি বন; বার্ষিক বৃষ্টি ৭০–২০০ সেমি",
@@ -195,7 +195,7 @@
       "title": { "bn": "ক্রান্তীয় কাঁটাবন", "en": "Tropical thorn forests" },
       "items": [
         {
-          "id": "thorn_rain", "level": 1,
+          "id": "thorn_rain", "level": 2,
           "label": { "bn": "বৃষ্টি", "en": "Rainfall" },
           "value": { "bn": "৫০ সেমির কম; নানা রকম ঘাস ও ঝোপ", "en": "Less than 50 cm; a variety of grasses and shrubs" },
           "claims": ["c14"]
@@ -243,7 +243,7 @@
           "claims": ["c17"]
         },
         {
-          "id": "oak_chestnut", "level": 2,
+          "id": "oak_chestnut", "level": 3,
           "label": { "bn": "ওক ও চেস্টনাট", "en": "Oak and chestnut" },
           "value": {
             "bn": "উত্তর-পূর্ব ভারতের উঁচু পাহাড়, পশ্চিমবঙ্গের পাহাড়ি অঞ্চল ও উত্তরাঞ্চলে চওড়াপাতার চিরসবুজ গাছ, যেমন ওক ও চেস্টনাট",
@@ -252,7 +252,7 @@
           "claims": ["c18"]
         },
         {
-          "id": "chir_pine", "level": 2,
+          "id": "chir_pine", "level": 3,
           "label": { "bn": "পাইন বন", "en": "Pine forests" },
           "value": { "bn": "১,৫০০–১,৭৫০ মিটারে; চির পাইন বাণিজ্যিকভাবে খুব দরকারি গাছ", "en": "At 1,500–1,750 m; chir pine is a very useful commercial tree" },
           "claims": ["c19"]
@@ -279,7 +279,7 @@
           "claims": ["c20"]
         },
         {
-          "id": "alpine", "level": 2,
+          "id": "alpine", "level": 3,
           "label": { "bn": "আল্পাইন বন ও তৃণভূমি", "en": "Alpine forests and pastures" },
           "value": {
             "bn": "আরও ওপরে আল্পাইন বন ও তৃণভূমি; ৩,০০০–৪,০০০ মিটারে সিলভার ফার, জুনিপার, পাইন, বার্চ ও রডোডেনড্রন",
@@ -345,7 +345,7 @@
           "claims": ["c25", "c26"]
         },
         {
-          "id": "mangrove_best", "level": 1,
+          "id": "mangrove_best", "level": 2,
           "label": { "bn": "ম্যানগ্রোভ সবচেয়ে উন্নত", "en": "Best-developed mangroves" },
           "value": {
             "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ এবং পশ্চিমবঙ্গের সুন্দরবন; এ ছাড়া মহানদী, গোদাবরী ও কৃষ্ণার বদ্বীপ",
@@ -354,7 +354,7 @@
           "claims": ["c38"]
         },
         {
-          "id": "mangrove_area", "level": 2,
+          "id": "mangrove_area", "level": 3,
           "label": { "bn": "ম্যানগ্রোভের আয়তন", "en": "Mangrove area" },
           "value": { "bn": "৪,৯৯২ বর্গ কিমি", "en": "4,992 sq km" },
           "note": { "bn": "দখলের চাপে এই বনও সংকটে, তাই সংরক্ষণ দরকার।", "en": "These forests too are being encroached upon and need conservation." },
@@ -400,7 +400,7 @@
       },
       "items": [
         {
-          "id": "isfr", "level": 2,
+          "id": "isfr", "level": 3,
           "label": { "bn": "কে মাপে, কত দিন পরপর", "en": "Who measures it, how often" },
           "value": {
             "bn": "ভারতীয় বন সমীক্ষা (FSI) ১৯৮৭ থেকে প্রতি দুই বছরে 'ইন্ডিয়া স্টেট অফ ফরেস্ট রিপোর্ট' (ISFR) প্রকাশ করে; ISFR ২০২৩ এই ধারার ১৮তম রিপোর্ট",
@@ -542,6 +542,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '7 per cent of world's mangroves' (does not fit 4,992 sq km)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: the textbook's '7 per cent of world's mangroves' (does not fit 4,992 sq km). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

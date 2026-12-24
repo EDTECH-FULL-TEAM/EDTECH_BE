@@ -1,0 +1,621 @@
+{
+  "id": "union_budget",
+  "section": "economy",
+  "kind": "topic",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "কেন্দ্রীয় বাজেট",
+    "en": "Union Budget"
+  },
+  "summary": {
+    "bn": "সংবিধানের ১১২ নম্বর ধারায় \"বার্ষিক আর্থিক বিবরণ\", যার প্রাপ্তি-ব্যয়ের হিসাব সংসদে পেশ হয়। ঘাটতির সংজ্ঞা (রাজস্ব, রাজকোষ, প্রাথমিক), FRBM আইন, অর্থ কমিশন ও ২০২৬-২৭ সালের বাজেটের প্রধান অঙ্ক।",
+    "en": "Article 112 and the annual financial statement laid before Parliament. Definitions of revenue, fiscal and primary deficit, the FRBM Act, the Finance Commission and the main 2026-27 Budget figures."
+  },
+  "tags": [
+    "budget",
+    "article_112",
+    "fiscal_deficit",
+    "frbm"
+  ],
+  "groups": [
+    {
+      "id": "constitution",
+      "title": {
+        "bn": "সাংবিধানিক ভিত্তি",
+        "en": "Constitutional basis"
+      },
+      "items": [
+        {
+          "id": "art112",
+          "level": 1,
+          "label": {
+            "bn": "ধারা ১১২: বার্ষিক আর্থিক বিবরণ",
+            "en": "Article 112: annual financial statement"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি প্রতি আর্থিক বছরে সংসদের দুই কক্ষে ভারত সরকারের আনুমানিক প্রাপ্তি ও ব্যয়ের বিবরণ পেশ করান; এটিই \"বার্ষিক আর্থিক বিবরণ\" (বাজেট)",
+            "en": "The President causes to be laid before both Houses a statement of the estimated receipts and expenditure of the Government of India for that year, the \"annual financial statement\""
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "art112_2",
+          "level": 2,
+          "label": {
+            "bn": "ব্যয়ের দুই ভাগ",
+            "en": "Two kinds of expenditure"
+          },
+          "value": {
+            "bn": "বিবরণে আলাদা করে দেখাতে হয়: (ক) ভারতের সঞ্চিত তহবিলের ওপর দায়যুক্ত ব্যয় এবং (খ) সঞ্চিত তহবিল থেকে অন্য প্রস্তাবিত ব্যয়; রাজস্ব খাতের ব্যয় অন্য ব্যয় থেকে আলাদা দেখাতে হয়",
+            "en": "It must show separately expenditure charged on the Consolidated Fund of India and other expenditure from it, and distinguish revenue account expenditure from other expenditure"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "charged",
+          "level": 2,
+          "label": {
+            "bn": "সঞ্চিত তহবিলে দায়যুক্ত ব্যয়",
+            "en": "Expenditure charged on the Consolidated Fund"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতির ভাতা, রাজ্যসভার চেয়ারম্যান-ডেপুটি চেয়ারম্যান ও লোকসভার স্পিকার-ডেপুটি স্পিকারের বেতন, ঋণের সুদসহ ঋণভার, সুপ্রিম কোর্টের বিচারপতিদের বেতন-ভাতা-পেনশন, CAG-এর বেতন-ভাতা-পেনশন, আদালতের রায় মেটানোর অর্থ",
+            "en": "Salaries and allowances of the President, the Chairman/Deputy Chairman of the Council of States and the Speaker/Deputy Speaker, debt charges including interest, Supreme Court Judges, the CAG, and sums to satisfy court judgments"
+          },
+          "claims": [
+            "c03",
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "art114",
+          "level": 2,
+          "label": {
+            "bn": "ধারা ১১৪(৩)",
+            "en": "Article 114(3)"
+          },
+          "value": {
+            "bn": "আইনসম্মত বরাদ্দ (appropriation) ছাড়া ভারতের সঞ্চিত তহবিল থেকে কোনো অর্থ তোলা যায় না",
+            "en": "No money can be withdrawn from the Consolidated Fund of India except under appropriation made by law"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "money_bill_def",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ বিল (ধারা ১১০)",
+            "en": "Money Bill (Article 110)"
+          },
+          "value": {
+            "bn": "কর আরোপ-রদ-পরিবর্তন, কেন্দ্রের ঋণ নিয়ন্ত্রণ, সঞ্চিত তহবিল থেকে অর্থ তোলা বা জমা, সঞ্চিত তহবিল থেকে বরাদ্দ ইত্যাদি বিষয়ে শুধু বিধান থাকলে বিলটি অর্থ বিল",
+            "en": "A Bill containing only provisions on tax, borrowing, the Consolidated Fund and its appropriation and similar matters is a Money Bill"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "money_bill_rs",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ বিল ও রাজ্যসভা",
+            "en": "Money Bill and the Council of States"
+          },
+          "value": {
+            "bn": "রাজ্যসভায় অর্থ বিল পেশ করা যায় না; লোকসভায় পাস হওয়ার পর রাজ্যসভা ১৪ দিনের মধ্যে সুপারিশ-সহ ফেরত দেয়; লোকসভা সুপারিশ মানতেও পারে, না-ও মানতে পারে",
+            "en": "A Money Bill cannot be introduced in the Council of States; it returns it within fourteen days with recommendations, which the House of the People may accept or reject"
+          },
+          "claims": [
+            "c08",
+            "c09"
+          ]
+        },
+        {
+          "id": "money_bill_deemed",
+          "level": 3,
+          "label": {
+            "bn": "রাজ্যসভা সময়ে না ফেরালে",
+            "en": "If the Council does not return it"
+          },
+          "value": {
+            "bn": "১৪ দিনের মধ্যে ফেরত না এলে বিলটি লোকসভায় পাস হওয়া আকারেই দুই কক্ষে পাস হয়েছে ধরা হয়",
+            "en": "If not returned within fourteen days it is deemed passed by both Houses in the form passed by the House of the People"
+          },
+          "claims": [
+            "c10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc",
+      "title": {
+        "bn": "অর্থ কমিশন",
+        "en": "Finance Commission"
+      },
+      "items": [
+        {
+          "id": "art280",
+          "level": 2,
+          "label": {
+            "bn": "ধারা ২৮০",
+            "en": "Article 280"
+          },
+          "value": {
+            "bn": "রাষ্ট্রপতি সংবিধান চালুর দুই বছরের মধ্যে, এরপর প্রতি পঞ্চম বছরের শেষে (বা প্রয়োজনে আগে) একজন চেয়ারম্যান ও চারজন সদস্য নিয়ে অর্থ কমিশন গঠন করেন",
+            "en": "The President constitutes a Finance Commission every fifth year (or earlier), consisting of a Chairman and four other members"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        },
+        {
+          "id": "fc_duty",
+          "level": 2,
+          "label": {
+            "bn": "অর্থ কমিশনের কাজ",
+            "en": "Duty of the Commission"
+          },
+          "value": {
+            "bn": "কেন্দ্র ও রাজ্যের মধ্যে করের নিট আয় ভাগ এবং রাজ্যগুলির মধ্যে সেই অংশের বণ্টন, এবং রাজ্যের রাজস্বে সহায়ক অনুদানের নীতি সম্পর্কে রাষ্ট্রপতিকে সুপারিশ",
+            "en": "Recommends to the President on sharing net tax proceeds between the Union and the States, the allocation among States, and principles for grants-in-aid"
+          },
+          "claims": [
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deficits",
+      "title": {
+        "bn": "ঘাটতির পরিভাষা",
+        "en": "Deficit terms"
+      },
+      "items": [
+        {
+          "id": "fd",
+          "level": 1,
+          "label": {
+            "bn": "রাজকোষ ঘাটতি",
+            "en": "Fiscal Deficit"
+          },
+          "value": {
+            "bn": "মোট ব্যয় ও মোট প্রাপ্তির (ঋণ-সংক্রান্ত মূলধনী প্রাপ্তি বাদে) পার্থক্য; এটি সরকারের মোট ধার নেওয়ার প্রয়োজন দেখায়",
+            "en": "Difference between total expenditure and total receipts (excluding debt capital receipts); reflects the total borrowing requirement"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "rd",
+          "level": 1,
+          "label": {
+            "bn": "রাজস্ব ঘাটতি",
+            "en": "Revenue Deficit"
+          },
+          "value": {
+            "bn": "রাজস্ব প্রাপ্তির চেয়ে রাজস্ব ব্যয় যতটা বেশি",
+            "en": "Excess of revenue expenditure over revenue receipts"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "erd",
+          "level": 3,
+          "label": {
+            "bn": "কার্যকর রাজস্ব ঘাটতি",
+            "en": "Effective Revenue Deficit"
+          },
+          "value": {
+            "bn": "রাজস্ব ঘাটতি বিয়োগ মূলধনী সম্পদ সৃষ্টির জন্য সহায়ক অনুদান",
+            "en": "Revenue Deficit less grants-in-aid for creation of capital assets"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "pd",
+          "level": 1,
+          "label": {
+            "bn": "প্রাথমিক ঘাটতি",
+            "en": "Primary Deficit"
+          },
+          "value": {
+            "bn": "রাজকোষ ঘাটতি বিয়োগ সুদ-পরিশোধ",
+            "en": "Fiscal Deficit less interest payments"
+          },
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "id": "frbm",
+          "level": 2,
+          "label": {
+            "bn": "FRBM আইন",
+            "en": "FRBM Act"
+          },
+          "value": {
+            "bn": "২০০৩ সালের আইন, বিধিমালা ২০০৪; ৫ জুলাই ২০০৪ থেকে কার্যকর; ২০২১-এর ৩১ মার্চের মধ্যে রাজকোষ ঘাটতি GDP-র ৩ শতাংশের মধ্যে রাখার নির্দেশ",
+            "en": "The Act of 2003 and Rules 2004 came into force on 5 July 2004; the framework mandates limiting the Fiscal Deficit to three per cent of GDP by 31 March 2021"
+          },
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "id": "frbm_debt",
+          "level": 3,
+          "label": {
+            "bn": "FRBM ঋণ-লক্ষ্য",
+            "en": "FRBM debt targets"
+          },
+          "value": {
+            "bn": "সাধারণ সরকারি ঋণ GDP-র ৬০ শতাংশ ও কেন্দ্রের ঋণ ৪০ শতাংশে সীমিত রাখার চেষ্টা, ৩১ মার্চ ২০২৫-এর মধ্যে",
+            "en": "Endeavour to limit general government debt to 60 per cent and Central Government debt to 40 per cent of GDP by 31 March 2025"
+          },
+          "claims": [
+            "c19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "figures",
+      "title": {
+        "bn": "বাজেট ২০২৬-২৭ (অনুমান)",
+        "en": "Budget 2026-27 (estimates)"
+      },
+      "items": [
+        {
+          "id": "total_exp",
+          "level": 2,
+          "label": {
+            "bn": "মোট ব্যয়",
+            "en": "Total expenditure"
+          },
+          "value": {
+            "bn": "বাজেট অনুমানে ₹৫৩,৪৭,৩১৫ কোটি",
+            "en": "₹53,47,315 crore in Budget Estimates"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "interest",
+          "level": 2,
+          "label": {
+            "bn": "সুদ পরিশোধ",
+            "en": "Interest payments"
+          },
+          "value": {
+            "bn": "বাজেট অনুমান ২০২৬-২৭: ₹১৪,০৩,৯৭২ কোটি (২০২৪-২৫ প্রকৃত ₹১১,১৫,৫৭৫ কোটি)",
+            "en": "BE 2026-27: ₹14,03,972 crore (₹11,15,575 crore actual in 2024-25)"
+          },
+          "claims": [
+            "c21"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "fd_figure",
+          "level": 2,
+          "label": {
+            "bn": "রাজকোষ ঘাটতি (অনুমান)",
+            "en": "Fiscal deficit (estimate)"
+          },
+          "value": {
+            "bn": "₹১৬,৯৫,৭৬৮ কোটি, GDP-র ৪.৩ শতাংশ (২০২৫-২৬ সংশোধিত অনুমানে ৪.৪ শতাংশ)",
+            "en": "₹16,95,768 crore, 4.3 per cent of GDP (4.4 per cent in RE 2025-26)"
+          },
+          "claims": [
+            "c22"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "rd_figure",
+          "level": 3,
+          "label": {
+            "bn": "রাজস্ব ঘাটতি (অনুমান)",
+            "en": "Revenue deficit (estimate)"
+          },
+          "value": {
+            "bn": "₹৫,৯২,৩৪৪ কোটি, GDP-র ১.৫ শতাংশ",
+            "en": "₹5,92,344 crore, 1.5 per cent of GDP"
+          },
+          "claims": [
+            "c23"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "pd_figure",
+          "level": 3,
+          "label": {
+            "bn": "প্রাথমিক ঘাটতি (অনুমান)",
+            "en": "Primary deficit (estimate)"
+          },
+          "value": {
+            "bn": "₹২,৯১,৭৯৬ কোটি, GDP-র ০.৭ শতাংশ",
+            "en": "₹2,91,796 crore, 0.7 per cent of GDP"
+          },
+          "claims": [
+            "c24"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "gdp_assumed",
+          "level": 3,
+          "label": {
+            "bn": "অনুমিত GDP",
+            "en": "GDP assumed"
+          },
+          "value": {
+            "bn": "২০২৬-২৭-এর GDP ধরা হয়েছে ₹৩৯৩,০০,৩৯৩ কোটি, NSO-র ২০২৫-২৬ অগ্রিম অনুমানের চেয়ে ১০% বেশি",
+            "en": "GDP for 2026-27 estimated at ₹393,00,393 crore, 10% over the NSO Advance Estimates for 2025-26"
+          },
+          "claims": [
+            "c25"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "ধারা ২৮০ অর্থ কমিশনের, ধারা ৩২৪ নির্বাচন কমিশনের।",
+        "en": "Article 280 is the Finance Commission, Article 324 the Election Commission."
+      },
+      {
+        "bn": "অর্থ বিল রাজ্যসভায় পেশ হয় না; রাজ্যসভার সংশোধনী লোকসভা মানতে বাধ্য নয়।",
+        "en": "A Money Bill cannot start in the Council of States, and the Lok Sabha need not accept its recommendations."
+      }
+    ],
+    "memory": {
+      "bn": "প্রাথমিক ঘাটতি = রাজকোষ ঘাটতি - সুদ।",
+      "en": "Primary deficit = fiscal deficit minus interest."
+    },
+    "quick": [
+      {
+        "bn": "অর্থ কমিশন: চেয়ারম্যান + ৪ সদস্য, প্রতি ৫ বছরে।",
+        "en": "Finance Commission: Chairman plus four members, every five years."
+      },
+      {
+        "bn": "রাজকোষ ঘাটতি = মোট ব্যয় - (রাজস্ব প্রাপ্তি + ঋণ-আদায় + অন্য প্রাপ্তি)।",
+        "en": "Fiscal deficit = total expenditure minus (revenue receipts + recovery of loans + other receipts)."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-03"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "economy",
+    "subtopic": "budget_tax"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The President shall in respect of every financial year cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year, in this Part referred to as the",
+      "page": "PDF p. 82-83"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "(a) the sums required to meet expenditure described by this Constitution as expenditure charged upon the Consolidated Fund of India; and (b) the sums required to meet other expenditure proposed to be made from the Consolidated Fund of India, and shall distinguish expenditure on revenue account from other expenditure.",
+      "page": "PDF p. 82-83"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "(a) the emoluments and allowances of the President and other expenditure relating to his office; (b) the salaries and allowances of the Chairman and the Deputy Chairman of the Council of States and the Speaker and the Deputy Speaker of the House of the People; (c) debt charges for which the Government of India is liable including interest, sinking fund charges and redemption charges",
+      "page": "PDF p. 82-83"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "(i) the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court;",
+      "page": "PDF p. 82-83"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "(e) the salary, allowances and pension payable to or in respect of the Comptroller and Auditor-General of India; (f) any sums required to satisfy any judgment, decree or award of any court or arbitral tribunal;",
+      "page": "PDF p. 82-83"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "no money shall be withdrawn from the Consolidated Fund of India except under appropriation made by law passed in accordance with the provisions of this article.",
+      "page": "PDF p. 84"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely:— (a) the imposition, abolition, remission, alteration or regulation of any tax;",
+      "page": "PDF p. 81"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "A Money Bill shall not be introduced in the Council of States.",
+      "page": "PDF p. 80"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "the Council of States shall within a period of fourteen days from the date of its receipt of the Bill return the Bill to the House of the People with its recommendations and the House of the People may thereupon either accept or reject all or any of the recommendations of the Council of States.",
+      "page": "PDF p. 81"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "it shall be deemed to have been passed by both Houses at the expiration of the said period in the form in which it was passed by the House of the People.",
+      "page": "PDF p. 81"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "by order constitute a Finance Commission which shall consist of a Chairman and four other members to be appointed by the President.",
+      "page": "PDF p. 193"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "at the expiration of every fifth year or at such earlier time as the President considers necessary",
+      "page": "PDF p. 193"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "the distribution between the Union and the States of the net proceeds of taxes which are to be, or may be, divided between them under this Chapter and the allocation between the States of the respective shares of such proceeds;",
+      "page": "PDF p. 193"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "Fiscal Deficit (FD) is the difference between total expenditure and total receipts (excluding Debt Capital Receipts). FD is reflective of the total borrowing requirement of Government.",
+      "page": "PDF p. 1"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "Revenue Deficit refers to the excess of revenue expenditure over revenue receipts.",
+      "page": "PDF p. 1"
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "Effective Revenue Deficit is the difference between Revenue Deficit and Grants- in-Aid for Creation of Capital Assets.",
+      "page": "PDF p. 1"
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Primary Deficit is measured as Fiscal Deficit less interest payments.",
+      "page": "PDF p. 1"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "The Fiscal Responsibility and Budget Management Act, 2003 and the Fiscal Responsibility and Budget Management Rules, 2004 made under Section 8 of the Act came into force from 5th July 2004. The FRBM framework mandates the Central Government to limit the Fiscal Deficit upto three per cent of Gross Domestic Product by 31st March, 2021.",
+      "page": "PDF p. 5"
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "quote": "It further provides that the Central Government shall endeavour to limit the General Government Debt to 60 per cent of GDP and the Central Government Debt to 40 per cent of GDP, by 31st March, 2025.",
+      "page": "PDF p. 5"
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "The total expenditure in Budget Estimates (BE) 2026-27 is estimated at ₹53,47,315 crore",
+      "page": "PDF p. 2"
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "11. Interest Payments 1115575 1276338 1274338 1403972",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Fiscal Deficit [9-(1+5+6)] 1574431 (4.8) 1568936 (4.4) 1558492 (4.4) 1695768 (4.3)",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Revenue Deficit (10-1) 564296 (1.7) 523846 (1.5) 526764 (1.5) 592344 (1.5)",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "Primary Deficit (17-11) 458856 (1.4) 292598 (0.8) 284154 (0.8) 291796 (0.7)",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "The GDP for FY 2026-27 is estimated at ₹393,00,393 crore, which is 10% over the Advance Estimates for FY 2025-26 of ₹357,13,886 crore released by NSO.",
+      "page": "PDF p. 3"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Constitution of India (as on May 2022), Articles 109, 110, 112, 114, 280",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://legislative.gov.in/constitution-of-india/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Budget at a Glance 2026-2027",
+      "publisher": "Ministry of Finance, Government of India (Union Budget)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Statements of Fiscal Policy (FRBM), February 2026",
+      "publisher": "Ministry of Finance, Government of India (Union Budget)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.indiabudget.gov.in/doc/frbm1.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "25/25 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

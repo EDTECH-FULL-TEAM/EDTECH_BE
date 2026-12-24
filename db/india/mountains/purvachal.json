@@ -12,6 +12,22 @@
     "bn": "অরুণাচলপ্রদেশ থেকে মিজোরাম পর্যন্ত উত্তর-দক্ষিণে বিস্তৃত নিচু পাহাড়ের সারি, ভারত-মায়ানমার সীমান্ত বরাবর: পাটকাই, নাগা, মণিপুর ও মিজো (লুসাই) পাহাড়; উচ্চতা, বৃষ্টি, বন আর ভূমিকম্পের ঝুঁকি।",
     "en": "Low north–south hills from Arunachal Pradesh to Mizoram along the Myanmar border: Patkai, Naga, Manipur and Mizo (Lushai) hills; height, rain, forests and earthquake risk."
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Naga_hills_kohima_nagaland.jpg/960px-Naga_hills_kohima_nagaland.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Naga_hills_kohima_nagaland.jpg",
+      "alt": {
+        "bn": "ছবি: কোহিমার কাছে নাগা পাহাড়",
+        "en": "Photo: the Naga Hills near Kohima"
+      },
+      "caption": {
+        "bn": "নাগা পাহাড়, কোহিমা, নাগাল্যান্ড।",
+        "en": "Naga Hills, Kohima, Nagaland."
+      },
+      "credit": "Khamo88",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "purvachal",
     "northeast",
@@ -28,12 +44,32 @@
       },
       "visual": {
         "type": "india_map",
-        "alt": { "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — পূর্বাচলের পাহাড়: অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর, মিজোরাম।", "en": "Picture: map of India with states coloured — Purvachal hills: Arunachal Pradesh, Nagaland, Manipur, Mizoram." },
-        "caption": { "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।", "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it." },
-        "claims": ["c02"],
+        "alt": {
+          "bn": "ছবি: ভারতের মানচিত্রে রং করা রাজ্য — পূর্বাচলের পাহাড়: অরুণাচলপ্রদেশ, নাগাল্যান্ড, মণিপুর, মিজোরাম।",
+          "en": "Picture: map of India with states coloured — Purvachal hills: Arunachal Pradesh, Nagaland, Manipur, Mizoram."
+        },
+        "caption": {
+          "bn": "পুরো রাজ্য রং করা হয়েছে, যদিও বিষয়টি রাজ্যের সব অংশে নয়। শেখার জন্য আঁকা মানচিত্র, সরকারি মানচিত্র নয়; ভারতের সীমানা ভারতের দাবি অনুযায়ী।",
+          "en": "Whole states are coloured, though the feature is not found all over each state. A learning map, not an official map; India's boundary as India claims it."
+        },
+        "claims": [
+          "c02"
+        ],
         "data": {
           "highlight": [
-            { "label": {"bn": "পূর্বাচলের পাহাড়", "en": "Purvachal hills"}, "states": ["arunachal_pradesh", "nagaland", "manipur", "mizoram"], "tone": "emerald" }
+            {
+              "label": {
+                "bn": "পূর্বাচলের পাহাড়",
+                "en": "Purvachal hills"
+              },
+              "states": [
+                "arunachal_pradesh",
+                "nagaland",
+                "manipur",
+                "mizoram"
+              ],
+              "tone": "emerald"
+            }
           ]
         }
       },
@@ -85,7 +121,7 @@
         },
         {
           "id": "brahmaputra_turn",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "কোথা থেকে শুরু",
             "en": "Where it begins"
@@ -100,7 +136,7 @@
         },
         {
           "id": "direction",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "দিক",
             "en": "Direction"
@@ -115,7 +151,7 @@
         },
         {
           "id": "subcontinent",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "উপমহাদেশের উত্তর-পূর্ব সীমা",
             "en": "North-east limit of the subcontinent"
@@ -130,7 +166,7 @@
         },
         {
           "id": "myanmar",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "দক্ষিণে কী হয়",
             "en": "What happens to the south"
@@ -244,7 +280,7 @@
         },
         {
           "id": "loktak",
-          "level": 3,
+          "level": 2,
           "label": {
             "bn": "লোকটাক ও কেইবুল লামজাও",
             "en": "Loktak and Keibul Lamjao"
@@ -284,7 +320,7 @@
         },
         {
           "id": "landslides",
-          "level": 2,
+          "level": 3,
           "label": {
             "bn": "ধসের ঝুঁকি",
             "en": "Landslide risk"
@@ -509,7 +545,7 @@
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
     "verified_at": "2026-12-22",
-    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT placing Cherrapunji and Mawsynram in Purvachal left out."
+    "notes": "Every claim quote checked word for word with scripts/content/checkIndiaQuotes.py against the downloaded source PDFs (all found); printed page numbers cross-checked against each PDF page's printed number. Some NCERT PDFs print the degree sign doubled (°°); quotes keep it. Kerala SCERT placing Cherrapunji and Mawsynram in Purvachal left out. 2026-12-23 WBCS level audit: levels reset (Lushai hills in Mizoram and the India-Myanmar range level 2; Loktak lake in Manipur level 2). WBCS asked and not added (no official quote): Mizoram as the \"Molasse basin\"."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -30,7 +30,7 @@
           "claims": ["c01"]
         },
         {
-          "id": "last_three", "level": 2,
+          "id": "last_three", "level": 3,
           "label": { "bn": "শেষ তিনটি চিতা", "en": "The last three" },
           "value": {
             "bn": "ডিসেম্বর ১৯৪৭-এ বর্তমান ছত্তিশগড়ের কোরিয়া জেলার শাল বনে শেষ তিনটি বুনো এশীয় চিতাকে গুলি করে মারা হয়",
@@ -39,7 +39,7 @@
           "claims": ["c01"]
         },
         {
-          "id": "old_range", "level": 2,
+          "id": "old_range", "level": 3,
           "label": { "bn": "একসময় কোথায় ছিল", "en": "Former range" },
           "value": {
             "bn": "উত্তরে পাঞ্জাব থেকে দক্ষিণে তামিলনাড়ুর তিরুনেলভেলি, পশ্চিমে গুজরাত-রাজস্থান থেকে পূর্বে বাংলা পর্যন্ত; ঝোপবন, শুকনো তৃণভূমি, সাভানা ও শুষ্ক-আধাশুষ্ক খোলা অঞ্চলে",
@@ -72,7 +72,7 @@
           "claims": ["c03"]
         },
         {
-          "id": "founders", "level": 1,
+          "id": "founders", "level": 2,
           "label": { "bn": "প্রথম দফার চিতা", "en": "Founder stock" },
           "value": {
             "bn": "সেপ্টেম্বর ২০২২-এ নামিবিয়া থেকে ৮টি (৫ স্ত্রী, ৩ পুরুষ), ফেব্রুয়ারি ২০২৩-এ দক্ষিণ আফ্রিকা থেকে ১২টি (৫ স্ত্রী, ৭ পুরুষ); মোট ২০টি; ভারতীয় বায়ুসেনার C-17 গ্লোবমাস্টারে ৭৯০০ কিমির বেশি পথ",
@@ -177,7 +177,7 @@
           "claims": ["c09"]
         },
         {
-          "id": "cheetah_mitras", "level": 2,
+          "id": "cheetah_mitras", "level": 3,
           "label": { "bn": "চিতা মিত্র ও স্থানীয় মানুষ", "en": "Cheetah Mitras and local people" },
           "value": {
             "bn": "৮০টি গ্রামে ৪৫০-এর বেশি 'চিতা মিত্র'; প্রায় ৩৮০টি সরাসরি কাজ; কুনোর আশপাশের গ্রামগুলি ইকো-ট্যুরিজম আয়ের ৫% পায়",
@@ -214,7 +214,7 @@
           "claims": ["c12", "c13"]
         },
         {
-          "id": "count", "level": 1,
+          "id": "count", "level": 2,
           "label": { "bn": "এখন কত চিতা", "en": "How many now" },
           "value": { "bn": "৬২টি, এর মধ্যে ৪৩টি ভারতে জন্মানো (প্রায় ৭০%)", "en": "62, of which 43 were born in India (nearly 70%)" },
           "note": { "bn": "নভেম্বর ২০২৬-এর হিসাব।", "en": "Count as of November 2026." },
@@ -334,6 +334,6 @@
       "accessed_at": "2026-12-22"
     }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: a PIB label 'Asiatic cheetah' for the African animals and '8 cheetahs from Botswana' (a later PIB release gives 9 arriving on 28 February 2026)."},
+  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every claim quote found word for word, one contiguous passage, by scripts/content/checkIndiaQuotes.py in local copies of the cited NCERT PDFs and PIB pages/PDFs saved 2026-12-22. NCERT claims carry printed page numbers; PIB PDF claims carry the PDF page (no printed numbers); web pages carry no page. UNESCO and Ramsar websites could not be fetched, so PIB and ministry reproductions of their lists were used. Left out: a PIB label 'Asiatic cheetah' for the African animals and '8 cheetahs from Botswana' (a later PIB release gives 9 arriving on 28 February 2026). 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."},
   "bengali_review": { "status": "PENDING" }
 }

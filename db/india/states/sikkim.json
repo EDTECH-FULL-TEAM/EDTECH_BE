@@ -9,8 +9,24 @@
     "en": "Sikkim"
   },
   "summary": {
-    "bn": "সিকিম ভারতের উত্তর-পূর্ব অঞ্চলের একটি রাজ্য। হিমালয়ের পূর্ব অংশ।"
+    "bn": "সিকিম ভারতের একটি রাজ্য। রাজধানী গ্যাংটক।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Kanchenjunga-north.jpg/960px-Kanchenjunga-north.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanchenjunga-north.jpg",
+      "alt": {
+        "bn": "ছবি: কাঞ্চনজঙ্ঘা পর্বতশৃঙ্গ",
+        "en": "Photo: Kanchenjunga peak"
+      },
+      "caption": {
+        "bn": "কাঞ্চনজঙ্ঘা পর্বতমালা।",
+        "en": "Kanchenjunga massif."
+      },
+      "credit": "Danielvandermaas",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "sikkim",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "sikkim_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "সিকিম",
         "en": "Sikkim"
       },
       "explanation": {
-        "bn": "সিকিম-এর রাজধানী গাংটক; এটি ভারতের উত্তর-পূর্ব অঞ্চলে অবস্থিত।",
-        "en": "Sikkim's capital is গাংটক; it is in the উত্তর-পূর্ব region of India."
+        "bn": "সিকিম ভারতের একটি রাজ্য। রাজধানী গ্যাংটক।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "সিকিম — উত্তর-পূর্ব অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Sikkim — region: উত্তর-পূর্ব."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "sikkim_capital",
       "prompt": {
-        "bn": "সিকিম-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Sikkim?"
+        "bn": "সিকিম: রাজধানী কী?"
       },
       "answer": {
-        "bn": "গাংটক",
-        "en": "গাংটক"
+        "bn": "গ্যাংটক"
       },
       "explanation": {
-        "bn": "সিকিম-এর রাজধানী গাংটক।",
-        "en": "The capital of Sikkim is গাংটক."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "সিকিম → গাংটক",
-        "en": "Sikkim → গাংটক"
+        "bn": "সিকিম — রাজধানী: গ্যাংটক"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "sikkim_famous_spot",
+      "id": "sikkim_statehood",
       "prompt": {
-        "bn": "সিকিম-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Sikkim?"
+        "bn": "সিকিম: রাজ্যের মর্যাদা কী?"
       },
       "answer": {
-        "bn": "রুমটেক মঠ ও তসুগ লাক",
-        "en": "রুমটেক মঠ ও তসুগ লাক"
+        "bn": "সংবিধানের ৩৬তম সংশোধনী (১৯৭৫) অনুযায়ী ১৯৭৫ সালের ২৬ এপ্রিল থেকে সিকিম সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
       },
       "explanation": {
-        "bn": "রুমটেক মঠ ও তসুগ লাক: পাহাড়ি মঠ, হিমালয় দৃশ্য ও বিশ্ব ঐতিহ্য।",
-        "en": "রুমটেক মঠ ও তসুগ লাক: পাহাড়ি মঠ, হিমালয় দৃশ্য ও বিশ্ব ঐতিহ্য."
+        "bn": "সিকিম — রাজ্যের মর্যাদা: সংবিধানের ৩৬তম সংশোধনী (১৯৭৫) অনুযায়ী ১৯৭৫ সালের ২৬ এপ্রিল থেকে সিকিম সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "sikkim_national_parks",
-      "prompt": {
-        "bn": "সিকিম-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Sikkim?"
-      },
-      "answer": {
-        "bn": "খাংচেনজঙ্গা জাতীয় উদ্যান",
-        "en": "খাংচেনজঙ্গা জাতীয় উদ্যান"
-      },
-      "explanation": {
-        "bn": "খাংচেনজঙ্গা জাতীয় উদ্যান সিকিম-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "খাংচেনজঙ্গা জাতীয় উদ্যান are national parks or protected landscapes of Sikkim."
-      },
-      "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
       "id": "sikkim_unesco",
       "prompt": {
-        "bn": "সিকিম-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Sikkim?"
+        "bn": "সিকিম: ইউনেস্কো বিশ্ব ঐতিহ্য কী?"
       },
       "answer": {
-        "bn": "খাংচেনজঙ্গা জাতীয় উদ্যান",
-        "en": "খাংচেনজঙ্গা জাতীয় উদ্যান"
+        "bn": "কাঞ্চনজঙ্ঘা জাতীয় উদ্যান (২০১৬) সিকিমে অবস্থিত মিশ্র (প্রাকৃতিক ও সাংস্কৃতিক) বিশ্ব ঐতিহ্যস্থল।"
       },
       "explanation": {
-        "bn": "সিকিম-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Sikkim."
+        "bn": "সিকিম — ইউনেস্কো বিশ্ব ঐতিহ্য: কাঞ্চনজঙ্ঘা জাতীয় উদ্যান (২০১৬) সিকিমে অবস্থিত মিশ্র (প্রাকৃতিক ও সাংস্কৃতিক) বিশ্ব ঐতিহ্যস্থল।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,234 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
-            "bn": "গাংটক",
-            "en": "গাংটক"
+            "bn": "গ্যাংটক",
+            "en": "Gangtok"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
-          "level": 1,
+          "id": "statehood",
+          "level": 2,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "রাজ্যের মর্যাদা"
           },
           "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
+            "bn": "সংবিধানের ৩৬তম সংশোধনী (১৯৭৫) অনুযায়ী ১৯৭৫ সালের ২৬ এপ্রিল থেকে সিকিম সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "হিমালয়ের পূর্ব অংশ",
-            "en": "হিমালয়ের পূর্ব অংশ"
-          },
-          "claims": [
-            "c01"
+            "c02",
+            "c03"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
-          "level": 2,
+          "id": "earthquake",
+          "level": 3,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "ভূমিকম্পপ্রবণতা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "সিকিম হিমালয়ীয় বলয়ের ভূমিকম্প-ঝুঁকিপূর্ণ অঞ্চলগুলির একটি; পশ্চিমবঙ্গের দার্জিলিং মহকুমাও এর মধ্যে।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "উত্তর-পূর্ব",
-            "en": "উত্তর-পূর্ব"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "হিমালয়ের পূর্ব অংশ",
-            "en": "হিমালয়ের পূর্ব অংশ"
-          },
-          "claims": [
-            "c01"
+            "c07"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "খাংচেনজঙ্গা জাতীয় উদ্যান",
-            "en": "খাংচেনজঙ্গা জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "রুমটেক মঠ ও তসুগ লাক",
-            "en": "রুমটেক মঠ ও তসুগ লাক"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "পাহাড়ি মঠ, হিমালয় দৃশ্য ও বিশ্ব ঐতিহ্য",
-            "en": "পাহাড়ি মঠ, হিমালয় দৃশ্য ও বিশ্ব ঐতিহ্য"
+            "bn": "৬,১০,৫৭৭ জন (পুরুষ ৩,২৩,০৭০, নারী ২,৮৭,৫০৭)"
           },
           "claims": [
-            "c01"
-          ]
+            "c08"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "density",
+          "level": 3,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "জনঘনত্ব (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "খাংচেনজঙ্গা জাতীয় উদ্যান",
-            "en": "খাংচেনজঙ্গা জাতীয় উদ্যান"
+            "bn": "প্রতি বর্গকিমিতে ৮৬ জন (আয়তন ৭,০৯৬ বর্গকিমি)"
           },
           "claims": [
-            "c01"
-          ]
+            "c09"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "polity",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "lok_sabha",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "রাজধানী: গাংটক",
-            "en": "Capital: গাংটক"
+            "bn": "১টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
+            "c14"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন"
+          },
+          "value": {
+            "bn": "১টি (সংবিধানের চতুর্থ তফসিল)"
+          },
+          "claims": [
+            "c15"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "কাঞ্চনজঙ্ঘা জাতীয় উদ্যান (২০১৬) সিকিমে অবস্থিত মিশ্র (প্রাকৃতিক ও সাংস্কৃতিক) বিশ্ব ঐতিহ্যস্থল।"
+          },
+          "claims": [
+            "c04",
+            "c05"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "biosphere",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "জীবমণ্ডল সংরক্ষিত এলাকা (বায়োস্ফিয়ার রিজার্ভ)"
           },
           "value": {
-            "bn": "সিকিম — উত্তর-পূর্ব অঞ্চলে অবস্থিত",
-            "en": "Sikkim — located in the উত্তর-পূর্ব region"
+            "bn": "খাংচেন্দজোংগা জীবমণ্ডল সংরক্ষিত এলাকা (২০০০) — সিকিমে।"
           },
           "claims": [
-            "c01"
+            "c06"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "losar",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "লোসার"
           },
           "value": {
-            "bn": "হিমালয়ের পূর্ব অংশ",
-            "en": "হিমালয়ের পূর্ব অংশ"
+            "bn": "লোসার তিব্বতি নববর্ষ, ফেব্রুয়ারি মাসে পালিত হয়; তার দুদিন আগে রুমটেক মঠে ‘গুটোর চাম’ নৃত্য হয়।"
           },
           "claims": [
-            "c01"
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "saga_dawa",
+          "level": 2,
+          "label": {
+            "bn": "সাগা দাওয়া"
+          },
+          "value": {
+            "bn": "সাগা দাওয়া (ত্রিবিধ আশীর্বাদের উৎসব) সিকিমের বৌদ্ধদের পবিত্র মাস; বিভিন্ন মঠে পুরো মাস প্রার্থনা হয়।"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "maghe_mela",
+          "level": 3,
+          "label": {
+            "bn": "জোরেথাং মাঘে মেলা"
+          },
+          "value": {
+            "bn": "দক্ষিণ সিকিমের জোরেথাঙে অনুষ্ঠিত জোরেথাং মাঘে মেলা সবচেয়ে বড় ও বহু প্রতীক্ষিত।"
+          },
+          "claims": [
+            "c13"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "সিকিম-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: গ্যাংটক"
       },
       {
-        "bn": "রাজধানী গাংটক—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "রাজ্যের মর্যাদা: সংবিধানের ৩৬তম সংশোধনী (১৯৭৫) অনুযায়ী ১৯৭৫ সালের ২৬ এপ্রিল থেকে সিকিম সংবিধানের প্রথম তফসিলে রাজ্য হিসেবে যুক্ত।"
+      },
+      {
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য: কাঞ্চনজঙ্ঘা জাতীয় উদ্যান (২০১৬) সিকিমে অবস্থিত মিশ্র (প্রাকৃতিক ও সাংস্কৃতিক) বিশ্ব ঐতিহ্যস্থল।"
+      },
+      {
+        "bn": "লোকসভা ১, রাজ্যসভা ১"
       }
     ],
     "memory": {
-      "bn": "সিকিম = গাংটক (উত্তর-পূর্ব অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "সিকিম-এর রাজধানী গাংটক।"
-      },
-      {
-        "bn": "সিকিম: হিমালয়ের পূর্ব অংশ।"
-      }
-    ]
+      "bn": "সিকিম → রাজধানী গ্যাংটক"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +384,158 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Sikkim (Gangtok)"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "The territories which immediately before the commencement of the Constitution (Thirty-sixth Amendment) Act, 1975, were comprised in Sikkim."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Ins. by the Constitution (Thirty-sixth Amendment) Act, 1975, s. 2 (w.e.f. 26-4-1975)."
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Located at the heart of the Himalayan range in northern India (State of Sikkim), the Khangchendzonga National Park"
+    },
+    {
+      "id": "c05",
+      "source": "s4",
+      "quote": "Khangchendzonga National Park (2016)"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "Khangchendzonga 2000 Sikkim"
+    },
+    {
+      "id": "c07",
+      "source": "s6",
+      "quote": "Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and the Darjeeling subdivision of West Bengal, and all the seven states of the northeast"
+    },
+    {
+      "id": "c08",
+      "source": "s7",
+      "quote": "STATE: SIKKIM | Total | Population Persons: 610577 | Males: 323070 | Females: 287507"
+    },
+    {
+      "id": "c09",
+      "source": "s7",
+      "quote": "Area (In sq. km): 7096 | Population per sq. km.: 86"
+    },
+    {
+      "id": "c10",
+      "source": "s8",
+      "quote": "Losar is the Tibetan New Year which falls in the month of February"
+    },
+    {
+      "id": "c11",
+      "source": "s8",
+      "quote": "Two days prior to Losar, the Gutor Chaam is performed at Rumtek monastery depicting the battle between good and evil and the ritualized destruction of evil."
+    },
+    {
+      "id": "c12",
+      "source": "s8",
+      "quote": "Saga Dawa or the Triple Blessed Festival is an auspicious month for the Sikkimese Buddhists with prayers held throughout the month in various monasteries."
+    },
+    {
+      "id": "c13",
+      "source": "s8",
+      "quote": "The biggest and most awaited is the Jorethang Maghe Mela, held in Jorethang in south Sikkim."
+    },
+    {
+      "id": "c14",
+      "source": "s9",
+      "quote": "22. Sikkim 1 - - 1 - -"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "Sikkim ....................................................................\n1]]"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs, list of States and Capitals (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022), First Schedule",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Khangchendzonga National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/1513/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "India: Physical Environment, Ch.5 Natural Vegetation (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy105.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "India: Physical Environment, Ch.6 Natural Hazards and Disasters (NCERT Class XI)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "Government of Sikkim: Festivals in Sikkim",
+      "publisher": "Government of Sikkim",
+      "publisher_type": "OFFICIAL",
+      "url": "https://sikkim.gov.in/KnowSikkim/about-sikkim/festivals-in-sikkim",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "7 of 7 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 1/3/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 12; 15 of 15 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. High Court row left out (site has no clear statement of seat/jurisdiction). Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -45,6 +45,18 @@ const VISUALS = Object.freeze({
     optText: ['unit', 'now_label', 'before_label'],
     lists: { rows: { min: 2, max: 16, text: ['label', 'value_text'], optText: ['before_text', 'note'], num: ['value'], optNum: ['before'], bool: ['mark'] } },
   },
+  // Comparison table: 2–4 column headings, then rows with a label and one cell per column (a, b, c, d).
+  compare: {
+    optText: ['corner'],
+    lists: {
+      cols: { min: 2, max: 4, text: ['label'] },
+      rows: { min: 2, max: 14, text: ['label', 'a', 'b'], optText: ['c', 'd'] },
+    },
+  },
+  // Timeline: dated rows in order (`when` is printed as written, e.g. "১৮৮৫" or "১৯১৯–২২"); `mark` stars a row.
+  timeline: {
+    lists: { rows: { min: 3, max: 20, text: ['when', 'label'], optText: ['note'], bool: ['mark'] } },
+  },
   // The hub's India map (db/india/maps/india.json): coloured sets of states/UTs, latitude or longitude lines, points,
   // and the map's own physical layers by id: river courses (with source and mouth markers), ranges/plateaus, peaks.
   india_map: {
@@ -327,6 +339,16 @@ function checkVisual(add, f, v, claimIds, usedClaims, names = new Map(), mapLaye
   for (const k of spec.optText || []) checkText(add, `${f}.data.${k}`, data[k], { max: 120, allowPlain: true, required: false });
   for (const k of spec.num || []) if (!(typeof data[k] === 'number' && data[k] > 0)) add(`${f}.data.${k}`, 'NUMBER', 'must be a positive number');
   for (const k of spec.time || []) if (!CLOCK.test(data[k] || '')) add(`${f}.data.${k}`, 'TIME', 'must be a clock time HH:MM');
+  if (v.type === 'compare' && Array.isArray(data.cols) && Array.isArray(data.rows)) {
+    const cells = ['a', 'b', 'c', 'd'].slice(0, data.cols.length);
+    data.rows.forEach((row, i) => {
+      if (!isObj(row)) return;
+      for (const k of ['c', 'd']) {
+        if (cells.includes(k) && row[k] == null) add(`${f}.data.rows[${i}].${k}`, 'REQUIRED', `one cell per column (${data.cols.length} columns)`);
+        if (!cells.includes(k) && row[k] != null) add(`${f}.data.rows[${i}].${k}`, 'UNKNOWN_KEY', `only ${data.cols.length} columns`);
+      }
+    });
+  }
 }
 
 /** Page photos: Wikimedia Commons files with credit and an allowed licence (as for book figures), 0–4 of them. */

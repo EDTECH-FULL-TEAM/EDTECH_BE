@@ -1,0 +1,394 @@
+{
+  "id": "upsc",
+  "section": "constitution",
+  "kind": "body",
+  "order": 14,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "সংঘ লোকসেবা কমিশন (UPSC)",
+    "en": "Union Public Service Commission (UPSC)"
+  },
+  "summary": {
+    "bn": "অনুচ্ছেদ ৩১৫–৩২৩: কেন্দ্র ও রাজ্য লোকসেবা কমিশনের গঠন, নিয়োগ, মেয়াদ, অপসারণ, কাজ ও প্রতিবেদন।",
+    "en": "Articles 315–323: constitution, appointment, term, removal, functions and reports of Union and State Public Service Commissions."
+  },
+  "tags": [
+    "upsc"
+  ],
+  "groups": [
+    {
+      "id": "body",
+      "title": {
+        "bn": "গঠন ও নিয়োগ (অনুচ্ছেদ ৩১৫–৩১৭)",
+        "en": "Constitution and appointment (Articles 315–317)"
+      },
+      "visual": {
+        "type": "compare",
+        "alt": { "bn": "তুলনা-সারণি: কেন্দ্রীয়, রাজ্য ও যৌথ লোকসেবা কমিশনের গঠন, নিয়োগকর্তা, মেয়াদ ও অবসরের বয়স।", "en": "Comparison table of the Union, State and Joint Public Service Commissions: how set up, who appoints, term and age limit." },
+        "caption": { "bn": "তিন ধরনের লোকসেবা কমিশন।", "en": "The three kinds of Public Service Commission." },
+        "claims": ["c02", "c03", "c04", "c05", "c06"],
+        "data": {
+          "corner": { "bn": "বিষয়", "en": "Point" },
+          "cols": [{ "label": { "bn": "কেন্দ্রীয় (UPSC)", "en": "Union (UPSC)" } }, { "label": { "bn": "রাজ্য", "en": "State" } }, { "label": { "bn": "যৌথ", "en": "Joint" } }],
+          "rows": [
+            { "label": { "bn": "গঠন", "en": "Set up" }, "a": { "bn": "কেন্দ্রের জন্য একটি", "en": "One for the Union" }, "b": { "bn": "প্রতিটি রাজ্যের জন্য একটি", "en": "One for each State" }, "c": { "bn": "একাধিক রাজ্য একমত হলে সংসদ আইন করে", "en": "Two or more States may agree; Parliament provides by law" } },
+            { "label": { "bn": "সদস্যদের নিয়োগ", "en": "Members appointed by" }, "a": { "bn": "রাষ্ট্রপতি", "en": "The President" }, "b": { "bn": "রাজ্যপাল", "en": "The Governor" }, "c": { "bn": "রাষ্ট্রপতি", "en": "The President" } },
+            { "label": { "bn": "মেয়াদ", "en": "Term" }, "a": { "bn": "ছয় বছর বা বয়সসীমা, যেটি আগে", "en": "Six years or the age limit, whichever is earlier" }, "b": { "bn": "ছয় বছর বা বয়সসীমা, যেটি আগে", "en": "Six years or the age limit, whichever is earlier" }, "c": { "bn": "ছয় বছর বা বয়সসীমা, যেটি আগে", "en": "Six years or the age limit, whichever is earlier" } },
+            { "label": { "bn": "বয়সসীমা", "en": "Age limit" }, "a": { "bn": "৬৫ বছর", "en": "65 years" }, "b": { "bn": "৬২ বছর", "en": "62 years" }, "c": { "bn": "৬২ বছর", "en": "62 years" } }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "site",
+          "level": 1,
+          "label": {
+            "bn": "সাংবিধানিক সংস্থা",
+            "en": "Constitutional body"
+          },
+          "value": {
+            "bn": "সংঘ লোকসেবা কমিশন (UPSC) সংবিধানের অনুচ্ছেদ ৩১৫-এর অধীন প্রতিষ্ঠিত একটি সাংবিধানিক সংস্থা",
+            "en": "The UPSC is a constitutional body established under Article 315"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "a315",
+          "level": 1,
+          "label": {
+            "bn": "অনুচ্ছেদ ৩১৫",
+            "en": "Article 315"
+          },
+          "value": {
+            "bn": "কেন্দ্রের জন্য একটি এবং প্রতিটি রাজ্যের জন্য একটি করে লোকসেবা কমিশন",
+            "en": "A Public Service Commission for the Union and one for each State"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "joint",
+          "level": 3,
+          "label": {
+            "bn": "যৌথ কমিশন",
+            "en": "Joint Commission"
+          },
+          "value": {
+            "bn": "একাধিক রাজ্য একমত হলে ও প্রতিটি আইনসভা প্রস্তাব নিলে সংসদ আইন করে যৌথ রাজ্য লোকসেবা কমিশন গঠন করতে পারে",
+            "en": "Two or more States may agree to one commission; Parliament may provide a Joint State Public Service Commission by law"
+          },
+          "claims": [
+            "c03",
+            "c04"
+          ]
+        },
+        {
+          "id": "appoint",
+          "level": 1,
+          "label": {
+            "bn": "নিয়োগ",
+            "en": "Appointment"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় বা যৌথ কমিশনের সভাপতি ও সদস্যদের রাষ্ট্রপতি এবং রাজ্য কমিশনের রাজ্যপাল নিয়োগ করেন",
+            "en": "President appoints Union or Joint Commission members; the Governor appoints State Commission members"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "term",
+          "level": 1,
+          "label": {
+            "bn": "মেয়াদ ও বয়স",
+            "en": "Term and age"
+          },
+          "value": {
+            "bn": "ছয় বছর বা কেন্দ্রীয় কমিশনে ৬৫ বছর, রাজ্য বা যৌথ কমিশনে ৬২ বছর, যেটি আগে",
+            "en": "Six years or age 65 (Union) / 62 (State or Joint), whichever is earlier"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "reappoint",
+          "level": 2,
+          "label": {
+            "bn": "পুনর্নিয়োগ",
+            "en": "Re-appointment"
+          },
+          "value": {
+            "bn": "মেয়াদ শেষে সদস্য একই পদে পুনর্নিয়োগের যোগ্য নন",
+            "en": "A member is ineligible for re-appointment to that office after his term"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "half",
+          "level": 3,
+          "label": {
+            "bn": "অর্ধেক সদস্যের অভিজ্ঞতা",
+            "en": "Half of the members"
+          },
+          "value": {
+            "bn": "যথাসম্ভব অর্ধেক সদস্য সরকারি পদে অন্তত দশ বছরের অভিজ্ঞতাসম্পন্ন হবেন",
+            "en": "About half the members must have held government office for at least ten years"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "removal",
+          "level": 2,
+          "label": {
+            "bn": "অপসারণ",
+            "en": "Removal"
+          },
+          "value": {
+            "bn": "অসদাচরণের কারণে রাষ্ট্রপতির আদেশে, রাষ্ট্রপতির রেফারেন্সে সুপ্রিম কোর্টের তদন্তের পর",
+            "en": "By order of the President for misbehaviour after the Supreme Court, on reference, reports the member ought to be removed"
+          },
+          "claims": [
+            "c09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": {
+        "bn": "কাজ ও প্রতিবেদন (অনুচ্ছেদ ৩২০–৩২৩)",
+        "en": "Functions and reports (Articles 320–323)"
+      },
+      "items": [
+        {
+          "id": "exam",
+          "level": 1,
+          "label": {
+            "bn": "পরীক্ষা গ্রহণ",
+            "en": "Conducting examinations"
+          },
+          "value": {
+            "bn": "কেন্দ্র ও রাজ্যের চাকরিতে নিয়োগের পরীক্ষা নেওয়া কেন্দ্রীয় ও রাজ্য কমিশনের কর্তব্য",
+            "en": "Conducting examinations for appointments to the services of the Union and of the State"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "joint_rec",
+          "level": 3,
+          "label": {
+            "bn": "যৌথ নিয়োগে সাহায্য",
+            "en": "Joint recruitment"
+          },
+          "value": {
+            "bn": "দুই বা তার বেশি রাজ্য অনুরোধ করলে বিশেষ যোগ্যতার প্রার্থীর জন্য যৌথ নিয়োগ পরিকল্পনায় UPSC সাহায্য করে",
+            "en": "UPSC assists States that request help with joint recruitment schemes"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "consult",
+          "level": 2,
+          "label": {
+            "bn": "পরামর্শ",
+            "en": "Consultation"
+          },
+          "value": {
+            "bn": "নিয়োগ পদ্ধতি এবং কর্মীদের শৃঙ্খলাজনিত বিষয়ে কমিশনের সঙ্গে পরামর্শ করতে হয়",
+            "en": "Consulted on methods of recruitment and on disciplinary matters affecting civil servants"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "expenses",
+          "level": 3,
+          "label": {
+            "bn": "ব্যয়",
+            "en": "Expenses"
+          },
+          "value": {
+            "bn": "কমিশনের ব্যয় ভারতের (বা রাজ্যের) সঞ্চিত তহবিলের উপর দায়বদ্ধ",
+            "en": "Expenses are charged on the Consolidated Fund of India or of the State"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "report",
+          "level": 2,
+          "label": {
+            "bn": "বার্ষিক প্রতিবেদন",
+            "en": "Annual report"
+          },
+          "value": {
+            "bn": "কেন্দ্রীয় কমিশন প্রতি বছর রাষ্ট্রপতিকে প্রতিবেদন দেয়",
+            "en": "The Union Commission presents an annual report to the President"
+          },
+          "claims": [
+            "c15"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "রাজ্য PSC-র সদস্য নিয়োগ করেন রাজ্যপাল, কিন্তু অপসারণ করেন রাষ্ট্রপতি (সুপ্রিম কোর্টের রিপোর্ট সাপেক্ষে)।"
+      },
+      {
+        "bn": "মেয়াদ ৬ বছর বা বয়স ৬৫ (UPSC) / ৬২ (রাজ্য), যেটি আগে।"
+      },
+      {
+        "bn": "সদস্য পুনর্নিয়োগের যোগ্য নন একই পদে।"
+      }
+    ],
+    "memory": {
+      "bn": "৩১৫ গঠন, ৩১৬ নিয়োগ-মেয়াদ, ৩১৭ অপসারণ, ৩২০ কাজ, ৩২৩ প্রতিবেদন।"
+    },
+    "quick": [
+      {
+        "bn": "UPSC: অনুচ্ছেদ ৩১৫"
+      },
+      {
+        "bn": "মেয়াদ: ৬ বছর / ৬৫ বছর"
+      },
+      {
+        "bn": "অপসারণ: রাষ্ট্রপতি, সুপ্রিম কোর্টের তদন্তের পর"
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "polity",
+        "chapter": "POL-18"
+      }
+    ]
+  },
+  "practice": {
+    "topic": "polity",
+    "subtopic": "constitutional_bodies"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "a constitutional body established under Article 315 of the Constitution of the Government of India"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "there shall be a Public Service Commission for the Union and a Public Service Commission for each State."
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "Two or more States may agree that there shall be one Public Service Commission for that group of States"
+    },
+    {
+      "id": "c04",
+      "source": "s2",
+      "quote": "Parliament may by law provide for the appointment of a Joint State Public Service Commission"
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "The Chairman and other members of  a Public Service Commission shall be appointed, in the case of the  Union Commission or a Joint Commission, by the President, and in the case of a State  Commission, by the Governor of the State:"
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "A member of a Public Service Commission shall hold office for a term of six years from the date on which he enters upon his office or until he attains, in the case of the Union Commission, the age of sixty-five years, and in the case of a State Commission or a Joint Commission, the age of 2[sixty-two years], whichever is earlier:"
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "A person who holds office as a member of a Public Service Commission shall, on the expiration of his term of office, be ineligible for    re-appointment to that office."
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "Provided that as nearly as may be one-half of the members of every Public Service Commission shall be persons who at the dates of their respective appointments have held office for at least ten  years"
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "the Chairman or any other member of a Public Service Commission shall  only be removed from his office by order of the President on the ground of misbehaviour after the Supreme Court, on reference being made to it by the President, has, on inquiry held in accordance with the procedure prescribed in that behalf under        article 145, reported that the Chairman or such other member, as the case may  be, ought  on any such ground to be removed."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "It shall be the duty of the Union and the State Public Service Commissions to conduct examinations for appointments to the services of the Union and the services of the State respectively."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "It shall also be the duty of the Union Public Service Commission, if requested by any two or more States so to do, to assist those States in framing and operating schemes of joint recruitment"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "(a) on all matters relating to methods of recruitment to civil services and for civil posts;"
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "(c) on all disciplinary matters affecting a person serving under the Government of India or the Government of a State in a civil capacity"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "shall be charged on the Consolidated Fund of India or, as the case may be, the Consolidated Fund of the State."
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "It shall be the duty of the Union Commission to present annually to the President a report as to the work done by the Commission"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Us, Union Public Service Commission",
+      "publisher": "Union Public Service Commission",
+      "publisher_type": "OFFICIAL",
+      "url": "https://upsc.gov.in/about-us",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "The Constitution of India (as on May 2022)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 15/15 by scripts/content/checkIndiaQuotes.py against local copies of the cited sources saved 2026-12-23. Quotes from the Constitution of India (May 2022 text) and the UPSC About Us page. Left out: founding history (1926 Federal Public Service Commission) and the 1919 Act (page text not fetched), current Chairman and members."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

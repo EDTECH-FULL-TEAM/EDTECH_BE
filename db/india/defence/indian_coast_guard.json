@@ -1,0 +1,449 @@
+{
+  "id": "indian_coast_guard",
+  "section": "defence",
+  "kind": "force",
+  "order": 4,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় উপকূলরক্ষী বাহিনী",
+    "en": "Indian Coast Guard"
+  },
+  "summary": {
+    "bn": "ভারতের উপকূলরক্ষী বাহিনী: ১৯৭৭-এ গঠন, ১৯৭৮-এ উদ্বোধন, কাজ, নীতিবাক্য, সদর দপ্তর ও পশ্চিম, পূর্ব ও আন্দামান-নিকোবর অঞ্চল।",
+    "en": "The Indian Coast Guard: formed 1977, inaugurated 1978, its mission, motto, headquarters and the Western, Eastern and Andaman-Nicobar regions."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indian_Coast_Guard_CARE.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_Coast_Guard_CARE.jpg",
+      "alt": {
+        "bn": "ছবি: সমুদ্রে একটি মহাকাশ ক্যাপসুল উদ্ধার করছেন উপকূলরক্ষী বাহিনীর কর্মীরা",
+        "en": "Photo: Coast Guard personnel recovering a space capsule at sea"
+      },
+      "caption": {
+        "bn": "ভারতীয় উপকূলরক্ষী বাহিনীর সমুদ্রে উদ্ধার অভিযান (ইসরোর CARE ক্যাপসুল)।",
+        "en": "Indian Coast Guard recovery operation at sea (ISRO CARE capsule)."
+      },
+      "credit": "Indian Coast Guard",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "coast_guard"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },
+      "items": [
+        {
+          "id": "ministry",
+          "level": 1,
+          "label": {
+            "bn": "কোন মন্ত্রকের অধীনে",
+            "en": "Under which ministry"
+          },
+          "value": {
+            "bn": "প্রতিরক্ষা মন্ত্রক, ভারত সরকার",
+            "en": "Ministry of Defence, Government of India"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "formed",
+          "level": 1,
+          "label": {
+            "bn": "গঠন",
+            "en": "Formation"
+          },
+          "value": {
+            "bn": "১ ফেব্রুয়ারি ১৯৭৭: মাত্র সাতটি জাহাজ নিয়ে (দুটি ফ্রিগেট ও পাঁচটি টহল নৌকা নৌসেনা থেকে নেওয়া)",
+            "en": "1 February 1977 with just seven ships (two frigates and five patrol boats transferred from the Navy)"
+          },
+          "claims": [
+            "c02",
+            "c03"
+          ]
+        },
+        {
+          "id": "inaugurated",
+          "level": 2,
+          "label": {
+            "bn": "আনুষ্ঠানিক উদ্বোধন",
+            "en": "Formal inauguration"
+          },
+          "value": {
+            "bn": "১৯ আগস্ট ১৯৭৮, প্রধানমন্ত্রী মোরারজি দেশাই; প্রথম মহানির্দেশক ভাইস অ্যাডমিরাল ভি এ কামাথ",
+            "en": "19 August 1978 by PM Morarji Desai; first Director General Vice Admiral V A Kamath"
+          },
+          "claims": [
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "why",
+          "level": 2,
+          "label": {
+            "bn": "কেন গড়া হলো",
+            "en": "Why it was set up"
+          },
+          "value": {
+            "bn": "সমুদ্রপথে চোরাচালান, বম্বে হাইয়ে তেল-আবিষ্কারের পর সমুদ্র-স্থাপনা রক্ষা; ১৯৭০-এ নাগ কমিটি, ১৯৭৪-এ কে এফ রুস্তমজি কমিটি (রিপোর্ট ১৯৭৫)",
+            "en": "Sea-borne smuggling and protection of offshore installations after oil was found at Bombay High; Nag Committee 1970; K F Rustamji Committee appointed Sep 1974 (report 1975)"
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c08"
+          ]
+        },
+        {
+          "id": "first_ship",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম জাহাজ",
+            "en": "First ship"
+          },
+          "value": {
+            "bn": "ICGS কুঠার, ১৯৭৮ সালে নৌসেনা থেকে হস্তান্তরিত",
+            "en": "ICGS Kuthar, transferred from the Navy in 1978"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "first_squadron",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম বিমান স্কোয়াড্রন",
+            "en": "First air squadron"
+          },
+          "value": {
+            "bn": "৮০০ SQN (CG), ২২ মে ১৯৮২, গোয়ার দাবোলিম বিমানক্ষেত্রে",
+            "en": "800 SQN (CG), 22 May 1982, at Dabolim, Goa"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "motto",
+          "level": 1,
+          "label": {
+            "bn": "নীতিবাক্য",
+            "en": "Motto"
+          },
+          "value": {
+            "bn": "\"বয়ং রক্ষামঃ\" (আমরা রক্ষা করি)",
+            "en": "\"Vayam Rakshamah\" (We Protect)"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "mission",
+          "level": 2,
+          "label": {
+            "bn": "লক্ষ্য",
+            "en": "Mission"
+          },
+          "value": {
+            "bn": "সমুদ্র ও উপকূলীয় সম্পদ (তেল, মাছ, খনিজ) রক্ষা; বিপন্ন নাবিকদের সাহায্য; চোরাচালান, শিকার ও মাদক রোধে সামুদ্রিক আইন প্রয়োগ; সামুদ্রিক পরিবেশ ও বিরল প্রজাতি রক্ষা; যুদ্ধে নৌসেনাকে সহায়তা",
+            "en": "Protect ocean and offshore wealth (oil, fish, minerals); assist mariners in distress; enforce maritime law against poaching, smuggling and narcotics; preserve the marine environment and rare species; back up the Navy in war"
+          },
+          "claims": [
+            "c12",
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "bn": "সংগঠন",
+        "en": "Organisation"
+      },
+      "items": [
+        {
+          "id": "hq",
+          "level": 1,
+          "label": {
+            "bn": "সদর দপ্তর",
+            "en": "Headquarters"
+          },
+          "value": {
+            "bn": "নতুন দিল্লি, মহানির্দেশকের (Director General) অধীনে",
+            "en": "New Delhi, under the Director General"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "western",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম সীমান্ত অঞ্চল",
+            "en": "Western Seaboard"
+          },
+          "value": {
+            "bn": "সদর দপ্তর মুম্বই; সেথওয়ারা বেট থেকে বিঝিনজম পর্যন্ত উপকূল ও আন্তর্জাতিক সামুদ্রিক সীমারেখা",
+            "en": "Headquarters at Mumbai; coast from Sethwara Bet to Vizhinjam including the International Maritime Boundary Line"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "eastern",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব সীমান্ত অঞ্চল",
+            "en": "Eastern Seaboard"
+          },
+          "value": {
+            "bn": "সদর দপ্তর বিশাখাপত্তনম; স্যান্ডহেডস থেকে কেপ কমোরিন পর্যন্ত উপকূল",
+            "en": "Headquarters at Visakhapatnam; coast from Sandheads to Cape Comorin"
+          },
+          "claims": [
+            "c16"
+          ]
+        },
+        {
+          "id": "andaman",
+          "level": 3,
+          "label": {
+            "bn": "আন্দামান ও নিকোবর অঞ্চল",
+            "en": "Andaman and Nicobar Region"
+          },
+          "value": {
+            "bn": "সদর দপ্তর শ্রী বিজয়পুরম; উত্তরে ল্যান্ডফল দ্বীপ থেকে দক্ষিণে ইন্দিরা পয়েন্ট, ৫৭২টি দ্বীপ",
+            "en": "Headquarters at Sri Vijaya Puram; Landfall Island in the north to Indira Point in the south, 572 islands"
+          },
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": {
+        "bn": "প্রশিক্ষণ",
+        "en": "Training"
+      },
+      "items": [
+        {
+          "id": "training_ina",
+          "level": 2,
+          "label": {
+            "bn": "অফিসার প্রশিক্ষণ",
+            "en": "Officer training"
+          },
+          "value": {
+            "bn": "ভারতীয় নৌ অ্যাকাডেমি, এঝিমালায় ২২ সপ্তাহের নৌ-পরিচিতি কোর্স দিয়ে শুরু; বেশিরভাগ প্রশিক্ষণ নৌসেনার কেন্দ্রে",
+            "en": "Starts with a 22-week Naval Orientation course at the Indian Naval Academy, Ezhimala; most training is in Naval establishments"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "নৌসেনা ও উপকূলরক্ষী আলাদা: উপকূলরক্ষী ১৯৭৭-এ গঠিত, প্রতিরক্ষা মন্ত্রকের অধীনে; সদর দপ্তর নতুন দিল্লি।"
+      },
+      {
+        "bn": "গঠন ১ ফেব্রুয়ারি ১৯৭৭, আনুষ্ঠানিক উদ্বোধন ১৯ আগস্ট ১৯৭৮: দুই তারিখ গুলিয়ো না।"
+      },
+      {
+        "bn": "পূর্ব অঞ্চলের সীমা শুরু স্যান্ডহেডস (পশ্চিমবঙ্গ উপকূল) থেকে কেপ কমোরিন; সদর দপ্তর বিশাখাপত্তনম।"
+      }
+    ],
+    "memory": {
+      "bn": "৭৭-৭৮: ১৯৭৭ জন্ম, ১৯৭৮ উদ্বোধন (মোরারজি দেশাই); প্রথম মহানির্দেশক কামাথ।"
+    },
+    "quick": [
+      {
+        "bn": "উপকূলরক্ষী গঠন: ১ ফেব্রুয়ারি ১৯৭৭"
+      },
+      {
+        "bn": "সদর দপ্তর: নতুন দিল্লি"
+      },
+      {
+        "bn": "নীতিবাক্য: বয়ং রক্ষামঃ"
+      },
+      {
+        "bn": "পূর্ব অঞ্চলের সদর দপ্তর: বিশাখাপত্তনম"
+      },
+      {
+        "bn": "পশ্চিম অঞ্চলের সদর দপ্তর: মুম্বই"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Indian Coast Guard · Ministry of Defence, Government of India"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "In 1977, Union Cabinet approved the setting up of a 'Coast Guard' with two frigates and five patrol boats transferred from the Indian Navy."
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "The Indian Coast Guard thus came into being on 01 Feb 1977, with a fleet strength of just seven ships"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The Indian Coast Guard was formally inaugrated by the then Prime Minister Shri Morarji Desai on 19 Aug 1978."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Vice Admiral V.A.Kamath, the first Director General"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "the 'Nag Committee' was setup in 1970, to examine the growing menace of smuggling."
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "The Government, therefore, appointed a Committee in Sep 1974, under the chairmanship of Shri KF Rustamji, IPS (Ex DG BSF)"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "This Committee submitted its report in 1975"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "The first Indian Coast Guard Ship ICGS Kuthar (Pennant No. 31) was transferred from the Indian Navy to the Indian Coast Guard in 1978."
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "The first Air Squadron of the Coast Guard, 800 SQN (CG) was commisioned on May 22, 1982, at Dabolim air field, Goa"
+    },
+    {
+      "id": "c11",
+      "source": "s5",
+      "quote": "Vayam Rakshamah\" - We Protect"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "To protect our ocean and offshore wealth including oil, fish and minerals. To assist mariners in distress and safeguard life and property at sea. To enforce maritime laws with respect to sea, poaching, smuggling and narcotics."
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "To preserve marine environement and ecology and protect rare species. To collect scientific data and back-up the navy during war."
+    },
+    {
+      "id": "c14",
+      "source": "s3",
+      "quote": "The Headquarters of the Indian Coast Guard is located in New Delhi, and is under the command of the Director General Indian Coast Guard."
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "quote": "The Headquarters of CG WS is located at Mumbai, Maharashtra. The entire coastline from Sethwara Bet to vizhinjam including sensitive International Maritime Boundary Line"
+    },
+    {
+      "id": "c16",
+      "source": "s3",
+      "quote": "The Headquarters of CG ES is located at Visakhapatnam, Aandhra Pradesh. The entire coastline from Sandheads to Cape comorin"
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "quote": "The Headquarters of Coast Guard Region (Andaman & Nicobar) is located at Sri Vijaya Puram. The entire coastline from Landfall island in north to Indira point in south including 572 islands"
+    },
+    {
+      "id": "c18",
+      "source": "s4",
+      "quote": "The Officers training commences at Indian Naval Academy Ezhimala, where Naval Orientation is conducted for a duration of 22 weeks."
+    },
+    {
+      "id": "c19",
+      "source": "s4",
+      "quote": "Indian Coast Guard's ab-initio, downstream and specialized training is carried out mostly at various Naval training establishments."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "History",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/history",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Mission and Motto",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/mission-and-motto",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "CG Commands and Regions",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/cg-commands-and-regions",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Overview (training)",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/overview",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "Home page",
+      "publisher": "Indian Coast Guard, Ministry of Defence",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indiancoastguard.gov.in/",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 19/19 by scripts/content/checkIndiaQuotes.py against the pages saved in india_sources/defence. Left out: the statutory Coast Guard Act and current Director General (no fetched page states them in text)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  },
+  "practice": {
+    "topic": "indian_gk",
+    "subtopic": "institutions_hq"
+  }
+}

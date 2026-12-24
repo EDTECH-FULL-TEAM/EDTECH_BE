@@ -1,0 +1,552 @@
+{
+  "id": "national_income",
+  "section": "economy",
+  "kind": "topic",
+  "order": 5,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "জাতীয় আয়: GDP, GNP, NNP",
+    "en": "National income: GDP, GNP, NNP"
+  },
+  "summary": {
+    "bn": "GDP, GNP, NDP, NNP ও জাতীয় আয়ের সংজ্ঞা ও সম্পর্ক, বাজার-দাম বনাম উপাদান-ব্যয়, নামমাত্র ও প্রকৃত GDP, ব্যক্তিগত আয় এবং NSO-র অনুমানের সাম্প্রতিক অঙ্ক।",
+    "en": "Definitions and relations of GDP, GNP, NDP, NNP and national income, market price versus factor cost, nominal and real GDP, personal income and the latest NSO-based figures."
+  },
+  "tags": [
+    "national_income",
+    "gdp",
+    "gnp",
+    "nnp"
+  ],
+  "groups": [
+    {
+      "id": "concepts",
+      "title": {
+        "bn": "মূল ধারণা",
+        "en": "Core concepts"
+      },
+      "items": [
+        {
+          "id": "gdp",
+          "level": 1,
+          "label": {
+            "bn": "GDP (মোট অভ্যন্তরীণ উৎপাদন)",
+            "en": "GDP"
+          },
+          "value": {
+            "bn": "একটি দেশের ভৌগোলিক সীমার মধ্যে এক বছরে উৎপাদিত সব চূড়ান্ত পণ্য ও পরিষেবার বাজারমূল্য",
+            "en": "Market value of all final goods and services produced within the domestic territory of a country in a year"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "gdp_who",
+          "level": 2,
+          "label": {
+            "bn": "GDP-তে কার উৎপাদন ধরা হয়",
+            "en": "Whose production counts in GDP"
+          },
+          "value": {
+            "bn": "দেশের মধ্যে হওয়া সব উৎপাদন ধরা হয়, উৎপাদক স্থানীয় সংস্থা না বিদেশি সংস্থা সেটা বিচার্য নয়",
+            "en": "All production within the country is included, whether owned by a local company or a foreign entity"
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "gnp",
+          "level": 1,
+          "label": {
+            "bn": "GNP (মোট জাতীয় উৎপাদন)",
+            "en": "GNP"
+          },
+          "value": {
+            "bn": "GNP = GDP + বিদেশ থেকে নিট উপাদান-আয় (NFIA); ভারতীয়দের বিদেশের আয় যোগ, বিদেশিদের দেশে আয় বিয়োগ",
+            "en": "GNP = GDP + net factor income from abroad (income of domestic factors abroad minus income of foreign factors at home)"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "gnp_resident",
+          "level": 2,
+          "label": {
+            "bn": "GNP কাদের উৎপাদন",
+            "en": "GNP and residents"
+          },
+          "value": {
+            "bn": "দেশের স্বাভাবিক বাসিন্দাদের উৎপাদিত সব অর্থনৈতিক উৎপাদন, তাঁরা দেশে থাকুন বা বিদেশে",
+            "en": "All economic output produced by a nation's normal residents, located within the national boundary or abroad"
+          },
+          "claims": [
+            "c04"
+          ]
+        },
+        {
+          "id": "depreciation",
+          "level": 1,
+          "label": {
+            "bn": "অবচয়",
+            "en": "Depreciation"
+          },
+          "value": {
+            "bn": "যন্ত্রপাতি-মূলধনের ক্ষয়ক্ষতি; এটি কারও আয়ের অংশ হয় না",
+            "en": "Wear and tear of capital; it does not become part of anybody's income"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "nnp",
+          "level": 1,
+          "label": {
+            "bn": "NNP (নিট জাতীয় উৎপাদন)",
+            "en": "NNP"
+          },
+          "value": {
+            "bn": "NNP = GNP - অবচয়",
+            "en": "NNP = GNP minus depreciation"
+          },
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "ndp",
+          "level": 2,
+          "label": {
+            "bn": "NDP (উপাদান-ব্যয়ে)",
+            "en": "NDP at factor cost"
+          },
+          "value": {
+            "bn": "দেশের ভৌগোলিক সীমার মধ্যে উৎপাদনের উপাদানগুলির মজুরি, মুনাফা, খাজনা, সুদ ইত্যাদি রূপে আয়",
+            "en": "Income earned by the factors in the form of wages, profits, rent, interest, etc., within the domestic territory"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "national_income",
+          "level": 1,
+          "label": {
+            "bn": "জাতীয় আয় (NI)",
+            "en": "National Income (NI)"
+          },
+          "value": {
+            "bn": "উপাদান-ব্যয়ে NNP-কেই জাতীয় আয় বলে: NI = বাজার দামে NNP - নিট পরোক্ষ কর, যেখানে নিট পরোক্ষ কর = পরোক্ষ কর - ভর্তুকি",
+            "en": "NNP at factor cost is National Income: NI = NNP at market prices minus net indirect taxes (indirect taxes minus subsidies)"
+          },
+          "claims": [
+            "c08"
+          ]
+        },
+        {
+          "id": "market_vs_factor",
+          "level": 2,
+          "label": {
+            "bn": "বাজার দাম বনাম উপাদান-ব্যয়",
+            "en": "Market price vs factor cost"
+          },
+          "value": {
+            "bn": "বাজার দামে পরোক্ষ কর ও ভর্তুকি ধরা থাকে; উপাদান-ব্যয় = বাজার দাম - নিট পরোক্ষ কর, অর্থাৎ উৎপাদকের হাতে আসা দাম",
+            "en": "Market prices include product taxes and subsidies; factor cost = market prices minus net indirect taxes, the prices received by producers"
+          },
+          "claims": [
+            "c09"
+          ]
+        },
+        {
+          "id": "ni_factors",
+          "level": 3,
+          "label": {
+            "bn": "NI-তে কী কী আয়",
+            "en": "What NI consists of"
+          },
+          "value": {
+            "bn": "মজুরি, মুনাফা, খাজনা ও সুদ ইত্যাদি, উৎপাদনের সব উপাদানের আয়ের যোগফল",
+            "en": "Sum of incomes of all factors of production: wages, profits, rent and interest"
+          },
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "id": "pi",
+          "level": 2,
+          "label": {
+            "bn": "ব্যক্তিগত আয় (PI)",
+            "en": "Personal Income"
+          },
+          "value": {
+            "bn": "PI = NI - অবণ্টিত মুনাফা - পরিবারের নিট সুদ-প্রদান - কর্পোরেট কর + সরকার ও সংস্থা থেকে পরিবারের হস্তান্তর আয়",
+            "en": "PI = NI minus undistributed profits, net interest paid by households and corporate tax, plus transfer payments to households"
+          },
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "id": "pdi",
+          "level": 2,
+          "label": {
+            "bn": "ব্যয়যোগ্য ব্যক্তিগত আয় (PDI)",
+            "en": "Personal Disposable Income"
+          },
+          "value": {
+            "bn": "PDI = PI - ব্যক্তিগত কর - কর-বহির্ভূত প্রদান (যেমন জরিমানা)",
+            "en": "PDI = PI minus personal tax payments and non-tax payments (such as fines)"
+          },
+          "claims": [
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": {
+        "bn": "নামমাত্র ও প্রকৃত GDP",
+        "en": "Nominal and real GDP"
+      },
+      "items": [
+        {
+          "id": "nominal",
+          "level": 1,
+          "label": {
+            "bn": "নামমাত্র GDP",
+            "en": "Nominal GDP"
+          },
+          "value": {
+            "bn": "চলতি বাজার-দামে মাপা GDP",
+            "en": "GDP at the current prevailing prices"
+          },
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "id": "real",
+          "level": 1,
+          "label": {
+            "bn": "প্রকৃত GDP",
+            "en": "Real GDP"
+          },
+          "value": {
+            "bn": "ধ্রুবক দামে মাপা, ফলে বদলটা উৎপাদনের পরিমাণের বদল",
+            "en": "Measured at a constant set of prices, so changes show the volume of production"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "base_year",
+          "level": 2,
+          "label": {
+            "bn": "ভিত্তি বছর",
+            "en": "Base year"
+          },
+          "value": {
+            "bn": "প্রকৃত GDP যে বছরের দামে মাপা হয় সেই বছরকে ভিত্তি বছর বলে",
+            "en": "The year whose prices are used to compute real GDP is the base year"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "textbook_series",
+          "level": 3,
+          "label": {
+            "bn": "পাঠ্যবইয়ের ধ্রুবক-দামের সিরিজ",
+            "en": "Constant-price series in the textbook"
+          },
+          "value": {
+            "bn": "NCERT-র সারণিতে GDP-র উপাদান ২০১১-১২ ধ্রুবক দামে দেওয়া",
+            "en": "NCERT tabulates components of GDP at 2011-12 constant prices (provisional estimates for 2024-25)"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "FY2024-25",
+          "figure_status": "provisional",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "nso",
+          "level": 2,
+          "label": {
+            "bn": "NSO (জাতীয় পরিসংখ্যান দপ্তর)",
+            "en": "NSO"
+          },
+          "value": {
+            "bn": "জাতীয় পরিসংখ্যান দপ্তর (NSO) GDP-র অগ্রিম অনুমান প্রকাশ করে; ২০২৫-২৬-এর অগ্রিম অনুমান ₹৩৫৭,১৩,৮৮৬ কোটি",
+            "en": "The National Statistical Office releases advance estimates of GDP; the advance estimate for 2025-26 is ₹357,13,886 crore"
+          },
+          "claims": [
+            "c17"
+          ],
+          "as_of": "FY2025-26",
+          "figure_status": "advance_estimate",
+          "review_by": "2027-03-31"
+        },
+        {
+          "id": "gdp_2627",
+          "level": 3,
+          "label": {
+            "bn": "২০২৬-২৭-এর অনুমিত GDP",
+            "en": "GDP assumed for 2026-27"
+          },
+          "value": {
+            "bn": "₹৩৯৩,০০,৩৯৩ কোটি (বাজেটের ধরে নেওয়া অনুমান)",
+            "en": "₹393,00,393 crore (as assumed in the Budget)"
+          },
+          "claims": [
+            "c18"
+          ],
+          "as_of": "FY2026-27",
+          "figure_status": "estimate",
+          "review_by": "2027-03-31"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "bn": "অর্থনীতির কাঠামো",
+        "en": "Structure of the economy"
+      },
+      "items": [
+        {
+          "id": "sectors",
+          "level": 1,
+          "label": {
+            "bn": "GDP-র তিন খাত",
+            "en": "Three sectors of GDP"
+          },
+          "value": {
+            "bn": "কৃষি, শিল্প ও পরিষেবা খাত; এই তিনের অবদান মিলে অর্থনীতির কাঠামোগত গঠন",
+            "en": "The agricultural, industrial and service sectors; their contributions make up the structural composition of the economy"
+          },
+          "claims": [
+            "c19"
+          ]
+        },
+        {
+          "id": "service_1990",
+          "level": 3,
+          "label": {
+            "bn": "পরিষেবা খাতের উত্থান",
+            "en": "Rise of the service sector"
+          },
+          "value": {
+            "bn": "স্বাধীনতার সময় GDP-তে কৃষির অংশ ৫০ শতাংশের বেশি ছিল; ১৯৯০ সালে পরিষেবা খাতের অংশ ৪০.৫৯ শতাংশ, কৃষি বা শিল্পের চেয়ে বেশি",
+            "en": "Agriculture's share was over 50 per cent; by 1990 the service sector's share was 40.59 per cent, more than agriculture or industry"
+          },
+          "claims": [
+            "c20"
+          ],
+          "as_of": "1990",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "GNP = GDP + NFIA, আর NNP = GNP - অবচয়; NI হল উপাদান-ব্যয়ে NNP।",
+        "en": "GNP = GDP + NFIA; NNP = GNP minus depreciation; NI is NNP at factor cost."
+      }
+    ],
+    "memory": {
+      "bn": "GDP + NFIA = GNP; - অবচয় = NNP; - নিট পরোক্ষ কর = NI।",
+      "en": "GDP + NFIA = GNP; minus depreciation = NNP; minus net indirect taxes = NI."
+    },
+    "quick": [
+      {
+        "bn": "প্রকৃত GDP ধ্রুবক দামে, নামমাত্র GDP চলতি দামে।",
+        "en": "Real GDP is at constant prices, nominal GDP at current prices."
+      }
+    ]
+  },
+  "links": {
+    "book": [
+      {
+        "book": "economy",
+        "chapter": "ECO-02"
+      }
+    ],
+    "facts": [
+      "GK-ECO-004"
+    ]
+  },
+  "practice": {
+    "topic": "economy",
+    "subtopic": "inflation_income"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "GDP is the market value of all final goods and services produced within a domestic territory of a country measured in a year.",
+      "page": "p. 27"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "All production done by the national residents or the non-residents in a country gets included, regardless of whether that production is owned by a local company or a foreign entity.",
+      "page": "p. 27"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Hence, GNP ≡ GDP + Net factor income from abroad",
+      "page": "p. 25"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "GNP refers to all the economic output produced by a nation’s normal residents, whether they are located within the national boundary or abroad.",
+      "page": "p. 28"
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "This wear and tear is called depreciation. Naturally, depreciation does not become part of anybody’s income.",
+      "page": "p. 25"
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "If we deduct depreciation from GNP the measure of aggregate income that we obtain is called Net National Product (NNP). Thus NNP ≡ GNP – Depreciation",
+      "page": "p. 25"
+    },
+    {
+      "id": "c07",
+      "source": "s1",
+      "quote": "NDP at factor cost is the income earned by the factors in the form of wages, profits, rent, interest, etc., within the domestic territory of a country.",
+      "page": "p. 27"
+    },
+    {
+      "id": "c08",
+      "source": "s1",
+      "quote": "NNP at factor cost ≡ National Income (NI ) ≡ NNP at market prices – (Indirect taxes – Subsidies) ≡ NNP at market prices – Net indirect taxes (Net indirect taxes ≡ Indirect taxes – Subsidies)",
+      "page": "p. 25"
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "Market prices also include product taxes and subsides. The term factor cost refers to the prices of products as received by the producers. Thus, factor cost is equal to market prices, minus net indirect taxes.",
+      "page": "p. 27"
+    },
+    {
+      "id": "c10",
+      "source": "s1",
+      "quote": "NNP at factor cost is the sum of income earned by all factors in the production in the form of wages, profits, rent and interest, etc., belonging to a country during a year.",
+      "page": "p. 28"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "Personal Income (PI) ≡ NI – Undistributed profits – Net interest payments made by households – Corporate tax + Transfer payments to the households from the government and firms.",
+      "page": "p. 26"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "Personal Disposable Income (PDI ) ≡ PI – Personal tax payments – Non-tax payments.",
+      "page": "p. 26"
+    },
+    {
+      "id": "c13",
+      "source": "s1",
+      "quote": "Nominal GDP, on the other hand, is simply the value of GDP at the current prevailing prices.",
+      "page": "p. 29"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Real GDP is calculated in a way such that the goods and services are evaluated at some constant set of prices (or constant prices).",
+      "page": "p. 29"
+    },
+    {
+      "id": "c15",
+      "source": "s1",
+      "quote": "Real GDP in 2001 calculated at the price of the year 2000 (2000 will be called the base year)",
+      "page": "p. 29"
+    },
+    {
+      "id": "c16",
+      "source": "s1",
+      "quote": "Table 2.6: Components of Gross Domestic Product (2011–12) Constant Prices",
+      "page": "p. 35"
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "quote": "The GDP for FY 2026-27 is estimated at ₹393,00,393 crore, which is 10% over the Advance Estimates for FY 2025-26 of ₹357,13,886 crore released by NSO.",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "quote": "The GDP for FY 2026-27 is estimated at ₹393,00,393 crore",
+      "page": "PDF p. 3"
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "The GDP of a country is derived from the different sectors of the economy, namely the agricultural sector, the industrial sector and the service sector. The contribution made by each of these sectors makes up the structural composition of the economy.",
+      "page": "p. 21"
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "In India, the share of agriculture in the GDP was more than 50 per cent—as we would expect for a poor country. But by 1990 the share of the service sector was 40.59 per cent, more than that of agriculture or industry",
+      "page": "p. 21"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Introductory Macroeconomics, Class XII, Chapter 2: National Income Accounting",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Indian Economic Development, Class XI, Chapter 2: Indian Economy 1950-1990",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Budget at a Glance 2026-2027",
+      "publisher": "Ministry of Finance, Government of India (Union Budget)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "20/20 quotes found word for word in the saved official sources (checkIndiaQuotes.py). Left out: facts without an official source fetched (see report); no office-holder names used."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
+}

@@ -9,8 +9,24 @@
     "en": "Uttar Pradesh"
   },
   "summary": {
-    "bn": "উত্তরপ্রদেশ ভারতের উত্তর অঞ্চলের একটি রাজ্য। গঙ্গা-যমুনা সমভূমি।"
+    "bn": "উত্তরপ্রদেশ ভারতের একটি রাজ্য। রাজধানী লখনউ।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_(Edited).jpeg/960px-Taj_Mahal_(Edited).jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+      "alt": {
+        "bn": "ছবি: তাজমহল",
+        "en": "Photo: Taj Mahal"
+      },
+      "caption": {
+        "bn": "তাজমহল, আগ্রা, উত্তরপ্রদেশ।",
+        "en": "Taj Mahal, Agra, Uttar Pradesh."
+      },
+      "credit": "Yann; edited by Jim Carter",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
   "tags": [
     "uttar_pradesh",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "uttar_pradesh_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "উত্তরপ্রদেশ",
         "en": "Uttar Pradesh"
       },
       "explanation": {
-        "bn": "উত্তরপ্রদেশ-এর রাজধানী লখনউ; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Uttar Pradesh's capital is লখনউ; it is in the উত্তর region of India."
+        "bn": "উত্তরপ্রদেশ ভারতের একটি রাজ্য। রাজধানী লখনউ।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "উত্তরপ্রদেশ — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Uttar Pradesh — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "uttar_pradesh_capital",
       "prompt": {
-        "bn": "উত্তরপ্রদেশ-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Uttar Pradesh?"
+        "bn": "উত্তরপ্রদেশ: রাজধানী কী?"
       },
       "answer": {
-        "bn": "লখনউ",
-        "en": "লখনউ"
+        "bn": "লখনউ"
       },
       "explanation": {
-        "bn": "উত্তরপ্রদেশ-এর রাজধানী লখনউ।",
-        "en": "The capital of Uttar Pradesh is লখনউ."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "উত্তরপ্রদেশ → লখনউ",
-        "en": "Uttar Pradesh → লখনউ"
+        "bn": "উত্তরপ্রদেশ — রাজধানী: লখনউ"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "uttar_pradesh_famous_spot",
+      "id": "uttar_pradesh_language",
       "prompt": {
-        "bn": "উত্তরপ্রদেশ-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Uttar Pradesh?"
+        "bn": "উত্তরপ্রদেশ: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা",
-        "en": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা"
+        "bn": "হিন্দি ও উর্দু"
       },
       "explanation": {
-        "bn": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা: তীর্থ, মুঘল স্থাপত্য ও রামায়ণীয় ঐতিহ্য।",
-        "en": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা: তীর্থ, মুঘল স্থাপত্য ও রামায়ণীয় ঐতিহ্য."
+        "bn": "উত্তরপ্রদেশ — প্রধান ভাষা: হিন্দি ও উর্দু"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "uttar_pradesh_national_parks",
+      "id": "uttar_pradesh_borders",
       "prompt": {
-        "bn": "উত্তরপ্রদেশ-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Uttar Pradesh?"
+        "bn": "উত্তরপ্রদেশ: সীমানা কী?"
       },
       "answer": {
-        "bn": "দুদওয়া জাতীয় উদ্যান",
-        "en": "দুদওয়া জাতীয় উদ্যান"
+        "bn": "উত্তরে উত্তরাখণ্ড ও হিমাচল প্রদেশ, পশ্চিমে হরিয়ানা, দক্ষিণে মধ্যপ্রদেশ এবং পূর্বে বিহার।"
       },
       "explanation": {
-        "bn": "দুদওয়া জাতীয় উদ্যান উত্তরপ্রদেশ-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "দুদওয়া জাতীয় উদ্যান are national parks or protected landscapes of Uttar Pradesh."
+        "bn": "উত্তরপ্রদেশ — সীমানা: উত্তরে উত্তরাখণ্ড ও হিমাচল প্রদেশ, পশ্চিমে হরিয়ানা, দক্ষিণে মধ্যপ্রদেশ এবং পূর্বে বিহার।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "uttar_pradesh_unesco",
-      "prompt": {
-        "bn": "উত্তরপ্রদেশ-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Uttar Pradesh?"
-      },
-      "answer": {
-        "bn": "তাজমহল; আগ্রা দুর্গ; ফতেহপুর সিক্রি",
-        "en": "তাজমহল; আগ্রা দুর্গ; ফতেহপুর সিক্রি"
-      },
-      "explanation": {
-        "bn": "উত্তরপ্রদেশ-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Uttar Pradesh."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,111 +138,14 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "লখনউ",
-            "en": "লখনউ"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "region",
-          "level": 1,
-          "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
-          },
-          "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "geography",
-          "level": 1,
-          "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
-          },
-          "value": {
-            "bn": "গঙ্গা-যমুনা সমভূমি",
-            "en": "গঙ্গা-যমুনা সমভূমি"
-          },
-          "claims": [
-            "c01"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "administration",
-      "title": {
-        "bn": "প্রশাসন ও গঠন",
-        "en": "Administration and formation"
-      },
-      "items": [
-        {
-          "id": "formation",
-          "level": 1,
-          "label": {
-            "bn": "গঠনের দিন বা স্তর",
-            "en": "Formation"
-          },
-          "value": {
-            "bn": "যুক্তপ্রদেশ থেকে ১৯৫০-তে উত্তরপ্রদেশ নাম"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "districts",
-          "level": 1,
-          "label": {
-            "bn": "জেলা",
-            "en": "Districts"
-          },
-          "value": {
-            "bn": "৭৫ জেলা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "legislature",
-          "level": 2,
-          "label": {
-            "bn": "বিধানসভা",
-            "en": "Legislature"
-          },
-          "value": {
-            "bn": "দ্বিকক্ষীয় বিধানসভা"
+            "en": "Lucknow"
           },
           "claims": [
             "c01"
@@ -275,265 +155,316 @@
           "id": "language",
           "level": 1,
           "label": {
-            "bn": "সরকারি ভাষা",
-            "en": "Official language"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "হিন্দি"
+            "bn": "হিন্দি ও উর্দু",
+            "en": "Hindi and Urdu"
           },
           "claims": [
-            "c01"
+            "c02"
+          ]
+        },
+        {
+          "id": "area",
+          "level": 3,
+          "label": {
+            "bn": "আয়তন"
+          },
+          "value": {
+            "bn": "২,৪০,৯২৮ বর্গকিমি"
+          },
+          "claims": [
+            "c03"
+          ]
+        },
+        {
+          "id": "density",
+          "level": 3,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)"
+          },
+          "value": {
+            "bn": "উত্তরপ্রদেশের জনঘনত্ব প্রতি বর্গকিমিতে ৮২৮ জন।"
+          },
+          "claims": [
+            "c16"
+          ],
+          "as_of": "2011",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "united_provinces",
+          "level": 3,
+          "label": {
+            "bn": "যুক্তপ্রদেশ"
+          },
+          "value": {
+            "bn": "ব্রিটিশরা আগ্রা ও অযোধ্যাকে একত্র করে ‘আগ্রা ও অযোধ্যার যুক্তপ্রদেশ’ গড়ে; ১৯৩৫ সালে নাম ছোট হয়ে ‘যুক্তপ্রদেশ’ হয়।"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "renamed",
+          "level": 2,
+          "label": {
+            "bn": "উত্তরপ্রদেশ নাম"
+          },
+          "value": {
+            "bn": "১৯৫০ সালের জানুয়ারিতে যুক্তপ্রদেশের নাম হয় উত্তরপ্রদেশ।"
+          },
+          "claims": [
+            "c21"
           ]
         }
       ]
     },
     {
-      "id": "geography_exam",
+      "id": "location",
       "title": {
-        "bn": "ভূপ্রকৃতি ও সীমান্ত",
-        "en": "Geography and boundaries"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "neighbours",
-          "level": 1,
-          "label": {
-            "bn": "সীমানা",
-            "en": "Neighbours"
-          },
-          "value": {
-            "bn": "বিহার, ঝাড়খণ্ড, ছত্তিশগড়, মধ্যপ্রদেশ, রাজস্থান, হরিয়ানা, দিল্লি, উত্তরাখণ্ড; আন্তর্জাতিক সীমায় নেপাল"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "rivers",
-          "level": 1,
-          "label": {
-            "bn": "প্রধান নদী",
-            "en": "Main rivers"
-          },
-          "value": {
-            "bn": "গঙ্গা, যমুনা, গোমতী, ঘর্ঘরা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "terrain",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Terrain"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "গঙ্গা-যমুনা সমভূমি"
+            "bn": "উত্তরে উত্তরাখণ্ড ও হিমাচল প্রদেশ, পশ্চিমে হরিয়ানা, দক্ষিণে মধ্যপ্রদেশ এবং পূর্বে বিহার।"
           },
           "claims": [
-            "c01"
+            "c04"
           ]
         },
         {
-          "id": "special",
+          "id": "regions",
           "level": 2,
           "label": {
-            "bn": "খাস বৈশিষ্ট্য",
-            "en": "Special feature"
+            "bn": "দুই ভূপ্রাকৃতিক অঞ্চল"
           },
           "value": {
-            "bn": "গঙ্গা-যমুনা সমভূমি"
+            "bn": "উত্তরপ্রদেশ দক্ষিণের পাহাড়ি অঞ্চল ও গাঙ্গেয় সমভূমি — এই দুই অঞ্চলে বিভক্ত।"
           },
           "claims": [
-            "c01"
+            "c05"
           ]
         }
       ]
     },
     {
-      "id": "economy",
+      "id": "people",
       "title": {
-        "bn": "কৃষি, শিল্প ও অর্থনীতি",
-        "en": "Agriculture, industry and economy"
+        "bn": "জনসংখ্যা ও মানুষ",
+        "en": "People"
       },
       "items": [
         {
-          "id": "economy",
-          "level": 1,
+          "id": "population",
+          "level": 2,
           "label": {
-            "bn": "অর্থনৈতিক বৈশিষ্ট্য",
-            "en": "Economic feature"
+            "bn": "জনসংখ্যা (জনগণনা ২০১১)"
           },
           "value": {
-            "bn": "ধান, গম, চিনি, হস্তশিল্প ও পর্যটন"
+            "bn": "১৯,৯৮,১২,৩৪১ জন (পুরুষ ১০,৪৪,৮০,৫১০, নারী ৯,৫৩,৩১,৮৩১)"
           },
           "claims": [
-            "c01"
-          ]
+            "c18"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "polity",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "দুদওয়া জাতীয় উদ্যান",
-            "en": "দুদওয়া জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা",
-            "en": "কাশী বিশ্বনাথ, তাজমহল ও অযোধ্যা"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "lok_sabha",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "লোকসভার আসন"
           },
           "value": {
-            "bn": "তীর্থ, মুঘল স্থাপত্য ও রামায়ণীয় ঐতিহ্য",
-            "en": "তীর্থ, মুঘল স্থাপত্য ও রামায়ণীয় ঐতিহ্য"
+            "bn": "৮০টি (২০০৮ সালের সীমানা নির্ধারণ আদেশ অনুযায়ী)"
           },
           "claims": [
-            "c01"
-          ]
+            "c24"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "rajya_sabha",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "রাজ্যসভার আসন"
           },
           "value": {
-            "bn": "তাজমহল; আগ্রা দুর্গ; ফতেহপুর সিক্রি",
-            "en": "তাজমহল; আগ্রা দুর্গ; ফতেহপুর সিক্রি"
+            "bn": "৩১টি (সংবিধানের চতুর্থ তফসিল)"
           },
           "claims": [
-            "c01"
-          ]
+            "c25"
+          ],
+          "as_of": "2026-12-24",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "sugarcane",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "আখ"
           },
           "value": {
-            "bn": "রাজধানী: লখনউ",
-            "en": "Capital: লখনউ"
+            "bn": "প্রধান আখ-উৎপাদক রাজ্যগুলির মধ্যে উত্তরপ্রদেশ প্রথম।"
           },
           "claims": [
-            "c01"
+            "c15"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "wheat",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "গম"
           },
           "value": {
-            "bn": "উত্তরপ্রদেশ — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Uttar Pradesh — located in the উত্তর region"
+            "bn": "প্রধান গম-উৎপাদক রাজ্যগুলির মধ্যে উত্তরপ্রদেশ আছে।"
           },
           "claims": [
-            "c01"
+            "c17"
           ]
         },
         {
-          "id": "geography_exam",
+          "id": "tiger_reserves",
           "level": 2,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "ব্যাঘ্র সংরক্ষিত এলাকা (প্রজেক্ট টাইগার)"
           },
           "value": {
-            "bn": "গঙ্গা-যমুনা সমভূমি",
-            "en": "গঙ্গা-যমুনা সমভূমি"
+            "bn": "৩টি: দুধওয়া, পিলিভিত, রানিপুর।"
           },
           "claims": [
-            "c01"
+            "c26",
+            "c27",
+            "c28",
+            "c29"
+          ],
+          "as_of": "2026-12-17",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "unesco",
+          "level": 2,
+          "label": {
+            "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য"
+          },
+          "value": {
+            "bn": "তাজমহল (১৯৮৩), আগ্রা দুর্গ (১৯৮৩), ফতেহপুর সিক্রি (১৯৮৬) ও সারনাথের প্রাচীন বৌদ্ধ স্থল (২০২৬) উত্তরপ্রদেশে।"
+          },
+          "claims": [
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13"
+          ]
+        },
+        {
+          "id": "kumbh",
+          "level": 2,
+          "label": {
+            "bn": "কুম্ভমেলা"
+          },
+          "value": {
+            "bn": "কুম্ভমেলা প্রয়াগরাজ (এলাহাবাদ)-এ প্রতি দ্বাদশ বছরে এবং অর্ধকুম্ভ প্রতি ষষ্ঠ বছরে হয়।"
+          },
+          "claims": [
+            "c14"
+          ]
+        },
+        {
+          "id": "buddha",
+          "level": 2,
+          "label": {
+            "bn": "সারনাথ ও কুশীনগর"
+          },
+          "value": {
+            "bn": "বুদ্ধ সারনাথে প্রথম উপদেশ দেন এবং উত্তরপ্রদেশের কুশীনগরে দেহত্যাগ করেন।"
+          },
+          "claims": [
+            "c22"
+          ]
+        },
+        {
+          "id": "learning_centres",
+          "level": 3,
+          "label": {
+            "bn": "বিদ্যাচর্চার কেন্দ্র"
+          },
+          "value": {
+            "bn": "অযোধ্যা, প্রয়াগ, বারাণসী ও মথুরা উত্তরপ্রদেশের খ্যাতনামা বিদ্যাচর্চার কেন্দ্র হয়ে ওঠে।"
+          },
+          "claims": [
+            "c23"
           ]
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "উত্তরপ্রদেশ-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: লখনউ"
       },
       {
-        "bn": "রাজধানী লখনউ—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি ও উর্দু"
       },
       {
-        "bn": "উত্তরপ্রদেশ-এর গঠন, জেলা সংখ্যা, সরকারি ভাষা ও বিধানসভা ব্যবস্থা আলাদা; প্রতিটি তথ্য পৃথক মনে রাখুন।"
+        "bn": "সীমানা: উত্তরে উত্তরাখণ্ড ও হিমাচল প্রদেশ, পশ্চিমে হরিয়ানা, দক্ষিণে মধ্যপ্রদেশ এবং পূর্বে বিহার।"
       },
       {
-        "bn": "উত্তরপ্রদেশ-এর সীমান্তবর্তী রাজ্য ও প্রধান নদীর নাম মিলিয়ে পড়ুন।"
+        "bn": "লোকসভা ৮০ (সর্বাধিক), রাজ্যসভা ৩১"
       }
     ],
     "memory": {
-      "bn": "উত্তরপ্রদেশ: লখনউ | হিন্দি | ৭৫ জেলা | গঙ্গা, যমুনা, গোমতী, ঘর্ঘরা"
-    },
-    "quick": [
-      {
-        "bn": "উত্তরপ্রদেশ-এর রাজধানী লখনউ।"
-      },
-      {
-        "bn": "গঠন: যুক্তপ্রদেশ থেকে ১৯৫০-তে উত্তরপ্রদেশ নাম।"
-      },
-      {
-        "bn": "প্রধান নদী: গঙ্গা, যমুনা, গোমতী, ঘর্ঘরা।"
-      },
-      {
-        "bn": "সীমানা: বিহার, ঝাড়খণ্ড, ছত্তিশগড়, মধ্যপ্রদেশ, রাজস্থান, হরিয়ানা, দিল্লি, উত্তরাখণ্ড; আন্তর্জাতিক সীমায় নেপাল।"
-      },
-      {
-        "bn": "জেলা ও ভাষা: ৭৫ জেলা; হিন্দি।"
-      }
-    ]
+      "bn": "উত্তরপ্রদেশ → রাজধানী লখনউ"
+    }
   },
   "links": {
     "book": [
@@ -552,23 +483,252 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Lucknow"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi and Urdu"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 2,40,928 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The State is bound by Uttarakhand and Himachal Pradesh in the north, Haryana in the west, Madhya Pradesh in the South and Bihar in the east."
+    },
+    {
+      "id": "c05",
+      "source": "s1",
+      "quote": "Uttar Pradesh can be divided into two distinct regions (i) Southern Hills and (ii) Gangetic Plain."
+    },
+    {
+      "id": "c06",
+      "source": "s2",
+      "quote": "in the Agra District in Uttar Pradesh"
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "Dossier: 251 Uttar Pradesh, Agra District"
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "Fatehpur Sikri is located in Agra District in the State of Uttar Pradesh in northern India."
+    },
+    {
+      "id": "c09",
+      "source": "s5",
+      "quote": "Located within Varanasi city, state of Uttar Pradesh, India"
+    },
+    {
+      "id": "c10",
+      "source": "s6",
+      "quote": "Taj Mahal (1983)"
+    },
+    {
+      "id": "c11",
+      "source": "s6",
+      "quote": "Agra Fort (1983)"
+    },
+    {
+      "id": "c12",
+      "source": "s6",
+      "quote": "Fatehpur Sikri (1986)"
+    },
+    {
+      "id": "c13",
+      "source": "s6",
+      "quote": "Ancient Buddhist Site of Sarnath (2026)"
+    },
+    {
+      "id": "c14",
+      "source": "s1",
+      "quote": "Kumbha Mela is held at Allahabad every twelfth year and Ardh kumbh Mela every sixth year"
+    },
+    {
+      "id": "c15",
+      "source": "s7",
+      "quote": "The major sugarcane-producing states are Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana."
+    },
+    {
+      "id": "c16",
+      "source": "s8",
+      "quote": "Bihar (1102), West Bengal (1029) and and Uttar Pradesh (828) have higher densities"
+    },
+    {
+      "id": "c17",
+      "source": "s7",
+      "quote": "The major wheat-producing states are Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan."
+    },
+    {
+      "id": "c18",
+      "source": "s9",
+      "quote": "STATE: UTTAR PRADESH | Total | Population Persons: 199812341 | Males: 104480510 | Females: 95331831"
+    },
+    {
+      "id": "c19",
+      "source": "s1",
+      "quote": "The British combined Agra and Oudh into one province and called it United Provinces of Agra and Oudh."
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "The name was shortened to the United Provinces in 1935."
+    },
+    {
+      "id": "c21",
+      "source": "s1",
+      "quote": "In January 1950 the United Provinces was renamed as Uttar Pradesh."
+    },
+    {
+      "id": "c22",
+      "source": "s1",
+      "quote": "It was at Sarnath that Buddha preached his first sermon and laid the foundations of his order, and it was in Kushinagar in Uttar Pradesh, where Buddha breathed his last."
+    },
+    {
+      "id": "c23",
+      "source": "s1",
+      "quote": "Several centres in Uttar Pradesh like Ayodhya, Prayag, Varanasi and Mathura became reputed centres of learning."
+    },
+    {
+      "id": "c24",
+      "source": "s10",
+      "quote": "27. Uttar Pradesh 80 18 - 80 17 -"
+    },
+    {
+      "id": "c25",
+      "source": "s11",
+      "quote": "Uttar Pradesh .........................................................\n11[31]"
+    },
+    {
+      "id": "c26",
+      "source": "s12",
+      "quote": "Uttar Pradesh (3) Sl No Tiger Reserve Website"
+    },
+    {
+      "id": "c27",
+      "source": "s12",
+      "quote": "27 Dudhwa"
+    },
+    {
+      "id": "c28",
+      "source": "s12",
+      "quote": "28 Pilibhit"
+    },
+    {
+      "id": "c29",
+      "source": "s12",
+      "quote": "29 Ranipur"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Uttar Pradesh (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/uttar-pradesh.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "UNESCO World Heritage Centre: Taj Mahal",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/252/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "UNESCO World Heritage Centre: Agra Fort",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/251/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "UNESCO World Heritage Centre: Fatehpur Sikri",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/255/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "title": "UNESCO World Heritage Centre: Ancient Buddhist Site of Sarnath",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/list/927/",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "title": "UNESCO World Heritage Centre: India, properties inscribed on the World Heritage List",
+      "publisher": "UNESCO World Heritage Centre",
+      "publisher_type": "INSTITUTIONAL",
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s7",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "title": "India: People and Economy, Ch.1 Population (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs)",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s10",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s11",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s12",
+      "title": "National Tiger Conservation Authority: Tiger Reserves (list by zone and state)",
+      "publisher": "National Tiger Conservation Authority, Ministry of Environment, Forest and Climate Change",
+      "publisher_type": "OFFICIAL",
+      "url": "https://ntca.gov.in/tiger-reserves",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "17 of 17 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 14/6/0, after 2/6/2); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 profile fill: items now 18; 29 of 29 quotes found in the saved sources (checkIndiaQuotes.py). Added Census 2011 final counts (Table A-1), Lok Sabha seats (RP Act 1950 First Schedule), Rajya Sabha seats (Constitution Fourth Schedule), tiger reserves (NTCA) and other rows. Density already given from NCERT, none added. Allahabad High Court site (allahabadhighcourt.in) is not a gov.in/nic.in host, so the High Court row is left out. Sex ratio, literacy rate and district count not added (no official table with a quotable figure was fetched)."
   },
   "bengali_review": {
     "status": "PENDING"

@@ -9,8 +9,24 @@
     "en": "Haryana"
   },
   "summary": {
-    "bn": "হরিয়ানা ভারতের উত্তর অঞ্চলের একটি রাজ্য। ইন্দো-গাঙ্গেয় সমভূমি।"
+    "bn": "হরিয়ানা ভারতের একটি রাজ্য। রাজধানী চণ্ডীগড়।"
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Brahma_Sarovar%2C_Kurukshetra_2.jpg/960px-Brahma_Sarovar%2C_Kurukshetra_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahma_Sarovar%2C_Kurukshetra_2.jpg",
+      "alt": {
+        "bn": "ছবি: কুরুক্ষেত্রের ব্রহ্ম সরোবর ও তার ঘাট",
+        "en": "Photo: Brahma Sarovar and its embankment at Kurukshetra"
+      },
+      "caption": {
+        "bn": "ব্রহ্ম সরোবর, কুরুক্ষেত্র, হরিয়ানা।",
+        "en": "Brahma Sarovar, Kurukshetra, Haryana."
+      },
+      "credit": "आशीष भटनागर",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "tags": [
     "haryana",
     "state"
@@ -46,24 +62,18 @@
     {
       "id": "haryana_location",
       "prompt": {
-        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য?",
-        "en": "Which state is highlighted?"
+        "bn": "মানচিত্রে রঙ করা অংশটি কোন রাজ্য বা অঞ্চল?",
+        "en": "Which state or territory is highlighted?"
       },
       "answer": {
         "bn": "হরিয়ানা",
         "en": "Haryana"
       },
       "explanation": {
-        "bn": "হরিয়ানা-এর রাজধানী চণ্ডীগড়; এটি ভারতের উত্তর অঞ্চলে অবস্থিত।",
-        "en": "Haryana's capital is চণ্ডীগড়; it is in the উত্তর region of India."
+        "bn": "হরিয়ানা ভারতের একটি রাজ্য। রাজধানী চণ্ডীগড়।"
       },
       "hint": {
-        "bn": "মানচিত্রে রাজ্যটির রঙ ও অবস্থান দেখো।",
-        "en": "Look at the highlighted state and its position."
-      },
-      "memory": {
-        "bn": "হরিয়ানা — উত্তর অঞ্চলের মানচিত্র পরিচয়।",
-        "en": "Haryana — region: উত্তর."
+        "bn": "মানচিত্রে চিহ্নিত অংশের অবস্থান দেখো।"
       },
       "difficulty": "basic",
       "claims": [
@@ -73,24 +83,13 @@
     {
       "id": "haryana_capital",
       "prompt": {
-        "bn": "হরিয়ানা-এর রাজধানী কোনটি?",
-        "en": "What is the capital of Haryana?"
+        "bn": "হরিয়ানা: রাজধানী কী?"
       },
       "answer": {
-        "bn": "চণ্ডীগড়",
-        "en": "চণ্ডীগড়"
+        "bn": "চণ্ডীগড়"
       },
       "explanation": {
-        "bn": "হরিয়ানা-এর রাজধানী চণ্ডীগড়।",
-        "en": "The capital of Haryana is চণ্ডীগড়."
-      },
-      "hint": {
-        "bn": "রাজ্যের রাজধানী ও বড় শহরের নাম আলাদা মনে রেখো।",
-        "en": "Keep the capital separate from major commercial cities."
-      },
-      "memory": {
-        "bn": "হরিয়ানা → চণ্ডীগড়",
-        "en": "Haryana → চণ্ডীগড়"
+        "bn": "হরিয়ানা — রাজধানী: চণ্ডীগড়"
       },
       "difficulty": "basic",
       "claims": [
@@ -98,57 +97,35 @@
       ]
     },
     {
-      "id": "haryana_famous_spot",
+      "id": "haryana_language",
       "prompt": {
-        "bn": "হরিয়ানা-এর বিখ্যাত স্থান বা মন্দির কোনটি?",
-        "en": "Which famous place or temple is in Haryana?"
+        "bn": "হরিয়ানা: প্রধান ভাষা কী?"
       },
       "answer": {
-        "bn": "কুরুক্ষেত্র ও পিনজোর উদ্যান",
-        "en": "কুরুক্ষেত্র ও পিনজোর উদ্যান"
+        "bn": "হিন্দি"
       },
       "explanation": {
-        "bn": "কুরুক্ষেত্র ও পিনজোর উদ্যান: মহাভারতক্ষেত্র এবং কৃষ্ণ-অর্জুনের উপদেশের স্মৃতি।",
-        "en": "কুরুক্ষেত্র ও পিনজোর উদ্যান: মহাভারতক্ষেত্র এবং কৃষ্ণ-অর্জুনের উপদেশের স্মৃতি."
+        "bn": "হরিয়ানা — প্রধান ভাষা: হিন্দি"
       },
+      "difficulty": "basic",
       "claims": [
-        "c01"
+        "c02"
       ]
     },
     {
-      "id": "haryana_national_parks",
+      "id": "haryana_borders",
       "prompt": {
-        "bn": "হরিয়ানা-এর জাতীয় উদ্যানগুলো কী কী?",
-        "en": "What are the national parks of Haryana?"
+        "bn": "হরিয়ানা: সীমানা কী?"
       },
       "answer": {
-        "bn": "কালেসার জাতীয় উদ্যান",
-        "en": "কালেসার জাতীয় উদ্যান"
+        "bn": "পূর্বে উত্তরপ্রদেশ, পশ্চিমে পাঞ্জাব, উত্তরে হিমাচল প্রদেশ ও দক্ষিণে রাজস্থান।"
       },
       "explanation": {
-        "bn": "কালেসার জাতীয় উদ্যান হরিয়ানা-এর জাতীয় উদ্যান/প্রকৃতির সুরক্ষা এলাকা।",
-        "en": "কালেসার জাতীয় উদ্যান are national parks or protected landscapes of Haryana."
+        "bn": "হরিয়ানা — সীমানা: পূর্বে উত্তরপ্রদেশ, পশ্চিমে পাঞ্জাব, উত্তরে হিমাচল প্রদেশ ও দক্ষিণে রাজস্থান।"
       },
+      "difficulty": "moderate",
       "claims": [
-        "c01"
-      ]
-    },
-    {
-      "id": "haryana_unesco",
-      "prompt": {
-        "bn": "হরিয়ানা-এর প্রধান UNESCO বিশ্ব ঐতিহ্য স্থাপনা কী কী?",
-        "en": "What are the major UNESCO World Heritage properties in Haryana?"
-      },
-      "answer": {
-        "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-        "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
-      },
-      "explanation": {
-        "bn": "হরিয়ানা-এর UNESCO World Heritage properties ও তাদের অবস্থান মনে রাখো।",
-        "en": "Remember the UNESCO World Heritage properties and locations of Haryana."
-      },
-      "claims": [
-        "c01"
+        "c04"
       ]
     }
   ],
@@ -161,265 +138,357 @@
       },
       "items": [
         {
-          "id": "entity_type",
-          "level": 1,
-          "label": {
-            "bn": "ধরন",
-            "en": "Type"
-          },
-          "value": {
-            "bn": "রাজ্য",
-            "en": "State"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
           "id": "capital",
           "level": 1,
           "label": {
-            "bn": "রাজধানী",
-            "en": "Capital"
+            "bn": "রাজধানী"
           },
           "value": {
             "bn": "চণ্ডীগড়",
-            "en": "চণ্ডীগড়"
+            "en": "Chandigarh"
           },
           "claims": [
             "c01"
           ]
         },
         {
-          "id": "region",
+          "id": "language",
           "level": 1,
           "label": {
-            "bn": "অঞ্চল",
-            "en": "Region"
+            "bn": "প্রধান ভাষা"
           },
           "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
+            "bn": "হিন্দি",
+            "en": "Hindi"
           },
           "claims": [
-            "c01"
+            "c02"
           ]
         },
         {
-          "id": "geography",
-          "level": 1,
+          "id": "area",
+          "level": 3,
           "label": {
-            "bn": "ভৌগোলিক বৈশিষ্ট্য",
-            "en": "Geographical feature"
+            "bn": "আয়তন"
           },
           "value": {
-            "bn": "ইন্দো-গাঙ্গেয় সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় সমভূমি"
+            "bn": "৪৪,২১২ বর্গকিমি"
           },
           "claims": [
-            "c01"
+            "c03"
+          ]
+        },
+        {
+          "id": "shared_capital",
+          "level": 2,
+          "label": {
+            "bn": "যৌথ রাজধানী"
+          },
+          "value": {
+            "bn": "চণ্ডীগড় একই সঙ্গে হরিয়ানা ও পাঞ্জাবের রাজধানী।"
+          },
+          "claims": [
+            "c05"
+          ]
+        },
+        {
+          "id": "statehood",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্য গঠন",
+            "en": "Formation"
+          },
+          "value": {
+            "bn": "পাঞ্জাব পুনর্গঠন আইন, ১৯৬৬ অনুযায়ী ১৯৬৬ সালের ১ নভেম্বর পাঞ্জাব ভাগ হয়ে হরিয়ানা পূর্ণ রাজ্য হয়।",
+            "en": "Haryana became a full-fledged State on 1 November 1966 under the Punjab Reorganisation Act, 1966"
+          },
+          "claims": [
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "bharata",
+          "level": 2,
+          "label": {
+            "bn": "প্রাচীন ইতিহাস",
+            "en": "Ancient history"
+          },
+          "value": {
+            "bn": "হরিয়ানা বৈদিক যুগ থেকে ইতিহাসসমৃদ্ধ; কিংবদন্তি ভরত বংশের আবাসভূমি।",
+            "en": "Home of the legendary Bharata dynasty"
+          },
+          "claims": [
+            "c11"
           ]
         }
       ]
     },
     {
-      "id": "administration",
+      "id": "location",
       "title": {
-        "bn": "প্রশাসন ও অবস্থান",
-        "en": "Administration and location"
+        "bn": "অবস্থান ও সীমানা",
+        "en": "Location and boundaries"
       },
       "items": [
         {
-          "id": "state_type_detail",
+          "id": "borders",
           "level": 2,
           "label": {
-            "bn": "ধরন",
-            "en": "Type"
+            "bn": "সীমানা"
           },
           "value": {
-            "bn": "ভারতের রাজ্য",
-            "en": "State of India"
+            "bn": "পূর্বে উত্তরপ্রদেশ, পশ্চিমে পাঞ্জাব, উত্তরে হিমাচল প্রদেশ ও দক্ষিণে রাজস্থান।"
           },
           "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_region_detail",
-          "level": 2,
-          "label": {
-            "bn": "অঞ্চলভিত্তিক অবস্থান",
-            "en": "Regional location"
-          },
-          "value": {
-            "bn": "উত্তর",
-            "en": "উত্তর"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "state_geography_detail",
-          "level": 2,
-          "label": {
-            "bn": "ভূপ্রকৃতি সংক্ষেপ",
-            "en": "Terrain summary"
-          },
-          "value": {
-            "bn": "ইন্দো-গাঙ্গেয় সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় সমভূমি"
-          },
-          "claims": [
-            "c01"
+            "c04"
           ]
         }
       ]
     },
     {
-      "id": "famous_places",
+      "id": "people",
       "title": {
-        "bn": "জাতীয় উদ্যান ও বিখ্যাত স্থান",
-        "en": "National parks and famous places"
+        "bn": "জনসংখ্যা (২০১১ আদমশুমারি)",
+        "en": "People (Census 2011)"
       },
       "items": [
         {
-          "id": "national_parks",
-          "level": 1,
-          "label": {
-            "bn": "জাতীয় উদ্যান",
-            "en": "National parks"
-          },
-          "value": {
-            "bn": "কালেসার জাতীয় উদ্যান",
-            "en": "কালেসার জাতীয় উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "famous_spot",
-          "level": 1,
-          "label": {
-            "bn": "বিখ্যাত মন্দির বা দর্শনীয় স্থান",
-            "en": "Famous temple or place"
-          },
-          "value": {
-            "bn": "কুরুক্ষেত্র ও পিনজোর উদ্যান",
-            "en": "কুরুক্ষেত্র ও পিনজোর উদ্যান"
-          },
-          "claims": [
-            "c01"
-          ]
-        },
-        {
-          "id": "why_famous",
+          "id": "population",
           "level": 2,
           "label": {
-            "bn": "কেন বিখ্যাত",
-            "en": "Why famous"
+            "bn": "জনসংখ্যা (২০১১)",
+            "en": "Population (2011)"
           },
           "value": {
-            "bn": "মহাভারতক্ষেত্র এবং কৃষ্ণ-অর্জুনের উপদেশের স্মৃতি",
-            "en": "মহাভারতক্ষেত্র এবং কৃষ্ণ-অর্জুনের উপদেশের স্মৃতি"
+            "bn": "২,৫৩,৫১,৪৬২ জন",
+            "en": "25,351,462"
           },
           "claims": [
-            "c01"
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "density_census",
+          "level": 2,
+          "label": {
+            "bn": "জনঘনত্ব (২০১১)",
+            "en": "Population density (2011)"
+          },
+          "value": {
+            "bn": "প্রতি বর্গকিমিতে ৫৭৩ জন",
+            "en": "573 per sq. km"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        },
+        {
+          "id": "sexes",
+          "level": 3,
+          "label": {
+            "bn": "পুরুষ ও নারী জনসংখ্যা (২০১১)",
+            "en": "Males and females (2011)"
+          },
+          "value": {
+            "bn": "পুরুষ ১,৩৪,৯৪,৭৩৪ ও নারী ১,১৮,৫৬,৭২৮।",
+            "en": "Males 13,494,734; females 11,856,728"
+          },
+          "claims": [
+            "c13"
+          ],
+          "as_of": "2011-03-01",
+          "figure_status": "final",
+          "review_by": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "polity",
+      "title": {
+        "bn": "শাসন ও বিচারব্যবস্থা",
+        "en": "Polity and judiciary"
+      },
+      "items": [
+        {
+          "id": "rajya_sabha",
+          "level": 2,
+          "label": {
+            "bn": "রাজ্যসভার আসন",
+            "en": "Rajya Sabha seats"
+          },
+          "value": {
+            "bn": "সংবিধানের চতুর্থ তফসিল অনুযায়ী হরিয়ানা-এর রাজ্যসভায় ৫টি আসন।",
+            "en": "5 seats in the Council of States (Fourth Schedule)"
+          },
+          "claims": [
+            "c14"
           ]
         },
         {
-          "id": "unesco_sites",
-          "level": 1,
+          "id": "high_court",
+          "level": 2,
           "label": {
-            "bn": "UNESCO বিশ্ব ঐতিহ্য স্থাপনা",
-            "en": "UNESCO World Heritage properties"
+            "bn": "হাইকোর্ট",
+            "en": "High Court"
           },
           "value": {
-            "bn": "বর্তমানে কোনো UNESCO World Heritage property নেই",
-            "en": "বর্তমানে কোনো UNESCO World Heritage property নেই"
+            "bn": "পাঞ্জাব ও হরিয়ানা হাইকোর্ট — দুই রাজ্যের যৌথ হাইকোর্ট, সদর চণ্ডীগড়ে (১ নম্বর সেক্টর)।",
+            "en": "Common High Court of Punjab and Haryana, seated at Chandigarh"
           },
           "claims": [
-            "c01"
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "lok_sabha",
+          "level": 2,
+          "label": {
+            "bn": "লোকসভার আসন",
+            "en": "Lok Sabha seats"
+          },
+          "value": {
+            "bn": "লোকসভায় হরিয়ানা-এর আসন ১০টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।",
+            "en": "10 seats in the House of the People (Delimitation Order, 2008)"
+          },
+          "claims": [
+            "c17"
           ]
         }
       ]
     },
     {
-      "id": "exam",
+      "id": "resources",
       "title": {
-        "bn": "পরীক্ষায় বারবার আসা দিক",
-        "en": "Frequently tested points"
+        "bn": "সম্পদ ও অর্থনীতি",
+        "en": "Resources and economy"
       },
       "items": [
         {
-          "id": "capital_exam",
-          "level": 1,
+          "id": "green_rev",
+          "level": 2,
           "label": {
-            "bn": "রাজনৈতিক পরিচয়",
-            "en": "Political identity"
+            "bn": "সবুজ বিপ্লব ও গম"
           },
           "value": {
-            "bn": "রাজধানী: চণ্ডীগড়",
-            "en": "Capital: চণ্ডীগড়"
+            "bn": "পাঞ্জাব, হরিয়ানা, পশ্চিম উত্তরপ্রদেশ ও রাজস্থানের কিছু অংশে সবুজ বিপ্লবের সাফল্য এসেছিল।"
           },
           "claims": [
-            "c01"
+            "c07"
           ]
         },
         {
-          "id": "region_exam",
+          "id": "wheat",
           "level": 2,
           "label": {
-            "bn": "অঞ্চল ও অবস্থান",
-            "en": "Region and location"
+            "bn": "গম"
           },
           "value": {
-            "bn": "হরিয়ানা — উত্তর অঞ্চলে অবস্থিত",
-            "en": "Haryana — located in the উত্তর region"
+            "bn": "প্রধান গম-উৎপাদক রাজ্য: পাঞ্জাব, হরিয়ানা, উত্তরপ্রদেশ, মধ্যপ্রদেশ, বিহার ও রাজস্থান।"
           },
           "claims": [
-            "c01"
+            "c08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "bn": "সংরক্ষিত এলাকা ও ঐতিহ্য",
+        "en": "Protected areas and heritage"
+      },
+      "items": [
+        {
+          "id": "kurukshetra",
+          "level": 2,
+          "label": {
+            "bn": "কুরুক্ষেত্র"
+          },
+          "value": {
+            "bn": "মহাকাব্যের কৌরব-পাণ্ডব যুদ্ধের স্থান কুরুক্ষেত্র হরিয়ানায় অবস্থিত।"
+          },
+          "claims": [
+            "c06"
           ]
         },
         {
-          "id": "geography_exam",
-          "level": 2,
+          "id": "pinjore",
+          "level": 3,
           "label": {
-            "bn": "ভূপ্রকৃতি-ভিত্তিক টিপস",
-            "en": "Terrain-based tip"
+            "bn": "পিঞ্জোর হেরিটেজ ফেস্টিভ্যাল",
+            "en": "Pinjore Heritage Festival"
           },
           "value": {
-            "bn": "ইন্দো-গাঙ্গেয় সমভূমি",
-            "en": "ইন্দো-গাঙ্গেয় সমভূমি"
+            "bn": "পিঞ্জোরের প্রাচীন ঐতিহ্য তুলে ধরতে প্রতি বছর পিঞ্জোর হেরিটেজ ফেস্টিভ্যাল হয়।",
+            "en": "Celebrated every year to promote the ancient heritage of Pinjore"
           },
           "claims": [
-            "c01"
+            "c12"
           ]
+        },
+        {
+          "id": "ramsar",
+          "level": 2,
+          "label": {
+            "bn": "রামসার সাইট",
+            "en": "Ramsar sites"
+          },
+          "value": {
+            "bn": "হরিয়ানা-এ রামসার সম্মেলনে স্বীকৃত ২টি জলাভূমি: সুলতানপুর জাতীয় উদ্যান ও ভিন্ডাওয়াস বন্যপ্রাণ অভয়ারণ্য।",
+            "en": "2 Ramsar site(s)"
+          },
+          "claims": [
+            "c18",
+            "c19"
+          ],
+          "as_of": "2026-10-25",
+          "figure_status": "final",
+          "review_by": "2027-06-30"
         }
       ]
     }
   ],
   "exam": {
-    "traps": [
+    "quick": [
       {
-        "bn": "হরিয়ানা-কে কেন্দ্রশাসিত অঞ্চল মনে করবেন না।"
+        "bn": "রাজধানী: চণ্ডীগড়"
       },
       {
-        "bn": "রাজধানী চণ্ডীগড়—এই নাম ও পদবির পার্থক্য মনে রাখুন।"
+        "bn": "প্রধান ভাষা: হিন্দি"
+      },
+      {
+        "bn": "সীমানা: পূর্বে উত্তরপ্রদেশ, পশ্চিমে পাঞ্জাব, উত্তরে হিমাচল প্রদেশ ও দক্ষিণে রাজস্থান।"
+      },
+      {
+        "bn": "রাজ্য গঠন: পাঞ্জাব পুনর্গঠন আইন, ১৯৬৬ অনুযায়ী ১৯৬৬ সালের ১ নভেম্বর পাঞ্জাব ভাগ হয়ে হরিয়ানা পূর্ণ রাজ্য হয়।"
+      },
+      {
+        "bn": "জনসংখ্যা (২০১১): ২,৫৩,৫১,৪৬২ জন"
+      },
+      {
+        "bn": "রাজ্যসভার আসন: সংবিধানের চতুর্থ তফসিল অনুযায়ী হরিয়ানা-এর রাজ্যসভায় ৫টি আসন।"
+      },
+      {
+        "bn": "হাইকোর্ট: পাঞ্জাব ও হরিয়ানা হাইকোর্ট — দুই রাজ্যের যৌথ হাইকোর্ট, সদর চণ্ডীগড়ে (১ নম্বর সেক্টর)।"
+      },
+      {
+        "bn": "লোকসভার আসন: লোকসভায় হরিয়ানা-এর আসন ১০টি (২০০৮ সালের পরিসীমন আদেশ অনুযায়ী)।"
+      },
+      {
+        "bn": "রামসার সাইট: হরিয়ানা-এ রামসার সম্মেলনে স্বীকৃত ২টি জলাভূমি: সুলতানপুর জাতীয় উদ্যান ও ভিন্ডাওয়াস বন্যপ্রাণ অভয়ারণ্য।"
       }
     ],
     "memory": {
-      "bn": "হরিয়ানা = চণ্ডীগড় (উত্তর অঞ্চল)।"
-    },
-    "quick": [
-      {
-        "bn": "হরিয়ানা-এর রাজধানী চণ্ডীগড়।"
-      },
-      {
-        "bn": "হরিয়ানা: ইন্দো-গাঙ্গেয় সমভূমি।"
-      }
-    ]
+      "bn": "হরিয়ানা → রাজধানী চণ্ডীগড়"
+    }
   },
   "links": {
     "book": [
@@ -438,23 +507,178 @@
     {
       "id": "c01",
       "source": "s1",
-      "quote": "India is a Union of States comprising 28 States and 8 Union Territories."
+      "quote": "Capital Chandigarh"
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Principal Languages Hindi"
+    },
+    {
+      "id": "c03",
+      "source": "s1",
+      "quote": "Area 44,212 sq. km"
+    },
+    {
+      "id": "c04",
+      "source": "s1",
+      "quote": "The State is bound by Uttar Pradesh in the east, Punjab in the west, Himachal Pradesh in the north and Rajasthan in the south."
+    },
+    {
+      "id": "c05",
+      "source": "s2",
+      "quote": "This city today houses the capital of both these States."
+    },
+    {
+      "id": "c06",
+      "source": "s1",
+      "quote": "Kurukshetra, the place of the epic battle between the Kauravas and the Pandavas, is situated in Haryana."
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "the success of the green revolution in Punjab, Haryana, western Uttar Pradesh and parts of Rajasthan"
+    },
+    {
+      "id": "c08",
+      "source": "s3",
+      "quote": "The major wheat-producing states are Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan."
+    },
+    {
+      "id": "c09",
+      "source": "s1",
+      "quote": "With the reorganisation of Punjab on 1 November 1966, Haryana was made into a full-fledged State."
+    },
+    {
+      "id": "c10",
+      "source": "s5",
+      "quote": "Ins. by the Punjab Reorganisation Act, 1966 (31 of 1966), s. 7 (w.e.f. 1-11-1966)"
+    },
+    {
+      "id": "c11",
+      "source": "s1",
+      "quote": "The State was the home of the legendary Bharata dynasty"
+    },
+    {
+      "id": "c12",
+      "source": "s1",
+      "quote": "the Pinjore Heritage Festival is celebrated every year to promote the ancient heritage of Pinjore"
+    },
+    {
+      "id": "c13",
+      "source": "s4",
+      "quote": "STATE: HARYANA | Total | Population Persons: 25351462 | Males: 13494734 | Females: 11856728 | Area (In sq. km): 44212 | Population per sq. km.: 573"
+    },
+    {
+      "id": "c14",
+      "source": "s5",
+      "quote": "Haryana .................................................................. 5]]"
+    },
+    {
+      "id": "c15",
+      "source": "s6",
+      "quote": "Punjab and Haryana share a common High Court at Chandigarh"
+    },
+    {
+      "id": "c16",
+      "source": "s7",
+      "quote": "It is also the seat of the High Court of the Punjab and Haryana. The High Court is located in Sector 1 of Chandigarh."
+    },
+    {
+      "id": "c17",
+      "source": "s8",
+      "quote": "8. Haryana 10 2 - 10 2 -"
+    },
+    {
+      "id": "c18",
+      "source": "s9",
+      "quote": "18. Haryana Sultanpur National Park Resident and migratory waterbirds"
+    },
+    {
+      "id": "c19",
+      "source": "s9",
+      "quote": "19. Bhindawas Wildlife Sanctuary Human-made freshwater wetland; migratory birds"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "States and Union Territories of India",
-      "publisher": "Government of India",
+      "title": "Know India: States/UTs - Haryana (copy of the page archived by the Internet Archive, 2024)",
+      "publisher": "National Portal of India (Know India)",
       "publisher_type": "OFFICIAL",
-      "url": "https://www.india.gov.in/india-glance/states-india",
-      "accessed_at": "2026-12-22"
+      "url": "https://knowindia.india.gov.in/states-uts/haryana.php",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Political Science, Federalism and Regional Aspirations (NCERT Class XII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/keps207.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Contemporary India II, Ch.4 Agriculture (NCERT Class X)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "title": "Census of India 2011, Table A-1: Number of villages, towns, households, population and area (India, States/UTs, districts and sub-districts), text extract of the State/UT rows",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "title": "The Constitution of India (as on May 2022), First and Fourth Schedules",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "title": "Social and Political Life III, Ch.4 Judiciary (NCERT Class VIII)",
+      "publisher": "NCERT",
+      "publisher_type": "TEXTBOOK",
+      "url": "https://ncert.nic.in/textbook/pdf/hess304.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s7",
+      "title": "High Court of Punjab and Haryana, Chandigarh: History",
+      "publisher": "High Court of Punjab and Haryana",
+      "publisher_type": "OFFICIAL",
+      "url": "https://highcourtchd.gov.in/?mod=history",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s8",
+      "title": "The Representation of the People Act, 1950, First Schedule (Allocation of seats in the House of the People), text extract of the printed table",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/04/44c5108cc8063e7eb6c50ef52284998c.pdf",
+      "accessed_at": "2026-12-24"
+    },
+    {
+      "id": "s9",
+      "title": "Ramsar Sites in India: Safeguarding Wetlands of International Importance, Press Information Bureau",
+      "publisher": "Press Information Bureau, Government of India",
+      "publisher_type": "OFFICIAL",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf",
+      "accessed_at": "2026-12-24"
     }
   ],
   "verification": {
     "status": "VERIFIED",
     "method": "SOURCE_QUOTE",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-24",
+    "notes": "8 of 8 quotes found in the saved sources (checkIndiaQuotes.py). 2026-12-23 WBCS level audit: levels re-set to WBCS depth (before L1/L2/L3 = 8/6/0, after 2/5/1); earlier items whose single quote did not support them (region, terrain tags, national-park and famous-place lists, UNESCO statements) were removed and facts with their own quotes added. Know India text is a 2024 Internet Archive copy of the official page, so its older figures are not used as current data. 2026-12-24 state profile fill (items 8 -> 18): 19 of 19 quotes found in the saved sources (checkIndiaQuotes.py). Added only items with an official verbatim quote: Census 2011 Table A-1 (population, density, males and females; saved as a text extract of the state rows), Fourth Schedule seats, Representation of the People Act 1950 First Schedule seats (text extract), High Court pages, NTCA tiger reserve list, PIB Ramsar list (25 Oct 2026), Know India and state portal pages. Neighbouring-state list is the existing item. Not sourced and left out: sex ratio and literacy rate where no official table or page gave a 2011 figure, national parks (WII/ENVIS site not reachable), district count, official-language line where not stated on a saved page."
   },
   "bengali_review": {
     "status": "PENDING"

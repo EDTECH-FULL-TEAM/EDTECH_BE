@@ -1,0 +1,625 @@
+{
+  "id": "indian_air_force",
+  "section": "defence",
+  "kind": "force",
+  "order": 3,
+  "status": "PUBLISHED",
+  "name": {
+    "bn": "ভারতীয় বিমানবাহিনী",
+    "en": "Indian Air Force"
+  },
+  "summary": {
+    "bn": "ভারতের বিমানবাহিনী: ১৯৩২-এ প্রতিষ্ঠা, সাত কমান্ড ও তাদের সদর দপ্তর, বিমানবাহিনী প্রধানের পদ, প্রশিক্ষণ প্রতিষ্ঠান।",
+    "en": "The Indian Air Force: established 1932, its seven commands and their headquarters, the chief's post and training institutions."
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg/960px-Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg",
+      "alt": {
+        "bn": "ছবি: হাসিমারা বিমানঘাঁটিতে নামছে ভারতীয় বায়ুসেনার রাফাল যুদ্ধবিমান",
+        "en": "Photo: Indian Air Force Rafale fighter landing at Hasimara"
+      },
+      "caption": {
+        "bn": "ভারতীয় বায়ুসেনার রাফাল, হাসিমারা, পশ্চিমবঙ্গ।",
+        "en": "Indian Air Force Rafale at Hasimara, West Bengal."
+      },
+      "credit": "Ministry of Defence",
+      "license": "GODL-India"
+    }
+  ],
+  "tags": [
+    "air_force",
+    "commands"
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },
+      "items": [
+        {
+          "id": "established",
+          "level": 1,
+          "label": {
+            "bn": "প্রতিষ্ঠা",
+            "en": "Established"
+          },
+          "value": {
+            "bn": "৮ অক্টোবর ১৯৩২ আনুষ্ঠানিকভাবে প্রতিষ্ঠিত",
+            "en": "Officially established on 8 October 1932"
+          },
+          "claims": [
+            "c01"
+          ]
+        },
+        {
+          "id": "motto",
+          "level": 1,
+          "label": {
+            "bn": "নীতিবাক্য",
+            "en": "Motto"
+          },
+          "value": {
+            "bn": "\"নভঃস্পর্শং দীপ্তম্\" (পাতায় বানান Nabha Sparsh Deeptam), অর্থ গৌরবের সঙ্গে আকাশ ছোঁয়া",
+            "en": "\"Nabha Sparsh Deeptam\" (spelt so on the page), \"Touching the Sky with Glory\""
+          },
+          "claims": [
+            "c02"
+          ]
+        },
+        {
+          "id": "chief_title",
+          "level": 1,
+          "label": {
+            "bn": "বিমানবাহিনীর প্রধান",
+            "en": "Head of the Air Force"
+          },
+          "value": {
+            "bn": "চিফ অফ দ্য এয়ার স্টাফ (CAS), পদমর্যাদা এয়ার চিফ মার্শাল; সহকারী: ভাইস চিফ ও ডেপুটি চিফ অফ দ্য এয়ার স্টাফ",
+            "en": "Chief of the Air Staff (CAS), in the rank of Air Chief Marshal; assisted by the Vice Chief and Deputy Chief of the Air Staff"
+          },
+          "claims": [
+            "c03",
+            "c04",
+            "c05"
+          ]
+        },
+        {
+          "id": "chief_now",
+          "level": 2,
+          "label": {
+            "bn": "বর্তমান বিমানবাহিনী প্রধান",
+            "en": "Current Air chief"
+          },
+          "value": {
+            "bn": "এয়ার চিফ মার্শাল আশুতোষ দীক্ষিত, ২৯তম CAS, ৩১ অক্টোবর ২০২৬ থেকে; আগের প্রধান এ পি সিংহ",
+            "en": "Air Chief Marshal Ashutosh Dixit, 29th CAS, since 31 October 2026; preceded by Air Chief Marshal A P Singh"
+          },
+          "as_of": "2026-12-23",
+          "figure_status": "final",
+          "review_by": "2027-10-31",
+          "claims": [
+            "c06"
+          ]
+        },
+        {
+          "id": "air_hq_org",
+          "level": 3,
+          "label": {
+            "bn": "এয়ার হেডকোয়ার্টার্সের কর্তারা",
+            "en": "Principal officers at Air HQ"
+          },
+          "value": {
+            "bn": "এয়ার অফিসার ইন-চার্জ পার্সোনেল (AOP), মেইনটেন্যান্স (AOM), অ্যাডমিনিস্ট্রেশন (AOA) এবং ডিরেক্টর জেনারেল ইন্সপেকশন অ্যান্ড সেফটি",
+            "en": "Air Officer In Charge Personnel (AOP), Maintenance (AOM), Administration (AOA) and Director General Inspection & Safety"
+          },
+          "claims": [
+            "c07"
+          ]
+        },
+        {
+          "id": "first_dakota",
+          "level": 3,
+          "label": {
+            "bn": "১৯৪৭-৪৮-এর কাশ্মীর অভিযান",
+            "en": "Kashmir operations 1947-48"
+          },
+          "value": {
+            "bn": "সেনা শ্রীনগরে পৌঁছে দেওয়া; ৮ ডিসেম্বর ১৯৪৭ পুঞ্চে প্রথম ডাকোটা উড়ান (এয়ার কমোডোর মেহের সিং ও এয়ার ভাইস মার্শাল সুব্রত মুখার্জি); মেহের সিং লেহ-র নদীখাতে নামেন",
+            "en": "Inducted the Army into Srinagar; first Dakota flight at Poonch on 8 Dec 1947 (Air Cmde Meher Singh with AVM Subroto Mukherjee); Meher Singh landed on a river bed at Leh"
+          },
+          "claims": [
+            "c08",
+            "c09",
+            "c10"
+          ]
+        },
+        {
+          "id": "wars",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম কমান্ডের উল্লেখযোগ্য অভিযান",
+            "en": "Major operations handled by Western Air Command"
+          },
+          "value": {
+            "bn": "কাশ্মীর ১৯৪৭-৪৮, চিন ১৯৬২, ইন্দো-পাক ১৯৬৫ ও ১৯৭১, অপারেশন পবন ১৯৮৬ (শ্রীলঙ্কা), অপারেশন সফেদ সাগর ১৯৯৯ (কারগিল), অপারেশন স্নো লেপার্ড ২০২০ (গালওয়ান)",
+            "en": "Kashmir 1947-48, Sino-Indian 1962, Indo-Pak 1965 and 1971, Operation Pawan 1986 (Sri Lanka), Operation Safed Sagar 1999 (Kargil), Operation Snow Leopard 2020 (Galwan)"
+          },
+          "claims": [
+            "c11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commands",
+      "title": {
+        "bn": "বিমান কমান্ড",
+        "en": "Air Commands"
+      },
+      "items": [
+        {
+          "id": "seven",
+          "level": 1,
+          "label": {
+            "bn": "সাতটি কমান্ড",
+            "en": "Seven commands"
+          },
+          "value": {
+            "bn": "পশ্চিম (WAC), মধ্য (CAC), দক্ষিণ-পশ্চিম (SWAC), পূর্ব (EAC), দক্ষিণ (SAC), প্রশিক্ষণ (TC) ও রক্ষণাবেক্ষণ (MC) কমান্ড",
+            "en": "Western, Central, South Western, Eastern, Southern, Training and Maintenance Commands"
+          },
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "id": "wac",
+          "level": 2,
+          "label": {
+            "bn": "পশ্চিম বিমান কমান্ড",
+            "en": "Western Air Command"
+          },
+          "value": {
+            "bn": "সদর দপ্তর সুব্রত পার্ক, নতুন দিল্লি; ৫০টিরও বেশি ঘাঁটি; বর্তমান নাম ১০ জুন ১৯৬৩ থেকে",
+            "en": "Headquarters at Subroto Park, New Delhi; over 50 bases; present name since 10 June 1963"
+          },
+          "claims": [
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "wac_origin",
+          "level": 3,
+          "label": {
+            "bn": "WAC-র উৎস",
+            "en": "Origin of WAC"
+          },
+          "value": {
+            "bn": "১৯৪৭-এর দিকে নং ১ অপারেশনাল গ্রুপ; ২২ জুলাই ১৯৪৯ হয় অপারেশনাল কমান্ড",
+            "en": "No 1 Operational Group of 1947-49, redesignated Operational Command on 22 July 1949"
+          },
+          "claims": [
+            "c15"
+          ]
+        },
+        {
+          "id": "cac",
+          "level": 2,
+          "label": {
+            "bn": "মধ্য বিমান কমান্ড",
+            "en": "Central Air Command"
+          },
+          "value": {
+            "bn": "সদর দপ্তর বামরৌলি, এলাহাবাদে (কলকাতার রানিকুঠি থেকে সরানো); নীতিবাক্য \"দমনীয়ঃ আত্মশত্রবঃ\" (শত্রুকে পরাস্ত করো)",
+            "en": "Headquarters at Bamrauli, Allahabad (moved from Rani Kutir, Kolkata); motto \"Damniyah Atmashatravah\" (Vanquish the Enemy)"
+          },
+          "claims": [
+            "c16",
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "eac",
+          "level": 2,
+          "label": {
+            "bn": "পূর্ব বিমান কমান্ড",
+            "en": "Eastern Air Command"
+          },
+          "value": {
+            "bn": "সদর দপ্তর শিলং; ১০ জুন ১৯৬৩ নং ১ গ্রুপ তেজপুর থেকে শিলঙে এসে HQ EAC হয়",
+            "en": "Headquarters at Shillong; on 10 June 1963 No.1 Group moved from Tezpur to Shillong and became HQ EAC"
+          },
+          "claims": [
+            "c19",
+            "c20"
+          ]
+        },
+        {
+          "id": "eac_border",
+          "level": 3,
+          "label": {
+            "bn": "পূর্ব কমান্ডের সীমান্ত",
+            "en": "Border covered by EAC"
+          },
+          "value": {
+            "bn": "চিন, নেপাল, ভুটান, মিয়ানমার ও বাংলাদেশের সঙ্গে প্রায় ৬৩০০ কিমি আন্তর্জাতিক সীমান্ত",
+            "en": "About 6300 km of international boundary with China, Nepal, Bhutan, Myanmar and Bangladesh"
+          },
+          "claims": [
+            "c21"
+          ]
+        },
+        {
+          "id": "sac",
+          "level": 2,
+          "label": {
+            "bn": "দক্ষিণ বিমান কমান্ড",
+            "en": "Southern Air Command"
+          },
+          "value": {
+            "bn": "১৯ জুলাই ১৯৮৪ প্রতিষ্ঠিত, সদর দপ্তর তিরুবনন্তপুরম; ২০ জুলাই ১৯৮৪ প্রধানমন্ত্রী ইন্দিরা গান্ধি উদ্বোধন করেন; প্রথম AOC-in-C এয়ার মার্শাল টি জে দেশাই",
+            "en": "Established 19 July 1984 with HQ at Thiruvananthapuram; inaugurated 20 July 1984 by PM Indira Gandhi; first AOC-in-C Air Mshl T J Desa"
+          },
+          "claims": [
+            "c22",
+            "c23",
+            "c24"
+          ]
+        },
+        {
+          "id": "swac",
+          "level": 3,
+          "label": {
+            "bn": "দক্ষিণ-পশ্চিম বিমান কমান্ড",
+            "en": "South Western Air Command"
+          },
+          "value": {
+            "bn": "যোধপুরে নং ১ অপারেশনাল গ্রুপ (২১ সেপ্টেম্বর ১৯৭২); ২৩ জুলাই ১৯৮০ থেকে SWAC নাম",
+            "en": "Began as No 1 Operational Group at Jodhpur (21 September 1972); named SWAC on 23 July 1980"
+          },
+          "claims": [
+            "c25"
+          ]
+        },
+        {
+          "id": "tc",
+          "level": 2,
+          "label": {
+            "bn": "প্রশিক্ষণ কমান্ড",
+            "en": "Training Command"
+          },
+          "value": {
+            "bn": "২২ জুলাই ১৯৪৯ গঠিত; সদর দপ্তর বেঙ্গালুরু (১৯৫৮-র ৩১ মে হেব্বালে স্থানান্তর)",
+            "en": "Formed 22 July 1949; headquartered at Bengaluru (moved to Hebbal on 31 May 1958)"
+          },
+          "claims": [
+            "c26",
+            "c27"
+          ]
+        },
+        {
+          "id": "mc",
+          "level": 2,
+          "label": {
+            "bn": "রক্ষণাবেক্ষণ কমান্ড",
+            "en": "Maintenance Command"
+          },
+          "value": {
+            "bn": "২৬ জানুয়ারি ১৯৫৫ কানপুরে গঠিত; পরে সদর দপ্তরের জন্য নাগপুর বেছে নেওয়া হয়",
+            "en": "Formed at Kanpur on 26 January 1955; Nagpur later chosen for its headquarters"
+          },
+          "claims": [
+            "c28",
+            "c29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": {
+        "bn": "প্রশিক্ষণ",
+        "en": "Training"
+      },
+      "items": [
+        {
+          "id": "afa",
+          "level": 1,
+          "label": {
+            "bn": "এয়ার ফোর্স অ্যাকাডেমি, ডুন্ডিগাল",
+            "en": "Air Force Academy, Dundigal"
+          },
+          "value": {
+            "bn": "একসঙ্গে সব অফিসারের প্রাথমিক প্রশিক্ষণের জন্য গড়া; ভিত্তিপ্রস্তর ১১ অক্টোবর ১৯৬৭ রাষ্ট্রপতি জাকির হুসেন; ইঞ্জিনিয়ারিং অফিসাররা ২২ সপ্তাহ যৌথ প্রশিক্ষণ নেন ডুন্ডিগালে",
+            "en": "Meant to bring the ab-initio training of all officers under one roof; foundation stone 11 October 1967 by President Zakir Hussein; engineering officers do 22 weeks of joint training at Dundigal"
+          },
+          "claims": [
+            "c30",
+            "c31",
+            "c32"
+          ]
+        },
+        {
+          "id": "aftc",
+          "level": 3,
+          "label": {
+            "bn": "এয়ার ফোর্স টেকনিক্যাল কলেজ, জালাহাল্লি",
+            "en": "Air Force Technical College, Jalahalli"
+          },
+          "value": {
+            "bn": "যৌথ প্রশিক্ষণের পর ৪৬ সপ্তাহের বিশেষ প্রশিক্ষণ",
+            "en": "46 weeks of specialised training after the joint phase"
+          },
+          "claims": [
+            "c33"
+          ]
+        },
+        {
+          "id": "bidar",
+          "level": 3,
+          "label": {
+            "bn": "বিদার",
+            "en": "Bidar"
+          },
+          "value": {
+            "bn": "বিদার বিমানঘাঁটি আইএএফ-এর একটি প্রধান যুদ্ধবিমান প্রশিক্ষণ ঘাঁটি",
+            "en": "Air Force Station Bidar is a premier fighter training base of the IAF"
+          },
+          "claims": [
+            "c34"
+          ]
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "traps": [
+      {
+        "bn": "বিমানবাহিনী প্রতিষ্ঠা ৮ অক্টোবর ১৯৩২ (স্বাধীনতার আগে); পশ্চিম বিমান কমান্ডের বর্তমান নাম ১৯৬৩ থেকে।"
+      },
+      {
+        "bn": "সদর দপ্তর মনে রাখো: পশ্চিম = নতুন দিল্লি (সুব্রত পার্ক), পূর্ব = শিলং, দক্ষিণ = তিরুবনন্তপুরম, মধ্য = এলাহাবাদ (বামরৌলি), প্রশিক্ষণ = বেঙ্গালুরু।"
+      },
+      {
+        "bn": "কারগিলে বিমানবাহিনীর অভিযানের নাম সফেদ সাগর (১৯৯৯)।"
+      }
+    ],
+    "memory": {
+      "bn": "সাত কমান্ড: ৪ অপারেশনাল (পশ্চিম, মধ্য, পূর্ব, দক্ষিণ) + দক্ষিণ-পশ্চিম, প্রশিক্ষণ, রক্ষণাবেক্ষণ।"
+    },
+    "quick": [
+      {
+        "bn": "IAF প্রতিষ্ঠা: ৮ অক্টোবর ১৯৩২"
+      },
+      {
+        "bn": "পূর্ব বিমান কমান্ড: শিলং"
+      },
+      {
+        "bn": "দক্ষিণ বিমান কমান্ড: তিরুবনন্তপুরম, ১৯৮৪"
+      },
+      {
+        "bn": "অপারেশন সফেদ সাগর: কারগিল ১৯৯৯"
+      },
+      {
+        "bn": "প্রধানের পদনাম: Chief of the Air Staff"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "The Indian Air Force was officially established on 8 October 1932"
+    },
+    {
+      "id": "c02",
+      "source": "s2",
+      "quote": "To Enable IAF To ‘Nabha Sparsh Deeptam’ (Touching The Sky With Glory)"
+    },
+    {
+      "id": "c03",
+      "source": "s3",
+      "quote": "Chief Of The Air Staff CAS IAF"
+    },
+    {
+      "id": "c04",
+      "source": "s3",
+      "quote": "Vice Chief Of The Air Staff (VCAS) Deputy Chief Of The Air Staff (DCAS)"
+    },
+    {
+      "id": "c05",
+      "source": "s3",
+      "quote": "AIR CHIEF MARSHAL ASHUTOSH DIXIT PVSM AVSM VM VSM CHIEF OF THE AIR STAFF"
+    },
+    {
+      "id": "c06",
+      "source": "s3",
+      "quote": "assumed charge as the 29 th Chief of the Air Staff on 31 October 2026. He suceeds Air Chief Marshal AP Singh"
+    },
+    {
+      "id": "c07",
+      "source": "s3",
+      "quote": "Air Officer In Charge Personnel (AOP) Air Officer In Charge Maintenance (AOM) Air Officer In Charge Administration (AOA) Director General Inspection & Safety (DG I&S)"
+    },
+    {
+      "id": "c08",
+      "source": "s2",
+      "quote": "the RIAF was moved into action, its task being primarily to induct the Indian Army into Srinagar to halt the advance of raiders."
+    },
+    {
+      "id": "c09",
+      "source": "s2",
+      "quote": "The 'Punching Operation' began with the first Dakota flight piloted by the legendary Air Cmde Meher Singh along with AVM Subroto Mukherjee at Poonch on 08 Dec 1947."
+    },
+    {
+      "id": "c10",
+      "source": "s2",
+      "quote": "Skillfully flying his Dakota, Meher Singh landed on a river bed at Leh."
+    },
+    {
+      "id": "c11",
+      "source": "s2",
+      "quote": "Kashmir Operations 1947-48, Sino-Indian Conflict 1962, Indo-Pak War 1965, Indo-Pak War 1971, Operation Pawan 1986 (Sri Lanka) and Operation Safed Sagar 1999 (Kargil) and Operation Snow Leopard at Eastern Ladakh 2020 (Galwan Valley)"
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "Western Air Command WAC Central Air Command CAC South Western Air Command SWAC Eastern Air Command EAC Southern Air Command SAC Training Command TRC Maintenance Command MTC"
+    },
+    {
+      "id": "c13",
+      "source": "s2",
+      "quote": "Headquarters Western Air Command, located at Subroto Park, New Delhi, has over 50 bases placed under its command"
+    },
+    {
+      "id": "c14",
+      "source": "s2",
+      "quote": "The Command assumed its present name of Headquarters Western Air Command on 10th June 1963"
+    },
+    {
+      "id": "c15",
+      "source": "s2",
+      "quote": "On 22nd July 1949 the No 1 Operational Group was re-designated as the Operational Command."
+    },
+    {
+      "id": "c16",
+      "source": "s2",
+      "quote": "HQ CAC was shifted to Bamrauli, Allahabad."
+    },
+    {
+      "id": "c17",
+      "source": "s2",
+      "quote": "Central Air Command with its motto of ‘Damniyah Atmashatravah’ (Vanquish The Enemy)"
+    },
+    {
+      "id": "c18",
+      "source": "s2",
+      "quote": "at Rani Kutir, Kolkata"
+    },
+    {
+      "id": "c19",
+      "source": "s2",
+      "quote": "The headquarters of EAC is housed in a spectacular location in Shillong"
+    },
+    {
+      "id": "c20",
+      "source": "s2",
+      "quote": "No.1 Group moved from Tezpur to Shillong and was upgraded to HQ Eastern Air Command"
+    },
+    {
+      "id": "c21",
+      "source": "s2",
+      "quote": "6300 km long international boundary with China, Nepal, Bhutan, Myanmar and Bangladesh"
+    },
+    {
+      "id": "c22",
+      "source": "s2",
+      "quote": "Southern Air Command was established on 19 Jul 84 with its Headquarters at Thiruvanthapuram."
+    },
+    {
+      "id": "c23",
+      "source": "s2",
+      "quote": "Smt Indira Gandhi, the then Prime Minister inaugurated Headquarters of Southern Air Command"
+    },
+    {
+      "id": "c24",
+      "source": "s2",
+      "quote": "Air Mshl TJ Desa as the first AOC-in-C"
+    },
+    {
+      "id": "c25",
+      "source": "s2",
+      "quote": "Originally established as No 1 Operational Group at Jodhpur on 21 Sep 1972, it was subsequently rechristened as the South Western Air Command on 23 Jul 1980."
+    },
+    {
+      "id": "c26",
+      "source": "s2",
+      "quote": "on 22 July 1949, No. 2 (Training) Group was renamed as Training Command."
+    },
+    {
+      "id": "c27",
+      "source": "s2",
+      "quote": "HQ Training Command moved from High Grounds, Bangalore to Hebbal on 31 May 1958."
+    },
+    {
+      "id": "c28",
+      "source": "s2",
+      "quote": "Maintenance Command was formed at Kanpur on 26 January 1955"
+    },
+    {
+      "id": "c29",
+      "source": "s2",
+      "quote": "Nagpur was eventually selected as the new site for setting up Maintenance Command Headquarters."
+    },
+    {
+      "id": "c30",
+      "source": "s2",
+      "quote": "the laying of the foundation stone on 11 October 1967 by the then President of India, Dr Zakir Hussein"
+    },
+    {
+      "id": "c31",
+      "source": "s2",
+      "quote": "consolidate the ab-initio training of all officers of the Indian Air Force under one roof"
+    },
+    {
+      "id": "c32",
+      "source": "s2",
+      "quote": "Aeronautical Engineering (Mechanical) or Aeronautical Engineering (Electronics). Both Short Service and Permanent Commissioned officer trainees undergo 22 weeks Joint Training at Air Force Academy, Dundigal."
+    },
+    {
+      "id": "c33",
+      "source": "s2",
+      "quote": "Air Force Technical College, Jalahalli for 46 weeks specialized training"
+    },
+    {
+      "id": "c34",
+      "source": "s3",
+      "quote": "Air Force Station Bidar, a premier Fighter training base of the IAF"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Legacy of IAF (history)",
+      "publisher": "Indian Air Force",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianairforce.nic.in/history",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s2",
+      "title": "Our Commands",
+      "publisher": "Indian Air Force",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianairforce.nic.in/commands",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s3",
+      "title": "Air Headquarters / Chief of the Air Staff",
+      "publisher": "Indian Air Force",
+      "publisher_type": "OFFICIAL",
+      "url": "https://indianairforce.nic.in/air_hq",
+      "accessed_at": "2026-12-23"
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-23",
+    "notes": "Quotes checked 34/34 by scripts/content/checkIndiaQuotes.py against the pages saved in india_sources/defence. Left out: HQ city of SWAC (page says it will shift near Gandhinagar, no present city), the dates of CAC formation and the Kolkata-to-Allahabad move (the page gives March 1962 and Feb 1966 in one place and 10 June 1963 in another), IMA/OTA (not on the IAF pages), Air Force Day (no fetched page states it). The Air chief is dated."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  },
+  "practice": {
+    "topic": "indian_gk",
+    "subtopic": "institutions_hq"
+  }
+}

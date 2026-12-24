@@ -4,254 +4,759 @@
   "kind": "centre",
   "order": 10,
   "status": "PUBLISHED",
-  "name": { "bn": "বিক্রম সারাভাই মহাকাশ কেন্দ্র (VSSC)", "en": "Vikram Sarabhai Space Centre (VSSC)" },
+  "name": {
+    "bn": "বিক্রম সারাভাই মহাকাশ কেন্দ্র (VSSC)",
+    "en": "Vikram Sarabhai Space Centre (VSSC)"
+  },
   "summary": {
     "bn": "তিরুবনন্তপুরমের বিক্রম সারাভাই মহাকাশ কেন্দ্র ইসরোর উৎক্ষেপণ যান তৈরির প্রধান কেন্দ্র। থুম্বার রকেট কেন্দ্র (TERLS) আর SSTC মিলিয়ে ১৯৭২-এ গড়া; SLV-3 থেকে পিএসএলভি, জিএসএলভি, এলভিএম৩ এখানেই।",
     "en": "VSSC in Thiruvananthapuram is ISRO's lead centre for launch vehicles. Formed in 1972 from the Thumba rocket station (TERLS) and SSTC; SLV-3, PSLV, GSLV and LVM3 came from here."
   },
-  "tags": ["isro_centre", "launch_vehicle", "thumba", "kerala"],
+  "tags": [
+    "isro_centre",
+    "launch_vehicle",
+    "thumba",
+    "kerala"
+  ],
   "groups": [
     {
       "id": "basic",
-      "title": { "bn": "মৌলিক পরিচয়", "en": "The basics" },
+      "title": {
+        "bn": "মৌলিক পরিচয়",
+        "en": "The basics"
+      },
       "items": [
         {
-          "id": "role", "level": 1,
-          "label": { "bn": "কী কাজ করে", "en": "What it does" },
-          "value": { "bn": "ইসরোর প্রধান (lead) কেন্দ্র: উৎক্ষেপণ যান প্রযুক্তির নকশা ও উন্নয়ন", "en": "ISRO's lead centre for the design and development of launch vehicle technology" },
-          "claims": ["c01"]
+          "id": "role",
+          "level": 1,
+          "label": {
+            "bn": "কী কাজ করে",
+            "en": "What it does"
+          },
+          "value": {
+            "bn": "ইসরোর প্রধান (lead) কেন্দ্র: উৎক্ষেপণ যান প্রযুক্তির নকশা ও উন্নয়ন",
+            "en": "ISRO's lead centre for the design and development of launch vehicle technology"
+          },
+          "claims": [
+            "c01"
+          ]
         },
         {
-          "id": "location", "level": 1,
-          "label": { "bn": "অবস্থান", "en": "Location" },
-          "value": { "bn": "তিরুবনন্তপুরম (ত্রিবান্দ্রম), কেরল", "en": "Thiruvananthapuram (Trivandrum), Kerala" },
-          "claims": ["c02", "c01"]
+          "id": "location",
+          "level": 1,
+          "label": {
+            "bn": "অবস্থান",
+            "en": "Location"
+          },
+          "value": {
+            "bn": "তিরুবনন্তপুরম (ত্রিবান্দ্রম), কেরল",
+            "en": "Thiruvananthapuram (Trivandrum), Kerala"
+          },
+          "claims": [
+            "c02",
+            "c01"
+          ]
         },
         {
-          "id": "named_after", "level": 1,
-          "label": { "bn": "কার নামে", "en": "Named after" },
-          "value": { "bn": "ড. বিক্রম সারাভাই, ভারতের মহাকাশ কর্মসূচির জনক; তাঁর স্মৃতিতে নামকরণ", "en": "Dr Vikram Sarabhai, father of the Indian space programme; named in his memory" },
-          "claims": ["c03", "c04"]
+          "id": "named_after",
+          "level": 1,
+          "label": {
+            "bn": "কার নামে",
+            "en": "Named after"
+          },
+          "value": {
+            "bn": "ড. বিক্রম সারাভাই, ভারতের মহাকাশ কর্মসূচির জনক; তাঁর স্মৃতিতে নামকরণ",
+            "en": "Dr Vikram Sarabhai, father of the Indian space programme; named in his memory"
+          },
+          "claims": [
+            "c03",
+            "c04"
+          ]
         },
         {
-          "id": "built_here", "level": 1,
-          "label": { "bn": "এখানে কী তৈরি হয়", "en": "What is built here" },
-          "value": { "bn": "ইসরোর উৎক্ষেপণ যান (রকেট)", "en": "ISRO's launch vehicles" },
-          "claims": ["c05", "c06"]
+          "id": "built_here",
+          "level": 1,
+          "label": {
+            "bn": "এখানে কী তৈরি হয়",
+            "en": "What is built here"
+          },
+          "value": {
+            "bn": "ইসরোর উৎক্ষেপণ যান (রকেট)",
+            "en": "ISRO's launch vehicles"
+          },
+          "claims": [
+            "c05",
+            "c06"
+          ]
         },
         {
-          "id": "research_fields", "level": 3,
-          "label": { "bn": "গবেষণার ক্ষেত্র", "en": "Fields of research" },
-          "value": { "bn": "বায়ুগতিবিদ্যা (অ্যারোনটিক্স), অ্যাভিওনিক্স, উপাদান, যন্ত্রকৌশল, যান সংযোজন, রসায়ন, নোদন (প্রপালশন), পর্যায় বিচ্ছেদ ব্যবস্থা, কাঠামো, মহাকাশ পদার্থবিদ্যা ও নির্ভরযোগ্যতা", "en": "Aeronautics, avionics, materials, mechanisms, vehicle integration, chemicals, propulsion, stage separation, structures, space physics and systems reliability" },
-          "claims": ["c01"]
+          "id": "research_fields",
+          "level": 3,
+          "label": {
+            "bn": "গবেষণার ক্ষেত্র",
+            "en": "Fields of research"
+          },
+          "value": {
+            "bn": "বায়ুগতিবিদ্যা (অ্যারোনটিক্স), অ্যাভিওনিক্স, উপাদান, যন্ত্রকৌশল, যান সংযোজন, রসায়ন, নোদন (প্রপালশন), পর্যায় বিচ্ছেদ ব্যবস্থা, কাঠামো, মহাকাশ পদার্থবিদ্যা ও নির্ভরযোগ্যতা",
+            "en": "Aeronautics, avionics, materials, mechanisms, vehicle integration, chemicals, propulsion, stage separation, structures, space physics and systems reliability"
+          },
+          "claims": [
+            "c01"
+          ]
         }
       ]
     },
     {
       "id": "history",
-      "title": { "bn": "থুম্বা থেকে VSSC: ইতিহাস", "en": "From Thumba to VSSC" },
+      "title": {
+        "bn": "থুম্বা থেকে VSSC: ইতিহাস",
+        "en": "From Thumba to VSSC"
+      },
       "items": [
         {
-          "id": "terls", "level": 1,
-          "label": { "bn": "থুম্বা নিরক্ষীয় রকেট উৎক্ষেপণ কেন্দ্র (TERLS)", "en": "Thumba Equatorial Rocket Launching Station (TERLS)" },
-          "value": { "bn": "ভারতের প্রথম রকেট উৎক্ষেপণ কেন্দ্র; থুম্বা, তিরুবনন্তপুরমের কাছে আরব সাগরের উপকূলে", "en": "India's first rocket launching station, at Thumba near Thiruvananthapuram on the Arabian Sea coast" },
-          "claims": ["c07"]
+          "id": "terls",
+          "level": 1,
+          "label": {
+            "bn": "থুম্বা নিরক্ষীয় রকেট উৎক্ষেপণ কেন্দ্র (TERLS)",
+            "en": "Thumba Equatorial Rocket Launching Station (TERLS)"
+          },
+          "value": {
+            "bn": "ভারতের প্রথম রকেট উৎক্ষেপণ কেন্দ্র; থুম্বা, তিরুবনন্তপুরমের কাছে আরব সাগরের উপকূলে",
+            "en": "India's first rocket launching station, at Thumba near Thiruvananthapuram on the Arabian Sea coast"
+          },
+          "claims": [
+            "c07"
+          ]
         },
         {
-          "id": "why_thumba", "level": 2,
-          "label": { "bn": "থুম্বা কেন বাছা হয়েছিল", "en": "Why Thumba" },
-          "value": { "bn": "নিরক্ষরেখার কাছে, আরও নির্দিষ্টভাবে চৌম্বক নিরক্ষরেখার কাছে; তাই উচ্চ বায়ুমণ্ডল (অ্যারোনমি) ও বায়ুমণ্ডল বিজ্ঞানের গবেষণায় বড় সুবিধা", "en": "Close to the equator, specifically the magnetic equator, which gave a big boost to aeronomy and atmospheric science" },
-          "claims": ["c07", "c08", "c09"]
+          "id": "why_thumba",
+          "level": 2,
+          "label": {
+            "bn": "থুম্বা কেন বাছা হয়েছিল",
+            "en": "Why Thumba"
+          },
+          "value": {
+            "bn": "নিরক্ষরেখার কাছে, আরও নির্দিষ্টভাবে চৌম্বক নিরক্ষরেখার কাছে; তাই উচ্চ বায়ুমণ্ডল (অ্যারোনমি) ও বায়ুমণ্ডল বিজ্ঞানের গবেষণায় বড় সুবিধা",
+            "en": "Close to the equator, specifically the magnetic equator, which gave a big boost to aeronomy and atmospheric science"
+          },
+          "claims": [
+            "c07",
+            "c08",
+            "c09"
+          ]
         },
         {
-          "id": "bhabha_support", "level": 3,
-          "label": { "bn": "থুম্বা কেন্দ্রে কার সমর্থন", "en": "Who backed the Thumba station" },
-          "value": { "bn": "ড. হোমি জাহাঙ্গির ভাবা (ভারতের পরমাণু বিজ্ঞান কর্মসূচির জনক) সারাভাইকে সমর্থন করেছিলেন", "en": "Dr Homi Jehangir Bhabha, father of India's nuclear science programme, supported Sarabhai" },
-          "claims": ["c07"]
+          "id": "bhabha_support",
+          "level": 3,
+          "label": {
+            "bn": "থুম্বা কেন্দ্রে কার সমর্থন",
+            "en": "Who backed the Thumba station"
+          },
+          "value": {
+            "bn": "ড. হোমি জাহাঙ্গির ভাবা (ভারতের পরমাণু বিজ্ঞান কর্মসূচির জনক) সারাভাইকে সমর্থন করেছিলেন",
+            "en": "Dr Homi Jehangir Bhabha, father of India's nuclear science programme, supported Sarabhai"
+          },
+          "claims": [
+            "c07"
+          ]
         },
         {
-          "id": "terls_1962", "level": 3,
-          "label": { "bn": "TERLS-এর কাজ শুরু", "en": "Work on TERLS began" },
-          "value": { "bn": "১৯৬২ সালে, INCOSPAR গঠনের বছরেই", "en": "In 1962, the year INCOSPAR was set up" },
-          "claims": ["c10"]
+          "id": "terls_1962",
+          "level": 3,
+          "label": {
+            "bn": "TERLS-এর কাজ শুরু",
+            "en": "Work on TERLS began"
+          },
+          "value": {
+            "bn": "১৯৬২ সালে, INCOSPAR গঠনের বছরেই",
+            "en": "In 1962, the year INCOSPAR was set up"
+          },
+          "claims": [
+            "c10"
+          ]
         },
         {
-          "id": "first_launch", "level": 1,
-          "label": { "bn": "থুম্বা থেকে প্রথম রকেট", "en": "First rocket from Thumba" },
-          "value": { "bn": "২১ নভেম্বর ১৯৬৩; ভারতীয় মহাকাশ কর্মসূচির সূচনা", "en": "21 November 1963, the beginning of the Indian space programme" },
-          "claims": ["c08"]
+          "id": "first_launch",
+          "level": 2,
+          "label": {
+            "bn": "থুম্বা থেকে প্রথম রকেট",
+            "en": "First rocket from Thumba"
+          },
+          "value": {
+            "bn": "২১ নভেম্বর ১৯৬৩; ভারতীয় মহাকাশ কর্মসূচির সূচনা",
+            "en": "21 November 1963, the beginning of the Indian space programme"
+          },
+          "claims": [
+            "c08"
+          ]
         },
         {
-          "id": "first_rocket_details", "level": 2,
-          "label": { "bn": "প্রথম রকেট ও পেলোড", "en": "The first rocket and payload" },
-          "value": { "bn": "আমেরিকায় তৈরি দুই পর্যায়ের সাউন্ডিং রকেট 'নাইকি অ্যাপাচি'; পেলোড সোডিয়াম বাষ্প", "en": "The American-made two-stage sounding rocket Nike Apache, with a sodium vapour payload" },
-          "claims": ["c11", "c12"]
+          "id": "first_rocket_details",
+          "level": 3,
+          "label": {
+            "bn": "প্রথম রকেট ও পেলোড",
+            "en": "The first rocket and payload"
+          },
+          "value": {
+            "bn": "আমেরিকায় তৈরি দুই পর্যায়ের সাউন্ডিং রকেট 'নাইকি অ্যাপাচি'; পেলোড সোডিয়াম বাষ্প",
+            "en": "The American-made two-stage sounding rocket Nike Apache, with a sodium vapour payload"
+          },
+          "claims": [
+            "c11",
+            "c12"
+          ]
         },
         {
-          "id": "church_lab", "level": 3,
-          "label": { "bn": "TERLS-এর প্রথম অফিস ও গবেষণাগার", "en": "TERLS's first office and laboratories" },
-          "value": { "bn": "থুম্বা গ্রামের সেন্ট মেরি ম্যাগডালিন গির্জা ও সেন্ট লুইস স্কুলের চত্বরে", "en": "In the premises of St Mary Magdalene Church and St Louis School, Thumba" },
-          "claims": ["c13"]
+          "id": "church_lab",
+          "level": 3,
+          "label": {
+            "bn": "TERLS-এর প্রথম অফিস ও গবেষণাগার",
+            "en": "TERLS's first office and laboratories"
+          },
+          "value": {
+            "bn": "থুম্বা গ্রামের সেন্ট মেরি ম্যাগডালিন গির্জা ও সেন্ট লুইস স্কুলের চত্বরে",
+            "en": "In the premises of St Mary Magdalene Church and St Louis School, Thumba"
+          },
+          "claims": [
+            "c13"
+          ]
         },
         {
-          "id": "terls_un", "level": 2,
-          "label": { "bn": "TERLS রাষ্ট্রসংঘকে উৎসর্গ", "en": "TERLS dedicated to the UN" },
-          "value": { "bn": "২ ফেব্রুয়ারি ১৯৬৮", "en": "2 February 1968" },
-          "claims": ["c14"]
+          "id": "terls_un",
+          "level": 2,
+          "label": {
+            "bn": "TERLS রাষ্ট্রসংঘকে উৎসর্গ",
+            "en": "TERLS dedicated to the UN"
+          },
+          "value": {
+            "bn": "২ ফেব্রুয়ারি ১৯৬৮",
+            "en": "2 February 1968"
+          },
+          "claims": [
+            "c14"
+          ]
         },
         {
-          "id": "sstc", "level": 3,
-          "label": { "bn": "স্পেস সায়েন্স অ্যান্ড টেকনোলজি সেন্টার (SSTC)", "en": "Space Science and Technology Centre (SSTC)" },
-          "value": { "bn": "১ জানুয়ারি ১৯৬৫, তিরুবনন্তপুরমের কাছে ভেলি পাহাড়ে; লক্ষ্য সাউন্ডিং রকেটের আধুনিকীকরণ ও উপগ্রহ উৎক্ষেপণের রকেট তৈরি", "en": "1 January 1965 at Veli hills near Thiruvananthapuram, to modernise sounding rockets and develop satellite launch vehicles" },
-          "claims": ["c15", "c16"]
+          "id": "sstc",
+          "level": 3,
+          "label": {
+            "bn": "স্পেস সায়েন্স অ্যান্ড টেকনোলজি সেন্টার (SSTC)",
+            "en": "Space Science and Technology Centre (SSTC)"
+          },
+          "value": {
+            "bn": "১ জানুয়ারি ১৯৬৫, তিরুবনন্তপুরমের কাছে ভেলি পাহাড়ে; লক্ষ্য সাউন্ডিং রকেটের আধুনিকীকরণ ও উপগ্রহ উৎক্ষেপণের রকেট তৈরি",
+            "en": "1 January 1965 at Veli hills near Thiruvananthapuram, to modernise sounding rockets and develop satellite launch vehicles"
+          },
+          "claims": [
+            "c15",
+            "c16"
+          ]
         },
         {
-          "id": "formed_1972", "level": 2,
-          "label": { "bn": "VSSC গঠন", "en": "How VSSC was formed" },
-          "value": { "bn": "জুলাই ১৯৭২: সারাভাইয়ের অবদানের স্বীকৃতিতে TERLS, SSTC ও অন্যান্য একক মিলিয়ে একটি সংস্থা, নাম বিক্রম সারাভাই মহাকাশ কেন্দ্র", "en": "July 1972: TERLS, SSTC and other units merged into one entity named VSSC in recognition of Sarabhai" },
-          "note": { "bn": "সারাভাই প্রয়াত হন ৩০ ডিসেম্বর ১৯৭১, অর্থাৎ গঠনের কয়েক মাস আগে।", "en": "Sarabhai had died on 30 December 1971, a few months earlier." },
-          "claims": ["c17", "c18"]
+          "id": "formed_1972",
+          "level": 2,
+          "label": {
+            "bn": "VSSC গঠন",
+            "en": "How VSSC was formed"
+          },
+          "value": {
+            "bn": "জুলাই ১৯৭২: সারাভাইয়ের অবদানের স্বীকৃতিতে TERLS, SSTC ও অন্যান্য একক মিলিয়ে একটি সংস্থা, নাম বিক্রম সারাভাই মহাকাশ কেন্দ্র",
+            "en": "July 1972: TERLS, SSTC and other units merged into one entity named VSSC in recognition of Sarabhai"
+          },
+          "note": {
+            "bn": "সারাভাই প্রয়াত হন ৩০ ডিসেম্বর ১৯৭১, অর্থাৎ গঠনের কয়েক মাস আগে।",
+            "en": "Sarabhai had died on 30 December 1971, a few months earlier."
+          },
+          "claims": [
+            "c17",
+            "c18"
+          ]
         }
       ]
     },
     {
       "id": "programmes",
-      "title": { "bn": "যান ও কর্মসূচি", "en": "Vehicles and programmes" },
+      "title": {
+        "bn": "যান ও কর্মসূচি",
+        "en": "Vehicles and programmes"
+      },
       "items": [
         {
-          "id": "vehicle_family", "level": 2,
-          "label": { "bn": "VSSC-র তৈরি উৎক্ষেপণ যান", "en": "Launch vehicles developed by VSSC" },
-          "value": { "bn": "SLV, ASLV, পিএসএলভি, জিএসএলভি এবং পরে জিএসএলভি মার্ক-III (এলভিএম৩)", "en": "SLV, ASLV, PSLV, GSLV and later GSLV Mk-III (LVM3)" },
-          "claims": ["c19"]
+          "id": "vehicle_family",
+          "level": 2,
+          "label": {
+            "bn": "VSSC-র তৈরি উৎক্ষেপণ যান",
+            "en": "Launch vehicles developed by VSSC"
+          },
+          "value": {
+            "bn": "SLV, ASLV, পিএসএলভি, জিএসএলভি এবং পরে জিএসএলভি মার্ক-III (এলভিএম৩)",
+            "en": "SLV, ASLV, PSLV, GSLV and later GSLV Mk-III (LVM3)"
+          },
+          "claims": [
+            "c19"
+          ]
         },
         {
-          "id": "major_programmes", "level": 2,
-          "label": { "bn": "প্রধান কর্মসূচি", "en": "Major programmes" },
-          "value": { "bn": "পিএসএলভি, জিএসএলভি, রোহিণী সাউন্ডিং রকেট; সঙ্গে জিএসএলভি মার্ক-III, পুনর্ব্যবহারযোগ্য উৎক্ষেপণ যান (RLV), বায়ু-শ্বসন নোদন এবং মানব মহাকাশযাত্রার জরুরি প্রযুক্তি", "en": "PSLV, GSLV and Rohini sounding rockets, plus GSLV Mk III, reusable launch vehicles, air-breathing propulsion and technologies for human spaceflight" },
-          "claims": ["c20"]
+          "id": "major_programmes",
+          "level": 3,
+          "label": {
+            "bn": "প্রধান কর্মসূচি",
+            "en": "Major programmes"
+          },
+          "value": {
+            "bn": "পিএসএলভি, জিএসএলভি, রোহিণী সাউন্ডিং রকেট; সঙ্গে জিএসএলভি মার্ক-III, পুনর্ব্যবহারযোগ্য উৎক্ষেপণ যান (RLV), বায়ু-শ্বসন নোদন এবং মানব মহাকাশযাত্রার জরুরি প্রযুক্তি",
+            "en": "PSLV, GSLV and Rohini sounding rockets, plus GSLV Mk III, reusable launch vehicles, air-breathing propulsion and technologies for human spaceflight"
+          },
+          "claims": [
+            "c20"
+          ]
         },
         {
-          "id": "sounding_rockets", "level": 2,
-          "label": { "bn": "সাউন্ডিং রকেট কী", "en": "What sounding rockets are" },
-          "value": { "bn": "এক বা দুই পর্যায়ের কঠিন জ্বালানির রকেট; উচ্চ বায়ুমণ্ডল অনুসন্ধান ও মহাকাশ গবেষণায় লাগে, নতুন যন্ত্রাংশ পরীক্ষারও সস্তা মঞ্চ", "en": "One- or two-stage solid propellant rockets for probing the upper atmosphere and space research; also cheap platforms to test new components" },
-          "claims": ["c21"]
+          "id": "sounding_rockets",
+          "level": 2,
+          "label": {
+            "bn": "সাউন্ডিং রকেট কী",
+            "en": "What sounding rockets are"
+          },
+          "value": {
+            "bn": "এক বা দুই পর্যায়ের কঠিন জ্বালানির রকেট; উচ্চ বায়ুমণ্ডল অনুসন্ধান ও মহাকাশ গবেষণায় লাগে, নতুন যন্ত্রাংশ পরীক্ষারও সস্তা মঞ্চ",
+            "en": "One- or two-stage solid propellant rockets for probing the upper atmosphere and space research; also cheap platforms to test new components"
+          },
+          "claims": [
+            "c21"
+          ]
         },
         {
-          "id": "pslv_c11", "level": 3,
-          "label": { "bn": "চন্দ্রযান-১-এর রকেট", "en": "Chandrayaan-1's rocket" },
-          "value": { "bn": "PSLV-C11-এর নকশা ও উন্নয়ন VSSC-র; জড়তা ব্যবস্থা (inertial systems) দেয় তিরুবনন্তপুরমের ইসরো ইনার্শিয়াল সিস্টেমস ইউনিট (IISU), তরল পর্যায় LPSC", "en": "PSLV-C11 was designed and developed by VSSC; inertial systems from IISU and liquid stages from LPSC, both in Thiruvananthapuram" },
-          "claims": ["c22"]
+          "id": "pslv_c11",
+          "level": 3,
+          "label": {
+            "bn": "চন্দ্রযান-১-এর রকেট",
+            "en": "Chandrayaan-1's rocket"
+          },
+          "value": {
+            "bn": "PSLV-C11-এর নকশা ও উন্নয়ন VSSC-র; জড়তা ব্যবস্থা (inertial systems) দেয় তিরুবনন্তপুরমের ইসরো ইনার্শিয়াল সিস্টেমস ইউনিট (IISU), তরল পর্যায় LPSC",
+            "en": "PSLV-C11 was designed and developed by VSSC; inertial systems from IISU and liquid stages from LPSC, both in Thiruvananthapuram"
+          },
+          "claims": [
+            "c22"
+          ]
         },
         {
-          "id": "s200", "level": 3,
-          "label": { "bn": "এলভিএম৩-এর S200 বুস্টার", "en": "LVM3's S200 booster" },
-          "value": { "bn": "VSSC-তে তৈরি কঠিন জ্বালানির বুস্টার", "en": "Solid booster developed at VSSC" },
-          "claims": ["c23"]
+          "id": "s200",
+          "level": 3,
+          "label": {
+            "bn": "এলভিএম৩-এর S200 বুস্টার",
+            "en": "LVM3's S200 booster"
+          },
+          "value": {
+            "bn": "VSSC-তে তৈরি কঠিন জ্বালানির বুস্টার",
+            "en": "Solid booster developed at VSSC"
+          },
+          "claims": [
+            "c23"
+          ]
         },
         {
-          "id": "vikram3201", "level": 3,
-          "label": { "bn": "বিক্রম৩২০১ মাইক্রোপ্রসেসর", "en": "VIKRAM3201 microprocessor" },
-          "value": { "bn": "প্রথম সম্পূর্ণ 'মেক-ইন-ইন্ডিয়া' ৩২-বিট মাইক্রোপ্রসেসর যা উৎক্ষেপণ যানের কঠিন পরিবেশে ব্যবহারের যোগ্য; VSSC ও সেমিকন্ডাক্টর ল্যাবরেটরি (SCL), চণ্ডীগড়ের যৌথ নকশা; প্রথম উৎপাদন-লট হস্তান্তর ৫ মার্চ ২০২৫", "en": "The first fully Make-in-India 32-bit microprocessor qualified for launch vehicles; designed by VSSC with SCL, Chandigarh; first production lots handed over on 5 March 2025" },
-          "claims": ["c24", "c25", "c26"]
+          "id": "vikram3201",
+          "level": 3,
+          "label": {
+            "bn": "বিক্রম৩২০১ মাইক্রোপ্রসেসর",
+            "en": "VIKRAM3201 microprocessor"
+          },
+          "value": {
+            "bn": "প্রথম সম্পূর্ণ 'মেক-ইন-ইন্ডিয়া' ৩২-বিট মাইক্রোপ্রসেসর যা উৎক্ষেপণ যানের কঠিন পরিবেশে ব্যবহারের যোগ্য; VSSC ও সেমিকন্ডাক্টর ল্যাবরেটরি (SCL), চণ্ডীগড়ের যৌথ নকশা; প্রথম উৎপাদন-লট হস্তান্তর ৫ মার্চ ২০২৫",
+            "en": "The first fully Make-in-India 32-bit microprocessor qualified for launch vehicles; designed by VSSC with SCL, Chandigarh; first production lots handed over on 5 March 2025"
+          },
+          "claims": [
+            "c24",
+            "c25",
+            "c26"
+          ]
         },
         {
-          "id": "vikram1601", "level": 3,
-          "label": { "bn": "আগের প্রজন্ম: বিক্রম১৬০১", "en": "Earlier: VIKRAM1601" },
-          "value": { "bn": "দেশে নকশা করা ১৬-বিট প্রসেসর; ২০০৯ থেকে ইসরোর উৎক্ষেপণ যানের অ্যাভিওনিক্সে উড়ছে", "en": "Indigenously designed 16-bit processor flying in ISRO's launch vehicle avionics since 2009" },
-          "claims": ["c27"]
+          "id": "vikram1601",
+          "level": 3,
+          "label": {
+            "bn": "আগের প্রজন্ম: বিক্রম১৬০১",
+            "en": "Earlier: VIKRAM1601"
+          },
+          "value": {
+            "bn": "দেশে নকশা করা ১৬-বিট প্রসেসর; ২০০৯ থেকে ইসরোর উৎক্ষেপণ যানের অ্যাভিওনিক্সে উড়ছে",
+            "en": "Indigenously designed 16-bit processor flying in ISRO's launch vehicle avionics since 2009"
+          },
+          "claims": [
+            "c27"
+          ]
         }
       ]
     },
     {
       "id": "facilities",
-      "title": { "bn": "শাখা ও প্রতিবেশী একক", "en": "Branches and neighbouring units" },
+      "title": {
+        "bn": "শাখা ও প্রতিবেশী একক",
+        "en": "Branches and neighbouring units"
+      },
       "items": [
         {
-          "id": "extensions", "level": 3,
-          "label": { "bn": "সম্প্রসারিত কেন্দ্র", "en": "Extension centres" },
-          "value": { "bn": "ভালিয়ামালা (যন্ত্রকৌশল, যান সংযোজন ও পরীক্ষা) এবং ভাট্টিয়ুরকাভু (কম্পোজিট উপাদান)", "en": "Valiamala (mechanisms, vehicle integration and testing) and Vattiyoorkavu (composites)" },
-          "claims": ["c01"]
+          "id": "extensions",
+          "level": 3,
+          "label": {
+            "bn": "সম্প্রসারিত কেন্দ্র",
+            "en": "Extension centres"
+          },
+          "value": {
+            "bn": "ভালিয়ামালা (যন্ত্রকৌশল, যান সংযোজন ও পরীক্ষা) এবং ভাট্টিয়ুরকাভু (কম্পোজিট উপাদান)",
+            "en": "Valiamala (mechanisms, vehicle integration and testing) and Vattiyoorkavu (composites)"
+          },
+          "claims": [
+            "c01"
+          ]
         },
         {
-          "id": "apep", "level": 3,
-          "label": { "bn": "অ্যামোনিয়াম পারক্লোরেট পরীক্ষামূলক কারখানা (APEP)", "en": "Ammonium Perchlorate Experimental Plant (APEP)" },
-          "value": { "bn": "কোচির কাছে আলুভায়, VSSC-র তৈরি", "en": "At Aluva near Kochi, set up by VSSC" },
-          "claims": ["c01"]
+          "id": "apep",
+          "level": 3,
+          "label": {
+            "bn": "অ্যামোনিয়াম পারক্লোরেট পরীক্ষামূলক কারখানা (APEP)",
+            "en": "Ammonium Perchlorate Experimental Plant (APEP)"
+          },
+          "value": {
+            "bn": "কোচির কাছে আলুভায়, VSSC-র তৈরি",
+            "en": "At Aluva near Kochi, set up by VSSC"
+          },
+          "claims": [
+            "c01"
+          ]
         },
         {
-          "id": "neighbours", "level": 3,
-          "label": { "bn": "তিরুবনন্তপুরমে আর কোন ইসরো একক", "en": "Other ISRO units in Thiruvananthapuram" },
-          "value": { "bn": "ইসরো ইনার্শিয়াল সিস্টেমস ইউনিট (IISU), তরল নোদন ব্যবস্থা কেন্দ্র (LPSC), ভারতীয় মহাকাশ বিজ্ঞান ও প্রযুক্তি প্রতিষ্ঠান (IIST)", "en": "ISRO Inertial Systems Unit (IISU), Liquid Propulsion Systems Centre (LPSC), Indian Institute of Space Science and Technology (IIST)" },
-          "claims": ["c28", "c29", "c30"]
+          "id": "neighbours",
+          "level": 3,
+          "label": {
+            "bn": "তিরুবনন্তপুরমে আর কোন ইসরো একক",
+            "en": "Other ISRO units in Thiruvananthapuram"
+          },
+          "value": {
+            "bn": "ইসরো ইনার্শিয়াল সিস্টেমস ইউনিট (IISU), তরল নোদন ব্যবস্থা কেন্দ্র (LPSC), ভারতীয় মহাকাশ বিজ্ঞান ও প্রযুক্তি প্রতিষ্ঠান (IIST)",
+            "en": "ISRO Inertial Systems Unit (IISU), Liquid Propulsion Systems Centre (LPSC), Indian Institute of Space Science and Technology (IIST)"
+          },
+          "claims": [
+            "c28",
+            "c29",
+            "c30"
+          ]
         }
       ]
     }
   ],
   "exam": {
     "traps": [
-      { "bn": "VSSC রকেট বানায় (তিরুবনন্তপুরম), কিন্তু উৎক্ষেপণ হয় শ্রীহরিকোটার সতীশ ধাওয়ান মহাকাশ কেন্দ্র থেকে।" },
-      { "bn": "থুম্বা বাছাইয়ের কারণ নিরক্ষরেখার নৈকট্য; আরও নির্দিষ্ট করে বললে চৌম্বক নিরক্ষরেখা।" },
-      { "bn": "VSSC গঠিত জুলাই ১৯৭২-এ (TERLS + SSTC + অন্যান্য একক); থুম্বার প্রথম রকেট তার অনেক আগে, ২১ নভেম্বর ১৯৬৩।" },
-      { "bn": "ভালিয়ামালায় VSSC-র সম্প্রসারিত কেন্দ্রও আছে, আবার LPSC-ও আছে; দুটো আলাদা প্রতিষ্ঠান।" }
+      {
+        "bn": "VSSC রকেট বানায় (তিরুবনন্তপুরম), কিন্তু উৎক্ষেপণ হয় শ্রীহরিকোটার সতীশ ধাওয়ান মহাকাশ কেন্দ্র থেকে।"
+      },
+      {
+        "bn": "থুম্বা বাছাইয়ের কারণ নিরক্ষরেখার নৈকট্য; আরও নির্দিষ্ট করে বললে চৌম্বক নিরক্ষরেখা।"
+      },
+      {
+        "bn": "VSSC গঠিত জুলাই ১৯৭২-এ (TERLS + SSTC + অন্যান্য একক); থুম্বার প্রথম রকেট তার অনেক আগে, ২১ নভেম্বর ১৯৬৩।"
+      },
+      {
+        "bn": "ভালিয়ামালায় VSSC-র সম্প্রসারিত কেন্দ্রও আছে, আবার LPSC-ও আছে; দুটো আলাদা প্রতিষ্ঠান।"
+      }
     ],
-    "memory": { "bn": "থুম্বা '৬২ কাজ শুরু → '৬৩ প্রথম রকেট (নাইকি অ্যাপাচি) → '৬৫ SSTC → '৬৮ রাষ্ট্রসংঘকে উৎসর্গ → '৭২ VSSC।" },
+    "memory": {
+      "bn": "থুম্বা '৬২ কাজ শুরু → '৬৩ প্রথম রকেট (নাইকি অ্যাপাচি) → '৬৫ SSTC → '৬৮ রাষ্ট্রসংঘকে উৎসর্গ → '৭২ VSSC।"
+    },
     "quick": [
-      { "bn": "VSSC: তিরুবনন্তপুরম, উৎক্ষেপণ যানের প্রধান কেন্দ্র" },
-      { "bn": "নাম: বিক্রম সারাভাইয়ের স্মৃতিতে" },
-      { "bn": "প্রথম রকেট: ২১ নভেম্বর ১৯৬৩, থুম্বা" },
-      { "bn": "VSSC-র যান: SLV, ASLV, পিএসএলভি, জিএসএলভি, এলভিএম৩" }
+      {
+        "bn": "VSSC: তিরুবনন্তপুরম, উৎক্ষেপণ যানের প্রধান কেন্দ্র"
+      },
+      {
+        "bn": "নাম: বিক্রম সারাভাইয়ের স্মৃতিতে"
+      },
+      {
+        "bn": "প্রথম রকেট: ২১ নভেম্বর ১৯৬৩, থুম্বা"
+      },
+      {
+        "bn": "VSSC-র যান: SLV, ASLV, পিএসএলভি, জিএসএলভি, এলভিএম৩"
+      }
     ]
   },
   "links": {
-    "facts": ["GK-IGK-271"]
+    "facts": [
+      "GK-IGK-271"
+    ]
   },
   "claims": [
-    { "id": "c01", "source": "s1", "quote": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, is the lead centre of ISRO responsible for the design and development of launch vehicle technology. The Centre pursues active research and development in the fields of aeronautics, avionics, materials, mechanisms, vehicle integration, chemicals, propulsion, stage separation systems, structures, space physics and systems reliability. The Centre undertakes crucial responsibilities of design, manufacturing, analysis, development and testing related to the realisation of subsystems for the different missions. These are sustained by activities towards programme. Planning and evaluation, technology transfer, industry coordination, human resources development and safety. Planning, execution and maintenance of all civil works related to the Centre is also carries out. The Centre depends on administrative and auxiliary services for support. VSSC has extension Centres at Valiamala housing major facilities of mechanisms, vehicle integration and testing and at Vattiyoorkavu for the development of composites. The Ammonium Perchlorate Experimental Plant (APEP) has been set up by VSSC at Aluva near Kochi." },
-    { "id": "c02", "source": "s1", "quote": "Vikram Sarabhai Space Center Trivandrum - 695022 Kerala, India" },
-    { "id": "c03", "source": "s2", "quote": "The Vikram Sarabhai Space Centre, (VSSC), a research institute specialising in solid and liquid propellants for rockets located in Thiruvananthapuram (Trivandrum), capital of Kerala state, is named in his memory." },
-    { "id": "c04", "source": "s9", "quote": "Dr.Vikram Sarabhai, the founding father of Indian space programme, quickly recognized the benefits of space technologies for India." },
-    { "id": "c05", "source": "s8", "quote": "Launch Vehicles are built at VikramSarabhai Space Centre (VSSC), Thiruvananthapuram;" },
-    { "id": "c06", "source": "s5", "quote": "Vikram Sarabhai Space Centre, located in Thiruvananthapuram, is responsible for the design and development of launch vehicles." },
-    { "id": "c07", "source": "s2", "quote": "Dr. Homi Jehangir Bhabha, widely regarded as the father of India's nuclear science program, supported Dr. Sarabhai in setting up the first rocket launching station in India. This center was established at Thumba near Thiruvananthapuram on the coast of the Arabian Sea, primarily because of its proximity to the equator." },
-    { "id": "c08", "source": "s4", "quote": "With the establishment of the Thumba Equatorial Rocket Launching Station (TERLS) in 1963 at Thumba, a location close to the magnetic equator, there was a quantum jump in the scope for aeronomy and atmospheric sciences in India. The launch of the first sounding rocket from Thumba near Thiruvananthapuram, Kerala on 21 November 1963, marked the beginning of the Indian Space Programme ." },
-    { "id": "c09", "source": "s3", "page": "p. 11", "quote": "Technically, this launch centre needed to be close to the Earth's magnetic equator." },
-    { "id": "c10", "source": "s7", "quote": "With the setting up of Indian National Committee for Space Research (INCOSPAR) in 1962, the space activities in the country were initiated. In the same year, the work on Thumba Equatorial Rocket Launching Station (TERLS) near Thiruvananthapuram was also started." },
-    { "id": "c11", "source": "s3", "page": "p. 12", "quote": "TERLS successfully carried out its first launch from “Thumba” on November 21, 1963 by sending the American made two-stage sounding rocket, “Nike Apache” into space." },
-    { "id": "c12", "source": "s2", "quote": "the inaugural flight was launched on November 21, 1963 with a sodium vapour payload." },
-    { "id": "c13", "source": "s3", "page": "p. 11", "quote": "Initially, TERLS had its office and laboratories in the premises of St. Mary's Magdelene Church and St. Louis School in the village, Thumba." },
-    { "id": "c14", "source": "s6", "quote": "02 February 1968 TERLS dedicated to the United Nations" },
-    { "id": "c15", "source": "s3", "page": "p. 16", "quote": "The Space Science and Technology Centre (SSTC) was established on January 1, 1965 at Veli hills near Thiruvananthapuram, Kerala, with the aim of developing launch vehicles (commonly called rockets) for launching satellites. The aim of the centre was to modernize sounding rockets and develop rockets for launching satellites." },
-    { "id": "c16", "source": "s6", "quote": "01 January 1965 SSTC established" },
-    { "id": "c17", "source": "s3", "page": "p. 16", "quote": "Dr. Vikram Sarabhai, who built ISRO with his great vision for India’s future in the field of space, passed away on December 30, 1971. To respect and recognize the contribution of Dr. Sarabhai, in July 1972, TERLS, SSTC and other units were merged" },
-    { "id": "c18", "source": "s3", "page": "p. 17", "quote": "into a single entity named Vikram Sarabhai Space Centre (VSSC)." },
-    { "id": "c19", "source": "s3", "page": "p. 17", "quote": "VSSC developed and realized a series of launch vehicles like SLV, ASLV, PSLV and GSLV. The latest in line is a high capacity GSLV Mk-III (LVM3) launch vehicle" },
-    { "id": "c20", "source": "s1", "quote": "The major programmes at VSSC include Polar Satellite Launch Vehicle (PSLV), Geosynchronous Satellite Launch Vehicle (GSLV) and Rohini Sounding Rockets as well as the development of Geosynchronous Satellite Launch Vehicle (GSLV) Mk Ill, Reusable Launch Vehicles, advanced technology vehicles, air-breathing propulsion and critical technologies towards human spaceflight." },
-    { "id": "c21", "source": "s4", "quote": "Sounding rockets are one or two stage solid propellant rockets used for probing the upper atmospheric regions and for space research. They also serve as easily affordable platforms to test or prove prototypes of new components or subsystems intended for use in launch vehicles and satellites." },
-    { "id": "c22", "source": "s10", "quote": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, designed and developed PSLV-C11. ISRO Inertial Systems Unit (IISU) at Thiruvananthapuram developed the inertial systems for the vehicle. Liquid Propulsion Systems Centre (LPSC), also at Thiruvananthapuram, developed the liquid propulsion stages for the second and fourth stages of PSLV-C11 as well as reaction control systems." },
-    { "id": "c23", "source": "s11", "quote": "The S200 was developed at Vikram Sarabhai Space Centre." },
-    { "id": "c24", "source": "s12", "quote": "On March 5, 2025, the first production lots of the 32-bit microprocessors developed for space applications, VIKRAM3201 & KALPANA3201, were handed over" },
-    { "id": "c25", "source": "s12", "quote": "These microprocessors were designed & developed by the Vikram Sarabhai Space Centre of ISRO in collaboration with SCL, Chandigarh." },
-    { "id": "c26", "source": "s12", "quote": "VIKRAM3201 is the first fully “Make-in-India” 32-bit microprocessor that is qualified for use in the harsh environmental conditions of launch vehicles." },
-    { "id": "c27", "source": "s12", "quote": "This processor is an advanced version of the indigenously designed 16-bit VIKRAM1601 microprocessor which has been flying in the Avionics system of ISRO’s launch vehicles since 2009." },
-    { "id": "c28", "source": "s13", "quote": "ISRO Inertial Systems Unit (IISU) Thiruvananthapuram" },
-    { "id": "c29", "source": "s13", "quote": "Liquid Propulsion Systems Centre(LPSC) Thiruvanthapuram" },
-    { "id": "c30", "source": "s13", "quote": "Indian Institute of Space Science and Technology (IIST) Thiruvananthapuram" }
+    {
+      "id": "c01",
+      "source": "s1",
+      "quote": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, is the lead centre of ISRO responsible for the design and development of launch vehicle technology. The Centre pursues active research and development in the fields of aeronautics, avionics, materials, mechanisms, vehicle integration, chemicals, propulsion, stage separation systems, structures, space physics and systems reliability. The Centre undertakes crucial responsibilities of design, manufacturing, analysis, development and testing related to the realisation of subsystems for the different missions. These are sustained by activities towards programme. Planning and evaluation, technology transfer, industry coordination, human resources development and safety. Planning, execution and maintenance of all civil works related to the Centre is also carries out. The Centre depends on administrative and auxiliary services for support. VSSC has extension Centres at Valiamala housing major facilities of mechanisms, vehicle integration and testing and at Vattiyoorkavu for the development of composites. The Ammonium Perchlorate Experimental Plant (APEP) has been set up by VSSC at Aluva near Kochi."
+    },
+    {
+      "id": "c02",
+      "source": "s1",
+      "quote": "Vikram Sarabhai Space Center Trivandrum - 695022 Kerala, India"
+    },
+    {
+      "id": "c03",
+      "source": "s2",
+      "quote": "The Vikram Sarabhai Space Centre, (VSSC), a research institute specialising in solid and liquid propellants for rockets located in Thiruvananthapuram (Trivandrum), capital of Kerala state, is named in his memory."
+    },
+    {
+      "id": "c04",
+      "source": "s9",
+      "quote": "Dr.Vikram Sarabhai, the founding father of Indian space programme, quickly recognized the benefits of space technologies for India."
+    },
+    {
+      "id": "c05",
+      "source": "s8",
+      "quote": "Launch Vehicles are built at VikramSarabhai Space Centre (VSSC), Thiruvananthapuram;"
+    },
+    {
+      "id": "c06",
+      "source": "s5",
+      "quote": "Vikram Sarabhai Space Centre, located in Thiruvananthapuram, is responsible for the design and development of launch vehicles."
+    },
+    {
+      "id": "c07",
+      "source": "s2",
+      "quote": "Dr. Homi Jehangir Bhabha, widely regarded as the father of India's nuclear science program, supported Dr. Sarabhai in setting up the first rocket launching station in India. This center was established at Thumba near Thiruvananthapuram on the coast of the Arabian Sea, primarily because of its proximity to the equator."
+    },
+    {
+      "id": "c08",
+      "source": "s4",
+      "quote": "With the establishment of the Thumba Equatorial Rocket Launching Station (TERLS) in 1963 at Thumba, a location close to the magnetic equator, there was a quantum jump in the scope for aeronomy and atmospheric sciences in India. The launch of the first sounding rocket from Thumba near Thiruvananthapuram, Kerala on 21 November 1963, marked the beginning of the Indian Space Programme ."
+    },
+    {
+      "id": "c09",
+      "source": "s3",
+      "page": "p. 11",
+      "quote": "Technically, this launch centre needed to be close to the Earth's magnetic equator."
+    },
+    {
+      "id": "c10",
+      "source": "s7",
+      "quote": "With the setting up of Indian National Committee for Space Research (INCOSPAR) in 1962, the space activities in the country were initiated. In the same year, the work on Thumba Equatorial Rocket Launching Station (TERLS) near Thiruvananthapuram was also started."
+    },
+    {
+      "id": "c11",
+      "source": "s3",
+      "page": "p. 12",
+      "quote": "TERLS successfully carried out its first launch from “Thumba” on November 21, 1963 by sending the American made two-stage sounding rocket, “Nike Apache” into space."
+    },
+    {
+      "id": "c12",
+      "source": "s2",
+      "quote": "the inaugural flight was launched on November 21, 1963 with a sodium vapour payload."
+    },
+    {
+      "id": "c13",
+      "source": "s3",
+      "page": "p. 11",
+      "quote": "Initially, TERLS had its office and laboratories in the premises of St. Mary's Magdelene Church and St. Louis School in the village, Thumba."
+    },
+    {
+      "id": "c14",
+      "source": "s6",
+      "quote": "02 February 1968 TERLS dedicated to the United Nations"
+    },
+    {
+      "id": "c15",
+      "source": "s3",
+      "page": "p. 16",
+      "quote": "The Space Science and Technology Centre (SSTC) was established on January 1, 1965 at Veli hills near Thiruvananthapuram, Kerala, with the aim of developing launch vehicles (commonly called rockets) for launching satellites. The aim of the centre was to modernize sounding rockets and develop rockets for launching satellites."
+    },
+    {
+      "id": "c16",
+      "source": "s6",
+      "quote": "01 January 1965 SSTC established"
+    },
+    {
+      "id": "c17",
+      "source": "s3",
+      "page": "p. 16",
+      "quote": "Dr. Vikram Sarabhai, who built ISRO with his great vision for India’s future in the field of space, passed away on December 30, 1971. To respect and recognize the contribution of Dr. Sarabhai, in July 1972, TERLS, SSTC and other units were merged"
+    },
+    {
+      "id": "c18",
+      "source": "s3",
+      "page": "p. 17",
+      "quote": "into a single entity named Vikram Sarabhai Space Centre (VSSC)."
+    },
+    {
+      "id": "c19",
+      "source": "s3",
+      "page": "p. 17",
+      "quote": "VSSC developed and realized a series of launch vehicles like SLV, ASLV, PSLV and GSLV. The latest in line is a high capacity GSLV Mk-III (LVM3) launch vehicle"
+    },
+    {
+      "id": "c20",
+      "source": "s1",
+      "quote": "The major programmes at VSSC include Polar Satellite Launch Vehicle (PSLV), Geosynchronous Satellite Launch Vehicle (GSLV) and Rohini Sounding Rockets as well as the development of Geosynchronous Satellite Launch Vehicle (GSLV) Mk Ill, Reusable Launch Vehicles, advanced technology vehicles, air-breathing propulsion and critical technologies towards human spaceflight."
+    },
+    {
+      "id": "c21",
+      "source": "s4",
+      "quote": "Sounding rockets are one or two stage solid propellant rockets used for probing the upper atmospheric regions and for space research. They also serve as easily affordable platforms to test or prove prototypes of new components or subsystems intended for use in launch vehicles and satellites."
+    },
+    {
+      "id": "c22",
+      "source": "s10",
+      "quote": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, designed and developed PSLV-C11. ISRO Inertial Systems Unit (IISU) at Thiruvananthapuram developed the inertial systems for the vehicle. Liquid Propulsion Systems Centre (LPSC), also at Thiruvananthapuram, developed the liquid propulsion stages for the second and fourth stages of PSLV-C11 as well as reaction control systems."
+    },
+    {
+      "id": "c23",
+      "source": "s11",
+      "quote": "The S200 was developed at Vikram Sarabhai Space Centre."
+    },
+    {
+      "id": "c24",
+      "source": "s12",
+      "quote": "On March 5, 2025, the first production lots of the 32-bit microprocessors developed for space applications, VIKRAM3201 & KALPANA3201, were handed over"
+    },
+    {
+      "id": "c25",
+      "source": "s12",
+      "quote": "These microprocessors were designed & developed by the Vikram Sarabhai Space Centre of ISRO in collaboration with SCL, Chandigarh."
+    },
+    {
+      "id": "c26",
+      "source": "s12",
+      "quote": "VIKRAM3201 is the first fully “Make-in-India” 32-bit microprocessor that is qualified for use in the harsh environmental conditions of launch vehicles."
+    },
+    {
+      "id": "c27",
+      "source": "s12",
+      "quote": "This processor is an advanced version of the indigenously designed 16-bit VIKRAM1601 microprocessor which has been flying in the Avionics system of ISRO’s launch vehicles since 2009."
+    },
+    {
+      "id": "c28",
+      "source": "s13",
+      "quote": "ISRO Inertial Systems Unit (IISU) Thiruvananthapuram"
+    },
+    {
+      "id": "c29",
+      "source": "s13",
+      "quote": "Liquid Propulsion Systems Centre(LPSC) Thiruvanthapuram"
+    },
+    {
+      "id": "c30",
+      "source": "s13",
+      "quote": "Indian Institute of Space Science and Technology (IIST) Thiruvananthapuram"
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "Vikram Sarabhai Space Centre (VSSC)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/VSSC.html", "accessed_at": "2026-12-22" },
-    { "id": "s2", "title": "Dr. Vikram Ambalal Sarabhai (1963-1971)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/sarabhaiformer.html", "accessed_at": "2026-12-22" },
-    { "id": "s3", "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)", "publisher": "U R Rao Satellite Centre (URSC), ISRO", "publisher_type": "OFFICIAL", "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf", "accessed_at": "2026-12-22" },
-    { "id": "s4", "title": "Sounding Rockets", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/soundingRockets.html", "accessed_at": "2026-12-22" },
-    { "id": "s5", "title": "Launchers", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Launchers.html", "accessed_at": "2026-12-22" },
-    { "id": "s6", "title": "Timeline", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/Timeline.html", "accessed_at": "2026-12-22" },
-    { "id": "s7", "title": "Department of Space and ISRO HQ", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/DOS&ISROHQ.html", "accessed_at": "2026-12-22" },
-    { "id": "s8", "title": "About ISRO (Profile)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/profile.html", "accessed_at": "2026-12-22" },
-    { "id": "s9", "title": "Genesis", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/genesis.html", "accessed_at": "2026-12-22" },
-    { "id": "s10", "title": "PSLV-C11", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/mission_PSLV_C11.html", "accessed_at": "2026-12-22" },
-    { "id": "s11", "title": "LVM3 (Geosynchronous Satellite Launch Vehicle Mk III)", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/GSLVmk3_CON.html", "accessed_at": "2026-12-22" },
-    { "id": "s12", "title": "ISRO & SCL develops 32-bit Microprocessors for space applications", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/vikram3201.html", "accessed_at": "2026-12-22" },
-    { "id": "s13", "title": "DoS Centers/ Units", "publisher": "Indian Space Research Organisation (ISRO)", "publisher_type": "OFFICIAL", "url": "https://www.isro.gov.in/isro_centre.html", "accessed_at": "2026-12-22" }
+    {
+      "id": "s1",
+      "title": "Vikram Sarabhai Space Centre (VSSC)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/VSSC.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s2",
+      "title": "Dr. Vikram Ambalal Sarabhai (1963-1971)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/sarabhaiformer.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s3",
+      "title": "ISRO - Genesis and Journey (Space Books Series for Children, first edition 2023)",
+      "publisher": "U R Rao Satellite Centre (URSC), ISRO",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.ursc.gov.in/science-promotion/books/pdf/01_ISRO_Genesis_and_Journey_Nagendra.pdf",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s4",
+      "title": "Sounding Rockets",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/soundingRockets.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s5",
+      "title": "Launchers",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Launchers.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s6",
+      "title": "Timeline",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/Timeline.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s7",
+      "title": "Department of Space and ISRO HQ",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/DOS&ISROHQ.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s8",
+      "title": "About ISRO (Profile)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/profile.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s9",
+      "title": "Genesis",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/genesis.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s10",
+      "title": "PSLV-C11",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/mission_PSLV_C11.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s11",
+      "title": "LVM3 (Geosynchronous Satellite Launch Vehicle Mk III)",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/GSLVmk3_CON.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s12",
+      "title": "ISRO & SCL develops 32-bit Microprocessors for space applications",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/vikram3201.html",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "s13",
+      "title": "DoS Centers/ Units",
+      "publisher": "Indian Space Research Organisation (ISRO)",
+      "publisher_type": "OFFICIAL",
+      "url": "https://www.isro.gov.in/isro_centre.html",
+      "accessed_at": "2026-12-22"
+    }
   ],
-  "verification": {"status": "VERIFIED", "method": "SOURCE_QUOTE", "verified_at": "2026-12-22", "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: the director's name; the URSC book's LVM3 payload figures (10,000 kg to LEO), which differ from ISRO's LVM3 page; launch-schedule notices."},
-  "bengali_review": { "status": "PENDING" }
+  "verification": {
+    "status": "VERIFIED",
+    "method": "SOURCE_QUOTE",
+    "verified_at": "2026-12-22",
+    "notes": "Every quote found word for word (whitespace ignored) in the official pages saved on 2026-12-22 (isro.gov.in, centre sites on gov.in, pib.gov.in, and the URSC-published PDF 'ISRO - Genesis and Journey'), checked with scripts/content/checkIndiaQuotes.py; PDF page numbers are the printed ones. Left out on purpose: the director's name; the URSC book's LVM3 payload figures (10,000 kg to LEO), which differ from ISRO's LVM3 page; launch-schedule notices. 2026-12-23 WBCS level audit: items re-levelled against the WBCS prelims 2015-2024 papers (WBCS-asked facts at level 2, exact figures and side detail at level 3)."
+  },
+  "bengali_review": {
+    "status": "PENDING"
+  }
 }
