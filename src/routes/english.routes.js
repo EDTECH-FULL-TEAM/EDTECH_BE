@@ -3,7 +3,7 @@
 const { Router } = require('express');
 const { z } = require('zod');
 const validate = require('../middleware/validate');
-const { requireAuth } = require('../middleware/auth');
+const { requireAuth, optionalAuth } = require('../middleware/auth');
 const { isAdminRequest } = require('../middleware/admin');
 const config = require('../config');
 const content = require('../services/english/content');
@@ -14,6 +14,7 @@ const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
 const spoken = require('../services/english/spoken.service');
 const paragraphs = require('../services/english/paragraph.service');
+const todayService = require('../services/english/today.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
@@ -47,6 +48,13 @@ async function previewOf(req) {
 function cacheFor(res, preview) {
   res.set('Cache-Control', preview ? 'private, no-store' : 'public, max-age=300, stale-while-revalidate=900');
 }
+
+// English home "today": sentence of the day for everyone; revision due, weak topics, mistakes, week for students.
+router.get('/today', optionalAuth, validate({ query: previewQuery }), async (req, res) => {
+  const preview = await previewOf(req);
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await todayService.today(req.user?.id || null, { preview }) });
+});
 
 router.get('/course', validate({ query: previewQuery }), async (req, res) => {
   const preview = await previewOf(req);

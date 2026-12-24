@@ -455,3 +455,30 @@ test('revision (Mock B) on chosen concepts: "practise these" from the notebook',
   assert.equal(none.body.error.code, 'NOTHING_TO_REVISE');
   assert.equal((await api('POST', '/mock/revision', { concepts: ['Bad Id!'] }, user)).status, 400);
 });
+
+test('today: a sentence of the day from published lessons for everyone; revision due, weak topics, mistakes and week for a student', async () => {
+  const guest = await api('GET', '/today', null, null);
+  assert.equal(guest.status, 200);
+  assert.match(guest.cache, /no-store/);
+  assert.match(guest.body.data.sentence.en, /^I eat rice \d\.$/);
+  assert.match(guest.body.data.sentence.lesson.partId, /^L0-0[56]-p0\d$/, 'never from the draft chapter');
+  assert.equal(guest.body.data.student, null);
+
+  const now = Date.now();
+  await EnglishConceptState.create([
+    { user_id: 'student_today', concept: 'svo.order', due_at: new Date(now - 3600e3), seen: 4, mastery: 0.4, shaky: true },
+    { user_id: 'student_today', concept: 'sentence.be_complement', due_at: new Date(now + 86400e3 * 3), seen: 5, mastery: 0.9 },
+  ]);
+  await EnglishMistake.create({ user_id: 'student_today', concept: 'svo.order', item: 'L0-05-p01-q01', part: 'L0-05-p01', last_at: new Date(now), source: 'book' }).catch(() => {});
+  await EnglishAttempt.create({ user_id: 'student_today', kind: 'part', token_hash: 'th-today-1', submitted_at: new Date(now) }).catch(() => {});
+
+  const { body } = await api('GET', '/today', null, 'student_today');
+  const s = body.data.student;
+  assert.equal(s.due.count, 1);
+  assert.equal(s.due.concepts[0].id, 'svo.order');
+  assert.deepEqual(s.due.concepts[0].lesson, { partId: 'L0-05-p01', chapterId: 'L0-05' });
+  assert.deepEqual(s.weak.map((c) => c.id), ['svo.order']);
+  assert.equal(s.weak[0].mastery, 40);
+  assert.equal(s.week.active.length, 7);
+  assert.equal(typeof s.mistakes.open, 'number');
+});

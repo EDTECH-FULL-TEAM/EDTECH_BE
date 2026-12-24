@@ -726,10 +726,10 @@ correct · every item explanation present · no invented PYQ.
 
 ### Phase 6 — Smart learning engine
 - [ ] P6-01 Adaptive difficulty per concept wired into Mock A/B and daily
-- [ ] P6-02 Spaced revision due list + "revision due" surfaces
+- [~] P6-02 Spaced revision due list + "revision due" surfaces (home "Your revision plan" card, 2026-12-24)
 - [ ] P6-03 Daily practice generator + page
 - [ ] P6-04 Cross-section loop (Sentence Builder / spoken mistakes → concepts → mocks & daily)
-- [ ] P6-05 English dashboard (§9.2 home + progress detail)
+- [~] P6-05 English dashboard (§9.2 home + progress detail) (home redesign 2026-12-24; progress detail still to do)
 - [ ] P6-06 Vocabulary Book link-up (save word from a lesson → existing vocabulary module)
 - [ ] P6-07 Tests
 - [ ] P6-C1 Content wave 4: Level 1 and Level 3
@@ -751,7 +751,7 @@ correct · every item explanation present · no invented PYQ.
 - [ ] P8-05 Final documentation update
 
 ### Optional improvements (add only when they prove useful)
-- [ ] O-01 Sentence of the Day (from studied concepts) · [ ] O-02 Writing improvement comparison (old vs new) ·
+- [~] O-01 Sentence of the Day (from lesson examples; not yet limited to studied concepts) · [ ] O-02 Writing improvement comparison (old vs new) ·
   [ ] O-03 Exam Writing Simulator (timed report/précis with exam-style feedback) · [ ] O-04 Confidence indicator
   (improvements, not just mistakes) · [ ] O-05 English Thinking Practice (picture/situation → sentence, no Bengali)
   (Mistake Notebook, Weak-topic detection, Smart revision and Bengali→English practice are already core tasks above.)
@@ -771,6 +771,34 @@ correct · every item explanation present · no invented PYQ.
 ---
 
 ## 13. Session log (latest first)
+
+### 2026-12-24 — Session 15: smart English home and Book redesign
+- **Backend.** `GET /english/today` (optionalAuth, no-store), in `services/english/today.service.js`.
+  - Sentence of the day: one Bengali→English example per Indian calendar day, from the published lessons' examples (≤12 words, both languages; pool of 2,442). It comes with its breakdown, note and source lesson.
+  - For a signed-in student, it also returns:
+    - concepts due (5, with mastery and lesson)
+    - weak concepts (3)
+    - open mistakes
+    - last-7-days activity and streak
+  - Test in `englishApi.test.js` (22/22).
+- **Home** (`EnglishHomePage`):
+  - gradient hero with continue/start
+  - `TodayPanel` with three cards: sentence of the day (Bengali first, reveal, 🔊 listen); revision plan (guest login prompt); the week
+  - `LevelPath`: 7 coloured level tiles with per-level progress and "You are here", each linking to `/english/book#level-N`
+  - "Three ways to learn" cards
+- **Book** (`EnglishBookPage`):
+  - level jump bar (colour, %)
+  - coloured level headers with number badge and progress bar
+  - only the level being worked on opens; finished levels fold; a `#level-N` link opens and scrolls to that level
+  - chapter status circles: number, progress ring, ✓ done, dashed when coming soon; the "Not started" chip is hidden
+- **Lesson reader** (`EnglishPartPage`):
+  - sticky 12-step bar that highlights the step on screen
+  - 🔊 Listen on examples, natural translations and "right" sentences (browser speech)
+  - "Test yourself" switch that hides each example's English until tapped
+- **Tests.** `src/test/englishToday.test.jsx` (6) is new, plus 1 new reader test; `english.test.jsx` passes 30/30; vite build OK.
+- **Next ideas:**
+  - daily practice (P6-03)
+  - progress detail page
 
 ### 2026-12-17 — Session 14: Level 3 content, L3-06 to L3-10
 - **Written (EDTECH_BE, all DRAFT, one commit each):** L3-06 WH questions (4 parts, `wh.*`), L3-07 Is / am / are (3, `be.present_*`, `be.place_condition`), L3-08 Was / were (3, `be.past_*`), L3-09 Has / have / had (4, `have.*`), L3-10 Do / does / did (3, `do.*`). `npm run english:check`: 185 concepts, 50 chapter files, all valid.
