@@ -352,4 +352,50 @@ function validateFigures(map, chapters) {
   return errors;
 }
 
-module.exports = { validateChapter, validateFigures, FIGURE_LICENSES, FIGURE_SRC, FIGURE_PAGE, publisherOf, SOURCE_PUBLISHERS, PROFILES, MIN_QUESTIONS, LEVELS };
+const MODEL_HOTSPOTS = [3, 24];
+
+/**
+ * Interactive models (models.json): one Commons picture with tap-points ("hotspots") a student can explore and be
+ * quizzed on. Every hotspot's text restates the chapter and names the chapter claims it rests on.
+ */
+function validateModels(map, chapters) {
+  const errors = [];
+  const err = (field, code, message) => errors.push({ file: 'models.json', field, code, message });
+  if (!map || typeof map !== 'object' || Array.isArray(map)) return [{ file: 'models.json', field: '', code: 'BAD_FORMAT', message: 'an object keyed by chapter code' }];
+  for (const [code, bySection] of Object.entries(map)) {
+    if (code.startsWith('_')) continue;
+    const ch = chapters.get(code);
+    if (!ch) { err(code, 'UNKNOWN_CHAPTER', `${code} is not a loaded chapter`); continue; }
+    const claimIds = new Set((ch.claims || []).map((c) => c.id));
+    for (const [sid, list] of Object.entries(bySection || {})) {
+      const f = `${code}.${sid}`;
+      if (!ch.sections.some((s) => s.id === sid)) err(f, 'UNKNOWN_SECTION', `${code} has no section "${sid}"`);
+      if (!Array.isArray(list) || list.length !== 1) { err(f, 'COUNT', 'exactly one model per section'); continue; }
+      const m = list[0];
+      if (!FIGURE_SRC.test(m.src || '')) err(`${f}.src`, 'SRC_NOT_ALLOWED', 'src must be a Wikimedia Commons file');
+      if (!FIGURE_PAGE.test(m.page || '')) err(`${f}.page`, 'PAGE_REQUIRED', 'page must be the Commons File: page');
+      if (!FIGURE_LICENSES.includes(m.license)) err(`${f}.license`, 'LICENSE_NOT_ALLOWED', `license must be one of ${FIGURE_LICENSES.join(', ')}`);
+      if (!str(m.credit)) err(`${f}.credit`, 'REQUIRED', 'credit required');
+      for (const k of ['title', 'alt', 'intro']) if (!str(m[k]) || !BENGALI.test(m[k])) err(`${f}.${k}`, 'NOT_BENGALI', `Bengali ${k} required`);
+      const view = m.view || { top: 0, bottom: 100 };
+      if (!(view.top >= 0 && view.bottom <= 100 && view.bottom - view.top >= 20)) err(`${f}.view`, 'BAD_VIEW', 'view.top/bottom: 0-100, at least 20 apart');
+      const hs = Array.isArray(m.hotspots) ? m.hotspots : [];
+      if (hs.length < MODEL_HOTSPOTS[0] || hs.length > MODEL_HOTSPOTS[1]) err(`${f}.hotspots`, 'COUNT', `${MODEL_HOTSPOTS[0]}-${MODEL_HOTSPOTS[1]} hotspots`);
+      const ids = new Set();
+      for (const [i, h] of hs.entries()) {
+        const g = `${f}.hotspots[${i}]`;
+        if (!/^[a-z][a-z0-9_]*$/.test(h.id || '') || ids.has(h.id)) err(`${g}.id`, 'BAD_ID', 'unique lowercase id');
+        ids.add(h.id);
+        if (!(h.x >= 0 && h.x <= 100 && h.y >= view.top && h.y <= view.bottom)) err(`${g}.xy`, 'OUT_OF_VIEW', 'x 0-100, y inside the view');
+        for (const k of ['name', 'body']) if (!str(h[k]) || !BENGALI.test(h[k])) err(`${g}.${k}`, 'NOT_BENGALI', `Bengali ${k} required`);
+        if (str(h.body) && h.body.length > 400) err(`${g}.body`, 'TOO_LONG', 'at most 400 characters');
+        if (h.section && !ch.sections.some((s) => s.id === h.section)) err(`${g}.section`, 'UNKNOWN_SECTION', `no section "${h.section}"`);
+        if (!Array.isArray(h.claims) || !h.claims.length) err(`${g}.claims`, 'CLAIMS_REQUIRED', 'name the chapter claims the text rests on');
+        else for (const c of h.claims) if (!claimIds.has(c)) err(`${g}.claims`, 'UNKNOWN_CLAIM', `${code} has no claim ${c}`);
+      }
+    }
+  }
+  return errors;
+}
+
+module.exports = { validateChapter, validateFigures, validateModels, FIGURE_LICENSES, FIGURE_SRC, FIGURE_PAGE, publisherOf, SOURCE_PUBLISHERS, PROFILES, MIN_QUESTIONS, LEVELS };

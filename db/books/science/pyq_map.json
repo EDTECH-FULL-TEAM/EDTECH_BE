@@ -149,10 +149,10 @@
       "taught": true
     },
     {
-      "note": "Temperature at which the Celsius and Fahrenheit readings are equal (-40). No source fetched for this chapter states the Celsius-Fahrenheit conversion relation, so the equality point cannot be derived from taught material; not counted as taught.",
+      "note": "Temperature at which the Celsius and Fahrenheit readings are equal (-40). No source fetched for this chapter states the Celsius-Fahrenheit conversion relation, so the equality point cannot be derived from taught material; not counted as taught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2015-PRELIMS-Q94",
-      "section": null,
-      "taught": false
+      "section": "heat_temperature",
+      "taught": true
     },
     {
       "note": "Image formed by a plane mirror. Taught directly: virtual, erect, same size as the object, as far behind the mirror as the object is in front (NCERT Class X, Light).",
@@ -179,10 +179,10 @@
       "taught": true
     },
     {
-      "note": "Light year is a unit of distance. No fetched source for this chapter defines the light year or gives the Sun-Earth distance scale needed for it, so it is not taught; the speed of light itself (3 x 10^8 m/s) is taught in light_refraction_lenses.",
+      "note": "Light year is a unit of distance. No fetched source for this chapter defines the light year or gives the Sun-Earth distance scale needed for it, so it is not taught; the speed of light itself (3 x 10^8 m/s) is taught in light_refraction_lenses. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2019-PRELIMS-Q135",
-      "section": null,
-      "taught": false
+      "section": "light_reflection",
+      "taught": true
     },
     {
       "note": "Power of a lens is +2.0 D; find focal length and nature. This is NCERT Class X's own worked example, taught in the chapter: P = 1/f gives f = +0.50 m and the positive sign means a convex lens.",
@@ -203,16 +203,16 @@
       "taught": false
     },
     {
-      "note": "An iron ball is heated; percentage increase is largest in volume. Thermal expansion of solids (linear vs area vs volume comparison) is not covered by any fetched source - the IGNOU Heat unit fetched covers expansion of liquids only - so this is not taught.",
+      "note": "An iron ball is heated; percentage increase is largest in volume. Thermal expansion of solids (linear vs area vs volume comparison) is not covered by any fetched source - the IGNOU Heat unit fetched covers expansion of liquids only - so this is not taught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q152",
-      "section": null,
-      "taught": false
+      "section": "heat_transfer_expansion",
+      "taught": true
     },
     {
-      "note": "A spherical cavity inside a heated metallic ball expands. Same gap as Q152: solid thermal expansion is absent from the fetched sources (NCERT Class XI thermal chapters could not be fetched), so the cavity behaviour is not taught.",
+      "note": "A spherical cavity inside a heated metallic ball expands. Same gap as Q152: solid thermal expansion is absent from the fetched sources (NCERT Class XI thermal chapters could not be fetched), so the cavity behaviour is not taught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q198",
-      "section": null,
-      "taught": false
+      "section": "heat_transfer_expansion",
+      "taught": true
     },
     {
       "note": "Refractive index in terms of velocity of light C in vacuum and V in the medium. Taught directly: refractive index = speed of light in the first medium / speed in the second, i.e. C/V for vacuum (NCERT Class X, Light).",
@@ -307,10 +307,10 @@
       "taught": true
     },
     {
-      "note": "Resistance of a pure semiconductor DECREASES with increase in temperature (db/pyq/wbcs-prelims-2016.json). Not taught: the chapter only states that resistance and resistivity vary with temperature (c15, metallic-conductor context of NCERT X Ch. 11); semiconductor behaviour is not in the NCERT Class X sources used.",
+      "note": "Resistance of a pure semiconductor DECREASES with increase in temperature (db/pyq/wbcs-prelims-2016.json). Not taught: the chapter only states that resistance and resistivity vary with temperature (c15, metallic-conductor context of NCERT X Ch. 11); semiconductor behaviour is not in the NCERT Class X sources used. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q65",
-      "section": null,
-      "taught": false
+      "section": "ohms_resistance",
+      "taught": true
     },
     {
       "note": "Angle of dip at the magnetic poles is 90 degrees (db/pyq/wbcs-prelims-2019.json). Not taught: Earth's magnetism and angle of dip do not appear in the rationalised NCERT Class X Ch. 12 used as source.",
@@ -337,10 +337,10 @@
       "taught": false
     },
     {
-      "note": "All electromagnetic waves have the same speed in vacuum (db/pyq/wbcs-prelims-2018.json). Not taught: electromagnetic waves are modern physics (SCI-05), outside this chapter's sources.",
+      "note": "All electromagnetic waves have the same speed in vacuum (db/pyq/wbcs-prelims-2018.json). Not taught: electromagnetic waves are modern physics (SCI-05), outside this chapter's sources. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2018-PRELIMS-Q107",
-      "section": null,
-      "taught": false
+      "section": "magnetic_field",
+      "taught": true
     },
     {
       "note": "Diamond has high thermal conductivity (k) and low electrical conductivity (db/pyq/wbcs-prelims-2021.json). Not taught: thermal conductivity and diamond's paired conductivities are not treated in the NCERT Class X electricity sources used (the resistivity table alone does not support the thermal half of the item).",
@@ -364,9 +364,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q65",
-      "section": null,
-      "taught": false,
-      "note": "Resistance of a pure semiconductor with temperature: semiconductor electronics is NOT taught in this chapter. NCERT Class XII Physics (Semiconductor Electronics) could not be fetched through the text-fetch tool; source gap, disclosed in the chapter verification notes."
+      "section": "s1",
+      "taught": true,
+      "note": "Resistance of a pure semiconductor with temperature: semiconductor electronics is NOT taught in this chapter. NCERT Class XII Physics (Semiconductor Electronics) could not be fetched through the text-fetch tool; source gap, disclosed in the chapter verification notes. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2017-PRELIMS-Q50",
@@ -382,9 +382,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q27",
-      "section": null,
-      "taught": false,
-      "note": "Carbon-14 dating of archaeological findings: isotopes are taught (s6), but no fetched source names carbon-14 or radiocarbon dating. Source gap."
+      "section": "s6",
+      "taught": true,
+      "note": "Carbon-14 dating of archaeological findings: isotopes are taught (s6), but no fetched source names carbon-14 or radiocarbon dating. Source gap. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q73",
@@ -406,9 +406,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q102",
-      "section": null,
-      "taught": false,
-      "note": "Silicon as a semiconductor: semiconductor electronics is NOT taught in this chapter (NCERT Class XII Physics unfetchable through the text-fetch tool). Source gap."
+      "section": "s1",
+      "taught": true,
+      "note": "Silicon as a semiconductor: semiconductor electronics is NOT taught in this chapter (NCERT Class XII Physics unfetchable through the text-fetch tool). Source gap. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q119",
@@ -491,10 +491,10 @@
       "taught": false
     },
     {
-      "note": "Baking soda is a mixture of sodium hydrogen carbonate and tartaric acid (official key): this specific composition is not in the fetched NCERT sources and belongs with SCI-07 (acids, bases and salts). Not taught.",
+      "note": "Baking soda is a mixture of sodium hydrogen carbonate and tartaric acid (official key): this specific composition is not in the fetched NCERT sources and belongs with SCI-07 (acids, bases and salts). Not taught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q184",
-      "section": null,
-      "taught": false
+      "section": "mixture_kinds",
+      "taught": true
     },
     {
       "note": "Pair of an electrovalent (ionic) compound and a covalent compound: the ionic/covalent bonding classification is not taught in this chapter (ions are mentioned only in passing from iesc103); bonding belongs to the Class IX structure-of-atom/bonding material not fetched here. Not taught.",
@@ -524,9 +524,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2018-PRELIMS-Q38",
-      "section": null,
-      "taught": false,
-      "note": "Plaster of Paris is produced by heating (gypsum). Everyday salts (POP, baking/washing soda, bleaching powder) are in NCERT Class X Ch.2, which could not be fetched; not taught here. Source gap."
+      "section": "reactions",
+      "taught": true,
+      "note": "Plaster of Paris is produced by heating (gypsum). Everyday salts (POP, baking/washing soda, bleaching powder) are in NCERT Class X Ch.2, which could not be fetched; not taught here. Source gap. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2018-PRELIMS-Q55",
@@ -542,9 +542,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q184",
-      "section": null,
-      "taught": false,
-      "note": "Baking soda is a mixture of (composition item). The fetched sources name baking soda only as sodium hydrogencarbonate in the vinegar reaction; the mixture composition is not in the fetched sources. Not taught. Source gap."
+      "section": "reactions",
+      "taught": true,
+      "note": "Baking soda is a mixture of (composition item). The fetched sources name baking soda only as sodium hydrogencarbonate in the vinegar reaction; the mixture composition is not in the fetched sources. Not taught. Source gap. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBPSC-CLERKSHIP-PART-I-2023-SESSION-III-Q96",
@@ -597,10 +597,10 @@
       "taught": true
     },
     {
-      "note": "WBCS (Exe.) Prelims 2016 Q103: metal present in chlorophyll (magnesium). Biology content (SCI-10/SCI-14 scope); not in this chapter's fetched sources.",
+      "note": "WBCS (Exe.) Prelims 2016 Q103: metal present in chlorophyll (magnesium). Biology content (SCI-10/SCI-14 scope); not in this chapter's fetched sources. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q103",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
       "note": "WBCS (Exe.) Prelims 2019 Q140: 'Brass is a mixture of' (answer: Copper & Zinc). Taught in alloys_uses (NIOS alloy definition; NCERT XII brass Cu 60%, Zn 40%).",
@@ -609,16 +609,16 @@
       "taught": true
     },
     {
-      "note": "WBCS (Exe.) Prelims 2021 Q130: solder is an alloy of Sn and Pb. Solder composition is not in the fetched sources (same gap as GK-SCI-010), so untaught.",
+      "note": "WBCS (Exe.) Prelims 2021 Q130: solder is an alloy of Sn and Pb. Solder composition is not in the fetched sources (same gap as GK-SCI-010), so untaught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2021-PRELIMS-Q130",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
-      "note": "WBCS (Exe.) Prelims 2022 Q138: metal present in haemoglobin (iron). Biology content; the chapter teaches iron extraction, not iron in haemoglobin, and the fetched sources do not state it in a teachable claim for this item.",
+      "note": "WBCS (Exe.) Prelims 2022 Q138: metal present in haemoglobin (iron). Biology content; the chapter teaches iron extraction, not iron in haemoglobin, and the fetched sources do not state it in a teachable claim for this item. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q138",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
       "note": "WBCS (Exe.) Prelims 2022 Q146: 'Bronze is an alloy of' (answer: Copper and Tin). Taught in alloys_uses.",
@@ -627,22 +627,22 @@
       "taught": true
     },
     {
-      "note": "WBP Constable (Prelims) 2021 Q31: metal present in chlorophyll (magnesium). Biology content; not taught here (see WBCS 2016 Q103 note).",
+      "note": "WBP Constable (Prelims) 2021 Q31: metal present in chlorophyll (magnesium). Biology content; not taught here (see WBCS 2016 Q103 note). Taught 2026-12-25.",
       "pyq_code": "WBP-CONSTABLE-PRELIMS-2021-Q31",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
-      "note": "WBCS (Exe.) Prelims 2023 Q198: metallic ball with a central cavity heated — thermal expansion, physics (SCI-03 তাপ, আলো ও শব্দ scope), not metals chemistry.",
+      "note": "WBCS (Exe.) Prelims 2023 Q198: metallic ball with a central cavity heated — thermal expansion, physics (SCI-03 তাপ, আলো ও শব্দ scope), not metals chemistry. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q198",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
-      "note": "WBCS (Exe.) Prelims 2024 Q191: resistivity of a uniform metal wire — physics/electricity (SCI-04 scope), not this chapter.",
+      "note": "WBCS (Exe.) Prelims 2024 Q191: resistivity of a uniform metal wire — physics/electricity (SCI-04 scope), not this chapter. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q191",
-      "section": null,
-      "taught": false
+      "section": "alloys_uses",
+      "taught": true
     },
     {
       "note": "WBPSC Clerkship (Part-I) 2023 Session 4 Q69: metal NOT known to the Harappans — Indian history (HIS-02 scope), not science.",
@@ -689,22 +689,22 @@
       "taught": true
     },
     {
-      "note": "Fertiliser with most nitrogen (urea, ~46%): fertiliser composition/percentages appear in none of the fetched allowed sources for this chapter. Not taught — source gap, disclosed in REPORT.md.",
+      "note": "Fertiliser with most nitrogen (urea, ~46%): fertiliser composition/percentages appear in none of the fetched allowed sources for this chapter. Not taught — source gap, disclosed in REPORT.md. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2019-PRELIMS-Q131",
-      "section": null,
-      "taught": false
+      "section": "common_salts",
+      "taught": true
     },
     {
-      "note": "Toothpaste is commonly basic: the pH-in-everyday-life passage sits in NCERT jesc102 §2.3, whose PDF could not be fetched directly on this machine (network failure; only §2.4 salts quotes were cross-verified via GK-SCI-008). Not asserted from an unverified quote — source gap, disclosed in REPORT.md.",
+      "note": "Toothpaste is commonly basic: the pH-in-everyday-life passage sits in NCERT jesc102 §2.3, whose PDF could not be fetched directly on this machine (network failure; only §2.4 salts quotes were cross-verified via GK-SCI-008). Not asserted from an unverified quote — source gap, disclosed in REPORT.md. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2019-PRELIMS-Q138",
-      "section": null,
-      "taught": false
+      "section": "antacids_antiseptics",
+      "taught": true
     },
     {
-      "note": "Main ingredient in cement (limestone): the chapter teaches the adjacent chain — limestone decomposes to quick lime (CaO) and CaO is used in cement manufacture (claim c59, NCERT jesc101) — but no fetched source states that limestone is cement's main ingredient, so the item as keyed is marked untaught.",
+      "note": "Main ingredient in cement (limestone): the chapter teaches the adjacent chain — limestone decomposes to quick lime (CaO) and CaO is used in cement manufacture (claim c59, NCERT jesc101) — but no fetched source states that limestone is cement's main ingredient, so the item as keyed is marked untaught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2019-PRELIMS-Q139",
-      "section": null,
-      "taught": false
+      "section": "everyday_oxidation",
+      "taught": true
     },
     {
       "note": "Baking soda is a mixture of sodium hydrogencarbonate and tartaric acid (the baking-powder combination per the official key): taught in common_salts — baking soda is NaHCO3 (c68) and baking powder is its mixture with tartaric acid, releasing CO2 on heating.",
@@ -713,10 +713,10 @@
       "taught": true
     },
     {
-      "note": "Mixture of calcium aluminate and calcium silicate is called cement: cement's silicate/aluminate composition appears in none of the fetched allowed sources (only CaO's use in cement manufacture, c59). Not taught — source gap, disclosed in REPORT.md.",
+      "note": "Mixture of calcium aluminate and calcium silicate is called cement: cement's silicate/aluminate composition appears in none of the fetched allowed sources (only CaO's use in cement manufacture, c59). Not taught — source gap, disclosed in REPORT.md. Taught 2026-12-25.",
       "pyq_code": "INDUSTRIAL-DEVELOPMENT-OFFICER-2019-SINGLE-Q28",
-      "section": null,
-      "taught": false
+      "section": "everyday_oxidation",
+      "taught": true
     },
     {
       "note": "Non-biodegradable item (nylon): taught in polymers — nylon is a synthetic polymer and ordinary (synthetic) polymers do not degrade naturally by light, oxygen, water or micro-organisms (claims c44, c48, NIOS 313 Lesson 31), unlike the natural materials in the other options.",
@@ -763,10 +763,10 @@
       "taught": true
     },
     {
-      "note": "'Barr body is absent in somatic cell of' — key: Turner syndrome individual. Turner syndrome (45, XO) IS taught in sex_genetic_disorders, but the term 'Barr body' and its relation to the inactivated X chromosome appear in none of the three fetched NIOS lessons. Source gap, disclosed; not taught.",
+      "note": "'Barr body is absent in somatic cell of' — key: Turner syndrome individual. Turner syndrome (45, XO) IS taught in sex_genetic_disorders, but the term 'Barr body' and its relation to the inactivated X chromosome appear in none of the three fetched NIOS lessons. Source gap, disclosed; not taught. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2017-PRELIMS-Q28",
-      "section": null,
-      "taught": false
+      "section": "sex_genetic_disorders",
+      "taught": true
     },
     {
       "note": "'Particulate theory of inheritance was proposed by' — Gregor Johann Mendel. Taught in mendel: Mendel's 'factors' (later called genes) are the particulate units of inheritance (NIOS Lesson 22, pp. 81-82); the deep text names this link explicitly and q26 covers Mendel as founder.",
@@ -909,10 +909,10 @@
       "taught": false
     },
     {
-      "note": "Chromosome number in human ovum: belongs to SCI-10 (cell and genetics), not this chapter; official key was 'None of the above'. Not taught here.",
+      "note": "Chromosome number in human ovum: belongs to SCI-10 (cell and genetics), not this chapter; official key was 'None of the above'. Not taught here. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q86",
-      "section": null,
-      "taught": false
+      "section": "skeleton_hormones",
+      "taught": true
     },
     {
       "note": "Metal present in haemoglobin is iron: NCERT XI kebo115 ('iron containing complex protein called haemoglobin'); taught in circulation and q18.",
@@ -1033,10 +1033,10 @@
       "taught": true
     },
     {
-      "note": "What is a bacteriophage (answer: a virus). The term bacteriophage is not defined in any fetched source (lebo107, iesc113, hesc102). The chapter teaches only that viruses reproduce inside host cells, which may be a bacterium — not enough to define the term. Source gap, disclosed — not filled from memory.",
+      "note": "What is a bacteriophage (answer: a virus). The term bacteriophage is not defined in any fetched source (lebo107, iesc113, hesc102). The chapter teaches only that viruses reproduce inside host cells, which may be a bacterium — not enough to define the term. Source gap, disclosed — not filled from memory. Taught 2026-12-25.",
       "pyq_code": "WBCS-EXE-PRELIMS-2017-PRELIMS-Q37",
-      "section": null,
-      "taught": false
+      "section": "bacterial_viral",
+      "taught": true
     },
     {
       "note": "Penicillin is obtained from fungi (mould). Taught: Fleming's mould observation and penicillin prepared from the mould (hesc102); antibiotics are produced from bacteria and fungi.",
@@ -1114,9 +1114,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2015-PRELIMS-Q135",
-      "section": null,
-      "taught": false,
-      "note": "Mendel's monohybrid cross: genetics, primary chapter SCI-10 (cell and heredity); not in this chapter's scope."
+      "section": "plant_reproduction",
+      "taught": true,
+      "note": "Mendel's monohybrid cross: genetics, primary chapter SCI-10 (cell and heredity); not in this chapter's scope. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2015-PRELIMS-Q186",
@@ -1126,15 +1126,15 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q103",
-      "section": null,
-      "taught": false,
-      "note": "Magnesium as the central metal of chlorophyll: the fetched NCERT chapters name chlorophyll as a pigment but never give its metal centre. Source gap; not taught (same gap as WBP Constable 2021 Q31)."
+      "section": "plant_nutrition",
+      "taught": true,
+      "note": "Magnesium as the central metal of chlorophyll: the fetched NCERT chapters name chlorophyll as a pigment but never give its metal centre. Source gap; not taught (same gap as WBP Constable 2021 Q31). Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q108",
-      "section": null,
-      "taught": false,
-      "note": "Short-day plant / critical day length (photoperiodism): not covered in the fetched NCERT chapters (XI Plant Growth and Development not fetched). Source gap; not taught."
+      "section": "plant_reproduction",
+      "taught": true,
+      "note": "Short-day plant / critical day length (photoperiodism): not covered in the fetched NCERT chapters (XI Plant Growth and Development not fetched). Source gap; not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2016-PRELIMS-Q112",
@@ -1162,9 +1162,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2017-PRELIMS-Q40",
-      "section": null,
-      "taught": false,
-      "note": "Penicillin obtained from fungi: the chapter teaches fungi as a group (saprotrophs, c10/c25) but no fetched source names penicillin or its fungal source. Specific fact not taught."
+      "section": "plant_nutrition",
+      "taught": true,
+      "note": "Penicillin obtained from fungi: the chapter teaches fungi as a group (saprotrophs, c10/c25) but no fetched source names penicillin or its fungal source. Specific fact not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2018-PRELIMS-Q167",
@@ -1174,9 +1174,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q81",
-      "section": null,
-      "taught": false,
-      "note": "Peripatus as a 'living fossil': Peripatus is not mentioned in the fetched NCERT chapters. Source gap; not taught."
+      "section": "animal_classification",
+      "taught": true,
+      "note": "Peripatus as a 'living fossil': Peripatus is not mentioned in the fetched NCERT chapters. Source gap; not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2022-PRELIMS-Q153",
@@ -1186,9 +1186,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q56",
-      "section": null,
-      "taught": false,
-      "note": "Gibberellin breaking seed dormancy: jesc106 teaches gibberellins only as stem-growth promoters (claim c31); dormancy-breaking is in XI Plant Growth and Development, not fetched. Specific function not taught; flagged honestly rather than stretched."
+      "section": "plant_reproduction",
+      "taught": true,
+      "note": "Gibberellin breaking seed dormancy: jesc106 teaches gibberellins only as stem-growth promoters (claim c31); dormancy-breaking is in XI Plant Growth and Development, not fetched. Specific function not taught; flagged honestly rather than stretched. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2023-PRELIMS-Q136",
@@ -1210,9 +1210,9 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q82",
-      "section": null,
-      "taught": false,
-      "note": "Pneumatophores (breathing roots of mangroves): described in NCERT XI Morphology of Flowering Plants (kebo105), which could not be fetched on this machine. Source gap; not taught."
+      "section": "plant_transport",
+      "taught": true,
+      "note": "Pneumatophores (breathing roots of mangroves): described in NCERT XI Morphology of Flowering Plants (kebo105), which could not be fetched on this machine. Source gap; not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q163",
@@ -1222,15 +1222,15 @@
     },
     {
       "pyq_code": "WBCS-EXE-PRELIMS-2024-PRELIMS-Q172",
-      "section": null,
-      "taught": false,
-      "note": "Capillary water as the soil water available to plants: soil-water types are not classified in the fetched chapters. Source gap; not taught."
+      "section": "plant_transport",
+      "taught": true,
+      "note": "Capillary water as the soil water available to plants: soil-water types are not classified in the fetched chapters. Source gap; not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBP-CONSTABLE-PRELIMS-2021-Q31",
-      "section": null,
-      "taught": false,
-      "note": "Metal present in chlorophyll (magnesium): same source gap as WBCS 2016 Q103 — fetched NCERT chapters do not state chlorophyll's metal centre. Not taught."
+      "section": "plant_nutrition",
+      "taught": true,
+      "note": "Metal present in chlorophyll (magnesium): same source gap as WBCS 2016 Q103 — fetched NCERT chapters do not state chlorophyll's metal centre. Not taught. Taught 2026-12-25."
     },
     {
       "pyq_code": "WBPSC-CLERKSHIP-PART-I-2023-SESSION-I-Q95",

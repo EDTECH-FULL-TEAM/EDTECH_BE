@@ -20,7 +20,7 @@ const config = require('../src/config');
 
 const ADMIN_EMAIL = 'book-editor@example.test';
 if (!config.auth.adminEmails.includes(ADMIN_EMAIL)) config.auth.adminEmails.push(ADMIN_EMAIL);
-const { validateChapter, validateFigures } = require('../src/services/books.validate');
+const { validateChapter, validateFigures, validateModels } = require('../src/services/books.validate');
 const books = require('../src/services/books');
 const study = require('../src/services/bookStudy.service');
 const { ensureBooks } = require('../scripts/seedBooks');
@@ -192,6 +192,30 @@ test('figures: only Commons files with a licence, credit and Bengali caption, on
   assert.ok(codes({ 'GEO-01': { location: [fig(), fig(), fig()] } }).includes('COUNT'));
 });
 
+test('models: interactive pictures need Commons files, points inside the view and chapter claims for every point', () => {
+  const chapters = new Map([['SCI-11', { sections: [{ id: 'digestion' }, { id: 'circulation' }], claims: [{ id: 'c01' }, { id: 'c02' }] }]]);
+  const spot = (o = {}) => ({ id: 'heart', x: 50, y: 30, name: 'হৃৎপিণ্ড', body: 'চারটি প্রকোষ্ঠ', section: 'circulation', claims: ['c01'], ...o });
+  const model = (o = {}) => ({
+    title: 'মানবদেহ', intro: 'বিন্দুতে ছোঁও', alt: 'মানবদেহের ছবি', credit: 'X', license: 'CC BY-SA 3.0',
+    src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/A.svg/960px-A.svg.png', page: 'https://commons.wikimedia.org/wiki/File:A.svg',
+    view: { top: 0, bottom: 52 },
+    hotspots: [spot(), spot({ id: 'lungs', claims: ['c02'] }), spot({ id: 'liver', section: 'digestion' })], ...o,
+  });
+  const codes = (m) => validateModels({ 'SCI-11': { digestion: [m] } }, chapters).map((e) => e.code);
+  assert.deepEqual(codes(model()), []);
+  assert.ok(codes(model({ hotspots: [spot(), spot({ id: 'b' }), spot({ id: 'c', claims: ['c99'] })] })).includes('UNKNOWN_CLAIM'), 'every point rests on a chapter claim');
+  assert.ok(codes(model({ hotspots: [spot(), spot({ id: 'b' }), spot({ id: 'c', claims: [] })] })).includes('CLAIMS_REQUIRED'));
+  assert.ok(codes(model({ hotspots: [spot(), spot({ id: 'b' }), spot({ id: 'c', y: 80 })] })).includes('OUT_OF_VIEW'));
+  assert.ok(codes(model({ hotspots: [spot(), spot()] })).includes('COUNT'));
+  assert.ok(codes(model({ hotspots: [spot(), spot({ id: 'heart' }), spot({ id: 'c' })] })).includes('BAD_ID'));
+  assert.ok(codes(model({ src: 'https://example.com/body.png' })).includes('SRC_NOT_ALLOWED'));
+  assert.ok(codes(model({ hotspots: [spot(), spot({ id: 'b' }), spot({ id: 'c', name: 'Heart' })] })).includes('NOT_BENGALI'));
+  // The real science models load without errors.
+  const real = books.loadBook('science', { dir: path.join(__dirname, '../db/books'), fresh: true });
+  assert.deepEqual(real.errors.filter((e) => e.file === 'models.json'), []);
+  assert.ok(real.models['SCI-11'].digestion[0].hotspots.length >= 10, 'SCI-11 has the human body model');
+});
+
 test('the real Polity folder: table of contents 1-22 in seven parts, all 22 chapters written (PUBLISHED + VERIFIED after the owner publish order of 2026-11-19 and fresh blind checks), PYQ map merged', () => {
   const toc = require('../db/books/polity/toc.js');
   assert.deepEqual(toc.CHAPTERS.map((c) => c.number), Array.from({ length: 22 }, (_, i) => i + 1));
@@ -213,8 +237,8 @@ test('the real Polity folder: table of contents 1-22 in seven parts, all 22 chap
     for (const x of list.filter((y) => y.taught)) assert.ok(ch.sections.some((s) => s.id === x.section), `${code}: ${x.pyq_code} → unknown section ${x.section}`);
   }
   const mapped = written.flatMap((c) => real.pyqMap[c]);
-  assert.equal(mapped.length, 347, 'PYQ map entries');
-  assert.equal(mapped.filter((x) => x.taught).length, 162, 'taught PYQ entries');
+  assert.equal(mapped.length, 348, 'PYQ map entries'); // +1 on 2026-12-25: 2019 Q118 also taught in POL-03
+  assert.equal(mapped.filter((x) => x.taught).length, 200, 'taught PYQ entries'); // 162 → 200 after the WBCS-level fill of 2026-12-25
 });
 
 test('the real book folder: table of contents has chapters 0-28 and every chapter file is valid', () => {

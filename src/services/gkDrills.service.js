@@ -13,6 +13,11 @@ const { GkFact, PracticeAttempt, Question } = require('../models');
 const { langSetsContaining } = require('../models/schemas/localized');
 const { PUBLIC_QUESTION_FIELDS, presentQuestion, compactLocalized } = require('./presenters');
 const AppError = require('../utils/AppError');
+const { createTtlCache } = require('../utils/ttlCache');
+
+// The drill list is the same for everyone (only `attempted` is per student) and costs a few queries per drill:
+// build it at most once a minute.
+const listCache = createTtlCache(60_000);
 
 const DRILLS_FILE = path.join(__dirname, '../../db/gk/drills.json');
 const MIN_QUESTIONS = 4; // a drill with fewer published questions is hidden
@@ -45,6 +50,7 @@ function loadDrills() {
 /** Tests: use these drills instead of the file (null = back to the file). */
 function useDrills(list) {
   drills = list;
+  listCache.clear();
 }
 
 /** Shape check for drills.json; knownCodes (optional) also checks that every fact exists. */
@@ -144,6 +150,15 @@ async function publishedQuestionIds(codes) {
  * how many of those the student has answered at least once.
  */
 async function listDrills(userId = null) {
+  const base = await listCache.get('all', buildDrillList);
+  return personalDrillList(
+    userId,
+    base.out.map((d) => ({ ...d })),
+    base.pools,
+  );
+}
+
+async function buildDrillList() {
   const out = [];
   const pools = [];
   for (const d of [...loadDrills()].sort((a, b) => a.order - b.order)) {
@@ -156,6 +171,10 @@ async function listDrills(userId = null) {
       pools.push(live);
     }
   }
+  return { out, pools };
+}
+
+async function personalDrillList(userId, out, pools) {
   if (userId && out.length) {
     const all = [...new Set(pools.flat())];
     const done = new Set((await PracticeAttempt.distinct('question_id', { user_id: userId, question_id: { $in: all } })).map(String));
@@ -211,4 +230,4 @@ async function drillQuestions(id, language = 'en', rng = Math.random) {
   };
 }
 
-module.exports = { listDrills, drillQuestions, drillTables, validateDrills, interleave, loadDrills, useDrills, DRILLS_FILE, GROUPS };
+module.exports = { listDrillsCache: listCache, listDrills, drillQuestions, drillTables, validateDrills, interleave, loadDrills, useDrills, DRILLS_FILE, GROUPS };

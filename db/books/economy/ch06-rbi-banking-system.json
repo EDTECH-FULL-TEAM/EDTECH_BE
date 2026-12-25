@@ -26,7 +26,8 @@
     "method": "Blind independent key-check 2026-11-19: 42/42 answers matched the key (41 SURE, 1 LIKELY, 0 GUESS); no second option defensible on any item.  Every factual claim carries a verbatim quote from a fetched official source (see claims[]/sources[]). PYQ coverage: 9 of 21 mapped bank PYQs taught; untaught entries and their reasons are disclosed in drafts/pyq_map_ECO-06.json and drafts/ECO-06_REPORT.md - gaps are disclosed, never padded. Drafting details: drafts/ECO-06_REPORT.md.",
     "checked_claims": 38,
     "checked_questions": 42,
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "notes": "2026-12-25 WBCS-level fill: 3 gaps taught, 6 sections deepened. 2026-12-25 WBCS fill: WACR explained as the average overnight inter-bank (call money) rate, from standard knowledge, no reachable source; no practice question is built on it. The ECO-06 gaps on SEBI 1992 (Narasimham), financial inclusion, PCA, ECF, the 2022 RBI department and the book authorship are left untaught. Source-talk cleanup 2026-12-25: removed in-text citations (NCERT XI, Economic Survey 2021-22) and a note that the SLR figure of 18% was taken from the RBI direction updated 9 Oct 2026. Source-talk cleanup (second pass): removed page-date and direction/Economic Survey attributions (repo-rate page updated to 7 Oct 2026; SLR direction updated 9 Oct 2026)."
   },
   "overview": {
     "intro": "প্রতিটি আধুনিক অর্থনীতির কেন্দ্রে থাকে একটি কেন্দ্রীয় ব্যাংক — ভারতের ক্ষেত্রে রিজার্ভ ব্যাংক অফ ইন্ডিয়া (RBI)। এই অধ্যায়ে আমরা পড়ব RBI কীভাবে ১৯৩৫ সালে কলকাতায় প্রতিষ্ঠিত হয়ে ১৯৪৯ সালে সরকারি মালিকানায় এল, এর প্রধান কাজগুলি কী — নোট জারি, মুদ্রানীতি, ব্যাংক তত্ত্বাবধান, সরকারের ব্যাংকার — এবং মুদ্রানীতি কমিটি (MPC) রেপো, CRR ও SLR-এর মতো হাতিয়ার দিয়ে কীভাবে মুদ্রাস্ফীতি নিয়ন্ত্রণ করে। পাশাপাশি দেখব ব্যাংকিং ব্যবস্থার বড় মোড়গুলি: ১৯৬৯ ও ১৯৮০ সালের জাতীয়করণ এবং ১৯৯১-পরবর্তী সংস্কার।",
@@ -45,7 +46,7 @@
       "heading": "প্রতিষ্ঠা ও ইতিহাস: ১৯৩৪-এর আইন থেকে ১৯৪৯-এর জাতীয়করণ",
       "quick": "RBI প্রতিষ্ঠিত হয় ১ এপ্রিল ১৯৩৫, RBI আইন ১৯৩৪ অনুযায়ী। কেন্দ্রীয় দপ্তর প্রথমে ছিল কলকাতায়, ১৯৩৭ সালে স্থায়ীভাবে মুম্বইয়ে সরে যায়। শুরুতে বেসরকারি মালিকানাধীন এই ব্যাংক ১৯৪৯ সালে জাতীয়করণের পর সম্পূর্ণভাবে ভারত সরকারের মালিকানাধীন হয়।",
       "standard": "ভারতের কেন্দ্রীয় ব্যাংকের জন্ম একটি আইন দিয়ে: রিজার্ভ ব্যাংক অফ ইন্ডিয়া আইন, ১৯৩৪। সেই আইনের বিধান অনুযায়ী ১ এপ্রিল ১৯৩৫ প্রতিষ্ঠিত হয় রিজার্ভ ব্যাংক অফ ইন্ডিয়া। পরীক্ষায় সবচেয়ে বেশি গুলিয়ে যাওয়া জোড়টি এখানেই — আইন ১৯৩৪ সালের, ব্যাংক ১৯৩৫ সালের।\n\nপ্রতিষ্ঠার সময় কেন্দ্রীয় দপ্তর — যেখানে গভর্নর বসেন এবং নীতি তৈরি হয় — ছিল কলকাতায়। ১৯৩৭ সালে তা স্থায়ীভাবে মুম্বইয়ে স্থানান্তরিত হয়; আজও কেন্দ্রীয় দপ্তর মুম্বইয়েই। বাংলার জন্য এই তথ্যটি বিশেষ: ভারতের কেন্দ্রীয় ব্যাংকের প্রথম ঠিকানা কলকাতা।\n\nমালিকানার দিক থেকে শুরুতে RBI ছিল বেসরকারি মালিকানাধীন — অর্থাৎ এটি সরকারি প্রতিষ্ঠান হিসেবে জন্মায়নি। স্বাধীনতার পর ১৯৪৯ সালে জাতীয়করণের মাধ্যমে এটি সম্পূর্ণভাবে ভারত সরকারের মালিকানাধীন হয়।\n\nRBI-র কাজকর্ম পরিচালনা করে একটি কেন্দ্রীয় পরিচালনা পর্ষদ (Central Board), যা RBI আইন অনুযায়ী ভারত সরকার নিয়োগ করে। পর্ষদে পূর্ণকালীন সরকারি পরিচালক হলেন গভর্নর এবং সর্বোচ্চ চারজন ডেপুটি গভর্নর; এছাড়া আছেন সরকার মনোনীত দশজন পরিচালক, দুজন সরকারি আধিকারিক এবং চারটি স্থানীয় বোর্ড থেকে একজন করে পরিচালক।\n\nRBI-র সংবিধি-ভূমিকায় (Preamble) এর মূল কাজগুলি বলা আছে: ব্যাংক নোট জারি নিয়ন্ত্রণ ও রিজার্ভ রক্ষা করে মুদ্রা স্থিতিশীলতা নিশ্চিত করা, দেশের মুদ্রা ও ঋণ ব্যবস্থা দেশের সুবিধার্থে পরিচালনা করা, এবং প্রবৃদ্ধির লক্ষ্য মনে রেখে মূল্য স্থিতিশীলতা বজায় রাখা। পরের অধ্যায়গুলিতে আমরা এই কাজগুলিই একে একে খুলে দেখব।",
-      "deep": "তিনটি সালের ক্রম মুখস্থ রাখো: ১৯৩৪ (আইন) → ১৯৩৫ (প্রতিষ্ঠা, কলকাতা) → ১৯৩৭ (মুম্বই) → ১৯৪৯ (জাতীয়করণ)। WBCS ২০১৭ ও ২০২২ — দুই বছরেই সরাসরি 'RBI প্রতিষ্ঠার সাল' প্রশ্ন এসেছে; উত্তর ১৯৩৫, আইনের সাল ১৯৩৪ নয়।",
+      "deep": "তিনটি সালের ক্রম মুখস্থ রাখো: ১৯৩৪ (আইন) → ১৯৩৫ (প্রতিষ্ঠা, কলকাতা) → ১৯৩৭ (মুম্বই) → ১৯৪৯ (জাতীয়করণ)। WBCS ২০১৭ ও ২০২২ — দুই বছরেই সরাসরি 'RBI প্রতিষ্ঠার সাল' প্রশ্ন এসেছে; উত্তর ১৯৩৫, আইনের সাল ১৯৩৪ নয়।\n\n**পরিচালনা ও আইনি কাঠামোর তথ্য:** RBI-র **কেন্দ্রীয় দপ্তরেই** গভর্নর বসেন এবং নীতি তৈরি হয়। কেন্দ্রীয় পর্ষদের পরিচালকরা **চার বছরের** মেয়াদে নিযুক্ত বা মনোনীত হন; পর্ষদের কাজ ব্যাংকের কাজকর্মের **সাধারণ তত্ত্বাবধান ও নির্দেশনা**। পর্ষদের গঠন: পূর্ণকালীন গভর্নর ও সর্বোচ্চ চারজন ডেপুটি গভর্নর, সরকার-মনোনীত দশজন পরিচালক ও দুজন সরকারি আধিকারিক, এবং চারটি স্থানীয় বোর্ড থেকে একজন করে চারজন।\n\nকেন্দ্রীয় পর্ষদের কমিটি **BFS (১৯৯৪)** গঠিত হয় আর্থিক ব্যবস্থার তত্ত্বাবধান ও নজরদারি শক্তিশালী করতে এবং তত্ত্বাবধান-নীতিতে তীক্ষ্ণ ফোকাস আনতে।\n\n**RBI যে আইনগুলি পরিচালনা করে** তার মধ্যে পরীক্ষায় বেশি আসে: RBI আইন, ১৯৩৪; ব্যাংকিং নিয়ন্ত্রণ আইন (Banking Regulation Act), ১৯৪৯; বৈদেশিক মুদ্রা ব্যবস্থাপনা আইন (FEMA), ১৯৯৯। মুদ্রা ও কয়েন নিয়ন্ত্রণ করে ভারতীয় কয়েনেজ আইন, ২০১১।\n\n**প্রস্তাবনার (Preamble) তিন কাজ:** (১) ব্যাংক নোট জারি নিয়ন্ত্রণ ও রিজার্ভ রক্ষা করে মুদ্রাগত স্থিতিশীলতা আনা; (২) দেশের সুবিধার্থে মুদ্রা ও ঋণ ব্যবস্থা পরিচালনা করা; (৩) আধুনিক মুদ্রানীতি কাঠামো গড়ে প্রবৃদ্ধির কথা মাথায় রেখে মূল্য স্থিতিশীলতা বজায় রাখা। আইনের সাল (১৯৩৪) ও প্রতিষ্ঠার সাল (১৯৩৫) আলাদা রাখা পরীক্ষার প্রধান সতর্কতা।",
       "boxes": [
         {
           "kind": "dont_confuse",
@@ -61,15 +62,22 @@
         "c02",
         "c03",
         "c04",
-        "c05"
+        "c05",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
       ]
     },
     {
       "id": "functions",
       "heading": "RBI-র প্রধান কাজ: ছয়টি ভূমিকা",
       "quick": "RBI একই সঙ্গে (১) মুদ্রা কর্তৃপক্ষ, (২) আর্থিক ব্যবস্থার নিয়ন্ত্রক ও তত্ত্বাবধায়ক, (৩) নোট জারিকারী, (৪) বৈদেশিক মুদ্রার ব্যবস্থাপক, (৫) সরকারের ব্যাংকার ও (৬) ব্যাংকগুলির ব্যাংকার। এছাড়া এর উন্নয়নমূলক ভূমিকা ও পেমেন্ট ব্যবস্থার তত্ত্বাবধানও আছে।",
-      "standard": "RBI-র সরকারি ওয়েবসাইট এর প্রধান কাজগুলিকে ভাগ করে তালিকাভুক্ত করেছে। একে একে দেখা যাক।\n\n**মুদ্রা কর্তৃপক্ষ (Monetary Authority):** RBI মুদ্রানীতি প্রণয়ন, বাস্তবায়ন ও পর্যবেক্ষণ করে। উদ্দেশ্য — প্রবৃদ্ধির লক্ষ্য মনে রেখে মূল্য স্থিতিশীলতা বজায় রাখা। মুদ্রানীতি কীভাবে কাজ করে, তা আমরা monetary_policy ও credit_control_tools অধ্যায়াংশে পড়ব।\n\n**নিয়ন্ত্রক ও তত্ত্বাবধায়ক (Regulator and supervisor):** দেশের ব্যাংকিং ও আর্থিক ব্যবস্থা যেসব ব্যাপক মাপকাঠির মধ্যে চলবে, তা RBI নির্ধারণ করে। লক্ষ্য — ব্যবস্থার প্রতি জনগণের আস্থা রক্ষা, আমানতকারীদের স্বার্থ সুরক্ষা এবং সাশ্রয়ী ব্যাংকিং সেবা। NCERT-ও ঠিক এই কথাই বলে: ভারতের আর্থিক ক্ষেত্র RBI দ্বারা নিয়ন্ত্রিত, এবং সব ব্যাংক ও আর্থিক প্রতিষ্ঠান RBI-র বিধি-নিয়মের আওতায় চলে। তত্ত্বাবধানকে আরও তীক্ষ্ণ করতে কেন্দ্রীয় বোর্ডের কমিটি হিসেবে ১৯৯৪ সালের নভেম্বরে গঠিত হয় বোর্ড ফর ফিনান্সিয়াল সুপারভিশন (BFS), যা বাণিজ্যিক ব্যাংক, আর্থিক প্রতিষ্ঠান ও অ-ব্যাংকিং আর্থিক মধ্যস্থতাকারীদের ওপর সমন্বিত তত্ত্বাবধান চালায়।\n\n**নোট জারিকারী (Issuer of currency):** RBI মুদ্রা নোট জারি, বিনিময় ও ধ্বংস করে এবং ভারত সরকারের তৈরি কয়েন প্রচলনে পৌঁছে দেয় — বিস্তারিত পরের অধ্যায়াংশে।\n\n**বৈদেশিক মুদ্রার ব্যবস্থাপক:** RBI বৈদেশিক মুদ্রা ব্যবস্থাপনা আইন, ১৯৯৯ (FEMA) পরিচালনা করে, যাতে বৈদেশিক বাণিজ্য ও লেনদেন সহজ হয়।\n\n**সরকারের ব্যাংকার ও ব্যাংকগুলির ব্যাংকার:** RBI কেন্দ্র ও রাজ্য সরকারের মার্চেন্ট ব্যাংকিংয়ের কাজ করে ও তাদের ব্যাংকার হিসেবে কাজ করে; আবার সব তফসিলি ব্যাংকের ব্যাংকিং অ্যাকাউন্ট RBI-তেই রাখা হয় — তাই RBI 'ব্যাংকগুলির ব্যাংকার'।\n\n**উন্নয়নমূলক ভূমিকা ও পেমেন্ট ব্যবস্থা:** জাতীয় লক্ষ্য পূরণে RBI নানা প্রচারমূলক (promotional) কাজ করে এবং দেশে নিরাপদ ও দক্ষ পেমেন্ট ব্যবস্থা চালু ও উন্নত করে। আমানত বিমার প্রতিষ্ঠান DICGC RBI-রই সম্পূর্ণ মালিকানাধীন সহায়ক সংস্থা।",
-      "deep": null,
+      "standard": "RBI-র প্রধান কাজগুলিকে কয়েকটি ভাগে ভাগ করা যায়। একে একে দেখা যাক।\n\n**মুদ্রা কর্তৃপক্ষ (Monetary Authority):** RBI মুদ্রানীতি প্রণয়ন, বাস্তবায়ন ও পর্যবেক্ষণ করে। উদ্দেশ্য — প্রবৃদ্ধির লক্ষ্য মনে রেখে মূল্য স্থিতিশীলতা বজায় রাখা। মুদ্রানীতি কীভাবে কাজ করে, তা আমরা monetary_policy ও credit_control_tools অধ্যায়াংশে পড়ব।\n\n**নিয়ন্ত্রক ও তত্ত্বাবধায়ক (Regulator and supervisor):** দেশের ব্যাংকিং ও আর্থিক ব্যবস্থা যেসব ব্যাপক মাপকাঠির মধ্যে চলবে, তা RBI নির্ধারণ করে। লক্ষ্য — ব্যবস্থার প্রতি জনগণের আস্থা রক্ষা, আমানতকারীদের স্বার্থ সুরক্ষা এবং সাশ্রয়ী ব্যাংকিং সেবা। ভারতের আর্থিক ক্ষেত্র RBI দ্বারা নিয়ন্ত্রিত, এবং সব ব্যাংক ও আর্থিক প্রতিষ্ঠান RBI-র বিধি-নিয়মের আওতায় চলে। তত্ত্বাবধানকে আরও তীক্ষ্ণ করতে কেন্দ্রীয় বোর্ডের কমিটি হিসেবে ১৯৯৪ সালের নভেম্বরে গঠিত হয় বোর্ড ফর ফিনান্সিয়াল সুপারভিশন (BFS), যা বাণিজ্যিক ব্যাংক, আর্থিক প্রতিষ্ঠান ও অ-ব্যাংকিং আর্থিক মধ্যস্থতাকারীদের ওপর সমন্বিত তত্ত্বাবধান চালায়।\n\n**নোট জারিকারী (Issuer of currency):** RBI মুদ্রা নোট জারি, বিনিময় ও ধ্বংস করে এবং ভারত সরকারের তৈরি কয়েন প্রচলনে পৌঁছে দেয় — বিস্তারিত পরের অধ্যায়াংশে।\n\n**বৈদেশিক মুদ্রার ব্যবস্থাপক:** RBI বৈদেশিক মুদ্রা ব্যবস্থাপনা আইন, ১৯৯৯ (FEMA) পরিচালনা করে, যাতে বৈদেশিক বাণিজ্য ও লেনদেন সহজ হয়।\n\n**সরকারের ব্যাংকার ও ব্যাংকগুলির ব্যাংকার:** RBI কেন্দ্র ও রাজ্য সরকারের মার্চেন্ট ব্যাংকিংয়ের কাজ করে ও তাদের ব্যাংকার হিসেবে কাজ করে; আবার সব তফসিলি ব্যাংকের ব্যাংকিং অ্যাকাউন্ট RBI-তেই রাখা হয় — তাই RBI 'ব্যাংকগুলির ব্যাংকার'।\n\n**উন্নয়নমূলক ভূমিকা ও পেমেন্ট ব্যবস্থা:** জাতীয় লক্ষ্য পূরণে RBI নানা প্রচারমূলক (promotional) কাজ করে এবং দেশে নিরাপদ ও দক্ষ পেমেন্ট ব্যবস্থা চালু ও উন্নত করে। আমানত বিমার প্রতিষ্ঠান DICGC RBI-রই সম্পূর্ণ মালিকানাধীন সহায়ক সংস্থা।",
+      "deep": "**কাজ ও তার উদ্দেশ্য জোড়ায় জোড়ায়:** RBI-র প্রতিটি প্রধান কাজের একটি করে নির্দিষ্ট উদ্দেশ্য আছে, আর পরীক্ষার MATCH প্রশ্নে এই জোড়াই আসে।\n\n| কাজ | উদ্দেশ্য |\n|---|---|\n| মুদ্রা কর্তৃপক্ষ | প্রবৃদ্ধির লক্ষ্য মাথায় রেখে মূল্য স্থিতিশীলতা |\n| আর্থিক ব্যবস্থার নিয়ন্ত্রক ও তত্ত্বাবধায়ক | ব্যবস্থায় জনগণের আস্থা, আমানতকারীর স্বার্থরক্ষা, সাশ্রয়ী ব্যাংকিং সেবা |\n| বৈদেশিক মুদ্রার ব্যবস্থাপক (FEMA ১৯৯৯) | বৈদেশিক বাণিজ্য ও লেনদেন সহজ করা, বৈদেশিক মুদ্রা বাজারের সুশৃঙ্খল বিকাশ |\n| নোট জারিকারী | জনগণকে পর্যাপ্ত পরিমাণে ও ভালো মানের নোট-কয়েন জোগানো |\n| পেমেন্ট ও সেটলমেন্ট ব্যবস্থার নিয়ন্ত্রক | পেমেন্ট ব্যবস্থায় জনগণের আস্থা |\n\nএর বাইরে **সহায়ক ভূমিকা** দুটি: সরকারের ব্যাংকার (কেন্দ্র ও রাজ্য সরকারের মার্চেন্ট ব্যাংকিংসহ) এবং ব্যাংকগুলির ব্যাংকার (সব তফসিলি ব্যাংকের অ্যাকাউন্ট RBI-তে)। প্রশাসনিক পরিসংখ্যান: RBI-র দপ্তর **৩৪টি স্থানে**, আর **পাঁচটি** প্রশিক্ষণ প্রতিষ্ঠান।\n\n**মনে রাখার ফাঁদ:** নোট জারি করে RBI, কয়েন বানায় ভারত সরকার; আমানত বিমার সংস্থা DICGC RBI-র সম্পূর্ণ মালিকানাধীন সহায়ক সংস্থা; আর ব্যাংক, আর্থিক প্রতিষ্ঠান ও অ-ব্যাংকিং আর্থিক মধ্যস্থতাকারীদের সমন্বিত তত্ত্বাবধান করে কেন্দ্রীয় বোর্ডের কমিটি BFS।",
       "boxes": [
         {
           "kind": "remember",
@@ -95,7 +103,12 @@
         "c11",
         "c13",
         "c14",
-        "c37"
+        "c37",
+        "c46",
+        "c47",
+        "c48",
+        "c49",
+        "c50"
       ]
     },
     {
@@ -103,7 +116,7 @@
       "heading": "মুদ্রা জারি: নোট RBI-র, কয়েন সরকারের",
       "quick": "RBI আইনের ২২ ধারা অনুযায়ী ব্যাংক নোট জারির একমাত্র অধিকার RBI-র। কিন্তু কয়েনের নকশা ও মুদ্রণ করে ভারত সরকার (কয়েনেজ আইন, ২০১১); RBI কেবল কয়েন বিতরণ করে। ১ টাকার নোটও জারি করে ভারত সরকার — এটাই বড় ব্যতিক্রম।",
       "standard": "মুদ্রা জারির ক্ষমতা দুই ভাগে ভাগ করা — এই বিভাজনটাই পরীক্ষার প্রিয় বিষয়।\n\n**ব্যাংক নোট:** RBI আইনের ২২ ধারা অনুযায়ী ভারতে ব্যাংক নোট জারি করার একমাত্র অধিকার RBI-র। তাই WBCS ২০২১-এর প্রশ্ন — 'টাকার নোট ছাপানোর দায়িত্ব কার?' — এর উত্তর অর্থ মন্ত্রক বা প্রধানমন্ত্রীর দপ্তর নয়, রিজার্ভ ব্যাংক। নোটের নকশা, আকার ও উপাদান অবশ্য RBI একা ঠিক করে না: ২৫ ধারা অনুযায়ী কেন্দ্রীয় বোর্ডের সুপারিশ বিবেচনা করে কেন্দ্রীয় সরকার তা অনুমোদন করে। ২৬ ধারা অনুযায়ী প্রতিটি ব্যাংক নোট ভারতের যেকোনো জায়গায় আইনগত দরপত্র (legal tender) এবং কেন্দ্রীয় সরকার তার মূল্যের গ্যারান্টি দেয়। নোটের ওপর গভর্নরের স্বাক্ষরসহ 'I promise to pay the bearer' লেখা থাকে — এই প্রতিশ্রুতি জারিকারী হিসেবে RBI-র দায়।\n\n**কয়েন:** কয়েনের ক্ষেত্রে ছবিটা উল্টো। কয়েনেজ আইন, ২০১১ অনুযায়ী কয়েনের নকশা তৈরি ও টাঁকশালে মুদ্রণ করে ভারত সরকার; RBI-র ভূমিকা শুধু সরকারের সরবরাহ করা কয়েন বিতরণে সীমিত। আরেকটি ব্যতিক্রম: ১ টাকার নোট জারি করে ভারত সরকার, RBI নয়।\n\n**ছাপা ও বিতরণের জাল:** নোট ছাপা হয় চারটি ছাপাখানায় — দুটি সরকারি (SPMCIL: নাশিক ও দেওয়াস), দুটি RBI-র সহায়ক সংস্থা BRBNMPL-এর (মহীশূর ও শালবনি)। কয়েন তৈরি হয় SPMCIL-এর চারটি টাঁকশালে — মুম্বই, হায়দরাবাদ, কলকাতা ও নয়ডা। বিতরণের জন্য RBI নির্বাচিত তফসিলি ব্যাংকগুলিকে 'কারেন্সি চেস্ট' রাখার অনুমতি দিয়েছে — এগুলি হল মজুতঘর, যেখানে RBI-র পক্ষে নোট ও কয়েন রেখে এলাকার ব্যাংক শাখাগুলিতে পাঠানো হয়।",
-      "deep": "দুটি ধারা জোড়া মনে রাখো: ২২ = নোট জারির একমাত্র অধিকার, ২৬ = আইনগত দরপত্র ও সরকারি গ্যারান্টি। আর ব্যতিক্রম দুটি: কয়েন (সরকার) ও ১ টাকার নোট (সরকার)।",
+      "deep": "দুটি ধারা জোড়া মনে রাখো: ২২ = নোট জারির একমাত্র অধিকার, ২৬ = আইনগত দরপত্র ও সরকারি গ্যারান্টি। আর ব্যতিক্রম দুটি: কয়েন (সরকার) ও ১ টাকার নোট (সরকার)।\n\n**১ টাকার নোট কেন সরকারের দায়?** ২০১১ সালের কয়েনেজ আইনে জারি করা ১ টাকার নোট আইনি দরপত্র এবং RBI আইনের সব প্রয়োজনে তা **'রুপি কয়েন'** বলে গণ্য। সরকারের জারি করা কয়েন সরকারেরই দায়; তাই ১ টাকার নোটও **ভারত সরকারের দায়**, RBI-র নয়। স্বাধীন ভারতের **প্রথম ব্যাংক নোট** ছিল ১ টাকার নোট (১৯৪৯), যাতে রাজা জর্জের ছবির জায়গায় সারনাথের অশোকস্তম্ভের সিংহ-শীর্ষ এসেছিল।\n\n**মূল্যমান-সংক্রান্ত তথ্য:** ২ ও ৫ টাকার নোট ছাপা বন্ধ, ওই মূল্যমান এখন কয়েন হিসেবে চলে (coinised)। কয়েনেজ আইন, ২০১১ অনুযায়ী ১,০০০ টাকা পর্যন্ত মূল্যমানের কয়েন বানানো যায়। ৫০ পয়সা পর্যন্ত কয়েনকে বলে 'ছোট কয়েন' (small coins), আর ১ টাকা ও তার বেশি মূল্যমানের কয়েনকে 'রুপি কয়েন'। ২৫ পয়সার কয়েন ৩০ জুন ২০১১ থেকে প্রচলন থেকে প্রত্যাহৃত, অর্থাৎ আর আইনি দরপত্র নয়।",
       "boxes": [
         {
           "kind": "exam_note",
@@ -123,15 +136,21 @@
         "c18",
         "c19",
         "c20",
-        "c21"
+        "c21",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56"
       ]
     },
     {
       "id": "monetary_policy",
       "heading": "মুদ্রানীতি ও মুদ্রানীতি কমিটি (MPC)",
-      "quick": "মুদ্রানীতি ঠিক করে ছয় সদস্যের মুদ্রানীতি কমিটি (MPC), যা RBI আইনের 45ZB ধারায় গঠিত এবং যার সভাপতি গভর্নর। লক্ষ্য ৪% CPI মুদ্রাস্ফীতি। অক্টোবর ২০২৬-এর সিদ্ধান্তে (৭ অক্টোবর ২০২৬ পর্যন্ত হালনাগাদ) রেপো হার ৫.৫০%, SDF ৫.২৫%, MSF ও ব্যাংক হার ৫.৭৫%।",
+      "quick": "মুদ্রানীতি ঠিক করে ছয় সদস্যের মুদ্রানীতি কমিটি (MPC), যা RBI আইনের 45ZB ধারায় গঠিত এবং যার সভাপতি গভর্নর। লক্ষ্য ৪% CPI মুদ্রাস্ফীতি। অক্টোবর ২০২৬-এর সিদ্ধান্তে রেপো হার ৫.৫০%, SDF ৫.২৫%, MSF ও ব্যাংক হার ৫.৭৫%।",
       "standard": "মুদ্রানীতি মানে কেন্দ্রীয় ব্যাংকের হাতে থাকা হাতিয়ার দিয়ে অর্থের জোগান ও সুদের হার নিয়ন্ত্রণ — যাতে দাম স্থির থাকে, আবার প্রবৃদ্ধিও থেমে না যায়। RBI-র নিজের ভাষায় মুদ্রানীতির উদ্দেশ্য: প্রবৃদ্ধির লক্ষ্য মনে রেখে মূল্য স্থিতিশীলতা।\n\n**কে ঠিক করে?** মুদ্রানীতি কমিটি (Monetary Policy Committee, MPC) — RBI আইন, ১৯৩৪-এর 45ZB ধারায় গঠিত। বৈঠকে সভাপতিত্ব করেন RBI গভর্নর। অক্টোবর ২০২৬-এর ৬৩তম বৈঠকের (৫–৭ অক্টোবর) কার্যবিবরণীতে গভর্নরসহ মোট ছয়জন সদস্যের নাম আছে — তিনজন বহিরাগত সদস্য, মুদ্রানীতির দায়িত্বপ্রাপ্ত ডেপুটি গভর্নর এবং কেন্দ্রীয় বোর্ড মনোনীত একজন RBI আধিকারিক। স্বচ্ছতার জন্য প্রতিটি বৈঠকের কার্যবিবরণী 45ZL ধারা অনুযায়ী বৈঠকের চতুর্দশ দিনে প্রকাশ করতে হয়, যেখানে প্রতিটি সদস্যের ভোটও ছাপা হয়।\n\n**লক্ষ্য কী?** শিরোনাম মুদ্রাস্ফীতির (headline CPI inflation) লক্ষ্য ৪ শতাংশ — RBI-র জুন ২০২৫-এর বিবৃতিতেও এই ৪% লক্ষ্যের সঙ্গে মুদ্রাস্ফীতির টেকসই মিল (durable alignment) অর্জনের কথা বলা হয়েছে।\n\n**সাম্প্রতিক সিদ্ধান্ত (৭ অক্টোবর ২০২৬ পর্যন্ত):** মুদ্রাস্ফীতি বাড়ার আশঙ্কায় MPC সর্বসম্মতিতে নীতি রেপো হার ২৫ বেসিস পয়েন্ট বাড়িয়ে ৫.৫০% করে এবং নীতির ভঙ্গি (stance) 'calibrated tightening' করা হয়। এর ফলে SDF হার দাঁড়ায় ৫.২৫% এবং MSF হার ও ব্যাংক হার ৫.৭৫%। এই হারগুলি প্রতিটি বৈঠকে বদলাতে পারে — পরীক্ষার আগে RBI-র ওয়েবসাইটে সর্বশেষ হার দেখে নেওয়া উচিত।",
-      "deep": null,
+      "deep": "**নীতির অপারেটিং লক্ষ্য ও করিডোর:** মুদ্রানীতির **অপারেটিং লক্ষ্য** হল ভারিত গড় কল রেট (**WACR**), অর্থাৎ ব্যাংকগুলির মধ্যে রাতারাতি ধারের গড় সুদের হার। RBI চায় এই হার **LAF করিডোরের** ভিতরে থাকুক: করিডোরের মেঝে স্থায়ী আমানত সুবিধার (SDF) হার, ছাদ MSF হার, আর মাঝখানে নীতি রেপো হার। ২০২৬-র অক্টোবরে করিডোর ৫.২৫%–৫.৭৫%, রেপো ৫.৫০%: রেপোর ২৫ বেসিস পয়েন্ট উপরে-নিচে। ২০২০-র মার্চে করিডোর ৫০ থেকে ৬৫ বেসিস পয়েন্টে চওড়া করা হয়, তখন রিভার্স রেপো হার রেপোর ৪০ bps নিচে রাখা হয় আর MSF রেপোর ২৫ bps উপরে।\n\n**নীতির ভঙ্গি (Stance)-র তিন রূপ ও উদাহরণ:**\n- **সহায়ক (Accommodative):** মার্চ ২০২০-তে MPC ৪-২ ভোটে রেপো ৭৫ bps কমিয়ে ৪.৪% করে এবং কোভিডের ধাক্কায় প্রবৃদ্ধি চাঙ্গা করতে সহায়ক ভঙ্গি রাখে।\n- **নিরপেক্ষ (Neutral):** ২০২৫-এর ফেব্রুয়ারি থেকে মোট ১০০ bps হার কমানোর পর জুন ২০২৫-এ রেপো ৫০ bps কমে ৫.৫০% হয় এবং ভঙ্গি সহায়ক থেকে নিরপেক্ষে বদলায়।\n- **ক্রমাঙ্কিত কঠোরতা (Calibrated tightening):** অক্টোবর ২০২৬-এ মুদ্রাস্ফীতির চাপে ভঙ্গি এই রূপে বদলানো হয়।\n\nমনে রাখো: হারের সংখ্যা সময়ের সঙ্গে বদলায়, কিন্তু **ভঙ্গি আর হারের দিক** (কমালে চাঙ্গা, বাড়ালে কঠোর) একসঙ্গে পড়লে প্রশ্ন সহজ হয়।",
       "boxes": [
         {
           "kind": "dont_confuse",
@@ -148,15 +167,20 @@
         "c22",
         "c23",
         "c25",
-        "c24"
+        "c24",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61"
       ]
     },
     {
       "id": "credit_control_tools",
       "heading": "ঋণ নিয়ন্ত্রণের হাতিয়ার: রেপো, CRR, SLR",
-      "quick": "তিনটি প্রধান হাতিয়ার: (১) রেপো হার — যে হারে RBI ব্যাংকগুলিকে তারল্য জোগায়; (২) CRR — NDTL-এর ৩% নগদ RBI-র কাছে জমা (সুদ মেলে না); (৩) SLR — NDTL-এর ১৮% তরল সম্পদ ব্যাংকের নিজের কাছে। হারগুলি অক্টোবর ২০২৬ পর্যন্ত হালনাগাদ তথ্য অনুযায়ী।",
-      "standard": "MPC হার ঠিক করে, কিন্তু সেই সিদ্ধান্ত ব্যাংকিং ব্যবস্থায় পৌঁছায় কয়েকটি হাতিয়ার দিয়ে। LAF (Liquidity Adjustment Facility) হল সেই কাঠামো, যার মধ্যে রেপো অপারেশন দিয়ে তারল্য ঢোকানো (injection) এবং রিভার্স রেপো অপারেশন দিয়ে তারল্য শোষণ (absorption) করা হয়।\n\n**রেপো ও রিভার্স রেপো:** রেপো হারে ব্যাংকগুলি RBI-র কাছ থেকে স্বল্পমেয়াদে অর্থ নেয় — তাই রেপো বাড়লে ব্যাংকের ধারের খরচ বাড়ে, ঋণ মহার্ঘ হয়, মুদ্রাস্ফীতি চাপে পড়ে। উল্টো দিকে, রিভার্স রেপোতে RBI ব্যাংকগুলির অতিরিক্ত অর্থ শোষণ করে; স্থির হারের রিভার্স রেপো হার LAF করিডোরের মেঝে (floor) তৈরি করে। জরুরি প্রয়োজনে ব্যাংক অতিরিক্ত SLR সম্পদের বিনিময়ে MSF (Marginal Standing Facility) জানালা দিয়ে রাতারাতি ধার নিতে পারে — MSF হার থাকে রেপো হারের উপরে (অক্টোবর ২০২৬-এ ৫.৭৫%)।\n\n**CRR (Cash Reserve Ratio):** প্রতিটি ব্যাংককে তার মোট চাহিদা ও মেয়াদি দায়ের (NDTL) নির্দিষ্ট শতাংশ নগদে RBI-র কাছে রাখতে হয়। জুন ২০২৫-এর সিদ্ধান্তে CRR ১০০ বেসিস পয়েন্ট কমিয়ে NDTL-এর ৩.০% করা হয় (চার কিস্তিতে, সেপ্টেম্বর–নভেম্বর ২০২৫) — এতে প্রায় ২.৫ লক্ষ কোটি টাকা প্রাথমিক তারল্য ব্যবস্থায় মুক্ত হয়। মনে রাখো: CRR জমার ওপর RBI কোনো সুদ দেয় না। CRR বাড়ালে ব্যাংকের ঋণযোগ্য অর্থ কমে, কমালে বাড়ে।\n\n**SLR (Statutory Liquidity Ratio):** CRR-এর পাশাপাশি প্রতিটি ব্যাংককে ভারতে তরল সম্পদ ধরে রাখতে হয় — বর্তমানে (RBI-র নির্দেশিকা, ৯ অক্টোবর ২০২৬ হালনাগাদ) NDTL-এর কমপক্ষে ১৮%। SLR সম্পদ রাখা যায় নগদে, সোনায়, অথবা অনাবদ্ধ অনুমোদিত সিকিউরিটিতে (সরকারি ডেটেড সিকিউরিটি, ট্রেজারি বিল, রাজ্য সরকারের সিকিউরিটি)। CRR-এর সঙ্গে মূল পার্থক্য: CRR জমা থাকে RBI-র কাছে, SLR সম্পদ থাকে ব্যাংকের নিজের কাছে।\n\nWBCS ২০২৩-এর প্রশ্নটি এই অধ্যায়াংশ দিয়েই মেলানো যায়: SLR কমালে ব্যাংকের ঋণযোগ্য অর্থ বাড়ে — অর্থাৎ অর্থের জোগান বেড়ে মুদ্রাস্ফীতির চাপ তৈরি হয়।",
-      "deep": "সংখ্যার সারি (অক্টোবর ২০২৬ পর্যন্ত): রেপো ৫.৫০ — SDF ৫.২৫ — MSF/ব্যাংক হার ৫.৭৫ — CRR ৩.০ — SLR ১৮। হার বদলায় প্রতি MPC বৈঠকে; সংখ্যা নয়, প্রতিটি হাতিয়ারের **দিক** (বাড়ালে কী হয়, কমালে কী হয়) মনে রাখলেই বেশিরভাগ প্রশ্ন মিলবে।",
+      "quick": "তিনটি প্রধান হাতিয়ার: (১) রেপো হার — যে হারে RBI ব্যাংকগুলিকে তারল্য জোগায়; (২) CRR — NDTL-এর ৩% নগদ RBI-র কাছে জমা (সুদ মেলে না); (৩) SLR — NDTL-এর ১৮% তরল সম্পদ ব্যাংকের নিজের কাছে। হারগুলি অক্টোবর ২০২৬-এর; পরে বদলাতে পারে।",
+      "standard": "MPC হার ঠিক করে, কিন্তু সেই সিদ্ধান্ত ব্যাংকিং ব্যবস্থায় পৌঁছায় কয়েকটি হাতিয়ার দিয়ে। LAF (Liquidity Adjustment Facility) হল সেই কাঠামো, যার মধ্যে রেপো অপারেশন দিয়ে তারল্য ঢোকানো (injection) এবং রিভার্স রেপো অপারেশন দিয়ে তারল্য শোষণ (absorption) করা হয়।\n\n**রেপো ও রিভার্স রেপো:** রেপো হারে ব্যাংকগুলি RBI-র কাছ থেকে স্বল্পমেয়াদে অর্থ নেয় — তাই রেপো বাড়লে ব্যাংকের ধারের খরচ বাড়ে, ঋণ মহার্ঘ হয়, মুদ্রাস্ফীতি চাপে পড়ে। উল্টো দিকে, রিভার্স রেপোতে RBI ব্যাংকগুলির অতিরিক্ত অর্থ শোষণ করে; স্থির হারের রিভার্স রেপো হার LAF করিডোরের মেঝে (floor) তৈরি করে। জরুরি প্রয়োজনে ব্যাংক অতিরিক্ত SLR সম্পদের বিনিময়ে MSF (Marginal Standing Facility) জানালা দিয়ে রাতারাতি ধার নিতে পারে — MSF হার থাকে রেপো হারের উপরে (অক্টোবর ২০২৬-এ ৫.৭৫%)।\n\n**CRR (Cash Reserve Ratio):** প্রতিটি ব্যাংককে তার মোট চাহিদা ও মেয়াদি দায়ের (NDTL) নির্দিষ্ট শতাংশ নগদে RBI-র কাছে রাখতে হয়। জুন ২০২৫-এর সিদ্ধান্তে CRR ১০০ বেসিস পয়েন্ট কমিয়ে NDTL-এর ৩.০% করা হয় (চার কিস্তিতে, সেপ্টেম্বর–নভেম্বর ২০২৫) — এতে প্রায় ২.৫ লক্ষ কোটি টাকা প্রাথমিক তারল্য ব্যবস্থায় মুক্ত হয়। মনে রাখো: CRR জমার ওপর RBI কোনো সুদ দেয় না। CRR বাড়ালে ব্যাংকের ঋণযোগ্য অর্থ কমে, কমালে বাড়ে।\n\n**SLR (Statutory Liquidity Ratio):** CRR-এর পাশাপাশি প্রতিটি ব্যাংককে ভারতে তরল সম্পদ ধরে রাখতে হয় — বর্তমানে NDTL-এর কমপক্ষে ১৮%। SLR সম্পদ রাখা যায় নগদে, সোনায়, অথবা অনাবদ্ধ অনুমোদিত সিকিউরিটিতে (সরকারি ডেটেড সিকিউরিটি, ট্রেজারি বিল, রাজ্য সরকারের সিকিউরিটি)। CRR-এর সঙ্গে মূল পার্থক্য: CRR জমা থাকে RBI-র কাছে, SLR সম্পদ থাকে ব্যাংকের নিজের কাছে।\n\nWBCS ২০২৩-এর প্রশ্নটি এই অধ্যায়াংশ দিয়েই মেলানো যায়: SLR কমালে ব্যাংকের ঋণযোগ্য অর্থ বাড়ে — অর্থাৎ অর্থের জোগান বেড়ে মুদ্রাস্ফীতির চাপ তৈরি হয়।",
+      "deep": "সংখ্যার সারি (অক্টোবর ২০২৬ পর্যন্ত): রেপো ৫.৫০ — SDF ৫.২৫ — MSF/ব্যাংক হার ৫.৭৫ — CRR ৩.০ — SLR ১৮। হার বদলায় প্রতি MPC বৈঠকে; সংখ্যা নয়, প্রতিটি হাতিয়ারের **দিক** (বাড়ালে কী হয়, কমালে কী হয়) মনে রাখলেই বেশিরভাগ প্রশ্ন মিলবে।\n\n**সংকটকালে হাতিয়ারগুলির ব্যবহার, ২০২০-র মার্চের উদাহরণ:** কোভিডের ধাক্কায় RBI একসঙ্গে একাধিক হাতিয়ার চালায়:\n- **রেপো কমানো:** ৭৫ bps কমে ৪.৪%, রিভার্স রেপো ৪.০%।\n- **CRR কমানো:** সব ব্যাংকের CRR ১০০ bps কমিয়ে NDTL-এর ৩.০% করা হয়, ২৮ মার্চ ২০২০ থেকে এক বছরের জন্য।\n- **ন্যূনতম দৈনিক CRR রক্ষার শর্ত শিথিল:** ৯০% থেকে ৮০% করা হয় (এককালীন ছাড়, ২৬ জুন ২০২০ পর্যন্ত)।\n- **CRR থেকে ছাড়:** ৩১ জানুয়ারি–৩১ জুলাই ২০২০-র মধ্যে গাড়ি, আবাসন ও MSME-র জন্য বাড়তি খুচরো ঋণে CRR রাখতে হয়নি।\n- **দীর্ঘমেয়াদি রেপো অপারেশন (LTRO):** ফেব্রুয়ারি–মার্চ ২০২০-তে এক ও তিন বছরের মেয়াদে পাঁচটি LTRO-র মাধ্যমে ১,২৫,০০০ কোটি টাকার দীর্ঘস্থায়ী তারল্য নির্দিষ্ট রেপো হারে জোগানো হয়।\n\nএর পুরো লক্ষ্য ছিল ব্যাংকের হাতে ঋণযোগ্য অর্থ বাড়ানো: **CRR কমা মানে ঋণযোগ্য অর্থ বাড়া**, এই যুক্তিই WBCS-এর CRR/SLR-সংক্রান্ত প্রশ্নের মূল চাবি।",
       "boxes": [
         {
           "kind": "remember",
@@ -178,15 +202,19 @@
         "c26",
         "c27",
         "c28",
-        "c29"
+        "c29",
+        "c62",
+        "c63",
+        "c64",
+        "c65"
       ]
     },
     {
       "id": "banking_structure",
       "heading": "ব্যাংকিং ব্যবস্থার কাঠামো: জাতীয়করণ থেকে সংস্কার",
       "quick": "ভারতের ব্যাংকিং ব্যবস্থা RBI-র নিয়ন্ত্রণে চলে। বড় মোড় তিনটি: ১৯৬৯ সালে ১৪টি ও ১৯৮০ সালে ৬টি ব্যাংকের জাতীয়করণ, এবং ১৯৯১-পরবর্তী সংস্কারে বেসরকারি ব্যাংকের আগমন ও ব্যাংকে বিদেশি বিনিয়োগের সীমা প্রায় ৭৪%।",
-      "standard": "ভারতের সব ব্যাংক ও আর্থিক প্রতিষ্ঠান RBI-র বিধি-নিয়মের আওতায় চলে — NCERT একাদশ শ্রেণির ভাষায়, RBI ঠিক করে ব্যাংকগুলি নিজেদের কাছে কত অর্থ রাখতে পারবে, সুদের হার কী হবে, কোন খাতে কেমন ঋণ যাবে। RBI আইনের দ্বিতীয় তফসিলে অন্তর্ভুক্ত ব্যাংকগুলিকে বলা হয় তফসিলি ব্যাংক (Scheduled Bank); সব তফসিলি ব্যাংকের অ্যাকাউন্ট RBI-তে থাকে।\n\n**জাতীয়করণের যুগ:** স্বাধীনতার পর ব্যাংকিংকে সামাজিক লক্ষ্যের সঙ্গে যুক্ত করতে সরকার বড় বেসরকারি ব্যাংকগুলি জাতীয়করণ করে। অর্থনৈতিক সমীক্ষা ২০২১-২২ অনুযায়ী, ১৯৬৯ সালে ব্যাংকিং কোম্পানিজ (অ্যাকুইজিশন অ্যান্ড ট্রান্সফার অফ আন্ডারটেকিংস) আইন, ১৯৭০-এর মাধ্যমে ১৪টি ব্যাংক জাতীয়করণ হয়; ১৯৮০ সালে দ্বিতীয় দফায় আরও ৬টি ব্যাংক জাতীয়করণ হয়। IDO ২০১৯ ও WBCS ২০১৫ — দুই পরীক্ষাতেই এই ১৪ সংখ্যাটি সরাসরি জিজ্ঞাসা করা হয়েছে।\n\n**সংস্কারের যুগ:** ১৯৯১-পরবর্তী আর্থিক ক্ষেত্র সংস্কারে ছবি বদলায়। NCERT অনুযায়ী, সংস্কার নীতির ফলে ভারতীয় ও বিদেশি — দুই ধরনের বেসরকারি ব্যাংকই প্রতিষ্ঠিত হয় এবং ব্যাংকগুলিতে বিদেশি বিনিয়োগের সীমা বাড়িয়ে প্রায় ৭৪% করা হয়। তবে সব ম্যানেজারিয়াল দিক RBI-র হাতে রাখা হয়, যাতে অ্যাকাউন্টধারী ও দেশের স্বার্থ সুরক্ষিত থাকে।\n\n**তত্ত্বাবধানের কাঠামো:** নিয়ন্ত্রণের কেন্দ্রে RBI নিজে; তার কেন্দ্রীয় বোর্ডের কমিটি BFS (১৯৯৪) ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলির সমন্বিত তত্ত্বাবধান করে, আর আমানতকারীদের সুরক্ষায় কাজ করে RBI-র সহায়ক সংস্থা DICGC।",
-      "deep": null,
+      "standard": "ভারতের সব ব্যাংক ও আর্থিক প্রতিষ্ঠান RBI-র বিধি-নিয়মের আওতায় চলে — RBI ঠিক করে ব্যাংকগুলি নিজেদের কাছে কত অর্থ রাখতে পারবে, সুদের হার কী হবে, কোন খাতে কেমন ঋণ যাবে। RBI আইনের দ্বিতীয় তফসিলে অন্তর্ভুক্ত ব্যাংকগুলিকে বলা হয় তফসিলি ব্যাংক (Scheduled Bank); সব তফসিলি ব্যাংকের অ্যাকাউন্ট RBI-তে থাকে।\n\n**জাতীয়করণের যুগ:** স্বাধীনতার পর ব্যাংকিংকে সামাজিক লক্ষ্যের সঙ্গে যুক্ত করতে সরকার বড় বেসরকারি ব্যাংকগুলি জাতীয়করণ করে। ১৯৬৯ সালে ব্যাংকিং কোম্পানিজ (অ্যাকুইজিশন অ্যান্ড ট্রান্সফার অফ আন্ডারটেকিংস) আইন, ১৯৭০-এর মাধ্যমে ১৪টি ব্যাংক জাতীয়করণ হয়; ১৯৮০ সালে দ্বিতীয় দফায় আরও ৬টি ব্যাংক জাতীয়করণ হয়। IDO ২০১৯ ও WBCS ২০১৫ — দুই পরীক্ষাতেই এই ১৪ সংখ্যাটি সরাসরি জিজ্ঞাসা করা হয়েছে।\n\n**সংস্কারের যুগ:** ১৯৯১-পরবর্তী আর্থিক ক্ষেত্র সংস্কারে ছবি বদলায়। সংস্কার নীতির ফলে ভারতীয় ও বিদেশি — দুই ধরনের বেসরকারি ব্যাংকই প্রতিষ্ঠিত হয় এবং ব্যাংকগুলিতে বিদেশি বিনিয়োগের সীমা বাড়িয়ে প্রায় ৭৪% করা হয়। তবে সব ম্যানেজারিয়াল দিক RBI-র হাতে রাখা হয়, যাতে অ্যাকাউন্টধারী ও দেশের স্বার্থ সুরক্ষিত থাকে।\n\n**তত্ত্বাবধানের কাঠামো:** নিয়ন্ত্রণের কেন্দ্রে RBI নিজে; তার কেন্দ্রীয় বোর্ডের কমিটি BFS (১৯৯৪) ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলির সমন্বিত তত্ত্বাবধান করে, আর আমানতকারীদের সুরক্ষায় কাজ করে RBI-র সহায়ক সংস্থা DICGC।",
+      "deep": "**ব্যাংকিং ব্যবস্থার ভিতরে বিশেষায়িত শীর্ষ প্রতিষ্ঠান:** RBI নিয়ন্ত্রক, কিন্তু নির্দিষ্ট খাতের জন্য আইনে আলাদা শীর্ষ প্রতিষ্ঠান গড়া হয়েছে। তাদের খাত গুলিয়ে ফেলাই পরীক্ষার সবচেয়ে সাধারণ ফাঁদ।\n\n| প্রতিষ্ঠান | কোন খাত | প্রতিষ্ঠা |\n|---|---|---|\n| **NABARD** | কৃষি, ক্ষুদ্র ও কুটির শিল্প, হস্তশিল্পসহ **গ্রামীণ উন্নয়ন** | ১২ জুলাই ১৯৮২, সংসদের আইনে |\n| **EXIM Bank** | **রপ্তানি ও আমদানি** অর্থায়ন | ১৯৮২, EXIM Bank আইন ১৯৮১ |\n| **SIDBI** | **ক্ষুদ্র, ছোট ও মাঝারি উদ্যোগ (MSME)** | ২ এপ্রিল ১৯৯০ |\n\nNABARD সমবায় ব্যাংক, আঞ্চলিক গ্রামীণ ব্যাংক (RRB) ও RBI-অনুমোদিত অন্যান্য প্রতিষ্ঠানকে স্বল্পমেয়াদি মৌসুমি কৃষি-কার্যক্রমের জন্য **পুনঃঅর্থায়ন (refinance)** দেয়। তাই 'NABARD কীসের সঙ্গে যুক্ত?' প্রশ্নের উত্তর **গ্রামীণ উন্নয়ন**, আর 'EXIM Bank কাদের নিয়ে কাজ করে?' প্রশ্নের উত্তর রপ্তানিকারক ও আমদানিকারক।\n\n**শিল্পঋণের শীর্ষ প্রতিষ্ঠান বলে NABARD-কে চালালে ভুল হবে:** NABARD-এর ক্ষেত্র কৃষি ও গ্রামীণ কার্যকলাপ; ক্ষুদ্র ও মাঝারি শিল্প-উদ্যোগের প্রসার ও অর্থায়নের প্রধান প্রতিষ্ঠান SIDBI। 'NABARD-এর বৈশিষ্ট্য নয় কোনটি?' ধরনের প্রশ্নে এই পার্থক্যই কাজে লাগে। (এই প্রতিষ্ঠানগুলির বিস্তারিত ECO-08 অধ্যায়ে।)",
       "boxes": [
         {
           "kind": "exam_note",
@@ -205,7 +233,11 @@
         "c36",
         "c06",
         "c07",
-        "c37"
+        "c37",
+        "c66",
+        "c67",
+        "c68",
+        "c69"
       ]
     }
   ],
@@ -611,6 +643,27 @@
       "url": "https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=3847",
       "accessed_at": "2026-11-19",
       "publisher": "RBI"
+    },
+    {
+      "id": "s9",
+      "title": "PIB release: Agriculture Development Bank (NABARD)",
+      "publisher": "GOVT",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=83666&reg=48&lang=2",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "title": "PIB release: Ex-post-facto approval to capital infusion made in Export Import Bank of India (EXIM BANK)",
+      "publisher": "GOVT",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=126757&reg=3&lang=2",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "title": "PIB release: SIDBI Foundation Day (2 April 2018)",
+      "publisher": "GOVT",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1526527&ui=2&tf=1&pli=1&reg=3&lang=2",
+      "accessed_at": "2026-12-25"
     }
   ],
   "claims": [
@@ -879,6 +932,223 @@
       "source": "s7",
       "page": "Chapter I, definition (23)",
       "quote": "'Scheduled Bank' means a bank included in the Second Schedule to the Reserve Bank of India Act, 1934."
+    },
+    {
+      "id": "c39",
+      "claim": "The RBI Central Office is where the Governor sits and where policies are formulated.",
+      "source": "s1",
+      "page": "About Us",
+      "quote": "The Central Office is where the Governor sits and where policies are formulated."
+    },
+    {
+      "id": "c40",
+      "claim": "Directors of the Central Board are appointed or nominated for a period of four years.",
+      "source": "s1",
+      "page": "Central Board",
+      "quote": "Appointed/nominated for a period of four years"
+    },
+    {
+      "id": "c41",
+      "claim": "The non-official directors are ten directors nominated by Government from various fields and two government officials, plus four directors, one from each of four local boards.",
+      "source": "s1",
+      "page": "Central Board",
+      "quote": "Nominated by Government: ten Directors from various fields and two government officials"
+    },
+    {
+      "id": "c42",
+      "claim": "The Central Board's function is general superintendence and direction of the Bank's affairs.",
+      "source": "s1",
+      "page": "Central Board",
+      "quote": "General superintendence and direction of the Bank's affairs"
+    },
+    {
+      "id": "c43",
+      "claim": "The BFS was set up to strengthen supervision and surveillance over the financial system and give sharper focus to supervisory policy.",
+      "source": "s1",
+      "page": "BFS",
+      "quote": "The BFS was set up to strengthen supervision and surveillance over the financial system"
+    },
+    {
+      "id": "c44",
+      "claim": "Acts administered by the RBI include the RBI Act 1934, the Banking Regulation Act 1949 and the Foreign Exchange Management Act 1999.",
+      "source": "s1",
+      "page": "Legal Framework",
+      "quote": "Banking Regulation Act, 1949 Foreign Exchange Management Act, 1999"
+    },
+    {
+      "id": "c45",
+      "claim": "The Indian Coinage Act, 2011 governs currency and coins.",
+      "source": "s1",
+      "page": "Legal Framework",
+      "quote": "Indian Coinage Act, 2011 : Governs currency and coins"
+    },
+    {
+      "id": "c46",
+      "claim": "As manager of foreign exchange the RBI manages FEMA 1999; objective: to facilitate external trade and payment and promote orderly development and maintenance of the foreign exchange market.",
+      "source": "s1",
+      "page": "Main Functions",
+      "quote": "to facilitate external trade and payment and promote orderly development and maintenance of foreign exchange market in India."
+    },
+    {
+      "id": "c47",
+      "claim": "Objective of the issuer-of-currency function: to give the public adequate quantity of currency notes and coins in good quality.",
+      "source": "s1",
+      "page": "Main Functions",
+      "quote": "to give the public adequate quantity of supplies of currency notes and coins and in good quality."
+    },
+    {
+      "id": "c48",
+      "claim": "Objectives of the RBI as regulator and supervisor: maintain public confidence in the system, protect depositors' interest and provide cost-effective banking services to the public.",
+      "source": "s1",
+      "page": "Main Functions",
+      "quote": "maintain public confidence in the system, protect depositors' interest and provide cost-effective banking services to the public."
+    },
+    {
+      "id": "c49",
+      "claim": "As regulator of payment and settlement systems the RBI aims to maintain public confidence in the payment and settlement system.",
+      "source": "s1",
+      "page": "Main Functions",
+      "quote": "maintain public confidence in payment and settlement system"
+    },
+    {
+      "id": "c50",
+      "claim": "The RBI has offices at 34 locations and five training establishments.",
+      "source": "s1",
+      "page": "Offices",
+      "quote": "The Reserve Bank of India has offices at 34 locations."
+    },
+    {
+      "id": "c51",
+      "claim": "One Rupee notes issued under the Coinage Act, 2011 are legal tender and are included in the expression Rupee coin for all purposes of the RBI Act, 1934.",
+      "source": "s3",
+      "page": "FAQ coins",
+      "quote": "The One Rupee notes issued under the Coinage Act, 2011 are legal tender and included in the expression Rupee coin for all the purposes of the Reserve Bank of India Act, 1934."
+    },
+    {
+      "id": "c52",
+      "claim": "Rupee coins issued by the Government are liabilities of the Government, so the one rupee note is also a liability of the Government of India.",
+      "source": "s3",
+      "page": "FAQ coins",
+      "quote": "Since the rupee coins issued by Government constitute the liabilities of the Government, one rupee Note is also liability of the Government of India."
+    },
+    {
+      "id": "c53",
+      "claim": "The first banknote issued by independent India was the one rupee note, issued in 1949, with the Lion Capital of Ashoka Pillar replacing the portrait of King George.",
+      "source": "s3",
+      "page": "FAQ history",
+      "quote": "The first banknote issued by independent India was the one rupee note issued in 1949."
+    },
+    {
+      "id": "c54",
+      "claim": "The printing of Rs 2 and Rs 5 notes has been discontinued and these denominations have been coinised.",
+      "source": "s3",
+      "page": "FAQ notes",
+      "quote": "The printing of notes in the denominations of ₹2 and ₹5 has been discontinued"
+    },
+    {
+      "id": "c55",
+      "claim": "Coins can be issued up to the denomination of Rs 1000 under the Coinage Act, 2011; coins up to 50 paise are small coins and coins of Rupee one and above are rupee coins.",
+      "source": "s3",
+      "page": "FAQ coins",
+      "quote": "Coins can be issued up to the denomination of ₹1000 under The Coinage Act, 2011."
+    },
+    {
+      "id": "c56",
+      "claim": "Twenty-five paise coins were withdrawn from circulation with effect from 30 June 2011 and are no more legal tender.",
+      "source": "s3",
+      "page": "FAQ coins",
+      "quote": "Twenty-five (25) paise coins have been withdrawn from circulation with effect from June 30, 2011"
+    },
+    {
+      "id": "c57",
+      "claim": "The weighted average call rate (WACR) is the operating target of monetary policy.",
+      "source": "s5",
+      "page": "para 16",
+      "quote": "the weighted average call rate (WACR) – the operating target of monetary policy"
+    },
+    {
+      "id": "c58",
+      "claim": "In June 2025 the MPC cut the repo rate by 50 bps to 5.50% and changed the stance from accommodative to neutral, after a cumulative 100 bps of cuts since February 2025.",
+      "source": "s5",
+      "page": "paras 4, 7",
+      "quote": "the MPC also decided to change the stance from accommodative to neutral."
+    },
+    {
+      "id": "c59",
+      "claim": "In March 2020 the MPC (4-2 majority) cut the policy repo rate by 75 bps to 4.4% and kept an accommodative stance to revive growth and mitigate the impact of COVID-19.",
+      "source": "s8",
+      "page": "para 2",
+      "quote": "the MPC voted with a 4-2 majority to reduce the policy rate by 75 basis points to 4.4 per cent."
+    },
+    {
+      "id": "c60",
+      "claim": "In March 2020 the policy rate corridor was widened from 50 bps to 65 bps: the reverse repo rate was set 40 bps below the repo rate (from 25 bps), while the MSF rate stayed 25 bps above the repo rate.",
+      "source": "s8",
+      "page": "para 20",
+      "quote": "it has been decided to widen the existing policy rate corridor from 50 bps to 65 bps."
+    },
+    {
+      "id": "c61",
+      "claim": "On 7 October 2026 the MPC changed the stance to calibrated tightening.",
+      "source": "s4",
+      "page": "para 6",
+      "quote": "The MPC also decided to change the stance to calibrated tightening."
+    },
+    {
+      "id": "c62",
+      "claim": "In March 2020 the RBI reduced CRR of all banks by 100 bps to 3.0% of NDTL from the fortnight beginning 28 March 2020 for a period of one year.",
+      "source": "s8",
+      "page": "para 16",
+      "quote": "to reduce the cash reserve ratio (CRR) of all banks by 100 basis points to 3.0 per cent of net demand and time liabilities (NDTL)"
+    },
+    {
+      "id": "c63",
+      "claim": "In February-March 2020 the RBI conducted five long term repo operations (LTROs) of one-year and three-year tenors amounting to Rs 1,25,000 crore of durable liquidity at a fixed repo rate.",
+      "source": "s8",
+      "page": "para 4 measures",
+      "quote": "five long term repo operations (LTROs) between February 17 and March 18, 2020 for one-year and three-year tenors amounting to ₹ 1,25,000 crore of durable liquidity at reasonable cost (fixed repo rate)."
+    },
+    {
+      "id": "c64",
+      "claim": "Banks were exempted from CRR maintenance on incremental credit disbursed between 31 January and 31 July 2020 on retail loans for automobiles, residential housing and MSME loans.",
+      "source": "s8",
+      "page": "para 4 measures",
+      "quote": "exemption on incremental credit disbursed by banks between January 31 - July 31, 2020 on retail loans for automobiles, residential housing and loans to micro, small and medium enterprises (MSMEs) from the maintenance of cash reserve ratio (CRR)."
+    },
+    {
+      "id": "c65",
+      "claim": "The requirement of minimum daily CRR balance maintenance was reduced from 90 to 80 per cent from 28 March 2020, as a one-time dispensation up to 26 June 2020.",
+      "source": "s8",
+      "page": "para 17",
+      "quote": "to reduce the requirement of minimum daily CRR balance maintenance from 90 per cent to 80 per cent"
+    },
+    {
+      "id": "c66",
+      "claim": "NABARD was established on 12 July 1982 by an Act of Parliament to provide and regulate credit for agriculture, small scale, cottage and village industries, handicrafts and other rural activities.",
+      "source": "s9",
+      "page": "PIB release text",
+      "quote": "National Bank for Agriculture and Rural Development (NABARD) was established on 12 July 1982 by an Act of the Parliament for providing and regulating credit and other facilities for the promotion and development of agriculture, small scale industries, cottage and village industries, handicrafts and other rural crafts and other allied economic activities in rural areas"
+    },
+    {
+      "id": "c67",
+      "claim": "NABARD provides refinance assistance under Sec. 21(i) of the NABARD Act, 1981 for short term seasonal agricultural operations to cooperatives, RRBs and other institutions approved by RBI.",
+      "source": "s9",
+      "page": "PIB release text",
+      "quote": "NABARD provides refinance assistance under Sec.21 (i) of NABARD Act, 1981 for Short Term Seasonal Agricultural Operations (STSAO) purposes for a period not exceeding 8 months to Cooperatives, Regional Rural Banks (RRBs) and any other financial institutions approved by Reserve Bank of India."
+    },
+    {
+      "id": "c68",
+      "claim": "EXIM Bank was set up as a statutory Corporation in 1982 under the Export Import Bank of India Act, 1981, to provide financial assistance to exporters and importers and to coordinate institutions financing export and import of goods and services.",
+      "source": "s10",
+      "page": "Background",
+      "quote": "The EXIM Bank was set up as a statutory Corporation in 1982 under the Export Import Bank of India Act, 1981 for providing financial assistance to exporters and importers, and for functioning as principal financial institution for coordinating the working of institutions, engaged in financing export and import of goods and services."
+    },
+    {
+      "id": "c69",
+      "claim": "SIDBI, set up on April 2, 1990 under an Act of Parliament, is the principal financial institution for promotion, financing and development of the MSME sector and for coordination of institutions engaged in similar activities.",
+      "source": "s11",
+      "page": "PIB release text",
+      "quote": "SIDBI, set up on April 2, 1990 under an Act of Indian Parliament, acts as the Principal Financial Institution for the Promotion, Financing and Development of the Micro, Small and Medium Enterprise (MSME) sector and for Co-ordination of the functions of the institutions engaged in similar activities."
     }
   ],
   "questions": [
@@ -1285,7 +1555,7 @@
         "রেপো হারে সুদ দেয়",
         "শুধু সরকারি ব্যাংককে সুদ দেয়"
       ],
-      "e": "RBI-র নির্দেশিকা স্পষ্ট: SCB-দের CRR জমার ওপর RBI কোনো সুদ দেয় না। এটাই CRR-কে SLR থেকে আলাদা করে — SLR সম্পদে ব্যাংক আয় করতে পারে।",
+      "e": "SCB-দের CRR জমার ওপর RBI কোনো সুদ দেয় না। এটাই CRR-কে SLR থেকে আলাদা করে — SLR সম্পদে ব্যাংক আয় করতে পারে।",
       "claims": [
         "c27"
       ]
@@ -1302,7 +1572,7 @@
         "NDTL-এর ২৫ শতাংশ",
         "NDTL-এর ৪০ শতাংশ"
       ],
-      "e": "RBI-র ২০২৫-এর নির্দেশিকা (৯ অক্টোবর ২০২৬ হালনাগাদ) অনুযায়ী SLR ন্যূনতম ১৮% NDTL। ৪০% হল আইনি সর্বোচ্চ সীমা, বর্তমান হার নয়।",
+      "e": "SLR ন্যূনতম ১৮% NDTL। ৪০% হল আইনি সর্বোচ্চ সীমা, বর্তমান হার নয়।",
       "claims": [
         "c28"
       ]
@@ -1475,7 +1745,7 @@
         "প্রায় ৪৯ শতাংশ",
         "প্রায় ১০০ শতাংশ"
       ],
-      "e": "NCERT একাদশ শ্রেণি অনুযায়ী সংস্কারের পর ব্যাংকে বিদেশি বিনিয়োগের সীমা বাড়িয়ে প্রায় ৭৪% করা হয় এবং বেসরকারি ব্যাংক (ভারতীয় ও বিদেশি) প্রতিষ্ঠার পথ খোলে।",
+      "e": "সংস্কারের পর ব্যাংকে বিদেশি বিনিয়োগের সীমা বাড়িয়ে প্রায় ৭৪% করা হয় এবং বেসরকারি ব্যাংক (ভারতীয় ও বিদেশি) প্রতিষ্ঠার পথ খোলে।",
       "claims": [
         "c36"
       ]
@@ -1603,7 +1873,7 @@
         "RBI আইন, ১৯৩৪",
         "স্টেট ব্যাংক অফ ইন্ডিয়া আইন, ১৯৫৫"
       ],
-      "e": "ঘটনা ১৯৬৯-এর, কিন্তু আইনটি ১৯৭০-এর — অর্থনৈতিক সমীক্ষা ২০২১-২২ ঠিক এই ভাষাতেই লিখেছে। সালের এই ফাঁদটি পরীক্ষায় প্রায়ই থাকে।",
+      "e": "ঘটনা ১৯৬৯-এর, কিন্তু আইনটি ১৯৭০-এর। সালের এই ফাঁদটি পরীক্ষায় প্রায়ই থাকে।",
       "claims": [
         "c33"
       ]

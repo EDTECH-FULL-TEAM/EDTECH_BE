@@ -5,3 +5,9 @@ node_modules/
 storage/
 # OCR model backups
 *.traineddata.bak
+
+# Lesson voice clips (made on demand, rebuilt any time)
+cache/
+
+# Neural voice model (download with: npm run setup:voice)
+models/tts/

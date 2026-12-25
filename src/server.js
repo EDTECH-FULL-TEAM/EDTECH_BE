@@ -30,6 +30,17 @@ process.on('uncaughtException', (err) => {
   setTimeout(() => process.exit(1), 200).unref();
 });
 
+/** Asks this server for the pages most students open first, so their data is loaded and cached. */
+async function warmUp(port) {
+  const books = Object.keys(require('./services/books').BOOKS);
+  const paths = [...books.map((b) => `/books/${b}`), '/gk/drills', '/india', '/english/today', '/pyq/filters'];
+  const started = Date.now();
+  for (const p of paths) {
+    await fetch(`http://127.0.0.1:${port}/api/v1${p}`, { headers: { 'x-warm-up': '1' } }).catch(() => {});
+  }
+  console.log(`warm-up: ${paths.length} pages in ${Date.now() - started} ms`);
+}
+
 async function main() {
   // The port opens FIRST. The platform's health check and the proxy then see a
   // live server from the first second; while the database is still connecting,
@@ -79,6 +90,8 @@ async function main() {
     require('./db/fixOptionOrder').fixOptionOrder().catch((e) => console.error('option order fix failed', e.message));
     // "My course": PDFs left queued or half-read by a restart carry on.
     require('./services/course.service').resumeQueue().catch((e) => console.error('course queue resume failed', e.message));
+    // Warm-up: the first student after a restart should not pay for loading books and lists from disk.
+    await warmUp(config.port).catch(() => {});
   })();
 }
 

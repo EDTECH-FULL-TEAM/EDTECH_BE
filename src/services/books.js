@@ -13,7 +13,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { validateChapter, validateFigures, publisherOf } = require('./books.validate');
+const { validateChapter, validateFigures, validateModels, publisherOf } = require('./books.validate');
 const contentFiles = require('./contentFiles');
 
 // BOOKS_DIR lets tests point at a fixture folder.
@@ -42,7 +42,7 @@ const chapterTag = (chapterCode) => `book:${chapterCode}`;
 
 const cache = new Map();
 /** The files of a book folder that change what students see (drafts/ never loads). */
-const BOOK_FILE = (rel) => !rel.startsWith('drafts/') && /^(ch\d{2}-[a-z0-9-]+\.json|toc\.js|pyq_map\.json|figures\.json)$/.test(rel);
+const BOOK_FILE = (rel) => !rel.startsWith('drafts/') && /^(ch\d{2}-[a-z0-9-]+\.json|toc\.js|pyq_map\.json|figures\.json|models\.json)$/.test(rel);
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -124,8 +124,22 @@ function loadBook(book, { dir = ROOT, fresh = false } = {}) {
       errors.push({ file: 'figures.json', field: '', code: 'INVALID_JSON', message: e.message });
     }
   }
-  const loaded = { book, meta, toc, chapters, pyqMap, figures, errors, fingerprint: hash.digest('hex') };
+  // Interactive models (models.json): presentation only, like figures.
+  const modelFile = path.join(bookDir, 'models.json');
+  let models = {};
+  if (fs.existsSync(modelFile)) {
+    try {
+      const raw = readJson(modelFile);
+      const modelErrors = validateModels(raw, chapters);
+      if (modelErrors.length) errors.push(...modelErrors);
+      else models = raw;
+    } catch (e) {
+      errors.push({ file: 'models.json', field: '', code: 'INVALID_JSON', message: e.message });
+    }
+  }
+  const loaded = { book, meta, toc, chapters, pyqMap, figures, models, errors, fingerprint: hash.digest('hex') };
   cache.set(key, loaded);
+  version += 1;
   return loaded;
 }
 
@@ -140,8 +154,14 @@ function setOnFilesChanged(fn) {
   onFilesChanged = fn;
 }
 function setOverrides(map) {
+  const same = map.size === overrides.size && [...map].every(([k, v]) => overrides.get(k) === v);
   overrides = map;
+  if (!same) version += 1;
 }
+/** Changes whenever a book is (re)loaded from disk or an admin decision changes: part of the keys of caches of
+ * what students see. */
+let version = 0;
+const contentVersion = () => version;
 
 /** The status in force: the admin's decision if there is one, otherwise the file's. */
 const effectiveStatus = (ch) => overrides.get(`${ch.book}:${ch.code}`) ?? ch.status;
@@ -176,6 +196,7 @@ function getBook(book, { preview = false } = {}) {
         available,
         draft: available && !isPublished(ch),
         readingMinutes: available ? ch.reading_minutes : null,
+        subtopics: available ? ch.subtopics || [] : [],
         sections: available ? ch.sections.map((s) => ({ id: s.id, heading: s.heading })) : [],
         questionCount: available ? ch.questions.length : 0,
         pyqCount: available ? taughtPyqs(loaded, c.code).length : 0,
@@ -255,6 +276,10 @@ async function getChapter(book, code, { preview = false } = {}) {
       deep: s.deep || null,
       boxes: s.boxes || [],
       figures: (loaded.figures[code]?.[s.id] || []).map(({ src, page, alt, caption, credit, license }) => ({ src, page, alt, caption, credit, license })),
+      models: (loaded.models[code]?.[s.id] || []).map(({ title, intro, src, page, alt, credit, license, view, hotspots }) => ({
+        title, intro, src, page, alt, credit, license, view: view || { top: 0, bottom: 100 },
+        hotspots: hotspots.map(({ id, x, y, name, en, body, section }) => ({ id, x, y, name, en: en || null, body, section: section || null })),
+      })),
       sources: sourcesOf(s.claims),
       pyq: summarise(evidence.bySection[s.id]),
       questionCount: ch.questions.filter((q) => q.section === s.id).length,
@@ -311,6 +336,7 @@ module.exports = {
   isPublished,
   effectiveStatus,
   setOverrides,
+  contentVersion,
   visible,
   taughtPyqs,
   questionCode,
