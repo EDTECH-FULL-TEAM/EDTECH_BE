@@ -233,7 +233,7 @@ Some people think that … . However, others argue that … . In my opinion, …
         { wrong: 'In my opinion, I think the plan is good.', right: 'In my opinion, the plan is good.', why: 'দুবার নয়।' },
       ],
       mistakes: [
-        { title: 'According to me — মনে রাখো।', body: 'নিজের মতে **In my opinion / I think;** according to — অন্য কারও তথ্যে (according to the report)।' },
+        { title: 'According to me — ভুল ব্যবহার', body: 'নিজের মতে **In my opinion / I think;** according to — অন্য কারও তথ্যে (according to the report)।' },
         { title: 'agree with বনাম agree to', body: 'মানুষ / মত — **agree with;** প্রস্তাব / অনুরোধ — **agree to।**' },
       ],
       realLife: 'রচনা "Should mobile phones be allowed in school?": **"Some people think that mobile phones distract students. Others argue that they help in learning. In my opinion, phones should be allowed only for study purposes. I agree with those who say that rules are needed."**',
@@ -342,7 +342,7 @@ Some people think that … . However, others argue that … . In my opinion, …
       ],
       mistakes: [
         { title: 'ভুল সংখ্যা বানানো', body: 'সংখ্যা নিশ্চিত না হলে **Studies show that … / It is widely known that …** — সাধারণ কথা লেখো।' },
-        { title: 'Studies shows — মনে রাখো।', body: '**Studies** বহুবচন — **show;** একটা গবেষণা হলে **A study shows।**' },
+        { title: 'Studies shows — ভুল ব্যবহার', body: '**Studies** বহুবচন — **show;** একটা গবেষণা হলে **A study shows।**' },
       ],
       realLife: 'অনুচ্ছেদ: **"Reading is a healthy habit. Studies show that regular readers have better concentration. A good example of this is the reading clubs in our district libraries, where students perform better. In other words, books train the mind. Above all, reading gives us joy."**',
       revision: [

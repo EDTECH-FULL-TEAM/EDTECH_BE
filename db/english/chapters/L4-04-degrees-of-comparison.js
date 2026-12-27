@@ -197,8 +197,8 @@ elder শব্দটা শুধু বিশেষণ হিসেবে ন�
         { wrong: 'There were less people at the meeting.', right: 'There were fewer people at the meeting.', why: 'গোনা যায় — fewer।' },
       ],
       mistakes: [
-        { title: 'gooder / baddest — মনে রাখো।', body: 'নিয়মে চলে না — **better, best, worse, worst।**' },
-        { title: 'last news — মনে রাখো।', body: '"সর্বশেষ খবর" মানে নতুনতম — **the latest news।** last মানে ক্রমে শেষ (the last bus)।' },
+        { title: 'gooder / baddest — ভুল ব্যবহার', body: 'নিয়মে চলে না — **better, best, worse, worst।**' },
+        { title: 'last news — ভুল ব্যবহার', body: '"সর্বশেষ খবর" মানে নতুনতম — **the latest news।** last মানে ক্রমে শেষ (the last bus)।' },
       ],
       realLife: 'পরিবার নিয়ে লিখতে: **"My eldest sister is a teacher. She is five years older than me. My younger brother is the best footballer in our village."**',
       revision: [
@@ -497,7 +497,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
         { wrong: 'The population of Kolkata is more than Delhi.', right: 'The population of Kolkata is more than that of Delhi.', why: 'জনসংখ্যার সঙ্গে জনসংখ্যা।' },
       ],
       mistakes: [
-        { title: 'more superior / most unique — মনে রাখো।', body: '**superior, unique, perfect** নিজেই চূড়ান্ত — **more superior, most unique, more perfect** ভুল।' },
+        { title: 'more superior / most unique — ভুল ব্যবহার', body: '**superior, unique, perfect** নিজেই চূড়ান্ত — **more superior, most unique, more perfect** ভুল।' },
         { title: 'শহরের সঙ্গে জনসংখ্যার তুলনা', body: '**The climate of Darjeeling is better than Kolkata.** — আবহাওয়া বনাম শহর। ঠিক: **than that of Kolkata।**' },
       ],
       realLife: 'চাকরির ক্ষেত্রে: **"Mr Das is senior to me in the office, but my salary is higher than that of many senior staff. I prefer working in the morning to working at night."**',

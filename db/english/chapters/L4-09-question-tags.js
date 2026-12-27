@@ -196,7 +196,7 @@ tag বানানোর সবচেয়ে নির্ভরযোগ্�
       ],
       mistakes: [
         { title: 'V2 দেখে was / wasn\'t', body: '**He came late, wasn\'t he?** ভুল — came অতীত সাধারণ ক্রিয়া: **didn\'t he?**' },
-        { title: 'has to → hasn\'t — মনে রাখো।', body: '**She has to leave, hasn\'t she?** — প্রচলিত রূপ **doesn\'t she?**' },
+        { title: 'has to → hasn\'t — ভুল ব্যবহার', body: '**She has to leave, hasn\'t she?** — প্রচলিত রূপ **doesn\'t she?**' },
       ],
       realLife: 'অফিসে: **"You sent the report yesterday, didn\'t you? The manager likes detailed reports, doesn\'t he? We don\'t need to print it, do we?"**',
       revision: [

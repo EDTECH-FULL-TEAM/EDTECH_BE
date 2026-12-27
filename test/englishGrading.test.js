@@ -5,7 +5,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { loadChapterFiles } = require('../db/english');
-const { gradeItem, toPublic, wordDiff } = require('../src/services/english/grading');
+const { gradeItem, toPublic, arrange, wordDiff } = require('../src/services/english/grading');
 
 const mcq = { id: 'x-q01', type: 'mcq', concept: 'svo.order', options: ['I eat rice.', 'I rice eat.', 'Rice I eat.'], answer: 0, whyWrong: [null, 'ক্রম ভুল।', 'কর্তা আগে।'], explain: { bn: 'ব্যাখ্যা' } };
 const fill = { id: 'x-q02', type: 'fill', concept: 'svo.verb', prompt: { en: 'Ravi ___ cricket.' }, accept: ['plays'], options: ['play', 'plays', 'playing'], explain: { bn: 'ব্যাখ্যা' } };
@@ -44,6 +44,34 @@ test('typed answers: contractions both ways, every accepted version, near-miss d
   assert.deepEqual(wrong.feedback.diff.filter((d) => d.op !== 'same'), [{ word: 'does', op: 'missing' }]);
   assert.equal(gradeItem(translate, { text: 'He does not drinks tea.' }).correct, false);
   assert.equal(gradeItem(translate, { text: 'x'.repeat(5000) }).correct, false, 'long input is cut, not crashing');
+});
+
+test('typed answers: differences that carry no meaning are right (numbers, spelling, "that", he / she)', () => {
+  const item = (bn, ...accept) => ({ id: 'x', type: 'translate', prompt: { bn }, accept, explain: { bn: 'ব্যাখ্যা' } });
+  const right = (it, text) => assert.equal(gradeItem(it, { text }).correct, true, text);
+  const notRight = (it, text) => assert.equal(gradeItem(it, { text }).correct, false, text);
+  right(item('প্রায় চল্লিশটা মডেল দেখানো হয়।', 'About forty models were shown.'), 'About 40 models were shown.');
+  right(item('নীল আমার প্রিয় রং।', 'Blue is my favourite colour.'), 'Blue is my favorite color.');
+  right(item('সে পরিশ্রমী।', 'He is hard-working.'), 'He is hardworking.');
+  right(item('সে বলল যে সে অসুস্থ।', 'He said that he was ill.'), 'She said she was ill.');
+  notRight(item('আমার ভাই বলল সে অসুস্থ।', 'He said that he was ill.'), 'She said that she was ill.');
+  notRight(item('সে রহিমকে চেনে।', 'Rahim knows him.'), 'Rahim knows her.');
+  notRight(item('আমি ওই লোকটাকে চিনি।', 'I know that man.'), 'I know man.');
+});
+
+test('typed answers: another word or time order is "unsure"; grammar, forms and spelling are still wrong', () => {
+  const item = (bn, ...accept) => ({ id: 'x', type: 'translate', prompt: { bn }, accept, explain: { bn: 'ব্যাখ্যা' } });
+  const unsure = (it, text, want = true) => {
+    const g = gradeItem(it, { text });
+    assert.equal(g.correct, false, text);
+    assert.equal(Boolean(g.unsure), want, text);
+  };
+  unsure(item('কেঁদে কী লাভ?', 'What is the use of crying?'), 'What is the use of weeping?');
+  unsure(item('আমরা রোজ মাঠে খেলি।', 'We play in the field every day.'), 'Every day we play in the field.');
+  const school = item('সে স্কুলে যায়।', 'He goes to school every day.');
+  for (const t of ['He go to school every day.', 'He went to school every day.', 'He goes school every day.', 'He goes at school every day.', 'He goes to shcool every day.', 'He to school goes every day.', 'He goes every day.', 'xyz']) unsure(school, t, false);
+  unsure(item('আমি ভাত খাই।', 'I eat rice.'), 'I rice eat.', false);
+  unsure({ ...school, type: 'correct' }, 'He walks to school every day.', false);
 });
 
 test('typed answers: strictPunctuation keeps commas and apostrophes (punctuation lessons)', () => {
@@ -93,6 +121,38 @@ test('toPublic never carries the answer; order tiles are shuffled, not solved', 
   assert.notDeepEqual(tiles, order.answer);
 });
 
+test('arrange: same seed same order, grading follows the shown order, no position gives the answer away', () => {
+  assert.equal(arrange(mcq, undefined), mcq, 'no seed (old token): as written');
+  assert.deepEqual(arrange(mcq, 's1'), arrange(mcq, 's1'));
+  const items = loadChapterFiles().flatMap(({ chapter }) => chapter.parts.flatMap((p) => p.items));
+  const share = { mcq: {}, fill: {}, error: {} };
+  const totals = { mcq: 0, fill: 0, error: 0 };
+  for (const item of items) {
+    const shown = arrange(item, 'quiz-seed');
+    if (item.type === 'mcq') {
+      assert.equal(shown.options[shown.answer], item.options[item.answer], item.id);
+      assert.deepEqual([...shown.options].sort(), [...item.options].sort(), item.id);
+      shown.options.forEach((o, i) => assert.equal(shown.whyWrong[i], item.whyWrong[item.options.indexOf(o)], `${item.id}: reason follows its option`));
+      share.mcq[shown.answer] = (share.mcq[shown.answer] || 0) + 1;
+      totals.mcq += 1;
+    } else if (item.type === 'fill' && item.options) {
+      const at = shown.options.findIndex((_, i) => gradeItem(shown, { choice: i }).correct);
+      assert.ok(at >= 0, item.id);
+      share.fill[at] = (share.fill[at] || 0) + 1;
+      totals.fill += 1;
+    } else if (item.type === 'error') {
+      assert.equal(shown.segments[shown.wrong], item.segments[item.wrong], item.id);
+      assert.equal(shown.segments.join(' ').replace(/\s+/g, ' '), item.segments.join(' ').replace(/\s+/g, ' ').trim(), `${item.id}: still the same sentence`);
+      share.error[shown.wrong] = (share.error[shown.wrong] || 0) + 1;
+      totals.error += 1;
+    }
+  }
+  for (const [type, counts] of Object.entries(share)) {
+    const best = Math.max(...Object.values(counts)) / totals[type];
+    assert.ok(best < (type === 'mcq' ? 0.39 : 0.5), `${type}: always choosing one position scores ${Math.round(best * 100)}%`);
+  }
+});
+
 test('every written item grades its own answers right and known wrong answers wrong', () => {
   const items = loadChapterFiles().flatMap(({ chapter }) => chapter.parts.flatMap((p) => p.items));
   assert.ok(items.length > 0);
@@ -126,7 +186,7 @@ test('every written item grades its own answers right and known wrong answers wr
         no({ text: 'zzz' }, 'nonsense');
     }
     const pub = JSON.stringify(toPublic(item));
-    for (const key of ['"answer"', '"accept"', '"whyWrong"', '"fix"', '"explain"']) assert.ok(!pub.includes(key), `${item.id} leaks ${key}`);
+    for (const key of ['"answer":', '"accept":', '"whyWrong":', '"fix":', '"explain":']) assert.ok(!pub.includes(key), `${item.id} leaks ${key}`);
   }
 });
 

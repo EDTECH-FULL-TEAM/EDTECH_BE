@@ -128,7 +128,7 @@ précis শেখার সেরা অনুশীলন হলো খবর�
         q('error', 3, 'precis.basics', { prompt: { bn: 'précis-এ কোন অংশ বাদ দেওয়া উচিত?' }, segments: ['Many great people rose from hardship,', 'such as Gandhi, Vidyasagar, Tagore and Nazrul,', 'because struggle builds character.'], wrong: 1, fix: '(delete the list of names)' }, 'উদাহরণ বাদ।'),
         q('correct', 2, 'precis.basics', { prompt: { en: 'You cannot live without trees.', bn: 'précis-এর রূপে লেখো।' }, accept: ['Human beings cannot live without trees.', 'People cannot live without trees.', 'Life is impossible without trees.', 'Man cannot live without trees.'] }, 'তৃতীয় পুরুষ।'),
         q('translate', 2, 'precis.basics', { prompt: { bn: 'জল বাঁচানো দরকার।' }, accept: ['Water must be saved.', 'Water should be saved.', 'Water needs to be saved.', 'Water has to be saved.'] }, 'কর্মবাচ্য।'),
-        q('translate', 3, 'precis.basics', { prompt: { bn: 'লেখকের মতে পরীক্ষা চাপের।' }, accept: ['The writer believes that exams are stressful.', 'The writer feels that exams are stressful.', 'According to the writer, exams are stressful.', 'The writer thinks that exams are stressful.', 'The author believes that exams are stressful.'] }, 'পরোক্ষ।'),
+        q('translate', 3, 'precis.basics', { prompt: { bn: 'লেখকের মতে পরীক্ষা চাপের।' }, accept: ['The writer believes that exams are stressful.', 'The writer feels that exams are stressful.', 'According to the writer, exams are stressful.', 'The writer thinks that exams are stressful.', 'The author believes that exams are stressful.', 'In the writer\'s opinion, exams are stressful.', 'According to the author, exams are stressful.'] }, 'পরোক্ষ।'),
       ],
     }),
 
@@ -138,7 +138,7 @@ précis শেখার সেরা অনুশীলন হলো খবর�
       minutes: 12,
       concepts: ['precis.method'],
       learn: 'সাত ধাপ: **১) পড়ো** — পুরো অনুচ্ছেদ দুবার, প্রথমবার মোটামুটি ভাব, দ্বিতীয়বার মন দিয়ে। **২) বিষয় ধরো** — এক লাইনে "এটা কী নিয়ে?" (শিরোনামের বীজ)। **৩) মূল ভাব দাগাও** — প্রতিটা বাক্যের পাশে লেখো: মূল / উদাহরণ / পুনরাবৃত্তি। **৪) শব্দ গোনো** — মূলের শব্দ ÷ ৩ = লক্ষ্য। **৫) খসড়া** — মূল ভাবগুলো নিজের ভাষায়, লেখকের ক্রমে। **৬) ছাঁটো / মাজো** — লক্ষ্যের ±৫ শব্দে আনো, সংযোজক দিয়ে মসৃণ করো। **৭) শিরোনাম আর শব্দসংখ্যা** — শেষে বন্ধনীতে লেখো (Words: 52)।',
-      why: 'পরীক্ষায় সময় কম, আর précis-এ এলোমেলোভাবে কাটাকাটি করলে হয় মূল ভাব বাদ যায়, নয় শব্দ বেশি হয়। ধাপগুলো মেনে চললে প্রতিবার একই মানের উত্তর হয় — Clerkship বা WBCS-এ ২০–২৫ মিনিটে précis শেষ করা যায়।',
+      why: 'পরীক্ষায় সময় কম, আর précis-এ এলোমেলোভাবে কাটাকাটি করলে হয় মূল ভাব বাদ যায়, নয় শব্দ বেশি হয়। ধাপগুলো মেনে চললে প্রতিবার একই মানের উত্তর হয় — শুরুতে ২০–২৫ মিনিট লাগুক, পরে কমাও: Clerkship Part-II-তে précis-এর জন্য হাতে থাকে মোটে ৮–১০ মিনিট।',
       concept: `**সাত ধাপ এক নজরে**
 
 | ধাপ | কাজ | সময় (প্রায়) |
@@ -228,7 +228,7 @@ précis শেখার সেরা অনুশীলন হলো খবর�
         q('error', 2, 'precis.method', { prompt: { bn: 'পদ্ধতির কোন অংশ ভুল?' }, segments: ['Read the passage twice,', 'mark the main ideas,', 'then add your own opinion to fill words.'], wrong: 2, fix: 'then write them in your own words.' }, 'নিজের মত নয়।'),
         q('error', 3, 'precis.method', { prompt: { bn: 'ক্রমের কোন অংশ ভুল?' }, segments: ['Write the final title first,', 'then mark the main ideas,', 'then draft and trim.'], wrong: 0, fix: 'Read the passage twice first,' }, 'আগে পড়ো।'),
         q('order', 2, 'precis.method', { prompt: { bn: 'ধাপগুলো ঠিক ক্রমে সাজাও।' }, answer: ['Read the passage twice.', 'Mark the main ideas.', 'Write a draft in your own words.', 'Trim it to the right length.', 'Add a title and the word count.'] }, 'পদ্ধতির ক্রম।'),
-        q('translate', 2, 'precis.method', { prompt: { bn: 'উদাহরণগুলো বাদ দাও।' }, accept: ['Leave out the examples.', 'Omit the examples.', 'Remove the examples.', 'Drop the examples.'] }, 'leave out — এই নিয়ম।'),
+        q('translate', 2, 'precis.method', { prompt: { bn: 'উদাহরণগুলো বাদ দাও।' }, accept: ['Leave out the examples.', 'Omit the examples.', 'Remove the examples.', 'Drop the examples.', 'Exclude the examples.'] }, 'leave out — এই নিয়ম।'),
         q('translate', 3, 'precis.method', { prompt: { bn: 'মূল ভাবগুলো নিজের ভাষায় লেখো।' }, accept: ['Write the main ideas in your own words.', 'Write the main points in your own words.', 'Put the main ideas in your own words.', 'Express the main ideas in your own words.'] }, 'own words — এই নিয়ম।'),
       ],
     }),
@@ -331,10 +331,10 @@ précis শেখার সেরা অনুশীলন হলো খবর�
         q('fill', 1, 'precis.length_title', { prompt: { en: 'A précis is about one-___ of the original passage.', bn: 'ভগ্নাংশ।' }, accept: ['third'] }, 'one-third — এই নিয়ম।'),
         q('fill', 2, 'precis.length_title', { prompt: { en: 'Write the word count at the ___ of the précis.', bn: 'কোথায়?' }, accept: ['end', 'bottom'] }, 'শেষে।'),
         q('error', 2, 'precis.length_title', { prompt: { bn: 'কোন নির্দেশটা ভুল?' }, segments: ['Keep the précis about one-third long,', 'give a short title,', 'and count the title in the word count.'], wrong: 2, fix: 'and do not count the title.' }, 'শিরোনাম গোনা হয় না।'),
-        q('correct', 2, 'precis.length_title', { prompt: { en: 'Title: Trees, Trees and More Trees Everywhere We Look Today.', bn: 'শিরোনামটা ছোট আর নিয়মমতো লেখো (বন বাঁচানোর অনুচ্ছেদ)।' }, accept: ['Title: The Need to Save Forests', 'Title: Save Our Forests', 'Title: Save Our Trees', 'Title: The Need to Save Trees'] }, 'ছোট, মূল ভাব, দাঁড়ি নেই।'),
+        q('correct', 2, 'precis.length_title', { prompt: { en: 'Title: Trees, Trees and More Trees Everywhere We Look Today.', bn: 'শিরোনামটা ছোট আর নিয়মমতো লেখো (বন বাঁচানোর অনুচ্ছেদ)।' }, accept: ['The Need to Save Forests', 'Save Our Forests', 'Save Our Trees', 'The Need to Save Trees', 'Save Forests', 'Save Trees', 'Title: The Need to Save Forests', 'Title: Save Our Forests', 'Title: Save Our Trees', 'Title: The Need to Save Trees'] }, 'ছোট, মূল ভাব, দাঁড়ি নেই।'),
         q('build', 2, 'precis.length_title', { prompt: { bn: 'শব্দ সাজিয়ে শিরোনাম তৈরি করো।' }, words: ['The', 'Value', 'of', 'Time'], accept: ['The Value of Time'] }, 'শিরোনাম।'),
         q('translate', 2, 'precis.length_title', { prompt: { bn: 'প্রশ্নে দেওয়া শব্দসীমা মেনে চলো।' }, accept: ['Follow the word limit given in the question.', 'Keep to the word limit given in the question.', 'Follow the word limit in the question.', 'Stick to the word limit given in the question.'] }, 'word limit — এই নিয়ম।'),
-        q('translate', 3, 'precis.length_title', { prompt: { bn: 'শিরোনাম পুরো অনুচ্ছেদের মূল ভাব ধরবে।' }, accept: ['The title should cover the main idea of the whole passage.', 'The title should express the main idea of the whole passage.', 'The title should reflect the main idea of the whole passage.', 'The title must cover the main idea of the whole passage.'] }, 'পুরো মূল ভাব।'),
+        q('translate', 3, 'precis.length_title', { prompt: { bn: 'শিরোনাম পুরো অনুচ্ছেদের মূল ভাব ধরবে।' }, accept: ['The title should cover the main idea of the whole passage.', 'The title should express the main idea of the whole passage.', 'The title should reflect the main idea of the whole passage.', 'The title must cover the main idea of the whole passage.', 'The heading should cover the main idea of the whole passage.'] }, 'পুরো মূল ভাব।'),
       ],
     }),
 
@@ -524,7 +524,7 @@ précis একটা **অনুচ্ছেদ** — সংযোজক (and, b
         q('error', 2, 'precis.practice', { prompt: { bn: 'অনুচ্ছেদ ক-এর précis-এ কোন অংশ ভুল?' }, segments: ['Trees give oxygen and food,', 'prevent floods and shelter wildlife,', 'and I love the mango tree in my garden.'], wrong: 2, fix: 'and cool and clean city air.' }, 'নিজের কথা নয়।'),
         q('error', 3, 'precis.practice', { prompt: { bn: 'অনুচ্ছেদ খ-এর précis-এ কোন অংশ ভুল?' }, segments: ['Regular study builds confidence,', 'intelligence is like a seed needing water,', 'so steady effort matters more.'], wrong: 1, fix: 'talent needs hard work to grow,' }, 'উপমা বাদ।'),
         q('correct', 3, 'precis.practice', { prompt: { en: 'Success depends on intelligence.', bn: 'অনুচ্ছেদ খ অনুযায়ী ঠিক করো।' }, accept: ['Success does not depend on intelligence alone.', 'Success does not depend only on intelligence.', 'Success does not depend on intelligence only.'] }, 'শর্ত।'),
-        q('translate', 2, 'precis.practice', { prompt: { bn: 'গাছ লাগানো আর রক্ষা করা দরকার।' }, accept: ['Trees must be planted and protected.', 'Trees should be planted and protected.', 'Trees need to be planted and protected.'] }, 'কর্মবাচ্য।'),
+        q('translate', 2, 'precis.practice', { prompt: { bn: 'গাছ লাগানো আর রক্ষা করা দরকার।' }, accept: ['Trees must be planted and protected.', 'Trees should be planted and protected.', 'Trees need to be planted and protected.', 'It is necessary to plant and protect trees.', 'We need to plant and protect trees.', 'We must plant and protect trees.'] }, 'কর্মবাচ্য।'),
         q('translate', 3, 'precis.practice', { prompt: { bn: 'প্রতিভার বেড়ে উঠতে পরিশ্রম লাগে।' }, accept: ['Talent needs hard work to grow.', 'Talent needs hard work to develop.', 'Talent requires hard work to grow.', 'Talent requires hard work to develop.'] }, 'উপমার ভাব।'),
       ],
     }),

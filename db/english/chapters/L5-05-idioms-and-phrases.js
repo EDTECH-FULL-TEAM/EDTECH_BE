@@ -117,8 +117,8 @@ idiom শেখার সবচেয়ে ভালো উপায় হল�
         q('error', 2, 'idiom.basics', { prompt: TAP, segments: ['For her,', 'the spelling test was', 'a piece of a cake.'], wrong: 2, fix: 'a piece of cake.' }, 'idiom-এর শব্দ স্থির।'),
         q('error', 3, 'idiom.basics', { prompt: TAP, segments: ['My cousin', 'visits us', 'once in a green moon.'], wrong: 2, fix: 'once in a blue moon.' }, 'blue moon — এই নিয়ম।'),
         q('correct', 2, 'idiom.basics', { prompt: { en: 'She let the cat out from the bag.', bn: 'idiom ঠিক করে লেখো।' }, accept: ['She let the cat out of the bag.'] }, 'out of the bag — এই নিয়ম।'),
-        q('translate', 2, 'idiom.basics', { prompt: { bn: 'অঙ্কের পরীক্ষাটা খুব সহজ ছিল।' }, accept: ['The maths test was a piece of cake.', 'The math test was a piece of cake.', 'The maths exam was a piece of cake.', 'The maths test was very easy.', 'The maths exam was very easy.', 'The mathematics test was a piece of cake.'] }, 'a piece of cake — এই নিয়ম।'),
-        q('translate', 3, 'idiom.basics', { prompt: { bn: 'সে কালেভদ্রে আমাদের বাড়ি আসে।' }, accept: ['He visits us once in a blue moon.', 'She visits us once in a blue moon.', 'He comes to our house once in a blue moon.', 'She comes to our house once in a blue moon.', 'He rarely visits us.', 'She rarely visits us.'] }, 'once in a blue moon — এই নিয়ম।'),
+        q('translate', 2, 'idiom.basics', { prompt: { bn: 'অঙ্কের পরীক্ষাটা খুব সহজ ছিল।' }, accept: ['The maths test was a piece of cake.', 'The math test was a piece of cake.', 'The maths exam was a piece of cake.', 'The maths test was very easy.', 'The maths exam was very easy.', 'The mathematics test was a piece of cake.', 'The math exam was a piece of cake.'] }, 'a piece of cake — এই নিয়ম।'),
+        q('translate', 3, 'idiom.basics', { prompt: { bn: 'সে কালেভদ্রে আমাদের বাড়ি আসে।' }, accept: ['He visits us once in a blue moon.', 'She visits us once in a blue moon.', 'He comes to our house once in a blue moon.', 'She comes to our house once in a blue moon.', 'He rarely visits us.', 'She rarely visits us.', 'He seldom visits us.', 'She seldom visits us.', 'He hardly ever visits us.'] }, 'once in a blue moon — এই নিয়ম।'),
       ],
     }),
 
@@ -201,7 +201,7 @@ idiom শেখার সবচেয়ে ভালো উপায় হল�
       ],
       mistakes: [
         { title: 'by hook or by crook দিয়ে প্রশংসা', body: 'এতে **অন্যায় উপায়ও** বোঝায় — প্রশংসায় **left no stone unturned** লেখো।' },
-        { title: 'kill two birds by one stone — মনে রাখো।', body: 'স্থির রূপ — **kill two birds with one stone।**' },
+        { title: 'kill two birds by one stone — ভুল ব্যবহার', body: 'স্থির রূপ — **kill two birds with one stone।**' },
       ],
       realLife: 'রচনায়: **"Success does not come by luck. We must burn the midnight oil and leave no stone unturned. Sometimes a failure turns out to be a blessing in disguise, because it teaches us where we went wrong."**',
       revision: [
@@ -222,7 +222,7 @@ idiom শেখার সবচেয়ে ভালো উপায় হল�
         q('error', 2, 'idiom.work_success', { prompt: TAP, segments: ['The rescue team', 'left no stone turned', 'to find the missing child.'], wrong: 1, fix: 'left no stone unturned' }, 'unturned — এই নিয়ম।'),
         q('error', 3, 'idiom.work_success', { prompt: TAP, segments: ['The doctor arrived', 'in the nick of the time', 'and saved the patient.'], wrong: 1, fix: 'in the nick of time' }, 'in the nick of time — এই নিয়ম।'),
         q('correct', 2, 'idiom.work_success', { prompt: { en: 'He killed two birds by one stone.', bn: 'idiom ঠিক করে লেখো।' }, accept: ['He killed two birds with one stone.'] }, 'with one stone — এই নিয়ম।'),
-        q('translate', 2, 'idiom.work_success', { prompt: { bn: 'চলো আজকের মতো কাজ থামাই।' }, accept: ['Let us call it a day.'] }, 'call it a day — এই নিয়ম।'),
+        q('translate', 2, 'idiom.work_success', { prompt: { bn: 'চলো আজকের মতো কাজ থামাই।' }, accept: ['Let us call it a day.', 'Let us stop working for today.', 'Let us stop work for today.', 'Let us stop here for today.'] }, 'call it a day — এই নিয়ম।'),
         q('translate', 3, 'idiom.work_success', { prompt: { bn: 'ট্রেন মিস করাটা শাপে বর হল।' }, accept: ['Missing the train was a blessing in disguise.', 'Missing the train turned out to be a blessing in disguise.', 'Missing the train proved to be a blessing in disguise.'] }, 'a blessing in disguise — এই নিয়ম।'),
       ],
     }),
@@ -341,8 +341,8 @@ idiom-এর অনুভূতিটা বোঝার চেষ্টা ক�
         q('error', 2, 'idiom.people_feelings', { prompt: TAP, segments: ['The news of his transfer', 'was a bolt from the sky', 'for the whole family.'], wrong: 1, fix: 'was a bolt from the blue' }, 'from the blue — এই নিয়ম।'),
         q('error', 3, 'idiom.people_feelings', { prompt: TAP, segments: ['My father and my uncle', 'never see eyes to eyes', 'on family matters.'], wrong: 1, fix: 'never see eye to eye' }, 'see eye to eye — এই নিয়ম।'),
         q('correct', 2, 'idiom.people_feelings', { prompt: { en: 'The little boy is the apple of his mother\'s eyes.', bn: 'idiom ঠিক করে লেখো।' }, accept: ['The little boy is the apple of his mother\'s eye.'] }, 'eye — একবচন।'),
-        q('translate', 2, 'idiom.people_feelings', { prompt: { bn: 'চাকরি পেয়ে সে খুব খুশি।' }, accept: ['He is over the moon about his new job.', 'She is over the moon about her new job.', 'He is over the moon after getting the job.', 'She is over the moon after getting the job.', 'He is very happy to get the job.', 'She is very happy to get the job.'] }, 'over the moon — এই নিয়ম।'),
-        q('translate', 3, 'idiom.people_feelings', { prompt: { bn: 'কম বেতনে সংসার চালানো কঠিন।' }, accept: ['It is hard to make both ends meet on a small salary.', 'It is difficult to make both ends meet on a small salary.', 'It is hard to make ends meet on a small salary.', 'It is difficult to make ends meet on a small salary.'] }, 'make both ends meet — এই নিয়ম।'),
+        q('translate', 2, 'idiom.people_feelings', { prompt: { bn: 'চাকরি পেয়ে সে খুব খুশি।' }, accept: ['He is over the moon about his new job.', 'She is over the moon about her new job.', 'He is over the moon after getting the job.', 'She is over the moon after getting the job.', 'He is very happy to get the job.', 'She is very happy to get the job.', 'He is very happy to get a job.', 'He is very happy to have got the job.'] }, 'over the moon — এই নিয়ম।'),
+        q('translate', 3, 'idiom.people_feelings', { prompt: { bn: 'কম বেতনে সংসার চালানো কঠিন।' }, accept: ['It is hard to make both ends meet on a small salary.', 'It is difficult to make both ends meet on a small salary.', 'It is hard to make ends meet on a small salary.', 'It is difficult to make ends meet on a small salary.', 'It is hard to run a family on a low salary.', 'It is difficult to run a family on a low salary.'] }, 'make both ends meet — এই নিয়ম।'),
       ],
     }),
 
@@ -441,7 +441,7 @@ idiom-এর অনুভূতিটা বোঝার চেষ্টা ক�
         q('fill', 2, 'idiom.usage', { prompt: { en: 'Make ___ while the sun shines.', bn: 'প্রবাদটা পূর্ণ করো।' }, accept: ['hay'] }, 'make hay — এই নিয়ম।'),
         q('error', 2, 'idiom.usage', { prompt: TAP, segments: ['Respected Sir,', 'I was over the moon', 'to receive your appointment letter.'], wrong: 1, fix: 'I was delighted' }, 'আনুষ্ঠানিক চিঠি।'),
         q('error', 3, 'idiom.usage', { prompt: TAP, segments: ['When I heard of the accident,', 'the sky fell on my head', 'and I could not speak.'], wrong: 1, fix: 'it came as a bolt from the blue' }, 'আক্ষরিক অনুবাদ নয়।'),
-        q('correct', 2, 'idiom.usage', { prompt: { en: 'Sir, the exam was a piece of cake for me.', bn: 'আনুষ্ঠানিক করে লেখো।' }, accept: ['Sir, the examination was easy for me.', 'Sir, the exam was easy for me.', 'Sir, I found the examination easy.', 'Sir, I found the exam easy.'] }, 'আনুষ্ঠানিক শব্দ।'),
+        q('correct', 2, 'idiom.usage', { prompt: { en: 'Sir, the exam was a piece of cake for me.', bn: 'আনুষ্ঠানিক করে লেখো।' }, accept: ['Sir, the examination was easy for me.', 'Sir, the exam was easy for me.', 'Sir, I found the examination easy.', 'Sir, I found the exam easy.', 'Sir, the examination was very easy for me.', 'Sir, the exam was very easy for me.'] }, 'আনুষ্ঠানিক শব্দ।'),
         q('translate', 2, 'idiom.usage', { prompt: { bn: 'চোরে চোরে মাসতুতো ভাই।' }, accept: ['Birds of a feather flock together.'] }, 'birds of a feather — এই নিয়ম।'),
         q('translate', 3, 'idiom.usage', { prompt: { bn: 'খবরটা আমার মাথায় আকাশ ভেঙে পড়ার মতো।' }, accept: ['The news came as a bolt from the blue.', 'The news was a bolt from the blue.', 'The news came as a great shock to me.', 'The news was a great shock to me.', 'The news came as a bolt from the blue to me.'] }, 'a bolt from the blue — এই নিয়ম।'),
       ],

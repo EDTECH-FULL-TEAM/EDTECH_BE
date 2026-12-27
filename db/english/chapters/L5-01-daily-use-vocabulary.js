@@ -109,7 +109,7 @@ module.exports = {
         { wrong: 'Please off the fan.', right: 'Please switch off the fan.', why: 'off ক্রিয়া নয় — switch off।' },
       ],
       mistakes: [
-        { title: 'co-brother, cousin sister — মনে রাখো।', body: 'এগুলো ভারতীয় শব্দ; আনুষ্ঠানিক ইংরেজিতে **brother-in-law, cousin** লেখো।' },
+        { title: 'co-brother, cousin sister — ভুল ব্যবহার', body: 'এগুলো ভারতীয় শব্দ; আনুষ্ঠানিক ইংরেজিতে **brother-in-law, cousin** লেখো।' },
         { title: 'off / on ক্রিয়া হিসেবে', body: '**Off the light** ✗ → **Switch / turn off the light;** **on the TV** ✗ → **switch on the TV।** — মনে রাখো।' },
       ],
       realLife: 'পরিচয়ে: **"I live with my parents, my grandmother and my younger sister. My uncle and aunt live next door, and my cousins often visit us. At home I help with the dishes and water the plants."**',
@@ -328,7 +328,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'resign from-এর পরে job', body: '**He resigned from his job / resigned his post** — দুটোই চলে; "resigned the job from" ✗।' },
-        { title: 'join duty — মনে রাখো।', body: '**He joined duty** ভারতীয় প্রচলিত; আনুষ্ঠানিক ইংরেজিতে **He joined the office / reported for duty।**' },
+        { title: 'join duty — ভুল ব্যবহার', body: '**He joined duty** ভারতীয় প্রচলিত; আনুষ্ঠানিক ইংরেজিতে **He joined the office / reported for duty।**' },
       ],
       realLife: 'দপ্তরে: **"Good morning. I have come to submit my application for the post of Group D. I have filled in the form and attached self-attested copies of my certificates. Where should I sign?"**',
       revision: [
@@ -432,7 +432,7 @@ module.exports = {
         { wrong: 'We went by the train.', right: 'We went by train.', why: 'by-এর পরে article নয়।' },
       ],
       mistakes: [
-        { title: 'a travel — মনে রাখো।', body: 'travel সাধারণত ক্রিয়া — **a trip / a journey** লেখো, a travel ✗।' },
+        { title: 'a travel — ভুল ব্যবহার', body: 'travel সাধারণত ক্রিয়া — **a trip / a journey** লেখো, a travel ✗।' },
         { title: 'fare আর fair', body: '**fare** — ভাড়া; **fair** — মেলা বা ন্যায্য। উচ্চারণ এক, বানান আলাদা।' },
       ],
       realLife: 'স্টেশনে: **"Excuse me, which platform does the Kanchankanya Express leave from? — Platform 9, but it is running late by forty minutes. You can wait in the waiting room."**',
@@ -542,7 +542,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'pain ক্রিয়া হিসেবে', body: '**My back is paining** ✗ → **My back hurts / I have a backache।** — মনে রাখো।' },
-        { title: 'show the doctor — মনে রাখো।', body: '"ডাক্তার দেখানো" — **see / consult a doctor;** show the doctor ✗।' },
+        { title: 'show the doctor — ভুল ব্যবহার', body: '"ডাক্তার দেখানো" — **see / consult a doctor;** show the doctor ✗।' },
       ],
       realLife: 'ছুটির আবেদনে: **"I have had a high fever and a sore throat since Monday. The doctor has advised me to take complete rest for three days. Kindly grant me leave from 10 to 12 March."**',
       revision: [
@@ -653,8 +653,8 @@ module.exports = {
         { wrong: 'My uncle learnt me swimming.', right: 'My uncle taught me swimming.', why: 'শেখানো — teach।' },
       ],
       mistakes: [
-        { title: 'give exam — মনে রাখো।', body: 'ইংরেজিতে **take / sit / write an exam** — শিক্ষক পরীক্ষা নেন (**give / set an exam**)।' },
-        { title: 'passed out — মনে রাখো।', body: 'কলেজ শেষ বোঝাতে **graduated / completed** লেখো; passed out-এর মূল অর্থ অজ্ঞান হওয়া।' },
+        { title: 'give exam — ভুল ব্যবহার', body: 'ইংরেজিতে **take / sit / write an exam** — শিক্ষক পরীক্ষা নেন (**give / set an exam**)।' },
+        { title: 'কলেজ শেষ করা অর্থে passed out', body: 'কলেজ শেষ বোঝাতে **graduated / completed** লেখো; passed out-এর মূল অর্থ অজ্ঞান হওয়া। (সেনা বা পুলিশের ট্রেনিং শেষ করলে passed out ঠিক।)' },
       ],
       realLife: 'ইন্টারভিউতে: **"I graduated in History from North Bengal University in 2023. I am now preparing for the WBCS exam. I take a mock test every Sunday and revise my notes every night."**',
       revision: [

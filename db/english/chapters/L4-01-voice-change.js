@@ -315,8 +315,8 @@ modal-এর পরে ক্রিয়া সবসময় মূল রূ
         q('error', 2, 'voice.modals', { prompt: TAP, segments: ['The rules', 'must are obeyed', 'by everyone.'], wrong: 1, fix: 'must be obeyed' }, 'modal-এর পরে be।'),
         q('error', 3, 'voice.modals', { prompt: TAP, segments: ['This medicine', 'should kept', 'in a cool place.'], wrong: 1, fix: 'should be kept' }, 'জিনিসের ওপর কাজ — should be।'),
         q('correct', 2, 'voice.modals', { prompt: { en: 'This problem can been solved easily.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['This problem can be solved easily.'] }, 'can be + V3 — এই নিয়ম।'),
-        q('translate', 2, 'voice.modals', { prompt: { bn: 'কাজটা আজই শেষ করতে হবে।' }, accept: ['The work must be finished today.', 'The work has to be finished today.', 'The work must be completed today.', 'The work has to be completed today.', 'The work should be finished today.', 'The work needs to be finished today.'] }, 'must be + V3 — এই নিয়ম।'),
-        q('translate', 3, 'voice.modals', { prompt: { bn: 'মোবাইল ব্যবহার করা চলবে না।' }, accept: ['Mobile phones must not be used.', 'Mobile phones should not be used.', 'Mobile phones cannot be used.', 'Mobiles must not be used.', 'Mobile phones are not to be used.', 'Mobile phones are not allowed.'] }, 'must not be + V3 — এই নিয়ম।'),
+        q('translate', 2, 'voice.modals', { prompt: { bn: 'কাজটা আজই শেষ করতে হবে।' }, accept: ['The work must be finished today.', 'The work has to be finished today.', 'The work must be completed today.', 'The work has to be completed today.', 'The work should be finished today.', 'The work needs to be finished today.', 'The work must be done today.', 'The work has to be done today.'] }, 'must be + V3 — এই নিয়ম।'),
+        q('translate', 3, 'voice.modals', { prompt: { bn: 'মোবাইল ব্যবহার করা চলবে না।' }, accept: ['Mobile phones must not be used.', 'Mobile phones should not be used.', 'Mobile phones cannot be used.', 'Mobiles must not be used.', 'Mobile phones are not to be used.', 'Mobile phones are not allowed.', 'Mobile phones may not be used.'] }, 'must not be + V3 — এই নিয়ম।'),
       ],
     }),
 
@@ -562,7 +562,7 @@ modal-এর পরে ক্রিয়া সবসময় মূল রূ
 **পরীক্ষার ফাঁদ:** "He is known by everyone in the village." → স্বাভাবিক রূপ **He is known to everyone in the village.**`,
       rules: [
         { formula: 'He gave me a book → I was given a book / A book was given to me', note: 'জিনিস subject হলে মানুষের আগে to।' },
-        { formula: 'known to · interested in · surprised at · filled with', note: 'এই ক্রিয়াগুলোর passive-এ by নয়।' },
+        { formula: 'known to · interested in · surprised at · filled with', note: 'এদের পরে নির্দিষ্ট preposition বসে; পরীক্ষায় এগুলোই চায়। (surprised by-ও শুদ্ধ ইংরেজি।)' },
       ],
       examples: [
         ex('তিনি আমাকে একটা বই দিয়েছিলেন।', 'I was given a book by him.', 'মানুষ subject।'),
@@ -585,7 +585,7 @@ modal-এর পরে ক্রিয়া সবসময় মূল রূ
       ],
       mistakes: [
         { title: 'অজানা কর্তায় by রেখে দেওয়া', body: '**My purse was stolen by someone.** — অযথা। **My purse was stolen।** যথেষ্ট।' },
-        { title: 'surprised by / at — মনে রাখো।', body: 'পরীক্ষায় অনুভূতির passive-এ নির্দিষ্ট preposition চায়: **surprised at, pleased with, satisfied with, interested in।**' },
+        { title: 'surprised-এর পরে কোন preposition', body: 'পরীক্ষায় অনুভূতির passive-এ নির্দিষ্ট preposition চায়: **surprised at, pleased with, satisfied with, interested in।** (surprised by-ও শুদ্ধ, তবে পরীক্ষায় at লেখো।)' },
       ],
       realLife: 'সংবাদে: **"A new school was opened in the village yesterday. The students were given free books, and the building was decorated with flowers. English is taught to all classes."**',
       revision: [

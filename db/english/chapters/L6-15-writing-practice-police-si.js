@@ -8,8 +8,10 @@
  * Competitive Examination has Paper-II English, 50 marks, 1 hour, conventional type, with four items: drafting a
  * report from points or material supplied; translation into English; condensing a prose passage (summary/précis);
  * correct use of words, correction of sentences, common phrases, synonyms and antonyms. The preliminary exam has no
- * English section. No past paper was seen, so no item here is presented as a previous-year question; all points,
- * passages and sentences are original.
+ * English section. Shape of the paper (checked 2026-12-27 on scans of the printed board papers, hosted by a coaching
+ * site): Kolkata Police 30-12-2025 and WB Police 22-02-2026 both had report (about 200 words) OR précis 10,
+ * translation 20, prepositions 5, sentences with idioms or word pairs 10, correction 5. The notice itself gives no
+ * split. All points, passages and sentences here are original, not previous-year questions.
  */
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -40,8 +42,8 @@ module.exports = {
       title: { en: 'The paper and the report from points', bn: 'পেপার চেনা আর বিন্দু থেকে প্রতিবেদন' },
       minutes: 12,
       concepts: ['police.report'],
-      learn: 'West Bengal Police আর Kolkata Police-এর Sub-Inspector নিয়োগের সরকারি বিজ্ঞপ্তি (WBPRB, ২০২৪ আর ২০২৩) অনুযায়ী **চূড়ান্ত লিখিত পরীক্ষার Paper-II ইংরেজি — ৫০ নম্বর, ১ ঘণ্টা, লিখিত (conventional) উত্তর।** প্রশ্ন আসতে পারে এই চার বিষয়ের সব বা যে কোনোটা থেকে: **১) দেওয়া বিন্দু বা তথ্য থেকে প্রতিবেদন, ২) বাংলা (বা হিন্দি / উর্দু / নেপালি) থেকে ইংরেজিতে অনুবাদ, ৩) গদ্যাংশ সংক্ষেপ (précis / summary), ৪) শব্দের ঠিক ব্যবহার, বাক্য সংশোধন, প্রচলিত বাক্যাংশ, প্রতিশব্দ আর বিপরীত শব্দ।** প্রাথমিক পরীক্ষায় ইংরেজি অংশ নেই। চিঠি আর রচনা তালিকায় নেই। প্রতিটা নতুন বিজ্ঞপ্তিতে prb.wb.gov.in থেকে মিলিয়ে নাও। এই অংশে প্রথম কাজ — **বিন্দু থেকে প্রতিবেদন,** পুলিশি প্রসঙ্গে: একটা ঘটনা (দুর্ঘটনা, চুরি, উদ্ধার) — **অতীত কাল, পূর্ণ বাক্য, সব বিন্দু, শিরোনাম।**',
-      why: 'এক ঘণ্টায় চারটে কাজ — তাই প্রতিটার জন্য গড়ে ১৫ মিনিটও নয়, যদি সবগুলো আসে। পুলিশের কাজের সঙ্গে প্রতিবেদন সবচেয়ে কাছের: থানার General Diary, ঘটনার রিপোর্ট — সব ইংরেজিতে বা বাংলায় গুছিয়ে লিখতে হয়। পরীক্ষক তাই দেখেন তুমি তথ্য না হারিয়ে, ঠিক ক্রমে, পরিষ্কার ইংরেজিতে ঘটনা লিখতে পারো কিনা।',
+      learn: 'West Bengal Police আর Kolkata Police-এর Sub-Inspector নিয়োগের সরকারি বিজ্ঞপ্তি (WBPRB, ২০২৪ আর ২০২৩) অনুযায়ী **চূড়ান্ত লিখিত পরীক্ষার Paper-II ইংরেজি — ৫০ নম্বর, ১ ঘণ্টা, লিখিত (conventional) উত্তর।** প্রশ্ন আসতে পারে এই চার বিষয়ের সব বা যে কোনোটা থেকে: **১) দেওয়া বিন্দু বা তথ্য থেকে প্রতিবেদন, ২) বাংলা (বা হিন্দি / উর্দু / নেপালি) থেকে ইংরেজিতে অনুবাদ, ৩) গদ্যাংশ সংক্ষেপ (précis / summary), ৪) শব্দের ঠিক ব্যবহার, বাক্য সংশোধন, প্রচলিত বাক্যাংশ, প্রতিশব্দ আর বিপরীত শব্দ।** প্রাথমিক পরীক্ষায় ইংরেজি অংশ নেই। চিঠি আর রচনা তালিকায় নেই। সর্বশেষ দুটো পেপারে সবচেয়ে বেশি নম্বর ছিল **অনুবাদে (২০)** (ছকটা নিচে)। প্রতিটা নতুন বিজ্ঞপ্তিতে prb.wb.gov.in থেকে মিলিয়ে নাও। এই অংশে প্রথম কাজ — **বিন্দু থেকে প্রতিবেদন,** পুলিশি প্রসঙ্গে: একটা ঘটনা (দুর্ঘটনা, চুরি, উদ্ধার) — **অতীত কাল, পূর্ণ বাক্য, সব বিন্দু, শিরোনাম।**',
+      why: 'এক ঘণ্টায় পাঁচটা প্রশ্ন, তাই প্রতিবেদনের জন্য হাতে থাকে ১৫ মিনিটের মতো। পুলিশের কাজের সঙ্গে প্রতিবেদন সবচেয়ে কাছের: থানার General Diary, ঘটনার রিপোর্ট — সব ইংরেজিতে বা বাংলায় গুছিয়ে লিখতে হয়। পরীক্ষক তাই দেখেন তুমি তথ্য না হারিয়ে, ঠিক ক্রমে, পরিষ্কার ইংরেজিতে ঘটনা লিখতে পারো কিনা।',
       concept: `**Paper-II ইংরেজি (সরকারি বিজ্ঞপ্তি)**
 
 | বিষয় | তথ্য |
@@ -51,6 +53,18 @@ module.exports = {
 | কাজ | প্রতিবেদন · ইংরেজিতে অনুবাদ · précis / summary · শব্দ ব্যবহার, সংশোধন, বাক্যাংশ, প্রতিশব্দ-বিপরীত শব্দ |
 | প্রাথমিক পরীক্ষা | ইংরেজি অংশ নেই |
 
+**সর্বশেষ দুটো পেপারের ছক (Kolkata Police, ডিসেম্বর ২০২৫ আর West Bengal Police, ফেব্রুয়ারি ২০২৬):**
+| প্রশ্ন | নম্বর | সময়ের ছক |
+|---|---|---|
+| সংবাদপত্রের প্রতিবেদন (প্রায় ২০০ শব্দ) **অথবা** précis | ১০ | ১৫ মিনিট |
+| বাংলা থেকে ইংরেজি অনুবাদ (প্রায় ১০০ শব্দ) | ২০ | ২০ মিনিট |
+| প্রিপোজিশন বসানো | ৫ | ৪ মিনিট |
+| idiom বা শব্দ-জোড়া দিয়ে বাক্য | ১০ | ১০ মিনিট |
+| বাক্য সংশোধন | ৫ | ৫ মিনিট |
+| শেষে মেলানো | — | ৬ মিনিট |
+
+সরকারি বিজ্ঞপ্তিতে নম্বর ভাগ বলা নেই, তাই পরের পেপারে ছক বদলাতে পারে।
+
 **বিন্দু (নমুনা)**
 | road accident — NH-12 near Krishnanagar — 3 March, about 6 a.m. — truck hit a cycle-van — two injured — police reached in 15 minutes — injured sent to district hospital — truck seized, driver arrested |
 |---|
@@ -58,9 +72,11 @@ module.exports = {
 **নমুনা প্রতিবেদন**
 | **Two Injured in Road Accident near Krishnanagar** |
 |---|
-| Krishnanagar, 3 March: Two people were injured when a speeding truck hit a cycle-van on NH-12 near Krishnanagar at about 6 a.m. today. On receiving the information, a police team reached the spot within fifteen minutes. The injured were sent to the district hospital, where their condition is stated to be stable. The truck has been seized, and its driver has been arrested. A case has been started, and further investigation is going on. |`,
+| Krishnanagar, 3 March: Two people were injured when a truck hit a cycle-van on NH-12 near Krishnanagar at about 6 a.m. today. On receiving the information, a police team reached the spot within fifteen minutes. The injured were sent to the district hospital. The truck has been seized, and its driver has been arrested. A case has been started, and further investigation is going on. |
+
+এটা কাঠামো বোঝার ছোট নমুনা। প্রায় ২০০ শব্দের প্রশ্নে কীভাবে লম্বা করবে, তার নমুনা মক পেপার ১ আর ২-এ।`,
       explain: `**কাল — দুই ধরনের:**
-- ঘটে যাওয়া ঘটনা → অতীত: "a speeding truck **hit** a cycle-van", "a police team **reached**"।
+- ঘটে যাওয়া ঘটনা → অতীত: "a truck **hit** a cycle-van", "a police team **reached**"।
 - এখনো যার ফল চলছে → present perfect: "The truck **has been seized**", "the driver **has been arrested**"।
 
 **কর্মবাচ্য — পুলিশি প্রতিবেদনের স্বাভাবিক ভাষা:**
@@ -70,7 +86,7 @@ module.exports = {
 on receiving the information (খবর পেয়ে), reached the spot (ঘটনাস্থলে পৌঁছোল), seized (বাজেয়াপ্ত), arrested (গ্রেফতার), a case has been started (মামলা শুরু হয়েছে), investigation is going on (তদন্ত চলছে)।
 
 **তথ্য বানিও না:**
-বিন্দুতে নাম নেই — নাম দিও না; "condition is stated to be stable" — শুধু তখনই, যদি বিন্দুতে বা সাধারণ বোঝাপড়ায় চলে; নতুন সংখ্যা নয়।
+বিন্দুতে নাম নেই — নাম দিও না; আহতরা কেমন আছেন বলা না থাকলে "their condition is stable" লিখো না; নতুন সংখ্যাও নয়।
 
 **মনে রাখার উপায়:** "ঘটনা অতীতে, ফল present perfect-এ, কাজ কর্মবাচ্যে, বিন্দু সব।"
 
@@ -122,7 +138,7 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         q('error', 3, 'police.report', { prompt: TAP, segments: ['The injured', 'was sent', 'to the district hospital.'], wrong: 1, fix: 'were sent' }, 'the injured — বহুবচন।'),
         q('order', 2, 'police.report', { prompt: { bn: 'প্রতিবেদনের অংশগুলো সাজাও।' }, answer: ['Two Injured in Road Accident near Krishnanagar', 'A truck hit a cycle-van on NH-12 at about 6 a.m.', 'A police team reached the spot and sent the injured to hospital.', 'The driver has been arrested, and investigation is going on.'] }, 'শিরোনাম → ঘটনা → পদক্ষেপ → ফল।'),
         q('translate', 2, 'police.report', { prompt: { bn: 'চালককে গ্রেফতার করা হয়েছে।' }, accept: ['The driver has been arrested.', 'The driver was arrested.', 'Police have arrested the driver.', 'The police have arrested the driver.'] }, 'has been arrested — এই নিয়ম।'),
-        q('translate', 3, 'police.report', { prompt: { bn: 'খবর পেয়ে পুলিশের একটা দল ঘটনাস্থলে পৌঁছোল।' }, accept: ['On receiving the information, a police team reached the spot.', 'On getting the information, a police team reached the spot.', 'After receiving the information, a police team reached the spot.', 'On receiving the news, a police team reached the spot.', 'Getting the information, a police team reached the spot.'] }, 'on + -ing — এই নিয়ম।'),
+        q('translate', 3, 'police.report', { prompt: { bn: 'খবর পেয়ে পুলিশের একটা দল ঘটনাস্থলে পৌঁছোল।' }, accept: ['On receiving the information, a police team reached the spot.', 'On getting the information, a police team reached the spot.', 'After receiving the information, a police team reached the spot.', 'On receiving the news, a police team reached the spot.', 'Getting the information, a police team reached the spot.', 'On receiving the information, a team of police reached the spot.', 'On receiving the information, a police team arrived at the spot.'] }, 'on + -ing — এই নিয়ম।'),
       ],
     }),
 
@@ -160,7 +176,7 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
 "A search for them **is on**" বা "**They are being searched for**" — দুটোই চলে; "Their search is going" — অস্বাভাবিক।
 
 **কাল মেলাও:**
-"গতকাল রাতে" → অতীত (was stolen); "দায়ের করেছেন" + "আজ সকালে" (নির্দিষ্ট অতীত সময়) → **simple past** (lodged), present perfect নয়।
+"গতকাল রাতে" → অতীত (was stolen); "দায়ের করেছেন" + "আজ সকালে" → সকালটা পেরিয়ে গেছে, তাই **simple past** (lodged this morning)। (সকাল থাকতেই বললে has lodged-ও চলে।) গতকাল, গত রাতে থাকলে সবসময় simple past।
 
 **মনে রাখার উপায়:** "কর্তা লুকোনো হলে কর্মবাচ্য; জিনিস recover, মানুষ rescue; নির্দিষ্ট সময়ে simple past।"
 
@@ -189,7 +205,7 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         { wrong: 'The police has identified two suspects.', right: 'The police have identified two suspects.', why: 'police — বহুবচন।' },
       ],
       mistakes: [
-        { title: '"The police is" — মনে রাখো।', body: '**police** সবসময় বহুবচন ক্রিয়া নেয় — The police **are** / **have**।' },
+        { title: '"The police is" — ভুল ব্যবহার', body: '**police** সবসময় বহুবচন ক্রিয়া নেয় — The police **are** / **have**।' },
         { title: 'শব্দে শব্দে অনুবাদ', body: '"খোঁজ চলছে" → "search is going" নয়; "A search is on" বা "They are being searched for"।' },
       ],
       realLife: 'অভিযোগকারী বাংলায় যা বলেন, অনেক সময় ইংরেজিতে নথিভুক্ত করতে হয় — এই অনুবাদের দক্ষতাই সেখানে লাগে।',
@@ -211,8 +227,8 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         q('error', 2, 'police.translate', { prompt: TAP, segments: ['The police', 'has identified', 'two suspects.'], wrong: 1, fix: 'have identified' }, 'police → have — এই নিয়ম।'),
         q('error', 3, 'police.translate', { prompt: TAP, segments: ['Last night,', 'cash stole', 'from the shop.'], wrong: 1, fix: 'cash was stolen' }, 'কর্মবাচ্য।'),
         q('order', 2, 'police.translate', { prompt: { bn: 'অনুবাদের ধাপগুলো সাজাও।' }, answer: ['Read the whole Bengali passage.', 'Find the subject and tense of each sentence.', 'Write natural English sentences.', 'Check tense and passive forms.'] }, 'পদ্ধতি।'),
-        q('translate', 2, 'police.translate', { prompt: { bn: 'চুরি যাওয়া বাইকটা উদ্ধার হয়েছে।' }, accept: ['The stolen bike has been recovered.', 'The stolen motorcycle has been recovered.', 'Police have recovered the stolen bike.', 'The police have recovered the stolen bike.'] }, 'recover — এই নিয়ম।'),
-        q('translate', 3, 'police.translate', { prompt: { bn: 'সিসিটিভি ফুটেজ দেখে পুলিশ দুজন সন্দেহভাজনকে চিহ্নিত করেছে।' }, accept: ['After checking the CCTV footage, the police have identified two suspects.', 'After examining the CCTV footage, the police have identified two suspects.', 'The police have identified two suspects from the CCTV footage.', 'After checking CCTV footage, police have identified two suspects.'] }, 'after + -ing — এই নিয়ম।'),
+        q('translate', 2, 'police.translate', { prompt: { bn: 'চুরি যাওয়া বাইকটা উদ্ধার হয়েছে।' }, accept: ['The stolen bike has been recovered.', 'The stolen motorcycle has been recovered.', 'Police have recovered the stolen bike.', 'The police have recovered the stolen bike.', 'The stolen bike was recovered.', 'The stolen motorcycle was recovered.'] }, 'recover — এই নিয়ম।'),
+        q('translate', 3, 'police.translate', { prompt: { bn: 'সিসিটিভি ফুটেজ দেখে পুলিশ দুজন সন্দেহভাজনকে চিহ্নিত করেছে।' }, accept: ['After checking the CCTV footage, the police have identified two suspects.', 'After examining the CCTV footage, the police have identified two suspects.', 'The police have identified two suspects from the CCTV footage.', 'After checking CCTV footage, police have identified two suspects.', 'The police have identified two suspects after checking the CCTV footage.'] }, 'after + -ing — এই নিয়ম।'),
       ],
     }),
 
@@ -303,7 +319,7 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         q('error', 3, 'police.precis', { prompt: TAP, segments: ['Such calls', 'should be cut and report', 'to the police.'], wrong: 1, fix: 'should be cut and reported' }, 'দুটো V3।'),
         q('order', 2, 'police.precis', { prompt: { bn: 'précis-এর বাক্যগুলো সাজাও।' }, answer: ['Many people lose money to OTP fraud.', 'Fraudsters pose as bank officers.', 'Banks never ask for OTPs by phone.', 'Such calls should be reported to the police.'] }, 'যুক্তির ক্রম।'),
         q('translate', 2, 'police.precis', { prompt: { bn: 'ব্যাংক কখনো ফোনে OTP চায় না।' }, accept: ['Banks never ask for OTPs by phone.', 'Banks never ask for OTPs over the phone.', 'Banks never ask for an OTP on the phone.', 'A bank never asks for an OTP over the phone.'] }, 'ask for — এই নিয়ম।'),
-        q('translate', 3, 'police.precis', { prompt: { bn: 'এমন ফোন কেটে পুলিশকে জানানো উচিত।' }, accept: ['Such calls should be cut and reported to the police.', 'Such calls should be disconnected and reported to the police.', 'One should cut such calls and report them to the police.', 'Such calls should be cut off and reported to the police.'] }, 'কর্মবাচ্য।'),
+        q('translate', 3, 'police.precis', { prompt: { bn: 'এমন ফোন কেটে পুলিশকে জানানো উচিত।' }, accept: ['Such calls should be cut and reported to the police.', 'Such calls should be disconnected and reported to the police.', 'One should cut such calls and report them to the police.', 'Such calls should be cut off and reported to the police.', 'Such calls should be cut and the police should be informed.'] }, 'কর্মবাচ্য।'),
       ],
     }),
 
@@ -403,61 +419,91 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         q('error', 3, 'police.usage', { prompt: TAP, segments: ['Please do not', 'loose', 'the seizure list.'], wrong: 1, fix: 'lose' }, 'lose — এই নিয়ম।'),
         q('correct', 2, 'police.usage', { prompt: { en: 'The constable were on duty at the gate.', bn: 'ঠিক করো।' }, accept: ['The constable was on duty at the gate.', 'The constables were on duty at the gate.'] }, 'একবচন কর্তা।'),
         q('correct', 3, 'police.usage', { prompt: { en: 'The accused has been released on bail yesterday.', bn: 'ঠিক করো।' }, accept: ['The accused was released on bail yesterday.', 'The accused has been released on bail.'] }, 'yesterday → simple past — এই নিয়ম।'),
-        q('translate', 2, 'police.usage', { prompt: { bn: 'সন্দেহভাজনকে হেফাজতে নেওয়া হলো।' }, accept: ['The suspect was taken into custody.', 'The suspect was taken into police custody.', 'Police took the suspect into custody.', 'The police took the suspect into custody.'] }, 'custody — এই নিয়ম।'),
+        q('translate', 2, 'police.usage', { prompt: { bn: 'সন্দেহভাজনকে হেফাজতে নেওয়া হলো।' }, accept: ['The suspect was taken into custody.', 'The suspect was taken into police custody.', 'Police took the suspect into custody.', 'The police took the suspect into custody.', 'The suspect has been taken into custody.'] }, 'custody — এই নিয়ম।'),
       ],
     }),
     // ------------------------------------------------------------------------------------------------ Part 5
     part(5, {
       title: { en: 'Mock paper 1 (Police SI English)', bn: 'মক পেপার ১ — Police SI ইংরেজি' },
-      minutes: 40,
+      minutes: 60,
       concepts: ['police.report', 'police.translate', 'police.precis', 'police.usage'],
-      learn: 'এটা একটা পূর্ণ **অনুশীলন পেপার** — সরকারি তালিকার চারটে কাজই আছে। **নিয়ম:** খাতা-কলম নাও, ঘড়িতে **১ ঘণ্টা** ধরো, নিচের "পেপার" অংশের চারটে প্রশ্নের উত্তর লেখো, তারপর "মডেল উত্তর" মিলিয়ে L6-14-এর চার মাপকাঠিতে (বিষয়বস্তু, কাঠামো, ভাষা, সীমা-সময়) নিজে নম্বর দাও। শেষে নিচের ছোট প্রশ্নগুলোর উত্তর দাও — এগুলো অ্যাপ নিজে মিলিয়ে দেয়। **নম্বর ভাগ (১৫ + ১০ + ১৫ + ১০ = ৫০)** শুধু অনুশীলনের জন্য আমাদের আন্দাজ — সরকারি বিজ্ঞপ্তিতে প্রশ্নভিত্তিক নম্বর ভাগ দেওয়া নেই, আর প্রশ্নগুলো আগের বছরের প্রশ্ন নয়, নতুন লেখা।',
-      why: 'আলাদা আলাদা কাজ শেখা এক জিনিস, আর এক ঘণ্টায় চারটে কাজ পরপর শেষ করা আরেক জিনিস। পূর্ণ পেপার লিখলে বোঝা যায় কোন কাজে সময় বেশি যাচ্ছে, কোথায় তাড়াহুড়োয় ভুল হচ্ছে। পরীক্ষার আগে অন্তত কয়েকবার পুরো পেপার ঘড়ি ধরে লিখলে পরীক্ষার দিনে সময়ের চাপ অনেক কম লাগে।',
-      concept: `**পেপার (সময় ১ ঘণ্টা · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+      learn: 'এটা একটা পূর্ণ **অনুশীলন পেপার** — সর্বশেষ দুটো পেপারের ছকে সাজানো। **নিয়ম:** খাতা-কলম নাও, ঘড়িতে **১ ঘণ্টা** ধরো, নিচের "পেপার" অংশের পাঁচটা প্রশ্নের উত্তর লেখো (প্রথম প্রশ্নে প্রতিবেদন **অথবা** précis; পরে অন্যটাও আলাদা করে লেখো), তারপর "মডেল উত্তর" মিলিয়ে L6-14-এর চার মাপকাঠিতে (বিষয়বস্তু, কাঠামো, ভাষা, সীমা-সময়) নিজে নম্বর দাও। শেষে নিচের ছোট প্রশ্নগুলোর উত্তর দাও — এগুলো অ্যাপ নিজে মিলিয়ে দেয়। **নম্বর ভাগ (১০ + ২০ + ৫ + ১০ + ৫ = ৫০)** সর্বশেষ পেপারের মতো; সরকারি বিজ্ঞপ্তিতে ভাগ বলা নেই, তাই বদলাতে পারে। প্রশ্নগুলো আগের বছরের প্রশ্ন নয়, নতুন লেখা।',
+      why: 'আলাদা আলাদা কাজ শেখা এক জিনিস, আর এক ঘণ্টায় পাঁচটা প্রশ্ন পরপর শেষ করা আরেক জিনিস। পূর্ণ পেপার লিখলে বোঝা যায় কোন কাজে সময় বেশি যাচ্ছে, কোথায় তাড়াহুড়োয় ভুল হচ্ছে। পরীক্ষার আগে অন্তত কয়েকবার পুরো পেপার ঘড়ি ধরে লিখলে পরীক্ষার দিনে সময়ের চাপ অনেক কম লাগে।',
+      concept: `**পেপার (সময় ১ ঘণ্টা · পূর্ণমান ৫০)**
 
-**1. Draft a report for a newspaper from the points given. (15)**
-fire in a cloth shop — Burdwan market — night of 20 January — short circuit suspected — three fire engines, two hours to control — no one hurt — goods worth several lakh rupees burnt — police controlled the crowd — inquiry started
+**1. Draft a newspaper report in about 200 words from the points given, OR make a précis of the passage. (10)**
 
-**2. Translate into English. (10)**
-আজ সকালে স্টেশনের কাছে একটা ব্যাগ পড়ে থাকতে দেখা যায়। যাত্রীরা রেল পুলিশকে খবর দেন। পুলিশ ব্যাগটা পরীক্ষা করে তার মধ্যে কিছু জামাকাপড় আর একটা পরিচয়পত্র পায়। পরে মালিকের খোঁজ পাওয়া যায় এবং ব্যাগটা তাঁকে ফেরত দেওয়া হয়।
+**(a) Report**
+fire in a cloth shop, Burdwan market — about 9 p.m., 20 January — short circuit suspected — shop full of cloth, flames spread fast — neighbours tried to put it out with water — fire brigade called, three engines — two hours to control — no one hurt — goods worth several lakh rupees burnt — police controlled the crowd, kept the road clear — inquiry started — fire officer's advice: check wiring regularly, keep fire extinguishers
 
-**3. Make a précis of the passage and give it a suitable title. (15)**
+**(b) Précis (add a suitable title)**
 > Every year, thousands of lives are lost on our roads, and a large share of the victims are two-wheeler riders. Many of them were not wearing helmets when the accident took place. A helmet costs little, yet it can prevent serious head injuries, which are the main cause of death in such accidents. Some riders say that helmets are uncomfortable in hot weather; others wear them only when they see a traffic policeman. Such attitudes turn a small inconvenience into a risk of death. Wearing a helmet is not just a legal duty; it is a simple act of care for oneself and one's family.
 
-**4. (10)**
-(a) Correct the sentence: Each of the constables have been given a new uniform.
-(b) Use in sentences of your own: *come to light*, *on the spot*.
-(c) Give antonyms: *legal*, *victory*.
-(d) Give synonyms: *evidence*, *assist*.
-(e) Use correctly: *affect*, *effect*.`,
+**2. Translate into English. (20)**
+আজ সকালে স্টেশনের কাছে একটা ব্যাগ পড়ে থাকতে দেখা যায়। প্রথমে অনেকেই ভয় পেয়ে দূরে সরে যান। যাত্রীরা রেল পুলিশকে খবর দেন। কয়েক মিনিটের মধ্যেই পুলিশ সেখানে পৌঁছোয় এবং জায়গাটা ঘিরে ফেলে। পুলিশ ব্যাগটা পরীক্ষা করে তার মধ্যে কিছু জামাকাপড়, দু হাজার টাকা আর একটা পরিচয়পত্র পায়। পরিচয়পত্র থেকে জানা যায় যে ব্যাগটা একজন স্কুলশিক্ষকের। পরে মালিকের খোঁজ পাওয়া যায় এবং ব্যাগটা তাঁকে ফেরত দেওয়া হয়। তিনি বলেন যে তাড়াহুড়োয় রিকশায় ওঠার সময় তিনি ব্যাগটা ফেলে গিয়েছিলেন। তিনি সৎ যাত্রীদের আর পুলিশকে ধন্যবাদ জানান।
+
+**3. Fill in the blanks with suitable prepositions. (1 × 5)**
+(a) The man was charged ___ theft.
+(b) The officer was proud ___ his team.
+(c) The accused was absent ___ the court.
+(d) He has been on duty ___ 8 a.m.
+(e) The constable jumped ___ the river to save the child.
+
+**4. Make sentences of your own with these phrases. (2 × 5)**
+come to light · on the spot · in the nick of time · turn a blind eye to · at large
+
+**5. Correct the following sentences. (1 × 5)**
+(a) Each of the constables have been given a new uniform.
+(b) He has seen the accident yesterday.
+(c) The police is searching the area.
+(d) No sooner did the thief see the police when he ran away.
+(e) The officer gave me some informations.`,
       explain: `**মডেল উত্তর**
 
-**1. Report**
+**1 (a). Report**
 **Fire Guts Cloth Shop in Burdwan Market**
-Burdwan, 21 January: A fire broke out in a cloth shop in Burdwan market on the night of 20 January. A short circuit is suspected to have caused the fire. Three fire engines were rushed to the spot, and it took the firemen about two hours to bring the fire under control. Fortunately, no one was hurt, but goods worth several lakh rupees were burnt to ashes. The police controlled the crowd that had gathered at the spot. An inquiry has been started into the cause of the fire.
+Burdwan, 21 January: A fire broke out in a cloth shop in Burdwan market at about 9 p.m. on 20 January. A short circuit is suspected to have caused the fire. As the shop was full of cloth, the flames spread fast.
+
+People from the neighbouring shops tried to put out the fire with water, but they could not control it. The fire brigade was then called, and three fire engines were rushed to the spot. It took the firemen about two hours to bring the fire under control. Fortunately, no one was hurt. However, goods worth several lakh rupees were burnt to ashes.
+
+A large crowd gathered in the market during the fire. The police controlled the crowd and kept the road clear so that the fire engines could move easily.
+
+An inquiry has been started to find out the exact cause of the fire. A fire officer advised all shopkeepers to check the electric wiring of their shops regularly. He also asked them to keep fire extinguishers in their shops so that a small fire can be put out before it spreads.
+
+**লম্বা করার নিয়ম:** প্রতিটা বিন্দু নিয়ে ১–২টা বাক্য, আর বাক্যগুলো so that, as, however দিয়ে জোড়ো। নতুন নাম, সংখ্যা, ক্ষয়ক্ষতি বা কারও মুখের কথা বানিও না। বিন্দুতে তারিখ না থাকলে প্রতিবেদনের তারিখ নিজে বসাও।
+
+**1 (b). Précis (৩৯ শব্দ — মূল ১০৫)**
+**Wear a Helmet, Save a Life**
+Many two-wheeler riders die because they do not wear helmets, though these are cheap and prevent fatal head injuries. Avoiding them for comfort, or wearing them only before the police, is dangerous. A helmet means self-care, not mere duty.
 
 **2. Translation**
-This morning, a bag was found lying near the station. Passengers informed the railway police. The police examined the bag and found some clothes and an identity card in it. Later, the owner was traced, and the bag was returned to him.
+This morning, a bag was found lying near the station. At first, many people were frightened and moved away. Passengers informed the railway police. Within a few minutes, the police reached the place and cordoned off the area. The police examined the bag and found some clothes, two thousand rupees and an identity card in it. From the identity card, it was learnt that the bag belonged to a schoolteacher. Later, the owner was traced, and the bag was returned to him. He said that he had left the bag behind while getting into a rickshaw in a hurry. He thanked the honest passengers and the police.
 
-**3. Précis (৪২ শব্দ — মূল ১০৫)**
-**Wear a Helmet, Save a Life**
-Many two-wheeler riders die on the roads because they do not wear helmets, though helmets are cheap and prevent fatal head injuries. Excuses such as discomfort or fear of the police are dangerous. Wearing a helmet is both a duty and self-care.
+**3. Prepositions**
+(a) with · (b) of · (c) from · (d) since · (e) into
 
-**4.**
-(a) Each of the constables **has** been given a new uniform.
-(b) The fraud **came to light** during an audit. / The thief was caught **on the spot**.
-(c) legal — **illegal**; victory — **defeat**.
-(d) evidence — **proof**; assist — **help**.
-(e) Smoking **affects** health. / The new rule had a good **effect**.
+**4. Sentences**
+- The fraud **came to light** during an audit.
+- The thief was caught **on the spot**.
+- The police arrived **in the nick of time** and saved the child.
+- An honest officer never **turns a blind eye to** corruption.
+- Two of the robbers are still **at large**.
 
-**মিলিয়ে দেখো:** প্রতিবেদনে সব বিন্দু আছে কি? অনুবাদে "was found lying", "was traced"-এর মতো কর্মবাচ্য এসেছে কি? précis গদ্যাংশের প্রায় এক-তৃতীয়াংশ কি? (a)-তে পুরো বাক্য লিখেছ কি?
+**5. Corrections**
+(a) Each of the constables **has** been given a new uniform. (each of → একবচন)
+(b) He **saw** the accident yesterday. (yesterday → simple past)
+(c) The police **are** searching the area. (police → বহুবচন)
+(d) No sooner did the thief see the police **than** he ran away. (no sooner … than)
+(e) The officer gave me some **information**. (information-এর বহুবচন হয় না)
+
+**মিলিয়ে দেখো:** প্রতিবেদনে সব বিন্দু আছে কি? অনুবাদে "was found lying", "was traced"-এর মতো কর্মবাচ্য এসেছে কি? précis গদ্যাংশের প্রায় এক-তৃতীয়াংশ কি? সংশোধনে পুরো বাক্যটা লিখেছ কি?
 
 **মনে রাখার উপায়:** "পেপার লেখো ঘড়ি ধরে, মেলাও মডেল ধরে, নম্বর দাও চার মাপকাঠিতে।"
 
-**পরীক্ষার ফাঁদ:** প্রথম প্রশ্নেই ৩০ মিনিট খরচ করে ফেলা — তখন précis আর শব্দের প্রশ্ন তাড়াহুড়োয় হয়; প্রতিটা প্রশ্নের আগে মার্জিনে শেষ করার সময় লিখে রাখো।`,
+**পরীক্ষার ফাঁদ:** ১০ নম্বরের প্রথম প্রশ্নেই ৩০ মিনিট খরচ করে ফেলা — তখন ২০ নম্বরের অনুবাদ তাড়াহুড়োয় হয়; প্রতিটা প্রশ্নের আগে মার্জিনে শেষ করার সময় লিখে রাখো।`,
       rules: [
-        { formula: 'One sitting, one hour, all four questions; then compare with the model answer and score yourself', note: 'মক লেখার নিয়ম।' },
-        { formula: 'Practice split 15 + 10 + 15 + 10 = 50 (not an official split)', note: 'নম্বর ভাগ।' },
+        { formula: 'One sitting, one hour, all five questions; then compare with the model answer and score yourself', note: 'মক লেখার নিয়ম।' },
+        { formula: 'Latest papers: report OR précis 10 + translation 20 + prepositions 5 + sentences 10 + corrections 5 = 50 (may change)', note: 'নম্বর ভাগ।' },
       ],
       examples: [
         ex('শর্ট সার্কিট থেকে আগুন লেগেছে বলে সন্দেহ।', 'A short circuit is suspected to have caused the fire.', 'প্রতিবেদন।'),
@@ -484,7 +530,7 @@ Many two-wheeler riders die on the roads because they do not wear helmets, thoug
       ],
       realLife: 'থানার দৈনন্দিন কাজের মতোই — এক ঘণ্টায় একটা ঘটনার রিপোর্ট, একটা অভিযোগের অনুবাদ, একটা নির্দেশিকার সারাংশ। মক পেপার সেই চাপের মহড়া।',
       revision: [
-        'ঘড়ি ধরে ১ ঘণ্টা, চারটে প্রশ্নই।',
+        'ঘড়ি ধরে ১ ঘণ্টা, পাঁচটা প্রশ্নই।',
         'মডেল উত্তর লাইন ধরে মেলাও।',
         'চার মাপকাঠিতে নিজে নম্বর দাও।',
         'ভুলগুলো ভুলের খাতায় তোলো।',
@@ -508,46 +554,74 @@ Many two-wheeler riders die on the roads because they do not wear helmets, thoug
     // ------------------------------------------------------------------------------------------------ Part 6
     part(6, {
       title: { en: 'Mock paper 2 (Police SI English)', bn: 'মক পেপার ২ — Police SI ইংরেজি' },
-      minutes: 40,
+      minutes: 60,
       concepts: ['police.report', 'police.translate', 'police.precis', 'police.usage'],
-      learn: 'দ্বিতীয় **অনুশীলন পেপার** — নিয়ম আগের মতোই: **১ ঘণ্টা ঘড়ি ধরে** চারটে প্রশ্ন লেখো, তারপর মডেল উত্তর মিলিয়ে নিজে নম্বর দাও, শেষে অ্যাপের ছোট প্রশ্নগুলো করো। এবার একটা কৌশল যোগ করো: **শুরুতে দু মিনিটে পুরো পেপার পড়ে মার্জিনে প্রতিটা প্রশ্নের শেষ-সময় লিখে রাখো** — যেমন প্রশ্ন ১ শেষ ০:১৭, প্রশ্ন ২ শেষ ০:২৯, প্রশ্ন ৩ শেষ ০:৪৬, প্রশ্ন ৪ শেষ ০:৫৫, বাকি পাঁচ মিনিট মেলানো। নম্বর ভাগ (১৫ + ১০ + ১৫ + ১০) শুধু অনুশীলনের জন্য; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
+      learn: 'দ্বিতীয় **অনুশীলন পেপার** — নিয়ম আগের মতোই: **১ ঘণ্টা ঘড়ি ধরে** পাঁচটা প্রশ্ন লেখো, তারপর মডেল উত্তর মিলিয়ে নিজে নম্বর দাও, শেষে অ্যাপের ছোট প্রশ্নগুলো করো। এবার একটা কৌশল যোগ করো: **শুরুতে দু মিনিটে পুরো পেপার পড়ে মার্জিনে প্রতিটা প্রশ্নের শেষ-সময় লিখে রাখো** — যেমন প্রশ্ন ১ শেষ ০:১৭, প্রশ্ন ২ শেষ ০:৩৭, প্রশ্ন ৩ শেষ ০:৪১, প্রশ্ন ৪ শেষ ০:৫১, প্রশ্ন ৫ শেষ ০:৫৬, বাকি চার মিনিট মেলানো। নম্বর ভাগ (১০ + ২০ + ৫ + ১০ + ৫) সর্বশেষ পেপারের মতো; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
       why: 'প্রথম মক থেকে যে ভুলগুলো ভুলের খাতায় উঠেছে, দ্বিতীয় মকে সেগুলো আর না হলে তবেই বোঝা যায় উন্নতি হচ্ছে। দুটো মকের নম্বর পাশাপাশি রাখলে নিজের দুর্বল কাজটা (প্রতিবেদন, অনুবাদ, précis না শব্দ) স্পষ্ট হয়, আর বাকি প্রস্তুতি সেই দিকে দেওয়া যায়।',
-      concept: `**পেপার (সময় ১ ঘণ্টা · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+      concept: `**পেপার (সময় ১ ঘণ্টা · পূর্ণমান ৫০)**
 
-**1. Draft a report from the points given. (15)**
-missing boy found — Howrah station, platform 9 — boy about eight years old, crying — noticed by railway police on patrol — said he was from Bagnan — message sent to Bagnan police station — parents arrived in the evening — boy handed over after checking identity
+**1. Draft a newspaper report in about 200 words from the points given, OR make a précis of the passage. (10)**
 
-**2. Translate into English. (10)**
-পাড়ায় রাতে চুরির ঘটনা বেড়ে যাওয়ায় বাসিন্দারা উদ্বিগ্ন। থানার ওসি জানিয়েছেন যে রাতের টহল বাড়ানো হবে। তিনি সবাইকে অনুরোধ করেছেন, সন্দেহজনক কাউকে দেখলে সঙ্গে সঙ্গে পুলিশকে জানাতে।
+**(a) Report**
+missing boy found — Howrah station, platform 9 — 11 March, about 11 a.m. — boy about eight years old, crying — noticed by railway police on patrol — taken to the police post, given food — said he was from Bagnan, lost his parents in the crowd — message sent to Bagnan police station — parents arrived in the evening — boy handed over after checking identity — parents thanked the police — police advice: hold children's hands in crowded places, inform the nearest police post at once
 
-**3. Make a précis of the passage and give it a suitable title. (15)**
+**(b) Précis (add a suitable title)**
 > Policing is most effective when people trust the police. In areas where residents share information freely, crimes are solved faster and many are prevented altogether. This trust, however, cannot be ordered; it has to be earned. An officer who listens patiently, records a complaint without delay and treats every citizen with respect builds it day by day. A single act of rudeness, on the other hand, can undo months of goodwill. For this reason, good manners are not a small matter in police work; they are as important as physical fitness and knowledge of the law.
 
-**4. (10)**
-(a) Correct the sentence: Neither the driver nor the conductor were found at the spot.
-(b) Use in sentences of your own: *red-handed*, *lodge a complaint*.
-(c) Give antonyms: *rural*, *reject*.
-(d) Give synonyms: *vacant*, *courageous*.
-(e) Use correctly: *wait for*, *await*.`,
+**2. Translate into English. (20)**
+পাড়ায় রাতে চুরির ঘটনা বেড়ে যাওয়ায় বাসিন্দারা উদ্বিগ্ন। গত মাসে তিনটে বাড়িতে চুরি হয়েছে। চোরেরা সাধারণত সেই সব বাড়ি বেছে নেয়, যেখানে রাতে কেউ থাকে না। থানার ওসি জানিয়েছেন যে রাতের টহল বাড়ানো হবে। তিনি সবাইকে অনুরোধ করেছেন, সন্দেহজনক কাউকে দেখলে সঙ্গে সঙ্গে পুলিশকে জানাতে। পাড়ার যুবকেরা একটা পাহারা দল গঠন করেছেন। তাঁরা পালা করে রাত বারোটা থেকে ভোর চারটে পর্যন্ত পাহারা দেন। পুলিশ আর সাধারণ মানুষ একসঙ্গে কাজ করলে অপরাধ অনেক কমে যায়।
+
+**3. Fill in the blanks with suitable prepositions. (1 × 5)**
+(a) The suspect was accused ___ robbery.
+(b) The meeting will be held ___ Monday.
+(c) The leader agreed ___ my proposal.
+(d) She is good ___ drafting reports.
+(e) The police prevented the crowd ___ entering the building.
+
+**4. Make sentences to show the difference in meaning of each pair. (2 × 5)**
+affect, effect · advice, advise · lose, loose · principal, principle · access, excess
+
+**5. Correct the following sentences. (1 × 5)**
+(a) Neither the driver nor the conductor were found at the spot.
+(b) We are awaiting for your reply.
+(c) He requested everyone that inform the police.
+(d) One of the constable is injured.
+(e) The patrol car is running since morning.`,
       explain: `**মডেল উত্তর**
 
-**1. Report**
+**1 (a). Report**
 **Missing Boy Reunited with Parents at Howrah**
-Howrah, 12 March: A boy of about eight, who had been separated from his family, was reunited with his parents at Howrah station yesterday. Railway police personnel on patrol noticed the boy crying alone on platform 9. On being questioned, he said that he was from Bagnan. A message was immediately sent to the Bagnan police station, and the boy's parents reached Howrah in the evening. After checking their identity, the police handed the boy over to them.
+Howrah, 12 March: A missing boy of about eight was found at Howrah station yesterday and was handed over to his parents in the evening.
+
+Railway police personnel on patrol noticed the boy at about 11 a.m. He was standing alone on platform 9 and crying. The policemen took him to the police post and gave him some food. When they asked him about his home, he said that he was from Bagnan. He also said that he had lost his parents in the crowd.
+
+The railway police sent a message to the Bagnan police station, and the boy's parents were informed. They reached Howrah in the evening. The police checked their identity carefully and then handed the boy over to them. The parents thanked the police for their help.
+
+The police have advised parents to hold their children's hands in crowded places such as stations and markets. If a child is lost, the nearest police post should be informed at once, so that the search can begin without delay.
+
+**1 (b). Précis (৩৭ শব্দ — মূল ৯৬)**
+**Trust: The Strength of Policing**
+Policing works best when people trust the police and share information. Officers earn this trust through patience, prompt action and respect, while rudeness quickly destroys it. Good manners therefore matter as much as fitness and legal knowledge.
 
 **2. Translation**
-As thefts at night have increased in the locality, the residents are worried. The OC of the police station has said that night patrols will be increased. He has requested everyone to inform the police at once if they see anyone suspicious.
+As thefts at night have increased in the locality, the residents are worried. Last month, there were thefts in three houses. Thieves usually choose houses where no one stays at night. The OC of the police station has said that night patrols will be increased. He has requested everyone to inform the police at once if they see anyone suspicious. The young men of the locality have formed a guard team. They keep watch by turns from midnight to four in the morning. When the police and the public work together, crime decreases a great deal.
 
-**3. Précis (৪১ শব্দ — মূল ৯৬)**
-**Trust: The Strength of Policing**
-Policing works best when people trust the police, since shared information solves and prevents crime. Officers earn this trust through patience, prompt action and respect, while rudeness quickly destroys it. Good manners are therefore as vital as fitness and legal knowledge.
+**3. Prepositions**
+(a) of · (b) on · (c) to · (d) at · (e) from
 
-**4.**
-(a) Neither the driver nor the conductor **was** found at the spot.
-(b) The pickpocket was caught **red-handed** at the bus stand. / She went to the police station to **lodge a complaint** about the theft.
-(c) rural — **urban**; reject — **accept**.
-(d) vacant — **empty**; courageous — **brave**.
-(e) We **waited for** the bus. / We **await** your reply. (await-এর পরে for নয়)
+**4. Sentences**
+- Smoking **affects** health. / The new rule had a good **effect**.
+- He gave me good **advice**. / I **advise** you to work hard. (advice বিশেষ্য, advise ক্রিয়া)
+- Do not **lose** your ticket. / This shirt is too **loose** for me.
+- The **principal** of our college is strict. / Honesty is a good **principle**.
+- Only officers have **access** to this room. / **Excess** speed causes accidents.
+
+**5. Corrections**
+(a) Neither the driver nor the conductor **was** found at the spot. (কাছের কর্তা একবচন)
+(b) We are **awaiting** your reply. (await-এর পরে for নয়)
+(c) He requested everyone **to inform** the police. (request + কর্ম + to)
+(d) One of the **constables** is injured. (one of + বহুবচন)
+(e) The patrol car **has been running** since morning. (since → has been + -ing)
 
 **মিলিয়ে দেখো:** প্রতিবেদনের প্রথম বাক্যে কী-কোথায়-কবে আছে? অনুবাদে "As … have increased", "will be increased" এসেছে? précis-এ "trust is earned" ভাবটা আছে?
 
@@ -555,7 +629,7 @@ Policing works best when people trust the police, since shared information solve
 
 **পরীক্ষার ফাঁদ:** "Neither … nor"-এ দুটো কর্তা দেখে were লেখা — ক্রিয়া মেলে **কাছের কর্তার** (the conductor) সঙ্গে, তাই was।`,
       rules: [
-        { formula: 'Before writing: note an end time for each question in the margin; keep five minutes to check', note: 'সময়ের ছক।' },
+        { formula: 'Before writing: note an end time for each question in the margin; keep four minutes to check', note: 'সময়ের ছক।' },
         { formula: 'neither … nor / either … or → verb agrees with the nearer subject · await (no for) · wait for', note: 'এই পেপারের ব্যাকরণ।' },
       ],
       examples: [
@@ -599,8 +673,8 @@ Policing works best when people trust the police, since shared information solve
         q('fill', 2, 'police.report', { prompt: { en: 'After checking their identity, the police handed the boy ___ to them.', bn: 'বাক্যাংশ ক্রিয়া।' }, accept: ['over'] }, 'hand over — এই নিয়ম।'),
         q('error', 2, 'police.translate', { prompt: TAP, segments: ['The OC has said', 'that night patrols', 'will increase by police.'], wrong: 2, fix: 'will be increased.' }, 'কর্মবাচ্য।'),
         q('error', 3, 'police.usage', { prompt: TAP, segments: ['He requested everyone', 'that inform the police', 'at once.'], wrong: 1, fix: 'to inform the police' }, 'request + to — এই নিয়ম।'),
-        q('translate', 2, 'police.usage', { prompt: { bn: 'পকেটমারটা হাতেনাতে ধরা পড়ল।' }, accept: ['The pickpocket was caught red-handed.', 'The pickpocket was caught red handed.', 'Police caught the pickpocket red-handed.'] }, 'red-handed — এই নিয়ম।'),
-        q('translate', 3, 'police.translate', { prompt: { bn: 'থানার ওসি জানিয়েছেন যে রাতের টহল বাড়ানো হবে।' }, accept: ['The OC of the police station has said that night patrols will be increased.', 'The OC of the police station has said that night patrolling will be increased.', 'The officer-in-charge of the police station has said that night patrols will be increased.', 'The OC has said that night patrols will be increased.'] }, 'will be increased — এই নিয়ম।'),
+        q('translate', 2, 'police.usage', { prompt: { bn: 'পকেটমারটা হাতেনাতে ধরা পড়ল।' }, accept: ['The pickpocket was caught red-handed.', 'The pickpocket was caught red handed.', 'Police caught the pickpocket red-handed.', 'The pickpocket got caught red-handed.'] }, 'red-handed — এই নিয়ম।'),
+        q('translate', 3, 'police.translate', { prompt: { bn: 'থানার ওসি জানিয়েছেন যে রাতের টহল বাড়ানো হবে।' }, accept: ['The OC of the police station has said that night patrols will be increased.', 'The OC of the police station has said that night patrolling will be increased.', 'The officer-in-charge of the police station has said that night patrols will be increased.', 'The OC has said that night patrols will be increased.', 'The OC of the police station said that night patrols would be increased.', 'The OC said that night patrols would be increased.'] }, 'will be increased — এই নিয়ম।'),
       ],
     }),
   ],

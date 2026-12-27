@@ -17,7 +17,7 @@ const MAX_RECOMMENDATIONS = 5;
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 
 /**
- * results:  [{ itemId, concept, correct, skipped }] (grading.gradeItem output)
+ * results:  [{ itemId, concept, correct, skipped, unsure? }] (grading.gradeItem output)
  * partOf:   Map itemId → partId;  chapterOf: Map partId → chapterId
  * concept:  (id) → { id, title, chapter } (content.conceptCard)
  * lessonOf: (conceptId, partIds) → partId | null — the part to re-read (prefer one the student met in this test)
@@ -27,6 +27,7 @@ function buildSummary({ results, partOf = new Map(), chapterOf = new Map(), conc
   const rows = new Map();
   const chapters = new Map();
   for (const r of results) {
+    if (r.unsure) continue; // may be right: says nothing about the concept
     const part = partOf.get(r.itemId) || null;
     const row = rows.get(r.concept) || { ...concept(r.concept), total: 0, correct: 0, wrong: 0, skipped: 0, parts: new Set() };
     row.total += 1;

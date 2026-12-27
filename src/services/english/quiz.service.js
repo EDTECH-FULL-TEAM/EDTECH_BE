@@ -11,14 +11,17 @@
  *   totals. For a signed-in student the attempt, concept states and mistakes are stored (attempt.service), and their
  *   last 2 attempts at the part count as recently seen.
  *
+ * Options are shown in an order made from the token's seed (grading.arrange), the same for showing and grading.
+ *
  * The token is the only state: a quiz survives a server restart, and checking / submitting can only ever touch the
  * items the server issued (no looking up answers to arbitrary items).
  */
 
+const crypto = require('node:crypto');
 const AppError = require('../../utils/AppError');
 const { signToken, verifySignedToken } = require('../signedToken');
 const content = require('./content');
-const { gradeItem, toPublic } = require('./grading');
+const { gradeItem, toPublic, arrange } = require('./grading');
 const attempts = require('./attempt.service');
 const writing = require('./write.service');
 const { selectRevision } = require('./revision.logic');
@@ -30,6 +33,7 @@ const TOKEN_TTL_SEC = 6 * 60 * 60;
 const SIZE = { min: 10, max: 15, default: 12 };
 const REVISION_SIZE = { min: 10, max: 30, default: 20 };
 const MODES = ['practice', 'test'];
+const newSeed = () => crypto.randomBytes(6).toString('base64url');
 
 function shuffle(list, rng) {
   const out = [...list];
@@ -75,13 +79,14 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
   const { part, chapter } = partOrThrow(partId, preview);
   if (userId) exclude = [...new Set([...exclude, ...(await attempts.recentItemIds(userId, part.id))])];
   const chosen = selectItems(part.items, { size: Math.min(Math.max(size, SIZE.min), SIZE.max), exclude, rng });
+  const seed = newSeed();
   return {
     partId: part.id,
     chapterId: chapter.id,
     title: part.title,
     mode,
-    quizToken: signToken(TOKEN_PURPOSE, { k: 'part', p: part.id, m: mode, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
-    items: chosen.map((it) => toPublic(it, { rng })),
+    quizToken: signToken(TOKEN_PURPOSE, { k: 'part', p: part.id, m: mode, s: seed, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
+    items: chosen.map((it) => toPublic(arrange(it, seed), { rng })),
   };
 }
 
@@ -98,7 +103,7 @@ function issued(quizToken, now) {
     partId: kind === 'part' ? t.p : null,
     chapterId: kind === 'part' ? content.partWithItems(t.p)?.chapter.id || null : null,
     mode: t.m,
-    items: hits.map((h) => h.item),
+    items: hits.map((h) => arrange(h.item, t.s)), // tokens issued before the seed existed keep the written order
     partOf: new Map(hits.map((h) => [h.item.id, h.part.id])),
   };
 }
@@ -146,12 +151,13 @@ async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default,
   const states = new Map(docs.map((d) => [d.concept, d]));
   const n = Math.min(Math.max(size, REVISION_SIZE.min), REVISION_SIZE.max);
   const chosen = selectRevision(pool, states, { size: n, currentChapter: chapterId, currentPart: partId, now: new Date(now), rng });
+  const seed = newSeed();
   return {
     kind: 'revision',
     mode,
     parts: [...new Set(chosen.map((c) => c.partId))],
-    quizToken: signToken(TOKEN_PURPOSE, { k: 'revision', p: null, m: mode, q: chosen.map((c) => c.item.id) }, TOKEN_TTL_SEC, now),
-    items: chosen.map((c) => ({ ...toPublic(c.item, { rng }), partId: c.partId })),
+    quizToken: signToken(TOKEN_PURPOSE, { k: 'revision', p: null, m: mode, s: seed, q: chosen.map((c) => c.item.id) }, TOKEN_TTL_SEC, now),
+    items: chosen.map((c) => ({ ...toPublic(arrange(c.item, seed), { rng }), partId: c.partId })),
   };
 }
 
@@ -174,9 +180,11 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
   const results = quiz.items.map((it) => gradeItem(it, given.get(it.id)));
   const correct = results.filter((r) => r.correct).length;
   const skipped = results.filter((r) => r.skipped).length;
+  const unsure = results.filter((r) => r.unsure).length; // may be right: left out of the percentage
   const total = results.length;
+  const counted = total - unsure;
 
-  const score = { total, correct, wrong: total - correct - skipped, skipped, percent: total ? Math.round((correct / total) * 100) : 0 };
+  const score = { total, correct, wrong: counted - correct - skipped, skipped, unsure, percent: counted ? Math.round((correct / counted) * 100) : 0 };
   const graded = { results, score };
   const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview });
   const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now), { summarize }) : null;

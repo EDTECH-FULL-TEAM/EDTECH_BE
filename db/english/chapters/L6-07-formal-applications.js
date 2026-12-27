@@ -36,7 +36,7 @@ module.exports = {
       minutes: 12,
       concepts: ['appl.officer'],
       learn: '**আবেদনপত্র (application)** হলো কিছু **চাওয়ার** জন্য লেখা formal চিঠি — ছুটি, শংসাপত্র, ব্যবস্থা, অনুমতি। সরকারি কর্মকর্তাকে লিখতে প্রাপকের অংশ এভাবে: **To, / The Block Development Officer, / Chinsurah-Mogra Development Block, / Hooghly।** পদের নাম পুরো লেখো (BDO-র পূর্ণ রূপ জানা থাকলে)। সম্বোধন **Sir, / Madam, / Respected Sir,** — সমাপ্তি **Yours faithfully,**। অফিসের কর্মী নিজের উপরওয়ালাকে লিখলে প্রাপকের নিচে **Through proper channel** লেখা হয়। শুরু: পুরোনো ধাঁচ **"I beg to state that …"** এখনো চলে, তবে আধুনিক সরল রূপ **"I am writing to request …" / "I would like to inform you that …"** ভালো।',
-      why: 'WBPSC Clerkship, Miscellaneous, পুলিশ আর পঞ্চায়েত-স্তরের পরীক্ষায় "Write an application to the BDO / SDO / OC …" প্রায় নিশ্চিত প্রশ্ন। পশ্চিমবঙ্গের প্রশাসনিক পদগুলো (BDO, SDO, DM, OC, Pradhan) আর তাদের ঠিক ঠিকানা লিখতে না পারলে প্রথমেই নম্বর কাটে। বাস্তবেও রেশন কার্ড, জাতিগত বা আয়ের শংসাপত্র, রাস্তা সারানো — সবকিছুর জন্য এই চিঠি লাগে।',
+      why: 'কিছু পরীক্ষায় (যেমন WBCS Main) চিঠি লিখতে হয়; Clerkship Part-II, Miscellaneous Main আর Police SI-এর ইংরেজি তালিকায় আবেদনপত্র নেই, তাই ওই পরীক্ষা সামনে থাকলে আগে প্রতিবেদন, précis আর অনুবাদ করো। চাকরিতে ঢুকলে আবেদনপত্র নিত্যদিনের কাজ। পশ্চিমবঙ্গের প্রশাসনিক পদগুলো (BDO, SDO, DM, OC, Pradhan) আর তাদের ঠিক ঠিকানা তাই জানা দরকার। বাস্তবেও রেশন কার্ড, জাতিগত বা আয়ের শংসাপত্র, রাস্তা সারানো — সবকিছুর জন্য এই চিঠি লাগে।',
       concept: `**প্রাপকের ব্লক — চেনা পদ**
 
 | পদ (পূর্ণ রূপ) | কাকে কী নিয়ে লেখা হয় | ঠিকানার ধরন |

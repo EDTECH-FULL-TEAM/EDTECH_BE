@@ -126,7 +126,7 @@ module.exports = {
       ],
       items: [
         q('mcq', 1, 'ows.people', { prompt: { en: 'One who does not believe in God', bn: 'এক শব্দ বাছো।' }, options: ['theist', 'atheist', 'pessimist'], answer: 1, whyWrong: ['theist — বিশ্বাসী।', null, 'pessimist — নিরাশাবাদী।'] }, 'atheist — এই নিয়ম।'),
-        q('mcq', 1, 'ows.people', { prompt: { en: 'One who knows many languages', bn: 'এক শব্দ বাছো।' }, options: ['polyglot', 'linguist', 'bilingual'], answer: 0, whyWrong: [null, 'linguist — ভাষাবিজ্ঞানী।', 'bilingual — দুটো ভাষা।'] }, 'polyglot — এই নিয়ম।'),
+        q('mcq', 1, 'ows.people', { prompt: { en: 'One who knows many languages', bn: 'এক শব্দ বাছো।' }, options: ['polyglot', 'translator', 'bilingual'], answer: 0, whyWrong: [null, 'translator এক ভাষার লেখা অন্য ভাষায় অনুবাদ করেন।', 'bilingual মানে দুটো ভাষা জানেন।'] }, 'poly = অনেক, glot = ভাষা: যিনি অনেক ভাষা জানেন তিনি polyglot। He is a polyglot; he speaks six languages.'),
         q('mcq', 2, 'ows.people', { prompt: { en: 'One who collects postage stamps', bn: 'এক শব্দ বাছো।' }, options: ['numismatist', 'philatelist', 'philanthropist'], answer: 1, whyWrong: ['numismatist — মুদ্রা।', null, 'philanthropist — দানবীর।'] }, 'philatelist — এই নিয়ম।'),
         q('mcq', 2, 'ows.people', { prompt: { en: 'One who is new to a profession', bn: 'এক শব্দ বাছো।' }, options: ['amateur', 'novice', 'veteran'], answer: 1, whyWrong: ['amateur — শখের।', null, 'veteran — অভিজ্ঞ।'] }, 'novice — এই নিয়ম।'),
         q('mcq', 3, 'ows.people', { prompt: { en: 'One who hates mankind', bn: 'এক শব্দ বাছো।' }, options: ['misogynist', 'misanthrope', 'philanthropist'], answer: 1, whyWrong: ['misogynist — নারী-বিদ্বেষী।', null, 'philanthropist — বিপরীত।'] }, 'misanthrope — এই নিয়ম।'),
@@ -137,7 +137,7 @@ module.exports = {
         q('error', 3, 'ows.people', { prompt: { bn: 'কোন জোড়াটি ভুল?' }, segments: ['a fake doctor — quack', 'one who settles in a new country — emigrant', 'one who pretends to be good — hypocrite'], wrong: 1, fix: 'one who settles in a new country — immigrant' }, 'ভেতরে আসা — immigrant।'),
         q('build', 2, 'ows.people', { prompt: { bn: 'শব্দগুলো দিয়ে বাক্য বানাও: "তিনি একজন বড় দানবীর।"' }, words: ['he', 'is', 'a great', 'philanthropist'], accept: ['He is a great philanthropist.'] }, 'philanthropist — এই নিয়ম।'),
         q('translate', 2, 'ows.people', { prompt: { bn: 'ছেলেটি অনাথ।' }, accept: ['The boy is an orphan.'] }, 'orphan — এই নিয়ম।'),
-        q('translate', 3, 'ows.people', { prompt: { bn: 'আমার দাদু ডাকটিকিট জমান।' }, accept: ['My grandfather is a philatelist.', 'My grandfather collects stamps.', 'My grandfather collects postage stamps.'] }, 'philatelist — এই নিয়ম।'),
+        q('translate', 3, 'ows.people', { prompt: { bn: 'আমার দাদু ডাকটিকিট জমান।' }, accept: ['My grandfather is a philatelist.', 'My grandfather collects stamps.', 'My grandfather collects postage stamps.', 'My grandfather is a stamp collector.'] }, 'philatelist — এই নিয়ম।'),
       ],
     }),
 
@@ -252,7 +252,7 @@ module.exports = {
         q('error', 3, 'ows.places', { prompt: { bn: 'কোন জোড়াটি ভুল?' }, segments: ['monks — monastery', 'stars and planets — observatory', 'old records — arsenal'], wrong: 2, fix: 'old records — archives' }, 'নথি — archives।'),
         q('build', 2, 'ows.places', { prompt: { bn: 'শব্দগুলো দিয়ে বাক্য বানাও: "সে একটা অনাথ আশ্রমে বড় হয়েছে।"' }, words: ['he', 'grew up', 'in', 'an orphanage'], accept: ['He grew up in an orphanage.'] }, 'orphanage — এই নিয়ম।'),
         q('translate', 2, 'ows.places', { prompt: { bn: 'কলকাতায় একটা টাঁকশাল আছে।' }, accept: ['There is a mint in Kolkata.', 'Kolkata has a mint.'] }, 'mint — এই নিয়ম।'),
-        q('translate', 3, 'ows.places', { prompt: { bn: 'বিমানগুলো হ্যাঙারে রাখা আছে।' }, accept: ['The aircraft are kept in the hangar.', 'The planes are kept in the hangar.', 'The aeroplanes are kept in the hangar.', 'The aircraft are parked in the hangar.', 'The planes are in the hangar.'] }, 'hangar — এই নিয়ম।'),
+        q('translate', 3, 'ows.places', { prompt: { bn: 'বিমানগুলো হ্যাঙারে রাখা আছে।' }, accept: ['The aircraft are kept in the hangar.', 'The planes are kept in the hangar.', 'The aeroplanes are kept in the hangar.', 'The aircraft are parked in the hangar.', 'The planes are in the hangar.', 'The airplanes are kept in the hangar.'] }, 'hangar — এই নিয়ম।'),
       ],
     }),
 
@@ -374,9 +374,9 @@ module.exports = {
         q('fill', 2, 'ows.actions_qualities', { prompt: { en: 'The life story of a person written by himself is an a_____.', bn: 'এক শব্দ লেখো।' }, accept: ['autobiography'] }, 'autobiography — এই নিয়ম।'),
         q('error', 2, 'ows.actions_qualities', { prompt: { bn: 'কোন জোড়াটি ভুল?' }, segments: ['that cannot be read — illegible', 'that cannot be heard — invisible', 'that can be eaten — edible'], wrong: 1, fix: 'that cannot be heard — inaudible' }, 'শোনা যায় না — inaudible।'),
         q('error', 3, 'ows.actions_qualities', { prompt: { bn: 'কোন জোড়াটি ভুল?' }, segments: ['to put off work — procrastinate', 'one who knows everything — omnipresent', 'word for word — verbatim'], wrong: 1, fix: 'one who knows everything — omniscient' }, 'সব জানেন — omniscient।'),
-        q('correct', 2, 'ows.actions_qualities', { prompt: { en: 'He received an anonymous award after his death.', bn: 'মৃত্যুর পরের পুরস্কার — ঠিক শব্দ বসিয়ে লেখো।' }, accept: ['He received a posthumous award after his death.', 'He received a posthumous award.'] }, 'posthumous — এই নিয়ম।'),
+        q('correct', 2, 'ows.actions_qualities', { prompt: { en: 'He received an anonymous award.', bn: 'মৃত্যুর পরের পুরস্কার — ঠিক শব্দ বসিয়ে লেখো।' }, accept: ['He received a posthumous award.', 'He was given a posthumous award.'] }, 'মৃত্যুর পরে দেওয়া = posthumous; anonymous মানে নাম-না-জানা। He received a posthumous award. (posthumous-এর মধ্যেই "মৃত্যুর পরে" আছে, আবার after his death লাগে না।)'),
         q('translate', 2, 'ows.actions_qualities', { prompt: { bn: 'মৃত্যু অনিবার্য।' }, accept: ['Death is inevitable.', 'Death is unavoidable.'] }, 'inevitable — এই নিয়ম।'),
-        q('translate', 3, 'ows.actions_qualities', { prompt: { bn: 'সিদ্ধান্তটা সর্বসম্মত ছিল।' }, accept: ['The decision was unanimous.', 'It was a unanimous decision.', 'The decision was taken unanimously.'] }, 'unanimous — এই নিয়ম।'),
+        q('translate', 3, 'ows.actions_qualities', { prompt: { bn: 'সিদ্ধান্তটা সর্বসম্মত ছিল।' }, accept: ['The decision was unanimous.', 'It was a unanimous decision.', 'The decision was taken unanimously.', 'The decision was made unanimously.'] }, 'unanimous — এই নিয়ম।'),
       ],
     }),
 
@@ -490,7 +490,7 @@ module.exports = {
         q('error', 3, 'ows.exam_method', { prompt: { bn: 'কোন জোড়াটি ভুল?' }, segments: ['study of the origin of words — etymology', 'study of diseases — cardiology', 'fear of foreigners — xenophobia'], wrong: 1, fix: 'study of diseases — pathology' }, 'রোগ — pathology।'),
         q('order', 2, 'ows.exam_method', { prompt: { bn: 'অচেনা one-word প্রশ্নের ধাপগুলো সাজাও।' }, answer: ['find the key word in the phrase', 'match it to a root', 'compare the rest of each option', 'choose or skip'] }, 'চাবি-শব্দ → মূল → বাকি অংশ → সিদ্ধান্ত।'),
         q('translate', 2, 'ows.exam_method', { prompt: { bn: 'ভারত একটা গণতন্ত্র।' }, accept: ['India is a democracy.', 'India is a democratic country.'] }, 'democracy — এই নিয়ম।'),
-        q('translate', 3, 'ows.exam_method', { prompt: { bn: 'তার বন্ধ জায়গার ভয় আছে।' }, accept: ['He suffers from claustrophobia.', 'She suffers from claustrophobia.', 'He has claustrophobia.', 'She has claustrophobia.', 'He is claustrophobic.', 'She is claustrophobic.'] }, 'claustrophobia — এই নিয়ম।'),
+        q('translate', 3, 'ows.exam_method', { prompt: { bn: 'তার বন্ধ জায়গার ভয় আছে।' }, accept: ['He suffers from claustrophobia.', 'She suffers from claustrophobia.', 'He has claustrophobia.', 'She has claustrophobia.', 'He is claustrophobic.', 'She is claustrophobic.', 'He has a fear of closed spaces.', 'She has a fear of closed spaces.'] }, 'claustrophobia — এই নিয়ম।'),
       ],
     }),
   ],

@@ -96,7 +96,7 @@ module.exports = {
         { wrong: 'Because of he was ill, he stayed home.', right: 'Because he was ill, he stayed home.', why: 'বাক্যের আগে because, নামপদের আগে because of।' },
       ],
       mistakes: [
-        { title: 'though … but, because … so — মনে রাখো।', body: 'একটা বাক্যে একটাই সংযোগ — **Though he is poor, he is honest।** (but নয়), **Because it rained, we stayed home।** (so নয়)' },
+        { title: 'though … but, because … so — ভুল ব্যবহার', body: 'একটা বাক্যে একটাই সংযোগ — **Though he is poor, he is honest।** (but নয়), **Because it rained, we stayed home।** (so নয়)' },
         { title: 'অর্থ বদলে ফেলা', body: '"Work hard to pass" → "If you work hard, you will fail" — না-বাচক ভুল জায়গায় পড়ে অর্থ উল্টে গেছে। ঠিক: **If you do not work hard, you will fail।**' },
       ],
       realLife: 'রচনায় বৈচিত্র্য আনতে: **"Although the village is small, it has a fine school. Being close to the river, it suffers floods, so the people have built a high embankment."**',
@@ -118,7 +118,7 @@ module.exports = {
         q('error', 2, 'transform.scc', { prompt: TAP, segments: ['Though the road was bad,', 'but the bus', 'reached on time.'], wrong: 1, fix: 'the bus' }, 'though থাকলে but নয়।'),
         q('error', 3, 'transform.scc', { prompt: TAP, segments: ['In spite of', 'it was raining,', 'they played the match.'], wrong: 1, fix: 'the rain,' }, 'in spite of-এর পরে নামপদ।'),
         q('correct', 2, 'transform.scc', { prompt: { en: 'Because of he was ill, he stayed home.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['Because he was ill, he stayed home.', 'Because of his illness, he stayed home.', 'As he was ill, he stayed home.', 'Since he was ill, he stayed home.', 'Being ill, he stayed home.'] }, 'বাক্যের আগে because।'),
-        q('translate', 2, 'transform.scc', { prompt: { bn: 'গরিব হলেও সে সৎ। (though দিয়ে লেখো)' }, accept: ['Though he is poor, he is honest.', 'Though she is poor, she is honest.', 'Although he is poor, he is honest.', 'Although she is poor, she is honest.', 'He is honest though he is poor.', 'She is honest though she is poor.'] }, 'জটিল — though।'),
+        q('translate', 2, 'transform.scc', { prompt: { bn: 'গরিব হলেও সে সৎ। (though দিয়ে লেখো)' }, accept: ['Though he is poor, he is honest.', 'Though she is poor, she is honest.', 'Although he is poor, he is honest.', 'Although she is poor, she is honest.', 'He is honest though he is poor.', 'She is honest though she is poor.', 'Though poor, he is honest.', 'Though poor, she is honest.', 'Even though he is poor, he is honest.'] }, 'জটিল — though।'),
         q('translate', 3, 'transform.scc', { prompt: { bn: 'পুলিশ দেখেই চোর পালাল। (on + -ing দিয়ে লেখো)' }, accept: ['On seeing the police, the thief ran away.', 'On seeing the police, the thief fled.', 'On seeing the policeman, the thief ran away.'] }, 'সরল — on + -ing।'),
       ],
     }),
@@ -128,7 +128,7 @@ module.exports = {
       title: { en: 'Affirmative and negative', bn: 'হ্যাঁ-বাচক থেকে না-বাচক' },
       minutes: 12,
       concepts: ['transform.negative'],
-      learn: 'অর্থ না বদলে হ্যাঁ-বাচক বাক্যকে না-বাচক করার মূল কৌশল: **বিপরীত শব্দের আগে not** বসাও। He is **rich**. → He is **not poor**. She is **always** punctual. → She is **never** late. I **remember** it. → I **do not forget** it. শুধু not বসালে অর্থ উল্টে যায় — He is not rich ✗ — তাই বিপরীত শব্দ লাগবেই। এর নাম "two negatives make an affirmative" (দুই না মিলে হ্যাঁ)।',
+      learn: 'অর্থ না বদলে হ্যাঁ-বাচক বাক্যকে না-বাচক করার মূল কৌশল: **বিপরীত শব্দের আগে not** বসাও। He is **rich**. → He is **not poor**. She is **always** punctual. → She is **never** late. I **remember** it. → I **have not forgotten** it. শুধু not বসালে অর্থ উল্টে যায় — He is not rich ✗ — তাই বিপরীত শব্দ লাগবেই। এর নাম "two negatives make an affirmative" (দুই না মিলে হ্যাঁ)।',
       why: 'পরীক্ষায় "Change into negative without changing the meaning" প্রায় প্রতি বছর আসে, আর ছাত্রছাত্রীরা সবচেয়ে বেশি ভুল করে শুধু not বসিয়ে। কিছু ছাঁচ আছে যেগুলো জানা না থাকলে উত্তর আসে না: only → none but, as soon as → no sooner … than, everyone → there is no one who … not।',
       concept: `**বিপরীত শব্দ + not**
 
@@ -136,7 +136,7 @@ module.exports = {
 |---|---|
 | He is **rich**. | He is **not poor**. |
 | She is **always** punctual. | She is **never** late. |
-| I **remember** it. | I **do not forget** it. |
+| I **remember** it. | I **have not forgotten** it. |
 | Rina is **honest**. | Rina is **not dishonest**. |
 | He **failed**. | He **did not pass**. |
 
@@ -193,7 +193,7 @@ module.exports = {
       translate: [
         { bn: 'সে সবসময় সময়মতো আসে। (না-বাচক)', en: 'She is never late.', literal: 'She is not always punctual.', note: 'শুধু not বসালে অর্থ বদলায়।' },
         { bn: 'শুধু সে-ই এটা পারে। (না-বাচক)', en: 'None but he can do it.', note: 'only → none but — মনে রাখো।' },
-        { bn: 'আমার কথাটা মনে আছে। (না-বাচক)', en: 'I do not forget it.' },
+        { bn: 'আমার কথাটা মনে আছে। (না-বাচক)', en: 'I have not forgotten it.' },
         { bn: 'সবাই ওকে ভালোবাসে। (না-বাচক)', en: 'There is no one who does not love him.' },
       ],
       rightWrong: [
@@ -203,7 +203,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'শুধু not বসানো', body: '**He is rich → He is not rich।** অর্থ উল্টে গেছে। ঠিক: **He is not poor।**' },
-        { title: 'no sooner … when — মনে রাখো।', body: '**No sooner … when** ভুল — জোড়া হলো **no sooner … than**, আর তার পরে **had + কর্তা + V3।**' },
+        { title: 'no sooner … when — ভুল ব্যবহার', body: '**No sooner … when** ভুল — জোড়া হলো **no sooner … than**, আর তার পরে **had + কর্তা + V3।**' },
       ],
       realLife: 'চিঠিতে জোর দিতে: **"I shall never forget your kindness. There was no one at the station who did not help us. None but you could have arranged it."**',
       revision: [
@@ -224,8 +224,8 @@ module.exports = {
         q('error', 2, 'transform.negative', { prompt: TAP, segments: ['No sooner', 'did the bell ring', 'when the boys ran out.'], wrong: 2, fix: 'than the boys ran out.' }, 'no sooner-এর সঙ্গী than।'),
         q('error', 3, 'transform.negative', { prompt: TAP, segments: ['No sooner', 'he had reached the station', 'than the train left.'], wrong: 1, fix: 'had he reached the station' }, 'no sooner-এর পরে had আগে।'),
         q('correct', 2, 'transform.negative', { prompt: { en: 'No sooner had she arrived when the meeting began.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['No sooner had she arrived than the meeting began.'] }, 'no sooner … than — এই নিয়ম।'),
-        q('translate', 2, 'transform.negative', { prompt: { bn: 'সে সবসময় সময়মতো আসে। (never দিয়ে লেখো)' }, accept: ['She is never late.', 'He is never late.', 'She never comes late.', 'He never comes late.'] }, 'always → never late — এই নিয়ম।'),
-        q('translate', 3, 'transform.negative', { prompt: { bn: 'শুধু সে-ই এটা পারে। (none but দিয়ে লেখো)' }, accept: ['None but he can do it.', 'None but she can do it.', 'None but him can do it.', 'None but her can do it.'] }, 'only → none but — এই নিয়ম।'),
+        q('translate', 2, 'transform.negative', { prompt: { bn: 'সে সবসময় সময়মতো আসে। (never দিয়ে লেখো)' }, accept: ['She is never late.', 'He is never late.', 'She never comes late.', 'He never comes late.', 'He never arrives late.', 'She never arrives late.'] }, 'always → never late — এই নিয়ম।'),
+        q('translate', 3, 'transform.negative', { prompt: { bn: 'শুধু সে-ই এটা পারে। (none but দিয়ে লেখো)' }, accept: ['None but he can do it.', 'None but she can do it.', 'None but him can do it.', 'None but her can do it.', 'None but he can do this.', 'None but she can do this.'] }, 'only → none but — এই নিয়ম।'),
       ],
     }),
 
@@ -323,7 +323,7 @@ module.exports = {
         q('error', 3, 'transform.interrogative', { prompt: TAP, segments: ['"I shall never forget you."', '→ Shall I never', 'forget you?'], wrong: 1, fix: '→ Shall I ever' }, 'never → ever — এই নিয়ম।'),
         q('correct', 2, 'transform.interrogative', { prompt: { en: 'What is the use to cry over spilt milk?', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['What is the use of crying over spilt milk?', 'What is the use of crying over spilled milk?'] }, 'use of + -ing — এই নিয়ম।'),
         q('translate', 2, 'transform.interrogative', { prompt: { bn: 'কে না মাকে ভালোবাসে?' }, accept: ['Who does not love his mother?', 'Who does not love their mother?', 'Who does not love one\'s mother?', 'Who does not love her mother?'] }, 'না-প্রশ্ন।'),
-        q('translate', 3, 'transform.interrogative', { prompt: { bn: 'কেঁদে কী লাভ?' }, accept: ['What is the use of crying?', 'What is the point of crying?', 'What is the good of crying?', 'What use is crying?'] }, 'what is the use of + -ing — এই নিয়ম।'),
+        q('translate', 3, 'transform.interrogative', { prompt: { bn: 'কেঁদে কী লাভ?' }, accept: ['What is the use of crying?', 'What is the point of crying?', 'What is the good of crying?', 'What use is crying?', 'What is the use of weeping?'] }, 'what is the use of + -ing — এই নিয়ম।'),
       ],
     }),
 
@@ -421,7 +421,7 @@ module.exports = {
         q('error', 3, 'transform.exclamatory', { prompt: TAP, segments: ['What a', 'fine weather', 'we are having!'], wrong: 0, fix: 'What' }, 'অগণনীয় নামপদে a নয়।'),
         q('correct', 2, 'transform.exclamatory', { prompt: { en: 'How it is beautiful!', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['How beautiful it is!'] }, 'how-এর ঠিক পরে বিশেষণ।'),
         q('translate', 2, 'transform.exclamatory', { prompt: { bn: 'রাতটা কী অন্ধকার!' }, accept: ['How dark the night is!', 'What a dark night it is!', 'What a dark night!'] }, 'how + বিশেষণ।'),
-        q('translate', 3, 'transform.exclamatory', { prompt: { bn: 'কী সুন্দর ফুল! (বিবৃতিতে লেখো)' }, accept: ['It is a very beautiful flower.', 'It is a very pretty flower.', 'This is a very beautiful flower.', 'It is an extremely beautiful flower.'] }, 'what a → very — এই নিয়ম।'),
+        q('translate', 3, 'transform.exclamatory', { prompt: { bn: 'কী সুন্দর ফুল! (বিবৃতিতে লেখো)' }, accept: ['It is a very beautiful flower.', 'It is a very pretty flower.', 'This is a very beautiful flower.', 'It is an extremely beautiful flower.', 'The flower is very beautiful.', 'This flower is very beautiful.'] }, 'what a → very — এই নিয়ম।'),
       ],
     }),
 

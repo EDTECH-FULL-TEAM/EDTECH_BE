@@ -104,7 +104,7 @@ summary লেখার আগে প্রশ্নের নির্দেশ
       ],
       mistakes: [
         { title: 'summary-তে précis-এর মাপ', body: 'প্রশ্নে "in one sentence" বা "in 30 words" থাকলে ১/৩ নয় — **প্রশ্নের মাপ।**' },
-        { title: 'describe / discuss about — মনে রাখো।', body: '**describe, discuss, explain** + সরাসরি বস্তু — about লাগে না।' },
+        { title: 'describe / discuss about — ভুল ব্যবহার', body: '**describe, discuss, explain** + সরাসরি বস্তু — about লাগে না।' },
       ],
       realLife: 'WhatsApp-এ অফিসের গ্রুপে বড় মিটিংয়ের খবর দিতে: **"Summary: The meeting decided three things — the office will open at 9.30, Saturday will be a half day, and leave forms must be online."** — এটাই summary।',
       revision: [

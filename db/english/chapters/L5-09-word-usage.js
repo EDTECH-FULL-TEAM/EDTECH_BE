@@ -330,8 +330,8 @@ collocation শেখার সবচেয়ে ভালো উপায় �
         { wrong: 'You must do an effort to improve.', right: 'You must make an effort to improve.', why: 'make an effort — মনে রাখো।' },
       ],
       mistakes: [
-        { title: 'do a decision — মনে রাখো।', body: '**make a decision** (ব্রিটিশে **take a decision**-ও চলে) — do a decision ✗।' },
-        { title: 'make a favour — মনে রাখো।', body: '**do someone a favour** — make নয়।' },
+        { title: 'do a decision — ভুল ব্যবহার', body: '**make a decision** (ব্রিটিশে **take a decision**-ও চলে) — do a decision ✗।' },
+        { title: 'make a favour — ভুল ব্যবহার', body: '**do someone a favour** — make নয়।' },
       ],
       realLife: 'অফিসের কথা: **"Let\'s make a plan for the week. Rina will do the accounts, and I will make the phone calls. Please pay attention to the deadline — the meeting will take place on Friday, and the manager will give a short speech."**',
       revision: [

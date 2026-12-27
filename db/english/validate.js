@@ -35,6 +35,7 @@ const MIN = Object.freeze({
   revision: 3,
   items: 12,
   itemTypes: 3,
+  explainWords: 8, // explain.bn in Levels 0-2 (beginners need the reason, not a label)
 });
 
 const englishTopics = new Set(catalog.flatMap((c) => c.subjects.filter((s) => s.code === 'english').flatMap((s) => s.topics.map((t) => t.code))));
@@ -121,6 +122,11 @@ function checkItem(item, part, conceptIds, errors) {
   if (!p || typeof p !== 'object' || (!isText(p.bn) && !isText(p.en))) errors.push(`${at}: prompt needs bn and/or en`);
   if (p && isText(p.bn) && !BENGALI.test(p.bn)) errors.push(`${at}: prompt.bn must be in Bengali`);
   checkBn(item.explain?.bn, `${at} explain.bn`, errors);
+  if (/^L[0-2]-/.test(part.id) && isText(item.explain?.bn)) {
+    const words = item.explain.bn.trim().split(/\s+/).length;
+    if (words < MIN.explainWords) errors.push(`${at}: explain.bn has ${words} words; Levels 0-2 need at least ${MIN.explainWords} (why it is right, with an example)`);
+    if (/—\s*(এই নিয়ম|এই নিয়ম|মনে রাখো)।?\s*$/.test(item.explain.bn)) errors.push(`${at}: explain.bn ends in a filler; say why instead`);
+  }
   if (item.source !== undefined && item.source !== 'original') errors.push(`${at}: practice items are always source "original" (never PYQ)`);
   const opts = { keepPunctuation: Boolean(item.strictPunctuation) };
   const acceptList = (min = 1) => {
@@ -212,7 +218,7 @@ function checkPart(part, n, chapterId, conceptIds, errors) {
   const want = `${chapterId}-p${String(n).padStart(2, '0')}`;
   if (part?.id !== want) errors.push(`${at}: id must be ${want} (parts are numbered in order)`);
   checkTitle(part?.title, `${at} title`, errors);
-  if (!Number.isInteger(part?.minutes) || part.minutes < 3 || part.minutes > 40) errors.push(`${at}: minutes must be a whole number from 3 to 40`);
+  if (!Number.isInteger(part?.minutes) || part.minutes < 3 || part.minutes > 60) errors.push(`${at}: minutes must be a whole number from 3 to 60`);
   if (!Array.isArray(part?.concepts) || !part.concepts.length) errors.push(`${at}: concepts needs at least one concept id`);
   for (const k of part?.concepts || []) if (!conceptIds.has(k)) errors.push(`${at}: concept "${k}" is not in concepts.js`);
 

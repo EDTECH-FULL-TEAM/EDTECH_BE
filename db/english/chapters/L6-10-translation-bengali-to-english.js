@@ -121,7 +121,7 @@ module.exports = {
         q('error', 3, 'trans.method', { prompt: TAP, segments: ['We will go', 'to Digha', 'Sunday next coming.'], wrong: 2, fix: 'next Sunday.' }, 'next Sunday — এই নিয়ম।'),
         q('build', 2, 'trans.method', { prompt: { bn: '"আমরা আগামী রবিবার দিঘা যাব।" — শব্দ সাজাও।' }, words: ['We', 'will', 'go', 'to', 'Digha', 'next', 'Sunday'], accept: ['We will go to Digha next Sunday.'] }, 'SVO + স্থান + সময়।'),
         q('translate', 2, 'trans.method', { prompt: { bn: 'ছেলেটির বাবা একজন ডাক্তার।' }, accept: ['The boy\'s father is a doctor.', 'The father of the boy is a doctor.'] }, 'the, is, a — এই নিয়ম।'),
-        q('translate', 3, 'trans.method', { prompt: { bn: 'মা প্রতিদিন রাতে আমাদের গল্প শোনান।' }, accept: ['Mother tells us stories every night.', 'Mother tells us a story every night.', 'My mother tells us stories every night.', 'Mother tells stories to us every night.', 'My mother tells us a story every night.'] }, 'SVO + সময়।'),
+        q('translate', 3, 'trans.method', { prompt: { bn: 'মা প্রতিদিন রাতে আমাদের গল্প শোনান।' }, accept: ['Mother tells us stories every night.', 'Mother tells us a story every night.', 'My mother tells us stories every night.', 'Mother tells stories to us every night.', 'My mother tells us a story every night.', 'Every night, mother tells us stories.', 'Every night, my mother tells us stories.'] }, 'SVO + সময়।'),
       ],
     }),
 
@@ -130,7 +130,7 @@ module.exports = {
       title: { en: 'Choosing tense and voice', bn: 'বাংলা সংকেত দেখে কাল আর বাচ্য' },
       minutes: 14,
       concepts: ['trans.tense_voice'],
-      learn: 'বাংলা ক্রিয়ার শেষাংশই কাল বলে দেয়: **-ে / -ি / -ো** (করে, করি) → present simple; **-ছে / -ছি** (করছে) → present continuous; **-য়েছে / -েছে** (করেছে) → present perfect; **-ল / -লাম** (করল) → past simple; **-ছিল** (করছিল) → past continuous; **-েছিল** (করেছিল) → past perfect; **-বে / -ব** (করবে) → future। **ধরে** ("দু ঘণ্টা ধরে পড়ছে") → perfect continuous। **বাচ্য:** "**হয় / হলো / হয়েছে / হবে**" যুক্ত ক্রিয়া, বা কর্তা অজানা ("চুরি হয়েছে", "তৈরি করা হয়") → **কর্মবাচ্য** (is made, was stolen, has been stolen)।',
+      learn: 'বাংলা ক্রিয়ার শেষাংশই কাল বলে দেয়: **-ে / -ি / -ো** (করে, করি) → present simple; **-ছে / -ছি** (করছে) → present continuous; **-য়েছে / -েছে** (করেছে) → present perfect; **-ল / -লাম** (করল) → past simple; **-ছিল** (করছিল) → past continuous; **-েছিল** (করেছিল) → সাধারণত past simple (গতকাল গিয়েছিলাম = went yesterday), শুধু অন্য একটা অতীত কাজের **আগে** ঘটলে past perfect; **-বে / -ব** (করবে) → future। **ধরে** ("দু ঘণ্টা ধরে পড়ছে") → perfect continuous। **বাচ্য:** যখন কাজটা কোনো কিছুর ওপর করা হয় আর কে করল বলা নেই ("চুরি হয়েছে", "তৈরি করা হয়") → **কর্মবাচ্য** (is made, was stolen, has been stolen)।',
       why: 'অনুবাদের নম্বর সবচেয়ে বেশি কাটে কাল আর বাচ্যের ভুলে — "আমি পাঁচ বছর ধরে এখানে আছি" → "I am here for five years", বা "সেতুটা ১৯৪৩ সালে তৈরি হয়েছিল" → "The bridge made in 1943"। বাংলা ক্রিয়ার শেষাংশ চিনতে পারলে কাল আর বাচ্য প্রায় নিশ্চিতভাবে ঠিক হয়।',
       concept: `**ক্রিয়ার শেষাংশ → কাল**
 
@@ -179,7 +179,7 @@ module.exports = {
 
 **পরীক্ষার ফাঁদ:** "আমি পাঁচ বছর ধরে এখানে আছি।" → "I am here for five years." ✗ — **I have been here for five years.**`,
       rules: [
-        { formula: '-ছে → is -ing · -েছে → has V3 · -ল → V2 · -ছিল → was -ing · -েছিল → had V3 · -বে → will · ধরে / থেকে → has been', note: 'শেষাংশ → কাল।' },
+        { formula: '-ছে → is -ing · -েছে → has V3 · -ল → V2 · -ছিল → was -ing · -েছিল → V2 (আরেক অতীত কাজের আগে হলে had V3) · -বে → will · ধরে / থেকে → has been', note: 'শেষাংশ → কাল।' },
         { formula: 'হয় / হয়েছে / হবে, or unknown doer → passive: be (in the right tense) + V3', note: 'কর্মবাচ্যের সংকেত।' },
       ],
       examples: [
@@ -208,7 +208,7 @@ module.exports = {
       realLife: 'ব্যাংকের বাংলা নোটিস "আপনার আবেদন গৃহীত হয়েছে" ইংরেজিতে **"Your application has been accepted."** — "হয়েছে" দেখেই কর্মবাচ্য আর present perfect।',
       revision: [
         'হাঁটে → walks; হাঁটছে → is walking; ফিরেছে → has returned; ফিরল → returned।',
-        'করছিল → was -ing; করেছিল → had V3; করবে → will।',
+        'করছিল → was -ing; করেছিল → did (আরেক অতীত কাজের আগে হলে had done); করবে → will।',
         'ধরে / থেকে → has been (+ -ing) for / since।',
         'হয় / হয়েছে / হবে → be + V3।',
       ],
@@ -223,8 +223,8 @@ module.exports = {
         q('fill', 2, 'trans.tense_voice', { prompt: { en: 'She has been working here ___ 2020.', bn: '"থেকে"' }, accept: ['since'] }, 'since — এই নিয়ম।'),
         q('error', 2, 'trans.tense_voice', { prompt: TAP, segments: ['The bridge', 'made', 'in 1943.'], wrong: 1, fix: 'was built' }, 'কর্মবাচ্য।'),
         q('error', 3, 'trans.tense_voice', { prompt: TAP, segments: ['She is studying', 'for two hours', 'without a break.'], wrong: 0, fix: 'She has been studying' }, 'ধরে → perfect continuous।'),
-        q('correct', 2, 'trans.tense_voice', { prompt: { en: 'Sugar makes here.', bn: '"এখানে চিনি তৈরি হয়।" — ঠিক করে লেখো।' }, accept: ['Sugar is made here.'] }, 'is + V3 — এই নিয়ম।'),
-        q('translate', 2, 'trans.tense_voice', { prompt: { bn: 'তখন মা রান্না করছিলেন।' }, accept: ['Mother was cooking then.', 'My mother was cooking then.', 'At that time, mother was cooking.', 'At that time, my mother was cooking.', 'Mother was cooking at that time.'] }, 'past continuous — এই নিয়ম।'),
+        q('correct', 2, 'trans.tense_voice', { prompt: { en: 'Sugar makes here.', bn: '"এখানে চিনি তৈরি হয়।" — ঠিক করে লেখো।' }, accept: ['Sugar is made here.', 'Sugar is produced here.', 'Sugar is manufactured here.'] }, 'is + V3 — এই নিয়ম।'),
+        q('translate', 2, 'trans.tense_voice', { prompt: { bn: 'তখন মা রান্না করছিলেন।' }, accept: ['Mother was cooking then.', 'My mother was cooking then.', 'At that time, mother was cooking.', 'At that time, my mother was cooking.', 'Mother was cooking at that time.', 'My mother was cooking at that time.'] }, 'past continuous — এই নিয়ম।'),
         q('translate', 3, 'trans.tense_voice', { prompt: { bn: 'সেতুটা ১৯৪৩ সালে তৈরি হয়েছিল।' }, accept: ['The bridge was built in 1943.', 'The bridge was constructed in 1943.', 'The bridge was made in 1943.'] }, 'past passive — এই নিয়ম।'),
       ],
     }),
@@ -327,10 +327,10 @@ module.exports = {
         q('fill', 1, 'trans.natural', { prompt: { en: 'I ___ a fever. (আমার জ্বর হয়েছে।)', bn: 'ঠিক ক্রিয়া।' }, accept: ['have'] }, 'have — এই নিয়ম।'),
         q('fill', 2, 'trans.natural', { prompt: { en: 'Please ___ a photo of us. (আমাদের একটা ছবি তোলো।)', bn: 'ঠিক ক্রিয়া।' }, accept: ['take', 'click'] }, 'take a photo — এই নিয়ম।'),
         q('error', 2, 'trans.natural', { prompt: TAP, segments: ['Yesterday', 'fever came to me,', 'so I stayed at home.'], wrong: 1, fix: 'I had a fever,' }, 'have — এই নিয়ম।'),
-        q('error', 3, 'trans.natural', { prompt: TAP, segments: ['I gave my word', 'that I will come', 'to your wedding.'], wrong: 0, fix: 'I promised' }, 'promise — এই নিয়ম।'),
-        q('correct', 2, 'trans.natural', { prompt: { en: 'My mind is bad today.', bn: '"আজ আমার মন খারাপ।" — স্বাভাবিক ইংরেজি লেখো।' }, accept: ['I am upset today.', 'I feel sad today.', 'I am sad today.', 'I feel low today.', 'I am feeling low today.', 'I am in a bad mood today.'] }, 'upset / sad — এই নিয়ম।'),
+        q('error', 3, 'trans.natural', { prompt: TAP, segments: ['I gave my word', 'that I will come', 'to your wedding.'], wrong: 1, fix: 'that I would come' }, 'gave অতীত, তাই পরীক্ষার নিয়মে পরের অংশে will নয়, would: I gave my word that I would come. (give one\'s word = কথা দেওয়া)'),
+        q('correct', 2, 'trans.natural', { prompt: { en: 'My mind is bad today.', bn: '"আজ আমার মন খারাপ।" — স্বাভাবিক ইংরেজি লেখো।' }, accept: ['I am upset today.', 'I feel sad today.', 'I am sad today.', 'I feel low today.', 'I am feeling low today.', 'I am in a bad mood today.', 'I am feeling sad today.', 'I am feeling upset today.'] }, 'upset / sad — এই নিয়ম।'),
         q('translate', 2, 'trans.natural', { prompt: { bn: 'কথা দিলাম, কাল আসব।' }, accept: ['I promise I will come tomorrow.', 'I promise to come tomorrow.', 'I promise that I will come tomorrow.'] }, 'promise — এই নিয়ম।'),
-        q('translate', 3, 'trans.natural', { prompt: { bn: 'স্টেশনে খুব ভিড় হয়েছে।' }, accept: ['The station is very crowded.', 'It is very crowded at the station.', 'There is a big crowd at the station.', 'There is a huge crowd at the station.', 'The station is overcrowded.'] }, 'be crowded — এই নিয়ম।'),
+        q('translate', 3, 'trans.natural', { prompt: { bn: 'স্টেশনে খুব ভিড় হয়েছে।' }, accept: ['The station is very crowded.', 'It is very crowded at the station.', 'There is a big crowd at the station.', 'There is a huge crowd at the station.', 'The station is overcrowded.', 'There is a large crowd at the station.'] }, 'be crowded — এই নিয়ম।'),
       ],
     }),
 
@@ -431,8 +431,8 @@ Belur Math, the Ganga, Howrah Bridge, Durga Puja — নামের আগে t
         q('error', 2, 'trans.paragraph', { prompt: TAP, segments: ['Last Sunday we went to Belur Math.', 'We sit on the bank of the Ganga.', 'In the afternoon we returned home.'], wrong: 1, fix: 'We sat on the bank of the Ganga.' }, 'কাল এক।'),
         q('error', 3, 'trans.paragraph', { prompt: TAP, segments: ['Trees are our friends.', 'Trees gave us oxygen', 'and hold the soil together.'], wrong: 1, fix: 'They give us oxygen' }, 'চিরসত্য — present; সর্বনাম।'),
         q('order', 2, 'trans.paragraph', { prompt: { bn: 'অনূদিত বাক্যগুলো গল্পের ক্রমে সাজাও।' }, answer: ['Last Sunday, we went to Belur Math.', 'After reaching the Math, we sat by the Ganga.', 'Suddenly it started to rain.', 'In the afternoon, we returned home.'] }, 'গল্পের ক্রম।'),
-        q('translate', 2, 'trans.paragraph', { prompt: { bn: 'চারদিক খুব শান্ত ছিল।' }, accept: ['Everything around was very peaceful.', 'Everything around was very quiet.', 'It was very peaceful all around.', 'It was very quiet all around.', 'All around, it was very peaceful.'] }, 'বর্ণনা — অতীত।'),
-        q('translate', 3, 'trans.paragraph', { prompt: { bn: 'হঠাৎ বৃষ্টি শুরু হলো, তাই আমরা একটা গাছের নিচে আশ্রয় নিলাম।' }, accept: ['Suddenly it started to rain, so we took shelter under a tree.', 'Suddenly it began to rain, so we took shelter under a tree.', 'Suddenly it started raining, so we took shelter under a tree.', 'Suddenly it began raining, so we took shelter under a tree.'] }, 'so — এই নিয়ম।'),
+        q('translate', 2, 'trans.paragraph', { prompt: { bn: 'চারদিক খুব শান্ত ছিল।' }, accept: ['Everything around was very peaceful.', 'Everything around was very quiet.', 'It was very peaceful all around.', 'It was very quiet all around.', 'All around, it was very peaceful.', 'It was very calm all around.', 'Everything around was very calm.'] }, 'বর্ণনা — অতীত।'),
+        q('translate', 3, 'trans.paragraph', { prompt: { bn: 'হঠাৎ বৃষ্টি শুরু হলো, তাই আমরা একটা গাছের নিচে আশ্রয় নিলাম।' }, accept: ['Suddenly it started to rain, so we took shelter under a tree.', 'Suddenly it began to rain, so we took shelter under a tree.', 'Suddenly it started raining, so we took shelter under a tree.', 'Suddenly it began raining, so we took shelter under a tree.', 'It suddenly started to rain, so we took shelter under a tree.', 'It suddenly began to rain, so we took shelter under a tree.', 'It suddenly started raining, so we took shelter under a tree.'] }, 'so — এই নিয়ম।'),
       ],
     }),
   ],

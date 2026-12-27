@@ -106,8 +106,8 @@ c-র পরে ie লিখলে উচ্চারণ "সি" না হয�
         { wrong: 'It is a noticable change.', right: 'It is a noticeable change.', why: 'নরম c রাখতে e থাকে।' },
       ],
       mistakes: [
-        { title: 'beleive, acheive — মনে রাখো।', body: '"ঈ" উচ্চারণ, c-র পরে নয় — **believe, achieve।**' },
-        { title: 'truely, arguement — মনে রাখো।', body: 'এরা ব্যতিক্রম — **truly, argument।**' },
+        { title: 'beleive, acheive — ভুল ব্যবহার', body: '"ঈ" উচ্চারণ, c-র পরে নয় — **believe, achieve।**' },
+        { title: 'truely, arguement — ভুল ব্যবহার', body: 'এরা ব্যতিক্রম — **truly, argument।**' },
       ],
       realLife: 'চিঠিতে: **"Dear Sir, I have received the receipt for my fees. I believe there is a noticeable mistake in the amount. I am hoping you will look into it."**',
       revision: [
@@ -223,8 +223,8 @@ c-র পরে ie লিখলে উচ্চারণ "সি" না হয�
         { wrong: 'The meeting happend yesterday.', right: 'The meeting happened yesterday.', why: 'happen + ed — মনে রাখো।' },
       ],
       mistakes: [
-        { title: 'visitted, openned — মনে রাখো।', body: 'প্রথম অংশে জোর — **visited, opened** (দ্বিগুণ নয়)।' },
-        { title: 'happyness, carryed — মনে রাখো।', body: 'ব্যঞ্জন + y → i — **happiness, carried।**' },
+        { title: 'visitted, openned — ভুল ব্যবহার', body: 'প্রথম অংশে জোর — **visited, opened** (দ্বিগুণ নয়)।' },
+        { title: 'happyness, carryed — ভুল ব্যবহার', body: 'ব্যঞ্জন + y → i — **happiness, carried।**' },
       ],
       realLife: 'দিনলিপি: **"I began my new job today. It was the beginning of a busy week. I travelled by train, carrying two heavy bags. Nothing unusual occurred, but I was very happy."**',
       revision: [
@@ -335,8 +335,8 @@ c-র পরে ie লিখলে উচ্চারণ "সি" না হয�
         { wrong: 'India got independance in 1947.', right: 'India got independence in 1947.', why: 'independent → independence — মনে রাখো।' },
       ],
       mistakes: [
-        { title: 'maintainance — মনে রাখো।', body: 'maintain-এর ai হারায় — **maintenance।**' },
-        { title: 'pronounciation — মনে রাখো।', body: 'pronounce-এর o হারায় — **pronunciation।**' },
+        { title: 'maintainance — ভুল ব্যবহার', body: 'maintain-এর ai হারায় — **maintenance।**' },
+        { title: 'pronounciation — ভুল ব্যবহার', body: 'pronounce-এর o হারায় — **pronunciation।**' },
       ],
       realLife: 'বিজ্ঞপ্তিতে: **"Eligible candidates must submit a legible copy of their certificates. Attendance at the interview is compulsory. The office is not responsible for any difference in the documents."**',
       revision: [
@@ -449,7 +449,7 @@ c-র পরে ie লিখলে উচ্চারণ "সি" না হয�
         { wrong: 'I will wait untill five.', right: 'I will wait until five.', why: 'until — একটা l।' },
       ],
       mistakes: [
-        { title: 'seperate — মনে রাখো।', body: '**separate** — "there is a rat in separate" — মাঝে **a।**' },
+        { title: 'seperate — ভুল ব্যবহার', body: '**separate** — "there is a rat in separate" — মাঝে **a।**' },
         { title: 'conscience আর conscious', body: '**conscience** — বিবেক (science আছে); **conscious** — সচেতন।' },
       ],
       realLife: 'আবেদনপত্রে: **"The Committee has recommended my name. I am ready to accommodate any posting. Kindly let me know whether it is necessary to appear on Wednesday, 4 February, with my documents."**',

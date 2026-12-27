@@ -106,7 +106,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'Yours faithfully আর sincerely গুলিয়ে ফেলা', body: 'নাম জানা নেই (Dear Sir) — **faithfully;** নাম জানা (Dear Mr Sen) — **sincerely।**' },
-        { title: 'do the needful, revert back — মনে রাখো।', body: 'পুরোনো অফিস-ভাষা — **take the necessary action, reply** লেখো।' },
+        { title: 'do the needful, revert back — ভুল ব্যবহার', body: 'পুরোনো অফিস-ভাষা — **take the necessary action, reply** লেখো।' },
       ],
       realLife: 'দুটো ইমেল: **To a friend:** "Hi Rina, thanks a lot for the notes — they really helped! Catch you later." **To an office:** "Dear Sir, I am grateful for the information you sent. I look forward to your reply. Yours faithfully, Rahul Das."',
       revision: [
@@ -337,7 +337,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'অতিরিক্ত জটিল শব্দ', body: 'আনুষ্ঠানিক মানে জটিল নয় — **ভদ্র, পরিষ্কার, সংক্ষিপ্ত।** utilise-এর বদলে use-ও চলে।' },
-        { title: 'request for — মনে রাখো।', body: 'ক্রিয়া হিসেবে **request** সরাসরি কর্ম নেয়: **I request your help** (request for your help ✗); নামপদে **a request for।**' },
+        { title: 'request for — ভুল ব্যবহার', body: 'ক্রিয়া হিসেবে **request** সরাসরি কর্ম নেয়: **I request your help** (request for your help ✗); নামপদে **a request for।**' },
       ],
       realLife: 'অভিযোগপত্র: **"Sir, I wish to draw your attention to the irregular water supply in Ward No. 7. Residents require at least two hours of supply daily. I request you to look into the matter and take the necessary action at the earliest. Yours faithfully, …"**',
       revision: [

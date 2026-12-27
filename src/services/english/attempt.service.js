@@ -5,6 +5,7 @@
  * - the submitted quiz (EnglishAttempt), once per quiz token: a second submit returns the first record;
  * - concept states (EnglishConceptState), updated by services/english/revision.logic.js;
  * - the mistake notebook (EnglishMistake): wrong answers add or reopen an entry; a later right answer resolves it.
+ * Unsure answers (grading.js) change neither the concept states nor the notebook.
  * Skipped items count as wrong for revision scheduling but are not mistakes (nothing was written to learn from).
  */
 
@@ -21,7 +22,8 @@ const STATE_FIELDS = ['stage', 'due_at', 'seen', 'correct', 'wrong', 'skipped', 
 const tokenHash = (token) => crypto.createHash('sha256').update(String(token)).digest('hex');
 
 /** Concept states before this quiz and after it (computed, not yet written). */
-async function conceptStates(userId, results, at) {
+async function conceptStates(userId, all, at) {
+  const results = all.filter((r) => !r.unsure);
   const concepts = [...new Set(results.map((r) => r.concept))];
   const docs = await EnglishConceptState.find({ user_id: userId, concept: { $in: concepts } }).lean();
   const before = new Map(docs.map((d) => [d.concept, d]));
@@ -42,7 +44,7 @@ async function updateMistakes(userId, { partId, partOf, items, results, response
   const ops = [];
   for (const r of results) {
     const item = byId.get(r.itemId);
-    if (!item || r.skipped) continue;
+    if (!item || r.skipped || r.unsure) continue;
     if (r.correct) {
       ops.push({ updateOne: { filter: { user_id: userId, source: 'quiz', item: item.id, resolved_at: null }, update: { $set: { resolved_at: at } } } });
       continue;
@@ -96,6 +98,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
         type: r.type,
         ok: r.correct,
         skipped: r.skipped,
+        unsure: Boolean(r.unsure),
         given: r.skipped ? null : answerText(byId.get(r.itemId), responses.get(r.itemId)),
       })),
       score: graded.score,
@@ -150,6 +153,7 @@ async function getAttempt(userId, attemptId) {
         type: it.type,
         correct: it.ok,
         skipped: it.skipped,
+        unsure: Boolean(it.unsure),
         given: it.given,
         partId: hit?.part.id || null,
         question: pub && { prompt: pub.prompt, options: pub.options, segments: pub.segments },

@@ -302,7 +302,7 @@ either … or — দুজনের **একজন**; ইংরেজি কা
       ],
       mistakes: [
         { title: 'half / most-এর সঙ্গে সবসময় একবচন', body: 'ক্রিয়া **পরের নামপদ** দেখে: Most of the **books are** old.' },
-        { title: 'a pair of shoes are — মনে রাখো।', body: 'পরীক্ষায় **A pair of shoes is** — জোড়াটা একটা।' },
+        { title: 'a pair of shoes are — ভুল ব্যবহার', body: 'পরীক্ষায় **A pair of shoes is** — জোড়াটা একটা।' },
       ],
       realLife: 'প্রতিবেদনে: **"The number of tourists has doubled this year. A number of new hotels have opened. About 60 percent of the visitors are from other states, and most of the money is spent on food."**',
       revision: [
@@ -407,7 +407,7 @@ many a মানে "অনেক জনের প্রত্যেকে" — 
       ],
       mistakes: [
         { title: 'many a + বহুবচন নামপদ', body: '**many a students** ভুল — **many a student।**' },
-        { title: 'the rich is — মনে রাখো।', body: 'the + বিশেষণ = মানুষের দল — **The rich are, the poor are।**' },
+        { title: 'the rich is — ভুল ব্যবহার', body: 'the + বিশেষণ = মানুষের দল — **The rich are, the poor are।**' },
       ],
       realLife: 'কথায়: **"Two hundred rupees is too much for this shirt. Three kilometres is not far, so let us walk. Many a traveller has praised this place."**',
       revision: [
@@ -516,7 +516,7 @@ many a মানে "অনেক জনের প্রত্যেকে" — 
         { wrong: 'He gave me many advices.', right: 'He gave me a lot of advice.', why: 'advice — অগণনীয়।' },
       ],
       mistakes: [
-        { title: 'informations, luggages — মনে রাখো।', body: 'এদের বহুবচন হয় না — **information, luggage;** গুনতে হলে **pieces of information।**' },
+        { title: 'informations, luggages — ভুল ব্যবহার', body: 'এদের বহুবচন হয় না — **information, luggage;** গুনতে হলে **pieces of information।**' },
         { title: 'একবচন ক্রিয়ার সঙ্গে their', body: '**The team has lost their match** — মিলিয়ে লেখো: **The team has lost its match।**' },
       ],
       realLife: 'খবরে: **"The police have arrested two men. The committee has announced its report. The information is available on the website, and the public are requested to stay calm."**',

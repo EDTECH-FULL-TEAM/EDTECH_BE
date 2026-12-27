@@ -104,8 +104,8 @@ module.exports = {
         { wrong: 'I agree to you.', right: 'I agree with you.', why: 'মানুষের সঙ্গে agree with।' },
       ],
       mistakes: [
-        { title: 'listen me / wait me — মনে রাখো।', body: '**listen me, wait me** ভুল — **listen to me, wait for me।**' },
-        { title: 'die with — মনে রাখো।', body: '**He died with cholera.** ভুল — রোগে **died of।**' },
+        { title: 'listen me / wait me — ভুল ব্যবহার', body: '**listen me, wait me** ভুল — **listen to me, wait for me।**' },
+        { title: 'die with — ভুল ব্যবহার', body: '**He died with cholera.** ভুল — রোগে **died of।**' },
       ],
       realLife: 'আবেদনপত্রে: **"I wish to apply for the post of clerk. I agree to abide by the rules of the office. The selection will depend on the interview."**',
       revision: [
@@ -213,8 +213,8 @@ module.exports = {
         { wrong: 'I am angry on him.', right: 'I am angry with him.', why: 'মানুষ — angry with।' },
       ],
       mistakes: [
-        { title: 'interested on / for — মনে রাখো।', body: '**interested on music** ভুল — **interested in music।**' },
-        { title: 'different than — মনে রাখো।', body: 'পরীক্ষায় **different from** লেখো — different than আমেরিকান কথ্য রূপ।' },
+        { title: 'interested on / for — ভুল ব্যবহার', body: '**interested on music** ভুল — **interested in music।**' },
+        { title: 'different than — পরীক্ষায় এড়াও', body: 'পরীক্ষায় **different from** লেখো — different than আমেরিকান কথ্য রূপ।' },
       ],
       realLife: 'পরিচয় দিতে: **"I am interested in computers and good at mathematics. My parents are proud of my results, but I am not satisfied with my English yet."**',
       revision: [
@@ -324,8 +324,8 @@ module.exports = {
         { wrong: 'Hard work is the key of success.', right: 'Hard work is the key to success.', why: 'key to — মনে রাখো।' },
       ],
       mistakes: [
-        { title: 'answer of — মনে রাখো।', body: '**the answer of this question** ভুল — **the answer to this question।**' },
-        { title: 'effect over — মনে রাখো।', body: '**effect over children** ভুল — **effect on children।**' },
+        { title: 'answer of — ভুল ব্যবহার', body: '**the answer of this question** ভুল — **the answer to this question।**' },
+        { title: 'effect over — ভুল ব্যবহার', body: '**effect over children** ভুল — **effect on children।**' },
       ],
       realLife: 'প্রতিবেদনে: **"The main cause of the flood was heavy rain. There has been a sharp increase in the price of vegetables. The government is looking for a solution to the problem."**',
       revision: [
@@ -418,7 +418,7 @@ module.exports = {
         { wrong: 'This is between you and I.', right: 'This is between you and me.', why: 'between-এর পরে object রূপ।' },
       ],
       mistakes: [
-        { title: 'between … or — মনে রাখো।', body: '**between Monday or Tuesday** ভুল — **between Monday and Tuesday।**' },
+        { title: 'between … or — ভুল ব্যবহার', body: '**between Monday or Tuesday** ভুল — **between Monday and Tuesday।**' },
         { title: 'by আর with উল্টো', body: '**The letter was written with Rina.** ভুল — কর্তা **by Rina;** হাতিয়ার **with a pen।**' },
       ],
       realLife: 'নোটিসে: **"Forms must be submitted by 15 January. Besides the form, attach two photographs. Candidates may sit beside the window. Do not go into the hall before 9 a.m."**',
@@ -519,8 +519,8 @@ module.exports = {
         { wrong: 'She married with a doctor.', right: 'She married a doctor.', why: 'marry-র পরে with নয়।' },
       ],
       mistakes: [
-        { title: 'return back / repeat again — মনে রাখো।', body: 'return-এর মধ্যেই back আছে, repeat-এর মধ্যেই again — **return, repeat** যথেষ্ট।' },
-        { title: 'enter into the room — মনে রাখো।', body: 'ঘরে ঢোকা — **enter the room।** enter into শুধু চুক্তি বা আলোচনায়।' },
+        { title: 'return back / repeat again — ভুল ব্যবহার', body: 'return-এর মধ্যেই back আছে, repeat-এর মধ্যেই again — **return, repeat** যথেষ্ট।' },
+        { title: 'enter into the room — ভুল ব্যবহার', body: 'ঘরে ঢোকা — **enter the room।** enter into শুধু চুক্তি বা আলোচনায়।' },
       ],
       realLife: 'অফিসের ইমেলে: **"We discussed the proposal at length. The team will reach Siliguri on Monday and approach the district office. Please reply before you return."**',
       revision: [

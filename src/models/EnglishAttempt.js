@@ -14,6 +14,7 @@ const ItemSchema = new Schema(
     type: { type: String, required: true },
     ok: { type: Boolean, default: false },
     skipped: { type: Boolean, default: false },
+    unsure: { type: Boolean, default: false }, // typed answer that may be right: not counted (grading.js)
     given: { type: String, default: null }, // what the student answered, as text (null when skipped)
   },
   { _id: false },
@@ -32,6 +33,7 @@ const EnglishAttemptSchema = new Schema(
       correct: { type: Number, default: 0 },
       wrong: { type: Number, default: 0 },
       skipped: { type: Number, default: 0 },
+      unsure: { type: Number, default: 0 },
       percent: { type: Number, default: 0 },
     },
     summary: { type: Schema.Types.Mixed, default: null }, // services/english/summary.logic.js, as shown after submit

@@ -59,8 +59,9 @@ English terms appear with their Bengali meaning the first time: `Subject (কর
 ## Practice items
 
 Common fields: `id` (`<part id>-q01`…, never reused), `type`, `difficulty` (1 beginner · 2 intermediate ·
-3 advanced), `concept` (one concept id), `prompt { bn?, en? }`, `explain { bn }` (why the answer is right and the rule
-behind it). Optional `strictPunctuation: true` when punctuation is what is being tested. `source` may only be
+3 advanced), `concept` (one concept id), `prompt { bn?, en? }`, `explain { bn }` (why the answer is right, the rule
+behind it, the usual trap and one more example; at least 8 words in Levels 0–2; never name an option by its position,
+because options are shuffled). Optional `strictPunctuation: true` when punctuation is what is being tested. `source` may only be
 `'original'`: practice items are never labelled as previous-year questions.
 
 | `type` | The student… | Fields |

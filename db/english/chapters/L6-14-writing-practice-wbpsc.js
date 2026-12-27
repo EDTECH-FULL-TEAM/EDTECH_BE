@@ -3,11 +3,11 @@
 /**
  * L6-14 Writing Practice for WBPSC Exams (exam). Format: db/english/README.md. Check: npm run english:check
  *
- * Built from verified items only (roadmap §3 "Exam papers drive Level 6"): the official WBPSC 2023 Clerkship
- * scheme lists, for Part-II Group A English (50 marks), drafting a report from points/materials and condensing
- * a prose passage. Student text tells the learner to check the latest official notice. Nothing here claims a
- * WBCS Mains pattern (not yet verified, P1-09); the timed-practice parts are general and apply to any written
- * English paper. All sample points and passages are original.
+ * Verified (P1-09): the official WBPSC scheme for Clerkship 2024 (Advt. 12/2024, psc.wb.gov.in) lists, for Part-II
+ * Group A English (50 marks): drafting a report from points or materials, condensing a prose passage, and
+ * translation from Bengali (or Hindi / Urdu / Nepali / Santali) into English. Part-II lasts 1 hour for Group A and
+ * Group B together; the standard is Madhyamik. The split 15 + 15 + 20 is that of the official 2019 papers; the
+ * scheme gives no split. All sample points and passages are original, not previous-year questions.
  */
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -26,26 +26,37 @@ module.exports = {
   id: 'L6-14',
   level: 6,
   status: 'PUBLISHED',
-  review: { by: 'owner', at: '2026-12-18', notes: 'Published on owner instruction; line-by-line review still pending. Exam facts limited to the verified 2023 Clerkship scheme.' },
+  review: { by: 'owner', at: '2026-12-18', notes: 'Published on owner instruction; line-by-line review still pending. Exam facts from the official 2024 Clerkship scheme (checked 2026-12-27).' },
   summary: {
-    bn: 'WBPSC-র লিখিত ইংরেজির অনুশীলন: Clerkship Part-II-এর ইংরেজি অংশের দুই কাজ (২০২৩-এর সরকারি স্কিম অনুযায়ী) — বিন্দু থেকে প্রতিবেদন আর গদ্যাংশ সংক্ষেপ — সময় ধরে লেখা, নিজে মেলানোর তালিকা।',
-    en: 'WBPSC written English practice: the verified Clerkship Part-II tasks — report from points and précis — done against the clock.',
+    bn: 'WBPSC-র লিখিত ইংরেজির অনুশীলন: Clerkship Part-II-এর ইংরেজি অংশের তিন কাজ (২০২৪-এর সরকারি স্কিম অনুযায়ী) — বিন্দু থেকে প্রতিবেদন, গদ্যাংশ সংক্ষেপ আর বাংলা থেকে ইংরেজি অনুবাদ — সময় ধরে লেখা, নিজে মেলানোর তালিকা।',
+    en: 'WBPSC written English practice: the verified Clerkship Part-II tasks — report from points, précis and translation into English — done against the clock.',
   },
-  prerequisites: ['L6-04', 'L6-08', 'L6-12'],
+  prerequisites: ['L6-04', 'L6-08', 'L6-10', 'L6-12'],
   parts: [
     // ------------------------------------------------------------------------------------------------ Part 1
     part(1, {
       title: { en: 'Know the paper', bn: 'পেপারটা চেনো' },
       minutes: 8,
       concepts: ['wbpsc.paper'],
-      learn: 'WBPSC Clerkship পরীক্ষার ২০২৩-এর সরকারি স্কিম অনুযায়ী Part-II-এর **Group A ইংরেজি (৫০ নম্বর)** অংশে দুটো কাজ: **১) দেওয়া বিন্দু বা তথ্য থেকে একটা প্রতিবেদন (report) লেখা**, আর **২) একটা গদ্যাংশ সংক্ষেপ করা (précis / summary)।** নতুন বিজ্ঞপ্তিতে নম্বর বা কাজ বদলাতে পারে — তাই আবেদনের সময় **psc.wb.gov.in-এর সর্বশেষ বিজ্ঞপ্তি আর সিলেবাস নিজে মিলিয়ে নাও।** এই অধ্যায়ে প্রতিবেদন (L6-08) আর précis (L6-04) — দুটোরই সময় ধরে অনুশীলন। পদ্ধতি একটাই: **প্রশ্ন পড়া → দু মিনিটে পরিকল্পনা → লেখা → শেষে মেলানো** (L6-12)।',
-      why: 'লিখিত পেপারে কী আসবে জানা থাকলে প্রস্তুতি নির্দিষ্ট হয় — সব ধরনের লেখা নয়, এই দুটো কাজ বারবার সময় ধরে লেখাই সবচেয়ে কাজের। আবার যাচাই না করা "সিলেবাস"-এর ওপর ভরসা করলে ভুল জিনিসে সময় যায়; তাই সরকারি বিজ্ঞপ্তিই একমাত্র ভিত্তি।',
-      concept: `**যাচাই করা অংশ (২০২৩-এর সরকারি স্কিম)**
+      learn: 'WBPSC Clerkship 2024-এর সরকারি স্কিম অনুযায়ী Part-II-এর **Group A ইংরেজি (৫০ নম্বর)** অংশে তিনটে কাজ: **১) দেওয়া বিন্দু বা তথ্য থেকে একটা প্রতিবেদন (report) লেখা**, **২) একটা গদ্যাংশ সংক্ষেপ করা (précis / summary)**, আর **৩) বাংলা থেকে ইংরেজিতে অনুবাদ।** **সময় খুব কম:** Part-II মোট **১ ঘণ্টা**, আর তার মধ্যেই Group B বাংলাও (৫০ নম্বর) লিখতে হয় — তাই ইংরেজির জন্য হাতে থাকে মোটামুটি **৩০ মিনিট**। মান মাধ্যমিকের। নতুন বিজ্ঞপ্তিতে নম্বর বা কাজ বদলাতে পারে — তাই আবেদনের সময় **psc.wb.gov.in-এর সর্বশেষ বিজ্ঞপ্তি আর সিলেবাস নিজে মিলিয়ে নাও।** এই অধ্যায়ে প্রতিবেদন (L6-08), précis (L6-04) আর অনুবাদ (L6-10) — তিনটেরই সময় ধরে অনুশীলন। পদ্ধতি একটাই: **প্রশ্ন পড়া → দু মিনিটে পরিকল্পনা → লেখা → শেষে মেলানো** (L6-12)।',
+      why: 'লিখিত পেপারে কী আসবে জানা থাকলে প্রস্তুতি নির্দিষ্ট হয় — সব ধরনের লেখা নয়, এই তিনটে কাজ বারবার সময় ধরে লেখাই সবচেয়ে কাজের। আবার যাচাই না করা "সিলেবাস"-এর ওপর ভরসা করলে ভুল জিনিসে সময় যায়; তাই সরকারি বিজ্ঞপ্তিই একমাত্র ভিত্তি।',
+      concept: `**যাচাই করা অংশ (Clerkship 2024-এর সরকারি স্কিম)**
 
 | অংশ | কাজ | এই কোর্সে |
 |---|---|---|
 | Part-II, Group A — English (৫০ নম্বর) | বিন্দু / তথ্য থেকে প্রতিবেদন | L6-08 প্রতিবেদন লেখা |
 | | গদ্যাংশ সংক্ষেপ | L6-04 précis, L6-05 summary |
+| | বাংলা থেকে ইংরেজি অনুবাদ | L6-10 অনুবাদ |
+
+**ইংরেজির ৩০ মিনিট — একটা কাজের ছক**
+| কাজ | নম্বর (২০১৯-এর পেপারে) | সময় |
+|---|---|---|
+| অনুবাদ | ২০ | ১১ মিনিট |
+| প্রতিবেদন | ১৫ | ৯ মিনিট |
+| précis | ১৫ | ৮ মিনিট |
+| শেষে মেলানো | — | ২ মিনিট |
+
+২০২৪-এর স্কিমে প্রশ্নভিত্তিক নম্বর ভাগ দেওয়া নেই; ওপরের ভাগ ২০১৯-এর পেপারের। শুরুতে প্রতিটা কাজে বেশি সময় নাও, তারপর ধীরে ধীরে এই ছকে নামাও।
 
 **প্রতিটা কাজের চার ধাপ**
 | ধাপ | প্রতিবেদন | précis |
@@ -56,25 +67,26 @@ module.exports = {
 | মেলানো | কাল (অতীত), তথ্য সব আছে? | শব্দ গোনা, নিজের ভাষা? |
 
 **নিজের প্রস্তুতির নিয়ম**
-| প্রতি সপ্তাহে ২টো প্রতিবেদন + ২টো précis, সময় ধরে |
+| প্রতি সপ্তাহে ২টো প্রতিবেদন + ২টো précis + ৩টে অনুবাদ, সময় ধরে |
 |---|
 | প্রতিটার পরে মেলানোর তালিকা দিয়ে নিজে নম্বর দাও |`,
       explain: `**কেন "সর্বশেষ বিজ্ঞপ্তি মিলিয়ে নাও":**
-পরীক্ষার কাঠামো বিজ্ঞপ্তি অনুযায়ী বদলাতে পারে। এই অধ্যায়ের কাজ দুটো যে কোনো লিখিত ইংরেজি পেপারেও কাজে লাগে, কিন্তু নম্বর আর সময়ের হিসাব সবসময় নিজের পরীক্ষার বিজ্ঞপ্তি থেকে নেবে।
+পরীক্ষার কাঠামো বিজ্ঞপ্তি অনুযায়ী বদলাতে পারে। এই অধ্যায়ের কাজ তিনটে যে কোনো লিখিত ইংরেজি পেপারেও কাজে লাগে, কিন্তু নম্বর আর সময়ের হিসাব সবসময় নিজের পরীক্ষার বিজ্ঞপ্তি থেকে নেবে।
 
 **সময়ের হিসাব — কীভাবে বানাবে:**
 বিজ্ঞপ্তিতে পুরো পেপারের সময় আর প্রতিটা অংশের নম্বর থাকে। L6-12-এর নিয়ম — নম্বর অনুপাতে সময়, শুরুতে পড়া আর শেষে মেলানোর জন্য কয়েক মিনিট।
 
-**দুটো কাজের পার্থক্য মনে রাখো:**
+**তিনটে কাজের পার্থক্য মনে রাখো:**
 - প্রতিবেদন → তথ্য **বাড়িয়ে** গুছিয়ে লেখা (বিন্দু থেকে পূর্ণ বাক্য)।
 - précis → তথ্য **কমিয়ে** মূল ভাব রাখা (মোটামুটি এক-তৃতীয়াংশ)।
-উল্টো দিকের কাজ, তাই আলাদা করে অনুশীলন দরকার।
+- অনুবাদ → তথ্য **একই রেখে** ভাষা বদলানো (কিছু বাড়বে না, কিছু কমবে না)।
+তিনটে তিন রকম কাজ, তাই আলাদা করে অনুশীলন দরকার।
 
-**মনে রাখার উপায়:** "প্রতিবেদন বাড়ায়, précis কমায়; সময় নম্বর থেকে; কাঠামো বিজ্ঞপ্তি থেকে।"
+**মনে রাখার উপায়:** "প্রতিবেদন বাড়ায়, précis কমায়, অনুবাদ সমান রাখে; সময় নম্বর থেকে; কাঠামো বিজ্ঞপ্তি থেকে।"
 
 **পরীক্ষার ফাঁদ:** বন্ধুর মুখে শোনা বা কোনো ওয়েবসাইটের "সিলেবাস" ধরে প্রস্তুতি — নম্বর আর কাজ সরকারি বিজ্ঞপ্তি থেকেই নাও।`,
       rules: [
-        { formula: 'Verified (2023 scheme): Part-II Group A English, 50 marks = report from points + précis of a passage', note: 'যাচাই করা অংশ।' },
+        { formula: 'Clerkship 2024 scheme: Part-II Group A English, 50 marks = report from points + précis + translation into English (1 hour shared with Group B)', note: 'যাচাই করা অংশ।' },
         { formula: 'Always check the latest notice at psc.wb.gov.in before planning time and marks', note: 'সর্বশেষ বিজ্ঞপ্তি।' },
       ],
       examples: [
@@ -100,20 +112,21 @@ module.exports = {
         { title: 'অযাচাই সিলেবাস', body: 'নম্বর, সময় আর কাজ — শুধু সরকারি বিজ্ঞপ্তি থেকে।' },
         { title: 'শুধু পড়া, লেখা নয়', body: 'নমুনা উত্তর পড়লেই হয় না — **নিজে সময় ধরে লিখে** তবে দক্ষতা আসে।' },
       ],
-      realLife: 'চাকরিতে ঢোকার পরেও কাজ এই দুটোই — তথ্য থেকে প্রতিবেদন বানানো আর লম্বা চিঠি বা নির্দেশ সংক্ষেপে নোট করা। পরীক্ষার প্রস্তুতি আসলে অফিসের দৈনন্দিন কাজের প্রস্তুতি।',
+      realLife: 'চাকরিতে ঢোকার পরেও কাজ এই তিনটেই — তথ্য থেকে প্রতিবেদন বানানো, লম্বা চিঠি বা নির্দেশ সংক্ষেপে নোট করা, আর বাংলা আবেদন ইংরেজিতে তোলা। পরীক্ষার প্রস্তুতি আসলে অফিসের দৈনন্দিন কাজের প্রস্তুতি।',
       revision: [
-        '২০২৩-এর সরকারি স্কিম: Part-II Group A ইংরেজি (৫০) — প্রতিবেদন + গদ্যাংশ সংক্ষেপ।',
+        'Clerkship 2024 স্কিম: Part-II Group A ইংরেজি (৫০) — প্রতিবেদন + গদ্যাংশ সংক্ষেপ + ইংরেজিতে অনুবাদ।',
+        'Part-II মোট ১ ঘণ্টা, বাংলাও তার মধ্যে — ইংরেজির জন্য প্রায় ৩০ মিনিট।',
         'সর্বশেষ বিজ্ঞপ্তি psc.wb.gov.in থেকে মিলিয়ে নাও।',
-        'প্রতিবেদন বাড়ায়, précis কমায়।',
-        'প্রতি সপ্তাহে সময় ধরে ২ + ২ লেখা।',
+        'প্রতিবেদন বাড়ায়, précis কমায়, অনুবাদ সমান রাখে।',
+        'প্রতি সপ্তাহে সময় ধরে ২টো প্রতিবেদন, ২টো précis, ৩টে অনুবাদ।',
       ],
       items: [
         q('mcq', 1, 'wbpsc.paper', { prompt: { bn: 'পরীক্ষার কাঠামো জানার সবচেয়ে নির্ভরযোগ্য উৎস কী?' }, options: ['The latest official WBPSC notice', 'A friend\'s guess', 'An old coaching leaflet'], answer: 0, whyWrong: [null, 'অনুমান।', 'পুরোনো হতে পারে।'] }, 'সরকারি বিজ্ঞপ্তি।'),
         q('mcq', 1, 'wbpsc.paper', { prompt: { bn: 'প্রতিবেদন আর précis-এর মূল পার্থক্য কী?' }, options: ['A report expands points; a précis shortens a passage', 'Both shorten a passage', 'Both are poems'], answer: 0, whyWrong: [null, 'প্রতিবেদন বাড়ায়।', 'না।'] }, 'উল্টো কাজ।'),
-        q('mcq', 2, 'wbpsc.paper', { prompt: { bn: '২০২৩-এর সরকারি স্কিম অনুযায়ী Clerkship Part-II-এর ইংরেজি অংশের দুটো কাজ কী?' }, options: ['A report from points and a précis of a passage', 'A poem and a story', 'Only multiple-choice grammar'], answer: 0, whyWrong: [null, 'না।', 'লিখিত অংশ।'] }, 'যাচাই করা অংশ।'),
+        q('mcq', 2, 'wbpsc.paper', { prompt: { bn: '২০২৪-এর সরকারি স্কিম অনুযায়ী Clerkship Part-II-এর ইংরেজি অংশের কাজগুলো কী?' }, options: ['A report from points, a précis and a translation into English', 'A letter, an essay and a story', 'Only multiple-choice grammar'], answer: 0, whyWrong: [null, 'চিঠি বা রচনা এই স্কিমে নেই।', 'MCQ থাকে Part-I-এ; Part-II লিখিত।'] }, 'Part-II-এর ইংরেজিতে তিনটে লিখিত কাজ: প্রতিবেদন, précis আর বাংলা থেকে ইংরেজি অনুবাদ।'),
         q('mcq', 2, 'wbpsc.paper', { prompt: { bn: 'প্রতিটা অংশের সময় কীভাবে ঠিক করবে?' }, options: ['In proportion to its marks, from the notice', 'Equal time to every part regardless of marks', 'Whatever feels right on the day'], answer: 0, whyWrong: [null, 'নম্বর আলাদা হতে পারে।', 'পরিকল্পনাহীন।'] }, 'নম্বর অনুপাতে।'),
-        q('mcq', 3, 'wbpsc.paper', { prompt: { bn: 'সাপ্তাহিক প্রস্তুতির সবচেয়ে কার্যকর অভ্যাস কোনটা?' }, options: ['Two timed reports and two timed précis, each self-checked', 'Reading model answers only', 'Writing one long essay a month'], answer: 0, whyWrong: [null, 'লেখার অভ্যাস হয় না।', 'পরীক্ষার কাজ নয়।'] }, 'সময় ধরে লেখা।'),
-        q('mcq', 3, 'wbpsc.paper', { prompt: { bn: 'নতুন বিজ্ঞপ্তিতে নম্বর বদলেছে। কী করবে?' }, options: ['Follow the new notice and adjust the time plan', 'Ignore it and follow the 2023 scheme', 'Skip the English part'], answer: 0, whyWrong: [null, 'সর্বশেষটাই চলে।', 'নম্বর হারাবে।'] }, 'সর্বশেষ বিজ্ঞপ্তি।'),
+        q('mcq', 3, 'wbpsc.paper', { prompt: { bn: 'সাপ্তাহিক প্রস্তুতির সবচেয়ে কার্যকর অভ্যাস কোনটা?' }, options: ['Timed reports, précis and translations, each self-checked', 'Reading model answers only', 'Writing one long essay a month'], answer: 0, whyWrong: [null, 'লেখার অভ্যাস হয় না।', 'পরীক্ষার কাজ নয়।'] }, 'সময় ধরে লেখা।'),
+        q('mcq', 3, 'wbpsc.paper', { prompt: { bn: 'নতুন বিজ্ঞপ্তিতে নম্বর বদলেছে। কী করবে?' }, options: ['Follow the new notice and adjust the time plan', 'Ignore it and follow an older scheme', 'Skip the English part'], answer: 0, whyWrong: [null, 'সর্বশেষটাই চলে।', 'নম্বর হারাবে।'] }, 'সর্বশেষ বিজ্ঞপ্তি।'),
         q('fill', 1, 'wbpsc.paper', { prompt: { en: 'Write a report from the points ___.', bn: '"দেওয়া"' }, accept: ['given'] }, 'the points given — এই নিয়ম।'),
         q('fill', 2, 'wbpsc.paper', { prompt: { en: 'Practise writing against the ___ every week.', bn: '"ঘড়ি"' }, accept: ['clock'] }, 'against the clock — এই নিয়ম।'),
         q('error', 2, 'wbpsc.paper', { prompt: { bn: 'প্রস্তুতির কোন অংশ ভুল?' }, segments: ['Read the latest notice,', 'plan time by marks,', 'and never write practice answers.'], wrong: 2, fix: 'and write timed practice answers.' }, 'লেখা দরকার।'),
@@ -416,16 +429,19 @@ module.exports = {
     part(5, {
       title: { en: 'Mock paper 1 (Clerkship English)', bn: 'মক পেপার ১ — Clerkship ইংরেজি' },
       minutes: 40,
-      concepts: ['wbpsc.report', 'wbpsc.precis', 'wbpsc.selfcheck'],
-      learn: 'এটা Clerkship Part-II ইংরেজির যাচাই করা দুই কাজের একটা পূর্ণ **অনুশীলন পেপার** — বিন্দু থেকে প্রতিবেদন আর গদ্যাংশ সংক্ষেপ। **নিয়ম:** খাতা-কলম নাও, ঘড়িতে **৪০ মিনিট** ধরো (অনুশীলনের সময় — পরীক্ষার আসল সময় বিজ্ঞপ্তি থেকে নাও), দুটো প্রশ্নের উত্তর লেখো, তারপর মডেল উত্তর মিলিয়ে Part 4-এর চার মাপকাঠিতে নিজে নম্বর দাও। শেষে নিচের ছোট প্রশ্নগুলো করো — অ্যাপ নিজে মিলিয়ে দেয়। **নম্বর ভাগ (২৫ + ২৫ = ৫০)** শুধু অনুশীলনের জন্য আমাদের আন্দাজ; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
-      why: 'প্রতিবেদন আর précis উল্টো দিকের কাজ — একটায় বিন্দু বাড়িয়ে লিখতে হয়, অন্যটায় গদ্যাংশ কমাতে হয়। এক বসায় দুটো পরপর লিখলে মাথাকে দ্রুত দিক বদলাতে হয়, ঠিক যেমন পরীক্ষার হলে। পূর্ণ পেপার ঘড়ি ধরে লিখলে বোঝা যায় কোন কাজে সময় বেশি যাচ্ছে আর কোথায় নম্বর হারাচ্ছ।',
-      concept: `**পেপার (অনুশীলনের সময় ৪০ মিনিট · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+      concepts: ['wbpsc.report', 'wbpsc.precis', 'trans.paragraph', 'wbpsc.selfcheck'],
+      learn: 'এটা Clerkship Part-II ইংরেজির তিন কাজের একটা পূর্ণ **অনুশীলন পেপার** — বিন্দু থেকে প্রতিবেদন, গদ্যাংশ সংক্ষেপ আর ইংরেজিতে অনুবাদ। **নিয়ম:** খাতা-কলম নাও, ঘড়িতে **৩০ মিনিট** ধরো (Part-II-এর ১ ঘণ্টায় বাংলাও লিখতে হয়; প্রথমবার ৪০ মিনিট নিতে পারো), তিনটে প্রশ্নের উত্তর লেখো, তারপর মডেল উত্তর মিলিয়ে Part 4-এর চার মাপকাঠিতে নিজে নম্বর দাও। শেষে নিচের ছোট প্রশ্নগুলো করো — অ্যাপ নিজে মিলিয়ে দেয়। **নম্বর ভাগ (১৫ + ১৫ + ২০ = ৫০)** ২০১৯-এর পেপারের মতো; নতুন স্কিমে ভাগ বলা নেই। প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়। আসল পেপারে précis-এর গদ্যাংশ আরও লম্বা হতে পারে (২০১৯-এ ২৩০–২৮০ শব্দ), তাই এটা দিয়ে শুরু করে পরে লম্বা গদ্যাংশ ধরো।',
+      why: 'প্রতিবেদনে বিন্দু বাড়িয়ে লিখতে হয়, précis-এ গদ্যাংশ কমাতে হয়, আর অনুবাদে সব কথা সমান রেখে ভাষা বদলাতে হয়। এক বসায় তিনটে পরপর লিখলে মাথাকে দ্রুত দিক বদলাতে হয়, ঠিক যেমন পরীক্ষার হলে। পূর্ণ পেপার ঘড়ি ধরে লিখলে বোঝা যায় কোন কাজে সময় বেশি যাচ্ছে আর কোথায় নম্বর হারাচ্ছ।',
+      concept: `**পেপার (সময় ৩০ মিনিট · পূর্ণমান ৫০)**
 
-**1. Draft a report on the basis of the points given below. (25)**
+**1. Draft a report on the basis of the points given below. (15)**
 free health camp — Kalyanpur Gram Panchayat office — Sunday, 9 February — organised by the Block Health Office — doctors from the block primary health centre — about 300 villagers examined — free medicines, blood-sugar and blood-pressure tests — 12 patients referred to the district hospital — Panchayat Pradhan thanked the health team — camp to be held every three months
 
-**2. Make a précis of the following passage and add a suitable title. (25)**
-> Government offices today keep many of their records on computers, and citizens can apply for certificates, pay taxes and track their files online. This has reduced crowding at counters and cut down the time that people once spent travelling to offices again and again. However, the change has also created new duties for office staff. A clerk must now keep passwords safe, take regular backups of data and help citizens who are not familiar with computers. If records are lost or leaked, the damage can be far greater than with paper files. Digital work, therefore, demands not only speed but also care and responsibility.`,
+**2. Make a précis of the following passage and add a suitable title. (15)**
+> Government offices today keep many of their records on computers, and citizens can apply for certificates, pay taxes and track their files online. This has reduced crowding at counters and cut down the time that people once spent travelling to offices again and again. However, the change has also created new duties for office staff. A clerk must now keep passwords safe, take regular backups of data and help citizens who are not familiar with computers. If records are lost or leaked, the damage can be far greater than with paper files. Digital work, therefore, demands not only speed but also care and responsibility.
+
+**3. Translate into English. (20)**
+আমাদের গ্রামে আগে কোনো গ্রন্থাগার ছিল না। পাঁচ বছর আগে কয়েকজন যুবক একটা ছোট ঘরে মাত্র পঞ্চাশটা বই নিয়ে একটা গ্রন্থাগার শুরু করেন। প্রথমে খুব কম লোক সেখানে আসতেন। এখন সেখানে দু হাজারেরও বেশি বই আছে। প্রতিদিন বিকেলে ছাত্রছাত্রীরা সেখানে পড়তে আসে। যাদের বই কেনার সামর্থ্য নেই, তারা বিনামূল্যে বই ধার নিতে পারে। গত বছর এই গ্রন্থাগারের তিনজন পাঠক সরকারি চাকরি পেয়েছেন। গ্রামের মানুষ এখন একটা বড় ঘর তৈরি করার কথা ভাবছেন।`,
       explain: `**মডেল উত্তর**
 
 **1. Report**
@@ -436,13 +452,16 @@ Kalyanpur, 10 February: A free health camp was organised by the Block Health Off
 **Digital Offices Need Careful Staff**
 Online records and services have reduced crowding and travel for citizens. But clerks must now protect passwords, back up data and guide people unfamiliar with computers, since lost or leaked records cause serious harm. Digital work needs responsibility as well as speed.
 
-**মিলিয়ে দেখো:** প্রতিবেদনে "300 villagers", "12 patients referred", "every three months" — সব বিন্দু আছে? ভবিষ্যতের কথা "would be held" এসেছে? précis-এ সুবিধা আর নতুন দায়িত্ব — দুটো দিকই আছে? শব্দ গুনে নিচে লিখেছ?
+**3. Translation**
+Earlier, there was no library in our village. Five years ago, a few young men started a library in a small room with only fifty books. At first, very few people came there. Now it has more than two thousand books. Every afternoon, students come there to read. Those who cannot afford to buy books can borrow them free of cost. Last year, three readers of this library got government jobs. The villagers are now thinking of building a bigger room.
 
-**মনে রাখার উপায়:** "প্রথমে বাড়াও (প্রতিবেদন), তারপর কমাও (précis) — মাঝখানে এক মিনিট থেমে দিক বদলাও।"
+**মিলিয়ে দেখো:** অনুবাদে কাল মিলেছে? "শুরু করেন", "আসতেন", "পেয়েছেন" (গত বছর) → simple past; "আছে", "আসে" → simple present; "ভাবছেন" → present continuous। আটটা বাক্যের একটাও বাদ যায়নি তো? প্রতিবেদনে "300 villagers", "12 patients referred", "every three months" — সব বিন্দু আছে? ভবিষ্যতের কথা "would be held" এসেছে? précis-এ সুবিধা আর নতুন দায়িত্ব — দুটো দিকই আছে? শব্দ গুনে নিচে লিখেছ?
+
+**মনে রাখার উপায়:** "প্রতিবেদনে বাড়াও, précis-এ কমাও, অনুবাদে সমান রাখো।"
 
 **পরীক্ষার ফাঁদ:** précis-এ শুধু সুবিধাগুলো লেখা ("online services reduce crowding") আর নতুন দায়িত্বের অংশ বাদ দেওয়া — গদ্যাংশের মূল বক্তব্য "however"-এর পরে; সেটা বাদ গেলে মূল ভাবই বাদ।`,
       rules: [
-        { formula: 'One sitting, both questions, against the clock; then compare with the model and score yourself', note: 'মক লেখার নিয়ম।' },
+        { formula: 'One sitting, all three questions, against the clock; then compare with the model and score yourself', note: 'মক লেখার নিয়ম।' },
         { formula: 'In a précis, the idea after "however / but" is usually the main point — never drop it', note: 'précis-এর সূত্র।' },
       ],
       examples: [
@@ -461,7 +480,7 @@ Online records and services have reduced crowding and travel for citizens. But c
       ],
       rightWrong: [
         { wrong: 'Doctors examines about 300 villagers.', right: 'Doctors examined about 300 villagers.', why: 'অতীত কাল।' },
-        { wrong: 'It was announced that such camps will be held every three months.', right: 'It was announced that such camps would be held every three months.', why: 'অতীতের পরে would।' },
+        { wrong: 'It was announced that such camps will be held every three months.', right: 'It was announced that such camps would be held every three months.', why: 'was announced অতীত, তাই পরীক্ষার নিয়মে would।' },
         { wrong: 'Précis: Online services reduce crowding and save time for citizens.', right: 'Précis: Online services help citizens, but clerks must now handle data with care.', why: '"however"-এর ভাব রাখো।' },
       ],
       mistakes: [
@@ -470,7 +489,7 @@ Online records and services have reduced crowding and travel for citizens. But c
       ],
       realLife: 'পঞ্চায়েত বা ব্লক অফিসে শিবিরের পরে প্রতিবেদন পাঠানো আর নতুন ডিজিটাল নির্দেশিকা সংক্ষেপে সহকর্মীদের জানানো — Clerkship-এর পরে এটাই রোজকার কাজ।',
       revision: [
-        'এক বসায় দুটো প্রশ্ন, ঘড়ি ধরে।',
+        'এক বসায় তিনটে প্রশ্ন, ঘড়ি ধরে ৩০ মিনিট।',
         'প্রতিবেদনে সংখ্যা রাখো; précis-এ সাধারণত বাদ।',
         '"however"-এর পরের ভাব précis-এ রাখো।',
         'মডেল মিলিয়ে চার মাপকাঠিতে নম্বর।',
@@ -480,14 +499,16 @@ Online records and services have reduced crowding and travel for citizens. But c
         q('mcq', 2, 'wbpsc.report', { prompt: { en: 'Twelve patients were ___ to the district hospital.', bn: 'শব্দ।' }, options: ['referred', 'preferred', 'reflected'], answer: 0, whyWrong: [null, 'অর্থ আলাদা।', 'অর্থ আলাদা।'] }, 'refer to — এই নিয়ম।'),
         q('mcq', 2, 'wbpsc.precis', { prompt: { bn: 'গদ্যাংশের মূল বক্তব্য কোথায়?' }, options: ['After "However": new duties of care for office staff', 'In the first line only: records are on computers', 'In the list of certificates and taxes'], answer: 0, whyWrong: [null, 'শুধু সূচনা।', 'খুঁটিনাটি।'] }, 'however-এর পরে।'),
         q('mcq', 3, 'wbpsc.precis', { prompt: { bn: 'précis-এর জন্য সবচেয়ে ভালো শিরোনাম?' }, options: ['Digital Offices Need Careful Staff', 'Computers', 'How to Pay Taxes Online'], answer: 0, whyWrong: [null, 'অস্পষ্ট।', 'খুঁটিনাটি।'] }, 'বার্তা ধরে।'),
-        q('mcq', 3, 'wbpsc.report', { prompt: { en: 'It was announced that such camps ___ held every three months.', bn: 'ক্রিয়া।' }, options: ['would be', 'will be', 'are being'], answer: 0, whyWrong: [null, 'অতীতের পরে would।', 'কাল মেলে না।'] }, 'would — এই নিয়ম।'),
+        q('mcq', 3, 'wbpsc.report', { prompt: { en: 'It was announced that such camps ___ held every three months.', bn: 'ক্রিয়া।' }, options: ['would be', 'had', 'are being'], answer: 0, whyWrong: [null, 'had held মানে নিজেরাই আয়োজন করেছিল; শিবির তো আয়োজিত হয়।', 'are being মানে এখন চলছে।'] }, 'was announced অতীত, আর শিবির হবে পরে, তাই অতীতের চোখে ভবিষ্যৎ: would be + V3। It was said that a new road would be built.'),
         q('fill', 1, 'wbpsc.report', { prompt: { en: 'A free health camp was organised ___ the Block Health Office.', bn: 'কর্মবাচ্যের কর্তা।' }, accept: ['by'] }, 'by — এই নিয়ম।'),
         q('fill', 2, 'wbpsc.precis', { prompt: { en: 'Digital work needs responsibility as well ___ speed.', bn: 'জোড়া শব্দ।' }, accept: ['as'] }, 'as well as — এই নিয়ম।'),
         q('error', 2, 'wbpsc.report', { prompt: TAP, segments: ['Doctors from the health centre', 'examines', 'about 300 villagers.'], wrong: 1, fix: 'examined' }, 'অতীত।'),
         q('error', 3, 'wbpsc.precis', { prompt: { bn: 'précis-এর কোন অংশ বাড়তি?' }, segments: ['Online services have reduced crowding.', 'Citizens can apply for certificates, pay taxes and track files.', 'But clerks must now handle data with care.'], wrong: 1, fix: 'Clerks must also guide people new to computers.' }, 'তালিকা বাদ।'),
-        q('order', 2, 'wbpsc.selfcheck', { prompt: { bn: 'মক লেখার ধাপগুলো সাজাও।' }, answer: ['Set the timer.', 'Write both answers.', 'Compare with the model answers.', 'Score yourself and log the mistakes.'] }, 'মকের ক্রম।'),
+        q('order', 2, 'wbpsc.selfcheck', { prompt: { bn: 'মক লেখার ধাপগুলো সাজাও।' }, answer: ['Set the timer.', 'Write all three answers.', 'Compare with the model answers.', 'Score yourself and log the mistakes.'] }, 'মকের ক্রম।'),
         q('translate', 2, 'wbpsc.report', { prompt: { bn: 'প্রায় ৩০০ গ্রামবাসীকে পরীক্ষা করা হলো।' }, accept: ['About 300 villagers were examined.', 'About three hundred villagers were examined.', 'Nearly 300 villagers were examined.', 'Around 300 villagers were examined.'] }, 'কর্মবাচ্য।'),
         q('translate', 3, 'wbpsc.precis', { prompt: { bn: 'অনলাইন পরিষেবা ভিড় আর যাতায়াত কমিয়েছে।' }, accept: ['Online services have reduced crowding and travel.', 'Online services have reduced crowds and travel.', 'Online services have cut down crowding and travel.', 'Online services have reduced crowding and travelling.'] }, 'present perfect — এই নিয়ম।'),
+        q('mcq', 2, 'trans.paragraph', { prompt: { bn: '"গত বছর তিনজন পাঠক সরকারি চাকরি পেয়েছেন।" — ঠিক অনুবাদ কোনটা?' }, options: ['Last year, three readers got government jobs.', 'Last year, three readers have got government jobs.', 'Last year, three readers get government jobs.'], answer: 0, whyWrong: [null, 'last year থাকলে have + V3 চলে না।', 'get বর্তমান কাল; ঘটনাটা গত বছরের।'] }, 'বাংলায় "পেয়েছেন" থাকলেও "গত বছর" শেষ হয়ে যাওয়া সময়, তাই simple past: got।'),
+        q('translate', 3, 'trans.paragraph', { prompt: { bn: 'আমাদের গ্রামে আগে কোনো গ্রন্থাগার ছিল না।' }, accept: ['Earlier, there was no library in our village.', 'There was no library in our village earlier.', 'There was no library in our village before.', 'Previously, there was no library in our village.', 'Our village had no library earlier.', 'Earlier, our village had no library.', 'There used to be no library in our village.', 'Before, there was no library in our village.', 'Earlier, there was not any library in our village.', 'Formerly, there was no library in our village.'] }, '"ছিল না" মানে কোনো কিছুর অস্তিত্ব ছিল না, তাই There was no … দিয়ে শুরু: There was no library in our village.'),
       ],
     }),
 
@@ -495,16 +516,19 @@ Online records and services have reduced crowding and travel for citizens. But c
     part(6, {
       title: { en: 'Mock paper 2 (Clerkship English)', bn: 'মক পেপার ২ — Clerkship ইংরেজি' },
       minutes: 40,
-      concepts: ['wbpsc.report', 'wbpsc.precis', 'wbpsc.selfcheck'],
-      learn: 'দ্বিতীয় **অনুশীলন পেপার** — নিয়ম আগের মতো: **৪০ মিনিট ঘড়ি ধরে** দুটো প্রশ্ন লেখো, মডেল মিলিয়ে নিজে নম্বর দাও, শেষে অ্যাপের ছোট প্রশ্ন। এবার প্রতিবেদনটা **দাপ্তরিক প্রতিবেদন** — সংবাদপত্রের নয়: শুরুতে "To / From / Subject", তারপর তথ্য, শেষে সুপারিশ আর সই (L6-08)। মক ১-এর ভুলের খাতা আগে একবার দেখে নাও, যাতে একই ভুল আবার না হয়। নম্বর ভাগ (২৫ + ২৫) শুধু অনুশীলনের জন্য; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
+      concepts: ['wbpsc.report', 'wbpsc.precis', 'trans.paragraph', 'wbpsc.selfcheck'],
+      learn: 'দ্বিতীয় **অনুশীলন পেপার** — নিয়ম আগের মতো: **৩০ মিনিট ঘড়ি ধরে** তিনটে প্রশ্ন লেখো, মডেল মিলিয়ে নিজে নম্বর দাও, শেষে অ্যাপের ছোট প্রশ্ন। এবার প্রতিবেদনটা **দাপ্তরিক প্রতিবেদন** — সংবাদপত্রের নয়: শুরুতে "To / From / Subject", তারপর তথ্য, শেষে সুপারিশ আর সই (L6-08)। মক ১-এর ভুলের খাতা আগে একবার দেখে নাও, যাতে একই ভুল আবার না হয়। নম্বর ভাগ (১৫ + ১৫ + ২০) ২০১৯-এর পেপারের মতো; প্রশ্নগুলো নতুন লেখা, আগের বছরের প্রশ্ন নয়।',
       why: 'প্রশ্নে "report" লেখা থাকলেও কোনটা সংবাদপত্রের ধাঁচ আর কোনটা অফিসের ধাঁচ — তা প্রশ্নের ভাষা থেকে বুঝতে হয় ("for a newspaper" না "to the Block Development Officer")। দুটো মকে দুটো ধাঁচ লিখলে পরীক্ষায় যে কোনোটা এলে আটকাবে না।',
-      concept: `**পেপার (অনুশীলনের সময় ৪০ মিনিট · পূর্ণমান ৫০ · নম্বর ভাগ অনুশীলনের জন্য)**
+      concept: `**পেপার (সময় ৩০ মিনিট · পূর্ণমান ৫০)**
 
-**1. As the Panchayat Secretary of Sonapur, draft a report to the Block Development Officer on the following points. (25)**
+**1. As the Panchayat Secretary of Sonapur, draft a report to the Block Development Officer on the following points. (15)**
 heavy rain, 14–16 August — river embankment broken near Sonapur — about 80 houses damaged, two village roads under water — 150 families shifted to the primary school — dry food and drinking water supplied by the Panchayat — no loss of life — urgent need: tarpaulin sheets, bleaching powder, repair of the embankment
 
-**2. Make a précis of the following passage and add a suitable title. (25)**
-> Ponds were once the lifeline of Bengal's villages. They stored rainwater, kept wells full, supplied fish and gave people a place to bathe and wash. In recent decades, many ponds have been filled up for houses and shops, while others have been choked by weeds and waste. As a result, groundwater levels have fallen in many areas, and the villages flood more easily during heavy rain because the water has nowhere to go. Reviving old ponds costs far less than building new water projects. If village communities clean and protect their ponds, they can secure water, food and safety for the coming generations.`,
+**2. Make a précis of the following passage and add a suitable title. (15)**
+> Ponds were once the lifeline of Bengal's villages. They stored rainwater, kept wells full, supplied fish and gave people a place to bathe and wash. In recent decades, many ponds have been filled up for houses and shops, while others have been choked by weeds and waste. As a result, groundwater levels have fallen in many areas, and the villages flood more easily during heavy rain because the water has nowhere to go. Reviving old ponds costs far less than building new water projects. If village communities clean and protect their ponds, they can secure water, food and safety for the coming generations.
+
+**3. Translate into English. (20)**
+রহিম একজন গরিব মাঝি। সে প্রতিদিন ভোরে নৌকা নিয়ে নদীতে যায়। এক সন্ধ্যায় হঠাৎ ঝড় উঠল। রহিম যখন বাড়ি ফিরছিল, তখন সে একটা শিশুর কান্না শুনতে পেল। সে দেখল, একটা ছোট নৌকা ডুবে যাচ্ছে। নিজের প্রাণের কথা না ভেবে সে জলে ঝাঁপ দিল এবং শিশুটিকে বাঁচাল। শিশুটির বাবা তাকে অনেক টাকা দিতে চাইলেন, কিন্তু রহিম নিল না। সে বলল, "মানুষকে সাহায্য করা আমার কর্তব্য।" পরের দিন গ্রামের সবাই তার সাহসের প্রশংসা করল।`,
       explain: `**মডেল উত্তর**
 
 **1. Report (দাপ্তরিক)**
@@ -530,7 +554,10 @@ Secretary, Sonapur Gram Panchayat
 **Revive Village Ponds**
 Village ponds once stored water and supported daily life, but many have been filled or polluted. This has lowered groundwater and increased flooding. Reviving ponds is cheap and can secure water, food and safety.
 
-**মিলিয়ে দেখো:** দাপ্তরিক প্রতিবেদনে To-From-Date-Subject আছে? প্রয়োজনের তালিকা আর অনুরোধ আছে? précis-এ কারণ (filled, polluted) → ফল (groundwater, flood) → সমাধান (revive) — তিন ধাপ আছে?
+**3. Translation**
+Rahim is a poor boatman. Every day at dawn, he goes to the river with his boat. One evening, a storm suddenly arose. While Rahim was returning home, he heard a child crying. He saw that a small boat was sinking. Without thinking of his own life, he jumped into the water and saved the child. The child's father wanted to give him a lot of money, but Rahim did not take it. He said, "It is my duty to help people." The next day, everyone in the village praised his courage.
+
+**মিলিয়ে দেখো:** অনুবাদে অভ্যাস → simple present (goes), চলছিল এমন কাজ → was returning, was sinking, একবার ঘটা কাজ → simple past (heard, jumped, saved)? দাপ্তরিক প্রতিবেদনে To-From-Date-Subject আছে? প্রয়োজনের তালিকা আর অনুরোধ আছে? précis-এ কারণ (filled, polluted) → ফল (groundwater, flood) → সমাধান (revive) — তিন ধাপ আছে?
 
 **মনে রাখার উপায়:** "প্রশ্নে কাকে লেখা — দেখে ধাঁচ: সংবাদপত্র হলে শিরোনাম, অফিস হলে To-From-Subject।"
 
@@ -583,6 +610,8 @@ Village ponds once stored water and supported daily life, but many have been fil
         q('order', 2, 'wbpsc.report', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের অংশগুলো সাজাও।' }, answer: ['To, From, Date and Subject', 'Facts of the damage', 'Needs and request', 'Signature and designation'] }, 'দাপ্তরিক ক্রম।'),
         q('translate', 2, 'wbpsc.report', { prompt: { bn: 'প্রায় ৮০টা বাড়ি ক্ষতিগ্রস্ত হয়েছে।' }, accept: ['About 80 houses have been damaged.', 'About eighty houses have been damaged.', 'Nearly 80 houses have been damaged.', 'Around 80 houses have been damaged.'] }, 'have been — এই নিয়ম।'),
         q('translate', 3, 'wbpsc.precis', { prompt: { bn: 'অনেক পুকুর ভরাট বা দূষিত হয়ে গেছে।' }, accept: ['Many ponds have been filled or polluted.', 'Many ponds have been filled up or polluted.', 'Many ponds have either been filled or polluted.', 'Many ponds have been filled in or polluted.'] }, 'present perfect passive — এই নিয়ম।'),
+        q('mcq', 2, 'trans.paragraph', { prompt: { en: 'While Rahim was returning home, he ___ a child crying.', bn: '"শুনতে পেল"' }, options: ['heard', 'was hearing', 'hears'], answer: 0, whyWrong: [null, 'শোনা একবারের ঘটনা; hear সাধারণত -ing রূপে বসে না।', 'বর্তমান কাল; ঘটনাটা অতীতের।'] }, 'চলতে থাকা কাজ was returning, তার মাঝে হঠাৎ ঘটা কাজ simple past: he heard a child crying।'),
+        q('translate', 3, 'trans.paragraph', { prompt: { bn: 'নিজের প্রাণের কথা না ভেবে সে জলে ঝাঁপ দিল।' }, accept: ['Without thinking of his own life, he jumped into the water.', 'Without thinking about his own life, he jumped into the water.', 'He jumped into the water without thinking of his own life.', 'He jumped into the water without thinking about his own life.', 'Without caring for his own life, he jumped into the water.', 'Without thinking of his life, he jumped into the water.', 'Without thinking about his life, he jumped into the water.', 'He jumped into the water without caring for his own life.'] }, '"না ভেবে" = without + -ing: Without thinking of his own life, he jumped into the water.'),
       ],
     }),
   ],

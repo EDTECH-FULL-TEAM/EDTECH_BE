@@ -219,7 +219,7 @@ module.exports = {
         { wrong: 'He is rich, however he is unhappy.', right: 'He is rich. However, he is unhappy.', why: 'however — নতুন বাক্যে।' },
       ],
       mistakes: [
-        { title: 'in spite + clause — মনে রাখো।', body: '**In spite he was ill** ✗ → **In spite of being ill / Although he was ill।** — মনে রাখো।' },
+        { title: 'in spite + clause — ভুল ব্যবহার', body: '**In spite he was ill** ✗ → **In spite of being ill / Although he was ill।** — মনে রাখো।' },
         { title: 'whereas একই বিষয়ে', body: 'দুটো **আলাদা জিনিসের তুলনায়** whereas; একই বিষয়ের বিপরীত ফলে **although।**' },
       ],
       realLife: 'রচনায়: **"Mobile phones have made life easier. On the one hand, they help us stay in touch and learn online. On the other hand, they waste a lot of time. Although they have some problems, we cannot imagine life without them. Despite their drawbacks, they are here to stay."**',

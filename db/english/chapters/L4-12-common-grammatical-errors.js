@@ -118,7 +118,7 @@ module.exports = {
         q('error', 2, 'errors.method', { prompt: TAP, segments: ['The bundle of old letters', 'were found', 'in the cupboard.'], wrong: 1, fix: 'was found' }, 'মূল কর্তা bundle।'),
         q('error', 3, 'errors.method', { prompt: TAP, segments: ['Although the road was wet,', 'but the bus', 'kept moving.'], wrong: 1, fix: 'the bus' }, 'although-এর সঙ্গে but নয়।'),
         q('correct', 2, 'errors.method', { prompt: { en: 'I have finished the work two days ago.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I finished the work two days ago.'] }, 'ago — past simple — এই নিয়ম।'),
-        q('translate', 2, 'errors.method', { prompt: { bn: 'গতকাল আমি তাকে দেখেছিলাম।' }, accept: ['I saw him yesterday.', 'I saw her yesterday.', 'Yesterday I saw him.', 'Yesterday I saw her.', 'I had seen him yesterday.'] }, 'yesterday — past — এই নিয়ম।'),
+        q('translate', 2, 'errors.method', { prompt: { bn: 'গতকাল আমি তাকে দেখেছিলাম।' }, accept: ['I saw him yesterday.', 'I saw her yesterday.', 'Yesterday I saw him.', 'Yesterday I saw her.'] }, '"গতকাল" আছে, তাই বাংলায় "দেখেছিলাম" হলেও ইংরেজিতে simple past: I saw him yesterday. (had seen নয়।)'),
         q('translate', 3, 'errors.method', { prompt: { bn: 'সে গরিব হলেও সৎ।' }, accept: ['Though he is poor, he is honest.', 'Although he is poor, he is honest.', 'He is poor but honest.', 'He is poor, but he is honest.', 'Though she is poor, she is honest.', 'Although she is poor, she is honest.', 'She is poor but honest.'] }, 'though — but নয়।'),
       ],
     }),
@@ -197,7 +197,7 @@ module.exports = {
         { wrong: 'I and my brother went there.', right: 'My brother and I went there.', why: 'ভদ্রতায় নিজেকে শেষে।' },
       ],
       mistakes: [
-        { title: 'cousin brother / cousin sister — মনে রাখো।', body: 'ইংরেজিতে শুধু **cousin** — brother / sister জুড়বে না।' },
+        { title: 'cousin brother / cousin sister — ভুল ব্যবহার', body: 'ইংরেজিতে শুধু **cousin** — brother / sister জুড়বে না।' },
         { title: 'enjoy-এর পরে কিছু না বসানো', body: '**We enjoyed** ✗ (কী উপভোগ?) → **We enjoyed ourselves / the party।**' },
       ],
       realLife: 'ইন্টারভিউতে: **"Good morning. My name is Rahul Das. My father and I run a small shop. Between you and me, I enjoy the work very much."**',
@@ -301,8 +301,8 @@ module.exports = {
         { wrong: 'He did not went to school.', right: 'He did not go to school.', why: 'did-এর পরে V1।' },
       ],
       mistakes: [
-        { title: 'No sooner … when — মনে রাখো।', body: '**No sooner … than, Hardly / Scarcely … when** — জোড়া বদলাবে না।' },
-        { title: 'lest … not — মনে রাখো।', body: 'lest-এর মধ্যেই "না" আছে — **lest you should fail** (lest you should not ✗)।' },
+        { title: 'No sooner … when — ভুল ব্যবহার', body: '**No sooner … than, Hardly / Scarcely … when** — জোড়া বদলাবে না।' },
+        { title: 'lest … not — ভুল ব্যবহার', body: 'lest-এর মধ্যেই "না" আছে — **lest you should fail** (lest you should not ✗)।' },
       ],
       realLife: 'চিঠিতে: **"I have been working here since 2019. I joined the office when I finished college. If I get the transfer, I will move to Siliguri."**',
       revision: [
@@ -323,8 +323,8 @@ module.exports = {
         q('error', 2, 'errors.verb_tense', { prompt: TAP, segments: ['My uncle', 'has visited us', 'last Sunday.'], wrong: 1, fix: 'visited us' }, 'last — past simple — এই নিয়ম।'),
         q('error', 3, 'errors.verb_tense', { prompt: TAP, segments: ['Hardly had we sat down', 'than the lights', 'went out.'], wrong: 1, fix: 'when the lights' }, 'hardly … when — এই নিয়ম।'),
         q('correct', 2, 'errors.verb_tense', { prompt: { en: 'I am knowing the answer.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I know the answer.'] }, 'stative verb — continuous নয়।'),
-        q('translate', 2, 'errors.verb_tense', { prompt: { bn: 'আমি সকাল থেকে তোমার জন্য অপেক্ষা করছি।' }, accept: ['I have been waiting for you since morning.', 'I have been waiting for you since the morning.'] }, 'since — perfect continuous — এই নিয়ম।'),
-        q('translate', 3, 'errors.verb_tense', { prompt: { bn: 'সে এলে আমি তোমাকে ফোন করব।' }, accept: ['I will call you when he comes.', 'I will phone you when he comes.', 'I will call you when she comes.', 'I will phone you when she comes.', 'When he comes, I will call you.', 'When she comes, I will call you.', 'I will call you if he comes.'] }, 'when-এর পরে will নয়।'),
+        q('translate', 2, 'errors.verb_tense', { prompt: { bn: 'আমি সকাল থেকে তোমার জন্য অপেক্ষা করছি।' }, accept: ['I have been waiting for you since morning.', 'I have been waiting for you since the morning.', 'I have been waiting for you since this morning.'] }, 'since — perfect continuous — এই নিয়ম।'),
+        q('translate', 3, 'errors.verb_tense', { prompt: { bn: 'সে এলে আমি তোমাকে ফোন করব।' }, accept: ['I will call you when he comes.', 'I will phone you when he comes.', 'I will call you when she comes.', 'I will phone you when she comes.', 'When he comes, I will call you.', 'When she comes, I will call you.', 'I will call you if he comes.', 'I will call you when he arrives.', 'I will call you when she arrives.', 'When he arrives, I will call you.'] }, 'when-এর পরে will নয়।'),
       ],
     }),
 
@@ -411,8 +411,8 @@ module.exports = {
         { wrong: 'I am very much tired.', right: 'I am very tired.', why: 'very much tired নয়।' },
       ],
       mistakes: [
-        { title: 'less students — মনে রাখো।', body: 'গণনীয় নামপদে **fewer students;** অগণনীয়তে **less water।**' },
-        { title: 'most unique — মনে রাখো।', body: 'unique, perfect, ideal — **more / most বসে না।**' },
+        { title: 'less students — ভুল ব্যবহার', body: 'গণনীয় নামপদে **fewer students;** অগণনীয়তে **less water।**' },
+        { title: 'most unique — ভুল ব্যবহার', body: 'unique, perfect, ideal — **more / most বসে না।**' },
       ],
       realLife: 'রিভিউ লেখায়: **"The food tasted delicious and the staff behaved politely. The rooms were much better than those of the other hotel, though a few things were too costly."**',
       revision: [
@@ -433,7 +433,7 @@ module.exports = {
         q('error', 2, 'errors.adjective_adverb', { prompt: TAP, segments: ['My brother is', 'senior than me', 'by three years.'], wrong: 1, fix: 'senior to me' }, 'senior to — এই নিয়ম।'),
         q('error', 3, 'errors.adjective_adverb', { prompt: TAP, segments: ['The roads of this town', 'are wider than', 'the other town.'], wrong: 2, fix: 'those of the other town' }, 'those of — সমান তুলনা।'),
         q('correct', 2, 'errors.adjective_adverb', { prompt: { en: 'I am very much tired today.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I am very tired today.', 'I am so tired today.'] }, 'very tired — এই নিয়ম।'),
-        q('translate', 2, 'errors.adjective_adverb', { prompt: { bn: 'সে সাবধানে গাড়ি চালায়।' }, accept: ['He drives carefully.', 'She drives carefully.'] }, 'adverb — এই নিয়ম।'),
+        q('translate', 2, 'errors.adjective_adverb', { prompt: { bn: 'সে সাবধানে গাড়ি চালায়।' }, accept: ['He drives carefully.', 'She drives carefully.', 'He drives the car carefully.', 'She drives the car carefully.'] }, 'adverb — এই নিয়ম।'),
         q('translate', 3, 'errors.adjective_adverb', { prompt: { bn: 'আমি কফির চেয়ে চা বেশি পছন্দ করি।' }, accept: ['I prefer tea to coffee.', 'I like tea more than coffee.', 'I like tea better than coffee.'] }, 'prefer … to — এই নিয়ম।'),
       ],
     }),
@@ -524,7 +524,7 @@ article-এর ভুল কমানোর সেরা উপায় হল�
         { wrong: 'We will meet in Monday.', right: 'We will meet on Monday.', why: 'দিনের আগে on।' },
       ],
       mistakes: [
-        { title: 'the Kolkata / the India — মনে রাখো।', body: 'একক শহর বা দেশের নামে the নয় — কিন্তু **the USA, the Netherlands।**' },
+        { title: 'the Kolkata / the India — ভুল ব্যবহার', body: 'একক শহর বা দেশের নামে the নয় — কিন্তু **the USA, the Netherlands।**' },
         { title: 'since + সময়ের দৈর্ঘ্য', body: '**since two hours** ✗ — দৈর্ঘ্যে **for two hours,** শুরুতে **since 2 o\'clock।**' },
       ],
       realLife: 'ভ্রমণের বর্ণনায়: **"We reached Haridwar in the evening and walked along the Ganga for an hour. On Sunday we saw the Himalayas from a hotel window. It was a unique experience."**',
@@ -643,8 +643,8 @@ article-এর ভুল কমানোর সেরা উপায় হল�
         { wrong: 'Please repeat it again.', right: 'Please repeat it.', why: 'again বাড়তি।' },
       ],
       mistakes: [
-        { title: 'both … as well as — মনে রাখো।', body: '**both**-এর জোড়া সবসময় **and** — both … as well as ✗।' },
-        { title: 'the reason is because — মনে রাখো।', body: 'পরীক্ষায় **The reason is that …** — because বাড়তি।' },
+        { title: 'both … as well as — ভুল ব্যবহার', body: '**both**-এর জোড়া সবসময় **and** — both … as well as ✗।' },
+        { title: 'the reason is because — ভুল ব্যবহার', body: 'পরীক্ষায় **The reason is that …** — because বাড়তি।' },
       ],
       realLife: 'আবেদনপত্রে: **"I am not only experienced but also willing to learn. I enjoy reading, writing and teaching. Unless I hear from you, I will call next week."**',
       revision: [
@@ -665,7 +665,7 @@ article-এর ভুল কমানোর সেরা উপায় হল�
         q('error', 2, 'errors.conjunction_parallel', { prompt: TAP, segments: ['The children', 'returned back', 'from the zoo at noon.'], wrong: 1, fix: 'returned' }, 'back বাড়তি।'),
         q('error', 3, 'errors.conjunction_parallel', { prompt: TAP, segments: ['He either travels', 'by bus or train', 'to reach the office.'], wrong: 0, fix: 'He travels either' }, 'either-এর জায়গা।'),
         q('correct', 2, 'errors.conjunction_parallel', { prompt: { en: 'Though she was ill, but she came to work.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['Though she was ill, she came to work.', 'Although she was ill, she came to work.', 'Though she was ill, yet she came to work.', 'She was ill, but she came to work.'] }, 'though-এর সঙ্গে but নয়।'),
-        q('translate', 2, 'errors.conjunction_parallel', { prompt: { bn: 'সে শুধু বুদ্ধিমান নয়, পরিশ্রমীও।' }, accept: ['He is not only clever but also hard-working.', 'She is not only clever but also hard-working.', 'He is not only intelligent but also hard-working.', 'She is not only intelligent but also hard-working.', 'He is not only clever but also hardworking.', 'She is not only clever but also hardworking.', 'He is not only intelligent but also hardworking.', 'She is not only intelligent but also hardworking.'] }, 'not only … but also — এই নিয়ম।'),
+        q('translate', 2, 'errors.conjunction_parallel', { prompt: { bn: 'সে শুধু বুদ্ধিমান নয়, পরিশ্রমীও।' }, accept: ['He is not only clever but also hard-working.', 'She is not only clever but also hard-working.', 'He is not only intelligent but also hard-working.', 'She is not only intelligent but also hard-working.', 'He is not only clever but also hardworking.', 'She is not only clever but also hardworking.', 'He is not only intelligent but also hardworking.', 'She is not only intelligent but also hardworking.', 'He is not only clever but also diligent.', 'He is not only intelligent but also diligent.'] }, 'not only … but also — এই নিয়ম।'),
         q('translate', 3, 'errors.conjunction_parallel', { prompt: { bn: 'পরিশ্রম না করলে তুমি ফেল করবে।' }, accept: ['Unless you work hard, you will fail.', 'If you do not work hard, you will fail.', 'You will fail unless you work hard.', 'You will fail if you do not work hard.'] }, 'unless = if not — এই নিয়ম।'),
       ],
     }),

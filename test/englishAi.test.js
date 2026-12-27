@@ -78,6 +78,10 @@ const RIGHT_ALREADY = [
   'These books are mine.',
 ];
 
+test('rules: "11 p.m. and" does not end a sentence', () => {
+  assert.deepEqual(analyzeRules({ text: 'The fire started around 11 p.m. and spread quickly.' }).errors, []);
+});
+
 test('rules: common mistakes are found and corrected, each tagged with its concept', () => {
   for (const [text, corrected, concepts] of RULE_CASES) {
     const a = analyzeRules({ text });

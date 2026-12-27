@@ -432,8 +432,8 @@ function findMechanics(text) {
   return out;
 }
 
-/** "e.g. the", "Mr. das": a full stop that does not end a sentence. */
-const afterAbbreviation = (text, i) => /\b(e\.g|i\.e|etc|mr|mrs|dr|vs|no)\.$/i.test(text.slice(0, i + 1).trimEnd());
+/** "e.g. the", "Mr. das", "11 p.m. and": a full stop that does not end a sentence. */
+const afterAbbreviation = (text, i) => /\b(e\.g|i\.e|[ap]\.m|etc|mr|mrs|dr|vs|no)\.$/i.test(text.slice(0, i + 1).trimEnd());
 
 const overlaps = (a, b) => a.start < b.end && b.start < a.end;
 
@@ -480,4 +480,4 @@ function analyzeRules({ text }) {
   };
 }
 
-module.exports = { analyzeRules, findMistakes, third, vowelSound };
+module.exports = { analyzeRules, findMistakes, third, vowelSound, IRREGULAR_PAST, PAST_TO_PARTICIPLE };

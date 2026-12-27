@@ -191,7 +191,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'দুই দিকে would have', body: '**If you would have told me** ভুল — শর্তে **had + V3: If you had told me।**' },
-        { title: 'would had — মনে রাখো।', body: 'modal-এর পরে সবসময় মূল রূপ — **would have,** কখনও **would had** নয়।' },
+        { title: 'would had — ভুল ব্যবহার', body: 'modal-এর পরে সবসময় মূল রূপ — **would have,** কখনও **would had** নয়।' },
       ],
       realLife: 'অনুশোচনার চিঠি: **"If I had checked the date, I would not have missed your wedding. If you had called me, I could have come the next day."**',
       revision: [
@@ -478,7 +478,7 @@ module.exports = {
       ],
       mistakes: [
         { title: 'নিজের সম্পর্কে wish … would', body: '**I wish I would be rich** ভুল — **I wish I were rich।** would অন্যের আচরণে: **I wish you would stop।**' },
-        { title: 'it\'s time + V1 — মনে রাখো।', body: '**It\'s time we go** — পরীক্ষায় **It\'s time we went।** (বা It\'s time to go)' },
+        { title: 'it\'s time + V1 — ভুল ব্যবহার', body: '**It\'s time we go** — পরীক্ষায় **It\'s time we went।** (বা It\'s time to go)' },
       ],
       realLife: 'ডায়েরিতে: **"I wish I had listened to my teacher. If only I could go back to school! My brother behaves as if he knew everything, but I wish he would help me sometimes."**',
       revision: [

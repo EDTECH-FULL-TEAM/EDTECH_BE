@@ -125,9 +125,9 @@ module.exports = {
         q('fill', 2, 'report.basics', { prompt: { en: 'Three passengers were ___ in the accident.', bn: '"আহত"' }, accept: ['injured', 'hurt'] }, 'কর্মবাচ্য।'),
         q('error', 2, 'report.basics', { prompt: { bn: 'প্রতিবেদনের কোন অংশ বেমানান?' }, segments: ['A fire broke out in a Howrah factory on Monday.', 'Eight fire engines reached the spot.', 'I think fire is the worst thing in the world.'], wrong: 2, fix: 'No one was injured.' }, 'মত নয়।'),
         q('error', 3, 'report.basics', { prompt: { bn: 'প্রতিবেদনের শুরুর কোন অংশ ভুল?' }, segments: ['Introduction: Camps are useful.', 'A blood donation camp was held at the Town Hall', 'on Sunday, 5 June.'], wrong: 0, fix: 'Chinsurah, 6 June:' }, 'রচনার ভূমিকা নয়।'),
-        q('correct', 2, 'report.basics', { prompt: { en: 'Many people came to the camp.', bn: 'নির্দিষ্ট তথ্যে লেখো।' }, accept: ['About 200 people attended the camp.', 'Nearly 200 people attended the camp.', 'Around 200 people attended the camp.', 'Over 200 people attended the camp.'] }, 'নির্দিষ্ট সংখ্যা।'),
-        q('translate', 2, 'report.basics', { prompt: { bn: 'দুর্ঘটনায় তিন যাত্রী আহত হন।' }, accept: ['Three passengers were injured in the accident.', 'Three passengers were hurt in the accident.'] }, 'কর্মবাচ্য।'),
-        q('translate', 3, 'report.basics', { prompt: { bn: 'সোমবার রাতে হাওড়ার একটা পোশাক কারখানায় আগুন লাগে।' }, accept: ['A fire broke out at a garment factory in Howrah on Monday night.', 'A fire broke out in a garment factory in Howrah on Monday night.', 'On Monday night, a fire broke out at a garment factory in Howrah.', 'On Monday night, a fire broke out in a garment factory in Howrah.'] }, 'break out — এই নিয়ম।'),
+        q('correct', 2, 'report.basics', { prompt: { en: 'Many people came to the camp.', bn: 'নির্দিষ্ট তথ্যে লেখো (প্রায় ২০০ জন)।' }, accept: ['About 200 people attended the camp.', 'Nearly 200 people attended the camp.', 'Around 200 people attended the camp.', 'About 200 people came to the camp.', 'Nearly 200 people came to the camp.', 'Around 200 people came to the camp.', 'About 200 persons attended the camp.'] }, 'প্রতিবেদনে "many" নয়, সংখ্যা দাও: About 200 people attended the camp.'),
+        q('translate', 2, 'report.basics', { prompt: { bn: 'দুর্ঘটনায় তিন যাত্রী আহত হন।' }, accept: ['Three passengers were injured in the accident.', 'Three passengers were hurt in the accident.', 'Three passengers got injured in the accident.'] }, 'কর্মবাচ্য।'),
+        q('translate', 3, 'report.basics', { prompt: { bn: 'সোমবার রাতে হাওড়ার একটা পোশাক কারখানায় আগুন লাগে।' }, accept: ['A fire broke out at a garment factory in Howrah on Monday night.', 'A fire broke out in a garment factory in Howrah on Monday night.', 'On Monday night, a fire broke out at a garment factory in Howrah.', 'On Monday night, a fire broke out in a garment factory in Howrah.', 'A fire broke out at a clothing factory in Howrah on Monday night.', 'A fire broke out in a clothing factory in Howrah on Monday night.'] }, 'break out — এই নিয়ম।'),
       ],
     }),
 
@@ -160,7 +160,7 @@ module.exports = {
 
 **মূল অংশের ক্রম — উল্টো পিরামিড**
 | সবচেয়ে জরুরি (lead) → বিস্তারিত → কম জরুরি → পরবর্তী পদক্ষেপ |`,
-      explain: `**নমুনা (১১০ শব্দ):**
+      explain: `**নমুনা (প্রায় ১০০ শব্দ):**
 **Bus Overturns Near Bandel, 12 Injured**
 *By a Staff Reporter*
 **Hooghly, 12 June:** Twelve passengers were injured when a private bus overturned near Bandel station on Friday morning.
@@ -228,8 +228,8 @@ Residents complained that the road was narrow and had no speed-breakers. The pol
         q('error', 2, 'report.newspaper', { prompt: TAP, segments: ['City School Won District Quiz', 'By a Staff Reporter', 'Hooghly, 5 March:'], wrong: 0, fix: 'City School Wins District Quiz' }, 'headline-এ বর্তমান।'),
         q('error', 3, 'report.newspaper', { prompt: TAP, segments: ['Twelve passengers were injured when a bus overturned near Bandel.', 'The SDO said, "We have ordered an inquiry."', 'The driver has been arrested.'], wrong: 1, fix: 'The SDO said that an inquiry had been ordered.' }, 'পরোক্ষ উক্তি।'),
         q('order', 2, 'report.newspaper', { prompt: { bn: 'সংবাদ-প্রতিবেদনের অংশগুলো ক্রমে সাজাও।' }, answer: ['Bus Overturns Near Bandel, 12 Injured', 'By a Staff Reporter', 'Hooghly, 12 June:', 'Twelve passengers were injured when a bus overturned on Friday.', 'The SDO said that an inquiry had been ordered.'] }, 'headline → by-line → dateline → lead → শেষ।'),
-        q('translate', 2, 'report.newspaper', { prompt: { bn: 'পুলিশ বাসটা আটক করেছে আর চালককে গ্রেপ্তার করেছে।' }, accept: ['The police have seized the bus and arrested the driver.', 'The police seized the bus and arrested the driver.', 'Police have seized the bus and arrested the driver.', 'Police seized the bus and arrested the driver.'] }, 'পরবর্তী পদক্ষেপ।'),
-        q('translate', 3, 'report.newspaper', { prompt: { bn: 'এসডিও জানান যে তদন্তের নির্দেশ দেওয়া হয়েছে।' }, accept: ['The SDO said that an inquiry had been ordered.', 'The SDO said that an enquiry had been ordered.', 'The SDO said that he had ordered an inquiry.', 'The SDO said an inquiry had been ordered.'] }, 'পরোক্ষ।'),
+        q('translate', 2, 'report.newspaper', { prompt: { bn: 'পুলিশ বাসটা আটক করেছে আর চালককে গ্রেপ্তার করেছে।' }, accept: ['The police have seized the bus and arrested the driver.', 'The police seized the bus and arrested the driver.', 'Police have seized the bus and arrested the driver.', 'Police seized the bus and arrested the driver.', 'The police have seized the bus and have arrested the driver.'] }, 'পরবর্তী পদক্ষেপ।'),
+        q('translate', 3, 'report.newspaper', { prompt: { bn: 'এসডিও জানান যে তদন্তের নির্দেশ দেওয়া হয়েছে।' }, accept: ['The SDO said that an inquiry had been ordered.', 'The SDO said that an enquiry had been ordered.', 'The SDO said that he had ordered an inquiry.', 'The SDO said an inquiry had been ordered.', 'The SDO said that an inquiry has been ordered.'] }, 'পরোক্ষ।'),
       ],
     }),
 
@@ -332,12 +332,12 @@ Residents complained that the road was narrow and had no speed-breakers. The pol
         q('mcq', 3, 'report.official', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের ভূমিকায় কোন বাক্য মানায়?' }, options: ['As directed by you, I visited Sugandha village on 12 June.', 'Water is life, and life is water.', 'I am very tired today.'], answer: 0, whyWrong: [null, 'রচনার ভূমিকা।', 'অপ্রাসঙ্গিক।'] }, 'As directed by you — এই নিয়ম।'),
         q('mcq', 3, 'report.official', { prompt: { en: 'Points: "people walk 2 km" and "children fall ill". Which connector best joins these two findings?', bn: 'একই দিকের তথ্য যোগ।' }, options: ['However', 'Moreover', 'Although'], answer: 1, whyWrong: ['বৈপরীত্য।', null, 'বৈপরীত্য।'] }, 'moreover — এই নিয়ম।'),
         q('fill', 1, 'report.official', { prompt: { en: 'As ___ by you, I visited the village on 12 June.', bn: '"নির্দেশমতো"' }, accept: ['directed', 'instructed'] }, 'As directed by you — এই নিয়ম।'),
-        q('fill', 2, 'report.official', { prompt: { en: 'A new tube-well should be ___ near the school.', bn: '"বসানো"' }, accept: ['installed', 'set up', 'sunk'] }, 'should be installed — এই নিয়ম।'),
+        q('fill', 2, 'report.official', { prompt: { en: 'A new tube-well should be ___ near the school.', bn: '"বসানো"' }, accept: ['installed', 'set up', 'sunk', 'dug'] }, 'should be installed — এই নিয়ম।'),
         q('error', 2, 'report.official', { prompt: TAP, segments: ['Four tube-wells', 'are not working', 'since March.'], wrong: 1, fix: 'have not been working' }, 'since — present perfect — এই নিয়ম।'),
         q('error', 3, 'report.official', { prompt: TAP, segments: ['Recommendations: The tube-wells', 'should repair immediately,', 'and villagers should be advised to boil water.'], wrong: 1, fix: 'should be repaired immediately,' }, 'কর্মবাচ্য।'),
         q('order', 3, 'report.official', { prompt: { bn: 'দাপ্তরিক প্রতিবেদনের অংশগুলো ক্রমে সাজাও।' }, answer: ['To: The Block Development Officer', 'Subject: Report on drinking water in Sugandha village', 'As directed by you, I visited the village on 12 June.', 'Four of the six tube-wells are out of order.', 'The tube-wells should be repaired at once.'] }, 'শিরোভাগ → ভূমিকা → তথ্য → সুপারিশ।'),
-        q('translate', 2, 'report.official', { prompt: { bn: 'নলকূপগুলো এখনই সারানো উচিত।' }, accept: ['The tube-wells should be repaired at once.', 'The tube-wells should be repaired immediately.', 'The tube-wells must be repaired at once.', 'The tube-wells must be repaired immediately.'] }, 'should be repaired — এই নিয়ম।'),
-        q('translate', 3, 'report.official', { prompt: { bn: 'মার্চ থেকে সেগুলো চলছে না।' }, accept: ['They have not been working since March.', 'They have not worked since March.', 'They have been out of order since March.', 'They have been lying out of order since March.'] }, 'since — present perfect — এই নিয়ম।'),
+        q('translate', 2, 'report.official', { prompt: { bn: 'নলকূপগুলো এখনই সারানো উচিত।' }, accept: ['The tube-wells should be repaired at once.', 'The tube-wells should be repaired immediately.', 'The tube-wells must be repaired at once.', 'The tube-wells must be repaired immediately.', 'The tube-wells should be immediately repaired.'] }, 'should be repaired — এই নিয়ম।'),
+        q('translate', 3, 'report.official', { prompt: { bn: 'মার্চ থেকে সেগুলো চলছে না।' }, accept: ['They have not been working since March.', 'They have not worked since March.', 'They have been out of order since March.', 'They have been lying out of order since March.', 'They have not been functioning since March.'] }, 'since — present perfect — এই নিয়ম।'),
       ],
     }),
 

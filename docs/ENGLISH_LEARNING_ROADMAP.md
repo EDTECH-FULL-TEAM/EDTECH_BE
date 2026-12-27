@@ -635,7 +635,7 @@ correct · every item explanation present · no invented PYQ.
 - [x] P1-06 Research Gemini API, free tier, pricing, privacy (§10.1)
 - [x] P1-07 Create this roadmap
 - [x] P1-08 Finalise the technical architecture (§3, §6, §7)
-- [!] P1-09 Verify the current official WBPSC Clerkship Part-II and WBCS Mains English syllabus (psc.wb.gov.in)
+- [x] P1-09 Verify the current official WBPSC Clerkship Part-II and WBCS Mains English syllabus (psc.wb.gov.in) — done 2026-12-27: Clerkship 2024 (Advt. 12/2024) Part-II Group A English 50 marks = report + précis + translation into English, 1 hour shared with Group B; L6-14 corrected. WBCS from 2025: comprehension, précis, usage, short essay, letter/report. Details: `docs/ENGLISH_LEARNING_AUDIT_REPORT.md`. **Current work and progress tracker: `docs/ENGLISH_LEARNING_IMPROVEMENT_PLAN.md`**
 - [x] P1-10 Verify the official WB Police SI final-exam English syllabus (wbpolice.gov.in / prb.wb.gov.in) — done 2026-12-18: WBPRB "Information to Applicants" WB Police SI 2024 (05-03-2024, prb.wb.gov.in/uploads/recruitment/170973964879105.pdf) and Kolkata Police SI 2023 revised (29-08-2023, …/169330759270570.pdf), same wording: Final exam Paper-II English, 50 marks, 1 hour, conventional; items: report from points/material, translation into English (from Bengali/Hindi/Urdu/Nepali), précis/summary, correct use of words / correction of sentences / common phrases / synonyms and antonyms. Preliminary has no English section. Older (2019–2021) notices and past papers not checked.
 - [ ] P1-11 Owner review of curriculum + decisions D-01…D-07
 

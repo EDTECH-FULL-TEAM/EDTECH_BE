@@ -210,7 +210,7 @@ gerund আর সাধারণ নামপদ একই জায়গায
       ],
       mistakes: [
         { title: 'used to আর be used to গুলিয়ে ফেলা', body: '**I used to living here** ভুল — অতীত অভ্যাসে **I used to live here;** অভ্যস্ত বোঝাতে **I am used to living here।**' },
-        { title: 'with a view to + V1 — মনে রাখো।', body: '**with a view to improve** ভুল — **with a view to improving।**' },
+        { title: 'with a view to + V1 — ভুল ব্যবহার', body: '**with a view to improve** ভুল — **with a view to improving।**' },
       ],
       realLife: 'চাকরির আবেদনে: **"I am used to working under pressure and I am good at handling customers. I look forward to hearing from you."**',
       revision: [
@@ -404,7 +404,7 @@ want · decide · hope · agree · refuse · promise · plan · expect · learn 
       ],
       mistakes: [
         { title: 'stop + -ing আর stop + to গুলিয়ে ফেলা', body: '**He stopped to smoke** মানে ধূমপান করার জন্য থামল — ছেড়ে দেওয়া নয়। ছেড়ে দেওয়া: **He stopped smoking।**' },
-        { title: 'finish / mind + to — মনে রাখো।', body: '**finish to write, mind to wait** ভুল — **finish writing, mind waiting।**' },
+        { title: 'finish / mind + to — ভুল ব্যবহার', body: '**finish to write, mind to wait** ভুল — **finish writing, mind waiting।**' },
       ],
       realLife: 'বন্ধুকে পরামর্শ: **"Stop worrying about the result. Remember to carry your admit card. Avoid eating outside before the exam, and try to sleep early."**',
       revision: [
@@ -498,7 +498,7 @@ want · decide · hope · agree · refuse · promise · plan · expect · learn 
       ],
       mistakes: [
         { title: 'passive প্রধান clause-এ ঝুলন্ত participle', body: '**Having checked the papers, the results were announced।** — ফল কাগজ দেখেনি। ঠিক: **Having checked the papers, the board announced the results।**' },
-        { title: 'insist / prevent + to — মনে রাখো।', body: '**insist to, prevent … to** ভুল — **insist on + -ing, prevent … from + -ing।**' },
+        { title: 'insist / prevent + to — ভুল ব্যবহার', body: '**insist to, prevent … to** ভুল — **insist on + -ing, prevent … from + -ing।**' },
       ],
       realLife: 'প্রতিবেদনে: **"Having inspected the site, the engineers approved the plan. Weather permitting, work will begin on Monday. Heavy rain may prevent us from finishing on time."**',
       revision: [

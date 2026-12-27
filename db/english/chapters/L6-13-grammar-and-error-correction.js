@@ -122,6 +122,8 @@ was / were / been-এর পরে কর্মবাচ্যে V3: built, wri
         q('correct', 2, 'spot.verb', { prompt: { en: 'Neither of the clerks were present.', bn: 'ঠিক করো।' }, accept: ['Neither of the clerks was present.'] }, 'neither of — একবচন।'),
         q('correct', 3, 'spot.verb', { prompt: { en: 'The letters was posted yesterday.', bn: 'ঠিক করো।' }, accept: ['The letters were posted yesterday.', 'The letter was posted yesterday.'] }, 'বহুবচন।'),
         q('translate', 2, 'spot.verb', { prompt: { bn: 'আমার এক কাকা শিলিগুড়িতে থাকেন।' }, accept: ['One of my uncles lives in Siliguri.', 'One of my uncles stays in Siliguri.', 'An uncle of mine lives in Siliguri.'] }, 'one of — এই নিয়ম।'),
+        q('mcq', 2, 'spot.verb', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'The quality of these mangoes / is good, / but they are expensive.' }, options: ['The quality of these mangoes', 'is good,', 'but they are expensive.', 'No error'], answer: 3, whyWrong: ['কর্তা quality একবচন; অংশটা ঠিক।', 'quality একবচন, তাই is ঠিক।', 'they মানে mangoes, তাই are ঠিক।', null] }, 'মূল কর্তা quality (একবচন), mangoes নয়, তাই is ঠিক। পরের অংশে they = mangoes, তাই are-ও ঠিক। কোথাও ভুল নেই: No error।'),
+        q('mcq', 2, 'spot.verb', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'Neither of the two roads / are safe / after dark.' }, options: ['Neither of the two roads', 'are safe', 'after dark.', 'No error'], answer: 1, whyWrong: ['of-এর পরে বহুবচন roads ঠিক।', null, 'after dark = অন্ধকার নামার পরে; ঠিক।', 'are ভুল আছে, তাই No error নয়।'] }, 'neither of … মানে দুটোর একটাও নয়, পরীক্ষায় এর সঙ্গে একবচন ক্রিয়া লেখো: Neither of the two roads is safe.'),
       ],
     }),
 
@@ -221,6 +223,8 @@ between একটা প্রিপোজিশন, তাই পরে কর�
         q('correct', 2, 'spot.noun_pron', { prompt: { en: 'Please send the equipments by Monday.', bn: 'ঠিক করো।' }, accept: ['Please send the equipment by Monday.'] }, 'অগণনীয়।'),
         q('correct', 3, 'spot.noun_pron', { prompt: { en: 'My luggages were lost at the airport.', bn: 'ঠিক করো।' }, accept: ['My luggage was lost at the airport.'] }, 'luggage — একবচন।'),
         q('translate', 2, 'spot.noun_pron', { prompt: { bn: 'খবরটা খুব উৎসাহজনক।' }, accept: ['The news is very encouraging.', 'The news is highly encouraging.', 'This news is very encouraging.'] }, 'news — একবচন।'),
+        q('mcq', 2, 'spot.noun_pron', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'The furniture in this room / is old, / but it is strong.' }, options: ['The furniture in this room', 'is old,', 'but it is strong.', 'No error'], answer: 3, whyWrong: ['furniture-এর বহুবচন হয় না; ঠিক।', 'furniture একবচন ধরে, তাই is ঠিক।', 'furniture-এর সর্বনাম it; ঠিক।', null] }, 'furniture গোনা যায় না, তাই s নেই, ক্রিয়া is আর সর্বনাম it — তিনটেই ঠিক। তাই No error।'),
+        q('mcq', 2, 'spot.noun_pron', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'One of my friend / lives in Delhi / with his parents.' }, options: ['One of my friend', 'lives in Delhi', 'with his parents.', 'No error'], answer: 0, whyWrong: [null, 'কর্তা One একবচন, তাই lives ঠিক।', 'his = ওই এক বন্ধুর; ঠিক।', 'friend-এ ভুল আছে, তাই No error নয়।'] }, 'one of মানে অনেকের মধ্যে একজন, তাই পরে বহুবচন: One of my friends lives in Delhi.'),
       ],
     }),
 
@@ -301,7 +305,7 @@ lest নিজেই "না হলে" বোঝায়; "lest you should not
         { wrong: 'She is married with a doctor.', right: 'She is married to a doctor.', why: 'married to — মনে রাখো।' },
       ],
       mistakes: [
-        { title: 'discuss about / return back — মনে রাখো।', body: 'discuss, describe, order, reach, enter — সরাসরি কর্ম নেয়; "return back", "repeat again" — দ্বিরুক্তি।' },
+        { title: 'discuss about / return back — ভুল ব্যবহার', body: 'discuss, describe, order, reach, enter — সরাসরি কর্ম নেয়; "return back", "repeat again" — দ্বিরুক্তি।' },
         { title: 'জোড়া সংযোজক ভেঙে ফেলা', body: 'not only — but also, either — or, neither — nor, no sooner — than, hardly — when; জোড়া বদলানো যায় না।' },
       ],
       realLife: '"Let us discuss about the budget" — মিটিংয়ের আমন্ত্রণে খুব চেনা ভুল। "Let us discuss the budget" বা "Let us have a discussion about the budget" — দুটোই ঠিক।',
@@ -325,6 +329,8 @@ lest নিজেই "না হলে" বোঝায়; "lest you should not
         q('correct', 2, 'spot.modifier', { prompt: { en: 'I prefer tea than coffee.', bn: 'ঠিক করো।' }, accept: ['I prefer tea to coffee.'] }, 'prefer … to — এই নিয়ম।'),
         q('correct', 3, 'spot.modifier', { prompt: { en: 'The officer was angry on his assistant.', bn: 'ঠিক করো।' }, accept: ['The officer was angry with his assistant.'] }, 'angry with + ব্যক্তি।'),
         q('translate', 2, 'spot.modifier', { prompt: { bn: 'তিনি আমার চেয়ে সিনিয়র।' }, accept: ['He is senior to me.', 'She is senior to me.'] }, 'senior to — এই নিয়ম।'),
+        q('mcq', 2, 'spot.modifier', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'She has been ill / since / three days.' }, options: ['She has been ill', 'since', 'three days.', 'No error'], answer: 1, whyWrong: ['এখনো অসুস্থ, তাই has been ঠিক।', null, 'three days কতদিন ধরে, তা বোঝায়; ঠিক।', 'since-এ ভুল আছে, তাই No error নয়।'] }, 'কতদিন ধরে (three days) বোঝাতে for, কবে থেকে (Monday, 2015) বোঝাতে since: She has been ill for three days.'),
+        q('mcq', 3, 'spot.modifier', { prompt: { bn: 'কোন অংশে ভুল? ভুল না থাকলে No error বাছো।', en: 'He worked hard / and finished the work / well before noon.' }, options: ['He worked hard', 'and finished the work', 'well before noon.', 'No error'], answer: 3, whyWrong: ['hard এখানে ক্রিয়াবিশেষণ = পরিশ্রম করে; hardly হলে মানে উল্টে যেত।', 'worked-এর সঙ্গে finished মিলেছে; ঠিক।', 'well before noon = দুপুরের অনেক আগেই; ঠিক।', null] }, 'worked hard মানে পরিশ্রম করল; hard দেখে hardly বসানোর দরকার নেই। বাকি অংশও ঠিক, তাই No error।'),
       ],
     }),
 
