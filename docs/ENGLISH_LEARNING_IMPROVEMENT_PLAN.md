@@ -13,7 +13,7 @@
 |---|---|
 | 1. Trust repair | **Done, 27 Dec 2026. Committed** |
 | 2. Memory engine | **Done, 27 Dec 2026. Committed** |
-| 3. Writing, part 1 | **In progress** |
+| 3. Writing, part 1 | **Built and tested, 27 Dec 2026. Committed. One target missed: grammar found without AI is 47%, goal 50%** |
 | 4. Daily plan | Not started |
 | 5. Writing, part 2 | Not started |
 | 6. Learning games | Not started |
@@ -49,6 +49,22 @@
 - [ ] Run `npm run english:rebuild-memory` on the live database after deploying (the local one has nothing to recalculate)
 - [ ] Free writing still counts only mistakes: "no mistake found" does not prove a sentence is right
 
+### Batch 3 steps
+- [x] **B3-01** Writing tasks, Stages 1 to 5: 4 + 4 + 4 + 4 + 8 = 24 tasks (`db/english/writing/`), checked by `english:check`
+- [x] **B3-02** Ten exam-length translation passages, and whole-passage mode for the 36 old paragraphs
+- [~] **B3-03** Report checker without AI: structure, points, 5W1H, length, opinion, grammar, spelling. Works, but grammar is 3 points under the goal
+- [x] **B3-04** Writing API: drafts, hand in, give up, results; mistakes go to the notebook
+- [x] **B3-05** Drafts saved in the browser and on the account
+- [x] **B3-06** Paragraph practice progress saved on the account
+- [x] **B3-07** "লেখার পথ" page and the writing page with four help levels
+- [x] **B3-08** Result page: where and why first, correction on request, model answer, correct and hand in again
+- [x] **B3-09** Full test run and browser check on phone and desktop sizes
+
+**Still open from Batch 3**
+- [ ] Grammar mistakes found without AI: 47% on unseen reports, goal 50%
+- [ ] 16 independent reports, comparing first and second drafts, précis and mock papers are Batch 5
+- [ ] "Three similar mistakes add that rule to the next day's plan" is Batch 4
+
 ### Work log
 - **27 Dec 2026, B1-01 done.** Every quiz now has its own option order, stored as a seed in the signed quiz token, so showing and marking always agree. "Build" words are shuffled, and three-part "find the error" sentences are split so the wrong part moves. The right MCQ option was B 70% of the time; it is now about 33% each. Code: `grading.js` (`arrange`), `quiz.service.js`. Tests: backend 79/79, frontend 36/36, content check clean.
 
@@ -64,6 +80,9 @@
 
 - **27 Dec 2026, Batch 2 built.** The old engine let 8 right answers in 8 minutes reach the top level; now one day's work can never be Strong or Mastered. Code: `revision.logic.js`, new `memory.service.js`, `quiz.service.js`, `progress.service.js`, `scripts/rebuildEnglishMemory.js`. Checked with simulated students (steady, forgetful, cramming, daily, options only, long break) and in a real browser on phone and desktop sizes.
 - **27 Dec 2026, choices made in Batch 2.** (1) A "gap" is the time between scheduled reviews, so extra daily practice does not stop a topic from becoming Mastered. (2) After a mistake, a topic needs a new long gap before it is Strong or Mastered again. (3) A well-known topic answered wrong falls back to a 3-day step, not to the start. (4) "Needs" is listed per chapter, not per concept. (5) Lesson recall uses the existing quiz API with `recall: true`, not a new address.
+
+- **27 Dec 2026, Batch 3 built.** Checker measured once on 30 new reports it had never seen (`npm run english:report-eval`, "unseen"): structure faults 24 of 26 (92%), grammar mistakes 76 of 161 (47%), false alarms 2 of 78 (3%). Those two false alarms were then fixed; nothing else was tuned on that set. The other sets score 66 to 92% only because the rules were written while looking at them. No false alarm on 1,675 accepted answers; one on 7,168 course sentences.
+- **27 Dec 2026, Batch 3 tests.** English backend 106/106 and content check valid. Whole frontend 463 of 466: the 3 failures are outside English and also happen without Batch 3 (`patterns`, `structuredText` looks for an old folder name, `pyqPracticeFlow` fails when the local `.env` sets a development user).
 
 <!--LOG-->
 
@@ -258,10 +277,10 @@ Both use the same writing screen.
 | Improve or build new? | Reuse the Sentence Builder, its history and the notebook; build the task library, checks and draft saving |
 
 ### Done when
-- [ ] A Level 0 student can start and finish a Stage 1 task
-- [ ] The model answer stays hidden until the student submits or chooses to give up
-- [ ] On a test set of 30 sample reports with known faults: at least 90% of structure faults and 50% of planted grammar mistakes are found without AI, with under 5% false alarms
-- [ ] Drafts survive closing the browser and changing device
+- [x] A Level 0 student can start and finish a Stage 1 task
+- [x] The model answer stays hidden until the student submits or chooses to give up
+- [ ] On a test set of 30 sample reports with known faults: at least 90% of structure faults and 50% of planted grammar mistakes are found without AI, with under 5% false alarms. **Result: 92% structure, 47% grammar, 3% false alarms, so the grammar part is missed**
+- [x] Drafts survive closing the browser and changing device
 
 ---
 

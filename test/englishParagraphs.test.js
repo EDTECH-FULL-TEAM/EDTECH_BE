@@ -10,6 +10,7 @@ const assert = require('node:assert/strict');
 const mongoose = require('mongoose');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const { PARAGRAPHS } = require('../db/english/paragraphs');
+const { PASSAGES } = require('../db/english/writing/passages');
 const { CONCEPTS } = require('../db/english/concepts');
 const { normalize, variants } = require('../src/services/english/normalize');
 const { wordDiff } = require('../src/services/english/grading');
@@ -113,8 +114,8 @@ test('api: list, read without answers, check as a guest; a signed-in mistake goe
 
   const list = await api('GET', '/paragraphs');
   assert.equal(list.status, 200);
-  assert.deepEqual(list.body.data.levels, ['easy', 'medium', 'hard', 'exam']);
-  assert.equal(list.body.data.paragraphs.length, PARAGRAPHS.length);
+  assert.deepEqual(list.body.data.levels, ['easy', 'medium', 'hard', 'exam', 'passage']);
+  assert.equal(list.body.data.paragraphs.length, PARAGRAPHS.length + PASSAGES.length);
 
   const one = await api('GET', '/paragraphs/P-E01');
   assert.equal(one.status, 200);

@@ -11,14 +11,17 @@
  */
 
 const AppError = require('../../utils/AppError');
-const { PARAGRAPHS } = require('../../../db/english/paragraphs');
+const { PARAGRAPHS: PRACTICE } = require('../../../db/english/paragraphs');
+const { PASSAGES } = require('../../../db/english/writing/passages');
 const { normalize, matches } = require('./normalize');
+const { sameSentence, maybeRight } = require('./loose');
 const { wordDiff } = require('./grading');
 const { analyzeRules } = require('./ai/rules');
 const content = require('./content');
 const { lessonFor } = require('./mistake.service');
 
-const LEVELS = ['easy', 'medium', 'hard', 'exam'];
+const LEVELS = ['easy', 'medium', 'hard', 'exam', 'passage'];
+const PARAGRAPHS = [...PRACTICE, ...PASSAGES];
 const MAX_TEXT = 500;
 const BY_ID = new Map(PARAGRAPHS.map((p) => [p.id, p]));
 
@@ -175,10 +178,18 @@ function modelParagraph(id) {
  * For signed-in students, `record(analysis)` stores the mistakes for the notebook and revision, and
  * `recordRight(concept, itemId)` counts a correct sentence towards remembering its concept.
  */
-async function checkSentence(id, index, text, { record = null, recordRight = null, preview = false } = {}) {
+async function checkSentence(id, index, text, options = {}) {
   const p = find(id);
   const sentence = p.sentences[index];
   if (!sentence) throw AppError.notFound('SENTENCE_NOT_FOUND', 'Sentence not found');
+  return judgeSentence(sentence, `${p.id}-${index}`, index, text, options);
+}
+
+/**
+ * The same check for any sentence with accepted answers { bn, accept, concept, hint_bn } (also the writing path).
+ * `maybe`: another natural wording that the list does not have; it is not called a mistake and not recorded as one.
+ */
+async function judgeSentence(sentence, itemId, index, text, { record = null, recordRight = null, preview = false } = {}) {
   const given = String(text || '').slice(0, MAX_TEXT).trim();
   const rules = analyzeRules({ text: given }).errors;
   const tips = rules.filter((e) => e.category === 'punctuation').map((e) => ({ wrong: e.wrong, right: e.right, explain_bn: e.explain_bn }));
@@ -192,12 +203,16 @@ async function checkSentence(id, index, text, { record = null, recordRight = nul
     tips,
   };
 
-  if (given && matches(given, sentence.accept)) {
-    if (recordRight) await recordRight(sentence.concept, `${p.id}-${index}`);
+  const item = { accept: sentence.accept, prompt: { bn: sentence.bn }, concept: sentence.concept };
+  if (given && (matches(given, sentence.accept) || sameSentence(given, item))) {
+    if (recordRight) await recordRight(sentence.concept, itemId);
     return { ...base, verdict: 'correct', answer: sentence.accept.find((a) => matches(given, [a])) || sentence.accept[0], diff: [], mistakes: [] };
   }
 
   const near = nearestAnswer(given, sentence.accept);
+  if (given && maybeRight(given, item)) {
+    return { ...base, verdict: 'close', maybe: true, answer: near.answer, diff: near.diff, mistakes: [] };
+  }
   const fromDiff = explainDiff(near.diff);
   // Grammar mistakes the rules checker is sure of, in the student's own words (not already explained by the diff).
   const grammar = rules
@@ -217,4 +232,4 @@ async function checkSentence(id, index, text, { record = null, recordRight = nul
   return { ...base, verdict, answer: near.answer, diff: near.diff, mistakes };
 }
 
-module.exports = { listParagraphs, getParagraph, modelParagraph, checkSentence, explainDiff, nearestAnswer, LEVELS };
+module.exports = { find, card, judgeSentence, listParagraphs, getParagraph, modelParagraph, checkSentence, explainDiff, nearestAnswer, LEVELS };

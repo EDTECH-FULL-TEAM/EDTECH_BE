@@ -161,4 +161,4 @@ async function writingStats(userId, { now = new Date(), preview = false } = {}) 
   };
 }
 
-module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats, recordLearning, recordRight };
+module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats, recordLearning, recordRight, lessonsOf };

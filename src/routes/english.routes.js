@@ -14,6 +14,7 @@ const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
 const spoken = require('../services/english/spoken.service');
 const paragraphs = require('../services/english/paragraph.service');
+const writingPath = require('../services/english/writing.service');
 const todayService = require('../services/english/today.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
@@ -223,7 +224,7 @@ router.get('/write/:id', requireAuth, validate({ params: z.object({ id: z.string
 // ---- Paragraph practice (Sentence Builder): read a Bengali paragraph, translate it sentence by sentence. Checked
 // without AI, so it is open to guests; a signed-in student's mistakes go to the notebook and revision.
 
-const paragraphId = z.string().regex(/^P-[EMHX]\d{2}$/);
+const paragraphId = z.string().regex(/^P-[EMHXT]\d{2}$/);
 
 router.get('/paragraphs', (req, res) => {
   res.json({ success: true, data: paragraphs.listParagraphs() });
@@ -248,6 +249,66 @@ router.post('/paragraphs/:id/check', englishCheckLimiter, validate({
   const record = userId ? (analysis) => writing.recordLearning(userId, analysis, new Date(), preview) : null;
   const recordRight = userId ? (concept, item) => writing.recordRight(userId, concept, item, new Date()) : null;
   res.json({ success: true, data: await paragraphs.checkSentence(req.valid.params.id, req.valid.body.index, req.valid.body.text, { record, recordRight, preview }) });
+});
+
+// ---- Writing path: sentences → paragraph → report, and whole-passage translation. Checked without AI and open to
+// guests; drafts, results and mistakes are kept for a signed-in student. The model answer is sent only after the
+// student hands the work in or gives up.
+
+const writingTaskId = z.string().regex(/^(?:W[1-7]-\d{2}|P-[EMHXT]\d{2})$/);
+const writingAnswers = z.object({
+  text: z.string().max(5000).optional(),
+  items: z.array(z.string().max(500)).max(12).optional(),
+  headline: z.string().max(300).optional(),
+  dateline: z.string().max(200).optional(),
+  lead: z.string().max(1000).optional(),
+});
+const writingBody = { answers: writingAnswers, help: z.number().int().min(1).max(4).default(1), ms: z.number().int().min(0).max(86_400_000).default(0) };
+
+router.get('/writing/tasks', optionalAuth, async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.listTasks(req.user?.id || null) });
+});
+
+router.get('/writing/tasks/:id', optionalAuth, validate({ params: z.object({ id: writingTaskId }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.getTask(req.valid.params.id, req.user?.id || null) });
+});
+
+router.post('/writing/tasks/:id/give-up', optionalAuth, englishCheckLimiter, validate({ params: z.object({ id: writingTaskId }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.giveUp(req.valid.params.id, req.user?.id || null) });
+});
+
+router.put('/writing/drafts/:id', requireAuth, validate({
+  params: z.object({ id: writingTaskId }),
+  body: z.object({ ...writingBody, at: z.iso.datetime().optional() }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.saveDraft(req.user.id, req.valid.params.id, req.valid.body) });
+});
+
+router.post('/writing/submit', optionalAuth, englishCheckLimiter, validate({
+  query: previewQuery,
+  body: z.object({ id: writingTaskId, ...writingBody }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.submit(req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });
+});
+
+/** Sentence-by-sentence paragraph progress: the browser's copy is merged into the account and the result returned. */
+router.put('/writing/paragraph-progress', requireAuth, validate({
+  body: z.object({
+    paragraphs: z.record(paragraphId, z.object({
+      results: z.record(z.string().regex(/^\d{1,2}$/), z.object({ first: z.enum(['correct', 'close', 'wrong', 'shown']), right: z.boolean() })),
+      best: z.number().int().min(0).max(40).nullable().default(null),
+      total: z.number().int().min(0).max(40),
+      at: z.iso.datetime(),
+    })).default({}),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.mergeParagraphProgress(req.user.id, req.valid.body.paragraphs) });
 });
 
 // ---- Spoken English (reading and practice open to everyone; progress for signed-in students).

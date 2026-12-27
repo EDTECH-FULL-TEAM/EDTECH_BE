@@ -6,6 +6,8 @@
  * is fully correct (verdict "unchecked" when it finds nothing). Pure: same text in, same result out.
  */
 
+const { findMore, endsNoun } = require('./reportRules');
+
 const BASE_VERBS = [
   'go', 'eat', 'play', 'read', 'write', 'come', 'like', 'want', 'live', 'work', 'study', 'do', 'have', 'watch', 'take',
   'make', 'know', 'speak', 'need', 'love', 'teach', 'run', 'sing', 'drink', 'see', 'get', 'say', 'sleep', 'walk', 'talk',
@@ -15,6 +17,9 @@ const BASE_VERBS = [
   'wear', 'wait', 'visit', 'answer', 'ask', 'learn', 'travel', 'call', 'keep', 'leave', 'meet', 'sit', 'stand', 'win',
   'lose', 'forget', 'remember', 'go', 'look', 'laugh', 'jump', 'agree', 'begin', 'break', 'choose', 'fall', 'find',
   'hear', 'become', 'build', 'spend', 'grow', 'throw', 'want', 'hope', 'move', 'plan', 'stop', 'rain',
+  'happen', 'occur', 'arrive', 'die', 'inform', 'arrest', 'seize', 'rescue', 'injure', 'organise', 'attend', 'inaugurate',
+  'distribute', 'donate', 'collect', 'complain', 'investigate', 'receive', 'join', 'save', 'kill', 'destroy', 'escape',
+  'return', 'extinguish', 'prevent', 'crash', 'collide', 'announce', 'provide', 'submit', 'enter', 'request', 'hold', 'steal',
 ];
 
 const IRREGULAR_PAST = {
@@ -24,7 +29,7 @@ const IRREGULAR_PAST = {
   thought: 'think', felt: 'feel', kept: 'keep', left: 'leave', met: 'meet', sat: 'sit', stood: 'stand', won: 'win',
   lost: 'lose', forgot: 'forget', drove: 'drive', rode: 'ride', wore: 'wear', swam: 'swim', drew: 'draw', flew: 'fly',
   paid: 'pay', understood: 'understand', began: 'begin', broke: 'break', chose: 'choose', fell: 'fall', found: 'find',
-  heard: 'hear', became: 'become', caught: 'catch', built: 'build', spent: 'spend', grew: 'grow', threw: 'throw',
+  heard: 'hear', held: 'hold', stole: 'steal', became: 'become', caught: 'catch', built: 'build', spent: 'spend', grew: 'grow', threw: 'throw',
 };
 
 /** Simple-past form → past participle, where they differ (have + went → have gone). */
@@ -32,7 +37,7 @@ const PAST_TO_PARTICIPLE = {
   went: 'gone', did: 'done', ate: 'eaten', saw: 'seen', wrote: 'written', came: 'come', took: 'taken', gave: 'given',
   spoke: 'spoken', broke: 'broken', began: 'begun', drank: 'drunk', ran: 'run', sang: 'sung', swam: 'swum', knew: 'known',
   flew: 'flown', drove: 'driven', rode: 'ridden', forgot: 'forgotten', chose: 'chosen', wore: 'worn', fell: 'fallen',
-  grew: 'grown', threw: 'thrown', became: 'become', drew: 'drawn',
+  grew: 'grown', stole: 'stolen', threw: 'thrown', became: 'become', drew: 'drawn',
 };
 
 function third(v) {
@@ -46,7 +51,7 @@ function third(v) {
 function regularPast(v) {
   if (/e$/.test(v)) return `${v}d`;
   if (/[^aeiou]y$/.test(v)) return `${v.slice(0, -1)}ied`;
-  if (['stop', 'plan'].includes(v)) return `${v}${v.at(-1)}ed`;
+  if (['stop', 'plan', 'occur', 'submit'].includes(v)) return `${v}${v.at(-1)}ed`;
   return `${v}ed`;
 }
 
@@ -238,7 +243,7 @@ function vowelSound(word) {
 }
 
 /** Candidate mistakes in `text`, each { start, end, wrong, right, category, severity, concept, rule_bn, explain_bn, avoid_bn }. */
-function findMistakes(text) {
+function findMistakes(text, { past = false } = {}) {
   const out = [];
   const add = (key, fields) => out.push({ ...TEXT[key], ...fields });
   let m;
@@ -272,7 +277,7 @@ function findMistakes(text) {
   }
 
   const doQ = /\b(do|don't)\s+(he|she|it)\b/gi;
-  while ((m = doQ.exec(text))) add('doesnt', edit(m, 0, m[1], m[1].toLowerCase() === 'do' ? 'does' : "doesn't", { category: 'sva', concept: 'tense.present_simple.question' }));
+  while ((m = doQ.exec(text))) if (!/[a-z,'] *$/i.test(text.slice(0, m.index)) || /\b(?:what|where|when|why|how|who|which|and|but)\s*$/i.test(text.slice(0, m.index))) add('doesnt', edit(m, 0, m[1], m[1].toLowerCase() === 'do' ? 'does' : "doesn't", { category: 'sva', concept: 'tense.present_simple.question' }));
 
   const doV = /\b(do|does|did|don't|doesn't|didn't)(\s+not)?(\s+(?:I|you|we|they|he|she|it))?\s+([a-z]+)\b/gi;
   while ((m = doV.exec(text))) {
@@ -371,7 +376,7 @@ function findMistakes(text) {
 
   const sup = /\b(?:is|was|are|were|am)\s+(best|worst|biggest|smallest|tallest|largest|highest|longest|oldest|youngest|richest|poorest|strongest|fastest|greatest|nearest|cleverest|happiest|easiest)\s+([a-z]+)\b/gi;
   while ((m = sup.exec(text))) {
-    if (NOT_NOUN_AFTER.has(m[2].toLowerCase())) continue;
+    if (NOT_NOUN_AFTER.has(m[2].toLowerCase()) || /(?:ed|nt|wn|en|ne)$/.test(m[2].toLowerCase()) && !/^(?:student|parent|event|point|town|man|men|women|children|den|garden|one|accident|incident|monument)$/i.test(m[2])) continue; // "is best learnt by doing"
     add('superlative', edit(m, m[0].length - m[2].length - 1 - m[1].length, m[1], `the ${m[1]}`, { category: 'article', concept: 'article.the_specific' }));
   }
 
@@ -391,12 +396,13 @@ function findMistakes(text) {
   const many = /\b(many|several|few|two|three|four|five|six|seven|eight|nine|ten|these|those|both|various)\s+([a-z]+)\b/gi;
   while ((m = many.exec(text))) {
     const noun = m[2].toLowerCase();
-    if (!COUNT_NOUNS.has(noun)) continue;
+    if (!COUNT_NOUNS.has(noun) || !endsNoun(text, m.index + m[0].length)) continue; // not "many window panes"
     add('pluralAfter', edit(m, m[0].length - m[2].length, m[2], pluralOf(noun), { category: 'grammar', concept: 'number.plural_after_number' }));
   }
 
   const people = /\bpeople(?:\s+(?:of|in|from)\s+(?:the\s+|my\s+|our\s+|this\s+|that\s+)?[a-z]+)?\s+(is|was|has)\b/gi;
   while ((m = people.exec(text))) {
+    if (/\b(?:of|among|for|to|by|with|from|in|on|about|than)(?: the| these| those| all| some| many| other| local| young| poor)*\s$/i.test(text.slice(0, m.index))) continue; // "awareness among people is"
     add('people', edit(m, m[0].length - m[1].length, m[1], { is: 'are', was: 'were', has: 'have' }[m[1].toLowerCase()], { category: 'sva', concept: null }));
   }
 
@@ -407,6 +413,7 @@ function findMistakes(text) {
       out.push({ start: m.index, end: m.index + m[0].length, wrong: m[0], right: keepCase(m[0], p.right(m)), category: p.category, severity: 'error', concept: p.concept, rule_bn, explain_bn, avoid_bn });
     }
   }
+  out.push(...findMore(text, { past })); // last: on the same words the rule above explains better
   return out;
 }
 
@@ -452,9 +459,9 @@ function applyEdits(text, edits) {
  * The rules analysis in the shared shape (schema.js). `verdict` is "errors" when something was found, otherwise
  * "unchecked": the rules cannot say a sentence is correct.
  */
-function analyzeRules({ text }) {
+function analyzeRules({ text, past = false }) {
   const kept = [];
-  for (const e of findMistakes(text).sort((a, b) => a.start - b.start || b.end - a.end)) {
+  for (const e of findMistakes(text, { past }).sort((a, b) => a.start - b.start || b.end - a.end)) {
     if (!kept.some((k) => overlaps(k, e))) kept.push(e);
   }
   for (const e of findMechanics(text)) {
@@ -480,4 +487,4 @@ function analyzeRules({ text }) {
   };
 }
 
-module.exports = { analyzeRules, findMistakes, third, vowelSound, IRREGULAR_PAST, PAST_TO_PARTICIPLE };
+module.exports = { analyzeRules, applyEdits, findMistakes, third, vowelSound, IRREGULAR_PAST, PAST_TO_PARTICIPLE };
