@@ -10,15 +10,17 @@
 const content = require('./content');
 const { normalize, matches } = require('./normalize');
 const { third } = require('./ai/rules');
+const { tilesOf } = require('./derive.logic');
 const { GAMES, OWN_ITEMS } = require('../../../db/english/games');
+const { READING_ITEMS } = require('../../../db/english/reading');
 
 const GAME_IDS = GAMES.map((g) => g.id);
 const isGame = (id) => GAME_IDS.includes(id);
 const wordsOf = (s) => String(s).trim().split(/\s+/);
 
-/** A question by id with the lesson it belongs to ({ item, part, chapter }); the games' own have no lesson. */
+/** A question by id with the lesson it belongs to ({ item, part, chapter }); the games' own and the reading passages' have no lesson. */
 function findItem(id) {
-  const own = OWN_ITEMS.get(id);
+  const own = OWN_ITEMS.get(id) || READING_ITEMS.get(id);
   return own ? { item: own, part: null, chapter: null } : content.itemWithContext(id);
 }
 
@@ -60,7 +62,6 @@ function extraWords(item, max) {
   return out.slice(0, max);
 }
 
-const LOWER = new Set('the a an my your his her its our their he she it we you they this that these those there do does did is are was were am has have had will would can could may might must should shall what when where why how who which whose let please if though although when while because no not every all some many most one two three in on at by for from to of with after before'.split(' '));
 
 function canBuild(item) {
   if (item.type !== 'translate' || item.strictPunctuation) return false;
@@ -70,9 +71,7 @@ function canBuild(item) {
 }
 
 function asBuilder(item) {
-  const s = item.accept[0].replace(/[.!?]+$/, '');
-  const answer = wordsOf(s).map((w, i) => (i === 0 && LOWER.has(w.toLowerCase()) ? w.toLowerCase() : w));
-  return { ...item, type: 'order', answer, extra: extraWords(item, item.difficulty) };
+  return { ...item, type: 'order', answer: tilesOf(item.accept[0]), extra: extraWords(item, item.difficulty) };
 }
 
 /** The question as this game asks it (other quizzes: unchanged). */

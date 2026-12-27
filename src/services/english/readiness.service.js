@@ -7,6 +7,7 @@ const { EnglishAttempt, EnglishConceptState, EnglishSubmission, User } = require
 const { skillOf } = require('../../../db/english/skills');
 const content = require('./content');
 const writing = require('./writing.service');
+const { PASSAGES } = require('../../../db/english/reading');
 const { findItem } = require('./games.logic');
 const { isWritten, rightText } = require('./grading');
 const { lessonFor } = require('./mistake.service');
@@ -55,6 +56,14 @@ async function answersOf(userId) {
   }));
 }
 
+async function readsOf(userId) {
+  const docs = await EnglishAttempt.find({ user_id: userId, kind: 'reading' }, { passage: 1, score: 1, ms: 1, submitted_at: 1 }).sort({ submitted_at: 1 }).lean();
+  return docs.flatMap((d) => {
+    const p = PASSAGES.find((x) => x.id === d.passage);
+    return p ? [{ at: d.submitted_at, id: p.id, title: p.title, right: d.score.correct, total: d.score.total, ms: d.ms, minutes: p.minutes }] : [];
+  });
+}
+
 /** Works handed in on the writing path or in a practice paper, and how often each skill went wrong in the student's own text. */
 async function worksOf(userId, now) {
   const docs = await EnglishSubmission.find({ user_id: userId }, { mode: 1, task_id: 1, words: 1, check: 1, error_count: 1, seen_model: 1, writing_ms: 1, created_at: 1, 'analysis.errors.concept': 1 })
@@ -74,17 +83,18 @@ async function worksOf(userId, now) {
 }
 
 async function readiness(userId, { exam = null, preview = false, now = Date.now() } = {}) {
-  const [answers, { works, inText }, docs, user] = await Promise.all([
+  const [answers, { works, inText }, docs, user, reads] = await Promise.all([
     answersOf(userId),
     worksOf(userId, now),
     EnglishConceptState.find({ user_id: userId }, { item_history: 0, recent: 0 }).lean(),
     mongoose.isValidObjectId(userId) ? User.findById(userId).select('target_exam').lean() : null,
+    readsOf(userId),
   ]);
   const mine = examOf(user?.target_exam);
   const states = new Map(docs.map((d) => [d.concept, d]));
   const { topics, waiting } = buildDiagnosis({ answers, states, inText, known: knownWords(), now: new Date(now) });
   return {
-    ...buildReadiness({ answers, works, exam: exam || mine || 'police' }),
+    ...buildReadiness({ answers, works, reads, exam: exam || mine || 'police' }),
     exams: Object.entries(EXAMS).map(([id, e]) => ({ id, title: e.title, mine: id === mine })),
     diagnosis: {
       waiting,

@@ -3,11 +3,14 @@
 /**
  * English Book part quiz — Mock A (roadmap §8, P3-02).
  *
- * - createPartQuiz: 10–15 items, every item type the part has, easy → hard. For a signed-in student about 30 % come
- *   from earlier lessons they have studied (revision.logic.selectEarlier), marked `review`. With `recall`: 3 items to
+ * - createPartQuiz: up to 20 of the lesson's own items, every item type it has, easy → hard, plus 2 for every earlier
+ *   lesson studied (at most 20, so 40 in all), marked `review`: weak and due topics first (revision.logic.selectEarlier).
+ *   The quiz therefore grows as lessons are finished. A smaller `size` keeps about 30 % earlier ones. With `recall`: 3 items to
  *   answer from memory right after the lesson, written ones first, as a test. Items the student saw in
  *   recent attempts (`exclude`, sent by the client) are avoided while enough others remain. Items go out through
  *   grading.toPublic (no answers) with a signed token listing their ids, the part and the mode.
+ * - createChapterQuiz: the chapter test. 30 items shared between the chapter's lessons, plus 3 for every earlier chapter
+ *   studied (at most 30, so 60 in all).
  * - checkItem: "check answer" for one item — practice mode only, so a test cannot be answered by checking.
  * - submitQuiz: grades every item of the token (unanswered = skipped) and returns results, score and per-concept
  *   totals. For a signed-in student the attempt, concept states and mistakes are stored (attempt.service), and their
@@ -34,14 +37,18 @@ const { EnglishProgress, EnglishAttempt } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
 const TOKEN_TTL_SEC = 6 * 60 * 60;
-const SIZE = { min: 10, max: 15, default: 12 };
+const SIZE = { min: 10, max: 40, own: 20 };
+const EARLIER = { perLesson: 2, max: 20, share: 0.3 };
+const CHAPTER_SIZE = { own: 30, perChapter: 3, maxEarlier: 30 };
+const MAX_ITEMS = CHAPTER_SIZE.own + CHAPTER_SIZE.maxEarlier; // the longest quiz there is
 const RECALL_SIZE = 3;
-const EARLIER_SHARE = 0.3;
 const REVISION_SIZE = { min: 10, max: 30, default: 20 };
 const MODES = ['practice', 'test'];
 const LESSON_KINDS = ['part', 'recall'];
 /** Signs a game round (games.service.js): the same token as a quiz, so checking and submitting are shared. */
 const signGame = (game, ids, seed, now) => signToken(TOKEN_PURPOSE, { k: 'game', g: game, p: null, m: 'practice', s: seed, q: ids }, TOKEN_TTL_SEC, now);
+/** Signs a timed reading passage (reading.service.js). */
+const signReading = (passage, ids, seed, now) => signToken(TOKEN_PURPOSE, { k: 'reading', r: passage, p: null, m: 'test', s: seed, q: ids }, TOKEN_TTL_SEC, now);
 const newSeed = () => crypto.randomBytes(6).toString('base64url');
 
 function shuffle(list, rng) {
@@ -57,7 +64,7 @@ function shuffle(list, rng) {
  * Pure selection: `size` items, at least one of every type present, fresh items before recently seen ones,
  * then ordered by difficulty (random within a difficulty, so repeat attempts differ).
  */
-function selectItems(items, { size = SIZE.default, exclude = [], rng = Math.random } = {}) {
+function selectItems(items, { size = SIZE.own, exclude = [], rng = Math.random } = {}) {
   const n = Math.min(Math.max(size, 1), items.length);
   const seen = new Set(exclude);
   const fresh = shuffle(items.filter((it) => !seen.has(it.id)), rng);
@@ -106,35 +113,53 @@ async function studiedParts(userId) {
   return new Set([...completed, ...attempted]);
 }
 
-/** Up to `count` questions from studied lessons that come before this one, on skills this lesson does not teach. */
-async function earlierItems(userId, part, chapter, { count, preview, rng, now }) {
+/** The lessons this student has studied: from the database, or for a guest the finished lessons the browser sent. */
+const studiedBy = async (userId, sent) => (userId ? studiedParts(userId) : new Set(sent));
+
+/** The studied lessons that come before `firstPart` in reading order. */
+function studiedBefore(studied, firstPart, preview) {
   const order = content.readingOrder(preview);
-  const before = new Set(order.slice(0, Math.max(order.indexOf(part.id), 0)));
-  const own = new Set(part.concepts.map(memory.skillOf));
-  const pool = [];
-  for (const id of await studiedParts(userId)) {
-    if (!before.has(id)) continue;
-    for (const item of content.partWithItems(id).part.items) if (!own.has(memory.skillOf(item.concept))) pool.push({ item, partId: id });
-  }
-  if (!pool.length) return [];
-  const states = await memory.statesFor(userId, [...new Set(pool.map((e) => e.item.concept))]);
+  return order.slice(0, Math.max(order.indexOf(firstPart), 0)).filter((id) => studied.has(id));
+}
+
+/** Up to `count` questions from these earlier lessons. */
+async function earlierItems(userId, partIds, chapter, { count, rng, now }) {
+  const pool = partIds.flatMap((id) => content.partWithItems(id).part.items.map((item) => ({ item, partId: id })));
+  if (!pool.length || !count) return [];
+  const states = userId ? await memory.statesFor(userId, [...new Set(pool.map((e) => e.item.concept))]) : new Map();
   return selectEarlier(pool, states, { count, needs: memory.needsOf(chapter.id), now: new Date(now), rng, keyOf: memory.skillOf });
 }
 
-async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, exclude = [], recall = false }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
-  if (!MODES.includes(mode)) throw AppError.badRequest(`mode must be one of ${MODES.join(', ')}`);
-  const { part, chapter } = partOrThrow(partId, preview);
-  if (userId) exclude = [...new Set([...exclude, ...(await attempts.recentItemIds(userId, part.id))])];
-  const n = Math.min(Math.max(size, SIZE.min), SIZE.max);
-  const earlier = userId && !recall ? await earlierItems(userId, part, chapter, { count: Math.round(n * EARLIER_SHARE), preview, rng, now }) : [];
-  const own = recall ? selectRecall(part.items, { exclude, rng }) : selectItems(part.items, { size: n - earlier.length, exclude, rng });
-  const from = new Map(earlier.map((e) => [e.item.id, e.partId]));
-  // The lesson's own questions first, with the earlier ones spread evenly between them.
+/** The new questions in order, with the earlier ones spread evenly between them. */
+function mix(own, earlier) {
   const chosen = [...own];
   const step = own.length / (earlier.length + 1);
   earlier.forEach((e, i) => chosen.splice(Math.round(step * (i + 1)) + i, 0, e.item));
+  return chosen;
+}
+
+/** Items as the browser gets them, each with what `extra(item)` adds. */
+const publicItems = (chosen, seed, rng, extra) => chosen.map((it) => ({ ...toPublic(arrange(it, seed), { rng }), ...extra(it) }));
+
+async function createPartQuiz({ partId, mode = 'practice', size = null, exclude = [], studied = [], recall = false }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
+  if (!MODES.includes(mode)) throw AppError.badRequest(`mode must be one of ${MODES.join(', ')}`);
+  const { part, chapter } = partOrThrow(partId, preview);
+  if (userId) exclude = [...new Set([...exclude, ...(await attempts.recentItemIds(userId, { part: part.id }))])];
+  let own;
+  let earlier = [];
+  if (recall) {
+    own = selectRecall(part.items, { exclude, rng });
+    mode = 'test';
+  } else {
+    const before = studiedBefore(await studiedBy(userId, studied), part.id, preview);
+    const n = size && Math.min(Math.max(size, SIZE.min), SIZE.max);
+    const most = Math.min(before.length * EARLIER.perLesson, EARLIER.max);
+    earlier = await earlierItems(userId, before, chapter, { count: n ? Math.min(most, Math.round(n * EARLIER.share)) : most, rng, now });
+    own = selectItems(part.items, { size: n ? n - earlier.length : SIZE.own, exclude, rng });
+  }
+  const from = new Map(earlier.map((e) => [e.item.id, e.partId]));
+  const chosen = mix(own, earlier);
   const kind = recall ? 'recall' : 'part';
-  if (recall) mode = 'test';
   const seed = newSeed();
   return {
     kind,
@@ -143,7 +168,39 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
     title: part.title,
     mode,
     quizToken: signToken(TOKEN_PURPOSE, { k: kind, p: part.id, m: mode, s: seed, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
-    items: chosen.map((it) => ({ ...toPublic(arrange(it, seed), { rng }), ...(from.has(it.id) && { review: true, partId: from.get(it.id) }) })),
+    items: publicItems(chosen, seed, rng, (it) => (from.has(it.id) ? { review: true, partId: from.get(it.id) } : {})),
+  };
+}
+
+/** Items shared evenly between lessons: one from each in turn, unseen ones first; easy before hard. */
+function selectFromParts(parts, { size, exclude = [], rng = Math.random }) {
+  const seen = new Set(exclude);
+  const queues = shuffle(parts, rng).map((p) => shuffle(p.items, rng).sort((a, b) => seen.has(a.id) - seen.has(b.id)));
+  const picked = [];
+  while (picked.length < size && queues.some((q) => q.length)) {
+    for (const q of queues) if (q.length && picked.length < size) picked.push(q.shift());
+  }
+  return picked.sort((a, b) => a.difficulty - b.difficulty);
+}
+
+async function createChapterQuiz({ chapterId, mode = 'test', studied = [] }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
+  const chapter = content.load().files.get(chapterId);
+  if (!content.visible(chapter, preview)) throw AppError.notFound('CHAPTER_NOT_FOUND', 'This chapter is not available yet');
+  const exclude = userId ? await attempts.recentItemIds(userId, { chapter: chapterId, kind: 'chapter' }) : [];
+  const before = studiedBefore(await studiedBy(userId, studied), chapter.parts[0].id, preview);
+  const chapters = new Set(before.map((id) => id.slice(0, 5))).size;
+  const earlier = await earlierItems(userId, before, chapter, { count: Math.min(chapters * CHAPTER_SIZE.perChapter, CHAPTER_SIZE.maxEarlier), rng, now });
+  const own = selectFromParts(chapter.parts, { size: CHAPTER_SIZE.own, exclude, rng });
+  const review = new Set(earlier.map((e) => e.item.id));
+  const chosen = mix(own, earlier);
+  const seed = newSeed();
+  return {
+    kind: 'chapter',
+    chapterId,
+    title: content.getChapter(chapterId, { preview }).title,
+    mode,
+    quizToken: signToken(TOKEN_PURPOSE, { k: 'chapter', p: null, c: chapterId, m: mode, s: seed, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
+    items: publicItems(chosen, seed, rng, (it) => ({ partId: content.itemWithContext(it.id).part.id, ...(review.has(it.id) && { review: true }) })),
   };
 }
 
@@ -151,16 +208,17 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
 function issued(quizToken, now) {
   const t = verifySignedToken(TOKEN_PURPOSE, quizToken, now);
   const kind = t?.k || 'part';
-  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((LESSON_KINDS.includes(kind) && typeof t.p === 'string') || kind === 'revision' || (kind === 'game' && games.isGame(t.g)));
+  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((LESSON_KINDS.includes(kind) && typeof t.p === 'string') || kind === 'revision' || (kind === 'chapter' && typeof t.c === 'string') || (kind === 'reading' && typeof t.r === 'string') || (kind === 'game' && games.isGame(t.g)));
   if (!valid) throw new AppError(403, 'QUIZ_TOKEN_INVALID', 'This quiz has expired or was not issued by the server. Start a new quiz.');
   const hits = t.q.map(games.findItem).filter(Boolean); // items removed from the content since are dropped
   return {
     token: quizToken,
     kind,
     partId: LESSON_KINDS.includes(kind) ? t.p : null,
-    chapterId: LESSON_KINDS.includes(kind) ? content.partWithItems(t.p)?.chapter.id || null : null,
+    chapterId: LESSON_KINDS.includes(kind) ? content.partWithItems(t.p)?.chapter.id || null : t.c || null,
     mode: t.m,
     game: kind === 'game' ? t.g : null,
+    ...(kind === 'reading' && { passage: t.r, ms: Math.max(0, now - (t.exp - TOKEN_TTL_SEC) * 1000) }),
     items: hits.map((h) => games.playItem(t.g, arrange(h.item, t.s))), // tokens issued before the seed existed keep the written order
     partOf: new Map(hits.filter((h) => h.part).map((h) => [h.item.id, h.part.id])),
   };
@@ -255,6 +313,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
   return {
     kind: quiz.kind,
     ...(quiz.game && { game: quiz.game }),
+    ...(quiz.passage && { passage: quiz.passage, ms: quiz.ms }),
     partId: quiz.partId,
     chapterId: quiz.chapterId,
     mode: quiz.mode,
@@ -287,4 +346,4 @@ async function aiCheckItem({ quizToken, itemId, text }, { userId, preview = fals
   return writing.analyzeWriting(userId, { mode: 'translate', text, task }, { preview, now: new Date(now) });
 }
 
-module.exports = { signGame, newSeed, studiedParts, aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, selectRecall, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };
+module.exports = { signGame, signReading, newSeed, studiedParts, aiCheckItem, createPartQuiz, createChapterQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, selectRecall, SIZE, EARLIER, CHAPTER_SIZE, MAX_ITEMS, REVISION_SIZE, MODES, TOKEN_PURPOSE };

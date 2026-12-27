@@ -86,7 +86,7 @@ By next June, I **will have been teaching** here for ten years.
         ex('ট্রেন আসতে আসতে আমাদের দু\'ঘণ্টা অপেক্ষা করা হয়ে যাবে।', 'By the time the train arrives, we will have been waiting for two hours.', 'by the time + present — এই নিয়ম।'),
         ex('এ মাসের শেষে কলকাতায় আমার থাকার তিন বছর হবে।', 'By the end of this month, I will have been living in Kolkata for three years.', 'by + for — এই নিয়ম।'),
         ex('২০২৭-এ এখানে তার কত বছর কাজ করা হবে?', 'How long will she have been working here by 2027?', 'How long will … have been — এই নিয়ম।'),
-        ex('তখনও এখানে তার কাজের বেশিদিন হবে না।', 'She will not have been working here long.', 'না-বাচক।'),
+        ex('তখনও এখানে তার কাজের বেশিদিন হবে না।', 'She will not have been working here long by then.', 'না-বাচক।'),
       ],
       translate: [
         { bn: 'এ মাসের শেষে কলকাতায় আমার থাকার তিন বছর হবে।', en: 'By the end of this month, I will have been living in Kolkata for three years.', note: 'by + for — will have been + -ing — এই নিয়ম।' },

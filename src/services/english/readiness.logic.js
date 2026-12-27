@@ -9,6 +9,7 @@
  *
  * answer: { at, item, concept, skill, type, written, ok, given, right, vocab }  oldest first; skipped = not ok, given null
  * work:   { at, task, title, kind, stage, done, total, checks, errors, words, ms, minutes, seenModel }  oldest first
+ * read:   { at, id, title, right, total, ms, minutes }  timed passages, oldest first
  */
 
 const { dayOf, memoryState } = require('./revision.logic');
@@ -22,7 +23,7 @@ const LATEST = 40; // answers of a skill that count: the newest, so an old bad s
 const REPAIR = new Set(['error', 'correct', 'repair', 'change', 'gap']);
 const SENTENCE = new Set(['build', 'order']);
 const LATE = 1.1; // of the time limit
-const NEED = { grammar: 20, vocabulary: 10, memory: 10, translation: 10, sentence: 15, report: 2, precis: 2, passages: 1 };
+const NEED = { grammar: 20, vocabulary: 10, memory: 10, translation: 10, sentence: 15, report: 2, precis: 2, passages: 1, reading: 3 };
 
 /** Marks per skill in the exam's English paper (the same papers as db/english/writing/papers*.js). */
 const EXAMS = Object.freeze({
@@ -85,7 +86,20 @@ function workRow(id, list, need) {
   return row(id, { have: counted.length, need, percent, evidence: { works: works.slice(-6).reverse() } });
 }
 
-function buildReadiness({ answers = [], works = [], exam = 'police' }) {
+/** Timed passages: only the first try at each counts (later ones may show memory), and only within the time. */
+function readingRow(reads) {
+  const seen = new Set();
+  const works = reads.map((r) => {
+    const again = seen.has(r.id);
+    seen.add(r.id);
+    return { task: r.id, title: r.title, score: pct(r.right, r.total), not: again ? 'again' : r.ms > r.minutes * 60000 * LATE ? 'late' : null, right: r.right, total: r.total };
+  });
+  const counted = works.filter((w) => !w.not).slice(-5);
+  const sum = (k) => counted.reduce((n, w) => n + w[k], 0);
+  return row('reading', { have: counted.length, need: NEED.reading, percent: pct(sum('right'), sum('total')), evidence: { works: works.slice(-6).reverse().map(({ right, total, ...w }) => w) } });
+}
+
+function buildReadiness({ answers = [], works = [], reads = [], exam = 'police' }) {
   const first = firstAnswers(answers);
   const rested = afterGap(answers, 7);
   const passages = works.filter((w) => w.kind === 'passage' && !w.seenModel);
@@ -113,7 +127,7 @@ function buildReadiness({ answers = [], works = [], exam = 'police' }) {
     grammar: answerRow('grammar', first.filter((a) => REPAIR.has(a.type) && !a.vocab), NEED.grammar),
     vocabulary: answerRow('vocabulary', rested.filter((a) => a.vocab && a.written), NEED.vocabulary),
     memory: answerRow('memory', rested, NEED.memory),
-    reading: { id: 'reading', ready: false, have: 0, need: 0, percent: null, evidence: null, note: 'no_test' }, // no timed reading test yet
+    reading: readingRow(reads),
   };
   rows.memory.evidence.long = { right: long.filter((a) => a.ok).length, total: long.length };
 

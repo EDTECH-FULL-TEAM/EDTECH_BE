@@ -82,7 +82,7 @@ module.exports = {
       examples: [
         ex('সে ডাক্তার নয়।', 'She is not a doctor.', 'be + not — এই নিয়ম।'),
         ex('সে আসছে না।', 'He is not coming.', 'is + not + -ing — এই নিয়ম।'),
-        ex('মেয়েটা এখনো শেষ করেনি।', 'She has not finished yet.', 'has + not — এই নিয়ম।'),
+        ex('সে এখনো শেষ করেনি।', 'She has not finished yet.', 'has + not — এই নিয়ম।'),
         ex('আমি সাঁতার কাটতে পারি না।', 'I cannot swim.', 'cannot — এই নিয়ম।'),
         ex('ক\'দিন ধরে ভালো ঘুম হচ্ছে না।', 'I have not been sleeping well for a few days.', 'প্রথম সাহায্যকারী — have।'),
         ex('তারা রাজি হবে না।', 'They will not agree.', 'will + not — এই নিয়ম।'),
@@ -275,7 +275,7 @@ no — বিশেষ্যের আগে; not — ক্রিয়া ব�
         ex('সে সৎ নয়।', 'He is not honest.', 'not + বিশেষণ।'),
         ex('সে কখনো মিথ্যে বলে না।', 'He never lies.', 'never — এই নিয়ম।'),
         ex('কেউ আসেনি।', 'Nobody came.', 'nobody — এই নিয়ম।'),
-        ex('আমি কিছুই জানি না।', 'I know nothing about it.', 'nothing — এই নিয়ম।'),
+        ex('আমি এ ব্যাপারে কিছুই জানি না।', 'I know nothing about it.', 'nothing — এই নিয়ম।'),
         ex('ছাত্রদের কেউই পাশ করেনি।', 'None of the students passed.', 'none of — এই নিয়ম।'),
       ],
       translate: [

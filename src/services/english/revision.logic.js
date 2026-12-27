@@ -347,8 +347,8 @@ function selectRevision(pool, states, { size = 20, currentChapter = null, curren
 }
 
 /**
- * Earlier-topic questions for a lesson quiz (plan §4): at most one per skill, from lessons already studied.
- * First the weak or due skills this lesson needs, then other weak or due ones, then the rest it needs, then any.
+ * Earlier-topic questions for a lesson quiz or chapter test (plan §4), from lessons already studied: one per skill,
+ * then a second round, and so on until there are `count`. First the weak or due skills this lesson needs, then other weak or due ones, then the rest it needs, then any.
  * pool: [{ item, partId }]; states: Map concept → state; needs: Set of skills; keyOf: concept → skill.
  */
 function selectEarlier(pool, states, { count, needs = new Set(), now, rng = Math.random, keyOf = (c) => c } = {}) {
@@ -365,11 +365,16 @@ function selectEarlier(pool, states, { count, needs = new Set(), now, rng = Math
     const tier = (urgent ? 2 : 0) + (needs.has(key) ? 1 : 0);
     return { entries, state, tier, order: conceptPriority(state, { now: t }) + rng() * 0.5 };
   }).sort((a, b) => b.tier - a.tier || b.order - a.order);
-  return ranked.slice(0, count).map(({ entries, state }) => {
+  const queues = ranked.map(({ entries, state }) => {
     const recent = new Set((state?.item_history || []).filter((h) => t - time(h.at) <= RECENT_ITEM_WINDOW).map((h) => h.item));
     const cost = (e) => (recent.has(e.item.id) ? 10 : 0) + Math.abs(e.item.difficulty - (state?.level || 1)) + rng() * 0.5;
-    return entries.map((e) => ({ e, c: cost(e) })).sort((a, b) => a.c - b.c)[0].e;
+    return entries.map((e) => ({ e, c: cost(e) })).sort((a, b) => a.c - b.c).map(({ e }) => e);
   });
+  const picked = [];
+  for (let round = 0; picked.length < count && queues.some((q) => q.length > round); round += 1) {
+    for (const q of queues) if (q[round] && picked.length < count) picked.push(q[round]);
+  }
+  return picked;
 }
 
 module.exports = {

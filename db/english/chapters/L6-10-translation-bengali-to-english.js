@@ -394,7 +394,7 @@ Belur Math, the Ganga, Howrah Bridge, Durga Puja — নামের আগে t
         ex('মঠে পৌঁছে আমরা গঙ্গার ধারে বসলাম।', 'After reaching the Math, we sat on the bank of the Ganga.', 'অসমাপিকা + অতীত।'),
         ex('সকাল থেকেই আকাশ মেঘলা ছিল।', 'The sky had been cloudy since morning.', 'past perfect — মনে রাখো।'),
         ex('হঠাৎ বৃষ্টি শুরু হলো, তাই আমরা একটা গাছের নিচে আশ্রয় নিলাম।', 'Suddenly it started to rain, so we took shelter under a tree.', 'so — মনে রাখো।'),
-        ex('গাছ অক্সিজেন দেয় আর মাটি ধরে রাখে।', 'They give us oxygen and hold the soil together.', 'চিরসত্য।'),
+        ex('ওরা আমাদের অক্সিজেন দেয় আর মাটি ধরে রাখে।', 'They give us oxygen and hold the soil together.', 'চিরসত্য।'),
         ex('গাছ না থাকলে পৃথিবী মরুভূমি হয়ে যেত।', 'Without trees, the earth would turn into a desert.', 'কাল্পনিক শর্ত।'),
       ],
       translate: [

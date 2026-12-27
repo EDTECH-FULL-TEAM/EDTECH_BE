@@ -18,7 +18,7 @@
 | 5. Writing, part 2 | **Done, 27 Dec 2026. Committed** |
 | 6. Learning games | **Done, 28 Dec 2026. Committed. The comparison of later recall with and without games is not measured yet** |
 | 7. Diagnosis and readiness | **Done, 28 Dec 2026. Committed. Reading cannot be measured yet: there is no timed reading test** |
-| 8. Content gaps | Not started |
+| 8. Content gaps | **Started, 28 Dec 2026.** Step 2 (timed reading passages) done and committed |
 
 ### Batch 1 steps
 - [x] **B1-01** Shuffle MCQ and fill-in options, "build a sentence" words, and the position of the wrong part in "find the error"
@@ -97,7 +97,7 @@
 - [x] **B7-01** Why a topic stays weak: six causes, each with its answers and the next step (`readiness.logic.js`)
 - [x] **B7-02** Readiness by skill for Police SI Main, Clerkship Part II and Miscellaneous Main, with the evidence behind every number (`readiness.service.js`, `EnglishReadinessPage.jsx`)
 - [x] **B7-03** English Book topics due and open mistakes on the main Revision page
-- [ ] **B7-04** Timed, exam-length reading passages, so that Reading can be measured
+- [x] **B7-04** Timed, exam-length reading passages, so that Reading can be measured (done as Batch 8 step 2)
 - [ ] **B7-05** English on the main Mastery page, and a place to enter real exam results
 - [ ] **B7-06** Compare the estimate with timed practice papers. Needs real use
 
@@ -107,6 +107,8 @@
 - [x] **X-03** Independent check of all spoken lessons
 
 - [x] **X-04** 28 Dec 2026: more questions in every game. Rounds of 12 to 20 questions; 230 verbs, 40 chains (148 steps), 21 stories (`verbs.more.js`, `chains.more.js`, `stories.more.js`)
+- [x] **X-05** 28 Dec 2026: longer lesson practice that grows. 20 of the lesson's own questions + 2 for every earlier lesson finished (up to 40); a chapter test of 30 + 3 for every earlier chapter studied (up to 60); a short practice of 10. 2,936 new questions made from the lessons' own sentences (`derive.logic.js`, exceptions in `db/english/derived.js`)
+- [x] **B8-02** 28 Dec 2026: `/english/reading`, 10 original passages (156 to 253 words) with 60 questions, timed by the server (`db/english/reading.js`). First tries within the time feed the Reading skill on the readiness page
 
 ### Work log
 - **27 Dec 2026, B1-01 done.** Every quiz now has its own option order, stored as a seed in the signed quiz token, so showing and marking always agree. "Build" words are shuffled, and three-part "find the error" sentences are split so the wrong part moves. The right MCQ option was B 70% of the time; it is now about 33% each. Code: `grading.js` (`arrange`), `quiz.service.js`. Tests: backend 79/79, frontend 36/36, content check clean.
@@ -137,6 +139,8 @@
 - **28 Dec 2026, 15 more stories.** 120 new gaps at the owner's request. One reader solved all gaps without seeing the answers, which added missed right answers; another found 9 of 10 planted errors. A story now comes back only after all the others have been played.
 - **28 Dec 2026, Batch 7 built.** No number appears with too little evidence, and no overall estimate until every part of the chosen exam's paper has been tested. Only the first answer to a question counts, and only reports written before seeing the model, within the time and word limit. Readers found all 13 errors planted in the new verbs and chains.
 
+- **28 Dec 2026, X-05.** The owner asked for more than 13 questions a lesson, growing with earlier lessons. All 3,167 made questions were read by AI readers with 28 planted errors: all 28 found. 193 right/wrong rows are not used because the "wrong" sentence can be right without its lesson; 447 questions got other accepted answers. Eleven lesson rows whose Bengali and English did not match exactly were corrected. The 22 lessons that mix several skills keep only their written questions.
+- **28 Dec 2026, B8-02.** A blind solver agreed with the key on all 60 questions; a second reader found all 10 planted errors and four awkward Bengali phrases, now fixed. The readers were AI, not a human teacher. The passages are shorter than the longest exam passages; longer ones can be added at the end of the file.
 <!--LOG-->
 
 ---

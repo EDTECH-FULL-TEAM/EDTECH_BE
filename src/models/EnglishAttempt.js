@@ -3,8 +3,8 @@
 const { Schema, model } = require('mongoose');
 
 /**
- * One submitted English Book quiz by a signed-in student (roadmap §7.1). Kinds: part (Mock A); recall (3 questions after a lesson); revision (Mock B),
- * game (a learning game); daily and diagnostic come later. Only submitted quizzes are stored. `token_hash` (sha256 of the quiz token) makes a
+ * One submitted English Book quiz by a signed-in student (roadmap §7.1). Kinds: part (Mock A); recall (3 questions after a lesson); chapter (a chapter test); revision (Mock B),
+ * game (a learning game); reading (a timed passage); daily and diagnostic come later. Only submitted quizzes are stored. `token_hash` (sha256 of the quiz token) makes a
  * second submit of the same quiz return the first result instead of counting twice.
  */
 const ItemSchema = new Schema(
@@ -23,8 +23,10 @@ const ItemSchema = new Schema(
 const EnglishAttemptSchema = new Schema(
   {
     user_id: { type: String, required: true },
-    kind: { type: String, enum: ['part', 'recall', 'revision', 'daily', 'diagnostic', 'game'], required: true },
+    kind: { type: String, enum: ['part', 'recall', 'chapter', 'revision', 'daily', 'diagnostic', 'game', 'reading'], required: true },
     game: { type: String, default: undefined }, // which game (db/english/games), for kind 'game'
+    passage: { type: String, default: undefined }, // for kind 'reading' (db/english/reading.js)
+    ms: { type: Number, default: undefined }, // how long it took, by the server's clock
     mode: { type: String, enum: ['practice', 'test'], required: true },
     part: { type: String, default: null },
     chapter: { type: String, default: null },

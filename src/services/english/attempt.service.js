@@ -70,6 +70,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
       user_id: userId,
       kind: quiz.kind || 'part',
       ...(quiz.game && { game: quiz.game }),
+      ...(quiz.passage && { passage: quiz.passage, ms: quiz.ms }),
       mode: quiz.mode,
       part: quiz.partId,
       chapter: quiz.chapterId,
@@ -99,9 +100,9 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
   return { attemptId: String(doc._id), duplicate: false, summary };
 }
 
-/** Item ids from the student's last `n` attempts at a part (Mock A avoids them while enough others remain). */
-async function recentItemIds(userId, partId, n = 2) {
-  const docs = await EnglishAttempt.find({ user_id: userId, kind: { $in: ['part', 'recall'] }, part: partId }, { 'items.id': 1 })
+/** Item ids from the student's last `n` attempts at a lesson, `of` { part }, or a chapter test, { chapter, kind } (a quiz avoids them while enough others remain). */
+async function recentItemIds(userId, of, n = 2) {
+  const docs = await EnglishAttempt.find({ user_id: userId, kind: { $in: ['part', 'recall'] }, ...of }, { 'items.id': 1 })
     .sort({ submitted_at: -1 })
     .limit(n)
     .lean();

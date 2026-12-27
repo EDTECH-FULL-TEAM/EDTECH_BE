@@ -18,6 +18,7 @@ const spoken = require('../services/english/spoken.service');
 const paragraphs = require('../services/english/paragraph.service');
 const writingPath = require('../services/english/writing.service');
 const todayService = require('../services/english/today.service');
+const reading = require('../services/english/reading.service');
 const { readiness } = require('../services/english/readiness.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
@@ -33,7 +34,7 @@ const router = Router();
 const chapterId = z.string().regex(/^L[0-6]-\d{2}$/);
 const partId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}$/);
 const previewQuery = z.object({ preview: z.enum(['0', '1']).optional() });
-const itemId = z.string().regex(/^(?:L[0-6]-\d{2}-p\d{2}-q\d{2}|G-(?:V-[a-z]{2,20}|[TS]\d{2}-\d{1,2}))$/); // book items and the games' own
+const itemId = z.string().regex(/^(?:L[0-6]-\d{2}-p\d{2}-[qxtr]\d{2}|R-\d{2}-q\d|G-(?:V-[a-z]{2,20}|[TS]\d{2}-\d{1,2}))$/); // a lesson's questions (written q; made from its sentences x, t, r) and the games' own
 const quizToken = z.string().min(10).max(4096);
 const conceptId = z.string().regex(/^[a-z0-9_]+(\.[a-z0-9_]+)*$/).max(80);
 /** One answer; which field is used depends on the item type (services/english/grading.js). */
@@ -121,11 +122,24 @@ router.post('/quiz/part', englishQuizLimiter, validate({
     mode: z.enum(quiz.MODES).default('practice'),
     size: z.number().int().min(quiz.SIZE.min).max(quiz.SIZE.max).optional(),
     exclude: z.array(itemId).max(200).default([]),
+    studied: z.array(partId).max(700).default([]), // a guest's finished lessons; for a student the server knows them
     recall: z.boolean().default(false), // the 3 questions right after a lesson
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await quiz.createPartQuiz(req.valid.body, { preview: await previewOf(req), userId: req.user?.id || null }) });
+});
+
+router.post('/quiz/chapter', englishQuizLimiter, validate({
+  query: previewQuery,
+  body: z.object({
+    chapterId,
+    mode: z.enum(quiz.MODES).default('test'),
+    studied: z.array(partId).max(700).default([]),
+  }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await quiz.createChapterQuiz(req.valid.body, { preview: await previewOf(req), userId: req.user?.id || null }) });
 });
 
 router.post('/mock/revision', requireAuth, englishQuizLimiter, validate({
@@ -158,6 +172,18 @@ router.post('/games/:id/start', optionalAuth, englishQuizLimiter, validate({
   res.json({ success: true, data: await games.startGame(req.valid.params.id, req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });
 });
 
+// ---- Timed reading passages, open to guests: a test, submitted below.
+
+router.get('/reading', optionalAuth, async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await reading.listReading(req.user?.id || null) });
+});
+
+router.post('/reading/:id/start', englishQuizLimiter, validate({ params: z.object({ id: z.string().regex(/^R-\d{2}$/) }) }), (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: reading.startReading(req.valid.params.id) });
+});
+
 router.post('/quiz/check-item', englishCheckLimiter, validate({
   body: z.object({ quizToken, itemId, response: itemResponse }),
 }), (req, res) => {
@@ -177,7 +203,7 @@ router.post('/quiz/submit', englishQuizLimiter, validate({
   query: previewQuery,
   body: z.object({
     quizToken,
-    responses: z.array(z.object({ itemId, response: itemResponse })).max(30).default([]),
+    responses: z.array(z.object({ itemId, response: itemResponse })).max(quiz.MAX_ITEMS).default([]),
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');

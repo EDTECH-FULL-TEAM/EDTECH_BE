@@ -84,7 +84,7 @@ module.exports = {
         ex('পথ দুর্ঘটনা কমানোর তিনটে উপায় বলো।', 'Suggest three ways to reduce road accidents.', 'suggest — ঠিক তিনটে।'),
         ex('গ্রামে বাতাস পরিষ্কার, অথচ শহরে দূষিত।', 'In a village, the air is clean, whereas in a city it is polluted.', 'পাশাপাশি তুলনা।'),
         ex('স্বনির্ভর গোষ্ঠীর ভূমিকা আলোচনা করো।', 'Discuss the role of self-help groups.', 'discuss — মনে রাখো।'),
-        ex('একটা মেলার বর্ণনা দাও।', 'Describe a village fair.', 'describe — মনে রাখো।'),
+        ex('একটা গ্রামের মেলার বর্ণনা দাও।', 'Describe a village fair.', 'describe — মনে রাখো।'),
       ],
       translate: [
         { bn: 'উত্তরবঙ্গে বন্যার কারণ ব্যাখ্যা করো।', en: 'Explain the causes of floods in North Bengal.', literal: 'Describe floods of North Bengal.', note: 'explain causes — কেন।' },

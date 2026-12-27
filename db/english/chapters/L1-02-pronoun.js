@@ -437,7 +437,7 @@ module.exports = {
         ex('কথাটা তোমার আর আমার মধ্যে থাকুক।', 'Let this remain between you and me.', 'between-এর পরে me।'),
         ex('চলো আমরা শুরু করি।', 'Let us start.', 'let-এর পরে us।'),
         ex('সে আমার চেয়ে লম্বা।', 'He is taller than I.', 'তুলনায় লুকোনো ক্রিয়া: than I (am)।'),
-        ex('মেয়েটি ছেলেটির মতোই বুদ্ধিমান।', 'She is as clever as he.', 'তুলনায় লুকোনো ক্রিয়া: as he (is)।'),
+        ex('সে (মেয়েটি) তার (ছেলেটির) মতোই বুদ্ধিমান।', 'She is as clever as he.', 'তুলনায় লুকোনো ক্রিয়া: as he (is)।'),
         ex('মানুষের নিজের কর্তব্য করা উচিত।', 'One should do one\'s duty.', 'one দিয়ে শুরু হলে পরে one\'s।'),
         ex('তুমি, সে আর আমি একসঙ্গে যাব।', 'You, he and I will go together.', 'ক্রম — you, he, I।'),
       ],

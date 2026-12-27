@@ -21,6 +21,8 @@ const { LEVELS, CHAPTERS } = require('../../../db/english/course');
 const CONCEPTS_FILE = require.resolve('../../../db/english/concepts');
 const { CHAPTERS_DIR, CHAPTER_FILE, loadChapterFiles } = require('../../../db/english');
 const { validateCourse, validateConcepts, validateChapter } = require('../../../db/english/validate');
+const { skillOf } = require('../../../db/english/skills');
+const { deriveItems } = require('./derive.logic');
 
 // ENGLISH_CHAPTERS_DIR lets tests point at a fixture folder.
 const DIR = process.env.ENGLISH_CHAPTERS_DIR || CHAPTERS_DIR;
@@ -73,7 +75,8 @@ function load({ dir = DIR, fresh = false, watch = WATCH } = {}) {
       errors.push(...errs.map((e) => `${path.basename(file)}: ${e}`));
       continue;
     }
-    files.set(chapter.id, chapter);
+    // Each lesson's written questions, then the ones made from its own sentences.
+    files.set(chapter.id, { ...chapter, parts: chapter.parts.map((p) => ({ ...p, items: [...p.items, ...deriveItems(p, { skillOf })] })) });
   }
   const concepts = new Map(CONCEPTS.map((k) => [k.id, k]));
   const parts = new Map(); // part id → { part, chapter }

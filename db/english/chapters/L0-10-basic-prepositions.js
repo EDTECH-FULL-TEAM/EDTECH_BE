@@ -71,7 +71,7 @@ module.exports = {
         ex('বাবা বাড়িতে।', 'Father is at home.', 'at home — বাঁধা ব্যবহার, the নেই।'),
       ],
       translate: [
-        { bn: 'চাবিটা পকেটে।', en: 'The key is in my pocket.', note: 'পকেটের ভেতরে — in।' },
+        { bn: 'চাবিটা আমার পকেটে।', en: 'The key is in my pocket.', note: 'পকেটের ভেতরে — in।' },
         { bn: 'কাপটা টেবিলে।', en: 'The cup is on the table.', note: 'টেবিলের ওপরে — on।' },
         { bn: 'ছেলেরা গাছের নিচে বসে আছে।', en: 'The boys are sitting under the tree.' },
         { bn: 'কেউ দরজায় দাঁড়িয়ে আছে।', en: 'Someone is standing at the door.' },

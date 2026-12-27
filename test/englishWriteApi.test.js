@@ -135,7 +135,7 @@ test('write: history, one submission (owner only) and stats', async () => {
 
 test('quiz ai-check: a non-matching typed answer in practice goes to the Sentence Builder with the question', async () => {
   const u = 'w_quiz';
-  const q = (await api('POST', '/quiz/part', { partId: 'L2-02-p01', mode: 'practice', size: 15 }, u)).body.data;
+  const q = (await api('POST', '/quiz/part', { partId: 'L2-02-p01', mode: 'practice', size: 40 }, u)).body.data;
   const tr = q.items.find((it) => it.type === 'translate' && it.prompt.bn.includes('জল')); // accept: I drink water.
   const mcq = q.items.find((it) => it.type === 'mcq');
   const body = { quizToken: q.quizToken, itemId: tr.id, text: 'I am drinking water.' };

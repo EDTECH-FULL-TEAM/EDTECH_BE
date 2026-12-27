@@ -145,7 +145,7 @@ module.exports = {
 | রূপ | বাংলা | উদাহরণ |
 |---|---|---|
 | have / has + V3 | করেছি / করেছে | I **have eaten**. She **has gone** home. |
-| had + V3 | করেছিলাম (আগে) | The train **had left** before we reached. |
+| had + V3 | করেছিলাম (আগে) | The train **had left** before we arrived. |
 | have / has been + -ing | করছি (…ধরে) | I **have been waiting** for an hour. |
 
 **মূল ক্রিয়া have-এরও perfect হয়:** I **have had** this phone for two years. (দুই বছর ধরে ফোনটা আমার কাছে আছে) — প্রথম have সাহায্যকারী, দ্বিতীয় had মূল ক্রিয়ার V3।
@@ -169,7 +169,7 @@ module.exports = {
       examples: [
         ex('আমি খেয়েছি।', 'I have eaten.', 'have-এর পরে V3 — করেছি।'),
         ex('সে বাড়ি চলে গেছে।', 'She has gone home.', 'has-এর পরে V3 (gone)।'),
-        ex('আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে দিয়েছিল।', 'The train had left before we reached.', 'আগের অতীত — had + V3।'),
+        ex('আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে দিয়েছিল।', 'The train had left before we arrived.', 'আগের অতীত — had + V3।'),
         ex('তুমি কি কাজটা শেষ করেছ?', 'Have you finished the work?', 'সাহায্যকারী have সামনে।'),
         ex('আমি এক ঘণ্টা ধরে অপেক্ষা করছি।', 'I have been waiting for an hour.', 'have been-এর পরে -ing — …ধরে করছি।'),
         ex('ফোনটা দু\'বছর ধরে আমার কাছে আছে।', 'I have had this phone for two years.', 'দুই রকম have একসঙ্গে।'),
@@ -178,7 +178,7 @@ module.exports = {
         { bn: 'তুমি কি কাজটা শেষ করেছ?', en: 'Have you finished the work?', literal: 'Do you have finished the work?', note: 'সাহায্যকারী have — do নয়।' },
         { bn: 'সে বাড়ি চলে গেছে।', en: 'She has gone home.' },
         { bn: 'আমি এখনও খাইনি।', en: 'I haven\'t eaten yet.' },
-        { bn: 'আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে দিয়েছিল।', en: 'The train had left before we reached.' },
+        { bn: 'আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে দিয়েছিল।', en: 'The train had left before we arrived.' },
       ],
       rightWrong: [
         { wrong: 'Do you have finished?', right: 'Have you finished?', why: 'সাহায্যকারী have প্রশ্নে নিজেই সামনে।' },
@@ -350,7 +350,7 @@ I had **my hair** **cut**. (I had cut my hair ✗ — এর মানে "আ�
       ],
       examples: [
         ex('আমি চুল কাটালাম।', 'I had my hair cut.', 'নাপিত কাটল — had + জিনিস + V3।'),
-        ex('সে ফোনটা সারাল।', 'She had her phone repaired.', 'দোকানে সারানো।'),
+        ex('সে তার ফোনটা সারিয়ে নিল।', 'She had her phone repaired.', 'দোকানে সারানো।'),
         ex('আমরা বাড়ি রং করাচ্ছি।', 'We are having our house painted.', 'চলছে — are having।'),
         ex('আমি প্রতি বছর চোখ পরীক্ষা করাই।', 'I have my eyes tested every year.', 'নিয়মিত — have।'),
         ex('কাগজগুলো ফটোকপি করিয়ে নেব।', 'I will have the papers photocopied.', 'ভবিষ্যৎ — will have।'),

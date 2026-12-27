@@ -74,7 +74,7 @@ test('a chapter overview: parts, concepts, neighbours; an unwritten chapter is "
   assert.equal(body.data.available, true);
   assert.equal(body.data.title.en, 'Subject, Verb and Object');
   assert.equal(body.data.parts.length, 2);
-  assert.equal(body.data.parts[0].itemCount, 13);
+  assert.equal(body.data.parts[0].itemCount, 26, '13 written questions and 13 from the lesson\'s own sentences');
   assert.equal(body.data.parts[0].concepts[0].id, 'svo.order');
   assert.equal(body.data.previous.id, 'L0-04');
   assert.equal(body.data.next.id, 'L0-06');
@@ -98,7 +98,7 @@ test('a part has all teaching content but never its answers; previous / next cro
   assert.equal(p.of, 2);
   for (const f of ['learn', 'why', 'concept', 'explain', 'realLife']) assert.ok(p[f], f);
   assert.equal(p.examples.length, 6);
-  assert.equal(p.itemCount, 13);
+  assert.equal(p.itemCount, 26);
   assert.equal(p.items, undefined);
   for (const secret of ['"accept"', '"answer"', '"whyWrong"', '"fix"']) assert.ok(!JSON.stringify(body).includes(secret), `${secret} leaked`);
   assert.equal(p.previous.id, 'L0-05-p01');
@@ -185,32 +185,33 @@ function rightAnswer(item, shown) {
   if (item.type === 'order') return { words: item.answer };
   return { text: item.accept[0] };
 }
-const keyOf = (partId) => {
-  const ch = fixtureChapter({ id: 'L0-05', status: 'PUBLISHED', parts: 2 });
-  return new Map(ch.parts.find((p) => p.id === partId).items.map((it) => [it.id, it]));
-};
+const keyOf = (partId) => new Map(content.partWithItems(partId).part.items.map((it) => [it.id, it]));
+/** The fixture's own mcq: 'I eat rice.', with WRONG as an option. */
+const mcqOf = (items) => items.find((it) => it.type === 'mcq' && it.options.includes(WRONG) && it.id.includes('-q'));
+/** The questions made from the lesson's sentences: excluded, all 13 written ones are in the quiz. */
+const made = (partId) => [...keyOf(partId).keys()].filter((id) => !id.includes('-q'));
 
-test('quiz: a guest gets 10–15 items, every type, easy to hard, and no answers', async () => {
+test('quiz: a guest gets 20 items, every type, easy to hard, and no answers', async () => {
   const { status, body, cache } = await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, null);
   assert.equal(status, 200);
   assert.match(cache, /no-store/);
   const q = body.data;
   assert.equal(q.mode, 'practice');
   assert.equal(q.chapterId, 'L0-05');
-  assert.equal(q.items.length, 12);
+  assert.equal(q.items.length, 20);
   assert.equal(new Set(q.items.map((it) => it.type)).size, 7);
   const diffs = q.items.map((it) => it.difficulty);
   assert.deepEqual(diffs, [...diffs].sort((a, b) => a - b));
   const json = JSON.stringify(q.items);
   for (const leak of ['"answer"', '"accept"', '"whyWrong"', '"fix"', '"wrong"', '"explain"']) assert.ok(!json.includes(leak), leak);
-  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 15 })).body.data.items.length, 13, 'capped by the part');
+  assert.equal((await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 40 })).body.data.items.length, 26, 'capped by the part');
 });
 
 test('quiz: recently seen items are avoided while others remain', async () => {
   const ids = [...keyOf('L0-05-p01').keys()];
-  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 10, exclude: ids.slice(0, 10) });
+  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 13, exclude: ids.slice(0, 20) });
   const got = body.data.items.map((it) => it.id);
-  for (const fresh of ids.slice(10)) assert.ok(got.includes(fresh), `${fresh} is fresh and should be picked`);
+  for (const fresh of ids.slice(20)) assert.ok(got.includes(fresh), `${fresh} is fresh and should be picked`);
 });
 
 test('quiz: drafts, unknown parts and bad input are refused', async () => {
@@ -223,9 +224,9 @@ test('quiz: drafts, unknown parts and bad input are refused', async () => {
 
 test('quiz: practice mode checks one item; test mode does not; only issued items', async () => {
   const key = keyOf('L0-05-p01');
-  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01' });
+  const { body } = await api('POST', '/quiz/part', { partId: 'L0-05-p01', exclude: made('L0-05-p01') });
   const { quizToken, items } = body.data;
-  const mcq = items.find((it) => it.type === 'mcq');
+  const mcq = mcqOf(items);
   const ok = await api('POST', '/quiz/check-item', { quizToken, itemId: mcq.id, response: rightAnswer(key.get(mcq.id), mcq) });
   assert.equal(ok.status, 200);
   assert.equal(ok.body.data.correct, true);
@@ -249,19 +250,19 @@ test('quiz: submit grades every issued item — right, wrong and unanswered', as
   const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', mode: 'test' }, null)).body.data;
   const [wrongOne, skippedOne, ...rest] = items;
   const responses = rest.map((it) => ({ itemId: it.id, response: rightAnswer(key.get(it.id), it) }));
-  responses.push({ itemId: wrongOne.id, response: wrongOne.type === 'mcq' ? pick(wrongOne, WRONG) : wrongOne.type === 'error' ? { segment: 0 } : wrongOne.type === 'order' ? { words: ['cricket.', 'play', 'We'] } : { text: 'zzz' } });
+  responses.push({ itemId: wrongOne.id, response: wrongOne.type === 'mcq' ? { choice: wrongOne.options.findIndex((o) => o !== key.get(wrongOne.id).options[key.get(wrongOne.id).answer]) } : wrongOne.type === 'error' ? { segment: 0 } : wrongOne.type === 'order' ? { words: ['cricket.', 'play', 'We'] } : { text: 'zzz' } });
   const { status, body } = await api('POST', '/quiz/submit', { quizToken, responses }, null);
   assert.equal(status, 200);
   const d = body.data;
-  assert.deepEqual(d.score, { total: 12, correct: 10, wrong: 1, skipped: 1, unsure: 0, percent: 83 });
-  assert.equal(d.results.length, 12);
+  assert.deepEqual(d.score, { total: 20, correct: 18, wrong: 1, skipped: 1, unsure: 0, percent: 90 });
+  assert.equal(d.results.length, 20);
   assert.equal(d.results.find((r) => r.itemId === skippedOne.id).skipped, true);
   assert.ok(d.results.every((r) => r.reveal && 'explain' in r.reveal));
   assert.equal(d.summary.concepts[0].id, 'svo.order');
   assert.ok(d.summary.concepts[0].title.bn);
-  assert.equal(d.summary.concepts[0].accuracy, 83);
+  assert.equal(d.summary.concepts[0].accuracy, 90);
   assert.equal(d.summary.concepts[0].lesson, 'L0-05-p01');
-  assert.deepEqual(d.summary.chapters, [{ chapterId: 'L0-05', total: 12, correct: 10, accuracy: 83 }]);
+  assert.deepEqual(d.summary.chapters, [{ chapterId: 'L0-05', total: 20, correct: 18, accuracy: 90 }]);
 
   const foreign = await api('POST', '/quiz/submit', { quizToken, responses: [{ itemId: 'L0-05-p02-q01', response: { choice: 0 } }] });
   assert.equal(foreign.body.error.code, 'ITEM_NOT_IN_QUIZ');
@@ -271,8 +272,8 @@ test('quiz: submit grades every issued item — right, wrong and unanswered', as
 test('quiz: a signed-in submit stores the attempt, concept state and mistakes — once per quiz', async () => {
   const user = 'student_quiz';
   const key = keyOf('L0-05-p01');
-  const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, user)).body.data;
-  const mcq = items.find((it) => it.type === 'mcq');
+  const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', exclude: made('L0-05-p01') }, user)).body.data;
+  const mcq = mcqOf(items);
   const order = items.find((it) => it.type === 'order');
   const responses = items
     .filter((it) => it !== mcq && it !== order)
@@ -286,14 +287,14 @@ test('quiz: a signed-in submit stores the attempt, concept state and mistakes �
   const attempt = await EnglishAttempt.findById(first.attemptId).lean();
   assert.equal(attempt.user_id, user);
   assert.equal(attempt.part, 'L0-05-p01');
-  assert.equal(attempt.items.length, 12);
+  assert.equal(attempt.items.length, 20);
   assert.equal(attempt.items.find((it) => it.id === mcq.id).given, 'I rice eat.');
   assert.equal(attempt.items.find((it) => it.id === order.id).given, null);
-  assert.deepEqual(attempt.score, { total: 12, correct: 10, wrong: 1, skipped: 1, unsure: 0, percent: 83 });
+  assert.deepEqual(attempt.score, { total: 20, correct: 18, wrong: 1, skipped: 1, unsure: 0, percent: 90 });
 
   const state = await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean();
-  assert.equal(state.seen, 12);
-  assert.equal(state.correct, 10);
+  assert.equal(state.seen, 20);
+  assert.equal(state.correct, 18);
   assert.equal(state.wrong, 1);
   assert.equal(state.skipped, 1);
   assert.ok(state.due_at);
@@ -309,26 +310,25 @@ test('quiz: a signed-in submit stores the attempt, concept state and mistakes �
   assert.equal(again.duplicate, true);
   assert.equal(again.attemptId, first.attemptId);
   assert.equal(await EnglishAttempt.countDocuments({ user_id: user }), 1);
-  assert.equal((await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean()).seen, 12, 'not counted twice');
+  assert.equal((await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean()).seen, 20, 'not counted twice');
   assert.equal((await api('POST', '/quiz/submit', { quizToken, responses }, null)).body.data.recorded, false, 'guests are never stored');
 });
 
 test('quiz: a signed-in student gets fresh items first, and a later right answer resolves the mistake', async () => {
   const user = 'student_quiz2';
   const key = keyOf('L0-05-p01');
-  const q1 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 10 }, user)).body.data;
-  const mcq = q1.items.find((it) => it.type === 'mcq');
+  const q1 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 13, exclude: made('L0-05-p01') }, user)).body.data;
+  const mcq = mcqOf(q1.items);
   await api('POST', '/quiz/submit', { quizToken: q1.quizToken, responses: [{ itemId: mcq.id, response: pick(mcq, WRONG) }] }, user);
   assert.equal(await EnglishMistake.countDocuments({ user_id: user, resolved_at: null }), 1);
 
-  const q2 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 10 }, user)).body.data;
+  const q2 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, user)).body.data;
   const fresh = [...key.keys()].filter((id) => !q1.items.some((it) => it.id === id));
   for (const id of fresh) assert.ok(q2.items.some((it) => it.id === id), `${id} was not seen and should come first`);
 
-  // The mcq is the only one of its type, so it is in every quiz; answer it right this time.
-  const mcq2 = q2.items.find((it) => it.type === 'mcq');
-  assert.equal(mcq2.id, mcq.id);
-  await api('POST', '/quiz/submit', { quizToken: q2.quizToken, responses: [{ itemId: mcq.id, response: rightAnswer(key.get(mcq.id), mcq2) }] }, user);
+  const all = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 40 }, user)).body.data;
+  const mcq2 = mcqOf(all.items);
+  await api('POST', '/quiz/submit', { quizToken: all.quizToken, responses: [{ itemId: mcq.id, response: rightAnswer(key.get(mcq.id), mcq2) }] }, user);
   const m = await EnglishMistake.findOne({ user_id: user, item: mcq.id }).lean();
   assert.ok(m.resolved_at, 'resolved by a right answer');
   assert.equal(m.count, 1);
@@ -336,14 +336,14 @@ test('quiz: a signed-in student gets fresh items first, and a later right answer
 
 test('quiz: an answer that may be right is neither a mistake nor a mark against the student', async () => {
   const user = 'student_unsure';
-  const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, user)).body.data;
+  const { quizToken, items } = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', exclude: made('L0-05-p01') }, user)).body.data;
   const water = items.find((it) => it.type === 'translate' && /জল খাই/.test(it.prompt.bn)) || items.find((it) => it.type === 'translate');
   const text = /জল খাই/.test(water.prompt.bn) ? 'I sip water.' : 'I study a book.';
   const d = (await api('POST', '/quiz/submit', { quizToken, responses: [{ itemId: water.id, response: { text } }] }, user)).body.data;
   assert.equal(d.results.find((r) => r.itemId === water.id).unsure, true);
-  assert.deepEqual(d.score, { total: 12, correct: 0, wrong: 0, skipped: 11, unsure: 1, percent: 0 });
+  assert.deepEqual(d.score, { total: 20, correct: 0, wrong: 0, skipped: 19, unsure: 1, percent: 0 });
   assert.equal(await EnglishMistake.countDocuments({ user_id: user }), 0);
-  assert.equal((await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean()).seen, 11);
+  assert.equal((await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean()).seen, 19);
   const stored = (await api('GET', `/results/${d.attemptId}`, null, user)).body.data;
   assert.equal(stored.items.find((it) => it.itemId === water.id).unsure, true);
 });
@@ -373,7 +373,7 @@ test('revision (Mock B): draws from completed and quizzed parts, grades and stor
   assert.ok(new Set(r.items.map((it) => it.type)).size >= 3);
 
   const mcq = r.items.find((it) => it.type === 'mcq');
-  const res = (await api('POST', '/quiz/submit', { quizToken: r.quizToken, responses: [{ itemId: mcq.id, response: pick(mcq, WRONG) }] }, user)).body.data;
+  const res = (await api('POST', '/quiz/submit', { quizToken: r.quizToken, responses: [{ itemId: mcq.id, response: { choice: mcq.options.findIndex((o) => o !== content.itemWithContext(mcq.id).item.options[content.itemWithContext(mcq.id).item.answer]) } }] }, user)).body.data;
   assert.equal(res.kind, 'revision');
   assert.equal(res.score.total, 20);
   assert.equal(res.recorded, true);
@@ -391,10 +391,10 @@ test('results: the summary is stored with the attempt; list and detail are the o
   const user = 'student_res';
   const key = keyOf('L0-05-p01');
   // First quiz all right (builds mastery), second all wrong: the concept is "forgotten", not just weak.
-  const q1 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 15 }, user)).body.data;
+  const q1 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', size: 40 }, user)).body.data;
   await api('POST', '/quiz/submit', { quizToken: q1.quizToken, responses: q1.items.map((it) => ({ itemId: it.id, response: rightAnswer(key.get(it.id), it) })) }, user);
-  const q2 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01' }, user)).body.data;
-  const wrongs = q2.items.map((it) => ({ itemId: it.id, response: { text: 'zzz', segment: 0, words: ['x', 'y', 'z'], ...(it.type === 'mcq' && pick(it, WRONG)) } }));
+  const q2 = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', exclude: made('L0-05-p01') }, user)).body.data;
+  const wrongs = q2.items.map((it) => ({ itemId: it.id, response: { text: 'zzz', segment: 0, words: ['x', 'y', 'z'], ...(it.type === 'mcq' && { choice: it.options.findIndex((o) => o !== key.get(it.id).options[key.get(it.id).answer]) }) } }));
   const sub = (await api('POST', '/quiz/submit', { quizToken: q2.quizToken, responses: wrongs }, user)).body.data;
   assert.deepEqual(sub.summary.forgotten, ['svo.order']);
   assert.deepEqual(sub.summary.weak, []);
@@ -409,8 +409,8 @@ test('results: the summary is stored with the attempt; list and detail are the o
   assert.match(detail.cache, /no-store/);
   assert.deepEqual(detail.body.data.summary, sub.summary);
   const item = detail.body.data.items.find((it) => it.type === 'mcq');
-  assert.equal(item.given, WRONG);
-  assert.equal(item.right, 'I eat rice.');
+  assert.ok(item.given && item.given !== item.right);
+  assert.equal(item.right, content.itemWithContext(item.itemId).item.options[content.itemWithContext(item.itemId).item.answer]);
   assert.ok(item.explain);
   assert.ok(item.question.options);
 
@@ -423,8 +423,8 @@ test('mistake notebook: owner lists open / resolved by concept with lesson links
   const user = 'student_book';
   assert.equal((await api('GET', '/mistakes', null, null)).status, 401);
   for (const partId of ['L0-05-p01', 'L0-06-p01']) {
-    const q = (await api('POST', '/quiz/part', { partId }, user)).body.data;
-    const mcq = q.items.find((it) => it.type === 'mcq');
+    const q = (await api('POST', '/quiz/part', { partId, exclude: made(partId) }, user)).body.data;
+    const mcq = mcqOf(q.items);
     await api('POST', '/quiz/submit', { quizToken: q.quizToken, responses: [{ itemId: mcq.id, response: pick(mcq, WRONG) }] }, user);
   }
 
@@ -538,18 +538,22 @@ test('a finished lesson starts its review tomorrow, without counting as memory; 
   assert.equal(await EnglishConceptState.countDocuments({ user_id: user }), 0);
 });
 
-test('lesson quiz: about 30 % from earlier lessons already studied; guests and new students get only the lesson', async () => {
+test('lesson quiz: grows by 2 questions for every earlier lesson studied, for guests too', async () => {
   const user = 'student_mix';
   const ask = (u) => api('POST', '/quiz/part', { partId: 'L0-06-p01' }, u).then((r) => r.body.data);
   assert.ok((await ask(user)).items.every((it) => it.id.startsWith('L0-06')), 'nothing studied yet');
   await api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completed: true }] }, user);
   const quizData = await ask(user);
   const old = quizData.items.filter((it) => it.review);
-  assert.equal(quizData.items.length, 12);
-  assert.equal(old.length, 1, 'one question per earlier skill; the fixture has one');
-  assert.equal(old[0].partId, 'L0-05-p01');
+  assert.equal(quizData.items.length, 22);
+  assert.deepEqual(old.map((it) => it.partId), ['L0-05-p01', 'L0-05-p01']);
   assert.ok(!quizData.items[0].review && !quizData.items.at(-1).review, 'spread between the new questions');
   assert.ok((await ask(null)).items.every((it) => !it.review));
+  const guest = (await api('POST', '/quiz/part', { partId: 'L0-06-p01', studied: ['L0-05-p01', 'L0-05-p02', 'L0-06-p01', 'L6-01-p01'] }, null)).body.data;
+  assert.equal(guest.items.filter((it) => it.review).length, 4, 'only lessons before this one count');
+  const short = (await api('POST', '/quiz/part', { partId: 'L0-06-p01', size: 10, studied: ['L0-05-p01', 'L0-05-p02'] }, null)).body.data;
+  assert.equal(short.items.length, 10);
+  assert.equal(short.items.filter((it) => it.review).length, 3);
 
   // An earlier-lesson answer updates its own concept, and a miss is filed under its own lesson.
   const r = (await api('POST', '/quiz/submit', { quizToken: quizData.quizToken, responses: [{ itemId: old[0].id, response: { text: 'zzz', choice: 1, segment: 0, words: ['x'] } }] }, user)).body.data;
@@ -573,4 +577,28 @@ test('recall: 3 written questions right after a lesson, answers shown only at th
   assert.equal(r.summary.concepts[0].memory, 'learning', 'one day is never strong');
   const s = await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean();
   assert.equal(s.written_days, 1);
+});
+
+test('chapter test: 30 questions from every lesson of the chapter, and 3 more for each earlier chapter studied', async () => {
+  const user = 'student_chapter';
+  const ask = (body, u = null) => api('POST', '/quiz/chapter', body, u);
+  assert.equal((await ask({ chapterId: 'L0-07' })).status, 404);
+  assert.equal((await ask({ chapterId: 'L2-02' })).status, 404, 'a draft');
+  const first = (await ask({ chapterId: 'L0-05' })).body.data;
+  assert.equal(first.mode, 'test');
+  assert.equal(first.items.length, 30);
+  const from = (q, id) => q.items.filter((it) => it.partId === id).length;
+  assert.deepEqual([from(first, 'L0-05-p01'), from(first, 'L0-05-p02')], [15, 15], 'shared evenly');
+  assert.ok(!JSON.stringify(first.items).includes('"accept"'));
+
+  await api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completed: true }] }, user);
+  const next = (await ask({ chapterId: 'L0-06' }, user)).body.data;
+  assert.equal(next.items.filter((it) => it.review).length, 3);
+  const key = new Map(['L0-05-p01', ...content.load().files.get('L0-06').parts.map((p) => p.id)].flatMap((id) => [...keyOf(id)]));
+  const r = (await api('POST', '/quiz/submit', { quizToken: next.quizToken, responses: next.items.map((it) => ({ itemId: it.id, response: rightAnswer(key.get(it.id), it) })) }, user)).body.data;
+  assert.equal(r.kind, 'chapter');
+  assert.equal(r.chapterId, 'L0-06');
+  assert.equal(r.score.correct, next.items.length);
+  const stored = await EnglishAttempt.findById(r.attemptId).lean();
+  assert.deepEqual([stored.kind, stored.chapter, stored.part], ['chapter', 'L0-06', null]);
 });
