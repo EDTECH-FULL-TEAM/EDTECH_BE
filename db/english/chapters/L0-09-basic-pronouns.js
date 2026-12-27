@@ -154,7 +154,7 @@ My parents are teachers. **They** live in Howrah. The books are old. **They** ar
         ex('এটা আমাকে দাও।', 'Give it to me.', 'to-র পরে me।'),
         ex('আমাদের সঙ্গে এসো।', 'Come with us.', 'with-এর পরে us।'),
         ex('রাহুল আর আমি বাজারে গেলাম।', 'Rahul and I went to the market.', 'কর্তা — I; নিজে শেষে।'),
-        ex('শিক্ষক আমাদের সবাইকে প্রশংসা করলেন।', 'The teacher praised all of us.', 'of-এর পরে us।'),
+        ex('শিক্ষক আমাদের সবার প্রশংসা করলেন।', 'The teacher praised all of us.', 'of-এর পরে us।'),
       ],
       translate: [
         { bn: 'আমি তাদের সাহায্য করি।', en: 'I help them.', note: 'তাদের (কর্ম) = them।' },

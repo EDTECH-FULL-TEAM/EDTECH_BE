@@ -262,7 +262,7 @@ I went to the fair with my cousins by bus **on Sunday**. (কখন)
       ],
       examples: [
         ex('কাল রাতে অনুষ্ঠানে ও সুন্দর গাইল।', 'She sang beautifully at the function last night.', 'কীভাবে – কোথায় – কখন।'),
-        ex('কাল স্টেশনে হঠাৎ ওর সঙ্গে দেখা হল।', 'We met him by chance at the station yesterday.', 'কর্মের পরে MPT।'),
+        ex('কাল স্টেশনে হঠাৎ ওর সঙ্গে আমাদের দেখা হল।', 'We met him by chance at the station yesterday.', 'কর্মের পরে MPT।'),
         ex('ছেলেরা রোজ বিকেলে মাঠে ফুটবল খেলে।', 'The boys play football in the field every evening.', 'কোথায় আগে, কখন পরে।'),
         ex('সোমবার সকাল দশটায় মিটিং।', 'The meeting is at 10 am on Monday.', 'সময় — ছোট থেকে বড়।'),
         ex('ও বোলপুরে একটা ছোট বাড়িতে থাকে।', 'He lives in a small house in Bolpur.', 'জায়গা — ছোট থেকে বড়।'),

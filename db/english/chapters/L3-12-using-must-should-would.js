@@ -115,7 +115,7 @@ module.exports = {
         q('error', 2, 'modal.must', { prompt: TAP, segments: ['All staff', 'must to sign', 'the register.'], wrong: 1, fix: 'must sign' }, 'must-এর পরে to নয়।'),
         q('error', 3, 'modal.must', { prompt: TAP, segments: ['Last Sunday', 'we must work', 'in the office.'], wrong: 1, fix: 'we had to work' }, 'অতীতে had to।'),
         q('correct', 2, 'modal.must', { prompt: { en: 'He musts finish the report today.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['He must finish the report today.', 'He has to finish the report today.'] }, 'modal-এ s নয়।'),
-        q('translate', 2, 'modal.must', { prompt: { bn: 'তোমাকে অবশ্যই হেলমেট পরতে হবে।' }, accept: ['You must wear a helmet.', 'You have to wear a helmet.', 'You must wear helmet.', 'You must put on a helmet.'] }, 'অবশ্যই — must + V1।'),
+        q('translate', 2, 'modal.must', { prompt: { bn: 'তোমাকে অবশ্যই হেলমেট পরতে হবে।' }, accept: ['You must wear a helmet.', 'You have to wear a helmet.', 'You must put on a helmet.'] }, 'অবশ্যই — must + V1।'),
         q('translate', 3, 'modal.must', { prompt: { bn: 'পরীক্ষার হলে মোবাইল ব্যবহার করা চলবে না।' }, accept: ['You must not use mobile phones in the exam hall.', 'You must not use mobiles in the exam hall.', 'You must not use a mobile phone in the exam hall.', 'Mobile phones must not be used in the exam hall.', 'You must not use mobile phones in the examination hall.', 'Candidates must not use mobile phones in the exam hall.', 'You can\'t use mobile phones in the exam hall.', 'Do not use mobile phones in the exam hall.'] }, 'নিষেধ — must not।'),
       ],
     }),
@@ -314,7 +314,7 @@ If + কর্তা + **V2 / were**, কর্তা + **would + V1**
 | আমি পদটির জন্য আবেদন করতে চাই। | I **would like to** apply for the post. |
 | আপনি কি চা খাবেন? | **Would you like** some tea? |
 | আমি বরং হেঁটে যাব। | I **would rather** walk. |
-| বেরোনোর চেয়ে বাড়িতে থাকাই ভালো। | I **would rather** stay home **than** go out. |
+| বেরোনোর চেয়ে আমি বরং বাড়িতেই থাকব। | I **would rather** stay home **than** go out. |
 
 **গঠন:**
 - would like + **বিশেষ্য** / would like **to + V1**
@@ -354,7 +354,7 @@ If + কর্তা + **V2 / were**, কর্তা + **would + V1**
         ex('আমি করণিক পদের জন্য আবেদন করতে চাই।', 'I would like to apply for the post of Clerk.', 'আবেদনপত্রের শুরু।'),
         ex('আপনি কি একটু জল খাবেন?', 'Would you like some water?', 'প্রস্তাব।'),
         ex('আমি বরং হেঁটে যাব।', 'I would rather walk.', 'rather-এর পরে V1।'),
-        ex('বেরোনোর চেয়ে বাড়িতে থাকাই ভালো।', 'I would rather stay home than go out.', 'than দিয়ে তুলনা।'),
+        ex('বেরোনোর চেয়ে আমি বরং বাড়িতেই থাকব।', 'I would rather stay home than go out.', 'than দিয়ে তুলনা।'),
         ex('আমি বরং না যাই।', 'I would rather not go.', 'না-বাচক — rather not।'),
       ],
       translate: [
@@ -387,7 +387,7 @@ If + কর্তা + **V2 / were**, কর্তা + **would + V1**
         q('mcq', 3, 'modal.would_like', { prompt: { bn: 'কোন বাক্যের অর্থ "সাঁতার কাটতে আমার ভালো লাগে" (সাধারণভাবে)?' }, options: ['I would like to swim.', 'I like swimming.', 'I would rather swim.'], answer: 1, whyWrong: ['এর মানে এখন সাঁতার কাটতে চাই।', null, 'এর মানে অন্যটার চেয়ে সাঁতার বেশি পছন্দ।'] }, 'সাধারণ ভালো লাগা — like।'),
         q('mcq', 3, 'modal.would_like', { prompt: { en: 'She would rather read ___ watch TV.', bn: 'ঠিক শব্দ বাছো।' }, options: ['then', 'than', 'that'], answer: 1, whyWrong: ['then মানে তারপর।', null, 'তুলনায় that নয়।'] }, 'তুলনায় than।'),
         q('fill', 1, 'modal.would_like', { prompt: { en: '___ you like some water?', bn: '"আপনি কি একটু জল খাবেন?"' }, accept: ['Would'] }, 'প্রস্তাব — Would you like।'),
-        q('fill', 2, 'modal.would_like', { prompt: { en: 'I would rather stay home ___ go out.', bn: '"বেরোনোর চেয়ে বাড়িতে থাকাই ভালো।"' }, accept: ['than'] }, 'তুলনায় than।'),
+        q('fill', 2, 'modal.would_like', { prompt: { en: 'I would rather stay home ___ go out.', bn: '"বেরোনোর চেয়ে আমি বরং বাড়িতেই থাকব।"' }, accept: ['than'] }, 'তুলনায় than।'),
         q('error', 2, 'modal.would_like', { prompt: TAP, segments: ['I would rather', 'to take', 'the bus.'], wrong: 1, fix: 'take' }, 'rather-এর পরে to নয়।'),
         q('error', 3, 'modal.would_like', { prompt: TAP, segments: ['I would like', 'inform you', 'that I will be absent tomorrow.'], wrong: 1, fix: 'to inform you' }, 'would like to + V1 — এই নিয়ম।'),
         q('correct', 2, 'modal.would_like', { prompt: { en: 'I would like apply for leave.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I would like to apply for leave.'] }, 'would like to + V1 — এই নিয়ম।'),

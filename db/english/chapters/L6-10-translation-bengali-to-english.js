@@ -391,14 +391,14 @@ Belur Math, the Ganga, Howrah Bridge, Durga Puja — নামের আগে t
       ],
       examples: [
         ex('গত রবিবার আমরা বেলুড় মঠে গিয়েছিলাম।', 'Last Sunday, we went to Belur Math.', 'অতীত।'),
-        ex('মঠে পৌঁছে আমরা গঙ্গার ধারে বসি।', 'After reaching the Math, we sat on the bank of the Ganga.', 'অসমাপিকা + অতীত।'),
+        ex('মঠে পৌঁছে আমরা গঙ্গার ধারে বসলাম।', 'After reaching the Math, we sat on the bank of the Ganga.', 'অসমাপিকা + অতীত।'),
         ex('সকাল থেকেই আকাশ মেঘলা ছিল।', 'The sky had been cloudy since morning.', 'past perfect — মনে রাখো।'),
         ex('হঠাৎ বৃষ্টি শুরু হলো, তাই আমরা একটা গাছের নিচে আশ্রয় নিলাম।', 'Suddenly it started to rain, so we took shelter under a tree.', 'so — মনে রাখো।'),
         ex('গাছ অক্সিজেন দেয় আর মাটি ধরে রাখে।', 'They give us oxygen and hold the soil together.', 'চিরসত্য।'),
         ex('গাছ না থাকলে পৃথিবী মরুভূমি হয়ে যেত।', 'Without trees, the earth would turn into a desert.', 'কাল্পনিক শর্ত।'),
       ],
       translate: [
-        { bn: 'মঠে পৌঁছে আমরা গঙ্গার ধারে বসি।', en: 'After reaching the Math, we sat on the bank of the Ganga.', literal: 'Reaching the Math we sit on the Ganga side.', note: 'গল্পে অতীত।' },
+        { bn: 'মঠে পৌঁছে আমরা গঙ্গার ধারে বসলাম।', en: 'After reaching the Math, we sat on the bank of the Ganga.', literal: 'Reaching the Math we sit on the Ganga side.', note: 'গল্পে অতীত।' },
         { bn: 'হঠাৎ বৃষ্টি শুরু হলো, তাই আমরা একটা গাছের নিচে আশ্রয় নিলাম।', en: 'Suddenly it started to rain, so we took shelter under a tree.' },
         { bn: 'গাছ না থাকলে পৃথিবী মরুভূমি হয়ে যেত।', en: 'Without trees, the earth would turn into a desert.' },
         { bn: 'বিকেলে আমরা বাড়ি ফিরলাম।', en: 'In the afternoon, we returned home.' },

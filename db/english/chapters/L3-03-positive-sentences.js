@@ -171,7 +171,7 @@ module.exports = {
       ],
       examples: [
         ex('ও সবসময় দেরি করে আসে।', 'He always comes late.', 'মূল ক্রিয়ার আগে।'),
-        ex('ও সবসময় দেরিতে থাকে।', 'He is always late.', 'be-এর পরে।'),
+        ex('ও সবসময় দেরি করে আসে।', 'He is always late.', 'be-এর পরে।'),
         ex('ছেলেটা ভারটা তোলার মতো যথেষ্ট শক্তিশালী।', 'The boy is strong enough to lift the load.', 'strong enough — এই নিয়ম।'),
         ex('আমাদের হাতে যথেষ্ট সময় আছে।', 'We have enough time.', 'enough time — এই নিয়ম।'),
         ex('শুধু রিনাই পরীক্ষায় পাশ করল।', 'Only Rina passed the test.', 'only — যার আগে।'),
@@ -179,7 +179,7 @@ module.exports = {
       ],
       translate: [
         { bn: 'ছেলেটা ভারটা তোলার মতো যথেষ্ট শক্তিশালী।', en: 'The boy is strong enough to lift the load.', note: 'strong enough — এই নিয়ম।' },
-        { bn: 'ও সবসময় দেরিতে থাকে।', en: 'He is always late.', note: 'be + always — এই নিয়ম।' },
+        { bn: 'ও সবসময় দেরি করে আসে।', en: 'He is always late.', note: 'be + always — এই নিয়ম।' },
         { bn: 'আমাদের হাতে যথেষ্ট সময় আছে।', en: 'We have enough time.' },
         { bn: 'শুধু রিনাই পরীক্ষায় পাশ করল।', en: 'Only Rina passed the test.' },
       ],
@@ -269,7 +269,7 @@ module.exports = {
         { formula: 'plural subject: cook / are / have / were', note: 'বহুবচনে s নয়; are, have, were।' },
       ],
       examples: [
-        ex('মা রান্না করছেন।', 'Ma is cooking lunch.', 'present continuous — এই নিয়ম।'),
+        ex('মা দুপুরের রান্না করছেন।', 'Ma is cooking lunch.', 'present continuous — এই নিয়ম।'),
         ex('মা দশটা থেকে রান্না করছেন।', 'Ma has been cooking since ten.', 'present perfect continuous — এই নিয়ম।'),
         ex('আমরা আসার আগে মা রান্না সেরে ফেলেছিলেন।', 'Ma had cooked lunch before we came.', 'past perfect — এই নিয়ম।'),
         ex('একটার মধ্যে মা রান্না সেরে ফেলবেন।', 'Ma will have cooked lunch by one.', 'future perfect — এই নিয়ম।'),

@@ -216,7 +216,7 @@ I **always** get up early. She **never** tells lies.
         q('error', 2, 'tense.present_simple.positive', { prompt: TAP, segments: ['I', 'likes', 'sweets very much.'], wrong: 1, fix: 'like' }, '**I** একজন হলেও তার পরের ক্রিয়ায় s বসে না, তাই like। যেমন: I drink milk at night.'),
         q('error', 3, 'tense.present_simple.positive', { prompt: TAP, segments: ['Ravi and Mina', 'goes', 'to school together.'], wrong: 1, fix: 'go' }, 'and দিয়ে দুজন — বহুবচন: Ravi and Mina go।'),
         q('translate', 2, 'tense.present_simple.positive', { prompt: { bn: 'তারা একটা গ্রামে থাকে।' }, accept: ['They live in a village.'] }, '"তারা থাকে" স্থায়ী কথা, তাই সাধারণ বর্তমান; They বহুবচন বলে s ছাড়া **live**। যেমন: They work in a factory.'),
-        q('translate', 3, 'tense.present_simple.third_person_s', { prompt: { bn: 'আমার দাদা দিল্লিতে কাজ করেন।' }, accept: ['My elder brother works in Delhi.', 'My brother works in Delhi.', 'My grandfather works in Delhi.', 'My older brother works in Delhi.'] }, '"করেন" সম্মানের রূপ, কিন্তু মানুষ একজন — তাই works।'),
+        q('translate', 3, 'tense.present_simple.third_person_s', { prompt: { bn: 'আমার দাদা দিল্লিতে কাজ করেন।' }, accept: ['My elder brother works in Delhi.', 'My brother works in Delhi.', 'My older brother works in Delhi.'] }, '"করেন" সম্মানের রূপ, কিন্তু মানুষ একজন — তাই works।'),
       ],
     }),
 

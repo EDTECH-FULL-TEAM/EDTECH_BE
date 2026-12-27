@@ -455,7 +455,7 @@ module.exports = {
       translate: [
         { bn: 'মা বললেন, "তাড়াতাড়ি এসো।"', en: 'Mother said, "Come early."', note: 'উক্তির আগে কমা, ভেতরে full stop।' },
         { bn: 'শিক্ষক জিজ্ঞেস করলেন, "তুমি কি পড়েছ?"', en: 'The teacher asked, "Have you studied?"', note: 'প্রশ্নচিহ্ন ভেতরে।' },
-        { bn: 'তার একটাই লক্ষ্য: পুলিশ অফিসার হওয়া।', en: 'He had one aim: to become a police officer.' },
+        { bn: 'তার একটাই লক্ষ্য: পুলিশ অফিসার হওয়া।', en: 'He has one aim: to become a police officer.' },
         { bn: 'দেরি হয়ে গিয়েছিল; আমরা বাড়ি ফিরলাম।', en: 'It was late; we went home.' },
       ],
       rightWrong: [

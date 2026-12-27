@@ -65,7 +65,7 @@ module.exports = {
 
 **কৌশল:** না-বাচক করার আগে বাক্যে সাহায্যকারী (am, is, can, have …) খোঁজো। পেলে তার পরে not; না পেলে কাল আর কর্তা দেখে do / does / did এনে তার পরে not, আর মূল ক্রিয়ার s / ed সরিয়ে দাও।
 
-**অনুবাদের সময়:** "আমি মাছ খাই না" — I do not eat fish; "সে কাল আসেনি" — He did not come yesterday; "আমার কোনো ভাই নেই" — I do not have any brother / I have no brother।`,
+**অনুবাদের সময়:** "আমি মাছ খাই না" — I do not eat fish; "সে কাল আসেনি" — He did not come yesterday; "আমার কোনো ভাই নেই" — I do not have any brothers / I have no brother।`,
       rules: [
         { formula: 'auxiliary + not (is not, cannot, have not)', note: 'সাহায্যকারী থাকলে তার পরে not।' },
         { formula: 'do / does / did + not + base verb', note: 'সাধারণ ক্রিয়ায় do / does / did + not, তারপর মূল রূপ।' },
@@ -81,7 +81,7 @@ module.exports = {
       translate: [
         { bn: 'আমি মাছ খাই না।', en: 'I do not eat fish.', note: 'do not + মূল রূপ।' },
         { bn: 'ট্রেনটা সময়মতো আসেনি।', en: 'The train did not arrive on time.', note: 'অতীত — did not।' },
-        { bn: 'আমার কোনো ভাই নেই।', en: 'I do not have any brother.' },
+        { bn: 'আমার কোনো ভাই নেই।', en: 'I do not have any brothers.' },
         { bn: 'আকাশ পরিষ্কার নয়।', en: 'The sky is not clear.' },
       ],
       rightWrong: [
@@ -403,7 +403,7 @@ wh- প্রশ্নে: "তুমি **কোথায়** থাকো?" �
         q('error', 3, 'stype.exclamatory_optative', { prompt: TAP, segments: ['God may', 'give you', 'peace and happiness!'], wrong: 0, fix: 'May God' }, 'প্রার্থনার বাক্যে **May** আগে বসে, তারপর God। যেমন: May your family stay safe!'),
         q('order', 2, 'stype.exclamatory_optative', { prompt: { bn: 'সাজাও: "আকাশটা কত সুন্দর!"' }, answer: ['How', 'beautiful', 'the', 'sky', 'is!'] }, 'আগে **How** beautiful, তারপর কর্তা the sky, শেষে is। যেমন: How sweet the song is!'),
         q('translate', 2, 'stype.exclamatory_optative', { prompt: { bn: 'কী দারুণ আইডিয়া!' }, accept: ['What a great idea!', 'What a wonderful idea!', 'What a brilliant idea!', 'What an idea!', 'What a nice idea!'] }, 'idea একটা, তাই **What a** তারপর গুণের শব্দ আর idea, শেষে !। যেমন: What a clever plan!'),
-        q('translate', 3, 'stype.exclamatory_optative', { prompt: { bn: 'তুমি সফল হও!' }, accept: ['May you succeed!', 'May you be successful!', 'May you be happy and successful!'] }, 'শুভকামনা জানাতে **May** আগে, তারপর you আর মূল রূপ succeed বা be। যেমন: May you win!'),
+        q('translate', 3, 'stype.exclamatory_optative', { prompt: { bn: 'তুমি সফল হও!' }, accept: ['May you succeed!', 'May you be successful!'] }, 'শুভকামনা জানাতে **May** আগে, তারপর you আর মূল রূপ succeed বা be। যেমন: May you win!'),
       ],
     }),
 

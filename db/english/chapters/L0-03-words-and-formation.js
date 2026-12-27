@@ -68,7 +68,7 @@ Prefix জুড়লে **মূল শব্দের বানান বদ�
         ex('সে অসুখী।', 'He is unhappy.', 'un + happy — অসুখী।'),
         ex('আমি দুধ অপছন্দ করি।', 'I dislike milk.', 'dis + like — অপছন্দ করা।'),
         ex('এটা অসম্ভব।', 'This is impossible.', 'p-এর আগে im।'),
-        ex('গাড়ি চালানো এখানে বেআইনি।', 'Parking here is illegal.', 'l-এর আগে il — দুটো l।'),
+        ex('এখানে গাড়ি রাখা বেআইনি।', 'Parking here is illegal.', 'l-এর আগে il — দুটো l।'),
         ex('তোমার উত্তরটা আবার লেখো।', 'Rewrite your answer.', 're = আবার।'),
         ex('আমাকে ভুল বুঝো না।', 'Don\'t misunderstand me.', 'mis = ভুলভাবে।'),
       ],

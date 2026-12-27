@@ -559,7 +559,7 @@ module.exports = {
         q('mcq', 3, 'vocab.health', { prompt: { bn: '"prescription" মানে কী?' }, options: ['ডাক্তারের লেখা ওষুধের তালিকা', 'হাসপাতালের বিল', 'ডাক্তারের সাক্ষাতের সময়'], answer: 0, whyWrong: [null, 'বিল — bill।', 'appointment — মনে রাখো।'] }, 'prescription — এই নিয়ম।'),
         q('mcq', 3, 'vocab.health', { prompt: { en: 'He was ___ from the hospital yesterday.', bn: '"হাসপাতাল থেকে ছুটি পেল"' }, options: ['admitted', 'discharged', 'released'], answer: 1, whyWrong: ['admitted — ভর্তি।', null, 'released — জেল থেকে।'] }, 'discharged — এই নিয়ম।'),
         q('fill', 1, 'vocab.health', { prompt: { en: 'You should ___ a doctor.', bn: '"ডাক্তার দেখানো উচিত"' }, accept: ['see', 'consult', 'visit'] }, 'see a doctor — এই নিয়ম।'),
-        q('fill', 2, 'vocab.health', { prompt: { en: 'I have a ___ in my tooth. (দাঁতে ব্যথা — এক শব্দে: tooth + ache)', bn: 'এক শব্দে লেখো।' }, accept: ['toothache'] }, 'toothache — এই নিয়ম।'),
+        q('fill', 2, 'vocab.health', { prompt: { en: 'I have a ___. (দাঁতে ব্যথা — এক শব্দে: tooth + ache)', bn: 'এক শব্দে লেখো।' }, accept: ['toothache'] }, 'toothache — এই নিয়ম।'),
         q('error', 2, 'vocab.health', { prompt: TAP, segments: ['Since yesterday,', 'my head is paining', 'very badly.'], wrong: 1, fix: 'I have had a headache' }, 'headache — এই নিয়ম।'),
         q('error', 3, 'vocab.health', { prompt: TAP, segments: ['She took her son', 'to show the doctor', 'in the evening.'], wrong: 1, fix: 'to see the doctor' }, 'see a doctor — এই নিয়ম।'),
         q('correct', 2, 'vocab.health', { prompt: { en: 'I am having cold.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I have a cold.', 'I have got a cold.'] }, 'have a cold — এই নিয়ম।'),

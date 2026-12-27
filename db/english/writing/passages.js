@@ -32,7 +32,7 @@ const PASSAGES = [
         'He was about five years old.',
       ], 'be.past_main', 'বয়স ছিল — was … years old।'),
       s('সে নিজের বাড়ির ঠিকানা বলতে পারছিল না।', [
-        'He could not tell his home address.',
+        'He could not give his home address.',
         'He could not say the address of his house.',
         'He could not tell the address of his house.',
         'He was unable to tell his home address.',

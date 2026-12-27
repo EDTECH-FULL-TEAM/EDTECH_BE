@@ -22,7 +22,7 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 const { createApp } = require('../src/app');
 const { EnglishSpokenProgress } = require('../src/models');
 const statsBuffer = require('../src/services/questionStats.buffer');
-const { validateSpokenModule, validateAllSpoken, loadSpokenFiles, SPOKEN_MODULES } = require('../db/english/spoken');
+const { validateSpokenModule, validateAllSpoken, loadSpokenFiles, lessonMinutes, MIN_MINUTES, SPOKEN_MODULES } = require('../db/english/spoken');
 
 const S101 = require('../db/english/spoken/S1-01-greetings');
 const S204 = require('../db/english/spoken/S2-04-shopping');
@@ -83,10 +83,24 @@ test('remaining S2-S4 chapters are substantial and published', () => {
   }
 });
 
-test('generated expression notes teach the function of useful phrases', () => {
-  const use = (module, phrase) => module.expressions.find((item) => item.en === phrase)?.use_bn;
-  assert.equal(use(S204, 'Could I see the medium one, please?'), 'অনুমতি চাইতে বা কোনো কাজ করা যাবে কি না জানতে।');
-  assert.equal(use(S206, 'Should I turn left at the crossing?'), 'পরের কাজ বা কোনো তথ্য ঠিক কি না নিশ্চিত হতে।');
+test('every phrase has its own "when to use" note, and a lesson without written notes is refused', () => {
+  for (const { mod } of loadSpokenFiles()) {
+    const notes = mod.expressions.map((e) => e.use_bn);
+    assert.equal(new Set(notes).size, notes.length, `${mod.id}: the same note on two phrases`);
+  }
+  const { createBookModule } = require('../db/english/spoken/bookModule');
+  assert.throws(() => createBookModule({ id: 'S2-04' }), /expressions .* missing/);
+});
+
+test('every lesson has at least 30 minutes of practice, a second conversation, patterns, questions and a talk', () => {
+  const mods = loadSpokenFiles().map((x) => x.mod);
+  assert.equal(mods.length, 23);
+  for (const mod of mods) {
+    assert.ok(mod.minutes >= MIN_MINUTES, `${mod.id}: ${mod.minutes}`);
+    assert.equal(mod.minutes, lessonMinutes(mod), mod.id);
+    assert.ok(mod.dialogue2.lines.length && mod.patterns.length && mod.questions.length && mod.talk.sample, mod.id);
+    assert.equal(new Set(mod.practice.map((p) => p.id)).size, mod.practice.length, `${mod.id}: practice ids`);
+  }
 });
 
 test('spoken validator: catches broken modules', () => {

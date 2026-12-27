@@ -171,7 +171,7 @@ I / He / She / They **will have finished**.
       ],
       examples: [
         ex('সে ছ\'টার মধ্যে শেষ করে ফেলবে।', 'She will have finished by six.', 'will have + V3 — এই নিয়ম।'),
-        ex('সে ছ\'টার মধ্যে শেষ করতে পারবে না।', 'She will not have finished by six.', 'will not have — এই নিয়ম।'),
+        ex('ছ\'টার মধ্যে তার শেষ হবে না।', 'She will not have finished by six.', 'will not have — এই নিয়ম।'),
         ex('সে কি ছ\'টার মধ্যে শেষ করে ফেলবে?', 'Will she have finished by six?', 'Will + কর্তা + have।'),
         ex('ছ\'টার মধ্যে সে কতটা শেষ করবে?', 'How much will she have finished by six?', 'WH প্রশ্ন।'),
         ex('সে ততক্ষণে চলে গিয়ে থাকবে।', 'He will have gone by then.', 'he — তবুও have।'),

@@ -4,7 +4,7 @@
  * L2-11 Future Continuous Tense. Format: db/english/README.md. Check: npm run english:check
  *
  * Scope: meaning (in progress at a future moment, routine future, polite questions about plans), will be + -ing in
- * all four sentence forms, vs will + V1, Bengali "তখন করতে থাকব / করছি থাকব" and its traps.
+ * all four sentence forms, vs will + V1, Bengali "তখন করতে থাকব" and its traps.
  */
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -23,7 +23,7 @@ module.exports = {
   status: 'PUBLISHED',
   review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
-    bn: 'ভবিষ্যতের কোনো মুহূর্তে যে কাজ চলতে থাকবে — "কাল এই সময় আমি ট্রেনে যাচ্ছি থাকব / পরীক্ষা দিতে থাকব" — ইংরেজিতে will be + -ing। চার রূপ, ভদ্রভাবে কারও পরিকল্পনা জানতে চাওয়া, will + V1-এর সঙ্গে পার্থক্য, আর বাংলা থেকে অনুবাদ।',
+    bn: 'ভবিষ্যতের কোনো মুহূর্তে যে কাজ চলতে থাকবে — "কাল এই সময় আমি ট্রেনে যেতে থাকব / পরীক্ষা দিতে থাকব" — ইংরেজিতে will be + -ing। চার রূপ, ভদ্রভাবে কারও পরিকল্পনা জানতে চাওয়া, will + V1-এর সঙ্গে পার্থক্য, আর বাংলা থেকে অনুবাদ।',
     en: 'Actions in progress at a future moment: will be + -ing, polite questions about plans, and how it differs from will + V1.',
   },
   prerequisites: ['L2-10'],
@@ -71,7 +71,7 @@ module.exports = {
       ],
       examples: [
         ex('কাল দশটায় আমি পরীক্ষা দিতে থাকব।', 'At ten tomorrow, I will be writing my exam.', 'মুহূর্তে চলমান।'),
-        ex('কাল এই সময় আমরা ট্রেনে যাচ্ছি থাকব।', 'At this time tomorrow, we will be travelling by train.', 'at this time tomorrow — এই নিয়ম।'),
+        ex('কাল এই সময় আমরা ট্রেনে যেতে থাকব।', 'At this time tomorrow, we will be travelling by train.', 'at this time tomorrow — এই নিয়ম।'),
         ex('তুমি পৌঁছনোর সময় আমি রান্না করতে থাকব।', 'When you arrive, I will be cooking dinner.', 'চলমান + ঘটনা।'),
         ex('আমি তো ডাকঘরের পাশ দিয়েই যাব।', 'I will be passing the post office anyway.', 'স্বাভাবিক নিয়মে।'),
         ex('তুমি কি আজ রাতে গাড়িটা ব্যবহার করবে?', 'Will you be using the car tonight?', 'ভদ্র প্রশ্ন।'),
@@ -123,7 +123,7 @@ module.exports = {
       concepts: ['tense.future_continuous'],
       learn: 'গঠন: **কর্তা + will be + V-ing** — সব কর্তার সঙ্গে একই। না-বাচক: **will not (won\'t) be + V-ing**। প্রশ্ন: **Will + কর্তা + be + V-ing?** WH: **WH + will + কর্তা + be + V-ing?** তিন টুকরো — will, be, -ing — একটাও বাদ যায় না, আর be কখনো is / are হয় না।',
       why: '"I will working", "She will is coming", "Will be you waiting?" — গঠনের তিনটে টুকরোর কোনো একটা বাদ পড়া বা ভুল জায়গায় বসা এই tense-এর সবচেয়ে চেনা ভুল। প্রশ্নে শুধু will সামনে যায়, be থাকে কর্তার পরে — এটা অভ্যাস হলে আর ভুল হয় না।',
-      concept: `বাংলায় "করতে থাকব / -ছি থাকব" — একটা ক্রিয়ারূপ।
+      concept: `বাংলায় "করতে থাকব" — একটা ক্রিয়ারূপ।
 
 ইংরেজিতে তিন টুকরো, এই ক্রমে:
 ১. **will**
@@ -213,7 +213,7 @@ I **will be waiting**. She **will be waiting**. They **will be waiting**.
       title: { en: 'Will + V1 or will be + -ing, and Bengali to English', bn: 'Will + V1 না will be + -ing, আর বাংলা থেকে অনুবাদ' },
       minutes: 12,
       concepts: ['tense.future_continuous'],
-      learn: 'দুটোই ভবিষ্যৎ, কিন্তু ভাব আলাদা: **will + V1** — কাজটা ঘটবে (শুরু, শেষ বা সিদ্ধান্ত); **will be + -ing** — একটা মুহূর্তে কাজটা **চলতে থাকবে**। "দশটায় সিনেমা দেখব" — দশটায় শুরু (will watch); "দশটায় সিনেমা দেখতে থাকব" — দশটায় চলবে (will be watching)। বাংলার "**করতে থাকব / -ছি থাকব / তখন … করব**" সাধারণত will be + -ing।',
+      learn: 'দুটোই ভবিষ্যৎ, কিন্তু ভাব আলাদা: **will + V1** — কাজটা ঘটবে (শুরু, শেষ বা সিদ্ধান্ত); **will be + -ing** — একটা মুহূর্তে কাজটা **চলতে থাকবে**। "দশটায় সিনেমা দেখব" — দশটায় শুরু (will watch); "দশটায় সিনেমা দেখতে থাকব" — দশটায় চলবে (will be watching)। বাংলার "**করতে থাকব / তখন … করব**" সাধারণত will be + -ing।',
       why: 'বাংলায় দুই ভাবই অনেক সময় একই "-ব" দিয়ে বলি, তাই ইংরেজিতে সব জায়গায় will + V1 বসে যায়। আর ভদ্র প্রশ্নে will be + -ing না জানলে অফিসের ইংরেজি রুক্ষ শোনায়। এই অংশে দুটো রূপ পাশাপাশি রেখে পার্থক্যটা পাকা করা হবে।',
       concept: `বাংলায়:
 - "কাল দশটায় আমি রওনা **দেব**।" — দশটায় শুরু → I **will leave** at ten.
@@ -249,7 +249,7 @@ I **will be waiting**. She **will be waiting**. They **will be waiting**.
 **পরীক্ষার ফাঁদ:** দুটো বিকল্পই ব্যাকরণে চলে এমন প্রশ্নে সময়ের অংশ দেখে বাছো — "at this time tomorrow" থাকলে continuous, "by tomorrow" থাকলে future perfect (L2-12), শুধু "tomorrow" থাকলে will + V1।`,
       rules: [
         { formula: 'will + V1 (happens / starts / decision) · will be + V-ing (in progress at that moment)', note: 'ঘটবে — will + V1; চলতে থাকবে — will be + -ing।' },
-        { formula: 'করতে থাকব / তখন … -ছি থাকব → will be + V-ing', note: 'বাংলার চলমান ভবিষ্যৎ — will be + -ing।' },
+        { formula: 'করতে থাকব → will be + V-ing', note: 'বাংলার চলমান ভবিষ্যৎ — will be + -ing।' },
       ],
       examples: [
         ex('সিনেমা দশটায় শুরু হবে।', 'The film will start at ten.', 'শুরু — will + V1।'),

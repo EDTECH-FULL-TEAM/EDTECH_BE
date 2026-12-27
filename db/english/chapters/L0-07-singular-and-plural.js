@@ -342,7 +342,7 @@ one book, **two books**, **ten students**, **hundred rupees**
       ],
       translate: [
         { bn: 'আমার তিনটে বই আছে।', en: 'I have three books.', note: 'three-র পরে books।' },
-        { bn: 'রাস্তায় অনেক গাছ।', en: 'There are many trees on the road.', note: 'many-র পরে trees।' },
+        { bn: 'রাস্তায় অনেক গাছ।', en: 'There are many trees along the road.', note: 'many-র পরে trees।' },
         { bn: 'সে আমার প্রিয় শিক্ষকদের একজন।', en: 'She is one of my favourite teachers.' },
         { bn: 'আমার ভাইয়ের বয়স দশ বছর।', en: 'My brother is ten years old.', note: 'সাধারণ বাক্যে years।' },
       ],

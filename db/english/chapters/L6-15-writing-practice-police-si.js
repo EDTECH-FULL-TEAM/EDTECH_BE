@@ -80,10 +80,10 @@ module.exports = {
 - এখনো যার ফল চলছে → present perfect: "The truck **has been seized**", "the driver **has been arrested**"।
 
 **কর্মবাচ্য — পুলিশি প্রতিবেদনের স্বাভাবিক ভাষা:**
-"The injured **were sent** to hospital", "A case **has been started**" — কাজটা গুরুত্বপূর্ণ, কে করল তা নয়।
+"The injured **were sent** to hospital", "A case **has been registered**" — কাজটা গুরুত্বপূর্ণ, কে করল তা নয়।
 
 **পুলিশি শব্দভান্ডার:**
-on receiving the information (খবর পেয়ে), reached the spot (ঘটনাস্থলে পৌঁছোল), seized (বাজেয়াপ্ত), arrested (গ্রেফতার), a case has been started (মামলা শুরু হয়েছে), investigation is going on (তদন্ত চলছে)।
+on receiving the information (খবর পেয়ে), reached the spot (ঘটনাস্থলে পৌঁছোল), seized (বাজেয়াপ্ত), arrested (গ্রেফতার), a case has been registered (মামলা রুজু হয়েছে), investigation is going on (তদন্ত চলছে)।
 
 **তথ্য বানিও না:**
 বিন্দুতে নাম নেই — নাম দিও না; আহতরা কেমন আছেন বলা না থাকলে "their condition is stable" লিখো না; নতুন সংখ্যাও নয়।
@@ -100,14 +100,14 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         ex('আহতদের জেলা হাসপাতালে পাঠানো হলো।', 'The injured were sent to the district hospital.', 'কর্মবাচ্য।'),
         ex('ট্রাকটা বাজেয়াপ্ত করা হয়েছে।', 'The truck has been seized.', 'present perfect passive — মনে রাখো।'),
         ex('চালককে গ্রেফতার করা হয়েছে।', 'The driver has been arrested.', 'present perfect passive — মনে রাখো।'),
-        ex('একটা মামলা শুরু হয়েছে, তদন্ত চলছে।', 'A case has been started, and investigation is going on.', 'শেষ বাক্য।'),
+        ex('একটা মামলা রুজু হয়েছে, তদন্ত চলছে।', 'A case has been registered, and the investigation is going on.', 'শেষ বাক্য।'),
         ex('একটা দ্রুতগামী ট্রাক একটা ভ্যানকে ধাক্কা মারল।', 'A speeding truck hit a cycle-van.', 'অতীত।'),
       ],
       translate: [
         { bn: 'খবর পেয়ে পুলিশের একটা দল ঘটনাস্থলে পৌঁছোল।', en: 'On receiving the information, a police team reached the spot.', literal: 'Getting news, a team of police reached at the place of incident.', note: 'reach — প্রিপোজিশন নয়।' },
         { bn: 'চালককে গ্রেফতার করা হয়েছে।', en: 'The driver has been arrested.', literal: 'The driver is arrested.', note: 'has been arrested — মনে রাখো।' },
         { bn: 'আহতদের জেলা হাসপাতালে পাঠানো হলো।', en: 'The injured were sent to the district hospital.' },
-        { bn: 'একটা মামলা শুরু হয়েছে, তদন্ত চলছে।', en: 'A case has been started, and investigation is going on.' },
+        { bn: 'একটা মামলা রুজু হয়েছে, তদন্ত চলছে।', en: 'A case has been registered, and the investigation is going on.' },
       ],
       rightWrong: [
         { wrong: 'The driver is arrested and the truck is seized.', right: 'The driver has been arrested, and the truck has been seized.', why: 'present perfect passive — মনে রাখো।' },
@@ -131,7 +131,7 @@ on receiving the information (খবর পেয়ে), reached the spot (ঘ�
         q('mcq', 2, 'police.report', { prompt: { en: 'The driver ___ arrested and is now in police custody.', bn: 'ক্রিয়া।' }, options: ['has been', 'is being', 'will'], answer: 0, whyWrong: [null, 'এখনো চলছে বোঝায়।', 'অসম্পূর্ণ।'] }, 'has been arrested — এই নিয়ম।'),
         q('mcq', 2, 'police.report', { prompt: { bn: '"খবর পেয়ে" — প্রতিবেদনের ইংরেজিতে কোনটা?' }, options: ['On receiving the information', 'In getting the news', 'After get the information'], answer: 0, whyWrong: [null, 'অস্বাভাবিক।', 'ব্যাকরণে ভুল।'] }, 'on + -ing — এই নিয়ম।'),
         q('mcq', 3, 'police.report', { prompt: { bn: 'বিন্দুতে আহতদের নাম নেই। কী করবে?' }, options: ['Write "two people" without names', 'Invent two names', 'Leave out the injured'], answer: 0, whyWrong: [null, 'তথ্য বানানো।', 'বিন্দু বাদ।'] }, 'তথ্য বানানো নয়।'),
-        q('mcq', 3, 'police.report', { prompt: { bn: 'প্রতিবেদনের শেষ বাক্য হিসেবে কোনটা উপযুক্ত?' }, options: ['A case has been started, and investigation is going on.', 'Yours faithfully, OC.', 'I hope you liked my report.'], answer: 0, whyWrong: [null, 'চিঠির সমাপ্তি।', 'বেমানান।'] }, 'পুলিশি সমাপ্তি।'),
+        q('mcq', 3, 'police.report', { prompt: { bn: 'প্রতিবেদনের শেষ বাক্য হিসেবে কোনটা উপযুক্ত?' }, options: ['A case has been registered, and the investigation is going on.', 'Yours faithfully, OC.', 'I hope you liked my report.'], answer: 0, whyWrong: [null, 'চিঠির সমাপ্তি।', 'বেমানান।'] }, 'পুলিশি সমাপ্তি।'),
         q('fill', 1, 'police.report', { prompt: { en: 'A police team reached the ___ within fifteen minutes.', bn: '"ঘটনাস্থল"' }, accept: ['spot'] }, 'the spot — এই নিয়ম।'),
         q('fill', 2, 'police.report', { prompt: { en: 'The truck has been ___ by the police. (seize)', bn: 'ক্রিয়ার তৃতীয় রূপ।' }, accept: ['seized'] }, 'seized — এই নিয়ম।'),
         q('error', 2, 'police.report', { prompt: TAP, segments: ['The police team', 'reached at', 'the spot quickly.'], wrong: 1, fix: 'reached' }, 'reach — এই নিয়ম।'),

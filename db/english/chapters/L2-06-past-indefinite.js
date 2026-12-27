@@ -225,7 +225,7 @@ module.exports = {
         q('error', 2, 'tense.past_simple.positive', { prompt: TAP, segments: ['The police', 'catched the thief', 'near the station.'], wrong: 1, fix: 'caught the thief' }, 'catch অনিয়মিত ক্রিয়া, ed নেয় না; অতীত রূপ **caught**। যেমন: The cat caught a mouse.'),
         q('error', 3, 'tense.past_simple.positive', { prompt: TAP, segments: ['She carryed', 'the heavy bag', 'all the way home.'], wrong: 0, fix: 'She carried' }, 'carry-তে y-এর আগে r ব্যঞ্জন, তাই y বদলে ied: **carried**। একই ভাবে: try → tried।'),
         q('translate', 2, 'tense.past_simple.positive', { prompt: { bn: 'আমি তাকে একটা চিঠি পাঠালাম।' }, accept: ['I sent him a letter.', 'I sent her a letter.', 'I sent a letter to him.', 'I sent a letter to her.'] }, 'পাঠালাম অতীতের কাজ, আর send-এর অতীত রূপ **sent**, sended নয়। যেমন: He sent me a photo.'),
-        q('translate', 3, 'tense.past_simple.positive', { prompt: { bn: 'আমরা পুজোয় খুব আনন্দ করলাম।' }, accept: ['We enjoyed the Puja very much.', 'We enjoyed a lot during the Puja.', 'We enjoyed the Puja a lot.', 'We had a lot of fun during the Puja.'] }, 'আনন্দ করলাম অতীতের কথা, তাই **enjoyed** বা had a lot of fun। যেমন: They enjoyed the fair.'),
+        q('translate', 3, 'tense.past_simple.positive', { prompt: { bn: 'আমরা পুজোয় খুব আনন্দ করলাম।' }, accept: ['We enjoyed the Puja very much.', 'We had a lot of fun during the Puja.', 'We enjoyed the Puja a lot.'] }, 'আনন্দ করলাম অতীতের কথা, তাই **enjoyed** বা had a lot of fun। যেমন: They enjoyed the fair.'),
       ],
     }),
 

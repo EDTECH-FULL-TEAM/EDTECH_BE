@@ -118,11 +118,11 @@ const PARAGRAPHS = [
   {
     id: 'P-M01', level: 'medium',
     title: { en: 'A Train Journey', bn: 'একটা ট্রেন যাত্রা' }, topic: { en: 'Travel', bn: 'ভ্রমণ' },
-    words: [w('যাত্রা', 'journey'), w('ভিড়', 'crowded'), w('জানলার ধারে', 'by the window'), w('দৃশ্য', 'scenery')],
+    words: [w('যাত্রা', 'journey'), w('ভিড়ে ঠাসা', 'crowded'), w('জানলার ধারে', 'by the window'), w('দৃশ্য', 'scenery')],
     sentences: [
       s('গত মাসে আমি ট্রেনে করে দার্জিলিং গিয়েছিলাম।', ['Last month I went to Darjeeling by train.', 'I went to Darjeeling by train last month.', 'Last month, I travelled to Darjeeling by train.'], 'prep.to_from_with_by', 'যানবাহনে করে — by train (a / the ছাড়া)।'),
       s('ট্রেনটা হাওড়া থেকে রাত দশটায় ছেড়েছিল।', ['The train left Howrah at ten at night.', 'The train left Howrah at 10 p.m.', 'The train left from Howrah at ten at night.', 'The train departed from Howrah at ten at night.'], 'tense.past_simple.positive', 'leave-এর V2 left।'),
-      s('কামরাটা খুব ভিড় ছিল।', ['The compartment was very crowded.', 'The coach was very crowded.'], 'be.past_main', 'ছিল — was।'),
+      s('কামরাটায় খুব ভিড় ছিল।', ['The compartment was very crowded.', 'The coach was very crowded.'], 'be.past_main', 'ছিল — was।'),
       s('আমি জানলার ধারে বসে বাইরের দৃশ্য দেখছিলাম।', ['I was sitting by the window and watching the scenery outside.', 'Sitting by the window, I was watching the scenery outside.', 'I sat by the window and watched the scenery outside.', 'I was sitting by the window, watching the scenery outside.'], 'tense.past_continuous', 'দেখছিলাম — was watching।'),
       s('এমন সুন্দর যাত্রা আমি আগে কখনো করিনি।', ['I had never made such a beautiful journey before.', 'I had never had such a beautiful journey before.', 'I had never enjoyed such a beautiful journey before.', 'I have never made such a beautiful journey before.'], 'tense.past_perfect', 'আগে কখনো করিনি — had never …।'),
     ],
@@ -166,7 +166,7 @@ const PARAGRAPHS = [
   {
     id: 'P-M05', level: 'medium',
     title: { en: 'The Ganga', bn: 'গঙ্গা' }, topic: { en: 'Rivers', bn: 'নদী' },
-    words: [w('উৎপত্তি', 'originate / rise'), w('প্রবাহিত হওয়া', 'flow'), w('পবিত্র', 'holy'), w('দূষিত', 'polluted')],
+    words: [w('উৎপন্ন হওয়া', 'originate / rise'), w('প্রবাহিত হওয়া', 'flow'), w('পবিত্র', 'holy'), w('দূষিত', 'polluted')],
     sentences: [
       s('গঙ্গা ভারতের দীর্ঘতম নদী।', ['The Ganga is the longest river in India.', "The Ganga is India's longest river.", 'The Ganges is the longest river in India.'], 'article.proper_nouns', 'নদীর নামের আগে the।'),
       s('এটা হিমালয় থেকে উৎপন্ন হয়েছে।', ['It rises in the Himalayas.', 'It originates in the Himalayas.', 'It originates from the Himalayas.', 'It has its source in the Himalayas.'], 'article.proper_nouns', 'পর্বতমালার আগে the।'),
@@ -196,7 +196,7 @@ const PARAGRAPHS = [
       s('তবু আমরা প্রতিদিন অনেক জল অপচয় করি।', ['Yet we waste a lot of water every day.', 'Still, we waste a lot of water every day.', 'Yet we waste much water every day.', 'Still we waste a lot of water daily.'], 'noun.countable_uncountable', 'water অগণনীয় — a lot of water।'),
       s('অনেক জায়গায় ভূগর্ভস্থ জলের স্তর নেমে যাচ্ছে।', ['In many places the groundwater level is falling.', 'The groundwater level is going down in many places.', 'In many places the level of groundwater is falling.'], 'tense.present_continuous.form', 'নেমে যাচ্ছে — is falling।'),
       s('কল খোলা রেখে দাঁত মাজা উচিত নয়।', ['We should not brush our teeth with the tap running.', 'We should not keep the tap open while brushing our teeth.', 'One should not leave the tap running while brushing.', 'We should not leave the tap open while brushing our teeth.'], 'modal.should', 'উচিত নয় — should not।'),
-      s('বৃষ্টির জল ধরে রাখলে জলের অভাব অনেকটা কমবে।', ['If we harvest rainwater, the shortage of water will reduce a lot.', 'Rainwater harvesting can greatly reduce the water shortage.', 'If we store rainwater, the water shortage will be reduced a lot.', 'If we save rainwater, the shortage of water will decrease greatly.'], 'cond.first', 'শর্ত — If + present, … will + V1।'),
+      s('বৃষ্টির জল ধরে রাখলে জলের অভাব অনেকটা কমবে।', ['If we harvest rainwater, the shortage of water will decrease a lot.', 'Rainwater harvesting can greatly reduce the water shortage.', 'If we store rainwater, the water shortage will be reduced a lot.', 'If we save rainwater, the shortage of water will decrease greatly.'], 'cond.first', 'শর্ত — If + present, … will + V1।'),
     ],
   },
   {
@@ -218,7 +218,7 @@ const PARAGRAPHS = [
     title: { en: 'Cyclone in the Coastal Areas', bn: 'উপকূলে ঘূর্ণিঝড়' }, topic: { en: 'Disaster', bn: 'দুর্যোগ' },
     words: [w('ঘূর্ণিঝড়', 'cyclone'), w('উপকূল', 'coast'), w('আশ্রয় শিবির', 'relief camp / shelter'), w('ক্ষয়ক্ষতি', 'damage'), w('ত্রাণ', 'relief')],
     sentences: [
-      s('গত মে মাসে একটা ভয়ংকর ঘূর্ণিঝড় রাজ্যের উপকূলে আছড়ে পড়েছিল।', ['Last May a severe cyclone hit the coast of the state.', 'In May last year a terrible cyclone struck the coast of the state.', 'Last May, a terrible cyclone hit the coastal areas of the state.'], 'tense.past_simple.positive', 'আছড়ে পড়া — hit / strike।'),
+      s('গত মে মাসে একটা ভয়ংকর ঘূর্ণিঝড় রাজ্যের উপকূলে আছড়ে পড়েছিল।', ['Last May a severe cyclone hit the coast of the state.', 'Last May a terrible cyclone struck the coast of the state.', 'Last May, a terrible cyclone hit the coastal areas of the state.'], 'tense.past_simple.positive', 'আছড়ে পড়া — hit / strike।'),
       s('ঝড় আসার আগেই হাজার হাজার মানুষকে নিরাপদ জায়গায় সরিয়ে নেওয়া হয়েছিল।', ['Thousands of people had been moved to safe places before the storm arrived.', 'Before the storm came, thousands of people had been shifted to safe places.', 'Thousands of people were moved to safe places before the storm arrived.', 'Thousands of people had been evacuated to safe places before the cyclone arrived.'], 'voice.tenses', 'আগেই সরানো হয়েছিল — had been moved।'),
       s('তা সত্ত্বেও বহু ঘরবাড়ি আর খেতের ব্যাপক ক্ষতি হয়।', ['In spite of this, many houses and fields were badly damaged.', 'Even so, many houses and fields suffered heavy damage.', 'Despite this, many houses and crops were badly damaged.', 'In spite of that, many houses and fields were severely damaged.'], 'conj.vs_preposition', 'তা সত্ত্বেও — In spite of / Despite + noun।'),
       s('সরকার ক্ষতিগ্রস্তদের জন্য খাবার, জল আর ওষুধ পাঠিয়েছিল।', ['The government sent food, water and medicines for the affected people.', 'The government sent food, water and medicine to the affected people.', 'The government sent food, water and medicines to those affected.'], 'tense.past_simple.positive', 'ক্ষতিগ্রস্তরা — the affected people।'),
@@ -302,7 +302,7 @@ const PARAGRAPHS = [
     title: { en: 'Plastic Pollution', bn: 'প্লাস্টিক দূষণ' }, topic: { en: 'Environment', bn: 'পরিবেশ' },
     words: [w('পচে না', 'does not decompose'), w('নর্দমা', 'drain'), w('নিষিদ্ধ', 'banned'), w('বিকল্প', 'alternative'), w('সচেতনতা', 'awareness')],
     sentences: [
-      s('প্লাস্টিক শত শত বছরেও পচে না।', ['Plastic does not decompose even in hundreds of years.', 'Plastic does not rot even after hundreds of years.', 'Plastic takes hundreds of years to decompose.'], 'neg.do_support', 'না-বাচক — does not + V1।'),
+      s('প্লাস্টিক শত শত বছরেও পচে না।', ['Plastic does not decompose even in hundreds of years.', 'Plastic does not rot even after hundreds of years.'], 'neg.do_support', 'না-বাচক — does not + V1।'),
       s('প্লাস্টিকের ব্যাগে নর্দমা আটকে গিয়ে শহরে জল জমে।', ['Plastic bags block the drains, and the city gets waterlogged.', 'Drains get blocked by plastic bags, and water collects in the city.', 'When plastic bags block the drains, the city gets waterlogged.', 'Plastic bags choke the drains, causing waterlogging in the city.'], 'voice.basics', 'আটকে গিয়ে — block / get blocked।'),
       s('অনেক রাজ্যে পাতলা প্লাস্টিক ব্যাগ নিষিদ্ধ করা হয়েছে।', ['Thin plastic bags have been banned in many states.', 'Many states have banned thin plastic bags.', 'In many states thin plastic bags have been banned.'], 'voice.tenses', 'নিষিদ্ধ করা হয়েছে — have been banned।'),
       s('আমাদের উচিত কাপড় বা পাটের ব্যাগ ব্যবহার করা।', ['We should use cloth or jute bags.', 'We ought to use cloth or jute bags.', 'We should use bags made of cloth or jute.'], 'modal.should', 'উচিত — should + V1।'),
@@ -342,8 +342,8 @@ const PARAGRAPHS = [
     sentences: [
       s('নারীর ক্ষমতায়ন ছাড়া একটি দেশের প্রকৃত উন্নতি সম্ভব নয়।', ['Real progress of a country is not possible without women empowerment.', 'Without the empowerment of women, a country cannot truly progress.', 'The real progress of a country is not possible without the empowerment of women.', 'Without women empowerment, real progress of a country is not possible.'], 'prep.to_from_with_by', 'ছাড়া — without।'),
       s('গ্রামের বহু মহিলা স্বনির্ভর গোষ্ঠীতে যোগ দিয়েছেন।', ['Many women in villages have joined self-help groups.', 'Many village women have joined self-help groups.', 'Many women of the villages have joined self-help groups.'], 'tense.present_perfect.form', 'যোগ দিয়েছেন — have joined; join-এর পরে to লাগে না।'),
-      s('তারা ব্যাংক থেকে ঋণ নিয়ে ছোট ব্যবসা শুরু করেছেন।', ['They have taken loans from banks and started small businesses.', 'They have started small businesses with loans from banks.', 'Taking loans from banks, they have started small businesses.', 'They have taken loans from the bank and started small businesses.'], 'nonfinite.participle', 'নিয়ে ... করেছেন — taken ... and started, বা Taking ... দিয়ে শুরু।'),
-      s('এর ফলে তারা আর্থিকভাবে স্বনির্ভর হয়ে উঠছেন।', ['As a result, they are becoming financially self-reliant.', 'As a result, they are becoming economically self-reliant.', 'As a result, they are becoming financially independent.'], 'tense.present_continuous.use', 'হয়ে উঠছেন — চলমান পরিবর্তন: are becoming।'),
+      s('তাঁরা ব্যাংক থেকে ঋণ নিয়ে ছোট ব্যবসা শুরু করেছেন।', ['They have taken loans from banks and started small businesses.', 'They have started small businesses with loans from banks.', 'Taking loans from banks, they have started small businesses.', 'They have taken loans from the bank and started small businesses.'], 'nonfinite.participle', 'নিয়ে ... করেছেন — taken ... and started, বা Taking ... দিয়ে শুরু।'),
+      s('এর ফলে তাঁরা আর্থিকভাবে স্বনির্ভর হয়ে উঠছেন।', ['As a result, they are becoming financially self-reliant.', 'As a result, they are becoming economically self-reliant.', 'As a result, they are becoming financially independent.'], 'tense.present_continuous.use', 'হয়ে উঠছেন — চলমান পরিবর্তন: are becoming।'),
       s('পরিবারের সিদ্ধান্ত নেওয়ার ক্ষেত্রেও এখন তাদের মতামতকে গুরুত্ব দেওয়া হয়।', ['Their opinion is now given importance in family decisions too.', 'Their opinions are now valued in family decisions as well.', 'Now their opinion is given importance in family decision-making too.', 'Their views are now given importance in family decisions too.'], 'voice.basics', 'গুরুত্ব দেওয়া হয় — is given importance (passive present)।'),
     ],
   },
@@ -386,7 +386,7 @@ const PARAGRAPHS = [
   {
     id: 'P-X07', level: 'exam',
     title: { en: 'The Sundarbans', bn: 'সুন্দরবন' }, topic: { en: 'Geography & environment', bn: 'ভূগোল ও পরিবেশ' },
-    words: [w('ম্যানগ্রোভ', 'mangrove'), w('বদ্বীপ', 'delta'), w('বিপন্ন', 'endangered'), w('জলস্তর', 'sea level'), w('কর্তব্য', 'duty'), w('রক্ষা করা', 'protect')],
+    words: [w('ম্যানগ্রোভ', 'mangrove'), w('বদ্বীপ', 'delta'), w('বিপন্ন', 'endangered'), w('সমুদ্রের জলস্তর', 'sea level'), w('কর্তব্য', 'duty'), w('রক্ষা করা', 'protect')],
     sentences: [
       s('সুন্দরবন পৃথিবীর বৃহত্তম ম্যানগ্রোভ অরণ্য।', ['The Sundarbans is the largest mangrove forest in the world.', "The Sundarbans is the world's largest mangrove forest.", 'The Sundarbans are the largest mangrove forest in the world.'], 'degree.forms', 'বৃহত্তম — the largest (superlative, the লাগে)।'),
       s('এটি গঙ্গা ও ব্রহ্মপুত্রের বদ্বীপ অঞ্চলে অবস্থিত।', ['It is situated in the delta of the Ganga and the Brahmaputra.', 'It is located in the delta region of the Ganges and the Brahmaputra.', 'It lies in the delta of the Ganga and the Brahmaputra.', 'It is situated in the delta region of the Ganga and the Brahmaputra.'], 'article.proper_nouns', 'নদীর নামের আগে the — the Ganga, the Brahmaputra।'),

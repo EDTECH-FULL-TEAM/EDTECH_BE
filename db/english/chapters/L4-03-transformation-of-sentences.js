@@ -322,7 +322,7 @@ module.exports = {
         q('error', 2, 'transform.interrogative', { prompt: TAP, segments: ['What is', 'the use to complain', 'now?'], wrong: 1, fix: 'the use of complaining' }, 'use of + -ing — এই নিয়ম।'),
         q('error', 3, 'transform.interrogative', { prompt: TAP, segments: ['"I shall never forget you."', '→ Shall I never', 'forget you?'], wrong: 1, fix: '→ Shall I ever' }, 'never → ever — এই নিয়ম।'),
         q('correct', 2, 'transform.interrogative', { prompt: { en: 'What is the use to cry over spilt milk?', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['What is the use of crying over spilt milk?', 'What is the use of crying over spilled milk?'] }, 'use of + -ing — এই নিয়ম।'),
-        q('translate', 2, 'transform.interrogative', { prompt: { bn: 'কে না মাকে ভালোবাসে?' }, accept: ['Who does not love his mother?', 'Who does not love their mother?', 'Who does not love one\'s mother?', 'Who does not love her mother?'] }, 'না-প্রশ্ন।'),
+        q('translate', 2, 'transform.interrogative', { prompt: { bn: 'কে না মাকে ভালোবাসে?' }, accept: ['Who does not love his mother?', 'Who does not love their mother?', 'Who does not love her mother?'] }, 'না-প্রশ্ন।'),
         q('translate', 3, 'transform.interrogative', { prompt: { bn: 'কেঁদে কী লাভ?' }, accept: ['What is the use of crying?', 'What is the point of crying?', 'What is the good of crying?', 'What use is crying?', 'What is the use of weeping?'] }, 'what is the use of + -ing — এই নিয়ম।'),
       ],
     }),

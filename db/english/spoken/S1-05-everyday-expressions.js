@@ -43,22 +43,22 @@ module.exports = {
     { en: 'quickly', bn: 'তাড়াতাড়ি', example: 'Please come quickly.' },
   ],
   pronunciation: [
-    { en: 'excuse me', say_bn: 'ইক্‌স্‌কিউজ্‌ মি', tip_bn: 'শেষের s-টা "জ"-এর মতো: ex-CUSE।' },
+    { en: 'excuse me', say_bn: 'ইক্‌স্‌কিউজ্‌ মি', tip_bn: 'excuse-এর s-টা "জ"-এর মতো, জোর দ্বিতীয় অংশে: ex-CUSE।' },
     { en: 'sorry', say_bn: 'সরি', tip_bn: 'ছোট "অ" — "সোরি" নয়।' },
     { en: 'welcome', say_bn: 'ওয়েল্‌কাম্‌', tip_bn: 'জোর প্রথম অংশে: WEL-come।' },
   ],
   mistakes: [
-    { wrong: 'Give one ticket.', right: 'One ticket, please. / Could I have one ticket, please?', why_bn: 'please ছাড়া আদেশের মতো শোনায়।' },
-    { wrong: 'Sorry, can I get past? (before moving past)', right: 'Excuse me, can I get past?', why_bn: 'কিছু করার আগে excuse me; ভুল হয়ে গেলে পরে sorry।' },
-    { wrong: 'Thank you. — Welcome.', right: 'Thank you. — You\'re welcome.', why_bn: 'শুধু "Welcome" মানে "স্বাগত" — উত্তরে You\'re welcome বলো।' },
-    { wrong: 'Please give me water.', right: 'Could I have some water, please?', why_bn: 'please শুরুতে বসালেও আদেশের মতো লাগে — অনুরোধে Could I have … , please?' },
+    { wrong: 'Give one ticket.', right: 'One ticket, please. / Could I have one ticket, please?', why_bn: 'কাকে দেবেন (me) বলা হয়নি, please-ও নেই — তাই ভুল আর আদেশের মতো শোনায়।' },
+    { wrong: 'Can you please to help me?', right: 'Can you please help me?', why_bn: 'can-এর পরে to বসে না — সরাসরি help।' },
+    { wrong: 'Please repeat again.', right: 'Please say that again. / Please repeat that.', why_bn: 'repeat মানেই আবার বলা — তাই সঙ্গে again বসে না।' },
+    { wrong: 'Do you have a change?', right: 'Do you have change?', why_bn: 'খুচরো টাকা বোঝালে change গোনা যায় না — আগে a বসে না।' },
   ],
   speak: [
     { en: 'Excuse me, does this bus go to Esplanade?', bn: 'শুনছেন, এই বাস কি এসপ্ল্যানেড যায়?' },
     { en: 'One ticket, please.', bn: 'একটা টিকিট দিন।' },
     { en: 'Sorry, I don\'t have change.', bn: 'দুঃখিত, খুচরো নেই।' },
     { en: 'Thank you very much.', bn: 'অনেক ধন্যবাদ।' },
-    { en: 'You\'re welcome.', bn: 'ঠিক আছে / স্বাগত।' },
+    { en: 'You\'re welcome.', bn: 'ঠিক আছে / ধন্যবাদের কিছু নেই।' },
     { en: 'Could you help me, please?', bn: 'একটু সাহায্য করবেন?' },
   ],
   roleplay: {

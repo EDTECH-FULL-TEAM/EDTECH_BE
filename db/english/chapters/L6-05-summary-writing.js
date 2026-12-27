@@ -86,8 +86,8 @@ summary লেখার আগে প্রশ্নের নির্দেশ
       examples: [
         ex('অনুচ্ছেদটা হাওড়ার একটা কারখানার আগুনের বর্ণনা দেয়।', 'The passage describes a fire at a factory in Howrah.', 'reporting frame — মনে রাখো।'),
         ex('এই গল্পে লেখক দেখান কীভাবে এক গরিব ছেলে দৌড়ে জেতে।', 'In this story, the writer shows how a poor boy wins a race.', 'গল্পের summary।'),
-        ex('এক বাক্যে: শর্ট সার্কিটে আগুন, কেউ আহত হয়নি।', 'A short-circuit fire destroyed goods at a Howrah factory, but no one was hurt.', 'এক-বাক্যের summary।'),
-        ex('মূল বিন্দুগুলো লেখো।', 'List the main points.', 'বিন্দু চাওয়া।'),
+        ex('এক বাক্যে: হাওড়ার এক কারখানায় শর্ট সার্কিটের আগুনে মালপত্র নষ্ট হয়েছে, তবে কেউ আহত হয়নি।', 'A short-circuit fire destroyed goods at a Howrah factory, but no one was hurt.', 'এক-বাক্যের summary।'),
+        ex('মূল কথাগুলোর তালিকা করো।', 'List the main points.', 'বিন্দু চাওয়া।'),
         ex('প্রায় ৫০ শব্দে সারাংশ লেখো।', 'Summarise the passage in about 50 words.', 'দৈর্ঘ্য প্রশ্নে।'),
         ex('লেখক যুক্তি দেন যে পরীক্ষার চাপ কমানো উচিত।', 'The writer argues that exam pressure should be reduced.', 'argues that — মনে রাখো।'),
       ],
@@ -95,7 +95,7 @@ summary লেখার আগে প্রশ্নের নির্দেশ
         { bn: 'অনুচ্ছেদটা হাওড়ার একটা কারখানার আগুনের বর্ণনা দেয়।', en: 'The passage describes a fire at a factory in Howrah.', literal: 'The passage gives description about a fire in a factory of Howrah.', note: 'describes + বস্তু।' },
         { bn: 'প্রায় ৫০ শব্দে সারাংশ লেখো।', en: 'Summarise the passage in about 50 words.' },
         { bn: 'লেখক যুক্তি দেন যে পরীক্ষার চাপ কমানো উচিত।', en: 'The writer argues that exam pressure should be reduced.' },
-        { bn: 'মূল বিন্দুগুলো লেখো।', en: 'List the main points.' },
+        { bn: 'মূল কথাগুলোর তালিকা করো।', en: 'List the main points.' },
       ],
       rightWrong: [
         { wrong: 'The passage describes about a fire.', right: 'The passage describes a fire.', why: 'describe-এর পরে about নয়।' },
@@ -125,7 +125,7 @@ summary লেখার আগে প্রশ্নের নির্দেশ
         q('error', 2, 'summary.vs_precis', { prompt: TAP, segments: ['The writer', 'discusses about', 'the problem of traffic.'], wrong: 1, fix: 'discusses' }, 'discuss + বস্তু।'),
         q('error', 3, 'summary.vs_precis', { prompt: { bn: '"Sum up in one sentence" প্রশ্নের উত্তরে কোন অংশ বাড়তি?' }, segments: ['A fire destroyed goods at a Howrah factory,', 'but no one was hurt.', 'I think factories should be checked more often.'], wrong: 2, fix: '(delete — opinion and a second sentence)' }, 'নিজের মত নয়, এক বাক্য।'),
         q('correct', 2, 'summary.vs_precis', { prompt: { en: 'The passage describes about a fire in a factory.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['The passage describes a fire in a factory.', 'The passage describes a fire at a factory.'] }, 'about বাদ।'),
-        q('translate', 2, 'summary.vs_precis', { prompt: { bn: 'মূল বিন্দুগুলো লেখো।' }, accept: ['List the main points.', 'Write the main points.', 'Write down the main points.', 'Note down the main points.'] }, 'main points — এই নিয়ম।'),
+        q('translate', 2, 'summary.vs_precis', { prompt: { bn: 'মূল কথাগুলোর তালিকা করো।' }, accept: ['List the main points.', 'Write the main points.', 'Write down the main points.', 'Note down the main points.'] }, 'main points — এই নিয়ম।'),
         q('translate', 3, 'summary.vs_precis', { prompt: { bn: 'লেখক যুক্তি দেন যে পরীক্ষার চাপ কমানো উচিত।' }, accept: ['The writer argues that exam pressure should be reduced.', 'The author argues that exam pressure should be reduced.', 'The writer argues that the pressure of exams should be reduced.', 'The writer argues that exam pressure should be lowered.'] }, 'argues that — এই নিয়ম।'),
       ],
     }),

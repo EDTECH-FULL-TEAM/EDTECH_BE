@@ -247,7 +247,7 @@ I **have been reading**. She **has been reading**. They **have been reading**.`,
         ex('আমি পাঁচটা চিঠি লিখেছি।', 'I have written five letters.', 'সংখ্যা — perfect।'),
         ex('সে দশটা থেকে রান্না করছে।', 'She has been cooking since ten.', 'দৈর্ঘ্য — continuous।'),
         ex('সে তিনটে পদ রেঁধেছে।', 'She has cooked three dishes.', 'সংখ্যা — perfect।'),
-        ex('আমি ২০২২ থেকে এই ফোনটা ব্যবহার করছি।', 'I have had this phone since 2022.', 'have = আছে — perfect।'),
+        ex('২০২২ থেকে এই ফোনটা আমার কাছে আছে।', 'I have had this phone since 2022.', 'have = আছে — perfect।'),
         ex('আমি কিছুদিন মাসির বাড়িতে থাকছি।', 'I have been staying with my aunt for a few days.', 'সাময়িক — continuous।'),
       ],
       translate: [

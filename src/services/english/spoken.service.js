@@ -22,8 +22,11 @@ let cache = null;
 
 function signature(dir) {
   try {
-    return fs.readdirSync(dir).filter((f) => FILE.test(f)).sort().map((f) => {
-      const st = fs.statSync(path.join(dir, f));
+    const extra = path.join(dir, 'extra');
+    const files = fs.readdirSync(dir).filter((f) => FILE.test(f)).map((f) => path.join(dir, f));
+    if (fs.existsSync(extra)) files.push(...fs.readdirSync(extra).filter((f) => f.endsWith('.js')).map((f) => path.join(extra, f)));
+    return files.sort().map((f) => {
+      const st = fs.statSync(f);
       return `${f}:${st.size}:${st.mtimeMs}`;
     }).join('|');
   } catch {
@@ -38,7 +41,7 @@ function load({ dir = DIR, fresh = false } = {}) {
     if (signature(dir) === cache.signature) return cache;
   }
   const sig = signature(dir);
-  for (const key of Object.keys(require.cache)) if (path.dirname(key) === path.resolve(dir)) delete require.cache[key];
+  for (const key of Object.keys(require.cache)) if ([path.resolve(dir), path.resolve(dir, 'extra')].includes(path.dirname(key))) delete require.cache[key];
   const errors = [];
   const modules = new Map();
   const practice = new Map(); // practice id → { item, mod }

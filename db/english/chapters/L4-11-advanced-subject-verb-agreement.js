@@ -43,7 +43,7 @@ module.exports = {
 |---|---|---|
 | The quality **of these mangoes** is good. | quality | is |
 | The price **of vegetables** has gone up. | price | has |
-| The boys **in the last bench** are noisy. | boys | are |
+| The boys **on the last bench** are noisy. | boys | are |
 | A list **of names** was put up. | list | was |
 
 **one of the …**
@@ -119,7 +119,7 @@ module.exports = {
         q('mcq', 3, 'sva2.long_subject', { prompt: { en: 'He is the only one of the players who ___ the rules.', bn: '"শুধু একজন"' }, options: ['know', 'knows', 'are knowing'], answer: 1, whyWrong: ['the only one — একবচন।', null, 'বহুবচন নয়।'] }, 'the only one — একবচন।'),
         q('mcq', 3, 'sva2.long_subject', { prompt: { en: 'It is I who ___ responsible.', bn: 'who-র আগে I।' }, options: ['is', 'am', 'are'], answer: 1, whyWrong: ['I-এর সঙ্গে is নয়।', null, 'are নয়।'] }, 'who-র আগে I — am।'),
         q('fill', 1, 'sva2.long_subject', { prompt: { en: 'A list of names ___ put up on the board yesterday. (was / were)', bn: 'ঠিক ক্রিয়া লেখো।' }, accept: ['was'] }, 'মূল কর্তা list।'),
-        q('fill', 2, 'sva2.long_subject', { prompt: { en: 'The boys in the last bench ___ very noisy. (is / are)', bn: 'ঠিক ক্রিয়া লেখো।' }, accept: ['are'] }, 'মূল কর্তা boys।'),
+        q('fill', 2, 'sva2.long_subject', { prompt: { en: 'The boys on the last bench ___ very noisy. (is / are)', bn: 'ঠিক ক্রিয়া লেখো।' }, accept: ['are'] }, 'মূল কর্তা boys।'),
         q('error', 2, 'sva2.long_subject', { prompt: TAP, segments: ['The cost of these books', 'are too high', 'for poor students.'], wrong: 1, fix: 'is too high' }, 'মূল কর্তা cost।'),
         q('error', 3, 'sva2.long_subject', { prompt: TAP, segments: ['He is one of those writers', 'who writes', 'for children.'], wrong: 1, fix: 'who write' }, 'who-র আগে writers।'),
         q('correct', 2, 'sva2.long_subject', { prompt: { en: 'One of the girls have lost her bag.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['One of the girls has lost her bag.'] }, 'one of — একবচন।'),

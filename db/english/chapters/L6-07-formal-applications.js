@@ -89,7 +89,7 @@ module.exports = {
       ],
       examples: [
         ex('প্রতি, ব্লক উন্নয়ন আধিকারিক।', 'To, The Block Development Officer,', 'প্রাপক।'),
-        ex('থানার ভারপ্রাপ্ত আধিকারিক।', 'The Officer-in-Charge, Chinsurah Police Station, Hooghly', 'থানা।'),
+        ex('ভারপ্রাপ্ত আধিকারিক, চুঁচুড়া থানা, হুগলি।', 'The Officer-in-Charge, Chinsurah Police Station, Hooghly', 'থানা।'),
         ex('বিষয়: গ্রামের রাস্তা সারানোর অনুরোধ।', 'Subject: Request for repair of the village road', 'Subject — মনে রাখো।'),
         ex('আপনাকে জানাতে লিখছি যে আমাদের গ্রামের রাস্তা ভেঙে গেছে।', 'I am writing to inform you that the road in our village is badly damaged.', 'আধুনিক শুরু।'),
         ex('বিনীত নিবেদন এই যে …', 'I beg to state that …', 'পুরোনো শুরু।'),
@@ -98,7 +98,7 @@ module.exports = {
       translate: [
         { bn: 'বিষয়: গ্রামের রাস্তা সারানোর অনুরোধ।', en: 'Subject: Request for repair of the village road', literal: 'Subject: Village road repair request kindly do', note: 'Request for + নামপদ।' },
         { bn: 'আপনাকে জানাতে লিখছি যে আমাদের গ্রামের রাস্তা ভেঙে গেছে।', en: 'I am writing to inform you that the road in our village is badly damaged.' },
-        { bn: 'থানার ভারপ্রাপ্ত আধিকারিক।', en: 'The Officer-in-Charge' },
+        { bn: 'ভারপ্রাপ্ত আধিকারিক।', en: 'The Officer-in-Charge' },
         { bn: 'আপনার বিশ্বস্ত,', en: 'Yours faithfully,' },
       ],
       rightWrong: [

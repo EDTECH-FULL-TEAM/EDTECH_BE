@@ -159,7 +159,7 @@ module.exports = {
 
 **কৌশল:** continuous বাক্য বানাতে আগে কর্তা দেখে am / is / are বাছো, তারপর ক্রিয়ায় -ing। প্রশ্নে শুধু am / is / are-কে কর্তার আগে টেনে আনো।
 
-**পরীক্ষার ফাঁদ:** কর্তা দূরে থাকলে am / is / are মেলাতে ভুল হয় — The boys in the last bench **are** talking (boys বহুবচন, bench নয়)। আর প্রশ্নের শেষে উত্তর লেখার সময় ছোট উত্তরে -ing রাখবে না: Yes, they are।
+**পরীক্ষার ফাঁদ:** কর্তা দূরে থাকলে am / is / are মেলাতে ভুল হয় — The boys on the last bench **are** talking (boys বহুবচন, bench নয়)। আর প্রশ্নের শেষে উত্তর লেখার সময় ছোট উত্তরে -ing রাখবে না: Yes, they are।
 
 **অনুবাদের সময়:** "তুমি কেন কাঁদছ?" — Why are you crying?; "সে কী রান্না করছে?" — What is she cooking?; "তারা খেলছে না" — They are not playing। প্রশ্নে বাংলার মতো "you are" ক্রমে লিখে ফেলো না।`,
       rules: [
@@ -311,7 +311,7 @@ module.exports = {
         q('error', 2, 'verb.ing_spelling', { prompt: TAP, segments: ['The children', 'are siting', 'under the tree.'], wrong: 1, fix: 'are sitting' }, 'sit-এর শেষে একটা স্বরবর্ণের পরে একটা ব্যঞ্জন, তাই t দুবার: **sitting**। যেমন: get থেকে getting।'),
         q('error', 3, 'verb.ing_spelling', { prompt: TAP, segments: ['I am', 'helpping my mother', 'in the kitchen.'], wrong: 1, fix: 'helping my mother' }, 'help-এর শেষে দুটো ব্যঞ্জনবর্ণ (l আর p) আছে, তাই p দ্বিগুণ হয় না: **helping**। যেমন: jump থেকে jumping।'),
         q('correct', 2, 'verb.ing_spelling', { prompt: { en: 'She is writeing a letter.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['She is writing a letter.'] }, 'write-এর শেষের e উচ্চারণ হয় না, তাই ing-এর আগে বাদ যায়: **writing**। যেমন: drive থেকে driving।'),
-        q('translate', 2, 'verb.ing_spelling', { prompt: { bn: 'তারা মাঠে দৌড়োচ্ছে।' }, accept: ['They are running in the field.', 'They are running on the field.', 'They are running in the ground.'] }, '"দৌড়োচ্ছে" মানে এখন চলছে, তাই are + ing; run-এর n দুবার হয়: **running**। যেমন: They are digging a hole.'),
+        q('translate', 2, 'verb.ing_spelling', { prompt: { bn: 'তারা মাঠে দৌড়োচ্ছে।' }, accept: ['They are running in the field.', 'They are running on the field.', 'They are running on the ground.'] }, '"দৌড়োচ্ছে" মানে এখন চলছে, তাই are + ing; run-এর n দুবার হয়: **running**। যেমন: They are digging a hole.'),
       ],
     }),
 
@@ -453,7 +453,7 @@ module.exports = {
         { bn: 'আমার দেরি হয়ে যাচ্ছে।', en: 'I am getting late.', note: 'হচ্ছে — getting।' },
         { bn: 'সে দরজার কাছে দাঁড়িয়ে আছে।', en: 'He is standing near the door.', note: 'দাঁড়িয়ে আছে — is standing।' },
         { bn: 'স্যার ক্লাস নিচ্ছেন।', en: 'Sir is taking the class.' },
-        { bn: 'আমি ২০১৫ সাল থেকে কলকাতায় থাকছি।', en: 'I have been living in Kolkata since 2015.' },
+        { bn: 'আমি ২০১৫ সাল থেকে কলকাতায় আছি।', en: 'I have been living in Kolkata since 2015.' },
       ],
       rightWrong: [
         { wrong: 'I am living in Kolkata since 2015.', right: 'I have been living in Kolkata since 2015.', why: 'since — perfect continuous — এই নিয়ম।' },

@@ -262,7 +262,7 @@ module.exports = {
         { formula: 'have not + V3 … yet · Have … V3 … yet?', note: 'yet — না-বাচক আর প্রশ্নে, বাক্যের শেষে।' },
       ],
       examples: [
-        ex('আমি এই মাত্র পৌঁছেছি।', 'I have just reached.', 'just — মাঝে।'),
+        ex('আমি এই মাত্র পৌঁছেছি।', 'I have just arrived.', 'just — মাঝে।'),
         ex('বাসটা আগেই ছেড়ে দিয়েছে।', 'The bus has already left.', 'already — মাঝে।'),
         ex('আমি এখনো খাইনি।', 'I have not eaten yet.', 'yet — শেষে।'),
         ex('তুমি কি কখনো বরফ দেখেছ?', 'Have you ever seen snow?', 'ever — প্রশ্নে।'),

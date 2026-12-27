@@ -297,7 +297,7 @@ Residents complained that the road was narrow and had no speed-breakers. The pol
       examples: [
         ex('গ্রামের ছ\'টা নলকূপের চারটে অকেজো।', 'Of the six tube-wells in the village, four are out of order.', 'বিন্দু → বাক্য।'),
         ex('মার্চ থেকে সেগুলো চলছে না।', 'They have not been working since March.', 'since → present perfect — মনে রাখো।'),
-        ex('ফলে মানুষকে খাবার জলের জন্য দু\'কিলোমিটার হাঁটতে হচ্ছে।', 'As a result, people have to walk about two kilometres for drinking water.', 'সংযোজক।'),
+        ex('ফলে মানুষকে খাবার জলের জন্য প্রায় দু\'কিলোমিটার হাঁটতে হচ্ছে।', 'As a result, people have to walk about two kilometres for drinking water.', 'সংযোজক।'),
         ex('নলকূপগুলো এখনই সারানো উচিত।', 'The tube-wells should be repaired at once.', 'সুপারিশ।'),
         ex('আপনার নির্দেশমতো ১২ জুন আমি সুগন্ধা গ্রাম পরিদর্শন করি।', 'As directed by you, I visited Sugandha village on 12 June.', 'ভূমিকা।'),
         ex('বিষয়: সুগন্ধা গ্রামের পানীয় জল নিয়ে প্রতিবেদন।', 'Subject: Report on drinking water in Sugandha village', 'Subject — মনে রাখো।'),
@@ -306,7 +306,7 @@ Residents complained that the road was narrow and had no speed-breakers. The pol
         { bn: 'মার্চ থেকে সেগুলো চলছে না।', en: 'They have not been working since March.', literal: 'They are not working since March.', note: 'since — present perfect — মনে রাখো।' },
         { bn: 'নলকূপগুলো এখনই সারানো উচিত।', en: 'The tube-wells should be repaired at once.' },
         { bn: 'আপনার নির্দেশমতো ১২ জুন আমি সুগন্ধা গ্রাম পরিদর্শন করি।', en: 'As directed by you, I visited Sugandha village on 12 June.' },
-        { bn: 'ফলে মানুষকে খাবার জলের জন্য দু\'কিলোমিটার হাঁটতে হচ্ছে।', en: 'As a result, people have to walk about two kilometres for drinking water.' },
+        { bn: 'ফলে মানুষকে খাবার জলের জন্য প্রায় দু\'কিলোমিটার হাঁটতে হচ্ছে।', en: 'As a result, people have to walk about two kilometres for drinking water.' },
       ],
       rightWrong: [
         { wrong: 'Tube-wells — 6. Out of order — 4. Since March.', right: 'Of the six tube-wells in the village, four have been out of order since March.', why: 'বিন্দু → পূর্ণ বাক্য।' },
@@ -403,14 +403,14 @@ on 20 January · last Sunday · yesterday — এগুলোর সঙ্গে
         ex('প্রায় চল্লিশটা মডেল প্রদর্শিত হয়।', 'About forty models were displayed.', 'were + V3 — মনে রাখো।'),
         ex('প্রধান অতিথি মেলার উদ্বোধন করেন।', 'The fair was inaugurated by the chief guest.', 'by + কর্তা।'),
         ex('সেরা তিনটে দলকে পুরস্কার দেওয়া হয়।', 'Prizes were distributed to the best three teams.', 'কর্মবাচ্য।'),
-        ex('ডাক্তার বলেন যে এক ইউনিট রক্ত তিনটে প্রাণ বাঁচাতে পারে।', 'The doctor said that one unit of blood could save up to three lives.', 'can → could — মনে রাখো।'),
+        ex('ডাক্তার বলেন যে এক ইউনিট রক্ত তিনটে পর্যন্ত প্রাণ বাঁচাতে পারে।', 'The doctor said that one unit of blood could save up to three lives.', 'can → could — মনে রাখো।'),
         ex('ধন্যবাদ জ্ঞাপনের মাধ্যমে মেলা শেষ হয়।', 'The fair ended with a vote of thanks.', 'সমাপ্তি।'),
       ],
       translate: [
         { bn: 'সেরা তিনটে দলকে পুরস্কার দেওয়া হয়।', en: 'Prizes were distributed to the best three teams.', literal: 'Prizes distributed to best three teams.', note: 'were বাদ দিলে ভুল।' },
         { bn: 'প্রায় চল্লিশটা মডেল প্রদর্শিত হয়।', en: 'About forty models were displayed.' },
         { bn: 'প্রধান অতিথি মেলার উদ্বোধন করেন।', en: 'The fair was inaugurated by the chief guest.' },
-        { bn: 'ডাক্তার বলেন যে এক ইউনিট রক্ত তিনটে প্রাণ বাঁচাতে পারে।', en: 'The doctor said that one unit of blood could save up to three lives.' },
+        { bn: 'ডাক্তার বলেন যে এক ইউনিট রক্ত তিনটে পর্যন্ত প্রাণ বাঁচাতে পারে।', en: 'The doctor said that one unit of blood could save up to three lives.' },
       ],
       rightWrong: [
         { wrong: 'The prizes distributed by the Headmaster.', right: 'The prizes were distributed by the Headmaster.', why: 'be লাগে।' },

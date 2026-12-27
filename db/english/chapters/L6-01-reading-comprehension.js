@@ -430,7 +430,7 @@ module.exports = {
         q('error', 3, 'rc.vocab_context', { prompt: { bn: 'কোন ব্যাখ্যাটা প্রসঙ্গের সঙ্গে মেলে না?' }, segments: ['In "a light bag", light means not heavy;', 'in "switch on the light", light means a lamp;', 'in "launch a phone", launch means fire a rocket.'], wrong: 2, fix: 'in "launch a phone", launch means bring to the market.' }, 'চেনা অর্থের ফাঁদ।'),
         q('correct', 2, 'rc.vocab_context', { prompt: { en: '"Parched" means "thirst".', bn: 'রূপ মিলিয়ে ঠিক করো।' }, accept: ['"Parched" means "very thirsty".'] }, 'বিশেষণ — বিশেষণ।'),
         q('translate', 2, 'rc.vocab_context', { prompt: { bn: 'কোম্পানিটা একটা নতুন ফোন বাজারে আনবে।' }, accept: ['The company will launch a new phone.', 'The company will introduce a new phone.', 'The company will bring out a new phone.', 'The company is going to launch a new phone.'] }, 'launch — এই নিয়ম।'),
-        q('translate', 3, 'rc.vocab_context', { prompt: { bn: 'রবি ভীতু, কিন্তু তার বোন খুব সাহসী।' }, accept: ['Ravi is timid, but his sister is very bold.', 'Ravi is timid, but his sister is very brave.', 'Ravi is shy, but his sister is very bold.', 'Ravi is timid but his sister is very courageous.'] }, 'বিপরীত সূত্র।'),
+        q('translate', 3, 'rc.vocab_context', { prompt: { bn: 'রবি ভীতু, কিন্তু তার বোন খুব সাহসী।' }, accept: ['Ravi is timid, but his sister is very bold.', 'Ravi is timid, but his sister is very brave.', 'Ravi is timid but his sister is very courageous.'] }, 'বিপরীত সূত্র।'),
       ],
     }),
 
@@ -492,8 +492,8 @@ module.exports = {
         { formula: 'Own words = synonyms + new structure; keep names, numbers and technical terms', note: 'হুবহু তুলো না।' },
       ],
       examples: [
-        ex('মৌমাছিরা জরুরি কারণ তারা পরাগ বয়ে নিয়ে যায়।', 'Bees are important because they carry pollen, which helps fruits grow.', 'প্রশ্নের শব্দে শুরু।'),
-        ex('মৌমাছিরা বিপদে কারণ কীটনাশকে অনেক মারা যাচ্ছে।', 'Bees are in danger because many of them are being killed by powerful pesticides.', 'কর্মবাচ্য + প্রতিশব্দ।'),
+        ex('মৌমাছিরা জরুরি কারণ তারা পরাগ বয়ে নিয়ে যায়, যা ফল ধরতে সাহায্য করে।', 'Bees are important because they carry pollen, which helps fruits grow.', 'প্রশ্নের শব্দে শুরু।'),
+        ex('মৌমাছিরা বিপদে কারণ কড়া কীটনাশকে অনেক মৌমাছি মারা যাচ্ছে।', 'Bees are in danger because many of them are being killed by powerful pesticides.', 'কর্মবাচ্য + প্রতিশব্দ।'),
         ex('মিত্রা হতাশ বোধ করেছিল।', 'Mitra felt disappointed.', 'অতীতের প্রশ্ন — অতীতে উত্তর।'),
         ex('লাইব্রেরিটা ১৯৯৮ সালে খোলে।', 'The library opened in 1998.', 'সংখ্যা হুবহু।'),
         ex('এখন লাইব্রেরিতে পাঁচ হাজারের বেশি বই আছে।', 'At present, the library holds over five thousand books.', 'প্রতিশব্দ: today → at present।'),

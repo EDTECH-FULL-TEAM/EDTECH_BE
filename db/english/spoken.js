@@ -19,6 +19,14 @@
  *       a node is the partner's line; the student picks a reply: a right reply (ok) moves to `next`, a wrong one
  *       shows `why_bn` and lets them try again. Nodes with `end: true` close the conversation.
  *   practice [{ id: '<module>-t01', prompt_bn, accept [en …] }] — text mode: write what you would say
+ *
+ * spoken/extra/<id>.js adds more to a module: longer expressions, vocabulary, pronunciation, mistakes, speak and
+ * practice lists (practice without ids: numbered after the module's own), and four parts of its own:
+ *   dialogue2 { title_bn, situation_bn, speakers, lines [{ speaker, en, bn }] }
+ *   patterns  [{ pattern, bn, use_bn, items [{ bn, en }] }]  — say it aloud, then open the English
+ *   questions [{ en, bn, sample, sample_bn }]                — answer aloud, then open a sample answer
+ *   talk      { prompt_bn, points_bn, starters, sample, sample_bn } — speak alone for a minute
+ * With an extra file, `minutes` is worked out from the content (lessonMinutes) and must reach MIN_MINUTES.
  */
 
 const fs = require('node:fs');
@@ -58,6 +66,11 @@ const SPOKEN_MODULES = Object.freeze([
   m('S4-06', 'unfamiliar-topic', 'Speaking on an unfamiliar topic', 'অচেনা বিষয়ে বলা'),
 ]);
 const MODULE_BY_ID = new Map(SPOKEN_MODULES.map((x) => [x.id, x]));
+
+const MIN_MINUTES = 30;
+/** Seconds one entry takes: listen, say it aloud, and read the Bengali; or answer, check and correct. */
+const SECONDS = { dialogue: 20, lines: 20, expressions: 20, vocabulary: 15, pronunciation: 20, mistakes: 20, speak: 20, patternItems: 12, questions: 35, roleplayNodes: 20, practice: 30, talk: 180 };
+const MORE = { expressions: 6, vocabulary: 6, pronunciation: 2, mistakes: 3, speak: 6, practice: 6 };
 
 const STATUSES = ['DRAFT', 'REVIEWED', 'PUBLISHED'];
 const MIN = { dialogue: 8, expressions: 6, vocabulary: 6, pronunciation: 3, mistakes: 3, speak: 6, practice: 5, roleplayNodes: 4 };
@@ -116,6 +129,73 @@ function checkRoleplay(rp, at, errors) {
   }
   for (const id of ids) if (!seen.has(id)) errors.push(`${at} roleplay.${id}: cannot be reached from start`);
   if (![...seen].some((id) => nodes[id]?.end)) errors.push(`${at}: roleplay never reaches an end node`);
+}
+
+/** How long a module takes to study, in whole minutes, from what it contains. */
+function lessonMinutes(mod) {
+  const n = {
+    dialogue: mod.dialogue?.length, lines: mod.dialogue2?.lines?.length, roleplayNodes: Object.keys(mod.roleplay?.nodes || {}).length,
+    patternItems: (mod.patterns || []).reduce((sum, x) => sum + (x.items?.length || 0), 0), talk: mod.talk ? 1 : 0,
+  };
+  for (const k of ['expressions', 'vocabulary', 'pronunciation', 'mistakes', 'speak', 'questions', 'practice']) n[k] = mod[k]?.length;
+  return Math.floor(Object.entries(SECONDS).reduce((sum, [k, sec]) => sum + (n[k] || 0) * sec, 0) / 60);
+}
+
+/** A module with its extra file added. The module itself is not changed. */
+function withExtra(mod, extra) {
+  if (!extra) return mod;
+  const all = { ...mod, dialogue2: extra.dialogue2, patterns: extra.patterns, questions: extra.questions, talk: extra.talk };
+  for (const k of Object.keys(MORE)) all[k] = [...(mod[k] || []), ...(extra[k] || [])];
+  all.practice = all.practice.map((x, i) => ({ ...x, id: `${mod.id}-t${String(i + 1).padStart(2, '0')}` }));
+  all.minutes = lessonMinutes(all);
+  return all;
+}
+
+/** The parts that only an extra file has. */
+function checkExtra(mod, at, errors) {
+  const pair = (x, where) => { en(x?.en, `${where}.en`, errors); bn(x?.bn, `${where}.bn`, errors); };
+  const some = (arr, min, where) => {
+    if (!Array.isArray(arr) || arr.length < min) errors.push(`${where}: needs at least ${min} entries`);
+    return Array.isArray(arr) ? arr : [];
+  };
+  const d = mod.dialogue2 || {};
+  bn(d.title_bn, `${at} dialogue2.title_bn`, errors);
+  bn(d.situation_bn, `${at} dialogue2.situation_bn`, errors);
+  for (const s of ['A', 'B']) {
+    en(d.speakers?.[s]?.name, `${at} dialogue2.speakers.${s}.name`, errors);
+    bn(d.speakers?.[s]?.role_bn, `${at} dialogue2.speakers.${s}.role_bn`, errors);
+  }
+  some(d.lines, 10, `${at} dialogue2.lines`).forEach((l, i) => {
+    if (!['A', 'B'].includes(l?.speaker)) errors.push(`${at} dialogue2.lines[${i}]: speaker must be A or B`);
+    pair(l, `${at} dialogue2.lines[${i}]`);
+  });
+  some(mod.patterns, 3, `${at} patterns`).forEach((x, i) => {
+    en(x?.pattern, `${at} patterns[${i}].pattern`, errors);
+    bn(x?.bn, `${at} patterns[${i}].bn`, errors);
+    bn(x?.use_bn, `${at} patterns[${i}].use_bn`, errors);
+    some(x?.items, 4, `${at} patterns[${i}].items`).forEach((y, j) => pair(y, `${at} patterns[${i}].items[${j}]`));
+  });
+  some(mod.questions, 6, `${at} questions`).forEach((x, i) => {
+    pair(x, `${at} questions[${i}]`);
+    en(x?.sample, `${at} questions[${i}].sample`, errors);
+    bn(x?.sample_bn, `${at} questions[${i}].sample_bn`, errors);
+  });
+  const t = mod.talk || {};
+  bn(t.prompt_bn, `${at} talk.prompt_bn`, errors);
+  bn(t.sample_bn, `${at} talk.sample_bn`, errors);
+  en(t.sample, `${at} talk.sample`, errors);
+  some(t.points_bn, 3, `${at} talk.points_bn`).forEach((x, i) => bn(x, `${at} talk.points_bn[${i}]`, errors));
+  some(t.starters, 2, `${at} talk.starters`).forEach((x, i) => en(x, `${at} talk.starters[${i}]`, errors));
+  for (const [k, min] of Object.entries(MORE)) if ((mod[k]?.length || 0) < MIN[k] + min) errors.push(`${at}: ${k} needs at least ${MIN[k] + min} entries with the extra file`);
+  for (const k of ['expressions', 'vocabulary', 'speak', 'questions']) {
+    const seen = new Set();
+    for (const x of mod[k] || []) {
+      const key = norm(x?.en);
+      if (seen.has(key)) errors.push(`${at} ${k}: "${x.en}" is there twice`);
+      seen.add(key);
+    }
+  }
+  if (lessonMinutes(mod) < MIN_MINUTES) errors.push(`${at}: about ${lessonMinutes(mod)} minutes of content, needs ${MIN_MINUTES}`);
 }
 
 function validateSpokenModule(mod, file = '') {
@@ -179,6 +259,7 @@ function validateSpokenModule(mod, file = '') {
     if (!Array.isArray(x?.accept) || !x.accept.length) errors.push(`${at} practice[${i}]: accept needs at least one answer`);
     (x?.accept || []).forEach((a, j) => en(a, `${at} practice[${i}].accept[${j}]`, errors));
   });
+  if (mod.dialogue2 || mod.patterns || mod.questions || mod.talk) checkExtra(mod, at, errors);
   return errors;
 }
 
@@ -190,7 +271,9 @@ function loadSpokenFiles(dir = DIR) {
     .sort()
     .map((f) => {
       const file = path.join(dir, f);
-      return { file, mod: require(file) };
+      const extra = path.join(dir, 'extra', `${f.slice(0, 5)}.js`);
+      const mod = require(file);
+      return { file, mod: fs.existsSync(extra) ? withExtra(mod, require(extra)) : mod };
     });
 }
 
@@ -205,7 +288,7 @@ function validateAllSpoken({ files = loadSpokenFiles() } = {}) {
   return errors;
 }
 
-module.exports = { SPOKEN_LEVELS, SPOKEN_MODULES, MIN, DIR, validateSpokenModule, validateAllSpoken, loadSpokenFiles };
+module.exports = { SPOKEN_LEVELS, SPOKEN_MODULES, MIN, MIN_MINUTES, lessonMinutes, withExtra, DIR, validateSpokenModule, validateAllSpoken, loadSpokenFiles };
 
 if (require.main === module) {
   const files = loadSpokenFiles();

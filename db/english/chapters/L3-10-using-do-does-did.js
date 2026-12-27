@@ -75,7 +75,7 @@ module.exports = {
       ],
       examples: [
         ex('সবাই কি নিয়মটা জানে?', 'Does everyone know the rule?', 'everyone একবচন — does।'),
-        ex('আমি আর আমার ভাই কি পাস নিতে হবে?', 'Do my brother and I need a pass?', 'দুজন — do।'),
+        ex('আমার আর আমার ভাইয়ের কি পাস নিতে হবে?', 'Do my brother and I need a pass?', 'দুজন — do।'),
         ex('বাচ্চারা এটা পছন্দ করে না।', 'The children don\'t like it.', 'বহুবচন — don\'t।'),
         ex('খবরটা আমাকে অবাক করে না।', 'The news doesn\'t surprise me.', 'news একবচন — doesn\'t।'),
         ex('পুলিশ কি জানে?', 'Do the police know?', 'police বহুবচন — do।'),

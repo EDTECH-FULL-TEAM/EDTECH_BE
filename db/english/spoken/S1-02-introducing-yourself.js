@@ -103,6 +103,6 @@ module.exports = {
     { id: 'S1-02-t02', prompt_bn: 'বলো তুমি হুগলি থেকে এসেছ।', accept: ['I\'m from Hooghly.', 'I am from Hooghly.', 'I come from Hooghly.'] },
     { id: 'S1-02-t03', prompt_bn: 'বলো তুমি কলকাতায় থাকো।', accept: ['I live in Kolkata.', 'I stay in Kolkata.'] },
     { id: 'S1-02-t04', prompt_bn: 'বলো তুমি বই পড়তে ভালোবাসো।', accept: ['I like reading books.', 'I like reading.', 'I love reading.', 'I love reading books.', 'I like to read books.', 'I like to read.'] },
-    { id: 'S1-02-t05', prompt_bn: 'নিজের কথা বলার পরে অন্যজনকে একই প্রশ্ন উল্টে জিজ্ঞেস করো (দুটি শব্দে)।', accept: ['And you?', 'What about you?', 'How about you?'] },
+    { id: 'S1-02-t05', prompt_bn: 'নিজের কথা বলার পরে অন্যজনকে একই প্রশ্ন উল্টে জিজ্ঞেস করো (ছোট করে)।', accept: ['And you?', 'What about you?', 'How about you?'] },
   ],
 };

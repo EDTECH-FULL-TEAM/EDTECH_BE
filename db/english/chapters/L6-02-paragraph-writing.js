@@ -189,7 +189,7 @@ walking, walking, walking → walking, **this habit, a morning walk, it।**
         ex('যেমন, আমার দাদু রোজ হাঁটেন আর কমই অসুস্থ হন।', 'For example, my grandfather walks daily and rarely falls ill.', 'উদাহরণ।'),
         ex('হাঁটতে টাকা লাগে না। এতে কোনো যন্ত্রও লাগে না।', 'Walking needs no money. It also needs no special equipment.', 'সর্বনামে জোড়া।'),
         ex('এর ফলে এটা সবার পক্ষে সহজ।', 'As a result, it is easy for everyone.', 'কারণ-ফল।'),
-        ex('অন্যভাবে বললে, ছোট অভ্যাস বড় খরচ বাঁচায়।', 'In other words, a small habit can save big medical bills.', 'ব্যাখ্যা।'),
+        ex('অন্যভাবে বললে, ছোট অভ্যাস চিকিৎসার বড় খরচ বাঁচায়।', 'In other words, a small habit can save big medical bills.', 'ব্যাখ্যা।'),
       ],
       translate: [
         { bn: 'হাঁটা হৃদ্‌যন্ত্রকে শক্ত করে।', en: 'Walking makes the heart stronger.', literal: 'Walking makes strong the heart.', note: 'make + বস্তু + বিশেষণ।' },
@@ -383,7 +383,7 @@ walking, walking, walking → walking, **this habit, a morning walk, it।**
         ex('অন্যদিকে, বাড়ির জীবন আরামদায়ক হয়ে ওঠে।', 'On the other hand, life at home becomes cosy.', 'বিন্দু ২।'),
         ex('তা ছাড়া, শহরটাকে তাজা আর সুন্দর দেখায়।', 'Moreover, the city itself looks fresh and beautiful.', 'বিন্দু ৩।'),
         ex('তাই বৃষ্টির দিন আমাদের শহরের দুটো রূপ দেখায়।', 'Thus, a rainy day shows the two faces of our city.', 'শেষ বাক্য।'),
-        ex('এক লাইনে গড়ে দশটা শব্দ।', 'One handwritten line has about ten words.', 'শব্দ গোনা।'),
+        ex('হাতে লেখা এক লাইনে মোটামুটি দশটা শব্দ থাকে।', 'One handwritten line has about ten words.', 'শব্দ গোনা।'),
       ],
       translate: [
         { bn: 'কলকাতায় বৃষ্টির দিন ঝামেলা আর আনন্দ দুটোই আনে।', en: 'A rainy day in Kolkata brings both trouble and joy.' },

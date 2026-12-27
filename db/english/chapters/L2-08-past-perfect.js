@@ -35,7 +35,7 @@ module.exports = {
       minutes: 12,
       concepts: ['tense.past_perfect'],
       learn: 'Past perfect (পুরাঘটিত অতীত) বলে **অতীতের দুটো কাজের মধ্যে যেটা আগে শেষ হয়েছিল**: When I reached the station, the train **had left** (আমি পৌঁছনোর আগেই ট্রেন ছেড়ে গিয়েছিল)। আগের কাজ — **had + V3**; পরের কাজ — **V2**। অতীতের কোনো নির্দিষ্ট সময়ের আগে শেষ হওয়া কাজেও: By 2015, he **had finished** his studies।',
-      why: 'ঘটনার বিবরণে আগে-পরে ঠিক না থাকলে মানে উল্টে যায়: "When I reached, the train left" (আমি পৌঁছতেই ছাড়ল) আর "When I reached, the train had left" (আগেই ছেড়ে গিয়েছিল) — দুটো আলাদা ঘটনা। পরীক্ষায় "had + V3 কোথায় বসবে" — before / after-এর প্রশ্নে এটাই আসে। আবার বাংলা "করেছিলাম" দেখে সব জায়গায় had বসানোও বড় ভুল।',
+      why: 'ঘটনার বিবরণে আগে-পরে ঠিক না থাকলে মানে উল্টে যায়: "When I arrived, the train left" (আমি পৌঁছতেই ছাড়ল) আর "When I arrived, the train had left" (আগেই ছেড়ে গিয়েছিল) — দুটো আলাদা ঘটনা। পরীক্ষায় "had + V3 কোথায় বসবে" — before / after-এর প্রশ্নে এটাই আসে। আবার বাংলা "করেছিলাম" দেখে সব জায়গায় had বসানোও বড় ভুল।',
       concept: `বাংলায় দুটো অতীত কাজ: "আমি স্টেশনে **পৌঁছনোর আগেই** ট্রেন **ছেড়ে গিয়েছিল**।"
 
 কোনটা আগে? ট্রেন ছাড়া। কোনটা পরে? আমার পৌঁছনো।
@@ -57,9 +57,9 @@ When I **reached** the station, the train **had left**.
 had left (আগে) ——→ reached (পরে) ——→ এখন
 
 **মানে কীভাবে বদলায়:**
-- When I reached, the train **left**. — আমি পৌঁছতেই ছাড়ল (পরপর, প্রায় একসঙ্গে)।
-- When I reached, the train **had left**. — আমি পৌঁছনোর আগেই ছেড়ে গিয়েছিল।
-- When I reached, the train **was leaving**. — আমি পৌঁছনোর সময় ছাড়ছিল (চলমান)।
+- When I arrived, the train **left**. — আমি পৌঁছতেই ছাড়ল (পরপর, প্রায় একসঙ্গে)।
+- When I arrived, the train **had left**. — আমি পৌঁছনোর আগেই ছেড়ে গিয়েছিল।
+- When I arrived, the train **was leaving**. — আমি পৌঁছনোর সময় ছাড়ছিল (চলমান)।
 
 **কারণ বোঝাতে:** He was sad because he **had failed** the exam. (দুঃখী ছিল — কারণ আগে ফেল করেছিল)
 
@@ -107,11 +107,11 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         'পরপর ক্রমে বললে had লাগে না।',
       ],
       items: [
-        q('mcq', 1, 'tense.past_perfect', { prompt: { en: 'When I reached the station, the train ___.', bn: '"আমি পৌঁছনোর আগেই ট্রেন ছেড়ে গিয়েছিল।"' }, options: ['left', 'had left', 'has left'], answer: 1, whyWrong: ['left মানে পৌঁছতেই ছাড়ল।', null, 'অতীতের গল্পে has নয়।'] }, 'আমার পৌঁছনোর (reached) আগেই ট্রেন ছেড়েছিল; অতীতের দুটো ঘটনার আগেরটায় **had left**। যেমন: When she came, we had eaten.'),
+        q('mcq', 1, 'tense.past_perfect', { prompt: { en: 'When I reached the station, the train ___.', bn: '"আমি পৌঁছনোর আগেই ট্রেন ছেড়ে গিয়েছিল।"' }, options: ['left', 'had left', 'has left'], answer: 1, whyWrong: ['left মানে পৌঁছতেই ছাড়ল।', null, 'অতীতের গল্পে has নয়।'] }, 'আমার পৌঁছনোর (arrived) আগেই ট্রেন ছেড়েছিল; অতীতের দুটো ঘটনার আগেরটায় **had left**। যেমন: When she came, we had eaten.'),
         q('mcq', 1, 'tense.past_perfect', { prompt: { bn: 'Past perfect-এর গঠন কোনটি?' }, options: ['have + V3', 'had + V3', 'had + V2'], answer: 1, whyWrong: ['এটা present perfect।', null, 'had-এর পরে V3।'] }, 'Past perfect মানে অতীতেরও আগে শেষ হওয়া কাজ, গঠন **had + V3** (ক্রিয়ার তৃতীয় রূপ)। যেমন: He had gone.'),
         q('mcq', 2, 'tense.past_perfect', { prompt: { en: 'He was sad because he ___ the exam.', bn: '"সে ফেল করেছিল বলে দুঃখী ছিল।"' }, options: ['has failed', 'had failed', 'fails'], answer: 1, whyWrong: ['অতীতের গল্পে has নয়।', null, 'অতীতের কথা।'] }, 'আগে ফেল করেছিল, তার ফলে পরে দুঃখী ছিল (was), তাই আগের কাজে **had failed**। যেমন: He was happy because he had won.'),
         q('mcq', 2, 'tense.past_perfect', { prompt: { en: 'By 2015, she ___ her studies.', bn: '"২০১৫-র মধ্যে সে পড়া শেষ করে ফেলেছিল।"' }, options: ['finished', 'had finished', 'has finished'], answer: 1, whyWrong: ['by + অতীত সময় — had ভালো।', null, 'অতীতের সময় — has নয়।'] }, 'By 2015 মানে অতীতের ওই সময়ের মধ্যেই শেষ, তাই **had finished**। যেমন: By 2020, he had built a house.'),
-        q('mcq', 3, 'tense.past_perfect', { prompt: { bn: '"আমি পৌঁছতেই ট্রেন ছাড়ল।" (প্রায় একসঙ্গে) — কোনটি ঠিক?' }, options: ['When I reached, the train had left.', 'When I reached, the train left.', 'When I had reached, the train had left.'], answer: 1, whyWrong: ['এটা মানে আগেই ছেড়ে গিয়েছিল।', null, 'দুটোতেই had নয়।'] }, 'পৌঁছনো আর ট্রেন ছাড়া প্রায় একসঙ্গে, কোনোটা অনেক আগে নয়, তাই দুটোতেই সরল অতীত। যেমন: When the bell rang, we stood up.'),
+        q('mcq', 3, 'tense.past_perfect', { prompt: { bn: '"আমি পৌঁছতেই ট্রেন ছাড়ল।" (প্রায় একসঙ্গে) — কোনটি ঠিক?' }, options: ['When I arrived, the train had left.', 'When I arrived, the train left.', 'When I had arrived, the train had left.'], answer: 1, whyWrong: ['এটা মানে আগেই ছেড়ে গিয়েছিল।', null, 'দুটোতেই had নয়।'] }, 'পৌঁছনো আর ট্রেন ছাড়া প্রায় একসঙ্গে, কোনোটা অনেক আগে নয়, তাই দুটোতেই সরল অতীত। যেমন: When the bell rang, we stood up.'),
         q('mcq', 3, 'tense.past_perfect', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['The patient had died before the doctor had come.', 'The patient had died before the doctor came.', 'The patient died before the doctor had come.'], answer: 1, whyWrong: ['পরের কাজে had নয়।', null, 'had বসেছে পরের কাজে — উল্টো।'] }, 'রোগী আগে মারা গেছে, ডাক্তার পরে এসেছে; আগের কাজে **had died**, পরেরটায় came। যেমন: The show had begun before we entered.'),
         q('fill', 1, 'tense.past_perfect', { prompt: { en: 'The thief ___ run away before the police came.', bn: '"পুলিশ আসার আগেই চোর পালিয়ে গিয়েছিল।"' }, accept: ['had'] }, 'পুলিশ আসার (came) আগেই পালানো শেষ, তাই আগের কাজে **had** + V3। যেমন: The bus had left before I arrived.'),
         q('fill', 2, 'tense.past_perfect', { prompt: { en: 'I had never ___ the sea before I went to Puri. (see)', bn: '"পুরী যাওয়ার আগে আমি কখনো সমুদ্র দেখিনি।"' }, accept: ['seen'] }, 'had-এর পরে ক্রিয়ার তৃতীয় রূপ বসে, see-এর তৃতীয় রূপ **seen**, saw নয়। যেমন: I had never eaten sushi before that day.'),
@@ -175,7 +175,7 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         ex('তারা কাজটা শেষ করেনি তখনো।', 'They had not finished the work by then.', 'had not + V3 — এই নিয়ম।'),
         ex('তুমি কি আগে ওর সঙ্গে দেখা করেছিলে?', 'Had you met him before?', 'Had + কর্তা + V3।'),
         ex('তারা এত তাড়াতাড়ি কেন শেষ করেছিল?', 'Why had they finished so early?', 'WH + had + কর্তা + V3।'),
-        ex('সে আসার আগেই আমি খেয়ে নিয়েছিলাম।', 'I had had my lunch before he came.', 'had had — ঠিক।'),
+        ex('সে আসার আগেই আমি দুপুরের খাবার খেয়ে নিয়েছিলাম।', 'I had had my lunch before he came.', 'had had — ঠিক।'),
         ex('কলেজে ঢোকার আগে আমি কম্পিউটার দেখিনি।', 'I had not seen a computer until I joined college.', 'not … until — এই নিয়ম।'),
       ],
       translate: [
@@ -211,7 +211,7 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         q('fill', 2, 'tense.past_perfect', { prompt: { en: '___ they finished the work before you came?', bn: '"তুমি আসার আগে কি তারা কাজটা শেষ করেছিল?"' }, accept: ['Had'] }, 'before you came মানে আগের কাজ নিয়ে প্রশ্ন; finished (V3) আছে, তাই শুরুতে **Had**। যেমন: Had he left before you arrived?'),
         q('order', 2, 'tense.past_perfect', { prompt: { bn: 'সাজাও: "সে আগে কখনো কলকাতায় আসেনি।"' }, answer: ['He', 'had', 'never', 'come', 'to', 'Kolkata', 'before.'] }, 'কখনো আসেনি: He **had never** come, never বসে had আর V3-এর মাঝে; come-এর তৃতীয় রূপও come। যেমন: She had never driven before.'),
         q('error', 2, 'tense.past_perfect', { prompt: TAP, segments: ['By evening,', 'the workers had took', 'all the bricks away.'], wrong: 1, fix: 'the workers had taken' }, 'had-এর পরে তৃতীয় রূপ লাগে, took নয়, **taken**। যেমন: Someone had broken the window.'),
-        q('error', 3, 'tense.past_perfect', { prompt: TAP, segments: ['Did the guests', 'had left', 'before you reached?'], wrong: 0, fix: 'Had the guests' }, 'সামনে had left আছে, তাই প্রশ্ন Did দিয়ে নয়, **Had** the guests left ...? যেমন: Had the train gone before you came?'),
+        q('error', 3, 'tense.past_perfect', { prompt: TAP, segments: ['Did the guests', 'had left', 'before you arrived?'], wrong: 0, fix: 'Had the guests' }, 'সামনে had left আছে, তাই প্রশ্ন Did দিয়ে নয়, **Had** the guests left ...? যেমন: Had the train gone before you came?'),
         q('translate', 2, 'tense.past_perfect', { prompt: { bn: 'অতিথিরা বাড়ি চলে গিয়েছিল।' }, accept: ['The guests had gone home.', 'The guests had left for home.', 'The guests had gone back home.'] }, 'চলে গিয়েছিল মানে অতীতের কোনো সময়ের আগেই যাওয়া শেষ, তাই **had gone**। যেমন: The students had gone to the library.'),
         q('translate', 3, 'tense.past_perfect', { prompt: { bn: 'তুমি কি আগে ওর সঙ্গে দেখা করেছিলে?' }, accept: ['Had you met him before?', 'Had you met her before?'] }, 'করেছিলে কি, আর আগে বলা আছে, তাই **Had** + you + met (V3)। যেমন: Had you visited Delhi before?'),
       ],
@@ -223,7 +223,7 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
       minutes: 12,
       concepts: ['tense.past_perfect_connectors'],
       learn: 'দুটো অতীত কাজ জোড়ার শব্দ: **before** (আগে), **after** (পরে), **when** (যখন), **by the time** (যতক্ষণে), **as soon as** (যেই)। নিয়ম একটাই — **আগের কাজে had + V3, পরের কাজে V2**। before-এর পরে পরের কাজ (V2); after-এর পরে আগের কাজ (had + V3); by the time-এর পরে পরের কাজ (V2), বাকি অংশে had + V3।',
-      why: 'পরীক্ষায় সবচেয়ে বেশি আসে "The train ___ (leave) before we reached" বা "After he ___ (finish), he went home" জাতীয় প্রশ্ন। কোন শব্দের পরে কোন কাজ বসে — সেটা জানলে had কোথায় বসবে তা এক নজরে বলা যায়। by the time বিশেষভাবে প্রিয় ফাঁদ।',
+      why: 'পরীক্ষায় সবচেয়ে বেশি আসে "The train ___ (leave) before we arrived" বা "After he ___ (finish), he went home" জাতীয় প্রশ্ন। কোন শব্দের পরে কোন কাজ বসে — সেটা জানলে had কোথায় বসবে তা এক নজরে বলা যায়। by the time বিশেষভাবে প্রিয় ফাঁদ।',
       concept: `বাংলায়:
 - "আমি পৌঁছনোর **আগেই** ট্রেন ছেড়েছিল" — before + পরের কাজ
 - "কাজ শেষ করার **পরে** সে বাড়ি গেল" — after + আগের কাজ
@@ -234,16 +234,16 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
 
 | শব্দ | ছক | উদাহরণ |
 |---|---|---|
-| before | **had + V3** before **V2** | The train **had left before** we **reached**. |
+| before | **had + V3** before **V2** | The train **had left before** we **arrived**. |
 | after | **after had + V3**, V2 | **After** he **had finished** the work, he **went** home. |
 | when | when **V2**, **had + V3** | **When** I **arrived**, the meeting **had started**. |
 | by the time | by the time **V2**, **had + V3** | **By the time** the fire brigade **came**, the shop **had burnt** down. |
 | as soon as | as soon as **had + V3** / V2, V2 | **As soon as** she **had left**, he **arrived**. |
-| already | had + **already** + V3 | When we reached, the bus **had already left**. |
+| already | had + **already** + V3 | When we arrived, the bus **had already left**. |
 
-**before আর after-এ had কখনো কখনো বাদ যায়:** শব্দটা নিজেই আগে-পরে বুঝিয়ে দেয়, তাই কথ্য ইংরেজিতে দুটোই V2 চলে: The train **left before** we **reached**. After he **finished**, he **went** home. কিন্তু পরীক্ষায় past perfect চাইলে আগের কাজে had দাও।
+**before আর after-এ had কখনো কখনো বাদ যায়:** শব্দটা নিজেই আগে-পরে বুঝিয়ে দেয়, তাই কথ্য ইংরেজিতে দুটোই V2 চলে: The train **left before** we **arrived**. After he **finished**, he **went** home. কিন্তু পরীক্ষায় past perfect চাইলে আগের কাজে had দাও।
 
-**by the time-এ had বাধ্যতামূলক:** ✗ By the time we reached, the film started → ✓ the film **had started**।
+**by the time-এ had বাধ্যতামূলক:** ✗ By the time we arrived, the film started → ✓ the film **had started**।
 
 **কোনটা আগে?** before-এর **পরে** যে কাজ, সেটা পরের; after-এর **পরে** যে কাজ, সেটা আগের। এই ভুলটাই সবচেয়ে বেশি হয়।
 
@@ -257,26 +257,26 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         { formula: 'By the time + V2, had + V3', note: 'by the time-এর পরে পরের কাজ, মূল অংশে had + V3।' },
       ],
       examples: [
-        ex('আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে গিয়েছিল।', 'The train had left before we reached.', 'had + V3 before V2 — এই নিয়ম।'),
+        ex('আমরা পৌঁছনোর আগেই ট্রেন ছেড়ে গিয়েছিল।', 'The train had left before we arrived.', 'had + V3 before V2 — এই নিয়ম।'),
         ex('কাজ শেষ করার পরে সে বাড়ি গেল।', 'After he had finished the work, he went home.', 'After had + V3, V2 — এই নিয়ম।'),
         ex('আমি যখন পৌঁছলাম, মিটিং শুরু হয়ে গিয়েছিল।', 'When I arrived, the meeting had started.', 'when V2, had + V3 — এই নিয়ম।'),
         ex('দমকল আসার আগেই দোকানটা পুড়ে গিয়েছিল।', 'By the time the fire brigade came, the shop had burnt down.', 'by the time V2, had + V3 — এই নিয়ম।'),
         ex('সে বেরিয়ে যেতেই ও এসে পৌঁছল।', 'As soon as she had left, he arrived.', 'as soon as — এই নিয়ম।'),
-        ex('আমরা পৌঁছে দেখি বাস আগেই ছেড়ে গেছে।', 'When we reached, the bus had already left.', 'had already + V3 — এই নিয়ম।'),
+        ex('আমরা পৌঁছে দেখি বাস আগেই ছেড়ে গেছে।', 'When we arrived, the bus had already left.', 'had already + V3 — এই নিয়ম।'),
       ],
       translate: [
         { bn: 'খাওয়ার পরে সে ঘুমিয়ে পড়ল।', en: 'After he had eaten, he fell asleep.', note: 'after + আগের কাজ।' },
-        { bn: 'আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।', en: 'By the time I reached, everyone had left.', note: 'by the time + পরের কাজ।' },
+        { bn: 'আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।', en: 'By the time I arrived, everyone had left.', note: 'by the time + পরের কাজ।' },
         { bn: 'ডাক্তার আসার আগেই রোগীর জ্ঞান ফিরে এসেছিল।', en: 'The patient had regained consciousness before the doctor came.' },
         { bn: 'আমি যখন অফিসে পৌঁছলাম, বস চলে গিয়েছিলেন।', en: 'When I reached the office, the boss had left.' },
       ],
       rightWrong: [
-        { wrong: 'By the time we reached, the film started.', right: 'By the time we reached, the film had started.', why: 'by the time — মূল অংশে had + V3।' },
+        { wrong: 'By the time we arrived, the film started.', right: 'By the time we arrived, the film had started.', why: 'by the time — মূল অংশে had + V3।' },
         { wrong: 'After he had finished, he had gone home.', right: 'After he had finished, he went home.', why: 'মূল অংশ পরের কাজ — V2।' },
-        { wrong: 'The train left before we had reached.', right: 'The train had left before we reached.', why: 'before-এর পরে পরের কাজ — V2।' },
+        { wrong: 'The train left before we had arrived.', right: 'The train had left before we arrived.', why: 'before-এর পরে পরের কাজ — V2।' },
       ],
       mistakes: [
-        { title: 'before-এর পরে had', body: '**The train left before we had reached** — উল্টো। before-এর পরের কাজটা পরে ঘটেছে: **The train had left before we reached.**' },
+        { title: 'before-এর পরে had', body: '**The train left before we had arrived** — উল্টো। before-এর পরের কাজটা পরে ঘটেছে: **The train had left before we arrived.**' },
         { title: 'by the time-এ had বাদ', body: '**By the time the police came, the thief escaped** — ভুল। by the time মানে "ততক্ষণে আগেই হয়ে গিয়েছিল": **the thief had escaped**।' },
       ],
       realLife: 'খবরে: **"By the time the ambulance arrived, the injured man had died."** অফিসে: **"When I logged in, the server had already crashed."** গল্পে: **"After she had locked the door, she went to bed."**',
@@ -287,19 +287,19 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         'by the time + V2, মূল অংশে had + V3।',
       ],
       items: [
-        q('mcq', 1, 'tense.past_perfect_connectors', { prompt: { en: 'The train ___ before we reached.', bn: 'ঠিক রূপ বাছো (leave)।' }, options: ['had left', 'has left', 'leaves'], answer: 0, whyWrong: [null, 'অতীতের গল্পে has নয়।', 'অতীতের কথা।'] }, 'আমরা পৌঁছনোর আগেই ট্রেন চলে গিয়েছিল, আগের কাজে **had left**। যেমন: The class had begun before he came.'),
+        q('mcq', 1, 'tense.past_perfect_connectors', { prompt: { en: 'The train ___ before we arrived.', bn: 'ঠিক রূপ বাছো (leave)।' }, options: ['had left', 'has left', 'leaves'], answer: 0, whyWrong: [null, 'অতীতের গল্পে has নয়।', 'অতীতের কথা।'] }, 'আমরা পৌঁছনোর আগেই ট্রেন চলে গিয়েছিল, আগের কাজে **had left**। যেমন: The class had begun before he came.'),
         q('mcq', 1, 'tense.past_perfect_connectors', { prompt: { en: 'After he ___ the work, he went home.', bn: 'ঠিক রূপ বাছো (finish)।' }, options: ['had finished', 'has finished', 'finishes'], answer: 0, whyWrong: [null, 'অতীতের গল্পে has নয়।', 'অতীতের কথা।'] }, 'After বলছে কাজ শেষ করা আগে, বাড়ি যাওয়া (went) পরে, তাই আগেরটায় **had finished**। যেমন: After she had eaten, she slept.'),
         q('mcq', 2, 'tense.past_perfect_connectors', { prompt: { en: 'By the time the police came, the thief ___.', bn: 'ঠিক রূপ বাছো (escape)।' }, options: ['escaped', 'had escaped', 'was escaping'], answer: 1, whyWrong: ['by the time — had লাগবে।', null, 'আগেই পালিয়েছিল — continuous নয়।'] }, 'পুলিশ আসার আগেই চোর পালিয়ে গেছে; আগের ঘটনাটায় বসে **had escaped**। যেমন: By the time I came, the bus had left.'),
-        q('mcq', 2, 'tense.past_perfect_connectors', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['The train left before we had reached.', 'The train had left before we reached.', 'The train had left before we had reached.'], answer: 1, whyWrong: ['উল্টো — before-এর পরে V2।', null, 'দুটোতে had নয়।'] }, 'ট্রেন ছাড়া আগে, তাই **had left**; before-এর পরের ঘটনাটা পরে ঘটেছে, তাই reached। যেমন: I had locked the door before I slept.'),
+        q('mcq', 2, 'tense.past_perfect_connectors', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['The train left before we had arrived.', 'The train had left before we arrived.', 'The train had left before we had arrived.'], answer: 1, whyWrong: ['উল্টো — before-এর পরে V2।', null, 'দুটোতে had নয়।'] }, 'ট্রেন ছাড়া আগে, তাই **had left**; before-এর পরের ঘটনাটা পরে ঘটেছে, তাই arrived। যেমন: I had locked the door before I slept.'),
         q('mcq', 3, 'tense.past_perfect_connectors', { prompt: { en: 'When I arrived, the meeting ___.', bn: '"আমি পৌঁছনোর আগেই মিটিং শুরু হয়ে গিয়েছিল।"' }, options: ['started', 'had started', 'has started'], answer: 1, whyWrong: ['started মানে পৌঁছতেই শুরু।', null, 'অতীতের গল্পে has নয়।'] }, 'আমি পৌঁছনোর আগেই শুরু হয়েছিল, তাই **had started**; started বললে মনে হয় পৌঁছনোর পর শুরু। যেমন: When I woke up, he had gone.'),
         q('mcq', 3, 'tense.past_perfect_connectors', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['After he had finished, he had gone home.', 'After he had finished, he went home.', 'After he finished, he had gone home.'], answer: 1, whyWrong: ['মূল অংশে had নয়।', null, 'had বসেছে পরের কাজে — উল্টো।'] }, 'After-এর পরে আগের কাজ **had finished**, আর পরের কাজে সরল অতীত went। যেমন: After I had bathed, I ate.'),
         q('fill', 1, 'tense.past_perfect_connectors', { prompt: { en: 'The bus had already left ___ we reached the stop.', bn: '"আমরা পৌঁছনোর আগেই"' }, accept: ['before', 'when', 'by the time'] }, 'বাস আগে ছেড়েছে (had left), আমরা পরে পৌঁছেছি; পরের ঘটনার আগে **before** বসে। যেমন: He had slept before I returned.'),
-        q('fill', 2, 'tense.past_perfect_connectors', { prompt: { en: 'By the time I reached, everyone had ___. (leave)', bn: '"আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।"' }, accept: ['left', 'gone'] }, 'By the time I reached মানে পৌঁছনোর মধ্যেই কাজ শেষ, তাই had-এর পরে V3 **left**। যেমন: By the time he came, we had eaten.'),
+        q('fill', 2, 'tense.past_perfect_connectors', { prompt: { en: 'By the time I arrived, everyone had ___. (leave)', bn: '"আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।"' }, accept: ['left', 'gone'] }, 'By the time I arrived মানে পৌঁছনোর মধ্যেই কাজ শেষ, তাই had-এর পরে V3 **left**। যেমন: By the time he came, we had eaten.'),
         q('error', 2, 'tense.past_perfect_connectors', { prompt: TAP, segments: ['By the time the doctor came,', 'the patient', 'died.'], wrong: 2, fix: 'had died' }, 'ডাক্তার আসার আগেই মৃত্যু হয়েছে, তাই আগের ঘটনায় **had died**। যেমন: By the time we came, the film had started.'),
         q('error', 3, 'tense.past_perfect_connectors', { prompt: TAP, segments: ['She locked the door', 'after everyone', 'had went out.'], wrong: 2, fix: 'had gone out' }, 'had-এর পরে তৃতীয় রূপ বসে; go → went → **gone**, তাই had gone out। যেমন: The power had gone off.'),
         q('order', 2, 'tense.past_perfect_connectors', { prompt: { bn: 'সাজাও: "খাওয়ার পরে সে ঘুমিয়ে পড়ল।"' }, answer: ['After', 'he', 'had', 'eaten,', 'he', 'fell', 'asleep.'] }, 'খাওয়া আগে, তাই After he had eaten; ঘুমিয়ে পড়া পরে, তাই **fell** asleep। যেমন: After she had paid, she left.'),
-        q('translate', 2, 'tense.past_perfect_connectors', { prompt: { bn: 'আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।' }, accept: ['By the time I reached, everyone had left.', 'By the time I arrived, everyone had left.', 'By the time I reached, everybody had left.', 'By the time I arrived, everybody had left.', 'By the time I reached, everyone had gone.', 'By the time I arrived, everyone had gone.'] }, 'আগে সবাই গেছে, পরে আমি পৌঁছেছি; আগেরটা **had left**, পরেরটা V2 (reached)। যেমন: By the time she came, we had eaten.'),
-        q('translate', 3, 'tense.past_perfect_connectors', { prompt: { bn: 'আমি যখন অফিসে পৌঁছলাম, বস চলে গিয়েছিলেন।' }, accept: ['When I reached the office, the boss had left.', 'When I reached the office, the boss had gone.', 'When I reached the office, the boss had already left.', 'By the time I reached the office, the boss had left.'] }, 'আমি পৌঁছনোর আগেই বস চলে গেছেন: পৌঁছলাম হল reached, আর আগের কাজ **had left**। যেমন: When I called, she had gone out.'),
+        q('translate', 2, 'tense.past_perfect_connectors', { prompt: { bn: 'আমি পৌঁছতে পৌঁছতে সবাই চলে গিয়েছিল।' }, accept: ['By the time I arrived, everyone had left.', 'By the time I arrived, everybody had left.', 'By the time I arrived, everyone had gone.', 'By the time I reached there, everyone had left.', 'By the time I got there, everyone had left.'] }, 'আগে সবাই গেছে, পরে আমি পৌঁছেছি; আগেরটা **had left**, পরেরটা V2 (arrived)। যেমন: By the time she came, we had eaten.'),
+        q('translate', 3, 'tense.past_perfect_connectors', { prompt: { bn: 'আমি যখন অফিসে পৌঁছলাম, বস চলে গিয়েছিলেন।' }, accept: ['When I reached the office, the boss had left.', 'When I reached the office, the boss had gone.', 'When I reached the office, the boss had already left.', 'By the time I reached the office, the boss had left.'] }, 'আমি পৌঁছনোর আগেই বস চলে গেছেন: পৌঁছলাম হল arrived, আর আগের কাজ **had left**। যেমন: When I called, she had gone out.'),
       ],
     }),
 
@@ -385,7 +385,7 @@ had left (আগে) ——→ reached (পরে) ——→ এখন
         q('error', 2, 'tense.past_perfect', { prompt: TAP, segments: ['I had completed', 'my graduation', 'in 2021.'], wrong: 0, fix: 'I completed' }, 'in 2021-এর একটা মাত্র ঘটনা, তাই had বাদ: **I completed**। যেমন: He finished his training in 2020.'),
         q('error', 3, 'tense.past_perfect', { prompt: TAP, segments: ['We had visited', 'Shantiniketan', 'three years ago.'], wrong: 0, fix: 'We visited' }, 'three years ago-র একটাই ঘটনা, তাই had নয়, সরল অতীত **We visited**। যেমন: We bought this house five years ago.'),
         q('correct', 2, 'tense.past_perfect', { prompt: { en: 'I had passed Madhyamik in 2018.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['I passed Madhyamik in 2018.', 'I passed the Madhyamik exam in 2018.', 'I passed the Madhyamik examination in 2018.'] }, 'শুধু কোন সালে পাশ করেছ বলা হচ্ছে, আগের-পরের দুটো ঘটনা নেই, তাই **passed**। যেমন: I learnt swimming in 2015.'),
-        q('translate', 2, 'tense.past_perfect', { prompt: { bn: 'তুমি আসার আগে আমি খেয়ে নিয়েছিলাম।' }, accept: ['I had eaten before you came.', 'I had already eaten before you came.', 'I had had my meal before you came.', 'I had eaten before you arrived.'] }, 'তুমি আসার আগেই খাওয়া হয়ে গিয়েছিল, তাই **had eaten**, আর আসাটা came। যেমন: She had cooked before we reached.'),
+        q('translate', 2, 'tense.past_perfect', { prompt: { bn: 'তুমি আসার আগে আমি খেয়ে নিয়েছিলাম।' }, accept: ['I had eaten before you came.', 'I had already eaten before you came.', 'I had had my meal before you came.', 'I had eaten before you arrived.'] }, 'তুমি আসার আগেই খাওয়া হয়ে গিয়েছিল, তাই **had eaten**, আর আসাটা came। যেমন: She had cooked before we arrived.'),
         q('translate', 3, 'tense.past_perfect', { prompt: { bn: 'আমি দু\'বছর আগে এই অফিসে যোগ দিয়েছিলাম।' }, accept: ['I joined this office two years ago.', 'I joined this office 2 years ago.'] }, 'ago থাকলে সরল অতীত বসে, তাই **joined**; বাংলায় দিয়েছিলাম হলেও had লাগে না। যেমন: I met him ten days ago.'),
       ],
     }),

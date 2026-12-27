@@ -18,7 +18,7 @@ module.exports = {
     { speaker: 'A', en: 'Excuse me, sir. Can I ask you something?', bn: 'মাফ করবেন স্যার, একটা কথা জিজ্ঞেস করতে পারি?' },
     { speaker: 'B', en: 'Of course. What do you need?', bn: 'নিশ্চয়ই। কী দরকার?' },
     { speaker: 'A', en: 'Where are the history books?', bn: 'ইতিহাসের বইগুলো কোথায়?' },
-    { speaker: 'B', en: 'They are on the second shelf, near the window.', bn: 'জানলার কাছে দ্বিতীয় তাকে।' },
+    { speaker: 'B', en: 'They are on the second shelf, near the window.', bn: 'ওগুলো জানলার কাছে দ্বিতীয় তাকে আছে।' },
     { speaker: 'A', en: 'When does the library close?', bn: 'লাইব্রেরি কখন বন্ধ হয়?' },
     { speaker: 'B', en: 'It closes at six o\'clock.', bn: 'ছ\'টায় বন্ধ হয়।' },
     { speaker: 'A', en: 'Do I need a card to borrow books?', bn: 'বই নিতে কি কার্ড লাগবে?' },
@@ -46,12 +46,12 @@ module.exports = {
   pronunciation: [
     { en: 'where', say_bn: 'ওয়েয়ার্‌', tip_bn: '"হোয়্যার" নয় — শুরুতে h উচ্চারণ হয় না।' },
     { en: 'library', say_bn: 'লাইব্রেরি', tip_bn: 'জোর প্রথম অংশে: LI-brary; "লাইবেরি" নয়, r উচ্চারণ করো।' },
-    { en: 'question', say_bn: 'কোয়েশ্‌চন্‌', tip_bn: 'মাঝে "শ্চ" — "কোশ্চেন" নয়, শুরুতে "কোয়ে"।' },
+    { en: 'question', say_bn: 'কোয়েশ্‌চন্‌', tip_bn: 'শুরুতে "কোয়ে", মাঝে "শ্চ" — জোর প্রথম অংশে: QUES-tion।' },
   ],
   mistakes: [
     { wrong: 'Where the history books are?', right: 'Where are the history books?', why_bn: 'প্রশ্নে are / is আগে বসে, তারপর কর্তা।' },
     { wrong: 'When the library closes?', right: 'When does the library close?', why_bn: 'সাধারণ verb-এর প্রশ্নে do / does লাগে, আর তার পরে verb-এর মূল রূপ।' },
-    { wrong: 'You are coming tomorrow?', right: 'Are you coming tomorrow?', why_bn: 'কথায় চলে, কিন্তু ঠিক প্রশ্ন: are আগে, তারপর you।' },
+    { wrong: 'Does she likes tea?', right: 'Does she like tea?', why_bn: 'does বসলে তার পরের verb-এ আর s বসে না — like।' },
     { wrong: 'How many money?', right: 'How much money?', why_bn: 'money গোনা যায় না — তাই much।' },
   ],
   speak: [
@@ -94,7 +94,7 @@ module.exports = {
   practice: [
     { id: 'S1-03-t01', prompt_bn: 'জিজ্ঞেস করো স্টেশনটা কোথায়।', accept: ['Where is the station?', 'Where\'s the station?', 'Where is the railway station?'] },
     { id: 'S1-03-t02', prompt_bn: 'জিজ্ঞেস করো ক্লাস কখন শুরু হয়।', accept: ['When does the class start?', 'What time does the class start?', 'When does the class begin?'] },
-    { id: 'S1-03-t03', prompt_bn: 'বন্ধুকে জিজ্ঞেস করো সে কি চা খায়।', accept: ['Do you drink tea?', 'Do you like tea?', 'Do you have tea?'] },
+    { id: 'S1-03-t03', prompt_bn: 'বন্ধুকে জিজ্ঞেস করো: "তুমি কি চা খাও?"', accept: ['Do you drink tea?', 'Do you take tea?', 'Do you have tea?'] },
     { id: 'S1-03-t04', prompt_bn: 'জিজ্ঞেস করো বইটার দাম কত।', accept: ['How much is this book?', 'How much does this book cost?', 'What is the price of this book?', 'How much is the book?'] },
     { id: 'S1-03-t05', prompt_bn: 'জিজ্ঞেস করো ওই লোকটি কে।', accept: ['Who is that man?', 'Who is he?', 'Who\'s that man?'] },
   ],

@@ -259,7 +259,7 @@ either ↔ **or**, neither ↔ **nor**, both ↔ **and**, not only ↔ **but als
         { formula: 'verb agrees with the nearer subject (either / neither / not only)', note: 'ক্রিয়া কাছের কর্তার সঙ্গে মেলে; both…and-এ সবসময় বহুবচন।' },
       ],
       examples: [
-        ex('হয় তুমি থাকো, নয়তো চলে যাও।', 'You can either stay or leave.', 'either … or — এই জোড়াটা মুখস্থ রাখো।'),
+        ex('হয় তুমি থাকতে পারো, নয়তো চলে যেতে পারো।', 'You can either stay or leave.', 'either … or — এই জোড়াটা মুখস্থ রাখো।'),
         ex('রাম বা শ্যাম কেউই আসেনি।', 'Neither Ram nor Shyam came.', 'neither … nor — এই জোড়াটা মুখস্থ রাখো।'),
         ex('রিনা আর মিনা দুজনেই পাশ করেছে।', 'Both Rina and Mina have passed.', 'both … and — বহুবচন।'),
         ex('সে শুধু বুদ্ধিমান নয়, পরিশ্রমীও।', 'He is not only clever but also hardworking.', 'not only … but also — এই জোড়াটা মুখস্থ রাখো।'),
@@ -356,8 +356,8 @@ either ↔ **or**, neither ↔ **nor**, both ↔ **and**, not only ↔ **but als
       examples: [
         ex('বৃষ্টি হচ্ছিল বলে খেলা বন্ধ হল।', 'The match was stopped because it was raining.', 'বাক্য — because।'),
         ex('বৃষ্টির কারণে খেলা বন্ধ হল।', 'The match was stopped because of the rain.', 'বিশেষ্য — because of।'),
-        ex('যদিও সে অসুস্থ ছিল, অফিসে এল।', 'Although he was ill, he came to office.', 'বাক্য — although।'),
-        ex('অসুস্থতা সত্ত্বেও সে অফিসে এল।', 'Despite his illness, he came to office.', 'বিশেষ্য — despite।'),
+        ex('যদিও সে অসুস্থ ছিল, অফিসে এল।', 'Although he was ill, he came to the office.', 'বাক্য — although।'),
+        ex('অসুস্থতা সত্ত্বেও সে অফিসে এল।', 'Despite his illness, he came to the office.', 'বিশেষ্য — despite।'),
         ex('খাওয়ার সময় কথা বোলো না।', 'Do not talk during the meal.', 'বিশেষ্য — during।'),
         ex('আমি খাচ্ছিলাম, তখন ফোন এল।', 'While I was eating, the phone rang.', 'বাক্য — while।'),
       ],

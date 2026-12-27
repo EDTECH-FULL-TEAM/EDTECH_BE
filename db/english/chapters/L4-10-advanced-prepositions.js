@@ -316,7 +316,7 @@ module.exports = {
         { bn: 'এই সমস্যার একটা সমাধান খুঁজতে হবে।', en: 'We must find a solution to this problem.', literal: 'We must find a solution of this problem.', note: 'solution to — মনে রাখো।' },
         { bn: 'দেরির কারণ কী?', en: 'What is the reason for the delay?', note: 'reason for — মনে রাখো।' },
         { bn: 'পরিশ্রমই সাফল্যের চাবিকাঠি।', en: 'Hard work is the key to success.' },
-        { bn: 'চালের চাহিদা অনেক বেড়েছে।', en: 'There is a great demand for rice.' },
+        { bn: 'চালের খুব চাহিদা আছে।', en: 'There is a great demand for rice.' },
       ],
       rightWrong: [
         { wrong: 'We must find a solution of this problem.', right: 'We must find a solution to this problem.', why: 'solution to — মনে রাখো।' },

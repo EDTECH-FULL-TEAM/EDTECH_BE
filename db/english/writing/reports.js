@@ -98,7 +98,7 @@ Sonajhuri, 6 August: A blood donation camp was organised by Nabin Sangha, a loca
 
 The Block Medical Officer opened the camp. As many as 60 donors, including 15 women, gave blood there.
 
-Doctors from the District Hospital collected the blood. The aim of the camp was to meet the shortage of blood in the hospital.
+Doctors from the District Hospital collected the blood. The aim of the camp was to reduce the shortage of blood in the hospital.
 
 Each donor was given a certificate and fruit. The club secretary said that such a camp would be held every year.`,
     notes_bn: [

@@ -312,7 +312,7 @@ collocation শেখার সবচেয়ে ভালো উপায় �
       ],
       examples: [
         ex('আমি একটা পরিকল্পনা করেছি।', 'I have made a plan.', 'make a plan — মনে রাখো।'),
-        ex('হোমওয়ার্ক শেষ করো।', 'Do your homework.', 'do homework — মনে রাখো।'),
+        ex('হোমওয়ার্ক করো।', 'Do your homework.', 'do homework — মনে রাখো।'),
         ex('আমার একটা উপকার করবে?', 'Can you do me a favour?', 'do a favour — মনে রাখো।'),
         ex('শিক্ষকের কথায় মন দাও।', 'Pay attention to the teacher.', 'pay attention — মনে রাখো।'),
         ex('সভা সোমবার অনুষ্ঠিত হবে।', 'The meeting will take place on Monday.', 'take place — মনে রাখো।'),

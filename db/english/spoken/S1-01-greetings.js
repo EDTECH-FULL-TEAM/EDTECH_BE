@@ -48,8 +48,8 @@ module.exports = {
   ],
   mistakes: [
     { wrong: 'Good night, sir. (on meeting someone in the evening)', right: 'Good evening, sir.', why_bn: 'Good night শুধু বিদায়ের সময়; সন্ধ্যায় দেখা হলে Good evening।' },
-    { wrong: 'I am fine. (and saying nothing more)', right: 'I\'m fine, thank you. And you?', why_bn: 'শুধু "I am fine" একটু কাটা-কাটা শোনায় — ধন্যবাদ দিয়ে উল্টে জিজ্ঞেস করো।' },
-    { wrong: 'How are you sir? I am fine sir.', right: 'How are you, sir? I\'m fine, thank you.', why_bn: 'প্রতিটি বাক্যে sir বলার দরকার নেই — একবারই যথেষ্ট।' },
+    { wrong: 'I am fine, what about?', right: 'I\'m fine, thank you. What about you?', why_bn: 'What about-এর পরে কার কথা জিজ্ঞেস করছ তা বলতে হয় — What about you?' },
+    { wrong: 'Nice to meet to you.', right: 'Nice to meet you.', why_bn: 'meet-এর পরে to বসে না — সরাসরি you।' },
     { wrong: 'Good morning! (at 4 pm)', right: 'Good afternoon!', why_bn: 'দুপুর ১২টার পরে morning নয়, afternoon।' },
   ],
   speak: [

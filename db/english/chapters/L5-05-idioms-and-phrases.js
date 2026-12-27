@@ -148,7 +148,7 @@ idiom শেখার সবচেয়ে ভালো উপায় হল�
 | bite the dust | হেরে যাওয়া / ধ্বংস হওয়া |
 | a blessing in disguise | প্রথমে খারাপ মনে হলেও পরে ভালো |
 | at the eleventh hour | একেবারে শেষ মুহূর্তে |
-| in the nick of time | ঠিক সময়ে, অল্পের জন্য |
+| in the nick of time | একেবারে শেষ মুহূর্তে, আর একটু হলেই দেরি হয়ে যেত |
 | in hot water | বিপদে / ঝামেলায় |
 | face the music | ভুলের ফল ভোগ করা |`,
       explain: `**কাছাকাছি idiom — পার্থক্য:**
@@ -185,7 +185,7 @@ idiom শেখার সবচেয়ে ভালো উপায় হল�
         ex('পুলিশ চোর ধরতে কোনো চেষ্টা বাকি রাখেনি।', 'The police left no stone unturned to catch the thief.', 'সব রকম চেষ্টা।'),
         ex('তুমি একদম ঠিক কথা বলেছ।', 'You have hit the nail on the head.', 'একদম ঠিক।'),
         ex('বাজারে গিয়ে বন্ধুর সঙ্গেও দেখা হল — এক ঢিলে দুই পাখি।', 'I went to the market and met my friend too — I killed two birds with one stone.', 'এক কাজে দুই লাভ।'),
-        ex('অ্যাম্বুলেন্সটা ঠিক সময়ে পৌঁছল।', 'The ambulance arrived in the nick of time.', 'অল্পের জন্য ঠিক সময়ে।'),
+        ex('অ্যাম্বুলেন্সটা একেবারে শেষ মুহূর্তে এসে পৌঁছল।', 'The ambulance arrived in the nick of time.', 'অল্পের জন্য ঠিক সময়ে।'),
         ex('ট্রেন মিস করাটা শাপে বর হল।', 'Missing the train was a blessing in disguise.', 'শাপে বর।'),
       ],
       translate: [
@@ -401,7 +401,7 @@ idiom-এর অনুভূতিটা বোঝার চেষ্টা ক�
         { formula: 'fixed words, changing tense · no literal translation of Bengali idioms', note: 'শব্দ স্থির, অনুবাদ আক্ষরিক নয়।' },
       ],
       examples: [
-        ex('বন্ধুকে: তোমার খবর শুনে আমি খুব খুশি!', 'I was over the moon to hear your news!', 'অনানুষ্ঠানিক — idiom চলে।'),
+        ex('বন্ধুকে: তোমার খবর শুনে আমি দারুণ খুশি হয়েছিলাম!', 'I was over the moon to hear your news!', 'অনানুষ্ঠানিক — idiom চলে।'),
         ex('আবেদনে: আপনাকে জানাতে পেরে আনন্দিত।', 'I am pleased to inform you.', 'আনুষ্ঠানিক — idiom নয়।'),
         ex('খবরটা আমার মাথায় আকাশ ভেঙে পড়ার মতো।', 'The news came as a bolt from the blue.', 'আক্ষরিক অনুবাদ নয়।'),
         ex('গাছে কাঁঠাল, গোঁফে তেল দিও না।', 'Don\'t count your chickens before they are hatched.', 'মিল থাকা প্রবাদ।'),

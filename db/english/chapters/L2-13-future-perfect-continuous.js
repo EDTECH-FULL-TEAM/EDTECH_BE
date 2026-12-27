@@ -73,7 +73,7 @@ By next June, I **will have been teaching** here for ten years.
 
 **কৌশল:** লেখার পরে চার টুকরো গুনে নাও — will, have, been, -ing। প্রশ্নে শুধু will সামনে যায়।
 
-**অনুবাদের সময়:** "ট্রেন আসা পর্যন্ত আমরা দু'ঘণ্টা ধরে অপেক্ষা করতে থাকব" — By the time the train arrives, we will have been waiting for two hours।
+**অনুবাদের সময়:** "ট্রেন আসতে আসতে আমাদের দু'ঘণ্টা অপেক্ষা করা হয়ে যাবে" — By the time the train arrives, we will have been waiting for two hours।
 
 **পরীক্ষার ফাঁদ:** has বসানো — She will has been working ✗। will-এর পরে সবসময় have।`,
       rules: [
@@ -83,14 +83,14 @@ By next June, I **will have been teaching** here for ten years.
       examples: [
         ex('আগামী জুনে এখানে আমার পড়ানোর দশ বছর হবে।', 'By next June, I will have been teaching here for ten years.', 'by + for — এই নিয়ম।'),
         ex('২০২৭-এ এখানে তার কাজের পাঁচ বছর হবে।', 'By 2027, she will have been working here for five years.', 'by + for — এই নিয়ম।'),
-        ex('ট্রেন আসা পর্যন্ত আমরা দু\'ঘণ্টা ধরে অপেক্ষা করতে থাকব।', 'By the time the train arrives, we will have been waiting for two hours.', 'by the time + present — এই নিয়ম।'),
+        ex('ট্রেন আসতে আসতে আমাদের দু\'ঘণ্টা অপেক্ষা করা হয়ে যাবে।', 'By the time the train arrives, we will have been waiting for two hours.', 'by the time + present — এই নিয়ম।'),
         ex('এ মাসের শেষে কলকাতায় আমার থাকার তিন বছর হবে।', 'By the end of this month, I will have been living in Kolkata for three years.', 'by + for — এই নিয়ম।'),
-        ex('২০২৭-এ সে এখানে কত বছর কাজ করছে হবে?', 'How long will she have been working here by 2027?', 'How long will … have been — এই নিয়ম।'),
-        ex('সে এখানে বেশিদিন কাজ করছে হবে না।', 'She will not have been working here long.', 'না-বাচক।'),
+        ex('২০২৭-এ এখানে তার কত বছর কাজ করা হবে?', 'How long will she have been working here by 2027?', 'How long will … have been — এই নিয়ম।'),
+        ex('তখনও এখানে তার কাজের বেশিদিন হবে না।', 'She will not have been working here long.', 'না-বাচক।'),
       ],
       translate: [
         { bn: 'এ মাসের শেষে কলকাতায় আমার থাকার তিন বছর হবে।', en: 'By the end of this month, I will have been living in Kolkata for three years.', note: 'by + for — will have been + -ing — এই নিয়ম।' },
-        { bn: 'ট্রেন আসা পর্যন্ত আমরা দু\'ঘণ্টা অপেক্ষা করতে থাকব।', en: 'By the time the train arrives, we will have been waiting for two hours.', note: 'by the time + present — এই নিয়ম।' },
+        { bn: 'ট্রেন আসতে আসতে আমাদের দু\'ঘণ্টা অপেক্ষা করা হয়ে যাবে।', en: 'By the time the train arrives, we will have been waiting for two hours.', note: 'by the time + present — এই নিয়ম।' },
         { bn: 'আগামী মাসে আমার এই কোম্পানিতে কাজের এক বছর হবে।', en: 'By next month, I will have been working in this company for a year.' },
         { bn: 'অবসরের সময় বাবার পড়ানোর চল্লিশ বছর হবে।', en: 'By the time he retires, my father will have been teaching for forty years.' },
       ],
@@ -115,7 +115,7 @@ By next June, I **will have been teaching** here for ten years.
         q('mcq', 1, 'tense.future_perfect_continuous', { prompt: { en: 'By next June, I ___ here for ten years.', bn: '"আগামী জুনে এখানে আমার পড়ানোর দশ বছর হবে।"' }, options: ['will teach', 'will have been teaching', 'have been teaching'], answer: 1, whyWrong: ['by + for — perfect continuous — এই নিয়ম।', null, 'ভবিষ্যতের মুহূর্ত — will লাগবে।'] }, 'আগামী জুনেও পড়ানো চলবে, আর তখন দশ বছর পূর্ণ হবে, তাই **will have been teaching**। যেমন: By May, I will have been living here for a year.'),
         q('mcq', 2, 'tense.future_perfect_continuous', { prompt: { en: 'She will ___ been working here for five years.', bn: 'ঠিক শব্দ বাছো।' }, options: ['has', 'have', 'had'], answer: 1, whyWrong: ['will-এর পরে has নয়।', null, 'will-এর পরে had নয়।'] }, '**will**-এর পরে মূল রূপ বসে, তাই কর্তা She হলেও has নয়, **have** been working। যেমন: He will have been teaching for ten years.'),
         q('mcq', 2, 'tense.future_perfect_continuous', { prompt: { en: 'By the time the train ___, we will have been waiting for two hours.', bn: 'ঠিক রূপ বাছো (arrive)।' }, options: ['will arrive', 'arrives', 'will have arrived'], answer: 1, whyWrong: ['by the time-এর পরে will নয়।', null, 'by the time-এর পরে will নয়।'] }, '**By the time**-এর পরের অংশে ভবিষ্যৎ হলেও will বসে না, present বসে। the train একটা, তাই **arrives**। যেমন: By the time she comes, I will have been cooking for an hour.'),
-        q('mcq', 3, 'tense.future_perfect_continuous', { prompt: { bn: '"২০২৭-এ সে এখানে কত বছর কাজ করছে হবে?" — কোনটি ঠিক?' }, options: ['How long she will have been working here by 2027?', 'How long will she have been working here by 2027?', 'How long will have she been working here by 2027?'], answer: 1, whyWrong: ['will কর্তার আগে।', null, 'have কর্তার পরে।'] }, 'How long will + কর্তা + have been + -ing?'),
+        q('mcq', 3, 'tense.future_perfect_continuous', { prompt: { bn: '"২০২৭-এ এখানে তার কত বছর কাজ করা হবে?" — কোনটি ঠিক?' }, options: ['How long she will have been working here by 2027?', 'How long will she have been working here by 2027?', 'How long will have she been working here by 2027?'], answer: 1, whyWrong: ['will কর্তার আগে।', null, 'have কর্তার পরে।'] }, 'How long will + কর্তা + have been + -ing?'),
         q('mcq', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'কোন জোড়া ঠিক?' }, options: ['এখন পর্যন্ত — had been; ভবিষ্যৎ পর্যন্ত — have been', 'এখন পর্যন্ত — have been; ভবিষ্যৎ পর্যন্ত — will have been', 'এখন পর্যন্ত — will have been; ভবিষ্যৎ পর্যন্ত — had been'], answer: 1, whyWrong: ['had been অতীতের মুহূর্ত পর্যন্ত।', null, 'উল্টো হয়েছে।'] }, 'have been — এখন; will have been — ভবিষ্যৎ।'),
         q('fill', 1, 'tense.future_perfect_continuous', { prompt: { en: 'I will have ___ living in Kolkata for three years.', bn: '"কলকাতায় আমার থাকার তিন বছর হবে।"' }, accept: ['been'] }, 'আগে **will have** আর পরে living, মাঝে লাগবে **been**; গঠনটা will have been + -ing। যেমন: She will have been studying for two hours.'),
         q('fill', 2, 'tense.future_perfect_continuous', { prompt: { en: 'By next month, I will have been working here ___ a year.', bn: '"এক বছর ধরে"' }, accept: ['for'] }, '**a year** হলো কতটা সময়, শুরুর দিন নয়। সময়ের দৈর্ঘ্যের আগে **for** বসে। যেমন: By June, he will have been living here for six months.'),
@@ -123,7 +123,7 @@ By next June, I **will have been teaching** here for ten years.
         q('error', 2, 'tense.future_perfect_continuous', { prompt: TAP, segments: ['By December,', 'she will has been working', 'here for three years.'], wrong: 1, fix: 'she will have been working' }, '**will**-এর পরে has বসে না, বসে **have**, তারপর been + -ing। যেমন: By May, he will have been driving a taxi for two years.'),
         q('error', 3, 'tense.future_perfect_continuous', { prompt: TAP, segments: ['By next year,', 'I will have being living', 'in this flat for ten years.'], wrong: 1, fix: 'I will have been living' }, '**will have**-এর পরে being নয়, **been** বসে, তারপর -ing: will have been living। যেমন: By Friday, we will have been waiting for a month.'),
         q('translate', 2, 'tense.future_perfect_continuous', { prompt: { bn: 'আগামী মাসে আমার এই কোম্পানিতে কাজের এক বছর হবে।' }, accept: ['By next month, I will have been working in this company for a year.', 'By next month, I will have been working in this company for one year.', 'I will have been working in this company for a year by next month.', 'By next month, I will have been working for this company for a year.'] }, 'আগামী মাসেও কাজ চলবে, আর তখন এক বছর পূর্ণ হবে, তাই **will have been working**। যেমন: By June, she will have been studying for two years.'),
-        q('translate', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'ট্রেন আসা পর্যন্ত আমরা দু\'ঘণ্টা অপেক্ষা করতে থাকব।' }, accept: ['By the time the train arrives, we will have been waiting for two hours.', 'By the time the train comes, we will have been waiting for two hours.', 'We will have been waiting for two hours by the time the train arrives.', 'We will have been waiting for two hours by the time the train comes.'] }, 'ট্রেন আসার সময় পর্যন্ত দু\'ঘণ্টা ধরে অপেক্ষা চলবে, তাই **will have been waiting**; By the time-এর অংশে present। যেমন: By the time he returns, I will have been working for eight hours.'),
+        q('translate', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'ট্রেন আসতে আসতে আমাদের দু\'ঘণ্টা অপেক্ষা করা হয়ে যাবে।' }, accept: ['By the time the train arrives, we will have been waiting for two hours.', 'By the time the train comes, we will have been waiting for two hours.', 'We will have been waiting for two hours by the time the train arrives.', 'We will have been waiting for two hours by the time the train comes.'] }, 'ট্রেন আসার সময় পর্যন্ত দু\'ঘণ্টা ধরে অপেক্ষা চলবে, তাই **will have been waiting**; By the time-এর অংশে present। যেমন: By the time he returns, I will have been working for eight hours.'),
       ],
     }),
 
@@ -169,7 +169,7 @@ By next June, I **will have been teaching** here for ten years.
 
 **কৌশল:** for + দৈর্ঘ্য আর কাজ চলমান → will have been + -ing; সংখ্যা বা শেষ হওয়া ফল → will have + V3; stative → will have + V3।
 
-**অনুবাদের সময়:** "আগামী বছর আমাদের বিয়ের পঁচিশ বছর হবে" — Next year, we will have been married for twenty-five years (be stative — perfect); "পরীক্ষার আগে আমি চার মাস ধরে প্রস্তুতি নিতে থাকব" — By the exam, I will have been preparing for four months।
+**অনুবাদের সময়:** "আগামী বছর আমাদের বিয়ের পঁচিশ বছর হবে" — Next year, we will have been married for twenty-five years (be stative — perfect); "পরীক্ষা আসতে আসতে আমার চার মাস প্রস্তুতি নেওয়া হয়ে যাবে" — By the exam, I will have been preparing for four months।
 
 **পরীক্ষার ফাঁদ:** "married" জাতীয় অবস্থায় continuous বসানো — will have been being married ✗। be-র ক্ষেত্রে সবসময় will have been + বিশেষণ।`,
       rules: [
@@ -181,13 +181,13 @@ By next June, I **will have been teaching** here for ten years.
         ex('জুনের মধ্যে আমি বারোটা অধ্যায় শেষ করে ফেলব।', 'By June, I will have finished twelve chapters.', 'সংখ্যা — perfect।'),
         ex('মে মাসে এখানে আমার কাজের দু\'বছর হবে।', 'I will have been working here for two years by May.', 'ভবিষ্যৎ পর্যন্ত দৈর্ঘ্য।'),
         ex('আগামী বছর আমাদের বিয়ের পঁচিশ বছর হবে।', 'Next year, we will have been married for twenty-five years.', 'be — stative — এই নিয়ম।'),
-        ex('পরীক্ষার আগে আমি চার মাস ধরে প্রস্তুতি নিতে থাকব।', 'By the exam, I will have been preparing for four months.', 'দৈর্ঘ্য।'),
+        ex('পরীক্ষা আসতে আসতে আমার চার মাস প্রস্তুতি নেওয়া হয়ে যাবে।', 'By the exam, I will have been preparing for four months.', 'দৈর্ঘ্য।'),
         ex('সন্ধের মধ্যে তুমি কয়টা ফাইল দেখে ফেলবে?', 'How many files will you have checked by evening?', 'How many — perfect — এই নিয়ম।'),
       ],
       translate: [
         { bn: 'আগামী বছর আমাদের বিয়ের পঁচিশ বছর হবে।', en: 'Next year, we will have been married for twenty-five years.', note: 'be — will have been + বিশেষণ।' },
         { bn: 'জুনের মধ্যে আমি বারোটা অধ্যায় শেষ করে ফেলব।', en: 'By June, I will have finished twelve chapters.', note: 'সংখ্যা — will have + V3।' },
-        { bn: 'পরীক্ষার আগে আমি চার মাস ধরে প্রস্তুতি নিতে থাকব।', en: 'By the exam, I will have been preparing for four months.' },
+        { bn: 'পরীক্ষা আসতে আসতে আমার চার মাস প্রস্তুতি নেওয়া হয়ে যাবে।', en: 'By the exam, I will have been preparing for four months.' },
         { bn: 'সন্ধের মধ্যে তুমি কয়টা ফাইল দেখে ফেলবে?', en: 'How many files will you have checked by evening?' },
       ],
       rightWrong: [
@@ -213,13 +213,13 @@ By next June, I **will have been teaching** here for ten years.
         q('mcq', 2, 'tense.future_perfect_continuous', { prompt: { bn: '"আগামী বছর আমাদের বিয়ের পঁচিশ বছর হবে।" — কোনটি ঠিক?' }, options: ['Next year, we will have been married for 25 years.', 'Next year, we will have been marrying for 25 years.', 'Next year, we will be married since 25 years.'], answer: 0, whyWrong: [null, 'অবস্থা — married (বিশেষণ)।', 'since নয় for, আর tense ভুল।'] }, 'বিবাহিত থাকা একটা অবস্থা, কাজ নয়। পঁচিশ বছর পূর্ণ হবে, তাই **will have been married** for। যেমন: By May, I will have been a teacher for ten years.'),
         q('mcq', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'কোন জোড়া ঠিক?' }, options: ['How long — will have + V3; How many — will have been + -ing', 'How long — will have been + -ing; How many — will have + V3', 'How long — will + V1; How many — will be + -ing'], answer: 1, whyWrong: ['উল্টো হয়েছে।', null, 'এই জোড়া নয়।'] }, 'কতক্ষণ জানতে চাইলে চলার ওপর জোর, তাই **been + -ing**; কয়টা জানতে চাইলে শেষ কাজের ওপর জোর, তাই **have + V3**।'),
         q('mcq', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'কোনটি ঠিক?' }, options: ['By March, I will have been solving 500 questions.', 'By March, I will have solved 500 questions.', 'By March, I will solving 500 questions.'], answer: 1, whyWrong: ['সংখ্যা — perfect।', null, 'গঠন ভুল।'] }, '**500 questions** গোনা ফল, আর By March সময়সীমা। শেষ হওয়া সংখ্যায় **will have solved** বসে। যেমন: By June, we will have planted fifty trees.'),
-        q('fill', 1, 'tense.future_perfect_continuous', { prompt: { en: 'By the exam, I will have been ___ for four months. (prepare)', bn: '"পরীক্ষার আগে চার মাস ধরে প্রস্তুতি নিতে থাকব।"' }, accept: ['preparing', 'studying'] }, 'আগে **will have been** আর পরে for four months, মানে কাজটা ধরে ধরে চলবে। তাই prepare → **preparing**। যেমন: By noon, he will have been reading for three hours.'),
+        q('fill', 1, 'tense.future_perfect_continuous', { prompt: { en: 'By the exam, I will have been ___ for four months. (prepare)', bn: '"পরীক্ষা আসতে আসতে চার মাস প্রস্তুতি নেওয়া হয়ে যাবে।"' }, accept: ['preparing', 'studying'] }, 'আগে **will have been** আর পরে for four months, মানে কাজটা ধরে ধরে চলবে। তাই prepare → **preparing**। যেমন: By noon, he will have been reading for three hours.'),
         q('fill', 2, 'tense.future_perfect_continuous', { prompt: { en: 'By evening, I will have ___ forty files. (check)', bn: '"সন্ধের মধ্যে আমি চল্লিশটা ফাইল দেখে ফেলব।"' }, accept: ['checked'] }, '**forty files** গোনা শেষ কাজ, আর আগে will have আছে। তাই V3 (তৃতীয় রূপ): **checked**। যেমন: By night, I will have packed six boxes.'),
         q('error', 2, 'tense.future_perfect_continuous', { prompt: TAP, segments: ['By March,', 'I will have been solving', 'five hundred questions.'], wrong: 1, fix: 'I will have solved' }, '**five hundred** সংখ্যা দিয়ে বোঝাচ্ছে কতগুলো শেষ হবে, কতক্ষণ ধরে নয়। তাই **will have solved**। যেমন: By July, she will have read twenty stories.'),
         q('error', 3, 'tense.future_perfect_continuous', { prompt: TAP, segments: ['How many pages', 'will you have been writing', 'by tonight?'], wrong: 1, fix: 'will you have written' }, 'কত পাতা লেখা হয়ে যাবে, সেটা গোনা হচ্ছে, তাই চলতে থাকা নয়, শেষ হওয়া: **will you have written**। যেমন: How many sums will you have done?'),
         q('correct', 2, 'tense.future_perfect_continuous', { prompt: { en: 'By June, I will have been finishing twelve chapters.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['By June, I will have finished twelve chapters.', 'I will have finished twelve chapters by June.'] }, '**twelve chapters** কতগুলো শেষ হলো তা বলছে, তাই চলমান রূপ নয়, **will have finished**। যেমন: By Sunday, he will have painted three rooms.'),
         q('translate', 2, 'tense.future_perfect_continuous', { prompt: { bn: 'সন্ধের মধ্যে তুমি কয়টা ফাইল দেখে ফেলবে?' }, accept: ['How many files will you have checked by evening?', 'How many files will you have checked by the evening?', 'How many files will you have seen by evening?'] }, '"কয়টা … দেখে ফেলবে" মানে শেষ হওয়া কাজের সংখ্যা, তাই **will you have checked**। যেমন: How many books will you have read by May?'),
-        q('translate', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'পরীক্ষার আগে আমি চার মাস ধরে প্রস্তুতি নিতে থাকব।' }, accept: ['By the exam, I will have been preparing for four months.', 'By the time of the exam, I will have been preparing for four months.', 'I will have been preparing for four months by the exam.'] }, '**চার মাস ধরে** মানে কাজের দৈর্ঘ্য, আর পরীক্ষা ভবিষ্যতের সীমা। তাই **will have been preparing** for। যেমন: By December, I will have been learning English for a year.'),
+        q('translate', 3, 'tense.future_perfect_continuous', { prompt: { bn: 'পরীক্ষা আসতে আসতে আমার চার মাস প্রস্তুতি নেওয়া হয়ে যাবে।' }, accept: ['By the exam, I will have been preparing for four months.', 'By the time of the exam, I will have been preparing for four months.', 'I will have been preparing for four months by the exam.'] }, '**চার মাস ধরে** মানে কাজের দৈর্ঘ্য, আর পরীক্ষা ভবিষ্যতের সীমা। তাই **will have been preparing** for। যেমন: By December, I will have been learning English for a year.'),
       ],
     }),
   ],

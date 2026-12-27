@@ -317,7 +317,7 @@ module.exports = {
       examples: [
         ex('অসুস্থ ছিল বলে সে আসেনি।', 'He was absent because he was ill.', 'because + clause — মনে রাখো।'),
         ex('অসুস্থতার জন্য সে আসেনি।', 'He was absent because of his illness.', 'because of + নামপদ।'),
-        ex('কুয়াশার জন্য ট্রেন দেরিতে চলছে।', 'The delay is due to fog.', 'be + due to — মনে রাখো।'),
+        ex('কুয়াশার জন্যই এই দেরি।', 'The delay is due to fog.', 'be + due to — মনে রাখো।'),
         ex('বৃষ্টি হচ্ছিল, তাই আমরা বাড়িতে ছিলাম।', 'It was raining, so we stayed at home.', 'so — একা।'),
         ex('সে পড়েনি। ফলে ফেল করল।', 'He did not study. As a result, he failed.', 'as a result — মনে রাখো।'),
         ex('তোমার সাহায্যের জন্যই আমি পাশ করেছি।', 'Thanks to your help, I passed.', 'thanks to — মনে রাখো।'),

@@ -18,7 +18,7 @@ module.exports = {
     { speaker: 'A', en: 'Hey, Arjun! How\'s it going?', bn: 'এই অর্জুন! কেমন চলছে?' },
     { speaker: 'B', en: 'Pretty good, thanks. How about you?', bn: 'বেশ ভালো, ধন্যবাদ। তোমার কী খবর?' },
     { speaker: 'A', en: 'I\'m a little tired. We had two tests today.', bn: 'আমি একটু ক্লান্ত। আজ আমাদের দুটো পরীক্ষা ছিল।' },
-    { speaker: 'B', en: 'That sounds tiring. Did you do well?', bn: 'শুনে তো বেশ পরিশ্রমের মনে হচ্ছে। পরীক্ষা ভালো হয়েছে?' },
+    { speaker: 'B', en: 'That sounds tiring. Did you do well?', bn: 'শুনেই তো ক্লান্তিকর মনে হচ্ছে। পরীক্ষা ভালো হয়েছে?' },
     { speaker: 'A', en: 'I think so. What are you doing after class?', bn: 'মনে হয় ভালোই হয়েছে। ক্লাসের পরে তুমি কী করবে?' },
     { speaker: 'B', en: 'I\'m going to the library. Do you want to come with me?', bn: 'আমি লাইব্রেরিতে যাচ্ছি। তুমি কি আমার সঙ্গে যাবে?' },
     { speaker: 'A', en: 'Sure, I\'d love to. I need to return a book.', bn: 'নিশ্চয়ই, যেতে ভালো লাগবে। আমাকে একটা বই ফেরত দিতে হবে।' },
@@ -64,7 +64,7 @@ module.exports = {
     { en: 'Let\'s meet at the gate at four.', bn: 'চারটের সময় গেটে দেখা করি।' },
   ],
   roleplay: {
-    setting_bn: 'ক্লাসের পরে কলেজের গেটে বন্ধুর সঙ্গে দেখা। বন্ধু লাইব্রেরিতে যাওয়ার কথা বলছে।',
+    setting_bn: 'ক্লাসের পরে কলেজের গেটে বন্ধুর সঙ্গে দেখা। বন্ধু জানতে চাইছে ক্লাসের পরে তুমি কী করবে।',
     you_bn: 'তুমি — বন্ধুর সঙ্গে দেখা করতে এসেছ',
     start: 'r1',
     nodes: {
@@ -72,7 +72,7 @@ module.exports = {
         say: { en: 'Hey! How\'s it going?', bn: 'এই! কেমন চলছে?' },
         options: [
           { en: 'Pretty good, thanks. How about you?', ok: true, next: 'r2' },
-          { en: 'I am going good.', ok: false, why_bn: 'How\'s it going? শুনে নিজের অবস্থা বলো: Pretty good বা I\'m doing well।' },
+          { en: 'I am go fine.', ok: false, why_bn: 'am-এর পরে go বসে না। How\'s it going? শুনে বলো: Pretty good বা I\'m doing well।' },
         ],
       },
       r2: {

@@ -83,7 +83,7 @@ module.exports = {
       examples: [
         ex('কারণ, প্রভাব, সমাধান।', 'Causes → Effects → Solutions', 'বিষয়ভিত্তিক ছাঁচ।'),
         ex('পক্ষে, বিপক্ষে, নিজের মত।', 'For → Against → My view', 'যুক্তিমূলক ছাঁচ।'),
-        ex('যাত্রা, দৃশ্য, অভিজ্ঞতা।', 'Journey → Sights → Feelings', 'বর্ণনামূলক ছাঁচ।'),
+        ex('যাত্রা, দৃশ্য, অনুভূতি।', 'Journey → Sights → Feelings', 'বর্ণনামূলক ছাঁচ।'),
         ex('সুন্দরবন ভ্রমণ।', 'A Visit to the Sundarbans', 'বর্ণনামূলক শিরোনাম।'),
         ex('ভারতে বেকারত্ব।', 'Unemployment in India', 'বিষয়ভিত্তিক শিরোনাম।'),
         ex('স্কুলে কি মোবাইল ফোন চলবে?', 'Should Mobile Phones Be Allowed in Schools?', 'যুক্তিমূলক শিরোনাম।'),
@@ -180,7 +180,7 @@ thesis-এ তিন বিন্দু নাম ধরে বললে পা�
         { formula: 'Conclusion = thesis in new words + one-line summary + final thought (no new argument)', note: 'উপসংহারের তিন স্তর।' },
       ],
       examples: [
-        ex('প্রতি বছর লক্ষ লক্ষ তরুণ পড়া শেষ করে, কিন্তু অনেকে চাকরি পায় না।', 'Every year, lakhs of young Indians finish their studies, but many of them cannot find a job.', 'আকর্ষণ।'),
+        ex('প্রতি বছর লক্ষ লক্ষ ভারতীয় তরুণ পড়া শেষ করে, কিন্তু অনেকে চাকরি পায় না।', 'Every year, lakhs of young Indians finish their studies, but many of them cannot find a job.', 'আকর্ষণ।'),
         ex('এই রচনা সমস্যাটার কারণ, প্রভাব আর সমাধান দেখে।', 'This essay looks at the causes, effects and possible solutions of this problem.', 'thesis — মনে রাখো।'),
         ex('গাছ ছাড়া আমাদের শহর কেমন হতো?', 'What would our cities be like without trees?', 'প্রশ্নের আকর্ষণ।'),
         ex('বেকারত্ব গুরুতর সমস্যা, কিন্তু অজেয় নয়।', 'Unemployment is a serious challenge, but it is not unbeatable.', 'thesis নতুন শব্দে।'),

@@ -351,14 +351,14 @@ module.exports = {
       examples: [
         ex('গীতাঞ্জলি রবীন্দ্রনাথের লেখা।', 'Gitanjali was written by Tagore.', 'কর্তা — by।'),
         ex('সে ছুরি দিয়ে কেকটা কাটল।', 'She cut the cake with a knife.', 'যন্ত্র — with।'),
-        ex('আমি রোজ বাসে অফিস যাই।', 'I go to office by bus every day.', 'যানবাহন — by, a ছাড়া।'),
+        ex('আমি রোজ বাসে অফিস যাই।', 'I go to the office by bus every day.', 'যানবাহন — by, a ছাড়া।'),
         ex('সে হেঁটে স্কুলে যায়।', 'He goes to school on foot.', 'হেঁটে — on foot।'),
         ex('আমরা সমস্যাটা নিয়ে আলোচনা করলাম।', 'We discussed the problem.', 'discuss-এর পরে about নেই।'),
         ex('এটা তোমার জন্য একটা উপহার।', 'This is a gift for you.', 'উদ্দেশ্য — for।'),
       ],
       translate: [
         { bn: 'চিঠিটা ডাকে পাঠাও।', en: 'Send the letter by post.', note: 'মাধ্যম — by।' },
-        { bn: 'পেনসিল দিয়ে লেখো না।', en: 'Do not write with a pencil.', note: 'যন্ত্র — with।' },
+        { bn: 'পেনসিল দিয়ে লিখো না।', en: 'Do not write with a pencil.', note: 'যন্ত্র — with।' },
         { bn: 'সে ইতিহাস নিয়ে একটা বই পড়ছে।', en: 'He is reading a book about history.' },
         { bn: 'আমি তোমার জন্য অপেক্ষা করব।', en: 'I will wait for you.' },
       ],

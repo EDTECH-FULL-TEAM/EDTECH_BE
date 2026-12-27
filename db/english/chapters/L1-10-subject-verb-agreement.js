@@ -171,7 +171,7 @@ there শুধু একটা "জায়গা দখলকারী" শ�
         { bn: 'ক্লাসে চল্লিশজন ছাত্র আছে।', en: 'There are forty students in the class.', note: 'বহুবচন — are।' },
         { bn: 'রাস্তায় খুব ভিড় ছিল।', en: 'There was a lot of traffic on the road.', note: 'traffic গোনা যায় না — was।' },
         { bn: 'এই নাও তোমার টিকিট।', en: 'Here is your ticket.' },
-        { bn: 'তোমার কি কোনো প্রশ্ন আছে?', en: 'Are there any questions?' },
+        { bn: 'কোনো প্রশ্ন আছে কি?', en: 'Are there any questions?' },
       ],
       rightWrong: [
         { wrong: 'There is many people at the station.', right: 'There are many people at the station.', why: 'people বহুবচন — are।' },

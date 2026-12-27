@@ -69,7 +69,7 @@ module.exports = {
         { formula: 'Common noun = name of a kind → small letter + article', note: 'সাধারণ নাম (city, boy) — বাক্যের মাঝে ছোট হাতে, একবচনে a / an / the লাগে।' },
       ],
       examples: [
-        ex('রবীন্দ্রনাথ একজন মহান কবি।', 'Rabindranath was a great poet.', 'Rabindranath — নামবাচক; poet — জাতিবাচক।'),
+        ex('রবীন্দ্রনাথ একজন মহান কবি ছিলেন।', 'Rabindranath was a great poet.', 'Rabindranath — নামবাচক; poet — জাতিবাচক।'),
         ex('হাওড়া একটা বড় শহর।', 'Howrah is a big city.', 'Howrah নামবাচক, city জাতিবাচক।'),
         ex('তিস্তা একটা খরস্রোতা নদী।', 'The Teesta is a fast river.', 'নদীর নামে the, আর river-এর আগে a।'),
         ex('দুর্গাপুজো আমাদের প্রধান উৎসব।', 'Durga Puja is our main festival.', 'উৎসবের নাম বড় হাতে; festival ছোট হাতে।'),
@@ -158,7 +158,7 @@ module.exports = {
       ],
       examples: [
         ex('আমাদের দল খুব শক্তিশালী।', 'Our team is very strong.', 'একটা ইউনিট — is।'),
-        ex('রাস্তা দিয়ে এক পাল গরু যাচ্ছে।', 'A herd of cows is crossing the road.', 'herd — একবচন।'),
+        ex('এক পাল গরু রাস্তা পার হচ্ছে।', 'A herd of cows is crossing the road.', 'herd — একবচন।'),
         ex('আকাশে এক ঝাঁক পাখি।', 'There is a flock of birds in the sky.', 'পাখির ঝাঁক — flock।'),
         ex('কমিটি সিদ্ধান্ত নিয়েছে।', 'The committee has taken a decision.', 'একসঙ্গে সিদ্ধান্ত — has।'),
         ex('পুলিশ আসছে।', 'The police are coming.', 'police — সবসময় বহুবচন।'),

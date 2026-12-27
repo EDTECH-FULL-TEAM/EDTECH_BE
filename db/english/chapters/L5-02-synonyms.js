@@ -126,7 +126,7 @@ synonym শেখার সেরা পদ্ধতি — প্রতিট�
         q('error', 2, 'syn.basics', { prompt: { bn: 'কোন জোড়াটি synonym নয়?' }, segments: ['vacant — empty', 'prudent — careless', 'hostile — unfriendly'], wrong: 1, fix: 'prudent — wise' }, 'prudent = wise — এই নিয়ম।'),
         q('error', 3, 'syn.basics', { prompt: { bn: 'কোন জোড়াটি synonym নয়?' }, segments: ['eminent — famous', 'abandon — desert', 'scarce — plentiful'], wrong: 2, fix: 'scarce — rare' }, 'scarce = rare — এই নিয়ম।'),
         q('build', 2, 'syn.basics', { prompt: { bn: 'শব্দগুলো সাজিয়ে বাক্য বানাও: "সে খুব একগুঁয়ে।"' }, words: ['he', 'is', 'very', 'obstinate'], accept: ['He is very obstinate.'] }, 'বিশেষণ — obstinate।'),
-        q('translate', 2, 'syn.basics', { prompt: { bn: 'পাহাড়ে জল দুর্লভ।' }, accept: ['Water is scarce in the hills.', 'Water is scarce in the mountains.', 'Water is rare in the hills.', 'In the hills, water is scarce.'] }, 'scarce — এই নিয়ম।'),
+        q('translate', 2, 'syn.basics', { prompt: { bn: 'পাহাড়ে জল দুর্লভ।' }, accept: ['Water is scarce in the hills.', 'Water is scarce in the mountains.', 'In the hills, water is scarce.'] }, 'scarce — এই নিয়ম।'),
         q('translate', 3, 'syn.basics', { prompt: { bn: 'সৈন্যরা দুর্গ ছেড়ে চলে গেল।' }, accept: ['The soldiers abandoned the fort.', 'The soldiers deserted the fort.', 'The soldiers left the fort.'] }, 'abandon = desert — এই নিয়ম।'),
       ],
     }),

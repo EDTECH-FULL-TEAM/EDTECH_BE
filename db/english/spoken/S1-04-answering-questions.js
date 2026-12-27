@@ -51,7 +51,7 @@ module.exports = {
   mistakes: [
     { wrong: 'Yes, I live.', right: 'Yes, I do.', why_bn: 'Do you …? এর ছোট উত্তরে do ফিরিয়ে দাও: Yes, I do।' },
     { wrong: 'No, I am not student.', right: 'No, I\'m not a student.', why_bn: 'student-এর আগে a বসবে।' },
-    { wrong: 'What?', right: 'Sorry, could you say that again?', why_bn: 'শুধু "What?" কড়া শোনায় — ভদ্রভাবে আবার বলতে বলো।' },
+    { wrong: 'Yes, I am agree.', right: 'Yes, I agree.', why_bn: 'agree নিজেই verb — এর আগে am বসে না।' },
     { wrong: 'I am usually going by metro.', right: 'I usually go by metro.', why_bn: 'রোজকার অভ্যাসে present indefinite — usually go।' },
   ],
   speak: [
@@ -71,7 +71,7 @@ module.exports = {
         say: { en: 'Do you have an Aadhaar card?', bn: 'আপনার আধার কার্ড আছে?' },
         options: [
           { en: 'Yes, I do. Here it is.', ok: true, next: 'r2' },
-          { en: 'Yes, I have.', ok: false, why_bn: 'Do you have …? এর উত্তরে Yes, I do — "Yes, I have" এখানে স্বাভাবিক নয়।' },
+          { en: 'Yes, I am.', ok: false, why_bn: 'Do you have …? প্রশ্নের উত্তরে do ফিরিয়ে দাও: Yes, I do।' },
         ],
       },
       r2: {
@@ -95,7 +95,7 @@ module.exports = {
           { en: 'OK, I am fill.', ok: false, why_bn: '"I am fill" ভুল — সহজে বলো OK, thank you।' },
         ],
       },
-      r5: { say: { en: 'You\'re welcome.', bn: 'স্বাগত।' }, end: true },
+      r5: { say: { en: 'You\'re welcome.', bn: 'ধন্যবাদের কিছু নেই।' }, end: true },
     },
   },
   practice: [

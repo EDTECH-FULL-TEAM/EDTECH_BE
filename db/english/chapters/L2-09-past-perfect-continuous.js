@@ -237,7 +237,7 @@ I **had been waiting**. She **had been waiting**. They **had been waiting**.
 |---|---|---|---|
 | past indefinite | V2 | ঘটে শেষ | The bus **came** at nine. |
 | past continuous | was / were + -ing | একটা মুহূর্তে চলছিল | At nine, I **was waiting**. |
-| past perfect | had + V3 | আরেকটা কাজের আগে শেষ | The bus **had left** when I reached. |
+| past perfect | had + V3 | আরেকটা কাজের আগে শেষ | The bus **had left** when I arrived. |
 | past perfect continuous | had been + -ing | আরেকটা কাজের আগে থেকে অনেকক্ষণ চলছিল | I **had been waiting** for an hour when the bus came. |
 
 **past continuous বনাম past perfect continuous:**
@@ -269,7 +269,7 @@ I **had been waiting**. She **had been waiting**. They **had been waiting**.
       examples: [
         ex('বাস ন\'টায় এল।', 'The bus came at nine.', 'V2 — ঘটে শেষ।'),
         ex('ন\'টায় আমি অপেক্ষা করছিলাম।', 'At nine, I was waiting.', 'মুহূর্তে চলছিল।'),
-        ex('আমি পৌঁছনোর আগেই বাস চলে গিয়েছিল।', 'The bus had left when I reached.', 'আগে শেষ।'),
+        ex('আমি পৌঁছনোর আগেই বাস চলে গিয়েছিল।', 'The bus had left when I arrived.', 'আগে শেষ।'),
         ex('সে দুপুরের আগে তিনটে চিঠি লিখে ফেলেছিল।', 'She had written three letters before lunch.', 'সংখ্যা — had + V3।'),
         ex('সে সারা সকাল চিঠি লিখছিল।', 'She had been writing letters all morning.', 'দৈর্ঘ্য — had been।'),
         ex('চাকরি পাওয়ার আগে আমি তিন বছর ধরে কোচিং নিচ্ছিলাম।', 'I had been taking coaching for three years before I got the job.', 'ধরে — had been।'),

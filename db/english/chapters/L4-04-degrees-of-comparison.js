@@ -187,7 +187,7 @@ elder শব্দটা শুধু বিশেষণ হিসেবে ন�
       ],
       translate: [
         { bn: 'দাদা আমার চেয়ে তিন বছরের বড়।', en: 'My brother is three years older than me.', literal: 'My brother is three years elder than me.', note: 'than-এর আগে older।' },
-        { bn: 'আজকের খবর কী?', en: 'What is the latest news?', note: 'সবচেয়ে নতুন — latest।' },
+        { bn: 'সর্বশেষ খবর কী?', en: 'What is the latest news?', note: 'সবচেয়ে নতুন — latest।' },
         { bn: 'এই কলমটা ওটার চেয়ে ভালো।', en: 'This pen is better than that one.' },
         { bn: 'ক্লাসে এবার কম ছাত্র এসেছে।', en: 'Fewer students came to class this time.' },
       ],
@@ -432,7 +432,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
       minutes: 12,
       concepts: ['degree.errors'],
       learn: 'কিছু ল্যাটিন-মূলের শব্দ (-or দিয়ে শেষ) তুলনায় **than নয়, to** নেয়: **superior to, inferior to, senior to, junior to, prior to**, আর **prefer … to**। আরেকটা বড় নিয়ম — **একই ধরনের জিনিসের তুলনা** করো: The climate of Darjeeling is better **than that of** Kolkata (climate-এর সঙ্গে climate), than Kolkata ✗। আর কিছু বিশেষণের তুলনা হয় না: **unique, perfect, complete, round** — "more perfect" ✗।',
-      why: 'এই ভুলগুলো SSC, WBCS, ব্যাংক — সব error spotting-এর একেবারে নিয়মিত প্রশ্ন: "He is senior than me", "I prefer tea than coffee", "The population of Kolkata is more than Delhi"। একবার নিয়মগুলো শিখে নিলে নিশ্চিত নম্বর।',
+      why: 'এই ভুলগুলো SSC, WBCS, ব্যাংক — সব error spotting-এর একেবারে নিয়মিত প্রশ্ন: "He is senior than me", "I prefer tea than coffee", "The population of Delhi is greater than Kolkata"। একবার নিয়মগুলো শিখে নিলে নিশ্চিত নম্বর।',
       concept: `**than নয় — to**
 
 | ✗ | ✓ |
@@ -446,7 +446,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
 
 | ✗ | ✓ |
 |---|---|
-| The population of Kolkata is more than Delhi. | The population of Kolkata is more than **that of** Delhi. |
+| The population of Delhi is greater than Kolkata. | The population of Delhi is greater than **that of** Kolkata. |
 | The roads of Delhi are wider than Kolkata. | The roads of Delhi are wider than **those of** Kolkata. |`,
       explain: `**that of / those of:** একবচন জিনিস হলে **that of**, বহুবচন হলে **those of**।
 - The **climate** of Darjeeling is cooler than **that of** Siliguri.
@@ -481,7 +481,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
         ex('সে আমার সিনিয়র।', 'He is senior to me.', 'senior — to — মনে রাখো।'),
         ex('আমি কফির চেয়ে চা পছন্দ করি।', 'I prefer tea to coffee.', 'prefer … to — মনে রাখো।'),
         ex('এই কাপড়টা ওটার চেয়ে ভালো মানের।', 'This cloth is superior to that.', 'superior — to — মনে রাখো।'),
-        ex('কলকাতার জনসংখ্যা দিল্লির চেয়ে বেশি।', 'The population of Kolkata is more than that of Delhi.', 'that of — সমান জিনিস।'),
+        ex('দিল্লির জনসংখ্যা কলকাতার চেয়ে বেশি।', 'The population of Delhi is greater than that of Kolkata.', 'that of — সমান জিনিস।'),
         ex('দিল্লির রাস্তা কলকাতার রাস্তার চেয়ে চওড়া।', 'The roads of Delhi are wider than those of Kolkata.', 'বহুবচন — those of।'),
         ex('এটা একটা অনন্য নকশা।', 'This is a unique design.', 'unique-এর তুলনা হয় না।'),
       ],
@@ -494,7 +494,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
       rightWrong: [
         { wrong: 'He is senior than me.', right: 'He is senior to me.', why: 'senior-এর পরে to।' },
         { wrong: 'I prefer tea than coffee.', right: 'I prefer tea to coffee.', why: 'prefer … to — মনে রাখো।' },
-        { wrong: 'The population of Kolkata is more than Delhi.', right: 'The population of Kolkata is more than that of Delhi.', why: 'জনসংখ্যার সঙ্গে জনসংখ্যা।' },
+        { wrong: 'The population of Delhi is greater than Kolkata.', right: 'The population of Delhi is greater than that of Kolkata.', why: 'জনসংখ্যার সঙ্গে জনসংখ্যা।' },
       ],
       mistakes: [
         { title: 'more superior / most unique — ভুল ব্যবহার', body: '**superior, unique, perfect** নিজেই চূড়ান্ত — **more superior, most unique, more perfect** ভুল।' },
@@ -510,7 +510,7 @@ than-এর পরে সর্বনাম নিয়ে বিতর্ক �
       items: [
         q('mcq', 1, 'degree.errors', { prompt: { en: 'He is senior ___ me.', bn: 'ঠিক শব্দ বাছো।' }, options: ['than', 'to', 'from'], answer: 1, whyWrong: ['senior-এর পরে than নয়।', null, 'from চলে না।'] }, 'senior — to — এই নিয়ম।'),
         q('mcq', 1, 'degree.errors', { prompt: { en: 'I prefer tea ___ coffee.', bn: 'ঠিক শব্দ বাছো।' }, options: ['than', 'to', 'over than'], answer: 1, whyWrong: ['prefer-এর সঙ্গে than নয়।', null, 'এমন রূপ নেই।'] }, 'prefer … to — এই নিয়ম।'),
-        q('mcq', 2, 'degree.errors', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['The population of Kolkata is more than Delhi.', 'The population of Kolkata is more than that of Delhi.', 'The population of Kolkata is more than those of Delhi.'], answer: 1, whyWrong: ['জনসংখ্যার সঙ্গে শহরের তুলনা।', null, 'population একবচন — that of।'] }, 'একবচন — that of।'),
+        q('mcq', 2, 'degree.errors', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['The population of Delhi is greater than Kolkata.', 'The population of Delhi is greater than that of Kolkata.', 'The population of Delhi is greater than those of Kolkata.'], answer: 1, whyWrong: ['জনসংখ্যার সঙ্গে শহরের তুলনা।', null, 'population একবচন — that of।'] }, 'একবচন — that of।'),
         q('mcq', 2, 'degree.errors', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['This is the most unique design.', 'This is a unique design.', 'This is a more unique design.'], answer: 1, whyWrong: ['unique-এর তুলনা হয় না।', null, 'unique-এর তুলনা হয় না।'] }, 'unique — তুলনা নেই।'),
         q('mcq', 3, 'degree.errors', { prompt: { en: 'The roads of Delhi are wider than ___ of Kolkata.', bn: 'ঠিক শব্দ বাছো।' }, options: ['that', 'those', 'them'], answer: 1, whyWrong: ['roads বহুবচন।', null, 'এখানে them চলে না।'] }, 'বহুবচন — those of।'),
         q('mcq', 3, 'degree.errors', { prompt: { bn: 'কোন বাক্যটি ভুল?' }, options: ['This cloth is superior to that.', 'This cloth is more superior to that.', 'This plan is preferable to that.'], answer: 1, whyWrong: ['ঠিক।', null, 'ঠিক।'] }, 'superior-এর আগে more নয়।'),

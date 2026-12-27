@@ -155,7 +155,7 @@ module.exports = {
       ],
       translate: [
         { bn: 'মিটিং দশটায়।', en: 'The meeting is at ten.', note: 'ঘড়ির সময় — at।' },
-        { bn: 'আমি ২০২০ সালে স্কুল পাস করেছি।', en: 'I passed school in 2020.', note: 'বছর — in।' },
+        { bn: 'আমি ২০২০ সালে স্কুল পাস করেছি।', en: 'I finished school in 2020.', note: 'বছর — in।' },
         { bn: 'দোকান রবিবার বন্ধ।', en: 'The shop is closed on Sunday.' },
         { bn: 'আমি সন্ধ্যায় হাঁটি।', en: 'I walk in the evening.' },
       ],

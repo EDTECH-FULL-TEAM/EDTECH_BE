@@ -360,7 +360,7 @@ module.exports = {
         { bn: 'আমি দুপুর থেকে কিছু খাইনি।', en: 'I have not eaten anything since noon.', note: 'থেকে — present perfect, না-বাচক।' },
         { bn: 'সে গত মাসে কলকাতায় এসেছিল।', en: 'He came to Kolkata last month.', note: 'একটাই অতীত কাজ — past indefinite।' },
         { bn: 'আমি এক ঘণ্টা ধরে তোমার জন্য অপেক্ষা করছি।', en: 'I have been waiting for you for an hour.' },
-        { bn: 'আমরা কাল রবিবার সকালে বাজারে যাব।', en: 'We will go to the market on Sunday morning.' },
+        { bn: 'আমরা রবিবার সকালে বাজারে যাব।', en: 'We will go to the market on Sunday morning.' },
       ],
       rightWrong: [
         { wrong: 'I had gone to Darjeeling last year.', right: 'I went to Darjeeling last year.', why: 'একটাই অতীত কাজ — past indefinite।' },
