@@ -21,8 +21,10 @@ const statsBuffer = require('../src/services/questionStats.buffer');
 const { validateWriting } = require('../db/english/writing/validate');
 const { checkReport, usesPoint } = require('../src/services/english/report.logic');
 const { analyzeRules } = require('../src/services/english/ai/rules');
-const { helpFor, splitSentences, alignSentences, TASKS } = require('../src/services/english/writing.service');
+const { helpFor, splitSentences, alignSentences, TASKS, PAPERS } = require('../src/services/english/writing.service');
 const { PASSAGES } = require('../db/english/writing/passages');
+const { checkPrecis, copiedRuns, targetOf } = require('../src/services/english/precis.logic');
+const { compareDrafts } = require('../src/services/english/draft.logic');
 const { evaluate } = require('../scripts/englishReportEval');
 
 const report = (id) => TASKS.find((t) => t.id === id);
@@ -55,8 +57,14 @@ test('checker: parts, points, opinion, length; a misspelt key word still counts 
 });
 
 test('checker: present facts, quotes and noun uses are not called mistakes', () => {
-  for (const s of ['The road connects the village with the town.', 'A vaccination drive was held on Sunday.', '"We hear a noise every night," said a villager.', 'Police have started an inquiry.', 'He could not do it.', 'Many window panes broke last night.', 'The owner of the two shops was present.']) {
+  for (const s of ['The road connects the village with the town.', 'A vaccination drive was held on Sunday.', '"We hear a noise every night," said a villager.', 'Police have started an inquiry.', 'He could not do it.', 'Many window panes broke last night.', 'The owner of the two shops was present.', 'The police seized a stolen mobile phone.', 'The boy was found at the bus stand the next morning.', 'He got a phone call from a man.', 'He lodged a complaint on the 1930 helpline.', 'The camp was a great help to them.', 'I visited the school on 7 August and submit the following report.', 'Mutual trust among neighbours makes life safe.', 'Most of the books in it are old.']) {
     assert.deepEqual(analyzeRules({ text: s, past: true }).errors.map((e) => e.wrong), [], s);
+  }
+});
+
+test('checker: the same words are still caught when they are wrong', () => {
+  for (const [s, wrong] of [['The crowd disperse after the police came.', 'disperse'], ['The villagers helped to the police.', 'helped to'], ['It are old.', 'are']]) {
+    assert.ok(analyzeRules({ text: s, past: true }).errors.some((e) => e.wrong === wrong), s);
   }
 });
 
@@ -77,6 +85,41 @@ test('passage: sentences are matched in order, a skipped one stays empty', () =>
   const map = alignSentences(mine, p.sentences);
   assert.equal(map[2], null);
   assert.deepEqual(map.filter((x) => x !== null), mine.map((_, i) => i));
+});
+
+test('précis: title, one paragraph, a third of the length, main ideas, own words and no opinion', () => {
+  const t = report('W7-01');
+  const full = checkPrecis(t, { headline: t.model.title, text: t.model.text });
+  assert.ok(full.checks.every((x) => x.ok) && full.points.every((p) => p.ok));
+  const bad = (answers) => checkPrecis(t, answers).checks.filter((x) => !x.ok).map((x) => x.id);
+  assert.deepEqual(bad({ headline: '', text: t.model.text }), ['title']);
+  assert.deepEqual(bad({ headline: 'A title.', text: t.model.text }), ['title']);
+  assert.deepEqual(bad({ headline: 'A title', text: `${t.model.text}\n\n` }), [], 'a blank line at the end is not a second paragraph');
+  const words = t.source.split(/\s+/);
+  const copy = words.slice(0, targetOf(t.source).min + 1).join(' ');
+  assert.ok(bad({ headline: 'A title', text: copy }).includes('own_words'));
+  assert.ok(bad({ headline: 'A title', text: t.source }).includes('length'));
+  assert.ok(bad({ headline: 'A title', text: `In my opinion this is good. ${t.model.text}` }).includes('opinion'));
+  const run = copiedRuns('We say one two three four five six seven eight now', 'Here one two three four five six seven eight ends');
+  assert.deepEqual(run.map((x) => x.words), [8]);
+  assert.deepEqual(copiedRuns('one two three four five six seven', 'one two three four five six seven'), []);
+});
+
+test('second version: mistakes put right, still there and new ones are told apart', () => {
+  const e = (wrong, right) => ({ wrong, right });
+  const side = (errors, points, ok) => ({ words: 100, errors, points, checks: [{ id: 'headline', ok }] });
+  const x = compareDrafts(side([e('go', 'went'), e('a', 'an'), e('a', 'an')], [true, false, false], false), side([e('a', 'an'), e('childs', 'children')], [true, true, false], true));
+  assert.deepEqual(x.gone.map((m) => m.wrong), ['go', 'a']);
+  assert.deepEqual(x.again.map((m) => m.wrong), ['a']);
+  assert.deepEqual(x.fresh.map((m) => m.wrong), ['childs']);
+  assert.deepEqual([x.pointsAdded, x.partsFixed, x.before.per100, x.after.per100], [[1], ['headline'], 3, 2]);
+});
+
+test('papers: two for each exam, with that exam\'s marks and time', () => {
+  const of = (exam) => PAPERS.filter((p) => p.exam === exam).map((p) => [p.marks, p.minutes, p.sections.length]);
+  assert.deepEqual(of('clerkship'), [[50, 30, 3], [50, 30, 3]]);
+  assert.deepEqual(of('misc'), [[150, 90, 5], [150, 90, 5]]);
+  assert.deepEqual(of('police'), [[50, 60, 5], [50, 60, 5]]);
 });
 
 // ---- API
@@ -105,7 +148,9 @@ test.after(async () => {
 
 test('API: guests can read and hand in; answers and models never leave before that', async () => {
   const list = (await api('GET', '/writing/tasks')).body.data;
-  assert.deepEqual(list.stages.map((s) => s.stage), [1, 2, 3, 4, 5]);
+  assert.deepEqual(list.stages.map((s) => s.stage), [1, 2, 3, 4, 5, 6, 7]);
+  assert.equal(list.stages[5].tasks.length, 16);
+  assert.equal(list.stages[6].tasks.length, 12);
   assert.ok(list.passages.some((p) => p.id === 'P-T01') && list.passages.some((p) => p.id === 'P-E01'));
   assert.ok(list.stages.flatMap((s) => s.tasks).every((t) => t.words === null || (t.words.min > 0 && t.words.max > t.words.min)), 'a word range or nothing');
   for (const id of [...TASKS.map((t) => t.id), 'P-T01']) {
@@ -115,7 +160,7 @@ test('API: guests can read and hand in; answers and models never leave before th
     assert.ok(!/"(?:model|accept|keys|datelineKeys)"/.test(sent), `${id} hides its answers`);
     const model = (await api('POST', `/writing/tasks/${id}/give-up`)).body.data.model;
     const first = String(model.text || model.lead).split('\n').pop().slice(0, 60);
-    if (id[1] !== '5') assert.ok(!sent.includes(first), `${id} model text`);
+    if (!'56'.includes(id[1])) assert.ok(!sent.includes(first), `${id} model text`);
   }
   assert.equal((await api('GET', '/writing/tasks/W5-99')).status, 404);
   assert.equal((await api('POST', '/writing/submit', { id: 'W5-01', answers: { text: '   ' } })).status, 400);
@@ -185,4 +230,47 @@ test('API: whole passage; paragraph progress is merged and the best score kept',
   const merged = (await api('PUT', '/writing/paragraph-progress', { paragraphs: { 'P-E01': older } }, u)).body.data.paragraphs['P-E01'];
   assert.equal(merged.best, 2);
   assert.deepEqual(merged.results, one.results);
+});
+
+test('API: the second version of a report is compared with the first, for a student and for a guest', async () => {
+  const t = report('W6-01');
+  const weak = t.model.split('\n').slice(0, -1).join('\n').replace(/ were /, ' was ');
+  const u = 'wr_second';
+  const send = (text, user, before) => api('POST', '/writing/submit', { id: t.id, answers: { text }, ...(before && { before: { text: before } }) }, user);
+  assert.equal((await send(weak, u)).body.data.compare, null);
+  const second = (await send(t.model, u)).body.data.compare;
+  assert.equal(second.after.points, t.points.length);
+  assert.ok(second.before.points <= second.after.points);
+  assert.equal((await send(t.model)).body.data.compare, null);
+  assert.deepEqual((await send(t.model, undefined, weak)).body.data.compare, second);
+});
+
+test('API: a practice paper hides its answers, takes each question, and shows what is done', async () => {
+  const u = 'wr_paper';
+  assert.equal((await api('GET', '/writing/papers/X-C9')).status, 404);
+  for (const p of PAPERS) {
+    const { status, body } = await api('GET', `/writing/papers/${p.id}`);
+    assert.equal(status, 200);
+    assert.ok(!/"(?:model|accept|keys|why_bn|hint_bn)"/.test(JSON.stringify(body.data)), p.id);
+  }
+  assert.ok(!JSON.stringify((await api('GET', '/writing/tasks')).body.data.passages).includes('X-'), 'paper passages are not in the practice list');
+  const p = PAPERS.find((x) => x.id === 'X-P1');
+  const usage = p.sections[2].tasks[0];
+  const items = usage.items.map((x, i) => (i === 0 ? 'zzz' : i === 1 ? '' : x.en.replace('___', x.accept[0])));
+  const r = (await api('POST', '/writing/submit', { id: usage.id, answers: { items } }, u)).body.data;
+  assert.deepEqual(r.result.sentences.map((s) => s.verdict), ['wrong', 'missing', 'correct', 'correct', 'correct']);
+  assert.equal(r.model, null);
+  assert.ok(await models.EnglishMistake.countDocuments({ user_id: u }) >= 1);
+  const own = p.sections[3].tasks[0];
+  const made = (await api('POST', '/writing/submit', { id: own.id, answers: { items: [own.items[0].accept[0], 'He go to school every day.'] } }, u)).body.data.result.sentences;
+  assert.deepEqual([made[0].verdict, made[0].maybe, made[1].verdict], ['correct', true, 'wrong']);
+  const fix = p.sections[4].tasks[0];
+  const fixed = (await api('POST', '/writing/submit', { id: fix.id, answers: { items: fix.items.map((x, i) => (i ? x.accept[0] : x.en)) } }, u)).body.data;
+  assert.equal(fixed.done, fix.items.length - 1);
+  const passage = p.sections[1].tasks[0];
+  assert.equal((await api('POST', '/writing/submit', { id: passage.id, answers: { text: passage.sentences.map((s) => s.accept[0]).join(' ') } }, u)).body.data.done, passage.sentences.length);
+  const precis = p.sections[0].tasks[1];
+  assert.equal((await api('POST', '/writing/submit', { id: precis.id, answers: { headline: precis.model.title, text: precis.model.text } }, u)).body.data.good, true);
+  const list = (await api('GET', '/writing/tasks', null, u)).body.data.papers.find((x) => x.id === 'X-P1');
+  assert.deepEqual(list.state, { done: 5, draft: false });
 });

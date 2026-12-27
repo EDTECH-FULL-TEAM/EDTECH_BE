@@ -255,10 +255,10 @@ router.post('/paragraphs/:id/check', englishCheckLimiter, validate({
 // guests; drafts, results and mistakes are kept for a signed-in student. The model answer is sent only after the
 // student hands the work in or gives up.
 
-const writingTaskId = z.string().regex(/^(?:W[1-7]-\d{2}|P-[EMHXT]\d{2})$/);
+const writingTaskId = z.string().regex(/^(?:W[1-7]-\d{2}|P-[EMHXT]\d{2}|X-[CMP]\d-\d[ab]?)$/);
 const writingAnswers = z.object({
   text: z.string().max(5000).optional(),
-  items: z.array(z.string().max(500)).max(12).optional(),
+  items: z.array(z.string().max(500)).max(20).optional(),
   headline: z.string().max(300).optional(),
   dateline: z.string().max(200).optional(),
   lead: z.string().max(1000).optional(),
@@ -273,6 +273,11 @@ router.get('/writing/tasks', optionalAuth, async (req, res) => {
 router.get('/writing/tasks/:id', optionalAuth, validate({ params: z.object({ id: writingTaskId }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await writingPath.getTask(req.valid.params.id, req.user?.id || null) });
+});
+
+router.get('/writing/papers/:id', optionalAuth, validate({ params: z.object({ id: z.string().regex(/^X-[CMP]\d$/) }) }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await writingPath.getPaper(req.valid.params.id, req.user?.id || null) });
 });
 
 router.post('/writing/tasks/:id/give-up', optionalAuth, englishCheckLimiter, validate({ params: z.object({ id: writingTaskId }) }), async (req, res) => {
@@ -290,7 +295,7 @@ router.put('/writing/drafts/:id', requireAuth, validate({
 
 router.post('/writing/submit', optionalAuth, englishCheckLimiter, validate({
   query: previewQuery,
-  body: z.object({ id: writingTaskId, ...writingBody }),
+  body: z.object({ id: writingTaskId, ...writingBody, before: writingAnswers.pick({ text: true, headline: true }).optional() }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await writingPath.submit(req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });

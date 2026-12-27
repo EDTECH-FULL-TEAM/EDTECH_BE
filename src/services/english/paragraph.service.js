@@ -13,6 +13,7 @@
 const AppError = require('../../utils/AppError');
 const { PARAGRAPHS: PRACTICE } = require('../../../db/english/paragraphs');
 const { PASSAGES } = require('../../../db/english/writing/passages');
+const { PAPER_TASKS } = require('../../../db/english/writing/papers');
 const { normalize, matches } = require('./normalize');
 const { sameSentence, maybeRight } = require('./loose');
 const { wordDiff } = require('./grading');
@@ -23,7 +24,8 @@ const { lessonFor } = require('./mistake.service');
 const LEVELS = ['easy', 'medium', 'hard', 'exam', 'passage'];
 const PARAGRAPHS = [...PRACTICE, ...PASSAGES];
 const MAX_TEXT = 500;
-const BY_ID = new Map(PARAGRAPHS.map((p) => [p.id, p]));
+// Passages of the practice papers can be opened by id but are not in the list: seeing them early would spoil the paper.
+const BY_ID = new Map([...PARAGRAPHS, ...PAPER_TASKS.filter((t) => t.kind === 'passage')].map((p) => [p.id, p]));
 
 const ARTICLES = new Set(['a', 'an', 'the']);
 const PREPOSITIONS = new Set(['in', 'on', 'at', 'to', 'into', 'onto', 'for', 'of', 'with', 'by', 'from', 'about', 'through', 'over', 'under', 'between', 'among', 'during', 'since', 'till', 'until', 'towards', 'across', 'after', 'before', 'without', 'within', 'near', 'behind', 'around']);
@@ -162,7 +164,7 @@ function getParagraph(id) {
     ...card(p),
     words: p.words,
     sentences: p.sentences.map((x, n) => ({ index: n, bn: x.bn, hint_bn: x.hint_bn })),
-    next: PARAGRAPHS[i + 1] ? card(PARAGRAPHS[i + 1]) : null,
+    next: i >= 0 && PARAGRAPHS[i + 1] ? card(PARAGRAPHS[i + 1]) : null,
   };
 }
 

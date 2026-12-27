@@ -66,6 +66,9 @@ const NOT_SUBJECT_BEFORE = new Set([
   'must', 'let', 'lets', 'make', 'makes', 'made', 'help', 'helps', 'helped', 'watch', 'watched', 'see', 'saw', 'hear',
   'heard', 'and', 'or', 'nor', 'to',
 ]);
+/** "Most of the books in it are old", "the shop near you is closed": after these words it / you is not the subject. */
+const PREPOSITION_BEFORE = new Set(['of', 'in', 'on', 'at', 'with', 'about', 'from', 'near', 'beside', 'behind', 'inside', 'under', 'around', 'for', 'by']);
+const notSubject = (pronoun, before) => NOT_SUBJECT_BEFORE.has(before) || (/^(?:it|you)$/i.test(pronoun) && PREPOSITION_BEFORE.has(before));
 /** V1 = V2: "He read it yesterday" is right, so these never count as a missing -s. */
 const SAME_PAST = new Set(['read', 'do']);
 const MODALS = 'can|could|will|would|shall|should|may|might|must';
@@ -250,7 +253,7 @@ function findMistakes(text, { past = false } = {}) {
 
   const heShe = /\b(he|she|it)\s+([a-z']+)\b/gi;
   while ((m = heShe.exec(text))) {
-    if (NOT_SUBJECT_BEFORE.has(prevWord(text, m.index))) continue;
+    if (notSubject(m[1], prevWord(text, m.index))) continue;
     const verb = m[2].toLowerCase();
     const at = m[0].length - m[2].length;
     if (verb === "don't") add('doesnt', edit(m, at, m[2], "doesn't", { category: 'sva', concept: 'tense.present_simple.negative' }));
@@ -263,7 +266,7 @@ function findMistakes(text, { past = false } = {}) {
 
   const plural = /\b(I|you|we|they)\s+([a-z']+)\b/gi;
   while ((m = plural.exec(text))) {
-    if (NOT_SUBJECT_BEFORE.has(prevWord(text, m.index))) continue; // Rahul and I are …, Do they …
+    if (notSubject(m[1], prevWord(text, m.index))) continue; // Rahul and I are …, Do they …
     const subj = m[1].toLowerCase();
     const verb = m[2].toLowerCase();
     const at = m[0].length - m[2].length;

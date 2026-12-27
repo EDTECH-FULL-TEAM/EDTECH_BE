@@ -138,7 +138,7 @@ function leadSays(lead, points) {
   const what = points.filter((p) => p.w === 'what');
   const hits = (p) => p.keys.filter((g) => usesPoint(lead, [g])).length / p.keys.length;
   if (what.some((p) => hits(p) === 1)) return true;
-  if (what.some((p) => hits(p) >= 0.5) && points.some((p) => p.w && p.w !== 'what' && hits(p) === 1)) return true;
+  if (what.some((p) => hits(p) >= 0.3) && points.some((p) => p.w && p.w !== 'what' && hits(p) === 1)) return true;
   return points.filter((p) => hits(p) === 1).length >= 2;
 }
 

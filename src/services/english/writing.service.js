@@ -2,7 +2,7 @@
 
 /**
  * The writing path "লেখার পথ" (improvement plan §5): sentences, joined sentences, a paragraph, the parts of a report,
- * a guided report, and translating a whole passage at once.
+ * a guided report, an independent report, a précis, translating a whole passage at once, and full practice papers.
  *
  * Nothing is locked and nothing here uses AI. Every result says what was checked and never that a text is correct.
  * For a signed-in student: drafts are kept on the account, a submission is stored in english_submissions, and
@@ -14,10 +14,15 @@ const AppError = require('../../utils/AppError');
 const { SENTENCE_TASKS } = require('../../../db/english/writing/sentences');
 const { PARAGRAPH_TASKS } = require('../../../db/english/writing/paragraphs');
 const { REPORT_TASKS } = require('../../../db/english/writing/reports');
+const { INDEPENDENT_TASKS } = require('../../../db/english/writing/independent');
+const { PRECIS_TASKS } = require('../../../db/english/writing/precis');
+const { PAPERS, PAPER_TASKS } = require('../../../db/english/writing/papers');
 const paragraphs = require('./paragraph.service');
-const { checkReport, checkStructure, countWords } = require('./report.logic');
+const { checkPrecis, targetOf } = require('./precis.logic');
+const { compareDrafts } = require('./draft.logic');
+const { checkReport, checkStructure, countWords, usesPoint } = require('./report.logic');
 const { analyzeRules } = require('./ai/rules');
-const { normalize } = require('./normalize');
+const { normalize, matches } = require('./normalize');
 const { recordLearning, recordRight, lessonsOf } = require('./write.service');
 
 const STAGES = [
@@ -26,9 +31,11 @@ const STAGES = [
   { stage: 3, title: { en: 'Paragraph', bn: 'অনুচ্ছেদ' }, beside: 2, sub_bn: '৫–৮ বাক্য, প্রায় ৬০ শব্দ' },
   { stage: 4, title: { en: 'Parts of a report', bn: 'প্রতিবেদনের গঠন' }, beside: 2, sub_bn: 'শিরোনাম, স্থান-তারিখ আর প্রথম বাক্য' },
   { stage: 5, title: { en: 'Guided report', bn: 'সাহায্য নিয়ে প্রতিবেদন' }, beside: 3, sub_bn: '১০০ থেকে ২০০ শব্দ, সাহায্য ধাপে ধাপে কমে' },
+  { stage: 6, title: { en: 'Report on your own', bn: 'নিজে নিজে প্রতিবেদন' }, beside: 4, sub_bn: 'পরীক্ষার মতো: শুধু বিন্দু আর ঘড়ি' },
+  { stage: 7, title: { en: 'Précis', bn: 'সারসংক্ষেপ (précis)' }, beside: 4, sub_bn: 'তিন ভাগের এক ভাগ শব্দে, নিজের ভাষায়' },
 ];
-const TASKS = [...SENTENCE_TASKS.map((t) => ({ ...t, kind: 'sentences' })), ...PARAGRAPH_TASKS, ...REPORT_TASKS];
-const BY_ID = new Map(TASKS.map((t) => [t.id, t]));
+const TASKS = [...SENTENCE_TASKS.map((t) => ({ ...t, kind: 'sentences' })), ...PARAGRAPH_TASKS, ...REPORT_TASKS, ...INDEPENDENT_TASKS, ...PRECIS_TASKS];
+const BY_ID = new Map([...TASKS, ...PAPER_TASKS].map((t) => [t.id, t]));
 const MAX_HELP = 4;
 /** Two good reports at one level of help move the student to less help. */
 const GOOD_TO_MOVE = 2;
@@ -40,7 +47,7 @@ function find(id) {
   throw AppError.notFound('WRITING_TASK_NOT_FOUND', 'Writing task not found');
 }
 
-const card = (t) => ({ id: t.id, stage: t.stage, kind: t.kind, title: t.title, topic: t.topic, minutes: t.minutes, words: t.words?.min ? t.words : null, count: t.prompts?.length || t.points.length });
+const card = (t) => ({ id: t.id, stage: t.stage, kind: t.kind, title: t.title, topic: t.topic, minutes: t.minutes, words: t.kind === 'precis' ? targetOf(t.source) : t.words?.min ? t.words : null, count: (t.prompts || t.items || t.sentences || t.points).length });
 
 const stateView = (d) => d && {
   draft: d.draft ? { ...d.draft } : null,
@@ -72,6 +79,22 @@ async function suggestedHelp(userId) {
   return helpFor(done);
 }
 
+const paperCard = (p) => ({ id: p.id, exam: p.exam, title: p.title, minutes: p.minutes, marks: p.marks, sections: p.sections.length });
+
+/** A practice paper with its questions, without any help or answer. */
+async function getPaper(id, userId) {
+  const p = PAPERS.find((x) => x.id === id);
+  if (!p) throw AppError.notFound('WRITING_PAPER_NOT_FOUND', 'Practice paper not found');
+  const ids = p.sections.flatMap((s) => s.tasks.map((t) => t.id));
+  const docs = userId ? await EnglishWriting.find({ user_id: userId, task_id: { $in: ids } }).lean() : [];
+  const states = new Map(docs.map((d) => [d.task_id, d]));
+  return {
+    ...paperCard(p),
+    note_bn: p.note_bn,
+    sections: p.sections.map((s) => ({ marks: s.marks, minutes: s.minutes, tasks: s.tasks.map((t) => ({ ...publicTask(BY_ID.get(t.id)), suggestedHelp: 4, state: stateView(states.get(t.id)) })) })),
+  };
+}
+
 async function listTasks(userId) {
   const [docs, help] = userId ? await Promise.all([EnglishWriting.find({ user_id: userId }).lean(), suggestedHelp(userId)]) : [[], 1];
   const states = new Map(docs.map((d) => [d.task_id, d]));
@@ -82,6 +105,11 @@ async function listTasks(userId) {
   return {
     help,
     stages: STAGES.map((s) => ({ ...s, tasks: TASKS.filter((t) => t.stage === s.stage).map((t) => ({ ...card(t), state: status(t.id) })) })),
+    papers: PAPERS.map((p) => {
+      // One task of each section is enough: in some papers the student chooses.
+      const done = p.sections.filter((s) => s.tasks.some((t) => states.get(t.id)?.attempts)).length;
+      return { ...paperCard(p), state: { done, draft: p.sections.some((s) => s.tasks.some((t) => states.get(t.id)?.draft)) } };
+    }),
     passages: paragraphs.listParagraphs().paragraphs.map((p) => ({ ...p, state: status(p.id) })),
   };
 }
@@ -89,10 +117,13 @@ async function listTasks(userId) {
 /** A task without its answers: accepted answers, key words and the model are never sent here. */
 function publicTask(t) {
   if (t.kind === 'passage') {
+    if (t.paper) return { id: t.id, stage: null, kind: 'passage', title: t.title, topic: t.topic, help: [], sentences: t.sentences.map((s) => s.bn) };
     const p = paragraphs.getParagraph(t.id);
     return { id: t.id, stage: null, kind: 'passage', title: t.title, topic: t.topic, level: t.level, help: p.words, sentences: p.sentences.map((s) => s.bn) };
   }
-  const base = { ...card(t), situation_bn: t.situation_bn, stageTitle: STAGES[t.stage - 1].title };
+  const base = { ...card(t), situation_bn: t.situation_bn || null, stageTitle: STAGES[t.stage - 1]?.title || null };
+  if (t.kind === 'usage') return { ...base, items: t.items.map((x) => ({ type: x.type, bn: x.bn, en: x.en || null, key: x.key || null })) };
+  if (t.kind === 'precis') return { ...base, source: t.source };
   if (t.kind === 'sentences') {
     return { ...base, help: t.words, words: null, pattern_bn: t.pattern_bn, prompts: t.prompts.map((p) => ({ bn: p.bn, en: p.en || null, connector: p.connector || null, hint_bn: p.hint_bn })) };
   }
@@ -100,10 +131,10 @@ function publicTask(t) {
   if (t.kind === 'structure') return { ...base, help: t.help, facts: t.facts, sample: t.sample };
   return {
     ...base,
-    help: t.help,
+    help: t.help || [],
     points,
-    questions_bn: t.questions_bn,
-    ...(t.kind === 'paragraph' ? { topicSentence: t.topicSentence } : { reporter: t.reporter, starters: t.starters, outline_bn: t.outline_bn }),
+    questions_bn: t.questions_bn || null,
+    ...(t.kind === 'paragraph' ? { topicSentence: t.topicSentence } : { reporter: t.reporter, starters: t.starters || null, outline_bn: t.outline_bn || null }),
   };
 }
 
@@ -114,14 +145,17 @@ async function getTask(id, userId) {
     t.stage === 5 ? suggestedHelp(userId) : 1,
   ]);
   const same = TASKS.filter((x) => x.stage === t.stage);
-  const next = t.kind === 'passage' ? null : TASKS[TASKS.indexOf(t) + 1];
-  return { ...publicTask(t), suggestedHelp: help, position: t.kind === 'passage' ? null : { at: same.indexOf(t) + 1, of: same.length }, next: next ? card(next) : null, state: stateView(doc) };
+  const at = TASKS.indexOf(t);
+  const next = at < 0 ? null : TASKS[at + 1];
+  return { ...publicTask(t), suggestedHelp: help, position: at < 0 ? null : { at: same.indexOf(t) + 1, of: same.length }, next: next ? card(next) : null, state: stateView(doc) };
 }
 
 /** The model answer, shown after handing in or giving up. */
 function modelOf(t) {
   if (t.kind === 'passage') return { text: paragraphs.modelParagraph(t.id).en, notes_bn: [] };
   if (t.kind === 'sentences') return { text: t.prompts.map((p) => p.accept[0]).join(' '), notes_bn: [] };
+  if (t.kind === 'usage') return null; // each item shows its own answer
+  if (t.kind === 'precis') return { headline: t.model.title, text: t.model.text, notes_bn: t.notes_bn || [] };
   if (t.kind === 'structure') return { headline: t.model.headline, dateline: t.model.dateline, lead: t.model.lead, notes_bn: [] };
   return { text: t.model, notes_bn: t.notes_bn || [] };
 }
@@ -219,6 +253,36 @@ async function checkSentences(t, given, { record, recordRightFor, preview, onlyC
   return out;
 }
 
+/** Short questions of a paper: a word for a gap, a sentence to correct, a sentence to make. Same shape as checkSentences. */
+async function checkUsage(t, given, { record, recordRightFor, preview }) {
+  const out = [];
+  for (let i = 0; i < t.items.length; i += 1) {
+    const item = t.items[i];
+    const text = (given[i] || '').trim();
+    const about = { index: i, bn: item.bn, en: item.en || null, given: text, model: item.accept[0], answer: item.accept[0], alternatives: item.accept.slice(1, 4), mistakes: [], tips: [], why_bn: item.why_bn };
+    if (!text) out.push({ ...about, verdict: 'missing' });
+    else if (item.type === 'fix') {
+      let mistakes = null;
+      const r = await paragraphs.judgeSentence(item, `${t.id}-${i}`, i, text, { record: record && ((a) => { mistakes = a; }), recordRight: recordRightFor, preview });
+      if (mistakes) await record(mistakes);
+      out.push({ ...about, ...r, alternatives: about.alternatives });
+    } else if (item.type === 'word') {
+      const whole = item.en?.includes('___') ? item.accept.map((a) => item.en.replace('___', a)) : [];
+      const ok = matches(text, [...item.accept, ...whole]);
+      if (ok && recordRightFor) await recordRightFor(item.concept, `${t.id}-${i}`);
+      if (!ok && record) await record({ original: `${item.en || item.bn} → ${text}`.slice(0, 300), errors: [{ severity: 'error', concept: item.concept, wrong: text.slice(0, 200), right: item.accept[0], explain_bn: item.why_bn }] });
+      out.push({ ...about, verdict: ok ? 'correct' : 'wrong' });
+    } else {
+      // A sentence of the student's own: only the word, the length and known mistakes can be checked.
+      const errors = analyzeRules({ text }).errors.filter((e) => e.severity === 'error');
+      const uses = usesPoint(text, [item.key.split('/').map((k) => k.trim())]) && countWords(text) >= 4;
+      if (errors.length && record) await record({ original: text, errors });
+      out.push({ ...about, verdict: uses && !errors.length ? 'correct' : uses ? 'close' : 'wrong', maybe: uses && !errors.length, answer: item.accept[0], mistakes: errors.map((e) => ({ wrong: e.wrong, right: e.right, explain_bn: e.explain_bn || e.rule_bn })) });
+    }
+  }
+  return out;
+}
+
 const per100 = (errors, words) => (words ? Math.round((errors / words) * 1000) / 10 : 0);
 
 /** A report worth moving on from: the parts are there, most points used, few certain mistakes. */
@@ -238,7 +302,8 @@ function skillTable(t, check, ms) {
   const used = check.points.filter((p) => p.ok).length;
   row('points', used, check.points.length, share(used, check.points.length));
   if (check.w5h1.length) row('w5h1', check.w5h1.filter((w) => w.ok).length, check.w5h1.length, share(check.w5h1.filter((w) => w.ok).length, check.w5h1.length));
-  if (t.words) row('length', check.words, t.words.max, check.checks.some((c) => c.id === 'length' && !c.ok) ? 'weak' : 'good');
+  const range = check.target || t.words;
+  if (range) row('length', check.words, range.max, check.checks.some((c) => c.id === 'length' && !c.ok) ? 'weak' : 'good');
   const rate = per100(check.errors.length, check.words);
   row('language', check.errors.length, null, rate <= 2 ? 'good' : rate <= 6 ? 'fair' : 'weak');
   if (t.minutes && ms) {
@@ -248,14 +313,15 @@ function skillTable(t, check, ms) {
   return rows;
 }
 
-async function submit({ id, answers, help, ms }, { userId = null, preview = false, now = new Date() } = {}) {
+async function submit({ id, answers, help, ms, before = null }, { userId = null, preview = false, now = new Date() } = {}) {
   const t = find(id);
   const record = userId ? (analysis) => recordLearning(userId, analysis, now, preview) : null;
   const recordRightFor = userId ? (concept, item) => recordRight(userId, concept, item, now) : null;
   const passage = t.kind === 'passage';
-  const text = passage || !['sentences', 'structure'].includes(t.kind)
+  const listed = t.kind === 'sentences' || t.kind === 'usage';
+  const text = !listed && t.kind !== 'structure'
     ? String(answers.text || '').trim()
-    : t.kind === 'sentences' ? (answers.items || []).map((x) => x.trim()).filter(Boolean).join('\n') : [answers.headline, `${answers.dateline || ''}: ${answers.lead || ''}`].join('\n').trim();
+    : listed ? (answers.items || []).map((x) => x.trim()).filter(Boolean).join('\n') : [answers.headline, `${answers.dateline || ''}: ${answers.lead || ''}`].join('\n').trim();
   if (!/[A-Za-z]{2}/.test(text)) throw AppError.badRequest('WRITING_EMPTY', 'Write something first');
 
   let result;
@@ -263,7 +329,7 @@ async function submit({ id, answers, help, ms }, { userId = null, preview = fals
   let total;
   let good;
   let errors;
-  if (passage || t.kind === 'sentences') {
+  if (passage || listed) {
     let given = answers.items || [];
     let extra = [];
     if (passage) {
@@ -272,14 +338,14 @@ async function submit({ id, answers, help, ms }, { userId = null, preview = fals
       given = map.map((j) => (j === null ? '' : mine[j]));
       extra = mine.filter((_, j) => !map.includes(j));
     }
-    const sentences = await checkSentences(t, given, { record, recordRightFor, preview, onlyClose: passage });
+    const sentences = await (t.kind === 'usage' ? checkUsage : checkSentences)(t, given, { record, recordRightFor, preview, onlyClose: passage });
     done = sentences.filter(DONE).length;
     total = sentences.length;
     good = done / total >= 0.8;
     errors = analyzeRules({ text }).errors;
     result = { sentences, extra, words: countWords(text) };
   } else {
-    const check = t.kind === 'structure' ? checkStructure(t, answers) : checkReport(t, text);
+    const check = t.kind === 'structure' ? checkStructure(t, answers) : t.kind === 'precis' ? checkPrecis(t, answers) : checkReport(t, text);
     errors = check.errors;
     done = check.points.filter((p) => p.ok).length;
     total = check.points.length;
@@ -296,12 +362,18 @@ async function submit({ id, answers, help, ms }, { userId = null, preview = fals
 
   let submissionId = null;
   let seenModel = false;
+  // Stage "improvement": compare with the version handed in just before (a guest's page sends it back).
+  const compares = !passage && !listed && t.kind !== 'structure';
+  const versionOf = (check) => ({ words: check.words, checks: check.checks, points: check.points.map((p) => p.ok), errors: check.errors });
+  let compare = null;
+  if (compares && !userId && before?.text?.trim()) compare = compareDrafts(versionOf(t.kind === 'precis' ? checkPrecis(t, before) : checkReport(t, before.text)), versionOf(result));
   if (userId) {
     const [state, earlier] = await Promise.all([
       EnglishWriting.findOne({ user_id: userId, task_id: id }).lean(),
-      EnglishSubmission.findOne({ user_id: userId, task_id: id }, { _id: 1 }).sort({ created_at: -1, _id: -1 }).lean(),
+      EnglishSubmission.findOne({ user_id: userId, task_id: id }, { check: 1, words: 1, 'analysis.errors': 1 }).sort({ created_at: -1, _id: -1 }).lean(),
     ]);
     seenModel = Boolean(state?.seen_model);
+    if (compares && earlier?.check?.points) compare = compareDrafts({ words: earlier.words, checks: earlier.check.checks, points: earlier.check.points, errors: earlier.analysis?.errors || [] }, versionOf(result));
     const analysis = analyzeRules({ text });
     const doc = await EnglishSubmission.create({
       user_id: userId,
@@ -317,7 +389,7 @@ async function submit({ id, answers, help, ms }, { userId = null, preview = fals
       task_id: id,
       stage: t.stage || null,
       help: t.stage === 5 ? help : null,
-      check: passage || t.kind === 'sentences'
+      check: passage || listed
         ? { done, total, verdicts: result.sentences.map((s) => (s.maybe ? 'maybe' : s.verdict)) }
         : { done, total, checks: result.checks.map((c) => ({ id: c.id, ok: c.ok })), points: result.points.map((p) => p.ok) },
       good,
@@ -344,6 +416,7 @@ async function submit({ id, answers, help, ms }, { userId = null, preview = fals
     total,
     good,
     seenModel,
+    compare,
     result,
     model: modelOf(t),
     suggestedHelp: t.stage === 5 ? await suggestedHelp(userId) : null,
@@ -368,4 +441,4 @@ async function mergeParagraphProgress(userId, incoming) {
   return { paragraphs: all };
 }
 
-module.exports = { listTasks, getTask, giveUp, saveDraft, submit, mergeParagraphProgress, helpFor, splitSentences, alignSentences, TASKS, STAGES };
+module.exports = { listTasks, getTask, getPaper, giveUp, saveDraft, submit, mergeParagraphProgress, helpFor, splitSentences, alignSentences, TASKS, STAGES, PAPERS };

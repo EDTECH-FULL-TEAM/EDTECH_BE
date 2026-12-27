@@ -15,7 +15,7 @@
 | 2. Memory engine | **Done, 27 Dec 2026. Committed** |
 | 3. Writing, part 1 | **Built and tested, 27 Dec 2026. Committed. One target missed: grammar found without AI is 47%, goal 50%** |
 | 4. Daily plan | **Done, 27 Dec 2026. Committed** |
-| 5. Writing, part 2 | Not started |
+| 5. Writing, part 2 | **Done, 27 Dec 2026. Committed** |
 | 6. Learning games | Not started |
 | 7. Diagnosis and readiness | Not started |
 | 8. Content gaps | Not started |
@@ -62,7 +62,7 @@
 
 **Still open from Batch 3**
 - [ ] Grammar mistakes found without AI: 47% on unseen reports, goal 50%
-- [ ] 16 independent reports, comparing first and second drafts, précis and mock papers are Batch 5
+- [x] 16 independent reports, comparing first and second drafts, précis and mock papers: done in Batch 5
 - [x] "Three similar mistakes add that rule to the next day's plan": done in Batch 4, already after one mistake
 
 ### Batch 4 steps
@@ -73,6 +73,14 @@
 - [x] **B4-05** Sentence of the day only from lessons the student has finished
 - [x] **B4-06** "আজকের পড়া" card on the English home, in place of the revision card (`PlanCard.jsx`)
 - [x] **B4-07** Tests and browser check on phone and desktop sizes
+
+### Batch 5 steps
+- [x] **B5-01** 16 independent reports, stage 6: only the points are given, with a target time (`db/english/writing/independent*.js`)
+- [x] **B5-02** 12 précis tasks, stage 7, with a no-AI check: a third of the length, title, one paragraph, main ideas, copied words, no opinion (`precis.logic.js`)
+- [x] **B5-03** Second version compared with the first: put right, still there, new (`draft.logic.js`)
+- [x] **B5-04** 6 practice papers with a clock, two each for Clerkship Part II, Miscellaneous Main and Police SI (`papers*.js`, `EnglishWritingPaperPage.jsx`)
+- [x] **B5-05** Two checks: AI readers looked for wrong Bengali and English, and 40 answers in a student's own words tested the checker
+- [x] **B5-06** Tests and browser check on phone and desktop sizes
 
 ### Extra work asked by the owner, 27 Dec 2026
 - [x] **X-01** Every Bengali and English pair in the Book, paragraphs and writing tasks read and corrected
@@ -101,6 +109,8 @@
 - **27 Dec 2026, X-01.** A student-visible wrong pair ("driving" given as "parking") led to a full read of 7,902 pairs: about 100 corrections. A second read with 40 wrong pairs hidden in it found all 40. Readers were AI, not a human teacher.
 - **27 Dec 2026, X-02 and X-03.** "When to use" notes in 16 spoken lessons had been made by a script and were often wrong; all are now written by hand and the script is removed. Second check: 45 of 46 quietly changed words were found, plus about 10 small real faults, now fixed. Lesson minutes are calculated from the content, not typed in. **Do not run `db/english/spoken/_generate.py`:** it would overwrite the repaired lessons.
 - **27 Dec 2026, Batch 4 built.** The exam route is chosen by hand because 88 of the 98 chapters carry an exam topic. Chosen minutes and skipped parts are kept in the browser, not on the account.
+
+- **27 Dec 2026, Batch 5 built.** Readers found all 30 quietly changed words, plus about 15 small real faults, now fixed. In the 40 student-style answers, 292 of 298 correct points were recognised at first and all 298 after more accepted words were added, so 298 is not an independent figure. Seven kinds of false language alarm were removed; mistakes found on the unseen reports stay at 47%. The app shows what is present and what is missing, never an exam mark. Paper patterns follow past papers and may change.
 
 <!--LOG-->
 

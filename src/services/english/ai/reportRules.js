@@ -356,6 +356,8 @@ const pastEvent = (v) => (v === 'hit' ? 'hit' : v === 'burn' ? 'burnt' : v === '
 const HABIT = /\b(every|usually|often|always|daily|generally|normally|sometimes|regularly|whenever|each (?:day|year|week)|will|if|if the|connects?)\b/i;
 const STATIC_SUBJECT = /\b(road|river|lane|canal|railway|bridge|highway|line|path|street|route|train|ferry)$/i;
 const NOT_VERB_BEFORE = new Set('a an the this that these those his her its their our my your of in on at by with from for to no some any many several two three four five six and or new local more all'.split(' '));
+/** Two-word nouns that end in a word which is also a verb: "his mobile phone", "the bus stand". */
+const NOUN_PAIR = /^(?:(?:mobile|smart|cell|his|her) phone|phone call|(?:bus|taxi|cycle|rickshaw|toto|auto|car) stand)$/;
 const BARE_AMBIGUOUS = new Set([...ALSO_NOUN, ...'rush visit fall break catch start call help run stop return escape collapse damage crash hit attack cover burn'.split(' ')]);
 const BARE = new Set([...FORMS.keys(), 'disperse', 'collapse', 'fight', 'attack', 'shout', 'follow', 'burn'].filter((v) => !['have', 'do', 'hold', 'find', 'control', 'use', 'supply', 'hand', 'shift', 'plant', 'cause', 'wound', 'get', 'repair', 'clean', 'play', 'watch', 'cook', 'search', 'cover', 'block', 'plan', 'wet', 'wait', 'move', 'request', 'release', 'complete', 'happen', 'live', 'get', 'complain', 'gather', 'think', 'say', 'open', 'close', 'clean', 'separate', 'empty', 'water', 'light', 'level', 'fit', 'fine', 'welcome', 'need', 'want', 'hope', 'wish', 'support', 'demand', 'benefit', 'increase', 'decrease', 'remain', 'stay', 'believe', 'understand', 'expect', 'suffer', 'treat', 'know', 'keep', 'stand', 'speak', 'sell', 'eat', 'wear', 'teach', 'pay', 'affect', 'manage', 'maintain', 'neglect', 'ignore', 'travel', 'serve', 'connect', 'record', 'share', 'land', 'board', 'milk', 'end', 'sail', 'float', 'try', 'warn', 'dump', 'waste', 'spoil', 'pollute', 'leak', 'drink'].includes(v)));
 /** Words that ask for a bare verb later in the sentence, or that make a present tense right. */
@@ -476,7 +478,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
     const digit = /^\d/.test(m[1]);
     if (!endsNoun(text, m.index + m[0].length) || COUNT_SET.has(n) || SMALL_WORDS.has(n) || /(?:s|ed|ly|ing|en|men|ple|teen|ty|al|ous|ful|able|ible|ive|ic|ish|less|est)$/.test(n) || UNCOUNT.has(n)) return;
     if (m[1] === '1' || (digit && /(?:[\d.:,/]|\b(?:no|class|ward|page|room|nh|flat|section|number)\.?\s)$/i.test(text.slice(0, m.index)))) return;
-    if (FORMS.has(n) && !ALSO_NOUN.has(n)) return;
+    if (n === 'helpline' || (FORMS.has(n) && !ALSO_NOUN.has(n))) return; // "the 1930 helpline"
     add('plural', m.index + m[0].length - n.length, n, pluralOf(n), 'grammar', 'number.plural_after_number');
   });
   each(/\bamong ([a-z]+)\b/gi, (m) => { if (COUNT_SET.has(m[1]) && endsNoun(text, m.index + m[0].length)) add('plural', m.index + 6, m[1], pluralOf(m[1]), 'grammar', 'number.plural_s_es'); });
@@ -502,7 +504,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
     const v = BY_THIRD.get(m[2].toLowerCase());
     if (!v || !PEOPLE_PLURAL.has(m[1].toLowerCase()) || UNIT.has(SINGULAR.get(m[1].toLowerCase())) || (ALSO_NOUN.has(v) && !/^ (?:the|a|an|their|his|her|it|them|him|to|that|very|at)\b/.test(text.slice(m.index + m[0].length)))) return;
     if (v === 'do' && /\bhow many\b/i.test(text)) return;
-    if (/\b(?:of|in|on|at|for|with|by|from|to|near|inside|outside|between|who|which|[a-z]+ing)\b[^,]*$/i.test(text.slice(Math.max(0, m.index - 60), m.index).split(/[.!?\n]/).pop())) return;
+    if (/\b(?:of|in|on|at|for|with|by|from|to|near|inside|outside|between|among|who|which|[a-z]+ing)\b[^,]*$/i.test(text.slice(Math.max(0, m.index - 60), m.index).split(/[.!?\n]/).pop())) return;
     add('pluralS', m.index + m[0].length - m[2].length, m[2], v, 'sva', 'sva.basic');
   });
   each(/\b(?<!\bone of (?:the|those|these) )(man|woman|boy|girl|person|driver|student|child|anyone|everyone) who ([a-z]+)\b/gi, (m) => { if (FORMS.has(m[2]) && !SAME.has(m[2]) && m[2] !== 'fell') add('thirdS', m.index + m[0].length - m[2].length, m[2], thirdOf(m[2]), 'sva', 'tense.present_simple.third_person_s'); });
@@ -569,7 +571,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
     if (v) add('requestTo', m.index + m[0].length - m[2].length - 4, `for ${m[2]}`, `to ${v}`, 'grammar', 'nonfinite.verb_patterns');
   });
 
-  for (const [re] of NO_PREP) each(re, (m) => add('noPrep', m.index, m[0], m[1], 'preposition', 'prep.no_preposition'));
+  for (const [re] of NO_PREP) each(re, (m) => { if (!/\b(?:a|an|the|of|great|much|any|some|with|for) $/i.test(text.slice(0, m.index))) add('noPrep', m.index, m[0], m[1], 'preposition', 'prep.no_preposition'); }); // "a great help to them"
   for (const [re, right] of PREP_PAIRS) each(re, (m) => add('prep', m.index, m[0], right(m), 'preposition', 'prep.verb'));
   each(/\b(can|could|cannot|can't|could not) able to\b/gi, (m) => add('able', m.index, m[0], m[1], 'grammar', 'modal.can_could'));
 
@@ -646,7 +648,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
       here(/(?<=\b([A-Za-z]+) )([a-z]+)\b/g, (m) => {
         const w = m[2];
         const before = m[1].toLowerCase();
-        if (!BARE.has(w) || NOT_VERB_BEFORE.has(before) || /ing$/.test(before)) return;
+        if (!BARE.has(w) || NOT_VERB_BEFORE.has(before) || /ing$/.test(before) || NOUN_PAIR.test(`${before} ${w}`)) return;
         if (licensed(s.text.slice(0, m.index))) return;
         const strict = BARE_AMBIGUOUS.has(w);
         if (strict && (PAST_WORDS.has(before) || /ed$/.test(before))) return; // "started rescue work"
@@ -667,7 +669,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
       });
       here(/\b(?:the|a|his|her|our) (?<noun>[a-z]+) (?<verb>[a-z]+)(?= (?:to|the|a|an|him|her|them|it|into|out|through)\b)/gi, (m) => {
         const w = m.groups.verb;
-        if (!COUNT_SET.has(m.groups.noun) || !FORMS.has(w) || SAME.has(w) || ALSO_NOUN.has(w) && !['try', 'open', 'start', 'stop', 'call', 'help'].includes(w) || w === 'fell') return;
+        if (NOUN_PAIR.test(`${m.groups.noun} ${w}`) || !COUNT_SET.has(m.groups.noun) || !FORMS.has(w) || SAME.has(w) || ALSO_NOUN.has(w) && !['try', 'open', 'start', 'stop', 'call', 'help'].includes(w) || w === 'fell') return;
         if (licensed(s.text.slice(0, m.index)) || !hasPast(s.text, m.index + m[0].length - w.length)) return;
         add('pastReport', s.at + m.index + m[0].length - w.length, w, past(w), 'tense', 'tense.consistency');
       });
@@ -675,6 +677,7 @@ function findMore(text, { past: pastEvents = false } = {}) {
       here(/\b([a-z]+)\b[^.!?;]{0,60}? and (?:then )?([a-z]+) (?=(?:the|a|an|him|her|them|his|their|it|to|fire|out|away|up|down|into)\b)/g, (m) => {
         const w = m[2];
         if (REPORTED.test(s.text.slice(0, m.index + m[0].length - w.length - 1))) return;
+        if (w === 'submit' && /\b(?:I|we)\b/i.test(s.text.slice(0, m.index + 1)) && /^ (?:the following|the|this|my|our) (?:report|findings)/.test(s.text.slice(m.index + m[0].length - 1))) return; // "I visited … and submit the following report"
         if (!BARE.has(w) && !['help', 'call', 'visit', 'search', 'move', 'rush'].includes(w)) return;
         if (!new RegExp(`\\b(?:was|were|had|did|[a-z]{2,}ed|${alt(PAST_WORDS)})\\b`, 'i').test(s.text.slice(0, m.index + m[0].length - w.length - 1))) return; // the first verb must be past
         if (licensed(s.text.slice(0, m.index + m[0].length - w.length - 1))) return;
