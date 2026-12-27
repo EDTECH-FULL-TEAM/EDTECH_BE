@@ -14,8 +14,8 @@ const { EnglishAttempt, EnglishMistake } = require('../../models');
 const { conceptStates, writeConceptStates } = require('./memory.service');
 const mongoose = require('mongoose');
 const AppError = require('../../utils/AppError');
-const content = require('./content');
 const { answerText, rightText, toPublic, isWritten } = require('./grading');
+const { findItem } = require('./games.logic');
 
 const tokenHash = (token) => crypto.createHash('sha256').update(String(token)).digest('hex');
 
@@ -69,6 +69,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
     doc = await EnglishAttempt.create({
       user_id: userId,
       kind: quiz.kind || 'part',
+      ...(quiz.game && { game: quiz.game }),
       mode: quiz.mode,
       part: quiz.partId,
       chapter: quiz.chapterId,
@@ -125,7 +126,7 @@ async function getAttempt(userId, attemptId) {
     score: doc.score,
     summary: doc.summary,
     items: doc.items.map((it) => {
-      const hit = content.itemWithContext(it.id);
+      const hit = findItem(it.id);
       const pub = hit ? toPublic(hit.item) : null;
       return {
         itemId: it.id,
@@ -135,7 +136,7 @@ async function getAttempt(userId, attemptId) {
         skipped: it.skipped,
         unsure: Boolean(it.unsure),
         given: it.given,
-        partId: hit?.part.id || null,
+        partId: hit?.part?.id || null,
         question: pub && { prompt: pub.prompt, options: pub.options, segments: pub.segments },
         right: hit ? rightText(hit.item) : null,
         explain: hit?.item.explain?.bn || null,

@@ -10,14 +10,21 @@
  *   correct · translate · build      { text }
  *   error                            { segment: <segment index> }
  *   order                            { words: [<tile>, …] }
+ * Game items (games.logic.js, db/english/games):
+ *   repair                           { segment, text }  the wrong part, typed correctly
+ *   forms                            { texts: [V2, V3] }
+ *   gap · change                     { text }
+ *   free                             { text }  the student's own ending: known mistakes are shown, nothing is counted
  * A missing, empty or malformed response counts as skipped (never as an error), so a half-filled quiz still grades.
  */
 
 const crypto = require('node:crypto');
 const { normalize, matches } = require('./normalize');
 const { sameSentence, maybeRight } = require('./loose');
+const { analyzeRules } = require('./ai/rules');
 
-const TYPED = new Set(['fill', 'correct', 'translate', 'build']);
+const TYPED = new Set(['fill', 'correct', 'translate', 'build', 'gap', 'change']);
+const WRITTEN = new Set([...TYPED, 'repair', 'forms', 'free']);
 const OPEN = new Set(['translate', 'build']);
 const MAX_TEXT = 500;
 
@@ -78,7 +85,11 @@ function reveal(item) {
     case 'error':
       return { ...base, segment: item.wrong, fix: item.fix };
     case 'order':
-      return { ...base, words: item.answer };
+      return { ...base, words: item.answer, ...(item.accept && { answer: item.accept[0] }) };
+    case 'repair':
+      return { ...base, segment: item.wrong, fix: item.fix };
+    case 'forms':
+      return { ...base, forms: item.accept };
     default:
       return { ...base, answer: item.accept[0], accept: item.accept };
   }
@@ -112,7 +123,36 @@ function gradeItem(item, response) {
       const given = r.words.map((w) => (typeof w === 'string' ? w.trim() : ''));
       const same = (seq) => seq.length === given.length && seq.every((w, i) => w === given[i]);
       const correct = same(item.answer) || (item.alsoAccept || []).some(same);
+      if (!correct && item.accept) { // built from a translation: any accepted wording counts
+        const sentence = given.join(' ');
+        if (matches(sentence, item.accept) || sameSentence(sentence, item)) return done(true);
+        return { ...done(false, { given }), ...(maybeRight(sentence, item) && { unsure: true }) };
+      }
       return done(correct, { given });
+    }
+    case 'repair': {
+      const typed = text(r.text);
+      if (!isIndex(r.segment, item.segments.length) || !typed) return skip();
+      const found = r.segment === item.wrong;
+      const whole = item.segments.map((s, i) => (i === r.segment ? typed : s.trim())).join(' ');
+      const right = item.segments.map((s, i) => (i === item.wrong ? item.fix : s.trim())).join(' ');
+      if (matches(whole, [right]) || (found && matches(typed, [item.fix, right]))) return done(true);
+      const unsure = found && maybeRight(whole, { accept: [right], prompt: item.prompt, concept: item.concept });
+      return { ...done(false, { found, chosen: item.segments[r.segment] }), ...(unsure && { unsure: true }) };
+    }
+    case 'forms': {
+      const typed = item.accept.map((_, i) => text(r.texts?.[i]));
+      if (typed.every((s) => !s)) return skip();
+      const ok = typed.map((s, i) => matches(s, item.accept[i]));
+      return done(ok.every(Boolean), { ok, given: typed });
+    }
+    case 'free': {
+      const own = text(r.text);
+      if (!own) return skip();
+      const errors = analyzeRules({ text: own, past: true }).errors
+        .filter((e) => e.severity === 'error')
+        .map((e) => ({ wrong: e.wrong, right: e.right, concept: e.concept, explain_bn: e.explain_bn || e.rule_bn }));
+      return { ...done(false, { errors }), unsure: true };
     }
     default: {
       if (!TYPED.has(item.type)) throw new TypeError(`gradeItem: unknown item type "${item.type}"`);
@@ -123,6 +163,7 @@ function gradeItem(item, response) {
       if (!answer) return skip();
       // Same rule as the content validator: a punctuation item keeps commas, apostrophes and end marks.
       if (matches(answer, item.accept, { keepPunctuation: Boolean(item.strictPunctuation) })) return done(true);
+      if (item.type === 'change' && sameSentence(answer, { accept: item.accept })) return done(true); // "he said (that) he was ill"
       const free = OPEN.has(item.type) && !item.strictPunctuation; // a whole sentence can be right in many ways
       if (free && sameSentence(answer, item)) return done(true);
       const near = nearest(answer, item.accept);
@@ -204,9 +245,10 @@ function toPublic(item, { rng = Math.random } = {}) {
   const pub = { id: item.id, type: item.type, difficulty: item.difficulty, concept: item.concept, prompt: item.prompt };
   if (item.type === 'mcq') pub.options = item.options;
   if (item.type === 'fill' && Array.isArray(item.options)) pub.options = item.options;
-  if (item.type === 'error') pub.segments = item.segments;
+  if (item.type === 'error' || item.type === 'repair') pub.segments = item.segments;
   if (item.type === 'build' && Array.isArray(item.words)) pub.words = item.words.length > 1 ? shuffled(item.words, rng) : item.words;
-  if (item.type === 'order') pub.tiles = shuffled(item.answer, rng);
+  if (item.type === 'order') pub.tiles = shuffled([...item.answer, ...(item.extra || [])], rng);
+  if (item.extra) pub.extra = item.extra.length;
   return pub;
 }
 
@@ -218,6 +260,10 @@ function answerText(item, response) {
       return isIndex(r.choice, item.options.length) ? item.options[r.choice] : null;
     case 'error':
       return isIndex(r.segment, item.segments.length) ? item.segments[r.segment] : null;
+    case 'repair':
+      return isIndex(r.segment, item.segments.length) && text(r.text) ? `${item.segments[r.segment]} → ${text(r.text)}` : null;
+    case 'forms':
+      return Array.isArray(r.texts) && r.texts.some(text) ? item.accept.map((_, i) => text(r.texts[i]) || '–').join(', ') : null;
     case 'order':
       return Array.isArray(r.words) && r.words.length ? r.words.map(String).join(' ').slice(0, MAX_TEXT) : null;
     default: {
@@ -234,15 +280,18 @@ function rightText(item) {
     case 'mcq':
       return item.options[item.answer];
     case 'error':
+    case 'repair':
       return `${item.segments[item.wrong]} → ${item.fix}`;
+    case 'forms':
+      return item.accept.map((f) => f.join(' / ')).join(', ');
     case 'order':
-      return item.answer.join(' ');
+      return item.accept?.[0] || item.answer.join(' ');
     default:
       return item.accept[0];
   }
 }
 
 /** Answered by writing, without options to choose from: stronger evidence of memory than a choice. */
-const isWritten = (item) => TYPED.has(item.type) && !(Array.isArray(item.options) && item.options.length);
+const isWritten = (item) => WRITTEN.has(item.type) && !(Array.isArray(item.options) && item.options.length);
 
 module.exports = { gradeItem, isWritten, toPublic, arrange, wordDiff, answerText, rightText, MAX_TEXT };

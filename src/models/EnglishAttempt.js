@@ -4,7 +4,7 @@ const { Schema, model } = require('mongoose');
 
 /**
  * One submitted English Book quiz by a signed-in student (roadmap §7.1). Kinds: part (Mock A); recall (3 questions after a lesson); revision (Mock B),
- * daily and diagnostic come later. Only submitted quizzes are stored. `token_hash` (sha256 of the quiz token) makes a
+ * game (a learning game); daily and diagnostic come later. Only submitted quizzes are stored. `token_hash` (sha256 of the quiz token) makes a
  * second submit of the same quiz return the first result instead of counting twice.
  */
 const ItemSchema = new Schema(
@@ -23,7 +23,8 @@ const ItemSchema = new Schema(
 const EnglishAttemptSchema = new Schema(
   {
     user_id: { type: String, required: true },
-    kind: { type: String, enum: ['part', 'recall', 'revision', 'daily', 'diagnostic'], required: true },
+    kind: { type: String, enum: ['part', 'recall', 'revision', 'daily', 'diagnostic', 'game'], required: true },
+    game: { type: String, default: undefined }, // which game (db/english/games), for kind 'game'
     mode: { type: String, enum: ['practice', 'test'], required: true },
     part: { type: String, default: null },
     chapter: { type: String, default: null },

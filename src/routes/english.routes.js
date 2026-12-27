@@ -10,6 +10,8 @@ const content = require('../services/english/content');
 const progress = require('../services/english/progress.service');
 const quiz = require('../services/english/quiz.service');
 const attempts = require('../services/english/attempt.service');
+const games = require('../services/english/games.service');
+const { GAME_IDS } = require('../services/english/games.logic');
 const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
 const spoken = require('../services/english/spoken.service');
@@ -30,7 +32,7 @@ const router = Router();
 const chapterId = z.string().regex(/^L[0-6]-\d{2}$/);
 const partId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}$/);
 const previewQuery = z.object({ preview: z.enum(['0', '1']).optional() });
-const itemId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}-q\d{2}$/);
+const itemId = z.string().regex(/^(?:L[0-6]-\d{2}-p\d{2}-q\d{2}|G-(?:V-[a-z]{2,20}|[TS]\d{2}-\d{1,2}))$/); // book items and the games' own
 const quizToken = z.string().min(10).max(4096);
 const conceptId = z.string().regex(/^[a-z0-9_]+(\.[a-z0-9_]+)*$/).max(80);
 /** One answer; which field is used depends on the item type (services/english/grading.js). */
@@ -39,6 +41,7 @@ const itemResponse = z.object({
   text: z.string().max(500).optional(),
   segment: z.number().int().min(0).max(50).optional(),
   words: z.array(z.string().max(80)).max(40).optional(),
+  texts: z.array(z.string().max(80)).max(4).optional(),
 }).optional();
 
 async function previewOf(req) {
@@ -129,6 +132,22 @@ router.post('/mock/revision', requireAuth, englishQuizLimiter, validate({
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await quiz.createRevisionQuiz(req.valid.body, { userId: req.user.id, preview: await previewOf(req) }) });
+});
+
+// ---- Learning games: a round is a practice quiz (checked and submitted below), open to guests.
+
+router.get('/games', optionalAuth, async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await games.listGames(req.user?.id || null) });
+});
+
+router.post('/games/:id/start', optionalAuth, englishQuizLimiter, validate({
+  query: previewQuery,
+  params: z.object({ id: z.enum(GAME_IDS) }),
+  body: z.object({ exclude: z.array(itemId).max(300).default([]) }),
+}), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await games.startGame(req.valid.params.id, req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });
 });
 
 router.post('/quiz/check-item', englishCheckLimiter, validate({

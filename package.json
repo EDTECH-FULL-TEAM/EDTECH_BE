@@ -28,7 +28,7 @@
     "db:vocabulary-bank": "node --env-file-if-exists=.env scripts/seedVocabularyBank.js",
     "db:gk-facts": "node --env-file-if-exists=.env scripts/seedGkFacts.js",
     "gk:check": "node scripts/seedGkFacts.js --dry-run --dir db/gk/drafts",
-    "english:check": "node db/english/validate.js && node db/english/spoken.js && node db/english/writing/validate.js",
+    "english:check": "node db/english/validate.js && node db/english/spoken.js && node db/english/writing/validate.js && node db/english/games/validate.js",
     "english:rebuild-memory": "node --env-file-if-exists=.env scripts/rebuildEnglishMemory.js",
     "english:report-eval": "node scripts/englishReportEval.js",
     "english:ai-eval": "node --env-file-if-exists=.env scripts/englishAiEval.js",

@@ -16,7 +16,7 @@
 | 3. Writing, part 1 | **Built and tested, 27 Dec 2026. Committed. One target missed: grammar found without AI is 47%, goal 50%** |
 | 4. Daily plan | **Done, 27 Dec 2026. Committed** |
 | 5. Writing, part 2 | **Done, 27 Dec 2026. Committed** |
-| 6. Learning games | Not started |
+| 6. Learning games | **Done, 28 Dec 2026. Committed. The comparison of later recall with and without games is not measured yet** |
 | 7. Diagnosis and readiness | Not started |
 | 8. Content gaps | Not started |
 
@@ -82,6 +82,17 @@
 - [x] **B5-05** Two checks: AI readers looked for wrong Bengali and English, and 40 answers in a student's own words tested the checker
 - [x] **B5-06** Tests and browser check on phone and desktop sizes
 
+### Batch 6 steps
+- [x] **B6-01** Find and fix (`detective`): tap the wrong part, type the repair, then name the rule
+- [x] **B6-02** Sentence Builder with unneeded extra words (`builder`) and single sentences from Bengali (`translate`)
+- [x] **B6-03** V1, V2, V3 (`forms`): 127 verbs, both forms typed (`db/english/games/verbs.js`)
+- [x] **B6-04** One sentence, many changes (`change`): 20 chains, 74 steps (`chains.js`)
+- [x] **B6-05** Complete the story (`story`): 21 stories, 168 gaps, each with the student's own ending (`stories.js`, `stories.more.js`; the owner asked for 100+ more on 28 Dec 2026)
+- [x] **B6-06** Report puzzle placed at the start of the writing path's stage 4 (`ReportPuzzle.jsx`)
+- [x] **B6-07** Vocabulary themes: the Vocabulary page already filters by theme, so nothing new was built
+- [x] **B6-08** AI readers checked the new content; tests and browser check on phone and desktop sizes
+- [ ] **B6-09** Compare later recall of concepts practised in games with concepts that were not. Needs weeks of real use; attempts already store the game's name
+
 ### Extra work asked by the owner, 27 Dec 2026
 - [x] **X-01** Every Bengali and English pair in the Book, paragraphs and writing tasks read and corrected
 - [x] **X-02** Spoken English: all 23 lessons now 44 to 48 minutes (`db/english/spoken/extra/`), and the old lessons repaired
@@ -111,6 +122,9 @@
 - **27 Dec 2026, Batch 4 built.** The exam route is chosen by hand because 88 of the 98 chapters carry an exam topic. Chosen minutes and skipped parts are kept in the browser, not on the account.
 
 - **27 Dec 2026, Batch 5 built.** Readers found all 30 quietly changed words, plus about 15 small real faults, now fixed. In the 40 student-style answers, 292 of 298 correct points were recognised at first and all 298 after more accepted words were added, so 298 is not an independent figure. Seven kinds of false language alarm were removed; mistakes found on the unseen reports stay at 47%. The app shows what is present and what is missing, never an exam mark. Paper patterns follow past papers and may change.
+
+- **28 Dec 2026, Batch 6 built.** One shared screen and the existing marking (`games.logic.js`, `games.service.js`, `EnglishGamesPage.jsx`). Questions come from earlier mistakes first, then weak or due topics of studied lessons. No game answer that counts is multiple choice; the rule question after a repair is, but it is not counted. Readers found 16 of 17 quietly changed words, so a small fault may remain; the few real ones they found are fixed.
+- **28 Dec 2026, 15 more stories.** 120 new gaps at the owner's request. One reader solved all gaps without seeing the answers, which added missed right answers; another found 9 of 10 planted errors. A story now comes back only after all the others have been played.
 
 <!--LOG-->
 
@@ -375,8 +389,8 @@ All eight of your ideas were considered. Four are worth building, two are upgrad
 | Improve or build new? | One shared game screen using the existing questions and marking |
 
 ### Done when
-- [ ] Each game updates memory for the correct concept
-- [ ] Fewer than 1 in 4 game answers are multiple choice
+- [x] Each game updates memory for the correct concept
+- [x] Fewer than 1 in 4 game answers are multiple choice
 
 ---
 

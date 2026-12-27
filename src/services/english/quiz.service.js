@@ -29,6 +29,7 @@ const memory = require('./memory.service');
 const writing = require('./write.service');
 const { selectRevision, selectEarlier } = require('./revision.logic');
 const { buildSummary } = require('./summary.logic');
+const games = require('./games.logic');
 const { EnglishProgress, EnglishAttempt } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
@@ -39,6 +40,8 @@ const EARLIER_SHARE = 0.3;
 const REVISION_SIZE = { min: 10, max: 30, default: 20 };
 const MODES = ['practice', 'test'];
 const LESSON_KINDS = ['part', 'recall'];
+/** Signs a game round (games.service.js): the same token as a quiz, so checking and submitting are shared. */
+const signGame = (game, ids, seed, now) => signToken(TOKEN_PURPOSE, { k: 'game', g: game, p: null, m: 'practice', s: seed, q: ids }, TOKEN_TTL_SEC, now);
 const newSeed = () => crypto.randomBytes(6).toString('base64url');
 
 function shuffle(list, rng) {
@@ -148,17 +151,18 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
 function issued(quizToken, now) {
   const t = verifySignedToken(TOKEN_PURPOSE, quizToken, now);
   const kind = t?.k || 'part';
-  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((LESSON_KINDS.includes(kind) && typeof t.p === 'string') || kind === 'revision');
+  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((LESSON_KINDS.includes(kind) && typeof t.p === 'string') || kind === 'revision' || (kind === 'game' && games.isGame(t.g)));
   if (!valid) throw new AppError(403, 'QUIZ_TOKEN_INVALID', 'This quiz has expired or was not issued by the server. Start a new quiz.');
-  const hits = t.q.map((id) => content.itemWithContext(id)).filter(Boolean); // items removed from the content since are dropped
+  const hits = t.q.map(games.findItem).filter(Boolean); // items removed from the content since are dropped
   return {
     token: quizToken,
     kind,
     partId: LESSON_KINDS.includes(kind) ? t.p : null,
     chapterId: LESSON_KINDS.includes(kind) ? content.partWithItems(t.p)?.chapter.id || null : null,
     mode: t.m,
-    items: hits.map((h) => arrange(h.item, t.s)), // tokens issued before the seed existed keep the written order
-    partOf: new Map(hits.map((h) => [h.item.id, h.part.id])),
+    game: kind === 'game' ? t.g : null,
+    items: hits.map((h) => games.playItem(t.g, arrange(h.item, t.s))), // tokens issued before the seed existed keep the written order
+    partOf: new Map(hits.filter((h) => h.part).map((h) => [h.item.id, h.part.id])),
   };
 }
 
@@ -221,7 +225,8 @@ function checkItem({ quizToken, itemId, response }, { now = Date.now() } = {}) {
   if (quiz.mode !== 'practice') throw new AppError(403, 'CHECK_NOT_ALLOWED', 'Answers are shown after a test is submitted');
   const item = quiz.items.find((it) => it.id === itemId);
   if (!item) throw new AppError(403, 'ITEM_NOT_IN_QUIZ', 'This question is not part of this quiz');
-  return gradeItem(item, response);
+  const rule = quiz.game === 'detective' ? games.ruleChoices(quiz.items, item) : null;
+  return { ...gradeItem(item, response), ...(rule && { rule }) };
 }
 
 async function submitQuiz({ quizToken, responses = [] }, { userId = null, preview = false, now = Date.now() } = {}) {
@@ -244,8 +249,12 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
   const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview, now });
   const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now), { summarize }) : null;
   const summary = saved?.summary || summarize();
+  // Mistakes in a sentence of the student's own (the end of a story) belong to their own rules, not to the question's.
+  const own = saved && !saved.duplicate ? results.flatMap((r) => (r.type === 'free' && r.feedback?.errors.length ? [r] : [])) : [];
+  for (const r of own) await writing.recordLearning(userId, { original: given.get(r.itemId).text, errors: r.feedback.errors.map((e) => ({ ...e, severity: 'error' })) }, new Date(now), preview);
   return {
     kind: quiz.kind,
+    ...(quiz.game && { game: quiz.game }),
     partId: quiz.partId,
     chapterId: quiz.chapterId,
     mode: quiz.mode,
@@ -278,4 +287,4 @@ async function aiCheckItem({ quizToken, itemId, text }, { userId, preview = fals
   return writing.analyzeWriting(userId, { mode: 'translate', text, task }, { preview, now: new Date(now) });
 }
 
-module.exports = { aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, selectRecall, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };
+module.exports = { signGame, newSeed, studiedParts, aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, selectRecall, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };
