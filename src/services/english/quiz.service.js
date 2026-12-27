@@ -3,7 +3,9 @@
 /**
  * English Book part quiz — Mock A (roadmap §8, P3-02).
  *
- * - createPartQuiz: 10–15 items from one part, every item type the part has, easy → hard. Items the student saw in
+ * - createPartQuiz: 10–15 items, every item type the part has, easy → hard. For a signed-in student about 30 % come
+ *   from earlier lessons they have studied (revision.logic.selectEarlier), marked `review`. With `recall`: 3 items to
+ *   answer from memory right after the lesson, written ones first, as a test. Items the student saw in
  *   recent attempts (`exclude`, sent by the client) are avoided while enough others remain. Items go out through
  *   grading.toPublic (no answers) with a signed token listing their ids, the part and the mode.
  * - checkItem: "check answer" for one item — practice mode only, so a test cannot be answered by checking.
@@ -21,18 +23,22 @@ const crypto = require('node:crypto');
 const AppError = require('../../utils/AppError');
 const { signToken, verifySignedToken } = require('../signedToken');
 const content = require('./content');
-const { gradeItem, toPublic, arrange } = require('./grading');
+const { gradeItem, toPublic, arrange, isWritten } = require('./grading');
 const attempts = require('./attempt.service');
+const memory = require('./memory.service');
 const writing = require('./write.service');
-const { selectRevision } = require('./revision.logic');
+const { selectRevision, selectEarlier } = require('./revision.logic');
 const { buildSummary } = require('./summary.logic');
-const { EnglishProgress, EnglishAttempt, EnglishConceptState } = require('../../models');
+const { EnglishProgress, EnglishAttempt } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
 const TOKEN_TTL_SEC = 6 * 60 * 60;
 const SIZE = { min: 10, max: 15, default: 12 };
+const RECALL_SIZE = 3;
+const EARLIER_SHARE = 0.3;
 const REVISION_SIZE = { min: 10, max: 30, default: 20 };
 const MODES = ['practice', 'test'];
+const LESSON_KINDS = ['part', 'recall'];
 const newSeed = () => crypto.randomBytes(6).toString('base64url');
 
 function shuffle(list, rng) {
@@ -74,19 +80,67 @@ function partOrThrow(partId, preview) {
   return hit;
 }
 
-async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, exclude = [] }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
+/** `RECALL_SIZE` items to answer from memory: different concepts first, written answers first, easy before hard. */
+function selectRecall(items, { exclude = [], rng = Math.random } = {}) {
+  const seen = new Set(exclude);
+  const effort = (it) => (isWritten(it) ? 0 : it.type === 'order' ? 1 : 2);
+  const left = shuffle(items, rng).sort((a, b) => effort(a) - effort(b) || seen.has(a.id) - seen.has(b.id) || a.difficulty - b.difficulty);
+  const picked = [];
+  while (picked.length < RECALL_SIZE && left.length) {
+    const i = left.findIndex((it) => !picked.some((p) => p.concept === it.concept));
+    picked.push(...left.splice(Math.max(i, 0), 1));
+  }
+  return picked;
+}
+
+/** Ids of the parts this student has finished or taken a quiz on. */
+async function studiedParts(userId) {
+  const [progressDoc, attempted] = await Promise.all([
+    EnglishProgress.findOne({ user_id: userId }, { parts: 1 }).lean(),
+    EnglishAttempt.distinct('part', { user_id: userId, part: { $ne: null } }),
+  ]);
+  const completed = Object.entries(progressDoc?.parts || {}).filter(([, v]) => v?.completedAt).map(([id]) => id);
+  return new Set([...completed, ...attempted]);
+}
+
+/** Up to `count` questions from studied lessons that come before this one, on skills this lesson does not teach. */
+async function earlierItems(userId, part, chapter, { count, preview, rng, now }) {
+  const order = content.readingOrder(preview);
+  const before = new Set(order.slice(0, Math.max(order.indexOf(part.id), 0)));
+  const own = new Set(part.concepts.map(memory.skillOf));
+  const pool = [];
+  for (const id of await studiedParts(userId)) {
+    if (!before.has(id)) continue;
+    for (const item of content.partWithItems(id).part.items) if (!own.has(memory.skillOf(item.concept))) pool.push({ item, partId: id });
+  }
+  if (!pool.length) return [];
+  const states = await memory.statesFor(userId, [...new Set(pool.map((e) => e.item.concept))]);
+  return selectEarlier(pool, states, { count, needs: memory.needsOf(chapter.id), now: new Date(now), rng, keyOf: memory.skillOf });
+}
+
+async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, exclude = [], recall = false }, { preview = false, userId = null, rng = Math.random, now = Date.now() } = {}) {
   if (!MODES.includes(mode)) throw AppError.badRequest(`mode must be one of ${MODES.join(', ')}`);
   const { part, chapter } = partOrThrow(partId, preview);
   if (userId) exclude = [...new Set([...exclude, ...(await attempts.recentItemIds(userId, part.id))])];
-  const chosen = selectItems(part.items, { size: Math.min(Math.max(size, SIZE.min), SIZE.max), exclude, rng });
+  const n = Math.min(Math.max(size, SIZE.min), SIZE.max);
+  const earlier = userId && !recall ? await earlierItems(userId, part, chapter, { count: Math.round(n * EARLIER_SHARE), preview, rng, now }) : [];
+  const own = recall ? selectRecall(part.items, { exclude, rng }) : selectItems(part.items, { size: n - earlier.length, exclude, rng });
+  const from = new Map(earlier.map((e) => [e.item.id, e.partId]));
+  // The lesson's own questions first, with the earlier ones spread evenly between them.
+  const chosen = [...own];
+  const step = own.length / (earlier.length + 1);
+  earlier.forEach((e, i) => chosen.splice(Math.round(step * (i + 1)) + i, 0, e.item));
+  const kind = recall ? 'recall' : 'part';
+  if (recall) mode = 'test';
   const seed = newSeed();
   return {
+    kind,
     partId: part.id,
     chapterId: chapter.id,
     title: part.title,
     mode,
-    quizToken: signToken(TOKEN_PURPOSE, { k: 'part', p: part.id, m: mode, s: seed, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
-    items: chosen.map((it) => toPublic(arrange(it, seed), { rng })),
+    quizToken: signToken(TOKEN_PURPOSE, { k: kind, p: part.id, m: mode, s: seed, q: chosen.map((it) => it.id) }, TOKEN_TTL_SEC, now),
+    items: chosen.map((it) => ({ ...toPublic(arrange(it, seed), { rng }), ...(from.has(it.id) && { review: true, partId: from.get(it.id) }) })),
   };
 }
 
@@ -94,14 +148,14 @@ async function createPartQuiz({ partId, mode = 'practice', size = SIZE.default, 
 function issued(quizToken, now) {
   const t = verifySignedToken(TOKEN_PURPOSE, quizToken, now);
   const kind = t?.k || 'part';
-  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((kind === 'part' && typeof t.p === 'string') || kind === 'revision');
+  const valid = t && Array.isArray(t.q) && MODES.includes(t.m) && ((LESSON_KINDS.includes(kind) && typeof t.p === 'string') || kind === 'revision');
   if (!valid) throw new AppError(403, 'QUIZ_TOKEN_INVALID', 'This quiz has expired or was not issued by the server. Start a new quiz.');
   const hits = t.q.map((id) => content.itemWithContext(id)).filter(Boolean); // items removed from the content since are dropped
   return {
     token: quizToken,
     kind,
-    partId: kind === 'part' ? t.p : null,
-    chapterId: kind === 'part' ? content.partWithItems(t.p)?.chapter.id || null : null,
+    partId: LESSON_KINDS.includes(kind) ? t.p : null,
+    chapterId: LESSON_KINDS.includes(kind) ? content.partWithItems(t.p)?.chapter.id || null : null,
     mode: t.m,
     items: hits.map((h) => arrange(h.item, t.s)), // tokens issued before the seed existed keep the written order
     partOf: new Map(hits.map((h) => [h.item.id, h.part.id])),
@@ -110,7 +164,7 @@ function issued(quizToken, now) {
 
 /** Result summary (summary.logic) with lesson links: the part the item came from when it teaches the concept, else
  * the first visible part that does. */
-function summaryFor(quiz, results, { before, after, preview }) {
+function summaryFor(quiz, results, { before, after, preview, now }) {
   const chapterOf = new Map();
   const partOf = quiz.partOf || new Map();
   const c = content.load();
@@ -124,7 +178,7 @@ function summaryFor(quiz, results, { before, after, preview }) {
     (c.conceptParts.get(concept) || []).find((p) => content.visible(c.parts.get(p)?.chapter, preview)) ||
     parts[0] ||
     null;
-  return buildSummary({ results, partOf, chapterOf, concept: content.conceptCard, lessonOf, before, after });
+  return buildSummary({ results, partOf, chapterOf, concept: content.conceptCard, lessonOf, before, after, now });
 }
 
 /**
@@ -133,22 +187,23 @@ function summaryFor(quiz, results, { before, after, preview }) {
  */
 async function createRevisionQuiz({ mode = 'test', size = REVISION_SIZE.default, chapterId = null, partId = null, concepts: only = null }, { userId, preview = false, rng = Math.random, now = Date.now() } = {}) {
   if (!userId) throw new AppError(401, 'AUTH_REQUIRED', 'Sign in to take a revision test');
-  const [progressDoc, attemptedParts] = await Promise.all([
-    EnglishProgress.findOne({ user_id: userId }, { parts: 1 }).lean(),
-    EnglishAttempt.distinct('part', { user_id: userId, part: { $ne: null } }),
-  ]);
-  const completed = Object.entries(progressDoc?.parts || {}).filter(([, v]) => v?.completedAt).map(([id]) => id);
-  const partIds = new Set([...completed, ...attemptedParts, ...(partId ? [partId] : [])]);
-  const pool = [];
-  for (const id of partIds) {
-    const hit = content.partWithItems(id);
-    if (!hit || !content.visible(hit.chapter, preview)) continue;
-    for (const item of hit.part.items) if (!only?.length || only.includes(item.concept)) pool.push({ item, partId: hit.part.id, chapterId: hit.chapter.id });
-  }
+  const partIds = new Set([...(await studiedParts(userId)), ...(partId ? [partId] : [])]);
+  const wanted = only?.length ? new Set(only.map(memory.skillOf)) : null;
+  const poolOf = (ids) => {
+    const out = [];
+    for (const id of ids) {
+      const hit = content.partWithItems(id);
+      if (!hit || !content.visible(hit.chapter, preview)) continue;
+      for (const item of hit.part.items) if (!wanted || wanted.has(memory.skillOf(item.concept))) out.push({ item, partId: hit.part.id, chapterId: hit.chapter.id });
+    }
+    return out;
+  };
+  let pool = poolOf(partIds);
+  // A chosen topic met only while writing (its lesson never opened) can still be practised.
+  if (!pool.length && wanted) pool = poolOf(content.readingOrder(preview));
   if (!pool.length) throw AppError.unprocessable('NOTHING_TO_REVISE', 'Finish a lesson or take a lesson quiz first; revision draws from what you have studied');
   const concepts = [...new Set(pool.map((e) => e.item.concept))];
-  const docs = await EnglishConceptState.find({ user_id: userId, concept: { $in: concepts } }).lean();
-  const states = new Map(docs.map((d) => [d.concept, d]));
+  const states = await memory.statesFor(userId, concepts);
   const n = Math.min(Math.max(size, REVISION_SIZE.min), REVISION_SIZE.max);
   const chosen = selectRevision(pool, states, { size: n, currentChapter: chapterId, currentPart: partId, now: new Date(now), rng });
   const seed = newSeed();
@@ -186,7 +241,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
 
   const score = { total, correct, wrong: counted - correct - skipped, skipped, unsure, percent: counted ? Math.round((correct / counted) * 100) : 0 };
   const graded = { results, score };
-  const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview });
+  const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview, now });
   const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now), { summarize }) : null;
   const summary = saved?.summary || summarize();
   return {
@@ -223,4 +278,4 @@ async function aiCheckItem({ quizToken, itemId, text }, { userId, preview = fals
   return writing.analyzeWriting(userId, { mode: 'translate', text, task }, { preview, now: new Date(now) });
 }
 
-module.exports = { aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };
+module.exports = { aiCheckItem, createPartQuiz, createRevisionQuiz, checkItem, submitQuiz, selectItems, selectRecall, SIZE, REVISION_SIZE, MODES, TOKEN_PURPOSE };

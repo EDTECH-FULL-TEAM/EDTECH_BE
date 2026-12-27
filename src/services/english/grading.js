@@ -242,4 +242,7 @@ function rightText(item) {
   }
 }
 
-module.exports = { gradeItem, toPublic, arrange, wordDiff, answerText, rightText, MAX_TEXT };
+/** Answered by writing, without options to choose from: stronger evidence of memory than a choice. */
+const isWritten = (item) => TYPED.has(item.type) && !(Array.isArray(item.options) && item.options.length);
+
+module.exports = { gradeItem, isWritten, toPublic, arrange, wordDiff, answerText, rightText, MAX_TEXT };

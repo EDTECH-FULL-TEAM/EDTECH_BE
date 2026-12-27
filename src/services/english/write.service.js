@@ -13,7 +13,7 @@ const ai = require('./ai');
 const quota = require('./quota.service');
 const content = require('./content');
 const { lessonFor } = require('./mistake.service');
-const { conceptStates, writeConceptStates } = require('./attempt.service');
+const { recordResults } = require('./memory.service');
 
 const words = (s) => (String(s).match(/[A-Za-z']+/g) || []).length;
 
@@ -25,8 +25,8 @@ async function recordLearning(userId, analysis, at, preview) {
   const errors = analysis.errors.filter((e) => e.severity === 'error' && e.concept);
   const concepts = [...new Set(errors.map((e) => e.concept))];
   if (concepts.length) {
-    const results = concepts.map((concept) => ({ concept, correct: false, skipped: false, itemId: null }));
-    await writeConceptStates(userId, await conceptStates(userId, results, at));
+    const results = concepts.map((concept) => ({ concept, correct: false, skipped: false, itemId: null, written: true }));
+    await recordResults(userId, results, at);
   }
   const ops = errors.map((e) => ({
     updateOne: {
@@ -47,6 +47,9 @@ async function recordLearning(userId, analysis, at, preview) {
   }));
   if (ops.length) await EnglishMistake.bulkWrite(ops, { ordered: false });
 }
+
+/** A sentence the student wrote that matches a checked answer: counts as a written right answer for its concept. */
+const recordRight = (userId, concept, itemId, at) => recordResults(userId, [{ concept, correct: true, skipped: false, itemId, written: true }], at);
 
 /** Analyse, record and return { id, source, reason, cached, model, analysis, lessons, usage }. */
 /**
@@ -158,4 +161,4 @@ async function writingStats(userId, { now = new Date(), preview = false } = {}) 
   };
 }
 
-module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats, recordLearning };
+module.exports = { analyzeWriting, listSubmissions, getSubmission, writingStats, recordLearning, recordRight };

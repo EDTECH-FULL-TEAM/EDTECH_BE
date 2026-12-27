@@ -13,6 +13,7 @@ const path = require('node:path');
 const catalog = require('../seed/catalog');
 const { LEVELS, CHAPTERS } = require('./course');
 const { CONCEPTS } = require('./concepts');
+const { SAME_SKILL, NEEDS } = require('./skills');
 const { loadChapterFiles } = require('./index');
 const { normalize, matches } = require('../../src/services/english/normalize');
 
@@ -106,6 +107,32 @@ function validateConcepts(concepts = CONCEPTS, chapters = CHAPTERS) {
     if (!known.has(k.chapter)) errors.push(`${at}: chapter ${k.chapter} is not in course.js`);
     checkTitle(k.title, `${at} title`, errors);
   }
+  return errors;
+}
+
+/** db/english/skills.js: known ids, no concept in two groups, and a chapter builds only on earlier ones. */
+function validateSkills({ groups = SAME_SKILL, needs = NEEDS, concepts = CONCEPTS, chapters = CHAPTERS } = {}) {
+  const errors = [];
+  const place = new Map(chapters.map((c, i) => [c.id, i]));
+  const chapterOf = new Map(concepts.map((k) => [k.id, k.chapter]));
+  const used = new Set();
+  for (const group of groups) {
+    if (group.length < 2) errors.push(`skills: group ${group.join(', ')} needs at least two concepts`);
+    for (const id of group) {
+      if (!chapterOf.has(id)) errors.push(`skills: "${id}" is not in concepts.js`);
+      if (used.has(id)) errors.push(`skills: "${id}" is in two groups`);
+      used.add(id);
+    }
+  }
+  for (const [chapter, list] of Object.entries(needs)) {
+    if (!place.has(chapter)) errors.push(`skills: NEEDS chapter ${chapter} is not in course.js`);
+    for (const id of list) {
+      const from = place.has(id) ? id : chapterOf.get(id);
+      if (!from) errors.push(`skills: ${chapter} needs unknown "${id}"`);
+      else if (place.get(from) >= place.get(chapter)) errors.push(`skills: ${chapter} needs "${id}", which is not taught earlier`);
+    }
+  }
+  for (const c of chapters.slice(1)) if (!needs[c.id]?.length) errors.push(`skills: NEEDS has nothing for ${c.id}`);
   return errors;
 }
 
@@ -335,13 +362,13 @@ function validateAll({ files = loadChapterFiles(), concepts = CONCEPTS, levels =
   return errors;
 }
 
-module.exports = { MIN, ITEM_TYPES, STATUSES, BLANK, validateCourse, validateConcepts, validateChapter, validateAll };
+module.exports = { MIN, ITEM_TYPES, STATUSES, BLANK, validateCourse, validateConcepts, validateSkills, validateChapter, validateAll };
 
 if (require.main === module) {
   const extra = process.argv.slice(2).map((f) => ({ file: path.resolve(f), chapter: require(path.resolve(f)) }));
   const files = loadChapterFiles();
   const all = [...files, ...extra.filter((x) => !files.some((f) => f.file === x.file))];
-  const errors = validateAll({ files: all });
+  const errors = [...validateSkills(), ...validateAll({ files: all })];
   errors.forEach((e) => console.error(`  ✗ ${e}`));
   console.log(`course: ${CHAPTERS.length} chapters · concepts: ${CONCEPTS.length} · chapter files: ${all.length} · ${errors.length ? `${errors.length} error(s)` : 'all valid'}`);
   if (errors.length) process.exitCode = 1;

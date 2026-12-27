@@ -3,12 +3,14 @@
 /**
  * Result summary of an English Book quiz (roadmap §8 "After every mock", P3-05). Pure: everything it needs is passed in.
  *
- *   concepts         per concept: right / wrong / skipped, accuracy, level after the test, the lesson that teaches it
+ *   concepts         per concept: right / wrong / skipped, accuracy, level and memory state after the test, the lesson that teaches it
  *   chapters         per chapter: right / total
  *   weak             concepts with accuracy < 60 % in this test, or still at level 1 after it
  *   forgotten        concepts the student knew before (mastery ≥ 0.6 with ≥ 2 right) but got wrong now
  *   recommendations  lessons to re-read, forgotten rules first, then weakest; at most 5
  */
+
+const { memoryState } = require('./revision.logic');
 
 const WEAK_ACCURACY = 0.6;
 const KNEW_MASTERY = 0.6;
@@ -23,7 +25,7 @@ const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
  * lessonOf: (conceptId, partIds) → partId | null — the part to re-read (prefer one the student met in this test)
  * before / after: Map concept → concept state, for signed-in students (empty for guests)
  */
-function buildSummary({ results, partOf = new Map(), chapterOf = new Map(), concept, lessonOf = () => null, before = new Map(), after = new Map() }) {
+function buildSummary({ results, partOf = new Map(), chapterOf = new Map(), concept, lessonOf = () => null, before = new Map(), after = new Map(), now = null }) {
   const rows = new Map();
   const chapters = new Map();
   for (const r of results) {
@@ -59,6 +61,7 @@ function buildSummary({ results, partOf = new Map(), chapterOf = new Map(), conc
       skipped: row.skipped,
       accuracy: pct(row.correct, row.total),
       level: later ? later.level : null,
+      memory: later ? memoryState(later, now) : null,
       lesson: lessonOf(row.id, parts),
     };
   });

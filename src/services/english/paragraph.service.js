@@ -172,9 +172,10 @@ function modelParagraph(id) {
 /**
  * Check one sentence. Returns { verdict: correct | close | wrong, answer (nearest correct way), model, alternatives,
  * diff, mistakes [{ kind, wrong, right, explain_bn }], tips (capitals, full stop), lesson }.
- * `record(analysis)` (signed-in students) stores the mistakes for the notebook and revision.
+ * For signed-in students, `record(analysis)` stores the mistakes for the notebook and revision, and
+ * `recordRight(concept, itemId)` counts a correct sentence towards remembering its concept.
  */
-async function checkSentence(id, index, text, { record = null, preview = false } = {}) {
+async function checkSentence(id, index, text, { record = null, recordRight = null, preview = false } = {}) {
   const p = find(id);
   const sentence = p.sentences[index];
   if (!sentence) throw AppError.notFound('SENTENCE_NOT_FOUND', 'Sentence not found');
@@ -192,6 +193,7 @@ async function checkSentence(id, index, text, { record = null, preview = false }
   };
 
   if (given && matches(given, sentence.accept)) {
+    if (recordRight) await recordRight(sentence.concept, `${p.id}-${index}`);
     return { ...base, verdict: 'correct', answer: sentence.accept.find((a) => matches(given, [a])) || sentence.accept[0], diff: [], mistakes: [] };
   }
 

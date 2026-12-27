@@ -3,41 +3,21 @@
 /**
  * Stores what a signed-in student did in the English Book (roadmap §7.1, §8, P3-03):
  * - the submitted quiz (EnglishAttempt), once per quiz token: a second submit returns the first record;
- * - concept states (EnglishConceptState), updated by services/english/revision.logic.js;
+ * - concept states (EnglishConceptState), updated through memory.service.js;
  * - the mistake notebook (EnglishMistake): wrong answers add or reopen an entry; a later right answer resolves it.
  * Unsure answers (grading.js) change neither the concept states nor the notebook.
  * Skipped items count as wrong for revision scheduling but are not mistakes (nothing was written to learn from).
  */
 
 const crypto = require('node:crypto');
-const { EnglishAttempt, EnglishConceptState, EnglishMistake } = require('../../models');
-const { applyResults } = require('./revision.logic');
+const { EnglishAttempt, EnglishMistake } = require('../../models');
+const { conceptStates, writeConceptStates } = require('./memory.service');
 const mongoose = require('mongoose');
 const AppError = require('../../utils/AppError');
 const content = require('./content');
-const { answerText, rightText, toPublic } = require('./grading');
-
-const STATE_FIELDS = ['stage', 'due_at', 'seen', 'correct', 'wrong', 'skipped', 'streak', 'recent', 'item_history', 'last_seen_at', 'last_wrong_at', 'shaky', 'mastery', 'level'];
+const { answerText, rightText, toPublic, isWritten } = require('./grading');
 
 const tokenHash = (token) => crypto.createHash('sha256').update(String(token)).digest('hex');
-
-/** Concept states before this quiz and after it (computed, not yet written). */
-async function conceptStates(userId, all, at) {
-  const results = all.filter((r) => !r.unsure);
-  const concepts = [...new Set(results.map((r) => r.concept))];
-  const docs = await EnglishConceptState.find({ user_id: userId, concept: { $in: concepts } }).lean();
-  const before = new Map(docs.map((d) => [d.concept, d]));
-  return { concepts, before, after: applyResults(before, results, at) };
-}
-
-async function writeConceptStates(userId, { concepts, after }) {
-  const ops = concepts.map((concept) => {
-    const s = after.get(concept);
-    const set = Object.fromEntries(STATE_FIELDS.map((k) => [k, s[k]]));
-    return { updateOne: { filter: { user_id: userId, concept }, update: { $set: set }, upsert: true } };
-  });
-  if (ops.length) await EnglishConceptState.bulkWrite(ops, { ordered: false });
-}
 
 async function updateMistakes(userId, { partId, partOf, items, results, responses }, at) {
   const byId = new Map(items.map((it) => [it.id, it]));
@@ -82,7 +62,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
   const existing = await EnglishAttempt.findOne({ user_id: userId, token_hash: hash }, { _id: 1, summary: 1 }).lean();
   if (existing) return { attemptId: String(existing._id), duplicate: true, summary: existing.summary || null };
   const byId = new Map(quiz.items.map((it) => [it.id, it]));
-  const states = await conceptStates(userId, graded.results, at);
+  const states = await conceptStates(userId, graded.results.map((r) => ({ ...r, written: isWritten(byId.get(r.itemId)) })), at);
   const summary = summarize(states.before, states.after);
   let doc;
   try {
@@ -120,7 +100,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
 
 /** Item ids from the student's last `n` attempts at a part (Mock A avoids them while enough others remain). */
 async function recentItemIds(userId, partId, n = 2) {
-  const docs = await EnglishAttempt.find({ user_id: userId, kind: 'part', part: partId }, { 'items.id': 1 })
+  const docs = await EnglishAttempt.find({ user_id: userId, kind: { $in: ['part', 'recall'] }, part: partId }, { 'items.id': 1 })
     .sort({ submitted_at: -1 })
     .limit(n)
     .lean();
@@ -173,4 +153,4 @@ async function listAttempts(userId, { limit = 20 } = {}) {
   return docs.map((d) => ({ id: String(d._id), kind: d.kind, mode: d.mode, partId: d.part, chapterId: d.chapter, score: d.score, submittedAt: d.submitted_at }));
 }
 
-module.exports = { recordPartAttempt, recentItemIds, getAttempt, listAttempts, tokenHash, conceptStates, writeConceptStates };
+module.exports = { recordPartAttempt, recentItemIds, getAttempt, listAttempts, tokenHash };

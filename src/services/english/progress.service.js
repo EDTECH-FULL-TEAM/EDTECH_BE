@@ -2,11 +2,13 @@
 
 /**
  * English Book reading progress: completed parts, bookmarks, last part opened (roadmap §7, P2-03).
- * Completion is the student's own choice ("Mark as completed"); nothing is ever locked by it.
+ * Completion is the student's own choice ("Mark as completed"); nothing is ever locked by it. It starts the review
+ * schedule of the lesson's concepts (memory.service), but never counts as remembering them.
  */
 
 const EnglishProgress = require('../../models/EnglishProgress');
 const content = require('./content');
+const memory = require('./memory.service');
 
 const EMPTY_PART = Object.freeze({ completedAt: null, bookmarked: false, lastSeenAt: null });
 const asDate = (v) => (v ? new Date(v) : null);
@@ -51,6 +53,8 @@ async function saveProgress(userId, { parts = [], last } = {}, { preview = false
   const current = doc?.parts || {};
   const set = {};
   const ignored = [];
+  const finished = [];
+  const undone = [];
   for (const change of parts) {
     if (!content.partExists(change.id, { preview })) {
       ignored.push(change.id);
@@ -65,6 +69,8 @@ async function saveProgress(userId, { parts = [], last } = {}, { preview = false
     } else if (change.completed === false) {
       after.completedAt = null;
     }
+    if (after.completedAt && !before.completedAt) finished.push({ partId: change.id, at: after.completedAt });
+    if (!after.completedAt && before.completedAt) undone.push(change.id);
     if (typeof change.bookmarked === 'boolean') after.bookmarked = change.bookmarked;
     if (change.seen) after.lastSeenAt = now;
     set[`parts.${change.id}`] = after;
@@ -75,6 +81,8 @@ async function saveProgress(userId, { parts = [], last } = {}, { preview = false
   }
   if (!Object.keys(set).length) return { ...present(doc, { preview }), ignored };
   const saved = await EnglishProgress.findOneAndUpdate({ user_id: userId }, { $set: set }, { upsert: true, returnDocument: 'after' }).lean();
+  if (finished.length) await memory.scheduleLessons(userId, finished);
+  if (undone.length) await memory.unscheduleLessons(userId, undone, Object.keys(saved.parts).filter((id) => saved.parts[id]?.completedAt));
   return { ...present(saved, { preview }), ignored };
 }
 

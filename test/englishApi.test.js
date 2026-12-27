@@ -489,7 +489,7 @@ test('today: a sentence of the day from published lessons for everyone; revision
   const now = Date.now();
   await EnglishConceptState.create([
     { user_id: 'student_today', concept: 'svo.order', due_at: new Date(now - 3600e3), seen: 4, mastery: 0.4, shaky: true },
-    { user_id: 'student_today', concept: 'sentence.be_complement', due_at: new Date(now + 86400e3 * 3), seen: 5, mastery: 0.9 },
+    { user_id: 'student_today', concept: 'sentence.be_complement', due_at: new Date(now + 86400e3 * 3), seen: 5, streak: 3, mastery: 0.9 },
   ]);
   await EnglishMistake.create({ user_id: 'student_today', concept: 'svo.order', item: 'L0-05-p01-q01', part: 'L0-05-p01', last_at: new Date(now), source: 'book' }).catch(() => {});
   await EnglishAttempt.create({ user_id: 'student_today', kind: 'part', token_hash: 'th-today-1', submitted_at: new Date(now) }).catch(() => {});
@@ -501,6 +501,56 @@ test('today: a sentence of the day from published lessons for everyone; revision
   assert.deepEqual(s.due.concepts[0].lesson, { partId: 'L0-05-p01', chapterId: 'L0-05' });
   assert.deepEqual(s.weak.map((c) => c.id), ['svo.order']);
   assert.equal(s.weak[0].mastery, 40);
+  assert.deepEqual(s.memory, { new: 0, weak: 1, due: 0, learning: 1, strong: 0, mastered: 0 });
   assert.equal(s.week.active.length, 7);
   assert.equal(typeof s.mistakes.open, 'number');
+});
+
+test('a finished lesson starts its review tomorrow, without counting as memory; undoing it removes the schedule', async () => {
+  const user = 'student_sched';
+  const save = (completed) => api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completed }] }, user);
+  await save(true);
+  const s = await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean();
+  assert.equal(s.seen, 0);
+  assert.ok(s.due_at > new Date() && s.due_at - Date.now() <= 86400e3);
+  assert.equal((await api('GET', '/today', null, user)).body.data.student.memory.new, 1);
+  await save(false);
+  assert.equal(await EnglishConceptState.countDocuments({ user_id: user }), 0);
+});
+
+test('lesson quiz: about 30 % from earlier lessons already studied; guests and new students get only the lesson', async () => {
+  const user = 'student_mix';
+  const ask = (u) => api('POST', '/quiz/part', { partId: 'L0-06-p01' }, u).then((r) => r.body.data);
+  assert.ok((await ask(user)).items.every((it) => it.id.startsWith('L0-06')), 'nothing studied yet');
+  await api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completed: true }] }, user);
+  const quizData = await ask(user);
+  const old = quizData.items.filter((it) => it.review);
+  assert.equal(quizData.items.length, 12);
+  assert.equal(old.length, 1, 'one question per earlier skill; the fixture has one');
+  assert.equal(old[0].partId, 'L0-05-p01');
+  assert.ok(!quizData.items[0].review && !quizData.items.at(-1).review, 'spread between the new questions');
+  assert.ok((await ask(null)).items.every((it) => !it.review));
+
+  // An earlier-lesson answer updates its own concept, and a miss is filed under its own lesson.
+  const r = (await api('POST', '/quiz/submit', { quizToken: quizData.quizToken, responses: [{ itemId: old[0].id, response: { text: 'zzz', choice: 1, segment: 0, words: ['x'] } }] }, user)).body.data;
+  const row = r.summary.concepts.find((c) => c.id === 'svo.order');
+  assert.ok(['weak', 'learning'].includes(row.memory));
+  assert.ok(await EnglishConceptState.findOne({ user_id: user, concept: 'aux.be_forms' }), 'sentence.be_complement is kept under its skill');
+});
+
+test('recall: 3 written questions right after a lesson, answers shown only at the end', async () => {
+  const user = 'student_recall';
+  const q = (await api('POST', '/quiz/part', { partId: 'L0-05-p01', recall: true }, user)).body.data;
+  assert.equal(q.kind, 'recall');
+  assert.equal(q.mode, 'test');
+  assert.equal(q.items.length, 3);
+  assert.ok(q.items.every((it) => ['fill', 'correct', 'translate', 'build'].includes(it.type) && !it.options));
+  assert.equal((await api('POST', '/quiz/check-item', { quizToken: q.quizToken, itemId: q.items[0].id, response: { text: 'x' } }, user)).status, 403);
+  const key = keyOf('L0-05-p01');
+  const r = (await api('POST', '/quiz/submit', { quizToken: q.quizToken, responses: q.items.map((it) => ({ itemId: it.id, response: rightAnswer(key.get(it.id), it) })) }, user)).body.data;
+  assert.equal(r.kind, 'recall');
+  assert.equal(r.score.correct, 3);
+  assert.equal(r.summary.concepts[0].memory, 'learning', 'one day is never strong');
+  const s = await EnglishConceptState.findOne({ user_id: user, concept: 'svo.order' }).lean();
+  assert.equal(s.written_days, 1);
 });

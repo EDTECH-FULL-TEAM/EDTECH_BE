@@ -109,6 +109,7 @@ router.post('/quiz/part', englishQuizLimiter, validate({
     mode: z.enum(quiz.MODES).default('practice'),
     size: z.number().int().min(quiz.SIZE.min).max(quiz.SIZE.max).optional(),
     exclude: z.array(itemId).max(200).default([]),
+    recall: z.boolean().default(false), // the 3 questions right after a lesson
   }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
@@ -245,7 +246,8 @@ router.post('/paragraphs/:id/check', englishCheckLimiter, validate({
   const preview = await previewOf(req);
   const userId = req.user?.id || null;
   const record = userId ? (analysis) => writing.recordLearning(userId, analysis, new Date(), preview) : null;
-  res.json({ success: true, data: await paragraphs.checkSentence(req.valid.params.id, req.valid.body.index, req.valid.body.text, { record, preview }) });
+  const recordRight = userId ? (concept, item) => writing.recordRight(userId, concept, item, new Date()) : null;
+  res.json({ success: true, data: await paragraphs.checkSentence(req.valid.params.id, req.valid.body.index, req.valid.body.text, { record, recordRight, preview }) });
 });
 
 // ---- Spoken English (reading and practice open to everyone; progress for signed-in students).

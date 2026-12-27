@@ -132,6 +132,14 @@ test('api: list, read without answers, check as a guest; a signed-in mistake goe
   const notebook = await models.EnglishMistake.find({ user_id: 'para_student' }).lean();
   assert.ok(notebook.some((m) => m.concept === 'article.a_an_sound' && m.source === 'sentence'));
 
+  // A correct sentence counts as a written right answer; correcting a mistake the same day does not.
+  await api('POST', '/paragraphs/P-E01/check', { index: 1, text: 'My father is a farmer.' }, 'para_right');
+  await api('POST', '/paragraphs/P-E01/check', { index: 1, text: 'My father is a farmer.' }, 'para_student');
+  const state = (user) => models.EnglishConceptState.findOne({ user_id: user, concept: 'article.a_an_sound' }).lean();
+  const [good, fixed] = await Promise.all([state('para_right'), state('para_student')]);
+  assert.deepEqual([good.right_days, good.written_days, good.correct], [1, 1, 1]);
+  assert.deepEqual([fixed.right_days, fixed.written_days, fixed.correct, fixed.wrong], [0, 0, 1, 1]);
+
   const model = await api('GET', '/paragraphs/P-E01/model');
   assert.match(model.body.data.en, /My father is a farmer\./);
 });

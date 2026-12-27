@@ -12,8 +12,8 @@
 | Batch | Status |
 |---|---|
 | 1. Trust repair | **Done, 27 Dec 2026. Committed** |
-| 2. Memory engine | **In progress** |
-| 3. Writing, part 1 | Not started |
+| 2. Memory engine | **Done, 27 Dec 2026. Committed** |
+| 3. Writing, part 1 | **In progress** |
 | 4. Daily plan | Not started |
 | 5. Writing, part 2 | Not started |
 | 6. Learning games | Not started |
@@ -33,6 +33,22 @@
 - [x] **B1-10** Stronger content checker, and the false test failure
 - [x] **B1-11** Full test run and report to the owner
 
+### Batch 2 steps
+- [x] **B2-01** Review schedule: 1, 3, 7, 15, 30, then every 60 days; wrong is always due tomorrow
+- [x] **B2-02** Six memory states, from answers on different days (`memoryState` in `revision.logic.js`)
+- [x] **B2-03** Finishing a lesson starts its schedule, with or without a quiz
+- [x] **B2-04** Three recall questions at the end of a lesson
+- [x] **B2-05** Same-skill groups and "needs" map (`db/english/skills.js`)
+- [x] **B2-06** Lesson quiz: about 30% from earlier lessons
+- [x] **B2-07** Correct sentences in paragraph practice raise memory
+- [x] **B2-08** Script to recalculate memory from saved attempts, with backup and restore
+- [x] **B2-09** Show the memory state on the result page and English home
+- [x] **B2-10** Full test run and browser check
+
+**Still open from Batch 2**
+- [ ] Run `npm run english:rebuild-memory` on the live database after deploying (the local one has nothing to recalculate)
+- [ ] Free writing still counts only mistakes: "no mistake found" does not prove a sentence is right
+
 ### Work log
 - **27 Dec 2026, B1-01 done.** Every quiz now has its own option order, stored as a seed in the signed quiz token, so showing and marking always agree. "Build" words are shuffled, and three-part "find the error" sentences are split so the wrong part moves. The right MCQ option was B 70% of the time; it is now about 33% each. Code: `grading.js` (`arrange`), `quiz.service.js`. Tests: backend 79/79, frontend 36/36, content check clean.
 
@@ -45,6 +61,9 @@
 - **27 Dec 2026, B1-07, 08, 09 done.** About 2,050 short explanations in Levels 0 to 2 rewritten to say why, nearly all with an example. A sample of 81 was read, not every one. **Still short:** about 2,900 in Levels 3 to 6 (not part of Batch 1).
 - **27 Dec 2026, B1-10 done.** `english:check` now rejects Level 0 to 2 explanations under 8 words or ending in "এই নিয়ম". Tests pick options by their text, not their position.
 - **27 Dec 2026, B1-11 done.** Backend 83/83, frontend English tests 37/37, content check valid, production build works. **Not checked in a real browser.**
+
+- **27 Dec 2026, Batch 2 built.** The old engine let 8 right answers in 8 minutes reach the top level; now one day's work can never be Strong or Mastered. Code: `revision.logic.js`, new `memory.service.js`, `quiz.service.js`, `progress.service.js`, `scripts/rebuildEnglishMemory.js`. Checked with simulated students (steady, forgetful, cramming, daily, options only, long break) and in a real browser on phone and desktop sizes.
+- **27 Dec 2026, choices made in Batch 2.** (1) A "gap" is the time between scheduled reviews, so extra daily practice does not stop a topic from becoming Mastered. (2) After a mistake, a topic needs a new long gap before it is Strong or Mastered again. (3) A well-known topic answered wrong falls back to a 3-day step, not to the start. (4) "Needs" is listed per chapter, not per concept. (5) Lesson recall uses the existing quiz API with `recall: true`, not a new address.
 
 <!--LOG-->
 
@@ -170,9 +189,9 @@ These are worked out from answers, never from lesson completion. The first match
 | Improve or build new? | Improve the existing engine; no second one |
 
 ### Done when
-- [ ] No concept can be Strong or Mastered from one day's work
-- [ ] A concept answered wrong today is always due tomorrow
-- [ ] Lesson quizzes contain earlier-topic questions once the student has studied some
+- [x] No concept can be Strong or Mastered from one day's work
+- [x] A concept answered wrong today is always due tomorrow
+- [x] Lesson quizzes contain earlier-topic questions once the student has studied some
 - [ ] Existing students' memory is recalculated from their saved attempts, after a backup, with lesson progress unchanged
 
 ---

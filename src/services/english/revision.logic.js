@@ -1,31 +1,44 @@
 'use strict';
 
 /**
- * English Book learning engine — pure functions (roadmap §8). No database, no Date.now(): the caller passes `at`.
+ * English memory engine — pure functions (docs/ENGLISH_LEARNING_IMPROVEMENT_PLAN.md §4). No database, no Date.now():
+ * the caller passes `at`. One state per student × skill (db/english/skills.js joins concepts that are one skill).
+ * Days are Indian calendar days.
  *
- * A concept state (one per student × concept) changes after every graded item:
- * - correct: streak + 1; stage + 1 (once per 12 h, so ten right answers in one quiz do not jump ten stages);
- *   due = at + INTERVALS[stage] days.
- * - wrong or skipped: stage − 2 (not below 0), due tomorrow, streak 0, last_wrong_at = at.
- * - shaky: right within 7 days of a wrong → flagged, and the stage rises by at most 1 until 3 right in a row.
- * - mastery: accuracy of the last 10 answers, recent ones weighted more. Level (1 beginner, 2 intermediate,
- *   3 advanced) is earned by results: < 0.6 → 1; < 0.85 or fewer than 8 answers → 2; else 3.
+ * Schedule: the next review comes after GAPS[stage] days: 1, 3, 7, 15, 30, then every 60.
+ * - Right on or after the due day: move to the next gap (further, when the real gap was longer than planned).
+ * - Right before the due day: nothing moves, so extra practice neither rushes nor postpones the review.
+ * - Wrong or skipped: due tomorrow, whatever follows that day; the gap falls back to 1 day (3 from stage 3 up).
+ *
+ * Evidence, for memoryState:
+ * - right_days    days with a right answer and none wrong; written_days: those with a right answer written without options
+ * - gap           the longest review gap passed since the last wrong answer, in days
+ *
+ * `level` (1–3) only chooses how hard the next questions are; it says nothing about memory.
  */
 
 const DAY = 24 * 60 * 60 * 1000;
 const HOUR = 60 * 60 * 1000;
-const INTERVALS = [1, 2, 4, 7, 15, 30, 60]; // days, by stage
-const MAX_STAGE = INTERVALS.length - 1;
+const IST = 330 * 60 * 1000;
+const GAPS = [1, 3, 7, 15, 30, 60]; // days, by stage
+const MAX_STAGE = GAPS.length - 1;
 const RECENT = 10;
 const HISTORY = 50;
-const STAGE_UP_GAP = 12 * HOUR;
 const SHAKY_WINDOW = 7 * DAY;
 const SHAKY_CLEAR = 3;
+const WEAK_BELOW = 0.6;
+const STRONG = { days: 3, gap: 7, written: 1 };
+const MASTERED = { days: 5, gap: 30, written: 2 };
+
+/** Days since 1970-01-01 in India (UTC+5:30), and the moment such a day starts. */
+const dayOf = (d) => Math.floor((new Date(d).getTime() + IST) / DAY);
+const startOfDay = (day) => new Date(day * DAY - IST);
 
 function emptyState(concept) {
   return {
     concept,
     stage: 0,
+    step_day: null, // the day the current gap started
     due_at: null,
     seen: 0,
     correct: 0,
@@ -36,9 +49,14 @@ function emptyState(concept) {
     item_history: [],
     last_seen_at: null,
     last_wrong_at: null,
+    last_concept: null, // the concept of the skill answered last: the lesson to link to
     shaky: false,
     mastery: 0,
     level: 1,
+    right_days: 0,
+    written_days: 0,
+    gap: 0,
+    day: null, // today's tally: { d, right, wrong, written }
   };
 }
 
@@ -63,47 +81,115 @@ function levelOf(m, answers) {
 
 const time = (d) => (d ? new Date(d).getTime() : null);
 
-/** The state after one graded item. `result`: { ok, skipped, item }. Returns a new object; the input is untouched. */
-function applyResult(state, { ok, skipped = false, item = null }, at) {
+/** A new state for a finished lesson: nothing answered yet, first review tomorrow. An existing schedule is kept. */
+function scheduleLesson(state, concept, at) {
+  if (state && (state.seen || state.due_at)) return state;
+  const today = dayOf(at);
+  return { ...emptyState(concept), ...state, step_day: today, due_at: startOfDay(today + GAPS[0]) };
+}
+
+/**
+ * The state after one graded item. `result`: { ok, skipped, item, written, concept }; `written` = answered without
+ * options to choose from. Returns a new object; the input is untouched.
+ */
+function applyResult(state, { ok, skipped = false, item = null, written = false, concept = null }, at) {
   const now = time(at);
   if (now == null || Number.isNaN(now)) throw new TypeError('applyResult: `at` is required');
   const s = { ...emptyState(state?.concept), ...state };
+  const today = dayOf(now);
+  const day = s.day?.d === today ? { ...s.day } : { d: today, right: 0, wrong: 0, written: false };
+  // States saved before the 2026-12 schedule have no step_day and could be at stage 6.
+  if (s.step_day == null) s.step_day = s.last_seen_at ? dayOf(s.last_seen_at) : today;
+  s.stage = Math.min(s.stage || 0, MAX_STAGE);
   s.recent = [...(s.recent || []), ok ? 1 : 0].slice(-RECENT);
   s.item_history = [...(s.item_history || []), { item, at: new Date(now), ok: Boolean(ok) }].slice(-HISTORY);
   s.seen += 1;
 
-  const lastSeen = time(s.last_seen_at);
-  const lastWrong = time(s.last_wrong_at);
   if (ok) {
+    const lastWrong = time(s.last_wrong_at);
     s.correct += 1;
     s.streak += 1;
     if (lastWrong != null && now - lastWrong <= SHAKY_WINDOW && s.streak < SHAKY_CLEAR) s.shaky = true;
     if (s.streak >= SHAKY_CLEAR) s.shaky = false;
-    const firstToday = lastSeen == null || now - lastSeen >= STAGE_UP_GAP;
-    if (firstToday) s.stage = Math.min(s.stage + 1, MAX_STAGE);
-    s.due_at = new Date(now + INTERVALS[s.stage] * DAY);
+    if (!day.wrong) {
+      if (!day.right) s.right_days += 1;
+      if (written && !day.written) {
+        s.written_days += 1;
+        day.written = true;
+      }
+      if (!s.due_at) {
+        s.step_day = today;
+        s.due_at = startOfDay(today + GAPS[0]);
+      } else if (dayOf(s.due_at) <= today) {
+        const gap = today - s.step_day;
+        s.stage = Math.min(MAX_STAGE, Math.max(s.stage + 1, GAPS.filter((g) => g <= gap).length));
+        s.gap = Math.max(s.gap, gap);
+        s.step_day = today;
+        s.due_at = startOfDay(today + GAPS[s.stage]);
+      }
+    }
+    day.right += 1;
   } else {
     if (skipped) s.skipped += 1;
     else s.wrong += 1;
     s.streak = 0;
-    s.stage = Math.max(0, s.stage - 2);
-    s.due_at = new Date(now + DAY);
+    if (!day.wrong) {
+      // The first miss of the day: the day no longer counts as right, and the gap falls back once.
+      if (day.right) s.right_days = Math.max(0, s.right_days - 1);
+      if (day.written) s.written_days = Math.max(0, s.written_days - 1);
+      day.written = false;
+      s.stage = s.stage >= 3 ? 1 : 0;
+    }
+    s.gap = 0;
+    s.step_day = today;
+    s.due_at = startOfDay(today + 1);
     s.last_wrong_at = new Date(now);
+    day.wrong += 1;
   }
+  s.day = day;
   s.last_seen_at = new Date(now);
+  if (concept) s.last_concept = concept;
   s.mastery = mastery(s.recent);
   s.level = levelOf(s.mastery, s.seen);
   return s;
 }
 
-/** Apply a quiz's results (in order) to the states they touch. `states`: Map concept → state. Returns a new Map. */
-function applyResults(states, results, at) {
+/**
+ * What the student remembers, from answers only (never from finished lessons). First match wins:
+ * new → weak → due → mastered → strong → learning.
+ */
+function memoryState(state, now) {
+  if (!state?.seen) return 'new';
+  if (!state.streak || (state.mastery || 0) < WEAK_BELOW) return 'weak';
+  if (state.due_at && time(state.due_at) <= time(now)) return 'due';
+  const passed = (rule) => (state.right_days || 0) >= rule.days && (state.gap || 0) >= rule.gap && (state.written_days || 0) >= rule.written;
+  if (passed(MASTERED)) return 'mastered';
+  if (passed(STRONG)) return 'strong';
+  return 'learning';
+}
+
+/** Apply a quiz's results (in order) to the states they touch. `states`: Map skill → state; `keyOf`: concept → skill. */
+function applyResults(states, results, at, keyOf = (c) => c) {
   const out = new Map(states);
   for (const r of results) {
-    const prev = out.get(r.concept) || emptyState(r.concept);
-    out.set(r.concept, applyResult(prev, { ok: r.correct, skipped: r.skipped, item: r.itemId }, at));
+    const key = keyOf(r.concept);
+    const prev = out.get(key) || emptyState(key);
+    out.set(key, applyResult(prev, { ok: r.correct, skipped: r.skipped, item: r.itemId, written: r.written, concept: r.concept }, at));
   }
   return out;
+}
+
+/**
+ * States worked out again from saved history. `events`: { at, concept, lesson: true } for a finished lesson, or
+ * { at, concept, correct, skipped, written, itemId } for an answer, in any order. Returns a Map skill → state.
+ */
+function replay(events, keyOf = (c) => c) {
+  let states = new Map();
+  for (const e of [...events].sort((a, b) => time(a.at) - time(b.at))) {
+    if (e.lesson) states.set(keyOf(e.concept), scheduleLesson(states.get(keyOf(e.concept)), keyOf(e.concept), e.at));
+    else states = applyResults(states, [e], e.at, keyOf);
+  }
+  return states;
 }
 
 // ------------------------------------------------------------------------------------------------ Mock B selection
@@ -119,17 +205,17 @@ const clamp01 = (x) => Math.max(0, Math.min(1, x));
 
 /** Priority of one concept for revision (§8). `state` may be undefined (never practised). */
 function conceptPriority(state, { now, current = false }) {
-  // Never practised: no mastery (weakness 1) and never seen (unseen 1); nothing is overdue yet.
-  if (!state || !state.seen) return W.weakness + W.unseen + (current ? W.current : 0);
-  const due = time(state.due_at);
+  const due = time(state?.due_at);
   const overdue = due != null && due <= now ? clamp01((now - due) / DAY / 7) || 0.1 : 0;
+  // Never practised: no mastery (weakness 1) and never seen (unseen 1); overdue only when its lesson was finished.
+  if (!state?.seen) return W.overdue * overdue + W.weakness + W.unseen + (current ? W.current : 0);
   const recentWrong = time(state.last_wrong_at) != null && now - time(state.last_wrong_at) <= 7 * DAY ? 1 : 0;
   const skippedRate = state.seen ? clamp01(state.skipped / state.seen) : 0;
   const since = time(state.last_seen_at) == null ? 1 : clamp01((now - time(state.last_seen_at)) / DAY / 30);
   return W.overdue * overdue + W.recentWrong * recentWrong + W.skipped * skippedRate + W.weakness * (1 - (state.mastery || 0)) + W.unseen * since + (current ? W.current : 0);
 }
 
-const masteredNotDue = (state, now) => Boolean(state && state.level === 3 && time(state.due_at) != null && time(state.due_at) > now);
+const masteredNotDue = (state, now) => ['strong', 'mastered'].includes(memoryState(state, now));
 
 function weightedPick(entries, rng) {
   const total = entries.reduce((sum, e) => sum + e.weight, 0);
@@ -260,4 +346,33 @@ function selectRevision(pool, states, { size = 20, currentChapter = null, curren
     .map(({ p }) => p);
 }
 
-module.exports = { selectRevision, conceptPriority, INTERVALS, MAX_STAGE, RECENT, HISTORY, emptyState, applyResult, applyResults, mastery, levelOf, DAY, HOUR };
+/**
+ * Earlier-topic questions for a lesson quiz (plan §4): at most one per skill, from lessons already studied.
+ * First the weak or due skills this lesson needs, then other weak or due ones, then the rest it needs, then any.
+ * pool: [{ item, partId }]; states: Map concept → state; needs: Set of skills; keyOf: concept → skill.
+ */
+function selectEarlier(pool, states, { count, needs = new Set(), now, rng = Math.random, keyOf = (c) => c } = {}) {
+  const t = time(now);
+  const bySkill = new Map();
+  for (const e of pool) {
+    const key = keyOf(e.item.concept);
+    if (!bySkill.has(key)) bySkill.set(key, []);
+    bySkill.get(key).push(e);
+  }
+  const ranked = [...bySkill].map(([key, entries]) => {
+    const state = states.get(entries[0].item.concept);
+    const urgent = ['weak', 'due'].includes(memoryState(state, t)) || (state?.due_at && time(state.due_at) <= t);
+    const tier = (urgent ? 2 : 0) + (needs.has(key) ? 1 : 0);
+    return { entries, state, tier, order: conceptPriority(state, { now: t }) + rng() * 0.5 };
+  }).sort((a, b) => b.tier - a.tier || b.order - a.order);
+  return ranked.slice(0, count).map(({ entries, state }) => {
+    const recent = new Set((state?.item_history || []).filter((h) => t - time(h.at) <= RECENT_ITEM_WINDOW).map((h) => h.item));
+    const cost = (e) => (recent.has(e.item.id) ? 10 : 0) + Math.abs(e.item.difficulty - (state?.level || 1)) + rng() * 0.5;
+    return entries.map((e) => ({ e, c: cost(e) })).sort((a, b) => a.c - b.c)[0].e;
+  });
+}
+
+module.exports = {
+  selectRevision, selectEarlier, conceptPriority, scheduleLesson, applyResult, applyResults, replay, memoryState, emptyState,
+  mastery, levelOf, dayOf, startOfDay, GAPS, MAX_STAGE, RECENT, HISTORY, STRONG, MASTERED, DAY, HOUR,
+};
