@@ -1,5 +1,7 @@
 'use strict';
 
+const MORE = require('./verbs.more');
+
 /**
  * Verb forms for the "V1, V2, V3" game. One line: V1 | V2 | V3 | Bengali meaning, with "/" between two right forms.
  * An id comes from the V1 (G-V-go), so a line may be moved but its V1 may not be changed.
@@ -166,8 +168,8 @@ const item = (difficulty, concept, v1, v2, v3, bn, note) => ({
 });
 
 const VERBS = Object.freeze([
-  ...Object.entries(LINES).flatMap(([level, s]) => rows(s).map(([v1, v2, v3, bn]) => item(Number(level), 'verb.irregular_forms', v1, v2, v3, bn, patternNote(v1, v2, v3)))),
-  ...rows(REGULAR).map(([v1, v2, bn, note]) => item(2, 'verb.regular_forms', v1, v2, v2, bn, note)),
+  ...[LINES, MORE.IRREGULAR].flatMap((set) => Object.entries(set)).flatMap(([level, s]) => rows(s).map(([v1, v2, v3, bn]) => item(Number(level), 'verb.irregular_forms', v1, v2, v3, bn, patternNote(v1, v2, v3)))),
+  ...[...rows(REGULAR), ...rows(MORE.REGULAR)].map(([v1, v2, bn, note]) => item(2, 'verb.regular_forms', v1, v2, v2, bn, note)),
 ]);
 
 module.exports = { VERBS };

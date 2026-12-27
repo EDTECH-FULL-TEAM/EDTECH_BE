@@ -18,6 +18,7 @@ const spoken = require('../services/english/spoken.service');
 const paragraphs = require('../services/english/paragraph.service');
 const writingPath = require('../services/english/writing.service');
 const todayService = require('../services/english/today.service');
+const { readiness } = require('../services/english/readiness.service');
 const { MODES: WRITE_MODES, MAX_CHARS } = require('../services/english/ai/schema');
 const { englishQuizLimiter, englishCheckLimiter, englishWriteLimiter } = require('../middleware/rateLimiters');
 const AppError = require('../utils/AppError');
@@ -58,6 +59,13 @@ router.get('/today', optionalAuth, validate({ query: previewQuery }), async (req
   const preview = await previewOf(req);
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await todayService.today(req.user?.id || null, { preview }) });
+});
+
+/** Why topics stay weak and an estimate for the exam's English paper, each with its evidence (improvement plan §8). */
+router.get('/readiness', requireAuth, validate({ query: previewQuery.extend({ exam: z.enum(['police', 'clerkship', 'misc']).optional() }) }), async (req, res) => {
+  const preview = await previewOf(req);
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await readiness(req.user.id, { exam: req.valid.query.exam || null, preview }) });
 });
 
 router.get('/course', validate({ query: previewQuery }), async (req, res) => {

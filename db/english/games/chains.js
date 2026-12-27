@@ -1,9 +1,11 @@
 'use strict';
 
+const MORE = require('./chains.more');
+
 /**
  * "One sentence, many changes": each chain starts from one sentence, and every step changes the sentence before it.
- * `after`: the chapter whose rules the chain needs. Ids come from the position in this file (G-T01-1): add chains and
- * steps at the end only.
+ * `after`: the chapter whose rules the chain needs. Ids come from the position in this file (G-T01-1): add new
+ * chains at the end of chains.more.js only.
  */
 
 const step = (concept, bn, accept, why) => ({ concept, bn, accept, why });
@@ -129,7 +131,7 @@ const CHAINS = [
 ];
 
 const pad = (n) => String(n + 1).padStart(2, '0');
-const TRANSFORMS = Object.freeze(CHAINS.map((c, i) => ({
+const TRANSFORMS = Object.freeze([...CHAINS, ...MORE].map((c, i) => ({
   id: `G-T${pad(i)}`,
   level: c.level,
   after: c.after,

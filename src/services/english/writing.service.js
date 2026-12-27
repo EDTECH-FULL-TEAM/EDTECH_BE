@@ -47,6 +47,11 @@ function find(id) {
   throw AppError.notFound('WRITING_TASK_NOT_FOUND', 'Writing task not found');
 }
 
+/** The task with its answers, for other services; null when it is no longer in the course. */
+function taskById(id) {
+  try { return find(id); } catch { return null; }
+}
+
 const card = (t) => ({ id: t.id, stage: t.stage, kind: t.kind, title: t.title, topic: t.topic, minutes: t.minutes, words: t.kind === 'precis' ? targetOf(t.source) : t.words?.min ? t.words : null, count: (t.prompts || t.items || t.sentences || t.points).length });
 
 const stateView = (d) => d && {
@@ -441,4 +446,4 @@ async function mergeParagraphProgress(userId, incoming) {
   return { paragraphs: all };
 }
 
-module.exports = { listTasks, getTask, getPaper, giveUp, saveDraft, submit, mergeParagraphProgress, helpFor, splitSentences, alignSentences, TASKS, STAGES, PAPERS };
+module.exports = { taskById, listTasks, getTask, getPaper, giveUp, saveDraft, submit, mergeParagraphProgress, helpFor, splitSentences, alignSentences, TASKS, STAGES, PAPERS };

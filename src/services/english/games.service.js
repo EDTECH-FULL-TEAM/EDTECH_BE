@@ -17,10 +17,11 @@ const { selectRevision, memoryState, dayOf } = require('./revision.logic');
 const { GAMES, playItem, fits } = require('./games.logic');
 const { VERBS, TRANSFORMS, STORIES } = require('../../../db/english/games');
 
-const MIN_POOL = 30; // enough questions for a few different rounds
+const MIN_POOL = 60; // enough questions for a few different rounds
 const REPEAT_SHARE = 0.4; // of a round: earlier mistakes
 const RECENT_ROUNDS = 6;
-const CHAINS_IN_ROUND = 2;
+const CHAINS_IN_ROUND = 4;
+const STORIES_IN_ROUND = 2;
 
 const byId = new Map(GAMES.map((g) => [g.id, g]));
 
@@ -30,7 +31,8 @@ function shuffle(list, rng) {
 
 /** Questions seen in the last rounds of this game, newest round first. */
 async function recentIds(userId, game) {
-  const rounds = game === 'story' ? STORIES.length : RECENT_ROUNDS; // a story comes back only after all the others
+  // A story or chain comes back only after all the others.
+  const rounds = { story: Math.ceil(STORIES.length / STORIES_IN_ROUND), change: Math.ceil(TRANSFORMS.length / CHAINS_IN_ROUND) }[game] || RECENT_ROUNDS;
   const docs = await EnglishAttempt.find({ user_id: userId, kind: 'game', game }, { 'items.id': 1 }).sort({ submitted_at: -1 }).limit(rounds).lean();
   return docs.flatMap((d) => d.items.map((it) => it.id));
 }
@@ -102,9 +104,9 @@ async function startGame(id, { exclude = [] } = {}, { userId = null, preview = f
     items = chains.flatMap((c) => c.items);
     extra = { chains: chains.map((c) => ({ start: c.start, steps: c.items.map((it) => it.id) })) };
   } else if (id === 'story') {
-    const [story] = setRound(STORIES, 1, ctx);
-    items = story.items;
-    extra = { story: { title: story.title, text: story.text } };
+    const stories = setRound(STORIES, STORIES_IN_ROUND, ctx);
+    items = stories.flatMap((s) => s.items);
+    extra = { stories: stories.map((s) => ({ title: s.title, text: s.text, items: s.items.map((it) => it.id) })) };
   } else items = bookRound(game, ctx);
 
   const seed = quiz.newSeed();
@@ -123,6 +125,14 @@ async function startGame(id, { exclude = [] } = {}, { userId = null, preview = f
   };
 }
 
+/** How many questions a game has in all. */
+function totalOf(id, preview = false) {
+  if (id === 'forms') return VERBS.length;
+  if (id === 'change') return TRANSFORMS.reduce((n, c) => n + c.items.length, 0);
+  if (id === 'story') return STORIES.reduce((n, s) => n + s.items.length, 0);
+  return content.readingOrder(preview).reduce((n, p) => n + content.partWithItems(p).part.items.filter(fits[id]).length, 0);
+}
+
 /** The games with, for a signed-in student, rounds played and whether one was played today. */
 async function listGames(userId, { now = Date.now() } = {}) {
   const rows = userId
@@ -132,7 +142,7 @@ async function listGames(userId, { now = Date.now() } = {}) {
   return {
     games: GAMES.map(({ id, title, goal, minutes, size }) => {
       const m = mine.get(id);
-      return { id, title, goal, minutes, size, rounds: m?.rounds || 0, today: Boolean(m && dayOf(m.last.getTime()) === dayOf(now)) };
+      return { id, title, goal, minutes, size, total: totalOf(id), rounds: m?.rounds || 0, today: Boolean(m && dayOf(m.last.getTime()) === dayOf(now)) };
     }),
   };
 }

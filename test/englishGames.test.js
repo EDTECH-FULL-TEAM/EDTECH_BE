@@ -107,7 +107,7 @@ test('API: a guest can play every game; no question is multiple choice and no an
     const r = await api('POST', `/games/${g.id}/start`, {});
     assert.equal(r.status, 200, g.id);
     const { items, quizToken } = r.body.data;
-    assert.ok(items.length >= 6 && items.length <= 10, `${g.id}: ${items.length}`);
+    assert.ok(items.length >= 12 && items.length <= 30, `${g.id}: ${items.length}`);
     for (const it of items) {
       assert.ok(!['mcq'].includes(it.type) && !it.options, `${g.id} ${it.type}`);
       assert.ok(!it.accept && !it.fix && !it.answer && !it.explain, 'no answers before checking');
@@ -120,7 +120,7 @@ test('API: a guest can play every game; no question is multiple choice and no an
 
 test('API: chains hide the next sentence, since it is the answer to the step before', async () => {
   const d = (await api('POST', '/games/change/start', {})).body.data;
-  assert.equal(d.chains.length, 2);
+  assert.equal(d.chains.length, 4);
   for (const it of d.items) assert.equal(Boolean(it.prompt.en), it.id.endsWith('-1'), it.id);
 });
 
@@ -166,7 +166,7 @@ test('API: verbs keep their own place in the notebook; the ending of a story giv
   assert.ok(list.items[0].lesson, 'the lesson on verb forms');
 
   const s = (await api('POST', '/games/story/start', {}, 'u2')).body.data;
-  assert.ok(s.story.text.includes('{1}'));
+  assert.ok(s.stories.length === 2 && s.stories[0].text.includes('{1}'));
   const end = s.items.at(-1);
   const r = (await api('POST', '/quiz/submit', { quizToken: s.quizToken, responses: [{ itemId: end.id, response: { text: 'He go to the market yesterday. She are happy.' } }] }, 'u2')).body.data;
   assert.equal(r.score.unsure, 1);
@@ -178,7 +178,7 @@ test('rounds differ: chains and stories just played wait their turn', async () =
   const played = [];
   for (let i = 0; i < STORIES.length; i += 1) {
     const r = await startGame('story', { exclude: played });
-    seen.add(r.story.title.en);
+    r.stories.forEach((s) => seen.add(s.title.en));
     played.push(...r.items.map((it) => it.id));
   }
   assert.equal(seen.size, STORIES.length);
@@ -189,5 +189,10 @@ test('rounds differ: chains and stories just played wait their turn', async () =
   const first = await startGame('change', {});
   const second = await startGame('change', { exclude: first.items.map((it) => it.id) });
   assert.ok(!second.chains.some((c) => first.chains.some((f) => f.steps[0] === c.steps[0])));
-  assert.ok(TRANSFORMS.length >= 20);
+  assert.ok(TRANSFORMS.length >= 40);
+  for (const g of GAMES) {
+    const r = await startGame(g.id, {});
+    assert.ok(r.items.length >= 12 && r.items.length <= 30, `${g.id}: ${r.items.length}`);
+    assert.equal(new Set(r.items.map((it) => it.id)).size, r.items.length);
+  }
 });

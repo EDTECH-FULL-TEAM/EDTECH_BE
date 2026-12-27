@@ -10,6 +10,7 @@
  *   weakTopics   chapters that need work, from the unified mastery definition (F9)
  *   pyq          previous-year questions in the revision queue (mistakes / bookmarks)
  *   vocabulary   words due, difficult and missed
+ *   english      English Book topics due and open mistakes
  *
  * No new algorithm and no data moves: each section reads the store and the
  * spaced-repetition schedule that already exists — the question queue
@@ -19,7 +20,7 @@
  * (/revise, /mistakes, /revision/bookmarks, /learn/gk/revision, /vocabulary).
  */
 
-const { ReviewItem, Bookmark, GkFactProgress, VocabularyProgress } = require('../models');
+const { ReviewItem, Bookmark, GkFactProgress, VocabularyProgress, EnglishConceptState, EnglishMistake } = require('../models');
 const review = require('./review.service');
 const gk = require('./gk.service');
 const vocabulary = require('./vocabulary.service');
@@ -60,10 +61,19 @@ async function pyqPart(userId, dueBefore) {
   return { inQueue: pyqItems.length, dueToday: pyqItems.filter((i) => i.due_at <= dueBefore).length };
 }
 
+/** The English Book: topics due (its own schedule, services/english/revision.logic.js) and open mistakes. */
+async function englishPart(userId) {
+  const [due, mistakes] = await Promise.all([
+    EnglishConceptState.countDocuments({ user_id: userId, due_at: { $lte: new Date() } }),
+    EnglishMistake.countDocuments({ user_id: userId, resolved_at: null }),
+  ]);
+  return { due, mistakes };
+}
+
 async function getRevision(userId, { tz = 330 } = {}) {
   const uid = String(userId);
   const dueBefore = review.endOfLocalDay(tz);
-  const [queue, gkRev, vocab, mistakes, bookmarks, gkBookmarks, pyq, mastery] = await Promise.all([
+  const [queue, gkRev, vocab, mistakes, bookmarks, gkBookmarks, pyq, mastery, english] = await Promise.all([
     soft(review.summary(uid, { tz }), null),
     soft(gk.revision(uid, { limit: 1 }), null),
     soft(vocabulary.getProgressSummary(uid), null),
@@ -72,6 +82,7 @@ async function getRevision(userId, { tz = 330 } = {}) {
     soft(GkFactProgress.countDocuments({ user_id: uid, bookmarked: true }), 0),
     soft(pyqPart(uid, dueBefore), { inQueue: 0, dueToday: 0 }),
     soft(chapterMastery(uid), new Map()),
+    soft(englishPart(uid), null),
   ]);
 
   const questionsDue = queue?.dueToday ?? 0;
@@ -104,6 +115,7 @@ async function getRevision(userId, { tz = 330 } = {}) {
       : null,
     queue: queue ? { active: queue.active, mastered: queue.mastered, masterAfter: queue.masterAfter } : null,
     gk: gkRev ? gkRev.counts : null,
+    english, // topics, not questions: shown on their own, not in dueToday.total
   };
 }
 
