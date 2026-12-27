@@ -14,7 +14,7 @@
 | 1. Trust repair | **Done, 27 Dec 2026. Committed** |
 | 2. Memory engine | **Done, 27 Dec 2026. Committed** |
 | 3. Writing, part 1 | **Built and tested, 27 Dec 2026. Committed. One target missed: grammar found without AI is 47%, goal 50%** |
-| 4. Daily plan | Not started |
+| 4. Daily plan | **Done, 27 Dec 2026. Committed** |
 | 5. Writing, part 2 | Not started |
 | 6. Learning games | Not started |
 | 7. Diagnosis and readiness | Not started |
@@ -63,7 +63,21 @@
 **Still open from Batch 3**
 - [ ] Grammar mistakes found without AI: 47% on unseen reports, goal 50%
 - [ ] 16 independent reports, comparing first and second drafts, précis and mock papers are Batch 5
-- [ ] "Three similar mistakes add that rule to the next day's plan" is Batch 4
+- [x] "Three similar mistakes add that rule to the next day's plan": done in Batch 4, already after one mistake
+
+### Batch 4 steps
+- [x] **B4-01** Plan for 15, 30 and 60 minutes, with a reason for every part (`plan.logic.js`)
+- [x] **B4-02** A rule answered wrong yesterday comes first; after a week away the plan is short
+- [x] **B4-03** Exam route: 29 chapters chosen by hand, used when the exam is 90 days away or less
+- [x] **B4-04** Streak counts every kind of practice and does not show 0 in the morning
+- [x] **B4-05** Sentence of the day only from lessons the student has finished
+- [x] **B4-06** "আজকের পড়া" card on the English home, in place of the revision card (`PlanCard.jsx`)
+- [x] **B4-07** Tests and browser check on phone and desktop sizes
+
+### Extra work asked by the owner, 27 Dec 2026
+- [x] **X-01** Every Bengali and English pair in the Book, paragraphs and writing tasks read and corrected
+- [x] **X-02** Spoken English: all 23 lessons now 44 to 48 minutes (`db/english/spoken/extra/`), and the old lessons repaired
+- [x] **X-03** Independent check of all spoken lessons
 
 ### Work log
 - **27 Dec 2026, B1-01 done.** Every quiz now has its own option order, stored as a seed in the signed quiz token, so showing and marking always agree. "Build" words are shuffled, and three-part "find the error" sentences are split so the wrong part moves. The right MCQ option was B 70% of the time; it is now about 33% each. Code: `grading.js` (`arrange`), `quiz.service.js`. Tests: backend 79/79, frontend 36/36, content check clean.
@@ -83,6 +97,10 @@
 
 - **27 Dec 2026, Batch 3 built.** Checker measured once on 30 new reports it had never seen (`npm run english:report-eval`, "unseen"): structure faults 24 of 26 (92%), grammar mistakes 76 of 161 (47%), false alarms 2 of 78 (3%). Those two false alarms were then fixed; nothing else was tuned on that set. The other sets score 66 to 92% only because the rules were written while looking at them. No false alarm on 1,675 accepted answers; one on 7,168 course sentences.
 - **27 Dec 2026, Batch 3 tests.** English backend 106/106 and content check valid. Whole frontend 463 of 466: the 3 failures are outside English and also happen without Batch 3 (`patterns`, `structuredText` looks for an old folder name, `pyqPracticeFlow` fails when the local `.env` sets a development user).
+
+- **27 Dec 2026, X-01.** A student-visible wrong pair ("driving" given as "parking") led to a full read of 7,902 pairs: about 100 corrections. A second read with 40 wrong pairs hidden in it found all 40. Readers were AI, not a human teacher.
+- **27 Dec 2026, X-02 and X-03.** "When to use" notes in 16 spoken lessons had been made by a script and were often wrong; all are now written by hand and the script is removed. Second check: 45 of 46 quietly changed words were found, plus about 10 small real faults, now fixed. Lesson minutes are calculated from the content, not typed in. **Do not run `db/english/spoken/_generate.py`:** it would overwrite the repaired lessons.
+- **27 Dec 2026, Batch 4 built.** The exam route is chosen by hand because 88 of the 98 chapters carry an exam topic. Chosen minutes and skipped parts are kept in the browser, not on the account.
 
 <!--LOG-->
 
@@ -314,9 +332,9 @@ The home page keeps its present design. The new card replaces the separate revis
 | Improve or build new? | Extend the existing "today" service; build the daily set |
 
 ### Done when
-- [ ] The plan is different for two students with different weak points
-- [ ] It never includes an unstudied topic without saying so
-- [ ] It works on a small phone without sideways scrolling
+- [x] The plan is different for two students with different weak points
+- [x] It never includes an unstudied topic without saying so
+- [x] It works on a small phone without sideways scrolling
 
 ---
 

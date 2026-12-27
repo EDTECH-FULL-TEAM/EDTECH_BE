@@ -504,6 +504,26 @@ test('today: a sentence of the day from published lessons for everyone; revision
   assert.deepEqual(s.memory, { new: 0, weak: 1, due: 0, learning: 1, strong: 0, mastered: 0 });
   assert.equal(s.week.active.length, 7);
   assert.equal(typeof s.mistakes.open, 'number');
+
+  const { plan } = body.data;
+  assert.deepEqual(Object.keys(plan.sizes), ['15', '30', '60']);
+  const recall = plan.sizes[15].find((b) => b.id === 'recall');
+  assert.equal(recall.concepts[0].id, 'svo.order');
+  assert.ok(recall.concepts[0].title.bn);
+  assert.equal(plan.sizes[15].find((b) => b.id === 'lesson').lesson.partId, 'L0-05-p01');
+  assert.equal(guest.body.data.plan.sizes[30].some((b) => b.id === 'recall'), false);
+  assert.match(body.data.sentence.lesson.partId, /^L0-05/, 'nothing finished yet: a sentence from the first chapter');
+});
+
+test('today: any practice counts for the week, and a finished lesson ticks its block', async () => {
+  const user = 'student_plan';
+  await api('PUT', '/progress', { parts: [{ id: 'L0-05-p01', completed: true }] }, user);
+  const { student, plan, sentence } = (await api('GET', '/today', null, user)).body.data;
+  assert.equal(student.week.streak, 1);
+  assert.equal(student.week.active[6], true);
+  const lesson = plan.sizes[30].find((b) => b.id === 'lesson');
+  assert.equal(lesson.done, true);
+  assert.equal(sentence.lesson.partId, 'L0-05-p01', 'only from finished lessons');
 });
 
 test('a finished lesson starts its review tomorrow, without counting as memory; undoing it removes the schedule', async () => {
