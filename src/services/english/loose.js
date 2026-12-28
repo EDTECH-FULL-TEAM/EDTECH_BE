@@ -6,6 +6,8 @@
  *
  * - sameSentence(): the difference carries no meaning, so the answer is right: 40 = forty, colour = color,
  *   hard-working = hardworking, "he said (that) he was ill", and he ↔ she where Bengali সে does not say which.
+ * - sameInOtherWords(): one word stands in for another of the same meaning (wrong = incorrect, big = large; the
+ *   hand-made list is in synonyms.js), or a time phrase or "please" stands at the other end of the sentence. Right too.
  * - maybeRight(): the sentence has the shape of an accepted answer but uses another content word (weep for cry), or
  *   puts the time phrase elsewhere. A list cannot decide this, so the caller reports "unsure", never "wrong". A
  *   different small word (a, the, in, is, has …), another form of the same word (go / goes / went), a likely spelling
@@ -13,6 +15,7 @@
  */
 
 const { variants, normalize } = require('./normalize');
+const { sameMeaning } = require('./synonyms');
 const { findMistakes, IRREGULAR_PAST, PAST_TO_PARTICIPLE } = require('./ai/rules');
 
 const SMALL = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
@@ -34,6 +37,7 @@ function plain(s) {
     .replace(THAT, '$1 ')
     .replace(/([a-z])-(?=[a-z])/g, '$1 ')
     .replace(/\b(hard|good|well|ill|red|old|new) (?=(?:working|looking|known|handed|fashioned)\b)/g, '$1')
+    .replace(/\b(at|by|before|after|till|until|from|to) (\w+) o'clock\b/g, '$1 $2')
     .split(' ')
     .map((w) => US[w] || (NUMBERS.has(w) ? String(NUMBERS.get(w)) : w))
     .join(' ')
@@ -157,6 +161,28 @@ function looksLike(given, answer) {
   return (a.length - extra.length) / Math.max(a.length, b.length) >= 0.5;
 }
 
+/** Moving the time phrase changes nothing in one plain statement; with a second verb it could belong to either. */
+const TWO_PARTS = /\b(that|when|while|if|because|since|as|and|but|or|so|who|which|whose|before|after|until|till|though|although|said|says|told|thinks?|thought|asked) /;
+const NOT_FIRST = /^(daily|now)\b/; // "Daily I go", "Now I go" read oddly at the start
+const pleaseFirst = (s) => (/ please$/.test(s) ? `please ${s.slice(0, -7)}` : s);
+
+function timeMoved(given, answer) {
+  const g = pullTime(given);
+  const t = pullTime(answer);
+  if (!g.first || g.times.includes('|') || g.times !== t.times || g.rest !== t.rest || NOT_FIRST.test(given)) return false;
+  const edge = (s, time) => s.startsWith(`${time} `) || s.endsWith(` ${time}`);
+  const question = /^(who|what|when|where|why|how|am|is|are|was|were|do|does|did|will|can|shall|have|has|please|let|never|not)\b/.test(g.rest);
+  return !question && !TWO_PARTS.test(`${g.rest} `) && edge(given, g.first) && edge(answer, t.first);
+}
+
+/** True when the sentence is an accepted answer in other words, with no known mistake in it. */
+function sameInOtherWords(given, item) {
+  if (WORD_LESSONS.test(item.concept || '') || findMistakes(given).length) return false;
+  const accepted = item.accept.flatMap((a) => [a, otherGender(a, item.prompt)]).filter(Boolean);
+  const targets = accepted.flatMap((a) => [...variants(a)].map((v) => pleaseFirst(plain(v))));
+  return [...variants(given)].map((v) => pleaseFirst(plain(v))).some((g) => targets.some((t) => g === t || sameMeaning(g, t) || timeMoved(g, t)));
+}
+
 function maybeRight(given, item) {
   if (WORD_LESSONS.test(item.concept || '')) return false;
   if (findMistakes(given).length) return false;
@@ -165,4 +191,4 @@ function maybeRight(given, item) {
   return [...variants(given)].map(plain).some((g) => targets.some((t) => looksLike(g, t)));
 }
 
-module.exports = { sameSentence, maybeRight, plain, otherGender };
+module.exports = { sameSentence, sameInOtherWords, maybeRight, plain, otherGender };

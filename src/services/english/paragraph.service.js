@@ -15,7 +15,7 @@ const { PARAGRAPHS: PRACTICE } = require('../../../db/english/paragraphs');
 const { PASSAGES } = require('../../../db/english/writing/passages');
 const { PAPER_TASKS } = require('../../../db/english/writing/papers');
 const { normalize, matches } = require('./normalize');
-const { sameSentence, maybeRight } = require('./loose');
+const { sameSentence, sameInOtherWords, maybeRight } = require('./loose');
 const { wordDiff } = require('./grading');
 const { analyzeRules } = require('./ai/rules');
 const content = require('./content');
@@ -206,7 +206,7 @@ async function judgeSentence(sentence, itemId, index, text, { record = null, rec
   };
 
   const item = { accept: sentence.accept, prompt: { bn: sentence.bn }, concept: sentence.concept };
-  if (given && (matches(given, sentence.accept) || sameSentence(given, item))) {
+  if (given && (matches(given, sentence.accept) || sameSentence(given, item) || sameInOtherWords(given, item))) {
     if (recordRight) await recordRight(sentence.concept, itemId);
     return { ...base, verdict: 'correct', answer: sentence.accept.find((a) => matches(given, [a])) || sentence.accept[0], diff: [], mistakes: [] };
   }

@@ -7,6 +7,8 @@ const assert = require('node:assert/strict');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const mongoose = require('mongoose');
 const { PASSAGES, READING_ITEMS } = require('../db/english/reading');
+const GRAMMAR = require('../db/english/reading.grammar');
+const PICTURES = require('../db/english/reading.pictures.json');
 const { CONCEPTS } = require('../db/english/concepts');
 const { buildReadiness } = require('../src/services/english/readiness.logic');
 const { readiness } = require('../src/services/english/readiness.service');
@@ -43,6 +45,32 @@ test('content: ids, six questions, four different options, real concepts, and qu
     }
   }
   assert.ok(longest <= READING_ITEMS.size * 0.35, `the right option is too often the longest: ${longest}`);
+});
+
+test('every passage names five grammar topics with a lesson, quoting its own words, and has a credited free picture', async () => {
+  const { passages } = await reading.listReading(null);
+  assert.deepEqual(Object.keys(GRAMMAR), PASSAGES.map((p) => p.id));
+  assert.deepEqual(Object.keys(PICTURES).sort(), PASSAGES.map((p) => p.id));
+  assert.equal(new Set(Object.values(PICTURES).map((x) => x.original)).size, PASSAGES.length, 'no picture twice');
+  for (const [i, p] of PASSAGES.entries()) {
+    const rows = GRAMMAR[p.id];
+    assert.equal(rows.length, 5, p.id);
+    assert.equal(new Set(rows.map((r) => r[0])).size, 5, p.id);
+    for (const [concept, words, why] of rows) {
+      assert.ok(p.text.some((t) => t.includes(words)), `${p.id}: ${words}`);
+      assert.match(why, /[\u0980-\u09ff]/, `${p.id} ${concept}`);
+    }
+    assert.equal(passages[i].grammar.length, 5, `${p.id}: a topic has no lesson`);
+    assert.ok(passages[i].grammar.every((g) => g.title.bn && g.parts.length && !g.words && !g.why));
+    const pic = passages[i].picture;
+    assert.equal(pic.src, `/reading/${p.id}.webp`); // a small copy in the frontend's public folder: Wikimedia refuses many photos at once
+    assert.match(pic.original, /^https:\/\/upload\.wikimedia\.org\/[^?]+$/, p.id);
+    assert.match(pic.page, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, p.id);
+    assert.match(pic.license, /^(Public domain|CC0|CC BY(-SA)? \d\.\d)$/, p.id);
+    assert.ok(pic.credit && /[\u0980-\u09ff]/.test(pic.alt), p.id);
+  }
+  const started = reading.startReading('R-12').grammar;
+  assert.ok(started.every((g) => g.words && g.why));
 });
 
 test('a test goes out without answers, is timed by the server, and is saved with its passage and time', async () => {

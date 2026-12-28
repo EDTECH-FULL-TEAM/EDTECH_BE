@@ -158,6 +158,7 @@ const PASSAGES = [
     [INFER, 'According to the writer, when is an admission of no use?', ['When it is made by a leader in an office', 'When nothing changes after it', 'When it is made quickly', 'When the mistake is small'], 1, 'লেখায় আছে: An admission is useful **only when something changes after it**।'],
     [INFER, 'Why do people trust a leader who has admitted a mistake?', ['He has never been wrong.', 'He shouts at nobody.', 'He explains every mistake away without blaming himself.', 'They know that he is honest about right and wrong.'], 3, 'যে নিজের ভুল মানতে পারে, সে যখন বলে "I am right", তখন লোকে জানে সে **সত্যি কথাই বলছে**।'],
   ]),
+  ...require('./reading.more')(passage, { MAIN, SCAN, INFER, WORD }),
 ];
 
 const READING_ITEMS = new Map(PASSAGES.flatMap((p) => p.items).map((it) => [it.id, it]));

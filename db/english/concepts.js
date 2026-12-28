@@ -318,6 +318,8 @@ const CONCEPTS = Object.freeze([
   k('transform.interrogative', 'L4-03', 'Assertive and interrogative (rhetorical questions)', 'বিবৃতি থেকে প্রশ্ন — অলংকারিক প্রশ্ন'),
   k('transform.exclamatory', 'L4-03', 'Exclamatory and assertive', 'বিস্ময়বোধক থেকে বিবৃতি'),
   k('transform.too_degree', 'L4-03', 'Too … to, so … that, enough, and interchange of degree', 'too…to ↔ so…that, আর তুলনার অদলবদল'),
+  k('transform.as_soon_as', 'L4-03', 'As soon as, No sooner … than, Hardly / Scarcely … when', 'as soon as ↔ No sooner … than ↔ Hardly … when-এর অদলবদল'),
+  k('transform.lest', 'L4-03', 'lest … should, so that … not, for fear of', 'lest ↔ so that … not-এর অদলবদল'),
   // L4-04 Degrees of comparison
   k('degree.forms', 'L4-04', 'The three degrees and how to form them', 'তিন মাত্রা আর তাদের গঠন'),
   k('degree.irregular', 'L4-04', 'Irregular forms: good, bad, little, far, old (elder / older)', 'অনিয়মিত রূপ — good, bad, little, far, old'),

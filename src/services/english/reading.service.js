@@ -9,12 +9,27 @@
 const AppError = require('../../utils/AppError');
 const { EnglishAttempt } = require('../../models');
 const { PASSAGES } = require('../../../db/english/reading');
+const GRAMMAR = require('../../../db/english/reading.grammar');
+const PICTURES = require('../../../db/english/reading.pictures.json');
+const content = require('./content');
 const { toPublic, arrange } = require('./grading');
 const quiz = require('./quiz.service');
 
 const byId = new Map(PASSAGES.map((p) => [p.id, p]));
 const wordsIn = (p) => p.text.join(' ').split(/\s+/).length;
-const card = (p) => ({ id: p.id, level: p.level, title: p.title, minutes: p.minutes, words: wordsIn(p), questions: p.items.length });
+
+/** The grammar a passage uses: each topic with the lessons that teach it (the first is where to learn it). Topics without an open lesson are left out. */
+function grammarOf(p) {
+  const { conceptParts } = content.load();
+  return (GRAMMAR[p.id] || []).flatMap(([concept, words, why]) => {
+    const parts = (conceptParts.get(concept) || []).filter((id) => content.partExists(id));
+    return parts.length ? [{ ...content.conceptCard(concept), parts, words, why }] : [];
+  });
+}
+const card = (p) => ({
+  id: p.id, level: p.level, title: p.title, minutes: p.minutes, words: wordsIn(p), questions: p.items.length, picture: PICTURES[p.id] || null,
+  grammar: grammarOf(p).map(({ words, why, ...topic }) => topic),
+});
 
 /** Every passage, with a signed-in student's first and latest result. */
 async function listReading(userId) {
@@ -36,6 +51,7 @@ function startReading(id, { now = Date.now(), rng = Math.random } = {}) {
     kind: 'reading',
     ...card(p),
     text: p.text,
+    grammar: grammarOf(p),
     mode: 'test',
     quizToken: quiz.signReading(p.id, p.items.map((it) => it.id), seed, now),
     items: p.items.map((it) => {

@@ -59,15 +59,36 @@ test('typed answers: differences that carry no meaning are right (numbers, spell
   notRight(item('আমি ওই লোকটাকে চিনি।', 'I know that man.'), 'I know man.');
 });
 
-test('typed answers: another word or time order is "unsure"; grammar, forms and spelling are still wrong', () => {
+test('typed answers: a word of the same meaning, or the time phrase at the other end, is right', () => {
+  const item = (bn, ...accept) => ({ id: 'x', type: 'translate', concept: 'pos.verb', prompt: { bn }, accept, explain: { bn: '' } });
+  const right = (it, text) => { const g = gradeItem(it, { text }); assert.equal(g.correct, true, text); assert.equal(g.otherWords, it.accept[0], text); };
+  const notRight = (it, text) => assert.equal(gradeItem(it, { text }).correct, false, text);
+  const wrong = item('উত্তরটা ভুল।', 'The answer is incorrect.');
+  right(wrong, 'The answer is wrong.');
+  for (const t of ['The answer is right.', 'The answer was wrong.', 'Answer is wrong.', 'The answer is wrongly.']) notRight(wrong, t);
+  right(item('এটা একটা ভুল উত্তর।', 'This is a wrong answer.'), 'This is an incorrect answer.');
+  notRight(item('এটা একটা ভুল উত্তর।', 'This is a wrong answer.'), 'This is a incorrect answer.');
+  right(item('সে আমার যত্ন নেয়।', 'She takes care of me every day.'), 'She looks after me every day.');
+  right(item('ক্লাস শুরু হয়ে গেছে।', 'The class has started.'), 'The class has begun.');
+  notRight(item('ক্লাস শুরু হয়ে গেছে।', 'The class has started.'), 'The class has began.');
+  notRight(item('সে আমার বড় ভাই।', 'He is my big brother.'), 'He is my large brother.');
+  notRight(item('ট্রেনটা ছাড়ল।', 'The train started.'), 'The train began.');
+  notRight(item('সে খুব পরিশ্রম করে।', 'He works very hard.'), 'He works very difficult.');
+  notRight(item('রাস্তায় অনেক যানজট ছিল।', 'There was a lot of traffic.'), 'There was many traffic.');
+  right(item('আমরা রোজ মাঠে খেলি।', 'We play in the field every day.'), 'Every day we play in the field.');
+  right(item('দরজাটা বন্ধ করো।', 'Please close the door.'), 'Shut the door, please.');
+  notRight(item('সে বলল যে সে কাল আসবে।', 'He said he would come tomorrow.'), 'Tomorrow he said he would come.');
+  notRight({ ...wrong, concept: 'syn.wrong' }, 'The answer is wrong.'); // the lesson asks for that very word
+});
+
+test('typed answers: another word is "unsure"; grammar, forms and spelling are still wrong', () => {
   const item = (bn, ...accept) => ({ id: 'x', type: 'translate', prompt: { bn }, accept, explain: { bn: 'ব্যাখ্যা' } });
   const unsure = (it, text, want = true) => {
     const g = gradeItem(it, { text });
     assert.equal(g.correct, false, text);
     assert.equal(Boolean(g.unsure), want, text);
   };
-  unsure(item('কেঁদে কী লাভ?', 'What is the use of crying?'), 'What is the use of weeping?');
-  unsure(item('আমরা রোজ মাঠে খেলি।', 'We play in the field every day.'), 'Every day we play in the field.');
+  unsure(item('সে আমাকে দেখে হাসল।', 'She smiled at the children.'), 'She smiled at the guests.');
   const school = item('সে স্কুলে যায়।', 'He goes to school every day.');
   for (const t of ['He go to school every day.', 'He went to school every day.', 'He goes school every day.', 'He goes at school every day.', 'He goes to shcool every day.', 'He to school goes every day.', 'He goes every day.', 'xyz']) unsure(school, t, false);
   unsure(item('আমি ভাত খাই।', 'I eat rice.'), 'I rice eat.', false);

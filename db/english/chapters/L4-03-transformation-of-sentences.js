@@ -24,8 +24,8 @@ module.exports = {
   status: 'PUBLISHED',
   review: { by: 'owner', at: '2026-12-18', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
-    bn: 'অর্থ না বদলে বাক্যের গঠন বদলানো: simple ↔ compound ↔ complex, হ্যাঁ-বাচক ↔ না-বাচক, বিবৃতি ↔ প্রশ্ন, বিস্ময় ↔ বিবৃতি, আর too…to / so…that, no sooner…than ও তুলনার মাত্রার অদলবদল।',
-    en: 'Changing the form of a sentence without changing its meaning: simple, compound, complex, negative, question, exclamation.',
+    bn: 'অর্থ না বদলে বাক্যের গঠন বদলানো: simple ↔ compound ↔ complex, হ্যাঁ-বাচক ↔ না-বাচক, বিবৃতি ↔ প্রশ্ন, বিস্ময় ↔ বিবৃতি, আর too…to / so…that, তুলনার মাত্রার অদলবদল, as soon as ↔ no sooner…than ↔ hardly…when, আর lest ↔ so that…not।',
+    en: 'Changing the form of a sentence without changing its meaning: simple, compound, complex, negative, question, exclamation, as soon as / no sooner … than, lest … should.',
   },
   prerequisites: ['L3-15', 'L3-16', 'L3-17'],
   parts: [
@@ -523,6 +523,194 @@ module.exports = {
         q('correct', 2, 'transform.too_degree', { prompt: { en: 'The box is so heavy that I cannot lift.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['The box is so heavy that I cannot lift it.'] }, 'object it লাগে।'),
         q('translate', 2, 'transform.too_degree', { prompt: { bn: 'চা-টা এত গরম যে খাওয়া যাচ্ছে না। (too দিয়ে লেখো)' }, accept: ['The tea is too hot to drink.', 'The tea is too hot to be drunk.', 'The tea is too hot for me to drink.', 'The tea is too hot for us to drink.'] }, 'too…to — এই নিয়ম।'),
         q('build', 3, 'transform.too_degree', { prompt: { bn: 'so…that দিয়ে সাজাও: "সে এত ক্লান্ত ছিল যে কাজ করতে পারেনি।"' }, words: ['She', 'was', 'so', 'tired', 'that', 'she', 'could', 'not', 'work.'], accept: ['She was so tired that she could not work.'] }, 'অতীত — could not।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 6
+    part(6, {
+      title: { en: 'As soon as, No sooner … than, Hardly … when', bn: 'যেই না … অমনি: As soon as, No sooner, Hardly' },
+      minutes: 14,
+      concepts: ['transform.as_soon_as'],
+      learn: '"যেই না … অমনি" কথাটা ইংরেজিতে চারভাবে বলা যায়, আর পরীক্ষায় একটা থেকে আরেকটায় বদলাতে দেয়। **As soon as** he saw me, he ran away. → **No sooner had** he **seen** me **than** he ran away. → **Hardly had** he **seen** me **when** he ran away. → **Scarcely had** he **seen** me **when** he ran away. তিনটে জিনিস খেয়াল রাখো: ১) had কর্তার **আগে** আসে। ২) তারপর ক্রিয়ার **V3** বসে। ৩) সঙ্গী ঠিক রাখো — No sooner-এর সঙ্গে **than**, Hardly আর Scarcely-র সঙ্গে **when**।',
+      why: 'এই জোড়াগুলো তুমি Level 1-এ চিনেছ। এখানে শেখার কাজ হল অর্থ এক রেখে একটা থেকে আরেকটা বানানো, কারণ transformation-এর প্রশ্নে ঠিক এটাই চায়। ভুল হয় সাধারণত তিন জায়গায় — had-এর বদলে did-এর সঙ্গে V3 বসানো, than আর when গুলিয়ে ফেলা, আর as soon as রেখে দিয়েই No sooner লেখা।',
+      concept: `**প্রথম কাজ (আগে ঘটেছে) → had + কর্তা + V3। দ্বিতীয় কাজ → V2, যেমন ছিল তেমনই।**
+
+| রূপ | উদাহরণ |
+|---|---|
+| As soon as | **As soon as** the bell **rang**, the boys ran out. |
+| No sooner … than | **No sooner had** the bell **rung than** the boys ran out. |
+| Hardly … when | **Hardly had** the bell **rung when** the boys ran out. |
+| Scarcely … when | **Scarcely had** the bell **rung when** the boys ran out. |
+
+**বদলানোর ধাপ**
+1. As soon as তুলে দাও, আর মাঝের কমাটাও।
+2. No sooner / Hardly / Scarcely বসাও।
+3. **had** কর্তার আগে আনো, আর ক্রিয়াকে V3 করো — rang → had … rung।
+4. মাঝে **than** বা **when** বসাও। পরের অংশ বদলায় না।`,
+      explain: `**did দিয়েও হয়:** No sooner **did** he **see** me than he ran away. — তখন did-এর পরে **V1** বসে, V3 নয়। দুটোই ঠিক, শুধু মেশানো চলে না।
+- No sooner **had** he **seen** me than … ✓
+- No sooner **did** he **see** me than … ✓
+- No sooner **did** he **seen** me than … ✗
+
+**কর্তা মাঝখানে বসলে ক্রম সাধারণ থাকে:** He **had no sooner seen** me **than** he ran away. / He **had hardly seen** me **when** he ran away. এখানে No sooner বাক্যের শুরুতে নেই, তাই had কর্তার পরেই।
+
+**উল্টো দিকে — No sooner থেকে As soon as:**
+- No sooner had she opened the box than a bird flew out. → **As soon as** she **opened** the box, a bird flew out.
+- had + V3 আবার V2 হয়ে যায়, than বাদ যায়, আর মাঝে কমা আসে।
+
+**simple বাক্যে — On + V-ing:** যখন দুটো কাজের কর্তা একই, তখন আরও ছোট করা যায়।
+- As soon as he saw the police, he ran away. → **On seeing** the police, he ran away.
+- কর্তা আলাদা হলে এটা চলে না: As soon as the bell rang, the boys ran out. → **On ringing** the bell, the boys ran out ✗ (মনে হবে ছেলেরাই ঘণ্টা বাজিয়েছে)।
+
+**বর্তমান বা ভবিষ্যতের কথায়** এই বদল সাধারণত হয় না: As soon as he comes, I will tell him. — No sooner … than বা Hardly … when মূলত অতীতের জন্য।
+
+**মনে রাখার উপায়:** soon**er** — তুলনার শব্দ, তাই **than**। Hardly আর Scarcely — সময়ের কথা, তাই **when**।`,
+      rules: [
+        { formula: 'As soon as S + V2, … → No sooner had S + V3 than …', note: 'No sooner-এর সঙ্গী than; had কর্তার আগে।' },
+        { formula: 'As soon as S + V2, … → Hardly / Scarcely had S + V3 when …', note: 'Hardly আর Scarcely-র সঙ্গী when।' },
+        { formula: 'As soon as S + V2, S … → On + V-ing, S …', note: 'শুধু তখনই, যখন দুই কাজের কর্তা একই।' },
+      ],
+      examples: [
+        ex('ঘণ্টা বাজতেই ছেলেরা ছুটে বেরোল।', 'No sooner had the bell rung than the boys ran out.', 'As soon as the bell rang থেকে — rang হয়েছে had … rung।'),
+        ex('সবে আমরা বসেছি, এমন সময় আলো চলে গেল।', 'Hardly had we sat down when the lights went out.', 'Hardly-র সঙ্গী when।'),
+        ex('ট্রেনটা ছাড়তে না ছাড়তেই সে স্টেশনে পৌঁছল।', 'Scarcely had the train left when he reached the station.', 'Scarcely-র সঙ্গীও when।'),
+        ex('মাকে দেখামাত্র বাচ্চাটা কান্না থামাল।', 'As soon as the child saw its mother, it stopped crying.', 'as soon as-এর পরে সাধারণ ক্রম, আর মাঝে কমা।'),
+        ex('পুলিশকে দেখেই চোরটা পালাল।', 'On seeing the police, the thief ran away.', 'দুই কাজের কর্তা একই, তাই On + V-ing চলে।'),
+        ex('সে বাক্সটা খুলতেই একটা পাখি উড়ে বেরোল।', 'No sooner did she open the box than a bird flew out.', 'did এলে তার পরে V1 — open।'),
+      ],
+      translate: [
+        { bn: 'আমি বাড়ি পৌঁছতেই বৃষ্টি শুরু হল। (No sooner দিয়ে)', en: 'No sooner had I reached home than it began to rain.', note: 'No sooner-এর সঙ্গী than।' },
+        { bn: 'সবে সে ঘুমিয়েছে, এমন সময় ফোন বাজল। (Hardly দিয়ে)', en: 'Hardly had he fallen asleep when the phone rang.', note: 'Hardly-র সঙ্গী when।' },
+        { bn: 'খবরটা শুনেই সে কেঁদে ফেলল। (On দিয়ে)', en: 'On hearing the news, she burst into tears.', note: 'দুই কাজের কর্তা একই — On + V-ing।' },
+        { bn: 'শিক্ষক ঢুকতেই ছাত্ররা চুপ করে গেল। (As soon as দিয়ে)', en: 'As soon as the teacher entered, the students became quiet.', note: 'as soon as + সাধারণ ক্রম, মাঝে কমা।' },
+      ],
+      rightWrong: [
+        { wrong: 'No sooner had the bell rung when the boys ran out.', right: 'No sooner had the bell rung than the boys ran out.', why: 'No sooner-এর সঙ্গী than।' },
+        { wrong: 'Hardly had we sat down than the lights went out.', right: 'Hardly had we sat down when the lights went out.', why: 'Hardly-র সঙ্গী when।' },
+        { wrong: 'No sooner did she opened the box than a bird flew out.', right: 'No sooner did she open the box than a bird flew out.', why: 'did-এর পরে V1 বসে।' },
+        { wrong: 'Scarcely he had seen me when he ran away.', right: 'Scarcely had he seen me when he ran away.', why: 'Scarcely শুরুতে বসলে had কর্তার আগে আসে।' },
+      ],
+      mistakes: [
+        { title: 'as soon as রেখেই No sooner বসানো', body: '**No sooner as soon as he came …** — একটাই রাখো। As soon as পুরোটা তুলে দিয়ে No sooner বসাতে হয়।' },
+        { title: 'দ্বিতীয় অংশেও had বসানো', body: '**No sooner had he seen me than he had run away.** ভুল — পরের কাজটা পরে ঘটেছে, তাই সাধারণ অতীত: **than he ran away।**' },
+        { title: 'কর্তা আলাদা হলেও On + V-ing', body: '**On entering the teacher, the boys stood up.** ভুল — ঢুকেছেন শিক্ষক, দাঁড়িয়েছে ছেলেরা। **As soon as the teacher entered, the boys stood up.**' },
+      ],
+      realLife: 'প্রতিবেদনে: **"No sooner had the fire been noticed than the alarm was raised. Hardly had the villagers arrived with buckets when the fire engine reached the spot."** — ঘটনার পরপর ঘটা এভাবে লেখা যায়।',
+      revision: [
+        'No sooner had + কর্তা + V3 … than …',
+        'Hardly / Scarcely had + কর্তা + V3 … when …',
+        'did বসালে তার পরে V1: No sooner did he see …',
+        'As soon as-এ ফেরার সময় had + V3 আবার V2 হয়, মাঝে কমা আসে।',
+        'On + V-ing শুধু কর্তা একই হলে।',
+      ],
+      items: [
+        q('mcq', 1, 'transform.as_soon_as', { prompt: { en: 'As soon as he saw me, he ran away.', bn: 'একই অর্থের বাক্য কোনটি?' }, options: ['No sooner had he seen me when he ran away.', 'No sooner had he seen me than he ran away.', 'No sooner he had seen me than he ran away.'], answer: 1, whyWrong: ['No sooner-এর সঙ্গী when নয়।', null, 'had কর্তার আগে আসবে।'] }, 'saw → had … seen, আর No sooner-এর সঙ্গী than।'),
+        q('mcq', 1, 'transform.as_soon_as', { prompt: { en: 'Hardly had I closed my eyes ___ someone knocked.', bn: 'ঠিক সঙ্গীটা বাছো।' }, options: ['than', 'then', 'when'], answer: 2, whyWrong: ['than বসে No sooner-এর সঙ্গে।', 'then জোড়ার শব্দ নয়।', null] }, 'Hardly আর Scarcely-র সঙ্গী when।'),
+        q('mcq', 2, 'transform.as_soon_as', { prompt: { en: 'As soon as the match ended, the rain began.', bn: 'Scarcely দিয়ে কোনটি ঠিক?' }, options: ['Scarcely had the match ended when the rain began.', 'Scarcely the match had ended when the rain began.', 'Scarcely had the match ended when the rain had begun.'], answer: 0, whyWrong: [null, 'Scarcely শুরুতে, তাই had কর্তার আগে।', 'পরের কাজে had লাগে না — began।'] }, 'ended → had … ended; পরের অংশ যেমন ছিল তেমনই।'),
+        q('mcq', 2, 'transform.as_soon_as', { prompt: { en: 'No sooner had she sat down than the bus started.', bn: 'As soon as দিয়ে কোনটি ঠিক?' }, options: ['As soon as she had sat down than the bus started.', 'As soon as did she sit down, the bus started.', 'As soon as she sat down, the bus started.'], answer: 2, whyWrong: ['as soon as-এর সঙ্গে than বসে না।', 'as soon as-এর পরে সাধারণ ক্রম।', null] }, 'had … sat আবার V2 (sat) হয়, than বাদ যায়, মাঝে কমা।'),
+        q('mcq', 3, 'transform.as_soon_as', { prompt: { bn: 'কোনটা On + V-ing দিয়ে বদলানো যায় না?' }, options: ['As soon as he heard the news, he left.', 'As soon as the bell rang, the boys left.', 'As soon as she saw us, she smiled.'], answer: 1, whyWrong: ['কর্তা একই: On hearing the news, he left.', null, 'কর্তা একই: On seeing us, she smiled.'] }, 'বেজেছে ঘণ্টা, গেছে ছেলেরা — কর্তা আলাদা, তাই On + V-ing চলে না।'),
+        q('mcq', 3, 'transform.as_soon_as', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['No sooner did the guests arrived than it rained.', 'No sooner had the guests arrive than it rained.', 'No sooner did the guests arrive than it rained.'], answer: 2, whyWrong: ['did-এর পরে V1 চাই।', 'had-এর পরে V3 চাই।', null] }, 'did + V1 (arrive), অথবা had + V3 (arrived)। মেশানো চলে না।'),
+        q('fill', 1, 'transform.as_soon_as', { prompt: { en: 'No sooner had he left ___ the phone rang.', bn: 'ঠিক সঙ্গীটা লেখো।' }, accept: ['than'] }, 'No sooner-এ তুলনার ভাব (sooner), তাই than।'),
+        q('fill', 2, 'transform.as_soon_as', { prompt: { en: 'As soon as the boat sank, help came. → Hardly had the boat ___ when help came.', bn: 'ক্রিয়ার ঠিক রূপ লেখো।' }, accept: ['sunk'] }, 'had-এর পরে V3 লাগে: sink → sank → sunk।'),
+        q('fill', 2, 'transform.as_soon_as', { prompt: { en: 'As soon as he saw the snake, he jumped. → On ___ the snake, he jumped.', bn: 'এক শব্দে লেখো।' }, accept: ['seeing'] }, 'On একটা preposition, তাই তার পরে ক্রিয়ার -ing রূপ বসে।'),
+        q('error', 2, 'transform.as_soon_as', { prompt: TAP, segments: ['Scarcely had the', 'meeting begun than', 'the lights failed.'], wrong: 1, fix: 'meeting begun when' }, 'Scarcely-র সঙ্গী when, than নয়।'),
+        q('error', 3, 'transform.as_soon_as', { prompt: TAP, segments: ['No sooner', 'the train had stopped', 'than the passengers', 'rushed to the doors.'], wrong: 1, fix: 'had the train stopped' }, 'No sooner শুরুতে, তাই had কর্তার আগে আসে।'),
+        q('correct', 2, 'transform.as_soon_as', { prompt: { en: 'No sooner had I reached the stop when the bus left.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['No sooner had I reached the stop than the bus left.', 'No sooner did I reach the stop than the bus left.', 'Hardly had I reached the stop when the bus left.', 'Scarcely had I reached the stop when the bus left.', 'I had no sooner reached the stop than the bus left.'] }, 'No sooner-এর সঙ্গী than।'),
+        q('build', 2, 'transform.as_soon_as', { prompt: { en: 'As soon as the teacher came, the class began.', bn: 'No sooner দিয়ে লেখো।' }, accept: ['No sooner had the teacher come than the class began.', 'No sooner did the teacher come than the class began.', 'The teacher had no sooner come than the class began.'] }, 'came → had … come (V3), অথবা did … come (V1)।'),
+        q('build', 2, 'transform.as_soon_as', { prompt: { en: 'As soon as we started, the car broke down.', bn: 'Hardly দিয়ে লেখো।' }, accept: ['Hardly had we started when the car broke down.', 'Hardly had we started before the car broke down.', 'We had hardly started when the car broke down.'] }, 'Hardly had + কর্তা + V3, তারপর when।'),
+        q('build', 3, 'transform.as_soon_as', { prompt: { en: 'No sooner had he taken the medicine than he felt better.', bn: 'As soon as দিয়ে লেখো।' }, accept: ['As soon as he took the medicine, he felt better.', 'He felt better as soon as he had taken the medicine.', 'He felt better as soon as he took the medicine.', 'As soon as he had taken the medicine, he felt better.'] }, 'had taken → took; than বাদ, মাঝে কমা।'),
+        q('translate', 3, 'transform.as_soon_as', { prompt: { bn: 'আমি দরজা খুলতেই বিড়ালটা ভেতরে ঢুকে পড়ল। (As soon as দিয়ে লেখো)' }, accept: ['As soon as I opened the door, the cat came in.', 'As soon as I opened the door, the cat slipped in.', 'As soon as I opened the door, the cat rushed in.', 'As soon as I opened the door, the cat ran inside.', 'As soon as I opened the door, the cat got inside.', 'As soon as I had opened the door, the cat came in.', 'As soon as I opened the door, the cat entered.', 'As soon as I opened the door, the cat got in.', 'As soon as I opened the door, the cat went in.', 'As soon as I opened the door, the cat ran in.', 'As soon as I opened the door, the cat came inside.', 'The cat came in as soon as I opened the door.', 'The cat entered as soon as I opened the door.'] }, 'as soon as-এর পরে সাধারণ ক্রম: I opened, তারপর কমা।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 7
+    part(7, {
+      title: { en: 'lest … should, so that … not, for fear of', bn: 'পাছে / যাতে না: lest, so that … not, for fear of' },
+      minutes: 13,
+      concepts: ['transform.lest'],
+      learn: '"পাছে …" বা "যাতে … না হয়" — এই ভাবটা তিনভাবে লেখা যায়। Walk carefully **lest** you **should** fall. → Walk carefully **so that** you **may not** fall. → সে পড়ে যাওয়ার ভয়ে আস্তে হাঁটল: He walked slowly **for fear of falling**. সবচেয়ে জরুরি কথা: **lest-এর ভেতরেই "না" আছে**, তাই তার সঙ্গে not বসে না। কিন্তু so that দিয়ে লিখলে **not বসাতেই হয়**।',
+      why: 'বদলানোর সময় এক জায়গার not আরেক জায়গায় চলে যায়, আর তাতেই অর্থ উল্টে যায়। "lest you should **not** fall" লিখলে মানে দাঁড়ায় "পাছে তুমি না পড়ো" — অর্থাৎ পড়াটাই চাও! পরীক্ষায় lest দিয়ে শূন্যস্থান আর error spotting-ও আসে, তাই এই একটা জিনিস পাকা হলে কয়েক রকম প্রশ্ন হাতে আসে।',
+      concept: `| রূপ | গঠন | উদাহরণ |
+|---|---|---|
+| lest | lest + কর্তা + **should** + V1 | Run fast **lest** you **should miss** the train. |
+| so that … not | so that + কর্তা + **may not / might not** + V1 | Run fast **so that** you **may not miss** the train. |
+| for fear of | for fear of + **V-ing** | He ran fast **for fear of missing** the train. |
+| otherwise / or | আদেশ + **or** + will | Run fast, **or** you **will miss** the train. |
+
+**may না might?** প্রধান ক্রিয়া বর্তমান বা আদেশ হলে **may not**; অতীত হলে **might not**:
+- He **works** hard so that he **may not** fail.
+- He **worked** hard so that he **might not** fail.
+- lest-এর পরে কিন্তু দুই ক্ষেত্রেই **should**।`,
+      explain: `**ধাপে ধাপে — lest থেকে so that:** He took a taxi lest he should be late.
+1. lest → **so that**
+2. took অতীত, তাই should → **might**
+3. এবার **not** যোগ করো, কারণ lest চলে যাওয়ায় "না"-ও চলে গেছে।
+4. He took a taxi **so that** he **might not** be late.
+
+**উল্টো দিকে — so that … not থেকে lest:** She spoke softly so that the baby might not wake. → She spoke softly **lest** the baby **should wake**. — not **বাদ**।
+
+**so that-এর পরে আরও যা বসে:** কথাবার্তায় may not-এর বদলে **do not / will not / cannot**-ও শোনা যায় — Run fast so that you **don't** miss the train. পরীক্ষার transformation-এ may not / might not লেখা নিরাপদ।
+
+**for fear of কখন:** দুই অংশের কর্তা একই হলে এটা সবচেয়ে সহজ — He hid **for fear of being caught**. কর্তা আলাদা হলে **for fear that** + বাক্য লেখো: She spoke softly **for fear that the baby might wake**.
+
+**শুধু not to নয়:** "যাতে না পড়ে" বোঝাতে **not to fall** একা না লিখে **so as not to fall / in order not to fall** লেখা ভালো: He walked slowly **so as not to fall**.
+
+**lest-এর পরে should ছাড়া আর কী?** should বাদ দিয়ে শুধু V1-ও লেখা হয় (lest he fall), তবে পরীক্ষায় **lest … should** লেখাই চেনা উত্তর। will, would, may বসালে ভুল ধরা হয়।
+
+**মনে রাখার উপায়:** lest = "পাছে"। বাংলাতেও "পাছে পড়ে যাও" বলি, "পাছে না পড়ো" বলি না।`,
+      rules: [
+        { formula: 'lest + S + should + V1  ↔  so that + S + may / might not + V1', note: 'lest-এ not নেই, so that-এ not আছে।' },
+        { formula: 'for fear of + V-ing', note: 'কর্তা একই হলে সবচেয়ে সহজ; নামপদও বসে (for fear of injury)।' },
+        { formula: 'present / আদেশ → may not · past → might not', note: 'so that-এর পরে প্রধান ক্রিয়ার সময় দেখে।' },
+      ],
+      examples: [
+        ex('সাবধানে হাঁটো, পাছে পড়ে যাও।', 'Walk carefully lest you should fall.', 'lest-এর ভেতরেই "না" আছে, আলাদা not নয়।'),
+        ex('সাবধানে হাঁটো, যাতে পড়ে না যাও।', 'Walk carefully so that you may not fall.', 'so that-এর সঙ্গে not লাগবেই।'),
+        ex('সে মন দিয়ে পড়ত, যাতে ফেল না করে।', 'He studied hard so that he might not fail.', 'studied অতীত, তাই might not।'),
+        ex('ধরা পড়ার ভয়ে সে লুকিয়ে পড়ল।', 'He hid for fear of being caught.', 'for fear of + V-ing; কর্তা একই।'),
+        ex('সে আস্তে কথা বলছিল, পাছে বাচ্চাটা জেগে যায়।', 'She was speaking softly lest the baby should wake.', 'অতীতেও lest-এর পরে should।'),
+        ex('তাড়াতাড়ি করো, নইলে ট্রেন ধরতে পারবে না।', 'Hurry up, or you will miss the train.', 'আদেশের পরে or … will — একই ভাব।'),
+      ],
+      translate: [
+        { bn: 'নামটা লিখে রাখো, পাছে ভুলে যাও। (lest দিয়ে)', en: 'Write down the name lest you should forget it.', literal: 'Write down the name lest you should not forget it.', note: 'lest-এর সঙ্গে not বসে না।' },
+        { bn: 'সে ছাতা নিল, যাতে ভিজে না যায়। (so that দিয়ে)', en: 'He took an umbrella so that he might not get wet.', note: 'took অতীত, তাই might not।' },
+        { bn: 'পড়ে যাওয়ার ভয়ে সে গাছে ওঠেনি। (for fear of দিয়ে)', en: 'He did not climb the tree for fear of falling.', note: 'for fear of-এর পরে V-ing।' },
+        { bn: 'দরজাটা বন্ধ করো, নইলে কুকুরটা ঢুকে পড়বে।', en: 'Close the door, or the dog will come in.', note: 'আদেশ + or + will।' },
+      ],
+      rightWrong: [
+        { wrong: 'Walk carefully lest you should not fall.', right: 'Walk carefully lest you should fall.', why: 'lest-এর ভেতরেই "না" আছে; not বসালে অর্থ উল্টে যায়।' },
+        { wrong: 'Run fast lest you will miss the train.', right: 'Run fast lest you should miss the train.', why: 'lest-এর পরে should বসে, will নয়।' },
+        { wrong: 'He hid for fear of be caught.', right: 'He hid for fear of being caught.', why: 'of-এর পরে V-ing: being।' },
+        { wrong: 'He took a taxi so that he might not late.', right: 'He took a taxi so that he might not be late.', why: 'late বিশেষণ, তার আগে be লাগে।' },
+      ],
+      mistakes: [
+        { title: 'বদলানোর সময় not যোগ করতে ভোলা', body: 'Work hard **lest** you should fail. → **Work hard so that you may fail.** — মানে দাঁড়াল "যাতে ফেল করো"! ঠিক: **so that you may not fail।**' },
+        { title: 'lest-এর সঙ্গে not রেখে দেওয়া', body: 'He ran so that he might **not** be late. → **He ran lest he should not be late.** ভুল — **He ran lest he should be late.**' },
+      ],
+      realLife: 'বিজ্ঞপ্তিতে: **"Keep your ticket safely lest you should be asked to pay again. Do not lean out of the window for fear of injury."** — for fear of-এর পরে নামপদও (injury) বসতে পারে।',
+      revision: [
+        'lest + কর্তা + should + V1; not বসে না।',
+        'so that + কর্তা + may / might not + V1; not লাগবেই।',
+        'আদেশ বা বর্তমান হলে may not, অতীত হলে might not।',
+        'কর্তা একই হলে for fear of + V-ing; আলাদা হলে for fear that + বাক্য।',
+      ],
+      items: [
+        q('mcq', 1, 'transform.lest', { prompt: { en: 'Walk slowly lest you should slip.', bn: 'একই অর্থের বাক্য কোনটি?' }, options: ['Walk slowly so that you may slip.', 'Walk slowly so that you may not slip.', 'Walk slowly so that you should slip.'], answer: 1, whyWrong: ['এর মানে "যাতে পিছলে পড়ো"।', null, 'not নেই, তাই অর্থ উল্টো।'] }, 'lest-এর ভেতরের "না" so that-এ গেলে not হয়ে বেরিয়ে আসে।'),
+        q('mcq', 1, 'transform.lest', { prompt: { en: 'Take a torch lest you ___ lose your way.', bn: 'ঠিক শব্দটা বাছো।' }, options: ['should', 'will', 'should not'], answer: 0, whyWrong: [null, 'lest-এর পরে will বসে না।', 'lest-এর সঙ্গে not বসে না।'] }, 'lest + কর্তা + should + V1।'),
+        q('mcq', 2, 'transform.lest', { prompt: { en: 'He left early so that he might not miss the train.', bn: 'lest দিয়ে কোনটি ঠিক?' }, options: ['He left early lest he should not miss the train.', 'He left early lest he might not miss the train.', 'He left early lest he should miss the train.'], answer: 2, whyWrong: ['not রয়ে গেছে, অর্থ উল্টে গেছে।', 'not-ও রয়ে গেছে, should-ও নেই।', null] }, 'so that … not → lest; not বাদ যায়।'),
+        q('mcq', 2, 'transform.lest', { prompt: { en: 'She wrote down the number lest she should forget it.', bn: 'so that দিয়ে কোনটি ঠিক?' }, options: ['She wrote down the number so that she might not forget it.', 'She wrote down the number so that she might forget it.', 'She wrote down the number so that she not forget it.'], answer: 0, whyWrong: [null, 'not নেই, তাই মানে "যাতে ভুলে যায়"।', 'might বাদ পড়েছে।'] }, 'wrote অতীত, তাই might; আর lest চলে যাওয়ায় not যোগ হয়েছে।'),
+        q('mcq', 3, 'transform.lest', { prompt: { bn: '"for fear of" দিয়ে কোন বাক্যটি ঠিক?' }, options: ['He kept quiet for fear of to be punished.', 'He kept quiet for fear of being punished.', 'He kept quiet for fear of he was punished.'], answer: 1, whyWrong: ['of-এর পরে to + V1 বসে না।', null, 'of-এর পরে পুরো বাক্য বসে না।'] }, 'of একটা preposition, তাই তার পরে V-ing: being punished।'),
+        q('mcq', 3, 'transform.lest', { prompt: { bn: 'কোন বাক্যটার অর্থ বাকি দুটোর উল্টো?' }, options: ['He ran so that he might not be late.', 'He ran lest he should be late.', 'He ran so that he might be late.'], answer: 2, whyWrong: ['এর মানে দেরি এড়াতে দৌড়েছিল।', 'এটার মানেও দেরি এড়াতে দৌড়েছিল।', null] }, 'এখানে not নেই, তাই মানে দাঁড়ায় "যাতে দেরি হয়"।'),
+        q('fill', 1, 'transform.lest', { prompt: { en: 'Speak softly lest the baby ___ wake.', bn: 'ঠিক শব্দটা লেখো।' }, accept: ['should'] }, 'lest-এর পরে should + V1।'),
+        q('fill', 2, 'transform.lest', { prompt: { en: 'Study hard lest you should fail. → Study hard so that you may ___ fail.', bn: 'বাদ পড়া শব্দটা লেখো।' }, accept: ['not'] }, 'so that-এ নিজে থেকে "না" নেই, তাই not বসাতে হয়।'),
+        q('fill', 3, 'transform.lest', { prompt: { en: 'He hid behind the door lest he should be seen. → He hid behind the door for fear of ___ seen.', bn: 'এক শব্দে লেখো।' }, accept: ['being'] }, 'for fear of-এর পরে V-ing: being seen।'),
+        q('error', 2, 'transform.lest', { prompt: TAP, segments: ['Lock the gate', 'lest the cows will', 'enter the garden.'], wrong: 1, fix: 'lest the cows should' }, 'lest-এর পরে will নয়, should।'),
+        q('error', 3, 'transform.lest', { prompt: TAP, segments: ['He carried the glass', 'with both hands', 'lest he should not', 'drop it.'], wrong: 2, fix: 'lest he should' }, 'lest-এর ভেতরেই "না" আছে, তাই not বাড়তি।'),
+        q('correct', 2, 'transform.lest', { prompt: { en: 'Hold the rope tightly lest you should not fall.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['Hold the rope tightly lest you should fall.', 'Hold the rope tightly so that you may not fall.', 'Hold the rope tightly so that you do not fall.', 'Hold the rope tightly lest you fall.'] }, 'not বাদ দিলেই অর্থ ঠিক হয়: পাছে পড়ে যাও।'),
+        q('build', 2, 'transform.lest', { prompt: { en: 'Drive slowly lest you should hit someone.', bn: 'so that দিয়ে লেখো।' }, accept: ['Drive slowly so that you may not hit someone.', 'Drive slowly so that you will not hit anyone.', 'Drive slowly so that you will not hit someone.', 'Drive slowly so that you may not hit anyone.', 'Drive slowly so that you do not hit someone.', 'Drive slowly so that you do not hit anyone.'] }, 'আদেশ, তাই may not; not বসাতেই হবে।'),
+        q('build', 3, 'transform.lest', { prompt: { en: 'The boy hid the letter so that his father might not see it.', bn: 'lest দিয়ে লেখো।' }, accept: ['The boy hid the letter lest his father should see it.', 'Lest his father should see it, the boy hid the letter.', 'The boy hid the letter lest his father see it.'] }, 'so that … might not → lest … should; not বাদ।'),
+        q('build', 3, 'transform.lest', { prompt: { en: 'He did not speak lest he should make a mistake.', bn: 'for fear of দিয়ে লেখো।' }, accept: ['He did not speak for fear of making a mistake.', 'For fear of making a mistake, he did not speak.'] }, 'কর্তা একই, তাই for fear of + V-ing: making।'),
+        q('translate', 3, 'transform.lest', { prompt: { bn: 'তাড়াতাড়ি করো, পাছে বাস ধরতে না পারো। (lest আর miss দিয়ে লেখো)' }, accept: ['Hurry up lest you should miss the bus.', 'Hurry lest you should miss the bus.', 'Be quick lest you should miss the bus.', 'Hurry up lest you miss the bus.', 'Hurry lest you miss the bus.', 'Make haste lest you should miss the bus.'] }, '"ধরতে না পারা" = miss, তাই আলাদা not লাগে না।'),
       ],
     }),
   ],

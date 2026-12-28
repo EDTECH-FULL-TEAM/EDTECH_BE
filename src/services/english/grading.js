@@ -20,7 +20,7 @@
 
 const crypto = require('node:crypto');
 const { normalize, matches } = require('./normalize');
-const { sameSentence, maybeRight } = require('./loose');
+const { sameSentence, sameInOtherWords, maybeRight } = require('./loose');
 const { analyzeRules } = require('./ai/rules');
 
 const TYPED = new Set(['fill', 'correct', 'translate', 'build', 'gap', 'change']);
@@ -99,6 +99,7 @@ function reveal(item) {
  * Grade one item. Returns { itemId, concept, type, correct, skipped, unsure?, reveal, feedback? }.
  * unsure (translate and build only): not in the accepted list, but it may still be right (loose.js). It counts
  * neither for nor against the student.
+ * otherWords: right, but in other words than ours (wrong for incorrect): the screen shows our sentence as well.
  * feedback: mcq → { whyWrong } for the chosen wrong option; typed items → { nearest, diff } when wrong;
  * error → { chosen } segment text; order → { given } words.
  */
@@ -126,6 +127,7 @@ function gradeItem(item, response) {
       if (!correct && item.accept) { // built from a translation: any accepted wording counts
         const sentence = given.join(' ');
         if (matches(sentence, item.accept) || sameSentence(sentence, item)) return done(true);
+        if (sameInOtherWords(sentence, item)) return { ...done(true), otherWords: nearest(sentence, item.accept).answer };
         return { ...done(false, { given }), ...(maybeRight(sentence, item) && { unsure: true }) };
       }
       return done(correct, { given });
@@ -167,6 +169,7 @@ function gradeItem(item, response) {
       const free = OPEN.has(item.type) && !item.strictPunctuation; // a whole sentence can be right in many ways
       if (free && sameSentence(answer, item)) return done(true);
       const near = nearest(answer, item.accept);
+      if (free && sameInOtherWords(answer, item)) return { ...done(true), otherWords: near.answer };
       return { ...done(false, { nearest: near.answer, diff: near.diff }), ...(free && maybeRight(answer, item) && { unsure: true }) };
     }
   }
