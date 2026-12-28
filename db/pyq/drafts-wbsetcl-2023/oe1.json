@@ -1,0 +1,1802 @@
+[
+ {
+  "n": 1,
+  "section": "Reasoning",
+  "q": "Read the given information carefully and answer the questions that follow.\n\nSeven players of different games Badminton, Baseball, Basketball, Cricket, Football, Tennis and Volleyball stay on seven different floors of a building not necessarily on same order as per the following information. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and the topmost floor is numbered as 7.\n• Cricket player does not stay on an odd numbered floor.\n• There are exactly three players between Cricket player and Badminton player.\n• Volleyball player stays immediately below Badminton player.\n• Football player does not stay below Cricket player.\n• Exactly two players stay between Badminton player and Baseball player.\n• Basketball player does not stay on an odd numbered floor.\n• Badminton player is below Cricket player.\n\nHow many players stay above the Baseball player?",
+  "o": [
+   "0",
+   "3",
+   "2",
+   "4"
+  ],
+  "a": 3,
+  "topic": "seating_arrangement",
+  "concept": "floor-based puzzle",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 2,
+  "section": "Reasoning",
+  "q": "Read the given information carefully and answer the questions that follow.\n\nSeven players of different games Badminton, Baseball, Basketball, Cricket, Football, Tennis and Volleyball stay on seven different floors of a building not necessarily on same order as per the following information. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and the topmost floor is numbered as 7.\n• Cricket player does not stay on an odd numbered floor.\n• There are exactly three players between Cricket player and Badminton player.\n• Volleyball player stays immediately below Badminton player.\n• Football player does not stay below Cricket player.\n• Exactly two players stay between Badminton player and Baseball player.\n• Basketball player does not stay on an odd numbered floor.\n• Badminton player is below Cricket player.\n\nWho stays at floor numbered 3?",
+  "o": [
+   "Volleyball player",
+   "Baseball player",
+   "Football player",
+   "Tennis player"
+  ],
+  "a": 4,
+  "topic": "seating_arrangement",
+  "concept": "floor-based puzzle",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 3,
+  "section": "Reasoning",
+  "q": "Read the given information carefully and answer the questions that follow.\n\nThere are ten kids Vinay, Neha, Ajay, Gagan, Manoj, Sanjay, Mansi, Anand, Mahendra and Akash sitting in a linear row facing the north in an ice-cream mall, but not necessarily in the same order.\n• Mansi is sitting third from the right end of the row.\n• Vinay and Akash are immediate neighbours of Mansi.\n• Akash is sitting fourth to the right of Neha.\n• Ajay is sitting third from the left end.\n• Neha is sitting to the immediate right of Anand.\n• Only one kid is sitting between Anand and Mahendra.\n• Mahendra is sitting to the immediate left of Vinay.\n• Gagan is sitting to the immediate left of Sanjay.\n• Manoj is an immediate neighbour of Akash.\n• Sanjay is sitting second to the left of Anand.\n\nWho is sitting second to the right of Mansi?",
+  "o": [
+   "Manoj",
+   "Mahendra",
+   "Anand",
+   "Sanjay"
+  ],
+  "a": 1,
+  "topic": "seating_arrangement",
+  "concept": "linear row puzzle",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 4,
+  "section": "Reasoning",
+  "q": "Read the given information carefully and answer the questions that follow.\n\nThere are ten kids Vinay, Neha, Ajay, Gagan, Manoj, Sanjay, Mansi, Anand, Mahendra and Akash sitting in a linear row facing the north in an ice-cream mall, but not necessarily in the same order.\n• Mansi is sitting third from the right end of the row.\n• Vinay and Akash are immediate neighbours of Mansi.\n• Akash is sitting fourth to the right of Neha.\n• Ajay is sitting third from the left end.\n• Neha is sitting to the immediate right of Anand.\n• Only one kid is sitting between Anand and Mahendra.\n• Mahendra is sitting to the immediate left of Vinay.\n• Gagan is sitting to the immediate left of Sanjay.\n• Manoj is an immediate neighbour of Akash.\n• Sanjay is sitting second to the left of Anand.\n\nWho is sitting between Ajay and Gagan?",
+  "o": [
+   "Anand",
+   "Neha",
+   "Sanjay",
+   "Vinay"
+  ],
+  "a": 3,
+  "topic": "seating_arrangement",
+  "concept": "linear row puzzle",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 5,
+  "section": "Reasoning",
+  "q": "There are eight friends i.e. Anand, Sachin, Rahul, Ram, Kapil, Mohan, Ravi, and Nikhil sitting around a circular table facing towards the centre, but not necessarily in the same order.\n• Ram is sitting opposite to Nikhil.\n• Sachin is sitting to the immediate left of Anand.\n• Kapil is sitting to the immediate right of Mohan.\n• Sachin is sitting third to the right of Mohan.\n• Only Ram is sitting between Kapil and Sachin.\n• Rahul is sitting opposite to Kapil.\n.\nWho among the following is sitting second to the left of Mohan?",
+  "o": [
+   "Nikhil",
+   "Ram",
+   "Kapil",
+   "Rahul"
+  ],
+  "a": 1,
+  "topic": "seating_arrangement",
+  "concept": "circular arrangement",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 6,
+  "section": "Reasoning",
+  "q": "In a six-storey building six persons Anand, Gopal, Erum, Faizan, Gagan and Harish each lives on a different floor but not necessarily in the same order. The bottommost floor is numbered as 1 and the topmost floor is numbered as 6.\n• Harish lives three floors below Faizan.\n• Only one person lives between Gopal and Harish.\n• Only two people live between Gopal and Anand.\n• Harish lives on odd numbered floor but not on 1.\n• Erum does not live immediate above  Anand.\n• Anand does not live on floor numbered 4.\nWho among the following lives on the bottommost floor?",
+  "o": [
+   "Anand",
+   "Harish",
+   "Gagan",
+   "Faizan"
+  ],
+  "a": 3,
+  "topic": "seating_arrangement",
+  "concept": "floor-based puzzle",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "Clues as printed leave Erum or Gagan possible on floor 1 (the Erum clue adds nothing); only Gagan is among the options, so the key is the only choice."
+ },
+ {
+  "n": 7,
+  "section": "Reasoning",
+  "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nA. All fans are clocks.\nB. All clocks are calendars.\nConclusions:\nI. All fans are calendars.\nII. Some calendars are clocks.",
+  "o": [
+   "Both the conclusions I and II follow",
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows"
+  ],
+  "a": 1,
+  "topic": "syllogism",
+  "concept": "two-statement syllogism",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 8,
+  "section": "Reasoning",
+  "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nA. All goats are lions.\nB. No elephants are lions.\nConclusions:\nI. All goats are elephants.\nII. Some lions are elephants.",
+  "o": [
+   "Both the conclusions I and II follow",
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Neither conclusion I nor II follows"
+  ],
+  "a": 4,
+  "topic": "syllogism",
+  "concept": "two-statement syllogism",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 9,
+  "section": "Reasoning",
+  "q": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance from commonly known facts, decide which of the conclusions logically follow(s) from the given statements.\n\nStatements:\nA. Some boats are buses.\nB. Some buses are trains.\nC. Some trains are engines.\nConclusions:\nI. No boat is a train.\nII. Some trains are buses.\nIII. No bus is an engine.",
+  "o": [
+   "Only conclusion II follows",
+   "Only conclusions I and III follow",
+   "All the conclusions I, II and III follow",
+   "Neither conclusion I nor II nor III follows"
+  ],
+  "a": 1,
+  "topic": "syllogism",
+  "concept": "three-statement syllogism",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 10,
+  "section": "Reasoning",
+  "q": "In the following diagram, the circle represents MBBS doctors, the triangle represents doctors who are specialists in cancer, the rectangle represents doctors working in rural areas and the pentagon represents doctors working in government hospitals.\n[diagram]\nWhich of the following statements is NOT true?",
+  "o": [
+   "There are only 222 doctors working in government hospitals.",
+   "There are only 97 MBBS doctors working in government hospitals.",
+   "There are only 37 cancer specialists working in government hospitals.",
+   "There are only 99 doctors working in government hospitals in rural areas."
+  ],
+  "a": 4,
+  "topic": "venn_diagram",
+  "concept": "reading counts from a four-shape Venn diagram",
+  "difficulty": 3,
+  "figure": true,
+  "key_ok": true,
+  "note": "Diagram of overlapping circle, triangle, rectangle and pentagon with region numbers 44, 9, 38, 22, 83, 11, 42, 34, 26, 47, 32. Government total = 38+22+83+11+26+42 = 222."
+ },
+ {
+  "n": 11,
+  "section": "Reasoning",
+  "q": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nA > D, B < C, C > E and D > E\nConclusions:\nI. A > E\nII. E < B",
+  "o": [
+   "Both the conclusions I and II are true",
+   "Only conclusion I is true",
+   "Only conclusion II is true",
+   "Neither conclusion I nor II is true"
+  ],
+  "a": 2,
+  "topic": "inequality",
+  "concept": "direct inequality",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 12,
+  "section": "Reasoning",
+  "q": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nA ≤ N, P ≥ Q, R > A and R < P\nConclusions:\nI. R = N\nII. Q = R",
+  "o": [
+   "Both the conclusions I and II are true",
+   "Only conclusion I is true",
+   "Only conclusion II is true",
+   "Neither conclusion I nor II is true"
+  ],
+  "a": 4,
+  "topic": "inequality",
+  "concept": "direct inequality",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 13,
+  "section": "Reasoning",
+  "q": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nP ≥ Q, R < P, S = T, T ≤ U, U > P\nConclusions:\nI. U = Q\nII. R > Q\nIII. S = P",
+  "o": [
+   "All the conclusions I, II and III are true",
+   "Only conclusion I is true",
+   "Only conclusion II is true",
+   "Neither conclusion I nor II nor III is true"
+  ],
+  "a": 4,
+  "topic": "inequality",
+  "concept": "direct inequality with three conclusions",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 14,
+  "section": "Reasoning",
+  "q": "Read the given information carefully and answer the question that follows.\nAmong five friends,\n• Laxman is older than Munna but younger than Meena and Shivani.\n• Varisha is younger than Munna.\n• No one is younger than Varisha.\n• Shivani is not the oldest person among all.\nWho is the third-oldest person among all?",
+  "o": [
+   "Laxman",
+   "Shivani",
+   "Meena",
+   "Varisha"
+  ],
+  "a": 1,
+  "topic": "ranking_order",
+  "concept": "ordering by age",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 15,
+  "section": "Reasoning",
+  "q": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.\nDFJ, FBD, ?, JTR, LPL",
+  "o": [
+   "HYX",
+   "HXX",
+   "HXY",
+   "HXW"
+  ],
+  "a": 2,
+  "topic": "series",
+  "concept": "letter-cluster series",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 16,
+  "section": "Reasoning",
+  "q": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nBC22, FL39, ?, ND124, RM192",
+  "o": [
+   "IU76",
+   "JV76",
+   "IT73",
+   "JU73"
+  ],
+  "a": 4,
+  "topic": "series",
+  "concept": "alpha-numeric series",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 17,
+  "section": "Reasoning",
+  "q": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nCI13, HC26, MW104, ?, WK4992",
+  "o": [
+   "RS724",
+   "RQ624",
+   "SQ684",
+   "RQ724"
+  ],
+  "a": 2,
+  "topic": "series",
+  "concept": "alpha-numeric series",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 18,
+  "section": "Reasoning",
+  "q": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nGJR7, IDK26, KXD63, MRW124, ?",
+  "o": [
+   "QLP235",
+   "OMP315",
+   "OLP215",
+   "OLQ315"
+  ],
+  "a": 3,
+  "topic": "series",
+  "concept": "alpha-numeric series",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 19,
+  "section": "Reasoning",
+  "q": "Among the following words, which one will come third if they are arranged as per their order in an English dictionary?",
+  "o": [
+   "Tensile",
+   "Torque",
+   "Tissue",
+   "Ticket"
+  ],
+  "a": 3,
+  "topic": "alphabet_test",
+  "concept": "dictionary order",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 20,
+  "section": "Reasoning",
+  "q": "How many such pairs of letters are there in the word ‘ENORMOUS’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "0"
+  ],
+  "a": 2,
+  "topic": "alphabet_test",
+  "concept": "letter pairs in a word",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 21,
+  "section": "Reasoning",
+  "q": "How many such pairs of letters are there in the word ‘KALEIDOSCOPE’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+  "o": [
+   "0",
+   "3",
+   "2",
+   "4"
+  ],
+  "a": 2,
+  "topic": "alphabet_test",
+  "concept": "letter pairs in a word",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 22,
+  "section": "Reasoning",
+  "q": "Select the option that indicates the correct arrangement of the given words in a logical and meaningful order.\n1. Adolescence\n2. Elderly\n3. Birth\n4. Adulthood\n5. Childhood",
+  "o": [
+   "3, 5, 1, 4, 2",
+   "3, 5, 4, 1, 2",
+   "3, 4, 1, 2, 5",
+   "2, 5, 1, 4, 3"
+  ],
+  "a": 1,
+  "topic": "ranking_order",
+  "concept": "logical order of words",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 23,
+  "section": "Reasoning",
+  "q": "How many such pairs of letters are there in the word ‘HYDROMETER’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+  "o": [
+   "Zero",
+   "One",
+   "Two",
+   "Four"
+  ],
+  "a": 3,
+  "topic": "alphabet_test",
+  "concept": "letter pairs in a word",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 24,
+  "section": "Reasoning",
+  "q": "In a certain code language, ‘LOVE’ is coded as ‘OLEV’ and ‘HATE’ is coded as ‘SZGV’. How will ‘BEST’ be coded in the same language?",
+  "o": [
+   "YVGH",
+   "YUHG",
+   "YVHG",
+   "VYHG"
+  ],
+  "a": 3,
+  "topic": "coding_decoding",
+  "concept": "opposite-letter coding",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 25,
+  "section": "Reasoning",
+  "q": "In a certain code language, ‘ACHIEVED’ is coded as ‘CEJKCTCB’ and ‘CAPACITY’ is coded as ‘ECRCAGRW’. How will ‘BREAKING’ be coded in the same language?",
+  "o": [
+   "DTGCGILE",
+   "DTCGIGLE",
+   "DTGCIGLE",
+   "DTGCELGI"
+  ],
+  "a": 3,
+  "topic": "coding_decoding",
+  "concept": "letter-shift coding",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 26,
+  "section": "Reasoning",
+  "q": "Pointing to a man, Amisha said, “His grandson is the only son of my brother.” How is the man related to Amisha?",
+  "o": [
+   "Father",
+   "Brother",
+   "Son",
+   "Father’s father"
+  ],
+  "a": 1,
+  "topic": "blood_relations",
+  "concept": "pointing to a person",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 27,
+  "section": "Reasoning",
+  "q": "Anand said to a man sitting in a car, “The son of the only brother of my wife is your son.” How is Anand related to the man’s father sitting in the car?",
+  "o": [
+   "Son",
+   "Son-in-law",
+   "Wife’s husband",
+   "Brother"
+  ],
+  "a": 2,
+  "topic": "blood_relations",
+  "concept": "statement-based relation",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 28,
+  "section": "Reasoning",
+  "q": "‘X # Y’ means that Y is the daughter of X.\n‘X @ Y’ means that Y is the Father of X.\n‘X & Y’ means that Y is the sister of X.\n‘X $ Y’ means that Y is the brother of X.\n‘X % Y’ means that Y is the mother of X.\nIn ‘P $ Q @ R # S % T & U’, how is ‘Q’ related to ‘T’?",
+  "o": [
+   "Son",
+   "Father’s brother",
+   "Father",
+   "Wife’s husband"
+  ],
+  "a": 1,
+  "topic": "blood_relations",
+  "concept": "coded blood relations",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 29,
+  "section": "Reasoning",
+  "q": "Early in the morning, a man starts walking towards the Sun and covers 30 m. He then turns left and walks 20 m, then turns right and walks 10 m, then turns towards the south and walks 60 m, then turn towards the right and walks 10 m. After this he finally turn towards the north-west in the direction of the starting point and covers another 19 m before taking a stop. How far is he from the starting point?",
+  "o": [
+   "31 m",
+   "21 m",
+   "23 m",
+   "28 m"
+  ],
+  "a": 1,
+  "topic": "direction_sense",
+  "concept": "distance after turns",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "Start is 50 m away before the last leg (direction is not exactly north-west); 50-19 = 31."
+ },
+ {
+  "n": 30,
+  "section": "Reasoning",
+  "q": "Manoj starts walking towards the east and covers 49 m. He then turns right and walks 14 m, then turns right and walks 25 m, and then turns right and walks 7 m. After all this, he finally moves towards the north-west in the direction of the starting point and covers 6 m. How far is he from the starting point?",
+  "o": [
+   "18 m",
+   "19 m",
+   "20 m",
+   "21 m"
+  ],
+  "a": 2,
+  "topic": "direction_sense",
+  "concept": "distance after turns",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "Point is 25 m from start before the last leg (direction is not exactly north-west); 25-6 = 19."
+ },
+ {
+  "n": 31,
+  "section": "Reasoning",
+  "q": "Which of the pairs follows the same relationship as in the given pair?\nDELICATE : CATEILED",
+  "o": [
+   "CONTRAST : RASTCOTN",
+   "CONVINCE : ECNIVNOC",
+   "ADEQUATE : UATEADEQ",
+   "BUSINESS : NESSISUB"
+  ],
+  "a": 4,
+  "topic": "analogy",
+  "concept": "letter rearrangement analogy",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 32,
+  "section": "Reasoning",
+  "q": "Which of the pairs follows the same relationship as in the given pair?\nDEFINITE : IFEDETIN",
+  "o": [
+   "ABSOLUTE : OSBAETUL",
+   "BACHELOR : HCABELOR",
+   "CAPACITY : APACICTY",
+   "ADJUSTED : STEDJUDA"
+  ],
+  "a": 1,
+  "topic": "analogy",
+  "concept": "letter rearrangement analogy",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 33,
+  "section": "Reasoning",
+  "q": "Which of the pairs follows the same relationship as in the given pair?\nDRIVEN : TFXKPG",
+  "o": [
+   "ROSHAN : QTJUGP",
+   "RAKESH : CTMGJU",
+   "BEGUMS : GDWIUO",
+   "LAUNCH : CNPWIE"
+  ],
+  "a": 3,
+  "topic": "analogy",
+  "concept": "letter shift and swap analogy",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 34,
+  "section": "Reasoning",
+  "q": "Which of the triads follows the same relationship as in the given triad?\nDOCTOR – TORCOD – FQETQV",
+  "o": [
+   "EXCUSE – USEEXC – EZGGUW",
+   "NUMBER – BERMUN – PWOTGD",
+   "GHOSTS – STSOHG – IJQUVW",
+   "ERODES – DESORE – GTQTGF"
+  ],
+  "a": 2,
+  "topic": "analogy",
+  "concept": "triad letter analogy",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 35,
+  "section": "Reasoning",
+  "q": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.",
+  "o": [
+   "REUSE : SEURE",
+   "METAL : ALTME",
+   "WRONG : NGOWR",
+   "ENEMY : MYENE"
+  ],
+  "a": 4,
+  "topic": "classification",
+  "concept": "odd letter-cluster pair",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 36,
+  "section": "Reasoning",
+  "q": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.",
+  "o": [
+   "VOWELS : OVEWSL",
+   "LENGTH : ELNGHT",
+   "LOCATE : OLACET",
+   "REMOTE : EROMET"
+  ],
+  "a": 2,
+  "topic": "classification",
+  "concept": "odd letter-cluster pair",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 37,
+  "section": "Reasoning",
+  "q": "Four letter-clusters triads have been given, out of which three are alike in some manner and one is different. Select the letter-cluster triad that is different.",
+  "o": [
+   "RBD – WYI – OEC",
+   "UAD – WZF – LFC",
+   "TBC – XYG – MED",
+   "RDE – VWI – ODB"
+  ],
+  "a": 4,
+  "topic": "classification",
+  "concept": "odd letter-cluster triad",
+  "difficulty": 5,
+  "figure": false,
+  "key_ok": true,
+  "note": "In three triads the second cluster is the reversed opposite letters of the first and matching letter positions of first and third sum to 33, 7, 7; in option 4 the middle sum is 8."
+ },
+ {
+  "n": 38,
+  "section": "Reasoning",
+  "q": "Select the option in which the given figure is embedded.",
+  "o": [
+   "[figure 1]",
+   "[figure 2]",
+   "[figure 3]",
+   "[figure 4]"
+  ],
+  "a": 4,
+  "topic": "non_verbal",
+  "concept": "embedded figure",
+  "difficulty": 3,
+  "figure": true,
+  "key_ok": true,
+  "note": "Line figure (Z-like shape with small polygon) and four hourglass-with-pentagon options, all images. Key accepted on visual check only."
+ },
+ {
+  "n": 39,
+  "section": "Reasoning",
+  "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+  "o": [
+   "[hexagon inside triangle]",
+   "[triangle inside triangle]",
+   "[square (diamond) inside triangle]",
+   "[pentagon inside triangle]"
+  ],
+  "a": 4,
+  "topic": "non_verbal",
+  "concept": "figure series",
+  "difficulty": 3,
+  "figure": true,
+  "key_ok": true,
+  "note": "Series: L inside hexagon, triangle inside pentagon, rectangle inside square, ?, hexagon inside an L shape. Each option is a figure inside a triangle within a square box."
+ },
+ {
+  "n": 40,
+  "section": "Reasoning",
+  "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+  "o": [
+   "[figure 1]",
+   "[figure 2]",
+   "[figure 3]",
+   "[figure 4]"
+  ],
+  "a": 4,
+  "topic": "non_verbal",
+  "concept": "figure series",
+  "difficulty": 4,
+  "figure": true,
+  "key_ok": true,
+  "note": "Five boxes, each with a central arrow and four nested symbols in the corners; options are images. Key accepted on visual plausibility; rule not fully derived."
+ },
+ {
+  "n": 41,
+  "section": "General Knowledge",
+  "q": "In which of the following Hindu Calendar months does the festival of Raksha Bandhan falls?",
+  "o": [
+   "Shravan",
+   "Chaitra",
+   "Ashadha",
+   "Kartik"
+  ],
+  "a": 1,
+  "topic": "art_culture",
+  "concept": "festival and Hindu calendar month",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 42,
+  "section": "General Knowledge",
+  "q": "Which of the following organisations was Keshub Chandra Sen primarily associated with?",
+  "o": [
+   "Akhil Bharatiya Vidyarthi Parishad",
+   "Rashtriya Swayamsevak Sangh",
+   "Brahmo Samaj",
+   "Satyashodhak Samaj"
+  ],
+  "a": 3,
+  "topic": "indian_history",
+  "concept": "social reform organisations",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 43,
+  "section": "General Knowledge",
+  "q": "Henry Vivian Derozio is associated with which of the following?",
+  "o": [
+   "Servants of India Society",
+   "Young Bengal Movement",
+   "Home Rule League",
+   "Bombay Presidency Association"
+  ],
+  "a": 2,
+  "topic": "indian_history",
+  "concept": "Derozio and Young Bengal",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 44,
+  "section": "General Knowledge",
+  "q": "Which of the following Articles of the Indian Constitution includes the provision for the prohibition of employment of children in factories?",
+  "o": [
+   "Article 27",
+   "Article 21",
+   "Article 17",
+   "Article 24"
+  ],
+  "a": 4,
+  "topic": "polity",
+  "concept": "Article on child labour",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 45,
+  "section": "General Knowledge",
+  "q": "Which of the following is a Vitamin?",
+  "o": [
+   "Folic Acid",
+   "Carbolic acid",
+   "Acetic acid",
+   "Formic acid"
+  ],
+  "a": 1,
+  "topic": "general_science",
+  "concept": "vitamins",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 46,
+  "section": "General Knowledge",
+  "q": "Which of the following cities was the capital of British India before the capital shifted to Delhi in 1911?",
+  "o": [
+   "Jamshedpur",
+   "Calcutta",
+   "Madras",
+   "Mysore"
+  ],
+  "a": 2,
+  "topic": "indian_history",
+  "concept": "capital of British India",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 47,
+  "section": "General Knowledge",
+  "q": "Which of the following is a UNESCO site situated in West Bengal?",
+  "o": [
+   "Eklakhi Mausoleum",
+   "Victoria Memorial",
+   "Jaldapara National Park",
+   "Darjeeling Himalayan Railway"
+  ],
+  "a": 4,
+  "topic": "west_bengal_gk",
+  "concept": "UNESCO site in West Bengal",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 48,
+  "section": "General Knowledge",
+  "q": "Kulik Bird Sanctuary is situated in:",
+  "o": [
+   "Dakshin Dinajpur district",
+   "Malda district",
+   "Jalpaiguri district",
+   "Uttar Dinajpur district"
+  ],
+  "a": 4,
+  "topic": "west_bengal_gk",
+  "concept": "bird sanctuary location",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 49,
+  "section": "General Knowledge",
+  "q": "As of July 2023, who among the following is the current Chief Justice of Calcutta High Court?",
+  "o": [
+   "TS Sivagnanam",
+   "Augustine George Masih",
+   "Ashish Jitendra Desai",
+   "Alok Aradhe"
+  ],
+  "a": 1,
+  "topic": "current_affairs",
+  "concept": "Chief Justice of Calcutta High Court",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 50,
+  "section": "General Knowledge",
+  "q": "In which of the following districts of West Bengal is the Head Quarters of Bangiya Gramin Vikash Bank located?",
+  "o": [
+   "Cooch Behar",
+   "Murshidabad",
+   "Kalimpong",
+   "Darjeeling"
+  ],
+  "a": 2,
+  "topic": "west_bengal_gk",
+  "concept": "regional rural bank headquarters",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 51,
+  "section": "Arithmetic",
+  "q": "The value of (0.15) × [(2.4̄ × 0.6̄ × 3 × 0.16̄) × [0.(27)̄ × (0.83̄ ÷ 0.16̄)]] is:",
+  "o": [
+   "1.6̄",
+   "0.16̄",
+   "1.(16)̄",
+   "0.(116)̄"
+  ],
+  "a": 2,
+  "topic": "simplification",
+  "concept": "recurring decimals",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "Bar notation: 2.4̄, 0.6̄, 0.16̄ and 0.83̄ repeat the last digit; 0.(27)̄, 1.(16)̄, 0.(116)̄ repeat the bracketed block."
+ },
+ {
+  "n": 52,
+  "section": "Arithmetic",
+  "q": "If the sum of two numbers is 68 and the HCF and LCM of these numbers are 6 and 88, respectively, then the sum of the reciprocals of the numbers is equal to:",
+  "o": [
+   "16/132",
+   "17/134",
+   "17/132",
+   "16/134"
+  ],
+  "a": 3,
+  "topic": "number_system",
+  "concept": "HCF, LCM and reciprocals",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": "Data is inconsistent (HCF 6 does not divide LCM 88, no such integers); the key is the formula answer sum/(HCF x LCM) = 68/528."
+ },
+ {
+  "n": 53,
+  "section": "Arithmetic",
+  "q": "The average runs scored by a batsman in 15 innings is 22. If he scored 120 runs in the 15th inning and 78 runs in the 16th inning, then calculate the difference between the average runs scored by him in 14 innings and 16 innings.",
+  "o": [
+   "7.5",
+   "8.5",
+   "9.5",
+   "10.5"
+  ],
+  "a": 4,
+  "topic": "average",
+  "concept": "batting average",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 54,
+  "section": "Arithmetic",
+  "q": "If the numerator of a fraction be increased by 20% and its denominator be decreased by 12%, the value of the fraction is 12/11. Find the original fraction.",
+  "o": [
+   "4/7",
+   "4/5",
+   "3/5",
+   "2/5"
+  ],
+  "a": 2,
+  "topic": "percentage",
+  "concept": "change in a fraction",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 55,
+  "section": "Arithmetic",
+  "q": "When Sujatha sells an article A at a profit of 18% and article B at a loss of 25%, she has no loss or profit. When she sells A at a profit of 20% and B at a loss of 15%, she gains ₹46. What is the difference between the selling prices of A and B in the second case?",
+  "o": [
+   "₹290",
+   "₹294",
+   "₹320",
+   "₹325"
+  ],
+  "a": 2,
+  "topic": "profit_loss",
+  "concept": "two articles with profit and loss",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 56,
+  "section": "Arithmetic",
+  "q": "If x/4 = y/5 = z/3, then find the value of (x+y+z)/z.",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 4,
+  "topic": "ratio_proportion",
+  "concept": "equal ratios",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 57,
+  "section": "Arithmetic",
+  "q": "X, Y and Z started a partnership and invested ₹54,000, ₹72,000, and ₹81,000, respectively. After 4 months, Y retired from the business. If at the end of the year, the profit earned by Z was ₹1,35,000, then the profit earned by Y would have been:",
+  "o": [
+   "₹67,500",
+   "₹53,000",
+   "₹40,000",
+   "₹35,500"
+  ],
+  "a": 3,
+  "topic": "partnership",
+  "concept": "profit share with a partner retiring",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 58,
+  "section": "Arithmetic",
+  "q": "Devi takes a loan of ₹500 at 4% simple interest. She returns ₹250 at the end of 1 year. In order to clear her dues at the end of 2 years, she would pay: (by taking integral value)",
+  "o": [
+   "₹240",
+   "₹280",
+   "₹270",
+   "₹260"
+  ],
+  "a": 2,
+  "topic": "interest",
+  "concept": "simple interest with part repayment",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 59,
+  "section": "Arithmetic",
+  "q": "A man rows a certain distance in a river upstream in 3 h 10 min, and twice the distance downstream in 90 min. What is the ratio of the speed of his rowing in still water to the speed of the current?",
+  "o": [
+   "27 : 19",
+   "17 : 9",
+   "37 : 19",
+   "47 : 29"
+  ],
+  "a": 4,
+  "topic": "time_speed_distance",
+  "concept": "boats and streams",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 60,
+  "section": "Arithmetic",
+  "q": "A car tyre has two punctures. The first puncture alone would have made the tyre flat in 8 min, and the second alone would have done it in 5 min. If air leeks out at a constant rate, how long does it take both the punctures together to make it flat?",
+  "o": [
+   "2 1/13 min",
+   "4 1/13 min",
+   "3 1/13 min",
+   "5 1/13 min"
+  ],
+  "a": 3,
+  "topic": "time_work",
+  "concept": "two leaks working together",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 61,
+  "section": "English",
+  "q": "Select the option that can be used as a one-word substitute for the underlined group of words.\n\nWith the two factions reaching an/a situation in which no progress was possible no decision could be taken about the party president.",
+  "o": [
+   "overcrowding",
+   "scrape",
+   "impasse",
+   "congestion"
+  ],
+  "a": 3,
+  "topic": "one_word_substitution",
+  "concept": "word for a deadlock",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": "Underlined: situation in which no progress was possible"
+ },
+ {
+  "n": 62,
+  "section": "English",
+  "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. These types of industries can be either manufacturing industries or service providers.\nB. Small-scale industries (SSIs) are the building blocks of the economy of any country.\nC. They play an essential role in generating employment.\nD. Small-scale industries are labour intensive, require less capital and undertake production at a small scale.",
+  "o": [
+   "BCDA",
+   "CDAB",
+   "CBAD",
+   "ACBD"
+  ],
+  "a": 1,
+  "topic": "para_jumbles",
+  "concept": "sentence ordering",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 63,
+  "section": "English",
+  "q": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement’.\n\nTomorrow, Dhriti registers her name for admission into the college.",
+  "o": [
+   "have registered",
+   "will be registering",
+   "has registering",
+   "No improvement"
+  ],
+  "a": 2,
+  "topic": "sentence_improvement",
+  "concept": "future tense",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": "Underlined: registers"
+ },
+ {
+  "n": 64,
+  "section": "English",
+  "q": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement’.\n\nIf they had booking their tickets earlier, they would have got confirmed seats.",
+  "o": [
+   "had book",
+   "have booked",
+   "had booked",
+   "No improvement"
+  ],
+  "a": 3,
+  "topic": "sentence_improvement",
+  "concept": "third conditional",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": "Underlined: had booking"
+ },
+ {
+  "n": 65,
+  "section": "English",
+  "q": "Select the option that expresses the given sentence in active voice.\n\nDeepa’s mother was given a beautiful shawl by Deepa for her birthday.",
+  "o": [
+   "Deepa has given her mother a beautiful shawl for her birthday.",
+   "Deepa was giving her mother a beautiful shawl for her birthday.",
+   "Deepa gave her mother a beautiful shawl for her birthday.",
+   "Deepa had given her mother a beautiful shawl for her birthday."
+  ],
+  "a": 3,
+  "topic": "voice",
+  "concept": "passive to active",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 66,
+  "section": "English",
+  "q": "Select the most appropriate ANTONYM of the given word.\n\nWELDED",
+  "o": [
+   "Soldered",
+   "Bonded",
+   "Hardened",
+   "Separated"
+  ],
+  "a": 4,
+  "topic": "synonyms_antonyms",
+  "concept": "antonym",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 67,
+  "section": "English",
+  "q": "Select the most appropriate synonym of the given word.\n\nForgo",
+  "o": [
+   "Relinquish",
+   "Precede",
+   "Lead",
+   "Organise"
+  ],
+  "a": 1,
+  "topic": "synonyms_antonyms",
+  "concept": "synonym",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 68,
+  "section": "English",
+  "q": "The following sentence has been divided into parts. One of them may contain a spelling error. Select the segment that rectifies the spelling error. If you don’t find any error, mark ‘No error’ as your answer.\n\nA customer attacked a hotel staff member / when he refused to reduce the amount / of an unconnsumed dish from the bill.",
+  "o": [
+   "A customer attacked a hotel staff member",
+   "when he refused to reduce the amount",
+   "of an unconsumed dish from the bill",
+   "No error"
+  ],
+  "a": 3,
+  "topic": "spelling",
+  "concept": "spelling error in a sentence part",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 69,
+  "section": "English",
+  "q": "Select the most appropriate idiom/phrase that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’.\n\nMost colds and infections run their normal course for a week or seven days.",
+  "o": [
+   "run against the grain",
+   "run for your money",
+   "give one a runaround",
+   "No substitution required"
+  ],
+  "a": 4,
+  "topic": "idioms_phrases",
+  "concept": "run its course",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": "Underlined: run their normal course"
+ },
+ {
+  "n": 70,
+  "section": "English",
+  "q": "Select the most appropriate idiom/phrase that can substitute the underlined segment in the given sentence.\n\nWhen Pradeep squandered his money imprudently, everyone said “good things come to those who wait”.",
+  "o": [
+   "in for a penny, in for a pound",
+   "a fool and his money are soon parted",
+   "he had bigger fish to fry",
+   "he was saving it for a rainy day"
+  ],
+  "a": 2,
+  "topic": "idioms_phrases",
+  "concept": "proverb about wasting money",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": "Underlined: “good things come to those who wait”."
+ },
+ {
+  "n": 71,
+  "section": "Bengali",
+  "q": "ঈশ্বর গুপ্ত নীচের কোন্‌ পত্রিকার সম্পাদক ছিলেন?",
+  "o": [
+   "সংবাদ প্রভাকর",
+   "সমাচার চন্দ্রিকা",
+   "দিগ্‌দর্শন",
+   "বঙ্গদর্শন"
+  ],
+  "a": 1,
+  "topic": "bn_literature",
+  "concept": "editor of a periodical",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 72,
+  "section": "Bengali",
+  "q": "সঠিক বাক্যটি বেছে নিন।",
+  "o": [
+   "যখন এলো দৌড়ে এলাম বাড়ি আমি চলে তখন বৃষ্টি।",
+   "যখন বৃষ্টি এলো তখন আমি দৌড়ে বাড়ি চলে এলাম।",
+   "এলো দৌড়ে এলাম বাড়ি বৃষ্টি যখন তখন আমি চলে।",
+   "এলাম বাড়ি বৃষ্টি এলো দৌড়ে এলাম তখন আমি চলে যখন।"
+  ],
+  "a": 2,
+  "topic": "bn_other",
+  "concept": "correct sentence order",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 73,
+  "section": "Bengali",
+  "q": "নীচের চারটি বিকল্পের মধ্যে সঠিক বানান কোন্‌টি?",
+  "o": [
+   "পরিষেবা",
+   "পরিশেবা",
+   "পড়িসেবা",
+   "পরীসেবা"
+  ],
+  "a": 1,
+  "topic": "bn_spelling",
+  "concept": "correct spelling",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 74,
+  "section": "Bengali",
+  "q": "‘বারণ’ পদটির একটি সমার্থক শব্দ হল --",
+  "o": [
+   "ভূখণ্ড",
+   "ঘোটক",
+   "হস্তী",
+   "জলাশয়"
+  ],
+  "a": 3,
+  "topic": "bn_synonyms",
+  "concept": "synonym of বারণ",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 75,
+  "section": "Bengali",
+  "q": "কেন্দ্রাভিগ’ পদটির বিপরীত শব্দ কী?",
+  "o": [
+   "কেন্দ্রাতীত",
+   "কেন্দ্রাতিগ",
+   "কেন্দ্রহীন",
+   "কেন্দ্রীয়"
+  ],
+  "a": 2,
+  "topic": "bn_antonyms",
+  "concept": "antonym of কেন্দ্রাভিগ",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": "ভ in the question and ত in option 2 are very close at this scan resolution; checked against ভ elsewhere on the same sheet. Opening quote mark missing as seen."
+ },
+ {
+  "n": 76,
+  "section": "Bengali",
+  "q": "কাঁঠালের আমসত্ত্ব’ – এর সঠিক অর্থ কী?",
+  "o": [
+   "এক প্রকার লোকখাদ্য",
+   "অসম্ভব বস্তু",
+   "ব্যবহারিক অভিজ্ঞতা",
+   "অনভিজ্ঞ"
+  ],
+  "a": 2,
+  "topic": "bn_idioms",
+  "concept": "কাঁঠালের আমসত্ত্ব",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 77,
+  "section": "Bengali",
+  "q": "‘ব্যাঙের আধুলি’ – এর সঠিক অর্থ কী?",
+  "o": [
+   "কৃপণের সঞ্চয়",
+   "দরিদ্রের সঞ্চয়",
+   "সারা জীবনের সঞ্চয়",
+   "ধনীর সঞ্চয়"
+  ],
+  "a": 2,
+  "topic": "bn_idioms",
+  "concept": "ব্যাঙের আধুলি",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 78,
+  "section": "Bengali",
+  "q": "রাইচরণ বলিল, ‘তবে তুমি গাড়িতে বসে থাকো, আমি চট করে ফুল তুলে আনছি। খবরদার, জলের ধারে যেয়ো না।’ বলিয়া হাঁটুর উপর কাপড় তুলিয়া কদম্ব-বৃক্ষের অভিমুখে চলিল।\n\nকিন্তু, ঐ-যে জলের ধারে যাইতে নিষেধ করিয়া গেল, তাহাতে শিশুর মন কদম্ব ফুল হইতে প্রত্যাবৃত্ত হইয়া সেই মুহূর্তেই জলের দিকে ধাবিত হইল। দেখিল, জল খল্‌খল্‌ ছল্‌ছল্‌ করিয়া ছুটিয়া চলিয়াছে; যেন দুষ্টামি করিয়া কোন্‌-এক বৃহৎ রাইচরণের হাত এড়াইয়া এক লক্ষ শিশুপ্রবাহ সহাস্য কলস্বরে নিষিদ্ধ স্থানাভিমুখে দ্রুত বেগে পলায়ন করিতেছে।\n\nতাহাদের সেই অসাধু দৃষ্টান্তে মানবশিশুর চিত্ত চঞ্চল হইয়া উঠিল। গাড়ি হইতে আস্তে আস্তে নামিয়া জলের ধারে গেল, একটা দীর্ঘ তৃণ কুড়াইয়া লইয়া তাহাকে ছিপ কল্পনা করিয়া ঝুঁকিয়া মাছ ধরিতে লাগিল দুরন্ত জলরাশি অস্ফুট কলভাষায় শিশুকে বার বার আপনাদের খেলাঘরে আহ্বান করিল।\n\nএকবার ঝপ্‌ করিয়া একটা শব্দ হইল, কিন্তু বর্ষার পদ্মাতীরে এমন শব্দ কত শোনা যায়। রাইচরণ আঁচল ভরিয়া কদম্বফুল তুলিল। গাছ হইতে নামিয়া সহাস্যমুখে গাড়ির কাছে আসিয়া দেখিল, কেহ নাই। চারি দিকে চাহিয়া দেখিল কোথাও কাহারো কোনো চিহ্ন নাই।\n\nরাইচরণের নিষেধ শুনে শিশুর প্রতিক্রিয়া কেমন ছিল?",
+  "o": [
+   "সে বাড়ির দিকে ফিরে গেল",
+   "নিষেধ শুনে চুপ করে বসে রইল",
+   "নিষেধ অমান্য করার এক অমোঘ আকাঙ্ক্ষায় মন ভরে গেল",
+   "সে বসে কাঁদতে লাগল"
+  ],
+  "a": 3,
+  "topic": "bn_comprehension",
+  "concept": "child's reaction to a warning",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 79,
+  "section": "Bengali",
+  "q": "রাইচরণ বলিল, ‘তবে তুমি গাড়িতে বসে থাকো, আমি চট করে ফুল তুলে আনছি। খবরদার, জলের ধারে যেয়ো না।’ বলিয়া হাঁটুর উপর কাপড় তুলিয়া কদম্ব-বৃক্ষের অভিমুখে চলিল।\n\nকিন্তু, ঐ-যে জলের ধারে যাইতে নিষেধ করিয়া গেল, তাহাতে শিশুর মন কদম্ব ফুল হইতে প্রত্যাবৃত্ত হইয়া সেই মুহূর্তেই জলের দিকে ধাবিত হইল। দেখিল, জল খল্‌খল্‌ ছল্‌ছল্‌ করিয়া ছুটিয়া চলিয়াছে; যেন দুষ্টামি করিয়া কোন্‌-এক বৃহৎ রাইচরণের হাত এড়াইয়া এক লক্ষ শিশুপ্রবাহ সহাস্য কলস্বরে নিষিদ্ধ স্থানাভিমুখে দ্রুত বেগে পলায়ন করিতেছে।\n\nতাহাদের সেই অসাধু দৃষ্টান্তে মানবশিশুর চিত্ত চঞ্চল হইয়া উঠিল। গাড়ি হইতে আস্তে আস্তে নামিয়া জলের ধারে গেল, একটা দীর্ঘ তৃণ কুড়াইয়া লইয়া তাহাকে ছিপ কল্পনা করিয়া ঝুঁকিয়া মাছ ধরিতে লাগিল দুরন্ত জলরাশি অস্ফুট কলভাষায় শিশুকে বার বার আপনাদের খেলাঘরে আহ্বান করিল।\n\nএকবার ঝপ্‌ করিয়া একটা শব্দ হইল, কিন্তু বর্ষার পদ্মাতীরে এমন শব্দ কত শোনা যায়। রাইচরণ আঁচল ভরিয়া কদম্বফুল তুলিল। গাছ হইতে নামিয়া সহাস্যমুখে গাড়ির কাছে আসিয়া দেখিল, কেহ নাই। চারি দিকে চাহিয়া দেখিল কোথাও কাহারো কোনো চিহ্ন নাই।\n\nতাহাদের সেই অসাধু দৃষ্টান্তে মানবশিশুর চিত্ত চঞ্চল হইয়া উঠিল। রেখাঙ্কিত পদটির কারক বিশ্লেষণ করুন।",
+  "o": [
+   "কর্মকারক",
+   "অপাদান কারক",
+   "কর্তৃকারক",
+   "নিমিত্ত কারক"
+  ],
+  "a": 1,
+  "topic": "bn_karak",
+  "concept": "karak of the underlined word",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": false,
+  "note": "Underlined: চিত্ত. It is the subject of চঞ্চল হইয়া উঠিল (কর্তৃকারক, option 3); ticked কর্মকারক looks wrong."
+ },
+ {
+  "n": 80,
+  "section": "Bengali",
+  "q": "রাইচরণ বলিল, ‘তবে তুমি গাড়িতে বসে থাকো, আমি চট করে ফুল তুলে আনছি। খবরদার, জলের ধারে যেয়ো না।’ বলিয়া হাঁটুর উপর কাপড় তুলিয়া কদম্ব-বৃক্ষের অভিমুখে চলিল।\n\nকিন্তু, ঐ-যে জলের ধারে যাইতে নিষেধ করিয়া গেল, তাহাতে শিশুর মন কদম্ব ফুল হইতে প্রত্যাবৃত্ত হইয়া সেই মুহূর্তেই জলের দিকে ধাবিত হইল। দেখিল, জল খল্‌খল্‌ ছল্‌ছল্‌ করিয়া ছুটিয়া চলিয়াছে; যেন দুষ্টামি করিয়া কোন্‌-এক বৃহৎ রাইচরণের হাত এড়াইয়া এক লক্ষ শিশুপ্রবাহ সহাস্য কলস্বরে নিষিদ্ধ স্থানাভিমুখে দ্রুত বেগে পলায়ন করিতেছে।\n\nতাহাদের সেই অসাধু দৃষ্টান্তে মানবশিশুর চিত্ত চঞ্চল হইয়া উঠিল। গাড়ি হইতে আস্তে আস্তে নামিয়া জলের ধারে গেল, একটা দীর্ঘ তৃণ কুড়াইয়া লইয়া তাহাকে ছিপ কল্পনা করিয়া ঝুঁকিয়া মাছ ধরিতে লাগিল দুরন্ত জলরাশি অস্ফুট কলভাষায় শিশুকে বার বার আপনাদের খেলাঘরে আহ্বান করিল।\n\nএকবার ঝপ্‌ করিয়া একটা শব্দ হইল, কিন্তু বর্ষার পদ্মাতীরে এমন শব্দ কত শোনা যায়। রাইচরণ আঁচল ভরিয়া কদম্বফুল তুলিল। গাছ হইতে নামিয়া সহাস্যমুখে গাড়ির কাছে আসিয়া দেখিল, কেহ নাই। চারি দিকে চাহিয়া দেখিল কোথাও কাহারো কোনো চিহ্ন নাই।\n\n‘একবার ঝপ্‌ করিয়া একটা শব্দ হইল’ – এর অর্থ কী?",
+  "o": [
+   "পদ্মার জলে ছেলেটি মাটির ঢেলা ফেলল",
+   "পদ্মার জলে রাইচরণ পড়ে গেল",
+   "পদ্মার জলে ছেলেটি নিজে পড়ে গেল",
+   "পদ্মার জলে ছেলেটির গাড়ি পড়ে গেল"
+  ],
+  "a": 3,
+  "topic": "bn_comprehension",
+  "concept": "meaning of the splash sound",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 91,
+  "section": "MS Office",
+  "q": "In Microsoft 365 PowerPoint, to create a new presentation, after opening the PowerPoint select _______ or select one of the themes in File tab.",
+  "o": [
+   "Blank Presentation",
+   "Empty Presentation",
+   "Title Slide",
+   "Title and Content Slide"
+  ],
+  "a": 1,
+  "topic": "ms_powerpoint",
+  "concept": "creating a new presentation",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 92,
+  "section": "MS Office",
+  "q": "Which of the following is NOT a valid extension of a Microsoft 365 PowerPoint file?",
+  "o": [
+   ".pptx",
+   ".ppsx",
+   ".potx",
+   ".pbt"
+  ],
+  "a": 4,
+  "topic": "ms_powerpoint",
+  "concept": "file extensions",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 93,
+  "section": "MS Office",
+  "q": "In Microsoft 365 PowerPoint, which keyboard shortcut is used to insert a hyperlink?",
+  "o": [
+   "Ctrl + K",
+   "Ctrl + H",
+   "Ctrl + I",
+   "Ctrl + L"
+  ],
+  "a": 1,
+  "topic": "ms_powerpoint",
+  "concept": "hyperlink shortcut",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 94,
+  "section": "MS Office",
+  "q": "In Microsoft 365 PowerPoint, which keyboard shortcut is used to open a presentation?",
+  "o": [
+   "Ctrl + O",
+   "Ctrl + P",
+   "Ctrl + S",
+   "Ctrl + T"
+  ],
+  "a": 1,
+  "topic": "ms_powerpoint",
+  "concept": "open shortcut",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 95,
+  "section": "MS Office",
+  "q": "In Microsoft 365 PowerPoint, which keyboard shortcut is used to close PowerPoint?",
+  "o": [
+   "Ctrl + C",
+   "Ctrl + X",
+   "Ctrl + Q",
+   "Ctrl + Z"
+  ],
+  "a": 3,
+  "topic": "ms_powerpoint",
+  "concept": "close application shortcut",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 96,
+  "section": "MS Office",
+  "q": "In a Microsoft PowerPoint presentation, the special effects used to introduce slides are called _______.",
+  "o": [
+   "transitions",
+   "animations",
+   "entry effect",
+   "exit effect"
+  ],
+  "a": 1,
+  "topic": "ms_powerpoint",
+  "concept": "slide transitions",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 97,
+  "section": "MS Office",
+  "q": "In Microsoft Excel 2021, the function ADDRESS(2,3) returns ______.",
+  "o": [
+   "$C$2",
+   "$B$3",
+   "$C$3",
+   "$B$2"
+  ],
+  "a": 1,
+  "topic": "ms_excel",
+  "concept": "ADDRESS function",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 98,
+  "section": "MS Office",
+  "q": "In Microsoft Excel 2021, which keyboard shortcut is used to open a workbook?",
+  "o": [
+   "Shift + W",
+   "Shift + O",
+   "Ctrl + W",
+   "Ctrl + O"
+  ],
+  "a": 4,
+  "topic": "ms_excel",
+  "concept": "open shortcut",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 99,
+  "section": "MS Office",
+  "q": "In Microsoft Excel, use the _________ when you want to compare multiple values across a few categories.",
+  "o": [
+   "column chart",
+   "pie chart",
+   "line chart",
+   "area chart"
+  ],
+  "a": 1,
+  "topic": "ms_excel",
+  "concept": "choosing a chart type",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 100,
+  "section": "MS Office",
+  "q": "In Microsoft 365 Excel, to which function category does the function ‘TRUNC’ belong?",
+  "o": [
+   "Statistical",
+   "Math and trigonometry",
+   "Logical",
+   "Information"
+  ],
+  "a": 2,
+  "topic": "ms_excel",
+  "concept": "function categories",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 101,
+  "section": "MS Office",
+  "q": "In Microsoft Excel 2021, which keyboard shortcut will enter the current date?",
+  "o": [
+   "Ctrl + Semicolon",
+   "Ctrl + Colon",
+   "Ctrl + Minus Sign",
+   "Ctrl + Comma"
+  ],
+  "a": 1,
+  "topic": "ms_excel",
+  "concept": "current date shortcut",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 102,
+  "section": "MS Office",
+  "q": "In Microsoft Word 2021, when you start a paragraph with a(n) ________ and a space, Word displays the AutoCorrect Options button and begins building a bulleted list.",
+  "o": [
+   "asterisk",
+   "ampersand",
+   "percentage",
+   "dollar sign"
+  ],
+  "a": 1,
+  "topic": "ms_word",
+  "concept": "automatic bulleted list",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 103,
+  "section": "MS Office",
+  "q": "In Microsoft Word 2021, on which tab is Clipboard group found?",
+  "o": [
+   "Insert",
+   "View",
+   "Home",
+   "Review"
+  ],
+  "a": 3,
+  "topic": "ms_word",
+  "concept": "ribbon tab of Clipboard group",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 104,
+  "section": "MS Office",
+  "q": "In Microsoft Word 2021, which of the following is NOT a vertical text align option?",
+  "o": [
+   "Top",
+   "Middle",
+   "Bottom",
+   "Center"
+  ],
+  "a": 2,
+  "topic": "ms_word",
+  "concept": "vertical alignment options",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": false,
+  "note": "Page Setup vertical alignment lists Top, Center, Justified, Bottom (key fits), but text box/table alignment uses Top, Middle, Bottom, making Center defensible."
+ },
+ {
+  "n": 105,
+  "section": "MS Office",
+  "q": "In Microsoft Word 2021, which tab contains the ‘Borders’ option?",
+  "o": [
+   "Edit",
+   "File",
+   "Home",
+   "Tools"
+  ],
+  "a": 3,
+  "topic": "ms_word",
+  "concept": "ribbon tab of Borders",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 106,
+  "section": "MS Office",
+  "q": "In Microsoft Word 2021, which keyboard shortcut is used to align the text to the right?",
+  "o": [
+   "Ctrl + R",
+   "Alt + R",
+   "Shift + R",
+   "Insert + R"
+  ],
+  "a": 1,
+  "topic": "ms_word",
+  "concept": "right align shortcut",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 107,
+  "section": "MS Office",
+  "q": "Which of the following is/are NOT part of the Central Processing Unit?",
+  "o": [
+   "Registers",
+   "Control Unit",
+   "Arithmetic Logic Unit",
+   "Input Unit"
+  ],
+  "a": 4,
+  "topic": "computer_fundamentals",
+  "concept": "parts of the CPU",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 108,
+  "section": "MS Office",
+  "q": "Which of the following is believed to be a general-purpose, fully program-controlled, automatic mechanical digital computer?",
+  "o": [
+   "ENIAC",
+   "Pascaline",
+   "Difference Engine",
+   "Analytical Engine"
+  ],
+  "a": null,
+  "topic": "computer_fundamentals",
+  "concept": "history of computers",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": false,
+  "note": "No option ticked. Paper says: discrepancy found in question/answer, full marks awarded to all candidates. Analytical Engine (4) is the likely intended answer."
+ },
+ {
+  "n": 109,
+  "section": "MS Office",
+  "q": "The goal of _______ is to identify, rectify, and correct security issues in applications within an organization.",
+  "o": [
+   "Spyware",
+   "Application Security",
+   "Firewall",
+   "Malware"
+  ],
+  "a": 2,
+  "topic": "computer_fundamentals",
+  "concept": "application security",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 110,
+  "section": "MS Office",
+  "q": "Which of the following is NOT an example of an application software?",
+  "o": [
+   "CRM system",
+   "ERP system",
+   "MS Word",
+   "Compiler"
+  ],
+  "a": 4,
+  "topic": "computer_fundamentals",
+  "concept": "types of software",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ }
+]

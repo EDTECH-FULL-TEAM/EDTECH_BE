@@ -1,0 +1,181 @@
+# ASRB and WBSETCL: implementation plan
+
+Date: 2026-12-28. **Status: waiting for owner approval. Nothing is built.** The facts behind this plan are in `ASRB_WBSETCL_EXAM_RESEARCH.md`.
+
+Order of importance: authenticity → syllabus coverage → question quality → PYQ relevance → exam readiness → quantity.
+
+## 1. Exam category structure
+
+| Category | Exam | Stages |
+|---|---|---|
+| `ASRB` | `ASRB_T3_T4_IT` | Prelims (100 Q, 60 min, −0.25) and Mains IT (100 Q, 300 marks, 120 min, −1) |
+| `WBSETCL` | `WBSETCL_OE` | One computer test (85 Q, 90 min, −0.33, part minimums) |
+
+Both appear on `/exams` with the existing card design. Each exam page shows: overview, posts, official syllabus, pattern, subjects, chapters, real papers, mocks, model papers, important topics, roadmap and progress. Other ASRB groups or WBSETCL posts can be added later as further exams in the same category.
+
+## 2. Subjects and chapters
+
+| Subject | Chapters | New? |
+|---|---|---|
+| Quantitative Aptitude | Existing 15, plus geometry, trigonometry, charts, linear graphs; mensuration gains the missing solids | Extended |
+| Reasoning | Existing 7, plus alphabet, classification, ranking, inequality, Venn, statement and conclusion, figures | Extended |
+| English | Existing 18, plus sentence order | Extended |
+| General Knowledge | Existing topics, plus Indian scientific research | Extended |
+| Bengali language | Passage, spelling, synonyms, antonyms, idioms, karak, sandhi, word classes, sentence order, literature | **New** |
+| MS Office and computer | Word, Excel, PowerPoint, computer basics | **New** |
+| General Agriculture | The 7 official units | **New** |
+| Information Technology | The 10 official units | **New** |
+
+Subjects show only under the exams that need them, so SSC and WBPSC students see no change.
+
+## 3. Labels
+
+| Label the student sees | Stored as | Rule |
+|---|---|---|
+| Verified previous-year question | `OFFICIAL_VERIFIED` | Only from an official paper, with link, year, shift and question number, compared with the page |
+| Official model question | `OFFICIAL_MODEL` (new value) | Only from a paper issued by the recruiting body; none found so far |
+| PYQ-inspired practice | `ADAPTED_PYQ` | Written on the pattern of a named real question |
+| New practice question | `ORIGINAL_PRACTICE` | Everything else we write |
+
+- A real question keeps the name of its own exam. A question from the WBSETCL Assistant Engineer (IT & CS) paper shown to an ASRB student says "WBSETCL AE (IT & CS) 2023", never "ASRB PYQ".
+- Officially cancelled questions are not published. Questions whose official answer looks doubtful are held back.
+
+## 4. Reusing existing questions
+
+1. One question, many exams: add the new exam to the question's existing list of target exams. No copies.
+2. Tag by chapter, using the verified topic lists. Never tag a whole subject.
+3. Leave out questions that do not suit the exam: WBPSC-only descriptive facts, very hard WBCS items, out-of-date current affairs, and Bengali-only wording.
+4. Existing real questions keep their original exam name. They can be offered as practice for the new exams, but they do not count as that exam's PYQs.
+5. Topic mastery is shared, so earlier progress counts. Readiness is worked out separately for each exam from its own weights and mocks.
+
+## 5. Coverage and questions needed
+
+How "required new" is worked out:
+
+- Target: 25 mocks per exam with no question repeated between mocks.
+- New subjects get 20% extra, to allow for rejected questions and later replacement.
+- Extended subjects: 25 per missing ASRB Quant item, 40 per missing WBSETCL Reasoning topic, 40 for sentence order, and 50 for scientific research.
+- "Existing relevant" is the size of the matching bank before the suitability check, so the final tagged number will be lower.
+- "Missing topics" means topics with fewer than 20 published questions.
+
+### WBSETCL Office Executive
+
+| Subject | Existing relevant | Usable real questions, 2023 OE papers | Missing topics | Mock need (25) | Required new | Coverage | Priority |
+|---|---:|---:|---|---:|---:|---:|---|
+| Bengali | 0 | 19 | All | 250 | 300 | 0% | 1 |
+| MS Office | about 34 | 33 | Word, Excel, PowerPoint | 500 | 600 | about 10% | 1 |
+| Reasoning | about 2,300 | 71 | 7 topics | 375 | 280 | 59% | 2 |
+| English | about 3,900 | 20 | Sentence order | 250 | 40 | 90% | 3 |
+| Arithmetic | about 7,600 | 20 | None | 500 | 0 | 100% | 3 |
+| GK | about 14,400 | 20 | None; keep current affairs fresh | 250 | 0 | 100% | 4 |
+| **Total** | | **183** | | **2,125** | **1,220** | **about 59%** | |
+
+A further 117 usable questions on shared subjects (aptitude, English, Bengali) come from three other official WBSETCL 2023 papers: AE Electrical, AE IT & CS and Technician Grade III. They keep their own paper's name.
+
+### ASRB T-3 / T-4, Information Technology
+
+| Subject | Existing relevant | Official ASRB PYQs | Missing topics | Mock need (25) | Required new | Coverage | Priority |
+|---|---:|---:|---|---:|---:|---:|---|
+| General Agriculture | about 86, scattered | 0 | All 7 units | 625 | 750 | 0% | 1 |
+| Quantitative Aptitude | about 7,600 | 0 | 21 of 36 items | 625 | 525 | about 42% | 2 |
+| General English | about 3,900 | 0 | None | 625 | 0 | 100% | 4 |
+| GK | about 14,400 | 0 | Scientific research | 625 | 50 | about 89% | 4 |
+| **Prelims total** | | **0** | | **2,500** | **1,325** | **about 58%** | |
+| **IT (Mains)** | about 7 | 0 (36 related questions in the WBSETCL paper, before leaving out doubtful ones) | All 10 units | 2,500 | 3,000 | 0% | 1 |
+
+**Altogether about 5,545 new questions, of which 3,000 are IT.** This is the largest cost in the plan. That is why Mains mocks are built in steps (section 7).
+
+## 6. How new questions are made and checked
+
+1. Write in small sets by chapter, from the official syllabus. For Agriculture, use ICAR and government sources. For IT and MS Office, use the makers' own documentation and standard references.
+2. Give each question one correct answer, an explanation, Bengali support, and step-by-step working for maths. Technical terms stay in English.
+3. A second checker solves every question without seeing the answer. Any disagreement is settled from a source, or the question is dropped.
+4. Maths answers are also worked out by code. Programming output questions are run.
+5. Duplicate check against the whole bank and within the set.
+6. MS Office questions name the version when the answer depends on it.
+7. Laws, office-holders and institutions carry a "checked on" date.
+
+## 7. Mocks
+
+| | WBSETCL | ASRB Prelims | ASRB Mains IT |
+|---|---|---|---|
+| Questions / marks | 85 / 85 | 100 / 100 | 100 / 300 |
+| Time | 90 min | 60 min | 120 min |
+| Sections | Bengali 10, English 10, Arithmetic 20, Reasoning 15, GK 10, MS Office 20 | 25 each: GK, English, Quant, Agriculture | 10 units, 10 questions each |
+| Marking | +1 / −0.33 | +1 / −0.25 | +3 / −1 |
+| Pass line shown | Category minimum, Bengali 4, MS Office 8 | Category minimum | Category minimum |
+| Levels | 5 foundation, 15 exam, 5 advanced | 5 foundation, 15 exam, 5 advanced | First 10, then 20, then 25, in the same proportions |
+
+- WBSETCL topic mix follows the 2023 papers, scaled to 2026. For example, 15 Reasoning questions give about 2 seating, 1–2 each of series, analogy and alphabet, and the rest rotate.
+- Equal shares for the 10 IT units are **our assumption**, because the official syllabus gives no weights. The mock page will say so.
+- A mock is published only when every question in it has passed the checks. If there is enough good content for only 12 mocks, 12 are shown.
+- Test language: English by default, as in the real exam, with a switch to Bengali help in practice and review.
+
+## 8. Model papers
+
+- `/model-papers` gets an exam picker: WBPSC Clerkship, WBSETCL, ASRB. The 15 Clerkship papers and students' results stay as they are.
+- The two official 2023 WBSETCL papers are offered as **real papers in the 2023 pattern** (100 questions, no negative marking). A note explains that 2026 is different, that some questions were cancelled or held back, and links to the official PDF.
+- Papers we make are labelled "Platform model paper". Start with 5 for WBSETCL and 5 for ASRB Prelims, using questions kept apart from the mocks. These need about 425 and 500 more questions: existing strong topics supply most of them, and Bengali, MS Office and Agriculture need about 50, 100 and 125 beyond the table above, or fewer papers at first.
+- Exam mode hides all answers. Review mode shows answers, steps, shortcuts, difficulty and source. Neither exam has a written descriptive paper, so no model essays are needed.
+
+## 9. Database and API changes
+
+| Change | Where |
+|---|---|
+| Two category codes, and the ASRB Mains stage | `src/models/constants.js`, `db/seed/catalog.js`, `db/seed/exams.js` |
+| New subjects and topics | `db/seed/catalog.js`, `db/seed/topic-summaries/` |
+| One shared category-to-stage list, replacing the copies in scripts | `scripts/addCategoryTargets.js`, `generateAndSeed.js`, `seedGkFacts.js`, `seedHardBanks.js`, `seedProfitLossHard.js`, `db/seed/topic-summaries/index.js` |
+| Topic-by-topic tagging rules for the new exams | `src/db/bootstrap.js` and the tagging script |
+| `OFFICIAL_MODEL` source type; the two official sites added to the trusted hosts | `src/models/Question.js`, `questionProvenance.js`, `examStyleJson.js` |
+| Import that skips cancelled questions | `src/services/importers/examStyleJson.js` |
+| Model papers for many exams, marks by exam, part minimums | `src/services/modelPapers.service.js`, `db/model_papers/`, `scripts/buildModelPapers.js` |
+| Target exam, today's plan, syllabus map and starting test know the new exams | `targetExam.service.js`, `today.service.js`, `syllabusMap.service.js`, `diagnostic.logic.js` |
+
+All changes add to what exists. No student record is changed or deleted, and no question is copied. Content loads when the server starts, as it does today.
+
+## 10. Frontend changes
+
+- New exam cards and category routes (`lib/routes.js`, `CategorySelect.jsx`, `HomePage.jsx`).
+- Exam picker on `ModelPapersPage.jsx`.
+- Result page: part-wise marks, minimum reached or not, accuracy, time per question, weak topics.
+- Roadmap page on the existing study plan pattern: what to study first, weak topics, revision due, when to take a mock.
+- Clear source labels on every question.
+- Phone and desktop checked; existing exam pages must look the same as before.
+
+## 11. Roadmap for the student
+
+1. **Both exams together:** percentage, ratio, profit and loss, interest, work, speed, English vocabulary and grammar, Indian history, polity, science.
+2. **WBSETCL first block:** MS Office shortcuts and ribbon tabs, Bengali idioms and spelling, seating, series.
+3. **ASRB Prelims block:** Agriculture units 1–3 and 5–7, then geometry, trigonometry and charts.
+4. **ASRB Mains block:** start early and keep a little every day, because Mains decides the job. Order: programming → DBMS → networking → OS → software engineering → web → database administration → servers → mobile → AI.
+5. One foundation mock after the first block, then exam-level mocks weekly, and advanced mocks only when exam-level scores are steady.
+
+## 12. Batches
+
+Each batch ends with tests, a report and a stop for review.
+
+| Batch | Work | Result |
+|---|---|---|
+| 1 | Categories, exam pages, shared category list, topic-wise tagging of existing questions | Both exams open, with honest question counts |
+| 2 | The 2023 WBSETCL real papers, every question compared with the page | Up to 183 real OE questions, two real papers |
+| 3 | MS Office and Bengali question sets; model paper system for many exams | First 5 WBSETCL mocks |
+| 4 | General Agriculture; geometry, trigonometry, charts | First 5 ASRB Prelims mocks |
+| 5 | IT units 5, 3, 2, 1 | IT chapter practice |
+| 6 | IT units 4, 6–10 | First Mains mocks |
+| 7 | Missing Reasoning topics; WBSETCL and ASRB Prelims mocks up to 25 | Full mock sets |
+| 8 | Mains mocks up to 20–25, roadmap, readiness, model papers | Complete |
+
+Batches 3 and 4 can change places if ASRB announces its Prelims date first. IT practice should not wait for the later batches if Mains preparation starts now.
+
+## 13. Testing
+
+- **Backend:** new categories, tagging rules, no cross-exam leaks, import of cancelled questions, marking (+1/−0.33, +1/−0.25, +3/−1), part minimums, old Clerkship papers unchanged.
+- **Content:** answer solved twice, duplicates, source link present, no practice question labelled as a PYQ, every mock matches its section counts.
+- **Frontend:** exam picker, exam mode hides answers, review mode shows them, phone and desktop, old exams unchanged.
+- **Live site:** after each deployment, compare the question counts with the local ones.
+
+## 14. Decisions for the owner
+
+1. Approve this plan and start Batch 1?
+2. ASRB Mains: build 10 mocks first and grow to 25 (recommended), or finish all 25 before showing any?
+3. Order: WBSETCL first (recommended, because real papers exist and less is missing), or ASRB Prelims first?

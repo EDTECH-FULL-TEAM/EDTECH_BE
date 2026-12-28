@@ -1,0 +1,1802 @@
+[
+ {
+  "n": 1,
+  "section": "Domain Knowledge",
+  "q": "For the internet, the top of the naming hierarchy is managed by an organization called ______.",
+  "o": [
+   "ICANN (Internet Corporation for Assigned Names and Numbers)",
+   "IAB (Internet Architecture Board)",
+   "RFC Editor (Request for Comments)",
+   "IETF (Internet Engineering Task Force)"
+  ],
+  "a": 1,
+  "topic": "computer_networking",
+  "concept": "ICANN manages the top of the DNS hierarchy",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 2,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a program, sometimes called an email reader, that accepts a variety of commands for composing, receiving, and replying to messages, as well as for manipulating mailboxes in the email system?",
+  "o": [
+   "Message transfer agents",
+   "User agent",
+   "Mail servers",
+   "Mailing lists"
+  ],
+  "a": 2,
+  "topic": "computer_networking",
+  "concept": "Email user agent",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 3,
+  "section": "Domain Knowledge",
+  "q": "Some parts of a web page are links to other pages in the form of a piece of text, icon, image etc. that are associated with another page. These parts are called ________.",
+  "o": [
+   "browsers",
+   "tabs",
+   "hyperlinks",
+   "cookies"
+  ],
+  "a": 3,
+  "topic": "web_development",
+  "concept": "Hyperlinks in web pages",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 4,
+  "section": "Domain Knowledge",
+  "q": "If a connection-oriented service is used by a network layer, a path from the source router all the way to the destination router must be established before any data packets can be sent and this connection is called a/an _____.",
+  "o": [
+   "inner circuit",
+   "physical circuit",
+   "outer circuit",
+   "virtual circuit"
+  ],
+  "a": 4,
+  "topic": "computer_networking",
+  "concept": "Connection-oriented network layer service: virtual circuit",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 5,
+  "section": "Domain Knowledge",
+  "q": "In the process of error correction and detection, the number of bit positions in which two codewords differ is calculated. What is this distance called?",
+  "o": [
+   "Non-linear distance",
+   "Linear distance",
+   "Block distance",
+   "Hamming distance"
+  ],
+  "a": 4,
+  "topic": "computer_networking",
+  "concept": "Hamming distance between codewords",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 6,
+  "section": "Domain Knowledge",
+  "q": "With reference to Multiple Access Control, which of the following protocols does the given description refer to?\n\n'When a station has data to send, it first listens to the channel to see if anyone else is transmitting at that moment. If the channel is idle, the stations sends its data. Otherwise, if the channel is busy, the station just waits until it becomes idle. Then the station transmits a frame. If a collision occurs, the station waits a random amount of time and starts all over again'.",
+  "o": [
+   "p-persistent CSMA",
+   "nonpersistent CSMA",
+   "1-persistent CSMA",
+   "CSMA with Collision Detection"
+  ],
+  "a": 3,
+  "topic": "computer_networking",
+  "concept": "Identify 1-persistent CSMA from its description",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 7,
+  "section": "Domain Knowledge",
+  "q": "With reference to Network layer design issues which of the following statements is/are true?\n(i) In datagram network circuit, setup is required\n(ii) In virtual-circuit network, each packet contains the full source and destination address.",
+  "o": [
+   "Only (i)",
+   "Only (ii)",
+   "Both (i) and (ii)",
+   "Neither (i) nor (ii)"
+  ],
+  "a": 4,
+  "topic": "computer_networking",
+  "concept": "Datagram versus virtual-circuit networks",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 8,
+  "section": "Domain Knowledge",
+  "q": "In which of the following ciphers is each letter or group of letters replaced by another letter or group of letters to disguise it?",
+  "o": [
+   "Substitution",
+   "Transposition",
+   "One-time pads",
+   "Diagonal basis"
+  ],
+  "a": 1,
+  "topic": "computer_networking",
+  "concept": "Substitution cipher (network security)",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 9,
+  "section": "Domain Knowledge",
+  "q": "The given figure represents which addressing mode (Where A = contents of an address field in the instruction)?",
+  "o": [
+   "Direct",
+   "Indirect",
+   "Stack",
+   "Immediate"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: indirect addressing mode",
+  "difficulty": 2,
+  "figure": true,
+  "key_ok": true,
+  "note": "Figure: instruction holds address field A; A points to a memory word, which in turn points to another memory word holding the Operand."
+ },
+ {
+  "n": 10,
+  "section": "Domain Knowledge",
+  "q": "Which of the following registers is connected to the address lines of the system bus and specifies the address in memory for a read or write operation?",
+  "o": [
+   "Program Counter (PC)",
+   "Memory Buffer Register (MBR)",
+   "Memory Address Register (MAR)",
+   "Instruction Register (IR)"
+  ],
+  "a": 3,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: Memory Address Register",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 11,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is an INVALID Direct Memory Access (DMA) configuration?",
+  "o": [
+   "Single-bus, detached DMA",
+   "Single-bus, integrated DMA-I/O",
+   "I/O bus",
+   "Double-bus, detached DMA"
+  ],
+  "a": 4,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: DMA configurations",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 12,
+  "section": "Domain Knowledge",
+  "q": "With reference to designing the instruction set, which of the following principles indicates that other elements of an instruction are independent of (not determined by) the opcode?",
+  "o": [
+   "Completeness",
+   "Orthogonality",
+   "Direct addressing",
+   "Parallelism"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: orthogonality in instruction set design",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 13,
+  "section": "Domain Knowledge",
+  "q": "Movement of data into or out of register and/or memory locations indicates which of the following types of instruction?",
+  "o": [
+   "Data storage",
+   "Data processing",
+   "Data movement",
+   "Control"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: instruction types",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "Follows Stallings' classification, where 'data movement' means I/O instructions."
+ },
+ {
+  "n": 14,
+  "section": "Domain Knowledge",
+  "q": "Which of the following methods of memory access is a random access type of memory that retrieves a word based on a portion of its contents rather than its address?",
+  "o": [
+   "Associative",
+   "Direct",
+   "Sequential",
+   "Indirect"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: associative memory access",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 15,
+  "section": "Domain Knowledge",
+  "q": "A two-way set-associative cache has lines of 16 bytes and a total size of 8 kB. The 64-MB main memory is byte addressable. What is the length of the tag bits in main memory address format?",
+  "o": [
+   "8",
+   "14",
+   "4",
+   "12"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: cache tag bits",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 16,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is NOT a valid type of attribute with reference to the ER-model?",
+  "o": [
+   "Underived",
+   "Single valued",
+   "Multi valued",
+   "Composite"
+  ],
+  "a": 1,
+  "topic": "dbms",
+  "concept": "ER model attribute types",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 17,
+  "section": "Domain Knowledge",
+  "q": "In a database management system, which file organization does the given statement refer to?\n\n'Any record can be placed anywhere in the file where there is space for the record. There is no ordering of records. Typically, there is a single file for each relation.'",
+  "o": [
+   "Hashing",
+   "Heap",
+   "Stack",
+   "Sequential"
+  ],
+  "a": 2,
+  "topic": "dbms",
+  "concept": "Heap file organisation",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 18,
+  "section": "Domain Knowledge",
+  "q": "An attribute or set of attributes used to look up records in a file in a database is called a ______.",
+  "o": [
+   "combined key",
+   "sort key",
+   "search key",
+   "derived key"
+  ],
+  "a": 3,
+  "topic": "dbms",
+  "concept": "Search key",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 19,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is NOT an ACID property of DBMS transaction?",
+  "o": [
+   "A transaction is not an atomic unit of processing.",
+   "A transaction is consistency preserving if it is complete.",
+   "Execution takes the database from one consistent state to another.",
+   "The changes applied to the database by a committed transaction must persist in the database."
+  ],
+  "a": 1,
+  "topic": "dbms",
+  "concept": "ACID properties of transactions",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 20,
+  "section": "Domain Knowledge",
+  "q": "Consider the relations:\n\nEMPLOYEE (Fname VARCHAR(15) NOT NULL, Minit CHAR, Lname VARCHAR(15) NOT NULL, Ssn CHAR(9) NOT NULL, Bdate DATE, Address VARCHAR(30), Sex CHAR, Salary DECIMAL(10,2), Super_ssn CHAR(9), Dno INT NOT NULL, PRIMARY KEY (Ssn), FOREIGN KEY (Super_ssn) REFERENCES EMPLOYEE(Ssn), FOREIGN KEY (Dno) REFERENCES DEPARTMENT(Dnumber) );\n\nDEPENDENT ( Essn CHAR(9) NOT NULL, Dependent_name VARCHAR(15) NOT NULL, Sex CHAR, Bdate DATE, Relationship VARCHAR(8), PRIMARY KEY (Essn, Dependent_name), FOREIGN KEY (Essn) REFERENCES EMPLOYEE(Ssn) );\n\nThe query 'SELECT E.FNAME,E.LNAME FROM EMPLOYEE AS E WHERE E.Ssn IN(SELECT Essn FROM DEPENDENT WHERE E.FNAME=DEPENDENT_NAME AND E.SEX=SEX);' retrieves:",
+  "o": [
+   "the name of each employee who has a dependent with the same first name and same sex as the employee",
+   "the name of each employee whose first name and sex are the same as the employee",
+   "the name of each employee who has a dependent",
+   "the name of each employee who has a dependent with the same first name as the employee"
+  ],
+  "a": 1,
+  "topic": "dbms",
+  "concept": "SQL correlated nested query",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 21,
+  "section": "Domain Knowledge",
+  "q": "Which of the following statements is true with reference to integrity constraints in Database Management System?\n(i) The entity integrity constraint is specified between two relations and is used to maintain the consistency among tuples in the two relations.\n(ii) The referential integrity constraint states that no primary key value can be NULL.",
+  "o": [
+   "Only (i)",
+   "Only (ii)",
+   "Both (i) and (ii)",
+   "Neither (i) nor (ii)"
+  ],
+  "a": 4,
+  "topic": "dbms",
+  "concept": "Entity and referential integrity constraints",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 22,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is NOT a valid declaration array in C programming language?",
+  "o": [
+   "Int arr[4]={1,2,3,4}",
+   "Int arr[5]={1,2,3,4}",
+   "Int arr[ ]={1,2,3,4}",
+   "Int arr={1,2,3,4}"
+  ],
+  "a": 4,
+  "topic": "data_structures_programming",
+  "concept": "C array declaration syntax",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": "The paper prints 'Int' with a capital I in all options (not valid C as typed); the intended answer is the declaration without brackets."
+ },
+ {
+  "n": 23,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a directed acyclic graph?",
+  "o": [
+   "[figure: undirected graph]",
+   "[figure: directed graph C->B, E->B, F->E]",
+   "[figure: directed graph with a cycle 0-1-2 and a self-loop on 3]",
+   "[figure: directed graph with a cycle between 0 and 2]"
+  ],
+  "a": 2,
+  "topic": "data_structures_programming",
+  "concept": "Identify a directed acyclic graph",
+  "difficulty": 2,
+  "figure": true,
+  "key_ok": true,
+  "note": "Options are figures. 1: undirected graph on A,B,C,E,F (edges AB, AE, BE, BC, CF, EF). 2: weighted directed edges C->B (10), E->B (20), F->E (30). 3: nodes 0-3 with 0->1, 1->2, 0->2, 2->3, 2->0 and a self-loop on 3. 4: 0->1, 0->2, 1->2, 2->0, 2->3."
+ },
+ {
+  "n": 24,
+  "section": "Domain Knowledge",
+  "q": "Identify whether the given points/statements with reference to balancing factor of AVL trees are true or false.\n(i) Balance Factor = (Height of Left Subtree – Height of Right Subtree)\n(ii) Each node of an AVL tree should consist of a balancing factor value i.e., 0, 1, or 2.",
+  "o": [
+   "(i)-True (ii)-False",
+   "(i)-True (ii)-True",
+   "(i)-False (ii)-False",
+   "(i)-False (ii)-True"
+  ],
+  "a": 1,
+  "topic": "data_structures_programming",
+  "concept": "AVL tree balance factor",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 25,
+  "section": "Domain Knowledge",
+  "q": "Consider the following code segment of C programming language:\n#include<stdio.h>\nint main()\n{\n  int *ptr;\n  printf(“ptr=%d”,*ptr);\n  return 0;\n}\nThe variable 'ptr' in the above code can be referred to as ______ pointer.",
+  "o": [
+   "dangling",
+   "void",
+   "null",
+   "wild"
+  ],
+  "a": 4,
+  "topic": "data_structures_programming",
+  "concept": "Uninitialised (wild) pointer in C",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 26,
+  "section": "Domain Knowledge",
+  "q": "What will the output of the following C program be?\n#include<stdio.h>\nint main()\n{\n    static int a;\n    for(a++;++a;a++)\n    {\n        printf(\"%d \", a);\n        if(a == 8)\n        break;\n    }\n    return 0;\n}",
+  "o": [
+   "Compilation error",
+   "No output",
+   "2 4 6 8",
+   "3 5 7 9"
+  ],
+  "a": 1,
+  "topic": "data_structures_programming",
+  "concept": "C for-loop output with static variable and increments",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": false,
+  "note": "The code is valid C and prints '2 4 6 8' (option 3). The ticked 'Compilation error' is wrong."
+ },
+ {
+  "n": 27,
+  "section": "Domain Knowledge",
+  "q": "What will the output of the given C program be?\nint main()\n{\n    printf(\"%d\", printf(\"%d\", printf(\"%d\", printf(\"%s\", \"All the best for Examination\"))));\n    return (0);\n}",
+  "o": [
+   "3932",
+   "2821",
+   "All the best for Examination2821",
+   "All the best for Examination3932"
+  ],
+  "a": 3,
+  "topic": "data_structures_programming",
+  "concept": "Nested printf return values",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 28,
+  "section": "Domain Knowledge",
+  "q": "The computing time of Divide and Conquer paradigm is described by the recurrence relation: T(n) = 2T(n/2) + n, where T(1) = 2 and f(n) = n.\nWhat is the value of T(n) when solved using the substitution method?",
+  "o": [
+   "n log₂n + 2n",
+   "log₂n + 2n",
+   "nlog₂n * 2n",
+   "n log₂n"
+  ],
+  "a": 1,
+  "topic": "data_structures_programming",
+  "concept": "Solving the recurrence T(n)=2T(n/2)+n",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 29,
+  "section": "Domain Knowledge",
+  "q": "The smallest integer 'm' in m-colorability optimization problem for which graph G can be colored is referred to as:",
+  "o": [
+   "optimal number",
+   "chromatic number",
+   "colorability number",
+   "minimum number"
+  ],
+  "a": 2,
+  "topic": "data_structures_programming",
+  "concept": "Chromatic number in graph colouring",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 30,
+  "section": "Domain Knowledge",
+  "q": "The max clique problem that has to determine the size of the largest clique in graph G is: ______.",
+  "o": [
+   "a linear problem",
+   "a decision problem",
+   "a non-linear problem",
+   "an optimization problem"
+  ],
+  "a": 4,
+  "topic": "data_structures_programming",
+  "concept": "Max clique is an optimisation problem",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 31,
+  "section": "Domain Knowledge",
+  "q": "The time complexity of naive algorithm for solving a sum of subsets problem is _____, where 'N' is the number of elements in the subset and 'S' is the number of subsets.",
+  "o": [
+   "O(2^N N)",
+   "O(2^(N/2))",
+   "O(N^(K+2))",
+   "O(S^N)"
+  ],
+  "a": 1,
+  "topic": "data_structures_programming",
+  "concept": "Time complexity of naive sum of subsets",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 32,
+  "section": "Domain Knowledge",
+  "q": "Which of the following methods can be used so that an answer node can often be speeded by using an intelligent ranking function Ĉ(·) in Branch and Bound paradigm?",
+  "o": [
+   "LIFO search",
+   "FIFO search",
+   "SIFO search",
+   "LC search"
+  ],
+  "a": 4,
+  "topic": "data_structures_programming",
+  "concept": "Least-cost search in branch and bound",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 33,
+  "section": "Domain Knowledge",
+  "q": "In dynamic programming, a solution is obtained by the principle 'The sub solutions of an optimal solution of the problem are themselves optimal solutions for their subproblems'. Which principle is being referred to here?",
+  "o": [
+   "Principle of suboptimality",
+   "Principle of least cost solution",
+   "Principle of optimality",
+   "Principle of locality of reference"
+  ],
+  "a": 3,
+  "topic": "data_structures_programming",
+  "concept": "Principle of optimality in dynamic programming",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 34,
+  "section": "Domain Knowledge",
+  "q": "With reference to Greedy method of algorithm, any subset of given 'n' inputs that satisfies the constraints is called a/an _____ solution, and this solution which minimizes or maximizes the objective function is called a/an _____ solution.",
+  "o": [
+   "optimal, feasible",
+   "feasible, optimal",
+   "suboptimal, optimal",
+   "optimal, suboptimal"
+  ],
+  "a": 2,
+  "topic": "data_structures_programming",
+  "concept": "Feasible and optimal solutions in greedy method",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 35,
+  "section": "Domain Knowledge",
+  "q": "With reference to the time complexities of algorithms, fill in the blank with a suitable notation.\nThe function f(n) = _____ ( g(n)) if and only if there exist positive constants c₁,c₂, and n₀ such that c₁g(n)≤ f(n) ≤ c₂ g(n) for all n, n ≥ n₀ .",
+  "o": [
+   "O(big 'oh')",
+   "Ω(Omega)",
+   "θ(Theta)",
+   "Γ(Gamma)"
+  ],
+  "a": 3,
+  "topic": "data_structures_programming",
+  "concept": "Theta asymptotic notation",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 36,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a method used in computer science to analyze the average performance of an algorithm over multiple operations?",
+  "o": [
+   "Amortized analysis",
+   "Exponential analysis",
+   "Binary analysis",
+   "Feasible analysis"
+  ],
+  "a": 1,
+  "topic": "data_structures_programming",
+  "concept": "Amortized analysis",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 37,
+  "section": "Domain Knowledge",
+  "q": "There are 100 numbers to be added and two persons A and B. What is the speed up time units to solve the task using parallel algorithm?",
+  "o": [
+   "99",
+   "1.98",
+   "50",
+   "2.98"
+  ],
+  "a": 2,
+  "topic": "data_structures_programming",
+  "concept": "Speed-up of a parallel addition algorithm",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 38,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is the simplified function of K-map F(A, B, C, D) = ∑ (0, 1, 2, 6, 8, 9, 10)?",
+  "o": [
+   "F = B'D' + B'C' + A 'CD'",
+   "F = B'D' + B'C'",
+   "F = B'D' + A 'CD'",
+   "F = B'C' + A 'CD'"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Digital logic: K-map simplification",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 39,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is the Boolean expression equivalent to the given truth table?\nA B | x\n0 0 | 1\n0 1 | 0\n1 0 | 0\n1 1 | 1",
+  "o": [
+   "X=A'B'+AB",
+   "X=A'B+AB'",
+   "X=(A+B)'",
+   "x=(AB)'"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Digital logic: Boolean expression from truth table",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 40,
+  "section": "Domain Knowledge",
+  "q": "What is signed 2's complement representation of –33?",
+  "o": [
+   "00100001",
+   "11011111",
+   "01011111",
+   "10100001"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Digital logic: signed 2's complement",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 41,
+  "section": "Domain Knowledge",
+  "q": "In a 4-bit shift register, the ______ determines what goes into the leftmost position during the shift.",
+  "o": [
+   "serial output",
+   "parallel input",
+   "serial input",
+   "parallel output"
+  ],
+  "a": 3,
+  "topic": "outside_icar_syllabus",
+  "concept": "Digital logic: serial input of a shift register",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 42,
+  "section": "Domain Knowledge",
+  "q": "What is the simplified form of the Boolean expression AB' + C'D + AB' + C'D?",
+  "o": [
+   "A'B + CD'",
+   "AB + CD",
+   "AB'C + C'D",
+   "AB' + C'D"
+  ],
+  "a": 4,
+  "topic": "outside_icar_syllabus",
+  "concept": "Digital logic: Boolean simplification",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 43,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a procedure for multiplying binary integers in signed-2's complement representation?",
+  "o": [
+   "Dynamic arbitration algorithm",
+   "Static arbitration algorithm",
+   "Booth's algorithm",
+   "Banker's algorithm"
+  ],
+  "a": 3,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: Booth's algorithm",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 44,
+  "section": "Domain Knowledge",
+  "q": "Consider requests on cylinders 98, 183, 37, 122, 14, 124, 65 and 67 and initial head position is at 53. What will be the sequence of requests serviced using SCAN disk scheduling algorithm?",
+  "o": [
+   "65, 67, 98, 122, 124, 183, 37, 14",
+   "37,14, 65, 67, 98, 122, 124, 183",
+   "65, 67, 98, 122, 124, 37, 14, 183",
+   "183, 124, 122, 98, 67, 65, 37, 14"
+  ],
+  "a": 2,
+  "topic": "operating_systems",
+  "concept": "SCAN disk scheduling order",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": false,
+  "note": "The head direction is not stated. Option 2 is right if the head first moves towards cylinder 0; option 1 is right if it first moves towards higher cylinders."
+ },
+ {
+  "n": 45,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is used as the index of the page table?",
+  "o": [
+   "Page number",
+   "Page size",
+   "Page address",
+   "Page name"
+  ],
+  "a": 1,
+  "topic": "operating_systems",
+  "concept": "Page number indexes the page table",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 46,
+  "section": "Domain Knowledge",
+  "q": "Consider the following four processes, with the length of the CPU burst given in milliseconds.\nProcess | Arrival Time | Burst Time\nP1 | 0 | 8\nP2 | 1 | 4\nP3 | 2 | 9\nP4 | 3 | 5\nWhat is the average waiting time using Preemptive Shortest Job First scheduling algorithm?",
+  "o": [
+   "7.75 ms",
+   "7 ms",
+   "26 ms",
+   "6.5 ms"
+  ],
+  "a": 4,
+  "topic": "operating_systems",
+  "concept": "Preemptive SJF average waiting time",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 47,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a valid interprocess communication mechanism in an operating system?",
+  "o": [
+   "Semaphore",
+   "Monitor",
+   "Shared memory",
+   "Mutex locks"
+  ],
+  "a": 3,
+  "topic": "operating_systems",
+  "concept": "Interprocess communication mechanisms",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": false,
+  "note": "Shared memory is the textbook IPC model, but semaphores are also classed as an IPC mechanism (System V IPC), so option 1 is arguable."
+ },
+ {
+  "n": 48,
+  "section": "Domain Knowledge",
+  "q": "Which of the following statements is true with reference to context free grammars?\n(i) Terminal symbols never appear on the right-hand side of the production rule and are always on the left-hand side.\n(ii) A start symbol is a special nonterminal symbol that appears in the initial string generated by the grammar.",
+  "o": [
+   "Only (i)",
+   "Only (ii)",
+   "Both (i) and (ii)",
+   "Neither (i) nor (ii)"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Theory of computation: context-free grammar symbols",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 49,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is an example of a regular expression for 'All strings of a's and b's with even number of a's'?",
+  "o": [
+   "a(a+b)*b",
+   "b* (ab*ab* )*",
+   "(a+b)*aa (a+b)*",
+   "((b+ab) * (ε+a))"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Theory of computation: regular expression for even number of a's",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 50,
+  "section": "Domain Knowledge",
+  "q": "Which of the following statements is FALSE with reference to Deterministic Finite Automata (DFA) and Non-Deterministic Finite Automata (NDFA)?",
+  "o": [
+   "Every DFA is NFA, but NFA is not DFA.",
+   "There is only a single final state in both, NFA and DFA.",
+   "DFA is used in Lexical Analysis in Compiler.",
+   "NFA is more of a theoretical concept."
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Theory of computation: DFA and NFA",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 51,
+  "section": "Domain Knowledge",
+  "q": "With reference to seven tuples of Turing Machine, the symbol '∑' represents ______.",
+  "o": [
+   "a finite set of states",
+   "the tape alphabet",
+   "the input alphabet",
+   "the initial state"
+  ],
+  "a": 3,
+  "topic": "outside_icar_syllabus",
+  "concept": "Theory of computation: Turing machine tuple",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 52,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a method for memory sharing whereby a memory may be accessed by two autonomous master devices?",
+  "o": [
+   "Cycle stealing",
+   "Demand paging",
+   "Pipelining",
+   "Virtual memory"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Computer organisation: cycle stealing",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 53,
+  "section": "Domain Knowledge",
+  "q": "Consider two functions f(a)=3a+1 and g(a)=2a−3. The value of f(g(a)) = _____ and g(f(a)) = _____.",
+  "o": [
+   "6a-8, 6a-1",
+   "6a-1, 6a-8",
+   "2a-3, 3a+1",
+   "3a+1, 2a-3"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Discrete mathematics: composition of functions",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 54,
+  "section": "Domain Knowledge",
+  "q": "The given description specifies which Graph Optimization problem?\n\n'Given an undirected graph G=(V,E) with an even number of vertices n=|V|, divide V into two subsets L and R with the same number of vertices satisfying L∩R=∅, L∪R=V, |L|=|R|=n/2, so as to minimize the number of edges across L and R.'",
+  "o": [
+   "Travelling salesman problem",
+   "Maximum stable set problem",
+   "Graph partitioning problem",
+   "Graph coloring problem"
+  ],
+  "a": 3,
+  "topic": "data_structures_programming",
+  "concept": "Graph partitioning problem",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 55,
+  "section": "Domain Knowledge",
+  "q": "The relation R={(b,a) | aRb} describes which of the following operations?",
+  "o": [
+   "Difference of relation",
+   "Complement of binary relation",
+   "Converse of binary relation",
+   "Symmetric difference of relation"
+  ],
+  "a": 3,
+  "topic": "outside_icar_syllabus",
+  "concept": "Discrete mathematics: converse of a relation",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 56,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a predicate logic statement for the given English language sentence (Where 'W' represents White, 'T' represents Tiger and 'E' represents eating)?\n'No White Tiger is eating'",
+  "o": [
+   "∃x ((W(x) ∧ T(x)) ∧ E(x))",
+   "¬∃x ((W(x) ∧ T(x)) ∧ E(x))",
+   "∀x ((W(x) ∧ T(x)) → E(x))",
+   "¬∀x ((W(x) ∧ T(x)) → E(x))"
+  ],
+  "a": 2,
+  "topic": "artificial_intelligence",
+  "concept": "Predicate logic representation of an English sentence",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 57,
+  "section": "Domain Knowledge",
+  "q": "Which of the following in code generation is a tool that depicts the structure of basic blocks, helps to see the flow of values flowing among the basic blocks and offers optimization too?",
+  "o": [
+   "Undirected cyclic graph",
+   "Directed cyclic graph",
+   "Undirected acyclic graph",
+   "Directed acyclic graph"
+  ],
+  "a": 4,
+  "topic": "outside_icar_syllabus",
+  "concept": "Compiler design: DAG for basic blocks",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 58,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is a sequence of characters that are included in the source program according to the matching pattern of a token?",
+  "o": [
+   "Lexeme",
+   "Pattern",
+   "Block",
+   "Macro"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Compiler design: lexeme",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 59,
+  "section": "Domain Knowledge",
+  "q": "With reference to syntax analyzer, which of the following is a syntactic element that marks the start or end of some syntactic unit, like a statement or expression, \"begin\"…\"end\", or {}?",
+  "o": [
+   "Comments",
+   "Delimiters",
+   "Noise words",
+   "Identifiers"
+  ],
+  "a": 2,
+  "topic": "outside_icar_syllabus",
+  "concept": "Compiler design: delimiters",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 60,
+  "section": "Domain Knowledge",
+  "q": "Which of the following is an example of a semantical error that occurs in parsing in system software?",
+  "o": [
+   "Incompatible value assignment",
+   "Name of an incorrectly typed identifier",
+   "Unbalanced parenthesis or a missing semicolon",
+   "Infinite loop and not reachable code"
+  ],
+  "a": 1,
+  "topic": "outside_icar_syllabus",
+  "concept": "Compiler design: semantic error",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 61,
+  "section": "General Aptitude",
+  "q": "Ramachandra Vidyabagish was a scholar in which language?",
+  "o": [
+   "Hindi",
+   "Bengali",
+   "English",
+   "Sanskrit"
+  ],
+  "a": 4,
+  "topic": "indian_history",
+  "concept": "Ramachandra Vidyabagish as a Sanskrit scholar",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 62,
+  "section": "General Aptitude",
+  "q": "In which of the following districts of West Bengal is the Mahakal cave located?",
+  "o": [
+   "Jalpaiguri",
+   "Birbhum",
+   "Nadia",
+   "Darjeeling"
+  ],
+  "a": 1,
+  "topic": "west_bengal_gk",
+  "concept": "Location of Mahakal cave",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": "The Jayanti Mahakal cave area is now in Alipurduar district (carved out of Jalpaiguri in 2014); Jalpaiguri is the only fitting option."
+ },
+ {
+  "n": 63,
+  "section": "General Aptitude",
+  "q": "The State of West Bengal is bounded by Bangladesh in the _______.",
+  "o": [
+   "east",
+   "west",
+   "south",
+   "north"
+  ],
+  "a": 1,
+  "topic": "west_bengal_gk",
+  "concept": "West Bengal's boundary with Bangladesh",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 64,
+  "section": "General Aptitude",
+  "q": "In June 2023, the Supreme Court approved the deployment of Central Forces for West Bengal Panchayat Polls. The order was passed by a bench of which of the following pairs of judges?",
+  "o": [
+   "Justice Surya Kant and Justice Manoj Mishra",
+   "Justice BV Nagarathna and Justice Manoj Mishra",
+   "Justice Krishan Murari and Justice BV Nagarathna",
+   "Justice DY Chandrachud and Justice BV Nagarathna"
+  ],
+  "a": 2,
+  "topic": "current_affairs",
+  "concept": "Supreme Court bench on 2023 West Bengal Panchayat poll forces",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 65,
+  "section": "General Aptitude",
+  "q": "According to budget 2023-24, one-time financial assistance of _______ will be given to dependent family members of a government registered fisherman in case of death, under the Matsyajeebi Bandhu scheme.",
+  "o": [
+   "₹1 lakh",
+   "₹2 lakh",
+   "₹3 lakh",
+   "₹4 lakh"
+  ],
+  "a": 2,
+  "topic": "current_affairs",
+  "concept": "Matsyajeebi Bandhu death assistance, WB budget 2023-24",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 66,
+  "section": "General Aptitude",
+  "q": "Select the letter cluster from among the given options that can replace the question mark (?) and complete the series.\nXFT, DLZ, JRF, PXL, VDR, ?",
+  "o": [
+   "CJX",
+   "BJX",
+   "CIW",
+   "BIW"
+  ],
+  "a": 2,
+  "topic": "series",
+  "concept": "Letter cluster series",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 67,
+  "section": "General Aptitude",
+  "q": "How many such pairs of letters are there in the word 'AUCTION' each of which has as many letters between them as in the English alphabetical series in both forward and backward direction?",
+  "o": [
+   "Zero",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "a": 3,
+  "topic": "alphabet_test",
+  "concept": "Letter pairs with same gap as in alphabet",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 68,
+  "section": "General Aptitude",
+  "q": "In a certain code language, 'THROWS' is coded as 'NDPOSK' and 'SHRINE' is coded as 'NDOAJE'. How will 'URGENT' be coded in the same language?",
+  "o": [
+   "NCPQAJ",
+   "CNPQJA",
+   "CNQPJA",
+   "NCQPAJ"
+  ],
+  "a": 3,
+  "topic": "coding_decoding",
+  "concept": "Letter shift with rearrangement",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 69,
+  "section": "General Aptitude",
+  "q": "Study the given information and answer the question that follows.\nLetter: O G I H M L D B R E\nCode: 8 0 4 7 9 3 5 6 1 2\nConditions:\n1. If the first and last letters are vowels, both are to be coded as 5.\n2. If the first and last letters are consonants, both are to be coded as 1.\n3. If the first letter is a vowel and the last letter is a consonant, their codes will be interchanged.\n4. If the first letter is a consonant and the last letter is a vowel, they will be coded as 0 and 7, respectively.\nFind the code for 'MOBILE'.",
+  "o": [
+   "086437",
+   "086432",
+   "786340",
+   "986347"
+  ],
+  "a": 1,
+  "topic": "coding_decoding",
+  "concept": "Conditional letter-number coding",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 70,
+  "section": "General Aptitude",
+  "q": "Y is only brother of X but X is not the brother of Y. Z is the father of X. R is the paternal grandmother of P and wife of Z. How is X related to P?",
+  "o": [
+   "Father's brother",
+   "Mother's sister",
+   "Father's sister",
+   "Mother's brother"
+  ],
+  "a": 3,
+  "topic": "blood_relations",
+  "concept": "Blood relation puzzle",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 71,
+  "section": "General Aptitude",
+  "q": "Select the option that is related to the fifth letter-cluster in the same way as the fourth letter-cluster is related to the third letter-cluster and the second letter-cluster is related to the first letter-cluster.\nROUNDTABLE : EBLATDNOUR :: SWITCHYARD : DARYHCTWIS :: TOUCHLINES : ?",
+  "o": [
+   "SEILUNHCOT",
+   "SNHCOEILUT",
+   "SEUNHILCOT",
+   "SNEILHCOUT"
+  ],
+  "a": 4,
+  "topic": "analogy",
+  "concept": "Letter cluster analogy (reverse and swap)",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 72,
+  "section": "General Aptitude",
+  "q": "Select the option that is related to the third word in the same way as the second word is related to the first word.\nChorus : Singer :: Cavalcade : ?",
+  "o": [
+   "Soldier",
+   "Artist",
+   "Nomad",
+   "Rider"
+  ],
+  "a": 4,
+  "topic": "analogy",
+  "concept": "Word analogy: group and member",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 73,
+  "section": "General Aptitude",
+  "q": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.",
+  "o": [
+   "PIZZA : ZAARK",
+   "CHAIR : IRZTX",
+   "MANGO : LTMZN",
+   "SHEEP : KVVSH"
+  ],
+  "a": 2,
+  "topic": "classification",
+  "concept": "Odd letter-cluster pair (opposite letters)",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 74,
+  "section": "General Aptitude",
+  "q": "Select the number from among the given options that can replace the question mark (?) in the following series.\n567, 568, 285, 96, 25, ?",
+  "o": [
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "a": 1,
+  "topic": "series",
+  "concept": "Number series divide and add one",
+  "difficulty": 3,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 75,
+  "section": "General Aptitude",
+  "q": "Select the set of numbers from the options that is similar to the given sets of numbers in a certain manner.\n(73, 50, 41)\n(31, 32, 53)",
+  "o": [
+   "(71, 184, 89)",
+   "(17, 160, 29)",
+   "(83, 176, 97)",
+   "(59, 124, 67)"
+  ],
+  "a": 3,
+  "topic": "analogy",
+  "concept": "Number set analogy using digit sums",
+  "difficulty": 4,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 76,
+  "section": "General Aptitude",
+  "q": "If 5^(x+2y) = 625 and 7^(2x−y) = 343, then the value of 3x + 2y is:",
+  "o": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "a": 3,
+  "topic": "algebra",
+  "concept": "Exponential equations",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 77,
+  "section": "General Aptitude",
+  "q": "Applied to a bill for ₹80,400, the difference between a discount of 40% and two successive discounts of 30% and 10% is (in ₹):",
+  "o": [
+   "2,806",
+   "2,710",
+   "2,416",
+   "2,412"
+  ],
+  "a": 4,
+  "topic": "profit_loss",
+  "concept": "Single versus successive discounts",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 78,
+  "section": "General Aptitude",
+  "q": "In how many years will ₹15,000 produce the same interest at the rate of 10% per annum as ₹65,000 in 3 years at the rate of 5% per annum?",
+  "o": [
+   "9.58 years",
+   "6.5 years",
+   "7.5 years",
+   "8.5 years"
+  ],
+  "a": 2,
+  "topic": "interest",
+  "concept": "Equal simple interest",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 79,
+  "section": "General Aptitude",
+  "q": "In a circular race of 2125 m, Ajay and Bhaskar start from the same point and at the same time at speeds of 36 km/h and 40.5 km/h, respectively. When will they meet again for the first time on the track when they are running in opposite directions?",
+  "o": [
+   "100 sec",
+   "105 sec",
+   "110 sec",
+   "112 sec"
+  ],
+  "a": 1,
+  "topic": "time_speed_distance",
+  "concept": "Circular track, opposite directions",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 80,
+  "section": "General Aptitude",
+  "q": "Govind and Hari working separately can do a piece of work 35 days and 42 days, respectively. If they work for a day each alternately, Hari beginning, in how many days will the work be completed?",
+  "o": [
+   "38 1/5 days",
+   "38 1/6 days",
+   "38 2/5 days",
+   "38 1/3 days"
+  ],
+  "a": 1,
+  "topic": "time_work",
+  "concept": "Alternate-day work",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 81,
+  "section": "English",
+  "q": "Select the most appropriate option that can substitute the underlined word in the given sentence.\nI read a wonderful book yesterday by a/an unknown author. [underlined: unknown]",
+  "o": [
+   "notorious",
+   "fictitious",
+   "anonymous",
+   "spurious"
+  ],
+  "a": 3,
+  "topic": "one_word_substitution",
+  "concept": "Substitute for 'unknown author'",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 82,
+  "section": "English",
+  "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\nA. He knew that it would come back with a great force.\nB. Soon, a giant wave swept away all the homes in the lane.\nC. So, he woke up everyone and instructed them to run.\nD. Alma's father saw the water recede.",
+  "o": [
+   "DACB",
+   "DCBA",
+   "DABC",
+   "DBCA"
+  ],
+  "a": 1,
+  "topic": "para_jumbles",
+  "concept": "Sentence ordering",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 83,
+  "section": "English",
+  "q": "Select the option that corrects the underlined part of the given sentence. In case there is no error, select 'No error'.\nThe farmers are sowing the kharif crop now. [underlined: are sowing]",
+  "o": [
+   "sow",
+   "have been sowing",
+   "are sown",
+   "No error"
+  ],
+  "a": 4,
+  "topic": "sentence_improvement",
+  "concept": "Present continuous with 'now'",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 84,
+  "section": "English",
+  "q": "Select the option that corrects the underlined part of the given sentence. In case there is no error, select 'No error'.\nThey have come this morning. [underlined: have come]",
+  "o": [
+   "are coming",
+   "came",
+   "had came",
+   "No error"
+  ],
+  "a": 2,
+  "topic": "tenses",
+  "concept": "Present perfect versus simple past with 'this morning'",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": false,
+  "note": "'They have come this morning' is correct English while the morning is still in progress, so 'No error' is also defensible."
+ },
+ {
+  "n": 85,
+  "section": "English",
+  "q": "Select the option that expresses the given sentence in passive voice.\nDoes he not love me?",
+  "o": [
+   "Is me not loved by him?",
+   "Am I not being loved by him?",
+   "Do I not love him?",
+   "Am I not loved by him?"
+  ],
+  "a": 4,
+  "topic": "voice",
+  "concept": "Passive of a negative question",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 86,
+  "section": "English",
+  "q": "Select the most appropriate ANTONYM of the given word.\nHindrance",
+  "o": [
+   "Limitation",
+   "Liberation",
+   "Restriction",
+   "Obstruction"
+  ],
+  "a": 2,
+  "topic": "synonyms_antonyms",
+  "concept": "Antonym of Hindrance",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 87,
+  "section": "English",
+  "q": "Select the most appropriate synonym of the given word.\nFlourish",
+  "o": [
+   "Shirk",
+   "Supply",
+   "Thrive",
+   "Decline"
+  ],
+  "a": 3,
+  "topic": "synonyms_antonyms",
+  "concept": "Synonym of Flourish",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 88,
+  "section": "English",
+  "q": "Select the option that corrects the INCORRECTLY spelt word in the sentence.\nOn a sweltring summer day in a dingy classroom, children attempt to solve mathematical problems.",
+  "o": [
+   "mathematicle",
+   "sweltering",
+   "attemt",
+   "dinjy"
+  ],
+  "a": 2,
+  "topic": "spelling",
+  "concept": "Correct a misspelt word",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 89,
+  "section": "English",
+  "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nI couldn't make coffee as the machine was not in a working condition. [underlined: not in a working condition.]",
+  "o": [
+   "give and take",
+   "point blank",
+   "out of order",
+   "in a fix"
+  ],
+  "a": 3,
+  "topic": "idioms_phrases",
+  "concept": "Idiom: out of order",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 90,
+  "section": "English",
+  "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nAn acute financial crisis forced him to suffer humiliation and accept the low salary being offered. [underlined: suffer humiliation]",
+  "o": [
+   "face the music",
+   "eat humble pie",
+   "hang fire",
+   "get into hot water"
+  ],
+  "a": 2,
+  "topic": "idioms_phrases",
+  "concept": "Idiom: eat humble pie",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 91,
+  "section": "Bengali",
+  "q": "ফোর্ট উইলিয়াম কলেজের প্রতিষ্ঠাকাল কত ?",
+  "o": [
+   "১৭৯৯ খ্রি.",
+   "১৮০০ খ্রি.",
+   "১৮০১ খ্রি.",
+   "১৯০০ খ্রি."
+  ],
+  "a": 2,
+  "topic": "bn_literature",
+  "concept": "Founding year of Fort William College",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 92,
+  "section": "Bengali",
+  "q": "সঠিক বাক্যটি বেছে নিন।",
+  "o": [
+   "ঘুম ভাঙ্গিয়া অমুল্য কাঁচা চীৎকার করিয়া উঠিল।",
+   "কাঁচা চীৎকার ভাঙ্গিয়া ঘুম অমূল্য করিয়া উঠিল।",
+   "অমূল্য ভাঙ্গিয়া চীৎকার কাঁচা ঘুম করিয়া উঠিল।",
+   "অমূল্য কাঁচা ঘুম ভাঙ্গিয়া চীৎকার করিয়া উঠিল।"
+  ],
+  "a": 4,
+  "topic": "bn_other",
+  "concept": "Correct word order in a sentence",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 93,
+  "section": "Bengali",
+  "q": "নীচের চারটি বিকল্পের মধ্যে সঠিক বানান কোন্‌টি?",
+  "o": [
+   "শ্বর্তব্য",
+   "শ্মর্তব্য",
+   "স্বর্তব্য",
+   "স্মর্তব্য"
+  ],
+  "a": 4,
+  "topic": "bn_spelling",
+  "concept": "Correct spelling",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 94,
+  "section": "Bengali",
+  "q": "'হয়' পদটির একটি সমার্থক শব্দ হল --",
+  "o": [
+   "ঘোড়া",
+   "বাঘ",
+   "আকাশ",
+   "পৃথিবী"
+  ],
+  "a": 1,
+  "topic": "bn_synonyms",
+  "concept": "Synonym of হয়",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 95,
+  "section": "Bengali",
+  "q": "'স্বার্থপর' পদটির সঠিক বিপরীত শব্দ কী?",
+  "o": [
+   "পরোপকার",
+   "উপকারী",
+   "পরার্থপর",
+   "অন্যোপকার"
+  ],
+  "a": 3,
+  "topic": "bn_antonyms",
+  "concept": "Antonym of স্বার্থপর",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 96,
+  "section": "Bengali",
+  "q": "'শিবরাত্রির সলতে' – এর সঠিক অর্থ কী?",
+  "o": [
+   "শিব পূজার উপকরন",
+   "একমাত্র বংশধর",
+   "অনেকের মধ্যে একজন বংশধর",
+   "বংশের সার্থক সন্তান"
+  ],
+  "a": 2,
+  "topic": "bn_idioms",
+  "concept": "Idiom শিবরাত্রির সলতে",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 97,
+  "section": "Bengali",
+  "q": "'ভস্মে ঘি ঢালা' – এই প্রবাদমূলক বাক্যটির সঠিক অর্থ কী?",
+  "o": [
+   "অপব্যয় করা",
+   "ব্যয় করা",
+   "যজ্ঞে আহুতি দেওয়া",
+   "ঘি ছড়ানো"
+  ],
+  "a": 1,
+  "topic": "bn_idioms",
+  "concept": "Proverb ভস্মে ঘি ঢালা",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 98,
+  "section": "Bengali",
+  "q": "যে কথা কয় না সে যে অনুভব করে, ইহা সকলের মনে হয় না, এইজন্য তাহার সাক্ষাতেই সকলে তাহার ভবিষ্যৎ সম্বন্ধে দুশ্চিন্তা প্রকাশ করিত। সে যে বিধাতার অভিশাপস্বরূপে তাহার পিতৃগৃহে আসিয়া জন্মগ্রহণ করিয়াছে, এ কথা সে শিশুকাল হইতে বুঝিয়া লইয়াছিল। তাহার ফল এই হইয়াছিল, সাধারণের দৃষ্টিপথ হইতে সে আপনাকে গোপন করিয়া রাখিতে সর্বদাই চেষ্টা করিত। মনে করিত, আমাকে সবাই ভুলিলে বাঁচি। কিন্তু বেদনা কি কেহ কখনো ভোলে। পিতামাতার মনে সে সর্বদাই জাগরূক ছিল।\nবিশেষত, তাহার মা তাহাকে নিজের একটা ত্রুটিস্বরূপ দেখিতেন। কেননা, মাতা পুত্র অপেক্ষা কন্যাকে নিজের অংশরূপে দেখেন-- কন্যার কোনো অসম্পূর্ণতা দেখিলে সেটা যেন বিশেষরূপে নিজের লজ্জার কারণ বলিয়া মনে করেন। বরঞ্চ, কন্যার পিতা বাণীকণ্ঠ সুভাকে তাঁহার অন্য মেয়েদের অপেক্ষা যেন একটু বেশি ভালোবাসিতেন, কিন্তু মাতা তাহাকে নিজের গর্ভের কলঙ্ক জ্ঞান করিয়া তাহার প্রতি বড়ো বিরক্ত ছিলেন।\nসুভার কথা ছিল না, কিন্তু তাহার সুদীর্ঘপল্লববিশিষ্ট বড়ো বড়ো দুটি কালো চোখ ছিল-- এবং তাহার ওষ্ঠাধর ভাবের আভাসমাত্রে কচি কিশলয়ের মতো কাঁপিয়া উঠিত।\nকথায় আমরা যে-ভাব প্রকাশ করি, সেটা আমাদিগকে অনেকটা নিজের চেষ্টায় গড়িয়া লইতে হয়, কতকটা তর্জমা করার মতো; সকল সময়ে ঠিক হয় না, ক্ষমতা-অভাবে অনেক সময়ে ভুলও হয়। কিন্তু, কালো চোখকে কিছু তর্জমা করিতে হয় না— মন আপনি তাহার উপরে ছায়া ফেলে; ভাব আপনি তাহার উপরে কখনো প্রসারিত কখনো মুদিত হয়, কখনো উজ্জ্বলভাবে জ্বলিয়া উঠে, কখনো ম্লানভাবে নিবিয়া আসে; কখনো অস্তমান চন্দ্রের মতো অনিমেষভাবে চাহিয়া থাকে, কখনো দ্রুত চঞ্চল বিদ্যুতের মতো দিগ্‌বিদিকে ঠিকরিয়া উঠে। মুখের ভাব বৈ আজন্মকাল যাহার অন্য ভাষা নাই, তাহার চোখের ভাষা অসীম উদার এবং অতলস্পর্শ গভীর— অনেকটা স্বচ্ছ আকাশের মতো, উদয়াস্ত এবং ছায়ালোকের নিস্তব্ধ রঙ্গভূমি। এই বাক্যহীন মনুষ্যের মধ্যে বৃহৎ প্রকৃতির মতো একটা বিজন মহত্ত্ব আছে। এইজন্য সাধারণ বালকবালিকারা তাহাকে একপ্রকার ভয় করিত, তাহার সহিত খেলা করিত না। সে নির্জন দ্বিপ্রহরের মতো শব্দহীন এবং সঙ্গীহীন।\n\nসুভার বাবার নাম কী ছিল?",
+  "o": [
+   "সুভাষ",
+   "প্রতাপ",
+   "বাণীকণ্ঠ",
+   "সুকন্ঠ"
+  ],
+  "a": 3,
+  "topic": "bn_comprehension",
+  "concept": "Passage: name of Subha's father",
+  "difficulty": 1,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 99,
+  "section": "Bengali",
+  "q": "যে কথা কয় না সে যে অনুভব করে, ইহা সকলের মনে হয় না, এইজন্য তাহার সাক্ষাতেই সকলে তাহার ভবিষ্যৎ সম্বন্ধে দুশ্চিন্তা প্রকাশ করিত। সে যে বিধাতার অভিশাপস্বরূপে তাহার পিতৃগৃহে আসিয়া জন্মগ্রহণ করিয়াছে, এ কথা সে শিশুকাল হইতে বুঝিয়া লইয়াছিল। তাহার ফল এই হইয়াছিল, সাধারণের দৃষ্টিপথ হইতে সে আপনাকে গোপন করিয়া রাখিতে সর্বদাই চেষ্টা করিত। মনে করিত, আমাকে সবাই ভুলিলে বাঁচি। কিন্তু বেদনা কি কেহ কখনো ভোলে। পিতামাতার মনে সে সর্বদাই জাগরূক ছিল।\nবিশেষত, তাহার মা তাহাকে নিজের একটা ত্রুটিস্বরূপ দেখিতেন। কেননা, মাতা পুত্র অপেক্ষা কন্যাকে নিজের অংশরূপে দেখেন-- কন্যার কোনো অসম্পূর্ণতা দেখিলে সেটা যেন বিশেষরূপে নিজের লজ্জার কারণ বলিয়া মনে করেন। বরঞ্চ, কন্যার পিতা বাণীকণ্ঠ সুভাকে তাঁহার অন্য মেয়েদের অপেক্ষা যেন একটু বেশি ভালোবাসিতেন, কিন্তু মাতা তাহাকে নিজের গর্ভের কলঙ্ক জ্ঞান করিয়া তাহার প্রতি বড়ো বিরক্ত ছিলেন।\nসুভার কথা ছিল না, কিন্তু তাহার সুদীর্ঘপল্লববিশিষ্ট বড়ো বড়ো দুটি কালো চোখ ছিল-- এবং তাহার ওষ্ঠাধর ভাবের আভাসমাত্রে কচি কিশলয়ের মতো কাঁপিয়া উঠিত।\nকথায় আমরা যে-ভাব প্রকাশ করি, সেটা আমাদিগকে অনেকটা নিজের চেষ্টায় গড়িয়া লইতে হয়, কতকটা তর্জমা করার মতো; সকল সময়ে ঠিক হয় না, ক্ষমতা-অভাবে অনেক সময়ে ভুলও হয়। কিন্তু, কালো চোখকে কিছু তর্জমা করিতে হয় না— মন আপনি তাহার উপরে ছায়া ফেলে; ভাব আপনি তাহার উপরে কখনো প্রসারিত কখনো মুদিত হয়, কখনো উজ্জ্বলভাবে জ্বলিয়া উঠে, কখনো ম্লানভাবে নিবিয়া আসে; কখনো অস্তমান চন্দ্রের মতো অনিমেষভাবে চাহিয়া থাকে, কখনো দ্রুত চঞ্চল বিদ্যুতের মতো দিগ্‌বিদিকে ঠিকরিয়া উঠে। মুখের ভাব বৈ আজন্মকাল যাহার অন্য ভাষা নাই, তাহার চোখের ভাষা অসীম উদার এবং অতলস্পর্শ গভীর— অনেকটা স্বচ্ছ আকাশের মতো, উদয়াস্ত এবং ছায়ালোকের নিস্তব্ধ রঙ্গভূমি। এই বাক্যহীন মনুষ্যের মধ্যে বৃহৎ প্রকৃতির মতো একটা বিজন মহত্ত্ব আছে। এইজন্য সাধারণ বালকবালিকারা তাহাকে একপ্রকার ভয় করিত, তাহার সহিত খেলা করিত না। সে নির্জন দ্বিপ্রহরের মতো শব্দহীন এবং সঙ্গীহীন।\n\nসুভাকে গল্পকার কিসের সঙ্গে তুলনা করেছেন?",
+  "o": [
+   "অস্তাচলগামী চন্দ্রের সঙ্গে",
+   "ভোরের তারার সঙ্গে",
+   "উজ্জ্বল আকাশের সঙ্গে",
+   "নির্জন দ্বিপ্রহরের সঙ্গে"
+  ],
+  "a": 4,
+  "topic": "bn_comprehension",
+  "concept": "Passage: what Subha is compared with",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ },
+ {
+  "n": 100,
+  "section": "Bengali",
+  "q": "যে কথা কয় না সে যে অনুভব করে, ইহা সকলের মনে হয় না, এইজন্য তাহার সাক্ষাতেই সকলে তাহার ভবিষ্যৎ সম্বন্ধে দুশ্চিন্তা প্রকাশ করিত। সে যে বিধাতার অভিশাপস্বরূপে তাহার পিতৃগৃহে আসিয়া জন্মগ্রহণ করিয়াছে, এ কথা সে শিশুকাল হইতে বুঝিয়া লইয়াছিল। তাহার ফল এই হইয়াছিল, সাধারণের দৃষ্টিপথ হইতে সে আপনাকে গোপন করিয়া রাখিতে সর্বদাই চেষ্টা করিত। মনে করিত, আমাকে সবাই ভুলিলে বাঁচি। কিন্তু বেদনা কি কেহ কখনো ভোলে। পিতামাতার মনে সে সর্বদাই জাগরূক ছিল।\nবিশেষত, তাহার মা তাহাকে নিজের একটা ত্রুটিস্বরূপ দেখিতেন। কেননা, মাতা পুত্র অপেক্ষা কন্যাকে নিজের অংশরূপে দেখেন-- কন্যার কোনো অসম্পূর্ণতা দেখিলে সেটা যেন বিশেষরূপে নিজের লজ্জার কারণ বলিয়া মনে করেন। বরঞ্চ, কন্যার পিতা বাণীকণ্ঠ সুভাকে তাঁহার অন্য মেয়েদের অপেক্ষা যেন একটু বেশি ভালোবাসিতেন, কিন্তু মাতা তাহাকে নিজের গর্ভের কলঙ্ক জ্ঞান করিয়া তাহার প্রতি বড়ো বিরক্ত ছিলেন।\nসুভার কথা ছিল না, কিন্তু তাহার সুদীর্ঘপল্লববিশিষ্ট বড়ো বড়ো দুটি কালো চোখ ছিল-- এবং তাহার ওষ্ঠাধর ভাবের আভাসমাত্রে কচি কিশলয়ের মতো কাঁপিয়া উঠিত।\nকথায় আমরা যে-ভাব প্রকাশ করি, সেটা আমাদিগকে অনেকটা নিজের চেষ্টায় গড়িয়া লইতে হয়, কতকটা তর্জমা করার মতো; সকল সময়ে ঠিক হয় না, ক্ষমতা-অভাবে অনেক সময়ে ভুলও হয়। কিন্তু, কালো চোখকে কিছু তর্জমা করিতে হয় না— মন আপনি তাহার উপরে ছায়া ফেলে; ভাব আপনি তাহার উপরে কখনো প্রসারিত কখনো মুদিত হয়, কখনো উজ্জ্বলভাবে জ্বলিয়া উঠে, কখনো ম্লানভাবে নিবিয়া আসে; কখনো অস্তমান চন্দ্রের মতো অনিমেষভাবে চাহিয়া থাকে, কখনো দ্রুত চঞ্চল বিদ্যুতের মতো দিগ্‌বিদিকে ঠিকরিয়া উঠে। মুখের ভাব বৈ আজন্মকাল যাহার অন্য ভাষা নাই, তাহার চোখের ভাষা অসীম উদার এবং অতলস্পর্শ গভীর— অনেকটা স্বচ্ছ আকাশের মতো, উদয়াস্ত এবং ছায়ালোকের নিস্তব্ধ রঙ্গভূমি। এই বাক্যহীন মনুষ্যের মধ্যে বৃহৎ প্রকৃতির মতো একটা বিজন মহত্ত্ব আছে। এইজন্য সাধারণ বালকবালিকারা তাহাকে একপ্রকার ভয় করিত, তাহার সহিত খেলা করিত না। সে নির্জন দ্বিপ্রহরের মতো শব্দহীন এবং সঙ্গীহীন।\n\n'চন্দ্র' শব্দটির সঠিক পদান্তরকৃত শব্দ কোনটি?",
+  "o": [
+   "চন্দ্রিমা",
+   "চান্দ্র",
+   "চাঁদ",
+   "চাঁদনি"
+  ],
+  "a": 2,
+  "topic": "bn_pod",
+  "concept": "Change of part of speech: চন্দ্র",
+  "difficulty": 2,
+  "figure": false,
+  "key_ok": true,
+  "note": ""
+ }
+]
