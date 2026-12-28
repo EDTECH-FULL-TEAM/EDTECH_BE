@@ -5,7 +5,8 @@
  *
  * Scope: direct vs indirect speech, punctuation, say / tell; tense back-shift and its exceptions; pronoun, time
  * and place changes; questions (if / whether, wh- with statement order); commands and requests (told / asked /
- * ordered + to, let's → suggested); exclamations and wishes. Builds on L2 tenses, L3-05/L3-06 questions,
+ * ordered + to, let's → suggested); exclamations and wishes;
+ * indirect back to direct; mixed speech (statement + question + command). Builds on L2 tenses, L3-05/L3-06 questions,
  * L3-17 noun clauses.
  */
 
@@ -25,8 +26,8 @@ module.exports = {
   status: 'PUBLISHED',
   review: { by: 'owner', at: '2026-12-18', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
-    bn: 'প্রত্যক্ষ উক্তি (direct) থেকে পরোক্ষ উক্তি (indirect): উদ্ধৃতিচিহ্ন আর say / tell, tense এক ধাপ পিছোনো ও তার ব্যতিক্রম, সর্বনাম-সময়-স্থানের শব্দ বদল, প্রশ্ন (if / whether), আদেশ-অনুরোধ (told … to), আর বিস্ময় ও কামনার বাক্য।',
-    en: 'Direct to indirect speech: say and tell, tense back-shift, pronouns and time words, questions, commands, exclamations.',
+    bn: 'প্রত্যক্ষ উক্তি (direct) থেকে পরোক্ষ উক্তি (indirect): উদ্ধৃতিচিহ্ন আর say / tell, tense এক ধাপ পিছোনো ও তার ব্যতিক্রম, সর্বনাম-সময়-স্থানের শব্দ বদল, প্রশ্ন (if / whether), আদেশ-অনুরোধ (told … to), বিস্ময় ও কামনার বাক্য, পরোক্ষ থেকে আবার প্রত্যক্ষ, আর মিশ্র উক্তি।',
+    en: 'Direct to indirect speech: say and tell, tense back-shift, pronouns and time words, questions, commands, exclamations, indirect back to direct, mixed speech.',
   },
   prerequisites: ['L2-14', 'L3-06', 'L3-17'],
   parts: [
@@ -609,6 +610,234 @@ reporting verb অতীতে মানে কথাটা আগে বলা 
         q('correct', 2, 'narr.exclamations', { prompt: { en: 'He exclaimed that alas he had lost everything.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['He exclaimed with sorrow that he had lost everything.', 'He exclaimed sadly that he had lost everything.'] }, 'alas মুছে with sorrow।'),
         q('translate', 2, 'narr.exclamations', { prompt: { bn: 'সে আমাকে ধন্যবাদ দিল।' }, accept: ['He thanked me.', 'She thanked me.'] }, 'thank you → thanked — এই নিয়ম।'),
         q('translate', 3, 'narr.exclamations', { prompt: { bn: 'সে কামনা করল যেন আমি দীর্ঘজীবী হই।' }, accept: ['She wished that I might live long.', 'He wished that I might live long.', 'She prayed that I might live long.', 'He prayed that I might live long.', 'She wished me a long life.', 'He wished me a long life.'] }, 'wished that … might — এই নিয়ম।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 7
+    part(7, {
+      title: { en: 'Indirect back to direct', bn: 'পরোক্ষ থেকে আবার প্রত্যক্ষ উক্তি' },
+      minutes: 16,
+      concepts: ['narr.to_direct'],
+      learn: 'উল্টো কাজটা করতে ভাবো — **লোকটা মুখে ঠিক কী বলেছিল?** সেই কথাগুলোই উদ্ধৃতিচিহ্নের ভেতরে বসবে। He said that he was ill. → লোকটা মুখে বলেছিল "I am ill." → He said, **"I am ill."** চারটে কাজ: ১) **that / if / to** বাদ, কমা আর " " বসাও। ২) tense **এক ধাপ এগোও** — was → am / is, would → will, had gone → went। ৩) সর্বনাম বক্তার মুখের মতো করো — he → I। ৪) সময়ের শব্দ ফেরাও — the next day → tomorrow।',
+      why: 'পরীক্ষায় direct থেকে indirect বেশি আসে, তবে উল্টোটাও আসে, আর তখন বেশির ভাগ ছাত্র আটকে যায় — কারণ শুধু একদিকের নিয়ম মুখস্থ করা থাকে। "মুখে কী বলেছিল" ভাবতে পারলে নিয়ম উল্টো করে মুখস্থ করতে হয় না।',
+      concept: `**reporting verb দেখে বোঝো কেমন বাক্য ছিল**
+
+| Indirect-এ আছে | Direct-এ হবে |
+|---|---|
+| told me **that** … | said to me, "**বিবৃতি**." |
+| asked me **if / whether** … | said to me, "**Is / Do / Can … ?**" |
+| asked me **where / why** … | said to me, "**Where / Why … ?**" |
+| told me **to** + V1 | said to me, "**V1** …" |
+| told me **not to** + V1 | said to me, "**Don't** + V1 …" |
+| requested me **to** + V1 | said to me, "**Please** + V1 …" |
+| suggested that we should + V1 | said, "**Let's** + V1 …" |
+| exclaimed with joy that … | said, "**Hurrah!** …" |
+
+**tense এক ধাপ এগোয়:** was → am / is · were → are · V2 → V1 · would → will · could → can · had + V3 → V2 বা has / have + V3`,
+      explain: `**ধাপে ধাপে একটা প্রশ্ন:** She asked me if I would come the next day.
+1. asked … if → হ্যাঁ/না প্রশ্ন ছিল।
+2. would → **will**; I (যাকে বলা হয়েছে) → **you**; the next day → **tomorrow**.
+3. প্রশ্নের ক্রম ফেরাও: **Will you come tomorrow?**
+4. She said to me, **"Will you come tomorrow?"**
+
+**সর্বনাম — কে কাকে বলছে:**
+| Indirect | মুখে বলা কথা |
+|---|---|
+| He said that **he** was tired. | "**I** am tired." |
+| He told me that **I** was late. | "**You** are late." |
+| They said that **they** were ready. | "**We** are ready." |
+
+**did ফিরে আসে:** He asked me where I **lived**. → He said to me, "Where **do you live**?" পরোক্ষে do ছিল না, প্রত্যক্ষ প্রশ্নে আবার লাগে।
+
+**had + V3 হলে দুটোই ঠিক:** She said that she had finished the work. → She said, "I **finished** the work." / She said, "I **have finished** the work." পরোক্ষে দুটোই had finished হয়, তাই উল্টো পথে দুটোই চলে। তবে the previous day থাকলে শুধু "I **finished** … **yesterday**."
+
+**সময় আর স্থান:**
+| Indirect | Direct |
+|---|---|
+| that day | today |
+| the next day | tomorrow |
+| the previous day / the day before | yesterday |
+| then | now |
+| there | here |
+| that / those | this / these |
+
+**চিহ্ন:** said-এর পরে **কমা**, তারপর **"**, ভেতরের প্রথম অক্ষর **বড় হাতের**, আর শেষের দাঁড়ি বা প্রশ্নচিহ্ন উদ্ধৃতির **ভেতরে**।
+
+**যা বদলায় না:** চিরসত্য — The teacher said that the earth moves round the sun. → The teacher said, "The earth **moves** round the sun."
+
+**মনে রাখার উপায়:** লোকটার মুখে মাইক ধরো। মাইকে যা শোনা যেত, সেটাই লেখো।`,
+      rules: [
+        { formula: 'He said that he was … → He said, "I am …"', note: 'that বাদ, tense এক ধাপ এগোয়, he → I।' },
+        { formula: 'asked if → "Is / Do / Will … ?"', note: 'if বাদ, প্রশ্নের ক্রম ফিরে আসে।' },
+        { formula: 'told … (not) to + V1 → "V1 …" / "Don\'t V1 …"', note: 'to বাদ, সোজা আদেশ।' },
+      ],
+      examples: [
+        ex('সে বলল, "আমি অসুস্থ।"', 'He said, "I am ill."', 'He said that he was ill. — was থেকে am, he থেকে I।'),
+        ex('রিনা বলল, "আমি কাল আসব।"', 'Rina said, "I will come tomorrow."', 'পরোক্ষে would আর the next day ছিল; মুখের কথায় will আর tomorrow ফিরে আসে।'),
+        ex('সে আমাকে বলল, "তুমি কোথায় থাকো?"', 'He said to me, "Where do you live?"', 'asked me where I lived — do ফিরে আসে।'),
+        ex('সে আমাকে বলল, "তুমি কি তৈরি?"', 'She said to me, "Are you ready?"', 'asked me if I was ready — if বাদ, Are সামনে।'),
+        ex('শিক্ষক আমাদের বললেন, "শব্দ কোরো না।"', 'The teacher said to us, "Don\'t make a noise."', 'told us not to make — not to থেকে Don\'t।'),
+        ex('সে আমাকে বলল, "দয়া করে দরজাটা খোলো।"', 'She said to me, "Please open the door."', 'requested me to open — requested মানে Please।'),
+        ex('সে বলল, "চলো বাইরে যাই।"', 'He said, "Let\'s go out."', 'পরোক্ষে suggested that we should ছিল, মানে মুখে প্রস্তাব দিয়েছিল — Let\'s।'),
+      ],
+      translate: [
+        { bn: 'রাম বলল, "আমি ক্লান্ত।"', en: 'Ram said, "I am tired."', note: 'Ram said that he was tired. — was থেকে am।' },
+        { bn: 'মা আমাকে বললেন, "তুমি কোথায় ছিলে?"', en: 'Mother said to me, "Where were you?"', note: 'Mother asked me where I had been. — had been থেকে were।' },
+        { bn: 'বাবা আমাকে বললেন, "দেরি কোরো না।"', en: 'Father said to me, "Don\'t be late."', note: 'Father told me not to be late. — not to be থেকে Don\'t be।' },
+        { bn: 'রিনা আমাকে বলল, "তুমি কি সাঁতার কাটতে পারো?"', en: 'Rina said to me, "Can you swim?"', note: 'Rina asked me if I could swim. — could থেকে can।' },
+      ],
+      rightWrong: [
+        { wrong: 'He said, "That I am ill."', right: 'He said, "I am ill."', why: 'উদ্ধৃতির ভেতরে that বসে না — মুখে কেউ that বলে না।' },
+        { wrong: 'She said to me, "If you are ready?"', right: 'She said to me, "Are you ready?"', why: 'if বাদ যায়, আর প্রশ্নের ক্রম ফিরে আসে।' },
+        { wrong: 'He said to me, "Where you live?"', right: 'He said to me, "Where do you live?"', why: 'প্রত্যক্ষ প্রশ্নে do ফিরে আসে।' },
+        { wrong: 'The teacher said to us, "To sit down."', right: 'The teacher said to us, "Sit down."', why: 'মুখের আদেশ V1 দিয়ে শুরু, to থাকে না।' },
+      ],
+      mistakes: [
+        { title: 'tense না এগোনো', body: 'He said that he **was** ill. → **He said, "I was ill."** নয় — পরীক্ষার নিয়মে "I was ill"-এর পরোক্ষ had been। ঠিক: **He said, "I am ill."**' },
+        { title: 'সর্বনাম না বদলানো', body: 'Ram said that **he** was tired. → **Ram said, "He is tired."** ভুল — রাম নিজের কথা বলেছে: **Ram said, "I am tired."**' },
+        { title: 'সময়ের শব্দ রেখে দেওয়া', body: '**He said, "I will come the next day."** — মুখে "কাল আসব" বললে **tomorrow** হয়: **He said, "I will come tomorrow."**' },
+      ],
+      realLife: 'সাক্ষীর কথা হুবহু লিখতে: রিপোর্টে আছে "He told the officer that he had lost his purse." মুখে সে বলেছিল: **"I have lost my purse."** — থানার খাতায় হুবহু কথা উদ্ধৃতিচিহ্নে লেখা হয়।',
+      revision: [
+        'ভাবো — মুখে ঠিক কী বলেছিল?',
+        'that / if / to বাদ; কমা আর উদ্ধৃতিচিহ্ন বসাও।',
+        'tense এক ধাপ এগোয়: was → am / is, would → will, had + V3 → V2 বা have + V3।',
+        'asked if থাকলে হ্যাঁ/না প্রশ্ন, not to থাকলে Don\'t, আর requested থাকলে Please দিয়ে লেখো।',
+        'সময় আর স্থানের শব্দ ফেরাও: the next day হয় tomorrow, that day হয় today, there হয় here।',
+      ],
+      items: [
+        q('mcq', 1, 'narr.to_direct', { prompt: { en: 'He said that he was ill.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['He said, "He was ill."', 'He said, "I am ill."', 'He said, "That I am ill."'], answer: 1, whyWrong: ['নিজের কথা বলেছে, তাই I; আর was → am।', null, 'উদ্ধৃতির ভেতরে that বসে না।'] }, 'মুখে সে বলেছিল "I am ill" — was এক ধাপ এগিয়ে am, he → I।'),
+        q('mcq', 1, 'narr.to_direct', { prompt: { en: 'The teacher told us to sit down.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['The teacher said to us, "Sit down."', 'The teacher said to us, "To sit down."', 'The teacher said to us, "You sat down."'], answer: 0, whyWrong: [null, 'মুখের আদেশে to থাকে না।', 'এটা বিবৃতি, আদেশ নয়।'] }, 'told + to V1 মানে আদেশ ছিল — V1 দিয়ে শুরু।'),
+        q('mcq', 2, 'narr.to_direct', { prompt: { en: 'She asked me if I was ready.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['She said to me, "If you are ready?"', 'She said to me, "You are ready."', 'She said to me, "Are you ready?"'], answer: 2, whyWrong: ['if বাদ যায়।', 'এটা প্রশ্ন নয়।', null] }, 'asked … if মানে হ্যাঁ/না প্রশ্ন — Are সামনে, I → you।'),
+        q('mcq', 2, 'narr.to_direct', { prompt: { en: 'Rina said that she would come the next day.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['Rina said, "I will come tomorrow."', 'Rina said, "She will come tomorrow."', 'Rina said, "I would come the next day."'], answer: 0, whyWrong: [null, 'রিনা নিজের কথা বলেছে — I।', 'would → will আর the next day → tomorrow হয়নি।'] }, 'রিনা নিজের কথা বলেছে, তাই I; would হয় will, আর the next day হয় tomorrow।'),
+        q('mcq', 2, 'narr.to_direct', { prompt: { en: 'He asked me where I lived.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['He said to me, "Where you live?"', 'He said to me, "Where do you live?"', 'He said to me, "Where do I live?"'], answer: 1, whyWrong: ['প্রশ্নে do লাগে।', null, 'যাকে বলা হয়েছে সে you, I নয়।'] }, 'lived → do … live; প্রত্যক্ষ প্রশ্নে do ফিরে আসে।'),
+        q('mcq', 3, 'narr.to_direct', { prompt: { en: 'He told me that I was late.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['He said to me, "I am late."', 'He said to me, "You were late."', 'He said to me, "You are late."'], answer: 2, whyWrong: ['তাহলে দেরিটা বক্তার নিজের হয়ে যায়।', 'was এক ধাপ এগিয়ে are হবে।', null] }, 'যাকে বলা হয়েছে তার কথা — I → you, was → are।'),
+        q('mcq', 3, 'narr.to_direct', { prompt: { en: 'She said that she had lost her keys the previous day.', bn: 'প্রত্যক্ষ উক্তি কোনটি?' }, options: ['She said, "I lost my keys yesterday."', 'She said, "I have lost my keys yesterday."', 'She said, "I lose my keys yesterday."'], answer: 0, whyWrong: [null, 'yesterday-র সঙ্গে have + V3 বসে না।', 'yesterday অতীত, lose বর্তমান।'] }, 'the previous day মানে মুখে ছিল yesterday, আর yesterday-র সঙ্গে সাধারণ অতীত lost বসে।'),
+        q('fill', 1, 'narr.to_direct', { prompt: { en: 'He said that he was busy. → He said, "I ___ busy."', bn: 'এক শব্দে।' }, accept: ['am'] }, 'was এক ধাপ এগিয়ে, I-এর সঙ্গে am।'),
+        q('fill', 2, 'narr.to_direct', { prompt: { en: 'Father told me not to run. → Father said to me, "___ run."', bn: 'এক শব্দে, apostrophe দিয়ে।' }, accept: ['Don\'t'] }, 'পরোক্ষের not to মুখের কথায় হয় Don\'t, তারপর V1।'),
+        q('fill', 2, 'narr.to_direct', { prompt: { en: 'She said that she was leaving that day. → She said, "I am leaving ___."', bn: 'সময়ের শব্দটা লেখো।' }, accept: ['today'] }, 'that day → today — মুখে সে "আজ" বলেছিল।'),
+        q('fill', 3, 'narr.to_direct', { prompt: { en: 'He asked me what I wanted. → He said to me, "What ___ you want?"', bn: 'এক শব্দে — সে জানতে চেয়েছিল আমি তখন কী চাইছি।' }, accept: ['do'] }, 'wanted → do … want; প্রশ্নে do ফিরে আসে।'),
+        q('error', 2, 'narr.to_direct', { prompt: TAP, segments: ['Mother said to me,', '"Where you are', 'going now?"'], wrong: 1, fix: '"Where are you' }, 'প্রত্যক্ষ প্রশ্নে are বসে you-এর আগে।'),
+        q('error', 3, 'narr.to_direct', { prompt: TAP, segments: ['The guard', 'said to us,', '"To not enter', 'this room."'], wrong: 2, fix: '"Do not enter' }, 'মুখের নিষেধে Do not / Don\'t + V1।'),
+        q('build', 1, 'narr.to_direct', { prompt: { en: 'Ram said that he was hungry.', bn: 'প্রত্যক্ষ উক্তিতে লেখো।' }, accept: ['Ram said, "I am hungry."'] }, 'রাম মুখে বলেছিল "I am hungry" — he → I, was → am।'),
+        q('build', 2, 'narr.to_direct', { prompt: { en: 'She requested me to help her.', bn: 'প্রত্যক্ষ উক্তিতে লেখো — She said to me দিয়ে শুরু।' }, accept: ['She said to me, "Please help me."', 'She said to me, "Help me, please."', 'She said to me, "Kindly help me."', 'She said to me, "Will you please help me?"', 'She said to me, "Could you please help me?"', 'She said to me, "Can you please help me?"', 'She said to me, "Would you please help me?"'] }, 'requested → Please; her মানে বক্তা নিজে, তাই me।'),
+        q('build', 2, 'narr.to_direct', { prompt: { en: 'He asked me if I could drive.', bn: 'প্রত্যক্ষ উক্তিতে লেখো — He said to me দিয়ে শুরু।' }, accept: ['He said to me, "Can you drive?"', 'He said to me, "Could you drive?"'] }, 'if বাদ, could → can, I → you; Can সামনে।'),
+        q('build', 3, 'narr.to_direct', { prompt: { en: 'They said that they had won the match.', bn: 'প্রত্যক্ষ উক্তিতে লেখো।' }, accept: ['They said, "We won the match."', 'They said, "We have won the match."', 'They said, "We had won the match."'] }, 'had won → won বা have won — দুটোই চলে; they → We।'),
+        q('build', 3, 'narr.to_direct', { prompt: { en: 'He suggested that we should take a taxi.', bn: 'প্রত্যক্ষ উক্তিতে লেখো — He said দিয়ে শুরু।' }, accept: ['He said, "Let\'s take a taxi."', 'He said to us, "Let\'s take a taxi."', 'He said, "Shall we take a taxi?"', 'He said, "We should take a taxi."', 'He said, "Why don\'t we take a taxi?"'] }, 'প্রস্তাব ছিল, তাই মুখের কথায় Let\'s, তারপর V1।'),
+        q('translate', 2, 'narr.to_direct', { prompt: { bn: 'মিনা বলল, "আমি কাল আসব।"' }, accept: ['Mina said, "I will come tomorrow."', 'Mina said, "I shall come tomorrow."', 'Mina said, "I am coming tomorrow."', 'Mina said, "Tomorrow I will come."'] }, 'মুখের কথা হুবহু — I, will, tomorrow।'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 8
+    part(8, {
+      title: { en: 'Mixed speech: statement, question and command together', bn: 'মিশ্র উক্তি — বিবৃতি, প্রশ্ন আর আদেশ একসঙ্গে' },
+      minutes: 16,
+      concepts: ['narr.mixed'],
+      learn: 'কখনও একই মুখে দুই রকম কথা থাকে — আগে বিবৃতি, তারপর প্রশ্ন বা আদেশ: He said to me, "I am hungry. Is there any food?" এখানে **দুই রকমের কথা একটাই reporting verb দিয়ে চালানো যায় না**। প্রত্যেক টুকরোকে তার নিজের reporting verb দাও আর **and** দিয়ে জোড়ো: He **told me that** he was hungry **and asked if** there was any food. বিবৃতিতে told … that, প্রশ্নে asked if / wh-, আদেশে told / requested … to।',
+      why: 'পরীক্ষার narration-এ দুই-তিন বাক্যের উক্তি প্রায়ই আসে, আর লম্বা বলে নম্বরও সেখানে কাটে বেশি। নিয়ম কিন্তু নতুন কিছু নয় — আগের পাঠের তিনটে নিয়মই পরপর বসাতে হয়। ভুল হয় শুধু তখন, যখন দ্বিতীয় বাক্যের reporting verb বসাতে ভুলে যাও।',
+      concept: `**টুকরো করো → প্রত্যেকটার reporting verb বসাও → and দিয়ে জোড়ো**
+
+| টুকরো | Reporting verb |
+|---|---|
+| বিবৃতি | said that / told me that |
+| আরও একটা বিবৃতি | and added that |
+| হ্যাঁ/না প্রশ্ন | asked if / whether |
+| wh- প্রশ্ন | asked where / why / what … |
+| আদেশ | told … to + V1 |
+| অনুরোধ | requested … to + V1 |
+| উপদেশ | advised … to + V1 |
+| Let's … | suggested that we / they should + V1 |
+
+**উদাহরণ:** Mother said to me, "It is late. Go to bed."
+- "It is late." → told me **that it was late**
+- "Go to bed." → told me **to go to bed**
+- জোড়া: Mother told me **that it was late and asked me to go** to bed.`,
+      explain: `**বিবৃতি + প্রশ্ন**
+- He said to me, "I am new here. Where is the post office?" → He told me that he was new there **and asked me where** the post office was.
+
+**প্রশ্ন + আদেশ**
+- The teacher said to the boy, "Why are you late? Sit down." → The teacher asked the boy why he was late **and told him to sit** down.
+
+**বিবৃতি + বিবৃতি**
+- Rina said, "I am tired. I want to rest." → Rina said that she was tired **and added that** she wanted to rest. ("and that she wanted to rest" লিখলেও চলে।)
+
+**বিবৃতি + অনুরোধ**
+- She said to me, "I have lost my pen. Please lend me yours." → She told me that she had lost her pen **and requested me to lend** her mine.
+
+**Yes আর No:**
+| Direct | Indirect |
+|---|---|
+| He said, "**Yes**, I know him." | He **said yes and added that** he knew him. |
+| She said, "**No**, I am not ready." | She **said no and added that** she was not ready. |
+
+(replied in the affirmative / in the negative-ও অনেক বইয়ে পাবে।)
+
+**but, because:** উক্তির ভেতরেই থাকলে থেকে যায় — He said, "I am poor **but** I am honest." → He said that he was poor **but that** he was honest.
+
+**দ্বিতীয় reporting verb-এর subject:** একই লোক বলছে, তাই and-এর পরে subject আবার না লিখলেও চলে: He told me … **and asked** …
+
+**সাবধান — পরীক্ষার নিয়মে tense সব টুকরোতেই পিছোবে।** প্রথম বাক্যে was করে দ্বিতীয়টায় is রেখে দিও না। (চিরসত্য হলে আলাদা কথা।)
+
+লম্বা উক্তি দেখে ঘাবড়ানোর দরকার নেই। আগে দাঁড়ি আর প্রশ্নচিহ্ন দেখে টুকরোগুলো আলাদা করো, প্রত্যেকটার পাশে লেখো সেটা বিবৃতি, প্রশ্ন না আদেশ, তারপর একটা একটা করে বদলাও।
+
+**মনে রাখার উপায়:** "যত রকম কথা, তত reporting verb।"
+
+**পরীক্ষার ফাঁদ:** He told me that he was hungry **and was there any food** ✗ → … **and asked if there was** any food ✓`,
+      rules: [
+        { formula: 'told … that … and asked if / wh- …', note: 'বিবৃতির পরে প্রশ্ন — নতুন reporting verb asked।' },
+        { formula: 'told … that … and told / requested … to + V1', note: 'বিবৃতির পরে আদেশ বা অনুরোধ — to + V1।' },
+        { formula: 'said that … and added that …', note: 'পরপর দুটো বিবৃতি।' },
+      ],
+      examples: [
+        ex('সে বলল যে তার খিদে পেয়েছে, আর জিজ্ঞেস করল কোনো খাবার আছে কি না।', 'He said that he was hungry and asked if there was any food.', '"I am hungry. Is there any food?" — বিবৃতি আর প্রশ্ন।'),
+        ex('মা আমাকে বললেন যে রাত হয়েছে, আর শুতে যেতে বললেন।', 'Mother told me that it was late and asked me to go to bed.', '"It is late. Go to bed." — বিবৃতি আর আদেশ।'),
+        ex('শিক্ষক জিজ্ঞেস করলেন আমি কেন দেরি করেছি, আর বসতে বললেন।', 'The teacher asked me why I was late and told me to sit down.', '"Why are you late? Sit down." — প্রশ্ন আর আদেশ।'),
+        ex('রিনা বলল যে সে ক্লান্ত, আর যোগ করল যে সে বিশ্রাম নিতে চায়।', 'Rina said that she was tired and added that she wanted to rest.', 'পরপর দুটো বিবৃতি — added that।'),
+        ex('সে বলল যে সে কলম হারিয়েছে, আর আমারটা ধার দিতে অনুরোধ করল।', 'She said that she had lost her pen and requested me to lend her mine.', '"Please lend me yours." — yours থেকে mine।'),
+        ex('সে হ্যাঁ বলল, আর যোগ করল যে সে লোকটাকে চেনে।', 'He said yes and added that he knew the man.', 'মুখের কথা ছিল "Yes, I know the man." — Yes হয় said yes, বাকিটা added that।'),
+      ],
+      translate: [
+        { bn: 'রাম বলল যে সে অসুস্থ, আর ডাক্তার ডাকতে বলল।', en: 'Ram said that he was ill and told me to call a doctor.', literal: 'Ram said that he was ill and call a doctor.', note: 'আদেশের টুকরোয় আলাদা reporting verb — told me to।' },
+        { bn: 'মিনা জিজ্ঞেস করল আমি কোথায় যাচ্ছি আর কখন ফিরব।', en: 'Mina asked me where I was going and when I would return.', note: 'দুটোই wh- প্রশ্ন, তাই একটা asked-ই যথেষ্ট।' },
+        { bn: 'বাবা বললেন যে বৃষ্টি হচ্ছে, আর আমাকে ছাতা নিতে বললেন।', en: 'Father said that it was raining and told me to take an umbrella.', note: 'বিবৃতি + আদেশ।' },
+        { bn: 'সে বলল যে সে সেখানে নতুন, আর স্টেশনটা কোথায় জিজ্ঞেস করল।', en: 'He said that he was new there and asked where the station was.', note: 'প্রশ্নের টুকরোয় ক্রম বিবৃতির মতো: where the station was।' },
+      ],
+      rightWrong: [
+        { wrong: 'He said that he was hungry and was there any food.', right: 'He said that he was hungry and asked if there was any food.', why: 'প্রশ্নের টুকরোয় আলাদা reporting verb লাগে — asked if।' },
+        { wrong: 'Mother told me that it was late and to go to bed me.', right: 'Mother told me that it was late and asked me to go to bed.', why: 'আদেশের টুকরোয় asked / told + me + to V1।' },
+        { wrong: 'He asked me why was I late and told me to sit down.', right: 'He asked me why I was late and told me to sit down.', why: 'পরোক্ষ প্রশ্নে ক্রম বিবৃতির মতো — why I was late।' },
+        { wrong: 'She asked me where I was going and that she was tired.', right: 'She asked me where I was going and said that she was tired.', why: 'বিবৃতি asked-এর সঙ্গে চলে না — said that লাগে।' },
+      ],
+      mistakes: [
+        { title: 'একটা reporting verb দিয়ে সব চালানো', body: '**He told me that he was tired and where was the hotel.** ভুল — **He told me that he was tired and asked where the hotel was.**' },
+        { title: 'দ্বিতীয় টুকরোয় tense না পিছোনো', body: '**She said that she was ill and added that she needs rest.** — কথাবার্তায় শোনা যায়, কিন্তু পরীক্ষায় দুটো টুকরোতেই tense পিছোতে হয়: **… added that she needed rest.**' },
+        { title: 'দুই টুকরো আলাদা রেখে দেওয়া', body: 'and না দিয়ে দুটো টুকরো কমা দিয়ে জুড়লে বাক্য ভেঙে যায়। **and asked, and told, and added** — এভাবে জোড়ো।' },
+      ],
+      realLife: 'থানায় অভিযোগ লেখা: লোকটা বলল, "My cycle has been stolen. Can you help me?" খাতায়: **"He told the officer that his cycle had been stolen and asked if he could help him."**',
+      revision: [
+        'আগে উক্তিটা টুকরো করো — বিবৃতি, প্রশ্ন, আদেশ।',
+        'প্রত্যেক রকমের জন্য আলাদা reporting verb, মাঝে and।',
+        'বিবৃতি + বিবৃতি → and added that।',
+        'সব টুকরোতেই tense পিছোয়, আর প্রশ্নের ক্রম বিবৃতির মতো হয়।',
+      ],
+      items: [
+        q('mcq', 1, 'narr.mixed', { prompt: { en: 'He said, "I am hungry. Is there any food?"', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['He said that he was hungry and was there any food.', 'He said that he was hungry and asked if there was any food.', 'He asked that he was hungry and if there was any food.'], answer: 1, whyWrong: ['প্রশ্নের টুকরোয় asked if নেই।', null, 'বিবৃতিতে asked that চলে না।'] }, 'বিবৃতিতে said that, প্রশ্নে asked if — মাঝে and।'),
+        q('mcq', 1, 'narr.mixed', { prompt: { en: 'Mother said to me, "It is late. Go to bed."', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['Mother told me that it was late and asked me to go to bed.', 'Mother told me that it is late and go to bed.', 'Mother asked me if it was late and to go to bed.'], answer: 0, whyWrong: [null, 'tense পিছোয়নি, আর আদেশে to নেই।', 'It is late প্রশ্ন নয়।'] }, 'বিবৃতি → told me that; আদেশ → asked me to + V1।'),
+        q('mcq', 2, 'narr.mixed', { prompt: { en: 'The teacher said to the boy, "Why are you late? Sit down."', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['The teacher asked the boy why was he late and told him to sit down.', 'The teacher asked the boy why he was late and that sit down.', 'The teacher asked the boy why he was late and told him to sit down.'], answer: 2, whyWrong: ['পরোক্ষ প্রশ্নে ক্রম why he was।', 'আদেশে that নয়, to + V1।', null] }, 'প্রশ্ন → asked why he was; আদেশ → told him to।'),
+        q('mcq', 2, 'narr.mixed', { prompt: { en: 'Rina said, "I am tired. I want to rest."', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['Rina said that she was tired and asked that she wanted to rest.', 'Rina said that she was tired and added that she wanted to rest.', 'Rina said that she was tired and added that she wanting to rest.'], answer: 1, whyWrong: ['দ্বিতীয়টাও বিবৃতি, asked নয়।', null, 'she-র পরে শুধু wanting চলে না — wanted চাই।'] }, 'পরপর দুটো বিবৃতি → said that … and added that …।'),
+        q('mcq', 2, 'narr.mixed', { prompt: { en: 'He said to me, "I am new here. Where is the bank?"', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['He told me that he was new there and asked where the bank was.', 'He told me that he was new there and asked where was the bank.', 'He told me that I was new there and asked where the bank was.'], answer: 0, whyWrong: [null, 'পরোক্ষ প্রশ্নে ক্রম the bank was।', 'সে নিজের কথা বলেছে — he।'] }, 'here → there, আর প্রশ্নের টুকরোয় where the bank was।'),
+        q('mcq', 3, 'narr.mixed', { prompt: { en: 'She said to me, "I have lost my pen. Please lend me yours."', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['She told me that she has lost her pen and requested me to lend me yours.', 'She told me that she had lost her pen and requested to me lend her mine.', 'She told me that she had lost her pen and requested me to lend her mine.'], answer: 2, whyWrong: ['has → had হয়নি, সর্বনামও বদলায়নি।', 'requested-এর পরে me to + V1।', null] }, 'প্রথম টুকরোয় tense পিছিয়ে had lost; অনুরোধের টুকরোয় requested me to; আর yours হয় mine।'),
+        q('mcq', 3, 'narr.mixed', { prompt: { en: 'He said, "Yes, I know the man."', bn: 'পরোক্ষ উক্তি কোনটি?' }, options: ['He said that yes he knows the man.', 'He said yes and added that he knew the man.', 'He asked if he knew the man.'], answer: 1, whyWrong: ['yes এভাবে that-এর পরে বসে না, আর tense পিছোয়নি।', null, 'এটা প্রশ্ন ছিল না।'] }, 'Yes-এর জন্য said yes, বাকি বিবৃতির জন্য added that, আর know পিছিয়ে knew।'),
+        q('fill', 1, 'narr.mixed', { prompt: { en: 'He said that he was thirsty and ___ if there was any water.', bn: '"I am thirsty. Is there any water?" — প্রশ্নের reporting verb লেখো।' }, accept: ['asked', 'inquired', 'enquired'] }, 'প্রশ্নের টুকরোয় asked if।'),
+        q('fill', 1, 'narr.mixed', { prompt: { en: 'Father told me that it was raining and asked me ___ take an umbrella.', bn: '"It is raining. Take an umbrella." — বাদ পড়া শব্দটা লেখো।' }, accept: ['to'] }, 'আদেশের টুকরোয় to + V1।'),
+        q('fill', 2, 'narr.mixed', { prompt: { en: 'She said that she was busy and ___ that she would call later.', bn: '"I am busy. I will call later." — পরপর দুটো বিবৃতি; "আরও বলল" বোঝানো শব্দটা লেখো, a দিয়ে শুরু।' }, accept: ['added'] }, 'আরও একটা বিবৃতি জুড়তে added that।'),
+        q('fill', 3, 'narr.mixed', { prompt: { en: 'He told me that he had missed the train and asked me when the next one ___.', bn: '"I have missed the train. When is the next one?" — এক শব্দে।' }, accept: ['was'] }, 'is → was, আর প্রশ্নের ক্রম বিবৃতির মতো, তাই was শেষে।'),
+        q('error', 2, 'narr.mixed', { prompt: TAP, segments: ['Ram said that he was ill', 'and could I', 'call a doctor.'], wrong: 1, fix: 'and asked if I could' }, '"I am ill. Can you call a doctor?" — প্রশ্নের টুকরোয় asked if লাগে।'),
+        q('error', 3, 'narr.mixed', { prompt: TAP, segments: ['The officer asked the man', 'what his name was', 'and told him', 'sit on the bench.'], wrong: 3, fix: 'to sit on the bench.' }, 'told him-এর পরে to + V1।'),
+        q('correct', 2, 'narr.mixed', { prompt: { en: 'She asked me why was I sad and told me not to worry.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['She asked me why I was sad and told me not to worry.'] }, 'পরোক্ষ প্রশ্নে I বসে was-এর আগে।'),
+        q('build', 2, 'narr.mixed', { prompt: { en: 'Rahul said to me, "I am busy. Come tomorrow."', bn: 'পরোক্ষে লেখো: Rahul told me that … and told me to …' }, accept: ['Rahul told me that he was busy and told me to come the next day.', 'Rahul told me that he was busy and told me to come the following day.', 'Rahul told me that he was busy and asked me to come the next day.', 'Rahul told me that he was busy and asked me to come the following day.'] }, 'বিবৃতিতে am হয় was; আদেশে to come; আর tomorrow হয় the next day।'),
+        q('build', 3, 'narr.mixed', { prompt: { en: 'The man said to me, "I am lost. Can you help me?"', bn: 'পরোক্ষে লেখো: The man told me that … and asked me if …' }, accept: ['The man told me that he was lost and asked me if I could help him.', 'The man told me that he was lost and asked if I could help him.', 'The man told me that he was lost and asked me whether I could help him.', 'The man told me that he was lost and asked whether I could help him.'] }, 'হ্যাঁ/না প্রশ্ন, তাই if; you হয় I, can হয় could, আর me হয় him।'),
+        q('build', 3, 'narr.mixed', { prompt: { en: 'Mina said, "It is hot. Let\'s sit under the tree."', bn: 'পরোক্ষে লেখো: Mina said that … and suggested that we should …' }, accept: ['Mina said that it was hot and suggested that we should sit under the tree.', 'Mina said that it was hot and suggested that they should sit under the tree.'] }, 'বিবৃতি → said that; Let\'s → suggested that we should।'),
       ],
     }),
   ],

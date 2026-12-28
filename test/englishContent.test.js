@@ -91,6 +91,9 @@ test('typed answers: forgiving about form, strict about words', () => {
   assert.ok(matches("She's reading", ['She is reading.']));
   assert.ok(matches("He'd left", ['He had left.']));
   assert.ok(!matches('He go to school.', ['He goes to school.']));
+  // Quoted speech: a full stop left out or put outside the closing quote is forgiven; another tense is not.
+  for (const g of ['He said, "I am ill"', 'He said "I am ill".', 'He said, “I am ill.”']) assert.ok(matches(g, ['He said, "I am ill."']), g);
+  assert.ok(!matches('He said, "I was ill."', ['He said, "I am ill."']));
   assert.ok(!matches('I rice eat.', ['I eat rice.']));
   assert.ok(!matches('Yes I do', ['Yes, I do.'], { keepPunctuation: true }));
   assert.ok(matches('Yes, I do.', ['Yes, I do.'], { keepPunctuation: true }));

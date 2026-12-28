@@ -44,7 +44,7 @@ function base(text, { keepPunctuation = false } = {}) {
     s = s.replace(/\s+([,.!?;:])/g, '$1');
   } else {
     s = s
-      .replace(/[.!?;:।]+(?=\s|$)/g, ' ') // sentence punctuation (including the Bengali dari, pasted by mistake)
+      .replace(/[.!?;:।]+(?=["']*(?:\s|$))/g, '') // sentence punctuation (including the Bengali dari, pasted by mistake), also inside a closing quote
       .replace(/,/g, ' ')
       .replace(/(^|\s)["']+|["']+(?=\s|$)/g, '$1'); // quotes around words; apostrophes inside words stay
   }
