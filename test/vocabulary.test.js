@@ -309,3 +309,93 @@ test('every answer teaches the neighbours: Bengali meanings of the options, syno
   assert.equal(related.antonyms.length, 3);
   await VocabularyWord.updateOne({ _id: words[0]._id }, { $set: { synonyms: words[0].synonyms } });
 });
+
+test("today's words: new words come up by themselves, enter the schedule with the first answer, and stop at the daily target", async () => {
+  const user = 'student-today';
+  assert.equal((await api('POST', '/vocabulary/progress/review/quiz', { type: 'today' })).status, 401);
+  const special = await VocabularyWord.insertMany([
+    ['Philatelist', 'one_word', 'NOUN', 'A person who collects postage stamps.', ['stamp collector']],
+    ['Hangar', 'one_word', 'NOUN', 'A large building where aeroplanes are kept.', []],
+    ['Kennel', 'one_word', 'NOUN', 'A small house for a dog.', []],
+    ['Apiary', 'one_word', 'NOUN', 'A place where bees are kept.', []],
+    ['Call it a day', 'idiomatic', 'PHRASE', 'To stop working for now.', []],
+  ].map(([word, category, pos, definition, synonyms], i) => ({
+    word, normalized_word: word.toLowerCase(), meaning_bn: `মানে ${i}`, meaning_bn_normalized: `মানে ${i}`, meaning_bn_tokens: ['মানে', String(i)],
+    definition_en: definition, part_of_speech: pos, synonyms, antonyms: [], example_en: `Here is ${word}.`, example_bn: 'উদাহরণ।',
+    difficulty: 'BEGINNER', categories: [category], exam_relevance: [{ basis: 'GENERAL' }], status: 'PUBLISHED', source_status: 'UNVERIFIED',
+  })));
+  try {
+    const open = async () => (await api('POST', '/vocabulary/progress/review/quiz', { type: 'today' }, user)).body.data;
+    const stored = async (token) => (await VocabularyPracticeSession.findOne({ token_hash: crypto.createHash('sha256').update(token).digest('hex') }).lean()).items;
+    const reply = (token, questionId, body) => api('POST', `/vocabulary/practice/sessions/${token}/answers`, { questionId, ...body }, user);
+
+    const first = await open();
+    assert.equal(first.newWords.length, 5);
+    assert.equal(first.questions.length, 5);
+    // A one-word substitution, an idiom and an ordinary word take turns.
+    assert.deepEqual(first.newWords.slice(0, 3).map((w) => w.categories[0]), ['one_word', 'idiomatic', 'qualities']);
+    assert.ok(first.newWords.every((w) => w.meaningBn && w.exampleEn));
+    assert.equal(await VocabularyProgress.countDocuments({ user_id: user }), 0, 'reading the cards alone schedules nothing');
+    assert.deepEqual((await open()).newWords.map((w) => w.word), first.newWords.map((w) => w.word), 'the same words wait until they are answered');
+
+    const items = await stored(first.sessionToken);
+    const recall = items.find((i) => i.mode === 'recall');
+    assert.match(recall.prompt, /means: “/);
+    for (const [k, item] of items.entries()) {
+      const wrong = item.options.find((o) => o.id !== item.correct_option_id).id;
+      const res = await reply(first.sessionToken, item.question_id, { selectedOptionId: k === 0 ? wrong : item.correct_option_id });
+      assert.equal(res.status, 200, JSON.stringify(res.body));
+      assert.deepEqual([res.body.data.isCorrect, res.body.data.review.intervalDays], [k !== 0, 1]);
+    }
+    assert.equal((await api('GET', '/vocabulary/progress/summary', undefined, user)).body.data.learnedToday, 5);
+    const second = await open();
+    assert.equal(second.newWords.length, 5);
+    assert.ok(second.newWords.every((w) => !first.newWords.some((x) => x.word === w.word)));
+    for (const item of await stored(second.sessionToken)) await reply(second.sessionToken, item.question_id, { selectedOptionId: item.correct_option_id });
+    const third = await open();
+    assert.deepEqual([third.sessionToken, third.newWords, third.questions], [null, [], []], 'ten words is the daily target');
+
+    // A one-word substitution remembered twice running is asked by typing it.
+    const due = (streak) => VocabularyProgress.updateOne(
+      { user_id: user, word_id: special[0]._id },
+      { $set: { learned: true, review_streak: streak, next_review_at: new Date(Date.now() - 1000) } },
+      { upsert: true },
+    );
+    const ask = async (text) => {
+      await due(2);
+      const set = await open();
+      assert.equal(set.questions.length, 1);
+      const [q] = set.questions;
+      assert.deepEqual([q.mode, q.options, q.hint], ['typed', [], 'p _ _ _ _ _ _ _ _ _ _ (11 letters)']);
+      assert.doesNotMatch(JSON.stringify(q), /philatelist/i);
+      assert.equal((await reply(set.sessionToken, q.questionId, { selectedOptionId: 'vopt_0_abcdef' })).status, 400);
+      return (await reply(set.sessionToken, q.questionId, { text })).body.data;
+    };
+    const right = await ask(' A Philatelist. ');
+    assert.deepEqual([right.isCorrect, right.review.intervalDays, right.typed.answer], [true, 7, 'Philatelist']);
+    const other = await ask('stamp collector');
+    assert.deepEqual([other.isCorrect, other.typed.otherWord], [true, true]);
+    const slip = await ask('philatalist');
+    assert.deepEqual([slip.isCorrect, slip.typed.spelling, slip.review.intervalDays], [false, true, 1]);
+    assert.equal((await ask('numismatist')).typed.spelling, false);
+  } finally {
+    await VocabularyWord.deleteMany({ _id: { $in: special.map((w) => w._id) } });
+  }
+});
+
+test('a word missed in free practice comes due by itself, and two right answers never stand side by side', async () => {
+  const user = 'student-missed-due';
+  await VocabularyProgress.create({ user_id: user, word_id: words[1]._id, difficult: true, miss_count: 1, next_review_at: new Date(Date.now() - 1000) });
+  assert.equal((await api('GET', '/vocabulary/progress/summary', undefined, user)).body.data.due, 1);
+  assert.equal((await api('POST', '/vocabulary/progress/review/quiz', { type: 'due' }, user)).body.data.questions.length, 1);
+
+  // Candid and Frugal are made synonyms: Frugal's meaning must not be offered against Candid's.
+  await VocabularyWord.updateOne({ _id: words[5]._id }, { $set: { synonyms: ['Candid', 'synonym-5-b'] } });
+  await VocabularyProgress.create({ user_id: 'student-pair', word_id: words[2]._id, learned: true, next_review_at: new Date(Date.now() - 1000) });
+  for (let i = 0; i < 6; i += 1) {
+    const [q] = (await api('POST', '/vocabulary/progress/review/quiz', { type: 'due' }, 'student-pair')).body.data.questions;
+    assert.equal(q.mode, 'meaning');
+    assert.ok(!q.options.some((o) => o.text === words[5].meaning_bn));
+  }
+  await VocabularyWord.updateOne({ _id: words[5]._id }, { $set: { synonyms: words[5].synonyms } });
+});

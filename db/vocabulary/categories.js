@@ -16,6 +16,7 @@ module.exports = Object.freeze({
   actions_verbs: t('Actions and activities', 'কাজ ও ক্রিয়া'),
   academic_formal: t('Academic and formal', 'শিক্ষাগত ও আনুষ্ঠানিক'),
   confusable_pairs: t('Frequently confused words', 'প্রায়ই গুলিয়ে যাওয়া শব্দ'),
+  one_word: t('One word for many (one-word substitution)', 'এক কথায় প্রকাশ'),
   idiomatic: t('Idioms and phrasal verbs', 'বাগ্‌ধারা ও ফ্রেজাল ভার্ব'),
   advanced_exam: t('Advanced exam words', 'উচ্চতর পরীক্ষার শব্দ'),
 });

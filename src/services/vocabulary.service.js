@@ -12,6 +12,12 @@ const {
 const AppError = require('../utils/AppError');
 const { isDictionarySource, parseEntry, normalize, tokens } = require('./vocabularyImport');
 
+// "Today's words": a few new words at a time (shown first, then asked) with the words due for revision.
+const TODAY_NEW = 5;
+const TODAY_DUE = 10;
+// A word remembered this many times running is asked by typing it, not by choosing it.
+const TYPED_AFTER = 2;
+const RECALL_CATEGORIES = Object.freeze(['one_word', 'idiomatic']);
 const REVIEW_INTERVALS = Object.freeze([1, 3, 7, 14, 30]);
 const SESSION_TTL_MS = 24 * 60 * 60 * 1000;
 const ANSWER_MODES = new Set(['meaning', 'synonym', 'antonym', 'fill_blank', 'context', 'identify', 'match']);
@@ -19,6 +25,9 @@ const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const hashToken = (token) => crypto.createHash('sha256').update(token).digest('hex');
 const dayKey = (offsetMin, now = new Date()) => new Date(now.getTime() + offsetMin * 60_000).toISOString().slice(0, 10);
 const plusDays = (days, from = new Date()) => new Date(from.getTime() + days * 86_400_000);
+
+/** Words due for revision: learned ones, and words missed in free practice (never marked learned). */
+const dueFilter = (userId) => ({ user_id: userId, next_review_at: { $ne: null, $lte: new Date() } });
 
 function presentWord(word, progress) {
   return {
@@ -148,7 +157,7 @@ async function getProgressSummary(userId) {
     VocabularyProgress.countDocuments({ user_id: userId, learned: true }),
     VocabularyProgress.countDocuments({ user_id: userId, difficult: true }),
     VocabularyProgress.countDocuments({ user_id: userId, favourite: true }),
-    VocabularyProgress.countDocuments({ user_id: userId, learned: true, next_review_at: { $lte: new Date() } }),
+    VocabularyProgress.countDocuments(dueFilter(userId)),
     VocabularyProgress.countDocuments({ user_id: userId, miss_count: { $gt: 0 } }),
     VocabularyWord.countDocuments({ status: 'PUBLISHED' }),
   ]);
@@ -222,7 +231,7 @@ async function updateWordProgress(userId, wordId, { field, value }) {
 
 async function reviewWords(userId, { dueOnly = false, limit = 30 }) {
   const filter = dueOnly
-    ? { user_id: userId, learned: true, next_review_at: { $lte: new Date() } }
+    ? dueFilter(userId)
     : { user_id: userId, miss_count: { $gt: 0 } };
   const progress = await VocabularyProgress.find(filter).sort({ next_review_at: 1, updated_at: -1 }).limit(limit).lean();
   const words = await VocabularyWord.find({ _id: { $in: progress.map((p) => p.word_id) }, status: 'PUBLISHED' }).lean();
@@ -233,10 +242,18 @@ async function reviewWords(userId, { dueOnly = false, limit = 30 }) {
   });
 }
 
-async function answerReview(userId, { wordId, known }) {
+async function answerReview(userId, { wordId, known, start = false }) {
   const word = await VocabularyWord.findOne({ _id: wordId, status: 'PUBLISHED' }).lean();
   if (!word) throw AppError.notFound('VOCABULARY_WORD_NOT_FOUND', 'Vocabulary word not found');
-  const current = await VocabularyProgress.findOne({ user_id: userId, word_id: word._id }).lean();
+  let current = await VocabularyProgress.findOne({ user_id: userId, word_id: word._id }).lean();
+  // A new word of today's set enters the schedule with its first answer.
+  if (!current && start) {
+    current = (await VocabularyProgress.findOneAndUpdate(
+      { user_id: userId, word_id: word._id },
+      { $setOnInsert: { user_id: userId, word_id: word._id } },
+      { upsert: true, returnDocument: 'after', setDefaultsOnInsert: true },
+    ).lean());
+  }
   if (!current) throw AppError.badRequest('WORD_NOT_IN_REVIEW', 'This word is not in your revision queue');
   const now = new Date();
   const interval = known ? REVIEW_INTERVALS[Math.min(current.review_streak, REVIEW_INTERVALS.length - 1)] : 1;
@@ -318,6 +335,10 @@ function questionFor(word, pool, mode) {
     prompt = `Which sentence best demonstrates “${word.word}” (${word.definition_en})?`;
     answer = word.example_en;
     distractors = pool.map((entry) => entry.example_en);
+  } else if (mode === 'recall') {
+    prompt = word.part_of_speech === 'PHRASE' ? `Which idiom or phrase means: “${word.definition_en}”` : `Which word means: “${word.definition_en}”`;
+    answer = word.word;
+    distractors = pool.map((entry) => entry.word);
   } else if (mode === 'match') {
     prompt = `Match the meaning of “${word.word}”.`;
     answer = word.meaning_bn;
@@ -337,19 +358,71 @@ function questionFor(word, pool, mode) {
   };
 }
 
+/** "philatelist" → "p _ _ _ _ _ _ _ _ _ _ (11 letters)": the first letter leaves one likely answer. */
+const letterHint = (word) => `${word[0].toLowerCase()} ${'_ '.repeat(word.length - 1)}(${word.length} letters)`;
+
+function typedQuestion(word) {
+  return {
+    question_id: crypto.randomBytes(10).toString('hex'),
+    word_id: word._id,
+    mode: 'typed',
+    prompt: `Write the word that means: “${word.definition_en}” (${word.meaning_bn})`,
+    hint: letterHint(word.word),
+    options: [],
+  };
+}
+
+/** Small-typo distance, to tell "right word, wrong spelling" from another word. */
+function editDistance(a, b) {
+  let row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i += 1) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j += 1) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length];
+}
+
+/**
+ * A typed answer: the word or its listed forms are right, and so is a listed synonym ("graveyard"
+ * for "cemetery"). One or two wrong letters is a spelling slip: not remembered yet, but said kindly.
+ */
+function gradeTyped(word, text) {
+  const given = normalize(text).replace(/^(?:an?|the|to)\s+/, '').replace(/[\s-]+/g, ' ').replace(/[.!?]+$/, '');
+  const clean = (list) => (list || []).map((x) => normalize(x).replace(/[\s-]+/g, ' '));
+  if (clean([word.word, ...(word.forms || [])]).includes(given)) return { isCorrect: true };
+  if (clean(word.synonyms).includes(given)) return { isCorrect: true, otherWord: true };
+  const target = normalize(word.word);
+  return { isCorrect: false, spelling: given.length > 3 && editDistance(given, target) <= (target.length >= 9 ? 2 : 1) };
+}
+
 function presentQuestion(item, index) {
   return {
     questionId: item.question_id,
     index,
     mode: item.mode,
     prompt: item.prompt,
+    ...(item.hint && { hint: item.hint }),
     options: item.options.map((entry) => ({ optionId: entry.id, text: entry.text })),
   };
 }
 
-/** Distractor words for one word: same level and part of speech when possible, so options look alike. */
+const family = (word) => new Set([word.word, ...(word.synonyms || []), ...(word.near_synonyms || [])].map(normalize));
+
+/**
+ * Distractor words for one word: same level and part of speech when possible, so options look alike.
+ * A word that shares a synonym with it is left out: its meaning would be a second right answer.
+ * One-word substitutions and idioms are asked among their own kind.
+ */
 function distractorPool(word, candidates) {
-  const rest = candidates.filter((entry) => String(entry._id) !== String(word._id));
+  const own = family(word);
+  const opposite = new Set((word.antonyms || []).map(normalize));
+  const unrelated = candidates.filter((entry) => String(entry._id) !== String(word._id)
+    && ![...family(entry)].some((w) => own.has(w))
+    && !(entry.antonyms || []).some((w) => opposite.has(normalize(w))));
+  const kind = RECALL_CATEGORIES.find((c) => word.categories?.includes(c));
+  const sameKind = kind ? unrelated.filter((entry) => entry.categories?.includes(kind)) : [];
+  const rest = sameKind.length >= 3 ? sameKind : unrelated;
   const sameLevelAndPart = rest.filter((entry) => entry.part_of_speech === word.part_of_speech && entry.difficulty === word.difficulty);
   const samePart = rest.filter((entry) => entry.part_of_speech === word.part_of_speech);
   return sameLevelAndPart.length >= 3 ? sameLevelAndPart : samePart.length >= 3 ? samePart : rest;
@@ -359,37 +432,32 @@ function distractorPool(word, candidates) {
 // mixes all three; a word without synonyms or antonyms falls back to the next kind.
 const REVIEW_MODE_ORDER = [['meaning', 'synonym', 'antonym'], ['synonym', 'antonym', 'meaning'], ['antonym', 'meaning', 'synonym']];
 
-/**
- * Spaced revision as a real check instead of "I remembered / I missed it": an MCQ per due (or
- * missed) word. The answer is checked by the server (answerPractice), and the first answer moves
- * the word's schedule exactly like answerReview: right = remembered (longer interval), wrong =
- * missed (back tomorrow, marked difficult).
- */
-async function createReviewQuiz(userId, { type = 'due', count = 10 } = {}) {
-  const filter = type === 'due'
-    ? { user_id: userId, learned: true, next_review_at: { $lte: new Date() } }
-    : { user_id: userId, miss_count: { $gt: 0 } };
-  const progress = await VocabularyProgress.find(filter).sort({ next_review_at: 1, updated_at: -1 }).limit(count).lean();
-  if (!progress.length) return { sessionToken: null, type, questions: [] };
-  const [words, candidates] = await Promise.all([
-    VocabularyWord.find({ _id: { $in: progress.map((p) => p.word_id) }, status: 'PUBLISHED' }).lean(),
-    VocabularyWord.find({ status: 'PUBLISHED' }).sort({ normalized_word: 1 }).limit(2000).lean(),
-  ]);
-  const byId = new Map(words.map((word) => [String(word._id), word]));
+// One-word substitutions and idioms are asked the way the exam asks them (meaning given, word wanted) and the other way round.
+const RECALL_MODE_ORDER = [['recall', 'meaning'], ['meaning', 'recall']];
+
+/** One question per word, mixing the kinds of question through the set. streaks: word id → right answers running. */
+function reviewItems(words, candidates, streaks = new Map()) {
   const items = [];
-  progress.forEach((p) => {
-    const word = byId.get(String(p.word_id));
-    if (!word) return;
+  for (const word of words) {
+    const recall = RECALL_CATEGORIES.some((c) => word.categories?.includes(c));
+    if (word.categories?.includes('one_word') && (streaks.get(String(word._id)) || 0) >= TYPED_AFTER) {
+      items.push(typedQuestion(word));
+      continue;
+    }
     const pool = distractorPool(word, candidates);
-    for (const mode of REVIEW_MODE_ORDER[items.length % REVIEW_MODE_ORDER.length]) {
+    const orders = recall ? RECALL_MODE_ORDER : REVIEW_MODE_ORDER;
+    for (const mode of orders[items.length % orders.length]) {
       const item = questionFor(word, pool, mode);
       if (!item) continue;
       if (mode === 'meaning') item.prompt = `Choose the correct Bengali meaning of “${word.word}”.`;
       items.push(item);
       break;
     }
-  });
-  if (!items.length) return { sessionToken: null, type, questions: [] };
+  }
+  return items;
+}
+
+async function openReviewSession(userId, items) {
   const token = crypto.randomBytes(32).toString('base64url');
   await VocabularyPracticeSession.create({
     token_hash: hashToken(token),
@@ -398,7 +466,81 @@ async function createReviewQuiz(userId, { type = 'due', count = 10 } = {}) {
     items,
     expires_at: new Date(Date.now() + SESSION_TTL_MS),
   });
-  return { sessionToken: token, type, questions: items.map(presentQuestion) };
+  return token;
+}
+
+const LEVEL_ORDER = { BEGINNER: 0, INTERMEDIATE: 1, ADVANCED: 2 };
+
+/**
+ * New words, easiest first, taking turns: a one-word substitution, an idiom, an ordinary word, ...
+ * Inside a level the order is fixed but not alphabetical, so look-alikes do not come together.
+ */
+function pickNewWords(candidates, seen, count) {
+  const place = (word) => crypto.createHash('sha256').update(word.normalized_word).digest('hex');
+  const fresh = candidates.filter((word) => !seen.has(String(word._id)))
+    .map((word) => ({ word, level: LEVEL_ORDER[word.difficulty] ?? 1, place: place(word) }))
+    .sort((a, b) => a.level - b.level || (a.place < b.place ? -1 : 1))
+    .map((x) => x.word);
+  const has = (word, category) => word.categories.includes(category);
+  const lanes = [
+    fresh.filter((w) => has(w, 'one_word')),
+    fresh.filter((w) => has(w, 'idiomatic') && !has(w, 'one_word')),
+    fresh.filter((w) => !has(w, 'one_word') && !has(w, 'idiomatic')),
+  ];
+  const out = [];
+  for (let i = 0; out.length < count && lanes.some((lane) => lane.length); i += 1) {
+    const next = lanes[i % lanes.length].shift();
+    if (next) out.push(next);
+  }
+  return out;
+}
+
+/**
+ * Today's words: the words due for revision and, until the daily target is reached, up to five new
+ * ones. newWords are cards to read before the questions. A new word enters the revision schedule
+ * with its first answer, so a set left half done changes nothing for the words not asked yet.
+ */
+async function createTodaySet(userId) {
+  const settings = await VocabularySettings.findOne({ user_id: userId }).lean();
+  const target = settings?.daily_target ?? 10;
+  const day = dayKey(settings?.timezone_offset_min ?? 330);
+  const [due, scheduled, learnedToday, candidates] = await Promise.all([
+    VocabularyProgress.find(dueFilter(userId)).sort({ next_review_at: 1, updated_at: -1 }).limit(TODAY_DUE).lean(),
+    VocabularyProgress.find({ user_id: userId, $or: [{ learned: true }, { next_review_at: { $ne: null } }] }).select('word_id').lean(),
+    VocabularyDailyWord.countDocuments({ user_id: userId, day }),
+    VocabularyWord.find({ status: 'PUBLISHED' }).sort({ normalized_word: 1 }).limit(2000).lean(),
+  ]);
+  const byId = new Map(candidates.map((word) => [String(word._id), word]));
+  const left = Math.max(0, target - learnedToday);
+  const fresh = pickNewWords(candidates, new Set(scheduled.map((p) => String(p.word_id))), Math.min(TODAY_NEW, left));
+  const dueWords = due.map((p) => byId.get(String(p.word_id))).filter(Boolean);
+  const items = reviewItems([...fresh, ...dueWords], candidates, new Map(due.map((p) => [String(p.word_id), p.review_streak])));
+  const summary = { type: 'today', dailyTarget: target, learnedToday };
+  if (!items.length) return { ...summary, sessionToken: null, newWords: [], questions: [] };
+  return { ...summary, sessionToken: await openReviewSession(userId, items), newWords: fresh.map((word) => presentWord(word)), questions: items.map(presentQuestion) };
+}
+
+/**
+ * Spaced revision as a real check instead of "I remembered / I missed it": an MCQ per due (or
+ * missed) word. The answer is checked by the server (answerPractice), and the first answer moves
+ * the word's schedule exactly like answerReview: right = remembered (longer interval), wrong =
+ * missed (back tomorrow, marked difficult).
+ */
+async function createReviewQuiz(userId, { type = 'due', count = 10 } = {}) {
+  if (type === 'today') return createTodaySet(userId);
+  const filter = type === 'due'
+    ? dueFilter(userId)
+    : { user_id: userId, miss_count: { $gt: 0 } };
+  const progress = await VocabularyProgress.find(filter).sort({ next_review_at: 1, updated_at: -1 }).limit(count).lean();
+  if (!progress.length) return { sessionToken: null, type, questions: [] };
+  const [words, candidates] = await Promise.all([
+    VocabularyWord.find({ _id: { $in: progress.map((p) => p.word_id) }, status: 'PUBLISHED' }).lean(),
+    VocabularyWord.find({ status: 'PUBLISHED' }).sort({ normalized_word: 1 }).limit(2000).lean(),
+  ]);
+  const byId = new Map(words.map((word) => [String(word._id), word]));
+  const items = reviewItems(progress.map((p) => byId.get(String(p.word_id))).filter(Boolean), candidates, new Map(progress.map((p) => [String(p.word_id), p.review_streak])));
+  if (!items.length) return { sessionToken: null, type, questions: [] };
+  return { sessionToken: await openReviewSession(userId, items), type, questions: items.map(presentQuestion) };
 }
 
 async function createPracticeSession({ mode, category, difficulty, count, userId }) {
@@ -428,31 +570,33 @@ async function createPracticeSession({ mode, category, difficulty, count, userId
   return { sessionToken: token, mode, questions: items.map(presentQuestion) };
 }
 
-async function answerPractice({ token, questionId, selectedOptionId, userId }) {
+async function answerPractice({ token, questionId, selectedOptionId = null, text = null, userId }) {
   const tokenHash = hashToken(token);
   const session = await VocabularyPracticeSession.findOne({ token_hash: tokenHash, expires_at: { $gt: new Date() } });
   if (!session) throw AppError.notFound('PRACTICE_SESSION_NOT_FOUND', 'Practice session expired or not found');
   if (session.user_id && session.user_id !== userId) throw new AppError(403, 'PRACTICE_SESSION_FORBIDDEN', 'This practice session belongs to another account');
   const item = session.items.find((entry) => entry.question_id === questionId);
   if (!item) throw AppError.notFound('PRACTICE_QUESTION_NOT_FOUND', 'Question not found in this session');
-  if (!item.options.some((entry) => entry.id === selectedOptionId)) throw AppError.badRequest('INVALID_OPTION', 'Select one of the displayed options');
-  const isCorrect = selectedOptionId === item.correct_option_id;
+  const typed = item.mode === 'typed';
+  if (typed && !text) throw AppError.badRequest('ANSWER_REQUIRED', 'Write the word');
+  if (!typed && !item.options.some((entry) => entry.id === selectedOptionId)) throw AppError.badRequest('INVALID_OPTION', 'Select one of the displayed options');
+  const word = await VocabularyWord.findById(item.word_id).lean();
+  if (!word) throw AppError.notFound('VOCABULARY_WORD_NOT_FOUND', 'Vocabulary word not found');
+  const isCorrect = typed ? gradeTyped(word, text).isCorrect : selectedOptionId === item.correct_option_id;
   const updated = await VocabularyPracticeSession.findOneAndUpdate(
     // $elemMatch: both conditions on the SAME item, so a question answered once stays answered
     // even while other questions in the session are still open.
-    { token_hash: tokenHash, items: { $elemMatch: { question_id: questionId, selected_option_id: null } } },
-    { $set: { 'items.$.selected_option_id': selectedOptionId, 'items.$.is_correct': isCorrect } },
+    { token_hash: tokenHash, items: { $elemMatch: { question_id: questionId, is_correct: null } } },
+    { $set: { ...(typed ? { 'items.$.typed_answer': text } : { 'items.$.selected_option_id': selectedOptionId }), 'items.$.is_correct': isCorrect } },
     { returnDocument: 'after' },
   );
   const savedItem = updated?.items.find((entry) => entry.question_id === questionId)
     || (await VocabularyPracticeSession.findOne({ token_hash: tokenHash }))?.items.find((entry) => entry.question_id === questionId);
   if (!savedItem) throw AppError.notFound('PRACTICE_SESSION_NOT_FOUND', 'Practice session expired or not found');
-  const word = await VocabularyWord.findById(savedItem.word_id).lean();
-  if (!word) throw AppError.notFound('VOCABULARY_WORD_NOT_FOUND', 'Vocabulary word not found');
   // Review quiz: the first answer moves the spaced-revision schedule (right = remembered, wrong = missed).
   let review = null;
   if (session.kind === 'review' && session.user_id && updated) {
-    const r = await answerReview(session.user_id, { wordId: word._id, known: isCorrect });
+    const r = await answerReview(session.user_id, { wordId: word._id, known: isCorrect, start: true });
     review = { known: r.known, intervalDays: r.intervalDays, nextReviewAt: r.nextReviewAt };
   }
   if (session.user_id && updated) {
@@ -479,7 +623,8 @@ async function answerPractice({ token, questionId, selectedOptionId, userId }) {
     questionId,
     selectedOptionId: savedItem.selected_option_id,
     isCorrect: savedItem.is_correct,
-    correctOptionId: savedItem.correct_option_id,
+    correctOptionId: savedItem.correct_option_id ?? null,
+    ...(typed && { typed: { given: savedItem.typed_answer, answer: word.word, ...gradeTyped(word, savedItem.typed_answer) } }),
     review,
     explanation: {
       // The word itself (revealed only after answering, so fill-in modes are not given away), to read aloud.
@@ -499,7 +644,7 @@ async function answerPractice({ token, questionId, selectedOptionId, userId }) {
   };
 }
 
-const ENGLISH_OPTION_MODES = new Set(['synonym', 'antonym', 'fill_blank', 'identify']);
+const ENGLISH_OPTION_MODES = new Set(['synonym', 'antonym', 'fill_blank', 'identify', 'recall']);
 const BENGALI_OPTION_MODES = new Set(['meaning', 'match']);
 
 /**
@@ -746,6 +891,8 @@ async function setBengaliReview(wordId, status, adminEmail) {
 }
 
 module.exports = {
+  reviewItems,
+  gradeTyped,
   createReviewQuiz,
   bengaliReviewQueue,
   editWordContent,

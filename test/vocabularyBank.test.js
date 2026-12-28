@@ -223,3 +223,13 @@ test('seed, Bengali review workflow and what students see', async (t) => {
   assert.equal(eminent.bengaliReview.status, 'PENDING');
   assert.equal(eminent.confusables[0].word, 'Imminent');
 });
+
+test('one-word substitutions and idioms: the definition never gives the word away, and every Bengali meaning is its own', () => {
+  const { parsed } = bank.parseBank();
+  const own = parsed.map((p) => p.entry).filter((e) => e.categories.includes('one_word') || e.categories.includes('idiomatic'));
+  assert.ok(own.filter((e) => e.categories.includes('one_word')).length >= 90);
+  assert.ok(own.filter((e) => e.categories.includes('idiomatic')).length >= 60);
+  for (const e of own) assert.ok(!e.definition_en.toLowerCase().includes(e.normalized_word), e.word);
+  assert.equal(new Set(own.map((e) => e.meaning_bn)).size, own.length);
+  assert.ok(own.every((e) => e.explanation_bn));
+});

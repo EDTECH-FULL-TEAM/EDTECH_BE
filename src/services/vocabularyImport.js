@@ -96,8 +96,9 @@ function parseEntry(input, row) {
   if ([...synonyms, ...near, ...antonyms].includes(self) || item.confusables.some((c) => normalize(c.word) === self)) {
     errors.push({ row, field: 'synonyms', code: 'SELF_REFERENCE', message: 'A word cannot be its own synonym, antonym or confusable' });
   }
-  // Idioms often have no one-word equivalent; single words must be linked to something.
-  if (item.partOfSpeech !== 'PHRASE' && !item.synonyms.length && !item.nearSynonyms.length && !item.antonyms.length && !item.confusables.length) {
+  // Idioms often have no one-word equivalent, and a one-word substitution ("apiary") is learnt from
+  // its definition; every other single word must be linked to something.
+  if (item.partOfSpeech !== 'PHRASE' && !item.categories.includes('one_word') && !item.synonyms.length && !item.nearSynonyms.length && !item.antonyms.length && !item.confusables.length) {
     errors.push({ row, field: 'synonyms', code: 'NO_RELATIONS', message: 'Give at least one synonym, near synonym, antonym or confusable word' });
   }
   const shown = [item.word, ...item.forms];

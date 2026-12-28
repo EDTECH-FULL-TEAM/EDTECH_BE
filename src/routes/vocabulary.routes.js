@@ -52,8 +52,9 @@ router.post('/practice/sessions/:token/answers', verifyAnswerLimiter, validate({
   params: z.object({ token: z.string().regex(/^[A-Za-z0-9_-]{40,50}$/) }),
   body: z.object({
     questionId: z.string().regex(/^[a-f0-9]{20}$/),
-    selectedOptionId: z.string().regex(/^vopt_[0-9]+_[a-f0-9]{6}$/),
-  }).strict(),
+    selectedOptionId: z.string().regex(/^vopt_[0-9]+_[a-f0-9]{6}$/).optional(),
+    text: z.string().trim().min(1).max(100).optional(),
+  }).strict().refine((b) => Boolean(b.selectedOptionId) !== Boolean(b.text), 'Send either an option or a written word'),
 }), async (req, res) => {
   res.set('Cache-Control', 'no-store');
   res.json({
@@ -111,10 +112,11 @@ router.get('/progress/review', validate({
 });
 
 // Spaced revision as an MCQ (Bengali meaning / synonym / antonym) instead of self-rating.
+// type 'today' = due words plus a few new ones (newWords = cards to read first).
 // Answer with POST /practice/sessions/:token/answers; the first answer updates the schedule.
 router.post('/progress/review/quiz', learnQuizLimiter, validate({
   body: z.object({
-    type: z.enum(['due', 'missed']).default('due'),
+    type: z.enum(['today', 'due', 'missed']).default('due'),
     count: z.number().int().min(1).max(30).default(10),
   }).strict(),
 }), async (req, res) => {

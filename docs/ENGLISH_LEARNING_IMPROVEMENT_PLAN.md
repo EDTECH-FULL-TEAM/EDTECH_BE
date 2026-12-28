@@ -114,6 +114,7 @@
 - [x] **B8-05** 28 Dec 2026: transformation (L4-03), two new lessons: as soon as / no sooner … than / hardly … when, and lest / so that … not / for fear of
 - [x] **B8-06** 28 Dec 2026: person and number (L0-09-p04), before Agreement
 - [x] **B8-07** 28 Dec 2026: determiners (L1-04-p06): one-slot rule, which noun follows, all / both / half
+- [x] **B8-08** 28 Dec 2026: today's words (`/vocabulary?tab=today`): 5 new words at a time with the due ones, 91 one-word substitutions and 45 idioms added to the bank, written recall after two right answers
 - [x] **X-06** 28 Dec 2026: reading page with colour and a photo on every story, 20 more stories (30 in all, 180 questions), and the grammar of each story: what is studied before the start, the sentences marked and explained after it (`reading.more.js`, `reading.grammar.js`, `reading.pictures.json`)
 - [x] **X-07** 28 Dec 2026: right answers in other words are marked right (wrong = incorrect, big = large, time phrase at either end), from a hand-made list with conditions, no AI (`services/english/synonyms.js`). Add a row there when a student meets a new pair.
 
@@ -153,6 +154,7 @@
 - **28 Dec 2026, B8-05.** 49 questions. The blind solver agreed with every choice question; the reader found 5 of 6 planted errors and one rule stated too strictly, now fixed. All readers were AI, not a human teacher.
 - **28 Dec 2026, X-07.** Asked for by the owner. Every swap the list allows in our own sentences (about 1,460) was listed, grouped by word pair and looked over; pairs that failed got conditions. None of the 2,553 known wrong sentences is newly accepted because of the list.
 - **28 Dec 2026, B8-06 and B8-07.** 72 questions (40 written, 32 from the lessons' sentences). The blind solver matched the key on all 71 it was given (one was added after); the reader found all 6 planted errors and several loose rules, now fixed. All readers were AI, not a human teacher. Next: vocabulary links into daily recall.
+- **28 Dec 2026, B8-08.** Before this, only words marked "learned" by hand ever came back. New words now come by themselves up to the daily target, and words missed in free practice come due too. A word that shares a synonym with the asked word is never offered as a wrong option. The blind solver matched the key on all 272 questions; the reader found all 7 planted errors and one real wrong meaning, now fixed with 18 smaller suggestions looked at (the fixes were not read a second time). The readers were AI; the Bengali still shows as awaiting review. No manual seeding: the server loads the bank into its own database every time it starts (`src/db/bootstrap.js`). Next: Miscellaneous Main chapter.
 <!--LOG-->
 
 ---

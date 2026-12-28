@@ -16,8 +16,11 @@ const ItemSchema = new Schema(
     word_id: { type: Schema.Types.ObjectId, ref: 'VocabularyWord', required: true },
     mode: { type: String, required: true },
     prompt: { type: String, required: true, maxlength: 1000 },
-    options: { type: [OptionSchema], required: true },
-    correct_option_id: { type: String, required: true },
+    // mode 'typed': the student writes the word, so there are no options; hint is "p _ _ _ _".
+    hint: { type: String, default: null, maxlength: 300 },
+    options: { type: [OptionSchema], default: [] },
+    correct_option_id: { type: String, required() { return this.mode !== 'typed'; } },
+    typed_answer: { type: String, default: null, maxlength: 100 },
     selected_option_id: { type: String, default: null },
     is_correct: { type: Boolean, default: null },
   },
