@@ -54,7 +54,7 @@ const catalog = require('../../db/seed/catalog');
 const { loadLessons } = require('../../db/lessons');
 const books = require('./books');
 const { subjectName, topicName } = require('./catalogNames');
-const { hiddenSubjects } = require('./examSubjects');
+const { EXAM_ONLY, hiddenRows } = require('./examSubjects');
 const M = require('./mastery.logic');
 const { memo, inRequestScope } = require('../utils/requestScope');
 
@@ -265,9 +265,9 @@ async function computeChapterMastery(userId, { subjects = null, now = new Date()
 async function masterySummary(userId, { subject = null } = {}) {
   const map = await chapterMastery(userId, { subjects: subject ? [subject] : null });
   const all = [...map.values()];
-  // Asked for by name: shown. Otherwise subjects of an exam the student is not taking are left out.
-  const hidden = subject ? new Set() : await hiddenSubjects(userId, new Set(all.filter((r) => r.evidence.answers > 0).map((r) => r.subject)));
-  const rows = all.filter((r) => !hidden.has(r.subject));
+  // Subjects and chapters of an exam the student is not taking are left out; a subject asked for by name is shown.
+  const hidden = await hiddenRows(userId, all.filter((r) => r.evidence.answers > 0));
+  const rows = all.filter((r) => (subject && EXAM_ONLY.has(subject)) || !hidden(r));
   const counts = Object.fromEntries(M.STAGES.map((s) => [s, rows.filter((r) => r.stage === s).length]));
   const bySubject = {};
   for (const r of rows) {

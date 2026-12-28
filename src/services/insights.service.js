@@ -18,7 +18,7 @@ const { PracticeAttempt, MockSession, Question, ReviewItem, User, UserBadge, Dai
 const { subjectName, topicName } = require('./catalogNames');
 const { getPerformance } = require('./performance.service');
 const { HARD_BANKS } = require('./hardBanks');
-const { hiddenSubjects } = require('./examSubjects');
+const { hiddenRows } = require('./examSubjects');
 const { memo } = require('../utils/requestScope');
 const MasteryLogic = require('./mastery.logic');
 
@@ -241,8 +241,8 @@ async function getInsights(userId, tz = 330) {
   const answers = await answersOf(userId);
   // F9: the unified stage for every chapter (lazy require: mastery.service uses answersOf).
   const unified = await require('./mastery.service').chapterMastery(userId, { answers });
-  const hidden = await hiddenSubjects(userId, new Set(answers.map((a) => a.subject)));
-  const mastery = buildMastery(answers, unified).filter((m) => !hidden.has(m.subject));
+  const hidden = await hiddenRows(userId, answers);
+  const mastery = buildMastery(answers, unified).filter((m) => !hidden(m));
   const perf = await getPerformance(userId, tz);
   const badges = await syncBadges(userId, { answers: answers.length, mastery, streakDays: perf.summary.streakDays });
   const counts = Object.fromEntries(STATUS_ORDER.map((s) => [s, mastery.filter((m) => m.status === s).length]));

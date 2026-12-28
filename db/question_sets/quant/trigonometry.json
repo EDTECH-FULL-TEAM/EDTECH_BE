@@ -1,0 +1,4148 @@
+{
+ "subject": "quant",
+ "topic": "trigonometry",
+ "questions": [
+  {
+   "k": "tri-001",
+   "c": "sum cos60 and sin30",
+   "d": 1,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "What is the value of $\\cos 60^\\circ + \\sin 30^\\circ$?",
+    "bn": "$\\cos 60^\\circ + \\sin 30^\\circ$ এর মান কত?"
+   },
+   "o": [
+    "$1$",
+    "$\\sqrt{3}$",
+    "$\\frac{1}{2}$",
+    "$0$"
+   ],
+   "steps": [
+    {
+     "en": "From the table, $\\cos 60^\\circ = \\frac{1}{2}$ and $\\sin 30^\\circ = \\frac{1}{2}$.",
+     "bn": "ছক থেকে, $\\cos 60^\\circ = \\frac{1}{2}$ এবং $\\sin 30^\\circ = \\frac{1}{2}$।"
+    },
+    {
+     "en": "Add them: $\\frac{1}{2} + \\frac{1}{2} = 1$.",
+     "bn": "যোগ করো: $\\frac{1}{2} + \\frac{1}{2} = 1$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-002",
+   "c": "sum of squares tan60 tan30",
+   "d": 2,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Find the value of $\\tan^2 60^\\circ + \\tan^2 30^\\circ$.",
+    "bn": "$\\tan^2 60^\\circ + \\tan^2 30^\\circ$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{10}{3}$",
+    "$\\frac{4}{\\sqrt{3}}$",
+    "$\\frac{8}{3}$",
+    "$4$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 60^\\circ = \\sqrt{3}$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$.",
+     "bn": "$\\tan 60^\\circ = \\sqrt{3}$ এবং $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "Square each value first: $3$ and $\\frac{1}{3}$.",
+     "bn": "আগে প্রতিটি মানের বর্গ করো: $3$ এবং $\\frac{1}{3}$।"
+    },
+    {
+     "en": "$3 + \\frac{1}{3} = \\frac{10}{3}$.",
+     "bn": "$3 + \\frac{1}{3} = \\frac{10}{3}$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-003",
+   "c": "product 2 sin45 cos45",
+   "d": 2,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "The value of $2\\sin 45^\\circ \\cos 45^\\circ$ is:",
+    "bn": "$2\\sin 45^\\circ \\cos 45^\\circ$ এর মান হল:"
+   },
+   "o": [
+    "$1$",
+    "$\\sqrt{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+     "bn": "$\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$।"
+    },
+    {
+     "en": "$2 \\times \\frac{1}{\\sqrt{2}} \\times \\frac{1}{\\sqrt{2}} = 2 \\times \\frac{1}{2} = 1$.",
+     "bn": "$2 \\times \\frac{1}{\\sqrt{2}} \\times \\frac{1}{\\sqrt{2}} = 2 \\times \\frac{1}{2} = 1$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-004",
+   "c": "sin60cos30 plus cos60sin30",
+   "d": 2,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Find the value of $\\sin 60^\\circ \\cos 30^\\circ + \\cos 60^\\circ \\sin 30^\\circ$.",
+    "bn": "$\\sin 60^\\circ \\cos 30^\\circ + \\cos 60^\\circ \\sin 30^\\circ$ এর মান বের করো।"
+   },
+   "o": [
+    "$1$",
+    "$\\frac{\\sqrt{3}}{2}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{2}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, and $\\cos 60^\\circ = \\sin 30^\\circ = \\frac{1}{2}$.",
+     "bn": "$\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, আর $\\cos 60^\\circ = \\sin 30^\\circ = \\frac{1}{2}$।"
+    },
+    {
+     "en": "$\\frac{3}{4} + \\frac{1}{4} = 1$.",
+     "bn": "$\\frac{3}{4} + \\frac{1}{4} = 1$।"
+    }
+   ],
+   "short": {
+    "en": "This is $\\sin(60^\\circ + 30^\\circ) = \\sin 90^\\circ = 1$.",
+    "bn": "এটা আসলে $\\sin(60^\\circ + 30^\\circ) = \\sin 90^\\circ = 1$।"
+   },
+   "time": 50
+  },
+  {
+   "k": "tri-005",
+   "c": "4cos2 30 minus 3tan2 30",
+   "d": 2,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "What is the value of $4\\cos^2 30^\\circ - 3\\tan^2 30^\\circ$?",
+    "bn": "$4\\cos^2 30^\\circ - 3\\tan^2 30^\\circ$ এর মান কত?"
+   },
+   "o": [
+    "$2$",
+    "$4$",
+    "$1$",
+    "$3$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos^2 30^\\circ = \\frac{3}{4}$ and $\\tan^2 30^\\circ = \\frac{1}{3}$.",
+     "bn": "$\\cos^2 30^\\circ = \\frac{3}{4}$ এবং $\\tan^2 30^\\circ = \\frac{1}{3}$।"
+    },
+    {
+     "en": "$4 \\times \\frac{3}{4} - 3 \\times \\frac{1}{3} = 3 - 1 = 2$.",
+     "bn": "$4 \\times \\frac{3}{4} - 3 \\times \\frac{1}{3} = 3 - 1 = 2$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-006",
+   "c": "undefined trigonometric value",
+   "d": 1,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Which of these values is NOT defined?",
+    "bn": "নিচের কোন মানটি সংজ্ঞায়িত (defined) নয়?"
+   },
+   "o": [
+    "$\\tan 90^\\circ$",
+    "$\\sin 90^\\circ$",
+    "$\\cos 90^\\circ$",
+    "$\\tan 0^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$. We cannot divide by zero.",
+     "bn": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$। শূন্য দিয়ে ভাগ করা যায় না।"
+    },
+    {
+     "en": "$\\cos 90^\\circ = 0$, so $\\tan 90^\\circ$ is not defined.",
+     "bn": "$\\cos 90^\\circ = 0$, তাই $\\tan 90^\\circ$ সংজ্ঞায়িত নয়।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-007",
+   "c": "largest ratio at 60 degrees",
+   "d": 2,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Which of these has the greatest value?",
+    "bn": "নিচের কোনটির মান সবচেয়ে বড়?"
+   },
+   "o": [
+    "$\\tan 60^\\circ$",
+    "$\\sin 60^\\circ$",
+    "$\\cos 60^\\circ$",
+    "$\\cot 60^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 60^\\circ = 1.73$ nearly and $\\sin 60^\\circ = 0.87$ nearly.",
+     "bn": "$\\tan 60^\\circ$ প্রায় $1.73$ এবং $\\sin 60^\\circ$ প্রায় $0.87$।"
+    },
+    {
+     "en": "$\\cos 60^\\circ = 0.5$ and $\\cot 60^\\circ = 0.58$ nearly. So $\\tan 60^\\circ$ is greatest.",
+     "bn": "$\\cos 60^\\circ = 0.5$ এবং $\\cot 60^\\circ$ প্রায় $0.58$। তাই $\\tan 60^\\circ$ সবচেয়ে বড়।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-008",
+   "c": "expression 1 minus tan2 30 over 1 plus tan2 30",
+   "d": 3,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Find the value of $\\frac{1 - \\tan^2 30^\\circ}{1 + \\tan^2 30^\\circ}$.",
+    "bn": "$\\frac{1 - \\tan^2 30^\\circ}{1 + \\tan^2 30^\\circ}$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{1}{2}$",
+    "$\\frac{\\sqrt{3}}{2}$",
+    "$\\frac{2}{3}$",
+    "$2$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan^2 30^\\circ = \\frac{1}{3}$.",
+     "bn": "$\\tan^2 30^\\circ = \\frac{1}{3}$।"
+    },
+    {
+     "en": "Top: $1 - \\frac{1}{3} = \\frac{2}{3}$. Bottom: $1 + \\frac{1}{3} = \\frac{4}{3}$.",
+     "bn": "লব: $1 - \\frac{1}{3} = \\frac{2}{3}$। হর: $1 + \\frac{1}{3} = \\frac{4}{3}$।"
+    },
+    {
+     "en": "$\\frac{2}{3} \\div \\frac{4}{3} = \\frac{1}{2}$.",
+     "bn": "$\\frac{2}{3} \\div \\frac{4}{3} = \\frac{1}{2}$।"
+    }
+   ],
+   "short": {
+    "en": "The form equals $\\cos 2\\theta$, so it is $\\cos 60^\\circ$.",
+    "bn": "এই রূপটি $\\cos 2\\theta$ এর সমান, তাই উত্তর $\\cos 60^\\circ$।"
+   },
+   "time": 60
+  },
+  {
+   "k": "tri-009",
+   "c": "sec2 45 plus cosec2 30",
+   "d": 3,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "The value of $\\sec^2 45^\\circ + \\mathrm{cosec}^2 30^\\circ$ is:",
+    "bn": "$\\sec^2 45^\\circ + \\mathrm{cosec}^2 30^\\circ$ এর মান হল:"
+   },
+   "o": [
+    "$6$",
+    "$\\frac{10}{3}$",
+    "$2 + \\sqrt{2}$",
+    "$5$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sec 45^\\circ = \\sqrt{2}$ and $\\mathrm{cosec}\\, 30^\\circ = 2$.",
+     "bn": "$\\sec 45^\\circ = \\sqrt{2}$ এবং $\\mathrm{cosec}\\, 30^\\circ = 2$।"
+    },
+    {
+     "en": "Squares are $2$ and $4$. Sum $= 6$.",
+     "bn": "বর্গ হল $2$ এবং $4$। যোগফল $= 6$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-010",
+   "c": "multiple angle substitution x 30",
+   "d": 3,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "If $x = 30^\\circ$, what is the value of $\\sin 2x + \\cos 3x$?",
+    "bn": "$x = 30^\\circ$ হলে, $\\sin 2x + \\cos 3x$ এর মান কত?"
+   },
+   "o": [
+    "$\\frac{\\sqrt{3}}{2}$",
+    "$1$",
+    "$1 + \\frac{\\sqrt{3}}{2}$",
+    "$\\frac{1}{2}$"
+   ],
+   "steps": [
+    {
+     "en": "Put the angle first: $2x = 60^\\circ$ and $3x = 90^\\circ$.",
+     "bn": "আগে কোণ বসাও: $2x = 60^\\circ$ এবং $3x = 90^\\circ$।"
+    },
+    {
+     "en": "$\\sin 60^\\circ + \\cos 90^\\circ = \\frac{\\sqrt{3}}{2} + 0 = \\frac{\\sqrt{3}}{2}$.",
+     "bn": "$\\sin 60^\\circ + \\cos 90^\\circ = \\frac{\\sqrt{3}}{2} + 0 = \\frac{\\sqrt{3}}{2}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-011",
+   "c": "rationalised fraction of standard values",
+   "d": 5,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Find the value of $\\frac{\\sin 30^\\circ + \\tan 45^\\circ - \\mathrm{cosec}\\, 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$.",
+    "bn": "$\\frac{\\sin 30^\\circ + \\tan 45^\\circ - \\mathrm{cosec}\\, 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{43 - 24\\sqrt{3}}{11}$",
+    "$\\frac{43 + 24\\sqrt{3}}{11}$",
+    "$1$",
+    "$\\frac{43 - 24\\sqrt{3}}{43}$"
+   ],
+   "steps": [
+    {
+     "en": "Top: $\\frac{1}{2} + 1 - \\frac{2}{\\sqrt{3}}$. Bottom: $\\frac{2}{\\sqrt{3}} + \\frac{1}{2} + 1$.",
+     "bn": "লব: $\\frac{1}{2} + 1 - \\frac{2}{\\sqrt{3}}$। হর: $\\frac{2}{\\sqrt{3}} + \\frac{1}{2} + 1$।"
+    },
+    {
+     "en": "Multiply top and bottom by $2\\sqrt{3}$: $\\frac{3\\sqrt{3} - 4}{3\\sqrt{3} + 4}$.",
+     "bn": "লব ও হরকে $2\\sqrt{3}$ দিয়ে গুণ করো: $\\frac{3\\sqrt{3} - 4}{3\\sqrt{3} + 4}$।"
+    },
+    {
+     "en": "Multiply top and bottom by $3\\sqrt{3} - 4$: $\\frac{43 - 24\\sqrt{3}}{27 - 16} = \\frac{43 - 24\\sqrt{3}}{11}$.",
+     "bn": "লব ও হরকে $3\\sqrt{3} - 4$ দিয়ে গুণ করো: $\\frac{43 - 24\\sqrt{3}}{27 - 16} = \\frac{43 - 24\\sqrt{3}}{11}$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "tri-012",
+   "c": "cot30 tan60 minus sec60",
+   "d": 3,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "What is the value of $\\cot 30^\\circ \\times \\tan 60^\\circ - \\sec 60^\\circ$?",
+    "bn": "$\\cot 30^\\circ \\times \\tan 60^\\circ - \\sec 60^\\circ$ এর মান কত?"
+   },
+   "o": [
+    "$1$",
+    "$5$",
+    "$-1$",
+    "$\\sqrt{3} - 2$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cot 30^\\circ = \\sqrt{3}$, $\\tan 60^\\circ = \\sqrt{3}$ and $\\sec 60^\\circ = 2$.",
+     "bn": "$\\cot 30^\\circ = \\sqrt{3}$, $\\tan 60^\\circ = \\sqrt{3}$ এবং $\\sec 60^\\circ = 2$।"
+    },
+    {
+     "en": "$\\sqrt{3} \\times \\sqrt{3} - 2 = 3 - 2 = 1$.",
+     "bn": "$\\sqrt{3} \\times \\sqrt{3} - 2 = 3 - 2 = 1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-013",
+   "c": "mixed squares expression 67 over 12",
+   "d": 4,
+   "sub": "standard_angle_values",
+   "pattern": "standard_angle_values",
+   "q": {
+    "en": "Find the value of $\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.",
+    "bn": "$\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{67}{12}$",
+    "$\\frac{79}{12}$",
+    "$\\frac{13}{4}$",
+    "$\\frac{67}{24}$"
+   ],
+   "steps": [
+    {
+     "en": "The bottom is $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+     "bn": "হরটি হল $\\sin^2\\theta + \\cos^2\\theta = 1$।"
+    },
+    {
+     "en": "Top: $5 \\times \\frac{1}{4} + 4 \\times \\frac{4}{3} - 1$.",
+     "bn": "লব: $5 \\times \\frac{1}{4} + 4 \\times \\frac{4}{3} - 1$।"
+    },
+    {
+     "en": "$\\frac{5}{4} + \\frac{16}{3} - 1 = \\frac{15 + 64 - 12}{12} = \\frac{67}{12}$.",
+     "bn": "$\\frac{5}{4} + \\frac{16}{3} - 1 = \\frac{15 + 64 - 12}{12} = \\frac{67}{12}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-014",
+   "c": "tan from sin 3/5",
+   "d": 1,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ is an acute angle, find $\\tan\\theta$.",
+    "bn": "$\\sin\\theta = \\frac{3}{5}$ এবং $\\theta$ সূক্ষ্মকোণ হলে, $\\tan\\theta$ বের করো।"
+   },
+   "o": [
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{4}{3}$",
+    "$\\frac{5}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin\\theta$ = opposite / hypotenuse. So opposite $= 3$, hypotenuse $= 5$.",
+     "bn": "$\\sin\\theta$ = লম্ব / অতিভুজ। তাই লম্ব $= 3$, অতিভুজ $= 5$।"
+    },
+    {
+     "en": "Base $= \\sqrt{25 - 9} = 4$.",
+     "bn": "ভূমি $= \\sqrt{25 - 9} = 4$।"
+    },
+    {
+     "en": "$\\tan\\theta$ = opposite / base $= \\frac{3}{4}$.",
+     "bn": "$\\tan\\theta$ = লম্ব / ভূমি $= \\frac{3}{4}$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-015",
+   "c": "sin from cos 12/13",
+   "d": 1,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "For an acute angle $A$, $\\cos A = \\frac{12}{13}$. What is $\\sin A$?",
+    "bn": "একটি সূক্ষ্মকোণ $A$ এর জন্য $\\cos A = \\frac{12}{13}$। $\\sin A$ কত?"
+   },
+   "o": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{13}{12}$",
+    "$\\frac{1}{13}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin^2 A = 1 - \\cos^2 A$.",
+     "bn": "$\\sin^2 A = 1 - \\cos^2 A$।"
+    },
+    {
+     "en": "$\\sin^2 A = 1 - \\frac{144}{169} = \\frac{25}{169}$, so $\\sin A = \\frac{5}{13}$.",
+     "bn": "$\\sin^2 A = 1 - \\frac{144}{169} = \\frac{25}{169}$, তাই $\\sin A = \\frac{5}{13}$।"
+    }
+   ],
+   "short": {
+    "en": "Remember the triple 5, 12, 13.",
+    "bn": "5, 12, 13 ত্রয়ীটি মনে রাখো।"
+   },
+   "time": 40
+  },
+  {
+   "k": "tri-016",
+   "c": "cos from tan 8/15",
+   "d": 2,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\tan\\theta = \\frac{8}{15}$, where $\\theta$ is acute, then $\\cos\\theta$ is:",
+    "bn": "$\\tan\\theta = \\frac{8}{15}$ হলে, যেখানে $\\theta$ সূক্ষ্মকোণ, $\\cos\\theta$ হল:"
+   },
+   "o": [
+    "$\\frac{15}{17}$",
+    "$\\frac{8}{17}$",
+    "$\\frac{17}{15}$",
+    "$\\frac{15}{23}$"
+   ],
+   "steps": [
+    {
+     "en": "Opposite $= 8$ and base $= 15$.",
+     "bn": "লম্ব $= 8$ এবং ভূমি $= 15$।"
+    },
+    {
+     "en": "Hypotenuse $= \\sqrt{64 + 225} = 17$.",
+     "bn": "অতিভুজ $= \\sqrt{64 + 225} = 17$।"
+    },
+    {
+     "en": "$\\cos\\theta$ = base / hypotenuse $= \\frac{15}{17}$.",
+     "bn": "$\\cos\\theta$ = ভূমি / অতিভুজ $= \\frac{15}{17}$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-017",
+   "c": "cot from sec 25/7",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\sec\\theta = \\frac{25}{7}$ and $0^\\circ < \\theta < 90^\\circ$, find $\\cot\\theta$.",
+    "bn": "$\\sec\\theta = \\frac{25}{7}$ এবং $0^\\circ < \\theta < 90^\\circ$ হলে, $\\cot\\theta$ বের করো।"
+   },
+   "o": [
+    "$\\frac{7}{24}$",
+    "$\\frac{24}{7}$",
+    "$\\frac{7}{25}$",
+    "$\\frac{24}{25}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sec\\theta$ = hypotenuse / base. So hypotenuse $= 25$, base $= 7$.",
+     "bn": "$\\sec\\theta$ = অতিভুজ / ভূমি। তাই অতিভুজ $= 25$, ভূমি $= 7$।"
+    },
+    {
+     "en": "Opposite $= \\sqrt{625 - 49} = 24$.",
+     "bn": "লম্ব $= \\sqrt{625 - 49} = 24$।"
+    },
+    {
+     "en": "$\\cot\\theta$ = base / opposite $= \\frac{7}{24}$.",
+     "bn": "$\\cot\\theta$ = ভূমি / লম্ব $= \\frac{7}{24}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-018",
+   "c": "sec from cosec 41/9",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "An acute angle $B$ has $\\mathrm{cosec}\\, B = \\frac{41}{9}$. Find $\\sec B$.",
+    "bn": "একটি সূক্ষ্মকোণ $B$ এর $\\mathrm{cosec}\\, B = \\frac{41}{9}$। $\\sec B$ বের করো।"
+   },
+   "o": [
+    "$\\frac{41}{40}$",
+    "$\\frac{40}{41}$",
+    "$\\frac{41}{32}$",
+    "$\\frac{40}{9}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\mathrm{cosec}\\, B$ = hypotenuse / opposite. So hypotenuse $= 41$, opposite $= 9$.",
+     "bn": "$\\mathrm{cosec}\\, B$ = অতিভুজ / লম্ব। তাই অতিভুজ $= 41$, লম্ব $= 9$।"
+    },
+    {
+     "en": "Base $= \\sqrt{1681 - 81} = 40$.",
+     "bn": "ভূমি $= \\sqrt{1681 - 81} = 40$।"
+    },
+    {
+     "en": "$\\sec B$ = hypotenuse / base $= \\frac{41}{40}$.",
+     "bn": "$\\sec B$ = অতিভুজ / ভূমি $= \\frac{41}{40}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-019",
+   "c": "sin from cot 20/21",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "Given $\\cot\\theta = \\frac{20}{21}$ with $\\theta$ acute, what is $\\sin\\theta$?",
+    "bn": "$\\cot\\theta = \\frac{20}{21}$ এবং $\\theta$ সূক্ষ্মকোণ দেওয়া আছে। $\\sin\\theta$ কত?"
+   },
+   "o": [
+    "$\\frac{21}{29}$",
+    "$\\frac{20}{29}$",
+    "$\\frac{29}{21}$",
+    "$\\frac{21}{41}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cot\\theta$ = base / opposite. So base $= 20$, opposite $= 21$.",
+     "bn": "$\\cot\\theta$ = ভূমি / লম্ব। তাই ভূমি $= 20$, লম্ব $= 21$।"
+    },
+    {
+     "en": "Hypotenuse $= \\sqrt{400 + 441} = 29$.",
+     "bn": "অতিভুজ $= \\sqrt{400 + 441} = 29$।"
+    },
+    {
+     "en": "$\\sin\\theta = \\frac{21}{29}$.",
+     "bn": "$\\sin\\theta = \\frac{21}{29}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-020",
+   "c": "cos surd from sin 1/3",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\sin\\alpha = \\frac{1}{3}$ and $\\alpha$ is acute, then $\\cos\\alpha$ equals:",
+    "bn": "$\\sin\\alpha = \\frac{1}{3}$ এবং $\\alpha$ সূক্ষ্মকোণ হলে, $\\cos\\alpha$ সমান:"
+   },
+   "o": [
+    "$\\frac{2\\sqrt{2}}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{\\sqrt{2}}{3}$",
+    "$\\frac{8}{9}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos^2\\alpha = 1 - \\sin^2\\alpha$.",
+     "bn": "$\\cos^2\\alpha = 1 - \\sin^2\\alpha$।"
+    },
+    {
+     "en": "$\\cos^2\\alpha = 1 - \\frac{1}{9} = \\frac{8}{9}$.",
+     "bn": "$\\cos^2\\alpha = 1 - \\frac{1}{9} = \\frac{8}{9}$।"
+    },
+    {
+     "en": "$\\cos\\alpha = \\frac{\\sqrt{8}}{3} = \\frac{2\\sqrt{2}}{3}$.",
+     "bn": "$\\cos\\alpha = \\frac{\\sqrt{8}}{3} = \\frac{2\\sqrt{2}}{3}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-021",
+   "c": "sin cos fraction with tan 3/4",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\tan\\theta = \\frac{3}{4}$, find the value of $\\frac{4\\sin\\theta - \\cos\\theta}{4\\sin\\theta + \\cos\\theta}$.",
+    "bn": "$\\tan\\theta = \\frac{3}{4}$ হলে, $\\frac{4\\sin\\theta - \\cos\\theta}{4\\sin\\theta + \\cos\\theta}$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{1}{2}$",
+    "$2$",
+    "$\\frac{13}{19}$",
+    "$\\frac{2}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "Divide the top and the bottom by $\\cos\\theta$: $\\frac{4\\tan\\theta - 1}{4\\tan\\theta + 1}$.",
+     "bn": "লব ও হরকে $\\cos\\theta$ দিয়ে ভাগ করো: $\\frac{4\\tan\\theta - 1}{4\\tan\\theta + 1}$।"
+    },
+    {
+     "en": "$4\\tan\\theta = 3$, so the value is $\\frac{3 - 1}{3 + 1} = \\frac{1}{2}$.",
+     "bn": "$4\\tan\\theta = 3$, তাই মান $\\frac{3 - 1}{3 + 1} = \\frac{1}{2}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-022",
+   "c": "fraction from 5 tan equals 4",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "Given $5\\tan\\theta = 4$, what is $\\frac{5\\sin\\theta - 3\\cos\\theta}{5\\sin\\theta + 2\\cos\\theta}$?",
+    "bn": "$5\\tan\\theta = 4$ দেওয়া থাকলে, $\\frac{5\\sin\\theta - 3\\cos\\theta}{5\\sin\\theta + 2\\cos\\theta}$ কত?"
+   },
+   "o": [
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{2}$",
+    "$6$",
+    "$\\frac{7}{6}$"
+   ],
+   "steps": [
+    {
+     "en": "Divide the top and the bottom by $\\cos\\theta$: $\\frac{5\\tan\\theta - 3}{5\\tan\\theta + 2}$.",
+     "bn": "লব ও হরকে $\\cos\\theta$ দিয়ে ভাগ করো: $\\frac{5\\tan\\theta - 3}{5\\tan\\theta + 2}$।"
+    },
+    {
+     "en": "Put $5\\tan\\theta = 4$: $\\frac{4 - 3}{4 + 2} = \\frac{1}{6}$.",
+     "bn": "$5\\tan\\theta = 4$ বসাও: $\\frac{4 - 3}{4 + 2} = \\frac{1}{6}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-023",
+   "c": "obtuse angle sign of tan",
+   "d": 4,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\sin\\theta = \\frac{5}{13}$ and $90^\\circ < \\theta < 180^\\circ$, then $\\tan\\theta$ is:",
+    "bn": "$\\sin\\theta = \\frac{5}{13}$ এবং $90^\\circ < \\theta < 180^\\circ$ হলে, $\\tan\\theta$ হল:"
+   },
+   "o": [
+    "$-\\frac{5}{12}$",
+    "$\\frac{5}{12}$",
+    "$-\\frac{12}{5}$",
+    "$-\\frac{5}{13}$"
+   ],
+   "steps": [
+    {
+     "en": "In the second quadrant, $\\sin\\theta$ is positive but $\\cos\\theta$ is negative.",
+     "bn": "দ্বিতীয় পাদে (second quadrant) $\\sin\\theta$ ধনাত্মক কিন্তু $\\cos\\theta$ ঋণাত্মক।"
+    },
+    {
+     "en": "$\\cos\\theta = -\\sqrt{1 - \\frac{25}{169}} = -\\frac{12}{13}$.",
+     "bn": "$\\cos\\theta = -\\sqrt{1 - \\frac{25}{169}} = -\\frac{12}{13}$।"
+    },
+    {
+     "en": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = -\\frac{5}{12}$.",
+     "bn": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = -\\frac{5}{12}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-024",
+   "c": "cos C in right triangle 24 7",
+   "d": 2,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "In $\\triangle ABC$, $\\angle B = 90^\\circ$, $AB = 24$ cm and $BC = 7$ cm. Find $\\cos C$.",
+    "bn": "$\\triangle ABC$ তে $\\angle B = 90^\\circ$, $AB = 24$ সেমি এবং $BC = 7$ সেমি। $\\cos C$ বের করো।"
+   },
+   "o": [
+    "$\\frac{7}{25}$",
+    "$\\frac{24}{25}$",
+    "$\\frac{7}{24}$",
+    "$\\frac{25}{7}$"
+   ],
+   "steps": [
+    {
+     "en": "The hypotenuse is $AC = \\sqrt{24^2 + 7^2} = 25$ cm.",
+     "bn": "অতিভুজ $AC = \\sqrt{24^2 + 7^2} = 25$ সেমি।"
+    },
+    {
+     "en": "For angle $C$, the side next to it is $BC = 7$ cm.",
+     "bn": "কোণ $C$ এর জন্য সংলগ্ন বাহু $BC = 7$ সেমি।"
+    },
+    {
+     "en": "$\\cos C = \\frac{BC}{AC} = \\frac{7}{25}$.",
+     "bn": "$\\cos C = \\frac{BC}{AC} = \\frac{7}{25}$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-025",
+   "c": "general ratio p over q tan",
+   "d": 3,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\sin\\theta = \\frac{p}{q}$, where $0 < p < q$ and $\\theta$ is acute, then $\\tan\\theta$ equals:",
+    "bn": "$\\sin\\theta = \\frac{p}{q}$ হলে, যেখানে $0 < p < q$ এবং $\\theta$ সূক্ষ্মকোণ, $\\tan\\theta$ সমান:"
+   },
+   "o": [
+    "$\\frac{p}{\\sqrt{q^2 - p^2}}$",
+    "$\\frac{p}{\\sqrt{q^2 + p^2}}$",
+    "$\\frac{\\sqrt{q^2 - p^2}}{p}$",
+    "$\\frac{p}{q - p}$"
+   ],
+   "steps": [
+    {
+     "en": "Opposite $= p$ and hypotenuse $= q$.",
+     "bn": "লম্ব $= p$ এবং অতিভুজ $= q$।"
+    },
+    {
+     "en": "Base $= \\sqrt{q^2 - p^2}$.",
+     "bn": "ভূমি $= \\sqrt{q^2 - p^2}$।"
+    },
+    {
+     "en": "$\\tan\\theta$ = opposite / base $= \\frac{p}{\\sqrt{q^2 - p^2}}$.",
+     "bn": "$\\tan\\theta$ = লম্ব / ভূমি $= \\frac{p}{\\sqrt{q^2 - p^2}}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-026",
+   "c": "5 sin minus 3 tan with cos 0.6",
+   "d": 4,
+   "sub": "ratio_from_ratio",
+   "pattern": "ratio_from_ratio",
+   "q": {
+    "en": "If $\\cos\\theta = 0.6$ and $\\theta$ is acute, find $5\\sin\\theta - 3\\tan\\theta$.",
+    "bn": "$\\cos\\theta = 0.6$ এবং $\\theta$ সূক্ষ্মকোণ হলে, $5\\sin\\theta - 3\\tan\\theta$ বের করো।"
+   },
+   "o": [
+    "$0$",
+    "$8$",
+    "$\\frac{7}{4}$",
+    "$1$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin\\theta = \\sqrt{1 - 0.36} = 0.8$.",
+     "bn": "$\\sin\\theta = \\sqrt{1 - 0.36} = 0.8$।"
+    },
+    {
+     "en": "$\\tan\\theta = \\frac{0.8}{0.6} = \\frac{4}{3}$.",
+     "bn": "$\\tan\\theta = \\frac{0.8}{0.6} = \\frac{4}{3}$।"
+    },
+    {
+     "en": "$5 \\times 0.8 - 3 \\times \\frac{4}{3} = 4 - 4 = 0$.",
+     "bn": "$5 \\times 0.8 - 3 \\times \\frac{4}{3} = 4 - 4 = 0$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-027",
+   "c": "convert 60 degrees to radians",
+   "d": 1,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "Express $60^\\circ$ in radians.",
+    "bn": "$60^\\circ$ কে রেডিয়ানে (radian) প্রকাশ করো।"
+   },
+   "o": [
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{\\pi}{6}$",
+    "$\\frac{\\pi}{2}$",
+    "$\\frac{2\\pi}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "To change degrees to radians, multiply by $\\frac{\\pi}{180}$.",
+     "bn": "ডিগ্রি থেকে রেডিয়ান করতে $\\frac{\\pi}{180}$ দিয়ে গুণ করো।"
+    },
+    {
+     "en": "$60 \\times \\frac{\\pi}{180} = \\frac{\\pi}{3}$.",
+     "bn": "$60 \\times \\frac{\\pi}{180} = \\frac{\\pi}{3}$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-028",
+   "c": "convert 135 degrees to radians",
+   "d": 2,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "What is the radian measure of $135^\\circ$?",
+    "bn": "$135^\\circ$ এর রেডিয়ান মাপ কত?"
+   },
+   "o": [
+    "$\\frac{3\\pi}{4}$",
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{5\\pi}{4}$",
+    "$\\frac{4\\pi}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "Multiply the degrees by $\\frac{\\pi}{180}$.",
+     "bn": "ডিগ্রিকে $\\frac{\\pi}{180}$ দিয়ে গুণ করো।"
+    },
+    {
+     "en": "$\\frac{135\\pi}{180} = \\frac{3\\pi}{4}$.",
+     "bn": "$\\frac{135\\pi}{180} = \\frac{3\\pi}{4}$।"
+    }
+   ],
+   "short": {
+    "en": "$45^\\circ = \\frac{\\pi}{4}$, and $135^\\circ$ is 3 times of it.",
+    "bn": "$45^\\circ = \\frac{\\pi}{4}$, আর $135^\\circ$ তার 3 গুণ।"
+   },
+   "time": 50
+  },
+  {
+   "k": "tri-029",
+   "c": "convert 5pi/6 to degrees",
+   "d": 1,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "Convert $\\frac{5\\pi}{6}$ radians into degrees.",
+    "bn": "$\\frac{5\\pi}{6}$ রেডিয়ানকে ডিগ্রিতে প্রকাশ করো।"
+   },
+   "o": [
+    "$150^\\circ$",
+    "$120^\\circ$",
+    "$75^\\circ$",
+    "$216^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\pi$ radians $= 180^\\circ$.",
+     "bn": "$\\pi$ রেডিয়ান $= 180^\\circ$।"
+    },
+    {
+     "en": "$\\frac{5 \\times 180^\\circ}{6} = 150^\\circ$.",
+     "bn": "$\\frac{5 \\times 180^\\circ}{6} = 150^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-030",
+   "c": "convert 7pi/12 to degrees",
+   "d": 2,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "An angle measures $\\frac{7\\pi}{12}$ radians. Its value in degrees is:",
+    "bn": "একটি কোণের মাপ $\\frac{7\\pi}{12}$ রেডিয়ান। ডিগ্রিতে তার মান হল:"
+   },
+   "o": [
+    "$105^\\circ$",
+    "$75^\\circ$",
+    "$210^\\circ$",
+    "$115^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Replace $\\pi$ by $180^\\circ$.",
+     "bn": "$\\pi$ এর জায়গায় $180^\\circ$ বসাও।"
+    },
+    {
+     "en": "$\\frac{7 \\times 180^\\circ}{12} = 7 \\times 15^\\circ = 105^\\circ$.",
+     "bn": "$\\frac{7 \\times 180^\\circ}{12} = 7 \\times 15^\\circ = 105^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-031",
+   "c": "value of one radian in degrees",
+   "d": 2,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "One radian is nearly equal to:",
+    "bn": "এক রেডিয়ান প্রায় কত ডিগ্রির সমান?"
+   },
+   "o": [
+    "$57^\\circ$",
+    "$3^\\circ$",
+    "$90^\\circ$",
+    "$60^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\pi$ radians $= 180^\\circ$, so 1 radian $= \\frac{180^\\circ}{\\pi}$.",
+     "bn": "$\\pi$ রেডিয়ান $= 180^\\circ$, তাই 1 রেডিয়ান $= \\frac{180^\\circ}{\\pi}$।"
+    },
+    {
+     "en": "$\\frac{180}{3.14}$ is nearly $57$.",
+     "bn": "$\\frac{180}{3.14}$ প্রায় $57$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-032",
+   "c": "degrees and minutes to radians",
+   "d": 4,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "Express $40^\\circ 20'$ in radians.",
+    "bn": "$40^\\circ 20'$ কে রেডিয়ানে প্রকাশ করো।"
+   },
+   "o": [
+    "$\\frac{121\\pi}{540}$",
+    "$\\frac{67\\pi}{300}$",
+    "$\\frac{121\\pi}{270}$",
+    "$\\frac{121\\pi}{180}$"
+   ],
+   "steps": [
+    {
+     "en": "$60' = 1^\\circ$, so $20' = \\frac{1}{3}^\\circ$.",
+     "bn": "$60' = 1^\\circ$, তাই $20' = \\frac{1}{3}^\\circ$।"
+    },
+    {
+     "en": "The angle is $\\frac{121}{3}$ degrees.",
+     "bn": "কোণটি $\\frac{121}{3}$ ডিগ্রি।"
+    },
+    {
+     "en": "$\\frac{121}{3} \\times \\frac{\\pi}{180} = \\frac{121\\pi}{540}$.",
+     "bn": "$\\frac{121}{3} \\times \\frac{\\pi}{180} = \\frac{121\\pi}{540}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-033",
+   "c": "angle in radians from arc and radius",
+   "d": 3,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "An arc of length $18$ cm is on a circle of radius $12$ cm. What angle, in radians, does it make at the centre?",
+    "bn": "$12$ সেমি ব্যাসার্ধের একটি বৃত্তে $18$ সেমি দৈর্ঘ্যের একটি বৃত্তচাপ (arc) আছে। চাপটি কেন্দ্রে কত রেডিয়ান কোণ তৈরি করে?"
+   },
+   "o": [
+    "$1.5$",
+    "$\\frac{2}{3}$",
+    "$216$",
+    "$1.5\\pi$"
+   ],
+   "steps": [
+    {
+     "en": "Angle in radians = arc / radius.",
+     "bn": "রেডিয়ানে কোণ = চাপ / ব্যাসার্ধ।"
+    },
+    {
+     "en": "$\\theta = \\frac{18}{12} = 1.5$ radians.",
+     "bn": "$\\theta = \\frac{18}{12} = 1.5$ রেডিয়ান।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-034",
+   "c": "minute hand angle in 20 minutes",
+   "d": 3,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "Through how many radians does the minute hand of a clock turn in $20$ minutes?",
+    "bn": "$20$ মিনিটে ঘড়ির মিনিটের কাঁটা কত রেডিয়ান ঘোরে?"
+   },
+   "o": [
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{4\\pi}{3}$",
+    "$\\frac{\\pi}{9}$"
+   ],
+   "steps": [
+    {
+     "en": "In $60$ minutes the minute hand turns $2\\pi$ radians.",
+     "bn": "$60$ মিনিটে মিনিটের কাঁটা $2\\pi$ রেডিয়ান ঘোরে।"
+    },
+    {
+     "en": "$20$ minutes is one third of an hour.",
+     "bn": "$20$ মিনিট হল এক ঘণ্টার তিন ভাগের এক ভাগ।"
+    },
+    {
+     "en": "$\\frac{2\\pi}{3}$ radians.",
+     "bn": "তাই কোণ $\\frac{2\\pi}{3}$ রেডিয়ান।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-035",
+   "c": "radians per second of a rotating wheel",
+   "d": 4,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "A wheel makes $90$ full turns in one minute. How many radians does it turn in one second?",
+    "bn": "একটি চাকা এক মিনিটে $90$ বার পুরো ঘোরে। এক সেকেন্ডে সেটি কত রেডিয়ান ঘোরে?"
+   },
+   "o": [
+    "$3\\pi$",
+    "$180\\pi$",
+    "$1.5\\pi$",
+    "$6\\pi$"
+   ],
+   "steps": [
+    {
+     "en": "Turns in one second $= \\frac{90}{60} = 1.5$.",
+     "bn": "এক সেকেন্ডে পাক $= \\frac{90}{60} = 1.5$।"
+    },
+    {
+     "en": "One full turn is $2\\pi$ radians.",
+     "bn": "একবার পুরো ঘুরলে $2\\pi$ রেডিয়ান।"
+    },
+    {
+     "en": "$1.5 \\times 2\\pi = 3\\pi$.",
+     "bn": "$1.5 \\times 2\\pi = 3\\pi$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-036",
+   "c": "largest angle of triangle in radians by ratio",
+   "d": 3,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "The angles of a triangle are in the ratio $2:3:4$. What is the largest angle in radians?",
+    "bn": "একটি ত্রিভুজের কোণগুলির অনুপাত $2:3:4$। সবচেয়ে বড় কোণটি রেডিয়ানে কত?"
+   },
+   "o": [
+    "$\\frac{4\\pi}{9}$",
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{2\\pi}{9}$",
+    "$\\frac{8\\pi}{9}$"
+   ],
+   "steps": [
+    {
+     "en": "The sum of the angles of a triangle is $\\pi$ radians.",
+     "bn": "ত্রিভুজের তিন কোণের যোগফল $\\pi$ রেডিয়ান।"
+    },
+    {
+     "en": "Total parts $= 2 + 3 + 4 = 9$. The largest has $4$ parts.",
+     "bn": "মোট ভাগ $= 2 + 3 + 4 = 9$। সবচেয়ে বড় কোণ $4$ ভাগ।"
+    },
+    {
+     "en": "Largest $= \\frac{4\\pi}{9}$.",
+     "bn": "বড় কোণ $= \\frac{4\\pi}{9}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-037",
+   "c": "interior angle of regular hexagon in radians",
+   "d": 3,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "Each interior angle of a regular hexagon, in radians, is:",
+    "bn": "একটি সুষম ষড়ভুজের (regular hexagon) প্রতিটি অন্তঃকোণ রেডিয়ানে হল:"
+   },
+   "o": [
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{3\\pi}{4}$",
+    "$\\frac{5\\pi}{6}$"
+   ],
+   "steps": [
+    {
+     "en": "Sum of interior angles $= (n - 2)\\pi$.",
+     "bn": "অন্তঃকোণগুলির যোগফল $= (n - 2)\\pi$।"
+    },
+    {
+     "en": "For $n = 6$ the sum is $4\\pi$.",
+     "bn": "$n = 6$ হলে যোগফল $4\\pi$।"
+    },
+    {
+     "en": "Each angle $= \\frac{4\\pi}{6} = \\frac{2\\pi}{3}$.",
+     "bn": "প্রতিটি কোণ $= \\frac{4\\pi}{6} = \\frac{2\\pi}{3}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-038",
+   "c": "smaller angle of right triangle from radian difference",
+   "d": 4,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "The difference between the two acute angles of a right triangle is $\\frac{\\pi}{9}$ radians. What is the smaller angle in degrees?",
+    "bn": "একটি সমকোণী ত্রিভুজের দুটি সূক্ষ্মকোণের অন্তর $\\frac{\\pi}{9}$ রেডিয়ান। ছোট কোণটি ডিগ্রিতে কত?"
+   },
+   "o": [
+    "$35^\\circ$",
+    "$55^\\circ$",
+    "$80^\\circ$",
+    "$70^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{\\pi}{9}$ radians $= \\frac{180^\\circ}{9} = 20^\\circ$.",
+     "bn": "$\\frac{\\pi}{9}$ রেডিয়ান $= \\frac{180^\\circ}{9} = 20^\\circ$।"
+    },
+    {
+     "en": "The two acute angles add to $90^\\circ$.",
+     "bn": "দুটি সূক্ষ্মকোণের যোগফল $90^\\circ$।"
+    },
+    {
+     "en": "Smaller angle $= \\frac{90^\\circ - 20^\\circ}{2} = 35^\\circ$.",
+     "bn": "ছোট কোণ $= \\frac{90^\\circ - 20^\\circ}{2} = 35^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-039",
+   "c": "angle between clock hands at 3:30 in radians",
+   "d": 5,
+   "sub": "degree_radian",
+   "pattern": "degree_radian",
+   "q": {
+    "en": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30, in radians?",
+    "bn": "ঘড়িতে 3:30 এর সময় ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যের ছোট কোণটি রেডিয়ানে কত?"
+   },
+   "o": [
+    "$\\frac{5\\pi}{12}$",
+    "$\\frac{\\pi}{2}$",
+    "$\\frac{7\\pi}{12}$",
+    "$\\frac{\\pi}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "At 3:30 the minute hand is at $180^\\circ$ from 12.",
+     "bn": "3:30 এ মিনিটের কাঁটা 12 থেকে $180^\\circ$ দূরে।"
+    },
+    {
+     "en": "The hour hand is at $3.5 \\times 30^\\circ = 105^\\circ$.",
+     "bn": "ঘণ্টার কাঁটা আছে $3.5 \\times 30^\\circ = 105^\\circ$ তে।"
+    },
+    {
+     "en": "Difference $= 75^\\circ = \\frac{5\\pi}{12}$ radians.",
+     "bn": "অন্তর $= 75^\\circ = \\frac{5\\pi}{12}$ রেডিয়ান।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "tri-040",
+   "c": "sin2 plus cos2 equals one",
+   "d": 1,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "What is the value of $\\sin^2 37^\\circ + \\cos^2 37^\\circ$?",
+    "bn": "$\\sin^2 37^\\circ + \\cos^2 37^\\circ$ এর মান কত?"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$2$",
+    "$37$"
+   ],
+   "steps": [
+    {
+     "en": "For every angle, $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+     "bn": "যে কোনো কোণের জন্য $\\sin^2\\theta + \\cos^2\\theta = 1$।"
+    },
+    {
+     "en": "So the value is $1$.",
+     "bn": "তাই মান $1$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-041",
+   "c": "cosec2 minus one equals cot2",
+   "d": 1,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "$\\mathrm{cosec}^2\\theta - 1$ is equal to:",
+    "bn": "$\\mathrm{cosec}^2\\theta - 1$ এর সমান কোনটি?"
+   },
+   "o": [
+    "$\\cot^2\\theta$",
+    "$\\tan^2\\theta$",
+    "$\\sec^2\\theta$",
+    "$\\cos^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "The identity is $1 + \\cot^2\\theta = \\mathrm{cosec}^2\\theta$.",
+     "bn": "অভেদটি (identity) হল $1 + \\cot^2\\theta = \\mathrm{cosec}^2\\theta$।"
+    },
+    {
+     "en": "So $\\mathrm{cosec}^2\\theta - 1 = \\cot^2\\theta$.",
+     "bn": "তাই $\\mathrm{cosec}^2\\theta - 1 = \\cot^2\\theta$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-042",
+   "c": "spot the false basic identity",
+   "d": 2,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Which of these is NOT a correct identity?",
+    "bn": "নিচের কোনটি সঠিক অভেদ (identity) নয়?"
+   },
+   "o": [
+    "$\\sin^2\\theta - \\cos^2\\theta = 1$",
+    "$\\sec^2\\theta - \\tan^2\\theta = 1$",
+    "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$",
+    "$\\sin\\theta \\times \\mathrm{cosec}\\,\\theta = 1$"
+   ],
+   "steps": [
+    {
+     "en": "The correct rule is $\\sin^2\\theta + \\cos^2\\theta = 1$, with a plus sign.",
+     "bn": "সঠিক সূত্র $\\sin^2\\theta + \\cos^2\\theta = 1$, এখানে যোগ চিহ্ন।"
+    },
+    {
+     "en": "Check $\\theta = 0^\\circ$: $0 - 1 = -1$, not $1$.",
+     "bn": "$\\theta = 0^\\circ$ বসিয়ে দেখো: $0 - 1 = -1$, যা $1$ নয়।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-043",
+   "c": "product one minus cos and one plus cos",
+   "d": 2,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "The product $(1 - \\cos\\theta)(1 + \\cos\\theta)$ equals:",
+    "bn": "$(1 - \\cos\\theta)(1 + \\cos\\theta)$ গুণফলটি সমান:"
+   },
+   "o": [
+    "$\\sin^2\\theta$",
+    "$\\cos^2\\theta$",
+    "$\\tan^2\\theta$",
+    "$1 + \\cos^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Use $(a - b)(a + b) = a^2 - b^2$.",
+     "bn": "$(a - b)(a + b) = a^2 - b^2$ সূত্র ব্যবহার করো।"
+    },
+    {
+     "en": "$1 - \\cos^2\\theta = \\sin^2\\theta$.",
+     "bn": "$1 - \\cos^2\\theta = \\sin^2\\theta$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-044",
+   "c": "match reciprocal and quotient relations",
+   "d": 2,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Match the pairs. P: $\\sin\\theta \\cdot \\mathrm{cosec}\\,\\theta$, Q: $\\frac{\\cos\\theta}{\\sin\\theta}$, S: $\\frac{1}{\\cos\\theta}$. Values: 1) $\\sec\\theta$, 2) $1$, 3) $\\cot\\theta$.",
+    "bn": "জোড়া মেলাও। P: $\\sin\\theta \\cdot \\mathrm{cosec}\\,\\theta$, Q: $\\frac{\\cos\\theta}{\\sin\\theta}$, S: $\\frac{1}{\\cos\\theta}$। মান: 1) $\\sec\\theta$, 2) $1$, 3) $\\cot\\theta$।"
+   },
+   "o": [
+    "P-2, Q-3, S-1",
+    "P-3, Q-2, S-1",
+    "P-2, Q-1, S-3",
+    "P-1, Q-3, S-2"
+   ],
+   "steps": [
+    {
+     "en": "$\\mathrm{cosec}\\,\\theta = \\frac{1}{\\sin\\theta}$, so P $= 1$.",
+     "bn": "$\\mathrm{cosec}\\,\\theta = \\frac{1}{\\sin\\theta}$, তাই P $= 1$।"
+    },
+    {
+     "en": "Q $= \\cot\\theta$ and S $= \\sec\\theta$.",
+     "bn": "Q $= \\cot\\theta$ এবং S $= \\sec\\theta$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-045",
+   "c": "sine is not additive two statements",
+   "d": 3,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Statement I: $\\sin(A + B) = \\sin A + \\sin B$ for all angles. Statement II: $\\sin^2 A + \\cos^2 A = 1$ for all angles. Which is correct?",
+    "bn": "বিবৃতি I: সব কোণের জন্য $\\sin(A + B) = \\sin A + \\sin B$। বিবৃতি II: সব কোণের জন্য $\\sin^2 A + \\cos^2 A = 1$। কোনটি ঠিক?"
+   },
+   "o": [
+    "Only statement II is true",
+    "Only statement I is true",
+    "Statements I and II are true",
+    "Statements I and II are false"
+   ],
+   "obn": [
+    "কেবল বিবৃতি II সত্য",
+    "কেবল বিবৃতি I সত্য",
+    "বিবৃতি I ও II সত্য",
+    "বিবৃতি I ও II মিথ্যা"
+   ],
+   "steps": [
+    {
+     "en": "Test I with $A = 30^\\circ$, $B = 60^\\circ$: left side is $\\sin 90^\\circ = 1$.",
+     "bn": "$A = 30^\\circ$, $B = 60^\\circ$ বসিয়ে I পরীক্ষা করো: বাঁদিক $\\sin 90^\\circ = 1$।"
+    },
+    {
+     "en": "Right side is $0.5 + 0.866$, which is not $1$. So I is false.",
+     "bn": "ডানদিক $0.5 + 0.866$, যা $1$ নয়। তাই I মিথ্যা।"
+    },
+    {
+     "en": "II is the basic identity, so it is true.",
+     "bn": "II হল মূল অভেদ, তাই সত্য।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-046",
+   "c": "sec minus tan from sec plus tan",
+   "d": 2,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "If $\\sec\\theta + \\tan\\theta = 5$, then $\\sec\\theta - \\tan\\theta$ is:",
+    "bn": "$\\sec\\theta + \\tan\\theta = 5$ হলে, $\\sec\\theta - \\tan\\theta$ হল:"
+   },
+   "o": [
+    "$\\frac{1}{5}$",
+    "$5$",
+    "$-5$",
+    "$\\frac{1}{25}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sec^2\\theta - \\tan^2\\theta = 1$.",
+     "bn": "$\\sec^2\\theta - \\tan^2\\theta = 1$।"
+    },
+    {
+     "en": "So $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$.",
+     "bn": "তাই $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$।"
+    },
+    {
+     "en": "$\\sec\\theta - \\tan\\theta = \\frac{1}{5}$.",
+     "bn": "$\\sec\\theta - \\tan\\theta = \\frac{1}{5}$।"
+    }
+   ],
+   "short": {
+    "en": "The two values are reciprocals of each other.",
+    "bn": "মান দুটি একে অপরের অন্যোন্যক (reciprocal)।"
+   },
+   "time": 50
+  },
+  {
+   "k": "tri-047",
+   "c": "double angle formula of cosine",
+   "d": 3,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Which expression is equal to $\\cos 2\\theta$?",
+    "bn": "নিচের কোন রাশিটি $\\cos 2\\theta$ এর সমান?"
+   },
+   "o": [
+    "$1 - 2\\sin^2\\theta$",
+    "$1 - 2\\cos^2\\theta$",
+    "$1 + 2\\sin^2\\theta$",
+    "$2\\cos^2\\theta + 1$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta$.",
+     "bn": "$\\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta$।"
+    },
+    {
+     "en": "Put $\\cos^2\\theta = 1 - \\sin^2\\theta$: we get $1 - 2\\sin^2\\theta$.",
+     "bn": "$\\cos^2\\theta = 1 - \\sin^2\\theta$ বসাও: পাওয়া যায় $1 - 2\\sin^2\\theta$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-048",
+   "c": "double angle formula of sine",
+   "d": 2,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "$\\sin 2A$ is equal to:",
+    "bn": "$\\sin 2A$ সমান:"
+   },
+   "o": [
+    "$2\\sin A \\cos A$",
+    "$2\\sin A$",
+    "$\\sin^2 A - \\cos^2 A$",
+    "$\\sin A \\cos A$"
+   ],
+   "steps": [
+    {
+     "en": "Use $\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B$.",
+     "bn": "$\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B$ সূত্র নাও।"
+    },
+    {
+     "en": "Put $B = A$: $\\sin 2A = 2\\sin A \\cos A$.",
+     "bn": "$B = A$ বসাও: $\\sin 2A = 2\\sin A \\cos A$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-049",
+   "c": "expansion of cos A plus B",
+   "d": 3,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Which is the correct expansion of $\\cos(A + B)$?",
+    "bn": "$\\cos(A + B)$ এর সঠিক বিস্তার কোনটি?"
+   },
+   "o": [
+    "$\\cos A \\cos B - \\sin A \\sin B$",
+    "$\\cos A \\cos B + \\sin A \\sin B$",
+    "$\\sin A \\cos B + \\cos A \\sin B$",
+    "$\\cos A + \\cos B$"
+   ],
+   "steps": [
+    {
+     "en": "For cosine of a sum, the sign in the middle is minus.",
+     "bn": "যোগফলের cosine সূত্রে মাঝের চিহ্নটি বিয়োগ।"
+    },
+    {
+     "en": "Check $A = B = 45^\\circ$: $\\frac{1}{2} - \\frac{1}{2} = 0 = \\cos 90^\\circ$.",
+     "bn": "$A = B = 45^\\circ$ বসিয়ে দেখো: $\\frac{1}{2} - \\frac{1}{2} = 0 = \\cos 90^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-050",
+   "c": "tan of sum with halves and thirds",
+   "d": 3,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "If $\\tan A = \\frac{1}{2}$ and $\\tan B = \\frac{1}{3}$, then $\\tan(A + B)$ equals:",
+    "bn": "$\\tan A = \\frac{1}{2}$ এবং $\\tan B = \\frac{1}{3}$ হলে, $\\tan(A + B)$ সমান:"
+   },
+   "o": [
+    "$1$",
+    "$\\frac{5}{6}$",
+    "$\\frac{5}{7}$",
+    "$\\frac{1}{7}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan(A + B) = \\frac{\\tan A + \\tan B}{1 - \\tan A \\tan B}$.",
+     "bn": "$\\tan(A + B) = \\frac{\\tan A + \\tan B}{1 - \\tan A \\tan B}$।"
+    },
+    {
+     "en": "Top $= \\frac{5}{6}$. Bottom $= 1 - \\frac{1}{6} = \\frac{5}{6}$.",
+     "bn": "লব $= \\frac{5}{6}$। হর $= 1 - \\frac{1}{6} = \\frac{5}{6}$।"
+    },
+    {
+     "en": "The value is $1$.",
+     "bn": "মান $1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-051",
+   "c": "value of sin 75",
+   "d": 4,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "The value of $\\sin 75^\\circ$ is:",
+    "bn": "$\\sin 75^\\circ$ এর মান হল:"
+   },
+   "o": [
+    "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$",
+    "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+    "$\\frac{\\sqrt{3} + 1}{2}$",
+    "$\\frac{\\sqrt{3} + \\sqrt{2}}{2}$"
+   ],
+   "steps": [
+    {
+     "en": "Write $75^\\circ = 45^\\circ + 30^\\circ$.",
+     "bn": "$75^\\circ = 45^\\circ + 30^\\circ$ লেখো।"
+    },
+    {
+     "en": "$\\sin 75^\\circ = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ$.",
+     "bn": "$\\sin 75^\\circ = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ$।"
+    },
+    {
+     "en": "$= \\frac{\\sqrt{3} + 1}{2\\sqrt{2}} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$.",
+     "bn": "$= \\frac{\\sqrt{3} + 1}{2\\sqrt{2}} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-052",
+   "c": "triple angle formula of sine",
+   "d": 4,
+   "sub": "standard_identities",
+   "pattern": "standard_identities",
+   "q": {
+    "en": "Which of these is equal to $\\sin 3\\theta$?",
+    "bn": "নিচের কোনটি $\\sin 3\\theta$ এর সমান?"
+   },
+   "o": [
+    "$3\\sin\\theta - 4\\sin^3\\theta$",
+    "$4\\sin^3\\theta - 3\\sin\\theta$",
+    "$3\\sin\\theta + 4\\sin^3\\theta$",
+    "$4\\sin\\theta - 3\\sin^3\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "The formula is $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$.",
+     "bn": "সূত্রটি হল $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$।"
+    },
+    {
+     "en": "Check $\\theta = 30^\\circ$: $1.5 - 0.5 = 1 = \\sin 90^\\circ$.",
+     "bn": "$\\theta = 30^\\circ$ বসিয়ে দেখো: $1.5 - 0.5 = 1 = \\sin 90^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-053",
+   "c": "one minus sin2 times sec2",
+   "d": 2,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "Simplify: $(1 - \\sin^2\\theta)\\sec^2\\theta$.",
+    "bn": "সরল করো: $(1 - \\sin^2\\theta)\\sec^2\\theta$।"
+   },
+   "o": [
+    "$1$",
+    "$\\tan^2\\theta$",
+    "$\\cos^4\\theta$",
+    "$\\cot^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "$1 - \\sin^2\\theta = \\cos^2\\theta$.",
+     "bn": "$1 - \\sin^2\\theta = \\cos^2\\theta$।"
+    },
+    {
+     "en": "$\\cos^2\\theta \\times \\frac{1}{\\cos^2\\theta} = 1$.",
+     "bn": "$\\cos^2\\theta \\times \\frac{1}{\\cos^2\\theta} = 1$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-054",
+   "c": "tan divided by sec",
+   "d": 1,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "$\\frac{\\tan\\theta}{\\sec\\theta}$ is the same as:",
+    "bn": "$\\frac{\\tan\\theta}{\\sec\\theta}$ কোনটির সমান?"
+   },
+   "o": [
+    "$\\sin\\theta$",
+    "$\\cos\\theta$",
+    "$\\mathrm{cosec}\\,\\theta$",
+    "$\\cot\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ and $\\sec\\theta = \\frac{1}{\\cos\\theta}$.",
+     "bn": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ এবং $\\sec\\theta = \\frac{1}{\\cos\\theta}$।"
+    },
+    {
+     "en": "Dividing, $\\cos\\theta$ cancels and $\\sin\\theta$ is left.",
+     "bn": "ভাগ করলে $\\cos\\theta$ কেটে যায়, থাকে $\\sin\\theta$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-055",
+   "c": "square root of one minus cos over one plus cos",
+   "d": 4,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "For an acute angle $\\theta$, $\\sqrt{\\frac{1 - \\cos\\theta}{1 + \\cos\\theta}}$ equals:",
+    "bn": "সূক্ষ্মকোণ $\\theta$ এর জন্য $\\sqrt{\\frac{1 - \\cos\\theta}{1 + \\cos\\theta}}$ সমান:"
+   },
+   "o": [
+    "$\\mathrm{cosec}\\,\\theta - \\cot\\theta$",
+    "$\\mathrm{cosec}\\,\\theta + \\cot\\theta$",
+    "$\\sec\\theta - \\tan\\theta$",
+    "$\\sec\\theta + \\tan\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Multiply top and bottom inside the root by $(1 - \\cos\\theta)$.",
+     "bn": "মূলের ভেতরে লব ও হরকে $(1 - \\cos\\theta)$ দিয়ে গুণ করো।"
+    },
+    {
+     "en": "We get $\\sqrt{\\frac{(1 - \\cos\\theta)^2}{\\sin^2\\theta}} = \\frac{1 - \\cos\\theta}{\\sin\\theta}$.",
+     "bn": "পাওয়া যায় $\\sqrt{\\frac{(1 - \\cos\\theta)^2}{\\sin^2\\theta}} = \\frac{1 - \\cos\\theta}{\\sin\\theta}$।"
+    },
+    {
+     "en": "This is $\\mathrm{cosec}\\,\\theta - \\cot\\theta$.",
+     "bn": "এটাই $\\mathrm{cosec}\\,\\theta - \\cot\\theta$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-056",
+   "c": "sum of squares of sin plus cos and sin minus cos",
+   "d": 2,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "Find the value of $(\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2$.",
+    "bn": "$(\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2$ এর মান বের করো।"
+   },
+   "o": [
+    "$2$",
+    "$1$",
+    "$4\\sin x \\cos x$",
+    "$0$"
+   ],
+   "steps": [
+    {
+     "en": "Open both squares. The terms $+2\\sin x \\cos x$ and $-2\\sin x \\cos x$ cancel.",
+     "bn": "দুটি বর্গ ভেঙে লেখো। $+2\\sin x \\cos x$ ও $-2\\sin x \\cos x$ কেটে যায়।"
+    },
+    {
+     "en": "Left: $2(\\sin^2 x + \\cos^2 x) = 2$.",
+     "bn": "থাকে: $2(\\sin^2 x + \\cos^2 x) = 2$।"
+    }
+   ],
+   "short": {
+    "en": "Put $x = 0^\\circ$: $1 + 1 = 2$.",
+    "bn": "$x = 0^\\circ$ বসাও: $1 + 1 = 2$।"
+   },
+   "time": 50
+  },
+  {
+   "k": "tri-057",
+   "c": "difference of fourth powers",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "$\\cos^4\\theta - \\sin^4\\theta$ is equal to:",
+    "bn": "$\\cos^4\\theta - \\sin^4\\theta$ সমান:"
+   },
+   "o": [
+    "$2\\cos^2\\theta - 1$",
+    "$2\\sin^2\\theta - 1$",
+    "$1$",
+    "$1 - 2\\sin^2\\theta\\cos^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Factorise: $(\\cos^2\\theta - \\sin^2\\theta)(\\cos^2\\theta + \\sin^2\\theta)$.",
+     "bn": "উৎপাদকে ভাঙো: $(\\cos^2\\theta - \\sin^2\\theta)(\\cos^2\\theta + \\sin^2\\theta)$।"
+    },
+    {
+     "en": "The second bracket is $1$.",
+     "bn": "দ্বিতীয় বন্ধনীর মান $1$।"
+    },
+    {
+     "en": "$\\cos^2\\theta - (1 - \\cos^2\\theta) = 2\\cos^2\\theta - 1$.",
+     "bn": "$\\cos^2\\theta - (1 - \\cos^2\\theta) = 2\\cos^2\\theta - 1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-058",
+   "c": "tan plus cot as product",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "Simplify $\\tan A + \\cot A$.",
+    "bn": "$\\tan A + \\cot A$ সরল করো।"
+   },
+   "o": [
+    "$\\sec A \\cdot \\mathrm{cosec}\\, A$",
+    "$\\sin A \\cdot \\cos A$",
+    "$1$",
+    "$\\sec A + \\mathrm{cosec}\\, A$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan A + \\cot A = \\frac{\\sin A}{\\cos A} + \\frac{\\cos A}{\\sin A}$.",
+     "bn": "$\\tan A + \\cot A = \\frac{\\sin A}{\\cos A} + \\frac{\\cos A}{\\sin A}$।"
+    },
+    {
+     "en": "This is $\\frac{\\sin^2 A + \\cos^2 A}{\\sin A \\cos A} = \\frac{1}{\\sin A \\cos A}$.",
+     "bn": "এটা $\\frac{\\sin^2 A + \\cos^2 A}{\\sin A \\cos A} = \\frac{1}{\\sin A \\cos A}$।"
+    },
+    {
+     "en": "So it is $\\sec A \\cdot \\mathrm{cosec}\\, A$.",
+     "bn": "তাই এটি $\\sec A \\cdot \\mathrm{cosec}\\, A$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-059",
+   "c": "sum of sin over one plus cos and its reciprocal",
+   "d": 4,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "Simplify: $\\frac{\\sin\\theta}{1 + \\cos\\theta} + \\frac{1 + \\cos\\theta}{\\sin\\theta}$.",
+    "bn": "সরল করো: $\\frac{\\sin\\theta}{1 + \\cos\\theta} + \\frac{1 + \\cos\\theta}{\\sin\\theta}$।"
+   },
+   "o": [
+    "$2\\,\\mathrm{cosec}\\,\\theta$",
+    "$2\\sin\\theta$",
+    "$2\\sec\\theta$",
+    "$\\mathrm{cosec}\\,\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Take one denominator $\\sin\\theta(1 + \\cos\\theta)$. Top is $\\sin^2\\theta + (1 + \\cos\\theta)^2$.",
+     "bn": "একই হর নাও $\\sin\\theta(1 + \\cos\\theta)$। লব হবে $\\sin^2\\theta + (1 + \\cos\\theta)^2$।"
+    },
+    {
+     "en": "Top $= 2 + 2\\cos\\theta = 2(1 + \\cos\\theta)$.",
+     "bn": "লব $= 2 + 2\\cos\\theta = 2(1 + \\cos\\theta)$।"
+    },
+    {
+     "en": "Cancel $(1 + \\cos\\theta)$: $\\frac{2}{\\sin\\theta} = 2\\,\\mathrm{cosec}\\,\\theta$.",
+     "bn": "$(1 + \\cos\\theta)$ কেটে দাও: $\\frac{2}{\\sin\\theta} = 2\\,\\mathrm{cosec}\\,\\theta$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-060",
+   "c": "product sec2 minus one and cosec2 minus one",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "The value of $(\\sec^2\\theta - 1)(\\mathrm{cosec}^2\\theta - 1)$ is:",
+    "bn": "$(\\sec^2\\theta - 1)(\\mathrm{cosec}^2\\theta - 1)$ এর মান হল:"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$\\tan^4\\theta$",
+    "$\\sec^2\\theta\\,\\mathrm{cosec}^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sec^2\\theta - 1 = \\tan^2\\theta$ and $\\mathrm{cosec}^2\\theta - 1 = \\cot^2\\theta$.",
+     "bn": "$\\sec^2\\theta - 1 = \\tan^2\\theta$ এবং $\\mathrm{cosec}^2\\theta - 1 = \\cot^2\\theta$।"
+    },
+    {
+     "en": "$\\tan^2\\theta \\times \\cot^2\\theta = 1$.",
+     "bn": "$\\tan^2\\theta \\times \\cot^2\\theta = 1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-061",
+   "c": "sum of reciprocals of one plus and minus sin",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "$\\frac{1}{1 + \\sin\\theta} + \\frac{1}{1 - \\sin\\theta}$ is equal to:",
+    "bn": "$\\frac{1}{1 + \\sin\\theta} + \\frac{1}{1 - \\sin\\theta}$ সমান:"
+   },
+   "o": [
+    "$2\\sec^2\\theta$",
+    "$2\\,\\mathrm{cosec}^2\\theta$",
+    "$2\\cos^2\\theta$",
+    "$\\sec^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Common denominator $= 1 - \\sin^2\\theta$. Top $= (1 - \\sin\\theta) + (1 + \\sin\\theta) = 2$.",
+     "bn": "সাধারণ হর $= 1 - \\sin^2\\theta$। লব $= (1 - \\sin\\theta) + (1 + \\sin\\theta) = 2$।"
+    },
+    {
+     "en": "$\\frac{2}{\\cos^2\\theta} = 2\\sec^2\\theta$.",
+     "bn": "$\\frac{2}{\\cos^2\\theta} = 2\\sec^2\\theta$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-062",
+   "c": "product sin cos from their sum",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "If $\\sin\\theta + \\cos\\theta = \\frac{7}{5}$, find $\\sin\\theta\\cos\\theta$.",
+    "bn": "$\\sin\\theta + \\cos\\theta = \\frac{7}{5}$ হলে, $\\sin\\theta\\cos\\theta$ বের করো।"
+   },
+   "o": [
+    "$\\frac{12}{25}$",
+    "$\\frac{24}{25}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{37}{25}$"
+   ],
+   "steps": [
+    {
+     "en": "Square both sides: $1 + 2\\sin\\theta\\cos\\theta = \\frac{49}{25}$.",
+     "bn": "দুই পক্ষের বর্গ করো: $1 + 2\\sin\\theta\\cos\\theta = \\frac{49}{25}$।"
+    },
+    {
+     "en": "$2\\sin\\theta\\cos\\theta = \\frac{24}{25}$.",
+     "bn": "$2\\sin\\theta\\cos\\theta = \\frac{24}{25}$।"
+    },
+    {
+     "en": "$\\sin\\theta\\cos\\theta = \\frac{12}{25}$.",
+     "bn": "$\\sin\\theta\\cos\\theta = \\frac{12}{25}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-063",
+   "c": "sum of squares of tan and cot from their sum",
+   "d": 3,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "If $\\tan\\theta + \\cot\\theta = 3$, what is $\\tan^2\\theta + \\cot^2\\theta$?",
+    "bn": "$\\tan\\theta + \\cot\\theta = 3$ হলে, $\\tan^2\\theta + \\cot^2\\theta$ কত?"
+   },
+   "o": [
+    "$7$",
+    "$9$",
+    "$11$",
+    "$8$"
+   ],
+   "steps": [
+    {
+     "en": "Square both sides: $\\tan^2\\theta + \\cot^2\\theta + 2\\tan\\theta\\cot\\theta = 9$.",
+     "bn": "দুই পক্ষের বর্গ করো: $\\tan^2\\theta + \\cot^2\\theta + 2\\tan\\theta\\cot\\theta = 9$।"
+    },
+    {
+     "en": "$\\tan\\theta\\cot\\theta = 1$, so the answer is $9 - 2 = 7$.",
+     "bn": "$\\tan\\theta\\cot\\theta = 1$, তাই উত্তর $9 - 2 = 7$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-064",
+   "c": "squares of sin plus cosec and cos plus sec",
+   "d": 5,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "$(\\sin\\theta + \\mathrm{cosec}\\,\\theta)^2 + (\\cos\\theta + \\sec\\theta)^2$ is equal to:",
+    "bn": "$(\\sin\\theta + \\mathrm{cosec}\\,\\theta)^2 + (\\cos\\theta + \\sec\\theta)^2$ সমান:"
+   },
+   "o": [
+    "$7 + \\tan^2\\theta + \\cot^2\\theta$",
+    "$5 + \\tan^2\\theta + \\cot^2\\theta$",
+    "$3 + \\tan^2\\theta + \\cot^2\\theta$",
+    "$9 + \\tan^2\\theta + \\cot^2\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "Open the squares: $\\sin^2\\theta + \\mathrm{cosec}^2\\theta + 2 + \\cos^2\\theta + \\sec^2\\theta + 2$.",
+     "bn": "বর্গ ভাঙো: $\\sin^2\\theta + \\mathrm{cosec}^2\\theta + 2 + \\cos^2\\theta + \\sec^2\\theta + 2$।"
+    },
+    {
+     "en": "$\\sin^2\\theta + \\cos^2\\theta = 1$, so we have $5 + \\mathrm{cosec}^2\\theta + \\sec^2\\theta$.",
+     "bn": "$\\sin^2\\theta + \\cos^2\\theta = 1$, তাই হয় $5 + \\mathrm{cosec}^2\\theta + \\sec^2\\theta$।"
+    },
+    {
+     "en": "Put $\\mathrm{cosec}^2\\theta = 1 + \\cot^2\\theta$ and $\\sec^2\\theta = 1 + \\tan^2\\theta$: total $7 + \\tan^2\\theta + \\cot^2\\theta$.",
+     "bn": "$\\mathrm{cosec}^2\\theta = 1 + \\cot^2\\theta$ ও $\\sec^2\\theta = 1 + \\tan^2\\theta$ বসাও: মোট $7 + \\tan^2\\theta + \\cot^2\\theta$।"
+    }
+   ],
+   "short": {
+    "en": "Put $\\theta = 45^\\circ$: the value is $9$, and $7 + 1 + 1 = 9$.",
+    "bn": "$\\theta = 45^\\circ$ বসাও: মান $9$, আর $7 + 1 + 1 = 9$।"
+   },
+   "time": 90
+  },
+  {
+   "k": "tri-065",
+   "c": "cos over one minus tan plus sin over one minus cot",
+   "d": 4,
+   "sub": "simplify_with_identities",
+   "pattern": "simplify_with_identities",
+   "q": {
+    "en": "For $\\theta \\neq 45^\\circ$ and acute, simplify $\\frac{\\cos\\theta}{1 - \\tan\\theta} + \\frac{\\sin\\theta}{1 - \\cot\\theta}$.",
+    "bn": "$\\theta$ সূক্ষ্মকোণ এবং $\\theta \\neq 45^\\circ$ হলে, $\\frac{\\cos\\theta}{1 - \\tan\\theta} + \\frac{\\sin\\theta}{1 - \\cot\\theta}$ সরল করো।"
+   },
+   "o": [
+    "$\\sin\\theta + \\cos\\theta$",
+    "$\\cos\\theta - \\sin\\theta$",
+    "$\\sin\\theta - \\cos\\theta$",
+    "$1$"
+   ],
+   "steps": [
+    {
+     "en": "The first term is $\\frac{\\cos^2\\theta}{\\cos\\theta - \\sin\\theta}$.",
+     "bn": "প্রথম পদটি হল $\\frac{\\cos^2\\theta}{\\cos\\theta - \\sin\\theta}$।"
+    },
+    {
+     "en": "The second term is $\\frac{\\sin^2\\theta}{\\sin\\theta - \\cos\\theta} = -\\frac{\\sin^2\\theta}{\\cos\\theta - \\sin\\theta}$.",
+     "bn": "দ্বিতীয় পদটি $\\frac{\\sin^2\\theta}{\\sin\\theta - \\cos\\theta} = -\\frac{\\sin^2\\theta}{\\cos\\theta - \\sin\\theta}$।"
+    },
+    {
+     "en": "Sum $= \\frac{\\cos^2\\theta - \\sin^2\\theta}{\\cos\\theta - \\sin\\theta} = \\cos\\theta + \\sin\\theta$.",
+     "bn": "যোগফল $= \\frac{\\cos^2\\theta - \\sin^2\\theta}{\\cos\\theta - \\sin\\theta} = \\cos\\theta + \\sin\\theta$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-066",
+   "c": "ratio sin35 over cos55",
+   "d": 1,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "Find the value of $\\frac{\\sin 35^\\circ}{\\cos 55^\\circ}$.",
+    "bn": "$\\frac{\\sin 35^\\circ}{\\cos 55^\\circ}$ এর মান বের করো।"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$\\frac{7}{11}$",
+    "$2$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos(90^\\circ - \\theta) = \\sin\\theta$.",
+     "bn": "$\\cos(90^\\circ - \\theta) = \\sin\\theta$।"
+    },
+    {
+     "en": "$\\cos 55^\\circ = \\sin 35^\\circ$, so the value is $1$.",
+     "bn": "$\\cos 55^\\circ = \\sin 35^\\circ$, তাই মান $1$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-067",
+   "c": "product tan20 tan70",
+   "d": 2,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "What is $\\tan 20^\\circ \\times \\tan 70^\\circ$?",
+    "bn": "$\\tan 20^\\circ \\times \\tan 70^\\circ$ কত?"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$\\sqrt{3}$",
+    "$\\frac{1}{2}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 70^\\circ = \\tan(90^\\circ - 20^\\circ) = \\cot 20^\\circ$.",
+     "bn": "$\\tan 70^\\circ = \\tan(90^\\circ - 20^\\circ) = \\cot 20^\\circ$।"
+    },
+    {
+     "en": "$\\tan 20^\\circ \\times \\cot 20^\\circ = 1$.",
+     "bn": "$\\tan 20^\\circ \\times \\cot 20^\\circ = 1$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-068",
+   "c": "full product tan1 to tan89",
+   "d": 4,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "The value of $\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\cdots \\tan 89^\\circ$ is:",
+    "bn": "$\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\cdots \\tan 89^\\circ$ এর মান হল:"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$89$",
+    "$\\sqrt{3}$"
+   ],
+   "steps": [
+    {
+     "en": "Pair the angles that add to $90^\\circ$: $1$ with $89$, $2$ with $88$, and so on.",
+     "bn": "যে কোণগুলির যোগফল $90^\\circ$ তাদের জোড়া করো: $1$ এর সঙ্গে $89$, $2$ এর সঙ্গে $88$, এভাবে।"
+    },
+    {
+     "en": "Each pair gives $\\tan\\theta \\cdot \\cot\\theta = 1$.",
+     "bn": "প্রতি জোড়ায় $\\tan\\theta \\cdot \\cot\\theta = 1$।"
+    },
+    {
+     "en": "The middle term $\\tan 45^\\circ$ is also $1$.",
+     "bn": "মাঝের পদ $\\tan 45^\\circ$ ও $1$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-069",
+   "c": "sum of squares sin25 sin65",
+   "d": 2,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "Find $\\sin^2 25^\\circ + \\sin^2 65^\\circ$.",
+    "bn": "$\\sin^2 25^\\circ + \\sin^2 65^\\circ$ বের করো।"
+   },
+   "o": [
+    "$1$",
+    "$0$",
+    "$2$",
+    "$\\frac{1}{2}$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin 65^\\circ = \\cos 25^\\circ$, because $25^\\circ + 65^\\circ = 90^\\circ$.",
+     "bn": "$\\sin 65^\\circ = \\cos 25^\\circ$, কারণ $25^\\circ + 65^\\circ = 90^\\circ$।"
+    },
+    {
+     "en": "$\\sin^2 25^\\circ + \\cos^2 25^\\circ = 1$.",
+     "bn": "$\\sin^2 25^\\circ + \\cos^2 25^\\circ = 1$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-070",
+   "c": "sec of complement",
+   "d": 1,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "$\\sec(90^\\circ - \\theta)$ is equal to:",
+    "bn": "$\\sec(90^\\circ - \\theta)$ সমান:"
+   },
+   "o": [
+    "$\\mathrm{cosec}\\,\\theta$",
+    "$\\sec\\theta$",
+    "$\\sin\\theta$",
+    "$\\cot\\theta$"
+   ],
+   "steps": [
+    {
+     "en": "For complementary angles, sec changes into cosec.",
+     "bn": "পূরক (complementary) কোণের ক্ষেত্রে sec বদলে cosec হয়।"
+    },
+    {
+     "en": "So $\\sec(90^\\circ - \\theta) = \\mathrm{cosec}\\,\\theta$.",
+     "bn": "তাই $\\sec(90^\\circ - \\theta) = \\mathrm{cosec}\\,\\theta$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-071",
+   "c": "difference cos48 minus sin42",
+   "d": 1,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "The value of $\\cos 48^\\circ - \\sin 42^\\circ$ is:",
+    "bn": "$\\cos 48^\\circ - \\sin 42^\\circ$ এর মান হল:"
+   },
+   "o": [
+    "$0$",
+    "$1$",
+    "$6$",
+    "$-1$"
+   ],
+   "steps": [
+    {
+     "en": "$48^\\circ + 42^\\circ = 90^\\circ$, so $\\cos 48^\\circ = \\sin 42^\\circ$.",
+     "bn": "$48^\\circ + 42^\\circ = 90^\\circ$, তাই $\\cos 48^\\circ = \\sin 42^\\circ$।"
+    },
+    {
+     "en": "The difference is $0$.",
+     "bn": "অন্তর $0$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-072",
+   "c": "solve sin3A equals cos A minus 26",
+   "d": 3,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "If $\\sin 3A = \\cos(A - 26^\\circ)$, where $3A$ is an acute angle, find $A$.",
+    "bn": "$\\sin 3A = \\cos(A - 26^\\circ)$ এবং $3A$ সূক্ষ্মকোণ হলে, $A$ বের করো।"
+   },
+   "o": [
+    "$29^\\circ$",
+    "$16^\\circ$",
+    "$32^\\circ$",
+    "$13^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin 3A = \\cos(90^\\circ - 3A)$.",
+     "bn": "$\\sin 3A = \\cos(90^\\circ - 3A)$।"
+    },
+    {
+     "en": "So $90^\\circ - 3A = A - 26^\\circ$.",
+     "bn": "তাই $90^\\circ - 3A = A - 26^\\circ$।"
+    },
+    {
+     "en": "$4A = 116^\\circ$, so $A = 29^\\circ$.",
+     "bn": "$4A = 116^\\circ$, তাই $A = 29^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-073",
+   "c": "solve tan2A equals cot A minus 18",
+   "d": 3,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "$2A$ is acute and $\\tan 2A = \\cot(A - 18^\\circ)$. The value of $A$ is:",
+    "bn": "$2A$ সূক্ষ্মকোণ এবং $\\tan 2A = \\cot(A - 18^\\circ)$। $A$ এর মান হল:"
+   },
+   "o": [
+    "$36^\\circ$",
+    "$24^\\circ$",
+    "$18^\\circ$",
+    "$27^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "If $\\tan X = \\cot Y$ for these angles, then $X + Y = 90^\\circ$.",
+     "bn": "এই কোণগুলির জন্য $\\tan X = \\cot Y$ হলে $X + Y = 90^\\circ$।"
+    },
+    {
+     "en": "$2A + A - 18^\\circ = 90^\\circ$.",
+     "bn": "$2A + A - 18^\\circ = 90^\\circ$।"
+    },
+    {
+     "en": "$3A = 108^\\circ$, so $A = 36^\\circ$.",
+     "bn": "$3A = 108^\\circ$, তাই $A = 36^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-074",
+   "c": "half angle sum in a triangle",
+   "d": 3,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "In $\\triangle ABC$, $\\sin\\frac{B + C}{2}$ is equal to:",
+    "bn": "$\\triangle ABC$ তে $\\sin\\frac{B + C}{2}$ সমান:"
+   },
+   "o": [
+    "$\\cos\\frac{A}{2}$",
+    "$\\sin\\frac{A}{2}$",
+    "$\\cos A$",
+    "$\\sin A$"
+   ],
+   "steps": [
+    {
+     "en": "$A + B + C = 180^\\circ$.",
+     "bn": "$A + B + C = 180^\\circ$।"
+    },
+    {
+     "en": "So $\\frac{B + C}{2} = 90^\\circ - \\frac{A}{2}$.",
+     "bn": "তাই $\\frac{B + C}{2} = 90^\\circ - \\frac{A}{2}$।"
+    },
+    {
+     "en": "$\\sin(90^\\circ - \\frac{A}{2}) = \\cos\\frac{A}{2}$.",
+     "bn": "$\\sin(90^\\circ - \\frac{A}{2}) = \\cos\\frac{A}{2}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-075",
+   "c": "cot product chain with one unpaired 60",
+   "d": 4,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "Find the value of $\\cot 12^\\circ \\cot 38^\\circ \\cot 52^\\circ \\cot 60^\\circ \\cot 78^\\circ$.",
+    "bn": "$\\cot 12^\\circ \\cot 38^\\circ \\cot 52^\\circ \\cot 60^\\circ \\cot 78^\\circ$ এর মান বের করো।"
+   },
+   "o": [
+    "$\\frac{1}{\\sqrt{3}}$",
+    "$\\sqrt{3}$",
+    "$1$",
+    "$\\frac{1}{3}$"
+   ],
+   "steps": [
+    {
+     "en": "$12^\\circ + 78^\\circ = 90^\\circ$ and $38^\\circ + 52^\\circ = 90^\\circ$.",
+     "bn": "$12^\\circ + 78^\\circ = 90^\\circ$ এবং $38^\\circ + 52^\\circ = 90^\\circ$।"
+    },
+    {
+     "en": "Each of these pairs has product $1$.",
+     "bn": "এই প্রতিটি জোড়ার গুণফল $1$।"
+    },
+    {
+     "en": "Left is $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$.",
+     "bn": "বাকি থাকে $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-076",
+   "c": "series of sin squares step ten degrees",
+   "d": 5,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "Find the value of $\\sin^2 10^\\circ + \\sin^2 20^\\circ + \\sin^2 30^\\circ + \\cdots + \\sin^2 80^\\circ$.",
+    "bn": "$\\sin^2 10^\\circ + \\sin^2 20^\\circ + \\sin^2 30^\\circ + \\cdots + \\sin^2 80^\\circ$ এর মান বের করো।"
+   },
+   "o": [
+    "$4$",
+    "$\\frac{9}{2}$",
+    "$8$",
+    "$5$"
+   ],
+   "steps": [
+    {
+     "en": "There are $8$ terms. Pair $10$ with $80$, $20$ with $70$, and so on.",
+     "bn": "মোট $8$ টি পদ। $10$ এর সঙ্গে $80$, $20$ এর সঙ্গে $70$, এভাবে জোড়া করো।"
+    },
+    {
+     "en": "$\\sin^2 80^\\circ = \\cos^2 10^\\circ$, so each pair adds to $1$.",
+     "bn": "$\\sin^2 80^\\circ = \\cos^2 10^\\circ$, তাই প্রতি জোড়ার যোগফল $1$।"
+    },
+    {
+     "en": "There are $4$ pairs, so the sum is $4$.",
+     "bn": "জোড়া $4$ টি, তাই যোগফল $4$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "tri-077",
+   "c": "cosec 75 plus theta minus sec 15 minus theta",
+   "d": 4,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "The value of $\\mathrm{cosec}(75^\\circ + \\theta) - \\sec(15^\\circ - \\theta)$ is:",
+    "bn": "$\\mathrm{cosec}(75^\\circ + \\theta) - \\sec(15^\\circ - \\theta)$ এর মান হল:"
+   },
+   "o": [
+    "$0$",
+    "$1$",
+    "$-1$",
+    "$2$"
+   ],
+   "steps": [
+    {
+     "en": "Add the two angles: $(75^\\circ + \\theta) + (15^\\circ - \\theta) = 90^\\circ$.",
+     "bn": "কোণ দুটি যোগ করো: $(75^\\circ + \\theta) + (15^\\circ - \\theta) = 90^\\circ$।"
+    },
+    {
+     "en": "So $\\mathrm{cosec}(75^\\circ + \\theta) = \\sec(15^\\circ - \\theta)$ and the difference is $0$.",
+     "bn": "তাই $\\mathrm{cosec}(75^\\circ + \\theta) = \\sec(15^\\circ - \\theta)$, আর অন্তর $0$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-078",
+   "c": "cot of complement from tan value",
+   "d": 3,
+   "sub": "complementary_angles",
+   "pattern": "complementary_angles",
+   "q": {
+    "en": "$A$ and $B$ are complementary angles and $\\tan A = \\frac{3}{4}$. What is $\\cot B$?",
+    "bn": "$A$ ও $B$ পূরক কোণ (complementary angles) এবং $\\tan A = \\frac{3}{4}$। $\\cot B$ কত?"
+   },
+   "o": [
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{3}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{4}{5}$"
+   ],
+   "steps": [
+    {
+     "en": "$A + B = 90^\\circ$, so $B = 90^\\circ - A$.",
+     "bn": "$A + B = 90^\\circ$, তাই $B = 90^\\circ - A$।"
+    },
+    {
+     "en": "$\\cot(90^\\circ - A) = \\tan A = \\frac{3}{4}$.",
+     "bn": "$\\cot(90^\\circ - A) = \\tan A = \\frac{3}{4}$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-079",
+   "c": "angle from 2 sin equals 1",
+   "d": 1,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $2\\sin\\theta = 1$ and $\\theta$ is acute, then $\\theta$ is:",
+    "bn": "$2\\sin\\theta = 1$ এবং $\\theta$ সূক্ষ্মকোণ হলে, $\\theta$ হল:"
+   },
+   "o": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$45^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sin\\theta = \\frac{1}{2}$.",
+     "bn": "$\\sin\\theta = \\frac{1}{2}$।"
+    },
+    {
+     "en": "From the table, $\\sin 30^\\circ = \\frac{1}{2}$.",
+     "bn": "ছক থেকে, $\\sin 30^\\circ = \\frac{1}{2}$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-080",
+   "c": "angle whose tan is root 3",
+   "d": 1,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "For which acute angle $A$ is $\\tan A = \\sqrt{3}$?",
+    "bn": "কোন সূক্ষ্মকোণ $A$ এর জন্য $\\tan A = \\sqrt{3}$?"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$75^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Recall the values: $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$.",
+     "bn": "মানগুলি মনে করো: $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$।"
+    },
+    {
+     "en": "So $A = 60^\\circ$.",
+     "bn": "তাই $A = 60^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-081",
+   "c": "angle from 2 cos equals root 2",
+   "d": 2,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "Find the acute angle $x$ if $2\\cos x = \\sqrt{2}$.",
+    "bn": "$2\\cos x = \\sqrt{2}$ হলে সূক্ষ্মকোণ $x$ বের করো।"
+   },
+   "o": [
+    "$45^\\circ$",
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos x = \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$.",
+     "bn": "$\\cos x = \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$।"
+    },
+    {
+     "en": "$\\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$, so $x = 45^\\circ$.",
+     "bn": "$\\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$, তাই $x = 45^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-082",
+   "c": "angle from sec 2 theta equals 2",
+   "d": 2,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $\\sec 2\\theta = 2$, where $2\\theta$ is acute, find $\\theta$.",
+    "bn": "$\\sec 2\\theta = 2$ এবং $2\\theta$ সূক্ষ্মকোণ হলে, $\\theta$ বের করো।"
+   },
+   "o": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$15^\\circ$",
+    "$45^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\sec 60^\\circ = 2$.",
+     "bn": "$\\sec 60^\\circ = 2$।"
+    },
+    {
+     "en": "So $2\\theta = 60^\\circ$ and $\\theta = 30^\\circ$.",
+     "bn": "তাই $2\\theta = 60^\\circ$ এবং $\\theta = 30^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-083",
+   "c": "angle from root 3 tan 3 theta equals 1",
+   "d": 2,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $\\sqrt{3}\\tan 3\\theta = 1$ and $3\\theta$ is acute, then $\\theta$ equals:",
+    "bn": "$\\sqrt{3}\\tan 3\\theta = 1$ এবং $3\\theta$ সূক্ষ্মকোণ হলে, $\\theta$ সমান:"
+   },
+   "o": [
+    "$10^\\circ$",
+    "$30^\\circ$",
+    "$20^\\circ$",
+    "$15^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 3\\theta = \\frac{1}{\\sqrt{3}}$.",
+     "bn": "$\\tan 3\\theta = \\frac{1}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "So $3\\theta = 30^\\circ$, giving $\\theta = 10^\\circ$.",
+     "bn": "তাই $3\\theta = 30^\\circ$, অর্থাৎ $\\theta = 10^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-084",
+   "c": "angle A from sin sum and cos difference",
+   "d": 3,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "$\\sin(A + B) = 1$ and $\\cos(A - B) = \\frac{\\sqrt{3}}{2}$, where $A > B$ and both are acute. Find $A$.",
+    "bn": "$\\sin(A + B) = 1$ এবং $\\cos(A - B) = \\frac{\\sqrt{3}}{2}$, যেখানে $A > B$ এবং দুটিই সূক্ষ্মকোণ। $A$ বের করো।"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$75^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$A + B = 90^\\circ$ and $A - B = 30^\\circ$.",
+     "bn": "$A + B = 90^\\circ$ এবং $A - B = 30^\\circ$।"
+    },
+    {
+     "en": "Add them: $2A = 120^\\circ$, so $A = 60^\\circ$.",
+     "bn": "যোগ করো: $2A = 120^\\circ$, তাই $A = 60^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-085",
+   "c": "angle B from two tan conditions",
+   "d": 3,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $\\tan(P + Q) = \\sqrt{3}$ and $\\tan(P - Q) = \\frac{1}{\\sqrt{3}}$, with $0^\\circ < P + Q < 90^\\circ$ and $P > Q$, then $Q$ is:",
+    "bn": "$\\tan(P + Q) = \\sqrt{3}$ ও $\\tan(P - Q) = \\frac{1}{\\sqrt{3}}$ ($0^\\circ < P + Q < 90^\\circ$, $P > Q$)। তাহলে $Q$ কত?"
+   },
+   "o": [
+    "$15^\\circ$",
+    "$45^\\circ$",
+    "$30^\\circ$",
+    "$20^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$P + Q = 60^\\circ$ and $P - Q = 30^\\circ$.",
+     "bn": "$P + Q = 60^\\circ$ এবং $P - Q = 30^\\circ$।"
+    },
+    {
+     "en": "Subtract: $2Q = 30^\\circ$, so $Q = 15^\\circ$.",
+     "bn": "বিয়োগ করো: $2Q = 30^\\circ$, তাই $Q = 15^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-086",
+   "c": "quadratic in cos for acute angle",
+   "d": 3,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "Find the acute angle $\\theta$ that satisfies $2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$.",
+    "bn": "$2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$ সমীকরণ মেনে চলা সূক্ষ্মকোণ $\\theta$ বের করো।"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Factorise: $(2\\cos\\theta - 1)(\\cos\\theta - 1) = 0$.",
+     "bn": "উৎপাদকে ভাঙো: $(2\\cos\\theta - 1)(\\cos\\theta - 1) = 0$।"
+    },
+    {
+     "en": "$\\cos\\theta = 1$ gives $0^\\circ$, which is not acute.",
+     "bn": "$\\cos\\theta = 1$ হলে কোণ $0^\\circ$, যা সূক্ষ্মকোণ নয়।"
+    },
+    {
+     "en": "So $\\cos\\theta = \\frac{1}{2}$ and $\\theta = 60^\\circ$.",
+     "bn": "তাই $\\cos\\theta = \\frac{1}{2}$ এবং $\\theta = 60^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-087",
+   "c": "angle where sin equals cos",
+   "d": 1,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "For an acute angle $\\theta$, $\\sin\\theta = \\cos\\theta$. Then $\\theta$ is:",
+    "bn": "সূক্ষ্মকোণ $\\theta$ এর জন্য $\\sin\\theta = \\cos\\theta$। তাহলে $\\theta$ হল:"
+   },
+   "o": [
+    "$45^\\circ$",
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$0^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Divide by $\\cos\\theta$: $\\tan\\theta = 1$.",
+     "bn": "$\\cos\\theta$ দিয়ে ভাগ করো: $\\tan\\theta = 1$।"
+    },
+    {
+     "en": "$\\tan 45^\\circ = 1$, so $\\theta = 45^\\circ$.",
+     "bn": "$\\tan 45^\\circ = 1$, তাই $\\theta = 45^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-088",
+   "c": "sum of two acute roots in tan",
+   "d": 4,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "Two acute angles satisfy $\\tan^2 x - (1 + \\sqrt{3})\\tan x + \\sqrt{3} = 0$. What is their sum?",
+    "bn": "দুটি সূক্ষ্মকোণ $\\tan^2 x - (1 + \\sqrt{3})\\tan x + \\sqrt{3} = 0$ সমীকরণ মেনে চলে। তাদের যোগফল কত?"
+   },
+   "o": [
+    "$105^\\circ$",
+    "$75^\\circ$",
+    "$90^\\circ$",
+    "$120^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Factorise: $(\\tan x - 1)(\\tan x - \\sqrt{3}) = 0$.",
+     "bn": "উৎপাদকে ভাঙো: $(\\tan x - 1)(\\tan x - \\sqrt{3}) = 0$।"
+    },
+    {
+     "en": "So $x = 45^\\circ$ or $x = 60^\\circ$.",
+     "bn": "তাই $x = 45^\\circ$ অথবা $x = 60^\\circ$।"
+    },
+    {
+     "en": "Sum $= 105^\\circ$.",
+     "bn": "যোগফল $= 105^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-089",
+   "c": "angle from ratio of cos minus sin to cos plus sin",
+   "d": 4,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $\\frac{\\cos\\theta - \\sin\\theta}{\\cos\\theta + \\sin\\theta} = \\frac{1 - \\sqrt{3}}{1 + \\sqrt{3}}$ and $\\theta$ is acute, find $\\theta$.",
+    "bn": "$\\frac{\\cos\\theta - \\sin\\theta}{\\cos\\theta + \\sin\\theta} = \\frac{1 - \\sqrt{3}}{1 + \\sqrt{3}}$ এবং $\\theta$ সূক্ষ্মকোণ হলে, $\\theta$ বের করো।"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$15^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Divide the top and bottom on the left by $\\cos\\theta$: $\\frac{1 - \\tan\\theta}{1 + \\tan\\theta}$.",
+     "bn": "বাঁদিকের লব ও হরকে $\\cos\\theta$ দিয়ে ভাগ করো: $\\frac{1 - \\tan\\theta}{1 + \\tan\\theta}$।"
+    },
+    {
+     "en": "Compare both sides: $\\tan\\theta = \\sqrt{3}$.",
+     "bn": "দুই পক্ষ মিলিয়ে দেখো: $\\tan\\theta = \\sqrt{3}$।"
+    },
+    {
+     "en": "So $\\theta = 60^\\circ$.",
+     "bn": "তাই $\\theta = 60^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-090",
+   "c": "angle from 7 sin2 plus 3 cos2 equals 4",
+   "d": 3,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $7\\sin^2\\theta + 3\\cos^2\\theta = 4$ and $\\theta$ is acute, then $\\theta$ is:",
+    "bn": "$7\\sin^2\\theta + 3\\cos^2\\theta = 4$ এবং $\\theta$ সূক্ষ্মকোণ হলে, $\\theta$ হল:"
+   },
+   "o": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$45^\\circ$",
+    "$15^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Write it as $4\\sin^2\\theta + 3(\\sin^2\\theta + \\cos^2\\theta) = 4$.",
+     "bn": "লেখো $4\\sin^2\\theta + 3(\\sin^2\\theta + \\cos^2\\theta) = 4$।"
+    },
+    {
+     "en": "$4\\sin^2\\theta = 1$, so $\\sin\\theta = \\frac{1}{2}$.",
+     "bn": "$4\\sin^2\\theta = 1$, তাই $\\sin\\theta = \\frac{1}{2}$।"
+    },
+    {
+     "en": "$\\theta = 30^\\circ$.",
+     "bn": "$\\theta = 30^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-091",
+   "c": "obtuse angle with cos minus half",
+   "d": 3,
+   "sub": "find_the_angle",
+   "pattern": "find_the_angle",
+   "q": {
+    "en": "If $\\cos\\theta = -\\frac{1}{2}$ and $90^\\circ < \\theta < 180^\\circ$, then $\\theta$ is:",
+    "bn": "$\\cos\\theta = -\\frac{1}{2}$ এবং $90^\\circ < \\theta < 180^\\circ$ হলে, $\\theta$ হল:"
+   },
+   "o": [
+    "$120^\\circ$",
+    "$150^\\circ$",
+    "$135^\\circ$",
+    "$100^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos(180^\\circ - x) = -\\cos x$.",
+     "bn": "$\\cos(180^\\circ - x) = -\\cos x$।"
+    },
+    {
+     "en": "$\\cos 60^\\circ = \\frac{1}{2}$, so $\\theta = 180^\\circ - 60^\\circ = 120^\\circ$.",
+     "bn": "$\\cos 60^\\circ = \\frac{1}{2}$, তাই $\\theta = 180^\\circ - 60^\\circ = 120^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-092",
+   "c": "tower height with 45 degree elevation",
+   "d": 1,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "From a point on level ground $30$ m away from the foot of a tower, the angle of elevation of its top is $45^\\circ$. Ignore the height of the observer. Find the height of the tower.",
+    "bn": "একটি মিনারের পাদদেশ থেকে $30$ মিটার দূরে সমতল মাটির একটি বিন্দু থেকে তার চূড়ার উন্নতি কোণ (angle of elevation) $45^\\circ$। দর্শকের উচ্চতা ধরবে না। মিনারের উচ্চতা বের করো।"
+   },
+   "o": [
+    "$30$ m",
+    "$15$ m",
+    "$30\\sqrt{3}$ m",
+    "$30\\sqrt{2}$ m"
+   ],
+   "obn": [
+    "$30$ মিটার",
+    "$15$ মিটার",
+    "$30\\sqrt{3}$ মিটার",
+    "$30\\sqrt{2}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan$ of the angle = height / distance.",
+     "bn": "কোণের $\\tan$ = উচ্চতা / দূরত্ব।"
+    },
+    {
+     "en": "$\\tan 45^\\circ = 1$, so height = distance $= 30$ m.",
+     "bn": "$\\tan 45^\\circ = 1$, তাই উচ্চতা = দূরত্ব $= 30$ মিটার।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-093",
+   "c": "tower height with 30 degree elevation",
+   "d": 2,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A man lies on the ground $60$ m from the base of a building and sees its roof at an angle of elevation of $30^\\circ$. Taking his eye to be at ground level, how high is the building?",
+    "bn": "একজন লোক একটি বাড়ির গোড়া থেকে $60$ মিটার দূরে মাটিতে শুয়ে ছাদটি $30^\\circ$ উন্নতি কোণে দেখে। তার চোখ মাটির স্তরে আছে ধরে নাও। বাড়িটি কত উঁচু?"
+   },
+   "o": [
+    "$20\\sqrt{3}$ m",
+    "$60\\sqrt{3}$ m",
+    "$30$ m",
+    "$30\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$20\\sqrt{3}$ মিটার",
+    "$60\\sqrt{3}$ মিটার",
+    "$30$ মিটার",
+    "$30\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 30^\\circ$ = height / $60$.",
+     "bn": "$\\tan 30^\\circ$ = উচ্চতা / $60$।"
+    },
+    {
+     "en": "Height $= \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}$ m.",
+     "bn": "উচ্চতা $= \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-094",
+   "c": "pole height with 60 degree elevation",
+   "d": 2,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "The top of a vertical pole is seen at an elevation of $60^\\circ$ from a ground point $15$ m from its foot. Ignoring eye height, the pole is how tall?",
+    "bn": "একটি খাড়া খুঁটির গোড়া থেকে $15$ মিটার দূরের মাটির বিন্দু থেকে তার মাথার উন্নতি কোণ $60^\\circ$। চোখের উচ্চতা ধরবে না। খুঁটিটি কত লম্বা?"
+   },
+   "o": [
+    "$15\\sqrt{3}$ m",
+    "$5\\sqrt{3}$ m",
+    "$30$ m",
+    "$\\frac{15\\sqrt{3}}{2}$ m"
+   ],
+   "obn": [
+    "$15\\sqrt{3}$ মিটার",
+    "$5\\sqrt{3}$ মিটার",
+    "$30$ মিটার",
+    "$\\frac{15\\sqrt{3}}{2}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Height = distance $\\times \\tan 60^\\circ$.",
+     "bn": "উচ্চতা = দূরত্ব $\\times \\tan 60^\\circ$।"
+    },
+    {
+     "en": "$= 15\\sqrt{3}$ m.",
+     "bn": "$= 15\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-095",
+   "c": "distance from tower given height and 60 degrees",
+   "d": 2,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A tower is $90$ m high. From a point on the ground, the angle of elevation of its top is $60^\\circ$. Ignore eye height. How far is the point from the foot of the tower?",
+    "bn": "একটি মিনার $90$ মিটার উঁচু। মাটির একটি বিন্দু থেকে তার চূড়ার উন্নতি কোণ $60^\\circ$। চোখের উচ্চতা ধরবে না। বিন্দুটি মিনারের পাদদেশ থেকে কত দূরে?"
+   },
+   "o": [
+    "$30\\sqrt{3}$ m",
+    "$90\\sqrt{3}$ m",
+    "$60\\sqrt{3}$ m",
+    "$45$ m"
+   ],
+   "obn": [
+    "$30\\sqrt{3}$ মিটার",
+    "$90\\sqrt{3}$ মিটার",
+    "$60\\sqrt{3}$ মিটার",
+    "$45$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 60^\\circ$ = height / distance.",
+     "bn": "$\\tan 60^\\circ$ = উচ্চতা / দূরত্ব।"
+    },
+    {
+     "en": "Distance $= \\frac{90}{\\sqrt{3}} = 30\\sqrt{3}$ m.",
+     "bn": "দূরত্ব $= \\frac{90}{\\sqrt{3}} = 30\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-096",
+   "c": "boat distance from lighthouse depression 30",
+   "d": 3,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "From the top of a lighthouse $75$ m above sea level, the angle of depression of a boat is $30^\\circ$. How far is the boat from the foot of the lighthouse?",
+    "bn": "সমুদ্রতল থেকে $75$ মিটার উঁচু একটি বাতিঘরের (lighthouse) মাথা থেকে একটি নৌকার অবনতি কোণ (angle of depression) $30^\\circ$। নৌকাটি বাতিঘরের পাদদেশ থেকে কত দূরে?"
+   },
+   "o": [
+    "$75\\sqrt{3}$ m",
+    "$25\\sqrt{3}$ m",
+    "$150$ m",
+    "$75$ m"
+   ],
+   "obn": [
+    "$75\\sqrt{3}$ মিটার",
+    "$25\\sqrt{3}$ মিটার",
+    "$150$ মিটার",
+    "$75$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The angle of depression from the top equals the angle of elevation from the boat: $30^\\circ$.",
+     "bn": "মাথা থেকে অবনতি কোণ নৌকা থেকে উন্নতি কোণের সমান: $30^\\circ$।"
+    },
+    {
+     "en": "$\\tan 30^\\circ = \\frac{75}{d}$.",
+     "bn": "$\\tan 30^\\circ = \\frac{75}{d}$।"
+    },
+    {
+     "en": "$d = 75\\sqrt{3}$ m.",
+     "bn": "$d = 75\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-097",
+   "c": "kite height from string length",
+   "d": 2,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A kite is flying on a straight, tight string $120$ m long. The string makes $30^\\circ$ with the level ground. The lower end of the string is at ground level. How high is the kite?",
+    "bn": "একটি ঘুড়ি $120$ মিটার লম্বা সোজা টানটান সুতোয় উড়ছে। সুতোটি সমতল মাটির সঙ্গে $30^\\circ$ কোণ করে আছে। সুতোর নিচের প্রান্ত মাটির স্তরে। ঘুড়িটি কত উঁচুতে?"
+   },
+   "o": [
+    "$60$ m",
+    "$60\\sqrt{3}$ m",
+    "$40\\sqrt{3}$ m",
+    "$240$ m"
+   ],
+   "obn": [
+    "$60$ মিটার",
+    "$60\\sqrt{3}$ মিটার",
+    "$40\\sqrt{3}$ মিটার",
+    "$240$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The string is the hypotenuse, so use $\\sin$.",
+     "bn": "সুতোটি অতিভুজ, তাই $\\sin$ ব্যবহার করো।"
+    },
+    {
+     "en": "Height $= 120 \\times \\sin 30^\\circ = 60$ m.",
+     "bn": "উচ্চতা $= 120 \\times \\sin 30^\\circ = 60$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-098",
+   "c": "chimney height including observer height",
+   "d": 3,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A boy whose eyes are $1.5$ m above the ground stands $28.5$ m from a chimney. He sees the top of the chimney at an elevation of $45^\\circ$. What is the height of the chimney?",
+    "bn": "একটি ছেলের চোখ মাটি থেকে $1.5$ মিটার উঁচুতে। সে একটি চিমনি থেকে $28.5$ মিটার দূরে দাঁড়িয়ে আছে। সে চিমনির মাথা $45^\\circ$ উন্নতি কোণে দেখে। চিমনির উচ্চতা কত?"
+   },
+   "o": [
+    "$30$ m",
+    "$28.5$ m",
+    "$27$ m",
+    "$31.5$ m"
+   ],
+   "obn": [
+    "$30$ মিটার",
+    "$28.5$ মিটার",
+    "$27$ মিটার",
+    "$31.5$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Height above the eye level $= 28.5 \\times \\tan 45^\\circ = 28.5$ m.",
+     "bn": "চোখের স্তরের ওপরের উচ্চতা $= 28.5 \\times \\tan 45^\\circ = 28.5$ মিটার।"
+    },
+    {
+     "en": "Add the eye height: $28.5 + 1.5 = 30$ m.",
+     "bn": "চোখের উচ্চতা যোগ করো: $28.5 + 1.5 = 30$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-099",
+   "c": "original height of broken tree",
+   "d": 4,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A storm breaks a vertical tree. The top part bends but stays joined, and the tip touches the level ground $8\\sqrt{3}$ m from the foot, making $30^\\circ$ with the ground. What was the height of the tree before it broke?",
+    "bn": "ঝড়ে একটি খাড়া গাছ ভেঙে যায়। ওপরের অংশটি হেলে পড়ে কিন্তু জোড়া থাকে, আর তার ডগা গোড়া থেকে $8\\sqrt{3}$ মিটার দূরে সমতল মাটি ছোঁয় ও মাটির সঙ্গে $30^\\circ$ কোণ করে। ভাঙার আগে গাছটির উচ্চতা কত ছিল?"
+   },
+   "o": [
+    "$24$ m",
+    "$16$ m",
+    "$8$ m",
+    "$24\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$24$ মিটার",
+    "$16$ মিটার",
+    "$8$ মিটার",
+    "$24\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Standing part $= 8\\sqrt{3} \\times \\tan 30^\\circ = 8$ m.",
+     "bn": "দাঁড়িয়ে থাকা অংশ $= 8\\sqrt{3} \\times \\tan 30^\\circ = 8$ মিটার।"
+    },
+    {
+     "en": "Broken part $= \\frac{8\\sqrt{3}}{\\cos 30^\\circ} = 16$ m.",
+     "bn": "ভাঙা অংশ $= \\frac{8\\sqrt{3}}{\\cos 30^\\circ} = 16$ মিটার।"
+    },
+    {
+     "en": "Total height $= 8 + 16 = 24$ m.",
+     "bn": "মোট উচ্চতা $= 8 + 16 = 24$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-100",
+   "c": "car distance using root 3 value",
+   "d": 3,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "From the roof of a $50$ m tall building, a parked car is seen at an angle of depression of $30^\\circ$. Using $\\sqrt{3} = 1.732$, find the distance of the car from the foot of the building.",
+    "bn": "$50$ মিটার উঁচু একটি বাড়ির ছাদ থেকে একটি দাঁড়ানো গাড়ি $30^\\circ$ অবনতি কোণে দেখা যায়। $\\sqrt{3} = 1.732$ ধরে বাড়ির পাদদেশ থেকে গাড়ির দূরত্ব বের করো।"
+   },
+   "o": [
+    "$86.6$ m",
+    "$28.87$ m",
+    "$100$ m",
+    "$43.3$ m"
+   ],
+   "obn": [
+    "$86.6$ মিটার",
+    "$28.87$ মিটার",
+    "$100$ মিটার",
+    "$43.3$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan 30^\\circ = \\frac{50}{d}$.",
+     "bn": "$\\tan 30^\\circ = \\frac{50}{d}$।"
+    },
+    {
+     "en": "$d = 50\\sqrt{3} = 50 \\times 1.732 = 86.6$ m.",
+     "bn": "$d = 50\\sqrt{3} = 50 \\times 1.732 = 86.6$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-101",
+   "c": "rise on a 30 degree slope",
+   "d": 1,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A person walks $500$ m straight up a road that slopes at $30^\\circ$ to the horizontal. How much higher is the person now than at the start?",
+    "bn": "একজন লোক অনুভূমিকের (horizontal) সঙ্গে $30^\\circ$ ঢালু একটি রাস্তা বেয়ে সোজা $500$ মিটার ওপরে হাঁটে। শুরুর তুলনায় সে এখন কত উঁচুতে?"
+   },
+   "o": [
+    "$250$ m",
+    "$250\\sqrt{3}$ m",
+    "$500$ m",
+    "$1000$ m"
+   ],
+   "obn": [
+    "$250$ মিটার",
+    "$250\\sqrt{3}$ মিটার",
+    "$500$ মিটার",
+    "$1000$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The road is the hypotenuse.",
+     "bn": "রাস্তাটি অতিভুজ।"
+    },
+    {
+     "en": "Rise $= 500 \\times \\sin 30^\\circ = 250$ m.",
+     "bn": "উচ্চতা বৃদ্ধি $= 500 \\times \\sin 30^\\circ = 250$ মিটার।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-102",
+   "c": "line of sight distance to aeroplane",
+   "d": 3,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "An aeroplane is flying at a height of $3000$ m. From a point on the ground its angle of elevation is $60^\\circ$. Ignore eye height. What is the straight-line distance from the point to the aeroplane?",
+    "bn": "একটি বিমান $3000$ মিটার উচ্চতায় উড়ছে। মাটির একটি বিন্দু থেকে তার উন্নতি কোণ $60^\\circ$। চোখের উচ্চতা ধরবে না। ওই বিন্দু থেকে বিমানের সরাসরি দূরত্ব কত?"
+   },
+   "o": [
+    "$2000\\sqrt{3}$ m",
+    "$1000\\sqrt{3}$ m",
+    "$6000$ m",
+    "$1500\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$2000\\sqrt{3}$ মিটার",
+    "$1000\\sqrt{3}$ মিটার",
+    "$6000$ মিটার",
+    "$1500\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The straight-line distance is the hypotenuse, so use $\\sin$.",
+     "bn": "সরাসরি দূরত্বটি অতিভুজ, তাই $\\sin$ নাও।"
+    },
+    {
+     "en": "Distance $= \\frac{3000}{\\sin 60^\\circ} = \\frac{6000}{\\sqrt{3}}$.",
+     "bn": "দূরত্ব $= \\frac{3000}{\\sin 60^\\circ} = \\frac{6000}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "$= 2000\\sqrt{3}$ m.",
+     "bn": "$= 2000\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-103",
+   "c": "angle of elevation from height and distance",
+   "d": 2,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "A tower $20\\sqrt{3}$ m high stands on level ground. What is the angle of elevation of its top from a ground point $20$ m from its foot? Ignore eye height.",
+    "bn": "সমতল মাটিতে $20\\sqrt{3}$ মিটার উঁচু একটি মিনার আছে। তার পাদদেশ থেকে $20$ মিটার দূরের মাটির বিন্দু থেকে চূড়ার উন্নতি কোণ কত? চোখের উচ্চতা ধরবে না।"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$75^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta$ = height / distance.",
+     "bn": "$\\tan\\theta$ = উচ্চতা / দূরত্ব।"
+    },
+    {
+     "en": "$\\tan\\theta = \\frac{20\\sqrt{3}}{20} = \\sqrt{3}$, so $\\theta = 60^\\circ$.",
+     "bn": "$\\tan\\theta = \\frac{20\\sqrt{3}}{20} = \\sqrt{3}$, তাই $\\theta = 60^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-104",
+   "c": "mast height from given sine of elevation",
+   "d": 3,
+   "sub": "height_one_angle",
+   "pattern": "height_one_angle",
+   "q": {
+    "en": "From a ground point $40$ m from the foot of a mast, the angle of elevation of its top is $\\theta$, where $\\sin\\theta = \\frac{3}{5}$. Ignoring eye height, find the height of the mast.",
+    "bn": "একটি মাস্তুলের (mast) পাদদেশ থেকে $40$ মিটার দূরের মাটির বিন্দু থেকে তার মাথার উন্নতি কোণ $\\theta$, যেখানে $\\sin\\theta = \\frac{3}{5}$। চোখের উচ্চতা ধরবে না। মাস্তুলের উচ্চতা বের করো।"
+   },
+   "o": [
+    "$30$ m",
+    "$24$ m",
+    "$32$ m",
+    "$\\frac{160}{3}$ m"
+   ],
+   "obn": [
+    "$30$ মিটার",
+    "$24$ মিটার",
+    "$32$ মিটার",
+    "$\\frac{160}{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "If $\\sin\\theta = \\frac{3}{5}$, then $\\tan\\theta = \\frac{3}{4}$.",
+     "bn": "$\\sin\\theta = \\frac{3}{5}$ হলে $\\tan\\theta = \\frac{3}{4}$।"
+    },
+    {
+     "en": "Height $= 40 \\times \\frac{3}{4} = 30$ m.",
+     "bn": "উচ্চতা $= 40 \\times \\frac{3}{4} = 30$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-105",
+   "c": "tower height from two points on same side",
+   "d": 3,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "Points $P$ and $Q$ are on level ground on the same side of a tower, in one line with its foot. $Q$ is nearer. The angles of elevation of the top are $30^\\circ$ at $P$ and $60^\\circ$ at $Q$, and $PQ = 40$ m. Ignoring eye height, find the height of the tower.",
+    "bn": "$P$ ও $Q$ বিন্দু দুটি একটি মিনারের একই পাশে সমতল মাটিতে, পাদদেশের সঙ্গে একই সরলরেখায়। $Q$ বেশি কাছে। চূড়ার উন্নতি কোণ $P$ তে $30^\\circ$ এবং $Q$ তে $60^\\circ$, আর $PQ = 40$ মিটার। চোখের উচ্চতা ধরবে না। মিনারের উচ্চতা বের করো।"
+   },
+   "o": [
+    "$20\\sqrt{3}$ m",
+    "$40\\sqrt{3}$ m",
+    "$\\frac{40\\sqrt{3}}{3}$ m",
+    "$20$ m"
+   ],
+   "obn": [
+    "$20\\sqrt{3}$ মিটার",
+    "$40\\sqrt{3}$ মিটার",
+    "$\\frac{40\\sqrt{3}}{3}$ মিটার",
+    "$20$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Let height $= h$. Distances from the foot are $h\\sqrt{3}$ and $\\frac{h}{\\sqrt{3}}$.",
+     "bn": "উচ্চতা $= h$ ধরো। পাদদেশ থেকে দূরত্ব $h\\sqrt{3}$ এবং $\\frac{h}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "$h\\sqrt{3} - \\frac{h}{\\sqrt{3}} = \\frac{2h}{\\sqrt{3}} = 40$.",
+     "bn": "$h\\sqrt{3} - \\frac{h}{\\sqrt{3}} = \\frac{2h}{\\sqrt{3}} = 40$।"
+    },
+    {
+     "en": "$h = 20\\sqrt{3}$ m.",
+     "bn": "$h = 20\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "short": {
+    "en": "For $30^\\circ$ and $60^\\circ$: $h = \\frac{\\sqrt{3}}{2} \\times$ gap.",
+    "bn": "$30^\\circ$ ও $60^\\circ$ হলে: $h = \\frac{\\sqrt{3}}{2} \\times$ ব্যবধান।"
+   },
+   "time": 60
+  },
+  {
+   "k": "tri-106",
+   "c": "tower height 45 and 30 with root 3 value",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "The angle of elevation of the top of a tower from a ground point is $30^\\circ$. After walking $20$ m straight towards the tower, it becomes $45^\\circ$. Ignore eye height and take $\\sqrt{3} = 1.732$. The height of the tower is nearly:",
+    "bn": "মাটির একটি বিন্দু থেকে মিনারের চূড়ার উন্নতি কোণ $30^\\circ$। মিনারের দিকে সোজা $20$ মিটার হাঁটার পর তা হয় $45^\\circ$। চোখের উচ্চতা ধরবে না এবং $\\sqrt{3} = 1.732$ নাও। মিনারের উচ্চতা প্রায়:"
+   },
+   "o": [
+    "$27.32$ m",
+    "$14.64$ m",
+    "$34.64$ m",
+    "$17.32$ m"
+   ],
+   "obn": [
+    "$27.32$ মিটার",
+    "$14.64$ মিটার",
+    "$34.64$ মিটার",
+    "$17.32$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "At $45^\\circ$ the distance is $h$. At $30^\\circ$ it is $h\\sqrt{3}$.",
+     "bn": "$45^\\circ$ তে দূরত্ব $h$। $30^\\circ$ তে দূরত্ব $h\\sqrt{3}$।"
+    },
+    {
+     "en": "$h\\sqrt{3} - h = 20$, so $h = \\frac{20}{0.732}$.",
+     "bn": "$h\\sqrt{3} - h = 20$, তাই $h = \\frac{20}{0.732}$।"
+    },
+    {
+     "en": "$h = 10(\\sqrt{3} + 1) = 27.32$ m.",
+     "bn": "$h = 10(\\sqrt{3} + 1) = 27.32$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-107",
+   "c": "two boats on opposite sides of lighthouse",
+   "d": 3,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "Two boats are on opposite sides of a lighthouse, in one straight line with its foot. From its top, $60$ m above the water, their angles of depression are $45^\\circ$ and $30^\\circ$. Find the distance between the boats.",
+    "bn": "দুটি নৌকা একটি বাতিঘরের দুই বিপরীত পাশে, তার পাদদেশের সঙ্গে একই সরলরেখায় আছে। জল থেকে $60$ মিটার উঁচু বাতিঘরের মাথা থেকে তাদের অবনতি কোণ $45^\\circ$ এবং $30^\\circ$। নৌকা দুটির দূরত্ব বের করো।"
+   },
+   "o": [
+    "$60(\\sqrt{3} + 1)$ m",
+    "$60(\\sqrt{3} - 1)$ m",
+    "$60\\left(1 + \\frac{1}{\\sqrt{3}}\\right)$ m",
+    "$120\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$60(\\sqrt{3} + 1)$ মিটার",
+    "$60(\\sqrt{3} - 1)$ মিটার",
+    "$60\\left(1 + \\frac{1}{\\sqrt{3}}\\right)$ মিটার",
+    "$120\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Distance of the first boat $= \\frac{60}{\\tan 45^\\circ} = 60$ m.",
+     "bn": "প্রথম নৌকার দূরত্ব $= \\frac{60}{\\tan 45^\\circ} = 60$ মিটার।"
+    },
+    {
+     "en": "Distance of the second boat $= \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}$ m.",
+     "bn": "দ্বিতীয় নৌকার দূরত্ব $= \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Opposite sides, so add: $60(\\sqrt{3} + 1)$ m.",
+     "bn": "বিপরীত পাশে, তাই যোগ করো: $60(\\sqrt{3} + 1)$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-108",
+   "c": "tower height seen from building top",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "From the roof of a $30$ m high building, the angle of elevation of the top of a tower is $60^\\circ$ and the angle of depression of its foot is $45^\\circ$. Both stand on the same level ground. Find the height of the tower.",
+    "bn": "$30$ মিটার উঁচু একটি বাড়ির ছাদ থেকে একটি মিনারের চূড়ার উন্নতি কোণ $60^\\circ$ এবং পাদদেশের অবনতি কোণ $45^\\circ$। দুটিই একই সমতল মাটিতে আছে। মিনারের উচ্চতা বের করো।"
+   },
+   "o": [
+    "$30(\\sqrt{3} + 1)$ m",
+    "$30\\sqrt{3}$ m",
+    "$30(\\sqrt{3} - 1)$ m",
+    "$30\\left(1 + \\frac{1}{\\sqrt{3}}\\right)$ m"
+   ],
+   "obn": [
+    "$30(\\sqrt{3} + 1)$ মিটার",
+    "$30\\sqrt{3}$ মিটার",
+    "$30(\\sqrt{3} - 1)$ মিটার",
+    "$30\\left(1 + \\frac{1}{\\sqrt{3}}\\right)$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Depression $45^\\circ$ gives the gap between them: $30$ m.",
+     "bn": "অবনতি কোণ $45^\\circ$ থেকে দুটির দূরত্ব: $30$ মিটার।"
+    },
+    {
+     "en": "Part of the tower above the roof level $= 30\\tan 60^\\circ = 30\\sqrt{3}$ m.",
+     "bn": "ছাদের স্তরের ওপরে মিনারের অংশ $= 30\\tan 60^\\circ = 30\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Total $= 30 + 30\\sqrt{3} = 30(\\sqrt{3} + 1)$ m.",
+     "bn": "মোট $= 30 + 30\\sqrt{3} = 30(\\sqrt{3} + 1)$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-109",
+   "c": "flagstaff height on a building",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "A flagstaff stands on top of a $10$ m high building. From one point on the ground, the elevation of the top of the building is $30^\\circ$ and that of the top of the flagstaff is $45^\\circ$. Ignoring eye height, find the length of the flagstaff.",
+    "bn": "$10$ মিটার উঁচু একটি বাড়ির মাথায় একটি পতাকাদণ্ড (flagstaff) আছে। মাটির একই বিন্দু থেকে বাড়ির মাথার উন্নতি কোণ $30^\\circ$ এবং পতাকাদণ্ডের মাথার উন্নতি কোণ $45^\\circ$। চোখের উচ্চতা ধরবে না। পতাকাদণ্ডের দৈর্ঘ্য বের করো।"
+   },
+   "o": [
+    "$10(\\sqrt{3} - 1)$ m",
+    "$10\\sqrt{3}$ m",
+    "$10(\\sqrt{3} + 1)$ m",
+    "$10\\left(1 - \\frac{1}{\\sqrt{3}}\\right)$ m"
+   ],
+   "obn": [
+    "$10(\\sqrt{3} - 1)$ মিটার",
+    "$10\\sqrt{3}$ মিটার",
+    "$10(\\sqrt{3} + 1)$ মিটার",
+    "$10\\left(1 - \\frac{1}{\\sqrt{3}}\\right)$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Distance of the point $= \\frac{10}{\\tan 30^\\circ} = 10\\sqrt{3}$ m.",
+     "bn": "বিন্দুটির দূরত্ব $= \\frac{10}{\\tan 30^\\circ} = 10\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "At $45^\\circ$, the full height equals the distance: $10\\sqrt{3}$ m.",
+     "bn": "$45^\\circ$ তে মোট উচ্চতা দূরত্বের সমান: $10\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Flagstaff $= 10\\sqrt{3} - 10 = 10(\\sqrt{3} - 1)$ m.",
+     "bn": "পতাকাদণ্ড $= 10\\sqrt{3} - 10 = 10(\\sqrt{3} - 1)$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-110",
+   "c": "tower between two points on opposite sides",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "Points $A$ and $B$ are on level ground on opposite sides of a tower, in one line with its foot, and $AB = 100$ m. The elevation of the top is $30^\\circ$ from $A$ and $60^\\circ$ from $B$. Ignoring eye height, the height of the tower is:",
+    "bn": "$A$ ও $B$ বিন্দু একটি মিনারের দুই বিপরীত পাশে সমতল মাটিতে, পাদদেশের সঙ্গে একই রেখায়, এবং $AB = 100$ মিটার। চূড়ার উন্নতি কোণ $A$ থেকে $30^\\circ$ ও $B$ থেকে $60^\\circ$। চোখের উচ্চতা ধরবে না। মিনারের উচ্চতা হল:"
+   },
+   "o": [
+    "$25\\sqrt{3}$ m",
+    "$50\\sqrt{3}$ m",
+    "$\\frac{100\\sqrt{3}}{3}$ m",
+    "$50$ m"
+   ],
+   "obn": [
+    "$25\\sqrt{3}$ মিটার",
+    "$50\\sqrt{3}$ মিটার",
+    "$\\frac{100\\sqrt{3}}{3}$ মিটার",
+    "$50$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Let height $= h$. The distances are $h\\sqrt{3}$ and $\\frac{h}{\\sqrt{3}}$.",
+     "bn": "উচ্চতা $= h$ ধরো। দূরত্ব দুটি $h\\sqrt{3}$ ও $\\frac{h}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "Opposite sides, so add: $h\\sqrt{3} + \\frac{h}{\\sqrt{3}} = \\frac{4h}{\\sqrt{3}} = 100$.",
+     "bn": "বিপরীত পাশে, তাই যোগ: $h\\sqrt{3} + \\frac{h}{\\sqrt{3}} = \\frac{4h}{\\sqrt{3}} = 100$।"
+    },
+    {
+     "en": "$h = 25\\sqrt{3}$ m.",
+     "bn": "$h = 25\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-111",
+   "c": "gap between two cars seen from tower",
+   "d": 3,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "From the top of a $100$ m tower, two cars on the same side, in one line with the foot, are seen at angles of depression of $45^\\circ$ and $30^\\circ$. How far apart are the cars?",
+    "bn": "$100$ মিটার উঁচু একটি মিনারের মাথা থেকে একই পাশের দুটি গাড়ি, পাদদেশের সঙ্গে একই রেখায়, $45^\\circ$ ও $30^\\circ$ অবনতি কোণে দেখা যায়। গাড়ি দুটির মধ্যে দূরত্ব কত?"
+   },
+   "o": [
+    "$100(\\sqrt{3} - 1)$ m",
+    "$100(\\sqrt{3} + 1)$ m",
+    "$100\\sqrt{3}$ m",
+    "$100\\left(1 - \\frac{1}{\\sqrt{3}}\\right)$ m"
+   ],
+   "obn": [
+    "$100(\\sqrt{3} - 1)$ মিটার",
+    "$100(\\sqrt{3} + 1)$ মিটার",
+    "$100\\sqrt{3}$ মিটার",
+    "$100\\left(1 - \\frac{1}{\\sqrt{3}}\\right)$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Nearer car ($45^\\circ$): distance $= 100$ m.",
+     "bn": "কাছের গাড়ি ($45^\\circ$): দূরত্ব $= 100$ মিটার।"
+    },
+    {
+     "en": "Farther car ($30^\\circ$): distance $= 100\\sqrt{3}$ m.",
+     "bn": "দূরের গাড়ি ($30^\\circ$): দূরত্ব $= 100\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Gap $= 100(\\sqrt{3} - 1)$ m.",
+     "bn": "ব্যবধান $= 100(\\sqrt{3} - 1)$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-112",
+   "c": "remaining time of car approaching tower",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "From the top of a tower, a car coming straight towards the foot at uniform speed has an angle of depression of $30^\\circ$. After $12$ minutes the angle is $60^\\circ$. How much more time will it take to reach the foot?",
+    "bn": "একটি মিনারের মাথা থেকে দেখা যায়, একটি গাড়ি সমান বেগে সোজা পাদদেশের দিকে আসছে এবং তার অবনতি কোণ $30^\\circ$। $12$ মিনিট পরে কোণটি হয় $60^\\circ$। পাদদেশে পৌঁছতে আর কত সময় লাগবে?"
+   },
+   "o": [
+    "6 minutes",
+    "4 minutes",
+    "12 minutes",
+    "18 minutes"
+   ],
+   "obn": [
+    "6 মিনিট",
+    "4 মিনিট",
+    "12 মিনিট",
+    "18 মিনিট"
+   ],
+   "steps": [
+    {
+     "en": "Let the height be $h$. Distances are $h\\sqrt{3}$ first and $\\frac{h}{\\sqrt{3}}$ later.",
+     "bn": "উচ্চতা $h$ ধরো। দূরত্ব আগে $h\\sqrt{3}$, পরে $\\frac{h}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "Covered in $12$ minutes $= \\frac{2h}{\\sqrt{3}}$, which is twice the remaining distance.",
+     "bn": "$12$ মিনিটে যায় $\\frac{2h}{\\sqrt{3}}$, যা বাকি দূরত্বের দ্বিগুণ।"
+    },
+    {
+     "en": "Remaining time $= \\frac{12}{2} = 6$ minutes.",
+     "bn": "বাকি সময় $= \\frac{12}{2} = 6$ মিনিট।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-113",
+   "c": "opposite house height from window",
+   "d": 3,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "A window is $15$ m above the street. From it, the top of a house across the street has an elevation of $30^\\circ$ and its foot has a depression of $45^\\circ$. Find the height of that house.",
+    "bn": "একটি জানালা রাস্তা থেকে $15$ মিটার উঁচুতে। সেখান থেকে রাস্তার ওপারের একটি বাড়ির মাথার উন্নতি কোণ $30^\\circ$ এবং গোড়ার অবনতি কোণ $45^\\circ$। ওই বাড়িটির উচ্চতা বের করো।"
+   },
+   "o": [
+    "$15 + 5\\sqrt{3}$ m",
+    "$15 + 15\\sqrt{3}$ m",
+    "$5\\sqrt{3}$ m",
+    "$15 - 5\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$15 + 5\\sqrt{3}$ মিটার",
+    "$15 + 15\\sqrt{3}$ মিটার",
+    "$5\\sqrt{3}$ মিটার",
+    "$15 - 5\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Depression $45^\\circ$: width of the street $= 15$ m.",
+     "bn": "অবনতি কোণ $45^\\circ$: রাস্তার প্রস্থ $= 15$ মিটার।"
+    },
+    {
+     "en": "Part above window level $= 15\\tan 30^\\circ = 5\\sqrt{3}$ m.",
+     "bn": "জানালার স্তরের ওপরের অংশ $= 15\\tan 30^\\circ = 5\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Height $= 15 + 5\\sqrt{3}$ m.",
+     "bn": "উচ্চতা $= 15 + 5\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-114",
+   "c": "height from complementary elevations at two points",
+   "d": 3,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "From two points on the ground, $4$ m and $9$ m from the foot of a tower and on the same side in one line with it, the angles of elevation of the top are complementary. Ignore eye height. What is the height of the tower?",
+    "bn": "একটি মিনারের পাদদেশ থেকে $4$ মিটার ও $9$ মিটার দূরে, একই পাশে একই রেখায় থাকা মাটির দুটি বিন্দু থেকে চূড়ার উন্নতি কোণ দুটি পরস্পর পূরক। চোখের উচ্চতা ধরবে না। মিনারের উচ্চতা কত?"
+   },
+   "o": [
+    "$6$ m",
+    "$6.5$ m",
+    "$5$ m",
+    "$36$ m"
+   ],
+   "obn": [
+    "$6$ মিটার",
+    "$6.5$ মিটার",
+    "$5$ মিটার",
+    "$36$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Let the angles be $\\theta$ and $90^\\circ - \\theta$.",
+     "bn": "কোণ দুটি $\\theta$ ও $90^\\circ - \\theta$ ধরো।"
+    },
+    {
+     "en": "$\\tan\\theta = \\frac{h}{4}$ and $\\cot\\theta = \\frac{h}{9}$.",
+     "bn": "$\\tan\\theta = \\frac{h}{4}$ এবং $\\cot\\theta = \\frac{h}{9}$।"
+    },
+    {
+     "en": "Multiply: $1 = \\frac{h^2}{36}$, so $h = 6$ m.",
+     "bn": "গুণ করো: $1 = \\frac{h^2}{36}$, তাই $h = 6$ মিটার।"
+    }
+   ],
+   "short": {
+    "en": "Height $= \\sqrt{4 \\times 9}$.",
+    "bn": "উচ্চতা $= \\sqrt{4 \\times 9}$।"
+   },
+   "time": 60
+  },
+  {
+   "k": "tri-115",
+   "c": "equal poles on both sides of a road",
+   "d": 5,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "Two poles of equal height stand facing each other on the two sides of a road $120$ m wide. From a point on the road between them, on the line joining their feet, the elevations of their tops are $60^\\circ$ and $30^\\circ$. Ignoring eye height, find the height of each pole.",
+    "bn": "$120$ মিটার চওড়া একটি রাস্তার দুই পাশে সমান উচ্চতার দুটি খুঁটি মুখোমুখি আছে। তাদের গোড়া যোগ করা রেখার ওপর, মাঝখানে রাস্তার একটি বিন্দু থেকে তাদের মাথার উন্নতি কোণ $60^\\circ$ ও $30^\\circ$। চোখের উচ্চতা ধরবে না। প্রতিটি খুঁটির উচ্চতা বের করো।"
+   },
+   "o": [
+    "$30\\sqrt{3}$ m",
+    "$60\\sqrt{3}$ m",
+    "$40\\sqrt{3}$ m",
+    "$60$ m"
+   ],
+   "obn": [
+    "$30\\sqrt{3}$ মিটার",
+    "$60\\sqrt{3}$ মিটার",
+    "$40\\sqrt{3}$ মিটার",
+    "$60$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Let height $= h$. Distances from the point are $\\frac{h}{\\sqrt{3}}$ and $h\\sqrt{3}$.",
+     "bn": "উচ্চতা $= h$ ধরো। বিন্দু থেকে দূরত্ব $\\frac{h}{\\sqrt{3}}$ ও $h\\sqrt{3}$।"
+    },
+    {
+     "en": "$\\frac{h}{\\sqrt{3}} + h\\sqrt{3} = 120$, so $\\frac{4h}{\\sqrt{3}} = 120$.",
+     "bn": "$\\frac{h}{\\sqrt{3}} + h\\sqrt{3} = 120$, তাই $\\frac{4h}{\\sqrt{3}} = 120$।"
+    },
+    {
+     "en": "$h = 30\\sqrt{3}$ m.",
+     "bn": "$h = 30\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "tri-116",
+   "c": "speed of aeroplane from changing elevation",
+   "d": 5,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "A plane flies level at a height of $1500\\sqrt{3}$ m, directly away from an observer on the ground. Its elevation changes from $60^\\circ$ to $30^\\circ$ in $10$ seconds. Ignoring eye height, what is its speed?",
+    "bn": "একটি বিমান $1500\\sqrt{3}$ মিটার উচ্চতায় অনুভূমিকভাবে উড়ে মাটিতে থাকা এক দর্শকের থেকে সোজা দূরে যাচ্ছে। $10$ সেকেন্ডে তার উন্নতি কোণ $60^\\circ$ থেকে $30^\\circ$ হয়। চোখের উচ্চতা ধরবে না। বিমানটির বেগ কত?"
+   },
+   "o": [
+    "300 m/s",
+    "450 m/s",
+    "150 m/s",
+    "600 m/s"
+   ],
+   "obn": [
+    "300 মিটার/সেকেন্ড",
+    "450 মিটার/সেকেন্ড",
+    "150 মিটার/সেকেন্ড",
+    "600 মিটার/সেকেন্ড"
+   ],
+   "steps": [
+    {
+     "en": "At $60^\\circ$: ground distance $= \\frac{1500\\sqrt{3}}{\\sqrt{3}} = 1500$ m.",
+     "bn": "$60^\\circ$ তে অনুভূমিক দূরত্ব $= \\frac{1500\\sqrt{3}}{\\sqrt{3}} = 1500$ মিটার।"
+    },
+    {
+     "en": "At $30^\\circ$: distance $= 1500\\sqrt{3} \\times \\sqrt{3} = 4500$ m.",
+     "bn": "$30^\\circ$ তে দূরত্ব $= 1500\\sqrt{3} \\times \\sqrt{3} = 4500$ মিটার।"
+    },
+    {
+     "en": "Speed $= \\frac{4500 - 1500}{10} = 300$ m/s.",
+     "bn": "বেগ $= \\frac{4500 - 1500}{10} = 300$ মিটার/সেকেন্ড।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "tri-117",
+   "c": "hill height seen from ship deck",
+   "d": 4,
+   "sub": "height_two_angles",
+   "pattern": "height_two_angles",
+   "q": {
+    "en": "A man on the deck of a ship, $10$ m above the water, sees the top of a hill at an elevation of $60^\\circ$ and the base of the hill at water level at a depression of $30^\\circ$. Find the height of the hill.",
+    "bn": "জল থেকে $10$ মিটার উঁচুতে জাহাজের ডেকে থাকা একজন লোক একটি পাহাড়ের চূড়া $60^\\circ$ উন্নতি কোণে এবং জলস্তরে থাকা পাহাড়ের পাদদেশ $30^\\circ$ অবনতি কোণে দেখে। পাহাড়ের উচ্চতা বের করো।"
+   },
+   "o": [
+    "$40$ m",
+    "$30$ m",
+    "$10 + 10\\sqrt{3}$ m",
+    "$20$ m"
+   ],
+   "obn": [
+    "$40$ মিটার",
+    "$30$ মিটার",
+    "$10 + 10\\sqrt{3}$ মিটার",
+    "$20$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Depression $30^\\circ$: distance to the hill $= 10\\sqrt{3}$ m.",
+     "bn": "অবনতি কোণ $30^\\circ$: পাহাড়ের দূরত্ব $= 10\\sqrt{3}$ মিটার।"
+    },
+    {
+     "en": "Part above the deck $= 10\\sqrt{3} \\times \\tan 60^\\circ = 30$ m.",
+     "bn": "ডেকের স্তরের ওপরের অংশ $= 10\\sqrt{3} \\times \\tan 60^\\circ = 30$ মিটার।"
+    },
+    {
+     "en": "Total height $= 30 + 10 = 40$ m.",
+     "bn": "মোট উচ্চতা $= 30 + 10 = 40$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-118",
+   "c": "sun elevation when shadow equals height",
+   "d": 1,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A $6$ m pole casts a shadow $6$ m long on level ground. What is the angle of elevation of the sun?",
+    "bn": "সমতল মাটিতে $6$ মিটার লম্বা একটি খুঁটির ছায়া $6$ মিটার। সূর্যের উন্নতি কোণ কত?"
+   },
+   "o": [
+    "$45^\\circ$",
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta$ = height / shadow $= \\frac{6}{6} = 1$.",
+     "bn": "$\\tan\\theta$ = উচ্চতা / ছায়া $= \\frac{6}{6} = 1$।"
+    },
+    {
+     "en": "So $\\theta = 45^\\circ$.",
+     "bn": "তাই $\\theta = 45^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-119",
+   "c": "ladder foot distance at 60 degrees",
+   "d": 1,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A $10$ m ladder leans against a vertical wall and makes $60^\\circ$ with the level ground. How far is the foot of the ladder from the wall?",
+    "bn": "$10$ মিটার লম্বা একটি মই খাড়া দেওয়ালে হেলান দিয়ে সমতল মাটির সঙ্গে $60^\\circ$ কোণ করে আছে। মইয়ের গোড়া দেওয়াল থেকে কত দূরে?"
+   },
+   "o": [
+    "$5$ m",
+    "$5\\sqrt{3}$ m",
+    "$20$ m",
+    "$\\frac{10}{\\sqrt{3}}$ m"
+   ],
+   "obn": [
+    "$5$ মিটার",
+    "$5\\sqrt{3}$ মিটার",
+    "$20$ মিটার",
+    "$\\frac{10}{\\sqrt{3}}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The ladder is the hypotenuse. The ground distance is next to the angle.",
+     "bn": "মইটি অতিভুজ। মাটির দূরত্বটি কোণের সংলগ্ন বাহু।"
+    },
+    {
+     "en": "Distance $= 10 \\times \\cos 60^\\circ = 5$ m.",
+     "bn": "দূরত্ব $= 10 \\times \\cos 60^\\circ = 5$ মিটার।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "tri-120",
+   "c": "ladder length from wall height and base",
+   "d": 2,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A ladder reaches a window $12$ m above the ground. Its foot is $5$ m from the wall. The wall is vertical and the ground is level. How long is the ladder?",
+    "bn": "একটি মই মাটি থেকে $12$ মিটার উঁচুতে একটি জানালায় পৌঁছায়। তার গোড়া দেওয়াল থেকে $5$ মিটার দূরে। দেওয়াল খাড়া এবং মাটি সমতল। মইটি কত লম্বা?"
+   },
+   "o": [
+    "$13$ m",
+    "$17$ m",
+    "$\\sqrt{119}$ m",
+    "$7$ m"
+   ],
+   "obn": [
+    "$13$ মিটার",
+    "$17$ মিটার",
+    "$\\sqrt{119}$ মিটার",
+    "$7$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Wall, ground and ladder make a right triangle. The ladder is the hypotenuse.",
+     "bn": "দেওয়াল, মাটি ও মই মিলে সমকোণী ত্রিভুজ হয়। মই অতিভুজ।"
+    },
+    {
+     "en": "Length $= \\sqrt{12^2 + 5^2} = 13$ m.",
+     "bn": "দৈর্ঘ্য $= \\sqrt{12^2 + 5^2} = 13$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-121",
+   "c": "sun altitude when shadow is root 3 times height",
+   "d": 2,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "The shadow of a vertical post is $\\sqrt{3}$ times its height. The altitude (angle of elevation) of the sun is:",
+    "bn": "একটি খাড়া খুঁটির ছায়া তার উচ্চতার $\\sqrt{3}$ গুণ। সূর্যের উন্নতি কোণ (altitude) হল:"
+   },
+   "o": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$45^\\circ$",
+    "$15^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta$ = height / shadow.",
+     "bn": "$\\tan\\theta$ = উচ্চতা / ছায়া।"
+    },
+    {
+     "en": "$\\tan\\theta = \\frac{1}{\\sqrt{3}}$, so $\\theta = 30^\\circ$.",
+     "bn": "$\\tan\\theta = \\frac{1}{\\sqrt{3}}$, তাই $\\theta = 30^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-122",
+   "c": "tree height by comparing shadows",
+   "d": 2,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A vertical stick $2$ m long casts a $3$ m shadow. At the same time and place, a tree casts a $24$ m shadow on level ground. How tall is the tree?",
+    "bn": "$2$ মিটার লম্বা একটি খাড়া লাঠির ছায়া $3$ মিটার। একই সময়ে ও একই জায়গায় সমতল মাটিতে একটি গাছের ছায়া $24$ মিটার। গাছটি কত লম্বা?"
+   },
+   "o": [
+    "$16$ m",
+    "$36$ m",
+    "$23$ m",
+    "$12$ m"
+   ],
+   "obn": [
+    "$16$ মিটার",
+    "$36$ মিটার",
+    "$23$ মিটার",
+    "$12$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "The sun's angle is the same, so height / shadow is the same.",
+     "bn": "সূর্যের কোণ একই, তাই উচ্চতা / ছায়া অনুপাতও একই।"
+    },
+    {
+     "en": "Height $= 24 \\times \\frac{2}{3} = 16$ m.",
+     "bn": "উচ্চতা $= 24 \\times \\frac{2}{3} = 16$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-123",
+   "c": "ladder making 60 degrees with the wall",
+   "d": 3,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A $15$ m ladder rests against a vertical wall and makes an angle of $60^\\circ$ with the wall. At what height does its top touch the wall?",
+    "bn": "$15$ মিটার লম্বা একটি মই খাড়া দেওয়ালে ঠেকে আছে এবং দেওয়ালের সঙ্গে $60^\\circ$ কোণ করেছে। মইয়ের মাথা কত উচ্চতায় দেওয়াল ছুঁয়েছে?"
+   },
+   "o": [
+    "$7.5$ m",
+    "$\\frac{15\\sqrt{3}}{2}$ m",
+    "$30$ m",
+    "$15\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$7.5$ মিটার",
+    "$\\frac{15\\sqrt{3}}{2}$ মিটার",
+    "$30$ মিটার",
+    "$15\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Note that the angle is with the wall, not with the ground.",
+     "bn": "খেয়াল করো, কোণটি দেওয়ালের সঙ্গে, মাটির সঙ্গে নয়।"
+    },
+    {
+     "en": "Height is next to this angle: $15 \\times \\cos 60^\\circ = 7.5$ m.",
+     "bn": "উচ্চতা এই কোণের সংলগ্ন বাহু: $15 \\times \\cos 60^\\circ = 7.5$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-124",
+   "c": "pole height from shadow at 60 degrees",
+   "d": 2,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "When the sun is at an elevation of $60^\\circ$, the shadow of an electric pole on level ground is $8$ m long. Find the height of the pole.",
+    "bn": "সূর্যের উন্নতি কোণ যখন $60^\\circ$, তখন সমতল মাটিতে একটি বিদ্যুতের খুঁটির ছায়া $8$ মিটার। খুঁটির উচ্চতা বের করো।"
+   },
+   "o": [
+    "$8\\sqrt{3}$ m",
+    "$\\frac{8}{\\sqrt{3}}$ m",
+    "$16$ m",
+    "$4\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$8\\sqrt{3}$ মিটার",
+    "$\\frac{8}{\\sqrt{3}}$ মিটার",
+    "$16$ মিটার",
+    "$4\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Height = shadow $\\times \\tan 60^\\circ$.",
+     "bn": "উচ্চতা = ছায়া $\\times \\tan 60^\\circ$।"
+    },
+    {
+     "en": "$= 8\\sqrt{3}$ m.",
+     "bn": "$= 8\\sqrt{3}$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-125",
+   "c": "slipping ladder foot movement",
+   "d": 4,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A $25$ m ladder stands against a vertical wall with its foot $7$ m from the wall. The top slides down by $4$ m. How far does the foot move away from its first position?",
+    "bn": "$25$ মিটার লম্বা একটি মই খাড়া দেওয়ালে ঠেকানো, তার গোড়া দেওয়াল থেকে $7$ মিটার দূরে। মাথাটি $4$ মিটার নিচে পিছলে নামে। গোড়াটি আগের জায়গা থেকে কত দূরে সরে যায়?"
+   },
+   "o": [
+    "$8$ m",
+    "$4$ m",
+    "$15$ m",
+    "$9$ m"
+   ],
+   "obn": [
+    "$8$ মিটার",
+    "$4$ মিটার",
+    "$15$ মিটার",
+    "$9$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "First height $= \\sqrt{625 - 49} = 24$ m. New height $= 20$ m.",
+     "bn": "প্রথম উচ্চতা $= \\sqrt{625 - 49} = 24$ মিটার। নতুন উচ্চতা $= 20$ মিটার।"
+    },
+    {
+     "en": "New foot distance $= \\sqrt{625 - 400} = 15$ m.",
+     "bn": "গোড়ার নতুন দূরত্ব $= \\sqrt{625 - 400} = 15$ মিটার।"
+    },
+    {
+     "en": "Movement $= 15 - 7 = 8$ m.",
+     "bn": "সরণ $= 15 - 7 = 8$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-126",
+   "c": "street width from ladder turned both sides",
+   "d": 4,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A $10$ m ladder, with its foot fixed on a street, reaches a window $8$ m high on one side. Turned to the other side, it reaches a window $6$ m high. Both walls are vertical. Find the width of the street.",
+    "bn": "একটি $10$ মিটার মইয়ের গোড়া রাস্তার এক জায়গায় রেখে এক পাশে $8$ মিটার উঁচু জানালায় পৌঁছায়। অন্য পাশে ঘোরালে $6$ মিটার উঁচু জানালায় পৌঁছায়। দুই দেওয়ালই খাড়া। রাস্তাটি কত চওড়া?"
+   },
+   "o": [
+    "$14$ m",
+    "$2$ m",
+    "$20$ m",
+    "$12$ m"
+   ],
+   "obn": [
+    "$14$ মিটার",
+    "$2$ মিটার",
+    "$20$ মিটার",
+    "$12$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "First side: distance $= \\sqrt{100 - 64} = 6$ m.",
+     "bn": "প্রথম পাশে দূরত্ব $= \\sqrt{100 - 64} = 6$ মিটার।"
+    },
+    {
+     "en": "Other side: distance $= \\sqrt{100 - 36} = 8$ m.",
+     "bn": "অন্য পাশে দূরত্ব $= \\sqrt{100 - 36} = 8$ মিটার।"
+    },
+    {
+     "en": "Width $= 6 + 8 = 14$ m.",
+     "bn": "প্রস্থ $= 6 + 8 = 14$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-127",
+   "c": "ladder length from base and angle",
+   "d": 2,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "The foot of a ladder is $4$ m from a vertical wall, and the ladder makes $60^\\circ$ with the level ground. What is the length of the ladder?",
+    "bn": "একটি মইয়ের গোড়া খাড়া দেওয়াল থেকে $4$ মিটার দূরে এবং মইটি সমতল মাটির সঙ্গে $60^\\circ$ কোণ করে। মইটির দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$8$ m",
+    "$2$ m",
+    "$\\frac{8}{\\sqrt{3}}$ m",
+    "$4\\sqrt{3}$ m"
+   ],
+   "obn": [
+    "$8$ মিটার",
+    "$2$ মিটার",
+    "$\\frac{8}{\\sqrt{3}}$ মিটার",
+    "$4\\sqrt{3}$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\cos 60^\\circ$ = ground distance / ladder.",
+     "bn": "$\\cos 60^\\circ$ = মাটির দূরত্ব / মই।"
+    },
+    {
+     "en": "Ladder $= \\frac{4}{1/2} = 8$ m.",
+     "bn": "মই $= \\frac{4}{1/2} = 8$ মিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "tri-128",
+   "c": "man shadow under a lamp post",
+   "d": 4,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A man $1.8$ m tall stands $6$ m from the foot of a lamp post. The lamp is $5.4$ m above the level ground. How long is the man's shadow?",
+    "bn": "$1.8$ মিটার লম্বা একজন লোক একটি বাতিস্তম্ভের (lamp post) গোড়া থেকে $6$ মিটার দূরে দাঁড়িয়ে আছে। বাতিটি সমতল মাটি থেকে $5.4$ মিটার উঁচুতে। লোকটির ছায়া কত লম্বা?"
+   },
+   "o": [
+    "$3$ m",
+    "$2$ m",
+    "$9$ m",
+    "$4$ m"
+   ],
+   "obn": [
+    "$3$ মিটার",
+    "$2$ মিটার",
+    "$9$ মিটার",
+    "$4$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Let the shadow be $s$. The two triangles are similar.",
+     "bn": "ছায়া $s$ ধরো। দুটি ত্রিভুজ সদৃশ (similar)।"
+    },
+    {
+     "en": "$\\frac{1.8}{5.4} = \\frac{s}{s + 6}$, so $\\frac{s}{s + 6} = \\frac{1}{3}$.",
+     "bn": "$\\frac{1.8}{5.4} = \\frac{s}{s + 6}$, তাই $\\frac{s}{s + 6} = \\frac{1}{3}$।"
+    },
+    {
+     "en": "$3s = s + 6$, so $s = 3$ m.",
+     "bn": "$3s = s + 6$, তাই $s = 3$ মিটার।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "tri-129",
+   "c": "shadow length from tangent of sun angle",
+   "d": 3,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "The sun's angle of elevation is $\\theta$, with $\\tan\\theta = \\frac{4}{5}$. How long is the shadow of a $20$ m tower on level ground?",
+    "bn": "সূর্যের উন্নতি কোণ $\\theta$, যেখানে $\\tan\\theta = \\frac{4}{5}$। সমতল মাটিতে $20$ মিটার উঁচু একটি মিনারের ছায়া কত লম্বা?"
+   },
+   "o": [
+    "$25$ m",
+    "$16$ m",
+    "$24$ m",
+    "$15$ m"
+   ],
+   "obn": [
+    "$25$ মিটার",
+    "$16$ মিটার",
+    "$24$ মিটার",
+    "$15$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "$\\tan\\theta$ = height / shadow.",
+     "bn": "$\\tan\\theta$ = উচ্চতা / ছায়া।"
+    },
+    {
+     "en": "Shadow $= 20 \\times \\frac{5}{4} = 25$ m.",
+     "bn": "ছায়া $= 20 \\times \\frac{5}{4} = 25$ মিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "tri-130",
+   "c": "shadow at 30 degrees using root 3 value",
+   "d": 3,
+   "sub": "shadow_and_ladder",
+   "pattern": "shadow_and_ladder",
+   "q": {
+    "en": "A pole is $12$ m high. Taking $\\sqrt{3} = 1.732$, what is the length of its shadow on level ground when the sun's elevation is $30^\\circ$?",
+    "bn": "একটি খুঁটি $12$ মিটার উঁচু। $\\sqrt{3} = 1.732$ ধরে, সূর্যের উন্নতি কোণ $30^\\circ$ হলে সমতল মাটিতে তার ছায়ার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$20.784$ m",
+    "$6.928$ m",
+    "$24$ m",
+    "$10.392$ m"
+   ],
+   "obn": [
+    "$20.784$ মিটার",
+    "$6.928$ মিটার",
+    "$24$ মিটার",
+    "$10.392$ মিটার"
+   ],
+   "steps": [
+    {
+     "en": "Shadow $= \\frac{12}{\\tan 30^\\circ} = 12\\sqrt{3}$.",
+     "bn": "ছায়া $= \\frac{12}{\\tan 30^\\circ} = 12\\sqrt{3}$।"
+    },
+    {
+     "en": "$12 \\times 1.732 = 20.784$ m.",
+     "bn": "$12 \\times 1.732 = 20.784$ মিটার।"
+    }
+   ],
+   "time": 60
+  }
+ ]
+}

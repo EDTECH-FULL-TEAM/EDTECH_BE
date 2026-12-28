@@ -38,6 +38,7 @@ const analysis = require('./analysis.service');
 const skips = require('./skips.service');
 const { ANALYSIS_SUBJECTS } = require('./analysis.logic');
 const learn = require('./learn.service');
+const { chaptersFor } = require('./examSubjects');
 const mock = require('./mock.service');
 const config = require('../config');
 const AppError = require('../utils/AppError');
@@ -56,9 +57,10 @@ const MAX_WEAK_CHAPTERS = 4;
 
 /* ------------------------------------------------------------------ data loading */
 
-/** Chapters of a subject in Learn order, with their titles. */
-async function chaptersOf(subject) {
-  const { chapters } = await learn.getSubject(subject);
+/** Chapters of a subject in Learn order, with their titles; for a student, without another exam's own chapters. */
+async function chaptersOf(subject, userId = null) {
+  const { chapters: all } = await learn.getSubject(subject);
+  const chapters = userId ? await chaptersFor(userId, all, subject, await insights.answersOf(userId)) : all;
   return chapters.map((c) => ({ topic: c.topic, title: c.title ?? topicName(subject, c.topic), emoji: c.emoji }));
 }
 
@@ -144,7 +146,7 @@ const accuracyOf = (r) => (r?.per_question?.length ? Math.round((r.correct / r.p
 /** Everything the setup popup needs: chapters with availability and the student's standing. */
 async function getOptions(userId, { subject, language }) {
   const [chapters, avail, signals, history] = await Promise.all([
-    chaptersOf(subject),
+    chaptersOf(subject, userId),
     availability(subject, language),
     loadSignals(userId, subject),
     getHistory(userId, { subject }),
@@ -515,7 +517,7 @@ async function pyqPatternsOf(subject) {
 
 /** The plan without creating a test: shown on the summary step. */
 async function previewTest(userId, body) {
-  const [chapters, avail, signals] = await Promise.all([chaptersOf(body.subject), availability(body.subject, body.language), loadSignals(userId, body.subject)]);
+  const [chapters, avail, signals] = await Promise.all([chaptersOf(body.subject, userId), availability(body.subject, body.language), loadSignals(userId, body.subject)]);
   const req = await resolveRequest(userId, body, signals, chapters.map((c) => c.topic));
   if (req.preset === 'pyq') return previewPyq(userId, req);
   const { plan, total, shortBy } = planFor(req, avail, signals);
@@ -646,7 +648,7 @@ async function createPyqTest(userId, req) {
 
 async function createTest(userId, body) {
   const { subject, language } = body;
-  const [chapters, avail, signals] = await Promise.all([chaptersOf(subject), availability(subject, language), loadSignals(userId, subject)]);
+  const [chapters, avail, signals] = await Promise.all([chaptersOf(subject, userId), availability(subject, language), loadSignals(userId, subject)]);
   const req = await resolveRequest(userId, body, signals, chapters.map((c) => c.topic));
   if (req.preset === 'pyq') return createPyqTest(userId, req);
   const { plan, total } = planFor(req, avail, signals);

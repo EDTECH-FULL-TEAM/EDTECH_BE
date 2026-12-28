@@ -1,0 +1,3582 @@
+{
+ "subject": "quant",
+ "topic": "data_charts",
+ "questions": [
+  {
+   "k": "dch-001",
+   "c": "bar_compare 1",
+   "d": 1,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the rice production of a farm (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[140,180,280,260,100]}]}\n```\n\nWhat is the difference between the highest and the lowest rice production?",
+    "bn": "বার গ্রাফে একটি খামারের ধান উৎপাদন (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[140,180,280,260,100]}]}\n```\n\nসবচেয়ে বেশি আর সবচেয়ে কম ধান উৎপাদনের মধ্যে পার্থক্য কত?"
+   },
+   "o": [
+    "180 quintals",
+    "160 quintals",
+    "140 quintals",
+    "20 quintals"
+   ],
+   "obn": [
+    "180 কুইন্টাল",
+    "160 কুইন্টাল",
+    "140 কুইন্টাল",
+    "20 কুইন্টাল"
+   ],
+   "steps": [
+    {
+     "en": "The tallest bar shows 280. The shortest bar shows 100.",
+     "bn": "সবচেয়ে উঁচু বার 280, সবচেয়ে নিচু বার 100।"
+    },
+    {
+     "en": "Difference = 280 − 100 = 180.",
+     "bn": "পার্থক্য = 280 − 100 = 180।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-002",
+   "c": "bar_compare 2",
+   "d": 1,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[45,65,70,50,75,20]}]}\n```\n\nWhat is the difference between the highest and the lowest book sale?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[45,65,70,50,75,20]}]}\n```\n\nসবচেয়ে বেশি আর সবচেয়ে কম বই বিক্রির মধ্যে পার্থক্য কত?"
+   },
+   "o": [
+    "55 books",
+    "50 books",
+    "30 books",
+    "5 books"
+   ],
+   "obn": [
+    "55টি বই",
+    "50টি বই",
+    "30টি বই",
+    "5টি বই"
+   ],
+   "steps": [
+    {
+     "en": "The tallest bar shows 75. The shortest bar shows 20.",
+     "bn": "সবচেয়ে উঁচু বার 75, সবচেয়ে নিচু বার 20।"
+    },
+    {
+     "en": "Difference = 75 − 20 = 55.",
+     "bn": "পার্থক্য = 75 − 20 = 55।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-003",
+   "c": "bar_compare 3",
+   "d": 1,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[750,300,350,700,400]}]}\n```\n\nWhat is the difference between the highest and the lowest number of students?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[750,300,350,700,400]}]}\n```\n\nসবচেয়ে বেশি আর সবচেয়ে কম ছাত্রছাত্রীর সংখ্যার মধ্যে পার্থক্য কত?"
+   },
+   "o": [
+    "450 students",
+    "400 students",
+    "50 students",
+    "750 students"
+   ],
+   "obn": [
+    "450 জন",
+    "400 জন",
+    "50 জন",
+    "750 জন"
+   ],
+   "steps": [
+    {
+     "en": "The tallest bar shows 750. The shortest bar shows 300.",
+     "bn": "সবচেয়ে উঁচু বার 750, সবচেয়ে নিচু বার 300।"
+    },
+    {
+     "en": "Difference = 750 − 300 = 450.",
+     "bn": "পার্থক্য = 750 − 300 = 450।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-004",
+   "c": "bar_compare 4",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[25,55,35,40,80,65]}]}\n```\n\nOn how many days was the book sale above the average of all the days?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[25,55,35,40,80,65]}]}\n```\n\nকতগুলি দিনে বই বিক্রি সব দিনের গড়ের চেয়ে বেশি?"
+   },
+   "o": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "steps": [
+    {
+     "en": "Total = 25 + 55 + 35 + 40 + 80 + 65 = 300.",
+     "bn": "মোট = 25 + 55 + 35 + 40 + 80 + 65 = 300।"
+    },
+    {
+     "en": "Average = 300 ÷ 6 = 50.",
+     "bn": "গড় = 300 ÷ 6 = 50।"
+    },
+    {
+     "en": "The bars above 50 are 55, 80, 65. That is 3.",
+     "bn": "50-এর বেশি বারগুলি হল 55, 80, 65। মোট 3টি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-005",
+   "c": "bar_compare 5",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[650,550,800,600,850]}]}\n```\n\nIn how many schools was the number of students above the average of all the schools?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[650,550,800,600,850]}]}\n```\n\nকতগুলি স্কুলে ছাত্রছাত্রীর সংখ্যা সব স্কুলের গড়ের চেয়ে বেশি?"
+   },
+   "o": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "steps": [
+    {
+     "en": "Total = 650 + 550 + 800 + 600 + 850 = 3450.",
+     "bn": "মোট = 650 + 550 + 800 + 600 + 850 = 3450।"
+    },
+    {
+     "en": "Average = 3450 ÷ 5 = 690.",
+     "bn": "গড় = 3450 ÷ 5 = 690।"
+    },
+    {
+     "en": "The bars above 690 are 800, 850. That is 2.",
+     "bn": "690-এর বেশি বারগুলি হল 800, 850। মোট 2টি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-006",
+   "c": "bar_compare 6",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[24,76,40,32,48,80]}]}\n```\n\nIn how many months was the milk collection above the average of all the months?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[24,76,40,32,48,80]}]}\n```\n\nকতগুলি মাসে দুধ সংগ্রহ সব মাসের গড়ের চেয়ে বেশি?"
+   },
+   "o": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "steps": [
+    {
+     "en": "Total = 24 + 76 + 40 + 32 + 48 + 80 = 300.",
+     "bn": "মোট = 24 + 76 + 40 + 32 + 48 + 80 = 300।"
+    },
+    {
+     "en": "Average = 300 ÷ 6 = 50.",
+     "bn": "গড় = 300 ÷ 6 = 50।"
+    },
+    {
+     "en": "The bars above 50 are 76, 80. That is 2.",
+     "bn": "50-এর বেশি বারগুলি হল 76, 80। মোট 2টি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-007",
+   "c": "bar_compare 7",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[550,700,400,600,300]}]}\n```\n\nWhich school has the second highest number of students?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[550,700,400,600,300]}]}\n```\n\nছাত্রছাত্রীর সংখ্যার দিক থেকে কোন স্কুল দ্বিতীয় স্থানে আছে?"
+   },
+   "o": [
+    "School S",
+    "School Q",
+    "School P",
+    "School R"
+   ],
+   "obn": [
+    "S স্কুল",
+    "Q স্কুল",
+    "P স্কুল",
+    "R স্কুল"
+   ],
+   "steps": [
+    {
+     "en": "Put the bars in order, biggest first: 700, 600, 550, 400, 300.",
+     "bn": "বড় থেকে ছোট সাজাও: 700, 600, 550, 400, 300।"
+    },
+    {
+     "en": "The second one is 600, which is the bar of School S.",
+     "bn": "দ্বিতীয়টি 600, এটি S স্কুলের বার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-008",
+   "c": "bar_compare 8",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[36,72,28,60,80,32]}]}\n```\n\nWhich month has the second highest milk collection?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[36,72,28,60,80,32]}]}\n```\n\nদুধ সংগ্রহের দিক থেকে কোন মাস দ্বিতীয় স্থানে আছে?"
+   },
+   "o": [
+    "February",
+    "May",
+    "April",
+    "January"
+   ],
+   "obn": [
+    "ফেব্রুয়ারি",
+    "মে",
+    "এপ্রিল",
+    "জানুয়ারি"
+   ],
+   "steps": [
+    {
+     "en": "Put the bars in order, biggest first: 80, 72, 60, 36, 32, 28.",
+     "bn": "বড় থেকে ছোট সাজাও: 80, 72, 60, 36, 32, 28।"
+    },
+    {
+     "en": "The second one is 72, which is the bar of February.",
+     "bn": "দ্বিতীয়টি 72, এটি ফেব্রুয়ারির বার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-009",
+   "c": "bar_compare 9",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of trees planted in five villages.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"trees\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[220,280,120,180,240]}]}\n```\n\nWhich village has the second highest number of trees?",
+    "bn": "বার গ্রাফে পাঁচটি গ্রামে লাগানো গাছের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"গাছ\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[220,280,120,180,240]}]}\n```\n\nগাছের সংখ্যার দিক থেকে কোন গ্রাম দ্বিতীয় স্থানে আছে?"
+   },
+   "o": [
+    "Village E",
+    "Village B",
+    "Village A",
+    "Village D"
+   ],
+   "obn": [
+    "E গ্রাম",
+    "B গ্রাম",
+    "A গ্রাম",
+    "D গ্রাম"
+   ],
+   "steps": [
+    {
+     "en": "Put the bars in order, biggest first: 280, 240, 220, 180, 120.",
+     "bn": "বড় থেকে ছোট সাজাও: 280, 240, 220, 180, 120।"
+    },
+    {
+     "en": "The second one is 240, which is the bar of Village E.",
+     "bn": "দ্বিতীয়টি 240, এটি E গ্রামের বার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-010",
+   "c": "bar_compare 10",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[24,28,60,32,40,72]}]}\n```\n\nThe total of the milk collection in February and in June is how much more than the milk collection in April?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[24,28,60,32,40,72]}]}\n```\n\nফেব্রুয়ারি মাসের দুধ সংগ্রহ ও জুন মাসের দুধ সংগ্রহের যোগফল এপ্রিল মাসের দুধ সংগ্রহের চেয়ে কত বেশি?"
+   },
+   "o": [
+    "68 thousand litres",
+    "4 thousand litres",
+    "132 thousand litres",
+    "100 thousand litres"
+   ],
+   "obn": [
+    "68 হাজার লিটার",
+    "4 হাজার লিটার",
+    "132 হাজার লিটার",
+    "100 হাজার লিটার"
+   ],
+   "steps": [
+    {
+     "en": "Add the two bars: 28 + 72 = 100.",
+     "bn": "দুটি বার যোগ করো: 28 + 72 = 100।"
+    },
+    {
+     "en": "Take away the third bar: 100 − 32 = 68.",
+     "bn": "তৃতীয় বার বাদ দাও: 100 − 32 = 68।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-011",
+   "c": "bar_compare 11",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of trees planted in five villages.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"trees\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[80,220,200,180,120]}]}\n```\n\nThe total of the number of trees in village B and in village A is how much more than the number of trees in village D?",
+    "bn": "বার গ্রাফে পাঁচটি গ্রামে লাগানো গাছের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"গাছ\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[80,220,200,180,120]}]}\n```\n\nB গ্রামের গাছের সংখ্যা ও A গ্রামের গাছের সংখ্যার যোগফল D গ্রামের গাছের সংখ্যার চেয়ে কত বেশি?"
+   },
+   "o": [
+    "120 trees",
+    "40 trees",
+    "480 trees",
+    "300 trees"
+   ],
+   "obn": [
+    "120টি গাছ",
+    "40টি গাছ",
+    "480টি গাছ",
+    "300টি গাছ"
+   ],
+   "steps": [
+    {
+     "en": "Add the two bars: 220 + 80 = 300.",
+     "bn": "দুটি বার যোগ করো: 220 + 80 = 300।"
+    },
+    {
+     "en": "Take away the third bar: 300 − 180 = 120.",
+     "bn": "তৃতীয় বার বাদ দাও: 300 − 180 = 120।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-012",
+   "c": "bar_compare 12",
+   "d": 2,
+   "sub": "bar_compare",
+   "pattern": "bar_compare",
+   "q": {
+    "en": "The bar graph shows the number of mobile phones a company sold (in thousands).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand phones\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[50,70,100,40,80,30]}]}\n```\n\nThe total of the phone sale in 2021 and in 2023 is how much more than the phone sale in 2022?",
+    "bn": "বার গ্রাফে একটি কোম্পানির মোবাইল ফোন বিক্রি (হাজারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার ফোন\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[50,70,100,40,80,30]}]}\n```\n\n2021 সালের ফোন বিক্রি ও 2023 সালের ফোন বিক্রির যোগফল 2022 সালের ফোন বিক্রির চেয়ে কত বেশি?"
+   },
+   "o": [
+    "10 thousand phones",
+    "30 thousand phones",
+    "210 thousand phones",
+    "110 thousand phones"
+   ],
+   "obn": [
+    "10 হাজার ফোন",
+    "30 হাজার ফোন",
+    "210 হাজার ফোন",
+    "110 হাজার ফোন"
+   ],
+   "steps": [
+    {
+     "en": "Add the two bars: 70 + 40 = 110.",
+     "bn": "দুটি বার যোগ করো: 70 + 40 = 110।"
+    },
+    {
+     "en": "Take away the third bar: 110 − 100 = 10.",
+     "bn": "তৃতীয় বার বাদ দাও: 110 − 100 = 10।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-013",
+   "c": "bar_percent_change 13",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the rice production of a farm (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[120,220,300,160,200]}]}\n```\n\nWhat is the percentage increase in the rice production from 2022 to 2023?",
+    "bn": "বার গ্রাফে একটি খামারের ধান উৎপাদন (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[120,220,300,160,200]}]}\n```\n\n2022 থেকে 2023 পর্যন্ত ধান উৎপাদন শতকরা কত বেড়েছে?"
+   },
+   "o": [
+    "25%",
+    "20%",
+    "40%",
+    "125%"
+   ],
+   "steps": [
+    {
+     "en": "The increase is 200 − 160 = 40.",
+     "bn": "বেড়েছে 200 − 160 = 40।"
+    },
+    {
+     "en": "Always divide by the old value: 40 ÷ 160 × 100 = 25%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 40 ÷ 160 × 100 = 25%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-014",
+   "c": "bar_percent_change 14",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[25,85,60,80,70,40]}]}\n```\n\nWhat is the percentage increase in the book sale from Monday to Wednesday?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[25,85,60,80,70,40]}]}\n```\n\nসোমবার থেকে বুধবার পর্যন্ত বই বিক্রি শতকরা কত বেড়েছে?"
+   },
+   "o": [
+    "140%",
+    "35%",
+    "240%",
+    "145%"
+   ],
+   "steps": [
+    {
+     "en": "The increase is 60 − 25 = 35.",
+     "bn": "বেড়েছে 60 − 25 = 35।"
+    },
+    {
+     "en": "Always divide by the old value: 35 ÷ 25 × 100 = 140%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 35 ÷ 25 × 100 = 140%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-015",
+   "c": "bar_percent_change 15",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[72,32,64,36,80,52]}]}\n```\n\nWhat is the percentage increase in the milk collection from March to May?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[72,32,64,36,80,52]}]}\n```\n\nমার্চ থেকে মে পর্যন্ত দুধ সংগ্রহ শতকরা কত বেড়েছে?"
+   },
+   "o": [
+    "25%",
+    "20%",
+    "16%",
+    "125%"
+   ],
+   "steps": [
+    {
+     "en": "The increase is 80 − 64 = 16.",
+     "bn": "বেড়েছে 80 − 64 = 16।"
+    },
+    {
+     "en": "Always divide by the old value: 16 ÷ 64 × 100 = 25%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 16 ÷ 64 × 100 = 25%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-016",
+   "c": "bar_percent_change 16",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of mobile phones a company sold (in thousands).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand phones\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[30,70,50,80,90,60]}]}\n```\n\nWhat is the percentage increase in the phone sale from 2022 to 2023?",
+    "bn": "বার গ্রাফে একটি কোম্পানির মোবাইল ফোন বিক্রি (হাজারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার ফোন\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[30,70,50,80,90,60]}]}\n```\n\n2022 থেকে 2023 পর্যন্ত ফোন বিক্রি শতকরা কত বেড়েছে?"
+   },
+   "o": [
+    "60%",
+    "37.5%",
+    "30%",
+    "160%"
+   ],
+   "steps": [
+    {
+     "en": "The increase is 80 − 50 = 30.",
+     "bn": "বেড়েছে 80 − 50 = 30।"
+    },
+    {
+     "en": "Always divide by the old value: 30 ÷ 50 × 100 = 60%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 30 ÷ 50 × 100 = 60%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-017",
+   "c": "bar_percent_change 17",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[75,65,35,90,45,50]}]}\n```\n\nWhat is the percentage decrease in the book sale from Monday to Friday?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[75,65,35,90,45,50]}]}\n```\n\nসোমবার থেকে শুক্রবার পর্যন্ত বই বিক্রি শতকরা কত কমেছে?"
+   },
+   "o": [
+    "40%",
+    "30%",
+    "60%",
+    "45%"
+   ],
+   "steps": [
+    {
+     "en": "The decrease is 75 − 45 = 30.",
+     "bn": "কমেছে 75 − 45 = 30।"
+    },
+    {
+     "en": "Always divide by the old value: 30 ÷ 75 × 100 = 40%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 30 ÷ 75 × 100 = 40%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-018",
+   "c": "bar_percent_change 18",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[80,72,48,52,68,64]}]}\n```\n\nWhat is the percentage decrease in the milk collection from January to May?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[80,72,48,52,68,64]}]}\n```\n\nজানুয়ারি থেকে মে পর্যন্ত দুধ সংগ্রহ শতকরা কত কমেছে?"
+   },
+   "o": [
+    "15%",
+    "12%",
+    "85%",
+    "20%"
+   ],
+   "steps": [
+    {
+     "en": "The decrease is 80 − 68 = 12.",
+     "bn": "কমেছে 80 − 68 = 12।"
+    },
+    {
+     "en": "Always divide by the old value: 12 ÷ 80 × 100 = 15%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 12 ÷ 80 × 100 = 15%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-019",
+   "c": "bar_percent_change 19",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of mobile phones a company sold (in thousands).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand phones\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[100,90,110,120,50,40]}]}\n```\n\nWhat is the percentage decrease in the phone sale from 2020 to 2025?",
+    "bn": "বার গ্রাফে একটি কোম্পানির মোবাইল ফোন বিক্রি (হাজারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার ফোন\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[100,90,110,120,50,40]}]}\n```\n\n2020 থেকে 2025 পর্যন্ত ফোন বিক্রি শতকরা কত কমেছে?"
+   },
+   "o": [
+    "60%",
+    "150%",
+    "40%",
+    "65%"
+   ],
+   "steps": [
+    {
+     "en": "The decrease is 100 − 40 = 60.",
+     "bn": "কমেছে 100 − 40 = 60।"
+    },
+    {
+     "en": "Always divide by the old value: 60 ÷ 100 × 100 = 60%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 60 ÷ 100 × 100 = 60%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-020",
+   "c": "bar_percent_change 20",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the rice production of a farm (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[100,400,380,320,340]}]}\n```\n\nWhat is the percentage decrease in the rice production from 2020 to 2023?",
+    "bn": "বার গ্রাফে একটি খামারের ধান উৎপাদন (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[100,400,380,320,340]}]}\n```\n\n2020 থেকে 2023 পর্যন্ত ধান উৎপাদন শতকরা কত কমেছে?"
+   },
+   "o": [
+    "15%",
+    "60%",
+    "85%",
+    "20%"
+   ],
+   "steps": [
+    {
+     "en": "The decrease is 400 − 340 = 60.",
+     "bn": "কমেছে 400 − 340 = 60।"
+    },
+    {
+     "en": "Always divide by the old value: 60 ÷ 400 × 100 = 15%.",
+     "bn": "সবসময় আগের মান দিয়ে ভাগ করো: 60 ÷ 400 × 100 = 15%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-021",
+   "c": "bar_percent_change 21",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[500,800,750,900,550]}]}\n```\n\nThe number of students in school S is what percent of the number of students in school R?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[500,800,750,900,550]}]}\n```\n\nS স্কুলের ছাত্রছাত্রীর সংখ্যা হল R স্কুলের ছাত্রছাত্রীর সংখ্যার শতকরা কত?"
+   },
+   "o": [
+    "120%",
+    "20%",
+    "125%",
+    "115%"
+   ],
+   "steps": [
+    {
+     "en": "The number after \"of\" goes below: 900 ÷ 750 × 100.",
+     "bn": "“কার শতকরা”, সেই সংখ্যা নিচে বসবে: 900 ÷ 750 × 100।"
+    },
+    {
+     "en": "This is 120%.",
+     "bn": "উত্তর 120%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-022",
+   "c": "bar_percent_change 22",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[36,80,64,24,40,72]}]}\n```\n\nThe milk collection in March is what percent of the milk collection in February?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[36,80,64,24,40,72]}]}\n```\n\nমার্চ মাসের দুধ সংগ্রহ হল ফেব্রুয়ারি মাসের দুধ সংগ্রহের শতকরা কত?"
+   },
+   "o": [
+    "80%",
+    "125%",
+    "20%",
+    "85%"
+   ],
+   "steps": [
+    {
+     "en": "The number after \"of\" goes below: 64 ÷ 80 × 100.",
+     "bn": "“কার শতকরা”, সেই সংখ্যা নিচে বসবে: 64 ÷ 80 × 100।"
+    },
+    {
+     "en": "This is 80%.",
+     "bn": "উত্তর 80%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-023",
+   "c": "bar_percent_change 23",
+   "d": 2,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of trees planted in five villages.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"trees\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[280,120,220,240,160]}]}\n```\n\nThe number of trees in village D is what percent of the number of trees in village E?",
+    "bn": "বার গ্রাফে পাঁচটি গ্রামে লাগানো গাছের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"গাছ\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[280,120,220,240,160]}]}\n```\n\nD গ্রামের গাছের সংখ্যা হল E গ্রামের গাছের সংখ্যার শতকরা কত?"
+   },
+   "o": [
+    "150%",
+    "50%",
+    "155%",
+    "145%"
+   ],
+   "steps": [
+    {
+     "en": "The number after \"of\" goes below: 240 ÷ 160 × 100.",
+     "bn": "“কার শতকরা”, সেই সংখ্যা নিচে বসবে: 240 ÷ 160 × 100।"
+    },
+    {
+     "en": "This is 150%.",
+     "bn": "উত্তর 150%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-024",
+   "c": "bar_percent_change 24",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[76,72,32,68,80,40]}]}\n```\n\nBy what percent is the milk collection in May more than the milk collection in March?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[76,72,32,68,80,40]}]}\n```\n\nমে মাসের দুধ সংগ্রহ মার্চ মাসের দুধ সংগ্রহের চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "150%",
+    "60%",
+    "250%",
+    "48%"
+   ],
+   "steps": [
+    {
+     "en": "Difference = 80 − 32 = 48.",
+     "bn": "পার্থক্য = 80 − 32 = 48।"
+    },
+    {
+     "en": "\"More than 32\" means 32 goes below: 48 ÷ 32 × 100 = 150%.",
+     "bn": "\"32-এর চেয়ে বেশি\" মানে নিচে 32: 48 ÷ 32 × 100 = 150%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-025",
+   "c": "bar_percent_change 25",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of trees planted in five villages.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"trees\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[120,80,160,220,200]}]}\n```\n\nBy what percent is the number of trees in village E more than the number of trees in village C?",
+    "bn": "বার গ্রাফে পাঁচটি গ্রামে লাগানো গাছের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"গাছ\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[120,80,160,220,200]}]}\n```\n\nE গ্রামের গাছের সংখ্যা C গ্রামের গাছের সংখ্যার চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "25%",
+    "20%",
+    "125%",
+    "40%"
+   ],
+   "steps": [
+    {
+     "en": "Difference = 200 − 160 = 40.",
+     "bn": "পার্থক্য = 200 − 160 = 40।"
+    },
+    {
+     "en": "\"More than 160\" means 160 goes below: 40 ÷ 160 × 100 = 25%.",
+     "bn": "\"160-এর চেয়ে বেশি\" মানে নিচে 160: 40 ÷ 160 × 100 = 25%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-026",
+   "c": "bar_percent_change 26",
+   "d": 3,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of mobile phones a company sold (in thousands).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand phones\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[50,80,90,40,120,100]}]}\n```\n\nBy what percent is the phone sale in 2021 more than the phone sale in 2023?",
+    "bn": "বার গ্রাফে একটি কোম্পানির মোবাইল ফোন বিক্রি (হাজারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার ফোন\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[50,80,90,40,120,100]}]}\n```\n\n2021 সালের ফোন বিক্রি 2023 সালের ফোন বিক্রির চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "100%",
+    "50%",
+    "200%",
+    "40%"
+   ],
+   "steps": [
+    {
+     "en": "Difference = 80 − 40 = 40.",
+     "bn": "পার্থক্য = 80 − 40 = 40।"
+    },
+    {
+     "en": "\"More than 40\" means 40 goes below: 40 ÷ 40 × 100 = 100%.",
+     "bn": "\"40-এর চেয়ে বেশি\" মানে নিচে 40: 40 ÷ 40 × 100 = 100%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-027",
+   "c": "bar_percent_change 27",
+   "d": 4,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the number of mobile phones a company sold (in thousands).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand phones\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[120,60,40,110,30,90]}]}\n```\n\nIn which year was the percentage increase in the phone sale over the previous year the highest?",
+    "bn": "বার গ্রাফে একটি কোম্পানির মোবাইল ফোন বিক্রি (হাজারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার ফোন\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\",\"2025\"],\"series\":[{\"values\":[120,60,40,110,30,90]}]}\n```\n\nকোন বছরে আগের বছরের তুলনায় ফোন বিক্রি শতকরা হারে সবচেয়ে বেশি বেড়েছে?"
+   },
+   "o": [
+    "2025",
+    "2023",
+    "2022",
+    "2021"
+   ],
+   "steps": [
+    {
+     "en": "Look only at the bars that went up. Percentage increase = increase ÷ previous value × 100.",
+     "bn": "শুধু যে বারগুলি বেড়েছে সেগুলি দেখো। শতকরা বৃদ্ধি = বৃদ্ধি ÷ আগের মান × 100।"
+    },
+    {
+     "en": "2025: 60 ÷ 30 × 100 = 200%.",
+     "bn": "2025: 60 ÷ 30 × 100 = 200%।"
+    },
+    {
+     "en": "2023: 70 ÷ 40 × 100 = 175%.",
+     "bn": "2023: 70 ÷ 40 × 100 = 175%।"
+    },
+    {
+     "en": "The highest is in 2025. The biggest jump in number is in 2023, but its previous value was bigger too.",
+     "bn": "সবচেয়ে বেশি 2025-এ। সংখ্যায় সবচেয়ে বেশি বেড়েছে 2023-এ, কিন্তু তার আগের মানও বড় ছিল।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-028",
+   "c": "bar_percent_change 28",
+   "d": 4,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[48,76,36,44,20,40]}]}\n```\n\nIn which month was the percentage increase in the milk collection over the previous month the highest?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[48,76,36,44,20,40]}]}\n```\n\nকোন মাসে আগের মাসের তুলনায় দুধ সংগ্রহ শতকরা হারে সবচেয়ে বেশি বেড়েছে?"
+   },
+   "o": [
+    "June",
+    "February",
+    "April",
+    "March"
+   ],
+   "obn": [
+    "জুন",
+    "ফেব্রুয়ারি",
+    "এপ্রিল",
+    "মার্চ"
+   ],
+   "steps": [
+    {
+     "en": "Look only at the bars that went up. Percentage increase = increase ÷ previous value × 100.",
+     "bn": "শুধু যে বারগুলি বেড়েছে সেগুলি দেখো। শতকরা বৃদ্ধি = বৃদ্ধি ÷ আগের মান × 100।"
+    },
+    {
+     "en": "June: 20 ÷ 20 × 100 = 100%.",
+     "bn": "জুন: 20 ÷ 20 × 100 = 100%।"
+    },
+    {
+     "en": "February: 28 ÷ 48 × 100 = about 58.33%.",
+     "bn": "ফেব্রুয়ারি: 28 ÷ 48 × 100 = প্রায় 58.33%।"
+    },
+    {
+     "en": "April: 8 ÷ 36 × 100 = about 22.22%.",
+     "bn": "এপ্রিল: 8 ÷ 36 × 100 = প্রায় 22.22%।"
+    },
+    {
+     "en": "The highest is in June. The biggest jump in number is in February, but its previous value was bigger too.",
+     "bn": "সবচেয়ে বেশি জুনে। সংখ্যায় সবচেয়ে বেশি বেড়েছে ফেব্রুয়ারিতে, কিন্তু তার আগের মানও বড় ছিল।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-029",
+   "c": "bar_percent_change 29",
+   "d": 4,
+   "sub": "bar_percent_change",
+   "pattern": "bar_percent_change",
+   "q": {
+    "en": "The bar graph shows the rice production of a farm (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[260,400,200,120,240]}]}\n```\n\nIn which year was the percentage increase in the rice production over the previous year the highest?",
+    "bn": "বার গ্রাফে একটি খামারের ধান উৎপাদন (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[260,400,200,120,240]}]}\n```\n\nকোন বছরে আগের বছরের তুলনায় ধান উৎপাদন শতকরা হারে সবচেয়ে বেশি বেড়েছে?"
+   },
+   "o": [
+    "2023",
+    "2020",
+    "2022",
+    "2021"
+   ],
+   "steps": [
+    {
+     "en": "Look only at the bars that went up. Percentage increase = increase ÷ previous value × 100.",
+     "bn": "শুধু যে বারগুলি বেড়েছে সেগুলি দেখো। শতকরা বৃদ্ধি = বৃদ্ধি ÷ আগের মান × 100।"
+    },
+    {
+     "en": "2023: 120 ÷ 120 × 100 = 100%.",
+     "bn": "2023: 120 ÷ 120 × 100 = 100%।"
+    },
+    {
+     "en": "2020: 140 ÷ 260 × 100 = about 53.85%.",
+     "bn": "2020: 140 ÷ 260 × 100 = প্রায় 53.85%।"
+    },
+    {
+     "en": "The highest is in 2023. The biggest jump in number is in 2020, but its previous value was bigger too.",
+     "bn": "সবচেয়ে বেশি 2023-এ। সংখ্যায় সবচেয়ে বেশি বেড়েছে 2020-এ, কিন্তু তার আগের মানও বড় ছিল।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-030",
+   "c": "bar_average_ratio 30",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the rice production of a farm (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[280,260,400,160,140]}]}\n```\n\nWhat is the average rice production per year?",
+    "bn": "বার গ্রাফে একটি খামারের ধান উৎপাদন (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"2019\",\"2020\",\"2021\",\"2022\",\"2023\"],\"series\":[{\"values\":[280,260,400,160,140]}]}\n```\n\nপ্রতি বছরে গড় ধান উৎপাদন কত?"
+   },
+   "o": [
+    "248 quintals",
+    "310 quintals",
+    "270 quintals",
+    "260 quintals"
+   ],
+   "obn": [
+    "248 কুইন্টাল",
+    "310 কুইন্টাল",
+    "270 কুইন্টাল",
+    "260 কুইন্টাল"
+   ],
+   "steps": [
+    {
+     "en": "Total = 280 + 260 + 400 + 160 + 140 = 1240.",
+     "bn": "মোট = 280 + 260 + 400 + 160 + 140 = 1240।"
+    },
+    {
+     "en": "There are 5 bars. Average = 1240 ÷ 5 = 248.",
+     "bn": "বার আছে 5টি। গড় = 1240 ÷ 5 = 248।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-031",
+   "c": "bar_average_ratio 31",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[30,25,75,70,65,35]}]}\n```\n\nWhat is the average book sale per day?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[30,25,75,70,65,35]}]}\n```\n\nপ্রতি দিনে গড় বই বিক্রি কত?"
+   },
+   "o": [
+    "50 books",
+    "60 books",
+    "65 books",
+    "55 books"
+   ],
+   "obn": [
+    "50টি বই",
+    "60টি বই",
+    "65টি বই",
+    "55টি বই"
+   ],
+   "steps": [
+    {
+     "en": "Total = 30 + 25 + 75 + 70 + 65 + 35 = 300.",
+     "bn": "মোট = 30 + 25 + 75 + 70 + 65 + 35 = 300।"
+    },
+    {
+     "en": "There are 6 bars. Average = 300 ÷ 6 = 50.",
+     "bn": "বার আছে 6টি। গড় = 300 ÷ 6 = 50।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-032",
+   "c": "bar_average_ratio 32",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[850,700,300,800,450]}]}\n```\n\nWhat is the average number of students per school?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[850,700,300,800,450]}]}\n```\n\nপ্রতি স্কুলে গড় ছাত্রছাত্রীর সংখ্যা কত?"
+   },
+   "o": [
+    "620 students",
+    "775 students",
+    "575 students",
+    "700 students"
+   ],
+   "obn": [
+    "620 জন",
+    "775 জন",
+    "575 জন",
+    "700 জন"
+   ],
+   "steps": [
+    {
+     "en": "Total = 850 + 700 + 300 + 800 + 450 = 3100.",
+     "bn": "মোট = 850 + 700 + 300 + 800 + 450 = 3100।"
+    },
+    {
+     "en": "There are 5 bars. Average = 3100 ÷ 5 = 620.",
+     "bn": "বার আছে 5টি। গড় = 3100 ÷ 5 = 620।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-033",
+   "c": "bar_average_ratio 33",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of books a shop sold in one week.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"books\",\"labels\":[\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\",\"Sat\"],\"series\":[{\"values\":[50,80,75,35,70,45]}]}\n```\n\nWhat is the ratio of the book sale on Thursday to the book sale on Friday?",
+    "bn": "বার গ্রাফে একটি দোকানে এক সপ্তাহে কত বই বিক্রি হয়েছে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"বই\",\"labels\":[\"সোম\",\"মঙ্গল\",\"বুধ\",\"বৃহঃ\",\"শুক্র\",\"শনি\"],\"series\":[{\"values\":[50,80,75,35,70,45]}]}\n```\n\nবৃহস্পতিবারের বই বিক্রি ও শুক্রবারের বই বিক্রির অনুপাত কত?"
+   },
+   "o": [
+    "1 : 2",
+    "2 : 1",
+    "1 : 3",
+    "2 : 3"
+   ],
+   "steps": [
+    {
+     "en": "Write them in the order asked: 35 : 70.",
+     "bn": "যে ক্রমে চাওয়া হয়েছে সেই ক্রমে লেখো: 35 : 70।"
+    },
+    {
+     "en": "Divide both by 35: 1 : 2.",
+     "bn": "দুটিকেই 35 দিয়ে ভাগ করো: 1 : 2।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-034",
+   "c": "bar_average_ratio 34",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[850,450,900,550,300]}]}\n```\n\nWhat is the ratio of the number of students in school S to the number of students in school T?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[850,450,900,550,300]}]}\n```\n\nS স্কুলের ছাত্রছাত্রীর সংখ্যা ও T স্কুলের ছাত্রছাত্রীর সংখ্যার অনুপাত কত?"
+   },
+   "o": [
+    "11 : 6",
+    "6 : 11",
+    "11 : 17",
+    "6 : 17"
+   ],
+   "steps": [
+    {
+     "en": "Write them in the order asked: 550 : 300.",
+     "bn": "যে ক্রমে চাওয়া হয়েছে সেই ক্রমে লেখো: 550 : 300।"
+    },
+    {
+     "en": "Divide both by 50: 11 : 6.",
+     "bn": "দুটিকেই 50 দিয়ে ভাগ করো: 11 : 6।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-035",
+   "c": "bar_average_ratio 35",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[76,20,60,32,80,72]}]}\n```\n\nWhat is the ratio of the milk collection in February to the milk collection in March?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[76,20,60,32,80,72]}]}\n```\n\nফেব্রুয়ারি মাসের দুধ সংগ্রহ ও মার্চ মাসের দুধ সংগ্রহের অনুপাত কত?"
+   },
+   "o": [
+    "1 : 3",
+    "3 : 1",
+    "1 : 4",
+    "3 : 4"
+   ],
+   "steps": [
+    {
+     "en": "Write them in the order asked: 20 : 60.",
+     "bn": "যে ক্রমে চাওয়া হয়েছে সেই ক্রমে লেখো: 20 : 60।"
+    },
+    {
+     "en": "Divide both by 20: 1 : 3.",
+     "bn": "দুটিকেই 20 দিয়ে ভাগ করো: 1 : 3।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-036",
+   "c": "bar_average_ratio 36",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of students in five schools.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[450,600,850,700,400]}]}\n```\n\nThe number of students in school Q is what percent of the total for all the schools?",
+    "bn": "বার গ্রাফে পাঁচটি স্কুলের ছাত্রছাত্রীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"জন\",\"labels\":[\"P\",\"Q\",\"R\",\"S\",\"T\"],\"series\":[{\"values\":[450,600,850,700,400]}]}\n```\n\nQ স্কুলের ছাত্রছাত্রীর সংখ্যা সব স্কুলের মোট ছাত্রছাত্রীর সংখ্যার শতকরা কত?"
+   },
+   "o": [
+    "20%",
+    "25%",
+    "15%",
+    "22%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 450 + 600 + 850 + 700 + 400 = 3000.",
+     "bn": "মোট = 450 + 600 + 850 + 700 + 400 = 3000।"
+    },
+    {
+     "en": "Share = 600 ÷ 3000 × 100 = 20%.",
+     "bn": "অংশ = 600 ÷ 3000 × 100 = 20%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-037",
+   "c": "bar_average_ratio 37",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the milk collected each month by a dairy co-operative (in thousand litres).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"thousand litres\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\"],\"series\":[{\"values\":[32,60,36,56,40,76]}]}\n```\n\nThe milk collection in February is what percent of the total for all the months?",
+    "bn": "বার গ্রাফে একটি দুগ্ধ সমবায়ের প্রতি মাসের দুধ সংগ্রহ (হাজার লিটারে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"হাজার লিটার\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\",\"জুন\"],\"series\":[{\"values\":[32,60,36,56,40,76]}]}\n```\n\nফেব্রুয়ারি মাসের দুধ সংগ্রহ সব মাসের মোট দুধ সংগ্রহের শতকরা কত?"
+   },
+   "o": [
+    "20%",
+    "25%",
+    "15%",
+    "22%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 32 + 60 + 36 + 56 + 40 + 76 = 300.",
+     "bn": "মোট = 32 + 60 + 36 + 56 + 40 + 76 = 300।"
+    },
+    {
+     "en": "Share = 60 ÷ 300 × 100 = 20%.",
+     "bn": "অংশ = 60 ÷ 300 × 100 = 20%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-038",
+   "c": "bar_average_ratio 38",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of trees planted in five villages.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"trees\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[260,320,220,80,120]}]}\n```\n\nThe number of trees in village B is what percent of the total for all the villages?",
+    "bn": "বার গ্রাফে পাঁচটি গ্রামে লাগানো গাছের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"গাছ\",\"labels\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"series\":[{\"values\":[260,320,220,80,120]}]}\n```\n\nB গ্রামের গাছের সংখ্যা সব গ্রামের মোট গাছের সংখ্যার শতকরা কত?"
+   },
+   "o": [
+    "32%",
+    "20%",
+    "37%",
+    "27%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 260 + 320 + 220 + 80 + 120 = 1000.",
+     "bn": "মোট = 260 + 320 + 220 + 80 + 120 = 1000।"
+    },
+    {
+     "en": "Share = 320 ÷ 1000 × 100 = 32%.",
+     "bn": "অংশ = 320 ÷ 1000 × 100 = 32%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-039",
+   "c": "bar_average_ratio 39",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of boys and girls in five classes of a school.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"VI\",\"VII\",\"VIII\",\"IX\",\"X\"],\"series\":[{\"name\":\"Boys\",\"values\":[30,45,40,40,55]},{\"name\":\"Girls\",\"values\":[50,50,55,60,55]}]}\n```\n\nWhat is the ratio of the total number of boys to the total number of girls in the five classes?",
+    "bn": "বার গ্রাফে একটি স্কুলের পাঁচটি শ্রেণির ছেলে ও মেয়ের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"ছাত্রছাত্রী\",\"labels\":[\"VI\",\"VII\",\"VIII\",\"IX\",\"X\"],\"series\":[{\"name\":\"ছেলে\",\"values\":[30,45,40,40,55]},{\"name\":\"মেয়ে\",\"values\":[50,50,55,60,55]}]}\n```\n\nপাঁচটি শ্রেণি মিলিয়ে মোট ছেলের সংখ্যা ও মোট মেয়ের সংখ্যার অনুপাত কত?"
+   },
+   "o": [
+    "7 : 9",
+    "9 : 7",
+    "3 : 5",
+    "7 : 16"
+   ],
+   "steps": [
+    {
+     "en": "Total of Boys: 30 + 45 + 40 + 40 + 55 = 210.",
+     "bn": "ছেলে, মোট: 30 + 45 + 40 + 40 + 55 = 210।"
+    },
+    {
+     "en": "Total of Girls: 50 + 50 + 55 + 60 + 55 = 270.",
+     "bn": "মেয়ে, মোট: 50 + 50 + 55 + 60 + 55 = 270।"
+    },
+    {
+     "en": "Ratio = 210 : 270 = 7 : 9.",
+     "bn": "অনুপাত = 210 : 270 = 7 : 9।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-040",
+   "c": "bar_average_ratio 40",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the income and expenditure of a company (in lakh rupees).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"lakh rupees\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\"],\"series\":[{\"name\":\"Income\",\"values\":[85,80,40,70,25]},{\"name\":\"Expenditure\",\"values\":[60,35,35,60,20]}]}\n```\n\nWhat is the ratio of the total income to the total expenditure in the five years?",
+    "bn": "বার গ্রাফে একটি কোম্পানির আয় ও ব্যয় (লক্ষ টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"লক্ষ টাকা\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\"],\"series\":[{\"name\":\"আয়\",\"values\":[85,80,40,70,25]},{\"name\":\"ব্যয়\",\"values\":[60,35,35,60,20]}]}\n```\n\nপাঁচ বছর মিলিয়ে মোট আয় ও মোট ব্যয়ের অনুপাত কত?"
+   },
+   "o": [
+    "10 : 7",
+    "7 : 10",
+    "17 : 12",
+    "10 : 17"
+   ],
+   "steps": [
+    {
+     "en": "Total of Income: 85 + 80 + 40 + 70 + 25 = 300.",
+     "bn": "আয়, মোট: 85 + 80 + 40 + 70 + 25 = 300।"
+    },
+    {
+     "en": "Total of Expenditure: 60 + 35 + 35 + 60 + 20 = 210.",
+     "bn": "ব্যয়, মোট: 60 + 35 + 35 + 60 + 20 = 210।"
+    },
+    {
+     "en": "Ratio = 300 : 210 = 10 : 7.",
+     "bn": "অনুপাত = 300 : 210 = 10 : 7।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-041",
+   "c": "bar_average_ratio 41",
+   "d": 3,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the wheat and rice sold by a store (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\"],\"series\":[{\"name\":\"Wheat\",\"values\":[72,60,48,20,40]},{\"name\":\"Rice\",\"values\":[80,56,32,64,32]}]}\n```\n\nWhat is the ratio of the total sale of wheat to the total sale of rice in the five months?",
+    "bn": "বার গ্রাফে একটি দোকানের গম ও চাল বিক্রি (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\"],\"series\":[{\"name\":\"গম\",\"values\":[72,60,48,20,40]},{\"name\":\"চাল\",\"values\":[80,56,32,64,32]}]}\n```\n\nপাঁচ মাস মিলিয়ে মোট গম বিক্রি ও মোট চাল বিক্রির অনুপাত কত?"
+   },
+   "o": [
+    "10 : 11",
+    "11 : 10",
+    "9 : 10",
+    "10 : 21"
+   ],
+   "steps": [
+    {
+     "en": "Total of Wheat: 72 + 60 + 48 + 20 + 40 = 240.",
+     "bn": "গম, মোট: 72 + 60 + 48 + 20 + 40 = 240।"
+    },
+    {
+     "en": "Total of Rice: 80 + 56 + 32 + 64 + 32 = 264.",
+     "bn": "চাল, মোট: 80 + 56 + 32 + 64 + 32 = 264।"
+    },
+    {
+     "en": "Ratio = 240 : 264 = 10 : 11.",
+     "bn": "অনুপাত = 240 : 264 = 10 : 11।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-042",
+   "c": "bar_average_ratio 42",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the income and expenditure of a company (in lakh rupees).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"lakh rupees\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\"],\"series\":[{\"name\":\"Income\",\"values\":[60,85,85,80,65]},{\"name\":\"Expenditure\",\"values\":[40,20,80,65,40]}]}\n```\n\nIn which year was the profit (income minus expenditure) the greatest?",
+    "bn": "বার গ্রাফে একটি কোম্পানির আয় ও ব্যয় (লক্ষ টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"লক্ষ টাকা\",\"labels\":[\"2020\",\"2021\",\"2022\",\"2023\",\"2024\"],\"series\":[{\"name\":\"আয়\",\"values\":[60,85,85,80,65]},{\"name\":\"ব্যয়\",\"values\":[40,20,80,65,40]}]}\n```\n\nকোন বছরে লাভ (আয় থেকে ব্যয় বাদ) সবচেয়ে বেশি?"
+   },
+   "o": [
+    "2021",
+    "2024",
+    "2020",
+    "2023"
+   ],
+   "steps": [
+    {
+     "en": "Find the difference of the two bars each time.",
+     "bn": "প্রতিবার দুটি বারের পার্থক্য বের করো।"
+    },
+    {
+     "en": "2020: 20, 2021: 65, 2022: 5, 2023: 15, 2024: 25.",
+     "bn": "2020: 20, 2021: 65, 2022: 5, 2023: 15, 2024: 25।"
+    },
+    {
+     "en": "The greatest is 65, for 2021.",
+     "bn": "সবচেয়ে বেশি 65, অর্থাৎ 2021।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-043",
+   "c": "bar_average_ratio 43",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the wheat and rice sold by a store (in quintals).\n\n```chart\n{\"type\":\"bar\",\"unit\":\"quintals\",\"labels\":[\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\"],\"series\":[{\"name\":\"Wheat\",\"values\":[72,36,36,64,72]},{\"name\":\"Rice\",\"values\":[68,72,36,60,56]}]}\n```\n\nIn which month was the difference between the sales of wheat and rice the greatest?",
+    "bn": "বার গ্রাফে একটি দোকানের গম ও চাল বিক্রি (কুইন্টালে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"কুইন্টাল\",\"labels\":[\"জানু\",\"ফেব\",\"মার্চ\",\"এপ্রিল\",\"মে\"],\"series\":[{\"name\":\"গম\",\"values\":[72,36,36,64,72]},{\"name\":\"চাল\",\"values\":[68,72,36,60,56]}]}\n```\n\nকোন মাসে গম ও চাল বিক্রির পার্থক্য সবচেয়ে বেশি?"
+   },
+   "o": [
+    "February",
+    "May",
+    "January",
+    "April"
+   ],
+   "obn": [
+    "ফেব্রুয়ারি",
+    "মে",
+    "জানুয়ারি",
+    "এপ্রিল"
+   ],
+   "steps": [
+    {
+     "en": "Find the difference of the two bars each time.",
+     "bn": "প্রতিবার দুটি বারের পার্থক্য বের করো।"
+    },
+    {
+     "en": "January: 4, February: 36, March: 0, April: 4, May: 16.",
+     "bn": "জানুয়ারি: 4, ফেব্রুয়ারি: 36, মার্চ: 0, এপ্রিল: 4, মে: 16।"
+    },
+    {
+     "en": "The greatest is 36, for February.",
+     "bn": "সবচেয়ে বেশি 36, অর্থাৎ ফেব্রুয়ারি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-044",
+   "c": "bar_average_ratio 44",
+   "d": 2,
+   "sub": "bar_average_ratio",
+   "pattern": "bar_average_ratio",
+   "q": {
+    "en": "The bar graph shows the number of boys and girls in five classes of a school.\n\n```chart\n{\"type\":\"bar\",\"unit\":\"students\",\"labels\":[\"VI\",\"VII\",\"VIII\",\"IX\",\"X\"],\"series\":[{\"name\":\"Boys\",\"values\":[25,20,20,55,50]},{\"name\":\"Girls\",\"values\":[50,30,55,55,55]}]}\n```\n\nIn which class was the difference between the number of boys and girls the greatest?",
+    "bn": "বার গ্রাফে একটি স্কুলের পাঁচটি শ্রেণির ছেলে ও মেয়ের সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"bar\",\"unit\":\"ছাত্রছাত্রী\",\"labels\":[\"VI\",\"VII\",\"VIII\",\"IX\",\"X\"],\"series\":[{\"name\":\"ছেলে\",\"values\":[25,20,20,55,50]},{\"name\":\"মেয়ে\",\"values\":[50,30,55,55,55]}]}\n```\n\nকোন শ্রেণিতে ছেলে ও মেয়ের সংখ্যার পার্থক্য সবচেয়ে বেশি?"
+   },
+   "o": [
+    "Class VIII",
+    "Class VI",
+    "Class VII",
+    "Class X"
+   ],
+   "obn": [
+    "VIII শ্রেণি",
+    "VI শ্রেণি",
+    "VII শ্রেণি",
+    "X শ্রেণি"
+   ],
+   "steps": [
+    {
+     "en": "Find the difference of the two bars each time.",
+     "bn": "প্রতিবার দুটি বারের পার্থক্য বের করো।"
+    },
+    {
+     "en": "Class VI: 25, Class VII: 10, Class VIII: 35, Class IX: 0, Class X: 5.",
+     "bn": "VI শ্রেণি: 25, VII শ্রেণি: 10, VIII শ্রেণি: 35, IX শ্রেণি: 0, X শ্রেণি: 5।"
+    },
+    {
+     "en": "The greatest is 35, for Class VIII.",
+     "bn": "সবচেয়ে বেশি 35, অর্থাৎ VIII শ্রেণি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-045",
+   "c": "pie_value_from_angle 45",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[80,30,60,100,90]}\n```\n\nThe monthly income is 23400 rupees. What is the money for food?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[80,30,60,100,90]}\n```\n\nমাসিক আয় 23400 টাকা। খাবার খাতে বরাদ্দ কত?"
+   },
+   "o": [
+    "5200 rupees",
+    "18720 rupees",
+    "5850 rupees",
+    "4550 rupees"
+   ],
+   "obn": [
+    "5200 টাকা",
+    "18720 টাকা",
+    "5850 টাকা",
+    "4550 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "The whole circle is 360° and stands for 23400. The slice is 80°.",
+     "bn": "পুরো বৃত্ত 360°, এটি 23400 বোঝায়। অংশটি 80°।"
+    },
+    {
+     "en": "Value = 80 ÷ 360 × 23400 = 5200.",
+     "bn": "মান = 80 ÷ 360 × 23400 = 5200।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-046",
+   "c": "pie_value_from_angle 46",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[90,80,60,100,30]}\n```\n\nThe total land is 540 hectares. What is the land used for the pond?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[90,80,60,100,30]}\n```\n\nমোট জমি 540 হেক্টর। পুকুরের জমি কত?"
+   },
+   "o": [
+    "45 hectares",
+    "162 hectares",
+    "60 hectares",
+    "30 hectares"
+   ],
+   "obn": [
+    "45 হেক্টর",
+    "162 হেক্টর",
+    "60 হেক্টর",
+    "30 হেক্টর"
+   ],
+   "steps": [
+    {
+     "en": "The whole circle is 360° and stands for 540. The slice is 30°.",
+     "bn": "পুরো বৃত্ত 360°, এটি 540 বোঝায়। অংশটি 30°।"
+    },
+    {
+     "en": "Value = 30 ÷ 360 × 540 = 45.",
+     "bn": "মান = 30 ÷ 360 × 540 = 45।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-047",
+   "c": "pie_value_from_angle 47",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[70,40,60,90,100]}\n```\n\nThe total number of students is 900. What is the number of students in the \"Bicycle\" part?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[70,40,60,90,100]}\n```\n\nমোট ছাত্রছাত্রীর সংখ্যা 900। \"সাইকেল\" অংশের ছাত্রছাত্রীর সংখ্যা কত?"
+   },
+   "o": [
+    "150 students",
+    "540 students",
+    "175 students",
+    "125 students"
+   ],
+   "obn": [
+    "150 জন",
+    "540 জন",
+    "175 জন",
+    "125 জন"
+   ],
+   "steps": [
+    {
+     "en": "The whole circle is 360° and stands for 900. The slice is 60°.",
+     "bn": "পুরো বৃত্ত 360°, এটি 900 বোঝায়। অংশটি 60°।"
+    },
+    {
+     "en": "Value = 60 ÷ 360 × 900 = 150.",
+     "bn": "মান = 60 ÷ 360 × 900 = 150।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-048",
+   "c": "pie_value_from_angle 48",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[50,70,80,130,30]}\n```\n\nThe total number of workers is 360. What is the number of workers in the Office department?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[50,70,80,130,30]}\n```\n\nমোট কর্মীর সংখ্যা 360। অফিস বিভাগের কর্মীর সংখ্যা কত?"
+   },
+   "o": [
+    "130 workers",
+    "260 workers",
+    "140 workers",
+    "120 workers"
+   ],
+   "obn": [
+    "130 জন",
+    "260 জন",
+    "140 জন",
+    "120 জন"
+   ],
+   "steps": [
+    {
+     "en": "The whole circle is 360° and stands for 360. The slice is 130°.",
+     "bn": "পুরো বৃত্ত 360°, এটি 360 বোঝায়। অংশটি 130°।"
+    },
+    {
+     "en": "Value = 130 ÷ 360 × 360 = 130.",
+     "bn": "মান = 130 ÷ 360 × 360 = 130।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-049",
+   "c": "pie_value_from_angle 49",
+   "d": 3,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[70,50,30,130,80]}\n```\n\nThe land used for mustard is 130 hectares. What is the total land?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[70,50,30,130,80]}\n```\n\nসর্ষের জমি 130 হেক্টর। মোট জমি কত?"
+   },
+   "o": [
+    "360 hectares",
+    "100 hectares",
+    "180 hectares",
+    "230 hectares"
+   ],
+   "obn": [
+    "360 হেক্টর",
+    "100 হেক্টর",
+    "180 হেক্টর",
+    "230 হেক্টর"
+   ],
+   "steps": [
+    {
+     "en": "130° stands for 130.",
+     "bn": "130° বোঝায় 130।"
+    },
+    {
+     "en": "So 360° stands for 130 × 360 ÷ 130 = 360.",
+     "bn": "তাহলে 360° বোঝায় 130 × 360 ÷ 130 = 360।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-050",
+   "c": "pie_value_from_angle 50",
+   "d": 3,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[120,40,60,50,90]}\n```\n\nThe number of students in the \"Bus\" part is 540. What is the total number of students?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[120,40,60,50,90]}\n```\n\n\"বাস\" অংশের ছাত্রছাত্রীর সংখ্যা 540। মোট ছাত্রছাত্রীর সংখ্যা কত?"
+   },
+   "o": [
+    "1620 students",
+    "450 students",
+    "810 students",
+    "1080 students"
+   ],
+   "obn": [
+    "1620 জন",
+    "450 জন",
+    "810 জন",
+    "1080 জন"
+   ],
+   "steps": [
+    {
+     "en": "120° stands for 540.",
+     "bn": "120° বোঝায় 540।"
+    },
+    {
+     "en": "So 360° stands for 540 × 360 ÷ 120 = 1620.",
+     "bn": "তাহলে 360° বোঝায় 540 × 360 ÷ 120 = 1620।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-051",
+   "c": "pie_value_from_angle 51",
+   "d": 3,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[110,70,80,40,60]}\n```\n\nThe number of workers in the Security department is 80. What is the total number of workers?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[110,70,80,40,60]}\n```\n\nনিরাপত্তা বিভাগের কর্মীর সংখ্যা 80। মোট কর্মীর সংখ্যা কত?"
+   },
+   "o": [
+    "480 workers",
+    "240 workers",
+    "400 workers",
+    "600 workers"
+   ],
+   "obn": [
+    "480 জন",
+    "240 জন",
+    "400 জন",
+    "600 জন"
+   ],
+   "steps": [
+    {
+     "en": "60° stands for 80.",
+     "bn": "60° বোঝায় 80।"
+    },
+    {
+     "en": "So 360° stands for 80 × 360 ÷ 60 = 480.",
+     "bn": "তাহলে 360° বোঝায় 80 × 360 ÷ 60 = 480।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-052",
+   "c": "pie_value_from_angle 52",
+   "d": 3,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[80,90,40,50,100]}\n```\n\nThe money for food is 6800 rupees. What is the monthly income?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[80,90,40,50,100]}\n```\n\nখাবার খাতে বরাদ্দ 6800 টাকা। মাসিক আয় কত?"
+   },
+   "o": [
+    "30600 rupees",
+    "8500 rupees",
+    "15300 rupees",
+    "23800 rupees"
+   ],
+   "obn": [
+    "30600 টাকা",
+    "8500 টাকা",
+    "15300 টাকা",
+    "23800 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "80° stands for 6800.",
+     "bn": "80° বোঝায় 6800।"
+    },
+    {
+     "en": "So 360° stands for 6800 × 360 ÷ 80 = 30600.",
+     "bn": "তাহলে 360° বোঝায় 6800 × 360 ÷ 80 = 30600।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-053",
+   "c": "pie_value_from_angle 53",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[25,20,15,5,35]}\n```\n\nWhat is the angle at the centre of the \"Other\" slice?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[25,20,15,5,35]}\n```\n\n\"অন্যান্য\" অংশের কেন্দ্রের কোণ কত?"
+   },
+   "o": [
+    "126°",
+    "63°",
+    "35°",
+    "234°"
+   ],
+   "steps": [
+    {
+     "en": "100% is the whole circle, 360°. So 1% is 3.6°.",
+     "bn": "100% মানে পুরো বৃত্ত, 360°। তাই 1% মানে 3.6°।"
+    },
+    {
+     "en": "35% = 35 × 3.6° = 126°.",
+     "bn": "35% = 35 × 3.6° = 126°।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-054",
+   "c": "pie_value_from_angle 54",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[40,15,5,10,30]}\n```\n\nWhat is the angle at the centre of the \"Packing\" slice?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[40,15,5,10,30]}\n```\n\n\"প্যাকিং\" অংশের কেন্দ্রের কোণ কত?"
+   },
+   "o": [
+    "54°",
+    "27°",
+    "15°",
+    "306°"
+   ],
+   "steps": [
+    {
+     "en": "100% is the whole circle, 360°. So 1% is 3.6°.",
+     "bn": "100% মানে পুরো বৃত্ত, 360°। তাই 1% মানে 3.6°।"
+    },
+    {
+     "en": "15% = 15 × 3.6° = 54°.",
+     "bn": "15% = 15 × 3.6° = 54°।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-055",
+   "c": "pie_value_from_angle 55",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[20,25,15,35,5]}\n```\n\nWhat is the angle at the centre of the \"Savings\" slice?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[20,25,15,35,5]}\n```\n\n\"সঞ্চয়\" অংশের কেন্দ্রের কোণ কত?"
+   },
+   "o": [
+    "18°",
+    "9°",
+    "5°",
+    "342°"
+   ],
+   "steps": [
+    {
+     "en": "100% is the whole circle, 360°. So 1% is 3.6°.",
+     "bn": "100% মানে পুরো বৃত্ত, 360°। তাই 1% মানে 3.6°।"
+    },
+    {
+     "en": "5% = 5 × 3.6° = 18°.",
+     "bn": "5% = 5 × 3.6° = 18°।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-056",
+   "c": "pie_value_from_angle 56",
+   "d": 2,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[20,35,10,5,30]}\n```\n\nWhat is the angle at the centre of the \"Mustard\" slice?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[20,35,10,5,30]}\n```\n\n\"সর্ষে\" অংশের কেন্দ্রের কোণ কত?"
+   },
+   "o": [
+    "18°",
+    "9°",
+    "5°",
+    "342°"
+   ],
+   "steps": [
+    {
+     "en": "100% is the whole circle, 360°. So 1% is 3.6°.",
+     "bn": "100% মানে পুরো বৃত্ত, 360°। তাই 1% মানে 3.6°।"
+    },
+    {
+     "en": "5% = 5 × 3.6° = 18°.",
+     "bn": "5% = 5 × 3.6° = 18°।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-057",
+   "c": "pie_value_from_angle 57",
+   "d": 1,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[20,10,25,40,5]}\n```\n\nThe total number of workers is 360. Find the number of workers in the Security department.",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[20,10,25,40,5]}\n```\n\nমোট কর্মীর সংখ্যা 360। নিরাপত্তা বিভাগের কর্মীর সংখ্যা বের করো।"
+   },
+   "o": [
+    "18 workers",
+    "36 workers",
+    "342 workers",
+    "9 workers"
+   ],
+   "obn": [
+    "18 জন",
+    "36 জন",
+    "342 জন",
+    "9 জন"
+   ],
+   "steps": [
+    {
+     "en": "The slice is 5% of 360.",
+     "bn": "অংশটি 360-এর 5%।"
+    },
+    {
+     "en": "5 ÷ 100 × 360 = 18.",
+     "bn": "5 ÷ 100 × 360 = 18।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-058",
+   "c": "pie_value_from_angle 58",
+   "d": 1,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[15,25,35,5,20]}\n```\n\nThe monthly income is 30600 rupees. Find the money for travel.",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[15,25,35,5,20]}\n```\n\nমাসিক আয় 30600 টাকা। যাতায়াত খাতে বরাদ্দ বের করো।"
+   },
+   "o": [
+    "1530 rupees",
+    "3060 rupees",
+    "29070 rupees",
+    "765 rupees"
+   ],
+   "obn": [
+    "1530 টাকা",
+    "3060 টাকা",
+    "29070 টাকা",
+    "765 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "The slice is 5% of 30600.",
+     "bn": "অংশটি 30600-এর 5%।"
+    },
+    {
+     "en": "5 ÷ 100 × 30600 = 1530.",
+     "bn": "5 ÷ 100 × 30600 = 1530।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-059",
+   "c": "pie_value_from_angle 59",
+   "d": 1,
+   "sub": "pie_value_from_angle",
+   "pattern": "pie_value_from_angle",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[20,5,10,40,25]}\n```\n\nThe total land is 300 hectares. Find the land used for mustard.",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[20,5,10,40,25]}\n```\n\nমোট জমি 300 হেক্টর। সর্ষের জমি বের করো।"
+   },
+   "o": [
+    "120 hectares",
+    "135 hectares",
+    "180 hectares",
+    "105 hectares"
+   ],
+   "obn": [
+    "120 হেক্টর",
+    "135 হেক্টর",
+    "180 হেক্টর",
+    "105 হেক্টর"
+   ],
+   "steps": [
+    {
+     "en": "The slice is 40% of 300.",
+     "bn": "অংশটি 300-এর 40%।"
+    },
+    {
+     "en": "40 ÷ 100 × 300 = 120.",
+     "bn": "40 ÷ 100 × 300 = 120।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-060",
+   "c": "pie_compare 60",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[120,80,90,30,40]}\n```\n\nThe monthly income is 23400 rupees. By how much is the money for food more than the money for savings?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[120,80,90,30,40]}\n```\n\nমাসিক আয় 23400 টাকা। খাবার খাতে বরাদ্দ সঞ্চয় খাতে বরাদ্দের চেয়ে কত বেশি?"
+   },
+   "o": [
+    "5200 rupees",
+    "7800 rupees",
+    "2600 rupees",
+    "10400 rupees"
+   ],
+   "obn": [
+    "5200 টাকা",
+    "7800 টাকা",
+    "2600 টাকা",
+    "10400 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "Subtract the angles first: 120° − 40° = 80°.",
+     "bn": "আগে কোণ দুটি বিয়োগ করো: 120° − 40° = 80°।"
+    },
+    {
+     "en": "Value = 80 ÷ 360 × 23400 = 5200.",
+     "bn": "মান = 80 ÷ 360 × 23400 = 5200।"
+    }
+   ],
+   "short": {
+    "en": "Subtract the angles first. Then only one multiplication is needed.",
+    "bn": "আগে কোণ বিয়োগ করলে একবারই গুণ করতে হয়।"
+   },
+   "time": 60
+  },
+  {
+   "k": "dch-061",
+   "c": "pie_compare 61",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[100,120,30,50,60]}\n```\n\nThe total land is 180 hectares. By how much is the land used for rice more than the land used for potato?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[100,120,30,50,60]}\n```\n\nমোট জমি 180 হেক্টর। ধানের জমি আলুর জমির চেয়ে কত বেশি?"
+   },
+   "o": [
+    "35 hectares",
+    "50 hectares",
+    "15 hectares",
+    "65 hectares"
+   ],
+   "obn": [
+    "35 হেক্টর",
+    "50 হেক্টর",
+    "15 হেক্টর",
+    "65 হেক্টর"
+   ],
+   "steps": [
+    {
+     "en": "Subtract the angles first: 100° − 30° = 70°.",
+     "bn": "আগে কোণ দুটি বিয়োগ করো: 100° − 30° = 70°।"
+    },
+    {
+     "en": "Value = 70 ÷ 360 × 180 = 35.",
+     "bn": "মান = 70 ÷ 360 × 180 = 35।"
+    }
+   ],
+   "short": {
+    "en": "Subtract the angles first. Then only one multiplication is needed.",
+    "bn": "আগে কোণ বিয়োগ করলে একবারই গুণ করতে হয়।"
+   },
+   "time": 60
+  },
+  {
+   "k": "dch-062",
+   "c": "pie_compare 62",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[120,80,40,30,90]}\n```\n\nThe total number of students is 1980. By how much is the number of students in the \"Bus\" part more than the number of students in the \"Other\" part?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[120,80,40,30,90]}\n```\n\nমোট ছাত্রছাত্রীর সংখ্যা 1980। \"বাস\" অংশের ছাত্রছাত্রীর সংখ্যা \"অন্যান্য\" অংশের ছাত্রছাত্রীর সংখ্যার চেয়ে কত বেশি?"
+   },
+   "o": [
+    "165 students",
+    "660 students",
+    "495 students",
+    "1155 students"
+   ],
+   "obn": [
+    "165 জন",
+    "660 জন",
+    "495 জন",
+    "1155 জন"
+   ],
+   "steps": [
+    {
+     "en": "Subtract the angles first: 120° − 90° = 30°.",
+     "bn": "আগে কোণ দুটি বিয়োগ করো: 120° − 90° = 30°।"
+    },
+    {
+     "en": "Value = 30 ÷ 360 × 1980 = 165.",
+     "bn": "মান = 30 ÷ 360 × 1980 = 165।"
+    }
+   ],
+   "short": {
+    "en": "Subtract the angles first. Then only one multiplication is needed.",
+    "bn": "আগে কোণ বিয়োগ করলে একবারই গুণ করতে হয়।"
+   },
+   "time": 60
+  },
+  {
+   "k": "dch-063",
+   "c": "pie_compare 63",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[40,60,100,30,130]}\n```\n\nThe total number of workers is 360. By how much is the number of workers in the Production department more than the number of workers in the Office department?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[40,60,100,30,130]}\n```\n\nমোট কর্মীর সংখ্যা 360। উৎপাদন বিভাগের কর্মীর সংখ্যা অফিস বিভাগের কর্মীর সংখ্যার চেয়ে কত বেশি?"
+   },
+   "o": [
+    "10 workers",
+    "40 workers",
+    "30 workers",
+    "70 workers"
+   ],
+   "obn": [
+    "10 জন",
+    "40 জন",
+    "30 জন",
+    "70 জন"
+   ],
+   "steps": [
+    {
+     "en": "Subtract the angles first: 40° − 30° = 10°.",
+     "bn": "আগে কোণ দুটি বিয়োগ করো: 40° − 30° = 10°।"
+    },
+    {
+     "en": "Value = 10 ÷ 360 × 360 = 10.",
+     "bn": "মান = 10 ÷ 360 × 360 = 10।"
+    }
+   ],
+   "short": {
+    "en": "Subtract the angles first. Then only one multiplication is needed.",
+    "bn": "আগে কোণ বিয়োগ করলে একবারই গুণ করতে হয়।"
+   },
+   "time": 60
+  },
+  {
+   "k": "dch-064",
+   "c": "pie_compare 64",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[25,20,30,10,15]}\n```\n\nBy what percent is the land used for wheat more than the land used for mustard?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[25,20,30,10,15]}\n```\n\nগমের জমি সর্ষের জমির চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "100%",
+    "10%",
+    "50%",
+    "200%"
+   ],
+   "steps": [
+    {
+     "en": "The slices are 20% and 10%. Their difference is 10.",
+     "bn": "অংশ দুটি 20% ও 10%। পার্থক্য 10।"
+    },
+    {
+     "en": "Divide by the one after \"than\": 10 ÷ 10 × 100 = 100%.",
+     "bn": "যার চেয়ে বেশি, তাকে দিয়ে ভাগ করো: 10 ÷ 10 × 100 = 100%।"
+    },
+    {
+     "en": "The total is not needed. The answer is not 10%, because that is a part of the whole circle.",
+     "bn": "মোট মান লাগবে না। উত্তর 10% নয়, কারণ সেটা পুরো বৃত্তের অংশ।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-065",
+   "c": "pie_compare 65",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[30,20,25,15,10]}\n```\n\nBy what percent is the number of students in the \"Bicycle\" part more than the number of students in the \"Other\" part?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[30,20,25,15,10]}\n```\n\n\"সাইকেল\" অংশের ছাত্রছাত্রীর সংখ্যা \"অন্যান্য\" অংশের ছাত্রছাত্রীর সংখ্যার চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "150%",
+    "15%",
+    "60%",
+    "250%"
+   ],
+   "steps": [
+    {
+     "en": "The slices are 25% and 10%. Their difference is 15.",
+     "bn": "অংশ দুটি 25% ও 10%। পার্থক্য 15।"
+    },
+    {
+     "en": "Divide by the one after \"than\": 15 ÷ 10 × 100 = 150%.",
+     "bn": "যার চেয়ে বেশি, তাকে দিয়ে ভাগ করো: 15 ÷ 10 × 100 = 150%।"
+    },
+    {
+     "en": "The total is not needed. The answer is not 15%, because that is a part of the whole circle.",
+     "bn": "মোট মান লাগবে না। উত্তর 15% নয়, কারণ সেটা পুরো বৃত্তের অংশ।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-066",
+   "c": "pie_compare 66",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[25,20,15,30,10]}\n```\n\nBy what percent is the number of workers in the Office department more than the number of workers in the Sales department?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[25,20,15,30,10]}\n```\n\nঅফিস বিভাগের কর্মীর সংখ্যা বিক্রয় বিভাগের কর্মীর সংখ্যার চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "100%",
+    "15%",
+    "50%",
+    "200%"
+   ],
+   "steps": [
+    {
+     "en": "The slices are 30% and 15%. Their difference is 15.",
+     "bn": "অংশ দুটি 30% ও 15%। পার্থক্য 15।"
+    },
+    {
+     "en": "Divide by the one after \"than\": 15 ÷ 15 × 100 = 100%.",
+     "bn": "যার চেয়ে বেশি, তাকে দিয়ে ভাগ করো: 15 ÷ 15 × 100 = 100%।"
+    },
+    {
+     "en": "The total is not needed. The answer is not 15%, because that is a part of the whole circle.",
+     "bn": "মোট মান লাগবে না। উত্তর 15% নয়, কারণ সেটা পুরো বৃত্তের অংশ।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-067",
+   "c": "pie_compare 67",
+   "d": 3,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[15,30,5,40,10]}\n```\n\nBy what percent is the money for food more than the money for savings?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"%\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[15,30,5,40,10]}\n```\n\nখাবার খাতে বরাদ্দ সঞ্চয় খাতে বরাদ্দের চেয়ে শতকরা কত বেশি?"
+   },
+   "o": [
+    "50%",
+    "5%",
+    "150%",
+    "60%"
+   ],
+   "steps": [
+    {
+     "en": "The slices are 15% and 10%. Their difference is 5.",
+     "bn": "অংশ দুটি 15% ও 10%। পার্থক্য 5।"
+    },
+    {
+     "en": "Divide by the one after \"than\": 5 ÷ 10 × 100 = 50%.",
+     "bn": "যার চেয়ে বেশি, তাকে দিয়ে ভাগ করো: 5 ÷ 10 × 100 = 50%।"
+    },
+    {
+     "en": "The total is not needed. The answer is not 5%, because that is a part of the whole circle.",
+     "bn": "মোট মান লাগবে না। উত্তর 5% নয়, কারণ সেটা পুরো বৃত্তের অংশ।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-068",
+   "c": "pie_compare 68",
+   "d": 2,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[100,110,80,30,40]}\n```\n\nWhat is the ratio of the number of students in the \"Bus\" part to the number of students in the \"Bicycle\" part?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[100,110,80,30,40]}\n```\n\n\"বাস\" অংশের ছাত্রছাত্রীর সংখ্যা ও \"সাইকেল\" অংশের ছাত্রছাত্রীর সংখ্যার অনুপাত কত?"
+   },
+   "o": [
+    "5 : 4",
+    "4 : 5",
+    "5 : 9",
+    "3 : 2"
+   ],
+   "steps": [
+    {
+     "en": "The ratio of the values is the same as the ratio of the angles: 100 : 80.",
+     "bn": "মানের অনুপাত আর কোণের অনুপাত একই: 100 : 80।"
+    },
+    {
+     "en": "Divide both by 20: 5 : 4.",
+     "bn": "দুটিকে 20 দিয়ে ভাগ করো: 5 : 4।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-069",
+   "c": "pie_compare 69",
+   "d": 2,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[60,30,80,90,100]}\n```\n\nWhat is the ratio of the number of workers in the Packing department to the number of workers in the Office department?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[60,30,80,90,100]}\n```\n\nপ্যাকিং বিভাগের কর্মীর সংখ্যা ও অফিস বিভাগের কর্মীর সংখ্যার অনুপাত কত?"
+   },
+   "o": [
+    "1 : 3",
+    "3 : 1",
+    "1 : 4",
+    "2 : 3"
+   ],
+   "steps": [
+    {
+     "en": "The ratio of the values is the same as the ratio of the angles: 30 : 90.",
+     "bn": "মানের অনুপাত আর কোণের অনুপাত একই: 30 : 90।"
+    },
+    {
+     "en": "Divide both by 30: 1 : 3.",
+     "bn": "দুটিকে 30 দিয়ে ভাগ করো: 1 : 3।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-070",
+   "c": "pie_compare 70",
+   "d": 2,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[130,30,50,110,40]}\n```\n\nWhat is the ratio of the money for travel to the money for rent?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[130,30,50,110,40]}\n```\n\nযাতায়াত খাতে বরাদ্দ ও বাড়িভাড়া খাতে বরাদ্দের অনুপাত কত?"
+   },
+   "o": [
+    "11 : 3",
+    "3 : 11",
+    "11 : 14",
+    "4 : 1"
+   ],
+   "steps": [
+    {
+     "en": "The ratio of the values is the same as the ratio of the angles: 110 : 30.",
+     "bn": "মানের অনুপাত আর কোণের অনুপাত একই: 110 : 30।"
+    },
+    {
+     "en": "Divide both by 10: 11 : 3.",
+     "bn": "দুটিকে 10 দিয়ে ভাগ করো: 11 : 3।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-071",
+   "c": "pie_compare 71",
+   "d": 2,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[60,120,30,100,50]}\n```\n\nWhat is the ratio of the land used for potato to the land used for the pond?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[60,120,30,100,50]}\n```\n\nআলুর জমি ও পুকুরের জমির অনুপাত কত?"
+   },
+   "o": [
+    "3 : 5",
+    "5 : 3",
+    "3 : 8",
+    "4 : 5"
+   ],
+   "steps": [
+    {
+     "en": "The ratio of the values is the same as the ratio of the angles: 30 : 50.",
+     "bn": "মানের অনুপাত আর কোণের অনুপাত একই: 30 : 50।"
+    },
+    {
+     "en": "Divide both by 10: 3 : 5.",
+     "bn": "দুটিকে 10 দিয়ে ভাগ করো: 3 : 5।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-072",
+   "c": "pie_compare 72",
+   "d": 4,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows the number of workers in the five departments of a factory.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Production\",\"Packing\",\"Sales\",\"Office\",\"Security\"],\"values\":[50,80,40,120,70]}\n```\n\nThe number of workers in the Office department and the number of workers in the Production department together make 170. What is the number of workers in the Packing department?",
+    "bn": "পাই চার্টে একটি কারখানার পাঁচটি বিভাগের কর্মীর সংখ্যা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"উৎপাদন\",\"প্যাকিং\",\"বিক্রয়\",\"অফিস\",\"নিরাপত্তা\"],\"values\":[50,80,40,120,70]}\n```\n\nঅফিস বিভাগের কর্মীর সংখ্যা ও উৎপাদন বিভাগের কর্মীর সংখ্যা মিলিয়ে 170। প্যাকিং বিভাগের কর্মীর সংখ্যা কত?"
+   },
+   "o": [
+    "80 workers",
+    "90 workers",
+    "70 workers",
+    "100 workers"
+   ],
+   "obn": [
+    "80 জন",
+    "90 জন",
+    "70 জন",
+    "100 জন"
+   ],
+   "steps": [
+    {
+     "en": "Together the two slices are 120° + 50° = 170°, and this stands for 170.",
+     "bn": "দুটি অংশ মিলে 120° + 50° = 170°, এটি 170 বোঝায়।"
+    },
+    {
+     "en": "1° stands for 170 ÷ 170 = 1.",
+     "bn": "1° বোঝায় 170 ÷ 170 = 1।"
+    },
+    {
+     "en": "80° stands for 80 × 1 = 80.",
+     "bn": "80° বোঝায় 80 × 1 = 80।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-073",
+   "c": "pie_compare 73",
+   "d": 4,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how a family spends its monthly income.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Food\",\"Rent\",\"Education\",\"Travel\",\"Savings\"],\"values\":[70,80,30,130,50]}\n```\n\nThe money for travel and the money for food together make 12000 rupees. What is the money for education?",
+    "bn": "পাই চার্টে একটি পরিবারের মাসিক আয়ের খরচ দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"খাবার\",\"বাড়িভাড়া\",\"পড়াশোনা\",\"যাতায়াত\",\"সঞ্চয়\"],\"values\":[70,80,30,130,50]}\n```\n\nযাতায়াত খাতে বরাদ্দ ও খাবার খাতে বরাদ্দ মিলিয়ে 12000 টাকা। পড়াশোনা খাতে বরাদ্দ কত?"
+   },
+   "o": [
+    "1800 rupees",
+    "2400 rupees",
+    "1200 rupees",
+    "10200 rupees"
+   ],
+   "obn": [
+    "1800 টাকা",
+    "2400 টাকা",
+    "1200 টাকা",
+    "10200 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "Together the two slices are 130° + 70° = 200°, and this stands for 12000.",
+     "bn": "দুটি অংশ মিলে 130° + 70° = 200°, এটি 12000 বোঝায়।"
+    },
+    {
+     "en": "1° stands for 12000 ÷ 200 = 60.",
+     "bn": "1° বোঝায় 12000 ÷ 200 = 60।"
+    },
+    {
+     "en": "30° stands for 30 × 60 = 1800.",
+     "bn": "30° বোঝায় 30 × 60 = 1800।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-074",
+   "c": "pie_compare 74",
+   "d": 4,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the land of a farm is used.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Rice\",\"Wheat\",\"Potato\",\"Mustard\",\"Pond\"],\"values\":[60,50,40,110,100]}\n```\n\nThe land used for the pond and the land used for mustard together make 420 hectares. What is the land used for wheat?",
+    "bn": "পাই চার্টে একটি খামারের জমির ব্যবহার দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"ধান\",\"গম\",\"আলু\",\"সর্ষে\",\"পুকুর\"],\"values\":[60,50,40,110,100]}\n```\n\nপুকুরের জমি ও সর্ষের জমি মিলিয়ে 420 হেক্টর। গমের জমি কত?"
+   },
+   "o": [
+    "100 hectares",
+    "120 hectares",
+    "80 hectares",
+    "320 hectares"
+   ],
+   "obn": [
+    "100 হেক্টর",
+    "120 হেক্টর",
+    "80 হেক্টর",
+    "320 হেক্টর"
+   ],
+   "steps": [
+    {
+     "en": "Together the two slices are 100° + 110° = 210°, and this stands for 420.",
+     "bn": "দুটি অংশ মিলে 100° + 110° = 210°, এটি 420 বোঝায়।"
+    },
+    {
+     "en": "1° stands for 420 ÷ 210 = 2.",
+     "bn": "1° বোঝায় 420 ÷ 210 = 2।"
+    },
+    {
+     "en": "50° stands for 50 × 2 = 100.",
+     "bn": "50° বোঝায় 50 × 2 = 100।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-075",
+   "c": "pie_compare 75",
+   "d": 4,
+   "sub": "pie_compare",
+   "pattern": "pie_compare",
+   "q": {
+    "en": "The pie chart shows how the students of a college come to college.\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"Bus\",\"Train\",\"Bicycle\",\"Walking\",\"Other\"],\"values\":[30,70,50,90,120]}\n```\n\nThe number of students in the \"Bicycle\" part and the number of students in the \"Bus\" part together make 240. What is the number of students in the \"Other\" part?",
+    "bn": "পাই চার্টে একটি কলেজের ছাত্রছাত্রীরা কীভাবে কলেজে আসে তা দেখানো হয়েছে।\n\n```chart\n{\"type\":\"pie\",\"unit\":\"°\",\"labels\":[\"বাস\",\"ট্রেন\",\"সাইকেল\",\"হেঁটে\",\"অন্যান্য\"],\"values\":[30,70,50,90,120]}\n```\n\n\"সাইকেল\" অংশের ছাত্রছাত্রীর সংখ্যা ও \"বাস\" অংশের ছাত্রছাত্রীর সংখ্যা মিলিয়ে 240। \"অন্যান্য\" অংশের ছাত্রছাত্রীর সংখ্যা কত?"
+   },
+   "o": [
+    "360 students",
+    "390 students",
+    "330 students",
+    "720 students"
+   ],
+   "obn": [
+    "360 জন",
+    "390 জন",
+    "330 জন",
+    "720 জন"
+   ],
+   "steps": [
+    {
+     "en": "Together the two slices are 50° + 30° = 80°, and this stands for 240.",
+     "bn": "দুটি অংশ মিলে 50° + 30° = 80°, এটি 240 বোঝায়।"
+    },
+    {
+     "en": "1° stands for 240 ÷ 80 = 3.",
+     "bn": "1° বোঝায় 240 ÷ 80 = 3।"
+    },
+    {
+     "en": "120° stands for 120 × 3 = 360.",
+     "bn": "120° বোঝায় 120 × 3 = 360।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-076",
+   "c": "histogram_read 76",
+   "d": 1,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the marks of the students of a class.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[20,30,12,26,24]}\n```\n\nHow many students are there in all?",
+    "bn": "আয়তলেখে (histogram) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[20,30,12,26,24]}\n```\n\nমোট কতজন ছাত্রছাত্রী আছে?"
+   },
+   "o": [
+    "112 students",
+    "100 students",
+    "92 students",
+    "114 students"
+   ],
+   "obn": [
+    "112 জন",
+    "100 জন",
+    "92 জন",
+    "114 জন"
+   ],
+   "steps": [
+    {
+     "en": "Each bar shows how many are in that class. Add all the bars.",
+     "bn": "প্রতিটি বার বলে সেই শ্রেণিতে কতজন (বা কতগুলি) আছে। সব বার যোগ করো।"
+    },
+    {
+     "en": "20 + 30 + 12 + 26 + 24 = 112.",
+     "bn": "20 + 30 + 12 + 26 + 24 = 112।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-077",
+   "c": "histogram_read 77",
+   "d": 1,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[14,26,12,14,28]}\n```\n\nHow many workers are there in all?",
+    "bn": "আয়তলেখে (histogram) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[14,26,12,14,28]}\n```\n\nমোট কতজন শ্রমিক আছে?"
+   },
+   "o": [
+    "94 workers",
+    "82 workers",
+    "80 workers",
+    "96 workers"
+   ],
+   "obn": [
+    "94 জন",
+    "82 জন",
+    "80 জন",
+    "96 জন"
+   ],
+   "steps": [
+    {
+     "en": "Each bar shows how many are in that class. Add all the bars.",
+     "bn": "প্রতিটি বার বলে সেই শ্রেণিতে কতজন (বা কতগুলি) আছে। সব বার যোগ করো।"
+    },
+    {
+     "en": "14 + 26 + 12 + 14 + 28 = 94.",
+     "bn": "14 + 26 + 12 + 14 + 28 = 94।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-078",
+   "c": "histogram_read 78",
+   "d": 1,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[18,22,20,28,6]}\n```\n\nHow many goats are there in all?",
+    "bn": "আয়তলেখে (histogram) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[18,22,20,28,6]}\n```\n\nমোট কতগুলি ছাগল আছে?"
+   },
+   "o": [
+    "94 goats",
+    "88 goats",
+    "76 goats",
+    "96 goats"
+   ],
+   "obn": [
+    "94টি",
+    "88টি",
+    "76টি",
+    "96টি"
+   ],
+   "steps": [
+    {
+     "en": "Each bar shows how many are in that class. Add all the bars.",
+     "bn": "প্রতিটি বার বলে সেই শ্রেণিতে কতজন (বা কতগুলি) আছে। সব বার যোগ করো।"
+    },
+    {
+     "en": "18 + 22 + 20 + 28 + 6 = 94.",
+     "bn": "18 + 22 + 20 + 28 + 6 = 94।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-079",
+   "c": "histogram_read 79",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[4,4,26,22,30]}\n```\n\nHow many workers earn a wage of 400 rupees or more?",
+    "bn": "আয়তলেখে (histogram) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[4,4,26,22,30]}\n```\n\nকতজন শ্রমিক 400 টাকা বা তার বেশি মজুরি পান?"
+   },
+   "o": [
+    "78 workers",
+    "8 workers",
+    "52 workers",
+    "82 workers"
+   ],
+   "obn": [
+    "78 জন",
+    "8 জন",
+    "52 জন",
+    "82 জন"
+   ],
+   "steps": [
+    {
+     "en": "Take the class that starts at 400 and every class after it.",
+     "bn": "400 থেকে শুরু হওয়া শ্রেণি আর তার পরের সব শ্রেণি নাও।"
+    },
+    {
+     "en": "26 + 22 + 30 = 78.",
+     "bn": "26 + 22 + 30 = 78।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-080",
+   "c": "histogram_read 80",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[18,4,8,24,18]}\n```\n\nHow many goats weigh 25 kg or more?",
+    "bn": "আয়তলেখে (histogram) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[18,4,8,24,18]}\n```\n\nকতগুলি ছাগলের ওজন 25 কেজি বা তার বেশি?"
+   },
+   "o": [
+    "42 goats",
+    "30 goats",
+    "18 goats",
+    "50 goats"
+   ],
+   "obn": [
+    "42টি",
+    "30টি",
+    "18টি",
+    "50টি"
+   ],
+   "steps": [
+    {
+     "en": "Take the class that starts at 25 and every class after it.",
+     "bn": "25 থেকে শুরু হওয়া শ্রেণি আর তার পরের সব শ্রেণি নাও।"
+    },
+    {
+     "en": "24 + 18 = 42.",
+     "bn": "24 + 18 = 42।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-081",
+   "c": "histogram_read 81",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[22,30,6,14,20]}\n```\n\nHow many people are 40 years old or more?",
+    "bn": "আয়তলেখে (histogram) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[22,30,6,14,20]}\n```\n\nকতজন মানুষের বয়স 40 বছর বা তার বেশি?"
+   },
+   "o": [
+    "40 people",
+    "52 people",
+    "34 people",
+    "70 people"
+   ],
+   "obn": [
+    "40 জন",
+    "52 জন",
+    "34 জন",
+    "70 জন"
+   ],
+   "steps": [
+    {
+     "en": "Take the class that starts at 40 and every class after it.",
+     "bn": "40 থেকে শুরু হওয়া শ্রেণি আর তার পরের সব শ্রেণি নাও।"
+    },
+    {
+     "en": "6 + 14 + 20 = 40.",
+     "bn": "6 + 14 + 20 = 40।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-082",
+   "c": "histogram_read 82",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the marks of the students of a class.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[24,6,10,28,28]}\n```\n\nHow many students got 20 or more marks?",
+    "bn": "আয়তলেখে (histogram) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[24,6,10,28,28]}\n```\n\nকতজন ছাত্রছাত্রী 20 বা তার বেশি নম্বর পেয়েছে?"
+   },
+   "o": [
+    "66 students",
+    "30 students",
+    "56 students",
+    "72 students"
+   ],
+   "obn": [
+    "66 জন",
+    "30 জন",
+    "56 জন",
+    "72 জন"
+   ],
+   "steps": [
+    {
+     "en": "Take the class that starts at 20 and every class after it.",
+     "bn": "20 থেকে শুরু হওয়া শ্রেণি আর তার পরের সব শ্রেণি নাও।"
+    },
+    {
+     "en": "10 + 28 + 28 = 66.",
+     "bn": "10 + 28 + 28 = 66।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-083",
+   "c": "histogram_read 83",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[14,12,14,8,22]}\n```\n\nHow many goats weigh less than 20 kg?",
+    "bn": "আয়তলেখে (histogram) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[14,12,14,8,22]}\n```\n\nকতগুলি ছাগলের ওজন 20 কেজির কম?"
+   },
+   "o": [
+    "26 goats",
+    "44 goats",
+    "40 goats",
+    "14 goats"
+   ],
+   "obn": [
+    "26টি",
+    "44টি",
+    "40টি",
+    "14টি"
+   ],
+   "steps": [
+    {
+     "en": "Take only the classes that end at 20 or before.",
+     "bn": "যে শ্রেণিগুলি 20 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "14 + 12 = 26.",
+     "bn": "14 + 12 = 26।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-084",
+   "c": "histogram_read 84",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[20,28,26,28,6]}\n```\n\nHow many people are less than 40 years old?",
+    "bn": "আয়তলেখে (histogram) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[20,28,26,28,6]}\n```\n\nকতজন মানুষের বয়স 40 বছরের কম?"
+   },
+   "o": [
+    "48 people",
+    "60 people",
+    "74 people",
+    "20 people"
+   ],
+   "obn": [
+    "48 জন",
+    "60 জন",
+    "74 জন",
+    "20 জন"
+   ],
+   "steps": [
+    {
+     "en": "Take only the classes that end at 40 or before.",
+     "bn": "যে শ্রেণিগুলি 40 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "20 + 28 = 48.",
+     "bn": "20 + 28 = 48।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-085",
+   "c": "histogram_read 85",
+   "d": 2,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the marks of the students of a class.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[6,4,18,10,28]}\n```\n\nHow many students got less than 30 marks?",
+    "bn": "আয়তলেখে (histogram) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[6,4,18,10,28]}\n```\n\nকতজন ছাত্রছাত্রী 30-এর কম নম্বর পেয়েছে?"
+   },
+   "o": [
+    "28 students",
+    "38 students",
+    "10 students",
+    "18 students"
+   ],
+   "obn": [
+    "28 জন",
+    "38 জন",
+    "10 জন",
+    "18 জন"
+   ],
+   "steps": [
+    {
+     "en": "Take only the classes that end at 30 or before.",
+     "bn": "যে শ্রেণিগুলি 30 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "6 + 4 + 18 = 28.",
+     "bn": "6 + 4 + 18 = 28।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-086",
+   "c": "histogram_read 86",
+   "d": 3,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[28,22,4,28,30]}\n```\n\nWhat percent of the people are in the class 20–30?",
+    "bn": "আয়তলেখে (histogram) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[28,22,4,28,30]}\n```\n\nশতকরা কত মানুষ 20–30 শ্রেণিতে আছে?"
+   },
+   "o": [
+    "25%",
+    "28%",
+    "30%",
+    "20%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 28 + 22 + 4 + 28 + 30 = 112.",
+     "bn": "মোট = 28 + 22 + 4 + 28 + 30 = 112।"
+    },
+    {
+     "en": "The class 20–30 has 28. 28 ÷ 112 × 100 = 25%.",
+     "bn": "20–30 শ্রেণিতে 28। 28 ÷ 112 × 100 = 25%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-087",
+   "c": "histogram_read 87",
+   "d": 3,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the marks of the students of a class.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[28,26,22,22,6]}\n```\n\nWhat percent of the students are in the class 10–20?",
+    "bn": "আয়তলেখে (histogram) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[28,26,22,22,6]}\n```\n\nশতকরা কত ছাত্রছাত্রী 10–20 শ্রেণিতে আছে?"
+   },
+   "o": [
+    "25%",
+    "26%",
+    "30%",
+    "20%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 28 + 26 + 22 + 22 + 6 = 104.",
+     "bn": "মোট = 28 + 26 + 22 + 22 + 6 = 104।"
+    },
+    {
+     "en": "The class 10–20 has 26. 26 ÷ 104 × 100 = 25%.",
+     "bn": "10–20 শ্রেণিতে 26। 26 ÷ 104 × 100 = 25%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-088",
+   "c": "histogram_read 88",
+   "d": 3,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[30,28,10,12,20]}\n```\n\nWhat percent of the workers are in the class 350–400?",
+    "bn": "আয়তলেখে (histogram) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[30,28,10,12,20]}\n```\n\nশতকরা কত শ্রমিক 350–400 শ্রেণিতে আছে?"
+   },
+   "o": [
+    "28%",
+    "33%",
+    "23%",
+    "38%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 30 + 28 + 10 + 12 + 20 = 100.",
+     "bn": "মোট = 30 + 28 + 10 + 12 + 20 = 100।"
+    },
+    {
+     "en": "The class 350–400 has 28. 28 ÷ 100 × 100 = 28%.",
+     "bn": "350–400 শ্রেণিতে 28। 28 ÷ 100 × 100 = 28%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-089",
+   "c": "histogram_read 89",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the marks of the students of a class.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40],\"values\":[14,4,6,4]}\n```\n\nFind the mean marks using the middle values of the classes.",
+    "bn": "আয়তলেখে (histogram) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40],\"values\":[14,4,6,4]}\n```\n\nশ্রেণিমধ্যক ধরে গড় নম্বর বের করো।"
+   },
+   "o": [
+    "15 marks",
+    "10 marks",
+    "20 marks",
+    "17 marks"
+   ],
+   "obn": [
+    "15 নম্বর",
+    "10 নম্বর",
+    "20 নম্বর",
+    "17 নম্বর"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 5, 15, 25, 35.",
+     "bn": "শ্রেণিমধ্যক: 5, 15, 25, 35।"
+    },
+    {
+     "en": "Multiply each by its number: 14×5 + 4×15 + 6×25 + 4×35 = 420.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 14×5 + 4×15 + 6×25 + 4×35 = 420।"
+    },
+    {
+     "en": "Mean = 420 ÷ 28 = 15.",
+     "bn": "গড় = 420 ÷ 28 = 15।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-090",
+   "c": "histogram_read 90",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500],\"values\":[8,10,8,24]}\n```\n\nFind the mean daily wage using the middle values of the classes.",
+    "bn": "আয়তলেখে (histogram) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500],\"values\":[8,10,8,24]}\n```\n\nশ্রেণিমধ্যক ধরে গড় দৈনিক মজুরি বের করো।"
+   },
+   "o": [
+    "423 rupees",
+    "398 rupees",
+    "448 rupees",
+    "400 rupees"
+   ],
+   "obn": [
+    "423 টাকা",
+    "398 টাকা",
+    "448 টাকা",
+    "400 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 325, 375, 425, 475.",
+     "bn": "শ্রেণিমধ্যক: 325, 375, 425, 475।"
+    },
+    {
+     "en": "Multiply each by its number: 8×325 + 10×375 + 8×425 + 24×475 = 21150.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 8×325 + 10×375 + 8×425 + 24×475 = 21150।"
+    },
+    {
+     "en": "Mean = 21150 ÷ 50 = 423.",
+     "bn": "গড় = 21150 ÷ 50 = 423।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-091",
+   "c": "histogram_read 91",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30],\"values\":[6,16,28,10]}\n```\n\nFind the mean weight using the middle values of the classes.",
+    "bn": "আয়তলেখে (histogram) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30],\"values\":[6,16,28,10]}\n```\n\nশ্রেণিমধ্যক ধরে গড় ওজন বের করো।"
+   },
+   "o": [
+    "21 kg",
+    "18.5 kg",
+    "23.5 kg",
+    "20 kg"
+   ],
+   "obn": [
+    "21 কেজি",
+    "18.5 কেজি",
+    "23.5 কেজি",
+    "20 কেজি"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 12.5, 17.5, 22.5, 27.5.",
+     "bn": "শ্রেণিমধ্যক: 12.5, 17.5, 22.5, 27.5।"
+    },
+    {
+     "en": "Multiply each by its number: 6×12.5 + 16×17.5 + 28×22.5 + 10×27.5 = 1260.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 6×12.5 + 16×17.5 + 28×22.5 + 10×27.5 = 1260।"
+    },
+    {
+     "en": "Mean = 1260 ÷ 60 = 21.",
+     "bn": "গড় = 1260 ÷ 60 = 21।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-092",
+   "c": "histogram_read 92",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[16,6,4,14,28]}\n```\n\nWhich is the median class?",
+    "bn": "আয়তলেখে (histogram) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[16,6,4,14,28]}\n```\n\nকোনটি মধ্যমা শ্রেণি (median class)?"
+   },
+   "o": [
+    "450–500",
+    "500–550",
+    "400–450",
+    "350–400"
+   ],
+   "steps": [
+    {
+     "en": "Total = 68, so half of it is 34.",
+     "bn": "মোট = 68, তার অর্ধেক 34।"
+    },
+    {
+     "en": "Add the bars from the left: 16, 22, 26, 40, 68.",
+     "bn": "বাঁ দিক থেকে যোগ করে চলো: 16, 22, 26, 40, 68।"
+    },
+    {
+     "en": "The total first passes 34 in the class 450–500. The tallest bar, 500–550, is the modal class, not the median class.",
+     "bn": "যোগফল প্রথম 34 পার হয় 450–500 শ্রেণিতে। সবচেয়ে উঁচু বার 500–550 হল সংখ্যাগুরু শ্রেণি (modal class), মধ্যমা শ্রেণি নয়।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-093",
+   "c": "histogram_read 93",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[20,26,24,16,22]}\n```\n\nWhich is the median class?",
+    "bn": "আয়তলেখে (histogram) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[20,26,24,16,22]}\n```\n\nকোনটি মধ্যমা শ্রেণি (median class)?"
+   },
+   "o": [
+    "20–25",
+    "15–20",
+    "25–30",
+    "10–15"
+   ],
+   "steps": [
+    {
+     "en": "Total = 108, so half of it is 54.",
+     "bn": "মোট = 108, তার অর্ধেক 54।"
+    },
+    {
+     "en": "Add the bars from the left: 20, 46, 70, 86, 108.",
+     "bn": "বাঁ দিক থেকে যোগ করে চলো: 20, 46, 70, 86, 108।"
+    },
+    {
+     "en": "The total first passes 54 in the class 20–25. The tallest bar, 15–20, is the modal class, not the median class.",
+     "bn": "যোগফল প্রথম 54 পার হয় 20–25 শ্রেণিতে। সবচেয়ে উঁচু বার 15–20 হল সংখ্যাগুরু শ্রেণি (modal class), মধ্যমা শ্রেণি নয়।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-094",
+   "c": "histogram_read 94",
+   "d": 4,
+   "sub": "histogram_read",
+   "pattern": "histogram_read",
+   "q": {
+    "en": "The histogram shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"histogram\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[8,18,20,26,8]}\n```\n\nWhich is the median class?",
+    "bn": "আয়তলেখে (histogram) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"histogram\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[8,18,20,26,8]}\n```\n\nকোনটি মধ্যমা শ্রেণি (median class)?"
+   },
+   "o": [
+    "40–50",
+    "50–60",
+    "30–40",
+    "20–30"
+   ],
+   "steps": [
+    {
+     "en": "Total = 80, so half of it is 40.",
+     "bn": "মোট = 80, তার অর্ধেক 40।"
+    },
+    {
+     "en": "Add the bars from the left: 8, 26, 46, 72, 80.",
+     "bn": "বাঁ দিক থেকে যোগ করে চলো: 8, 26, 46, 72, 80।"
+    },
+    {
+     "en": "The total first passes 40 in the class 40–50. The tallest bar, 50–60, is the modal class, not the median class.",
+     "bn": "যোগফল প্রথম 40 পার হয় 40–50 শ্রেণিতে। সবচেয়ে উঁচু বার 50–60 হল সংখ্যাগুরু শ্রেণি (modal class), মধ্যমা শ্রেণি নয়।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-095",
+   "c": "frequency_polygon_read 95",
+   "d": 2,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the marks of the students of a class.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[4,8,6,22,6]}\n```\n\nThe classes all have width 10. Which class has the most students?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[4,8,6,22,6]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 10। কোন শ্রেণিতে সবচেয়ে বেশি ছাত্রছাত্রী আছে?"
+   },
+   "o": [
+    "30–40",
+    "35–45",
+    "25–35",
+    "10–20"
+   ],
+   "steps": [
+    {
+     "en": "The highest point stands above 35. In a frequency polygon this is the middle of the class.",
+     "bn": "সবচেয়ে উঁচু বিন্দু 35-এর উপরে। পরিসংখ্যা বহুভুজে এটি শ্রেণির শ্রেণিমধ্যক।"
+    },
+    {
+     "en": "Go half the width (5) to each side: 30 to 40.",
+     "bn": "দুদিকে দৈর্ঘ্যের অর্ধেক (5) যাও: 30 থেকে 40।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-096",
+   "c": "frequency_polygon_read 96",
+   "d": 2,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[18,22,10,4,18]}\n```\n\nThe classes all have width 50. Which class has the most workers?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[18,22,10,4,18]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 50। কোন শ্রেণিতে সবচেয়ে বেশি শ্রমিক আছে?"
+   },
+   "o": [
+    "350–400",
+    "375–425",
+    "325–375",
+    "300–350"
+   ],
+   "steps": [
+    {
+     "en": "The highest point stands above 375. In a frequency polygon this is the middle of the class.",
+     "bn": "সবচেয়ে উঁচু বিন্দু 375-এর উপরে। পরিসংখ্যা বহুভুজে এটি শ্রেণির শ্রেণিমধ্যক।"
+    },
+    {
+     "en": "Go half the width (25) to each side: 350 to 400.",
+     "bn": "দুদিকে দৈর্ঘ্যের অর্ধেক (25) যাও: 350 থেকে 400।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-097",
+   "c": "frequency_polygon_read 97",
+   "d": 2,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[20,26,12,30,18]}\n```\n\nThe classes all have width 5. Which class has the most goats?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[20,26,12,30,18]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 5। কোন শ্রেণিতে সবচেয়ে বেশি ছাগল আছে?"
+   },
+   "o": [
+    "25–30",
+    "27.5–32.5",
+    "22.5–27.5",
+    "15–20"
+   ],
+   "steps": [
+    {
+     "en": "The highest point stands above 27.5. In a frequency polygon this is the middle of the class.",
+     "bn": "সবচেয়ে উঁচু বিন্দু 27.5-এর উপরে। পরিসংখ্যা বহুভুজে এটি শ্রেণির শ্রেণিমধ্যক।"
+    },
+    {
+     "en": "Go half the width (2.5) to each side: 25 to 30.",
+     "bn": "দুদিকে দৈর্ঘ্যের অর্ধেক (2.5) যাও: 25 থেকে 30।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-098",
+   "c": "frequency_polygon_read 98",
+   "d": 2,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[22,4,28,26,18]}\n```\n\nThe classes all have width 10. Which class has the most people?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[22,4,28,26,18]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 10। কোন শ্রেণিতে সবচেয়ে বেশি মানুষ আছে?"
+   },
+   "o": [
+    "40–50",
+    "45–55",
+    "35–45",
+    "50–60"
+   ],
+   "steps": [
+    {
+     "en": "The highest point stands above 45. In a frequency polygon this is the middle of the class.",
+     "bn": "সবচেয়ে উঁচু বিন্দু 45-এর উপরে। পরিসংখ্যা বহুভুজে এটি শ্রেণির শ্রেণিমধ্যক।"
+    },
+    {
+     "en": "Go half the width (5) to each side: 40 to 50.",
+     "bn": "দুদিকে দৈর্ঘ্যের অর্ধেক (5) যাও: 40 থেকে 50।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-099",
+   "c": "frequency_polygon_read 99",
+   "d": 1,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[22,10,16,12,16]}\n```\n\nHow many workers are there in all?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[22,10,16,12,16]}\n```\n\nমোট কতজন শ্রমিক আছে?"
+   },
+   "o": [
+    "76 workers",
+    "66 workers",
+    "54 workers",
+    "78 workers"
+   ],
+   "obn": [
+    "76 জন",
+    "66 জন",
+    "54 জন",
+    "78 জন"
+   ],
+   "steps": [
+    {
+     "en": "Each point shows how many are in one class. Add the points.",
+     "bn": "প্রতিটি বিন্দু বলে একটি শ্রেণিতে কতজন (বা কতগুলি) আছে। সব যোগ করো।"
+    },
+    {
+     "en": "22 + 10 + 16 + 12 + 16 = 76.",
+     "bn": "22 + 10 + 16 + 12 + 16 = 76।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-100",
+   "c": "frequency_polygon_read 100",
+   "d": 1,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[4,18,20,28,8]}\n```\n\nHow many goats are there in all?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[4,18,20,28,8]}\n```\n\nমোট কতগুলি ছাগল আছে?"
+   },
+   "o": [
+    "78 goats",
+    "74 goats",
+    "80 goats",
+    "76 goats"
+   ],
+   "obn": [
+    "78টি",
+    "74টি",
+    "80টি",
+    "76টি"
+   ],
+   "steps": [
+    {
+     "en": "Each point shows how many are in one class. Add the points.",
+     "bn": "প্রতিটি বিন্দু বলে একটি শ্রেণিতে কতজন (বা কতগুলি) আছে। সব যোগ করো।"
+    },
+    {
+     "en": "4 + 18 + 20 + 28 + 8 = 78.",
+     "bn": "4 + 18 + 20 + 28 + 8 = 78।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-101",
+   "c": "frequency_polygon_read 101",
+   "d": 1,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[24,16,6,30,20]}\n```\n\nHow many people are there in all?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[24,16,6,30,20]}\n```\n\nমোট কতজন মানুষ আছে?"
+   },
+   "o": [
+    "96 people",
+    "90 people",
+    "72 people",
+    "98 people"
+   ],
+   "obn": [
+    "96 জন",
+    "90 জন",
+    "72 জন",
+    "98 জন"
+   ],
+   "steps": [
+    {
+     "en": "Each point shows how many are in one class. Add the points.",
+     "bn": "প্রতিটি বিন্দু বলে একটি শ্রেণিতে কতজন (বা কতগুলি) আছে। সব যোগ করো।"
+    },
+    {
+     "en": "24 + 16 + 6 + 30 + 20 = 96.",
+     "bn": "24 + 16 + 6 + 30 + 20 = 96।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-102",
+   "c": "frequency_polygon_read 102",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30,35],\"values\":[30,16,18,16,4]}\n```\n\nThe classes all have width 5. How many goats weigh less than 20 kg?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30,35],\"values\":[30,16,18,16,4]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 5। কতগুলি ছাগলের ওজন 20 কেজির কম?"
+   },
+   "o": [
+    "46 goats",
+    "38 goats",
+    "64 goats",
+    "30 goats"
+   ],
+   "obn": [
+    "46টি",
+    "38টি",
+    "64টি",
+    "30টি"
+   ],
+   "steps": [
+    {
+     "en": "The points stand at the middle values 12.5, 17.5, 22.5, 27.5, 32.5. So the classes are 10–15, 15–20, 20–25, 25–30, 30–35.",
+     "bn": "বিন্দুগুলি শ্রেণিমধ্যক 12.5, 17.5, 22.5, 27.5, 32.5-এর উপরে। তাই শ্রেণিগুলি 10–15, 15–20, 20–25, 25–30, 30–35।"
+    },
+    {
+     "en": "Take only the classes that end at 20 or before.",
+     "bn": "যে শ্রেণিগুলি 20 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "30 + 16 = 46.",
+     "bn": "30 + 16 = 46।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-103",
+   "c": "frequency_polygon_read 103",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[20,10,8,10,12]}\n```\n\nThe classes all have width 10. How many people are less than 50 years old?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[20,10,8,10,12]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 10। কতজন মানুষের বয়স 50 বছরের কম?"
+   },
+   "o": [
+    "38 people",
+    "22 people",
+    "48 people",
+    "30 people"
+   ],
+   "obn": [
+    "38 জন",
+    "22 জন",
+    "48 জন",
+    "30 জন"
+   ],
+   "steps": [
+    {
+     "en": "The points stand at the middle values 25, 35, 45, 55, 65. So the classes are 20–30, 30–40, 40–50, 50–60, 60–70.",
+     "bn": "বিন্দুগুলি শ্রেণিমধ্যক 25, 35, 45, 55, 65-এর উপরে। তাই শ্রেণিগুলি 20–30, 30–40, 40–50, 50–60, 60–70।"
+    },
+    {
+     "en": "Take only the classes that end at 50 or before.",
+     "bn": "যে শ্রেণিগুলি 50 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "20 + 10 + 8 = 38.",
+     "bn": "20 + 10 + 8 = 38।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-104",
+   "c": "frequency_polygon_read 104",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the marks of the students of a class.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[28,14,22,30,22]}\n```\n\nThe classes all have width 10. How many students got less than 30 marks?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[28,14,22,30,22]}\n```\n\nসব শ্রেণির দৈর্ঘ্য 10। কতজন ছাত্রছাত্রী 30-এর কম নম্বর পেয়েছে?"
+   },
+   "o": [
+    "64 students",
+    "52 students",
+    "94 students",
+    "42 students"
+   ],
+   "obn": [
+    "64 জন",
+    "52 জন",
+    "94 জন",
+    "42 জন"
+   ],
+   "steps": [
+    {
+     "en": "The points stand at the middle values 5, 15, 25, 35, 45. So the classes are 0–10, 10–20, 20–30, 30–40, 40–50.",
+     "bn": "বিন্দুগুলি শ্রেণিমধ্যক 5, 15, 25, 35, 45-এর উপরে। তাই শ্রেণিগুলি 0–10, 10–20, 20–30, 30–40, 40–50।"
+    },
+    {
+     "en": "Take only the classes that end at 30 or before.",
+     "bn": "যে শ্রেণিগুলি 30 বা তার আগে শেষ হয়, শুধু সেগুলি নাও।"
+    },
+    {
+     "en": "28 + 14 + 22 = 64.",
+     "bn": "28 + 14 + 22 = 64।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-105",
+   "c": "frequency_polygon_read 105",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the ages (in years) of the people in a village meeting.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Age (years)\",\"y\":\"Number of people\",\"edges\":[20,30,40,50,60,70],\"values\":[28,22,16,14,20]}\n```\n\nWhat percent of the people are in the class whose middle value is 25?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি গ্রামসভার মানুষদের বয়স (বছরে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"বয়স (বছর)\",\"y\":\"মানুষের সংখ্যা\",\"edges\":[20,30,40,50,60,70],\"values\":[28,22,16,14,20]}\n```\n\nযে শ্রেণির শ্রেণিমধ্যক 25, সেখানে শতকরা কত মানুষ আছে?"
+   },
+   "o": [
+    "28%",
+    "33%",
+    "23%",
+    "38%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 28 + 22 + 16 + 14 + 20 = 100.",
+     "bn": "মোট = 28 + 22 + 16 + 14 + 20 = 100।"
+    },
+    {
+     "en": "The point above 25 shows 28. 28 ÷ 100 × 100 = 28%.",
+     "bn": "25-এর উপরের বিন্দু 28। 28 ÷ 100 × 100 = 28%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-106",
+   "c": "frequency_polygon_read 106",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the marks of the students of a class.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40,50],\"values\":[30,14,16,10,30]}\n```\n\nWhat percent of the students are in the class whose middle value is 5?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40,50],\"values\":[30,14,16,10,30]}\n```\n\nযে শ্রেণির শ্রেণিমধ্যক 5, সেখানে শতকরা কত ছাত্রছাত্রী আছে?"
+   },
+   "o": [
+    "30%",
+    "35%",
+    "25%",
+    "40%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 30 + 14 + 16 + 10 + 30 = 100.",
+     "bn": "মোট = 30 + 14 + 16 + 10 + 30 = 100।"
+    },
+    {
+     "en": "The point above 5 shows 30. 30 ÷ 100 × 100 = 30%.",
+     "bn": "5-এর উপরের বিন্দু 30। 30 ÷ 100 × 100 = 30%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-107",
+   "c": "frequency_polygon_read 107",
+   "d": 3,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500,550],\"values\":[26,14,22,28,10]}\n```\n\nWhat percent of the workers are in the class whose middle value is 425?",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500,550],\"values\":[26,14,22,28,10]}\n```\n\nযে শ্রেণির শ্রেণিমধ্যক 425, সেখানে শতকরা কত শ্রমিক আছে?"
+   },
+   "o": [
+    "22%",
+    "27%",
+    "17%",
+    "32%"
+   ],
+   "steps": [
+    {
+     "en": "Total = 26 + 14 + 22 + 28 + 10 = 100.",
+     "bn": "মোট = 26 + 14 + 22 + 28 + 10 = 100।"
+    },
+    {
+     "en": "The point above 425 shows 22. 22 ÷ 100 × 100 = 22%.",
+     "bn": "425-এর উপরের বিন্দু 22। 22 ÷ 100 × 100 = 22%।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "dch-108",
+   "c": "frequency_polygon_read 108",
+   "d": 4,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the marks of the students of a class.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Marks\",\"y\":\"Number of students\",\"edges\":[0,10,20,30,40],\"values\":[16,8,14,22]}\n```\n\nFind the mean marks using the middle values of the classes.",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি ক্লাসের ছাত্রছাত্রীদের নম্বর দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"নম্বর\",\"y\":\"ছাত্রছাত্রীর সংখ্যা\",\"edges\":[0,10,20,30,40],\"values\":[16,8,14,22]}\n```\n\nশ্রেণিমধ্যক ধরে গড় নম্বর বের করো।"
+   },
+   "o": [
+    "22 marks",
+    "17 marks",
+    "27 marks",
+    "20 marks"
+   ],
+   "obn": [
+    "22 নম্বর",
+    "17 নম্বর",
+    "27 নম্বর",
+    "20 নম্বর"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 5, 15, 25, 35.",
+     "bn": "শ্রেণিমধ্যক: 5, 15, 25, 35।"
+    },
+    {
+     "en": "Multiply each by its number: 16×5 + 8×15 + 14×25 + 22×35 = 1320.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 16×5 + 8×15 + 14×25 + 22×35 = 1320।"
+    },
+    {
+     "en": "Mean = 1320 ÷ 60 = 22.",
+     "bn": "গড় = 1320 ÷ 60 = 22।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-109",
+   "c": "frequency_polygon_read 109",
+   "d": 4,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the daily wages (in rupees) of the workers of a workshop.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Daily wage (rupees)\",\"y\":\"Number of workers\",\"edges\":[300,350,400,450,500],\"values\":[4,8,16,12]}\n```\n\nFind the mean daily wage using the middle values of the classes.",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি কারখানার শ্রমিকদের দৈনিক মজুরি (টাকায়) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"দৈনিক মজুরি (টাকা)\",\"y\":\"শ্রমিকের সংখ্যা\",\"edges\":[300,350,400,450,500],\"values\":[4,8,16,12]}\n```\n\nশ্রেণিমধ্যক ধরে গড় দৈনিক মজুরি বের করো।"
+   },
+   "o": [
+    "420 rupees",
+    "395 rupees",
+    "445 rupees",
+    "400 rupees"
+   ],
+   "obn": [
+    "420 টাকা",
+    "395 টাকা",
+    "445 টাকা",
+    "400 টাকা"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 325, 375, 425, 475.",
+     "bn": "শ্রেণিমধ্যক: 325, 375, 425, 475।"
+    },
+    {
+     "en": "Multiply each by its number: 4×325 + 8×375 + 16×425 + 12×475 = 16800.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 4×325 + 8×375 + 16×425 + 12×475 = 16800।"
+    },
+    {
+     "en": "Mean = 16800 ÷ 40 = 420.",
+     "bn": "গড় = 16800 ÷ 40 = 420।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "dch-110",
+   "c": "frequency_polygon_read 110",
+   "d": 4,
+   "sub": "frequency_polygon_read",
+   "pattern": "frequency_polygon_read",
+   "q": {
+    "en": "The frequency polygon shows the weights (in kg) of the goats on a farm.\n\n```chart\n{\"type\":\"polygon\",\"x\":\"Weight (kg)\",\"y\":\"Number of goats\",\"edges\":[10,15,20,25,30],\"values\":[8,20,4,8]}\n```\n\nFind the mean weight using the middle values of the classes.",
+    "bn": "পরিসংখ্যা বহুভুজে (frequency polygon) একটি খামারের ছাগলদের ওজন (কেজিতে) দেখানো হয়েছে।\n\n```chart\n{\"type\":\"polygon\",\"x\":\"ওজন (কেজি)\",\"y\":\"ছাগলের সংখ্যা\",\"edges\":[10,15,20,25,30],\"values\":[8,20,4,8]}\n```\n\nশ্রেণিমধ্যক ধরে গড় ওজন বের করো।"
+   },
+   "o": [
+    "19 kg",
+    "16.5 kg",
+    "21.5 kg",
+    "20 kg"
+   ],
+   "obn": [
+    "19 কেজি",
+    "16.5 কেজি",
+    "21.5 কেজি",
+    "20 কেজি"
+   ],
+   "steps": [
+    {
+     "en": "Middle values: 12.5, 17.5, 22.5, 27.5.",
+     "bn": "শ্রেণিমধ্যক: 12.5, 17.5, 22.5, 27.5।"
+    },
+    {
+     "en": "Multiply each by its number: 8×12.5 + 20×17.5 + 4×22.5 + 8×27.5 = 760.",
+     "bn": "প্রতিটিকে তার সংখ্যা দিয়ে গুণ করো: 8×12.5 + 20×17.5 + 4×22.5 + 8×27.5 = 760।"
+    },
+    {
+     "en": "Mean = 760 ÷ 40 = 19.",
+     "bn": "গড় = 760 ÷ 40 = 19।"
+    }
+   ],
+   "time": 90
+  }
+ ]
+}

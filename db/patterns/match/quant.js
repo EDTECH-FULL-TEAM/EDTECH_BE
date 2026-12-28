@@ -7,6 +7,8 @@
  * linear_equation) are left untagged on purpose: a wrong tag would tell a
  * student they are weak at something they never practised.
  */
+const own = (topic) => Object.fromEntries(require(`../quant/${topic}`).patterns.map((p) => [p.key, { subtopics: [p.key] }]));
+
 module.exports = {
   percentage: {
     percent_of_number: { subtopics: ['percentage_of_number', 'percent_of_number'], stem: [/^what is \d+(\.\d+)?% of/i] },
@@ -105,8 +107,10 @@ module.exports = {
     rectangle_fencing: { subtopics: ['rectangle', 'square', 'cost'] },
     triangle_heron: { subtopics: ['triangle_area'] },
     circle_wheel: { subtopics: ['circumference', 'circle_area', 'circle', 'semicircle', 'wheel'] },
-    cuboid_surface: { subtopics: ['cube', 'cuboid'] },
-    cylinder_cone_sphere: { subtopics: ['cylinder_volume', 'cylinder', 'cone', 'sphere', 'combined_solid'] },
+    cuboid_surface: { subtopics: ['cube', 'cuboid', 'cuboid_solids'] },
+    cylinder_cone_sphere: { subtopics: ['cylinder_volume', 'cylinder', 'cone', 'sphere', 'combined_solid', 'combined_solids'] },
+    right_prism: { subtopics: ['right_prism'] },
+    pyramid: { subtopics: ['pyramid'] },
     hemisphere: { subtopics: ['hemisphere'] },
     rhombus_parallelogram_equilateral: { subtopics: ['rhombus_parallelogram_equilateral'] },
     path_area: { subtopics: ['path_area', 'path'] },
@@ -275,5 +279,10 @@ module.exports = {
     two_kinds_total: { subtopics: ['two_kinds_total'] },
     two_numbers_sum_diff_product: { subtopics: ['two_numbers_sum_diff_product'] },
     pairwise_totals: { subtopics: ['pairwise_totals'] },
+    linear_graphs: { subtopics: ['linear_graphs'] },
   },
+  // Chapters written with their patterns: a question's sub-topic is its pattern.
+  geometry: own('geometry'),
+  trigonometry: own('trigonometry'),
+  data_charts: own('data_charts'),
 };

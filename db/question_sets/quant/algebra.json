@@ -1,0 +1,1456 @@
+{
+ "subject": "quant",
+ "topic": "algebra",
+ "questions": [
+  {
+   "k": "lin-001",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "point on a line",
+   "d": 1,
+   "q": {
+    "en": "Which point lies on the line $y = 2x + 1$?",
+    "bn": "কোন বিন্দুটি $y = 2x + 1$ সরলরেখার উপর আছে?"
+   },
+   "o": [
+    "$(2, 5)$",
+    "$(5, 2)$",
+    "$(2, 4)$",
+    "$(1, 1)$"
+   ],
+   "steps": [
+    {
+     "en": "A point is on the line if its values make the equation true.",
+     "bn": "বিন্দুর মান বসালে সমীকরণ সত্য হলে বিন্দুটি রেখার উপর।"
+    },
+    {
+     "en": "At $x = 2$: $y = 2 \\times 2 + 1 = 5$.",
+     "bn": "$x = 2$ হলে: $y = 2 \\times 2 + 1 = 5$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "lin-002",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "y-intercept of a line",
+   "d": 1,
+   "q": {
+    "en": "Where does the line $y = 3x - 6$ cut the y-axis?",
+    "bn": "$y = 3x - 6$ রেখা y-অক্ষকে কোথায় ছেদ করে?"
+   },
+   "o": [
+    "$(0, -6)$",
+    "$(0, 6)$",
+    "$(-6, 0)$",
+    "$(2, 0)$"
+   ],
+   "steps": [
+    {
+     "en": "On the y-axis, $x = 0$.",
+     "bn": "y-অক্ষের উপর $x = 0$।"
+    },
+    {
+     "en": "$y = 0 - 6 = -6$, so the point is $(0, -6)$.",
+     "bn": "$y = 0 - 6 = -6$, তাই বিন্দু $(0, -6)$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "lin-003",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "x-intercept of a line",
+   "d": 1,
+   "q": {
+    "en": "Where does the line $2x + 3y = 12$ cut the x-axis?",
+    "bn": "$2x + 3y = 12$ রেখা x-অক্ষকে কোথায় ছেদ করে?"
+   },
+   "o": [
+    "$(6, 0)$",
+    "$(0, 6)$",
+    "$(4, 0)$",
+    "$(0, 4)$"
+   ],
+   "steps": [
+    {
+     "en": "On the x-axis, $y = 0$.",
+     "bn": "x-অক্ষের উপর $y = 0$।"
+    },
+    {
+     "en": "$2x = 12$, so $x = 6$.",
+     "bn": "$2x = 12$, তাই $x = 6$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "lin-004",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "line parallel to y-axis equation",
+   "d": 1,
+   "q": {
+    "en": "The graph of $x = 4$ is a straight line. Which statement about it is correct?",
+    "bn": "$x = 4$-এর লেখচিত্র একটা সরলরেখা। এর সম্বন্ধে কোন কথাটি ঠিক?"
+   },
+   "o": [
+    "It is parallel to the y-axis",
+    "It is parallel to the x-axis",
+    "It passes through the origin",
+    "It cuts the y-axis at 4"
+   ],
+   "obn": [
+    "এটি y-অক্ষের সমান্তরাল",
+    "এটি x-অক্ষের সমান্তরাল",
+    "এটি মূলবিন্দু দিয়ে যায়",
+    "এটি y-অক্ষকে 4-এ ছেদ করে"
+   ],
+   "steps": [
+    {
+     "en": "In $x = 4$, $x$ is always $4$ for every value of $y$.",
+     "bn": "$x = 4$ মানে $y$ যাই হোক, $x$ সবসময় $4$।"
+    },
+    {
+     "en": "So the line is upright, parallel to the y-axis.",
+     "bn": "তাই রেখাটি খাড়া, y-অক্ষের সমান্তরাল।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "lin-005",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "slope from equation in y form",
+   "d": 1,
+   "q": {
+    "en": "What is the slope of the line $y = -5x + 7$?",
+    "bn": "$y = -5x + 7$ রেখার ঢাল (slope) কত?"
+   },
+   "o": [
+    "$-5$",
+    "$5$",
+    "$7$",
+    "$-7$"
+   ],
+   "steps": [
+    {
+     "en": "In $y = mx + c$, the slope is $m$.",
+     "bn": "$y = mx + c$-তে ঢাল হল $m$।"
+    },
+    {
+     "en": "Here $m = -5$.",
+     "bn": "এখানে $m = -5$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "lin-006",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "slope between two points",
+   "d": 2,
+   "q": {
+    "en": "What is the slope of the line through $(1, 2)$ and $(4, 11)$?",
+    "bn": "$(1, 2)$ ও $(4, 11)$ বিন্দুগামী রেখার ঢাল কত?"
+   },
+   "o": [
+    "$3$",
+    "$\\frac{1}{3}$",
+    "$-3$",
+    "$9$"
+   ],
+   "steps": [
+    {
+     "en": "Slope = change in $y$ ÷ change in $x$.",
+     "bn": "ঢাল = $y$-এর পরিবর্তন ÷ $x$-এর পরিবর্তন।"
+    },
+    {
+     "en": "$\\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$.",
+     "bn": "$\\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-007",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "slope from general form",
+   "d": 2,
+   "q": {
+    "en": "What is the slope of the line $3x + 4y = 8$?",
+    "bn": "$3x + 4y = 8$ রেখার ঢাল কত?"
+   },
+   "o": [
+    "$-\\frac{3}{4}$",
+    "$\\frac{3}{4}$",
+    "$-\\frac{4}{3}$",
+    "$2$"
+   ],
+   "steps": [
+    {
+     "en": "Write it as $y = mx + c$.",
+     "bn": "$y = mx + c$ আকারে লেখো।"
+    },
+    {
+     "en": "$y = -\\frac{3}{4}x + 2$, so slope $= -\\frac{3}{4}$.",
+     "bn": "$y = -\\frac{3}{4}x + 2$, তাই ঢাল $= -\\frac{3}{4}$।"
+    }
+   ],
+   "short": {
+    "en": "For ax + by = c, slope = -a/b.",
+    "bn": "ax + by = c হলে ঢাল = -a/b।"
+   },
+   "time": 50
+  },
+  {
+   "k": "lin-008",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "horizontal line equation through point",
+   "d": 2,
+   "q": {
+    "en": "Which equation gives the line through $(3, -2)$ parallel to the x-axis?",
+    "bn": "$(3, -2)$ বিন্দুগামী ও x-অক্ষের সমান্তরাল রেখার সমীকরণ কোনটি?"
+   },
+   "o": [
+    "$y = -2$",
+    "$x = 3$",
+    "$y = 3$",
+    "$x = -2$"
+   ],
+   "steps": [
+    {
+     "en": "A line parallel to the x-axis has the form $y = k$.",
+     "bn": "x-অক্ষের সমান্তরাল রেখার আকার $y = k$।"
+    },
+    {
+     "en": "The $y$ value of the point is $-2$, so $y = -2$.",
+     "bn": "বিন্দুর $y$ মান $-2$, তাই $y = -2$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-009",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "equation of x-axis",
+   "d": 2,
+   "q": {
+    "en": "What is the equation of the x-axis?",
+    "bn": "x-অক্ষের সমীকরণ কী?"
+   },
+   "o": [
+    "$y = 0$",
+    "$x = 0$",
+    "$x = y$",
+    "$x + y = 0$"
+   ],
+   "steps": [
+    {
+     "en": "Every point on the x-axis has $y = 0$.",
+     "bn": "x-অক্ষের প্রতিটা বিন্দুর $y = 0$।"
+    },
+    {
+     "en": "So its equation is $y = 0$.",
+     "bn": "তাই এর সমীকরণ $y = 0$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-010",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "line through origin",
+   "d": 2,
+   "q": {
+    "en": "Which of these lines passes through the origin?",
+    "bn": "নিচের কোন রেখাটি মূলবিন্দু (origin) দিয়ে যায়?"
+   },
+   "o": [
+    "$3x - 2y = 0$",
+    "$3x - 2y = 6$",
+    "$y = x + 3$",
+    "$x = 5$"
+   ],
+   "steps": [
+    {
+     "en": "Put $x = 0$ and $y = 0$ into each equation.",
+     "bn": "প্রতিটা সমীকরণে $x = 0$ ও $y = 0$ বসাও।"
+    },
+    {
+     "en": "Only $3x - 2y = 0$ becomes true.",
+     "bn": "শুধু $3x - 2y = 0$ সত্য হয়।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-011",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "find k for point on line",
+   "d": 2,
+   "q": {
+    "en": "The point $(2, k)$ lies on the line $4x + 3y = 23$. What is $k$?",
+    "bn": "$(2, k)$ বিন্দুটি $4x + 3y = 23$ রেখার উপর। $k$-এর মান কত?"
+   },
+   "o": [
+    "$5$",
+    "$\\frac{31}{3}$",
+    "$15$",
+    "$\\frac{17}{4}$"
+   ],
+   "steps": [
+    {
+     "en": "Put $x = 2$ and $y = k$.",
+     "bn": "$x = 2$ ও $y = k$ বসাও।"
+    },
+    {
+     "en": "$8 + 3k = 23$, so $3k = 15$.",
+     "bn": "$8 + 3k = 23$, তাই $3k = 15$।"
+    },
+    {
+     "en": "$k = 5$.",
+     "bn": "$k = 5$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-012",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "meeting point of two lines",
+   "d": 2,
+   "q": {
+    "en": "At which point do the lines $x + y = 7$ and $x - y = 1$ meet?",
+    "bn": "$x + y = 7$ ও $x - y = 1$ রেখা দুটি কোন বিন্দুতে মিলিত হয়?"
+   },
+   "o": [
+    "$(4, 3)$",
+    "$(3, 4)$",
+    "$(5, 2)$",
+    "$(6, 1)$"
+   ],
+   "steps": [
+    {
+     "en": "Add the two equations to remove $y$.",
+     "bn": "$y$ সরাতে সমীকরণ দুটি যোগ করো।"
+    },
+    {
+     "en": "$2x = 8$, so $x = 4$ and $y = 3$.",
+     "bn": "$2x = 8$, তাই $x = 4$ ও $y = 3$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-013",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "vertical line meets slant line",
+   "d": 2,
+   "q": {
+    "en": "Where does the line $x = 3$ meet the line $y = 2x - 1$?",
+    "bn": "$x = 3$ রেখা $y = 2x - 1$ রেখাকে কোথায় ছেদ করে?"
+   },
+   "o": [
+    "$(3, 5)$",
+    "$(5, 3)$",
+    "$(3, 7)$",
+    "$(2, 3)$"
+   ],
+   "steps": [
+    {
+     "en": "Put $x = 3$ in the second equation.",
+     "bn": "দ্বিতীয় সমীকরণে $x = 3$ বসাও।"
+    },
+    {
+     "en": "$y = 6 - 1 = 5$.",
+     "bn": "$y = 6 - 1 = 5$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-014",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "parallel lines have no solution",
+   "d": 2,
+   "q": {
+    "en": "The graphs of two linear equations are parallel lines that do not touch. How many solutions does the pair have?",
+    "bn": "দুটি রৈখিক সমীকরণের লেখচিত্র দুটি সমান্তরাল রেখা, যারা কখনো মেশে না। সমীকরণ জোড়ার সমাধান কটি?"
+   },
+   "o": [
+    "No solution",
+    "Exactly one solution",
+    "Exactly two solutions",
+    "Infinitely many solutions"
+   ],
+   "obn": [
+    "কোনো সমাধান নেই",
+    "ঠিক একটি সমাধান",
+    "ঠিক দুটি সমাধান",
+    "অসংখ্য সমাধান"
+   ],
+   "steps": [
+    {
+     "en": "A solution is a point common to both lines.",
+     "bn": "সমাধান হল দুই রেখার সাধারণ বিন্দু।"
+    },
+    {
+     "en": "Parallel lines have no common point.",
+     "bn": "সমান্তরাল রেখার কোনো সাধারণ বিন্দু নেই।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-015",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "quadrant missed by a line",
+   "d": 2,
+   "q": {
+    "en": "A line cuts the x-axis at $(4, 0)$ and the y-axis at $(0, -3)$. Through which quadrant does it NOT pass?",
+    "bn": "একটা রেখা x-অক্ষকে $(4, 0)$ ও y-অক্ষকে $(0, -3)$ বিন্দুতে ছেদ করে। রেখাটি কোন পাদ (quadrant) দিয়ে যায় না?"
+   },
+   "o": [
+    "Second quadrant",
+    "First quadrant",
+    "Third quadrant",
+    "Fourth quadrant"
+   ],
+   "obn": [
+    "দ্বিতীয় পাদ",
+    "প্রথম পাদ",
+    "তৃতীয় পাদ",
+    "চতুর্থ পাদ"
+   ],
+   "steps": [
+    {
+     "en": "The line rises from left to right through $(0,-3)$ and $(4,0)$.",
+     "bn": "রেখাটি $(0,-3)$ ও $(4,0)$ দিয়ে বাঁ থেকে ডানে উপরে ওঠে।"
+    },
+    {
+     "en": "It goes through quadrants three, four and one.",
+     "bn": "এটি তৃতীয়, চতুর্থ ও প্রথম পাদ দিয়ে যায়।"
+    },
+    {
+     "en": "So it misses the second quadrant.",
+     "bn": "তাই দ্বিতীয় পাদ দিয়ে যায় না।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-016",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "equation from slope and intercept",
+   "d": 2,
+   "q": {
+    "en": "A line has slope $2$ and cuts the y-axis at $(0, -5)$. What is its equation?",
+    "bn": "একটা রেখার ঢাল $2$ এবং এটি y-অক্ষকে $(0, -5)$ বিন্দুতে ছেদ করে। সমীকরণ কী?"
+   },
+   "o": [
+    "$y = 2x - 5$",
+    "$y = 2x + 5$",
+    "$y = -5x + 2$",
+    "$x = 2y - 5$"
+   ],
+   "steps": [
+    {
+     "en": "Use $y = mx + c$.",
+     "bn": "$y = mx + c$ ব্যবহার করো।"
+    },
+    {
+     "en": "$m = 2$ and $c = -5$.",
+     "bn": "$m = 2$ ও $c = -5$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-017",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "meaning of negative slope",
+   "d": 2,
+   "q": {
+    "en": "A line has a negative slope. As we move along it from left to right, what happens?",
+    "bn": "একটা রেখার ঢাল ঋণাত্মক। রেখা বরাবর বাঁ থেকে ডানে গেলে কী হয়?"
+   },
+   "o": [
+    "It goes down",
+    "It goes up",
+    "It stays level",
+    "It becomes upright"
+   ],
+   "obn": [
+    "রেখাটি নিচে নামে",
+    "রেখাটি উপরে ওঠে",
+    "রেখাটি সমান উচ্চতায় থাকে",
+    "রেখাটি খাড়া হয়ে যায়"
+   ],
+   "steps": [
+    {
+     "en": "Negative slope means $y$ falls when $x$ rises.",
+     "bn": "ঋণাত্মক ঢাল মানে $x$ বাড়লে $y$ কমে।"
+    },
+    {
+     "en": "So the line goes down.",
+     "bn": "তাই রেখা নিচে নামে।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-018",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area of triangle with axes",
+   "d": 3,
+   "q": {
+    "en": "What is the area of the triangle formed by the line $3x + 4y = 12$ and the two axes?",
+    "bn": "$3x + 4y = 12$ রেখা ও দুই অক্ষ দিয়ে গঠিত ত্রিভুজের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "6 sq units",
+    "12 sq units",
+    "7 sq units",
+    "24 sq units"
+   ],
+   "obn": [
+    "6 বর্গ একক",
+    "12 বর্গ একক",
+    "7 বর্গ একক",
+    "24 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "Find the intercepts: $x = 4$ and $y = 3$.",
+     "bn": "ছেদাংশ বের করো: $x = 4$ ও $y = 3$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 4 \\times 3 = 6$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 4 \\times 3 = 6$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-019",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area with negative intercept",
+   "d": 3,
+   "q": {
+    "en": "Find the area of the triangle made by the line $y = 2x + 8$ with the two axes.",
+    "bn": "$y = 2x + 8$ রেখা দুই অক্ষের সঙ্গে যে ত্রিভুজ তৈরি করে তার ক্ষেত্রফল বের করো।"
+   },
+   "o": [
+    "16 sq units",
+    "32 sq units",
+    "8 sq units",
+    "64 sq units"
+   ],
+   "obn": [
+    "16 বর্গ একক",
+    "32 বর্গ একক",
+    "8 বর্গ একক",
+    "64 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "At $x = 0$, $y = 8$. At $y = 0$, $x = -4$.",
+     "bn": "$x = 0$ হলে $y = 8$। $y = 0$ হলে $x = -4$।"
+    },
+    {
+     "en": "Lengths are $8$ and $4$.",
+     "bn": "দৈর্ঘ্য $8$ ও $4$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 8 \\times 4 = 16$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 8 \\times 4 = 16$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-020",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "length of segment between intercepts",
+   "d": 3,
+   "q": {
+    "en": "The line $4x + 3y = 24$ meets the x-axis at A and the y-axis at B. What is the length of AB?",
+    "bn": "$4x + 3y = 24$ রেখা x-অক্ষকে A ও y-অক্ষকে B বিন্দুতে ছেদ করে। AB-এর দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "10 units",
+    "14 units",
+    "7 units",
+    "12 units"
+   ],
+   "obn": [
+    "10 একক",
+    "14 একক",
+    "7 একক",
+    "12 একক"
+   ],
+   "steps": [
+    {
+     "en": "A is $(6, 0)$ and B is $(0, 8)$.",
+     "bn": "A হল $(6, 0)$ ও B হল $(0, 8)$।"
+    },
+    {
+     "en": "$AB = \\sqrt{36 + 64} = 10$.",
+     "bn": "$AB = \\sqrt{36 + 64} = 10$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-021",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "ratio test for unique solution",
+   "d": 3,
+   "q": {
+    "en": "How many solutions does the pair $2x + 3y = 5$ and $4x + 5y = 9$ have?",
+    "bn": "$2x + 3y = 5$ ও $4x + 5y = 9$ সমীকরণ জোড়ার সমাধান কটি?"
+   },
+   "o": [
+    "Exactly one",
+    "None",
+    "Infinitely many",
+    "Exactly two"
+   ],
+   "obn": [
+    "ঠিক একটি",
+    "একটিও নয়",
+    "অসংখ্য",
+    "ঠিক দুটি"
+   ],
+   "steps": [
+    {
+     "en": "Compare the ratios of the coefficients of $x$ and $y$.",
+     "bn": "$x$ ও $y$-এর সহগের অনুপাত তুলনা করো।"
+    },
+    {
+     "en": "$\\frac{2}{4} \\neq \\frac{3}{5}$, so the lines cross.",
+     "bn": "$\\frac{2}{4} \\neq \\frac{3}{5}$, তাই রেখা দুটি ছেদ করে।"
+    },
+    {
+     "en": "There is exactly one solution.",
+     "bn": "ঠিক একটি সমাধান আছে।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-022",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "coincident lines identification",
+   "d": 3,
+   "q": {
+    "en": "Which pair of equations has infinitely many solutions?",
+    "bn": "কোন সমীকরণ জোড়ার অসংখ্য সমাধান আছে?"
+   },
+   "o": [
+    "$x + 2y = 3$ and $3x + 6y = 9$",
+    "$x + 2y = 3$ and $3x + 6y = 8$",
+    "$x + 2y = 3$ and $2x + y = 3$",
+    "$x + 2y = 3$ and $x - 2y = 3$"
+   ],
+   "obn": [
+    "$x + 2y = 3$ এবং $3x + 6y = 9$",
+    "$x + 2y = 3$ এবং $3x + 6y = 8$",
+    "$x + 2y = 3$ এবং $2x + y = 3$",
+    "$x + 2y = 3$ এবং $x - 2y = 3$"
+   ],
+   "steps": [
+    {
+     "en": "Infinitely many solutions means the two lines are the same.",
+     "bn": "অসংখ্য সমাধান মানে দুটি রেখা একই।"
+    },
+    {
+     "en": "$3x + 6y = 9$ is $3$ times $x + 2y = 3$.",
+     "bn": "$3x + 6y = 9$ হল $x + 2y = 3$-এর $3$ গুণ।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-023",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "k for no solution",
+   "d": 3,
+   "q": {
+    "en": "For which value of $k$ do the equations $3x + 2y = 5$ and $6x + ky = 7$ have no solution?",
+    "bn": "$k$-এর কোন মানের জন্য $3x + 2y = 5$ ও $6x + ky = 7$ সমীকরণের কোনো সমাধান নেই?"
+   },
+   "o": [
+    "$4$",
+    "$2$",
+    "$1$",
+    "$-4$"
+   ],
+   "steps": [
+    {
+     "en": "No solution: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$.",
+     "bn": "সমাধান না থাকার শর্ত: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$।"
+    },
+    {
+     "en": "$\\frac{3}{6} = \\frac{2}{k}$ gives $k = 4$.",
+     "bn": "$\\frac{3}{6} = \\frac{2}{k}$ থেকে $k = 4$।"
+    },
+    {
+     "en": "Also $\\frac{5}{7} \\neq \\frac{1}{2}$, so it works.",
+     "bn": "আবার $\\frac{5}{7} \\neq \\frac{1}{2}$, তাই ঠিক আছে।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-024",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "k for infinitely many solutions",
+   "d": 3,
+   "q": {
+    "en": "The equations $2x - 3y = 4$ and $6x - 9y = k$ have infinitely many solutions. What is $k$?",
+    "bn": "$2x - 3y = 4$ ও $6x - 9y = k$ সমীকরণের অসংখ্য সমাধান আছে। $k$ কত?"
+   },
+   "o": [
+    "$12$",
+    "$4$",
+    "$8$",
+    "$-12$"
+   ],
+   "steps": [
+    {
+     "en": "Both lines must be the same.",
+     "bn": "দুটি রেখা একই হতে হবে।"
+    },
+    {
+     "en": "The second is $3$ times the first, so $k = 3 \\times 4 = 12$.",
+     "bn": "দ্বিতীয়টা প্রথমটার $3$ গুণ, তাই $k = 3 \\times 4 = 12$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-025",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "equation of line through two points",
+   "d": 3,
+   "q": {
+    "en": "Which line passes through both $(0, 4)$ and $(2, 0)$?",
+    "bn": "কোন রেখাটি $(0, 4)$ ও $(2, 0)$ দুই বিন্দু দিয়েই যায়?"
+   },
+   "o": [
+    "$2x + y = 4$",
+    "$x + 2y = 4$",
+    "$2x - y = 4$",
+    "$4x + y = 2$"
+   ],
+   "steps": [
+    {
+     "en": "Both points must satisfy the equation.",
+     "bn": "দুটি বিন্দুই সমীকরণ সিদ্ধ করতে হবে।"
+    },
+    {
+     "en": "For $2x + y = 4$: $0 + 4 = 4$ and $4 + 0 = 4$.",
+     "bn": "$2x + y = 4$-এ: $0 + 4 = 4$ এবং $4 + 0 = 4$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-026",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "collinear point value",
+   "d": 3,
+   "q": {
+    "en": "The points $(1, 3)$, $(2, 5)$ and $(5, k)$ lie on one straight line. What is $k$?",
+    "bn": "$(1, 3)$, $(2, 5)$ ও $(5, k)$ বিন্দু তিনটি একই সরলরেখায় আছে। $k$ কত?"
+   },
+   "o": [
+    "$11$",
+    "$9$",
+    "$13$",
+    "$8$"
+   ],
+   "steps": [
+    {
+     "en": "Slope from the first two points is $\\frac{5-3}{2-1} = 2$.",
+     "bn": "প্রথম দুই বিন্দু থেকে ঢাল $\\frac{5-3}{2-1} = 2$।"
+    },
+    {
+     "en": "From $x = 2$ to $x = 5$, $y$ rises by $3 \\times 2 = 6$.",
+     "bn": "$x = 2$ থেকে $x = 5$-এ $y$ বাড়ে $3 \\times 2 = 6$।"
+    },
+    {
+     "en": "$k = 5 + 6 = 11$.",
+     "bn": "$k = 5 + 6 = 11$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-027",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "read slope from described graph",
+   "d": 3,
+   "q": {
+    "en": "A straight line graph passes through the points $(0, 1)$ and $(3, 7)$. What is the equation of the line?",
+    "bn": "একটা সরলরেখার লেখচিত্র $(0, 1)$ ও $(3, 7)$ বিন্দু দিয়ে যায়। রেখাটির সমীকরণ কী?"
+   },
+   "o": [
+    "$y = 2x + 1$",
+    "$y = 3x + 1$",
+    "$y = x + 4$",
+    "$y = 2x - 1$"
+   ],
+   "steps": [
+    {
+     "en": "The y-intercept is $1$.",
+     "bn": "y-ছেদাংশ $1$।"
+    },
+    {
+     "en": "Slope $= \\frac{7 - 1}{3 - 0} = 2$.",
+     "bn": "ঢাল $= \\frac{7 - 1}{3 - 0} = 2$।"
+    },
+    {
+     "en": "So $y = 2x + 1$.",
+     "bn": "তাই $y = 2x + 1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-028",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "taxi fare graph reading",
+   "d": 3,
+   "q": {
+    "en": "A taxi fare graph is a straight line. The fare is ₹ $50$ for $2$ km and ₹ $90$ for $6$ km. What is the fare for $10$ km?",
+    "bn": "ট্যাক্সি ভাড়ার লেখচিত্র একটা সরলরেখা। $2$ কিমির ভাড়া ₹ $50$ এবং $6$ কিমির ভাড়া ₹ $90$। $10$ কিমির ভাড়া কত?"
+   },
+   "o": [
+    "₹ 130",
+    "₹ 150",
+    "₹ 140",
+    "₹ 250"
+   ],
+   "steps": [
+    {
+     "en": "Fare per km $= \\frac{90 - 50}{6 - 2} = 10$.",
+     "bn": "প্রতি কিমিতে ভাড়া $= \\frac{90 - 50}{6 - 2} = 10$।"
+    },
+    {
+     "en": "From $6$ km to $10$ km adds $4 \\times 10 = 40$.",
+     "bn": "$6$ থেকে $10$ কিমিতে বাড়ে $4 \\times 10 = 40$।"
+    },
+    {
+     "en": "Fare $= $ ₹ $130$.",
+     "bn": "ভাড়া $= $ ₹ $130$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-029",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "distance time graph speed",
+   "d": 3,
+   "q": {
+    "en": "In a distance-time graph, a straight line joins $(0, 0)$ and $(4, 180)$. Time is in hours and distance is in km. What is the speed?",
+    "bn": "একটা দূরত্ব-সময় লেখচিত্রে $(0, 0)$ ও $(4, 180)$ বিন্দু সরলরেখায় যুক্ত। সময় ঘণ্টায় ও দূরত্ব কিমিতে। গতিবেগ কত?"
+   },
+   "o": [
+    "45 km/h",
+    "180 km/h",
+    "720 km/h",
+    "90 km/h"
+   ],
+   "obn": [
+    "45 কিমি/ঘণ্টা",
+    "180 কিমি/ঘণ্টা",
+    "720 কিমি/ঘণ্টা",
+    "90 কিমি/ঘণ্টা"
+   ],
+   "steps": [
+    {
+     "en": "Speed is the slope of a distance-time graph.",
+     "bn": "দূরত্ব-সময় লেখচিত্রের ঢাল হল গতিবেগ।"
+    },
+    {
+     "en": "$\\frac{180}{4} = 45$ km/h.",
+     "bn": "$\\frac{180}{4} = 45$ কিমি/ঘণ্টা।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-030",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "line with equal intercepts",
+   "d": 3,
+   "q": {
+    "en": "A line cuts equal positive lengths on both axes and passes through $(2, 3)$. What is its equation?",
+    "bn": "একটা রেখা দুই অক্ষ থেকে সমান ধনাত্মক অংশ কাটে এবং $(2, 3)$ দিয়ে যায়। সমীকরণ কী?"
+   },
+   "o": [
+    "$x + y = 5$",
+    "$x - y = -1$",
+    "$2x + 3y = 6$",
+    "$x + y = 6$"
+   ],
+   "steps": [
+    {
+     "en": "Equal intercepts give the form $x + y = a$.",
+     "bn": "সমান ছেদাংশ হলে আকার $x + y = a$।"
+    },
+    {
+     "en": "Put $(2, 3)$: $a = 5$.",
+     "bn": "$(2, 3)$ বসাও: $a = 5$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-031",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "meeting point of two lines in y form",
+   "d": 3,
+   "q": {
+    "en": "The lines $y = x + 2$ and $y = 8 - x$ meet at point P. What is P?",
+    "bn": "$y = x + 2$ ও $y = 8 - x$ রেখা P বিন্দুতে মেলে। P কোনটি?"
+   },
+   "o": [
+    "$(3, 5)$",
+    "$(5, 3)$",
+    "$(2, 4)$",
+    "$(4, 4)$"
+   ],
+   "steps": [
+    {
+     "en": "At the meeting point both $y$ values are equal.",
+     "bn": "মিলন বিন্দুতে দুটি $y$ সমান।"
+    },
+    {
+     "en": "$x + 2 = 8 - x$, so $x = 3$.",
+     "bn": "$x + 2 = 8 - x$, তাই $x = 3$।"
+    },
+    {
+     "en": "$y = 5$.",
+     "bn": "$y = 5$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-032",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "parallel line through a point",
+   "d": 3,
+   "q": {
+    "en": "Which line is parallel to $y = 3x + 2$ and passes through $(1, 7)$?",
+    "bn": "কোন রেখাটি $y = 3x + 2$-এর সমান্তরাল এবং $(1, 7)$ দিয়ে যায়?"
+   },
+   "o": [
+    "$y = 3x + 4$",
+    "$y = 3x + 7$",
+    "$y = 7x + 2$",
+    "$y = -3x + 10$"
+   ],
+   "steps": [
+    {
+     "en": "Parallel lines have the same slope, $3$.",
+     "bn": "সমান্তরাল রেখার ঢাল সমান, $3$।"
+    },
+    {
+     "en": "$7 = 3 \\times 1 + c$, so $c = 4$.",
+     "bn": "$7 = 3 \\times 1 + c$, তাই $c = 4$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-033",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "sum of intercepts",
+   "d": 3,
+   "q": {
+    "en": "The line $5x - 2y = 10$ has x-intercept $a$ and y-intercept $b$. What is $a + b$?",
+    "bn": "$5x - 2y = 10$ রেখার x-ছেদাংশ $a$ ও y-ছেদাংশ $b$। $a + b$ কত?"
+   },
+   "o": [
+    "$-3$",
+    "$7$",
+    "$3$",
+    "$-7$"
+   ],
+   "steps": [
+    {
+     "en": "Put $y = 0$: $a = 2$.",
+     "bn": "$y = 0$ বসাও: $a = 2$।"
+    },
+    {
+     "en": "Put $x = 0$: $b = -5$.",
+     "bn": "$x = 0$ বসাও: $b = -5$।"
+    },
+    {
+     "en": "$a + b = -3$.",
+     "bn": "$a + b = -3$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "lin-034",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area between two lines and x-axis",
+   "d": 4,
+   "q": {
+    "en": "Find the area of the triangle formed by the lines $y = x$, $x + y = 8$ and the x-axis.",
+    "bn": "$y = x$, $x + y = 8$ ও x-অক্ষ দিয়ে গঠিত ত্রিভুজের ক্ষেত্রফল বের করো।"
+   },
+   "o": [
+    "16 sq units",
+    "32 sq units",
+    "8 sq units",
+    "64 sq units"
+   ],
+   "obn": [
+    "16 বর্গ একক",
+    "32 বর্গ একক",
+    "8 বর্গ একক",
+    "64 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "The two lines meet at $(4, 4)$.",
+     "bn": "রেখা দুটি $(4, 4)$-এ মেলে।"
+    },
+    {
+     "en": "On the x-axis the corners are $(0, 0)$ and $(8, 0)$.",
+     "bn": "x-অক্ষের কোণ দুটি $(0, 0)$ ও $(8, 0)$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 8 \\times 4 = 16$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 8 \\times 4 = 16$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-035",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area between two lines and y-axis",
+   "d": 4,
+   "q": {
+    "en": "What is the area of the triangle formed by the lines $y = 2x + 1$, $y = 7 - x$ and the y-axis?",
+    "bn": "$y = 2x + 1$, $y = 7 - x$ ও y-অক্ষ দিয়ে গঠিত ত্রিভুজের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "6 sq units",
+    "12 sq units",
+    "9 sq units",
+    "7 sq units"
+   ],
+   "obn": [
+    "6 বর্গ একক",
+    "12 বর্গ একক",
+    "9 বর্গ একক",
+    "7 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "On the y-axis the points are $(0, 1)$ and $(0, 7)$.",
+     "bn": "y-অক্ষে বিন্দু দুটি $(0, 1)$ ও $(0, 7)$।"
+    },
+    {
+     "en": "The lines meet where $2x + 1 = 7 - x$: at $x = 2$.",
+     "bn": "$2x + 1 = 7 - x$ থেকে মিলন $x = 2$-তে।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 6 \\times 2 = 6$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 2 = 6$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-036",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area between line and two parallels to axes",
+   "d": 4,
+   "q": {
+    "en": "Find the area of the triangle formed by the lines $x = 1$, $y = 2$ and $x + y = 9$.",
+    "bn": "$x = 1$, $y = 2$ ও $x + y = 9$ রেখা দিয়ে গঠিত ত্রিভুজের ক্ষেত্রফল বের করো।"
+   },
+   "o": [
+    "18 sq units",
+    "36 sq units",
+    "24.5 sq units",
+    "14 sq units"
+   ],
+   "obn": [
+    "18 বর্গ একক",
+    "36 বর্গ একক",
+    "24.5 বর্গ একক",
+    "14 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "The corners are $(1, 2)$, $(7, 2)$ and $(1, 8)$.",
+     "bn": "কোণ তিনটি $(1, 2)$, $(7, 2)$ ও $(1, 8)$।"
+    },
+    {
+     "en": "The two sides at the right angle are $6$ and $6$.",
+     "bn": "সমকোণের দুই বাহু $6$ ও $6$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 6 \\times 6 = 18$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 6 = 18$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-037",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area of rectangle from lines",
+   "d": 4,
+   "q": {
+    "en": "The lines $x = 2$, $x = 7$, $y = -1$ and $y = 3$ enclose a rectangle. What is its area?",
+    "bn": "$x = 2$, $x = 7$, $y = -1$ ও $y = 3$ রেখা একটা আয়তক্ষেত্র ঘিরে রাখে। এর ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "20 sq units",
+    "10 sq units",
+    "18 sq units",
+    "15 sq units"
+   ],
+   "obn": [
+    "20 বর্গ একক",
+    "10 বর্গ একক",
+    "18 বর্গ একক",
+    "15 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "Width $= 7 - 2 = 5$.",
+     "bn": "প্রস্থ $= 7 - 2 = 5$।"
+    },
+    {
+     "en": "Height $= 3 - (-1) = 4$.",
+     "bn": "উচ্চতা $= 3 - (-1) = 4$।"
+    },
+    {
+     "en": "Area $= 20$.",
+     "bn": "ক্ষেত্রফল $= 20$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-038",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "k from triangle area",
+   "d": 4,
+   "q": {
+    "en": "The line $2x + 3y = k$, with $k > 0$, makes a triangle of area $12$ sq units with the axes. What is $k$?",
+    "bn": "$2x + 3y = k$ রেখা ($k > 0$) দুই অক্ষের সঙ্গে $12$ বর্গ একক ক্ষেত্রফলের ত্রিভুজ তৈরি করে। $k$ কত?"
+   },
+   "o": [
+    "$12$",
+    "$6$",
+    "$24$",
+    "$144$"
+   ],
+   "steps": [
+    {
+     "en": "Intercepts are $\\frac{k}{2}$ and $\\frac{k}{3}$.",
+     "bn": "ছেদাংশ $\\frac{k}{2}$ ও $\\frac{k}{3}$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times \\frac{k}{2} \\times \\frac{k}{3} = \\frac{k^2}{12}$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times \\frac{k}{2} \\times \\frac{k}{3} = \\frac{k^2}{12}$।"
+    },
+    {
+     "en": "$\\frac{k^2}{12} = 12$, so $k = 12$.",
+     "bn": "$\\frac{k^2}{12} = 12$, তাই $k = 12$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-039",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "three concurrent lines",
+   "d": 4,
+   "q": {
+    "en": "The lines $x + y = 5$, $2x - y = 4$ and $3x + ky = 13$ pass through one common point. What is $k$?",
+    "bn": "$x + y = 5$, $2x - y = 4$ ও $3x + ky = 13$ রেখা তিনটি একটি সাধারণ বিন্দু দিয়ে যায়। $k$ কত?"
+   },
+   "o": [
+    "$2$",
+    "$3$",
+    "$-2$",
+    "$4$"
+   ],
+   "steps": [
+    {
+     "en": "Solve the first two: $3x = 9$, so $x = 3$, $y = 2$.",
+     "bn": "প্রথম দুটি সমাধান করো: $3x = 9$, তাই $x = 3$, $y = 2$।"
+    },
+    {
+     "en": "Put in the third: $9 + 2k = 13$.",
+     "bn": "তৃতীয়টায় বসাও: $9 + 2k = 13$।"
+    },
+    {
+     "en": "$k = 2$.",
+     "bn": "$k = 2$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-040",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "perpendicular line slope",
+   "d": 4,
+   "q": {
+    "en": "Which line is perpendicular to the line $y = 2x + 3$?",
+    "bn": "$y = 2x + 3$ রেখার উপর লম্ব রেখা কোনটি?"
+   },
+   "o": [
+    "$x + 2y = 4$",
+    "$2x - y = 4$",
+    "$2x + y = 4$",
+    "$x - 2y = 4$"
+   ],
+   "steps": [
+    {
+     "en": "Slopes of perpendicular lines multiply to $-1$.",
+     "bn": "লম্ব রেখার ঢাল দুটির গুণফল $-1$।"
+    },
+    {
+     "en": "The needed slope is $-\\frac{1}{2}$.",
+     "bn": "দরকারি ঢাল $-\\frac{1}{2}$।"
+    },
+    {
+     "en": "$x + 2y = 4$ has slope $-\\frac{1}{2}$.",
+     "bn": "$x + 2y = 4$-এর ঢাল $-\\frac{1}{2}$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-041",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "quadrant of intersection point",
+   "d": 4,
+   "q": {
+    "en": "In which quadrant do the lines $x + y = 1$ and $x - y = -5$ meet?",
+    "bn": "$x + y = 1$ ও $x - y = -5$ রেখা দুটি কোন পাদে মেলে?"
+   },
+   "o": [
+    "Second quadrant",
+    "First quadrant",
+    "Third quadrant",
+    "Fourth quadrant"
+   ],
+   "obn": [
+    "দ্বিতীয় পাদ",
+    "প্রথম পাদ",
+    "তৃতীয় পাদ",
+    "চতুর্থ পাদ"
+   ],
+   "steps": [
+    {
+     "en": "Add the equations: $2x = -4$, so $x = -2$.",
+     "bn": "সমীকরণ যোগ করো: $2x = -4$, তাই $x = -2$।"
+    },
+    {
+     "en": "Then $y = 3$.",
+     "bn": "তাহলে $y = 3$।"
+    },
+    {
+     "en": "Negative $x$ and positive $y$ is the second quadrant.",
+     "bn": "$x$ ঋণাত্মক ও $y$ ধনাত্মক হলে দ্বিতীয় পাদ।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "lin-042",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "area between two slant lines and x-axis",
+   "d": 5,
+   "q": {
+    "en": "What is the area of the triangle formed by the lines $3x - y = 3$, $x + 2y = 8$ and the x-axis?",
+    "bn": "$3x - y = 3$, $x + 2y = 8$ ও x-অক্ষ দিয়ে গঠিত ত্রিভুজের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "10.5 sq units",
+    "21 sq units",
+    "9 sq units",
+    "13.5 sq units"
+   ],
+   "obn": [
+    "10.5 বর্গ একক",
+    "21 বর্গ একক",
+    "9 বর্গ একক",
+    "13.5 বর্গ একক"
+   ],
+   "steps": [
+    {
+     "en": "On the x-axis: $(1, 0)$ and $(8, 0)$, so base $= 7$.",
+     "bn": "x-অক্ষে: $(1, 0)$ ও $(8, 0)$, তাই ভূমি $= 7$।"
+    },
+    {
+     "en": "Solving both lines gives the point $(2, 3)$.",
+     "bn": "দুটি রেখা সমাধান করলে পাওয়া যায় $(2, 3)$।"
+    },
+    {
+     "en": "Area $= \\frac{1}{2} \\times 7 \\times 3 = 10.5$.",
+     "bn": "ক্ষেত্রফল $= \\frac{1}{2} \\times 7 \\times 3 = 10.5$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "lin-043",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "distance of origin from line",
+   "d": 5,
+   "q": {
+    "en": "What is the length of the perpendicular from the origin to the line $3x + 4y = 15$?",
+    "bn": "মূলবিন্দু থেকে $3x + 4y = 15$ রেখার উপর লম্বের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "3 units",
+    "5 units",
+    "4 units",
+    "15 units"
+   ],
+   "obn": [
+    "3 একক",
+    "5 একক",
+    "4 একক",
+    "15 একক"
+   ],
+   "steps": [
+    {
+     "en": "The line cuts the axes at $(5, 0)$ and $(0, \\frac{15}{4})$.",
+     "bn": "রেখাটি অক্ষ দুটিকে $(5, 0)$ ও $(0, \\frac{15}{4})$-এ ছেদ করে।"
+    },
+    {
+     "en": "Distance $= \\frac{15}{\\sqrt{3^2 + 4^2}}$.",
+     "bn": "দূরত্ব $= \\frac{15}{\\sqrt{3^2 + 4^2}}$।"
+    },
+    {
+     "en": "$= \\frac{15}{5} = 3$.",
+     "bn": "$= \\frac{15}{5} = 3$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "lin-044",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "value of y read from line",
+   "d": 2,
+   "q": {
+    "en": "On the graph of $x - 2y = 4$, what is the value of $y$ when $x = 10$?",
+    "bn": "$x - 2y = 4$-এর লেখচিত্রে $x = 10$ হলে $y$-এর মান কত?"
+   },
+   "o": [
+    "$3$",
+    "$7$",
+    "$-3$",
+    "$6$"
+   ],
+   "steps": [
+    {
+     "en": "Put $x = 10$: $10 - 2y = 4$.",
+     "bn": "$x = 10$ বসাও: $10 - 2y = 4$।"
+    },
+    {
+     "en": "$2y = 6$, so $y = 3$.",
+     "bn": "$2y = 6$, তাই $y = 3$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "lin-045",
+   "sub": "linear_graphs",
+   "pattern": "linear_graphs",
+   "c": "count of positive integer points",
+   "d": 3,
+   "q": {
+    "en": "How many points on the line $2x + y = 7$ have both $x$ and $y$ as positive whole numbers?",
+    "bn": "$2x + y = 7$ রেখার কটি বিন্দুতে $x$ ও $y$ দুটোই ধনাত্মক পূর্ণসংখ্যা?"
+   },
+   "o": [
+    "$3$",
+    "$4$",
+    "$2$",
+    "$7$"
+   ],
+   "steps": [
+    {
+     "en": "Try $x = 1, 2, 3$: $y = 5, 3, 1$.",
+     "bn": "$x = 1, 2, 3$ বসাও: $y = 5, 3, 1$।"
+    },
+    {
+     "en": "At $x = 4$, $y$ is negative.",
+     "bn": "$x = 4$ হলে $y$ ঋণাত্মক।"
+    },
+    {
+     "en": "So there are $3$ points.",
+     "bn": "তাই $3$টি বিন্দু।"
+    }
+   ],
+   "time": 60
+  }
+ ]
+}

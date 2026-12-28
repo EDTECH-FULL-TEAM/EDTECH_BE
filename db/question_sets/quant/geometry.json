@@ -1,0 +1,4984 @@
+{
+ "subject": "quant",
+ "topic": "geometry",
+ "questions": [
+  {
+   "k": "geo-001",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "corresponding angles are equal",
+   "d": 1,
+   "q": {
+    "en": "Two parallel lines are cut by a transversal. One angle is $65^\\circ$. What is its corresponding angle?",
+    "bn": "দুটি সমান্তরাল রেখাকে একটি ছেদক (transversal) কেটেছে। একটি কোণ $65^\\circ$। তার অনুরূপ কোণ (corresponding angle) কত?"
+   },
+   "o": [
+    "$65^\\circ$",
+    "$115^\\circ$",
+    "$25^\\circ$",
+    "$130^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: corresponding angles on parallel lines are equal.",
+     "bn": "নিয়ম: সমান্তরাল রেখায় অনুরূপ কোণ সমান হয়।"
+    },
+    {
+     "en": "So the angle is $65^\\circ$.",
+     "bn": "তাই কোণটি $65^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-002",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "co-interior angles add to 180",
+   "d": 1,
+   "q": {
+    "en": "A transversal cuts two parallel lines. One interior angle is $72^\\circ$. Find the other interior angle on the same side of the transversal.",
+    "bn": "একটি ছেদক দুটি সমান্তরাল রেখাকে কেটেছে। একটি অন্তঃস্থ কোণ $72^\\circ$। ছেদকের একই দিকের অন্য অন্তঃস্থ কোণটি কত?"
+   },
+   "o": [
+    "$108^\\circ$",
+    "$72^\\circ$",
+    "$18^\\circ$",
+    "$144^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: interior angles on the same side add to $180^\\circ$.",
+     "bn": "নিয়ম: একই দিকের অন্তঃস্থ কোণ দুটির যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$180 - 72 = 108$, so the answer is $108^\\circ$.",
+     "bn": "$180 - 72 = 108$, তাই উত্তর $108^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-003",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "alternate angles in algebra form",
+   "d": 2,
+   "q": {
+    "en": "Line $AB$ is parallel to line $CD$. A transversal makes a pair of alternate interior angles $(3x+10)^\\circ$ and $(5x-30)^\\circ$. Find $x$.",
+    "bn": "রেখা $AB$ রেখা $CD$-র সমান্তরাল। একটি ছেদক একজোড়া একান্তর অন্তঃস্থ কোণ (alternate interior angles) $(3x+10)^\\circ$ ও $(5x-30)^\\circ$ তৈরি করেছে। $x$ কত?"
+   },
+   "o": [
+    "$20$",
+    "$25$",
+    "$40$",
+    "$10$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: alternate interior angles are equal.",
+     "bn": "নিয়ম: একান্তর অন্তঃস্থ কোণ সমান।"
+    },
+    {
+     "en": "$3x+10 = 5x-30$, so $2x = 40$.",
+     "bn": "$3x+10 = 5x-30$, তাই $2x = 40$।"
+    },
+    {
+     "en": "$x = 20$.",
+     "bn": "$x = 20$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-004",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "ratio of co-interior angles",
+   "d": 2,
+   "q": {
+    "en": "Two parallel lines are cut by a transversal. The two interior angles on the same side are in the ratio $2:3$. What is the smaller angle?",
+    "bn": "দুটি সমান্তরাল রেখাকে একটি ছেদক কেটেছে। একই দিকের দুটি অন্তঃস্থ কোণের অনুপাত $2:3$। ছোট কোণটি কত?"
+   },
+   "o": [
+    "$72^\\circ$",
+    "$108^\\circ$",
+    "$36^\\circ$",
+    "$60^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The two angles add to $180^\\circ$.",
+     "bn": "দুই কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "Total parts $= 5$, so one part $= 36^\\circ$.",
+     "bn": "মোট ভাগ $= 5$, তাই এক ভাগ $= 36^\\circ$।"
+    },
+    {
+     "en": "Smaller angle $= 2 \\times 36 = 72^\\circ$.",
+     "bn": "ছোট কোণ $= 2 \\times 36 = 72^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-005",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "vertically opposite angles",
+   "d": 2,
+   "q": {
+    "en": "Two straight lines cross each other. One of the four angles is $47^\\circ$. What is the angle vertically opposite to it?",
+    "bn": "দুটি সরলরেখা পরস্পরকে ছেদ করেছে। চারটি কোণের একটি $47^\\circ$। তার বিপ্রতীপ কোণ (vertically opposite angle) কত?"
+   },
+   "o": [
+    "$47^\\circ$",
+    "$133^\\circ$",
+    "$43^\\circ$",
+    "$94^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: vertically opposite angles are equal.",
+     "bn": "নিয়ম: বিপ্রতীপ কোণ সমান।"
+    },
+    {
+     "en": "So it is $47^\\circ$.",
+     "bn": "তাই সেটি $47^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-006",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "angle at a point between two parallels",
+   "d": 3,
+   "q": {
+    "en": "$AB$ is parallel to $CD$. Point $E$ lies between the two lines. $AE$ and $CE$ are joined. $A$ and $C$ are to the left of $E$, and $B$ and $D$ are to the right. If $\\angle BAE = 35^\\circ$ and $\\angle DCE = 45^\\circ$, find $\\angle AEC$.",
+    "bn": "$AB$ ও $CD$ সমান্তরাল। $E$ বিন্দুটি দুই রেখার মাঝখানে। $AE$ ও $CE$ যোগ করা হল। $A$ ও $C$ বিন্দু $E$-র বাঁ দিকে, আর $B$ ও $D$ ডান দিকে আছে। $\\angle BAE = 35^\\circ$ ও $\\angle DCE = 45^\\circ$ হলে $\\angle AEC$ কত?"
+   },
+   "o": [
+    "$80^\\circ$",
+    "$100^\\circ$",
+    "$10^\\circ$",
+    "$280^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Draw a line through $E$ parallel to $AB$.",
+     "bn": "$E$ দিয়ে $AB$-র সমান্তরাল একটি রেখা টানো।"
+    },
+    {
+     "en": "The two parts of $\\angle AEC$ are equal to $35^\\circ$ and $45^\\circ$ (alternate angles).",
+     "bn": "$\\angle AEC$-র দুটি অংশ একান্তর কোণ হিসেবে $35^\\circ$ ও $45^\\circ$।"
+    },
+    {
+     "en": "$\\angle AEC = 35 + 45 = 80^\\circ$.",
+     "bn": "$\\angle AEC = 35 + 45 = 80^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-007",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "linear pair with a difference",
+   "d": 3,
+   "q": {
+    "en": "Ray $OC$ stands on straight line $AB$ at point $O$. $\\angle AOC$ is $30^\\circ$ more than $\\angle BOC$. Find $\\angle BOC$.",
+    "bn": "সরলরেখা $AB$-র $O$ বিন্দুতে $OC$ রশ্মি দাঁড়িয়ে আছে। $\\angle AOC$, $\\angle BOC$-র থেকে $30^\\circ$ বেশি। $\\angle BOC$ কত?"
+   },
+   "o": [
+    "$75^\\circ$",
+    "$105^\\circ$",
+    "$60^\\circ$",
+    "$150^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Angles on a straight line add to $180^\\circ$.",
+     "bn": "সরলরেখার উপর কোণগুলির যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$x + (x+30) = 180$, so $2x = 150$.",
+     "bn": "$x + (x+30) = 180$, তাই $2x = 150$।"
+    },
+    {
+     "en": "$\\angle BOC = 75^\\circ$.",
+     "bn": "$\\angle BOC = 75^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-008",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "angle between bisectors of co-interior angles",
+   "d": 3,
+   "q": {
+    "en": "Two parallel lines are cut by a transversal. The bisectors of two interior angles on the same side meet at point $P$. What is the angle between the bisectors at $P$?",
+    "bn": "দুটি সমান্তরাল রেখাকে একটি ছেদক কেটেছে। একই দিকের দুটি অন্তঃস্থ কোণের সমদ্বিখণ্ডক (bisector) $P$ বিন্দুতে মিলেছে। $P$ বিন্দুতে সমদ্বিখণ্ডক দুটির মধ্যে কোণ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$180^\\circ$",
+    "$60^\\circ$",
+    "$45^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The two interior angles add to $180^\\circ$.",
+     "bn": "দুই অন্তঃস্থ কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "Their halves add to $90^\\circ$.",
+     "bn": "তাদের অর্ধেক দুটির যোগফল $90^\\circ$।"
+    },
+    {
+     "en": "In the triangle formed, the angle at $P = 180 - 90 = 90^\\circ$.",
+     "bn": "যে ত্রিভুজ হল তাতে $P$-র কোণ $= 180 - 90 = 90^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-009",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "four angles around a point",
+   "d": 2,
+   "q": {
+    "en": "Four angles around a point are $80^\\circ$, $110^\\circ$, $95^\\circ$ and $x^\\circ$. They fill the whole point. Find $x$.",
+    "bn": "একটি বিন্দুর চারদিকে চারটি কোণ $80^\\circ$, $110^\\circ$, $95^\\circ$ ও $x^\\circ$। এরা পুরো জায়গাটা ভরে দেয়। $x$ কত?"
+   },
+   "o": [
+    "$75$",
+    "$85$",
+    "$105$",
+    "$65$"
+   ],
+   "steps": [
+    {
+     "en": "Angles around a point add to $360^\\circ$.",
+     "bn": "একটি বিন্দুর চারপাশের কোণের যোগফল $360^\\circ$।"
+    },
+    {
+     "en": "$x = 360 - 285 = 75$.",
+     "bn": "$x = 360 - 285 = 75$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-010",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "three parallel lines intercept theorem",
+   "d": 3,
+   "q": {
+    "en": "Three parallel lines cut two transversals. On the first transversal the two parts are $4$ cm and $6$ cm. On the second transversal the part matching $4$ cm is $5$ cm. Find the part matching $6$ cm.",
+    "bn": "তিনটি সমান্তরাল রেখা দুটি ছেদককে কেটেছে। প্রথম ছেদকের দুটি অংশ $4$ সেমি ও $6$ সেমি। দ্বিতীয় ছেদকে $4$ সেমির অনুরূপ অংশ $5$ সেমি। $6$ সেমির অনুরূপ অংশ কত?"
+   },
+   "o": [
+    "$7.5$ cm",
+    "$7$ cm",
+    "$4.8$ cm",
+    "$10$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Parallel lines cut transversals in the same ratio.",
+     "bn": "সমান্তরাল রেখা ছেদকগুলিকে একই অনুপাতে কাটে।"
+    },
+    {
+     "en": "$\\frac{4}{6} = \\frac{5}{x}$.",
+     "bn": "$\\frac{4}{6} = \\frac{5}{x}$।"
+    },
+    {
+     "en": "$x = \\frac{30}{4} = 7.5$ cm.",
+     "bn": "$x = \\frac{30}{4} = 7.5$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$7.5$ সেমি",
+    "$7$ সেমি",
+    "$4.8$ সেমি",
+    "$10$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-011",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "reflex bend between parallels",
+   "d": 4,
+   "q": {
+    "en": "$AB$ is parallel to $CD$. Point $E$ lies between them, with $B$ and $D$ on the right side and $E$ joined to $A$ and $C$. Here $A$ and $C$ are on the left of $E$. If $\\angle AEC = 110^\\circ$ and $\\angle BAE = 50^\\circ$, find $\\angle DCE$.",
+    "bn": "$AB$ ও $CD$ সমান্তরাল। $E$ বিন্দুটি তাদের মাঝে, $B$ ও $D$ ডান দিকে, আর $E$-কে $A$ ও $C$-র সঙ্গে যোগ করা হল। $A$ ও $C$ বিন্দু $E$-র বাঁ দিকে আছে। $\\angle AEC = 110^\\circ$ ও $\\angle BAE = 50^\\circ$ হলে $\\angle DCE$ কত?"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$160^\\circ$",
+    "$70^\\circ$",
+    "$20^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Draw a line through $E$ parallel to $AB$.",
+     "bn": "$E$ দিয়ে $AB$-র সমান্তরাল রেখা টানো।"
+    },
+    {
+     "en": "Then $\\angle AEC = \\angle BAE + \\angle DCE$.",
+     "bn": "তাহলে $\\angle AEC = \\angle BAE + \\angle DCE$।"
+    },
+    {
+     "en": "$\\angle DCE = 110 - 50 = 60^\\circ$.",
+     "bn": "$\\angle DCE = 110 - 50 = 60^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-012",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "condition to prove lines parallel",
+   "d": 2,
+   "q": {
+    "en": "A transversal cuts lines $p$ and $q$. Which of these facts does NOT by itself prove that $p$ is parallel to $q$?",
+    "bn": "একটি ছেদক $p$ ও $q$ রেখাকে কেটেছে। নিচের কোন তথ্যটি একা $p \\parallel q$ প্রমাণ করে না?"
+   },
+   "o": [
+    "A pair of vertically opposite angles is equal",
+    "A pair of corresponding angles is equal",
+    "A pair of alternate interior angles is equal",
+    "The interior angles on one side add to $180^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Vertically opposite angles are always equal for any two crossing lines.",
+     "bn": "যে কোনো দুটি ছেদী রেখায় বিপ্রতীপ কোণ সবসময় সমান।"
+    },
+    {
+     "en": "So they tell nothing about $p$ and $q$ being parallel.",
+     "bn": "তাই এটি $p$ ও $q$ সমান্তরাল কি না বলে না।"
+    }
+   ],
+   "obn": [
+    "একজোড়া বিপ্রতীপ কোণ সমান",
+    "একজোড়া অনুরূপ কোণ সমান",
+    "একজোড়া একান্তর অন্তঃস্থ কোণ সমান",
+    "এক দিকের অন্তঃস্থ কোণের যোগফল $180^\\circ$"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-013",
+   "sub": "parallel_lines_angles",
+   "pattern": "parallel_lines_angles",
+   "c": "angles of parallel lines with exterior pair on same side",
+   "d": 4,
+   "q": {
+    "en": "A transversal cuts two parallel lines. The two exterior angles on the same side of the transversal are $(2x+15)^\\circ$ and $(3x+25)^\\circ$. Find the larger of the two.",
+    "bn": "একটি ছেদক দুটি সমান্তরাল রেখাকে কেটেছে। ছেদকের একই দিকের দুটি বহিঃস্থ কোণ $(2x+15)^\\circ$ ও $(3x+25)^\\circ$। বড় কোণটি কত?"
+   },
+   "o": [
+    "$109^\\circ$",
+    "$71^\\circ$",
+    "$119^\\circ$",
+    "$99^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Exterior angles on the same side add to $180^\\circ$.",
+     "bn": "একই দিকের দুই বহিঃস্থ কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$5x + 40 = 180$, so $x = 28$.",
+     "bn": "$5x + 40 = 180$, তাই $x = 28$।"
+    },
+    {
+     "en": "Larger angle $= 3 \\times 28 + 25 = 109^\\circ$.",
+     "bn": "বড় কোণ $= 3 \\times 28 + 25 = 109^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-014",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angle sum of a triangle",
+   "d": 1,
+   "q": {
+    "en": "Two angles of a triangle are $50^\\circ$ and $60^\\circ$. Find the third angle.",
+    "bn": "একটি ত্রিভুজের দুটি কোণ $50^\\circ$ ও $60^\\circ$। তৃতীয় কোণ কত?"
+   },
+   "o": [
+    "$70^\\circ$",
+    "$80^\\circ$",
+    "$110^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The angles of a triangle add to $180^\\circ$.",
+     "bn": "ত্রিভুজের তিন কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$180 - 110 = 70^\\circ$.",
+     "bn": "$180 - 110 = 70^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-015",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "exterior angle theorem",
+   "d": 1,
+   "q": {
+    "en": "The two interior opposite angles of an exterior angle of a triangle are $45^\\circ$ and $55^\\circ$. Find the exterior angle.",
+    "bn": "ত্রিভুজের একটি বহিঃস্থ কোণের দুটি বিপরীত অন্তঃস্থ কোণ $45^\\circ$ ও $55^\\circ$। বহিঃস্থ কোণটি কত?"
+   },
+   "o": [
+    "$100^\\circ$",
+    "$80^\\circ$",
+    "$125^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "An exterior angle equals the sum of the two opposite interior angles.",
+     "bn": "বহিঃস্থ কোণ বিপরীত দুই অন্তঃস্থ কোণের যোগফলের সমান।"
+    },
+    {
+     "en": "$45 + 55 = 100^\\circ$.",
+     "bn": "$45 + 55 = 100^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-016",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angles in a ratio",
+   "d": 2,
+   "q": {
+    "en": "The angles of a triangle are in the ratio $2:3:4$. Find the largest angle.",
+    "bn": "একটি ত্রিভুজের কোণগুলির অনুপাত $2:3:4$। সবচেয়ে বড় কোণ কত?"
+   },
+   "o": [
+    "$80^\\circ$",
+    "$60^\\circ$",
+    "$40^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Total parts $= 9$ and total angle $= 180^\\circ$.",
+     "bn": "মোট ভাগ $= 9$, মোট কোণ $= 180^\\circ$।"
+    },
+    {
+     "en": "One part $= 20^\\circ$.",
+     "bn": "এক ভাগ $= 20^\\circ$।"
+    },
+    {
+     "en": "Largest $= 4 \\times 20 = 80^\\circ$.",
+     "bn": "বড় কোণ $= 4 \\times 20 = 80^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-017",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "isosceles triangle base angle",
+   "d": 2,
+   "q": {
+    "en": "In $\\triangle ABC$, $AB = AC$ and $\\angle A = 40^\\circ$. Find $\\angle B$.",
+    "bn": "$\\triangle ABC$-তে $AB = AC$ এবং $\\angle A = 40^\\circ$। $\\angle B$ কত?"
+   },
+   "o": [
+    "$70^\\circ$",
+    "$40^\\circ$",
+    "$140^\\circ$",
+    "$80^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Angles opposite equal sides are equal, so $\\angle B = \\angle C$.",
+     "bn": "সমান বাহুর বিপরীত কোণ সমান, তাই $\\angle B = \\angle C$।"
+    },
+    {
+     "en": "$2\\angle B = 180 - 40 = 140^\\circ$.",
+     "bn": "$2\\angle B = 180 - 40 = 140^\\circ$।"
+    },
+    {
+     "en": "$\\angle B = 70^\\circ$.",
+     "bn": "$\\angle B = 70^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-018",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "one angle equals sum of other two",
+   "d": 3,
+   "q": {
+    "en": "In a triangle, one angle is equal to the sum of the other two angles. What kind of triangle is it?",
+    "bn": "একটি ত্রিভুজের একটি কোণ অন্য দুই কোণের যোগফলের সমান। এটি কী রকম ত্রিভুজ?"
+   },
+   "o": [
+    "Right-angled",
+    "Acute-angled",
+    "Obtuse-angled",
+    "Equilateral"
+   ],
+   "steps": [
+    {
+     "en": "Let the angles be $A = B + C$.",
+     "bn": "ধরো $A = B + C$।"
+    },
+    {
+     "en": "$A + B + C = 180$ gives $2A = 180$.",
+     "bn": "$A + B + C = 180$ থেকে $2A = 180$।"
+    },
+    {
+     "en": "$A = 90^\\circ$, so it is right-angled.",
+     "bn": "$A = 90^\\circ$, তাই সমকোণী।"
+    }
+   ],
+   "obn": [
+    "সমকোণী",
+    "সূক্ষ্মকোণী",
+    "স্থূলকোণী",
+    "সমবাহু"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-019",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "exterior angle with isosceles side extended",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $AB = AC$. Side $BC$ is extended to $D$. If $\\angle ACD = 115^\\circ$, find $\\angle A$.",
+    "bn": "$\\triangle ABC$-তে $AB = AC$। $BC$ বাহুকে $D$ পর্যন্ত বাড়ানো হল। $\\angle ACD = 115^\\circ$ হলে $\\angle A$ কত?"
+   },
+   "o": [
+    "$50^\\circ$",
+    "$65^\\circ$",
+    "$57.5^\\circ$",
+    "$80^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\angle ACB = 180 - 115 = 65^\\circ$.",
+     "bn": "$\\angle ACB = 180 - 115 = 65^\\circ$।"
+    },
+    {
+     "en": "Since $AB = AC$, $\\angle B = 65^\\circ$.",
+     "bn": "$AB = AC$ বলে $\\angle B = 65^\\circ$।"
+    },
+    {
+     "en": "$\\angle A = 180 - 130 = 50^\\circ$.",
+     "bn": "$\\angle A = 180 - 130 = 50^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-020",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angle between internal bisectors of two angles",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $\\angle A = 70^\\circ$. The bisectors of $\\angle B$ and $\\angle C$ meet at $O$. Find $\\angle BOC$.",
+    "bn": "$\\triangle ABC$-তে $\\angle A = 70^\\circ$। $\\angle B$ ও $\\angle C$-র সমদ্বিখণ্ডক $O$ বিন্দুতে মিলেছে। $\\angle BOC$ কত?"
+   },
+   "o": [
+    "$125^\\circ$",
+    "$110^\\circ$",
+    "$55^\\circ$",
+    "$140^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $\\angle BOC = 90 + \\frac{A}{2}$.",
+     "bn": "নিয়ম: $\\angle BOC = 90 + \\frac{A}{2}$।"
+    },
+    {
+     "en": "$90 + 35 = 125^\\circ$.",
+     "bn": "$90 + 35 = 125^\\circ$।"
+    }
+   ],
+   "short": {
+    "en": "Add half of $A$ to $90$.",
+    "bn": "$90$-এর সঙ্গে $A$-র অর্ধেক যোগ করো।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-021",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angle between external bisectors",
+   "d": 4,
+   "q": {
+    "en": "In $\\triangle ABC$, $\\angle A = 80^\\circ$. Sides $AB$ and $AC$ are extended beyond $B$ and $C$. The bisectors of the two exterior angles at $B$ and $C$ meet at $E$. Find $\\angle BEC$.",
+    "bn": "$\\triangle ABC$-তে $\\angle A = 80^\\circ$। $AB$ ও $AC$ বাহুকে যথাক্রমে $B$ ও $C$ ছাড়িয়ে বাড়ানো হল। $B$ ও $C$-র বহিঃস্থ কোণের সমদ্বিখণ্ডক $E$ বিন্দুতে মিলেছে। $\\angle BEC$ কত?"
+   },
+   "o": [
+    "$50^\\circ$",
+    "$130^\\circ$",
+    "$40^\\circ$",
+    "$100^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule for external bisectors: $\\angle BEC = 90 - \\frac{A}{2}$.",
+     "bn": "বহিঃসমদ্বিখণ্ডকের নিয়ম: $\\angle BEC = 90 - \\frac{A}{2}$।"
+    },
+    {
+     "en": "$90 - 40 = 50^\\circ$.",
+     "bn": "$90 - 40 = 50^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-022",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angle between internal and external bisector",
+   "d": 4,
+   "q": {
+    "en": "In $\\triangle ABC$, side $BC$ is extended to $D$. The bisector of $\\angle ABC$ and the bisector of $\\angle ACD$ meet at $E$. If $\\angle A = 68^\\circ$, find $\\angle BEC$.",
+    "bn": "$\\triangle ABC$-তে $BC$ বাহুকে $D$ পর্যন্ত বাড়ানো হল। $\\angle ABC$ ও $\\angle ACD$-র সমদ্বিখণ্ডক $E$ বিন্দুতে মিলেছে। $\\angle A = 68^\\circ$ হলে $\\angle BEC$ কত?"
+   },
+   "o": [
+    "$34^\\circ$",
+    "$68^\\circ$",
+    "$56^\\circ$",
+    "$124^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Exterior angle: $\\angle ACD = \\angle A + \\angle B$.",
+     "bn": "বহিঃস্থ কোণ: $\\angle ACD = \\angle A + \\angle B$।"
+    },
+    {
+     "en": "In $\\triangle BEC$, $\\angle BEC = \\frac{1}{2}\\angle ACD - \\frac{1}{2}\\angle B = \\frac{A}{2}$.",
+     "bn": "$\\triangle BEC$-তে $\\angle BEC = \\frac{1}{2}\\angle ACD - \\frac{1}{2}\\angle B = \\frac{A}{2}$।"
+    },
+    {
+     "en": "$\\angle BEC = 34^\\circ$.",
+     "bn": "$\\angle BEC = 34^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-023",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angle between altitude and angle bisector",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $\\angle B = 70^\\circ$ and $\\angle C = 30^\\circ$. $AD$ is the altitude and $AE$ is the bisector of $\\angle A$, with $D$ and $E$ on $BC$. Find $\\angle DAE$.",
+    "bn": "$\\triangle ABC$-তে $\\angle B = 70^\\circ$ ও $\\angle C = 30^\\circ$। $AD$ উচ্চতা (altitude) এবং $AE$ হল $\\angle A$-র সমদ্বিখণ্ডক; $D$ ও $E$ বিন্দু $BC$-র উপর। $\\angle DAE$ কত?"
+   },
+   "o": [
+    "$20^\\circ$",
+    "$40^\\circ$",
+    "$10^\\circ$",
+    "$50^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\angle A = 80^\\circ$, so $\\angle BAE = 40^\\circ$.",
+     "bn": "$\\angle A = 80^\\circ$, তাই $\\angle BAE = 40^\\circ$।"
+    },
+    {
+     "en": "In $\\triangle ABD$, $\\angle BAD = 90 - 70 = 20^\\circ$.",
+     "bn": "$\\triangle ABD$-তে $\\angle BAD = 90 - 70 = 20^\\circ$।"
+    },
+    {
+     "en": "$\\angle DAE = 40 - 20 = 20^\\circ$.",
+     "bn": "$\\angle DAE = 40 - 20 = 20^\\circ$।"
+    }
+   ],
+   "short": {
+    "en": "$\\angle DAE$ is half the difference of $B$ and $C$.",
+    "bn": "$\\angle DAE$ হল $B$ ও $C$-র পার্থক্যের অর্ধেক।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-024",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "angles given in linear expressions",
+   "d": 2,
+   "q": {
+    "en": "The angles of a triangle are $x^\\circ$, $(x+20)^\\circ$ and $(x+40)^\\circ$. Find the smallest angle.",
+    "bn": "একটি ত্রিভুজের কোণ তিনটি $x^\\circ$, $(x+20)^\\circ$ ও $(x+40)^\\circ$। ছোট কোণটি কত?"
+   },
+   "o": [
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$80^\\circ$",
+    "$30^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Add the angles: $3x + 60 = 180$.",
+     "bn": "কোণগুলি যোগ করো: $3x + 60 = 180$।"
+    },
+    {
+     "en": "$x = 40$, so the smallest angle is $40^\\circ$.",
+     "bn": "$x = 40$, তাই ছোট কোণ $40^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-025",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "chain of equal sides",
+   "d": 4,
+   "q": {
+    "en": "In $\\triangle ABC$, $D$ is a point on $BC$ such that $AD = BD = CD$. What is $\\angle BAC$?",
+    "bn": "$\\triangle ABC$-তে $BC$-র উপর $D$ এমন বিন্দু যে $AD = BD = CD$। $\\angle BAC$ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$45^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$AD = BD$ gives $\\angle BAD = \\angle B$.",
+     "bn": "$AD = BD$ থেকে $\\angle BAD = \\angle B$।"
+    },
+    {
+     "en": "$AD = CD$ gives $\\angle CAD = \\angle C$.",
+     "bn": "$AD = CD$ থেকে $\\angle CAD = \\angle C$।"
+    },
+    {
+     "en": "So $A = B + C$ and $A + B + C = 180$, giving $A = 90^\\circ$.",
+     "bn": "তাই $A = B + C$ এবং $A + B + C = 180$, ফলে $A = 90^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-026",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "triangle inequality possible sides",
+   "d": 1,
+   "q": {
+    "en": "Which set of lengths can be the sides of a triangle?",
+    "bn": "নিচের কোন দৈর্ঘ্যগুলি একটি ত্রিভুজের বাহু হতে পারে?"
+   },
+   "o": [
+    "$5, 7, 10$",
+    "$2, 3, 6$",
+    "$4, 5, 9$",
+    "$1, 2, 4$"
+   ],
+   "steps": [
+    {
+     "en": "The sum of the two smaller sides must be more than the largest side.",
+     "bn": "ছোট দুই বাহুর যোগফল বড় বাহুর চেয়ে বেশি হতে হবে।"
+    },
+    {
+     "en": "$5 + 7 = 12 > 10$, so this set works.",
+     "bn": "$5 + 7 = 12 > 10$, তাই এই সেট চলে।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-027",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "hypotenuse by Pythagoras",
+   "d": 1,
+   "q": {
+    "en": "A right triangle has legs $6$ cm and $8$ cm. Find the hypotenuse.",
+    "bn": "একটি সমকোণী ত্রিভুজের দুই বাহু $6$ সেমি ও $8$ সেমি। অতিভুজ (hypotenuse) কত?"
+   },
+   "o": [
+    "$10$ cm",
+    "$14$ cm",
+    "$12$ cm",
+    "$7$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Hypotenuse squared $=$ sum of the squares of the legs.",
+     "bn": "অতিভুজের বর্গ $=$ অন্য দুই বাহুর বর্গের যোগফল।"
+    },
+    {
+     "en": "$36 + 64 = 100$.",
+     "bn": "$36 + 64 = 100$।"
+    },
+    {
+     "en": "Hypotenuse $= 10$ cm.",
+     "bn": "অতিভুজ $= 10$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$10$ সেমি",
+    "$14$ সেমি",
+    "$12$ সেমি",
+    "$7$ সেমি"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-028",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "range of the third side",
+   "d": 3,
+   "q": {
+    "en": "Two sides of a triangle are $8$ cm and $5$ cm. How many whole-number values (in cm) can the third side have?",
+    "bn": "একটি ত্রিভুজের দুটি বাহু $8$ সেমি ও $5$ সেমি। তৃতীয় বাহুর দৈর্ঘ্য (সেমিতে) কতগুলি পূর্ণসংখ্যা হতে পারে?"
+   },
+   "o": [
+    "$9$",
+    "$10$",
+    "$13$",
+    "$8$"
+   ],
+   "steps": [
+    {
+     "en": "The third side is more than $8-5 = 3$ and less than $8+5 = 13$.",
+     "bn": "তৃতীয় বাহু $8-5 = 3$-এর বেশি ও $8+5 = 13$-এর কম।"
+    },
+    {
+     "en": "Whole numbers from $4$ to $12$ are $9$ values.",
+     "bn": "$4$ থেকে $12$ পর্যন্ত পূর্ণসংখ্যা $9$টি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-029",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "largest angle opposite longest side",
+   "d": 2,
+   "q": {
+    "en": "In $\\triangle PQR$, $PQ = 9$ cm, $QR = 7$ cm and $PR = 12$ cm. Which angle is the largest?",
+    "bn": "$\\triangle PQR$-এ $PQ = 9$ সেমি, $QR = 7$ সেমি ও $PR = 12$ সেমি। কোন কোণটি সবচেয়ে বড়?"
+   },
+   "o": [
+    "$\\angle Q$",
+    "$\\angle P$",
+    "$\\angle R$",
+    "All three are equal"
+   ],
+   "steps": [
+    {
+     "en": "The largest angle is opposite the longest side.",
+     "bn": "সবচেয়ে বড় কোণ সবচেয়ে লম্বা বাহুর বিপরীতে থাকে।"
+    },
+    {
+     "en": "The longest side $PR$ is opposite $\\angle Q$.",
+     "bn": "লম্বা বাহু $PR$-এর বিপরীতে $\\angle Q$।"
+    }
+   ],
+   "obn": [
+    "$\\angle Q$",
+    "$\\angle P$",
+    "$\\angle R$",
+    "তিনটি কোণই সমান"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-030",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "identify the right triangle by sides",
+   "d": 2,
+   "q": {
+    "en": "Which set of sides forms a right triangle?",
+    "bn": "কোন বাহুগুলি দিয়ে সমকোণী ত্রিভুজ হয়?"
+   },
+   "o": [
+    "$9, 40, 41$",
+    "$8, 12, 15$",
+    "$10, 20, 25$",
+    "$6, 9, 11$"
+   ],
+   "steps": [
+    {
+     "en": "Check if the two smaller squares add to the largest square.",
+     "bn": "দেখো ছোট দুই বাহুর বর্গের যোগফল বড় বাহুর বর্গের সমান কি না।"
+    },
+    {
+     "en": "$81 + 1600 = 1681 = 41^2$.",
+     "bn": "$81 + 1600 = 1681 = 41^2$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-031",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "ladder leaning on a wall",
+   "d": 2,
+   "q": {
+    "en": "A ladder $13$ m long leans against a wall. Its foot is $5$ m from the wall. How high up the wall does it reach?",
+    "bn": "$13$ মিটার লম্বা একটি মই দেওয়ালে ঠেস দিয়ে আছে। মইয়ের গোড়া দেওয়াল থেকে $5$ মিটার দূরে। মই দেওয়ালের কত উঁচুতে পৌঁছায়?"
+   },
+   "o": [
+    "$12$ m",
+    "$8$ m",
+    "$18$ m",
+    "$14$ m"
+   ],
+   "steps": [
+    {
+     "en": "The ladder is the hypotenuse.",
+     "bn": "মইটি অতিভুজ।"
+    },
+    {
+     "en": "$13^2 - 5^2 = 169 - 25 = 144$.",
+     "bn": "$13^2 - 5^2 = 169 - 25 = 144$।"
+    },
+    {
+     "en": "Height $= 12$ m.",
+     "bn": "উচ্চতা $= 12$ মিটার।"
+    }
+   ],
+   "obn": [
+    "$12$ মিটার",
+    "$8$ মিটার",
+    "$18$ মিটার",
+    "$14$ মিটার"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-032",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "angle bisector theorem",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $AD$ bisects $\\angle A$ and meets $BC$ at $D$. $AB = 8$ cm, $AC = 12$ cm and $BC = 15$ cm. Find $BD$.",
+    "bn": "$\\triangle ABC$-তে $AD$, $\\angle A$-কে সমদ্বিখণ্ডিত করে $BC$-কে $D$ বিন্দুতে ছেদ করে। $AB = 8$ সেমি, $AC = 12$ সেমি ও $BC = 15$ সেমি। $BD$ কত?"
+   },
+   "o": [
+    "$6$ cm",
+    "$9$ cm",
+    "$7.5$ cm",
+    "$10$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The bisector divides the opposite side in the ratio of the other two sides.",
+     "bn": "সমদ্বিখণ্ডক বিপরীত বাহুকে অন্য দুই বাহুর অনুপাতে ভাগ করে।"
+    },
+    {
+     "en": "$BD : DC = 8 : 12 = 2 : 3$.",
+     "bn": "$BD : DC = 8 : 12 = 2 : 3$।"
+    },
+    {
+     "en": "$BD = 15 \\times \\frac{2}{5} = 6$ cm.",
+     "bn": "$BD = 15 \\times \\frac{2}{5} = 6$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$6$ সেমি",
+    "$9$ সেমি",
+    "$7.5$ সেমি",
+    "$10$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-033",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "median to hypotenuse is half of it",
+   "d": 3,
+   "q": {
+    "en": "In a right triangle the two legs are $10$ cm and $24$ cm. Find the length of the median drawn to the hypotenuse.",
+    "bn": "একটি সমকোণী ত্রিভুজের দুই বাহু $10$ সেমি ও $24$ সেমি। অতিভুজের উপর আঁকা মধ্যমার (median) দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$13$ cm",
+    "$26$ cm",
+    "$17$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Hypotenuse $= \\sqrt{100 + 576} = 26$ cm.",
+     "bn": "অতিভুজ $= \\sqrt{100 + 576} = 26$ সেমি।"
+    },
+    {
+     "en": "The median to the hypotenuse is half of it.",
+     "bn": "অতিভুজের উপর মধ্যমা অতিভুজের অর্ধেক।"
+    },
+    {
+     "en": "Median $= 13$ cm.",
+     "bn": "মধ্যমা $= 13$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$13$ সেমি",
+    "$26$ সেমি",
+    "$17$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-034",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "Apollonius theorem for a median",
+   "d": 4,
+   "q": {
+    "en": "In $\\triangle ABC$, $AB = 7$ cm, $AC = 9$ cm and $BC = 8$ cm. $AD$ is the median to $BC$. Find $AD$.",
+    "bn": "$\\triangle ABC$-তে $AB = 7$ সেমি, $AC = 9$ সেমি ও $BC = 8$ সেমি। $AD$ হল $BC$-র উপর মধ্যমা। $AD$ কত?"
+   },
+   "o": [
+    "$7$ cm",
+    "$8$ cm",
+    "$6$ cm",
+    "$\\sqrt{65}$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Apollonius rule: $AB^2 + AC^2 = 2(AD^2 + BD^2)$.",
+     "bn": "অ্যাপোলোনিয়াসের নিয়ম: $AB^2 + AC^2 = 2(AD^2 + BD^2)$।"
+    },
+    {
+     "en": "$49 + 81 = 2(AD^2 + 16)$.",
+     "bn": "$49 + 81 = 2(AD^2 + 16)$।"
+    },
+    {
+     "en": "$AD^2 = 65 - 16 = 49$, so $AD = 7$ cm.",
+     "bn": "$AD^2 = 65 - 16 = 49$, তাই $AD = 7$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$7$ সেমি",
+    "$8$ সেমি",
+    "$6$ সেমি",
+    "$\\sqrt{65}$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-035",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "altitude of an equilateral triangle",
+   "d": 3,
+   "q": {
+    "en": "Find the altitude of an equilateral triangle with side $10$ cm.",
+    "bn": "$10$ সেমি বাহুর সমবাহু ত্রিভুজের উচ্চতা কত?"
+   },
+   "o": [
+    "$5\\sqrt{3}$ cm",
+    "$10\\sqrt{3}$ cm",
+    "$5\\sqrt{2}$ cm",
+    "$5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The altitude cuts the base into two parts of $5$ cm.",
+     "bn": "উচ্চতা ভূমিকে $5$ সেমি করে দুই ভাগ করে।"
+    },
+    {
+     "en": "$h^2 = 100 - 25 = 75$.",
+     "bn": "$h^2 = 100 - 25 = 75$।"
+    },
+    {
+     "en": "$h = 5\\sqrt{3}$ cm.",
+     "bn": "$h = 5\\sqrt{3}$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$5\\sqrt{3}$ সেমি",
+    "$10\\sqrt{3}$ সেমি",
+    "$5\\sqrt{2}$ সেমি",
+    "$5$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-036",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "altitude on the hypotenuse",
+   "d": 4,
+   "q": {
+    "en": "A right triangle has legs $15$ cm and $20$ cm. Find the length of the perpendicular from the right angle to the hypotenuse.",
+    "bn": "একটি সমকোণী ত্রিভুজের দুই বাহু $15$ সেমি ও $20$ সেমি। সমকোণ থেকে অতিভুজের উপর লম্বের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$12.5$ cm",
+    "$17.5$ cm",
+    "$10$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Hypotenuse $= 25$ cm.",
+     "bn": "অতিভুজ $= 25$ সেমি।"
+    },
+    {
+     "en": "Two ways of area: $15 \\times 20 = 25 \\times h$.",
+     "bn": "ক্ষেত্রফল দুভাবে: $15 \\times 20 = 25 \\times h$।"
+    },
+    {
+     "en": "$h = 12$ cm.",
+     "bn": "$h = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$12.5$ সেমি",
+    "$17.5$ সেমি",
+    "$10$ সেমি"
+   ],
+   "short": {
+    "en": "Perpendicular $=$ product of legs $\\div$ hypotenuse.",
+    "bn": "লম্ব $=$ দুই বাহুর গুণফল $\\div$ অতিভুজ।"
+   },
+   "time": 80
+  },
+  {
+   "k": "geo-037",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "distance between two vertical poles",
+   "d": 3,
+   "q": {
+    "en": "Two poles $6$ m and $11$ m high stand on level ground. Their feet are $12$ m apart. Find the distance between their tops.",
+    "bn": "সমতল মাটিতে $6$ মিটার ও $11$ মিটার উঁচু দুটি খুঁটি আছে। গোড়া দুটির দূরত্ব $12$ মিটার। মাথা দুটির দূরত্ব কত?"
+   },
+   "o": [
+    "$13$ m",
+    "$17$ m",
+    "$12$ m",
+    "$15$ m"
+   ],
+   "steps": [
+    {
+     "en": "The height difference is $11 - 6 = 5$ m.",
+     "bn": "উচ্চতার পার্থক্য $11 - 6 = 5$ মিটার।"
+    },
+    {
+     "en": "Distance $= \\sqrt{5^2 + 12^2}$.",
+     "bn": "দূরত্ব $= \\sqrt{5^2 + 12^2}$।"
+    },
+    {
+     "en": "Distance $= 13$ m.",
+     "bn": "দূরত্ব $= 13$ মিটার।"
+    }
+   ],
+   "obn": [
+    "$13$ মিটার",
+    "$17$ মিটার",
+    "$12$ মিটার",
+    "$15$ মিটার"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-038",
+   "sub": "triangle_angles",
+   "pattern": "triangle_angles",
+   "c": "obtuse triangle identification from two angles",
+   "d": 2,
+   "q": {
+    "en": "Two angles of a triangle are $25^\\circ$ and $35^\\circ$. What kind of triangle is it?",
+    "bn": "একটি ত্রিভুজের দুটি কোণ $25^\\circ$ ও $35^\\circ$। এটি কী রকম ত্রিভুজ?"
+   },
+   "o": [
+    "Obtuse-angled",
+    "Acute-angled",
+    "Right-angled",
+    "Isosceles"
+   ],
+   "steps": [
+    {
+     "en": "Third angle $= 180 - 60 = 120^\\circ$.",
+     "bn": "তৃতীয় কোণ $= 180 - 60 = 120^\\circ$।"
+    },
+    {
+     "en": "One angle is more than $90^\\circ$, so it is obtuse-angled.",
+     "bn": "একটি কোণ $90^\\circ$-এর বেশি, তাই স্থূলকোণী।"
+    }
+   ],
+   "obn": [
+    "স্থূলকোণী",
+    "সূক্ষ্মকোণী",
+    "সমকোণী",
+    "সমদ্বিবাহু"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-039",
+   "sub": "triangle_sides",
+   "pattern": "triangle_sides",
+   "c": "median lengths and sides relation in right triangle",
+   "d": 5,
+   "q": {
+    "en": "$\\triangle ABC$ is right-angled at $C$. $AD$ and $BE$ are medians. If $AB = 10$ cm, find $AD^2 + BE^2$.",
+    "bn": "$\\triangle ABC$-র $C$ কোণ সমকোণ। $AD$ ও $BE$ দুটি মধ্যমা। $AB = 10$ সেমি হলে $AD^2 + BE^2$ কত?"
+   },
+   "o": [
+    "$125$",
+    "$100$",
+    "$150$",
+    "$75$"
+   ],
+   "steps": [
+    {
+     "en": "$AD^2 = AC^2 + \\frac{BC^2}{4}$ and $BE^2 = BC^2 + \\frac{AC^2}{4}$.",
+     "bn": "$AD^2 = AC^2 + \\frac{BC^2}{4}$ এবং $BE^2 = BC^2 + \\frac{AC^2}{4}$।"
+    },
+    {
+     "en": "Add: $AD^2 + BE^2 = \\frac{5}{4}(AC^2 + BC^2) = \\frac{5}{4}AB^2$.",
+     "bn": "যোগ করলে: $AD^2 + BE^2 = \\frac{5}{4}(AC^2 + BC^2) = \\frac{5}{4}AB^2$।"
+    },
+    {
+     "en": "$\\frac{5}{4} \\times 100 = 125$.",
+     "bn": "$\\frac{5}{4} \\times 100 = 125$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "geo-040",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "centroid definition",
+   "d": 1,
+   "q": {
+    "en": "The point where the three medians of a triangle meet is called the",
+    "bn": "ত্রিভুজের তিনটি মধ্যমা যে বিন্দুতে মেলে তাকে বলে"
+   },
+   "o": [
+    "centroid",
+    "incentre",
+    "circumcentre",
+    "orthocentre"
+   ],
+   "steps": [
+    {
+     "en": "A median joins a vertex to the midpoint of the opposite side.",
+     "bn": "মধ্যমা শীর্ষকে বিপরীত বাহুর মধ্যবিন্দুর সঙ্গে যোগ করে।"
+    },
+    {
+     "en": "The three medians meet at the centroid.",
+     "bn": "তিন মধ্যমা ভরকেন্দ্রে মেলে।"
+    }
+   ],
+   "obn": [
+    "ভরকেন্দ্র (centroid)",
+    "অন্তঃকেন্দ্র (incentre)",
+    "পরিকেন্দ্র (circumcentre)",
+    "লম্ববিন্দু (orthocentre)"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-041",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "centroid divides median 2 to 1",
+   "d": 2,
+   "q": {
+    "en": "$G$ is the centroid of $\\triangle ABC$ and $AD$ is a median of length $18$ cm. Find $AG$.",
+    "bn": "$G$ হল $\\triangle ABC$-র ভরকেন্দ্র এবং $AD$ হল $18$ সেমি দৈর্ঘ্যের মধ্যমা। $AG$ কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$6$ cm",
+    "$9$ cm",
+    "$13.5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The centroid divides a median in the ratio $2:1$ from the vertex.",
+     "bn": "ভরকেন্দ্র শীর্ষ থেকে মধ্যমাকে $2:1$ অনুপাতে ভাগ করে।"
+    },
+    {
+     "en": "$AG = \\frac{2}{3} \\times 18 = 12$ cm.",
+     "bn": "$AG = \\frac{2}{3} \\times 18 = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$6$ সেমি",
+    "$9$ সেমি",
+    "$13.5$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-042",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "incentre is meeting point of angle bisectors",
+   "d": 1,
+   "q": {
+    "en": "The centre of the circle that touches all three sides of a triangle from inside is the meeting point of the",
+    "bn": "ত্রিভুজের ভিতরে তিন বাহুকে স্পর্শ করা বৃত্তের কেন্দ্র হল কোনগুলির ছেদবিন্দু?"
+   },
+   "o": [
+    "angle bisectors",
+    "medians",
+    "altitudes",
+    "perpendicular bisectors of the sides"
+   ],
+   "steps": [
+    {
+     "en": "This circle is the incircle and its centre is the incentre.",
+     "bn": "এই বৃত্ত অন্তর্বৃত্ত এবং তার কেন্দ্র অন্তঃকেন্দ্র।"
+    },
+    {
+     "en": "The incentre is equally far from all sides, so it lies on all angle bisectors.",
+     "bn": "অন্তঃকেন্দ্র সব বাহু থেকে সমান দূরে, তাই সব কোণের সমদ্বিখণ্ডকের উপর থাকে।"
+    }
+   ],
+   "obn": [
+    "কোণের সমদ্বিখণ্ডকগুলি",
+    "মধ্যমাগুলি",
+    "উচ্চতাগুলি",
+    "বাহুর লম্বসমদ্বিখণ্ডকগুলি"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-043",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "circumcentre of a right triangle",
+   "d": 2,
+   "q": {
+    "en": "Where does the circumcentre of a right triangle lie?",
+    "bn": "সমকোণী ত্রিভুজের পরিকেন্দ্র (circumcentre) কোথায় থাকে?"
+   },
+   "o": [
+    "At the midpoint of the hypotenuse",
+    "At the vertex of the right angle",
+    "Inside the triangle, away from all sides",
+    "Outside the triangle"
+   ],
+   "steps": [
+    {
+     "en": "A $90^\\circ$ angle on a circle always stands on a diameter.",
+     "bn": "বৃত্তের উপর $90^\\circ$ কোণ সবসময় ব্যাসের উপর দাঁড়ায়।"
+    },
+    {
+     "en": "So the hypotenuse is a diameter and its midpoint is the centre.",
+     "bn": "তাই অতিভুজ ব্যাস এবং তার মধ্যবিন্দু কেন্দ্র।"
+    }
+   ],
+   "obn": [
+    "অতিভুজের মধ্যবিন্দুতে",
+    "সমকোণের শীর্ষবিন্দুতে",
+    "ত্রিভুজের ভিতরে, সব বাহু থেকে দূরে",
+    "ত্রিভুজের বাইরে"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-044",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "orthocentre of a right triangle",
+   "d": 2,
+   "q": {
+    "en": "$\\triangle ABC$ is right-angled at $B$. Which point is its orthocentre?",
+    "bn": "$\\triangle ABC$-র $B$ কোণ সমকোণ। এর লম্ববিন্দু (orthocentre) কোনটি?"
+   },
+   "o": [
+    "Point $B$",
+    "Point $A$",
+    "Midpoint of $AC$",
+    "Midpoint of $AB$"
+   ],
+   "steps": [
+    {
+     "en": "The orthocentre is where the altitudes meet.",
+     "bn": "উচ্চতাগুলি যেখানে মেলে সেটাই লম্ববিন্দু।"
+    },
+    {
+     "en": "The legs $AB$ and $BC$ are altitudes and they meet at $B$.",
+     "bn": "$AB$ ও $BC$ বাহু নিজেরাই উচ্চতা, এবং $B$-তে মেলে।"
+    }
+   ],
+   "obn": [
+    "$B$ বিন্দু",
+    "$A$ বিন্দু",
+    "$AC$-র মধ্যবিন্দু",
+    "$AB$-র মধ্যবিন্দু"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-045",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "angle at incentre from vertex angle",
+   "d": 3,
+   "q": {
+    "en": "$I$ is the incentre of $\\triangle ABC$. If $\\angle BIC = 130^\\circ$, find $\\angle A$.",
+    "bn": "$I$ হল $\\triangle ABC$-র অন্তঃকেন্দ্র। $\\angle BIC = 130^\\circ$ হলে $\\angle A$ কত?"
+   },
+   "o": [
+    "$80^\\circ$",
+    "$65^\\circ$",
+    "$50^\\circ$",
+    "$100^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $\\angle BIC = 90 + \\frac{A}{2}$.",
+     "bn": "নিয়ম: $\\angle BIC = 90 + \\frac{A}{2}$।"
+    },
+    {
+     "en": "$130 = 90 + \\frac{A}{2}$, so $\\frac{A}{2} = 40$.",
+     "bn": "$130 = 90 + \\frac{A}{2}$, তাই $\\frac{A}{2} = 40$।"
+    },
+    {
+     "en": "$\\angle A = 80^\\circ$.",
+     "bn": "$\\angle A = 80^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-046",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "angle at circumcentre",
+   "d": 3,
+   "q": {
+    "en": "$O$ is the circumcentre of an acute triangle $ABC$. If $\\angle A = 55^\\circ$, find $\\angle BOC$.",
+    "bn": "$O$ হল সূক্ষ্মকোণী ত্রিভুজ $ABC$-র পরিকেন্দ্র। $\\angle A = 55^\\circ$ হলে $\\angle BOC$ কত?"
+   },
+   "o": [
+    "$110^\\circ$",
+    "$117.5^\\circ$",
+    "$125^\\circ$",
+    "$70^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$B$ and $C$ lie on the circumcircle with centre $O$.",
+     "bn": "$B$ ও $C$ পরিবৃত্তের উপর, কেন্দ্র $O$।"
+    },
+    {
+     "en": "The angle at the centre is double the angle at the circle.",
+     "bn": "কেন্দ্রস্থ কোণ পরিধিস্থ কোণের দ্বিগুণ।"
+    },
+    {
+     "en": "$\\angle BOC = 2 \\times 55 = 110^\\circ$.",
+     "bn": "$\\angle BOC = 2 \\times 55 = 110^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-047",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "angle at orthocentre",
+   "d": 3,
+   "q": {
+    "en": "$H$ is the orthocentre of an acute triangle $ABC$. If $\\angle A = 65^\\circ$, find $\\angle BHC$.",
+    "bn": "$H$ হল সূক্ষ্মকোণী ত্রিভুজ $ABC$-র লম্ববিন্দু। $\\angle A = 65^\\circ$ হলে $\\angle BHC$ কত?"
+   },
+   "o": [
+    "$115^\\circ$",
+    "$130^\\circ$",
+    "$122.5^\\circ$",
+    "$65^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $\\angle BHC = 180 - A$.",
+     "bn": "নিয়ম: $\\angle BHC = 180 - A$।"
+    },
+    {
+     "en": "$180 - 65 = 115^\\circ$.",
+     "bn": "$180 - 65 = 115^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-048",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "circumradius of a right triangle",
+   "d": 3,
+   "q": {
+    "en": "The sides of a triangle are $7$ cm, $24$ cm and $25$ cm. Find the radius of its circumcircle.",
+    "bn": "একটি ত্রিভুজের বাহু $7$ সেমি, $24$ সেমি ও $25$ সেমি। তার পরিবৃত্তের ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$12.5$ cm",
+    "$25$ cm",
+    "$3$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$7^2 + 24^2 = 25^2$, so it is a right triangle.",
+     "bn": "$7^2 + 24^2 = 25^2$, তাই সমকোণী ত্রিভুজ।"
+    },
+    {
+     "en": "Circumradius is half the hypotenuse.",
+     "bn": "পরিব্যাসার্ধ অতিভুজের অর্ধেক।"
+    },
+    {
+     "en": "$R = 12.5$ cm.",
+     "bn": "$R = 12.5$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12.5$ সেমি",
+    "$25$ সেমি",
+    "$3$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-049",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "inradius of a right triangle",
+   "d": 4,
+   "q": {
+    "en": "The legs of a right triangle are $8$ cm and $15$ cm. Find the radius of its incircle.",
+    "bn": "একটি সমকোণী ত্রিভুজের দুই বাহু $8$ সেমি ও $15$ সেমি। তার অন্তর্বৃত্তের ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$3$ cm",
+    "$6$ cm",
+    "$8.5$ cm",
+    "$4$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Hypotenuse $= 17$ cm.",
+     "bn": "অতিভুজ $= 17$ সেমি।"
+    },
+    {
+     "en": "For a right triangle, $r = \\frac{a+b-c}{2}$.",
+     "bn": "সমকোণী ত্রিভুজে $r = \\frac{a+b-c}{2}$।"
+    },
+    {
+     "en": "$r = \\frac{8+15-17}{2} = 3$ cm.",
+     "bn": "$r = \\frac{8+15-17}{2} = 3$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$3$ সেমি",
+    "$6$ সেমি",
+    "$8.5$ সেমি",
+    "$4$ সেমি"
+   ],
+   "short": {
+    "en": "Remember the triple $8, 15, 17$, then $r = (8+15-17) \\div 2$.",
+    "bn": "$8, 15, 17$ ত্রয়ী মনে রাখো, তারপর $r = (8+15-17) \\div 2$।"
+   },
+   "time": 80
+  },
+  {
+   "k": "geo-050",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "circumradius of equilateral triangle",
+   "d": 3,
+   "q": {
+    "en": "The side of an equilateral triangle is $6$ cm. Find the radius of its circumcircle.",
+    "bn": "একটি সমবাহু ত্রিভুজের বাহু $6$ সেমি। তার পরিবৃত্তের ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$2\\sqrt{3}$ cm",
+    "$\\sqrt{3}$ cm",
+    "$3\\sqrt{3}$ cm",
+    "$3$ cm"
+   ],
+   "steps": [
+    {
+     "en": "For an equilateral triangle, $R = \\frac{a}{\\sqrt{3}}$.",
+     "bn": "সমবাহু ত্রিভুজে $R = \\frac{a}{\\sqrt{3}}$।"
+    },
+    {
+     "en": "$R = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$ cm.",
+     "bn": "$R = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$2\\sqrt{3}$ সেমি",
+    "$\\sqrt{3}$ সেমি",
+    "$3\\sqrt{3}$ সেমি",
+    "$3$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-051",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "distance between centroid and circumcentre in right triangle",
+   "d": 4,
+   "q": {
+    "en": "In a right triangle the hypotenuse is $30$ cm. Find the distance between its centroid and its circumcentre.",
+    "bn": "একটি সমকোণী ত্রিভুজের অতিভুজ $30$ সেমি। তার ভরকেন্দ্র ও পরিকেন্দ্রের দূরত্ব কত?"
+   },
+   "o": [
+    "$5$ cm",
+    "$10$ cm",
+    "$15$ cm",
+    "$7.5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The circumcentre is the midpoint $M$ of the hypotenuse.",
+     "bn": "পরিকেন্দ্র হল অতিভুজের মধ্যবিন্দু $M$।"
+    },
+    {
+     "en": "The median from the right angle is $15$ cm.",
+     "bn": "সমকোণ থেকে মধ্যমা $15$ সেমি।"
+    },
+    {
+     "en": "The centroid is one third of the way from $M$, so the distance is $5$ cm.",
+     "bn": "ভরকেন্দ্র $M$ থেকে এক তৃতীয়াংশ দূরে, তাই দূরত্ব $5$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$5$ সেমি",
+    "$10$ সেমি",
+    "$15$ সেমি",
+    "$7.5$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-052",
+   "sub": "triangle_centres",
+   "pattern": "triangle_centres",
+   "c": "all centres coincide in equilateral",
+   "d": 2,
+   "q": {
+    "en": "In which triangle do the centroid, incentre, circumcentre and orthocentre all fall at the same point?",
+    "bn": "কোন ত্রিভুজে ভরকেন্দ্র, অন্তঃকেন্দ্র, পরিকেন্দ্র ও লম্ববিন্দু একই বিন্দুতে পড়ে?"
+   },
+   "o": [
+    "Equilateral triangle",
+    "Right-angled triangle",
+    "Isosceles triangle with a $100^\\circ$ angle",
+    "Scalene triangle"
+   ],
+   "steps": [
+    {
+     "en": "In an equilateral triangle each median is also an altitude and an angle bisector.",
+     "bn": "সমবাহু ত্রিভুজে প্রতিটি মধ্যমাই উচ্চতা ও কোণ সমদ্বিখণ্ডক।"
+    },
+    {
+     "en": "So all four centres are the same point.",
+     "bn": "তাই চারটি কেন্দ্র একই বিন্দু।"
+    }
+   ],
+   "obn": [
+    "সমবাহু ত্রিভুজ",
+    "সমকোণী ত্রিভুজ",
+    "$100^\\circ$ কোণের সমদ্বিবাহু ত্রিভুজ",
+    "বিষমবাহু ত্রিভুজ"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-053",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "SAS congruence rule",
+   "d": 1,
+   "q": {
+    "en": "Two sides and the angle between them in one triangle equal the matching parts of another. Which rule proves the triangles congruent?",
+    "bn": "একটি ত্রিভুজের দুই বাহু ও তাদের অন্তর্ভুক্ত কোণ অন্যটির অনুরূপ অংশের সমান। কোন নিয়মে ত্রিভুজ দুটি সর্বসম (congruent)?"
+   },
+   "o": [
+    "SAS",
+    "SSA",
+    "AAA",
+    "ASA"
+   ],
+   "steps": [
+    {
+     "en": "The angle lies between the two sides.",
+     "bn": "কোণটি দুই বাহুর মাঝখানে।"
+    },
+    {
+     "en": "This is the Side-Angle-Side (SAS) rule.",
+     "bn": "এটি বাহু-কোণ-বাহু (SAS) নিয়ম।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-054",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "AAA does not prove congruence",
+   "d": 2,
+   "q": {
+    "en": "Which of these is NOT a rule for congruence of triangles?",
+    "bn": "নিচের কোনটি ত্রিভুজের সর্বসমতার নিয়ম নয়?"
+   },
+   "o": [
+    "AAA",
+    "SSS",
+    "SAS",
+    "RHS"
+   ],
+   "steps": [
+    {
+     "en": "AAA only fixes the shape, not the size.",
+     "bn": "AAA শুধু আকৃতি ঠিক করে, আকার নয়।"
+    },
+    {
+     "en": "So AAA shows similarity, not congruence.",
+     "bn": "তাই AAA সদৃশতা দেখায়, সর্বসমতা নয়।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-055",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "RHS condition",
+   "d": 2,
+   "q": {
+    "en": "Two right triangles have equal hypotenuses of $10$ cm and each has one side of $6$ cm. Which rule shows they are congruent?",
+    "bn": "দুটি সমকোণী ত্রিভুজের অতিভুজ সমান ($10$ সেমি) এবং প্রত্যেকের একটি বাহু $6$ সেমি। কোন নিয়মে তারা সর্বসম?"
+   },
+   "o": [
+    "RHS",
+    "ASA",
+    "AAS",
+    "AAA"
+   ],
+   "steps": [
+    {
+     "en": "Both have a right angle, equal hypotenuse and one equal side.",
+     "bn": "দুটিতেই সমকোণ, সমান অতিভুজ ও একটি সমান বাহু।"
+    },
+    {
+     "en": "This is the RHS (Right angle-Hypotenuse-Side) rule.",
+     "bn": "এটি RHS (সমকোণ-অতিভুজ-বাহু) নিয়ম।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-056",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "corresponding parts from order of letters",
+   "d": 2,
+   "q": {
+    "en": "$\\triangle ABC \\cong \\triangle PQR$. Which of these statements is correct?",
+    "bn": "$\\triangle ABC \\cong \\triangle PQR$। নিচের কোন কথাটি ঠিক?"
+   },
+   "o": [
+    "$BC = QR$",
+    "$BC = PQ$",
+    "$BC = PR$",
+    "$AC = PQ$"
+   ],
+   "steps": [
+    {
+     "en": "The order of letters shows matching points: $A$ to $P$, $B$ to $Q$, $C$ to $R$.",
+     "bn": "অক্ষরের ক্রম অনুরূপ বিন্দু দেখায়: $A$-$P$, $B$-$Q$, $C$-$R$।"
+    },
+    {
+     "en": "So $BC$ matches $QR$.",
+     "bn": "তাই $BC$-র অনুরূপ $QR$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-057",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "angle found using congruent triangles",
+   "d": 3,
+   "q": {
+    "en": "$\\triangle ABC \\cong \\triangle DEF$, with $\\angle A = 48^\\circ$ and $\\angle E = 67^\\circ$. Find $\\angle F$.",
+    "bn": "$\\triangle ABC \\cong \\triangle DEF$, যেখানে $\\angle A = 48^\\circ$ ও $\\angle E = 67^\\circ$। $\\angle F$ কত?"
+   },
+   "o": [
+    "$65^\\circ$",
+    "$48^\\circ$",
+    "$67^\\circ$",
+    "$75^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\angle D = \\angle A = 48^\\circ$.",
+     "bn": "$\\angle D = \\angle A = 48^\\circ$।"
+    },
+    {
+     "en": "$\\angle F = 180 - 48 - 67 = 65^\\circ$.",
+     "bn": "$\\angle F = 180 - 48 - 67 = 65^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-058",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "diagonal of kite gives congruence",
+   "d": 3,
+   "q": {
+    "en": "In quadrilateral $ABCD$, $AB = AD$ and $CB = CD$. Diagonal $AC$ is drawn. If $\\angle BAC = 32^\\circ$, find $\\angle BAD$.",
+    "bn": "চতুর্ভুজ $ABCD$-তে $AB = AD$ ও $CB = CD$। কর্ণ $AC$ টানা হল। $\\angle BAC = 32^\\circ$ হলে $\\angle BAD$ কত?"
+   },
+   "o": [
+    "$64^\\circ$",
+    "$32^\\circ$",
+    "$58^\\circ$",
+    "$116^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\triangle ABC \\cong \\triangle ADC$ by SSS.",
+     "bn": "SSS নিয়মে $\\triangle ABC \\cong \\triangle ADC$।"
+    },
+    {
+     "en": "So $\\angle DAC = \\angle BAC = 32^\\circ$.",
+     "bn": "তাই $\\angle DAC = \\angle BAC = 32^\\circ$।"
+    },
+    {
+     "en": "$\\angle BAD = 64^\\circ$.",
+     "bn": "$\\angle BAD = 64^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-059",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "ASA versus information given",
+   "d": 2,
+   "q": {
+    "en": "In $\\triangle ABC$ and $\\triangle PQR$: $\\angle B = \\angle Q$, $\\angle C = \\angle R$ and $BC = QR$. Which rule makes them congruent?",
+    "bn": "$\\triangle ABC$ ও $\\triangle PQR$-এ $\\angle B = \\angle Q$, $\\angle C = \\angle R$ ও $BC = QR$। কোন নিয়মে তারা সর্বসম?"
+   },
+   "o": [
+    "ASA",
+    "SAS",
+    "SSS",
+    "RHS"
+   ],
+   "steps": [
+    {
+     "en": "The equal side lies between the two equal angles.",
+     "bn": "সমান বাহুটি দুই সমান কোণের মাঝখানে।"
+    },
+    {
+     "en": "This is Angle-Side-Angle (ASA).",
+     "bn": "এটি কোণ-বাহু-কোণ (ASA)।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-060",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "equal intercepts by midpoint and vertical angles",
+   "d": 4,
+   "q": {
+    "en": "Segments $AB$ and $CD$ cross at $O$, and $O$ is the midpoint of both. If $AC = 9$ cm, find $BD$.",
+    "bn": "রেখাংশ $AB$ ও $CD$ পরস্পরকে $O$ বিন্দুতে ছেদ করে, এবং $O$ দুটিরই মধ্যবিন্দু। $AC = 9$ সেমি হলে $BD$ কত?"
+   },
+   "o": [
+    "$9$ cm",
+    "$4.5$ cm",
+    "$18$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$OA = OB$, $OC = OD$ and the angles at $O$ are vertically opposite.",
+     "bn": "$OA = OB$, $OC = OD$ এবং $O$-তে কোণ দুটি বিপ্রতীপ।"
+    },
+    {
+     "en": "So $\\triangle AOC \\cong \\triangle BOD$ by SAS.",
+     "bn": "তাই SAS-এ $\\triangle AOC \\cong \\triangle BOD$।"
+    },
+    {
+     "en": "$BD = AC = 9$ cm.",
+     "bn": "$BD = AC = 9$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$9$ সেমি",
+    "$4.5$ সেমি",
+    "$18$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-061",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "two statement question on congruence",
+   "d": 3,
+   "q": {
+    "en": "Statement 1: Congruent triangles have equal areas. Statement 2: Triangles with equal areas are always congruent. Which is correct?",
+    "bn": "বিবৃতি 1: সর্বসম ত্রিভুজের ক্ষেত্রফল সমান। বিবৃতি 2: সমান ক্ষেত্রফলের ত্রিভুজ সবসময় সর্বসম। কোনটি ঠিক?"
+   },
+   "o": [
+    "Only Statement 1 is true",
+    "Only Statement 2 is true",
+    "Statement 1 and Statement 2 are true",
+    "Statement 1 and Statement 2 are false"
+   ],
+   "steps": [
+    {
+     "en": "Congruent triangles fit exactly, so areas are equal.",
+     "bn": "সর্বসম ত্রিভুজ হুবহু মিলে যায়, তাই ক্ষেত্রফল সমান।"
+    },
+    {
+     "en": "Base $6$ and height $4$, or base $8$ and height $3$, give equal areas but different shapes.",
+     "bn": "ভূমি $6$ উচ্চতা $4$, বা ভূমি $8$ উচ্চতা $3$: ক্ষেত্রফল সমান, কিন্তু আকৃতি আলাদা।"
+    }
+   ],
+   "obn": [
+    "শুধু বিবৃতি 1 সত্য",
+    "শুধু বিবৃতি 2 সত্য",
+    "বিবৃতি 1 ও 2 দুটিই সত্য",
+    "বিবৃতি 1 ও 2 দুটিই মিথ্যা"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-062",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "perpendicular from apex bisects base",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $AB = AC = 13$ cm and $AD$ is perpendicular to $BC$ at $D$. If $AD = 12$ cm, find $BC$.",
+    "bn": "$\\triangle ABC$-তে $AB = AC = 13$ সেমি এবং $AD$, $BC$-র উপর $D$ বিন্দুতে লম্ব। $AD = 12$ সেমি হলে $BC$ কত?"
+   },
+   "o": [
+    "$10$ cm",
+    "$5$ cm",
+    "$14$ cm",
+    "$24$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$\\triangle ABD \\cong \\triangle ACD$ by RHS, so $BD = DC$.",
+     "bn": "RHS নিয়মে $\\triangle ABD \\cong \\triangle ACD$, তাই $BD = DC$।"
+    },
+    {
+     "en": "$BD = \\sqrt{169 - 144} = 5$ cm.",
+     "bn": "$BD = \\sqrt{169 - 144} = 5$ সেমি।"
+    },
+    {
+     "en": "$BC = 10$ cm.",
+     "bn": "$BC = 10$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$10$ সেমি",
+    "$5$ সেমি",
+    "$14$ সেমি",
+    "$24$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-063",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "which data do not fix a triangle",
+   "d": 4,
+   "q": {
+    "en": "Which data may give two different triangles?",
+    "bn": "কোন তথ্য থেকে দুটি আলাদা ত্রিভুজ পাওয়া যেতে পারে?"
+   },
+   "o": [
+    "$AB = 8$, $BC = 6$, $\\angle A = 30^\\circ$",
+    "$AB = 8$, $BC = 6$, $\\angle B = 30^\\circ$",
+    "$AB = 8$, $\\angle A = 30^\\circ$, $\\angle B = 60^\\circ$",
+    "$AB = 8$, $BC = 6$, $CA = 7$"
+   ],
+   "steps": [
+    {
+     "en": "SAS, ASA and SSS each fix one triangle.",
+     "bn": "SAS, ASA ও SSS প্রত্যেকটি একটিই ত্রিভুজ ঠিক করে।"
+    },
+    {
+     "en": "With $AB = 8$, $BC = 6$, $\\angle A = 30^\\circ$ the angle is not between the two sides (SSA).",
+     "bn": "$AB = 8$, $BC = 6$, $\\angle A = 30^\\circ$ তথ্যে কোণটি দুই বাহুর মাঝখানে নয় (SSA)।"
+    },
+    {
+     "en": "Here side $BC = 6$ is shorter than $AB$ but longer than $8\\sin 30^\\circ = 4$, so two triangles are possible.",
+     "bn": "এখানে $BC = 6$, $AB$-র চেয়ে ছোট কিন্তু $8\\sin 30^\\circ = 4$-এর চেয়ে বড়, তাই দুটি ত্রিভুজ হয়।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-064",
+   "sub": "congruence",
+   "pattern": "congruence",
+   "c": "squares on sides of a triangle give congruent triangles",
+   "d": 5,
+   "q": {
+    "en": "Squares $ABPQ$ and $ACRS$ are drawn outside $\\triangle ABC$ on sides $AB$ and $AC$. $BS$ and $CQ$ are joined. Which statement is always true?",
+    "bn": "$\\triangle ABC$-র $AB$ ও $AC$ বাহুর উপর বাইরের দিকে $ABPQ$ ও $ACRS$ বর্গ আঁকা হল। $BS$ ও $CQ$ যোগ করা হল। কোনটি সবসময় সত্য?"
+   },
+   "o": [
+    "$BS = CQ$",
+    "$BS = BC$",
+    "$CQ = AB + AC$",
+    "$BS$ is parallel to $CQ$"
+   ],
+   "steps": [
+    {
+     "en": "$AQ = AB$ and $AS = AC$ as sides of the squares.",
+     "bn": "বর্গের বাহু বলে $AQ = AB$ ও $AS = AC$।"
+    },
+    {
+     "en": "$\\angle QAC = 90 + A = \\angle BAS$.",
+     "bn": "$\\angle QAC = 90 + A = \\angle BAS$।"
+    },
+    {
+     "en": "So $\\triangle QAC \\cong \\triangle BAS$ by SAS, giving $CQ = BS$.",
+     "bn": "তাই SAS-এ $\\triangle QAC \\cong \\triangle BAS$, ফলে $CQ = BS$।"
+    }
+   ],
+   "obn": [
+    "$BS = CQ$",
+    "$BS = BC$",
+    "$CQ = AB + AC$",
+    "$BS$, $CQ$-র সমান্তরাল"
+   ],
+   "time": 90
+  },
+  {
+   "k": "geo-065",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "AA similarity condition",
+   "d": 1,
+   "q": {
+    "en": "Two angles of one triangle are equal to two angles of another. The triangles are",
+    "bn": "একটি ত্রিভুজের দুটি কোণ অন্যটির দুটি কোণের সমান। ত্রিভুজ দুটি"
+   },
+   "o": [
+    "similar",
+    "always congruent",
+    "always equal in area",
+    "always right-angled"
+   ],
+   "steps": [
+    {
+     "en": "If two angles match, the third also matches.",
+     "bn": "দুটি কোণ মিললে তৃতীয় কোণও মেলে।"
+    },
+    {
+     "en": "Same angles give same shape, so the triangles are similar.",
+     "bn": "কোণ এক হলে আকৃতি এক, তাই ত্রিভুজ সদৃশ।"
+    }
+   ],
+   "obn": [
+    "সদৃশ (similar)",
+    "সবসময় সর্বসম",
+    "সবসময় সমান ক্ষেত্রফলের",
+    "সবসময় সমকোণী"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-066",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "sides of similar triangles in proportion",
+   "d": 2,
+   "q": {
+    "en": "$\\triangle ABC \\sim \\triangle DEF$. $AB = 4$ cm, $DE = 6$ cm and $BC = 8$ cm. Find $EF$.",
+    "bn": "$\\triangle ABC \\sim \\triangle DEF$। $AB = 4$ সেমি, $DE = 6$ সেমি ও $BC = 8$ সেমি। $EF$ কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$10$ cm",
+    "$16$ cm",
+    "$5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Matching sides of similar triangles are in the same ratio.",
+     "bn": "সদৃশ ত্রিভুজের অনুরূপ বাহু একই অনুপাতে থাকে।"
+    },
+    {
+     "en": "$\\frac{4}{6} = \\frac{8}{EF}$.",
+     "bn": "$\\frac{4}{6} = \\frac{8}{EF}$।"
+    },
+    {
+     "en": "$EF = 12$ cm.",
+     "bn": "$EF = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$10$ সেমি",
+    "$16$ সেমি",
+    "$5$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-067",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "area ratio equals square of side ratio",
+   "d": 2,
+   "q": {
+    "en": "The matching sides of two similar triangles are in the ratio $3:5$. Find the ratio of their areas.",
+    "bn": "দুটি সদৃশ ত্রিভুজের অনুরূপ বাহুর অনুপাত $3:5$। তাদের ক্ষেত্রফলের অনুপাত কত?"
+   },
+   "o": [
+    "$9:25$",
+    "$3:5$",
+    "$\\sqrt{3}:\\sqrt{5}$",
+    "$27:125$"
+   ],
+   "steps": [
+    {
+     "en": "Area ratio $=$ square of the side ratio.",
+     "bn": "ক্ষেত্রফলের অনুপাত $=$ বাহুর অনুপাতের বর্গ।"
+    },
+    {
+     "en": "$3^2 : 5^2 = 9 : 25$.",
+     "bn": "$3^2 : 5^2 = 9 : 25$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-068",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "shadow and height",
+   "d": 2,
+   "q": {
+    "en": "A $6$ m pole casts a $4$ m shadow. At the same time a tower casts a $28$ m shadow. Find the height of the tower.",
+    "bn": "$6$ মিটার খুঁটির ছায়া $4$ মিটার। একই সময়ে একটি টাওয়ারের ছায়া $28$ মিটার। টাওয়ারের উচ্চতা কত?"
+   },
+   "o": [
+    "$42$ m",
+    "$30$ m",
+    "$32$ m",
+    "$18$ m"
+   ],
+   "steps": [
+    {
+     "en": "The sun makes similar triangles with both.",
+     "bn": "সূর্যের আলো দুটিতেই সদৃশ ত্রিভুজ বানায়।"
+    },
+    {
+     "en": "$\\frac{h}{28} = \\frac{6}{4}$.",
+     "bn": "$\\frac{h}{28} = \\frac{6}{4}$।"
+    },
+    {
+     "en": "$h = 42$ m.",
+     "bn": "$h = 42$ মিটার।"
+    }
+   ],
+   "obn": [
+    "$42$ মিটার",
+    "$30$ মিটার",
+    "$32$ মিটার",
+    "$18$ মিটার"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-069",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "basic proportionality theorem",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $D$ is on $AB$, $E$ is on $AC$ and $DE$ is parallel to $BC$. If $AD = 3$ cm, $DB = 6$ cm and $AE = 4$ cm, find $EC$.",
+    "bn": "$\\triangle ABC$-তে $D$ বিন্দু $AB$-র উপর, $E$ বিন্দু $AC$-র উপর এবং $DE \\parallel BC$। $AD = 3$ সেমি, $DB = 6$ সেমি ও $AE = 4$ সেমি হলে $EC$ কত?"
+   },
+   "o": [
+    "$8$ cm",
+    "$2$ cm",
+    "$12$ cm",
+    "$7$ cm"
+   ],
+   "steps": [
+    {
+     "en": "A line parallel to one side divides the other two sides in the same ratio.",
+     "bn": "এক বাহুর সমান্তরাল রেখা অন্য দুই বাহুকে একই অনুপাতে ভাগ করে।"
+    },
+    {
+     "en": "$\\frac{3}{6} = \\frac{4}{EC}$.",
+     "bn": "$\\frac{3}{6} = \\frac{4}{EC}$।"
+    },
+    {
+     "en": "$EC = 8$ cm.",
+     "bn": "$EC = 8$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$8$ সেমি",
+    "$2$ সেমি",
+    "$12$ সেমি",
+    "$7$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-070",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "length of parallel segment",
+   "d": 3,
+   "q": {
+    "en": "In $\\triangle ABC$, $DE \\parallel BC$ with $D$ on $AB$ and $E$ on $AC$. $AD : DB = 2 : 3$ and $BC = 20$ cm. Find $DE$.",
+    "bn": "$\\triangle ABC$-তে $DE \\parallel BC$, $D$ বিন্দু $AB$-র উপর ও $E$ বিন্দু $AC$-র উপর। $AD : DB = 2 : 3$ ও $BC = 20$ সেমি। $DE$ কত?"
+   },
+   "o": [
+    "$8$ cm",
+    "$12$ cm",
+    "$13\\frac{1}{3}$ cm",
+    "$10$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$\\triangle ADE \\sim \\triangle ABC$.",
+     "bn": "$\\triangle ADE \\sim \\triangle ABC$।"
+    },
+    {
+     "en": "$\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{2}{5}$.",
+     "bn": "$\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{2}{5}$।"
+    },
+    {
+     "en": "$DE = 8$ cm.",
+     "bn": "$DE = 8$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$8$ সেমি",
+    "$12$ সেমি",
+    "$13\\frac{1}{3}$ সেমি",
+    "$10$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-071",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "midpoint theorem",
+   "d": 3,
+   "q": {
+    "en": "$D$ and $E$ are the midpoints of sides $AB$ and $AC$ of $\\triangle ABC$. If $DE = 7$ cm, find $BC$.",
+    "bn": "$D$ ও $E$ হল $\\triangle ABC$-র $AB$ ও $AC$ বাহুর মধ্যবিন্দু। $DE = 7$ সেমি হলে $BC$ কত?"
+   },
+   "o": [
+    "$14$ cm",
+    "$3.5$ cm",
+    "$21$ cm",
+    "$10.5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The line joining two midpoints is half of the third side.",
+     "bn": "দুই মধ্যবিন্দুর সংযোজক রেখা তৃতীয় বাহুর অর্ধেক।"
+    },
+    {
+     "en": "$BC = 2 \\times 7 = 14$ cm.",
+     "bn": "$BC = 2 \\times 7 = 14$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$14$ সেমি",
+    "$3.5$ সেমি",
+    "$21$ সেমি",
+    "$10.5$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-072",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "side from area ratio",
+   "d": 3,
+   "q": {
+    "en": "Two similar triangles have areas $64$ cm² and $121$ cm². A side of the smaller one is $16$ cm. Find the matching side of the larger one.",
+    "bn": "দুটি সদৃশ ত্রিভুজের ক্ষেত্রফল $64$ বর্গসেমি ও $121$ বর্গসেমি। ছোটটির একটি বাহু $16$ সেমি। বড়টির অনুরূপ বাহু কত?"
+   },
+   "o": [
+    "$22$ cm",
+    "$30.25$ cm",
+    "$18$ cm",
+    "$20$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Side ratio $=$ square root of the area ratio.",
+     "bn": "বাহুর অনুপাত $=$ ক্ষেত্রফলের অনুপাতের বর্গমূল।"
+    },
+    {
+     "en": "Ratio $= 8 : 11$.",
+     "bn": "অনুপাত $= 8 : 11$।"
+    },
+    {
+     "en": "Side $= 16 \\times \\frac{11}{8} = 22$ cm.",
+     "bn": "বাহু $= 16 \\times \\frac{11}{8} = 22$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$22$ সেমি",
+    "$30.25$ সেমি",
+    "$18$ সেমি",
+    "$20$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-073",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "trapezium area between parallel line and base",
+   "d": 4,
+   "q": {
+    "en": "$DE$ is parallel to $BC$ in $\\triangle ABC$, with $AD : DB = 1 : 2$. If the area of $\\triangle ADE$ is $5$ cm², find the area of trapezium $DBCE$.",
+    "bn": "$\\triangle ABC$-তে $DE \\parallel BC$ এবং $AD : DB = 1 : 2$। $\\triangle ADE$-র ক্ষেত্রফল $5$ বর্গসেমি হলে ট্রাপিজিয়াম $DBCE$-র ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$40$ cm²",
+    "$45$ cm²",
+    "$20$ cm²",
+    "$15$ cm²"
+   ],
+   "steps": [
+    {
+     "en": "$AD : AB = 1 : 3$, so area ratio $= 1 : 9$.",
+     "bn": "$AD : AB = 1 : 3$, তাই ক্ষেত্রফলের অনুপাত $= 1 : 9$।"
+    },
+    {
+     "en": "$\\triangle ABC = 45$ cm².",
+     "bn": "$\\triangle ABC = 45$ বর্গসেমি।"
+    },
+    {
+     "en": "Trapezium $= 45 - 5 = 40$ cm².",
+     "bn": "ট্রাপিজিয়াম $= 45 - 5 = 40$ বর্গসেমি।"
+    }
+   ],
+   "obn": [
+    "$40$ বর্গসেমি",
+    "$45$ বর্গসেমি",
+    "$20$ বর্গসেমি",
+    "$15$ বর্গসেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-074",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "geometric mean in right triangle",
+   "d": 4,
+   "q": {
+    "en": "$\\triangle ABC$ is right-angled at $A$. $AD$ is perpendicular to $BC$. If $BD = 4$ cm and $DC = 9$ cm, find $AD$.",
+    "bn": "$\\triangle ABC$-র $A$ কোণ সমকোণ। $AD$, $BC$-র উপর লম্ব। $BD = 4$ সেমি ও $DC = 9$ সেমি হলে $AD$ কত?"
+   },
+   "o": [
+    "$6$ cm",
+    "$6.5$ cm",
+    "$5$ cm",
+    "$13$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$\\triangle ABD \\sim \\triangle CAD$.",
+     "bn": "$\\triangle ABD \\sim \\triangle CAD$।"
+    },
+    {
+     "en": "So $AD^2 = BD \\times DC = 36$.",
+     "bn": "তাই $AD^2 = BD \\times DC = 36$।"
+    },
+    {
+     "en": "$AD = 6$ cm.",
+     "bn": "$AD = 6$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$6$ সেমি",
+    "$6.5$ সেমি",
+    "$5$ সেমি",
+    "$13$ সেমি"
+   ],
+   "short": {
+    "en": "Height is $\\sqrt{4 \\times 9}$.",
+    "bn": "উচ্চতা $\\sqrt{4 \\times 9}$।"
+   },
+   "time": 80
+  },
+  {
+   "k": "geo-075",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "diagonals of a trapezium",
+   "d": 4,
+   "q": {
+    "en": "In trapezium $ABCD$, $AB \\parallel DC$ and the diagonals meet at $O$. $AB = 12$ cm, $DC = 8$ cm. If $AO = 9$ cm, find $OC$.",
+    "bn": "ট্রাপিজিয়াম $ABCD$-তে $AB \\parallel DC$ এবং কর্ণ দুটি $O$ বিন্দুতে ছেদ করে। $AB = 12$ সেমি, $DC = 8$ সেমি। $AO = 9$ সেমি হলে $OC$ কত?"
+   },
+   "o": [
+    "$6$ cm",
+    "$13.5$ cm",
+    "$5$ cm",
+    "$4$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$\\triangle AOB \\sim \\triangle COD$.",
+     "bn": "$\\triangle AOB \\sim \\triangle COD$।"
+    },
+    {
+     "en": "$\\frac{AO}{OC} = \\frac{AB}{CD} = \\frac{3}{2}$.",
+     "bn": "$\\frac{AO}{OC} = \\frac{AB}{CD} = \\frac{3}{2}$।"
+    },
+    {
+     "en": "$OC = 6$ cm.",
+     "bn": "$OC = 6$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$6$ সেমি",
+    "$13.5$ সেমি",
+    "$5$ সেমি",
+    "$4$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-076",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "crossed ladders height",
+   "d": 5,
+   "q": {
+    "en": "Two vertical poles of heights $6$ m and $12$ m stand on level ground. Each top is joined by a straight wire to the foot of the other pole. At what height above the ground do the wires cross?",
+    "bn": "সমতল মাটিতে $6$ মিটার ও $12$ মিটার উঁচু দুটি খাড়া খুঁটি। প্রত্যেকের মাথা থেকে অন্যটির গোড়া পর্যন্ত সোজা তার টানা হল। মাটি থেকে কত উচ্চতায় তার দুটি একে অপরকে কাটে?"
+   },
+   "o": [
+    "$4$ m",
+    "$9$ m",
+    "$3$ m",
+    "$6$ m"
+   ],
+   "steps": [
+    {
+     "en": "Similar triangles give the rule $h = \\frac{ab}{a+b}$.",
+     "bn": "সদৃশ ত্রিভুজ থেকে নিয়ম: $h = \\frac{ab}{a+b}$।"
+    },
+    {
+     "en": "$h = \\frac{6 \\times 12}{18} = 4$ m.",
+     "bn": "$h = \\frac{6 \\times 12}{18} = 4$ মিটার।"
+    }
+   ],
+   "obn": [
+    "$4$ মিটার",
+    "$9$ মিটার",
+    "$3$ মিটার",
+    "$6$ মিটার"
+   ],
+   "short": {
+    "en": "Product of heights divided by their sum.",
+    "bn": "দুই উচ্চতার গুণফলকে যোগফল দিয়ে ভাগ করো।"
+   },
+   "time": 90
+  },
+  {
+   "k": "geo-077",
+   "sub": "similarity",
+   "pattern": "similarity",
+   "c": "perimeter ratio of similar triangles",
+   "d": 3,
+   "q": {
+    "en": "The perimeters of two similar triangles are $36$ cm and $48$ cm. A side of the first is $9$ cm. Find the matching side of the second.",
+    "bn": "দুটি সদৃশ ত্রিভুজের পরিসীমা $36$ সেমি ও $48$ সেমি। প্রথমটির একটি বাহু $9$ সেমি। দ্বিতীয়টির অনুরূপ বাহু কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$16$ cm",
+    "$21$ cm",
+    "$6.75$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Perimeters are in the same ratio as matching sides.",
+     "bn": "পরিসীমার অনুপাত অনুরূপ বাহুর অনুপাতের সমান।"
+    },
+    {
+     "en": "$9 \\times \\frac{48}{36} = 12$ cm.",
+     "bn": "$9 \\times \\frac{48}{36} = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$16$ সেমি",
+    "$21$ সেমি",
+    "$6.75$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-078",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "perpendicular from centre bisects chord",
+   "d": 1,
+   "q": {
+    "en": "A perpendicular is drawn from the centre of a circle to a chord $16$ cm long. How long is each part of the chord?",
+    "bn": "বৃত্তের কেন্দ্র থেকে $16$ সেমি লম্বা একটি জ্যার (chord) উপর লম্ব টানা হল। জ্যার প্রতিটি অংশ কত লম্বা?"
+   },
+   "o": [
+    "$8$ cm",
+    "$16$ cm",
+    "$4$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The perpendicular from the centre bisects the chord.",
+     "bn": "কেন্দ্র থেকে লম্ব জ্যাকে সমদ্বিখণ্ডিত করে।"
+    },
+    {
+     "en": "Each part $= 16 \\div 2 = 8$ cm.",
+     "bn": "প্রতিটি অংশ $= 16 \\div 2 = 8$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$8$ সেমি",
+    "$16$ সেমি",
+    "$4$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-079",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "longest chord is diameter",
+   "d": 1,
+   "q": {
+    "en": "The radius of a circle is $7$ cm. What is the length of its longest chord?",
+    "bn": "একটি বৃত্তের ব্যাসার্ধ $7$ সেমি। তার সবচেয়ে লম্বা জ্যা কত?"
+   },
+   "o": [
+    "$14$ cm",
+    "$7$ cm",
+    "$21$ cm",
+    "$44$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The longest chord of a circle is its diameter.",
+     "bn": "বৃত্তের সবচেয়ে লম্বা জ্যা হল ব্যাস।"
+    },
+    {
+     "en": "Diameter $= 2 \\times 7 = 14$ cm.",
+     "bn": "ব্যাস $= 2 \\times 7 = 14$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$14$ সেমি",
+    "$7$ সেমি",
+    "$21$ সেমি",
+    "$44$ সেমি"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-080",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "distance of chord from centre",
+   "d": 2,
+   "q": {
+    "en": "A chord $24$ cm long is in a circle of radius $13$ cm. Find the distance of the chord from the centre.",
+    "bn": "$13$ সেমি ব্যাসার্ধের বৃত্তে একটি জ্যা $24$ সেমি লম্বা। কেন্দ্র থেকে জ্যার দূরত্ব কত?"
+   },
+   "o": [
+    "$5$ cm",
+    "$11$ cm",
+    "$1$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Half the chord is $12$ cm.",
+     "bn": "জ্যার অর্ধেক $12$ সেমি।"
+    },
+    {
+     "en": "Distance $= \\sqrt{13^2 - 12^2}$.",
+     "bn": "দূরত্ব $= \\sqrt{13^2 - 12^2}$।"
+    },
+    {
+     "en": "Distance $= 5$ cm.",
+     "bn": "দূরত্ব $= 5$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$5$ সেমি",
+    "$11$ সেমি",
+    "$1$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-081",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "chord length from radius and distance",
+   "d": 2,
+   "q": {
+    "en": "In a circle of radius $10$ cm, a chord is $6$ cm away from the centre. Find the length of the chord.",
+    "bn": "$10$ সেমি ব্যাসার্ধের বৃত্তে একটি জ্যা কেন্দ্র থেকে $6$ সেমি দূরে। জ্যার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$16$ cm",
+    "$8$ cm",
+    "$12$ cm",
+    "$14$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Half chord $= \\sqrt{100 - 36} = 8$ cm.",
+     "bn": "অর্ধ জ্যা $= \\sqrt{100 - 36} = 8$ সেমি।"
+    },
+    {
+     "en": "Chord $= 2 \\times 8 = 16$ cm.",
+     "bn": "জ্যা $= 2 \\times 8 = 16$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$16$ সেমি",
+    "$8$ সেমি",
+    "$12$ সেমি",
+    "$14$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-082",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "equal chords are equidistant",
+   "d": 2,
+   "q": {
+    "en": "Two chords of a circle are equal in length. One is $4$ cm from the centre. How far is the other from the centre?",
+    "bn": "একটি বৃত্তের দুটি জ্যা সমান লম্বা। একটি কেন্দ্র থেকে $4$ সেমি দূরে। অন্যটি কেন্দ্র থেকে কত দূরে?"
+   },
+   "o": [
+    "$4$ cm",
+    "$8$ cm",
+    "$2$ cm",
+    "$6$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Equal chords of a circle are equally far from the centre.",
+     "bn": "বৃত্তের সমান জ্যা কেন্দ্র থেকে সমান দূরে থাকে।"
+    },
+    {
+     "en": "So the answer is $4$ cm.",
+     "bn": "তাই উত্তর $4$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$4$ সেমি",
+    "$8$ সেমি",
+    "$2$ সেমি",
+    "$6$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-083",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "two parallel chords on opposite sides",
+   "d": 3,
+   "q": {
+    "en": "A circle has radius $5$ cm. Two parallel chords of $8$ cm and $6$ cm lie on opposite sides of the centre. Find the distance between them.",
+    "bn": "বৃত্তের ব্যাসার্ধ $5$ সেমি। $8$ সেমি ও $6$ সেমির দুটি সমান্তরাল জ্যা কেন্দ্রের দুই বিপরীত দিকে আছে। তাদের মধ্যে দূরত্ব কত?"
+   },
+   "o": [
+    "$7$ cm",
+    "$1$ cm",
+    "$5$ cm",
+    "$14$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Distance of the $8$ cm chord $= \\sqrt{25-16} = 3$ cm.",
+     "bn": "$8$ সেমি জ্যার দূরত্ব $= \\sqrt{25-16} = 3$ সেমি।"
+    },
+    {
+     "en": "Distance of the $6$ cm chord $= \\sqrt{25-9} = 4$ cm.",
+     "bn": "$6$ সেমি জ্যার দূরত্ব $= \\sqrt{25-9} = 4$ সেমি।"
+    },
+    {
+     "en": "Opposite sides, so add: $3 + 4 = 7$ cm.",
+     "bn": "বিপরীত দিকে, তাই যোগ: $3 + 4 = 7$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$7$ সেমি",
+    "$1$ সেমি",
+    "$5$ সেমি",
+    "$14$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-084",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "two parallel chords on same side",
+   "d": 3,
+   "q": {
+    "en": "A circle has radius $17$ cm. Two parallel chords of $30$ cm and $16$ cm are on the same side of the centre. Find the distance between them.",
+    "bn": "বৃত্তের ব্যাসার্ধ $17$ সেমি। $30$ সেমি ও $16$ সেমির দুটি সমান্তরাল জ্যা কেন্দ্রের একই দিকে আছে। তাদের মধ্যে দূরত্ব কত?"
+   },
+   "o": [
+    "$7$ cm",
+    "$23$ cm",
+    "$14$ cm",
+    "$8$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Distance of the $30$ cm chord $= \\sqrt{289-225} = 8$ cm.",
+     "bn": "$30$ সেমি জ্যার দূরত্ব $= \\sqrt{289-225} = 8$ সেমি।"
+    },
+    {
+     "en": "Distance of the $16$ cm chord $= \\sqrt{289-64} = 15$ cm.",
+     "bn": "$16$ সেমি জ্যার দূরত্ব $= \\sqrt{289-64} = 15$ সেমি।"
+    },
+    {
+     "en": "Same side, so subtract: $15 - 8 = 7$ cm.",
+     "bn": "একই দিকে, তাই বিয়োগ: $15 - 8 = 7$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$7$ সেমি",
+    "$23$ সেমি",
+    "$14$ সেমি",
+    "$8$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-085",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "intersecting chords theorem",
+   "d": 3,
+   "q": {
+    "en": "Chords $AB$ and $CD$ of a circle cross at $P$ inside the circle. $AP = 6$ cm, $PB = 4$ cm and $CP = 8$ cm. Find $PD$.",
+    "bn": "বৃত্তের $AB$ ও $CD$ জ্যা বৃত্তের ভিতরে $P$ বিন্দুতে ছেদ করে। $AP = 6$ সেমি, $PB = 4$ সেমি ও $CP = 8$ সেমি। $PD$ কত?"
+   },
+   "o": [
+    "$3$ cm",
+    "$2$ cm",
+    "$12$ cm",
+    "$5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $AP \\times PB = CP \\times PD$.",
+     "bn": "নিয়ম: $AP \\times PB = CP \\times PD$।"
+    },
+    {
+     "en": "$6 \\times 4 = 8 \\times PD$.",
+     "bn": "$6 \\times 4 = 8 \\times PD$।"
+    },
+    {
+     "en": "$PD = 3$ cm.",
+     "bn": "$PD = 3$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$3$ সেমি",
+    "$2$ সেমি",
+    "$12$ সেমি",
+    "$5$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-086",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "secants from external point",
+   "d": 3,
+   "q": {
+    "en": "Two secants from an outside point $P$ cut a circle at $A, B$ and at $C, D$, with $A$ and $C$ nearer to $P$. $PA = 4$ cm, $PB = 15$ cm and $PC = 5$ cm. Find $PD$.",
+    "bn": "বাইরের বিন্দু $P$ থেকে দুটি ছেদক (secant) বৃত্তকে $A, B$ ও $C, D$ বিন্দুতে কাটে; $A$ ও $C$ বিন্দু $P$-র কাছে। $PA = 4$ সেমি, $PB = 15$ সেমি ও $PC = 5$ সেমি। $PD$ কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$14$ cm",
+    "$7$ cm",
+    "$18.75$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $PA \\times PB = PC \\times PD$.",
+     "bn": "নিয়ম: $PA \\times PB = PC \\times PD$।"
+    },
+    {
+     "en": "$4 \\times 15 = 5 \\times PD$.",
+     "bn": "$4 \\times 15 = 5 \\times PD$।"
+    },
+    {
+     "en": "$PD = 12$ cm.",
+     "bn": "$PD = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$14$ সেমি",
+    "$7$ সেমি",
+    "$18.75$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-087",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "radius from chord and height of arc",
+   "d": 4,
+   "q": {
+    "en": "A chord of a circle is $24$ cm long. The greatest height of the smaller arc above the chord is $8$ cm. Find the radius.",
+    "bn": "বৃত্তের একটি জ্যা $24$ সেমি লম্বা। ছোট চাপটি (arc) জ্যা থেকে সবচেয়ে বেশি $8$ সেমি উঁচু। ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$13$ cm",
+    "$16$ cm",
+    "$12$ cm",
+    "$10$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The distance of the chord from the centre is $r - 8$.",
+     "bn": "কেন্দ্র থেকে জ্যার দূরত্ব $r - 8$।"
+    },
+    {
+     "en": "$r^2 = 12^2 + (r-8)^2$.",
+     "bn": "$r^2 = 12^2 + (r-8)^2$।"
+    },
+    {
+     "en": "$16r = 208$, so $r = 13$ cm.",
+     "bn": "$16r = 208$, তাই $r = 13$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$13$ সেমি",
+    "$16$ সেমি",
+    "$12$ সেমি",
+    "$10$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-088",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "common chord of two circles",
+   "d": 4,
+   "q": {
+    "en": "Two circles of radii $15$ cm and $13$ cm cut each other. Their common chord is $24$ cm and the centres are on opposite sides of it. Find the distance between the centres.",
+    "bn": "$15$ সেমি ও $13$ সেমি ব্যাসার্ধের দুটি বৃত্ত পরস্পরকে ছেদ করে। সাধারণ জ্যা $24$ সেমি এবং দুই কেন্দ্র তার দুই বিপরীত দিকে। কেন্দ্র দুটির দূরত্ব কত?"
+   },
+   "o": [
+    "$14$ cm",
+    "$4$ cm",
+    "$28$ cm",
+    "$16$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The line of centres bisects the common chord, so half is $12$ cm.",
+     "bn": "কেন্দ্র সংযোগ রেখা সাধারণ জ্যাকে সমদ্বিখণ্ডিত করে, অর্ধেক $12$ সেমি।"
+    },
+    {
+     "en": "Distances: $\\sqrt{225-144} = 9$ and $\\sqrt{169-144} = 5$.",
+     "bn": "দূরত্ব দুটি: $\\sqrt{225-144} = 9$ ও $\\sqrt{169-144} = 5$।"
+    },
+    {
+     "en": "Total $= 14$ cm.",
+     "bn": "মোট $= 14$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$14$ সেমি",
+    "$4$ সেমি",
+    "$28$ সেমি",
+    "$16$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-089",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "chord subtending 60 degrees equals radius",
+   "d": 2,
+   "q": {
+    "en": "A chord subtends an angle of $60^\\circ$ at the centre of a circle of radius $9$ cm. Find the length of the chord.",
+    "bn": "$9$ সেমি ব্যাসার্ধের বৃত্তে একটি জ্যা কেন্দ্রে $60^\\circ$ কোণ তৈরি করে। জ্যার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$9$ cm",
+    "$18$ cm",
+    "$4.5$ cm",
+    "$9\\sqrt{3}$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The two radii and the chord form a triangle.",
+     "bn": "দুটি ব্যাসার্ধ ও জ্যা মিলে একটি ত্রিভুজ হয়।"
+    },
+    {
+     "en": "With a $60^\\circ$ vertex angle and equal sides, it is equilateral.",
+     "bn": "সমান দুই বাহুর মাঝে $60^\\circ$ হলে ত্রিভুজটি সমবাহু।"
+    },
+    {
+     "en": "Chord $= 9$ cm.",
+     "bn": "জ্যা $= 9$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$9$ সেমি",
+    "$18$ সেমি",
+    "$4.5$ সেমি",
+    "$9\\sqrt{3}$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-090",
+   "sub": "circle_chords",
+   "pattern": "circle_chords",
+   "c": "chord subtending 120 degrees",
+   "d": 3,
+   "q": {
+    "en": "A chord subtends $120^\\circ$ at the centre of a circle of radius $8$ cm. Find the length of the chord.",
+    "bn": "$8$ সেমি ব্যাসার্ধের বৃত্তে একটি জ্যা কেন্দ্রে $120^\\circ$ কোণ তৈরি করে। জ্যার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$8\\sqrt{3}$ cm",
+    "$4\\sqrt{3}$ cm",
+    "$8\\sqrt{2}$ cm",
+    "$16$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The perpendicular from the centre gives two $30$-$60$-$90$ triangles.",
+     "bn": "কেন্দ্র থেকে লম্ব দুটি $30$-$60$-$90$ ত্রিভুজ বানায়।"
+    },
+    {
+     "en": "Half chord $= 8 \\times \\frac{\\sqrt{3}}{2} = 4\\sqrt{3}$ cm.",
+     "bn": "অর্ধ জ্যা $= 8 \\times \\frac{\\sqrt{3}}{2} = 4\\sqrt{3}$ সেমি।"
+    },
+    {
+     "en": "Chord $= 8\\sqrt{3}$ cm.",
+     "bn": "জ্যা $= 8\\sqrt{3}$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$8\\sqrt{3}$ সেমি",
+    "$4\\sqrt{3}$ সেমি",
+    "$8\\sqrt{2}$ সেমি",
+    "$16$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-091",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle in a semicircle",
+   "d": 1,
+   "q": {
+    "en": "$AB$ is a diameter of a circle and $C$ is another point on the circle. Find $\\angle ACB$.",
+    "bn": "$AB$ একটি বৃত্তের ব্যাস এবং $C$ বৃত্তের উপর অন্য একটি বিন্দু। $\\angle ACB$ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$60^\\circ$",
+    "$180^\\circ$",
+    "$45^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The angle in a semicircle is a right angle.",
+     "bn": "অর্ধবৃত্তস্থ কোণ সমকোণ।"
+    },
+    {
+     "en": "So $\\angle ACB = 90^\\circ$.",
+     "bn": "তাই $\\angle ACB = 90^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-092",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "centre angle is double circumference angle",
+   "d": 1,
+   "q": {
+    "en": "An arc makes an angle of $100^\\circ$ at the centre of a circle. What angle does it make at a point on the remaining part of the circle?",
+    "bn": "একটি চাপ বৃত্তের কেন্দ্রে $100^\\circ$ কোণ তৈরি করে। বৃত্তের বাকি অংশের কোনো বিন্দুতে সে কত কোণ তৈরি করে?"
+   },
+   "o": [
+    "$50^\\circ$",
+    "$100^\\circ$",
+    "$200^\\circ$",
+    "$80^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The angle at the centre is twice the angle at the circle.",
+     "bn": "কেন্দ্রস্থ কোণ পরিধিস্থ কোণের দ্বিগুণ।"
+    },
+    {
+     "en": "Angle $= 100 \\div 2 = 50^\\circ$.",
+     "bn": "কোণ $= 100 \\div 2 = 50^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-093",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angles in the same segment",
+   "d": 2,
+   "q": {
+    "en": "Points $A, B, C, D$ are on a circle, with $C$ and $D$ on the same side of chord $AB$. If $\\angle ACB = 38^\\circ$, find $\\angle ADB$.",
+    "bn": "$A, B, C, D$ বিন্দু বৃত্তের উপর, $C$ ও $D$ বিন্দু $AB$ জ্যার একই দিকে। $\\angle ACB = 38^\\circ$ হলে $\\angle ADB$ কত?"
+   },
+   "o": [
+    "$38^\\circ$",
+    "$76^\\circ$",
+    "$142^\\circ$",
+    "$52^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Angles in the same segment are equal.",
+     "bn": "একই বৃত্তাংশস্থ কোণ সমান।"
+    },
+    {
+     "en": "So $\\angle ADB = 38^\\circ$.",
+     "bn": "তাই $\\angle ADB = 38^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-094",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle at centre from radii triangle",
+   "d": 2,
+   "q": {
+    "en": "$O$ is the centre of a circle and $A$, $B$ are on it. $\\angle OAB = 25^\\circ$. Find $\\angle AOB$.",
+    "bn": "$O$ বৃত্তের কেন্দ্র এবং $A$, $B$ বৃত্তের উপর। $\\angle OAB = 25^\\circ$। $\\angle AOB$ কত?"
+   },
+   "o": [
+    "$130^\\circ$",
+    "$155^\\circ$",
+    "$50^\\circ$",
+    "$65^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$OA = OB$ (radii), so $\\angle OBA = 25^\\circ$.",
+     "bn": "$OA = OB$ (ব্যাসার্ধ), তাই $\\angle OBA = 25^\\circ$।"
+    },
+    {
+     "en": "$\\angle AOB = 180 - 50 = 130^\\circ$.",
+     "bn": "$\\angle AOB = 180 - 50 = 130^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-095",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle in a diameter triangle",
+   "d": 3,
+   "q": {
+    "en": "$AB$ is a diameter and $C$ is on the circle. If $\\angle CAB = 34^\\circ$, find $\\angle ABC$.",
+    "bn": "$AB$ ব্যাস এবং $C$ বৃত্তের উপর। $\\angle CAB = 34^\\circ$ হলে $\\angle ABC$ কত?"
+   },
+   "o": [
+    "$56^\\circ$",
+    "$34^\\circ$",
+    "$66^\\circ$",
+    "$146^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\angle ACB = 90^\\circ$ (angle in a semicircle).",
+     "bn": "$\\angle ACB = 90^\\circ$ (অর্ধবৃত্তস্থ কোণ)।"
+    },
+    {
+     "en": "$\\angle ABC = 90 - 34 = 56^\\circ$.",
+     "bn": "$\\angle ABC = 90 - 34 = 56^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-096",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "obtuse angle on the minor arc side",
+   "d": 3,
+   "q": {
+    "en": "$O$ is the centre and $\\angle AOB = 110^\\circ$. $C$ is a point on the minor arc $AB$. Find $\\angle ACB$.",
+    "bn": "$O$ কেন্দ্র এবং $\\angle AOB = 110^\\circ$। $C$ ছোট চাপ $AB$-র উপর একটি বিন্দু। $\\angle ACB$ কত?"
+   },
+   "o": [
+    "$125^\\circ$",
+    "$55^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$C$ sees the major arc, whose centre angle is $360 - 110 = 250^\\circ$.",
+     "bn": "$C$ থেকে বড় চাপটি দেখা যায়, যার কেন্দ্রস্থ কোণ $360 - 110 = 250^\\circ$।"
+    },
+    {
+     "en": "$\\angle ACB = \\frac{250}{2} = 125^\\circ$.",
+     "bn": "$\\angle ACB = \\frac{250}{2} = 125^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-097",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "alternate segment theorem",
+   "d": 3,
+   "q": {
+    "en": "A tangent touches a circle at $A$. Chord $AB$ makes $52^\\circ$ with the tangent. $C$ is a point on the circle in the alternate segment, across $AB$ from this angle. Find $\\angle ACB$.",
+    "bn": "একটি স্পর্শক (tangent) বৃত্তকে $A$ বিন্দুতে স্পর্শ করে। $AB$ জ্যা স্পর্শকের সঙ্গে $52^\\circ$ কোণ করে। $C$ বৃত্তের উপর একটি বিন্দু, একান্তর বৃত্তাংশে (alternate segment), অর্থাৎ $AB$-র যে দিকে ঐ কোণ তার উল্টো দিকে। $\\angle ACB$ কত?"
+   },
+   "o": [
+    "$52^\\circ$",
+    "$104^\\circ$",
+    "$38^\\circ$",
+    "$128^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Alternate segment rule: the angle between tangent and chord equals the angle in the other segment.",
+     "bn": "একান্তর বৃত্তাংশের নিয়ম: স্পর্শক ও জ্যার কোণ অন্য বৃত্তাংশের কোণের সমান।"
+    },
+    {
+     "en": "So $\\angle ACB = 52^\\circ$.",
+     "bn": "তাই $\\angle ACB = 52^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-098",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "equal chords angle at centre",
+   "d": 3,
+   "q": {
+    "en": "Triangle $ABC$ is inscribed in a circle with centre $O$. If $AB = BC = CA$, find the angle that side $AB$ makes at the centre.",
+    "bn": "ত্রিভুজ $ABC$ বৃত্তে অন্তর্লিখিত, কেন্দ্র $O$। $AB = BC = CA$ হলে $AB$ বাহু কেন্দ্রে কত কোণ তৈরি করে?"
+   },
+   "o": [
+    "$120^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$150^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The triangle is equilateral, so $\\angle C = 60^\\circ$.",
+     "bn": "ত্রিভুজটি সমবাহু, তাই $\\angle C = 60^\\circ$।"
+    },
+    {
+     "en": "Centre angle $\\angle AOB = 2 \\times 60 = 120^\\circ$.",
+     "bn": "কেন্দ্রস্থ কোণ $\\angle AOB = 2 \\times 60 = 120^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-099",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle between two chords crossing inside",
+   "d": 4,
+   "q": {
+    "en": "Chords $AC$ and $BD$ cross at $P$ inside a circle. Arc $AB$ makes $60^\\circ$ at the centre and arc $CD$ makes $40^\\circ$ at the centre. Find $\\angle APB$.",
+    "bn": "বৃত্তের ভিতরে $AC$ ও $BD$ জ্যা $P$ বিন্দুতে ছেদ করে। চাপ $AB$ কেন্দ্রে $60^\\circ$ এবং চাপ $CD$ কেন্দ্রে $40^\\circ$ কোণ করে। $\\angle APB$ কত?"
+   },
+   "o": [
+    "$50^\\circ$",
+    "$100^\\circ$",
+    "$10^\\circ$",
+    "$80^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: the angle between crossing chords is half the sum of the two arcs.",
+     "bn": "নিয়ম: ছেদী জ্যার কোণ দুই চাপের কোণের যোগফলের অর্ধেক।"
+    },
+    {
+     "en": "$\\angle APB = \\frac{60+40}{2} = 50^\\circ$.",
+     "bn": "$\\angle APB = \\frac{60+40}{2} = 50^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-100",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle between two secants outside",
+   "d": 4,
+   "q": {
+    "en": "Two secants from an outside point $P$ cut a circle and enclose two arcs. The far arc makes $100^\\circ$ at the centre and the near arc makes $30^\\circ$. Find $\\angle P$.",
+    "bn": "বাইরের বিন্দু $P$ থেকে টানা দুটি ছেদক বৃত্তকে কাটে, আর তাদের মাঝে দুটি চাপ পড়ে। দূরের চাপ কেন্দ্রে $100^\\circ$ এবং কাছের চাপ $30^\\circ$ কোণ করে। $\\angle P$ কত?"
+   },
+   "o": [
+    "$35^\\circ$",
+    "$65^\\circ$",
+    "$70^\\circ$",
+    "$50^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: the outside angle is half the difference of the two arcs.",
+     "bn": "নিয়ম: বাইরের কোণ দুই চাপের কোণের বিয়োগফলের অর্ধেক।"
+    },
+    {
+     "en": "$\\angle P = \\frac{100-30}{2} = 35^\\circ$.",
+     "bn": "$\\angle P = \\frac{100-30}{2} = 35^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-101",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "angle with diameter and tangent meeting outside",
+   "d": 5,
+   "q": {
+    "en": "$AB$ is a diameter of a circle. The tangent at a point $C$ on the circle meets line $AB$ extended beyond $B$ at $P$. If $\\angle CAB = 28^\\circ$, find $\\angle CPA$.",
+    "bn": "$AB$ বৃত্তের ব্যাস। বৃত্তের $C$ বিন্দুর স্পর্শক, $B$ ছাড়িয়ে বর্ধিত $AB$ রেখাকে $P$ বিন্দুতে ছেদ করে। $\\angle CAB = 28^\\circ$ হলে $\\angle CPA$ কত?"
+   },
+   "o": [
+    "$34^\\circ$",
+    "$28^\\circ$",
+    "$56^\\circ$",
+    "$62^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "By the alternate segment rule, $\\angle BCP = \\angle CAB = 28^\\circ$.",
+     "bn": "একান্তর বৃত্তাংশের নিয়মে $\\angle BCP = \\angle CAB = 28^\\circ$।"
+    },
+    {
+     "en": "$\\angle ACP = 90 + 28 = 118^\\circ$.",
+     "bn": "$\\angle ACP = 90 + 28 = 118^\\circ$।"
+    },
+    {
+     "en": "In $\\triangle ACP$, $\\angle P = 180 - 28 - 118 = 34^\\circ$.",
+     "bn": "$\\triangle ACP$-তে $\\angle P = 180 - 28 - 118 = 34^\\circ$।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "geo-102",
+   "sub": "circle_angles",
+   "pattern": "circle_angles",
+   "c": "cyclic points angle at centre reflex",
+   "d": 2,
+   "q": {
+    "en": "$O$ is the centre of a circle and $C$ is on the major arc $AB$. If $\\angle ACB = 65^\\circ$, find the reflex $\\angle AOB$.",
+    "bn": "$O$ বৃত্তের কেন্দ্র এবং $C$ বড় চাপ $AB$-র উপর। $\\angle ACB = 65^\\circ$ হলে প্রবৃদ্ধ কোণ (reflex) $\\angle AOB$ কত?"
+   },
+   "o": [
+    "$230^\\circ$",
+    "$130^\\circ$",
+    "$295^\\circ$",
+    "$115^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Minor $\\angle AOB = 2 \\times 65 = 130^\\circ$.",
+     "bn": "ছোট $\\angle AOB = 2 \\times 65 = 130^\\circ$।"
+    },
+    {
+     "en": "Reflex angle $= 360 - 130 = 230^\\circ$.",
+     "bn": "প্রবৃদ্ধ কোণ $= 360 - 130 = 230^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-103",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "tangent perpendicular to radius",
+   "d": 1,
+   "q": {
+    "en": "What is the angle between a tangent and the radius drawn to the point of contact?",
+    "bn": "স্পর্শবিন্দুতে টানা ব্যাসার্ধ ও স্পর্শকের মধ্যে কোণ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$45^\\circ$",
+    "$180^\\circ$",
+    "$60^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "A tangent is perpendicular to the radius at the point of contact.",
+     "bn": "স্পর্শক স্পর্শবিন্দুতে ব্যাসার্ধের উপর লম্ব।"
+    },
+    {
+     "en": "So the angle is $90^\\circ$.",
+     "bn": "তাই কোণ $90^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-104",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "two tangents from a point are equal",
+   "d": 1,
+   "q": {
+    "en": "Two tangents are drawn to a circle from an outside point $P$. One has length $11$ cm. What is the length of the other?",
+    "bn": "বাইরের বিন্দু $P$ থেকে বৃত্তে দুটি স্পর্শক টানা হল। একটির দৈর্ঘ্য $11$ সেমি। অন্যটির দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$11$ cm",
+    "$22$ cm",
+    "$5.5$ cm",
+    "$\\sqrt{11}$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Two tangents from one outside point are equal.",
+     "bn": "একই বাইরের বিন্দু থেকে দুটি স্পর্শক সমান।"
+    },
+    {
+     "en": "So the other is also $11$ cm.",
+     "bn": "তাই অন্যটিও $11$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$11$ সেমি",
+    "$22$ সেমি",
+    "$5.5$ সেমি",
+    "$\\sqrt{11}$ সেমি"
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-105",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "tangent length from distance",
+   "d": 2,
+   "q": {
+    "en": "A point is $17$ cm from the centre of a circle of radius $8$ cm. Find the length of the tangent from the point.",
+    "bn": "$8$ সেমি ব্যাসার্ধের বৃত্তের কেন্দ্র থেকে একটি বিন্দু $17$ সেমি দূরে। ঐ বিন্দু থেকে স্পর্শকের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$15$ cm",
+    "$9$ cm",
+    "$25$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The radius, tangent and distance form a right triangle.",
+     "bn": "ব্যাসার্ধ, স্পর্শক ও দূরত্ব মিলে সমকোণী ত্রিভুজ।"
+    },
+    {
+     "en": "Tangent $= \\sqrt{289-64} = 15$ cm.",
+     "bn": "স্পর্শক $= \\sqrt{289-64} = 15$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$15$ সেমি",
+    "$9$ সেমি",
+    "$25$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-106",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "angle between two tangents",
+   "d": 2,
+   "q": {
+    "en": "Tangents $PA$ and $PB$ touch a circle with centre $O$. If $\\angle AOB = 120^\\circ$, find $\\angle APB$.",
+    "bn": "$PA$ ও $PB$ স্পর্শক $O$ কেন্দ্রের বৃত্তকে স্পর্শ করে। $\\angle AOB = 120^\\circ$ হলে $\\angle APB$ কত?"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$240^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Angles at $A$ and $B$ are $90^\\circ$ each.",
+     "bn": "$A$ ও $B$-তে কোণ $90^\\circ$ করে।"
+    },
+    {
+     "en": "$\\angle APB = 360 - 90 - 90 - 120 = 60^\\circ$.",
+     "bn": "$\\angle APB = 360 - 90 - 90 - 120 = 60^\\circ$।"
+    }
+   ],
+   "short": {
+    "en": "$\\angle APB = 180 - \\angle AOB$.",
+    "bn": "$\\angle APB = 180 - \\angle AOB$।"
+   },
+   "time": 50
+  },
+  {
+   "k": "geo-107",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "angle OAB from angle between tangents",
+   "d": 3,
+   "q": {
+    "en": "Tangents $PA$ and $PB$ are drawn to a circle with centre $O$. If $\\angle APB = 70^\\circ$, find $\\angle OAB$.",
+    "bn": "$O$ কেন্দ্রের বৃত্তে $PA$ ও $PB$ স্পর্শক টানা হল। $\\angle APB = 70^\\circ$ হলে $\\angle OAB$ কত?"
+   },
+   "o": [
+    "$35^\\circ$",
+    "$55^\\circ$",
+    "$70^\\circ$",
+    "$20^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$PA = PB$, so $\\angle PAB = \\frac{180-70}{2} = 55^\\circ$.",
+     "bn": "$PA = PB$, তাই $\\angle PAB = \\frac{180-70}{2} = 55^\\circ$।"
+    },
+    {
+     "en": "$\\angle OAB = 90 - 55 = 35^\\circ$.",
+     "bn": "$\\angle OAB = 90 - 55 = 35^\\circ$।"
+    }
+   ],
+   "short": {
+    "en": "$\\angle OAB$ is half of $\\angle APB$.",
+    "bn": "$\\angle OAB$ হল $\\angle APB$-র অর্ধেক।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-108",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "tangent secant theorem",
+   "d": 3,
+   "q": {
+    "en": "From an outside point $P$, a tangent $PT$ and a secant $PAB$ are drawn to a circle. $PA = 4$ cm and $AB = 12$ cm. Find $PT$.",
+    "bn": "বাইরের বিন্দু $P$ থেকে বৃত্তে স্পর্শক $PT$ ও ছেদক $PAB$ টানা হল। $PA = 4$ সেমি ও $AB = 12$ সেমি। $PT$ কত?"
+   },
+   "o": [
+    "$8$ cm",
+    "$4\\sqrt{3}$ cm",
+    "$16$ cm",
+    "$64$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $PT^2 = PA \\times PB$.",
+     "bn": "নিয়ম: $PT^2 = PA \\times PB$।"
+    },
+    {
+     "en": "$PB = 4 + 12 = 16$ cm.",
+     "bn": "$PB = 4 + 12 = 16$ সেমি।"
+    },
+    {
+     "en": "$PT^2 = 64$, so $PT = 8$ cm.",
+     "bn": "$PT^2 = 64$, তাই $PT = 8$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$8$ সেমি",
+    "$4\\sqrt{3}$ সেমি",
+    "$16$ সেমি",
+    "$64$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-109",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "triangle around incircle tangent lengths",
+   "d": 3,
+   "q": {
+    "en": "The incircle of $\\triangle ABC$ touches $AB$, $BC$ and $CA$ at $P$, $Q$ and $R$. $AP = 4$ cm, $BQ = 5$ cm and $CR = 6$ cm. Find the perimeter of $\\triangle ABC$.",
+    "bn": "$\\triangle ABC$-র অন্তর্বৃত্ত $AB$, $BC$ ও $CA$-কে $P$, $Q$ ও $R$ বিন্দুতে স্পর্শ করে। $AP = 4$ সেমি, $BQ = 5$ সেমি ও $CR = 6$ সেমি। $\\triangle ABC$-র পরিসীমা কত?"
+   },
+   "o": [
+    "$30$ cm",
+    "$15$ cm",
+    "$45$ cm",
+    "$24$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Tangents from each vertex are equal.",
+     "bn": "প্রতিটি শীর্ষ থেকে দুটি স্পর্শক সমান।"
+    },
+    {
+     "en": "Perimeter $= 2(4+5+6)$.",
+     "bn": "পরিসীমা $= 2(4+5+6)$।"
+    },
+    {
+     "en": "Perimeter $= 30$ cm.",
+     "bn": "পরিসীমা $= 30$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$30$ সেমি",
+    "$15$ সেমি",
+    "$45$ সেমি",
+    "$24$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-110",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "quadrilateral around a circle",
+   "d": 3,
+   "q": {
+    "en": "A circle touches all four sides of quadrilateral $ABCD$. $AB = 9$ cm, $BC = 10$ cm and $CD = 7$ cm. Find $DA$.",
+    "bn": "একটি বৃত্ত চতুর্ভুজ $ABCD$-র চারটি বাহুকেই স্পর্শ করে। $AB = 9$ সেমি, $BC = 10$ সেমি ও $CD = 7$ সেমি। $DA$ কত?"
+   },
+   "o": [
+    "$6$ cm",
+    "$8$ cm",
+    "$12$ cm",
+    "$5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "For such a quadrilateral, $AB + CD = BC + DA$.",
+     "bn": "এমন চতুর্ভুজে $AB + CD = BC + DA$।"
+    },
+    {
+     "en": "$9 + 7 = 10 + DA$.",
+     "bn": "$9 + 7 = 10 + DA$।"
+    },
+    {
+     "en": "$DA = 6$ cm.",
+     "bn": "$DA = 6$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$6$ সেমি",
+    "$8$ সেমি",
+    "$12$ সেমি",
+    "$5$ সেমি"
+   ],
+   "short": {
+    "en": "$DA = AB + CD - BC$.",
+    "bn": "$DA = AB + CD - BC$।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-111",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "perimeter cut by a third tangent",
+   "d": 4,
+   "q": {
+    "en": "From point $P$, tangents $PA$ and $PB$ of length $14$ cm touch a circle. A third tangent touches the smaller arc $AB$ and cuts $PA$ at $C$ and $PB$ at $D$. Find the perimeter of $\\triangle PCD$.",
+    "bn": "$P$ বিন্দু থেকে $14$ সেমির দুটি স্পর্শক $PA$ ও $PB$ বৃত্তকে স্পর্শ করে। তৃতীয় একটি স্পর্শক ছোট চাপ $AB$-কে স্পর্শ করে $PA$-কে $C$ ও $PB$-কে $D$ বিন্দুতে কাটে। $\\triangle PCD$-র পরিসীমা কত?"
+   },
+   "o": [
+    "$28$ cm",
+    "$14$ cm",
+    "$42$ cm",
+    "$21$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Tangents from $C$ and $D$ are equal in pairs.",
+     "bn": "$C$ ও $D$ থেকে স্পর্শক জোড়ায় জোড়ায় সমান।"
+    },
+    {
+     "en": "So the perimeter $= PA + PB$.",
+     "bn": "তাই পরিসীমা $= PA + PB$।"
+    },
+    {
+     "en": "$14 + 14 = 28$ cm.",
+     "bn": "$14 + 14 = 28$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$28$ সেমি",
+    "$14$ সেমি",
+    "$42$ সেমি",
+    "$21$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-112",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "radius with tangent angle of 60",
+   "d": 4,
+   "q": {
+    "en": "Two tangents from point $P$ to a circle make an angle of $60^\\circ$. If $OP = 14$ cm, where $O$ is the centre, find the radius.",
+    "bn": "$P$ বিন্দু থেকে বৃত্তে টানা দুটি স্পর্শকের মধ্যে কোণ $60^\\circ$। $O$ কেন্দ্র এবং $OP = 14$ সেমি হলে ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$7$ cm",
+    "$7\\sqrt{3}$ cm",
+    "$14$ cm",
+    "$3.5$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$OP$ bisects the angle, giving $30^\\circ$.",
+     "bn": "$OP$ কোণটিকে সমদ্বিখণ্ডিত করে $30^\\circ$ দেয়।"
+    },
+    {
+     "en": "In the right triangle, $r = OP \\sin 30^\\circ$.",
+     "bn": "সমকোণী ত্রিভুজে $r = OP \\sin 30^\\circ$।"
+    },
+    {
+     "en": "$r = 14 \\times \\frac{1}{2} = 7$ cm.",
+     "bn": "$r = 14 \\times \\frac{1}{2} = 7$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$7$ সেমি",
+    "$7\\sqrt{3}$ সেমি",
+    "$14$ সেমি",
+    "$3.5$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-113",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "chord of larger circle tangent to smaller",
+   "d": 3,
+   "q": {
+    "en": "Two circles have the same centre and radii $10$ cm and $6$ cm. A chord of the larger circle touches the smaller circle. Find the length of the chord.",
+    "bn": "দুটি সমকেন্দ্রিক বৃত্তের ব্যাসার্ধ $10$ সেমি ও $6$ সেমি। বড় বৃত্তের একটি জ্যা ছোট বৃত্তকে স্পর্শ করে। জ্যার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$16$ cm",
+    "$8$ cm",
+    "$12$ cm",
+    "$4$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The radius to the touch point is perpendicular to the chord and bisects it.",
+     "bn": "স্পর্শবিন্দুর ব্যাসার্ধ জ্যার উপর লম্ব ও তাকে সমদ্বিখণ্ডিত করে।"
+    },
+    {
+     "en": "Half chord $= \\sqrt{100-36} = 8$ cm.",
+     "bn": "অর্ধ জ্যা $= \\sqrt{100-36} = 8$ সেমি।"
+    },
+    {
+     "en": "Chord $= 16$ cm.",
+     "bn": "জ্যা $= 16$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$16$ সেমি",
+    "$8$ সেমি",
+    "$12$ সেমি",
+    "$4$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-114",
+   "sub": "circle_tangents",
+   "pattern": "circle_tangents",
+   "c": "tangent at point cut by two parallel tangents",
+   "d": 4,
+   "q": {
+    "en": "Two parallel tangents of a circle with centre $O$ are cut by a third tangent at $A$ and $B$. Find $\\angle AOB$.",
+    "bn": "$O$ কেন্দ্রের বৃত্তের দুটি সমান্তরাল স্পর্শককে তৃতীয় একটি স্পর্শক $A$ ও $B$ বিন্দুতে কাটে। $\\angle AOB$ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$OA$ and $OB$ bisect the angles at $A$ and $B$.",
+     "bn": "$OA$ ও $OB$, $A$ ও $B$-র কোণকে সমদ্বিখণ্ডিত করে।"
+    },
+    {
+     "en": "Those two angles add to $180^\\circ$ (parallel lines).",
+     "bn": "সমান্তরাল রেখা বলে ঐ দুই কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "Their halves add to $90^\\circ$, so $\\angle AOB = 90^\\circ$.",
+     "bn": "অর্ধেক দুটির যোগফল $90^\\circ$, তাই $\\angle AOB = 90^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-115",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "number of common tangents for separate circles",
+   "d": 1,
+   "q": {
+    "en": "Two circles lie completely outside each other and do not touch. How many common tangents do they have?",
+    "bn": "দুটি বৃত্ত একে অপরের সম্পূর্ণ বাইরে, স্পর্শ করে না। তাদের কয়টি সাধারণ স্পর্শক (common tangent) আছে?"
+   },
+   "o": [
+    "$4$",
+    "$2$",
+    "$3$",
+    "$1$"
+   ],
+   "steps": [
+    {
+     "en": "There are two direct common tangents.",
+     "bn": "দুটি সরল সাধারণ স্পর্শক আছে।"
+    },
+    {
+     "en": "There are two transverse common tangents.",
+     "bn": "দুটি তির্যক সাধারণ স্পর্শক আছে।"
+    },
+    {
+     "en": "Total $= 4$.",
+     "bn": "মোট $= 4$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-116",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "externally touching circles",
+   "d": 2,
+   "q": {
+    "en": "Two circles touch each other from outside. How many common tangents do they have?",
+    "bn": "দুটি বৃত্ত বাইরে থেকে একে অপরকে স্পর্শ করে। কয়টি সাধারণ স্পর্শক আছে?"
+   },
+   "o": [
+    "$3$",
+    "$2$",
+    "$4$",
+    "$1$"
+   ],
+   "steps": [
+    {
+     "en": "There are two direct tangents and one at the touching point.",
+     "bn": "দুটি সরল স্পর্শক ও স্পর্শবিন্দুতে একটি।"
+    },
+    {
+     "en": "Total $= 3$.",
+     "bn": "মোট $= 3$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-117",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "intersecting circles",
+   "d": 2,
+   "q": {
+    "en": "Two circles cut each other at two points. How many common tangents can be drawn?",
+    "bn": "দুটি বৃত্ত দুটি বিন্দুতে পরস্পরকে ছেদ করে। কয়টি সাধারণ স্পর্শক টানা যায়?"
+   },
+   "o": [
+    "$2$",
+    "$3$",
+    "$1$",
+    "$4$"
+   ],
+   "steps": [
+    {
+     "en": "A transverse tangent cannot pass between circles that overlap.",
+     "bn": "পরস্পরকে ছেদ করা বৃত্তের মাঝখান দিয়ে তির্যক স্পর্শক যেতে পারে না।"
+    },
+    {
+     "en": "Only the two direct common tangents remain.",
+     "bn": "কেবল দুটি সরল সাধারণ স্পর্শক থাকে।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-118",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "circle inside circle has none",
+   "d": 3,
+   "q": {
+    "en": "The radii of two circles are $10$ cm and $3$ cm and their centres are $4$ cm apart. How many common tangents do they have?",
+    "bn": "দুটি বৃত্তের ব্যাসার্ধ $10$ সেমি ও $3$ সেমি, কেন্দ্রের দূরত্ব $4$ সেমি। তাদের কয়টি সাধারণ স্পর্শক আছে?"
+   },
+   "o": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "steps": [
+    {
+     "en": "$d + r = 4 + 3 = 7 < 10$, so the small circle is inside the big one.",
+     "bn": "$d + r = 4 + 3 = 7 < 10$, তাই ছোটটি বড়টির ভিতরে।"
+    },
+    {
+     "en": "A circle inside another has no common tangent.",
+     "bn": "ভিতরের বৃত্তের সঙ্গে কোনো সাধারণ স্পর্শক হয় না।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-119",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "length of direct common tangent",
+   "d": 3,
+   "q": {
+    "en": "Two circles have radii $11$ cm and $4$ cm and centres $25$ cm apart. Find the length of a direct common tangent.",
+    "bn": "দুটি বৃত্তের ব্যাসার্ধ $11$ সেমি ও $4$ সেমি, কেন্দ্রের দূরত্ব $25$ সেমি। সরল সাধারণ স্পর্শকের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$24$ cm",
+    "$20$ cm",
+    "$15$ cm",
+    "$25$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Formula: $\\sqrt{d^2 - (R-r)^2}$.",
+     "bn": "সূত্র: $\\sqrt{d^2 - (R-r)^2}$।"
+    },
+    {
+     "en": "$R - r = 7$, so $\\sqrt{625 - 49} = 24$ cm.",
+     "bn": "$R - r = 7$, তাই $\\sqrt{625 - 49} = 24$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$24$ সেমি",
+    "$20$ সেমি",
+    "$15$ সেমি",
+    "$25$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-120",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "length of transverse common tangent",
+   "d": 3,
+   "q": {
+    "en": "Two circles of radii $5$ cm and $3$ cm have centres $17$ cm apart. Find the length of a transverse common tangent.",
+    "bn": "$5$ সেমি ও $3$ সেমি ব্যাসার্ধের দুটি বৃত্তের কেন্দ্র $17$ সেমি দূরে। তির্যক সাধারণ স্পর্শকের (transverse common tangent) দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$15$ cm",
+    "$\\sqrt{285}$ cm",
+    "$9$ cm",
+    "$13$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Formula: $\\sqrt{d^2 - (R+r)^2}$.",
+     "bn": "সূত্র: $\\sqrt{d^2 - (R+r)^2}$।"
+    },
+    {
+     "en": "$\\sqrt{289 - 64} = 15$ cm.",
+     "bn": "$\\sqrt{289 - 64} = 15$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$15$ সেমি",
+    "$\\sqrt{285}$ সেমি",
+    "$9$ সেমি",
+    "$13$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-121",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "direct tangent for touching circles",
+   "d": 3,
+   "q": {
+    "en": "Two circles of radii $9$ cm and $16$ cm touch each other externally. Find the length of their direct common tangent.",
+    "bn": "$9$ সেমি ও $16$ সেমি ব্যাসার্ধের দুটি বৃত্ত বাইরে থেকে স্পর্শ করে। তাদের সরল সাধারণ স্পর্শকের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$24$ cm",
+    "$25$ cm",
+    "$12$ cm",
+    "$7$ cm"
+   ],
+   "steps": [
+    {
+     "en": "For touching circles the length is $2\\sqrt{Rr}$.",
+     "bn": "স্পর্শকারী বৃত্তে দৈর্ঘ্য $2\\sqrt{Rr}$।"
+    },
+    {
+     "en": "$2\\sqrt{9 \\times 16} = 24$ cm.",
+     "bn": "$2\\sqrt{9 \\times 16} = 24$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$24$ সেমি",
+    "$25$ সেমি",
+    "$12$ সেমি",
+    "$7$ সেমি"
+   ],
+   "short": {
+    "en": "Twice the square root of the product of radii: $2 \\times 3 \\times 4$.",
+    "bn": "ব্যাসার্ধের গুণফলের বর্গমূলের দ্বিগুণ: $2 \\times 3 \\times 4$।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-122",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "distance between centres from tangent length",
+   "d": 4,
+   "q": {
+    "en": "The direct common tangent of two circles of radii $12$ cm and $4$ cm is $15$ cm long. Find the distance between the centres.",
+    "bn": "$12$ সেমি ও $4$ সেমি ব্যাসার্ধের দুটি বৃত্তের সরল সাধারণ স্পর্শক $15$ সেমি লম্বা। কেন্দ্রের দূরত্ব কত?"
+   },
+   "o": [
+    "$17$ cm",
+    "$23$ cm",
+    "$7$ cm",
+    "$19$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$d^2 = 15^2 + (12-4)^2$.",
+     "bn": "$d^2 = 15^2 + (12-4)^2$।"
+    },
+    {
+     "en": "$d^2 = 225 + 64 = 289$.",
+     "bn": "$d^2 = 225 + 64 = 289$।"
+    },
+    {
+     "en": "$d = 17$ cm.",
+     "bn": "$d = 17$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$17$ সেমি",
+    "$23$ সেমি",
+    "$7$ সেমি",
+    "$19$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-123",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "transverse tangent finds radius",
+   "d": 4,
+   "q": {
+    "en": "Two circles have centres $25$ cm apart and a transverse common tangent of $20$ cm. One radius is $9$ cm. Find the other radius.",
+    "bn": "দুটি বৃত্তের কেন্দ্রের দূরত্ব $25$ সেমি এবং তির্যক সাধারণ স্পর্শক $20$ সেমি। একটি ব্যাসার্ধ $9$ সেমি। অন্য ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$6$ cm",
+    "$15$ cm",
+    "$24$ cm",
+    "$4$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$(R+r)^2 = 25^2 - 20^2 = 225$.",
+     "bn": "$(R+r)^2 = 25^2 - 20^2 = 225$।"
+    },
+    {
+     "en": "$R + r = 15$.",
+     "bn": "$R + r = 15$।"
+    },
+    {
+     "en": "Other radius $= 15 - 9 = 6$ cm.",
+     "bn": "অন্য ব্যাসার্ধ $= 15 - 9 = 6$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$6$ সেমি",
+    "$15$ সেমি",
+    "$24$ সেমি",
+    "$4$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-124",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "central angle of a regular polygon",
+   "d": 2,
+   "q": {
+    "en": "What angle does one side of a regular nonagon (9 sides) make at its centre?",
+    "bn": "সুষম নবভুজের (9 বাহু) একটি বাহু কেন্দ্রে কত কোণ তৈরি করে?"
+   },
+   "o": [
+    "$40^\\circ$",
+    "$140^\\circ$",
+    "$20^\\circ$",
+    "$45^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "All sides make equal angles at the centre, adding to $360^\\circ$.",
+     "bn": "সব বাহু কেন্দ্রে সমান কোণ করে, মোট $360^\\circ$।"
+    },
+    {
+     "en": "$360 \\div 9 = 40^\\circ$.",
+     "bn": "$360 \\div 9 = 40^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-125",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "three circles touching one another",
+   "d": 4,
+   "q": {
+    "en": "Three circles touch each other externally in pairs. Their radii are $2$ cm, $3$ cm and $10$ cm. Find the perimeter of the triangle formed by their centres.",
+    "bn": "তিনটি বৃত্ত জোড়ায় জোড়ায় বাইরে থেকে স্পর্শ করে। ব্যাসার্ধ $2$ সেমি, $3$ সেমি ও $10$ সেমি। কেন্দ্র তিনটি যোগ করে যে ত্রিভুজ হয় তার পরিসীমা কত?"
+   },
+   "o": [
+    "$30$ cm",
+    "$15$ cm",
+    "$45$ cm",
+    "$25$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Each side is the sum of two radii: $5$, $13$ and $12$ cm.",
+     "bn": "প্রতিটি বাহু দুই ব্যাসার্ধের যোগফল: $5$, $13$ ও $12$ সেমি।"
+    },
+    {
+     "en": "Perimeter $= 5 + 13 + 12 = 30$ cm.",
+     "bn": "পরিসীমা $= 5 + 13 + 12 = 30$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$30$ সেমি",
+    "$15$ সেমি",
+    "$45$ সেমি",
+    "$25$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-126",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "circle touching two equal circles and their common tangent",
+   "d": 5,
+   "q": {
+    "en": "Two equal circles of radius $8$ cm touch each other externally. A small circle touches both circles and their direct common tangent. Find the radius of the small circle.",
+    "bn": "$8$ সেমি ব্যাসার্ধের দুটি সমান বৃত্ত বাইরে থেকে পরস্পরকে স্পর্শ করে। একটি ছোট বৃত্ত দুটি বৃত্তকে এবং তাদের সরল সাধারণ স্পর্শককে স্পর্শ করে। ছোট বৃত্তের ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "$2$ cm",
+    "$4$ cm",
+    "$1$ cm",
+    "$3$ cm"
+   ],
+   "steps": [
+    {
+     "en": "The small centre lies midway, at distance $8$ sideways and $8 - r$ below the big centres.",
+     "bn": "ছোট কেন্দ্র মাঝখানে, বড় কেন্দ্র থেকে পাশে $8$ ও নিচে $8 - r$ দূরে।"
+    },
+    {
+     "en": "$(8+r)^2 = 8^2 + (8-r)^2$.",
+     "bn": "$(8+r)^2 = 8^2 + (8-r)^2$।"
+    },
+    {
+     "en": "$32r = 64$, so $r = 2$ cm.",
+     "bn": "$32r = 64$, তাই $r = 2$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$2$ সেমি",
+    "$4$ সেমি",
+    "$1$ সেমি",
+    "$3$ সেমি"
+   ],
+   "time": 90
+  },
+  {
+   "k": "geo-127",
+   "sub": "common_tangents",
+   "pattern": "common_tangents",
+   "c": "ratio in which transverse tangent meets line of centres",
+   "d": 4,
+   "q": {
+    "en": "Two circles with centres $A$ and $B$ have radii $6$ cm and $4$ cm. $AB = 20$ cm. A transverse common tangent cuts $AB$ at $P$. Find $AP$.",
+    "bn": "$A$ ও $B$ কেন্দ্রের দুটি বৃত্তের ব্যাসার্ধ $6$ সেমি ও $4$ সেমি। $AB = 20$ সেমি। একটি তির্যক সাধারণ স্পর্শক $AB$-কে $P$ বিন্দুতে কাটে। $AP$ কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$8$ cm",
+    "$10$ cm",
+    "$15$ cm"
+   ],
+   "steps": [
+    {
+     "en": "$P$ divides $AB$ in the ratio of the radii, $6:4$.",
+     "bn": "$P$, $AB$-কে ব্যাসার্ধের অনুপাতে $6:4$ ভাগ করে।"
+    },
+    {
+     "en": "$AP = 20 \\times \\frac{6}{10} = 12$ cm.",
+     "bn": "$AP = 20 \\times \\frac{6}{10} = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$8$ সেমি",
+    "$10$ সেমি",
+    "$15$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-128",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "angle sum of a quadrilateral",
+   "d": 1,
+   "q": {
+    "en": "Three angles of a quadrilateral are $80^\\circ$, $95^\\circ$ and $105^\\circ$. Find the fourth angle.",
+    "bn": "চতুর্ভুজের তিনটি কোণ $80^\\circ$, $95^\\circ$ ও $105^\\circ$। চতুর্থ কোণ কত?"
+   },
+   "o": [
+    "$80^\\circ$",
+    "$90^\\circ$",
+    "$100^\\circ$",
+    "$70^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The angles of a quadrilateral add to $360^\\circ$.",
+     "bn": "চতুর্ভুজের কোণের যোগফল $360^\\circ$।"
+    },
+    {
+     "en": "$360 - 280 = 80^\\circ$.",
+     "bn": "$360 - 280 = 80^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-129",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "parallelogram adjacent angles",
+   "d": 1,
+   "q": {
+    "en": "One angle of a parallelogram is $70^\\circ$. What is the angle next to it?",
+    "bn": "একটি সামান্তরিকের (parallelogram) একটি কোণ $70^\\circ$। তার পাশের কোণ কত?"
+   },
+   "o": [
+    "$110^\\circ$",
+    "$70^\\circ$",
+    "$20^\\circ$",
+    "$140^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Adjacent angles of a parallelogram add to $180^\\circ$.",
+     "bn": "সামান্তরিকের পাশাপাশি কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$180 - 70 = 110^\\circ$.",
+     "bn": "$180 - 70 = 110^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-130",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "diagonals property of rhombus",
+   "d": 2,
+   "q": {
+    "en": "In which of these are the diagonals always perpendicular but not always equal?",
+    "bn": "কোন আকৃতিতে কর্ণ দুটি সবসময় লম্ব, কিন্তু সবসময় সমান নয়?"
+   },
+   "o": [
+    "Rhombus",
+    "Rectangle",
+    "Parallelogram",
+    "Square"
+   ],
+   "steps": [
+    {
+     "en": "A rhombus has perpendicular diagonals whose lengths can be different.",
+     "bn": "রম্বসের কর্ণ পরস্পর লম্ব কিন্তু দৈর্ঘ্যে আলাদা হতে পারে।"
+    },
+    {
+     "en": "A square also has them perpendicular, but always equal.",
+     "bn": "বর্গের কর্ণও লম্ব, তবে সবসময় সমান।"
+    }
+   ],
+   "obn": [
+    "রম্বস",
+    "আয়তক্ষেত্র",
+    "সামান্তরিক",
+    "বর্গক্ষেত্র"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-131",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "rhombus side from diagonals",
+   "d": 2,
+   "q": {
+    "en": "The diagonals of a rhombus are $16$ cm and $30$ cm. Find the side of the rhombus.",
+    "bn": "একটি রম্বসের কর্ণ $16$ সেমি ও $30$ সেমি। রম্বসের বাহু কত?"
+   },
+   "o": [
+    "$17$ cm",
+    "$23$ cm",
+    "$34$ cm",
+    "$15$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Diagonals bisect each other at right angles.",
+     "bn": "কর্ণ দুটি পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে।"
+    },
+    {
+     "en": "Side $= \\sqrt{8^2 + 15^2} = 17$ cm.",
+     "bn": "বাহু $= \\sqrt{8^2 + 15^2} = 17$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$17$ সেমি",
+    "$23$ সেমি",
+    "$34$ সেমি",
+    "$15$ সেমি"
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-132",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "opposite angles of cyclic quadrilateral",
+   "d": 2,
+   "q": {
+    "en": "$ABCD$ is a cyclic quadrilateral with $\\angle A = 75^\\circ$. Find $\\angle C$.",
+    "bn": "$ABCD$ একটি বৃত্তস্থ চতুর্ভুজ, $\\angle A = 75^\\circ$। $\\angle C$ কত?"
+   },
+   "o": [
+    "$105^\\circ$",
+    "$75^\\circ$",
+    "$15^\\circ$",
+    "$150^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Opposite angles of a cyclic quadrilateral add to $180^\\circ$.",
+     "bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণের যোগফল $180^\\circ$।"
+    },
+    {
+     "en": "$180 - 75 = 105^\\circ$.",
+     "bn": "$180 - 75 = 105^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-133",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "exterior angle of cyclic quadrilateral",
+   "d": 3,
+   "q": {
+    "en": "Side $AB$ of cyclic quadrilateral $ABCD$ is extended to $E$. If $\\angle ADC = 88^\\circ$, find $\\angle CBE$.",
+    "bn": "বৃত্তস্থ চতুর্ভুজ $ABCD$-র $AB$ বাহুকে $E$ পর্যন্ত বাড়ানো হল। $\\angle ADC = 88^\\circ$ হলে $\\angle CBE$ কত?"
+   },
+   "o": [
+    "$88^\\circ$",
+    "$92^\\circ$",
+    "$44^\\circ$",
+    "$176^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The exterior angle of a cyclic quadrilateral equals the opposite interior angle.",
+     "bn": "বৃত্তস্থ চতুর্ভুজের বহিঃস্থ কোণ বিপরীত অন্তঃস্থ কোণের সমান।"
+    },
+    {
+     "en": "So $\\angle CBE = 88^\\circ$.",
+     "bn": "তাই $\\angle CBE = 88^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-134",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "trapezium median line",
+   "d": 3,
+   "q": {
+    "en": "The parallel sides of a trapezium are $9$ cm and $15$ cm. Find the length of the line joining the midpoints of the other two sides.",
+    "bn": "ট্রাপিজিয়ামের সমান্তরাল বাহু দুটি $9$ সেমি ও $15$ সেমি। অন্য দুই বাহুর মধ্যবিন্দু যোগকারী রেখার দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$12$ cm",
+    "$3$ cm",
+    "$24$ cm",
+    "$6$ cm"
+   ],
+   "steps": [
+    {
+     "en": "This line is half the sum of the parallel sides.",
+     "bn": "এই রেখা সমান্তরাল বাহুদ্বয়ের যোগফলের অর্ধেক।"
+    },
+    {
+     "en": "$\\frac{9+15}{2} = 12$ cm.",
+     "bn": "$\\frac{9+15}{2} = 12$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$12$ সেমি",
+    "$3$ সেমি",
+    "$24$ সেমি",
+    "$6$ সেমি"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-135",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "midpoints of quadrilateral form parallelogram",
+   "d": 3,
+   "q": {
+    "en": "The midpoints of the four sides of any quadrilateral are joined in order. The new figure is always a",
+    "bn": "যে কোনো চতুর্ভুজের চার বাহুর মধ্যবিন্দু ক্রমে যোগ করলে নতুন আকৃতি সবসময় হয়"
+   },
+   "o": [
+    "parallelogram",
+    "rectangle",
+    "rhombus",
+    "square"
+   ],
+   "steps": [
+    {
+     "en": "By the midpoint theorem, two of its sides are parallel to one diagonal and equal to half of it.",
+     "bn": "মধ্যবিন্দু উপপাদ্যে দুটি বাহু একটি কর্ণের সমান্তরাল ও অর্ধেক।"
+    },
+    {
+     "en": "So opposite sides are parallel and equal: a parallelogram.",
+     "bn": "তাই বিপরীত বাহু সমান ও সমান্তরাল: সামান্তরিক।"
+    }
+   ],
+   "obn": [
+    "সামান্তরিক",
+    "আয়তক্ষেত্র",
+    "রম্বস",
+    "বর্গক্ষেত্র"
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-136",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "angle bisectors of parallelogram meet at right angle",
+   "d": 4,
+   "q": {
+    "en": "In parallelogram $ABCD$, the bisectors of $\\angle A$ and $\\angle B$ meet at $P$. Find $\\angle APB$.",
+    "bn": "সামান্তরিক $ABCD$-তে $\\angle A$ ও $\\angle B$-র সমদ্বিখণ্ডক $P$ বিন্দুতে মেলে। $\\angle APB$ কত?"
+   },
+   "o": [
+    "$90^\\circ$",
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "$\\angle A + \\angle B = 180^\\circ$.",
+     "bn": "$\\angle A + \\angle B = 180^\\circ$।"
+    },
+    {
+     "en": "So $\\frac{A}{2} + \\frac{B}{2} = 90^\\circ$.",
+     "bn": "তাই $\\frac{A}{2} + \\frac{B}{2} = 90^\\circ$।"
+    },
+    {
+     "en": "$\\angle APB = 180 - 90 = 90^\\circ$.",
+     "bn": "$\\angle APB = 180 - 90 = 90^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-137",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "distances from a point inside a rectangle",
+   "d": 4,
+   "q": {
+    "en": "$P$ is a point inside rectangle $ABCD$. $PA = 3$ cm, $PB = 4$ cm and $PC = 5$ cm. Find $PD$.",
+    "bn": "$P$ আয়তক্ষেত্র $ABCD$-র ভিতরের একটি বিন্দু। $PA = 3$ সেমি, $PB = 4$ সেমি ও $PC = 5$ সেমি। $PD$ কত?"
+   },
+   "o": [
+    "$3\\sqrt{2}$ cm",
+    "$4$ cm",
+    "$5\\sqrt{2}$ cm",
+    "$6$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Rule: $PA^2 + PC^2 = PB^2 + PD^2$.",
+     "bn": "নিয়ম: $PA^2 + PC^2 = PB^2 + PD^2$।"
+    },
+    {
+     "en": "$9 + 25 = 16 + PD^2$.",
+     "bn": "$9 + 25 = 16 + PD^2$।"
+    },
+    {
+     "en": "$PD^2 = 18$, so $PD = 3\\sqrt{2}$ cm.",
+     "bn": "$PD^2 = 18$, তাই $PD = 3\\sqrt{2}$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$3\\sqrt{2}$ সেমি",
+    "$4$ সেমি",
+    "$5\\sqrt{2}$ সেমি",
+    "$6$ সেমি"
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-138",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "Ptolemy theorem in cyclic quadrilateral",
+   "d": 5,
+   "q": {
+    "en": "$ABCD$ is a cyclic quadrilateral with $AB = 6$ cm, $BC = 8$ cm, $CD = 6$ cm and $DA = 8$ cm. The diagonals are equal. Find the length of each diagonal.",
+    "bn": "বৃত্তস্থ চতুর্ভুজ $ABCD$-তে $AB = 6$ সেমি, $BC = 8$ সেমি, $CD = 6$ সেমি ও $DA = 8$ সেমি। কর্ণ দুটি সমান। প্রতিটি কর্ণ কত?"
+   },
+   "o": [
+    "$10$ cm",
+    "$14$ cm",
+    "$7$ cm",
+    "$12$ cm"
+   ],
+   "steps": [
+    {
+     "en": "Ptolemy rule: $AC \\times BD = AB \\times CD + BC \\times DA$.",
+     "bn": "টলেমির নিয়ম: $AC \\times BD = AB \\times CD + BC \\times DA$।"
+    },
+    {
+     "en": "$d^2 = 36 + 64 = 100$.",
+     "bn": "$d^2 = 36 + 64 = 100$।"
+    },
+    {
+     "en": "$d = 10$ cm.",
+     "bn": "$d = 10$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$10$ সেমি",
+    "$14$ সেমি",
+    "$7$ সেমি",
+    "$12$ সেমি"
+   ],
+   "time": 90
+  },
+  {
+   "k": "geo-139",
+   "sub": "quadrilaterals",
+   "pattern": "quadrilaterals",
+   "c": "ratio of angles of quadrilateral",
+   "d": 3,
+   "q": {
+    "en": "The angles of a quadrilateral are in the ratio $3:4:5:6$. Find the smallest angle.",
+    "bn": "একটি চতুর্ভুজের কোণগুলির অনুপাত $3:4:5:6$। সবচেয়ে ছোট কোণ কত?"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$80^\\circ$",
+    "$90^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Total parts $= 18$ and total $= 360^\\circ$.",
+     "bn": "মোট ভাগ $= 18$, মোট $= 360^\\circ$।"
+    },
+    {
+     "en": "One part $= 20^\\circ$, so smallest $= 60^\\circ$.",
+     "bn": "এক ভাগ $= 20^\\circ$, তাই ছোট কোণ $= 60^\\circ$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-140",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "exterior angle of a regular polygon",
+   "d": 1,
+   "q": {
+    "en": "What is each exterior angle of a regular hexagon?",
+    "bn": "সুষম ষড়ভুজের (regular hexagon) প্রতিটি বহিঃস্থ কোণ কত?"
+   },
+   "o": [
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$45^\\circ$",
+    "$72^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Exterior angles of any polygon add to $360^\\circ$.",
+     "bn": "যে কোনো বহুভুজের বহিঃস্থ কোণের যোগফল $360^\\circ$।"
+    },
+    {
+     "en": "$360 \\div 6 = 60^\\circ$.",
+     "bn": "$360 \\div 6 = 60^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-141",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "sum of exterior angles",
+   "d": 1,
+   "q": {
+    "en": "What is the sum of the exterior angles of a polygon with $15$ sides?",
+    "bn": "$15$ বাহুর বহুভুজের বহিঃস্থ কোণগুলির যোগফল কত?"
+   },
+   "o": [
+    "$360^\\circ$",
+    "$2340^\\circ$",
+    "$180^\\circ$",
+    "$720^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "The sum of exterior angles is the same for every polygon.",
+     "bn": "সব বহুভুজে বহিঃস্থ কোণের যোগফল একই।"
+    },
+    {
+     "en": "It is $360^\\circ$.",
+     "bn": "সেটি $360^\\circ$।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "geo-142",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "sum of interior angles",
+   "d": 2,
+   "q": {
+    "en": "Find the sum of the interior angles of a polygon with $9$ sides.",
+    "bn": "$9$ বাহুর বহুভুজের অন্তঃস্থ কোণগুলির যোগফল কত?"
+   },
+   "o": [
+    "$1260^\\circ$",
+    "$1620^\\circ$",
+    "$1440^\\circ$",
+    "$1080^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: sum $= (n-2) \\times 180$.",
+     "bn": "নিয়ম: যোগফল $= (n-2) \\times 180$।"
+    },
+    {
+     "en": "$7 \\times 180 = 1260^\\circ$.",
+     "bn": "$7 \\times 180 = 1260^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-143",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "each interior angle of regular octagon",
+   "d": 2,
+   "q": {
+    "en": "Find each interior angle of a regular octagon.",
+    "bn": "সুষম অষ্টভুজের প্রতিটি অন্তঃস্থ কোণ কত?"
+   },
+   "o": [
+    "$135^\\circ$",
+    "$45^\\circ$",
+    "$120^\\circ$",
+    "$144^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Each exterior angle $= \\frac{360}{8} = 45^\\circ$.",
+     "bn": "প্রতিটি বহিঃস্থ কোণ $= \\frac{360}{8} = 45^\\circ$।"
+    },
+    {
+     "en": "Interior $= 180 - 45 = 135^\\circ$.",
+     "bn": "অন্তঃস্থ $= 180 - 45 = 135^\\circ$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "geo-144",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "number of sides from interior angle",
+   "d": 3,
+   "q": {
+    "en": "Each interior angle of a regular polygon is $150^\\circ$. How many sides does it have?",
+    "bn": "একটি সুষম বহুভুজের প্রতিটি অন্তঃস্থ কোণ $150^\\circ$। তার বাহু কয়টি?"
+   },
+   "o": [
+    "$12$",
+    "$10$",
+    "$15$",
+    "$8$"
+   ],
+   "steps": [
+    {
+     "en": "Exterior angle $= 180 - 150 = 30^\\circ$.",
+     "bn": "বহিঃস্থ কোণ $= 180 - 150 = 30^\\circ$।"
+    },
+    {
+     "en": "Sides $= \\frac{360}{30} = 12$.",
+     "bn": "বাহু $= \\frac{360}{30} = 12$।"
+    }
+   ],
+   "short": {
+    "en": "Divide $360$ by $180$ minus the interior angle.",
+    "bn": "$360$-কে ($180 -$ অন্তঃস্থ কোণ) দিয়ে ভাগ করো।"
+   },
+   "time": 60
+  },
+  {
+   "k": "geo-145",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "number of diagonals",
+   "d": 2,
+   "q": {
+    "en": "How many diagonals does a polygon with $10$ sides have?",
+    "bn": "$10$ বাহুর বহুভুজের কর্ণ কয়টি?"
+   },
+   "o": [
+    "$35$",
+    "$45$",
+    "$70$",
+    "$20$"
+   ],
+   "steps": [
+    {
+     "en": "Rule: diagonals $= \\frac{n(n-3)}{2}$.",
+     "bn": "নিয়ম: কর্ণ $= \\frac{n(n-3)}{2}$।"
+    },
+    {
+     "en": "$\\frac{10 \\times 7}{2} = 35$.",
+     "bn": "$\\frac{10 \\times 7}{2} = 35$।"
+    }
+   ],
+   "short": {
+    "en": "Multiply $n$ by $n-3$, then halve.",
+    "bn": "$n$-কে $n-3$ দিয়ে গুণ করে অর্ধেক করো।"
+   },
+   "time": 50
+  },
+  {
+   "k": "geo-146",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "interior exterior difference",
+   "d": 3,
+   "q": {
+    "en": "The interior angle of a regular polygon is $108^\\circ$ more than its exterior angle. Find the number of sides.",
+    "bn": "একটি সুষম বহুভুজের অন্তঃস্থ কোণ তার বহিঃস্থ কোণের চেয়ে $108^\\circ$ বেশি। বাহুর সংখ্যা কত?"
+   },
+   "o": [
+    "$10$",
+    "$8$",
+    "$12$",
+    "$5$"
+   ],
+   "steps": [
+    {
+     "en": "$I + E = 180$ and $I - E = 108$.",
+     "bn": "$I + E = 180$ এবং $I - E = 108$।"
+    },
+    {
+     "en": "$E = 36^\\circ$.",
+     "bn": "$E = 36^\\circ$।"
+    },
+    {
+     "en": "Sides $= \\frac{360}{36} = 10$.",
+     "bn": "বাহু $= \\frac{360}{36} = 10$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-147",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "sides from number of diagonals",
+   "d": 3,
+   "q": {
+    "en": "A polygon has $27$ diagonals. How many sides does it have?",
+    "bn": "একটি বহুভুজের কর্ণ $27$টি। তার বাহু কয়টি?"
+   },
+   "o": [
+    "$9$",
+    "$8$",
+    "$10$",
+    "$12$"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{n(n-3)}{2} = 27$, so $n(n-3) = 54$.",
+     "bn": "$\\frac{n(n-3)}{2} = 27$, তাই $n(n-3) = 54$।"
+    },
+    {
+     "en": "$9 \\times 6 = 54$, so $n = 9$.",
+     "bn": "$9 \\times 6 = 54$, তাই $n = 9$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "geo-148",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "ratio of interior angles of two polygons",
+   "d": 4,
+   "q": {
+    "en": "The number of sides of two regular polygons are in the ratio $1:2$. Their interior angles are in the ratio $3:4$. Find the number of sides of the smaller polygon.",
+    "bn": "দুটি সুষম বহুভুজের বাহু সংখ্যার অনুপাত $1:2$, অন্তঃস্থ কোণের অনুপাত $3:4$। ছোট বহুভুজের বাহু কয়টি?"
+   },
+   "o": [
+    "$5$",
+    "$4$",
+    "$6$",
+    "$10$"
+   ],
+   "steps": [
+    {
+     "en": "Interior angle $= \\frac{(n-2)180}{n}$.",
+     "bn": "অন্তঃস্থ কোণ $= \\frac{(n-2)180}{n}$।"
+    },
+    {
+     "en": "$\\frac{(n-2)/n}{(2n-2)/2n} = \\frac{3}{4}$, so $\\frac{n-2}{n-1} = \\frac{3}{4}$.",
+     "bn": "সরল করলে $\\frac{n-2}{n-1} = \\frac{3}{4}$।"
+    },
+    {
+     "en": "$4n - 8 = 3n - 3$, so $n = 5$.",
+     "bn": "$4n - 8 = 3n - 3$, তাই $n = 5$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-149",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "angle between diagonals of regular pentagon",
+   "d": 4,
+   "q": {
+    "en": "$ABCDE$ is a regular pentagon. Find $\\angle CAD$.",
+    "bn": "$ABCDE$ একটি সুষম পঞ্চভুজ। $\\angle CAD$ কত?"
+   },
+   "o": [
+    "$36^\\circ$",
+    "$72^\\circ$",
+    "$54^\\circ$",
+    "$108^\\circ$"
+   ],
+   "steps": [
+    {
+     "en": "Each side makes a centre angle of $72^\\circ$ on the circumcircle.",
+     "bn": "পরিবৃত্তে প্রতিটি বাহু কেন্দ্রে $72^\\circ$ কোণ করে।"
+    },
+    {
+     "en": "$\\angle CAD$ stands on side $CD$.",
+     "bn": "$\\angle CAD$, $CD$ বাহুর উপর দাঁড়িয়ে।"
+    },
+    {
+     "en": "$\\angle CAD = \\frac{72}{2} = 36^\\circ$.",
+     "bn": "$\\angle CAD = \\frac{72}{2} = 36^\\circ$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "geo-150",
+   "sub": "regular_polygons",
+   "pattern": "regular_polygons",
+   "c": "longest diagonal of regular hexagon",
+   "d": 3,
+   "q": {
+    "en": "The side of a regular hexagon is $7$ cm. Find the length of its longest diagonal.",
+    "bn": "সুষম ষড়ভুজের বাহু $7$ সেমি। তার সবচেয়ে লম্বা কর্ণ কত?"
+   },
+   "o": [
+    "$14$ cm",
+    "$7\\sqrt{3}$ cm",
+    "$21$ cm",
+    "$7$ cm"
+   ],
+   "steps": [
+    {
+     "en": "A regular hexagon is made of six equilateral triangles.",
+     "bn": "সুষম ষড়ভুজ ছয়টি সমবাহু ত্রিভুজ দিয়ে তৈরি।"
+    },
+    {
+     "en": "The longest diagonal is two sides long.",
+     "bn": "সবচেয়ে লম্বা কর্ণ দুই বাহুর সমান।"
+    },
+    {
+     "en": "It is $14$ cm.",
+     "bn": "সেটি $14$ সেমি।"
+    }
+   ],
+   "obn": [
+    "$14$ সেমি",
+    "$7\\sqrt{3}$ সেমি",
+    "$21$ সেমি",
+    "$7$ সেমি"
+   ],
+   "time": 60
+  }
+ ]
+}

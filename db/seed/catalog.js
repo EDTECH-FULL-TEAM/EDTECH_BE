@@ -65,6 +65,17 @@ const T = {
   ms_excel: L('Microsoft Excel', 'মাইক্রোসফট এক্সেল'),
   ms_powerpoint: L('Microsoft PowerPoint', 'মাইক্রোসফট পাওয়ারপয়েন্ট'),
   computer_basics: L('Computer Basics', 'কম্পিউটারের প্রাথমিক ধারণা'),
+  geometry: L('Geometry', 'জ্যামিতি', 'ज्यामिति'),
+  trigonometry: L('Trigonometry', 'ত্রিকোণমিতি', 'त्रिकोणमिति'),
+  data_charts: L('Charts & Graphs', 'চার্ট ও লেখচিত্র', 'चार्ट और ग्राफ'),
+  // General Agriculture (ASRB)
+  ag_crops: L('Crops & Soil', 'ফসল ও মাটি'),
+  ag_livestock: L('Animal Breeding & Livestock', 'প্রাণী প্রজনন ও গবাদি পশু'),
+  ag_poultry_fish: L('Poultry, Goats, Bees & Fish', 'মুরগি, ছাগল, মৌমাছি ও মাছ'),
+  ag_machinery_market: L('Farm Machinery & Market', 'কৃষিযন্ত্র ও কৃষির বাজার'),
+  ag_icar_extension: L('ICAR, KVK & Extension', 'ICAR, KVK ও কৃষি সম্প্রসারণ'),
+  ag_laws: L('Agricultural Laws', 'কৃষি আইন'),
+  ag_world_centres: L('World Agricultural Centres', 'বিশ্বের কৃষি কেন্দ্র'),
   // English
   // Foundations for a beginner (added 2026-11-05), first in the Learn order.
   parts_of_speech: L('Parts of Speech', 'পদ প্রকরণ (Parts of Speech)', 'शब्द भेद (Parts of Speech)'),
@@ -284,8 +295,18 @@ const ASRB_LINES = {
   mixture_alligation: ['mixture and alligation', 'মিশ্রণ ও অ্যালিগেশন'],
   time_speed_distance: ['time and distance', 'সময় ও দূরত্ব'],
   time_work: ['time and work', 'সময় ও কার্য'],
-  algebra: ['basic algebraic identities, elementary surds', 'বীজগণিতের মূল অভেদ, প্রাথমিক করণী'],
-  mensuration: ['cylinder, cone, sphere, prism, pyramid (cylinder has the most questions here so far)', 'বেলন, শঙ্কু, গোলক, প্রিজম, পিরামিড (এখানে এখনও বেলনের প্রশ্নই বেশি)'],
+  algebra: ['basic algebraic identities, elementary surds, graphs of linear equations', 'বীজগণিতের মূল অভেদ, প্রাথমিক করণী, রৈখিক সমীকরণের লেখচিত্র'],
+  mensuration: ['cylinder, cone, sphere, hemisphere, prism, pyramid', 'বেলন, শঙ্কু, গোলক, অর্ধগোলক, প্রিজম, পিরামিড'],
+  geometry: ['triangles and their centres, congruence and similarity, circles, tangents, quadrilaterals, regular polygons', 'ত্রিভুজ ও তার কেন্দ্র, সর্বসমতা ও সদৃশতা, বৃত্ত, স্পর্শক, চতুর্ভুজ, সুষম বহুভুজ'],
+  trigonometry: ['trigonometric ratios, degree and radian, standard identities, complementary angles, heights and distances', 'ত্রিকোণমিতিক অনুপাত, ডিগ্রি ও রেডিয়ান, প্রমাণ অভেদ, পূরক কোণ, উচ্চতা ও দূরত্ব'],
+  data_charts: ['histogram, frequency polygon, bar diagram, pie chart', 'আয়তলেখ, পরিসংখ্যা বহুভুজ, দণ্ড চিত্র, পাই চার্ট'],
+  ag_crops: ['principles and practices of crop production', 'ফসল উৎপাদনের নীতি ও পদ্ধতি'],
+  ag_livestock: ['animal breeding, health and livestock production', 'প্রাণী প্রজনন, স্বাস্থ্য ও গবাদি পশু পালন'],
+  ag_poultry_fish: ['poultry, ducks, goats, bees and fish', 'মুরগি, হাঁস, ছাগল, মৌমাছি ও মাছ'],
+  ag_machinery_market: ['farm machinery, post-harvest technology, agricultural economics and marketing', 'কৃষিযন্ত্র, ফসল তোলার পরের প্রযুক্তি, কৃষি অর্থনীতি ও বাজার'],
+  ag_icar_extension: ['ICAR, KVK, extension, co-operatives', 'ICAR, KVK, কৃষি সম্প্রসারণ, সমবায়'],
+  ag_laws: ['agricultural laws', 'কৃষি আইন'],
+  ag_world_centres: ['world agricultural centres', 'বিশ্বের কৃষি কেন্দ্র'],
   indian_history: ['history of India and its neighbours', 'ভারত ও প্রতিবেশী দেশের ইতিহাস'],
   geography: ['geography of India and its neighbours', 'ভারত ও প্রতিবেশী দেশের ভূগোল'],
   polity: ['general policy', 'সাধারণ নীতি'],
@@ -433,8 +454,9 @@ module.exports = [
     ],
   },
   {
-    // Prelims chapters named in the official ICAR syllabus. General Agriculture, geometry,
-    // trigonometry, charts and the Mains subject (Information Technology) come with their batches.
+    // Prelims chapters named in the official ICAR syllabus. Geometry, trigonometry and charts are
+    // only here: other students' lists leave them out (src/services/examSubjects.js). The Mains
+    // subject (Information Technology) comes with its batches.
     code: 'ASRB',
     name: L('ASRB', 'ASRB', 'ASRB'),
     conducting_body: L('Agricultural Scientists Recruitment Board', 'কৃষি বিজ্ঞানী নিয়োগ বোর্ড (ASRB)', 'कृषि वैज्ञानिक चयन मंडल'),
@@ -442,9 +464,14 @@ module.exports = [
     display_order: 7,
     exams: [exam('ASRB_T3_T4_IT', 'T-3 / T-4 (Information Technology)', 'T-3 / T-4 (তথ্যপ্রযুক্তি)')],
     subjects: [
-      { ...quant, topics: asrbTopics(QUANT.filter((t) => !['ages', 'pipes_cistern'].includes(t.code))) },
+      { ...quant, topics: asrbTopics([...QUANT.filter((t) => !['ages', 'pipes_cistern'].includes(t.code)), ...topics('geometry', 'trigonometry', 'data_charts')]) },
       { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asrbTopics(ENGLISH) },
       { code: 'gs', name: L('General Knowledge', 'সাধারণ জ্ঞান', 'सामान्य ज्ञान'), topics: asrbTopics(topics(...GS_CORE, 'art_culture', 'indian_gk')) },
+      {
+        code: 'agriculture',
+        name: L('General Agriculture', 'সাধারণ কৃষিবিদ্যা'),
+        topics: asrbTopics(topics('ag_crops', 'ag_livestock', 'ag_poultry_fish', 'ag_machinery_market', 'ag_icar_extension', 'ag_laws', 'ag_world_centres')),
+      },
     ],
   },
 ];

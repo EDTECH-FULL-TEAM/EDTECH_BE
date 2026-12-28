@@ -1,0 +1,5583 @@
+{
+ "subject": "agriculture",
+ "topic": "ag_crops",
+ "plain": true,
+ "questions": [
+  {
+   "k": "agc-001",
+   "c": "meaning of word agronomy",
+   "d": 1,
+   "q": {
+    "en": "The word 'agronomy' comes from Greek words. What do 'agros' and 'nomos' mean?",
+    "bn": "'Agronomy' শব্দটি গ্রিক শব্দ থেকে এসেছে। 'agros' আর 'nomos' মানে কী?"
+   },
+   "o": [
+    "Field and management",
+    "Soil and science",
+    "Plant and study",
+    "Crop and growth"
+   ],
+   "obn": [
+    "মাঠ ও পরিচালনা (field, management)",
+    "মাটি ও বিজ্ঞান",
+    "উদ্ভিদ ও অধ্যয়ন",
+    "ফসল ও বৃদ্ধি"
+   ],
+   "why": {
+    "en": "'Agros' means field and 'nomos' means management.",
+    "bn": "'Agros' মানে মাঠ আর 'nomos' মানে পরিচালনা।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec07.pdf"
+  },
+  {
+   "k": "agc-002",
+   "c": "number of Planning Commission agro-climatic regions",
+   "d": 3,
+   "q": {
+    "en": "Into how many agro-climatic regions did the Planning Commission (1989) divide India?",
+    "bn": "Planning Commission (1989) ভারতকে কয়টি কৃষি-জলবায়ু অঞ্চলে (agro-climatic region) ভাগ করেছিল?"
+   },
+   "o": [
+    "15",
+    "8",
+    "21",
+    "127"
+   ],
+   "why": {
+    "en": "The Planning Commission made 15 regions using rainfall, temperature, topography, cropping systems and water.",
+    "bn": "বৃষ্টি, তাপমাত্রা, ভূ-প্রকৃতি, ফসল-ব্যবস্থা ও জলসম্পদ দেখে Planning Commission 15টি অঞ্চল করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec07.pdf"
+  },
+  {
+   "k": "agc-003",
+   "c": "father of tillage",
+   "d": 2,
+   "q": {
+    "en": "Who is known as the father of tillage?",
+    "bn": "ভূমি কর্ষণের (tillage) জনক কাকে বলা হয়?"
+   },
+   "o": [
+    "Jethro Tull",
+    "Gregor Mendel",
+    "Norman Borlaug",
+    "Justus von Liebig"
+   ],
+   "obn": [
+    "জেথ্রো টাল",
+    "গ্রেগর মেন্ডেল",
+    "নরম্যান বোরলগ",
+    "জাস্টাস ফন লিবিগ"
+   ],
+   "why": {
+    "en": "Jethro Tull said that deep, fine ploughing is needed. He is called the father of tillage.",
+    "bn": "জেথ্রো টাল বলেছিলেন ভালো করে চাষ দিয়ে মাটি ঝুরঝুরে করা দরকার। তাঁকে tillage-এর জনক বলা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-004",
+   "c": "tilth definition",
+   "d": 2,
+   "q": {
+    "en": "The physical condition of soil that results from tillage is called:",
+    "bn": "কর্ষণের ফলে মাটির যে ভৌত অবস্থা তৈরি হয় তাকে কী বলে?"
+   },
+   "o": [
+    "Tilth",
+    "Texture",
+    "Tillering",
+    "Topography"
+   ],
+   "obn": [
+    "টিল্থ (tilth)",
+    "টেক্সচার (texture)",
+    "টিলারিং (tillering)",
+    "টোপোগ্রাফি (topography)"
+   ],
+   "why": {
+    "en": "Tilth is the physical state of soil produced by tillage. It can be coarse, moderate or fine.",
+    "bn": "কর্ষণে তৈরি মাটির ভৌত অবস্থাই tilth। এটি মোটা, মাঝারি বা মিহি হতে পারে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-005",
+   "c": "primary tillage implement",
+   "d": 2,
+   "q": {
+    "en": "Which implement is mainly used for primary tillage?",
+    "bn": "প্রাথমিক কর্ষণে (primary tillage) প্রধানত কোন যন্ত্র ব্যবহার হয়?"
+   },
+   "o": [
+    "Mould board plough",
+    "Harrow",
+    "Planker",
+    "Seed drill"
+   ],
+   "obn": [
+    "মোল্ড বোর্ড লাঙল",
+    "হ্যারো",
+    "প্ল্যাঙ্কার (মই)",
+    "সিড ড্রিল"
+   ],
+   "why": {
+    "en": "Primary tillage opens hard soil with ploughs. Harrows and planks are used later for secondary work.",
+    "bn": "প্রাথমিক কর্ষণে লাঙল দিয়ে শক্ত মাটি খোলা হয়। হ্যারো ও মই পরে secondary কাজে লাগে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-006",
+   "c": "puddling purpose",
+   "d": 2,
+   "q": {
+    "en": "Why is puddling done before transplanting rice?",
+    "bn": "ধান রোয়ার আগে কাদা করা (puddling) হয় কেন?"
+   },
+   "o": [
+    "To reduce loss of water by deep percolation",
+    "To increase air space in the soil",
+    "To make the soil structure stronger",
+    "To remove salt by quick drainage"
+   ],
+   "obn": [
+    "নিচে চুঁইয়ে জল নষ্ট হওয়া কমাতে",
+    "মাটিতে বায়ুর ফাঁকা জায়গা বাড়াতে",
+    "মাটির গঠন (structure) মজবুত করতে",
+    "দ্রুত নিকাশ করে লবণ সরাতে"
+   ],
+   "why": {
+    "en": "Puddling makes an impervious layer below, so less water percolates down. It also gives a soft bed for seedlings.",
+    "bn": "Puddling নিচে একটি অভেদ্য স্তর বানায়, তাই কম জল নিচে যায়। চারার জন্য নরম বিছানাও হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-007",
+   "c": "sub-soiling for hard pan",
+   "d": 3,
+   "q": {
+    "en": "A field has a hard layer below the plough depth. Water stands and roots cannot go down. Which operation will help most?",
+    "bn": "একটি জমিতে লাঙলের গভীরতার নিচে শক্ত স্তর আছে। জল দাঁড়িয়ে থাকে, শিকড় নামতে পারে না। কোন কাজটি সবচেয়ে সাহায্য করবে?"
+   },
+   "o": [
+    "Sub-soiling",
+    "Planking",
+    "Blind tillage",
+    "Earthing up"
+   ],
+   "obn": [
+    "সাব-সয়েলিং (sub-soiling)",
+    "মই দেওয়া (planking)",
+    "ব্লাইন্ড টিলেজ",
+    "গোড়ায় মাটি তোলা (earthing up)"
+   ],
+   "why": {
+    "en": "Sub-soiling breaks the hard pan. Then water can move down and roots can grow deeper.",
+    "bn": "Sub-soiling শক্ত স্তর (hard pan) ভেঙে দেয়। তখন জল নিচে নামে ও শিকড় গভীরে যায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-008",
+   "c": "zero tillage meaning",
+   "d": 1,
+   "q": {
+    "en": "In zero tillage, the new crop is:",
+    "bn": "জিরো টিলেজে (zero tillage) নতুন ফসল কীভাবে লাগানো হয়?"
+   },
+   "o": [
+    "Sown in old crop residue without ploughing",
+    "Sown after three deep ploughings",
+    "Transplanted into puddled soil",
+    "Sown after burning and deep digging"
+   ],
+   "obn": [
+    "চাষ না দিয়ে আগের ফসলের অবশেষের মধ্যে বোনা হয়",
+    "তিনবার গভীর চাষের পর বোনা হয়",
+    "কাদা করা জমিতে রোয়া হয়",
+    "পোড়ানো ও গভীর খোঁড়ার পর বোনা হয়"
+   ],
+   "why": {
+    "en": "Zero tillage (no tillage) plants directly in the residue. Weeds are mostly controlled with herbicides.",
+    "bn": "Zero tillage-এ অবশেষ থাকা অবস্থায় সরাসরি বোনা হয়। আগাছা মূলত herbicide দিয়ে দমন করা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-009",
+   "c": "problem of zero tillage",
+   "d": 4,
+   "q": {
+    "en": "Which is a known disadvantage of zero tillage?",
+    "bn": "কোনটি zero tillage-এর একটি পরিচিত অসুবিধা?"
+   },
+   "o": [
+    "Perennial weeds may become a problem",
+    "Soil erosion becomes much faster",
+    "Earthworm numbers fall sharply",
+    "Surface run-off of water increases"
+   ],
+   "obn": [
+    "বহুবর্ষজীবী আগাছা সমস্যা হতে পারে",
+    "ভূমিক্ষয় অনেক দ্রুত হয়",
+    "কেঁচোর সংখ্যা খুব কমে যায়",
+    "উপরিতলে জল গড়িয়ে যাওয়া বাড়ে"
+   ],
+   "why": {
+    "en": "Without ploughing, perennial weeds may survive. Zero tillage actually reduces run-off and keeps more earthworms.",
+    "bn": "চাষ না হলে বহুবর্ষজীবী আগাছা টিকে থাকতে পারে। বরং zero tillage-এ run-off কমে ও কেঁচো বেশি থাকে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-010",
+   "c": "inter tillage timing",
+   "d": 3,
+   "q": {
+    "en": "Hoeing, weeding and earthing up in a standing crop are examples of:",
+    "bn": "দাঁড়িয়ে থাকা ফসলে নিড়ানি, আগাছা তোলা ও গোড়ায় মাটি দেওয়া কীসের উদাহরণ?"
+   },
+   "o": [
+    "After cultivation",
+    "Primary tillage",
+    "Off-season tillage",
+    "Secondary tillage"
+   ],
+   "obn": [
+    "আফটার কাল্টিভেশন (inter tillage)",
+    "প্রাথমিক কর্ষণ",
+    "অফ-সিজন কর্ষণ",
+    "সেকেন্ডারি কর্ষণ"
+   ],
+   "why": {
+    "en": "Operations done after sowing and before harvest are called after cultivation or inter tillage.",
+    "bn": "বোনার পরে ও ফসল কাটার আগে যে কাজ হয় তাকে after cultivation বা inter tillage বলে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec10.pdf"
+  },
+  {
+   "k": "agc-011",
+   "c": "broadcasting disadvantage seed rate",
+   "d": 2,
+   "q": {
+    "en": "Compared with line sowing, broadcasting usually needs:",
+    "bn": "সারিতে বোনার তুলনায় ছিটিয়ে বোনায় (broadcasting) সাধারণত কী লাগে?"
+   },
+   "o": [
+    "More seed per hectare",
+    "Less seed per hectare",
+    "Exactly the same seed",
+    "A nursery bed first"
+   ],
+   "obn": [
+    "হেক্টরে বেশি বীজ",
+    "হেক্টরে কম বীজ",
+    "ঠিক একই পরিমাণ বীজ",
+    "আগে বীজতলা"
+   ],
+   "why": {
+    "en": "Many scattered seeds do not touch soil or lie at the wrong depth, so a higher seed rate is used.",
+    "bn": "ছিটানো অনেক বীজ মাটি ছোঁয় না বা ভুল গভীরতায় থাকে, তাই বেশি বীজ দিতে হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec14.pdf"
+  },
+  {
+   "k": "agc-012",
+   "c": "dibbling method",
+   "d": 2,
+   "q": {
+    "en": "Putting seeds by hand into holes at a fixed depth and spacing is called:",
+    "bn": "নির্দিষ্ট দূরত্বে ও গভীরতায় গর্ত করে হাতে বীজ বসানোকে কী বলে?"
+   },
+   "o": [
+    "Dibbling",
+    "Broadcasting",
+    "Drilling",
+    "Transplanting"
+   ],
+   "obn": [
+    "ডিবলিং (dibbling)",
+    "ব্রডকাস্টিং",
+    "ড্রিলিং",
+    "রোপণ (transplanting)"
+   ],
+   "why": {
+    "en": "In dibbling, each seed is put in a hole and covered. It suits widely spaced crops.",
+    "bn": "Dibbling-এ প্রতিটি বীজ গর্তে দিয়ে ঢেকে দেওয়া হয়। বেশি দূরত্বের ফসলে এটি মানানসই।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec14.pdf"
+  },
+  {
+   "k": "agc-013",
+   "c": "nursery age thumb rule",
+   "d": 4,
+   "q": {
+    "en": "By the common thumb rule, what should be the nursery period for a crop of 4 months total duration?",
+    "bn": "প্রচলিত সাধারণ নিয়মে, 4 মাস মেয়াদের ফসলের চারা বীজতলায় কত দিন রাখা হয়?"
+   },
+   "o": [
+    "About 4 weeks",
+    "About 1 week",
+    "About 9 weeks",
+    "About 12 weeks"
+   ],
+   "obn": [
+    "প্রায় 4 সপ্তাহ",
+    "প্রায় 1 সপ্তাহ",
+    "প্রায় 9 সপ্তাহ",
+    "প্রায় 12 সপ্তাহ"
+   ],
+   "why": {
+    "en": "The nursery takes about one fourth of the total duration: 3 months crop 3 weeks, 4 months crop 4 weeks.",
+    "bn": "মোট মেয়াদের প্রায় চার ভাগের এক ভাগ বীজতলায়: 3 মাসের ফসলে 3 সপ্তাহ, 4 মাসে 4 সপ্তাহ।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec14.pdf"
+  },
+  {
+   "k": "agc-014",
+   "c": "plant population and per plant yield",
+   "d": 3,
+   "q": {
+    "en": "When plants are spaced more widely (low population), what usually happens to the yield of each plant?",
+    "bn": "গাছ বেশি দূরে দূরে (কম ঘনত্বে) লাগালে প্রতিটি গাছের ফলন সাধারণত কেমন হয়?"
+   },
+   "o": [
+    "It becomes higher",
+    "It becomes lower",
+    "It becomes zero",
+    "It never changes"
+   ],
+   "obn": [
+    "বেশি হয়",
+    "কম হয়",
+    "শূন্য হয়ে যায়",
+    "কখনো বদলায় না"
+   ],
+   "why": {
+    "en": "Each plant gets more light, water and food. But yield per hectare may still fall if there are too few plants.",
+    "bn": "প্রতি গাছ বেশি আলো, জল ও খাবার পায়। তবে গাছ খুব কম হলে হেক্টর প্রতি ফলন কমতে পারে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec14.pdf"
+  },
+  {
+   "k": "agc-015",
+   "c": "most common surface irrigation method",
+   "d": 3,
+   "q": {
+    "en": "A field is divided into small level plots with bunds around them, and each plot is filled with water. This method is:",
+    "bn": "জমিকে চারদিকে আল দেওয়া ছোট সমতল খোপে ভাগ করে প্রতিটি খোপ জলে ভরা হয়। এই পদ্ধতি হল:"
+   },
+   "o": [
+    "Check basin irrigation",
+    "Ridge and furrow irrigation",
+    "Surge irrigation",
+    "Drip or trickle irrigation"
+   ],
+   "obn": [
+    "চেক বেসিন সেচ",
+    "ফারো (নালা) সেচ",
+    "সার্জ সেচ",
+    "ড্রিপ (বিন্দু) সেচ"
+   ],
+   "why": {
+    "en": "In check basin irrigation, bunds form basins that hold the water until it soaks in.",
+    "bn": "Check basin-এ আল দিয়ে তৈরি খোপে জল আটকে থাকে যতক্ষণ না মাটিতে ঢোকে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-016",
+   "c": "furrow irrigation suitability",
+   "d": 1,
+   "q": {
+    "en": "Furrow irrigation is best suited to:",
+    "bn": "ফারো (নালা) সেচ কোন ধরনের ফসলে সবচেয়ে উপযোগী?"
+   },
+   "o": [
+    "Widely spaced row crops",
+    "Broadcast lowland rice",
+    "Very sandy waste land",
+    "Closely sown lawn grass"
+   ],
+   "obn": [
+    "বেশি দূরত্বে সারিতে লাগানো ফসল",
+    "ছিটিয়ে বোনা নিচু জমির ধান",
+    "খুব বেলে পতিত জমি",
+    "ঘন করে বোনা লনের ঘাস"
+   ],
+   "why": {
+    "en": "Water runs in furrows between crop rows, for example in maize, sugarcane, cotton and potato.",
+    "bn": "সারির মাঝের নালায় জল চলে, যেমন ভুট্টা, আখ, তুলা ও আলুতে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-017",
+   "c": "surge irrigation definition",
+   "d": 4,
+   "q": {
+    "en": "Sending water into furrows in short ON and OFF periods is called:",
+    "bn": "নালায় অল্প অল্প সময় চালু ও বন্ধ করে জল দেওয়াকে কী বলে?"
+   },
+   "o": [
+    "Surge irrigation",
+    "Border irrigation",
+    "Sub-surface irrigation",
+    "Sprinkler irrigation"
+   ],
+   "obn": [
+    "সার্জ সেচ (surge)",
+    "বর্ডার সেচ",
+    "ভূ-নিম্নস্থ সেচ",
+    "স্প্রিংকলার সেচ"
+   ],
+   "why": {
+    "en": "Surge irrigation applies water intermittently. The water front moves faster and spreads more evenly.",
+    "bn": "Surge সেচে থেমে থেমে জল দেওয়া হয়। জল দ্রুত এগোয় ও সমানভাবে ছড়ায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-018",
+   "c": "drip irrigation water use efficiency",
+   "d": 1,
+   "q": {
+    "en": "Which irrigation method applies water near the roots through emitters and saves the most water?",
+    "bn": "কোন সেচ পদ্ধতিতে emitter দিয়ে শিকড়ের কাছে জল দেওয়া হয় এবং সবচেয়ে বেশি জল বাঁচে?"
+   },
+   "o": [
+    "Drip irrigation",
+    "Flood irrigation",
+    "Border irrigation",
+    "Check basin irrigation"
+   ],
+   "obn": [
+    "ড্রিপ (বিন্দু) সেচ",
+    "প্লাবন সেচ",
+    "বর্ডার সেচ",
+    "চেক বেসিন সেচ"
+   ],
+   "why": {
+    "en": "Drip irrigation gives water only in the root zone, so losses are very small.",
+    "bn": "ড্রিপ সেচ শুধু শিকড় অঞ্চলে জল দেয়, তাই অপচয় খুব কম।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-019",
+   "c": "where sprinkler is unsuitable",
+   "d": 3,
+   "q": {
+    "en": "Sprinkler irrigation is NOT suitable for:",
+    "bn": "স্প্রিংকলার সেচ কোথায় উপযোগী নয়?"
+   },
+   "o": [
+    "Heavy clay soil",
+    "Uneven sloping land",
+    "Sandy soil",
+    "Frost protection"
+   ],
+   "obn": [
+    "ভারী এঁটেল মাটি",
+    "উঁচু-নিচু ঢালু জমি",
+    "বেলে মাটি",
+    "তুষার থেকে ফসল রক্ষা"
+   ],
+   "why": {
+    "en": "Heavy clay takes in water very slowly. Sprinklers work well on sandy and uneven land.",
+    "bn": "ভারী এঁটেল মাটি খুব ধীরে জল নেয়। বেলে ও উঁচু-নিচু জমিতে স্প্রিংকলার ভালো কাজ করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-020",
+   "c": "upper limit of available soil moisture",
+   "d": 3,
+   "q": {
+    "en": "The upper limit of soil moisture that is useful for crops is:",
+    "bn": "ফসলের কাজে লাগার মতো মাটির আর্দ্রতার উপরের সীমা কোনটি?"
+   },
+   "o": [
+    "Field capacity",
+    "Wilting point",
+    "Saturation point",
+    "Oven dry weight"
+   ],
+   "obn": [
+    "ফিল্ড ক্যাপাসিটি (field capacity)",
+    "উইল্টিং পয়েন্ট (wilting point)",
+    "সম্পৃক্ত অবস্থা (saturation)",
+    "ওভেনে শুকানো ওজন"
+   ],
+   "why": {
+    "en": "Useful moisture lies between field capacity (upper) and wilting point (lower). Above field capacity, water drains away.",
+    "bn": "কাজের আর্দ্রতা থাকে field capacity (উপর) ও wilting point (নিচ)-এর মধ্যে। তার বেশি জল ঝরে যায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-021",
+   "c": "main benefit of drainage",
+   "d": 2,
+   "q": {
+    "en": "What is the greatest benefit of draining a waterlogged field?",
+    "bn": "জল জমা জমিতে নিকাশ (drainage) করার সবচেয়ে বড় উপকার কী?"
+   },
+   "o": [
+    "Better aeration of the root zone",
+    "More salt near the soil surface",
+    "Lower soil temperature all year",
+    "Slower work of soil microbes"
+   ],
+   "obn": [
+    "শিকড় অঞ্চলে ভালো বায়ু চলাচল",
+    "মাটির উপরে বেশি লবণ জমা",
+    "সারা বছর মাটি ঠান্ডা থাকা",
+    "মাটির জীবাণুর কাজ ধীর হওয়া"
+   ],
+   "why": {
+    "en": "Drainage lets oxygen reach roots and carbon dioxide escape.",
+    "bn": "নিকাশে শিকড়ে অক্সিজেন পৌঁছায় ও কার্বন ডাই-অক্সাইড বেরিয়ে যায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec13.pdf"
+  },
+  {
+   "k": "agc-022",
+   "c": "wheat most critical irrigation stage",
+   "d": 2,
+   "q": {
+    "en": "A wheat farmer has water for only one irrigation. At which stage should it be given?",
+    "bn": "এক গম চাষির কাছে মাত্র একবার সেচের জল আছে। কোন পর্যায়ে দেওয়া উচিত?"
+   },
+   "o": [
+    "Crown root initiation",
+    "Dough stage",
+    "Full maturity",
+    "Before the last ploughing"
+   ],
+   "obn": [
+    "ক্রাউন রুট ইনিশিয়েশন (CRI)",
+    "দানা আঠালো হওয়ার পর্যায় (dough)",
+    "সম্পূর্ণ পেকে যাওয়ার পর",
+    "শেষ চাষের আগে"
+   ],
+   "why": {
+    "en": "Crown root initiation is the most critical stage of wheat for water.",
+    "bn": "গমে জলের জন্য সবচেয়ে সংকটপূর্ণ পর্যায় হল CRI (মুকুট শিকড় বেরোনো)।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_criticalstage.html"
+  },
+  {
+   "k": "agc-023",
+   "c": "maize critical irrigation stage",
+   "d": 2,
+   "q": {
+    "en": "Water shortage harms maize the most at which stage?",
+    "bn": "কোন পর্যায়ে জলের অভাবে ভুট্টার সবচেয়ে বেশি ক্ষতি হয়?"
+   },
+   "o": [
+    "Tasselling and silking",
+    "Ripening and drying",
+    "Just before harvest",
+    "After the cobs are dry"
+   ],
+   "obn": [
+    "পুরুষ ফুল ও সিল্ক বেরোনোর সময় (tasselling, silking)",
+    "পাকা ও শুকানোর সময়",
+    "ফসল কাটার ঠিক আগে",
+    "মোচা শুকিয়ে যাওয়ার পর"
+   ],
+   "why": {
+    "en": "Pollination happens at tasselling and silking, so water stress then cuts grain number.",
+    "bn": "Tasselling ও silking-এর সময় পরাগযোগ হয়, তখন জলের অভাবে দানা কম হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_criticalstage.html"
+  },
+  {
+   "k": "agc-024",
+   "c": "berseem irrigation timing",
+   "d": 4,
+   "q": {
+    "en": "Which of these crops is irrigated after each cutting?",
+    "bn": "কোন ফসলে প্রতিবার কাটার পর সেচ দেওয়া হয়?"
+   },
+   "o": [
+    "Berseem",
+    "Chickpea",
+    "Barley",
+    "Pigeonpea"
+   ],
+   "obn": [
+    "বারসিম",
+    "ছোলা",
+    "যব",
+    "অড়হর"
+   ],
+   "why": {
+    "en": "Berseem is a fodder crop cut many times. It is irrigated after each cutting to regrow.",
+    "bn": "বারসিম বারবার কাটার পশুখাদ্য। আবার বাড়ার জন্য প্রতি কাটের পর সেচ দেওয়া হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_criticalstage.html"
+  },
+  {
+   "k": "agc-025",
+   "c": "intercropping definition",
+   "d": 1,
+   "q": {
+    "en": "Growing two or more crops at the same time on the same field is called:",
+    "bn": "একই সময়ে একই জমিতে দুই বা তার বেশি ফসল চাষকে কী বলে?"
+   },
+   "o": [
+    "Intercropping",
+    "Ratoon cropping",
+    "Monocropping",
+    "Sequential cropping"
+   ],
+   "obn": [
+    "আন্তঃফসল (intercropping)",
+    "রেটুন চাষ",
+    "একক ফসল চাষ",
+    "পর্যায়ক্রমিক চাষ (sequential)"
+   ],
+   "why": {
+    "en": "In intercropping, crops share the field together. In sequential cropping, one follows another.",
+    "bn": "Intercropping-এ ফসল একসাথে থাকে; sequential cropping-এ একটির পর আরেকটি।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-026",
+   "c": "relay cropping identification",
+   "d": 3,
+   "q": {
+    "en": "A farmer broadcasts blackgram in a rice field about a week before the rice is harvested. This is:",
+    "bn": "ধান কাটার প্রায় এক সপ্তাহ আগে চাষি সেই জমিতে বিউলি (blackgram) ছিটিয়ে দিলেন। এটি কী?"
+   },
+   "o": [
+    "Relay cropping",
+    "Ratoon cropping",
+    "Strip cropping",
+    "Mixed farming"
+   ],
+   "obn": [
+    "রিলে ক্রপিং",
+    "রেটুন চাষ",
+    "স্ট্রিপ ক্রপিং",
+    "মিশ্র খামার"
+   ],
+   "why": {
+    "en": "In relay cropping, the next crop is sown before the first one is harvested.",
+    "bn": "Relay cropping-এ প্রথম ফসল কাটার আগেই পরের ফসল বোনা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-027",
+   "c": "ratoon cropping",
+   "d": 1,
+   "q": {
+    "en": "Taking a new crop from the stubble that regrows after harvest, as in sugarcane, is called:",
+    "bn": "আখের মতো ফসল কাটার পর গোড়া থেকে গজানো অংশ থেকে আবার ফসল নেওয়াকে কী বলে?"
+   },
+   "o": [
+    "Ratooning",
+    "Grafting",
+    "Mulching",
+    "Tillering"
+   ],
+   "obn": [
+    "রেটুন (মুড়ি) চাষ",
+    "গ্রাফটিং",
+    "মালচিং",
+    "টিলারিং"
+   ],
+   "why": {
+    "en": "Ratoon crop grows from the old stubble, without fresh planting.",
+    "bn": "রেটুন ফসল পুরনো গোড়া থেকে হয়, নতুন করে লাগাতে হয় না।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-028",
+   "c": "strip intercropping feature",
+   "d": 4,
+   "q": {
+    "en": "In strip intercropping, the strips are:",
+    "bn": "স্ট্রিপ ইন্টারক্রপিংয়ে ফসলের ফালিগুলি কেমন হয়?"
+   },
+   "o": [
+    "Wide enough to farm apart, close enough to interact",
+    "Made of mixed seed with no rows at all",
+    "One crop sown only after the other is cut",
+    "Separate fields that are far away from each other"
+   ],
+   "obn": [
+    "আলাদা চাষ করার মতো চওড়া, আবার পাশের ফসলে প্রভাব ফেলার মতো কাছে",
+    "সারি ছাড়া মেশানো বীজে তৈরি",
+    "একটি কাটার পরেই অন্যটি বোনা",
+    "একে অপরের থেকে দূরের আলাদা জমি"
+   ],
+   "why": {
+    "en": "Strips allow separate cultivation, but the crops still affect each other.",
+    "bn": "ফালিতে আলাদা কাজ করা যায়, তবু ফসল দুটি পরস্পরকে প্রভাবিত করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-029",
+   "c": "advantage of intercropping on dryland",
+   "d": 2,
+   "q": {
+    "en": "Why do many dryland farmers grow mixed crops?",
+    "bn": "শুষ্ক এলাকার অনেক চাষি মিশ্র ফসল চাষ করেন কেন?"
+   },
+   "o": [
+    "To lower the risk of total crop failure",
+    "To make harvesting by machine easier",
+    "To increase weed growth between plants",
+    "To use only one kind of nutrient"
+   ],
+   "obn": [
+    "সব ফসল নষ্ট হওয়ার ঝুঁকি কমাতে",
+    "যন্ত্রে ফসল কাটা সহজ করতে",
+    "গাছের ফাঁকে আগাছা বাড়াতে",
+    "শুধু একটি পুষ্টি উপাদান ব্যবহার করতে"
+   ],
+   "why": {
+    "en": "If one crop fails, another may still give yield and income.",
+    "bn": "একটি ফসল নষ্ট হলেও অন্যটি থেকে ফলন ও আয় মিলতে পারে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-030",
+   "c": "cropping intensity calculation",
+   "d": 4,
+   "q": {
+    "en": "A farmer has 2 hectares of net sown area. He sows 2 ha in kharif and 1 ha of it again in rabi. What is the cropping intensity?",
+    "bn": "এক চাষির নিট বপন এলাকা 2 হেক্টর। খরিফে 2 হেক্টর এবং রবিতে তার 1 হেক্টরে আবার চাষ করেন। শস্য নিবিড়তা (cropping intensity) কত?"
+   },
+   "o": [
+    "150%",
+    "50%",
+    "200%",
+    "300%"
+   ],
+   "why": {
+    "en": "Cropping intensity = gross cropped area / net sown area x 100 = 3/2 x 100 = 150%.",
+    "bn": "Cropping intensity = মোট চাষ করা এলাকা / নিট বপন এলাকা x 100 = 3/2 x 100 = 150%।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-031",
+   "c": "SRI full form",
+   "d": 1,
+   "q": {
+    "en": "In rice farming, SRI stands for:",
+    "bn": "ধান চাষে SRI-এর পুরো নাম কী?"
+   },
+   "o": [
+    "System of Rice Intensification",
+    "System of Rice Irrigation",
+    "Scheme for Rice Improvement",
+    "Seed Rate Index"
+   ],
+   "obn": [
+    "System of Rice Intensification",
+    "System of Rice Irrigation",
+    "Scheme for Rice Improvement",
+    "Seed Rate Index"
+   ],
+   "why": {
+    "en": "SRI means System of Rice Intensification. It uses young single seedlings, wide spacing and careful watering.",
+    "bn": "SRI মানে System of Rice Intensification। এতে কচি একক চারা, বেশি দূরত্ব ও পরিমিত জল দেওয়া হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec02.pdf"
+  },
+  {
+   "k": "agc-032",
+   "c": "SRI seedling age and number",
+   "d": 3,
+   "q": {
+    "en": "Which is correct for transplanting in SRI?",
+    "bn": "SRI পদ্ধতিতে রোয়ার ক্ষেত্রে কোনটি ঠিক?"
+   },
+   "o": [
+    "One seedling of about 15 days per hill",
+    "Three seedlings of 30 days per hill",
+    "Five seedlings of 25 days per hill",
+    "Two seedlings of 45 days per hill"
+   ],
+   "obn": [
+    "প্রতি গুছিতে প্রায় 15 দিনের একটি চারা",
+    "প্রতি গুছিতে 30 দিনের তিনটি চারা",
+    "প্রতি গুছিতে 25 দিনের পাঁচটি চারা",
+    "প্রতি গুছিতে 45 দিনের দুটি চারা"
+   ],
+   "why": {
+    "en": "SRI plants a single young seedling so that it can tiller well.",
+    "bn": "SRI-তে একটি কচি চারা লাগানো হয় যাতে তা থেকে ভালো পাশকাঠি হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec02.pdf"
+  },
+  {
+   "k": "agc-033",
+   "c": "SRI spacing",
+   "d": 3,
+   "q": {
+    "en": "The usual spacing recommended in SRI is:",
+    "bn": "SRI পদ্ধতিতে সাধারণত কত দূরত্বে চারা লাগানোর পরামর্শ দেওয়া হয়?"
+   },
+   "o": [
+    "25 x 25 cm",
+    "10 x 10 cm",
+    "15 x 10 cm",
+    "60 x 45 cm"
+   ],
+   "why": {
+    "en": "SRI uses wide square planting of 25 x 25 cm.",
+    "bn": "SRI-তে 25 x 25 সেমি বর্গাকার দূরত্বে রোয়া হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec02.pdf"
+  },
+  {
+   "k": "agc-034",
+   "c": "cono weeder in SRI",
+   "d": 2,
+   "q": {
+    "en": "Which tool is used in SRI to bury weeds and also aerate the soil?",
+    "bn": "SRI-তে আগাছা মাটিতে চেপে দেওয়া ও মাটিতে বায়ু ঢোকানোর জন্য কোন যন্ত্র ব্যবহার হয়?"
+   },
+   "o": [
+    "Cono weeder",
+    "Seed drill",
+    "Disc plough",
+    "Sprayer"
+   ],
+   "obn": [
+    "কোনো উইডার (cono weeder)",
+    "সিড ড্রিল",
+    "ডিস্ক প্লাউ",
+    "স্প্রেয়ার"
+   ],
+   "why": {
+    "en": "The cono weeder is moved between rows. It buries weeds and stirs air into the soil.",
+    "bn": "Cono weeder সারির মাঝে চালানো হয়। এটি আগাছা চাপা দেয় ও মাটি নেড়ে বায়ু ঢোকায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec02.pdf"
+  },
+  {
+   "k": "agc-035",
+   "c": "leaf colour chart purpose",
+   "d": 3,
+   "q": {
+    "en": "The Leaf Colour Chart (LCC) in rice helps the farmer decide the timing of which nutrient?",
+    "bn": "ধানে Leaf Colour Chart (LCC) দেখে কোন পুষ্টি উপাদান দেওয়ার সময় ঠিক করা হয়?"
+   },
+   "o": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Calcium"
+   ],
+   "obn": [
+    "নাইট্রোজেন",
+    "ফসফরাস",
+    "পটাশিয়াম",
+    "ক্যালসিয়াম"
+   ],
+   "why": {
+    "en": "Pale leaves show low nitrogen. The chart tells when to add more N.",
+    "bn": "ফ্যাকাশে পাতা নাইট্রোজেনের অভাব দেখায়। চার্ট থেকে বোঝা যায় কখন N দিতে হবে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec02.pdf"
+  },
+  {
+   "k": "agc-036",
+   "c": "three rice seasons of West Bengal",
+   "d": 2,
+   "q": {
+    "en": "Which are the names of the three rice crops grown in a year in West Bengal?",
+    "bn": "পশ্চিমবঙ্গে বছরে যে তিন মরসুমে ধান হয় সেগুলির নাম কী?"
+   },
+   "o": [
+    "Aus, Aman and Boro",
+    "Kuruvai, Samba and Thaladi",
+    "Kharif, Rabi and Zaid",
+    "Autumn, Spring and Monsoon"
+   ],
+   "obn": [
+    "আউশ, আমন ও বোরো",
+    "কুরুভাই, সাম্বা ও থালাডি",
+    "খরিফ, রবি ও জায়েদ",
+    "শরৎ, বসন্ত ও বর্ষা"
+   ],
+   "why": {
+    "en": "In West Bengal, Aus is the autumn rice, Aman the winter rice and Boro the summer rice.",
+    "bn": "পশ্চিমবঙ্গে আউশ শরৎকালের, আমন শীতকালের আর বোরো গ্রীষ্মকালের ধান।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+  },
+  {
+   "k": "agc-037",
+   "c": "zaid season crop",
+   "d": 1,
+   "q": {
+    "en": "Which is mainly a zaid (summer) season crop in north India?",
+    "bn": "উত্তর ভারতে কোনটি প্রধানত জায়েদ (গ্রীষ্মকালীন) মরসুমের ফসল?"
+   },
+   "o": [
+    "Watermelon",
+    "Wheat",
+    "Mustard",
+    "Cotton"
+   ],
+   "obn": [
+    "তরমুজ",
+    "গম",
+    "সরষে",
+    "তুলা"
+   ],
+   "why": {
+    "en": "Zaid is the short summer season between rabi and kharif. Watermelon, muskmelon and cucumber grow then.",
+    "bn": "রবি ও খরিফের মাঝের ছোট গ্রীষ্ম মরসুম হল জায়েদ। তখন তরমুজ, খরমুজ, শসা হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+  },
+  {
+   "k": "agc-038",
+   "c": "weather versus climate",
+   "d": 1,
+   "q": {
+    "en": "Which statement describes climate, not weather?",
+    "bn": "কোন বক্তব্যটি আবহাওয়া (weather) নয়, জলবায়ু (climate) বোঝায়?"
+   },
+   "o": [
+    "The long-term average condition of a region",
+    "The condition of the air at this moment",
+    "Today's rain in one village",
+    "The wind speed this morning"
+   ],
+   "obn": [
+    "একটি অঞ্চলের দীর্ঘদিনের গড় অবস্থা",
+    "এই মুহূর্তের বায়ুমণ্ডলের অবস্থা",
+    "একটি গ্রামে আজকের বৃষ্টি",
+    "আজ সকালের বাতাসের গতি"
+   ],
+   "why": {
+    "en": "Weather is the short-term state of the air. Climate is the generalised weather over a long period.",
+    "bn": "Weather হল অল্প সময়ের বায়ুমণ্ডলের অবস্থা। Climate হল দীর্ঘ সময়ের গড় আবহাওয়া।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec19.pdf"
+  },
+  {
+   "k": "agc-039",
+   "c": "climatic normal period",
+   "d": 3,
+   "q": {
+    "en": "Climatic normals are generally worked out for a period of:",
+    "bn": "জলবায়ুর স্বাভাবিক মান (climatic normal) সাধারণত কত বছরের হিসাবে বের করা হয়?"
+   },
+   "o": [
+    "30 years",
+    "5 years",
+    "12 years",
+    "100 years"
+   ],
+   "obn": [
+    "30 বছর",
+    "5 বছর",
+    "12 বছর",
+    "100 বছর"
+   ],
+   "why": {
+    "en": "Normals are usually averages of 30 years.",
+    "bn": "সাধারণত 30 বছরের গড়কে normal ধরা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec19.pdf"
+  },
+  {
+   "k": "agc-040",
+   "c": "temperature lapse rate with height",
+   "d": 3,
+   "q": {
+    "en": "On average, air temperature falls by about how much for every 1 km rise above sea level?",
+    "bn": "সমুদ্রপৃষ্ঠ থেকে প্রতি 1 কিমি উপরে উঠলে গড়ে বাতাসের তাপমাত্রা কতটা কমে?"
+   },
+   "o": [
+    "6.5 °C",
+    "1.5 °C",
+    "12.5 °C",
+    "20 °C"
+   ],
+   "why": {
+    "en": "Temperature decreases by about 6.5 °C per km, so hills are cooler.",
+    "bn": "প্রতি কিমিতে প্রায় 6.5 °C কমে, তাই পাহাড় ঠান্ডা।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec19.pdf"
+  },
+  {
+   "k": "agc-041",
+   "c": "microclimate meaning",
+   "d": 2,
+   "q": {
+    "en": "The climate of the thin air layer near the ground, around the crop plants, is called:",
+    "bn": "মাটির কাছে ফসলের চারপাশের পাতলা বায়ুস্তরের জলবায়ুকে কী বলে?"
+   },
+   "o": [
+    "Microclimate",
+    "Mesoclimate",
+    "Macroclimate",
+    "Paleoclimate"
+   ],
+   "obn": [
+    "মাইক্রোক্লাইমেট (অণু জলবায়ু)",
+    "মেসোক্লাইমেট",
+    "ম্যাক্রোক্লাইমেট",
+    "প্যালিওক্লাইমেট"
+   ],
+   "why": {
+    "en": "Microclimate is about a small area near the ground, shaped by soil, plants and slope.",
+    "bn": "Microclimate মাটির কাছের ছোট জায়গার জলবায়ু, যা মাটি, গাছ ও ঢালের উপর নির্ভর করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec19.pdf"
+  },
+  {
+   "k": "agc-042",
+   "c": "definition of isobar",
+   "d": 1,
+   "q": {
+    "en": "An isobar on a weather map joins places that have the same:",
+    "bn": "আবহাওয়ার মানচিত্রে isobar (সমচাপ রেখা) কোন সমান মানের জায়গাগুলি যোগ করে?"
+   },
+   "o": [
+    "Atmospheric pressure",
+    "Amount of rainfall",
+    "Air temperature",
+    "Hours of sunshine"
+   ],
+   "obn": [
+    "বায়ুচাপ",
+    "বৃষ্টিপাতের পরিমাণ",
+    "বায়ুর তাপমাত্রা",
+    "সূর্যালোকের ঘণ্টা"
+   ],
+   "why": {
+    "en": "Isobars are lines joining places of equal atmospheric pressure.",
+    "bn": "সমান বায়ুচাপের জায়গা যোগ করা রেখাই isobar।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec21.pdf"
+  },
+  {
+   "k": "agc-043",
+   "c": "Coriolis deflection direction",
+   "d": 3,
+   "q": {
+    "en": "Because the earth rotates, moving air in the Northern Hemisphere is turned:",
+    "bn": "পৃথিবীর ঘূর্ণনের জন্য উত্তর গোলার্ধে চলমান বায়ু কোন দিকে বেঁকে যায়?"
+   },
+   "o": [
+    "To its right",
+    "To its left",
+    "Straight upward",
+    "Straight downward"
+   ],
+   "obn": [
+    "ডান দিকে",
+    "বাঁ দিকে",
+    "সোজা উপরে",
+    "সোজা নিচে"
+   ],
+   "why": {
+    "en": "The Coriolis effect turns winds right in the north and left in the south.",
+    "bn": "Coriolis প্রভাবে বায়ু উত্তরে ডানে ও দক্ষিণে বাঁয়ে বেঁকে যায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec21.pdf"
+  },
+  {
+   "k": "agc-044",
+   "c": "sea breeze timing and direction",
+   "d": 2,
+   "q": {
+    "en": "Near the coast, a sea breeze blows:",
+    "bn": "উপকূলে সমুদ্র বায়ু (sea breeze) কখন ও কোন দিকে বয়?"
+   },
+   "o": [
+    "From sea to land in the day",
+    "From land to sea in the day",
+    "From sea to land at night",
+    "From land to sea at night"
+   ],
+   "obn": [
+    "দিনে সমুদ্র থেকে স্থলে",
+    "দিনে স্থল থেকে সমুদ্রে",
+    "রাতে সমুদ্র থেকে স্থলে",
+    "রাতে স্থল থেকে সমুদ্রে"
+   ],
+   "why": {
+    "en": "In the day land heats faster, warm air rises, and cooler sea air moves in.",
+    "bn": "দিনে স্থল দ্রুত গরম হয়, গরম বায়ু ওঠে, সমুদ্রের ঠান্ডা বায়ু ঢুকে আসে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec21.pdf"
+  },
+  {
+   "k": "agc-045",
+   "c": "katabatic wind",
+   "d": 4,
+   "q": {
+    "en": "A cool wind that flows down a mountain slope at night is called:",
+    "bn": "রাতে পাহাড়ের ঢাল বেয়ে নিচে নামা ঠান্ডা বায়ুকে কী বলে?"
+   },
+   "o": [
+    "Katabatic wind",
+    "Anabatic wind",
+    "Trade wind",
+    "Polar easterly"
+   ],
+   "obn": [
+    "ক্যাটাবেটিক বায়ু",
+    "অ্যানাবেটিক বায়ু",
+    "আয়ন বায়ু (trade wind)",
+    "মেরু বায়ু"
+   ],
+   "why": {
+    "en": "Air on the slope cools at night, becomes heavy and slides down. The daytime up-slope wind is anabatic.",
+    "bn": "রাতে ঢালের বায়ু ঠান্ডা ও ভারী হয়ে নিচে নামে। দিনে ঢাল বেয়ে ওঠা বায়ু anabatic।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec21.pdf"
+  },
+  {
+   "k": "agc-046",
+   "c": "cloud made of ice crystals",
+   "d": 3,
+   "q": {
+    "en": "Which high cloud looks feathery and is made of ice crystals?",
+    "bn": "কোন উঁচু মেঘ পালকের মতো দেখায় ও বরফ কণায় তৈরি?"
+   },
+   "o": [
+    "Cirrus",
+    "Stratus",
+    "Cumulus",
+    "Nimbostratus"
+   ],
+   "obn": [
+    "সিরাস",
+    "স্ট্র্যাটাস",
+    "কিউমুলাস",
+    "নিম্বোস্ট্র্যাটাস"
+   ],
+   "why": {
+    "en": "Cirrus clouds are thin, wispy, high clouds of ice crystals.",
+    "bn": "Cirrus পাতলা, পালকের মতো, উঁচু বরফকণার মেঘ।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec22.pdf"
+  },
+  {
+   "k": "agc-047",
+   "c": "thunderstorm cloud",
+   "d": 2,
+   "q": {
+    "en": "Thunderstorms with lightning are produced by which cloud?",
+    "bn": "বজ্রবিদ্যুৎ সহ ঝড় কোন মেঘ থেকে হয়?"
+   },
+   "o": [
+    "Cumulonimbus",
+    "Cirrostratus",
+    "Altocumulus",
+    "Cirrocumulus"
+   ],
+   "obn": [
+    "কিউমুলোনিম্বাস",
+    "সিরোস্ট্র্যাটাস",
+    "অল্টোকিউমুলাস",
+    "সিরোকিউমুলাস"
+   ],
+   "why": {
+    "en": "Cumulonimbus is the tall storm cloud that gives thunder, heavy rain and sometimes hail.",
+    "bn": "Cumulonimbus হল উঁচু ঝড়ের মেঘ, যা থেকে বজ্র, ভারী বৃষ্টি ও কখনো শিলা পড়ে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec21.pdf"
+  },
+  {
+   "k": "agc-048",
+   "c": "albedo definition",
+   "d": 3,
+   "q": {
+    "en": "Albedo of a surface is the percentage of incoming radiation that is:",
+    "bn": "কোনো পৃষ্ঠের albedo হল আপতিত বিকিরণের যে শতাংশ:"
+   },
+   "o": [
+    "Reflected by it",
+    "Absorbed by it",
+    "Passed through it",
+    "Stored as food by it"
+   ],
+   "obn": [
+    "প্রতিফলিত হয়",
+    "শোষিত হয়",
+    "ভেদ করে চলে যায়",
+    "খাদ্য হিসেবে জমা হয়"
+   ],
+   "why": {
+    "en": "Albedo is reflected radiation divided by incoming radiation, as a percentage.",
+    "bn": "Albedo = প্রতিফলিত বিকিরণ / আপতিত বিকিরণ, শতাংশে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec20.pdf"
+  },
+  {
+   "k": "agc-049",
+   "c": "instrument for light intensity",
+   "d": 2,
+   "q": {
+    "en": "Which instrument measures the intensity of light?",
+    "bn": "আলোর তীব্রতা কোন যন্ত্রে মাপা হয়?"
+   },
+   "o": [
+    "Lux meter",
+    "Anemometer",
+    "Hygrometer",
+    "Barometer"
+   ],
+   "obn": [
+    "লাক্স মিটার",
+    "অ্যানিমোমিটার",
+    "হাইগ্রোমিটার",
+    "ব্যারোমিটার"
+   ],
+   "why": {
+    "en": "Light intensity is measured in lux with a lux meter. An anemometer measures wind speed.",
+    "bn": "আলোর তীব্রতা lux এককে lux meter দিয়ে মাপে। Anemometer বাতাসের গতি মাপে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec20.pdf"
+  },
+  {
+   "k": "agc-050",
+   "c": "cause of blue sky",
+   "d": 2,
+   "q": {
+    "en": "The blue colour of the sky is mainly due to:",
+    "bn": "আকাশ নীল দেখায় প্রধানত কীসের জন্য?"
+   },
+   "o": [
+    "Scattering of light by air particles",
+    "Reflection of light from the oceans",
+    "Absorption of red light by ozone",
+    "Heat given out by the earth"
+   ],
+   "obn": [
+    "বায়ুর কণায় আলোর বিচ্ছুরণ (scattering)",
+    "সমুদ্র থেকে আলোর প্রতিফলন",
+    "ওজোনে লাল আলোর শোষণ",
+    "পৃথিবী থেকে বেরোনো তাপ"
+   ],
+   "why": {
+    "en": "Very small particles scatter short (blue) wavelengths most. This is Rayleigh scattering.",
+    "bn": "খুব ছোট কণা ছোট তরঙ্গের (নীল) আলো বেশি ছড়ায়। একে Rayleigh scattering বলে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec20.pdf"
+  },
+  {
+   "k": "agc-051",
+   "c": "medium range forecast validity",
+   "d": 3,
+   "q": {
+    "en": "A weather forecast valid for more than 3 days and up to 10 days is called:",
+    "bn": "3 দিনের বেশি থেকে 10 দিন পর্যন্ত প্রযোজ্য আবহাওয়ার পূর্বাভাসকে কী বলে?"
+   },
+   "o": [
+    "Medium range forecast",
+    "Short range forecast",
+    "Long range forecast",
+    "Nowcasting"
+   ],
+   "obn": [
+    "মধ্যম পরিসরের (medium range) পূর্বাভাস",
+    "স্বল্প পরিসরের (short range) পূর্বাভাস",
+    "দীর্ঘ পরিসরের (long range) পূর্বাভাস",
+    "নাউকাস্টিং"
+   ],
+   "why": {
+    "en": "Short range is up to 72 hours, medium range 3 to 10 days, long range beyond 10 days.",
+    "bn": "Short range 72 ঘণ্টা পর্যন্ত, medium 3 থেকে 10 দিন, long range 10 দিনের বেশি।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec24.pdf"
+  },
+  {
+   "k": "agc-052",
+   "c": "chemical for cloud seeding",
+   "d": 2,
+   "q": {
+    "en": "Which chemical is commonly used for cloud seeding to make artificial rain?",
+    "bn": "কৃত্রিম বৃষ্টির জন্য cloud seeding-এ সাধারণত কোন রাসায়নিক ব্যবহার হয়?"
+   },
+   "o": [
+    "Silver iodide",
+    "Copper sulphate",
+    "Zinc phosphide",
+    "Calcium carbide"
+   ],
+   "obn": [
+    "সিলভার আয়োডাইড",
+    "কপার সালফেট",
+    "জিঙ্ক ফসফাইড",
+    "ক্যালসিয়াম কার্বাইড"
+   ],
+   "why": {
+    "en": "Silver iodide particles help ice crystals form inside clouds.",
+    "bn": "সিলভার আয়োডাইড কণা মেঘে বরফকণা গঠনে সাহায্য করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec25.pdf"
+  },
+  {
+   "k": "agc-053",
+   "c": "dew point meaning",
+   "d": 3,
+   "q": {
+    "en": "The temperature at which air, on cooling, becomes saturated with water vapour is the:",
+    "bn": "ঠান্ডা হতে হতে যে তাপমাত্রায় বায়ু জলীয় বাষ্পে সম্পৃক্ত হয় তাকে কী বলে?"
+   },
+   "o": [
+    "Dew point",
+    "Boiling point",
+    "Wilting point",
+    "Freezing point"
+   ],
+   "obn": [
+    "শিশিরাঙ্ক (dew point)",
+    "স্ফুটনাঙ্ক",
+    "উইল্টিং পয়েন্ট",
+    "হিমাঙ্ক"
+   ],
+   "why": {
+    "en": "Below the dew point, water vapour starts to condense as dew.",
+    "bn": "শিশিরাঙ্কের নিচে জলীয় বাষ্প ঘনীভূত হয়ে শিশির হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec20.pdf"
+  },
+  {
+   "k": "agc-054",
+   "c": "growing degree days base",
+   "d": 5,
+   "q": {
+    "en": "Growing Degree Days (heat units) are counted from the daily mean temperature that is:",
+    "bn": "Growing Degree Days (heat unit) হিসাব করা হয় দৈনিক গড় তাপমাত্রার কোন অংশ থেকে?"
+   },
+   "o": [
+    "Above a minimum threshold temperature",
+    "Below a minimum threshold temperature",
+    "Above the highest temperature of the year",
+    "Equal to the soil temperature at noon"
+   ],
+   "obn": [
+    "ন্যূনতম ভিত্তি তাপমাত্রার উপরের অংশ",
+    "ন্যূনতম ভিত্তি তাপমাত্রার নিচের অংশ",
+    "বছরের সর্বোচ্চ তাপমাত্রার উপরের অংশ",
+    "দুপুরের মাটির তাপমাত্রার সমান অংশ"
+   ],
+   "why": {
+    "en": "A heat unit is the amount by which the daily mean is above the base temperature of the crop.",
+    "bn": "দৈনিক গড় তাপমাত্রা ফসলের base temperature-এর যতটা উপরে, সেটাই heat unit।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec20.pdf"
+  },
+  {
+   "k": "agc-055",
+   "c": "dry farming rainfall limit",
+   "d": 3,
+   "q": {
+    "en": "'Dry farming' means growing crops without irrigation where the yearly rainfall is:",
+    "bn": "'Dry farming' বলতে বোঝায় সেচ ছাড়া চাষ, যেখানে বার্ষিক বৃষ্টিপাত:"
+   },
+   "o": [
+    "Less than 750 mm",
+    "More than 1150 mm",
+    "Between 1500 and 2000 mm",
+    "More than 2500 mm"
+   ],
+   "obn": [
+    "750 মিমি-র কম",
+    "1150 মিমি-র বেশি",
+    "1500 থেকে 2000 মিমি",
+    "2500 মিমি-র বেশি"
+   ],
+   "why": {
+    "en": "Dry farming is below 750 mm. Dryland farming is above 750 mm, and rainfed farming above 1150 mm.",
+    "bn": "Dry farming 750 মিমি-র নিচে, dryland farming 750-এর উপরে, rainfed farming 1150-এর উপরে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandagriclutre.html"
+  },
+  {
+   "k": "agc-056",
+   "c": "purpose of mulch",
+   "d": 1,
+   "q": {
+    "en": "A farmer covers the soil between plants with straw. The main aim is to:",
+    "bn": "এক চাষি গাছের ফাঁকের মাটি খড় দিয়ে ঢেকে দিলেন। প্রধান উদ্দেশ্য কী?"
+   },
+   "o": [
+    "Reduce evaporation of soil water",
+    "Increase evaporation of soil water",
+    "Increase weed germination",
+    "Make the soil hotter at noon"
+   ],
+   "obn": [
+    "মাটির জলের বাষ্পীভবন কমানো",
+    "মাটির জলের বাষ্পীভবন বাড়ানো",
+    "আগাছার অঙ্কুরোদগম বাড়ানো",
+    "দুপুরে মাটি আরও গরম করা"
+   ],
+   "why": {
+    "en": "Mulch is any material put on the soil surface to check evaporation. It also checks weeds and erosion.",
+    "bn": "বাষ্পীভবন আটকাতে মাটির উপরে দেওয়া যেকোনো আবরণই mulch। এটি আগাছা ও ক্ষয়ও কমায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandtechnologies.html"
+  },
+  {
+   "k": "agc-057",
+   "c": "dust mulch",
+   "d": 3,
+   "q": {
+    "en": "Loosening the top soil by inter-cultivation to reduce evaporation creates a:",
+    "bn": "আন্তঃকর্ষণ করে উপরের মাটি আলগা করে বাষ্পীভবন কমানো হলে তাকে কী বলে?"
+   },
+   "o": [
+    "Dust mulch",
+    "Straw mulch",
+    "Plastic mulch",
+    "Vertical mulch"
+   ],
+   "obn": [
+    "ধূলি আবরণ (dust mulch)",
+    "খড়ের আবরণ",
+    "প্লাস্টিক আবরণ",
+    "ভার্টিক্যাল মালচ"
+   ],
+   "why": {
+    "en": "The loose surface soil itself works as a mulch, called dust or soil mulch.",
+    "bn": "আলগা উপরের মাটিই আবরণের কাজ করে; একে dust বা soil mulch বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandtechnologies.html"
+  },
+  {
+   "k": "agc-058",
+   "c": "antitranspirant role",
+   "d": 3,
+   "q": {
+    "en": "An antitranspirant is applied on:",
+    "bn": "অ্যান্টিট্রান্সপির্যান্ট (antitranspirant) কোথায় প্রয়োগ করা হয়?"
+   },
+   "o": [
+    "Leaf surfaces, to cut water loss",
+    "Seeds, to break their dormancy",
+    "Soil, to fix nitrogen",
+    "Stored grain, to kill insects"
+   ],
+   "obn": [
+    "পাতায়, জল বেরিয়ে যাওয়া কমাতে",
+    "বীজে, সুপ্তি ভাঙতে",
+    "মাটিতে, নাইট্রোজেন বাঁধতে",
+    "গুদামের শস্যে, পোকা মারতে"
+   ],
+   "why": {
+    "en": "Antitranspirants are put on transpiring plant surfaces to reduce water loss.",
+    "bn": "প্রস্বেদন হয় এমন পাতার পৃষ্ঠে দেওয়া হয় যাতে জল কম বেরোয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandtechnologies.html"
+  },
+  {
+   "k": "agc-059",
+   "c": "stomata closing antitranspirant example",
+   "d": 5,
+   "q": {
+    "en": "Which of these works as a stomata-closing type of antitranspirant?",
+    "bn": "নিচের কোনটি পত্ররন্ধ্র (stomata) বন্ধ করা ধরনের antitranspirant হিসেবে কাজ করে?"
+   },
+   "o": [
+    "Phenyl mercuric acetate",
+    "Hexadecanol film spray",
+    "Silicone emulsion film",
+    "Chopped wheat straw mulch"
+   ],
+   "obn": [
+    "ফিনাইল মারকিউরিক অ্যাসিটেট (PMA)",
+    "হেক্সাডেকানল পর্দার স্প্রে",
+    "সিলিকন ইমালশনের পর্দা",
+    "কুচানো গমের খড়ের আবরণ"
+   ],
+   "why": {
+    "en": "PMA closes stomata. Hexadecanol and silicone form a film; straw is a mulch.",
+    "bn": "PMA stomata বন্ধ করে। Hexadecanol ও silicone পাতায় পর্দা বানায়; খড় হল mulch।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandtechnologies.html"
+  },
+  {
+   "k": "agc-060",
+   "c": "meaning of agroforestry",
+   "d": 1,
+   "q": {
+    "en": "Agroforestry means:",
+    "bn": "কৃষি-বনায়ন (agroforestry) মানে কী?"
+   },
+   "o": [
+    "Trees grown with crops or animals on the same land",
+    "Forest cut down to grow just one field crop",
+    "Crops grown in water without using any soil",
+    "Trees kept only inside protected forest areas"
+   ],
+   "obn": [
+    "একই জমিতে ফসল বা পশুর সঙ্গে গাছ লাগানো",
+    "শুধু একটি ফসলের জন্য বন কেটে ফেলা",
+    "মাটি ছাড়া জলে ফসল চাষ",
+    "শুধু সংরক্ষিত বনে গাছ রাখা"
+   ],
+   "why": {
+    "en": "Agroforestry combines woody perennials with crops and/or animals on the same unit of land.",
+    "bn": "Agroforestry-তে একই জমিতে বহুবর্ষজীবী কাঠল গাছ ফসল বা পশুর সঙ্গে থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-061",
+   "c": "silvopastoral system components",
+   "d": 2,
+   "q": {
+    "en": "A silvopastoral system combines trees with:",
+    "bn": "সিলভোপ্যাস্টোরাল (silvopastoral) পদ্ধতিতে গাছের সঙ্গে কী থাকে?"
+   },
+   "o": [
+    "Pasture for livestock",
+    "Cereal field crops only",
+    "Fresh water fish ponds",
+    "Silkworm sheds"
+   ],
+   "obn": [
+    "পশুর চারণভূমি",
+    "শুধু দানাশস্য ফসল",
+    "মিষ্টি জলের মাছের পুকুর",
+    "রেশম পোকার ঘর"
+   ],
+   "why": {
+    "en": "Silvo means forest and pastoral means grazing: trees with pasture.",
+    "bn": "Silvo মানে বন, pastoral মানে চারণ: গাছের সঙ্গে ঘাস জমি।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-062",
+   "c": "protein bank",
+   "d": 3,
+   "q": {
+    "en": "In agroforestry, a 'protein bank' is a planting of protein-rich trees used mainly for:",
+    "bn": "কৃষি-বনায়নে 'protein bank' হল প্রোটিন সমৃদ্ধ গাছ, যা প্রধানত কোন কাজে লাগে?"
+   },
+   "o": [
+    "Cut and carry fodder for animals",
+    "Timber for house building",
+    "Flowers for the city market",
+    "Raw material for paper mills"
+   ],
+   "obn": [
+    "কেটে এনে পশুকে খাওয়ানোর চারা",
+    "বাড়ি বানানোর কাঠ",
+    "শহরের বাজারের ফুল",
+    "কাগজ কলের কাঁচামাল"
+   ],
+   "why": {
+    "en": "Leaves are cut and fed to livestock, especially when other fodder is short.",
+    "bn": "বিশেষ করে ঘাসের অভাবের সময় পাতা কেটে পশুকে খাওয়ানো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-063",
+   "c": "home garden structure",
+   "d": 3,
+   "q": {
+    "en": "A Kerala home compound has coconut on top, fruit trees in the middle and vegetables below, with some animals. This system is a:",
+    "bn": "কেরলের একটি বাড়ির জমিতে উপরে নারকেল, মাঝে ফলগাছ, নিচে সবজি এবং কিছু পশু আছে। এই ব্যবস্থা হল:"
+   },
+   "o": [
+    "Home garden",
+    "Shelterbelt",
+    "Monoculture plantation",
+    "Shifting cultivation"
+   ],
+   "obn": [
+    "হোম গার্ডেন (বহুস্তর বাগান)",
+    "শেল্টারবেল্ট",
+    "একক ফসলের বাগিচা",
+    "ঝুম চাষ"
+   ],
+   "why": {
+    "en": "Home gardens have many species in layers with animals. They are also called multitier systems.",
+    "bn": "Home garden-এ স্তরে স্তরে নানা গাছ ও পশু থাকে। একে multitier system-ও বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-064",
+   "c": "shelterbelt purpose",
+   "d": 2,
+   "q": {
+    "en": "A belt of trees and shrubs planted mainly to protect fields from wind is a:",
+    "bn": "প্রধানত বাতাস থেকে জমি রক্ষার জন্য লাগানো গাছ ও ঝোপের সারিকে কী বলে?"
+   },
+   "o": [
+    "Shelterbelt",
+    "Home garden",
+    "Protein bank",
+    "Woodlot"
+   ],
+   "obn": [
+    "শেল্টারবেল্ট (আশ্রয় বলয়)",
+    "হোম গার্ডেন",
+    "প্রোটিন ব্যাংক",
+    "উডলট"
+   ],
+   "why": {
+    "en": "A shelterbelt gives shelter from wind and sun and helps reduce soil erosion.",
+    "bn": "Shelterbelt বাতাস ও রোদ থেকে আড়াল দেয় এবং ভূমিক্ষয় কমায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-065",
+   "c": "aquaforestry",
+   "d": 4,
+   "q": {
+    "en": "Planting trees around fish ponds, with leaves used as fish feed, is called:",
+    "bn": "মাছের পুকুরের চারপাশে গাছ লাগিয়ে তার পাতা মাছের খাবার হিসেবে ব্যবহার করাকে কী বলে?"
+   },
+   "o": [
+    "Aquaforestry",
+    "Apiculture with trees",
+    "Agrisilviculture",
+    "Sericulture"
+   ],
+   "obn": [
+    "অ্যাকোয়াফরেস্ট্রি",
+    "গাছসহ মৌ-পালন",
+    "অ্যাগ্রিসিলভিকালচার",
+    "রেশম চাষ"
+   ],
+   "why": {
+    "en": "Aquaforestry links fish ponds with trees; the trees also strengthen the bunds.",
+    "bn": "Aquaforestry-তে পুকুর ও গাছ একসঙ্গে থাকে; গাছ পাড়ও মজবুত করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-066",
+   "c": "agrisilviculture components",
+   "d": 2,
+   "q": {
+    "en": "Growing field crops in the spaces between rows of trees is known as:",
+    "bn": "গাছের সারির ফাঁকে মাঠের ফসল চাষকে কী বলে?"
+   },
+   "o": [
+    "Agrisilviculture",
+    "Silvopasture",
+    "Aquaforestry",
+    "Floriculture"
+   ],
+   "obn": [
+    "অ্যাগ্রিসিলভিকালচার",
+    "সিলভোপাশ্চার",
+    "অ্যাকোয়াফরেস্ট্রি",
+    "ফ্লোরিকালচার"
+   ],
+   "why": {
+    "en": "Agri means crops and silvi means trees, grown together.",
+    "bn": "Agri মানে ফসল, silvi মানে গাছ; দুটি একসঙ্গে চাষ।"
+   },
+   "src": "https://agritech.tnau.ac.in/forestry/agroforestry_index.html"
+  },
+  {
+   "k": "agc-067",
+   "c": "integrated farming system idea",
+   "d": 1,
+   "q": {
+    "en": "What is the key idea of an Integrated Farming System (IFS)?",
+    "bn": "সমন্বিত খামার ব্যবস্থার (IFS) মূল ভাবনা কী?"
+   },
+   "o": [
+    "Linking enterprises so that waste of one feeds another",
+    "Growing one crop on the whole farm every season",
+    "Buying every input from the market",
+    "Keeping animals far from crop land"
+   ],
+   "obn": [
+    "একাধিক উদ্যোগ যুক্ত করা যাতে একটির বর্জ্য অন্যটির কাজে লাগে",
+    "প্রতি মরসুমে পুরো জমিতে একটিই ফসল",
+    "সব উপকরণ বাজার থেকে কেনা",
+    "পশুকে ফসলের জমি থেকে দূরে রাখা"
+   ],
+   "why": {
+    "en": "IFS combines crops, dairy, poultry, fish and more. Farm wastes are recycled.",
+    "bn": "IFS-এ ফসল, গরু, হাঁস-মুরগি, মাছ ইত্যাদি যুক্ত হয় এবং খামারের বর্জ্য পুনর্ব্যবহার হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_ifs_anintroduction.html"
+  },
+  {
+   "k": "agc-068",
+   "c": "IFS suited to wetland",
+   "d": 2,
+   "q": {
+    "en": "Which combination suits a wetland (lowland rice) farm best?",
+    "bn": "জলাভূমি বা নিচু ধানজমির খামারে কোন সমন্বয়টি সবচেয়ে মানানসই?"
+   },
+   "o": [
+    "Rice with fish and poultry",
+    "Cactus with camel rearing",
+    "Dry millet with goat rearing",
+    "Apple orchard with yak"
+   ],
+   "obn": [
+    "ধানের সঙ্গে মাছ ও হাঁস-মুরগি",
+    "ক্যাকটাসের সঙ্গে উট পালন",
+    "শুকনো জমির মিলেটের সঙ্গে ছাগল",
+    "আপেল বাগানের সঙ্গে ইয়াক"
+   ],
+   "why": {
+    "en": "Standing water supports fish, and poultry droppings help feed the pond.",
+    "bn": "দাঁড়ানো জলে মাছ হয়, আর হাঁস-মুরগির বিষ্ঠা পুকুরের খাদ্য জোগায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec15.pdf"
+  },
+  {
+   "k": "agc-069",
+   "c": "slash and burn name in Andhra",
+   "d": 4,
+   "q": {
+    "en": "Slash-and-burn (shifting) cultivation is called 'Podu' in:",
+    "bn": "ঝুম (slash and burn) চাষকে 'পোডু' (Podu) বলা হয় কোথায়?"
+   },
+   "o": [
+    "Andhra Pradesh",
+    "Manipur",
+    "Jharkhand",
+    "Western Ghats"
+   ],
+   "obn": [
+    "অন্ধ্রপ্রদেশ",
+    "মণিপুর",
+    "ঝাড়খণ্ড",
+    "পশ্চিমঘাট"
+   ],
+   "why": {
+    "en": "Podu or Penda is in Andhra Pradesh; Pamlou in Manipur; Kuruwa in Jharkhand; Kumari in the Western Ghats.",
+    "bn": "অন্ধ্রে Podu বা Penda; মণিপুরে Pamlou; ঝাড়খণ্ডে Kuruwa; পশ্চিমঘাটে Kumari।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+  },
+  {
+   "k": "agc-070",
+   "c": "humid month definition Troll",
+   "d": 5,
+   "q": {
+    "en": "In Troll's climate classification, a month is 'humid' when:",
+    "bn": "Troll-এর জলবায়ু শ্রেণিবিভাগে কোন মাসকে 'আর্দ্র' (humid) বলা হয়?"
+   },
+   "o": [
+    "Mean rainfall is more than potential evapotranspiration",
+    "Mean rainfall is less than potential evapotranspiration",
+    "Mean temperature is above 20 °C",
+    "It has at least one rainy day"
+   ],
+   "obn": [
+    "গড় বৃষ্টিপাত সম্ভাব্য বাষ্পীভবন-প্রস্বেদনের চেয়ে বেশি",
+    "গড় বৃষ্টিপাত সম্ভাব্য বাষ্পীভবন-প্রস্বেদনের চেয়ে কম",
+    "গড় তাপমাত্রা 20 °C-এর উপরে",
+    "অন্তত একটি বৃষ্টির দিন আছে"
+   ],
+   "why": {
+    "en": "A humid month has mean rainfall above mean potential evapotranspiration (PET).",
+    "bn": "Humid মাসে গড় বৃষ্টি গড় PET-এর চেয়ে বেশি থাকে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO101/lec19.pdf"
+  },
+  {
+   "k": "agc-071",
+   "c": "botanical name of wheat",
+   "d": 1,
+   "q": {
+    "en": "What is the botanical name of common wheat?",
+    "bn": "সাধারণ গমের বৈজ্ঞানিক নাম কী?"
+   },
+   "o": [
+    "Triticum aestivum",
+    "Oryza sativa",
+    "Zea mays",
+    "Avena sativa"
+   ],
+   "why": {
+    "en": "Common (bread) wheat is Triticum aestivum. Oryza is rice, Zea is maize, Avena is oat.",
+    "bn": "সাধারণ গম Triticum aestivum। Oryza ধান, Zea ভুট্টা, Avena ওট।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec04.pdf"
+  },
+  {
+   "k": "agc-072",
+   "c": "family of cereals",
+   "d": 2,
+   "q": {
+    "en": "Rice, wheat and maize belong to which plant family?",
+    "bn": "ধান, গম ও ভুট্টা কোন উদ্ভিদ পরিবারের (family) অন্তর্ভুক্ত?"
+   },
+   "o": [
+    "Poaceae",
+    "Fabaceae",
+    "Brassicaceae",
+    "Solanaceae"
+   ],
+   "why": {
+    "en": "Cereals are grasses of the family Poaceae (Gramineae).",
+    "bn": "দানাশস্য (cereal) হল Poaceae (Gramineae) পরিবারের ঘাস।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec01.pdf"
+  },
+  {
+   "k": "agc-073",
+   "c": "botanical name of pearl millet",
+   "d": 3,
+   "q": {
+    "en": "Pennisetum glaucum is the botanical name of:",
+    "bn": "Pennisetum glaucum কোন ফসলের বৈজ্ঞানিক নাম?"
+   },
+   "o": [
+    "Pearl millet",
+    "Finger millet",
+    "Sorghum",
+    "Foxtail millet"
+   ],
+   "obn": [
+    "বাজরা",
+    "রাগি",
+    "জোয়ার",
+    "কাউন (foxtail millet)"
+   ],
+   "why": {
+    "en": "Pearl millet (bajra) is Pennisetum glaucum; finger millet is Eleusine coracana; sorghum is Sorghum bicolor.",
+    "bn": "বাজরা Pennisetum glaucum; রাগি Eleusine coracana; জোয়ার Sorghum bicolor।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec07.pdf"
+  },
+  {
+   "k": "agc-074",
+   "c": "wheat day length response",
+   "d": 3,
+   "q": {
+    "en": "With respect to day length, wheat is mainly a:",
+    "bn": "দিনের দৈর্ঘ্যের প্রতি সাড়ার দিক থেকে গম প্রধানত কী ধরনের উদ্ভিদ?"
+   },
+   "o": [
+    "Long day plant",
+    "Short day plant",
+    "Day neutral plant",
+    "Two season perennial"
+   ],
+   "why": {
+    "en": "Wheat is a long day plant. Long days hasten its flowering.",
+    "bn": "গম long day উদ্ভিদ। দিন বড় হলে ফুল তাড়াতাড়ি আসে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec04.pdf",
+   "obn": [
+    "দীর্ঘ দিবা উদ্ভিদ (long day)",
+    "হ্রস্ব দিবা উদ্ভিদ (short day)",
+    "দিবা নিরপেক্ষ উদ্ভিদ",
+    "দুই মরসুমের বহুবর্ষজীবী"
+   ]
+  },
+  {
+   "k": "agc-075",
+   "c": "botanical name of pigeonpea",
+   "d": 2,
+   "q": {
+    "en": "Redgram (arhar or tur) is botanically known as:",
+    "bn": "অড়হরের (redgram, tur) বৈজ্ঞানিক নাম কী?"
+   },
+   "o": [
+    "Cajanus cajan",
+    "Vigna mungo",
+    "Vigna radiata",
+    "Cicer arietinum"
+   ],
+   "why": {
+    "en": "Redgram is Cajanus cajan. Vigna mungo is blackgram and Vigna radiata is greengram.",
+    "bn": "অড়হর Cajanus cajan। Vigna mungo বিউলি, Vigna radiata মুগ।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec10.pdf"
+  },
+  {
+   "k": "agc-076",
+   "c": "groundnut peg",
+   "d": 2,
+   "q": {
+    "en": "In groundnut, the structure that grows down into the soil to form the pod is called the:",
+    "bn": "চিনাবাদামে যে অংশটি নিচের দিকে বেড়ে মাটিতে ঢুকে শুঁটি তৈরি করে তাকে কী বলে?"
+   },
+   "o": [
+    "Peg",
+    "Tiller",
+    "Sett",
+    "Sucker"
+   ],
+   "obn": [
+    "পেগ (peg)",
+    "পাশকাঠি (tiller)",
+    "সেট (আখের বীজখণ্ড)",
+    "সাকার (তেউড়)"
+   ],
+   "why": {
+    "en": "After flowering, the peg enters the soil and the pod develops there. So the soil should be loose and well aerated.",
+    "bn": "ফুলের পর peg মাটিতে ঢোকে ও সেখানে শুঁটি হয়। তাই মাটি আলগা ও বায়ুপূর্ণ থাকা দরকার।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec02.pdf"
+  },
+  {
+   "k": "agc-077",
+   "c": "pulse called rabi among pulses",
+   "d": 2,
+   "q": {
+    "en": "Which of these pulses is mainly a rabi (cool season) crop?",
+    "bn": "নিচের কোন ডালশস্যটি প্রধানত রবি (ঠান্ডা মরসুমের) ফসল?"
+   },
+   "o": [
+    "Lentil",
+    "Redgram",
+    "Greengram",
+    "Cowpea"
+   ],
+   "obn": [
+    "মসুর",
+    "অড়হর",
+    "মুগ",
+    "বরবটি"
+   ],
+   "why": {
+    "en": "Chickpea, lentil, field pea and lathyrus are rabi pulses.",
+    "bn": "ছোলা, মসুর, মটর ও খেসারি রবি মরসুমের ডাল।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec15.pdf"
+  },
+  {
+   "k": "agc-078",
+   "c": "queen of oilseeds",
+   "d": 3,
+   "q": {
+    "en": "Which crop is often called the 'queen of oilseeds'?",
+    "bn": "কোন ফসলকে প্রায়ই 'তৈলবীজের রানি' বলা হয়?"
+   },
+   "o": [
+    "Sesame",
+    "Castor",
+    "Linseed",
+    "Safflower"
+   ],
+   "obn": [
+    "তিল",
+    "রেড়ি",
+    "তিসি",
+    "কুসুম ফুল (safflower)"
+   ],
+   "why": {
+    "en": "Sesame (Sesamum indicum) is called the queen of oilseeds.",
+    "bn": "তিল (Sesamum indicum)-কে তৈলবীজের রানি বলা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec03.pdf"
+  },
+  {
+   "k": "agc-079",
+   "c": "groundnut botanical name",
+   "d": 1,
+   "q": {
+    "en": "Arachis hypogaea is the botanical name of:",
+    "bn": "Arachis hypogaea কোন ফসলের বৈজ্ঞানিক নাম?"
+   },
+   "o": [
+    "Groundnut",
+    "Soybean",
+    "Sunflower",
+    "Sesame"
+   ],
+   "obn": [
+    "চিনাবাদাম",
+    "সয়াবিন",
+    "সূর্যমুখী",
+    "তিল"
+   ],
+   "why": {
+    "en": "'Hypogaea' means below ground: groundnut pods form in the soil.",
+    "bn": "'Hypogaea' মানে মাটির নিচে: চিনাবাদামের শুঁটি মাটিতে হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec02.pdf"
+  },
+  {
+   "k": "agc-080",
+   "c": "linseed botanical name",
+   "d": 4,
+   "q": {
+    "en": "Linum usitatissimum is the botanical name of:",
+    "bn": "Linum usitatissimum কোন ফসলের বৈজ্ঞানিক নাম?"
+   },
+   "o": [
+    "Linseed",
+    "Niger",
+    "Castor",
+    "Safflower"
+   ],
+   "obn": [
+    "তিসি",
+    "সরগুজা (niger)",
+    "রেড়ি",
+    "কুসুম ফুল"
+   ],
+   "why": {
+    "en": "Linseed is Linum usitatissimum. Its oil is rich in linolenic acid.",
+    "bn": "তিসি হল Linum usitatissimum। এর তেলে linolenic acid বেশি।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec08.pdf"
+  },
+  {
+   "k": "agc-081",
+   "c": "safflower botanical name",
+   "d": 4,
+   "q": {
+    "en": "Which is the botanical name of safflower?",
+    "bn": "কুসুম ফুলের (safflower) বৈজ্ঞানিক নাম কোনটি?"
+   },
+   "o": [
+    "Carthamus tinctorius",
+    "Guizotia abyssinica",
+    "Ricinus communis",
+    "Sesamum indicum"
+   ],
+   "why": {
+    "en": "Safflower is Carthamus tinctorius.",
+    "bn": "Safflower হল Carthamus tinctorius।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec06.pdf"
+  },
+  {
+   "k": "agc-082",
+   "c": "golden fibre",
+   "d": 1,
+   "q": {
+    "en": "Which crop is known as the 'golden fibre'?",
+    "bn": "কোন ফসলকে 'সোনালি তন্তু' বলা হয়?"
+   },
+   "o": [
+    "Jute",
+    "Cotton",
+    "Hemp",
+    "Sisal"
+   ],
+   "obn": [
+    "পাট",
+    "তুলা",
+    "শণ (hemp)",
+    "সিসল"
+   ],
+   "why": {
+    "en": "Jute is called the golden fibre. West Bengal is a major producer.",
+    "bn": "পাটকে সোনালি তন্তু বলে। পশ্চিমবঙ্গ এর বড় উৎপাদক।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+  },
+  {
+   "k": "agc-083",
+   "c": "retting process",
+   "d": 2,
+   "q": {
+    "en": "The process of soaking jute stems in water to separate the fibre is called:",
+    "bn": "আঁশ আলাদা করার জন্য পাটগাছ জলে ভিজিয়ে রাখার প্রক্রিয়াকে কী বলে?"
+   },
+   "o": [
+    "Retting",
+    "Ginning",
+    "Curing",
+    "Threshing"
+   ],
+   "obn": [
+    "রেটিং (পাট পচানো)",
+    "জিনিং",
+    "কিউরিং",
+    "মাড়াই"
+   ],
+   "why": {
+    "en": "In retting, water and microbes loosen the fibre. Ginning is for cotton.",
+    "bn": "Retting-এ জল ও জীবাণু আঁশ আলগা করে। Ginning হয় তুলার।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO303/lec14.pdf"
+  },
+  {
+   "k": "agc-084",
+   "c": "stem nodulating green manure",
+   "d": 4,
+   "q": {
+    "en": "Which green manure crop forms nodules on its stem as well?",
+    "bn": "কোন সবুজ সার ফসলের কাণ্ডেও গুটি (nodule) হয়?"
+   },
+   "o": [
+    "Sesbania rostrata",
+    "Tephrosia purpurea",
+    "Medicago sativa",
+    "Gliricidia sepium"
+   ],
+   "why": {
+    "en": "Sesbania rostrata is a stem-nodulating green manure that fixes nitrogen.",
+    "bn": "Sesbania rostrata কাণ্ডে গুটি হওয়া সবুজ সার, যা নাইট্রোজেন বাঁধে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec18.pdf"
+  },
+  {
+   "k": "agc-085",
+   "c": "lucerne identity",
+   "d": 3,
+   "q": {
+    "en": "Lucerne (alfalfa), botanically Medicago sativa, is mainly grown as a:",
+    "bn": "লুসার্ন (alfalfa, Medicago sativa) প্রধানত কী হিসেবে চাষ হয়?"
+   },
+   "o": [
+    "Leguminous fodder crop",
+    "Edible oilseed crop",
+    "Fibre crop",
+    "Sugar crop"
+   ],
+   "obn": [
+    "শুঁটি জাতীয় পশুখাদ্য ফসল",
+    "ভোজ্য তৈলবীজ ফসল",
+    "তন্তু ফসল",
+    "চিনি ফসল"
+   ],
+   "why": {
+    "en": "Lucerne is a legume forage that can be cut many times.",
+    "bn": "লুসার্ন একটি শুঁটি জাতীয় পশুখাদ্য ফসল, যা বহুবার কাটা যায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec21.pdf"
+  },
+  {
+   "k": "agc-086",
+   "c": "principle of hay making",
+   "d": 2,
+   "q": {
+    "en": "What is the basic principle of making hay from green fodder?",
+    "bn": "কাঁচা ঘাস থেকে শুকনো খড় (hay) বানানোর মূল নীতি কী?"
+   },
+   "o": [
+    "Lowering the water content by drying",
+    "Keeping it wet in a sealed pit",
+    "Adding sugar to make it ferment",
+    "Freezing it to stop all changes"
+   ],
+   "obn": [
+    "শুকিয়ে জলের পরিমাণ কমানো",
+    "বন্ধ গর্তে ভেজা রাখা",
+    "গাঁজানোর জন্য চিনি মেশানো",
+    "সব পরিবর্তন থামাতে জমিয়ে রাখা"
+   ],
+   "why": {
+    "en": "Hay is dried fodder. Silage, in contrast, is stored wet and fermented.",
+    "bn": "Hay শুকনো পশুখাদ্য। Silage ভেজা অবস্থায় গাঁজিয়ে রাখা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO302/lec23.pdf"
+  },
+  {
+   "k": "agc-087",
+   "c": "family of grapes",
+   "d": 4,
+   "q": {
+    "en": "Grape (Vitis vinifera) belongs to the family:",
+    "bn": "আঙুর (Vitis vinifera) কোন পরিবারের?"
+   },
+   "o": [
+    "Vitaceae",
+    "Rosaceae",
+    "Sapotaceae",
+    "Bromeliaceae"
+   ],
+   "why": {
+    "en": "Grape is in Vitaceae. Apple is in Rosaceae and pineapple in Bromeliaceae.",
+    "bn": "আঙুর Vitaceae পরিবারের। আপেল Rosaceae, আনারস Bromeliaceae।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_fruits_grapes.html"
+  },
+  {
+   "k": "agc-088",
+   "c": "potato family",
+   "d": 2,
+   "q": {
+    "en": "Potato (Solanum tuberosum) is in the same family as:",
+    "bn": "আলু (Solanum tuberosum) কোনটির সঙ্গে একই পরিবারের?"
+   },
+   "o": [
+    "Tomato",
+    "Onion",
+    "Cabbage",
+    "Carrot"
+   ],
+   "obn": [
+    "টমেটো",
+    "পেঁয়াজ",
+    "বাঁধাকপি",
+    "গাজর"
+   ],
+   "why": {
+    "en": "Potato and tomato are both in the family Solanaceae.",
+    "bn": "আলু ও টমেটো দুটোই Solanaceae পরিবারের।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_potato.html"
+  },
+  {
+   "k": "agc-089",
+   "c": "cabbage family",
+   "d": 3,
+   "q": {
+    "en": "Cabbage (Brassica oleracea var. capitata) belongs to the family:",
+    "bn": "বাঁধাকপি (Brassica oleracea var. capitata) কোন পরিবারের?"
+   },
+   "o": [
+    "Brassicaceae",
+    "Cucurbitaceae",
+    "Malvaceae",
+    "Fabaceae"
+   ],
+   "why": {
+    "en": "Cabbage, mustard and cauliflower are Brassicaceae (mustard family).",
+    "bn": "বাঁধাকপি, সরষে, ফুলকপি Brassicaceae (সরষে পরিবার)।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_cabbage.html"
+  },
+  {
+   "k": "agc-090",
+   "c": "plantation crop example",
+   "d": 1,
+   "q": {
+    "en": "Which of these is a plantation crop?",
+    "bn": "নিচের কোনটি বাগিচা (plantation) ফসল?"
+   },
+   "o": [
+    "Coffee",
+    "Wheat",
+    "Mustard",
+    "Lentil"
+   ],
+   "obn": [
+    "কফি",
+    "গম",
+    "সরষে",
+    "মসুর"
+   ],
+   "why": {
+    "en": "Tea, coffee and rubber are plantation crops grown on large estates.",
+    "bn": "চা, কফি, রাবার বড় বাগিচায় চাষ হওয়া plantation ফসল।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+  },
+  {
+   "k": "agc-091",
+   "c": "definition of a weed",
+   "d": 1,
+   "q": {
+    "en": "A weed is best described as:",
+    "bn": "আগাছা (weed) বলতে সবচেয়ে ভালো কী বোঝায়?"
+   },
+   "o": [
+    "A plant growing where it is not wanted",
+    "A plant that never produces any seed",
+    "A crop grown only for fodder",
+    "A fungus that lives on leaves"
+   ],
+   "obn": [
+    "যেখানে চাই না সেখানে জন্মানো উদ্ভিদ",
+    "যে উদ্ভিদে কখনো কোনো বীজ হয় না",
+    "শুধু পশুখাদ্যের জন্য চাষ করা ফসল",
+    "পাতায় বাস করা ছত্রাক"
+   ],
+   "why": {
+    "en": "Weeds are unwanted plants that compete with crops and harm them.",
+    "bn": "আগাছা অবাঞ্ছিত উদ্ভিদ, যা ফসলের সঙ্গে প্রতিযোগিতা করে ক্ষতি করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec01.html"
+  },
+  {
+   "k": "agc-092",
+   "c": "sedge weed identification",
+   "d": 3,
+   "q": {
+    "en": "A grass-like weed has a solid, triangular stem without joints. It is a:",
+    "bn": "ঘাসের মতো একটি আগাছার কাণ্ড নিরেট, তিনকোনা ও গাঁটহীন। এটি কী?"
+   },
+   "o": [
+    "Sedge",
+    "True grass",
+    "Broad-leaved weed",
+    "Fern"
+   ],
+   "obn": [
+    "সেজ (মুথা জাতীয়)",
+    "প্রকৃত ঘাস",
+    "চওড়া পাতার আগাছা",
+    "ফার্ন"
+   ],
+   "why": {
+    "en": "Sedges (such as Cyperus rotundus) have solid triangular stems. Grass stems are round and jointed.",
+    "bn": "সেজের (যেমন মুথা, Cyperus rotundus) কাণ্ড নিরেট তিনকোনা। ঘাসের কাণ্ড গোল ও গাঁটযুক্ত।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec04.html"
+  },
+  {
+   "k": "agc-093",
+   "c": "weed mimicking wheat",
+   "d": 3,
+   "q": {
+    "en": "Which weed is a serious problem in wheat fields?",
+    "bn": "কোন আগাছা গমের জমিতে গুরুতর সমস্যা?"
+   },
+   "o": [
+    "Phalaris minor",
+    "Eichhornia crassipes",
+    "Loranthus longiflorus",
+    "Utricularia stellaris"
+   ],
+   "why": {
+    "en": "Phalaris minor is a troublesome weed of wheat. The other three are not weeds of wheat fields.",
+    "bn": "Phalaris minor গমের কঠিন আগাছা। বাকি তিনটি গমের জমির আগাছা নয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec02.html"
+  },
+  {
+   "k": "agc-094",
+   "c": "parasitic weed of sugarcane and sorghum",
+   "d": 3,
+   "q": {
+    "en": "Which is a partial root parasite weed of sorghum and sugarcane?",
+    "bn": "কোন আগাছা জোয়ার ও আখের আংশিক মূল-পরজীবী?"
+   },
+   "o": [
+    "Striga",
+    "Cuscuta",
+    "Orobanche",
+    "Loranthus"
+   ],
+   "obn": [
+    "স্ট্রাইগা",
+    "কাসকিউটা (স্বর্ণলতা)",
+    "ওরোব্যাঙ্কি",
+    "লোর‍্যান্থাস"
+   ],
+   "why": {
+    "en": "Striga attacks roots but has green leaves. Orobanche is a total root parasite; Cuscuta and Loranthus attack stems.",
+    "bn": "Striga শিকড়ে বসে তবে সবুজ পাতা আছে। Orobanche পূর্ণ মূল-পরজীবী; Cuscuta ও Loranthus কাণ্ডে বসে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec02.html"
+  },
+  {
+   "k": "agc-095",
+   "c": "total stem parasite of lucerne",
+   "d": 4,
+   "q": {
+    "en": "Thin yellow threads of a leafless weed wind around lucerne stems. The weed is:",
+    "bn": "পাতাহীন একটি আগাছার সরু হলদে সুতোর মতো লতা লুসার্নের কাণ্ড পেঁচিয়ে আছে। আগাছাটি কী?"
+   },
+   "o": [
+    "Cuscuta",
+    "Striga",
+    "Cynodon",
+    "Parthenium"
+   ],
+   "obn": [
+    "কাসকিউটা (স্বর্ণলতা)",
+    "স্ট্রাইগা",
+    "দূর্বা",
+    "পার্থেনিয়াম"
+   ],
+   "why": {
+    "en": "Cuscuta (dodder) is a total stem parasite of lucerne and onion.",
+    "bn": "Cuscuta (dodder) লুসার্ন ও পেঁয়াজের পূর্ণ কাণ্ড-পরজীবী।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec02.html"
+  },
+  {
+   "k": "agc-096",
+   "c": "floating aquatic weed",
+   "d": 2,
+   "q": {
+    "en": "Water hyacinth (Eichhornia crassipes) is a:",
+    "bn": "কচুরিপানা (Eichhornia crassipes) কী ধরনের আগাছা?"
+   },
+   "o": [
+    "Floating aquatic weed",
+    "Submerged aquatic weed",
+    "Parasitic weed",
+    "Dryland sedge"
+   ],
+   "obn": [
+    "ভাসমান জলজ আগাছা",
+    "নিমজ্জিত জলজ আগাছা",
+    "পরজীবী আগাছা",
+    "শুষ্ক জমির সেজ"
+   ],
+   "why": {
+    "en": "Its leaves float on water. It is considered a very bad water weed.",
+    "bn": "এর পাতা জলে ভাসে। এটি খুব ক্ষতিকর জলজ আগাছা।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec17.html"
+  },
+  {
+   "k": "agc-097",
+   "c": "introduced exotic weed",
+   "d": 2,
+   "q": {
+    "en": "Which weed came to India from another country and is now troublesome?",
+    "bn": "কোন আগাছা বিদেশ থেকে ভারতে এসে এখন বড় সমস্যা?"
+   },
+   "o": [
+    "Parthenium hysterophorus",
+    "Acalypha indica",
+    "Abutilon indicum",
+    "Aristolochia bracteata"
+   ],
+   "why": {
+    "en": "Parthenium is an introduced (exotic) weed. It can also cause skin allergy.",
+    "bn": "Parthenium বাইরে থেকে আসা আগাছা। এটি চামড়ায় অ্যালার্জিও করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec02.html"
+  },
+  {
+   "k": "agc-098",
+   "c": "critical period of weed competition",
+   "d": 3,
+   "q": {
+    "en": "The 'critical period of crop-weed competition' is the time when:",
+    "bn": "'ফসল-আগাছা প্রতিযোগিতার সংকটপূর্ণ সময়' হল সেই সময় যখন:"
+   },
+   "o": [
+    "Weed-free conditions matter most for yield",
+    "Weeds stop growing by themselves",
+    "The crop is ready to be cut",
+    "Herbicides have no effect on any plant"
+   ],
+   "obn": [
+    "ফলনের জন্য জমি আগাছামুক্ত রাখা সবচেয়ে জরুরি",
+    "আগাছা নিজে থেকে বাড়া বন্ধ করে",
+    "ফসল কাটার জন্য তৈরি",
+    "কোনো গাছে herbicide কাজ করে না"
+   ],
+   "why": {
+    "en": "Weeding in this period gives the highest economic return. It is usually the early part of the crop.",
+    "bn": "এই সময়ে আগাছা তুললে সবচেয়ে বেশি লাভ হয়। সাধারণত ফসলের গোড়ার দিক।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec05.html"
+  },
+  {
+   "k": "agc-099",
+   "c": "allelopathy",
+   "d": 3,
+   "q": {
+    "en": "A weed releases chemicals that stop the germination of a nearby crop. This is called:",
+    "bn": "একটি আগাছা এমন রাসায়নিক ছাড়ে যা পাশের ফসলের অঙ্কুরোদগম আটকায়। একে কী বলে?"
+   },
+   "o": [
+    "Allelopathy",
+    "Parasitism",
+    "Vernalization",
+    "Guttation"
+   ],
+   "obn": [
+    "অ্যালেলোপ্যাথি",
+    "পরজীবিতা",
+    "ভার্নালাইজেশন",
+    "গাটেশন"
+   ],
+   "why": {
+    "en": "Allelopathy is harm done by chemicals from one plant to another. Competition is sharing limited resources.",
+    "bn": "Allelopathy হল এক উদ্ভিদের রাসায়নিকে অন্যের ক্ষতি। Competition হল সীমিত সম্পদ নিয়ে লড়াই।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec05.html"
+  },
+  {
+   "k": "agc-100",
+   "c": "preventive weed control measure",
+   "d": 2,
+   "q": {
+    "en": "Which is a preventive method of weed control?",
+    "bn": "কোনটি আগাছা দমনের প্রতিরোধমূলক (preventive) পদ্ধতি?"
+   },
+   "o": [
+    "Sowing clean, weed-free seed",
+    "Hand weeding a month after sowing",
+    "Spraying on grown-up weeds",
+    "Ploughing in a weedy crop field"
+   ],
+   "obn": [
+    "পরিষ্কার, আগাছাবীজ-মুক্ত বীজ বোনা",
+    "বোনার এক মাস পরে হাতে আগাছা তোলা",
+    "বড় হয়ে যাওয়া আগাছায় স্প্রে করা",
+    "আগাছাভরা ফসলের জমিতে লাঙল দেওয়া"
+   ],
+   "why": {
+    "en": "Prevention stops weed seeds from entering the field. The other choices act after weeds appear.",
+    "bn": "Prevention আগাছার বীজ জমিতে ঢোকা আটকায়। অন্যগুলি আগাছা হওয়ার পরের ব্যবস্থা।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec06.html"
+  },
+  {
+   "k": "agc-101",
+   "c": "contact non-selective herbicide",
+   "d": 3,
+   "q": {
+    "en": "Which herbicide is a non-selective contact herbicide?",
+    "bn": "কোনটি নন-সিলেক্টিভ স্পর্শক (contact) আগাছানাশক?"
+   },
+   "o": [
+    "Paraquat",
+    "Atrazine",
+    "2,4-D",
+    "Butachlor"
+   ],
+   "obn": [
+    "প্যারাকোয়াট",
+    "অ্যাট্রাজিন",
+    "2,4-D",
+    "বিউটাক্লোর"
+   ],
+   "why": {
+    "en": "Paraquat kills the green parts it touches and harms most plants.",
+    "bn": "Paraquat যে সবুজ অংশ ছোঁয় তা মেরে দেয় এবং বেশিরভাগ উদ্ভিদের ক্ষতি করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec10.html"
+  },
+  {
+   "k": "agc-102",
+   "c": "translocated herbicide",
+   "d": 3,
+   "q": {
+    "en": "A farmer wants a herbicide that moves from the leaves down to the underground parts of a perennial weed. Which one fits?",
+    "bn": "চাষি এমন আগাছানাশক চান যা পাতা থেকে বহুবর্ষজীবী আগাছার মাটির নিচের অংশে পৌঁছায়। কোনটি উপযুক্ত?"
+   },
+   "o": [
+    "Glyphosate",
+    "Paraquat",
+    "Diquat",
+    "Oils and soaps"
+   ],
+   "obn": [
+    "গ্লাইফোসেট",
+    "প্যারাকোয়াট",
+    "ডাইকোয়াট",
+    "তেল ও সাবান"
+   ],
+   "why": {
+    "en": "Glyphosate is translocated through the plant. Paraquat, diquat, oils and soaps act where they touch.",
+    "bn": "Glyphosate গাছের ভেতর দিয়ে চলাচল করে। বাকিগুলি যেখানে লাগে সেখানেই কাজ করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec10.html"
+  },
+  {
+   "k": "agc-103",
+   "c": "pre-emergence application",
+   "d": 2,
+   "q": {
+    "en": "A pre-emergence herbicide is applied:",
+    "bn": "প্রি-ইমারজেন্স (pre-emergence) আগাছানাশক কখন দেওয়া হয়?"
+   },
+   "o": [
+    "After sowing, before crop or weeds come up",
+    "After the weeds have flowered",
+    "After the crop is harvested and stored",
+    "Only when weeds are fully grown"
+   ],
+   "obn": [
+    "বোনার পরে, ফসল বা আগাছা গজানোর আগে",
+    "আগাছায় ফুল আসার পরে",
+    "ফসল কেটে গুদামে তোলার পরে",
+    "শুধু আগাছা পুরো বড় হলে"
+   ],
+   "why": {
+    "en": "'Pre-emergence' means before the plants appear above the soil.",
+    "bn": "'Pre-emergence' মানে মাটির উপরে চারা বেরোনোর আগে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec10.html"
+  },
+  {
+   "k": "agc-104",
+   "c": "auxin mimicking herbicide",
+   "d": 3,
+   "q": {
+    "en": "Which herbicide acts like the plant hormone auxin and causes twisted growth in broad-leaved weeds?",
+    "bn": "কোন আগাছানাশক উদ্ভিদ হরমোন auxin-এর মতো কাজ করে চওড়া পাতার আগাছার বৃদ্ধি মুচড়ে দেয়?"
+   },
+   "o": [
+    "2,4-D",
+    "Atrazine",
+    "Pendimethalin",
+    "Paraquat"
+   ],
+   "obn": [
+    "2,4-D",
+    "অ্যাট্রাজিন",
+    "পেন্ডিমেথালিন",
+    "প্যারাকোয়াট"
+   ],
+   "why": {
+    "en": "2,4-D is a growth regulator herbicide that mimics auxin.",
+    "bn": "2,4-D হল growth regulator ধরনের herbicide, যা auxin-এর অনুকরণ করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec13.html"
+  },
+  {
+   "k": "agc-105",
+   "c": "photosynthesis inhibitor herbicide",
+   "d": 4,
+   "q": {
+    "en": "Atrazine kills susceptible weeds mainly by blocking:",
+    "bn": "অ্যাট্রাজিন প্রধানত কী বন্ধ করে সংবেদনশীল আগাছা মারে?"
+   },
+   "o": [
+    "Photosynthesis",
+    "Cell division in root tips",
+    "Amino acid synthesis",
+    "Lipid synthesis"
+   ],
+   "obn": [
+    "সালোকসংশ্লেষ",
+    "শিকড়ের ডগায় কোষ বিভাজন",
+    "অ্যামাইনো অ্যাসিড তৈরি",
+    "লিপিড তৈরি"
+   ],
+   "why": {
+    "en": "Atrazine is a triazine that stops electron transport in photosynthesis.",
+    "bn": "Atrazine একটি triazine, যা সালোকসংশ্লেষের electron transport আটকায়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec13.html"
+  },
+  {
+   "k": "agc-106",
+   "c": "amino acid synthesis inhibitor",
+   "d": 5,
+   "q": {
+    "en": "Which pair of herbicide and action is correct?",
+    "bn": "আগাছানাশক ও তার কাজের কোন জোড়াটি সঠিক?"
+   },
+   "o": [
+    "Glyphosate - blocks amino acid synthesis",
+    "Pendimethalin - mimics plant auxin",
+    "Paraquat - blocks cell division",
+    "2,4-D - blocks lipid synthesis"
+   ],
+   "obn": [
+    "Glyphosate - অ্যামাইনো অ্যাসিড তৈরি আটকায়",
+    "Pendimethalin - উদ্ভিদের auxin অনুকরণ করে",
+    "Paraquat - কোষ বিভাজন আটকায়",
+    "2,4-D - লিপিড তৈরি আটকায়"
+   ],
+   "why": {
+    "en": "Glyphosate blocks amino acid synthesis. Pendimethalin stops cell division, paraquat damages membranes, 2,4-D mimics auxin.",
+    "bn": "Glyphosate অ্যামাইনো অ্যাসিড তৈরি আটকায়। Pendimethalin কোষ বিভাজন আটকায়, Paraquat কোষের পর্দা নষ্ট করে, আর 2,4-D auxin-এর নকল করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec13.html"
+  },
+  {
+   "k": "agc-107",
+   "c": "biological control of water hyacinth",
+   "d": 4,
+   "q": {
+    "en": "Which insect is used for biological control of water hyacinth?",
+    "bn": "কচুরিপানার জৈব দমনে (biological control) কোন পোকা ব্যবহার হয়?"
+   },
+   "o": [
+    "Neochetina weevil",
+    "Cochineal insect",
+    "Gram caterpillar",
+    "Honey bee"
+   ],
+   "obn": [
+    "নিওকিটিনা উইভিল",
+    "কোচিনিল পোকা",
+    "ছোলার শুঁয়োপোকা",
+    "মৌমাছি"
+   ],
+   "why": {
+    "en": "Neochetina weevils feed on water hyacinth. Cochineal insects are used against prickly pear.",
+    "bn": "Neochetina weevil কচুরিপানা খায়। Cochineal পোকা ফণীমনসার (prickly pear) বিরুদ্ধে ব্যবহার হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec17.html"
+  },
+  {
+   "k": "agc-108",
+   "c": "integrated weed management",
+   "d": 2,
+   "q": {
+    "en": "Integrated Weed Management means:",
+    "bn": "সমন্বিত আগাছা ব্যবস্থাপনা (IWM) মানে কী?"
+   },
+   "o": [
+    "Using two or more control methods together",
+    "Using one herbicide every single season",
+    "Removing weeds only by burning",
+    "Leaving all weeds until harvest"
+   ],
+   "obn": [
+    "দুই বা তার বেশি দমন পদ্ধতি মিলিয়ে ব্যবহার",
+    "প্রতি মরসুমে একটিই আগাছানাশক ব্যবহার",
+    "শুধু পুড়িয়ে আগাছা সরানো",
+    "ফসল কাটা পর্যন্ত সব আগাছা রেখে দেওয়া"
+   ],
+   "why": {
+    "en": "IWM combines cultural, mechanical, chemical and other methods in a planned way.",
+    "bn": "IWM পরিকল্পনা করে চাষ-পদ্ধতি, যান্ত্রিক, রাসায়নিক ও অন্য উপায় একসঙ্গে ব্যবহার করে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec08.html"
+  },
+  {
+   "k": "agc-109",
+   "c": "soil solarization",
+   "d": 3,
+   "q": {
+    "en": "Covering moist soil with plastic sheet in the hot season to kill weed seeds is called:",
+    "bn": "গরমকালে ভেজা মাটি প্লাস্টিক দিয়ে ঢেকে আগাছার বীজ মারাকে কী বলে?"
+   },
+   "o": [
+    "Soil solarization",
+    "Flooding",
+    "Puddling",
+    "Earthing up"
+   ],
+   "obn": [
+    "সয়েল সোলারাইজেশন",
+    "জলে ডুবিয়ে রাখা",
+    "কাদা করা",
+    "গোড়ায় মাটি তোলা"
+   ],
+   "why": {
+    "en": "The sun heats the covered soil and kills many weed seeds and seedlings.",
+    "bn": "রোদে ঢাকা মাটি গরম হয়ে অনেক আগাছার বীজ ও চারা মরে।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec16.html"
+  },
+  {
+   "k": "agc-110",
+   "c": "herbicide rotation to avoid resistance",
+   "d": 4,
+   "q": {
+    "en": "Two statements: (1) Using herbicides with the same action year after year can make weeds resistant. (2) Crop rotation and changing herbicides help to delay resistance. Which is correct?",
+    "bn": "দুটি বক্তব্য: (1) বছরের পর বছর একই ধরনের ক্রিয়ার আগাছানাশক দিলে আগাছা প্রতিরোধী হতে পারে। (2) শস্য পর্যায় ও আগাছানাশক বদল প্রতিরোধ দেরি করায়। কোনটি ঠিক?"
+   },
+   "o": [
+    "Both 1 and 2 are true",
+    "Only 1 is true",
+    "Only 2 is true",
+    "Neither 1 nor 2 is true"
+   ],
+   "obn": [
+    "1 ও 2 দুটোই ঠিক",
+    "শুধু 1 ঠিক",
+    "শুধু 2 ঠিক",
+    "1 বা 2 কোনোটিই ঠিক নয়"
+   ],
+   "why": {
+    "en": "Repeated use selects resistant weeds. Mixing methods and rotating herbicides slows this.",
+    "bn": "বারবার একই ওষুধে প্রতিরোধী আগাছা টিকে যায়। পদ্ধতি ও ওষুধ বদলালে তা ধীর হয়।"
+   },
+   "src": "http://eagri.org/eagri50/AGRO304/lec13.html"
+  },
+  {
+   "k": "ags-001",
+   "c": "Meaning of soil texture",
+   "d": 1,
+   "q": {
+    "en": "What does soil texture mean?",
+    "bn": "মাটির বুনট (soil texture) বলতে কী বোঝায়?"
+   },
+   "o": [
+    "Share of sand, silt and clay",
+    "Amount of water in the soil",
+    "Depth of the top soil layer",
+    "Number of microbes in the soil"
+   ],
+   "obn": [
+    "বালি, পলি ও কাদার অনুপাত",
+    "মাটিতে জলের পরিমাণ",
+    "উপরের মাটির স্তরের গভীরতা",
+    "মাটিতে জীবাণুর সংখ্যা"
+   ],
+   "why": {
+    "en": "Texture is the relative amount of sand, silt and clay particles in the soil.",
+    "bn": "মাটিতে বালি, পলি ও কাদা কণার তুলনামূলক পরিমাণই হল বুনট।"
+   },
+   "src": "https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6706e/x6706e06.htm"
+  },
+  {
+   "k": "ags-002",
+   "c": "Settling order in bottle test",
+   "d": 3,
+   "q": {
+    "en": "Soil is stirred in a bottle of water and left still. Which is the correct order of layers from bottom to top?",
+    "bn": "জলভরা বোতলে মাটি গুলিয়ে রেখে দেওয়া হল। নিচ থেকে উপরে স্তরগুলোর সঠিক ক্রম কোনটি?"
+   },
+   "o": [
+    "Sand, silt, clay",
+    "Clay, silt, sand",
+    "Silt, sand, clay",
+    "Sand, clay, silt"
+   ],
+   "obn": [
+    "বালি, পলি, কাদা",
+    "কাদা, পলি, বালি",
+    "পলি, বালি, কাদা",
+    "বালি, কাদা, পলি"
+   ],
+   "why": {
+    "en": "Big sand particles settle first. Silt comes in the middle and fine clay stays on top.",
+    "bn": "বড় বালিকণা আগে থিতিয়ে পড়ে। মাঝে পলি থাকে আর সূক্ষ্ম কাদা থাকে সবার উপরে।"
+   },
+   "src": "https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6706e/x6706e06.htm"
+  },
+  {
+   "k": "ags-003",
+   "c": "Soil sampling depth for shallow crops",
+   "d": 2,
+   "q": {
+    "en": "Up to what depth is a soil sample usually taken for shallow-rooted crops?",
+    "bn": "অগভীর-মূল ফসলের জন্য সাধারণত কত গভীরতা পর্যন্ত মাটির নমুনা নেওয়া হয়?"
+   },
+   "o": [
+    "15 cm",
+    "5 cm",
+    "60 cm",
+    "100 cm"
+   ],
+   "why": {
+    "en": "For shallow-rooted crops the sample is taken up to 15 cm. For deep-rooted crops it is up to 30 cm.",
+    "bn": "অগভীর-মূল ফসলের জন্য 15 সেমি পর্যন্ত নমুনা নেওয়া হয়। গভীর-মূল ফসলের জন্য 30 সেমি পর্যন্ত।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_soil_sampling.html"
+  },
+  {
+   "k": "ags-004",
+   "c": "Places to avoid while soil sampling",
+   "d": 2,
+   "q": {
+    "en": "From which place should a soil sample NOT be taken?",
+    "bn": "কোন জায়গা থেকে মাটির নমুনা নেওয়া উচিত নয়?"
+   },
+   "o": [
+    "Near a manure heap",
+    "Between rows of a standing crop",
+    "From a field lying fallow",
+    "From several zig-zag points"
+   ],
+   "obn": [
+    "সারের গাদার কাছ থেকে",
+    "দাঁড়ানো ফসলের দুই সারির মাঝখান থেকে",
+    "পতিত পড়ে থাকা জমি থেকে",
+    "আঁকাবাঁকা (zig-zag) পথের কয়েকটি বিন্দু থেকে"
+   ],
+   "why": {
+    "en": "Soil near manure heaps, bunds, trees and wet spots does not represent the whole field.",
+    "bn": "সারের গাদা, আল, গাছ বা ভেজা জায়গার কাছের মাটি পুরো জমির প্রতিনিধিত্ব করে না।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_soil_sampling.html"
+  },
+  {
+   "k": "ags-005",
+   "c": "Quartering of soil sample",
+   "d": 3,
+   "q": {
+    "en": "A mixed soil sample is too large. It is divided into four equal parts, two opposite parts are thrown away and the step is repeated. What is this method called?",
+    "bn": "মেশানো মাটির নমুনা খুব বেশি হয়ে গেছে। সেটিকে চার সমান ভাগে ভাগ করে দুটি বিপরীত ভাগ ফেলে দেওয়া হয় এবং এভাবে বারবার করা হয়। এই পদ্ধতির নাম কী?"
+   },
+   "o": [
+    "Quartering",
+    "Winnowing",
+    "Rouging",
+    "Puddling"
+   ],
+   "obn": [
+    "কোয়ার্টারিং (quartering)",
+    "ঝাড়াই (winnowing)",
+    "রোগিং (rouging)",
+    "কাদা করা (puddling)"
+   ],
+   "why": {
+    "en": "Quartering reduces the sample to about half to one kilogram without bias.",
+    "bn": "কোয়ার্টারিং-এ পক্ষপাত ছাড়া নমুনা কমিয়ে প্রায় আধ থেকে এক কেজি করা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_soil_sampling.html"
+  },
+  {
+   "k": "ags-006",
+   "c": "Features of a sodic soil",
+   "d": 4,
+   "q": {
+    "en": "Which set of values shows a sodic soil? (ESP = exchangeable sodium percentage)",
+    "bn": "কোন মানগুলো সোডিক মাটি (sodic soil) বোঝায়? (ESP = বিনিময়যোগ্য সোডিয়ামের শতকরা হার)"
+   },
+   "o": [
+    "pH above 8.5 and ESP above 15",
+    "pH below 6.0 and ESP above 15",
+    "pH below 8.5 and ESP below 15",
+    "pH above 8.5 and ESP below 5"
+   ],
+   "obn": [
+    "pH 8.5-এর বেশি ও ESP 15-এর বেশি",
+    "pH 6.0-এর কম ও ESP 15-এর বেশি",
+    "pH 8.5-এর কম ও ESP 15-এর কম",
+    "pH 8.5-এর বেশি ও ESP 5-এর কম"
+   ],
+   "why": {
+    "en": "Sodic soil has too much sodium: ESP is more than 15 and pH is more than 8.5.",
+    "bn": "সোডিক মাটিতে সোডিয়াম বেশি: ESP 15-এর বেশি এবং pH 8.5-এর বেশি।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_reosurcemgt_soil_soilcontraints.html"
+  },
+  {
+   "k": "ags-007",
+   "c": "Amendment for reclaiming sodic soil",
+   "d": 2,
+   "q": {
+    "en": "Which material is commonly added to reclaim a sodic soil?",
+    "bn": "সোডিক মাটি সংশোধন করতে সাধারণত কোন জিনিস প্রয়োগ করা হয়?"
+   },
+   "o": [
+    "Gypsum",
+    "Lime",
+    "Wood ash",
+    "Muriate of potash"
+   ],
+   "obn": [
+    "জিপসাম",
+    "চুন",
+    "কাঠের ছাই",
+    "মিউরিয়েট অফ পটাশ"
+   ],
+   "why": {
+    "en": "Gypsum is applied, then water is held and drained to wash out salts. Lime is used for acid soils.",
+    "bn": "জিপসাম দিয়ে জল ধরে রেখে পরে নিকাশ করে লবণ ধুয়ে ফেলা হয়। চুন ব্যবহার হয় অম্ল মাটিতে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_reosurcemgt_soil_soilcontraints.html"
+  },
+  {
+   "k": "ags-008",
+   "c": "Amendment for acid soil",
+   "d": 1,
+   "q": {
+    "en": "A farmer's soil is strongly acidic. What should be applied to correct it?",
+    "bn": "এক চাষির জমির মাটি বেশ অম্ল। তা ঠিক করতে কী প্রয়োগ করা উচিত?"
+   },
+   "o": [
+    "Lime",
+    "Gypsum",
+    "Urea",
+    "Common salt"
+   ],
+   "obn": [
+    "চুন",
+    "জিপসাম",
+    "ইউরিয়া",
+    "খাওয়ার লবণ"
+   ],
+   "why": {
+    "en": "Lime reduces soil acidity. The dose is fixed by a lime requirement test.",
+    "bn": "চুন মাটির অম্লতা কমায়। চুনের মাত্রা পরীক্ষা করে ঠিক করা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_reosurcemgt_soil_soilcontraints.html"
+  },
+  {
+   "k": "ags-009",
+   "c": "Management of saline soil",
+   "d": 3,
+   "q": {
+    "en": "A soil has high water-soluble salts and EC above 4 dS per metre, but low ESP. What is the main way to reclaim it?",
+    "bn": "একটি মাটিতে জলে দ্রবণীয় লবণ বেশি, EC প্রতি মিটারে 4 dS-এর বেশি, কিন্তু ESP কম। এটি সংশোধনের প্রধান উপায় কী?"
+   },
+   "o": [
+    "Leaching salts with good drainage",
+    "Adding lime every season",
+    "Deep placement of rock phosphate",
+    "Burning crop stubble in the field"
+   ],
+   "obn": [
+    "ভালো নিকাশের সাহায্যে লবণ ধুয়ে সরানো",
+    "প্রতি মরসুমে চুন প্রয়োগ",
+    "রক ফসফেট গভীরে প্রয়োগ",
+    "জমিতে নাড়া পোড়ানো"
+   ],
+   "why": {
+    "en": "This is a saline soil. Drainage channels and leaching with water remove the salts.",
+    "bn": "এটি লবণাক্ত (saline) মাটি। নিকাশি নালা করে জল দিয়ে ধুলে লবণ সরে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_reosurcemgt_soil_soilcontraints.html"
+  },
+  {
+   "k": "ags-010",
+   "c": "Low level of available phosphorus",
+   "d": 4,
+   "q": {
+    "en": "In a standard soil test rating chart, available phosphorus is rated LOW when it is about",
+    "bn": "মাটি পরীক্ষার প্রচলিত রেটিং চার্টে প্রাপ্য ফসফরাস মোটামুটি কত হলে কম (LOW) ধরা হয়?"
+   },
+   "o": [
+    "below 11 kg per hectare",
+    "below 110 kg per hectare",
+    "below 240 kg per hectare",
+    "below 2 kg per hectare"
+   ],
+   "obn": [
+    "প্রতি হেক্টরে 11 কেজির কম",
+    "প্রতি হেক্টরে 110 কেজির কম",
+    "প্রতি হেক্টরে 240 কেজির কম",
+    "প্রতি হেক্টরে 2 কেজির কম"
+   ],
+   "why": {
+    "en": "Low limits in the chart: P below 11, K below 110 and N below 240 kg per hectare.",
+    "bn": "চার্টে কমের সীমা: প্রতি হেক্টরে P 11, K 110 এবং N 240 কেজির নিচে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_soil_rating.html"
+  },
+  {
+   "k": "ags-011",
+   "c": "Essential elements not from minerals",
+   "d": 2,
+   "q": {
+    "en": "Which group of essential elements is NOT counted as mineral nutrients?",
+    "bn": "কোন অপরিহার্য মৌলগুলোকে খনিজ পুষ্টি উপাদান (mineral nutrient) ধরা হয় না?"
+   },
+   "o": [
+    "Carbon, hydrogen, oxygen",
+    "Nitrogen, phosphorus, potassium",
+    "Calcium, magnesium, sulphur",
+    "Iron, zinc, copper"
+   ],
+   "obn": [
+    "কার্বন, হাইড্রোজেন, অক্সিজেন",
+    "নাইট্রোজেন, ফসফরাস, পটাশিয়াম",
+    "ক্যালশিয়াম, ম্যাগনেশিয়াম, সালফার",
+    "লোহা, দস্তা, তামা"
+   ],
+   "why": {
+    "en": "Plants get C, H and O from air and water, so they are not mineral nutrients.",
+    "bn": "গাছ C, H ও O পায় বাতাস ও জল থেকে, তাই এগুলো খনিজ পুষ্টি নয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_essentialelements.html"
+  },
+  {
+   "k": "ags-012",
+   "c": "Identify a secondary macronutrient",
+   "d": 1,
+   "q": {
+    "en": "Which of these is a macronutrient for plants?",
+    "bn": "নিচের কোনটি গাছের মুখ্য পুষ্টি উপাদান (macronutrient)?"
+   },
+   "o": [
+    "Magnesium",
+    "Zinc",
+    "Boron",
+    "Molybdenum"
+   ],
+   "obn": [
+    "ম্যাগনেশিয়াম",
+    "দস্তা (zinc)",
+    "বোরন",
+    "মলিবডেনাম"
+   ],
+   "why": {
+    "en": "Macronutrients are N, P, K, S, Ca and Mg. Zinc, boron and molybdenum are micronutrients.",
+    "bn": "মুখ্য উপাদান হল N, P, K, S, Ca ও Mg। দস্তা, বোরন ও মলিবডেনাম অণুখাদ্য।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_essentialelements.html"
+  },
+  {
+   "k": "ags-013",
+   "c": "Nitrogen deficiency sign",
+   "d": 1,
+   "q": {
+    "en": "Older leaves of a crop turn pale and yellow, and the plants grow slowly and stay small. Which nutrient is most likely lacking?",
+    "bn": "ফসলের পুরনো পাতা ফ্যাকাশে হলুদ হচ্ছে, গাছ ধীরে বাড়ছে ও ছোট থাকছে। কোন উপাদানের অভাব সবচেয়ে সম্ভাব্য?"
+   },
+   "o": [
+    "Nitrogen",
+    "Iron",
+    "Boron",
+    "Calcium"
+   ],
+   "obn": [
+    "নাইট্রোজেন",
+    "লোহা",
+    "বোরন",
+    "ক্যালশিয়াম"
+   ],
+   "why": {
+    "en": "Nitrogen shortage gives light green plants, yellow older leaves and stunted growth.",
+    "bn": "নাইট্রোজেনের অভাবে গাছ হালকা সবুজ হয়, পুরনো পাতা হলুদ হয় ও বৃদ্ধি থমকে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-014",
+   "c": "Phosphorus deficiency sign",
+   "d": 2,
+   "q": {
+    "en": "Which shortage typically gives a purple colour to older leaves, mostly on the lower side?",
+    "bn": "কোন উপাদানের অভাবে সাধারণত পুরনো পাতায়, বিশেষত নিচের দিকে, বেগুনি রং দেখা যায়?"
+   },
+   "o": [
+    "Phosphorus",
+    "Manganese",
+    "Copper",
+    "Chlorine"
+   ],
+   "obn": [
+    "ফসফরাস",
+    "ম্যাঙ্গানিজ",
+    "তামা",
+    "ক্লোরিন"
+   ],
+   "why": {
+    "en": "Phosphorus shortage gives slow, stunted growth and purple colour on older leaves.",
+    "bn": "ফসফরাসের অভাবে বৃদ্ধি কমে এবং পুরনো পাতায় বেগুনি রং আসে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-015",
+   "c": "Potassium deficiency sign",
+   "d": 2,
+   "q": {
+    "en": "The edges of older leaves look burnt and the crop falls over (lodges) easily. Which nutrient is lacking?",
+    "bn": "পুরনো পাতার কিনারা পোড়া পোড়া দেখাচ্ছে এবং ফসল সহজে হেলে পড়ছে (lodging)। কোন উপাদানের অভাব?"
+   },
+   "o": [
+    "Potassium",
+    "Zinc",
+    "Sulphur",
+    "Molybdenum"
+   ],
+   "obn": [
+    "পটাশিয়াম",
+    "দস্তা",
+    "সালফার",
+    "মলিবডেনাম"
+   ],
+   "why": {
+    "en": "Potassium shortage causes leaf edge scorch, lodging and poor fruit and seed.",
+    "bn": "পটাশিয়ামের অভাবে পাতার কিনারা ঝলসায়, গাছ হেলে পড়ে এবং ফল-বীজ খারাপ হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-016",
+   "c": "Iron deficiency on young leaves",
+   "d": 3,
+   "q": {
+    "en": "New leaves show yellowing between the veins and later become almost white. The most likely shortage is of",
+    "bn": "নতুন পাতায় শিরার মাঝখান হলুদ হচ্ছে, পরে প্রায় সাদা হয়ে যাচ্ছে। সবচেয়ে সম্ভবত কিসের অভাব?"
+   },
+   "o": [
+    "iron",
+    "nitrogen",
+    "potassium",
+    "phosphorus"
+   ],
+   "obn": [
+    "লোহা",
+    "নাইট্রোজেন",
+    "পটাশিয়াম",
+    "ফসফরাস"
+   ],
+   "why": {
+    "en": "Iron shortage shows on young leaves as interveinal chlorosis and bleaching. N, P and K signs show first on older leaves.",
+    "bn": "লোহার অভাব কচি পাতায় শিরার মাঝে হলুদ ও সাদাটে ভাব হিসেবে দেখা যায়। N, P, K-এর লক্ষণ আগে পুরনো পাতায় আসে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-017",
+   "c": "Magnesium deficiency pattern",
+   "d": 3,
+   "q": {
+    "en": "Which nutrient shortage shows as yellowing between the veins mainly on OLDER leaves?",
+    "bn": "কোন উপাদানের অভাবে মূলত পুরনো পাতায় শিরার মাঝের অংশ হলুদ হয়?"
+   },
+   "o": [
+    "Magnesium",
+    "Iron",
+    "Manganese",
+    "Boron"
+   ],
+   "obn": [
+    "ম্যাগনেশিয়াম",
+    "লোহা",
+    "ম্যাঙ্গানিজ",
+    "বোরন"
+   ],
+   "why": {
+    "en": "Magnesium shortage affects older leaves. Iron and manganese shortage affect young leaves.",
+    "bn": "ম্যাগনেশিয়ামের অভাব পুরনো পাতায় দেখা যায়। লোহা ও ম্যাঙ্গানিজের অভাব দেখা যায় কচি পাতায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-018",
+   "c": "Zinc deficiency small rosette leaves",
+   "d": 4,
+   "q": {
+    "en": "Upper leaves are small and twisted, crowded like a rosette, with yellowing between veins turning whitish. Which shortage fits best?",
+    "bn": "উপরের পাতা ছোট ও বাঁকা, গোলাপগুচ্ছের (rosette) মতো ঘন, শিরার মাঝে হলুদ হয়ে সাদাটে হচ্ছে। কোন অভাবের সঙ্গে সবচেয়ে মেলে?"
+   },
+   "o": [
+    "Zinc",
+    "Potassium",
+    "Sulphur",
+    "Phosphorus"
+   ],
+   "obn": [
+    "দস্তা (zinc)",
+    "পটাশিয়াম",
+    "সালফার",
+    "ফসফরাস"
+   ],
+   "why": {
+    "en": "Small, distorted leaves in a rosette with interveinal whitening are typical of zinc shortage.",
+    "bn": "ছোট, বিকৃত, গুচ্ছ পাতা এবং শিরার মাঝে সাদাটে ভাব দস্তার অভাবের লক্ষণ।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-019",
+   "c": "Deficiency resembling nitrogen shortage",
+   "d": 5,
+   "q": {
+    "en": "Which micronutrient shortage often looks much like nitrogen shortage, with older and middle leaves turning pale first?",
+    "bn": "কোন অণুখাদ্যের অভাব প্রায়ই নাইট্রোজেনের অভাবের মতো দেখায়, যেখানে পুরনো ও মাঝের পাতা আগে ফ্যাকাশে হয়?"
+   },
+   "o": [
+    "Molybdenum",
+    "Boron",
+    "Copper",
+    "Iron"
+   ],
+   "obn": [
+    "মলিবডেনাম",
+    "বোরন",
+    "তামা",
+    "লোহা"
+   ],
+   "why": {
+    "en": "Molybdenum shortage looks like N shortage. Leaf margins may also roll.",
+    "bn": "মলিবডেনামের অভাব N-এর অভাবের মতো দেখায়। পাতার কিনারা গুটিয়েও যেতে পারে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-020",
+   "c": "Meaning of hidden hunger",
+   "d": 3,
+   "q": {
+    "en": "In plant nutrition, what is 'hidden hunger'?",
+    "bn": "উদ্ভিদ পুষ্টিতে 'লুকানো খিদে' (hidden hunger) কী?"
+   },
+   "o": [
+    "A shortage with no visible sign yet",
+    "A shortage seen only in the roots",
+    "An excess that burns the leaf tips",
+    "A disease carried inside the seed"
+   ],
+   "obn": [
+    "অভাব আছে, কিন্তু বাইরে কোনো লক্ষণ নেই",
+    "যে অভাব শুধু শিকড়ে দেখা যায়",
+    "যে আধিক্যে পাতার ডগা পোড়ে",
+    "বীজের ভেতরে থাকা একটি রোগ"
+   ],
+   "why": {
+    "en": "The crop needs more of a nutrient but shows no symptom. Yield is still below the best.",
+    "bn": "ফসলের আরও পুষ্টি দরকার, তবু লক্ষণ দেখা যায় না। ফলন সর্বোচ্চের চেয়ে কম হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html"
+  },
+  {
+   "k": "ags-021",
+   "c": "Nitrogen content of urea",
+   "d": 1,
+   "q": {
+    "en": "How much nitrogen does urea contain?",
+    "bn": "ইউরিয়াতে কত শতাংশ নাইট্রোজেন থাকে?"
+   },
+   "o": [
+    "46%",
+    "20.6%",
+    "18%",
+    "60%"
+   ],
+   "why": {
+    "en": "Urea has 46% N. It is the most concentrated solid nitrogen fertilizer.",
+    "bn": "ইউরিয়াতে 46% N থাকে। এটি সবচেয়ে ঘন কঠিন নাইট্রোজেন সার।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-022",
+   "c": "Nutrient content of muriate of potash",
+   "d": 2,
+   "q": {
+    "en": "Muriate of potash (potassium chloride) contains about",
+    "bn": "মিউরিয়েট অফ পটাশে (পটাশিয়াম ক্লোরাইড) থাকে প্রায়"
+   },
+   "o": [
+    "60% K2O",
+    "48% P2O5",
+    "26% N",
+    "16% K2O"
+   ],
+   "why": {
+    "en": "Muriate of potash has about 60% K2O. Sulphate of potash has about 48 to 50%.",
+    "bn": "মিউরিয়েট অফ পটাশে প্রায় 60% K2O থাকে। সালফেট অফ পটাশে প্রায় 48 থেকে 50%।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-023",
+   "c": "Grade of DAP",
+   "d": 3,
+   "q": {
+    "en": "Which is the usual N-P2O5-K2O grade of di-ammonium phosphate (DAP)?",
+    "bn": "ডাই-অ্যামোনিয়াম ফসফেট (DAP)-এর প্রচলিত N-P2O5-K2O গ্রেড কোনটি?"
+   },
+   "o": [
+    "18-46-0",
+    "46-0-0",
+    "10-26-26",
+    "0-0-60"
+   ],
+   "why": {
+    "en": "DAP supplies 18% N and 46% P2O5, with no potash.",
+    "bn": "DAP-এ 18% N ও 46% P2O5 থাকে, পটাশ থাকে না।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_nutrientcontent.html"
+  },
+  {
+   "k": "ags-024",
+   "c": "Reading a fertilizer grade",
+   "d": 2,
+   "q": {
+    "en": "A fertilizer bag is marked 28-28-0. What do 100 kg of this material supply?",
+    "bn": "একটি সারের বস্তায় 28-28-0 লেখা। 100 কেজি এই সারে কী থাকে?"
+   },
+   "o": [
+    "28 kg N, 28 kg P2O5, no K2O",
+    "28 kg N, no P2O5, 28 kg K2O",
+    "no N, 28 kg P2O5, 28 kg K2O",
+    "14 kg N, 14 kg P2O5, no K2O"
+   ],
+   "obn": [
+    "28 কেজি N, 28 কেজি P2O5, K2O নেই",
+    "28 কেজি N, P2O5 নেই, 28 কেজি K2O",
+    "N নেই, 28 কেজি P2O5, 28 কেজি K2O",
+    "14 কেজি N, 14 কেজি P2O5, K2O নেই"
+   ],
+   "why": {
+    "en": "The numbers are always written in the order N, P2O5, K2O.",
+    "bn": "সংখ্যাগুলো সবসময় N, P2O5, K2O ক্রমে লেখা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-025",
+   "c": "Urea dose arithmetic",
+   "d": 3,
+   "q": {
+    "en": "A field needs 92 kg of nitrogen. How much urea (46% N) is required?",
+    "bn": "একটি জমিতে 92 কেজি নাইট্রোজেন দরকার। কত ইউরিয়া (46% N) লাগবে?"
+   },
+   "o": [
+    "200 kg",
+    "92 kg",
+    "142 kg",
+    "46 kg"
+   ],
+   "why": {
+    "en": "Urea needed = 92 x 100 / 46 = 200 kg.",
+    "bn": "ইউরিয়া = 92 x 100 / 46 = 200 কেজি।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-026",
+   "c": "SSP dose arithmetic",
+   "d": 4,
+   "q": {
+    "en": "A crop needs 48 kg of P2O5. How much single super phosphate with 16% P2O5 is needed?",
+    "bn": "একটি ফসলে 48 কেজি P2O5 দরকার। 16% P2O5 যুক্ত সিঙ্গল সুপার ফসফেট কত লাগবে?"
+   },
+   "o": [
+    "300 kg",
+    "160 kg",
+    "480 kg",
+    "77 kg"
+   ],
+   "why": {
+    "en": "SSP needed = 48 x 100 / 16 = 300 kg.",
+    "bn": "SSP = 48 x 100 / 16 = 300 কেজি।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-027",
+   "c": "Nitrogen supplied along with DAP",
+   "d": 5,
+   "q": {
+    "en": "A farmer meets a need of 92 kg P2O5 fully with DAP (18-46-0). How much nitrogen does this DAP also supply?",
+    "bn": "এক চাষি 92 কেজি P2O5-এর পুরো চাহিদা DAP (18-46-0) দিয়ে মেটালেন। এই DAP থেকে কত নাইট্রোজেনও পাওয়া যাবে?"
+   },
+   "o": [
+    "36 kg",
+    "18 kg",
+    "92 kg",
+    "54 kg"
+   ],
+   "why": {
+    "en": "DAP needed = 92 x 100 / 46 = 200 kg. It gives 18% N, that is 36 kg.",
+    "bn": "DAP = 92 x 100 / 46 = 200 কেজি। এতে 18% N, অর্থাৎ 36 কেজি।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_nutrientcontent.html"
+  },
+  {
+   "k": "ags-028",
+   "c": "Example of a straight fertilizer",
+   "d": 2,
+   "q": {
+    "en": "A straight fertilizer supplies only one primary nutrient. Which is a straight fertilizer?",
+    "bn": "স্ট্রেট সার (straight fertilizer) শুধু একটি প্রধান উপাদান দেয়। নিচের কোনটি স্ট্রেট সার?"
+   },
+   "o": [
+    "Ammonium sulphate",
+    "Di-ammonium phosphate",
+    "Nitrophosphate",
+    "Ammonium phosphate"
+   ],
+   "obn": [
+    "অ্যামোনিয়াম সালফেট",
+    "ডাই-অ্যামোনিয়াম ফসফেট",
+    "নাইট্রোফসফেট",
+    "অ্যামোনিয়াম ফসফেট"
+   ],
+   "why": {
+    "en": "Ammonium sulphate gives nitrogen as its only primary nutrient. The others are complex fertilizers.",
+    "bn": "অ্যামোনিয়াম সালফেটে প্রধান উপাদান শুধু নাইট্রোজেন। বাকিগুলো জটিল (complex) সার।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  },
+  {
+   "k": "ags-029",
+   "c": "Meaning of top dressing",
+   "d": 2,
+   "q": {
+    "en": "Spreading nitrogen fertilizer over a growing, closely sown crop like wheat is called",
+    "bn": "গমের মতো ঘন করে বোনা বাড়ন্ত ফসলে নাইট্রোজেন সার ছিটিয়ে দেওয়াকে কী বলে?"
+   },
+   "o": [
+    "top dressing",
+    "basal application",
+    "seed treatment",
+    "plough sole placement"
+   ],
+   "obn": [
+    "চাপান সার (top dressing)",
+    "মূল সার (basal application)",
+    "বীজ শোধন",
+    "লাঙলের তলায় প্রয়োগ"
+   ],
+   "why": {
+    "en": "Top dressing is broadcasting on a standing crop. Basal dose is given at sowing or planting.",
+    "bn": "দাঁড়ানো ফসলে ছিটিয়ে দেওয়া হল চাপান। বোনা বা রোয়ার সময় দেওয়া হয় মূল সার।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_methodsoffertilizerappln.html"
+  },
+  {
+   "k": "ags-030",
+   "c": "Biofertilizer for legume root nodules",
+   "d": 1,
+   "q": {
+    "en": "Which biofertilizer forms nodules on the roots of pulse crops and fixes nitrogen?",
+    "bn": "কোন জীবাণুসার ডাল ফসলের শিকড়ে গুটি (nodule) তৈরি করে নাইট্রোজেন বন্ধন করে?"
+   },
+   "o": [
+    "Rhizobium",
+    "Azotobacter",
+    "Pseudomonas",
+    "Aspergillus"
+   ],
+   "obn": [
+    "রাইজোবিয়াম",
+    "অ্যাজোটোব্যাক্টর",
+    "সিউডোমোনাস",
+    "অ্যাসপারজিলাস"
+   ],
+   "why": {
+    "en": "Rhizobium lives in legume root nodules and fixes nitrogen together with the plant.",
+    "bn": "রাইজোবিয়াম শিম্বিগোত্রীয় গাছের শিকড়ের গুটিতে থেকে গাছের সঙ্গে মিলে নাইট্রোজেন বন্ধন করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html"
+  },
+  {
+   "k": "ags-031",
+   "c": "Free-living nitrogen fixer",
+   "d": 3,
+   "q": {
+    "en": "Which of these is a free-living nitrogen-fixing bacterium?",
+    "bn": "নিচের কোনটি স্বাধীনজীবী (free-living) নাইট্রোজেন বন্ধনকারী ব্যাকটেরিয়া?"
+   },
+   "o": [
+    "Azotobacter",
+    "Rhizobium",
+    "Frankia",
+    "Glomus"
+   ],
+   "obn": [
+    "অ্যাজোটোব্যাক্টর",
+    "রাইজোবিয়াম",
+    "ফ্রাঙ্কিয়া",
+    "গ্লোমাস"
+   ],
+   "why": {
+    "en": "Azotobacter fixes nitrogen on its own in soil. Rhizobium and Frankia are symbiotic. Glomus is a mycorrhizal fungus.",
+    "bn": "অ্যাজোটোব্যাক্টর মাটিতে নিজে নিজে নাইট্রোজেন বন্ধন করে। রাইজোবিয়াম ও ফ্রাঙ্কিয়া মিথোজীবী। গ্লোমাস একটি মাইকোরাইজা ছত্রাক।"
+   },
+   "src": "https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html"
+  },
+  {
+   "k": "ags-032",
+   "c": "Alga living with Azolla",
+   "d": 3,
+   "q": {
+    "en": "The water fern Azolla fixes nitrogen with the help of which partner living in it?",
+    "bn": "জলজ ফার্ন অ্যাজোলা তার ভেতরে থাকা কোন সঙ্গীর সাহায্যে নাইট্রোজেন বন্ধন করে?"
+   },
+   "o": [
+    "Anabaena",
+    "Azospirillum",
+    "Bacillus",
+    "Penicillium"
+   ],
+   "obn": [
+    "অ্যানাবিনা",
+    "অ্যাজোস্পিরিলাম",
+    "ব্যাসিলাস",
+    "পেনিসিলিয়াম"
+   ],
+   "why": {
+    "en": "Anabaena azollae, a blue-green alga, lives with Azolla. It is used in wetland rice.",
+    "bn": "নীল-সবুজ শৈবাল Anabaena azollae অ্যাজোলার সঙ্গে থাকে। জলা ধানে এটি ব্যবহার হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html"
+  },
+  {
+   "k": "ags-033",
+   "c": "Phosphate solubilising microbe example",
+   "d": 4,
+   "q": {
+    "en": "Which organism is used as a phosphate solubilizing biofertilizer?",
+    "bn": "কোন জীবকে ফসফেট দ্রবণকারী (phosphate solubilizing) জীবাণুসার হিসেবে ব্যবহার করা হয়?"
+   },
+   "o": [
+    "Bacillus megaterium",
+    "Nostoc muscorum",
+    "Frankia alni",
+    "Rhizobium leguminosarum"
+   ],
+   "obn": [
+    "Bacillus megaterium",
+    "Nostoc muscorum",
+    "Frankia alni",
+    "Rhizobium leguminosarum"
+   ],
+   "why": {
+    "en": "Bacillus megaterium makes bound phosphate available. The other three fix nitrogen.",
+    "bn": "Bacillus megaterium আবদ্ধ ফসফেটকে গাছের গ্রহণযোগ্য করে। বাকি তিনটি নাইট্রোজেন বন্ধন করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html"
+  },
+  {
+   "k": "ags-034",
+   "c": "Role of arbuscular mycorrhiza",
+   "d": 3,
+   "q": {
+    "en": "Arbuscular mycorrhiza (AM) fungi mainly help a crop by",
+    "bn": "আর্বাসকুলার মাইকোরাইজা (AM) ছত্রাক ফসলকে প্রধানত কীভাবে সাহায্য করে?"
+   },
+   "o": [
+    "carrying phosphorus into the roots",
+    "fixing nitrogen in leaf nodules",
+    "killing weeds in the crop rows",
+    "raising the pH of acid soil"
+   ],
+   "obn": [
+    "শিকড়ে ফসফরাস পৌঁছে দিয়ে",
+    "পাতার গুটিতে নাইট্রোজেন বন্ধন করে",
+    "ফসলের সারিতে আগাছা মেরে",
+    "অম্ল মাটির pH বাড়িয়ে"
+   ],
+   "why": {
+    "en": "AM fungi move mainly phosphorus, and also zinc and sulphur, from soil into root cells.",
+    "bn": "AM ছত্রাক মাটি থেকে প্রধানত ফসফরাস, এবং দস্তা ও সালফারও, শিকড়ের কোষে নিয়ে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html"
+  },
+  {
+   "k": "ags-035",
+   "c": "Green manure crop example",
+   "d": 2,
+   "q": {
+    "en": "Which crop is widely grown as a green manure and ploughed into the soil?",
+    "bn": "কোন ফসল সবুজ সার হিসেবে চাষ করে মাটিতে মিশিয়ে দেওয়া হয়?"
+   },
+   "o": [
+    "Daincha",
+    "Tobacco",
+    "Potato",
+    "Sugarcane"
+   ],
+   "obn": [
+    "ধৈঞ্চা",
+    "তামাক",
+    "আলু",
+    "আখ"
+   ],
+   "why": {
+    "en": "Daincha and sunhemp are legume green manures. They add organic matter and nitrogen.",
+    "bn": "ধৈঞ্চা ও শণ শিম্বিজাতীয় সবুজ সার। এরা জৈব পদার্থ ও নাইট্রোজেন যোগ করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_greenmanuring_intro.html"
+  },
+  {
+   "k": "ags-036",
+   "c": "Green leaf manuring meaning",
+   "d": 3,
+   "q": {
+    "en": "Green leaves and twigs are collected from plants growing elsewhere and added to the field. This practice is called",
+    "bn": "অন্য জায়গার গাছ থেকে সবুজ পাতা ও কচি ডাল এনে জমিতে মেশানো হল। একে কী বলে?"
+   },
+   "o": [
+    "green leaf manuring",
+    "mulching with stubble",
+    "vermicomposting",
+    "seed inoculation"
+   ],
+   "obn": [
+    "সবুজ পাতা সার (green leaf manuring)",
+    "নাড়া দিয়ে মালচিং",
+    "কেঁচো সার তৈরি",
+    "বীজে জীবাণু মাখানো"
+   ],
+   "why": {
+    "en": "Green leaf manuring brings green biomass from outside. In green manuring the crop is usually grown and ploughed in.",
+    "bn": "সবুজ পাতা সারে বাইরে থেকে সবুজ অংশ আনা হয়। সবুজ সারে সাধারণত ফসল ফলিয়ে জমিতে মেশানো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_greenmanuring_intro.html"
+  },
+  {
+   "k": "ags-037",
+   "c": "Integrated nutrient management meaning",
+   "d": 2,
+   "q": {
+    "en": "Integrated Nutrient Management (INM) means",
+    "bn": "সুসংহত পুষ্টি ব্যবস্থাপনা (INM) মানে"
+   },
+   "o": [
+    "using organic, inorganic and biological sources together",
+    "using only chemical fertilizers at a much higher dose each year",
+    "stopping every kind of chemical and organic fertilizer for a season",
+    "applying only micronutrients to the crop as repeated leaf sprays"
+   ],
+   "obn": [
+    "জৈব, অজৈব ও জীবজ উৎস একসঙ্গে ব্যবহার",
+    "প্রতি বছর শুধু রাসায়নিক সার অনেক বেশি মাত্রায় ব্যবহার",
+    "এক মরসুম সব রকম রাসায়নিক ও জৈব সার বন্ধ রাখা",
+    "ফসলে শুধু অণুখাদ্য বারবার পাতায় স্প্রে করা"
+   ],
+   "why": {
+    "en": "INM combines manures, fertilizers and biofertilizers to keep soil fertile and yield steady.",
+    "bn": "INM-এ জৈব সার, রাসায়নিক সার ও জীবাণুসার মিলিয়ে মাটি উর্বর ও ফলন স্থিতিশীল রাখা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_integrntrientmgt.html"
+  },
+  {
+   "k": "ags-038",
+   "c": "Aim of Soil Health Card mission",
+   "d": 2,
+   "q": {
+    "en": "The National Mission on Soil Health Card was launched to promote",
+    "bn": "মৃত্তিকা স্বাস্থ্য কার্ড (Soil Health Card) জাতীয় মিশন কী উৎসাহিত করতে চালু হয়?"
+   },
+   "o": [
+    "fertilizer use based on soil tests",
+    "free irrigation water for all farms",
+    "loans for buying farm machinery",
+    "insurance against crop failure"
+   ],
+   "obn": [
+    "মাটি পরীক্ষার ভিত্তিতে সার প্রয়োগ",
+    "সব খামারে বিনামূল্যে সেচের জল",
+    "কৃষি যন্ত্র কেনার ঋণ",
+    "ফসলহানির বিরুদ্ধে বিমা"
+   ],
+   "why": {
+    "en": "It promotes balanced and careful fertilizer use based on soil test results.",
+    "bn": "মাটি পরীক্ষার ফল দেখে সুষম ও বিবেচনা করে সার ব্যবহার বাড়ানোই এর লক্ষ্য।"
+   },
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1696465"
+  },
+  {
+   "k": "ags-039",
+   "c": "NICRA full focus",
+   "d": 3,
+   "q": {
+    "en": "NICRA, a project of ICAR, deals mainly with",
+    "bn": "ICAR-এর NICRA প্রকল্প প্রধানত কী নিয়ে কাজ করে?"
+   },
+   "o": [
+    "making farming resilient to climate change",
+    "setting support prices for food grains",
+    "certifying seeds of notified varieties",
+    "quarantine of imported planting material"
+   ],
+   "obn": [
+    "জলবায়ু পরিবর্তন সহনশীল কৃষি গড়া",
+    "খাদ্যশস্যের সহায়ক মূল্য ঠিক করা",
+    "বিজ্ঞাপিত জাতের বীজ শংসিত করা",
+    "আমদানি করা চারার কোয়ারেন্টাইন"
+   ],
+   "why": {
+    "en": "NICRA is about climate resilient agriculture: technologies and plans to cope with climate change.",
+    "bn": "NICRA হল জলবায়ু-সহনশীল কৃষি বিষয়ক: জলবায়ু পরিবর্তন সামলানোর প্রযুক্তি ও পরিকল্পনা।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-040",
+   "c": "Year NICRA was initiated",
+   "d": 4,
+   "q": {
+    "en": "In which year did ICAR start the NICRA project?",
+    "bn": "ICAR কোন সালে NICRA প্রকল্প শুরু করে?"
+   },
+   "o": [
+    "2011",
+    "1998",
+    "2005",
+    "2019"
+   ],
+   "why": {
+    "en": "ICAR started NICRA in 2011. Its second phase began in 2017.",
+    "bn": "ICAR 2011 সালে NICRA শুরু করে। দ্বিতীয় পর্যায় শুরু হয় 2017 সালে।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-041",
+   "c": "Meaning of carbon fertilization effect",
+   "d": 3,
+   "q": {
+    "en": "What is the 'carbon fertilization effect'?",
+    "bn": "'কার্বন ফার্টিলাইজেশন এফেক্ট' (carbon fertilization effect) কী?"
+   },
+   "o": [
+    "Higher CO2 in air helping plant growth",
+    "Adding charcoal to the soil as a manure",
+    "Loss of soil carbon after deep ploughing",
+    "Release of carbon when straw is burnt"
+   ],
+   "obn": [
+    "বাতাসে বেশি CO2 গাছের বৃদ্ধিতে সাহায্য করা",
+    "মাটিতে সার হিসেবে কাঠকয়লা দেওয়া",
+    "গভীর চাষে মাটির কার্বন কমে যাওয়া",
+    "খড় পোড়ালে কার্বন বেরোনো"
+   ],
+   "why": {
+    "en": "Rising CO2 can help crops grow. In India, studies find the harm from higher temperature is stronger.",
+    "bn": "CO2 বাড়লে ফসলের বৃদ্ধিতে সাহায্য হতে পারে। তবে ভারতে গবেষণা বলে তাপমাত্রা বৃদ্ধির ক্ষতি বেশি জোরালো।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-042",
+   "c": "Two statements on warming and yields",
+   "d": 4,
+   "q": {
+    "en": "Read the statements. 1. Without adaptation, rising temperature is projected to lower many crop yields in India. 2. Warming may help crop productivity in some temperate hill areas. Which is correct?",
+    "bn": "বিবৃতি দুটি পড়ো। 1. অভিযোজন না করলে তাপমাত্রা বাড়ায় ভারতে অনেক ফসলের ফলন কমবে বলে অনুমান। 2. কিছু নাতিশীতোষ্ণ পাহাড়ি এলাকায় উষ্ণতা ফসলের উৎপাদনশীলতা বাড়াতে পারে। কোনটি ঠিক?"
+   },
+   "o": [
+    "Both 1 and 2",
+    "Only 1",
+    "Only 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "1 ও 2 দুটিই",
+    "শুধু 1",
+    "শুধু 2",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "Overall the effect on yields is harmful, but temperate hills can be an exception.",
+    "bn": "সামগ্রিকভাবে ফলনে ক্ষতিকর প্রভাব পড়ে, তবে নাতিশীতোষ্ণ পাহাড় ব্যতিক্রম হতে পারে।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-043",
+   "c": "Adaptation versus mitigation",
+   "d": 3,
+   "q": {
+    "en": "Which step is an example of ADAPTATION to climate change, not mitigation?",
+    "bn": "কোন পদক্ষেপটি জলবায়ু পরিবর্তনের সঙ্গে অভিযোজনের (adaptation) উদাহরণ, প্রশমনের (mitigation) নয়?"
+   },
+   "o": [
+    "Sowing a heat-tolerant wheat variety",
+    "Capturing methane from cattle dung",
+    "Replacing coal power with solar power",
+    "Planting forest to store more carbon"
+   ],
+   "obn": [
+    "তাপ-সহনশীল গমের জাত বোনা",
+    "গোবর থেকে মিথেন ধরে রাখা",
+    "কয়লা বিদ্যুতের বদলে সৌর বিদ্যুৎ",
+    "বেশি কার্বন ধরতে বন লাগানো"
+   ],
+   "why": {
+    "en": "Adaptation helps us cope with the change. Mitigation reduces or removes greenhouse gases.",
+    "bn": "অভিযোজন পরিবর্তনের সঙ্গে মানিয়ে নিতে সাহায্য করে। প্রশমন গ্রিনহাউস গ্যাস কমায় বা সরায়।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-044",
+   "c": "Components of risk in IPCC AR5",
+   "d": 5,
+   "q": {
+    "en": "In the IPCC Fifth Assessment framework used for Indian agriculture, climate risk arises from the interaction of",
+    "bn": "ভারতীয় কৃষিতে ব্যবহৃত IPCC পঞ্চম মূল্যায়ন কাঠামোয় জলবায়ু ঝুঁকি কোনগুলোর পারস্পরিক ক্রিয়ায় তৈরি হয়?"
+   },
+   "o": [
+    "hazard, exposure and vulnerability",
+    "rainfall, soil type and crop variety",
+    "price, credit and insurance cover",
+    "sensitivity, income and irrigation"
+   ],
+   "obn": [
+    "বিপদ (hazard), উন্মুক্ততা (exposure) ও দুর্বলতা (vulnerability)",
+    "বৃষ্টি, মাটির ধরন ও ফসলের জাত",
+    "দাম, ঋণ ও বিমা সুরক্ষা",
+    "সংবেদনশীলতা, আয় ও সেচ"
+   ],
+   "why": {
+    "en": "AR5 treats vulnerability, exposure and hazard as the three parts that make risk.",
+    "bn": "AR5-এ দুর্বলতা, উন্মুক্ততা ও বিপদ এই তিনটি মিলে ঝুঁকি তৈরি করে।"
+   },
+   "src": "https://www.icar-crida.res.in/assets_c/img/Books/Atlas%20climate%20change%20Aug%202020.pdf"
+  },
+  {
+   "k": "ags-045",
+   "c": "Greenhouse gas mainly linked to farm soils",
+   "d": 3,
+   "q": {
+    "en": "Which of these greenhouse gases is emitted during agricultural activities and contains nitrogen?",
+    "bn": "কৃষিকাজের সময় নির্গত কোন গ্রিনহাউস গ্যাসে নাইট্রোজেন আছে?"
+   },
+   "o": [
+    "Nitrous oxide",
+    "Methane",
+    "Sulphur hexafluoride",
+    "Water vapour"
+   ],
+   "obn": [
+    "নাইট্রাস অক্সাইড",
+    "মিথেন",
+    "সালফার হেক্সাফ্লুরাইড",
+    "জলীয় বাষ্প"
+   ],
+   "why": {
+    "en": "Nitrous oxide (N2O) comes from agricultural and land use activities, among other sources.",
+    "bn": "নাইট্রাস অক্সাইড (N2O) অন্য উৎসের পাশাপাশি কৃষি ও জমি ব্যবহার থেকেও আসে।"
+   },
+   "src": "https://www.epa.gov/ghgemissions/overview-greenhouse-gases"
+  },
+  {
+   "k": "ags-046",
+   "c": "Method that adapts variety by choosing many similar plants",
+   "d": 3,
+   "q": {
+    "en": "A breeder picks many good-looking plants from a mixed population and mixes their seed to raise the next crop. This method is",
+    "bn": "একজন প্রজননবিদ মিশ্র গাছের দল থেকে অনেকগুলো ভালো গাছ বেছে তাদের বীজ একসঙ্গে মিশিয়ে পরের ফসল করলেন। এই পদ্ধতি হল"
+   },
+   "o": [
+    "mass selection",
+    "pure line selection",
+    "backcross breeding",
+    "mutation breeding"
+   ],
+   "obn": [
+    "গণ নির্বাচন (mass selection)",
+    "বিশুদ্ধ লাইন নির্বাচন",
+    "ব্যাকক্রস প্রজনন",
+    "মিউটেশন প্রজনন"
+   ],
+   "why": {
+    "en": "Mass selection uses the mixed seed of many selected plants. Pure line selection starts from one self-pollinated plant.",
+    "bn": "গণ নির্বাচনে বাছাই করা বহু গাছের বীজ মেশানো হয়। বিশুদ্ধ লাইন শুরু হয় একটি স্বপরাগী গাছ থেকে।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR212/lec05.pdf"
+  },
+  {
+   "k": "ags-047",
+   "c": "Parent method of semi-dwarf wheats from Mexico",
+   "d": 4,
+   "q": {
+    "en": "Sonora 64 and Lerma Rojo 64 wheats came into Indian breeding from Mexico. This way of crop improvement is called",
+    "bn": "Sonora 64 ও Lerma Rojo 64 গম মেক্সিকো থেকে ভারতের প্রজনন কর্মসূচিতে আসে। ফসল উন্নয়নের এই উপায়কে কী বলে?"
+   },
+   "o": [
+    "plant introduction",
+    "pure line selection",
+    "mutation breeding",
+    "mass selection"
+   ],
+   "obn": [
+    "উদ্ভিদ প্রবর্তন (plant introduction)",
+    "বিশুদ্ধ লাইন নির্বাচন",
+    "মিউটেশন প্রজনন",
+    "গণ নির্বাচন"
+   ],
+   "why": {
+    "en": "Bringing a variety from another country or region is plant introduction.",
+    "bn": "অন্য দেশ বা অঞ্চল থেকে জাত এনে ব্যবহার করা হল উদ্ভিদ প্রবর্তন।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR212/lec04.pdf"
+  },
+  {
+   "k": "ags-048",
+   "c": "Definition of multiline variety",
+   "d": 5,
+   "q": {
+    "en": "A multiline variety is a mixture of lines that are",
+    "bn": "মাল্টিলাইন (multiline) জাত হল এমন লাইনের মিশ্রণ যেগুলো"
+   },
+   "o": [
+    "alike in looks but differ in resistance genes",
+    "different in looks but identical in genes",
+    "all hybrids between two unrelated species",
+    "clones grown from one tissue culture plant"
+   ],
+   "obn": [
+    "দেখতে এক, কিন্তু প্রতিরোধের জিনে আলাদা",
+    "দেখতে আলাদা, কিন্তু জিনে হুবহু এক",
+    "দুই অসম্পর্কিত প্রজাতির সংকর",
+    "একটি টিস্যু কালচার গাছের ক্লোন"
+   ],
+   "why": {
+    "en": "The lines look the same but each resists a different race of a disease.",
+    "bn": "লাইনগুলো দেখতে এক, কিন্তু প্রতিটি রোগের আলাদা রেসের বিরুদ্ধে প্রতিরোধী।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR212/lec04.pdf"
+  },
+  {
+   "k": "ags-049",
+   "c": "Meaning of heterosis",
+   "d": 1,
+   "q": {
+    "en": "Heterosis (hybrid vigour) means that the hybrid",
+    "bn": "হেটেরোসিস (hybrid vigour) বলতে বোঝায় সংকর গাছটি"
+   },
+   "o": [
+    "does better than its parents",
+    "is always unable to make seed",
+    "looks exactly like the female parent",
+    "has half as many genes as a parent"
+   ],
+   "obn": [
+    "বাবা-মা গাছের চেয়ে ভালো ফল দেয়",
+    "কখনও বীজ তৈরি করতে পারে না",
+    "হুবহু স্ত্রী-জনিতার মতো দেখায়",
+    "জনিতার অর্ধেক জিন বহন করে"
+   ],
+   "why": {
+    "en": "Hybrid vigour is superiority of the F1 over its parents, for example in yield.",
+    "bn": "F1 সংকর যখন ফলন ইত্যাদিতে জনিতাদের ছাড়িয়ে যায়, তাকে সংকর তেজ বলে।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR212/lec05.pdf"
+  },
+  {
+   "k": "ags-050",
+   "c": "Cross pattern of a double cross hybrid",
+   "d": 3,
+   "q": {
+    "en": "A, B, C and D are inbred lines of maize. Which cross gives a double cross hybrid?",
+    "bn": "A, B, C ও D ভুট্টার ইনব্রিড লাইন। কোন সংকরায়ণে ডাবল ক্রস হাইব্রিড পাওয়া যায়?"
+   },
+   "o": [
+    "(A x B) x (C x D)",
+    "(A x B) x C",
+    "A x B",
+    "(A x A) x B"
+   ],
+   "why": {
+    "en": "A double cross is a cross between two single cross hybrids.",
+    "bn": "দুটি সিঙ্গল ক্রস হাইব্রিডের সংকরায়ণই ডাবল ক্রস।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR112/lec08.html"
+  },
+  {
+   "k": "ags-051",
+   "c": "Detasseling in maize hybrid seed",
+   "d": 2,
+   "q": {
+    "en": "In maize hybrid seed production, why is the tassel removed from the female parent rows?",
+    "bn": "ভুট্টার হাইব্রিড বীজ উৎপাদনে স্ত্রী-জনিতার সারি থেকে পুরুষ মঞ্জরি (tassel) কেন তুলে ফেলা হয়?"
+   },
+   "o": [
+    "To stop the plant pollinating itself",
+    "To make the cob ripen much faster",
+    "To save the plant from leaf blight",
+    "To reduce the need for irrigation"
+   ],
+   "obn": [
+    "গাছের নিজের পরাগে পরাগযোগ আটকাতে",
+    "মোচা অনেক তাড়াতাড়ি পাকাতে",
+    "পাতা ঝলসা রোগ থেকে বাঁচাতে",
+    "সেচের প্রয়োজন কমাতে"
+   ],
+   "why": {
+    "en": "Without its tassel, the female row receives pollen only from the chosen male line.",
+    "bn": "পুরুষ মঞ্জরি না থাকলে স্ত্রী সারিতে কেবল বাছাই করা পুরুষ লাইনের পরাগ পড়ে।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR112/lec08.html"
+  },
+  {
+   "k": "ags-052",
+   "c": "How induced mutations are produced",
+   "d": 2,
+   "q": {
+    "en": "In mutation breeding, new variation is created by",
+    "bn": "মিউটেশন প্রজননে নতুন বৈচিত্র্য কীভাবে তৈরি করা হয়?"
+   },
+   "o": [
+    "treating plant parts with mutagens",
+    "grafting a shoot on a rootstock",
+    "removing tassels from female rows",
+    "growing the crop under long isolation"
+   ],
+   "obn": [
+    "উদ্ভিদ অংশে মিউটাজেন প্রয়োগ করে",
+    "রুটস্টকের উপর কলম করে",
+    "স্ত্রী সারির পুরুষ মঞ্জরি তুলে",
+    "ফসলকে দীর্ঘদিন পৃথক করে চাষ করে"
+   ],
+   "why": {
+    "en": "Chemical or physical mutagens, such as gamma rays, cause changes and useful ones are selected.",
+    "bn": "রাসায়নিক বা ভৌত মিউটাজেন (যেমন গামা রশ্মি) পরিবর্তন ঘটায়, তার থেকে ভালোগুলো বাছা হয়।"
+   },
+   "src": "https://www.fao.org/4/y5160e/y5160e07.htm"
+  },
+  {
+   "k": "ags-053",
+   "c": "Weakness of conventional crossing",
+   "d": 3,
+   "q": {
+    "en": "Which is a limitation of conventional crossing between two parents?",
+    "bn": "দুই জনিতার প্রচলিত সংকরায়ণের একটি সীমাবদ্ধতা কোনটি?"
+   },
+   "o": [
+    "Bad traits can pass along with good ones",
+    "The progeny gets genes from one parent only",
+    "No testing of the progeny is ever needed",
+    "It cannot be used for any cereal crop"
+   ],
+   "obn": [
+    "ভালোর সঙ্গে খারাপ বৈশিষ্ট্যও চলে আসতে পারে",
+    "সন্তান কেবল এক জনিতার জিন পায়",
+    "সন্তান পরীক্ষা করার দরকারই হয় না",
+    "কোনো দানাশস্যে এটি ব্যবহার করা যায় না"
+   ],
+   "why": {
+    "en": "Each parent gives half the genes, so unwanted traits must be removed over many generations.",
+    "bn": "প্রত্যেক জনিতা অর্ধেক জিন দেয়, তাই অবাঞ্ছিত বৈশিষ্ট্য বহু প্রজন্ম ধরে বাদ দিতে হয়।"
+   },
+   "src": "https://www.fao.org/4/y5160e/y5160e07.htm"
+  },
+  {
+   "k": "ags-054",
+   "c": "Correct order of seed multiplication stages",
+   "d": 1,
+   "q": {
+    "en": "Which is the correct order of seed multiplication?",
+    "bn": "বীজ বৃদ্ধির সঠিক ক্রম কোনটি?"
+   },
+   "o": [
+    "Breeder, Foundation, Certified",
+    "Certified, Foundation, Breeder",
+    "Foundation, Breeder, Certified",
+    "Breeder, Certified, Foundation"
+   ],
+   "obn": [
+    "ব্রিডার, ফাউন্ডেশন, সার্টিফায়েড",
+    "সার্টিফায়েড, ফাউন্ডেশন, ব্রিডার",
+    "ফাউন্ডেশন, ব্রিডার, সার্টিফায়েড",
+    "ব্রিডার, সার্টিফায়েড, ফাউন্ডেশন"
+   ],
+   "why": {
+    "en": "Foundation seed comes from breeder seed, and certified seed comes from foundation seed.",
+    "bn": "ব্রিডার বীজ থেকে ফাউন্ডেশন বীজ, আর ফাউন্ডেশন বীজ থেকে সার্টিফায়েড বীজ হয়।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR112/lec06.html"
+  },
+  {
+   "k": "ags-055",
+   "c": "Tag colour of breeder seed",
+   "d": 2,
+   "q": {
+    "en": "What is the tag colour of breeder seed?",
+    "bn": "ব্রিডার বীজের ট্যাগের রং কী?"
+   },
+   "o": [
+    "Golden yellow",
+    "Light brown",
+    "Pale green",
+    "Bright red"
+   ],
+   "obn": [
+    "সোনালি হলুদ",
+    "হালকা বাদামি",
+    "ফিকে সবুজ",
+    "উজ্জ্বল লাল"
+   ],
+   "why": {
+    "en": "Breeder seed carries a golden yellow tag.",
+    "bn": "ব্রিডার বীজে সোনালি হলুদ ট্যাগ থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-056",
+   "c": "Tag colour of foundation seed",
+   "d": 2,
+   "q": {
+    "en": "A seed bag carries a white certification tag. Which class of seed is it?",
+    "bn": "একটি বীজের বস্তায় সাদা শংসাপত্র ট্যাগ আছে। এটি কোন শ্রেণির বীজ?"
+   },
+   "o": [
+    "Foundation seed",
+    "Certified seed",
+    "Breeder seed",
+    "Truthfully labelled seed"
+   ],
+   "obn": [
+    "ফাউন্ডেশন বীজ",
+    "সার্টিফায়েড বীজ",
+    "ব্রিডার বীজ",
+    "ট্রুথফুলি লেবেল্ড বীজ"
+   ],
+   "why": {
+    "en": "A white tag marks foundation seed, the class produced from breeder seed.",
+    "bn": "সাদা ট্যাগ ফাউন্ডেশন বীজের চিহ্ন; এই শ্রেণি ব্রিডার বীজ থেকে তৈরি হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-057",
+   "c": "Tag colour of certified seed",
+   "d": 1,
+   "q": {
+    "en": "Certified seed is identified by a tag of which colour?",
+    "bn": "সার্টিফায়েড বীজ কোন রঙের ট্যাগ দিয়ে চেনা যায়?"
+   },
+   "o": [
+    "Blue",
+    "White",
+    "Golden yellow",
+    "Red"
+   ],
+   "obn": [
+    "নীল",
+    "সাদা",
+    "সোনালি হলুদ",
+    "লাল"
+   ],
+   "why": {
+    "en": "The certification tag of certified seed is blue.",
+    "bn": "সার্টিফায়েড বীজের শংসাপত্র ট্যাগ নীল।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-058",
+   "c": "Tests for truthfully labelled seed",
+   "d": 3,
+   "q": {
+    "en": "Truthfully labelled (TFL) seed is different from certified seed because",
+    "bn": "ট্রুথফুলি লেবেল্ড (TFL) বীজ সার্টিফায়েড বীজ থেকে আলাদা কারণ"
+   },
+   "o": [
+    "it is not certified by the certification agency",
+    "it can be sold without any label at all",
+    "it must be produced only by the plant breeder",
+    "it carries a golden yellow certification tag"
+   ],
+   "obn": [
+    "এটি শংসায়ন সংস্থা দ্বারা শংসিত নয়",
+    "এটি কোনো লেবেল ছাড়াই বিক্রি করা যায়",
+    "এটি কেবল উদ্ভিদ প্রজননবিদই তৈরি করতে পারেন",
+    "এতে সোনালি হলুদ শংসাপত্র ট্যাগ থাকে"
+   ],
+   "why": {
+    "en": "TFL seed must be labelled, but certification is voluntary. It is tested for physical purity and germination.",
+    "bn": "TFL বীজে লেবেল বাধ্যতামূলক, কিন্তু শংসায়ন ঐচ্ছিক। ভৌত বিশুদ্ধতা ও অঙ্কুরোদ্গম পরীক্ষা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-059",
+   "c": "Purpose of isolation distance",
+   "d": 2,
+   "q": {
+    "en": "Why is an isolation distance kept around a seed crop?",
+    "bn": "বীজ ফসলের চারপাশে পৃথকীকরণ দূরত্ব (isolation distance) কেন রাখা হয়?"
+   },
+   "o": [
+    "To prevent unwanted cross pollination",
+    "To give each plant more fertilizer",
+    "To make harvesting by machine easy",
+    "To lower the moisture in the seed"
+   ],
+   "obn": [
+    "অবাঞ্ছিত পরপরাগযোগ আটকাতে",
+    "প্রতি গাছকে বেশি সার দিতে",
+    "যন্ত্রে ফসল কাটা সহজ করতে",
+    "বীজের আর্দ্রতা কমাতে"
+   ],
+   "why": {
+    "en": "Distance from other varieties of the same crop protects genetic purity.",
+    "bn": "একই ফসলের অন্য জাত থেকে দূরত্ব রাখলে জিনগত বিশুদ্ধতা বজায় থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-060",
+   "c": "Which crop needs longest isolation",
+   "d": 4,
+   "q": {
+    "en": "For seed production, which of these crops needs the longest isolation distance?",
+    "bn": "বীজ উৎপাদনে নিচের কোন ফসলে সবচেয়ে বেশি পৃথকীকরণ দূরত্ব লাগে?"
+   },
+   "o": [
+    "Maize",
+    "Paddy",
+    "Wheat",
+    "Groundnut"
+   ],
+   "obn": [
+    "ভুট্টা",
+    "ধান",
+    "গম",
+    "চিনাবাদাম"
+   ],
+   "why": {
+    "en": "Maize is cross-pollinated by wind and needs hundreds of metres. The others are self-pollinated and need only a few metres.",
+    "bn": "ভুট্টা বাতাসে পরপরাগী, তাই শত শত মিটার লাগে। বাকিগুলো স্বপরাগী, কয়েক মিটারই যথেষ্ট।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-061",
+   "c": "Meaning of rouging",
+   "d": 2,
+   "q": {
+    "en": "In seed production, 'rouging' means",
+    "bn": "বীজ উৎপাদনে 'রোগিং' (rouging) মানে"
+   },
+   "o": [
+    "removing off-type and unwanted plants",
+    "drying the seed before it is stored",
+    "coating the seed with a fungicide",
+    "cutting the male flowers of the crop"
+   ],
+   "obn": [
+    "ভিন্ন ধরনের ও অবাঞ্ছিত গাছ তুলে ফেলা",
+    "গুদামে রাখার আগে বীজ শুকানো",
+    "বীজে ছত্রাকনাশক মাখানো",
+    "ফসলের পুরুষ ফুল কেটে ফেলা"
+   ],
+   "why": {
+    "en": "Off-types should be removed before flowering to keep the seed pure.",
+    "bn": "বীজ বিশুদ্ধ রাখতে ফুল আসার আগেই ভিন্ন গাছ তুলে ফেলা উচিত।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-062",
+   "c": "Seed multiplication ratio calculation",
+   "d": 4,
+   "q": {
+    "en": "Seed multiplication ratio (SMR) is seed yield divided by seed rate. If the yield is 2000 kg/ha and the seed rate is 50 kg/ha, the SMR is",
+    "bn": "বীজ গুণন অনুপাত (SMR) = বীজের ফলন / বীজের হার। ফলন হেক্টরে 2000 কেজি ও বীজের হার 50 কেজি হলে SMR কত?"
+   },
+   "o": [
+    "1 : 40",
+    "1 : 25",
+    "1 : 100",
+    "1 : 4"
+   ],
+   "why": {
+    "en": "2000 / 50 = 40, so one part of seed gives 40 parts.",
+    "bn": "2000 / 50 = 40, অর্থাৎ এক ভাগ বীজ থেকে 40 ভাগ পাওয়া যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-063",
+   "c": "Meaning of seed replacement rate",
+   "d": 3,
+   "q": {
+    "en": "Seed replacement rate tells us",
+    "bn": "বীজ প্রতিস্থাপন হার (seed replacement rate) আমাদের কী জানায়?"
+   },
+   "o": [
+    "share of area sown with quality seed, not farm-saved",
+    "number of seeds obtained from each single seed that is sown",
+    "percentage of seeds that germinate in a laboratory test",
+    "share of the stored seed that is lost to insects and fungi"
+   ],
+   "obn": [
+    "নিজের রাখা বীজের বদলে গুণমানের বীজে বোনা এলাকার ভাগ",
+    "একটি বীজ বুনে কতগুলো বীজ মেলে",
+    "পরীক্ষায় কত শতাংশ বীজ অঙ্কুরিত হয়",
+    "গুদামে পোকা ও ছত্রাকে নষ্ট হওয়া বীজের ভাগ"
+   ],
+   "why": {
+    "en": "It shows how far farmers use certified or quality seed in place of their own saved seed.",
+    "bn": "চাষিরা নিজের রাখা বীজের জায়গায় কতটা শংসিত বা গুণমানের বীজ ব্যবহার করছেন তা বোঝায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-064",
+   "c": "Method to break hard seed coat dormancy",
+   "d": 3,
+   "q": {
+    "en": "Seeds with a hard coat are rubbed with sand paper so that they can germinate. This is called",
+    "bn": "শক্ত খোসার বীজ অঙ্কুরিত করতে শিরিষ কাগজে ঘষা হল। একে কী বলে?"
+   },
+   "o": [
+    "scarification",
+    "stratification",
+    "leaching",
+    "emasculation"
+   ],
+   "obn": [
+    "স্ক্যারিফিকেশন (scarification)",
+    "স্ট্র্যাটিফিকেশন",
+    "লিচিং",
+    "ইমাস্কুলেশন"
+   ],
+   "why": {
+    "en": "Scarification breaks the hard seed coat. Stratification is a low temperature treatment.",
+    "bn": "স্ক্যারিফিকেশনে শক্ত খোসা ভাঙা হয়। স্ট্র্যাটিফিকেশন হল কম তাপমাত্রার প্রয়োগ।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-065",
+   "c": "Minimum seeds for germination test",
+   "d": 4,
+   "q": {
+    "en": "In a standard seed germination test, what is the minimum number of pure seeds used?",
+    "bn": "প্রমাণ অঙ্কুরোদ্গম পরীক্ষায় অন্তত কতগুলো বিশুদ্ধ বীজ ব্যবহার করা হয়?"
+   },
+   "o": [
+    "400",
+    "50",
+    "100",
+    "1000"
+   ],
+   "why": {
+    "en": "At least 400 seeds are tested in replicates, for example four sets of 100.",
+    "bn": "অন্তত 400 বীজ কয়েক ভাগে পরীক্ষা করা হয়, যেমন 100টি করে চার ভাগ।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/seed%20tech%20agri%20index/Seed_seedtesting.html"
+  },
+  {
+   "k": "ags-066",
+   "c": "What is not pure seed component in purity analysis",
+   "d": 3,
+   "q": {
+    "en": "In purity analysis of a seed sample, stones, sand and empty husks are counted as",
+    "bn": "বীজের বিশুদ্ধতা বিশ্লেষণে পাথর, বালি ও ফাঁকা তুষকে কী ধরা হয়?"
+   },
+   "o": [
+    "inert matter",
+    "pure seed",
+    "weed seed",
+    "other crop seed"
+   ],
+   "obn": [
+    "জড় পদার্থ (inert matter)",
+    "বিশুদ্ধ বীজ",
+    "আগাছার বীজ",
+    "অন্য ফসলের বীজ"
+   ],
+   "why": {
+    "en": "A sample is split into pure seed, other crop seed, weed seed and inert matter.",
+    "bn": "নমুনাকে বিশুদ্ধ বীজ, অন্য ফসলের বীজ, আগাছার বীজ ও জড় পদার্থে ভাগ করা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/seed%20tech%20agri%20index/Seed_seedtesting.html"
+  },
+  {
+   "k": "ags-067",
+   "c": "Pair matching of dormancy treatment",
+   "d": 4,
+   "q": {
+    "en": "Which seed dormancy treatment is correctly matched with its method?",
+    "bn": "বীজের সুপ্তাবস্থা কাটানোর কোন উপায়টি ঠিক পদ্ধতির সঙ্গে মেলানো?"
+   },
+   "o": [
+    "Stratification - low temperature treatment",
+    "Scarification - soaking in salt solution",
+    "Leaching - rubbing with sand paper",
+    "Light treatment - removal of seed coat"
+   ],
+   "obn": [
+    "স্ট্র্যাটিফিকেশন - কম তাপমাত্রার প্রয়োগ",
+    "স্ক্যারিফিকেশন - লবণ জলে ভেজানো",
+    "লিচিং - শিরিষ কাগজে ঘষা",
+    "আলো প্রয়োগ - বীজের খোসা ছাড়ানো"
+   ],
+   "why": {
+    "en": "Stratification uses about 0-5 degrees C. Leaching is soaking in water to remove inhibitors.",
+    "bn": "স্ট্র্যাটিফিকেশনে প্রায় 0-5 ডিগ্রি সে. ব্যবহার হয়। লিচিং হল জলে ভিজিয়ে বাধাদায়ক রাসায়নিক সরানো।"
+   },
+   "src": "https://agritech.tnau.ac.in/seed_certification/pdf/A%20Manual%20on%20Seed%20Production%20and%20Certification.pdf"
+  },
+  {
+   "k": "ags-068",
+   "c": "Meaning of totipotency",
+   "d": 2,
+   "q": {
+    "en": "The ability of a single plant cell to grow into a whole plant is called",
+    "bn": "একটি উদ্ভিদ কোষ থেকে পুরো গাছ তৈরি হওয়ার ক্ষমতাকে কী বলে?"
+   },
+   "o": [
+    "totipotency",
+    "heterosis",
+    "dormancy",
+    "apomixis"
+   ],
+   "obn": [
+    "টোটিপোটেন্সি (totipotency)",
+    "হেটেরোসিস",
+    "সুপ্তাবস্থা",
+    "অ্যাপোমিক্সিস"
+   ],
+   "why": {
+    "en": "Totipotency is the basis of plant tissue culture.",
+    "bn": "টোটিপোটেন্সিই উদ্ভিদ টিস্যু কালচারের ভিত্তি।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR311/lec04.pdf"
+  },
+  {
+   "k": "ags-069",
+   "c": "Meaning of callus",
+   "d": 2,
+   "q": {
+    "en": "In tissue culture, an unorganised mass of dividing cells is called",
+    "bn": "টিস্যু কালচারে বিভাজিত হতে থাকা কোষের এলোমেলো পিণ্ডকে কী বলে?"
+   },
+   "o": [
+    "callus",
+    "explant",
+    "scion",
+    "tassel"
+   ],
+   "obn": [
+    "ক্যালাস (callus)",
+    "এক্সপ্ল্যান্ট",
+    "সায়ন",
+    "মঞ্জরি"
+   ],
+   "why": {
+    "en": "When cells divide without forming organs, the mass is called callus.",
+    "bn": "অঙ্গ তৈরি না করে কোষ বিভাজিত হলে যে পিণ্ড হয় তাকে ক্যালাস বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/bio-tech/biotech_tc_notes.html"
+  },
+  {
+   "k": "ags-070",
+   "c": "Meaning of explant",
+   "d": 1,
+   "q": {
+    "en": "What is an explant in tissue culture?",
+    "bn": "টিস্যু কালচারে এক্সপ্ল্যান্ট (explant) কী?"
+   },
+   "o": [
+    "The plant piece first put into culture",
+    "The liquid food given to the culture",
+    "The glass room where plants harden",
+    "The chemical used to kill microbes"
+   ],
+   "obn": [
+    "প্রথমে কালচারে রাখা গাছের টুকরো",
+    "কালচারে দেওয়া তরল খাদ্য",
+    "গাছ শক্তপোক্ত করার কাচের ঘর",
+    "জীবাণু মারার রাসায়নিক"
+   ],
+   "why": {
+    "en": "The explant is the starting piece, such as a shoot tip, bud or leaf.",
+    "bn": "এক্সপ্ল্যান্ট হল শুরুর টুকরো, যেমন ডগা, কুঁড়ি বা পাতা।"
+   },
+   "src": "https://agritech.tnau.ac.in/bio-tech/biotech_tc_notes.html"
+  },
+  {
+   "k": "ags-071",
+   "c": "Culture used to get virus free plants",
+   "d": 3,
+   "q": {
+    "en": "A nursery wants virus-free plants from an infected mother plant. Which explant is most suitable?",
+    "bn": "একটি নার্সারি আক্রান্ত মাতৃগাছ থেকে ভাইরাসমুক্ত চারা চায়। কোন এক্সপ্ল্যান্ট সবচেয়ে উপযুক্ত?"
+   },
+   "o": [
+    "Very small shoot tip",
+    "Old woody stem",
+    "Mature leaf blade",
+    "Ripe fruit skin"
+   ],
+   "obn": [
+    "খুব ছোট বিটপ অগ্রভাগ (shoot tip)",
+    "পুরনো কাষ্ঠল কাণ্ড",
+    "পরিণত পাতার ফলক",
+    "পাকা ফলের খোসা"
+   ],
+   "why": {
+    "en": "Meristem or very small shoot tip culture is used to remove viruses.",
+    "bn": "ভাইরাস সরাতে মেরিস্টেম বা খুব ছোট ডগার কালচার করা হয়।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR311/lec07.pdf"
+  },
+  {
+   "k": "ags-072",
+   "c": "Haploid production technique",
+   "d": 4,
+   "q": {
+    "en": "Which culture technique is mainly used to produce haploid plants?",
+    "bn": "হ্যাপ্লয়েড গাছ তৈরিতে প্রধানত কোন কালচার পদ্ধতি ব্যবহার হয়?"
+   },
+   "o": [
+    "Anther culture",
+    "Root tip culture",
+    "Embryo rescue",
+    "Protoplast fusion"
+   ],
+   "obn": [
+    "পরাগধানী কালচার (anther culture)",
+    "মূলাগ্র কালচার",
+    "ভ্রূণ উদ্ধার",
+    "প্রোটোপ্লাস্ট সংযোজন"
+   ],
+   "why": {
+    "en": "Anther or pollen culture gives plants with half the chromosome number.",
+    "bn": "পরাগধানী বা পরাগরেণু কালচারে অর্ধেক ক্রোমোজোম সংখ্যার গাছ পাওয়া যায়।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR311/lec08.pdf"
+  },
+  {
+   "k": "ags-073",
+   "c": "Somaclonal variation",
+   "d": 3,
+   "q": {
+    "en": "Genetic differences seen among plants regenerated from tissue culture are called",
+    "bn": "টিস্যু কালচার থেকে পাওয়া গাছগুলোর মধ্যে যে জিনগত পার্থক্য দেখা যায় তাকে কী বলে?"
+   },
+   "o": [
+    "somaclonal variation",
+    "hybrid vigour",
+    "genetic drift",
+    "cross protection"
+   ],
+   "obn": [
+    "সোমাক্লোনাল বৈচিত্র্য",
+    "সংকর তেজ",
+    "জেনেটিক ড্রিফট",
+    "ক্রস প্রোটেকশন"
+   ],
+   "why": {
+    "en": "Plants from tissue culture are called somaclones, and variation among them is somaclonal variation.",
+    "bn": "টিস্যু কালচারজাত গাছকে সোমাক্লোন বলে, তাদের পার্থক্যই সোমাক্লোনাল বৈচিত্র্য।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR311/lec15.pdf"
+  },
+  {
+   "k": "ags-074",
+   "c": "Hardening stage of micropropagation",
+   "d": 4,
+   "q": {
+    "en": "Tissue-cultured plantlets are slowly shifted from very humid culture conditions to the field. Why?",
+    "bn": "টিস্যু কালচারের চারা খুব আর্দ্র পরিবেশ থেকে ধীরে ধীরে মাঠে আনা হয় কেন?"
+   },
+   "o": [
+    "They control water loss poorly at first",
+    "They cannot make roots after planting",
+    "They carry many viruses from the medium",
+    "They lose their genes in bright light"
+   ],
+   "obn": [
+    "শুরুতে তারা জলক্ষয় ভালো আটকাতে পারে না",
+    "রোয়ার পর তাদের শিকড় হতেই পারে না",
+    "মাধ্যম থেকে তারা অনেক ভাইরাস বয়ে আনে",
+    "উজ্জ্বল আলোয় তাদের জিন হারিয়ে যায়"
+   ],
+   "why": {
+    "en": "This gradual acclimatisation (hardening) lets them adjust and survive in the field.",
+    "bn": "এই ধীরে অভ্যস্ত করা (hardening) তাদের মাঠে মানিয়ে বাঁচতে সাহায্য করে।"
+   },
+   "src": "http://eagri.org/eagri50/GPBR311/lec07.pdf"
+  },
+  {
+   "k": "ags-075",
+   "c": "Meaning of layering",
+   "d": 2,
+   "q": {
+    "en": "Roots are made to form on a branch while it is still attached to the mother plant. Then it is cut off and planted. This is",
+    "bn": "মাতৃগাছে লেগে থাকা অবস্থাতেই ডালে শিকড় গজানো হল, পরে কেটে লাগানো হল। এটি"
+   },
+   "o": [
+    "layering",
+    "cutting",
+    "budding",
+    "seed sowing"
+   ],
+   "obn": [
+    "দাবা কলম (layering)",
+    "শাখা কলম (cutting)",
+    "চোখ কলম (budding)",
+    "বীজ বপন"
+   ],
+   "why": {
+    "en": "In layering the stem roots before it is separated. A cutting is separated first and roots later.",
+    "bn": "দাবা কলমে আলাদা করার আগেই শিকড় হয়। কাটিংয়ে আগে আলাদা করা হয়, শিকড় হয় পরে।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_nursery%20techniques.html"
+  },
+  {
+   "k": "ags-076",
+   "c": "Banana propagation part",
+   "d": 2,
+   "q": {
+    "en": "Banana is commonly multiplied by",
+    "bn": "কলার বংশবিস্তার সাধারণত করা হয়"
+   },
+   "o": [
+    "suckers",
+    "runners",
+    "leaf cuttings",
+    "root grafting"
+   ],
+   "obn": [
+    "তেউড় (sucker) দিয়ে",
+    "রানার দিয়ে",
+    "পাতা কাটিং দিয়ে",
+    "শিকড় কলম দিয়ে"
+   ],
+   "why": {
+    "en": "Banana is raised from suckers. Strawberry is raised from runners.",
+    "bn": "কলা হয় তেউড় থেকে। স্ট্রবেরি হয় রানার থেকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_nursery%20techniques.html"
+  },
+  {
+   "k": "ags-077",
+   "c": "Common form of budding",
+   "d": 3,
+   "q": {
+    "en": "'Shield budding' is another name commonly used for",
+    "bn": "'শিল্ড বাডিং' (shield budding) সাধারণত কোনটির আর এক নাম?"
+   },
+   "o": [
+    "T budding",
+    "cleft grafting",
+    "side grafting",
+    "inarching"
+   ],
+   "obn": [
+    "টি-বাডিং (T budding)",
+    "ক্লেফট গ্রাফটিং",
+    "সাইড গ্রাফটিং",
+    "ইনার্চিং"
+   ],
+   "why": {
+    "en": "T budding is also called shield budding: one bud is fixed into a T-shaped cut.",
+    "bn": "টি-বাডিংকে শিল্ড বাডিংও বলে: T আকারের কাটা জায়গায় একটি কুঁড়ি বসানো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_nursery%20techniques.html"
+  },
+  {
+   "k": "ags-078",
+   "c": "Which is a grafting method not other propagation",
+   "d": 4,
+   "q": {
+    "en": "Which of these is a method of grafting?",
+    "bn": "নিচের কোনটি জোড় কলম (grafting)-এর একটি পদ্ধতি?"
+   },
+   "o": [
+    "Inarching",
+    "Division",
+    "Separation",
+    "Stratification"
+   ],
+   "obn": [
+    "ইনার্চিং (inarching)",
+    "বিভাজন (division)",
+    "পৃথকীকরণ (separation)",
+    "স্ট্র্যাটিফিকেশন"
+   ],
+   "why": {
+    "en": "Inarching joins a scion still on its mother plant to a rootstock.",
+    "bn": "ইনার্চিংয়ে মাতৃগাছে থাকা ডালকে রুটস্টকের সঙ্গে জোড়া হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/horticulture/horti_nursery%20techniques.html"
+  },
+  {
+   "k": "ags-079",
+   "c": "Rice blast leaf sign",
+   "d": 2,
+   "q": {
+    "en": "Rice leaves show spindle-shaped spots with a grey centre and dark brown margin. Which disease is it?",
+    "bn": "ধানের পাতায় মাকু আকৃতির দাগ, মাঝখান ধূসর ও কিনারা গাঢ় বাদামি। এটি কোন রোগ?"
+   },
+   "o": [
+    "Blast",
+    "Brown spot",
+    "Bakanae",
+    "Tungro"
+   ],
+   "obn": [
+    "ব্লাস্ট (ঝলসা)",
+    "বাদামি দাগ",
+    "বাকানে",
+    "টুংরো"
+   ],
+   "why": {
+    "en": "Spindle-shaped spots are the typical sign of rice blast, a fungal disease.",
+    "bn": "মাকু আকৃতির দাগ ধানের ব্লাস্টের বৈশিষ্ট্য; এটি ছত্রাকজনিত।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_1.html"
+  },
+  {
+   "k": "ags-080",
+   "c": "Kresek phase disease",
+   "d": 3,
+   "q": {
+    "en": "'Kresek', a wilting of young rice seedlings after transplanting, is a phase of",
+    "bn": "রোয়ার পর কচি ধানচারার ঢলে পড়া 'ক্রেসেক' (kresek) কোন রোগের একটি দশা?"
+   },
+   "o": [
+    "bacterial leaf blight",
+    "rice blast disease",
+    "sheath rot disease",
+    "false smut disease"
+   ],
+   "obn": [
+    "ব্যাকটেরিয়াজনিত পাতা ধসা",
+    "ধানের ব্লাস্ট রোগ",
+    "ধানের খোল পচা রোগ",
+    "ভুয়ো ঝুল (false smut) রোগ"
+   ],
+   "why": {
+    "en": "Bacterial leaf blight, caused by Xanthomonas, has leaf blight, kresek and pale yellow leaf phases.",
+    "bn": "Xanthomonas ঘটিত এই রোগে পাতা ধসা, ক্রেসেক ও ফ্যাকাশে হলুদ পাতা এই তিন দশা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_3.html"
+  },
+  {
+   "k": "ags-081",
+   "c": "Vector of rice tungro",
+   "d": 3,
+   "q": {
+    "en": "Rice tungro virus is spread mainly by the",
+    "bn": "ধানের টুংরো ভাইরাস প্রধানত ছড়ায়"
+   },
+   "o": [
+    "green leafhopper",
+    "yellow stem borer",
+    "rice gall midge",
+    "rice earhead bug"
+   ],
+   "obn": [
+    "সবুজ পাতা ফড়িং (green leafhopper)",
+    "হলুদ মাজরা পোকা",
+    "ধানের গল মিজ",
+    "ধানের গন্ধী পোকা"
+   ],
+   "why": {
+    "en": "The green leafhopper carries the tungro viruses. Plants become stunted and yellow-orange.",
+    "bn": "সবুজ পাতা ফড়িং টুংরো ভাইরাস বহন করে। গাছ বেঁটে ও হলুদ-কমলা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_24.html"
+  },
+  {
+   "k": "ags-082",
+   "c": "Bakanae symptom",
+   "d": 3,
+   "q": {
+    "en": "In a nursery some rice seedlings are much taller, thin and yellowish green. Which disease is likely?",
+    "bn": "বীজতলায় কিছু ধানচারা অন্যদের চেয়ে অনেক লম্বা, সরু ও হলদে সবুজ। কোন রোগ হওয়ার সম্ভাবনা?"
+   },
+   "o": [
+    "Bakanae",
+    "Sheath blight",
+    "Brown spot",
+    "Grassy stunt"
+   ],
+   "obn": [
+    "বাকানে",
+    "খোল ধসা",
+    "বাদামি দাগ",
+    "গ্রাসি স্টান্ট"
+   ],
+   "why": {
+    "en": "Bakanae (foot rot) is a seed-borne fungal disease that makes plants grow abnormally tall. Seed treatment helps.",
+    "bn": "বাকানে বীজবাহিত ছত্রাক রোগ, এতে গাছ অস্বাভাবিক লম্বা হয়। বীজ শোধন কাজে দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_9.html"
+  },
+  {
+   "k": "ags-083",
+   "c": "Sheath blight pathogen",
+   "d": 4,
+   "q": {
+    "en": "Sheath blight of rice is caused by",
+    "bn": "ধানের খোল ধসা (sheath blight) রোগের কারণ"
+   },
+   "o": [
+    "Rhizoctonia solani",
+    "Sarocladium oryzae",
+    "Xanthomonas oryzae",
+    "Magnaporthe oryzae"
+   ],
+   "obn": [
+    "Rhizoctonia solani",
+    "Sarocladium oryzae",
+    "Xanthomonas oryzae",
+    "Magnaporthe oryzae"
+   ],
+   "why": {
+    "en": "Sheath blight is caused by the fungus Rhizoctonia solani. Spots start near the water level.",
+    "bn": "খোল ধসা Rhizoctonia solani ছত্রাকে হয়। দাগ জলের স্তরের কাছ থেকে শুরু হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_6.html"
+  },
+  {
+   "k": "ags-084",
+   "c": "False smut sign",
+   "d": 2,
+   "q": {
+    "en": "Some rice grains in a panicle have turned into velvety greenish balls. This is",
+    "bn": "ধানের শিষের কিছু দানা মখমলের মতো সবুজাভ গোলায় পরিণত হয়েছে। এটি"
+   },
+   "o": [
+    "false smut",
+    "blast",
+    "bacterial streak",
+    "stem rot"
+   ],
+   "obn": [
+    "ভুয়ো ঝুল রোগ (false smut)",
+    "ব্লাস্ট",
+    "ব্যাকটেরিয়াল স্ট্রিক",
+    "কাণ্ড পচা"
+   ],
+   "why": {
+    "en": "False smut turns single grains into spore balls. It is also called Lakshmi disease.",
+    "bn": "ভুয়ো ঝুলে আলাদা আলাদা দানা রেণুর গোলা হয়ে যায়। একে লক্ষ্মী রোগও বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_7.html"
+  },
+  {
+   "k": "ags-085",
+   "c": "Yellow rust appearance",
+   "d": 2,
+   "q": {
+    "en": "Yellow to orange pustules arranged in narrow stripes on wheat leaves show",
+    "bn": "গমের পাতায় সরু ডোরায় সাজানো হলুদ-কমলা ফোস্কা কোন রোগের লক্ষণ?"
+   },
+   "o": [
+    "stripe (yellow) rust",
+    "stem (black) rust",
+    "loose smut",
+    "powdery mildew"
+   ],
+   "obn": [
+    "হলুদ মরচে (stripe rust)",
+    "কাণ্ডের কালো মরচে",
+    "আলগা ঝুল (loose smut)",
+    "পাউডারি মিলডিউ"
+   ],
+   "why": {
+    "en": "Stripe rust, caused by Puccinia striiformis, forms pustules in stripes.",
+    "bn": "Puccinia striiformis ঘটিত হলুদ মরচে ডোরার আকারে ফোস্কা তৈরি করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_wheat_3.html"
+  },
+  {
+   "k": "ags-086",
+   "c": "Alternate host of stem rust",
+   "d": 5,
+   "q": {
+    "en": "Which plant is the alternate host of wheat stem rust fungus?",
+    "bn": "গমের কাণ্ড মরচে ছত্রাকের বিকল্প পোষক (alternate host) কোন উদ্ভিদ?"
+   },
+   "o": [
+    "Berberis",
+    "Thalictrum",
+    "Parthenium",
+    "Lantana"
+   ],
+   "obn": [
+    "বারবেরিস (Berberis)",
+    "থ্যালিকট্রাম (Thalictrum)",
+    "পার্থেনিয়াম",
+    "ল্যান্টানা"
+   ],
+   "why": {
+    "en": "Berberis is the alternate host of stem rust. Thalictrum is linked with leaf rust.",
+    "bn": "কাণ্ড মরচের বিকল্প পোষক বারবেরিস। থ্যালিকট্রাম পাতার মরচের সঙ্গে যুক্ত।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_wheat_2.html"
+  },
+  {
+   "k": "ags-087",
+   "c": "Loose smut of wheat management",
+   "d": 3,
+   "q": {
+    "en": "In loose smut of wheat, the ear is replaced by black spore powder. Which is the best control step before sowing?",
+    "bn": "গমের আলগা ঝুল রোগে শিষ কালো রেণু-গুঁড়োয় ভরে যায়। বোনার আগে সবচেয়ে ভালো দমন ব্যবস্থা কী?"
+   },
+   "o": [
+    "Seed treatment with a systemic fungicide",
+    "Spraying a weedicide on the seed bed",
+    "Applying extra nitrogen at sowing",
+    "Flooding the field for a week"
+   ],
+   "obn": [
+    "অন্তর্বাহী ছত্রাকনাশকে বীজ শোধন",
+    "বীজতলায় আগাছানাশক স্প্রে",
+    "বোনার সময় বাড়তি নাইট্রোজেন",
+    "এক সপ্তাহ জমি ডুবিয়ে রাখা"
+   ],
+   "why": {
+    "en": "Seed treatment, for example with Vitavax (carboxin), controls loose smut.",
+    "bn": "Vitavax (কার্বক্সিন)-এর মতো ওষুধে বীজ শোধন করলে আলগা ঝুল দমন হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_wheat_4.html"
+  },
+  {
+   "k": "ags-088",
+   "c": "Powdery mildew sign on wheat",
+   "d": 1,
+   "q": {
+    "en": "Greyish white powder-like growth on wheat leaves and stems is a sign of",
+    "bn": "গমের পাতা ও কাণ্ডে ধূসর সাদা গুঁড়োর মতো আস্তরণ কোন রোগের লক্ষণ?"
+   },
+   "o": [
+    "powdery mildew",
+    "leaf rust",
+    "loose smut",
+    "foot rot"
+   ],
+   "obn": [
+    "পাউডারি মিলডিউ",
+    "পাতার মরচে",
+    "আলগা ঝুল",
+    "গোড়া পচা"
+   ],
+   "why": {
+    "en": "Powdery mildew is named after this powdery growth. Wettable sulphur is one control.",
+    "bn": "এই গুঁড়ো আস্তরণের জন্যই নাম পাউডারি মিলডিউ। ভেজানো সালফার একটি দমন উপায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_wheat_5.html"
+  },
+  {
+   "k": "ags-089",
+   "c": "Maize downy mildew seed treatment",
+   "d": 4,
+   "q": {
+    "en": "Which seed treatment chemical is used against downy mildew of maize?",
+    "bn": "ভুট্টার ডাউনি মিলডিউ দমনে কোন রাসায়নিক দিয়ে বীজ শোধন করা হয়?"
+   },
+   "o": [
+    "Metalaxyl",
+    "Streptomycin",
+    "Glyphosate",
+    "Dimethoate"
+   ],
+   "obn": [
+    "মেটাল্যাক্সিল",
+    "স্ট্রেপ্টোমাইসিন",
+    "গ্লাইফোসেট",
+    "ডাইমিথোয়েট"
+   ],
+   "why": {
+    "en": "Metalaxyl acts on downy mildews. Glyphosate is a weedicide and dimethoate an insecticide.",
+    "bn": "মেটাল্যাক্সিল ডাউনি মিলডিউ-তে কাজ করে। গ্লাইফোসেট আগাছানাশক, ডাইমিথোয়েট কীটনাশক।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/maize_disease_new/maize_1.html"
+  },
+  {
+   "k": "ags-090",
+   "c": "Maize leaf blight lesion shape",
+   "d": 3,
+   "q": {
+    "en": "Long cigar-shaped grey-green to tan lesions on the lower leaves of maize indicate",
+    "bn": "ভুট্টার নিচের পাতায় লম্বা চুরুটের মতো ধূসর-সবুজ থেকে খয়েরি দাগ কোন রোগ বোঝায়?"
+   },
+   "o": [
+    "leaf blight",
+    "charcoal rot",
+    "common rust",
+    "downy mildew"
+   ],
+   "obn": [
+    "পাতা ধসা (leaf blight)",
+    "চারকোল রট",
+    "সাধারণ মরচে",
+    "ডাউনি মিলডিউ"
+   ],
+   "why": {
+    "en": "Leaf blight gives long cigar-shaped lesions. Rust gives small brown pustules.",
+    "bn": "পাতা ধসায় লম্বা চুরুটাকৃতি দাগ হয়। মরচেতে ছোট বাদামি ফোস্কা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/maize_disease_new/maize_2.html"
+  },
+  {
+   "k": "ags-091",
+   "c": "Red rot sign in sugarcane",
+   "d": 2,
+   "q": {
+    "en": "A split sugarcane stalk is red inside with white patches across it and smells like alcohol. The disease is",
+    "bn": "চেরা আখের ভেতর লাল, মাঝে মাঝে আড়াআড়ি সাদা ছোপ এবং মদের মতো গন্ধ। রোগটি"
+   },
+   "o": [
+    "red rot",
+    "smut",
+    "ratoon stunting",
+    "grassy shoot"
+   ],
+   "obn": [
+    "লাল পচা (red rot)",
+    "ঝুল (smut)",
+    "রেটুন স্টান্টিং",
+    "গ্রাসি শুট"
+   ],
+   "why": {
+    "en": "These are the classic signs of red rot, a fungal disease. Healthy setts and crop rotation help.",
+    "bn": "এগুলো ছত্রাকজনিত লাল পচার চেনা লক্ষণ। সুস্থ বীজখণ্ড ও শস্যাবর্তন কাজে দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html"
+  },
+  {
+   "k": "ags-092",
+   "c": "Smut whip in sugarcane",
+   "d": 2,
+   "q": {
+    "en": "A long black whip-like structure grows from the top of a sugarcane plant. Which disease is it?",
+    "bn": "আখ গাছের ডগা থেকে লম্বা কালো চাবুকের মতো অংশ বেরিয়েছে। এটি কোন রোগ?"
+   },
+   "o": [
+    "Smut",
+    "Red rot",
+    "Wilt",
+    "Sett rot"
+   ],
+   "obn": [
+    "ঝুল (smut)",
+    "লাল পচা",
+    "ঢলে পড়া (wilt)",
+    "বীজখণ্ড পচা"
+   ],
+   "why": {
+    "en": "The smut whip carries masses of black spores. Infected clumps are removed carefully.",
+    "bn": "স্মাটের চাবুকে প্রচুর কালো রেণু থাকে। আক্রান্ত ঝাড় সাবধানে তুলে ফেলা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d2.html"
+  },
+  {
+   "k": "ags-093",
+   "c": "Hot water treatment for ratoon stunting",
+   "d": 4,
+   "q": {
+    "en": "Ratoon stunting disease of sugarcane, caused by a bacterium, is best managed by treating setts with",
+    "bn": "ব্যাকটেরিয়াজনিত আখের রেটুন স্টান্টিং রোগ দমনে বীজখণ্ড কী দিয়ে শোধন করা সবচেয়ে ভালো?"
+   },
+   "o": [
+    "hot water at about 50 °C",
+    "cold water overnight",
+    "common salt solution",
+    "lime powder dusting"
+   ],
+   "obn": [
+    "প্রায় 50 °C গরম জলে",
+    "সারারাত ঠান্ডা জলে",
+    "লবণ জলে",
+    "চুনের গুঁড়ো ছড়িয়ে"
+   ],
+   "why": {
+    "en": "Hot water at about 50 °C for around two hours kills the pathogen inside the setts.",
+    "bn": "প্রায় 50 °C গরম জলে ঘণ্টা দুয়েক রাখলে বীজখণ্ডের ভেতরের রোগজীবাণু মরে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d5.html"
+  },
+  {
+   "k": "ags-094",
+   "c": "Grassy shoot disease sign",
+   "d": 3,
+   "q": {
+    "en": "Young sugarcane shows many thin, whitish tillers like a bunch of grass. The likely disease is",
+    "bn": "কচি আখে ঘাসের গোছার মতো অনেক সরু সাদাটে তেউড় দেখা যাচ্ছে। সম্ভাব্য রোগ"
+   },
+   "o": [
+    "grassy shoot",
+    "red rot",
+    "rust",
+    "sett rot"
+   ],
+   "obn": [
+    "গ্রাসি শুট",
+    "লাল পচা",
+    "মরচে",
+    "বীজখণ্ড পচা"
+   ],
+   "why": {
+    "en": "Grassy shoot is caused by phytoplasma (mycoplasma-like organisms) and spreads through setts and insects.",
+    "bn": "ফাইটোপ্লাজমা (মাইকোপ্লাজমা সদৃশ জীব) ঘটিত এই রোগ বীজখণ্ড ও পোকার মাধ্যমে ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d8.html"
+  },
+  {
+   "k": "ags-095",
+   "c": "Late blight pathogen of potato",
+   "d": 2,
+   "q": {
+    "en": "Late blight of potato is caused by",
+    "bn": "আলুর নাবি ধসা (late blight) রোগের কারণ"
+   },
+   "o": [
+    "Phytophthora infestans",
+    "Alternaria solani",
+    "Ralstonia solanacearum",
+    "Streptomyces scabies"
+   ],
+   "obn": [
+    "Phytophthora infestans",
+    "Alternaria solani",
+    "Ralstonia solanacearum",
+    "Streptomyces scabies"
+   ],
+   "why": {
+    "en": "Phytophthora infestans causes late blight. Alternaria solani causes early blight.",
+    "bn": "Phytophthora infestans থেকে নাবি ধসা হয়। Alternaria solani থেকে হয় জলদি ধসা।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_1.html"
+  },
+  {
+   "k": "ags-096",
+   "c": "Early blight concentric rings",
+   "d": 3,
+   "q": {
+    "en": "Brown-black angular or oval leaf spots with concentric rings on potato are typical of",
+    "bn": "আলুর পাতায় একের ভেতর এক বলয়যুক্ত বাদামি-কালো দাগ কোন রোগের বৈশিষ্ট্য?"
+   },
+   "o": [
+    "early blight",
+    "late blight",
+    "black scurf",
+    "soft rot"
+   ],
+   "obn": [
+    "জলদি ধসা (early blight)",
+    "নাবি ধসা",
+    "ব্ল্যাক স্কার্ফ",
+    "নরম পচা"
+   ],
+   "why": {
+    "en": "Early blight (Alternaria solani) spots show target-like rings.",
+    "bn": "Alternaria solani ঘটিত জলদি ধসার দাগে লক্ষ্যবস্তুর মতো বলয় থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_2.html"
+  },
+  {
+   "k": "ags-097",
+   "c": "Black scurf pathogen type",
+   "d": 4,
+   "q": {
+    "en": "Black specks of fungal sclerotia stuck on potato tubers are a sign of",
+    "bn": "আলুর কন্দের গায়ে ছত্রাকের স্ক্লেরোশিয়ার কালো দানা লেগে থাকা কোন রোগের লক্ষণ?"
+   },
+   "o": [
+    "black scurf",
+    "common scab",
+    "brown rot",
+    "late blight"
+   ],
+   "obn": [
+    "ব্ল্যাক স্কার্ফ",
+    "সাধারণ স্ক্যাব",
+    "বাদামি পচা",
+    "নাবি ধসা"
+   ],
+   "why": {
+    "en": "Black scurf is caused by Rhizoctonia solani. Its sclerotia on seed tubers spread the disease.",
+    "bn": "ব্ল্যাক স্কার্ফ Rhizoctonia solani ঘটিত। বীজ আলুর গায়ের স্ক্লেরোশিয়া রোগ ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_4.html"
+  },
+  {
+   "k": "ags-098",
+   "c": "Brown rot of potato cause type",
+   "d": 3,
+   "q": {
+    "en": "Potato plants wilt and a cut tuber gives a bacterial ooze from the vascular ring. Which disease is it?",
+    "bn": "আলু গাছ ঢলে পড়ছে, কাটা কন্দের সংবহন বলয় থেকে ব্যাকটেরিয়ার রস বেরোচ্ছে। এটি কোন রোগ?"
+   },
+   "o": [
+    "Brown rot",
+    "Early blight",
+    "Black scurf",
+    "Leaf roll"
+   ],
+   "obn": [
+    "বাদামি পচা (brown rot)",
+    "জলদি ধসা",
+    "ব্ল্যাক স্কার্ফ",
+    "লিফ রোল"
+   ],
+   "why": {
+    "en": "Brown rot is caused by the bacterium Ralstonia solanacearum and survives in soil and seed tubers.",
+    "bn": "Ralstonia solanacearum ব্যাকটেরিয়া থেকে বাদামি পচা হয়; এটি মাটি ও বীজ আলুতে টিকে থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_6.html"
+  },
+  {
+   "k": "ags-099",
+   "c": "Vector of citrus greening",
+   "d": 4,
+   "q": {
+    "en": "Citrus greening is spread in the orchard by which insect?",
+    "bn": "বাগানে সাইট্রাস গ্রিনিং রোগ কোন পোকা ছড়ায়?"
+   },
+   "o": [
+    "Psyllid",
+    "Aphid",
+    "Whitefly",
+    "Leaf miner"
+   ],
+   "obn": [
+    "সিলিড (psyllid)",
+    "জাব পোকা",
+    "সাদা মাছি",
+    "পাতা সুড়ঙ্গকারী পোকা"
+   ],
+   "why": {
+    "en": "The psyllid Diaphorina citri spreads greening. Infected budwood also carries it.",
+    "bn": "Diaphorina citri নামের সিলিড গ্রিনিং ছড়ায়। আক্রান্ত কুঁড়ি-কাঠ থেকেও ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/citrus_diseases_5.html"
+  },
+  {
+   "k": "ags-100",
+   "c": "Causal type of citrus canker",
+   "d": 2,
+   "q": {
+    "en": "Citrus canker is which kind of disease?",
+    "bn": "সাইট্রাস ক্যাঙ্কার কী ধরনের রোগ?"
+   },
+   "o": [
+    "Bacterial",
+    "Viral",
+    "Fungal",
+    "Nutrient deficiency"
+   ],
+   "obn": [
+    "ব্যাকটেরিয়াজনিত",
+    "ভাইরাসজনিত",
+    "ছত্রাকজনিত",
+    "পুষ্টির অভাবজনিত"
+   ],
+   "why": {
+    "en": "Canker is caused by the bacterium Xanthomonas citri. Leaf spots have a yellow halo.",
+    "bn": "Xanthomonas citri ব্যাকটেরিয়া থেকে ক্যাঙ্কার হয়। পাতার দাগের চারপাশে হলুদ বলয় থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/citrus_diseases_3.html"
+  },
+  {
+   "k": "ags-101",
+   "c": "Tristeza cause",
+   "d": 3,
+   "q": {
+    "en": "Tristeza or 'quick decline' of citrus is caused by a",
+    "bn": "সাইট্রাসের ট্রিস্টেজা বা 'দ্রুত অবক্ষয়' রোগের কারণ"
+   },
+   "o": [
+    "virus",
+    "fungus",
+    "bacterium",
+    "nematode"
+   ],
+   "obn": [
+    "ভাইরাস",
+    "ছত্রাক",
+    "ব্যাকটেরিয়া",
+    "কৃমি (nematode)"
+   ],
+   "why": {
+    "en": "Citrus tristeza virus spreads through infected budwood and aphids.",
+    "bn": "সাইট্রাস ট্রিস্টেজা ভাইরাস আক্রান্ত কুঁড়ি-কাঠ ও জাব পোকার মাধ্যমে ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/citrus_diseases_4.html"
+  },
+  {
+   "k": "ags-102",
+   "c": "Citrus gummosis control paste",
+   "d": 3,
+   "q": {
+    "en": "A citrus trunk oozes gum and its bark cracks near the base. What is painted on the bark to protect it?",
+    "bn": "লেবুজাতীয় গাছের কাণ্ডের গোড়ার কাছে ছাল ফাটছে ও আঠা ঝরছে। ছাল রক্ষা করতে কী লেপা হয়?"
+   },
+   "o": [
+    "Bordeaux paste",
+    "Urea slurry",
+    "Neem cake powder",
+    "Gypsum paste"
+   ],
+   "obn": [
+    "বোর্দো পেস্ট",
+    "ইউরিয়ার গোলা",
+    "নিম খোলের গুঁড়ো",
+    "জিপসামের লেই"
+   ],
+   "why": {
+    "en": "This is gummosis, caused by Phytophthora. The bark is coated with Bordeaux paste.",
+    "bn": "এটি Phytophthora ঘটিত গামোসিস। ছালে বোর্দো পেস্ট লাগানো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/citrus_diseases_1.html"
+  },
+  {
+   "k": "ags-103",
+   "c": "Vector of papaya ring spot",
+   "d": 3,
+   "q": {
+    "en": "Papaya ring spot virus is carried from plant to plant by",
+    "bn": "পেঁপের রিং স্পট ভাইরাস এক গাছ থেকে অন্য গাছে নিয়ে যায়"
+   },
+   "o": [
+    "aphids",
+    "termites",
+    "fruit flies",
+    "mealybugs"
+   ],
+   "obn": [
+    "জাব পোকা (aphid)",
+    "উইপোকা",
+    "ফল মাছি",
+    "দয়ে পোকা (mealybug)"
+   ],
+   "why": {
+    "en": "Aphids spread ring spot. Barrier crops like maize or sorghum help to check it.",
+    "bn": "জাব পোকা রিং স্পট ছড়ায়। ভুট্টা বা জোয়ারের বেড়া-ফসল এটি রোধে সাহায্য করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/papaya_diseases_3.html"
+  },
+  {
+   "k": "ags-104",
+   "c": "Vector of papaya leaf curl",
+   "d": 3,
+   "q": {
+    "en": "Papaya leaves are curled and crinkled with thick veins due to leaf curl virus. Which insect spreads it?",
+    "bn": "পাতা কোঁকড়ানো ভাইরাসে পেঁপের পাতা কুঁচকে গেছে ও শিরা মোটা হয়েছে। কোন পোকা এটি ছড়ায়?"
+   },
+   "o": [
+    "Whitefly",
+    "Stem borer",
+    "Grasshopper",
+    "Red mite"
+   ],
+   "obn": [
+    "সাদা মাছি (whitefly)",
+    "কাণ্ড ছিদ্রকারী পোকা",
+    "ঘাসফড়িং",
+    "লাল মাকড়"
+   ],
+   "why": {
+    "en": "The whitefly Bemisia tabaci transmits papaya leaf curl virus.",
+    "bn": "Bemisia tabaci নামের সাদা মাছি পেঁপের পাতা কোঁকড়ানো ভাইরাস ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/papaya_diseases_4.html"
+  },
+  {
+   "k": "ags-105",
+   "c": "Papaya foot rot favouring cause",
+   "d": 3,
+   "q": {
+    "en": "A papaya stem has water-soaked rot at ground level and the plant topples over. This stem or foot rot is mainly caused by",
+    "bn": "পেঁপের কাণ্ডে মাটির কাছে জলভেজা পচন ধরে গাছ উল্টে পড়ছে। এই কাণ্ড বা গোড়া পচা প্রধানত কিসের কারণে?"
+   },
+   "o": [
+    "Pythium aphanidermatum",
+    "Oidium caricae",
+    "Ustilago tritici",
+    "Puccinia recondita"
+   ],
+   "obn": [
+    "Pythium aphanidermatum",
+    "Oidium caricae",
+    "Ustilago tritici",
+    "Puccinia recondita"
+   ],
+   "why": {
+    "en": "Pythium causes the rot. Drenching with copper oxychloride or Bordeaux mixture helps.",
+    "bn": "Pythium থেকে এই পচন হয়। কপার অক্সিক্লোরাইড বা বোর্দো মিশ্রণে গোড়া ভিজানো কাজে দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/papaya_diseases_1.html"
+  },
+  {
+   "k": "ags-106",
+   "c": "Papaya anthracnose sign",
+   "d": 4,
+   "q": {
+    "en": "Ripening papaya fruits get round sunken brown spots that release salmon pink spores in humid weather. This is",
+    "bn": "পাকতে থাকা পেঁপে ফলে গোল, বসে যাওয়া বাদামি দাগ, আর আর্দ্র আবহাওয়ায় গোলাপি-কমলা রেণু দেখা যায়। এটি"
+   },
+   "o": [
+    "anthracnose",
+    "powdery mildew",
+    "ring spot",
+    "leaf curl"
+   ],
+   "obn": [
+    "অ্যানথ্রাকনোজ",
+    "পাউডারি মিলডিউ",
+    "রিং স্পট",
+    "পাতা কোঁকড়ানো"
+   ],
+   "why": {
+    "en": "Anthracnose is caused by the fungus Colletotrichum and spreads by rain splash.",
+    "bn": "Colletotrichum ছত্রাক থেকে অ্যানথ্রাকনোজ হয় এবং বৃষ্টির ছিটায় ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/papaya_diseases_5.html"
+  },
+  {
+   "k": "ags-107",
+   "c": "NOT a viral disease among crop diseases",
+   "d": 4,
+   "q": {
+    "en": "Which of these is NOT a viral disease?",
+    "bn": "নিচের কোনটি ভাইরাসজনিত রোগ নয়?"
+   },
+   "o": [
+    "Smut of sugarcane",
+    "Tungro of rice",
+    "Ring spot of papaya",
+    "Tristeza of citrus"
+   ],
+   "obn": [
+    "আখের ঝুল (smut)",
+    "ধানের টুংরো",
+    "পেঁপের রিং স্পট",
+    "লেবুর ট্রিস্টেজা"
+   ],
+   "why": {
+    "en": "Sugarcane smut is a fungal disease. The other three are caused by viruses.",
+    "bn": "আখের ঝুল ছত্রাকজনিত। বাকি তিনটি ভাইরাসজনিত।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d2.html"
+  },
+  {
+   "k": "ags-108",
+   "c": "Roguing and vector control principle for viral disease",
+   "d": 2,
+   "q": {
+    "en": "A few plants in a field have a virus disease spread by insects. Which action is most useful?",
+    "bn": "জমির কয়েকটি গাছে পোকাবাহিত ভাইরাস রোগ হয়েছে। কোন কাজটি সবচেয়ে উপকারী?"
+   },
+   "o": [
+    "Uproot sick plants and control the insect",
+    "Spray a fungicide twice on sick plants",
+    "Give the field a heavy dose of urea",
+    "Leave the sick plants to recover alone"
+   ],
+   "obn": [
+    "রোগা গাছ তুলে ফেলা ও পোকা দমন",
+    "রোগা গাছে দুবার ছত্রাকনাশক স্প্রে",
+    "জমিতে বেশি মাত্রায় ইউরিয়া",
+    "রোগা গাছ নিজে সেরে ওঠার জন্য রাখা"
+   ],
+   "why": {
+    "en": "Fungicides do not cure viruses. Removing the source and controlling the carrier stops spread.",
+    "bn": "ছত্রাকনাশক ভাইরাস সারায় না। রোগের উৎস সরিয়ে বাহক দমন করলে ছড়ানো থামে।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/papaya_diseases_3.html"
+  },
+  {
+   "k": "ags-109",
+   "c": "Factor favouring rice diseases from fertilizer",
+   "d": 3,
+   "q": {
+    "en": "Which fertilizer practice is known to favour sheath blight and false smut in rice?",
+    "bn": "কোন সার প্রয়োগের অভ্যাস ধানে খোল ধসা ও ভুয়ো ঝুল রোগ বাড়ায়?"
+   },
+   "o": [
+    "Too much nitrogen",
+    "Using green manure",
+    "Liming acid soil",
+    "Applying potash"
+   ],
+   "obn": [
+    "অতিরিক্ত নাইট্রোজেন",
+    "সবুজ সার ব্যবহার",
+    "অম্ল মাটিতে চুন",
+    "পটাশ প্রয়োগ"
+   ],
+   "why": {
+    "en": "High nitrogen favours these fungi, so nitrogen is given in split doses as advised.",
+    "bn": "বেশি নাইট্রোজেন এই ছত্রাকের অনুকূল, তাই পরামর্শমতো কিস্তিতে নাইট্রোজেন দেওয়া হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_7.html"
+  },
+  {
+   "k": "ags-110",
+   "c": "Fertilizer that suits acid soils",
+   "d": 4,
+   "q": {
+    "en": "Which nitrogen fertilizer is almost neutral and can be safely used even on acid soils?",
+    "bn": "কোন নাইট্রোজেন সার প্রায় নিরপেক্ষ এবং অম্ল মাটিতেও নিরাপদে ব্যবহার করা যায়?"
+   },
+   "o": [
+    "Calcium ammonium nitrate",
+    "Ammonium sulphate",
+    "Ammonium chloride",
+    "Ammonium sulphate nitrate"
+   ],
+   "obn": [
+    "ক্যালশিয়াম অ্যামোনিয়াম নাইট্রেট",
+    "অ্যামোনিয়াম সালফেট",
+    "অ্যামোনিয়াম ক্লোরাইড",
+    "অ্যামোনিয়াম সালফেট নাইট্রেট"
+   ],
+   "why": {
+    "en": "CAN contains lime, so it is almost neutral. The ammonium salts make soil more acidic.",
+    "bn": "CAN-এ চুন থাকে, তাই প্রায় নিরপেক্ষ। অ্যামোনিয়াম লবণগুলো মাটির অম্লতা বাড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_fertilizers.html"
+  }
+ ]
+}

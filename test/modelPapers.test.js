@@ -4,7 +4,8 @@
  * WBPSC Clerkship model papers: the frozen papers follow the official pattern, and a
  * student can take one end to end (printed order, 90 min, +1/−0.25, section scores,
  * mistakes filed under each question's own subject, ranks only within the same paper).
- * WBSETCL Office Executive has its own papers in the same system (second half of the file).
+ * WBSETCL Office Executive and ASRB T-3/T-4 Prelims have their own papers in the same system
+ * (second half of the file).
  */
 
 const test = require('node:test');
@@ -22,6 +23,9 @@ const service = require('../src/services/modelPapers.service');
 const wbs = require('../db/model_papers/wbsetcl_oe');
 const wbsFrozen = require('../db/model_papers/wbsetcl_oe.papers.json');
 const wbsBundle = require('../db/model_papers/wbsetcl_oe.questions.json').questions;
+const asrb = require('../db/model_papers/asrb_prelims');
+const asrbFrozen = require('../db/model_papers/asrb_prelims.papers.json');
+const asrbBundle = require('../db/model_papers/asrb_prelims.questions.json').questions;
 const sets = require('../scripts/seedQuestionSets');
 const { ensureModelPaperQuestions } = require('../scripts/seedModelPaperQuestions');
 const { difficultySlots, layout, topicsIn, usable } = require('../scripts/buildModelPapers');
@@ -304,6 +308,48 @@ test('WBSETCL: five papers in section order, no repeats, whole passages, no real
   assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
 });
 
+/* ------------------------------------------------- ASRB T-3 / T-4 Prelims */
+
+test('ASRB: the pattern is the official Prelims scheme', () => {
+  const stage = exams.ASRB_T3_T4_IT.stages[0];
+  assert.equal(asrb.minutes, stage.duration_min);
+  assert.deepEqual(asrb.sections.map((s) => s.subject), stage.sections.map((s) => s.subject), 'the printed order of the sections');
+  for (const s of asrb.sections) {
+    const official = stage.sections.find((x) => x.subject === s.subject);
+    assert.equal(s.count, official.num_questions, s.subject);
+    assert.equal(Object.values(s.topics).reduce((a, b) => a + b, 0), s.count, s.subject);
+    assert.deepEqual([asrb.marking.positive, asrb.marking.negative], [official.marks_per_question, official.negative_marks]);
+  }
+});
+
+test('ASRB: five papers of 100, no repeats, nothing shared with another exam\'s papers, no real exam question', () => {
+  assert.equal(asrbFrozen.papers.length, 5);
+  const inBundle = new Set(asrbBundle.map((q) => q.code));
+  const elsewhere = new Set([...frozen.papers, ...wbsFrozen.papers].flatMap((p) => p.questions.map((q) => q.code)));
+  const all = new Set();
+  const avg = [];
+  for (const p of asrbFrozen.papers) {
+    assert.deepEqual(p.questions.map((q) => q.subject), asrb.sections.flatMap((s) => Array(s.count).fill(s.subject)), p.code);
+    for (const s of asrb.sections) {
+      for (const [topic, n] of Object.entries(s.topics)) assert.equal(p.questions.filter((q) => q.subject === s.subject && q.topic === topic).length, n, `${p.code} ${topic}`);
+    }
+    avg.push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 100);
+    for (const q of p.questions) {
+      assert.ok(!all.has(q.code), `${q.code} repeats`);
+      all.add(q.code);
+      assert.ok(!elsewhere.has(q.code), `${q.code} is in another exam's paper`);
+      // Every question has a home that reaches production.
+      assert.ok(setQuestions.has(q.code) || q.code.startsWith('GKQ-') || inBundle.has(q.code), q.code);
+    }
+  }
+  for (const q of asrbBundle) {
+    assert.notEqual(q.pyq?.is_pyq, true, q.code);
+    assert.ok(q.exam_targets.some((t) => t.category === 'ASRB'), q.code);
+    assert.ok(q.stem.en && q.options.some((o) => o.oid === q.correct_option_id), q.code);
+  }
+  assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
+});
+
 test('WBSETCL: bank questions are found by content when their code differs here, and a paper runs end to end', async () => {
   const paper = wbsFrozen.papers[0];
   const generated = paper.questions.map((q) => wbsBundle.find((b) => b.code === q.code)).filter(Boolean);
@@ -314,7 +360,7 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   // 3: not here, and its code is taken. All others: not here.
   await Question.create([doc(sameCode), doc(otherCode, 'QA-ENG-900001'), strangerOf(otherCode.code), strangerOf(takenCode.code)]);
   const r = await ensureModelPaperQuestions();
-  assert.deepEqual([r.total, r.kept, r.matched], [wbsBundle.length, 1, 1]);
+  assert.deepEqual([r.total, r.kept, r.matched], [wbsBundle.length + asrbBundle.length, 1, 1]);
   assert.equal(r.codes[otherCode.code], 'QA-ENG-900001');
   assert.match(r.codes[takenCode.code], /^WBS-MPQ-[0-9A-F]{10}$/);
   assert.equal((await ensureModelPaperQuestions()).inserted, 0, 'a second run adds nothing');
@@ -326,7 +372,7 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5]]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5], ['ASRB_T3_T4_IT', 5]]);
   assert.deepEqual(list.papers.map((p) => p.available), [true, false, false, false, false]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');

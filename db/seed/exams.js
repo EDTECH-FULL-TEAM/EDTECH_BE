@@ -893,8 +893,8 @@ module.exports = {
       },
     ],
     notes: L(
-      'No interview. Needs a bachelor’s degree in Computer Application, Computer Science or IT, or B.E./B.Tech in IT, Computer Science or ECE; age 21–30 (relaxations as per the notification). Last date extended to 6 January 2027, 11:59 PM. No official earlier paper was found for this exam. Our General Agriculture and IT questions are still being prepared.',
-      'ইন্টারভিউ নেই। যোগ্যতা: কম্পিউটার অ্যাপ্লিকেশন, কম্পিউটার সায়েন্স বা IT-তে স্নাতক, অথবা IT, কম্পিউটার সায়েন্স বা ECE-তে B.E./B.Tech; বয়স ২১–৩০ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়)। আবেদনের শেষ তারিখ বাড়িয়ে ৬ জানুয়ারি ২০২৭, রাত ১১:৫৯ করা হয়েছে। এই পরীক্ষার কোনো সরকারি পুরোনো প্রশ্নপত্র পাওয়া যায়নি। সাধারণ কৃষিবিদ্যা ও IT-র প্রশ্ন এখনও তৈরি হচ্ছে।',
+      'No interview. Needs a bachelor’s degree in Computer Application, Computer Science or IT, or B.E./B.Tech in IT, Computer Science or ECE; age 21–30 (relaxations as per the notification). Last date extended to 6 January 2027, 11:59 PM. No official earlier paper was found for this exam. Our IT questions for Mains are still being prepared.',
+      'ইন্টারভিউ নেই। যোগ্যতা: কম্পিউটার অ্যাপ্লিকেশন, কম্পিউটার সায়েন্স বা IT-তে স্নাতক, অথবা IT, কম্পিউটার সায়েন্স বা ECE-তে B.E./B.Tech; বয়স ২১–৩০ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়)। আবেদনের শেষ তারিখ বাড়িয়ে ৬ জানুয়ারি ২০২৭, রাত ১১:৫৯ করা হয়েছে। এই পরীক্ষার কোনো সরকারি পুরোনো প্রশ্নপত্র পাওয়া যায়নি। মেইনসের IT-র প্রশ্ন এখনও তৈরি হচ্ছে।',
     ),
     cycles: [
       {

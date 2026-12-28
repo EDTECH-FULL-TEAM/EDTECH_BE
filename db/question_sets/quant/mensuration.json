@@ -1,0 +1,3774 @@
+{
+ "subject": "quant",
+ "topic": "mensuration",
+ "questions": [
+  {
+   "k": "sol-001",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "volume of cuboid",
+   "d": 1,
+   "q": {
+    "en": "A rectangular box is $8$ cm long, $5$ cm wide and $3$ cm high. What is its volume?",
+    "bn": "একটা আয়তাকার বাক্স $8$ সেমি লম্বা, $5$ সেমি চওড়া এবং $3$ সেমি উঁচু। এর আয়তন কত?"
+   },
+   "o": [
+    "120 cm³",
+    "158 cm³",
+    "79 cm³",
+    "80 cm³"
+   ],
+   "obn": [
+    "120 ঘন সেমি",
+    "158 ঘন সেমি",
+    "79 ঘন সেমি",
+    "80 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume = length × width × height.",
+     "bn": "আয়তন = দৈর্ঘ্য × প্রস্থ × উচ্চতা।"
+    },
+    {
+     "en": "$8 \\times 5 \\times 3 = 120$ cm³.",
+     "bn": "$8 \\times 5 \\times 3 = 120$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-002",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "total surface area of cuboid",
+   "d": 1,
+   "q": {
+    "en": "Find the total surface area of a cuboid with length $6$ cm, breadth $4$ cm and height $2$ cm.",
+    "bn": "দৈর্ঘ্য $6$ সেমি, প্রস্থ $4$ সেমি ও উচ্চতা $2$ সেমি হলে আয়তঘনের (cuboid) সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "88 cm²",
+    "44 cm²",
+    "48 cm²",
+    "40 cm²"
+   ],
+   "obn": [
+    "88 বর্গ সেমি",
+    "44 বর্গ সেমি",
+    "48 বর্গ সেমি",
+    "40 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Total surface area = $2(lb + bh + hl)$.",
+     "bn": "সমগ্র পৃষ্ঠতলের ক্ষেত্রফল = $2(lb + bh + hl)$।"
+    },
+    {
+     "en": "$2(24 + 8 + 12) = 2 \\times 44 = 88$ cm².",
+     "bn": "$2(24 + 8 + 12) = 2 \\times 44 = 88$ বর্গ সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-003",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "body diagonal of cuboid",
+   "d": 2,
+   "q": {
+    "en": "A cuboid is $12$ cm long, $4$ cm wide and $3$ cm high. What is the length of its longest diagonal?",
+    "bn": "একটা আয়তঘন $12$ সেমি লম্বা, $4$ সেমি চওড়া ও $3$ সেমি উঁচু। এর দীর্ঘতম কর্ণের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "13 cm",
+    "19 cm",
+    "15 cm",
+    "17 cm"
+   ],
+   "obn": [
+    "13 সেমি",
+    "19 সেমি",
+    "15 সেমি",
+    "17 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Diagonal = $\\sqrt{l^2 + b^2 + h^2}$.",
+     "bn": "কর্ণ = $\\sqrt{l^2 + b^2 + h^2}$।"
+    },
+    {
+     "en": "$\\sqrt{144 + 16 + 9} = \\sqrt{169} = 13$ cm.",
+     "bn": "$\\sqrt{144 + 16 + 9} = \\sqrt{169} = 13$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-004",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "diagonal of cube from volume",
+   "d": 2,
+   "q": {
+    "en": "The volume of a cube is $216$ cm³. What is the length of its diagonal?",
+    "bn": "একটা ঘনকের (cube) আয়তন $216$ ঘন সেমি। এর কর্ণের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "$6\\sqrt{3}$ cm",
+    "$6\\sqrt{2}$ cm",
+    "$36$ cm",
+    "$18$ cm"
+   ],
+   "obn": [
+    "$6\\sqrt{3}$ সেমি",
+    "$6\\sqrt{2}$ সেমি",
+    "$36$ সেমি",
+    "$18$ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Side of cube = cube root of volume = $6$ cm.",
+     "bn": "ঘনকের বাহু = আয়তনের ঘনমূল = $6$ সেমি।"
+    },
+    {
+     "en": "Diagonal of cube = side × $\\sqrt{3}$ = $6\\sqrt{3}$ cm.",
+     "bn": "ঘনকের কর্ণ = বাহু × $\\sqrt{3}$ = $6\\sqrt{3}$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-005",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "cube surface area to volume",
+   "d": 2,
+   "q": {
+    "en": "The total surface area of a cube is $150$ cm². What is its volume?",
+    "bn": "একটা ঘনকের সমগ্র পৃষ্ঠতলের ক্ষেত্রফল $150$ বর্গ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "125 cm³",
+    "150 cm³",
+    "25 cm³",
+    "216 cm³"
+   ],
+   "obn": [
+    "125 ঘন সেমি",
+    "150 ঘন সেমি",
+    "25 ঘন সেমি",
+    "216 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "A cube has $6$ equal faces. One face $= 150 \\div 6 = 25$ cm².",
+     "bn": "ঘনকের $6$টা সমান তল। একটা তল $= 150 \\div 6 = 25$ বর্গ সেমি।"
+    },
+    {
+     "en": "Side $= 5$ cm, so volume $= 5^3 = 125$ cm³.",
+     "bn": "বাহু $= 5$ সেমি, তাই আয়তন $= 5^3 = 125$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-006",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "open box sheet area",
+   "d": 3,
+   "q": {
+    "en": "An open box (without a lid) is $10$ cm long, $8$ cm wide and $5$ cm high. How much sheet is needed to make it? Ignore the thickness.",
+    "bn": "একটা ঢাকনাবিহীন খোলা বাক্স $10$ সেমি লম্বা, $8$ সেমি চওড়া ও $5$ সেমি উঁচু। এটা বানাতে কতটা পাত লাগবে? বেধ ধরবে না।"
+   },
+   "o": [
+    "260 cm²",
+    "340 cm²",
+    "180 cm²",
+    "400 cm²"
+   ],
+   "obn": [
+    "260 বর্গ সেমি",
+    "340 বর্গ সেমি",
+    "180 বর্গ সেমি",
+    "400 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Open box = bottom + four side walls.",
+     "bn": "খোলা বাক্স = তলা + চারটে দেওয়াল।"
+    },
+    {
+     "en": "Bottom $= 80$; walls $= 2(10+8) \\times 5 = 180$.",
+     "bn": "তলা $= 80$; দেওয়াল $= 2(10+8) \\times 5 = 180$।"
+    },
+    {
+     "en": "Total $= 260$ cm².",
+     "bn": "মোট $= 260$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-007",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "four walls of a room",
+   "d": 3,
+   "q": {
+    "en": "A room is $7$ m long, $5$ m wide and $3$ m high. What is the area of its four walls?",
+    "bn": "একটা ঘর $7$ মি লম্বা, $5$ মি চওড়া ও $3$ মি উঁচু। এর চার দেওয়ালের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "72 m²",
+    "142 m²",
+    "36 m²",
+    "105 m²"
+   ],
+   "obn": [
+    "72 বর্গ মি",
+    "142 বর্গ মি",
+    "36 বর্গ মি",
+    "105 বর্গ মি"
+   ],
+   "steps": [
+    {
+     "en": "Area of four walls = $2(l + b) \\times h$.",
+     "bn": "চার দেওয়ালের ক্ষেত্রফল = $2(l + b) \\times h$।"
+    },
+    {
+     "en": "$2(7 + 5) \\times 3 = 72$ m².",
+     "bn": "$2(7 + 5) \\times 3 = 72$ বর্গ মি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-008",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "tank capacity in litres",
+   "d": 2,
+   "q": {
+    "en": "A water tank is $2$ m long, $1.5$ m wide and $1$ m deep. How many litres of water can it hold? ($1$ m³ $= 1000$ litres)",
+    "bn": "একটা জলের ট্যাঙ্ক $2$ মি লম্বা, $1.5$ মি চওড়া ও $1$ মি গভীর। এতে কত লিটার জল ধরবে? ($1$ ঘন মি $= 1000$ লিটার)"
+   },
+   "o": [
+    "3000 litres",
+    "300 litres",
+    "4500 litres",
+    "30000 litres"
+   ],
+   "obn": [
+    "3000 লিটার",
+    "300 লিটার",
+    "4500 লিটার",
+    "30000 লিটার"
+   ],
+   "steps": [
+    {
+     "en": "Volume = length × width × depth.",
+     "bn": "আয়তন = দৈর্ঘ্য × প্রস্থ × গভীরতা।"
+    },
+    {
+     "en": "$2 \\times 1.5 \\times 1 = 3$ m³.",
+     "bn": "$2 \\times 1.5 \\times 1 = 3$ ঘন মি।"
+    },
+    {
+     "en": "$3 \\times 1000 = 3000$ litres.",
+     "bn": "$3 \\times 1000 = 3000$ লিটার।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-009",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "cutting cuboid into cubes",
+   "d": 3,
+   "q": {
+    "en": "How many cubes of side $2$ cm can be cut from a wooden block of size $10$ cm $\\times$ $8$ cm $\\times$ $6$ cm?",
+    "bn": "$10$ সেমি $\\times$ $8$ সেমি $\\times$ $6$ সেমি মাপের একটা কাঠের টুকরো থেকে $2$ সেমি বাহুর কটা ঘনক কাটা যাবে?"
+   },
+   "o": [
+    "60",
+    "120",
+    "240",
+    "40"
+   ],
+   "steps": [
+    {
+     "en": "Count the cubes along each edge: $10 \\div 2 = 5$, $8 \\div 2 = 4$, $6 \\div 2 = 3$.",
+     "bn": "প্রতিটা ধার বরাবর ঘনক গোনো: $10 \\div 2 = 5$, $8 \\div 2 = 4$, $6 \\div 2 = 3$।"
+    },
+    {
+     "en": "Number $= 5 \\times 4 \\times 3 = 60$.",
+     "bn": "সংখ্যা $= 5 \\times 4 \\times 3 = 60$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-010",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "hollow box wood volume",
+   "d": 3,
+   "q": {
+    "en": "A closed wooden box has outer size $12$ cm $\\times$ $10$ cm $\\times$ $8$ cm. The wood is $1$ cm thick on all sides. What is the volume of wood used?",
+    "bn": "একটা বন্ধ কাঠের বাক্সের বাইরের মাপ $12$ সেমি $\\times$ $10$ সেমি $\\times$ $8$ সেমি। সব দিকে কাঠের বেধ $1$ সেমি। কত আয়তনের কাঠ লেগেছে?"
+   },
+   "o": [
+    "480 cm³",
+    "267 cm³",
+    "960 cm³",
+    "360 cm³"
+   ],
+   "obn": [
+    "480 ঘন সেমি",
+    "267 ঘন সেমি",
+    "960 ঘন সেমি",
+    "360 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Inner size: subtract $2$ cm from each edge: $10 \\times 8 \\times 6$.",
+     "bn": "ভেতরের মাপ: প্রতিটা ধার থেকে $2$ সেমি বাদ দাও: $10 \\times 8 \\times 6$।"
+    },
+    {
+     "en": "Wood = outer volume − inner volume $= 960 - 480 = 480$ cm³.",
+     "bn": "কাঠ = বাইরের আয়তন − ভেতরের আয়তন $= 960 - 480 = 480$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-011",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "volume when all edges doubled",
+   "d": 3,
+   "q": {
+    "en": "Each edge of a cube is doubled. By what percent does its volume increase?",
+    "bn": "একটা ঘনকের প্রতিটা ধার দ্বিগুণ করা হল। এর আয়তন শতকরা কত বাড়বে?"
+   },
+   "o": [
+    "700%",
+    "800%",
+    "100%",
+    "300%"
+   ],
+   "steps": [
+    {
+     "en": "Let the old side be $1$; old volume $= 1$.",
+     "bn": "ধরো আগের বাহু $1$; আগের আয়তন $= 1$।"
+    },
+    {
+     "en": "New side $= 2$; new volume $= 8$.",
+     "bn": "নতুন বাহু $= 2$; নতুন আয়তন $= 8$।"
+    },
+    {
+     "en": "Increase $= 7$ on $1$, that is $700\\%$.",
+     "bn": "বৃদ্ধি $1$-এর উপর $7$, অর্থাৎ $700\\%$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-012",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "volume from three face areas",
+   "d": 4,
+   "q": {
+    "en": "The areas of three faces of a cuboid that meet at one corner are $12$ cm², $15$ cm² and $20$ cm². What is its volume?",
+    "bn": "একটা আয়তঘনের এক কোণে মিলিত তিনটি তলের ক্ষেত্রফল $12$, $15$ ও $20$ বর্গ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "60 cm³",
+    "47 cm³",
+    "3600 cm³",
+    "120 cm³"
+   ],
+   "obn": [
+    "60 ঘন সেমি",
+    "47 ঘন সেমি",
+    "3600 ঘন সেমি",
+    "120 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The three areas are $lb$, $bh$ and $hl$.",
+     "bn": "তিনটি ক্ষেত্রফল হল $lb$, $bh$ ও $hl$।"
+    },
+    {
+     "en": "Their product $= (lbh)^2 = 12 \\times 15 \\times 20 = 3600$.",
+     "bn": "এদের গুণফল $= (lbh)^2 = 12 \\times 15 \\times 20 = 3600$।"
+    },
+    {
+     "en": "Volume $= \\sqrt{3600} = 60$ cm³.",
+     "bn": "আয়তন $= \\sqrt{3600} = 60$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-013",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "surface area from edge sum and diagonal",
+   "d": 4,
+   "q": {
+    "en": "The sum of the length, breadth and height of a cuboid is $19$ cm. Its diagonal is $11$ cm. What is its total surface area?",
+    "bn": "একটা আয়তঘনের দৈর্ঘ্য, প্রস্থ ও উচ্চতার যোগফল $19$ সেমি। এর কর্ণ $11$ সেমি। সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "240 cm²",
+    "361 cm²",
+    "121 cm²",
+    "482 cm²"
+   ],
+   "obn": [
+    "240 বর্গ সেমি",
+    "361 বর্গ সেমি",
+    "121 বর্গ সেমি",
+    "482 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$(l+b+h)^2 = l^2+b^2+h^2 + 2(lb+bh+hl)$.",
+     "bn": "$(l+b+h)^2 = l^2+b^2+h^2 + 2(lb+bh+hl)$।"
+    },
+    {
+     "en": "$361 = 121 + $ surface area.",
+     "bn": "$361 = 121 + $ পৃষ্ঠতলের ক্ষেত্রফল।"
+    },
+    {
+     "en": "Surface area $= 240$ cm².",
+     "bn": "ক্ষেত্রফল $= 240$ বর্গ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-014",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "longest rod in a room",
+   "d": 3,
+   "q": {
+    "en": "What is the length of the longest rod that can be kept inside a room $6$ m long, $3$ m wide and $2$ m high?",
+    "bn": "$6$ মি লম্বা, $3$ মি চওড়া ও $2$ মি উঁচু একটা ঘরে সবচেয়ে লম্বা কত বড় দণ্ড রাখা যাবে?"
+   },
+   "o": [
+    "7 m",
+    "11 m",
+    "$\\sqrt{45}$ m",
+    "6 m"
+   ],
+   "obn": [
+    "7 মি",
+    "11 মি",
+    "$\\sqrt{45}$ মি",
+    "6 মি"
+   ],
+   "steps": [
+    {
+     "en": "The longest rod lies along the diagonal of the room.",
+     "bn": "সবচেয়ে লম্বা দণ্ড ঘরের কর্ণ বরাবর থাকে।"
+    },
+    {
+     "en": "$\\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$ m.",
+     "bn": "$\\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$ মি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-015",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "water level volume in a pond",
+   "d": 2,
+   "q": {
+    "en": "Rain of depth $5$ cm falls on a flat roof $20$ m long and $10$ m wide. What volume of water falls on the roof?",
+    "bn": "$20$ মি লম্বা ও $10$ মি চওড়া একটা সমতল ছাদে $5$ সেমি গভীরতার বৃষ্টি হল। ছাদে কত আয়তনের জল পড়ল?"
+   },
+   "o": [
+    "10 m³",
+    "1000 m³",
+    "100 m³",
+    "1 m³"
+   ],
+   "obn": [
+    "10 ঘন মি",
+    "1000 ঘন মি",
+    "100 ঘন মি",
+    "1 ঘন মি"
+   ],
+   "steps": [
+    {
+     "en": "Change cm into m: $5$ cm $= 0.05$ m.",
+     "bn": "সেমিকে মিটারে বদলাও: $5$ সেমি $= 0.05$ মি।"
+    },
+    {
+     "en": "Volume $= 20 \\times 10 \\times 0.05 = 10$ m³.",
+     "bn": "আয়তন $= 20 \\times 10 \\times 0.05 = 10$ ঘন মি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-016",
+   "sub": "cuboid_solids",
+   "pattern": "cuboid_surface",
+   "c": "largest box from sheet corners",
+   "d": 4,
+   "q": {
+    "en": "A rectangular sheet is $20$ cm by $14$ cm. A square of side $2$ cm is cut from each corner and the sides are folded up to make an open box. What is the volume of the box?",
+    "bn": "$20$ সেমি × $14$ সেমি মাপের একটা আয়তাকার পাতের প্রতিটা কোণ থেকে $2$ সেমি বাহুর বর্গ কেটে ধারগুলো ভাঁজ করে একটা খোলা বাক্স বানানো হল। বাক্সের আয়তন কত?"
+   },
+   "o": [
+    "320 cm³",
+    "432 cm³",
+    "560 cm³",
+    "264 cm³"
+   ],
+   "obn": [
+    "320 ঘন সেমি",
+    "432 ঘন সেমি",
+    "560 ঘন সেমি",
+    "264 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Length of box $= 20 - 4 = 16$; width $= 14 - 4 = 10$.",
+     "bn": "বাক্সের দৈর্ঘ্য $= 20 - 4 = 16$; প্রস্থ $= 14 - 4 = 10$।"
+    },
+    {
+     "en": "Height $= 2$.",
+     "bn": "উচ্চতা $= 2$।"
+    },
+    {
+     "en": "Volume $= 16 \\times 10 \\times 2 = 320$ cm³.",
+     "bn": "আয়তন $= 16 \\times 10 \\times 2 = 320$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-017",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume of cone",
+   "d": 1,
+   "q": {
+    "en": "A cone has radius $7$ cm and height $6$ cm. What is its volume? (Take $\\pi = 22/7$)",
+    "bn": "একটা শঙ্কুর (cone) ব্যাসার্ধ $7$ সেমি ও উচ্চতা $6$ সেমি। এর আয়তন কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "308 cm³",
+    "924 cm³",
+    "132 cm³",
+    "616 cm³"
+   ],
+   "obn": [
+    "308 ঘন সেমি",
+    "924 ঘন সেমি",
+    "132 ঘন সেমি",
+    "616 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of cone = $\\frac{1}{3}\\pi r^2 h$.",
+     "bn": "শঙ্কুর আয়তন = $\\frac{1}{3}\\pi r^2 h$।"
+    },
+    {
+     "en": "$\\frac{1}{3} \\times \\frac{22}{7} \\times 49 \\times 6 = 308$ cm³.",
+     "bn": "$\\frac{1}{3} \\times \\frac{22}{7} \\times 49 \\times 6 = 308$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-018",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "slant height of cone",
+   "d": 1,
+   "q": {
+    "en": "The radius of a cone is $5$ cm and its height is $12$ cm. What is its slant height?",
+    "bn": "একটা শঙ্কুর ব্যাসার্ধ $5$ সেমি ও উচ্চতা $12$ সেমি। এর তির্যক উচ্চতা (slant height) কত?"
+   },
+   "o": [
+    "13 cm",
+    "17 cm",
+    "7 cm",
+    "60 cm"
+   ],
+   "obn": [
+    "13 সেমি",
+    "17 সেমি",
+    "7 সেমি",
+    "60 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$l = \\sqrt{r^2 + h^2}$.",
+     "bn": "$l = \\sqrt{r^2 + h^2}$।"
+    },
+    {
+     "en": "$\\sqrt{25 + 144} = \\sqrt{169} = 13$ cm.",
+     "bn": "$\\sqrt{25 + 144} = \\sqrt{169} = 13$ সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-019",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "curved surface area of cone",
+   "d": 2,
+   "q": {
+    "en": "Find the curved surface area of a cone of radius $7$ cm and slant height $10$ cm. (Take $\\pi = 22/7$)",
+    "bn": "$7$ সেমি ব্যাসার্ধ ও $10$ সেমি তির্যক উচ্চতার শঙ্কুর বক্রতলের ক্ষেত্রফল কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "220 cm²",
+    "374 cm²",
+    "440 cm²",
+    "154 cm²"
+   ],
+   "obn": [
+    "220 বর্গ সেমি",
+    "374 বর্গ সেমি",
+    "440 বর্গ সেমি",
+    "154 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Curved surface area = $\\pi r l$.",
+     "bn": "বক্রতলের ক্ষেত্রফল = $\\pi r l$।"
+    },
+    {
+     "en": "$\\frac{22}{7} \\times 7 \\times 10 = 220$ cm².",
+     "bn": "$\\frac{22}{7} \\times 7 \\times 10 = 220$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-020",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "total surface area of cone",
+   "d": 2,
+   "q": {
+    "en": "A cone has radius $3$ cm and slant height $5$ cm. What is its total surface area?",
+    "bn": "একটা শঙ্কুর ব্যাসার্ধ $3$ সেমি ও তির্যক উচ্চতা $5$ সেমি। এর সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$24\\pi$ cm²",
+    "$15\\pi$ cm²",
+    "$12\\pi$ cm²",
+    "$39\\pi$ cm²"
+   ],
+   "obn": [
+    "$24\\pi$ বর্গ সেমি",
+    "$15\\pi$ বর্গ সেমি",
+    "$12\\pi$ বর্গ সেমি",
+    "$39\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Total area = $\\pi r l + \\pi r^2 = \\pi r(l + r)$.",
+     "bn": "মোট ক্ষেত্রফল = $\\pi r l + \\pi r^2 = \\pi r(l + r)$।"
+    },
+    {
+     "en": "$\\pi \\times 3 \\times (5 + 3) = 24\\pi$ cm².",
+     "bn": "$\\pi \\times 3 \\times (5 + 3) = 24\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-021",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "curved area from radius and height",
+   "d": 3,
+   "q": {
+    "en": "A conical cap has radius $6$ cm and height $8$ cm. What is its curved surface area?",
+    "bn": "একটা শঙ্কু আকৃতির টুপির ব্যাসার্ধ $6$ সেমি ও উচ্চতা $8$ সেমি। এর বক্রতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$60\\pi$ cm²",
+    "$48\\pi$ cm²",
+    "$96\\pi$ cm²",
+    "$36\\pi$ cm²"
+   ],
+   "obn": [
+    "$60\\pi$ বর্গ সেমি",
+    "$48\\pi$ বর্গ সেমি",
+    "$96\\pi$ বর্গ সেমি",
+    "$36\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "First find slant height: $\\sqrt{36 + 64} = 10$ cm.",
+     "bn": "আগে তির্যক উচ্চতা বের করো: $\\sqrt{36 + 64} = 10$ সেমি।"
+    },
+    {
+     "en": "Curved area = $\\pi r l = \\pi \\times 6 \\times 10 = 60\\pi$ cm².",
+     "bn": "বক্রতল = $\\pi r l = \\pi \\times 6 \\times 10 = 60\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-022",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume from slant height",
+   "d": 3,
+   "q": {
+    "en": "The radius of a cone is $8$ cm and its slant height is $17$ cm. What is its volume?",
+    "bn": "একটা শঙ্কুর ব্যাসার্ধ $8$ সেমি ও তির্যক উচ্চতা $17$ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "$320\\pi$ cm³",
+    "$960\\pi$ cm³",
+    "$136\\pi$ cm³",
+    "$\\frac{1088}{3}\\pi$ cm³"
+   ],
+   "obn": [
+    "$320\\pi$ ঘন সেমি",
+    "$960\\pi$ ঘন সেমি",
+    "$136\\pi$ ঘন সেমি",
+    "$\\frac{1088}{3}\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Height $= \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$ cm.",
+     "bn": "উচ্চতা $= \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$ সেমি।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3}\\pi \\times 64 \\times 15 = 320\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3}\\pi \\times 64 \\times 15 = 320\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-023",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "height from volume",
+   "d": 3,
+   "q": {
+    "en": "The volume of a cone is $1232$ cm³ and its radius is $7$ cm. What is its height? (Take $\\pi = 22/7$)",
+    "bn": "একটা শঙ্কুর আয়তন $1232$ ঘন সেমি এবং ব্যাসার্ধ $7$ সেমি। এর উচ্চতা কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "24 cm",
+    "8 cm",
+    "12 cm",
+    "48 cm"
+   ],
+   "obn": [
+    "24 সেমি",
+    "8 সেমি",
+    "12 সেমি",
+    "48 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$V = \\frac{1}{3}\\pi r^2 h$, so $h = \\frac{3V}{\\pi r^2}$.",
+     "bn": "$V = \\frac{1}{3}\\pi r^2 h$, তাই $h = \\frac{3V}{\\pi r^2}$।"
+    },
+    {
+     "en": "$\\pi r^2 = 154$.",
+     "bn": "$\\pi r^2 = 154$।"
+    },
+    {
+     "en": "$h = \\frac{3 \\times 1232}{154} = 24$ cm.",
+     "bn": "$h = \\frac{3 \\times 1232}{154} = 24$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-024",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "ratio of cone volumes",
+   "d": 3,
+   "q": {
+    "en": "The radii of two cones are in the ratio $2:3$ and their heights are in the ratio $3:4$. What is the ratio of their volumes?",
+    "bn": "দুটি শঙ্কুর ব্যাসার্ধের অনুপাত $2:3$ এবং উচ্চতার অনুপাত $3:4$। তাদের আয়তনের অনুপাত কত?"
+   },
+   "o": [
+    "1:3",
+    "1:2",
+    "4:9",
+    "8:9"
+   ],
+   "steps": [
+    {
+     "en": "Volume of cone is proportional to $r^2 h$.",
+     "bn": "শঙ্কুর আয়তন $r^2 h$-এর সমানুপাতী।"
+    },
+    {
+     "en": "Ratio $= (4 \\times 3):(9 \\times 4) = 12:36 = 1:3$.",
+     "bn": "অনুপাত $= (4 \\times 3):(9 \\times 4) = 12:36 = 1:3$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-025",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone and cylinder same base",
+   "d": 2,
+   "q": {
+    "en": "A cylinder and a cone have the same base radius and the same height. The volume of the cylinder is $90$ cm³. What is the volume of the cone?",
+    "bn": "একটা চোঙ (cylinder) ও একটা শঙ্কুর ভূমির ব্যাসার্ধ এবং উচ্চতা সমান। চোঙের আয়তন $90$ ঘন সেমি হলে শঙ্কুর আয়তন কত?"
+   },
+   "o": [
+    "30 cm³",
+    "45 cm³",
+    "270 cm³",
+    "60 cm³"
+   ],
+   "obn": [
+    "30 ঘন সেমি",
+    "45 ঘন সেমি",
+    "270 ঘন সেমি",
+    "60 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Cone volume is one third of the cylinder volume with the same base and height.",
+     "bn": "একই ভূমি ও উচ্চতার চোঙের এক-তৃতীয়াংশ হল শঙ্কুর আয়তন।"
+    },
+    {
+     "en": "$90 \\div 3 = 30$ cm³.",
+     "bn": "$90 \\div 3 = 30$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-026",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cost of canvas for conical tent",
+   "d": 3,
+   "q": {
+    "en": "A conical tent has radius $7$ m and slant height $25$ m. Canvas costs ₹ $10$ per m². What is the cost of the canvas for the curved part? (Take $\\pi = 22/7$)",
+    "bn": "একটা শঙ্কু আকৃতির তাঁবুর ব্যাসার্ধ $7$ মি ও তির্যক উচ্চতা $25$ মি। ক্যানভাসের দাম প্রতি বর্গ মিটারে ₹ $10$। বক্রতলের ক্যানভাসের মোট দাম কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "₹ 5500",
+    "₹ 550",
+    "₹ 7040",
+    "₹ 11000"
+   ],
+   "steps": [
+    {
+     "en": "Curved area = $\\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550$ m².",
+     "bn": "বক্রতল = $\\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550$ বর্গ মি।"
+    },
+    {
+     "en": "Cost $= 550 \\times 10 = $ ₹ $5500$.",
+     "bn": "দাম $= 550 \\times 10 = $ ₹ $5500$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-027",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone from rotating right triangle",
+   "d": 3,
+   "q": {
+    "en": "A right triangle with perpendicular sides $3$ cm and $4$ cm is rotated about its $4$ cm side. What is the volume of the solid formed?",
+    "bn": "$3$ সেমি ও $4$ সেমি লম্ব বাহুবিশিষ্ট একটা সমকোণী ত্রিভুজকে $4$ সেমি বাহুর চারদিকে ঘোরানো হল। উৎপন্ন ঘনবস্তুর আয়তন কত?"
+   },
+   "o": [
+    "$12\\pi$ cm³",
+    "$16\\pi$ cm³",
+    "$36\\pi$ cm³",
+    "$48\\pi$ cm³"
+   ],
+   "obn": [
+    "$12\\pi$ ঘন সেমি",
+    "$16\\pi$ ঘন সেমি",
+    "$36\\pi$ ঘন সেমি",
+    "$48\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The solid is a cone. The side on the axis is the height: $h = 4$, $r = 3$.",
+     "bn": "উৎপন্ন বস্তুটি শঙ্কু। অক্ষের উপরের বাহু উচ্চতা: $h = 4$, $r = 3$।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-028",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone sector folding",
+   "d": 4,
+   "q": {
+    "en": "A semicircular sheet of radius $10$ cm is folded to make a cone without overlap. What is the radius of the base of the cone?",
+    "bn": "$10$ সেমি ব্যাসার্ধের একটা অর্ধবৃত্তাকার পাত মুড়ে এক অংশ আরেক অংশের উপর না রেখে একটা শঙ্কু বানানো হল। শঙ্কুর ভূমির ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "5 cm",
+    "10 cm",
+    "20 cm",
+    "$\\frac{5}{2}$ cm"
+   ],
+   "obn": [
+    "5 সেমি",
+    "10 সেমি",
+    "20 সেমি",
+    "$\\frac{5}{2}$ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The arc of the semicircle becomes the circle at the base of the cone.",
+     "bn": "অর্ধবৃত্তের চাপ শঙ্কুর ভূমির বৃত্ত হয়ে যায়।"
+    },
+    {
+     "en": "Arc $= \\pi \\times 10$, so $2\\pi r = 10\\pi$.",
+     "bn": "চাপ $= \\pi \\times 10$, তাই $2\\pi r = 10\\pi$।"
+    },
+    {
+     "en": "$r = 5$ cm.",
+     "bn": "$r = 5$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-029",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone cut at half height",
+   "d": 4,
+   "q": {
+    "en": "A cone is cut into two parts by a plane parallel to its base through the middle of its height. What is the ratio of the volume of the small top cone to the volume of the remaining lower part?",
+    "bn": "একটা শঙ্কুকে উচ্চতার ঠিক মাঝখান দিয়ে ভূমির সমান্তরাল একটা তল দিয়ে দুই ভাগ করা হল। উপরের ছোট শঙ্কু ও নিচের বাকি অংশের আয়তনের অনুপাত কত?"
+   },
+   "o": [
+    "1:7",
+    "1:8",
+    "1:3",
+    "1:1"
+   ],
+   "steps": [
+    {
+     "en": "Small cone has half the height and half the radius.",
+     "bn": "ছোট শঙ্কুর উচ্চতা ও ব্যাসার্ধ দুটোই অর্ধেক।"
+    },
+    {
+     "en": "Its volume is $\\frac{1}{8}$ of the whole cone.",
+     "bn": "এর আয়তন পুরো শঙ্কুর $\\frac{1}{8}$।"
+    },
+    {
+     "en": "Lower part $= \\frac{7}{8}$, so ratio $= 1:7$.",
+     "bn": "নিচের অংশ $= \\frac{7}{8}$, তাই অনুপাত $= 1:7$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-030",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume when radius doubled",
+   "d": 2,
+   "q": {
+    "en": "The radius of a cone is doubled and its height is not changed. How many times does its volume become?",
+    "bn": "একটা শঙ্কুর ব্যাসার্ধ দ্বিগুণ করা হল, উচ্চতা একই রইল। আয়তন কত গুণ হবে?"
+   },
+   "o": [
+    "4",
+    "2",
+    "8",
+    "6"
+   ],
+   "steps": [
+    {
+     "en": "Volume depends on $r^2$.",
+     "bn": "আয়তন $r^2$-এর উপর নির্ভর করে।"
+    },
+    {
+     "en": "$2^2 = 4$ times.",
+     "bn": "$2^2 = 4$ গুণ।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-031",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "slant height from curved area then volume",
+   "d": 4,
+   "q": {
+    "en": "The curved surface area of a cone of radius $5$ cm is $65\\pi$ cm². What is its volume?",
+    "bn": "$5$ সেমি ব্যাসার্ধের একটা শঙ্কুর বক্রতলের ক্ষেত্রফল $65\\pi$ বর্গ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "$100\\pi$ cm³",
+    "$300\\pi$ cm³",
+    "$\\frac{325}{3}\\pi$ cm³",
+    "$60\\pi$ cm³"
+   ],
+   "obn": [
+    "$100\\pi$ ঘন সেমি",
+    "$300\\pi$ ঘন সেমি",
+    "$\\frac{325}{3}\\pi$ ঘন সেমি",
+    "$60\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$\\pi r l = 65\\pi$, so $l = 13$ cm.",
+     "bn": "$\\pi r l = 65\\pi$, তাই $l = 13$ সেমি।"
+    },
+    {
+     "en": "$h = \\sqrt{169 - 25} = 12$ cm.",
+     "bn": "$h = \\sqrt{169 - 25} = 12$ সেমি।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3}\\pi \\times 25 \\times 12 = 100\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3}\\pi \\times 25 \\times 12 = 100\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-032",
+   "sub": "cone",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone radius from circumference and height",
+   "d": 4,
+   "q": {
+    "en": "The circumference of the base of a cone is $44$ cm and its height is $24$ cm. What is its curved surface area? (Take $\\pi = 22/7$)",
+    "bn": "একটা শঙ্কুর ভূমির পরিধি $44$ সেমি ও উচ্চতা $24$ সেমি। এর বক্রতলের ক্ষেত্রফল কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "550 cm²",
+    "528 cm²",
+    "1100 cm²",
+    "704 cm²"
+   ],
+   "obn": [
+    "550 বর্গ সেমি",
+    "528 বর্গ সেমি",
+    "1100 বর্গ সেমি",
+    "704 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$2\\pi r = 44$ gives $r = 7$ cm.",
+     "bn": "$2\\pi r = 44$ থেকে $r = 7$ সেমি।"
+    },
+    {
+     "en": "Slant height $= \\sqrt{49 + 576} = 25$ cm.",
+     "bn": "তির্যক উচ্চতা $= \\sqrt{49 + 576} = 25$ সেমি।"
+    },
+    {
+     "en": "Curved area $= \\frac{1}{2} \\times 44 \\times 25 = 550$ cm².",
+     "bn": "বক্রতল $= \\frac{1}{2} \\times 44 \\times 25 = 550$ বর্গ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-033",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "surface area of sphere",
+   "d": 1,
+   "q": {
+    "en": "What is the surface area of a sphere of radius $7$ cm? (Take $\\pi = 22/7$)",
+    "bn": "$7$ সেমি ব্যাসার্ধের গোলকের (sphere) পৃষ্ঠতলের ক্ষেত্রফল কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "616 cm²",
+    "154 cm²",
+    "308 cm²",
+    "462 cm²"
+   ],
+   "obn": [
+    "616 বর্গ সেমি",
+    "154 বর্গ সেমি",
+    "308 বর্গ সেমি",
+    "462 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Surface area of sphere = $4\\pi r^2$.",
+     "bn": "গোলকের পৃষ্ঠতল = $4\\pi r^2$।"
+    },
+    {
+     "en": "$4 \\times \\frac{22}{7} \\times 49 = 616$ cm².",
+     "bn": "$4 \\times \\frac{22}{7} \\times 49 = 616$ বর্গ সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-034",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume of sphere",
+   "d": 1,
+   "q": {
+    "en": "What is the volume of a sphere of radius $3$ cm?",
+    "bn": "$3$ সেমি ব্যাসার্ধের গোলকের আয়তন কত?"
+   },
+   "o": [
+    "$36\\pi$ cm³",
+    "$27\\pi$ cm³",
+    "$12\\pi$ cm³",
+    "$108\\pi$ cm³"
+   ],
+   "obn": [
+    "$36\\pi$ ঘন সেমি",
+    "$27\\pi$ ঘন সেমি",
+    "$12\\pi$ ঘন সেমি",
+    "$108\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of sphere = $\\frac{4}{3}\\pi r^3$.",
+     "bn": "গোলকের আয়তন = $\\frac{4}{3}\\pi r^3$।"
+    },
+    {
+     "en": "$\\frac{4}{3} \\times \\pi \\times 27 = 36\\pi$ cm³.",
+     "bn": "$\\frac{4}{3} \\times \\pi \\times 27 = 36\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-035",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "sphere area from diameter",
+   "d": 2,
+   "q": {
+    "en": "The diameter of a ball is $10$ cm. What is its surface area?",
+    "bn": "একটা বলের ব্যাস $10$ সেমি। এর পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$100\\pi$ cm²",
+    "$400\\pi$ cm²",
+    "$25\\pi$ cm²",
+    "$\\frac{500}{3}\\pi$ cm²"
+   ],
+   "obn": [
+    "$100\\pi$ বর্গ সেমি",
+    "$400\\pi$ বর্গ সেমি",
+    "$25\\pi$ বর্গ সেমি",
+    "$\\frac{500}{3}\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Radius is half of diameter: $r = 5$ cm.",
+     "bn": "ব্যাসার্ধ ব্যাসের অর্ধেক: $r = 5$ সেমি।"
+    },
+    {
+     "en": "Area $= 4\\pi \\times 25 = 100\\pi$ cm².",
+     "bn": "ক্ষেত্রফল $= 4\\pi \\times 25 = 100\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-036",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "radius from surface area",
+   "d": 2,
+   "q": {
+    "en": "The surface area of a sphere is $144\\pi$ cm². What is its radius?",
+    "bn": "একটা গোলকের পৃষ্ঠতলের ক্ষেত্রফল $144\\pi$ বর্গ সেমি। এর ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "6 cm",
+    "12 cm",
+    "36 cm",
+    "9 cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "12 সেমি",
+    "36 সেমি",
+    "9 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$4\\pi r^2 = 144\\pi$.",
+     "bn": "$4\\pi r^2 = 144\\pi$।"
+    },
+    {
+     "en": "$r^2 = 36$, so $r = 6$ cm.",
+     "bn": "$r^2 = 36$, তাই $r = 6$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-037",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume from surface area",
+   "d": 3,
+   "q": {
+    "en": "The surface area of a sphere is $324\\pi$ cm². What is its volume?",
+    "bn": "একটা গোলকের পৃষ্ঠতলের ক্ষেত্রফল $324\\pi$ বর্গ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "$972\\pi$ cm³",
+    "$729\\pi$ cm³",
+    "$243\\pi$ cm³",
+    "$2916\\pi$ cm³"
+   ],
+   "obn": [
+    "$972\\pi$ ঘন সেমি",
+    "$729\\pi$ ঘন সেমি",
+    "$243\\pi$ ঘন সেমি",
+    "$2916\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$4\\pi r^2 = 324\\pi$ gives $r = 9$ cm.",
+     "bn": "$4\\pi r^2 = 324\\pi$ থেকে $r = 9$ সেমি।"
+    },
+    {
+     "en": "Volume $= \\frac{4}{3}\\pi \\times 729 = 972\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{4}{3}\\pi \\times 729 = 972\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-038",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "ratio of volumes from radii",
+   "d": 3,
+   "q": {
+    "en": "The radii of two spheres are in the ratio $3:5$. What is the ratio of their volumes?",
+    "bn": "দুটি গোলকের ব্যাসার্ধের অনুপাত $3:5$। তাদের আয়তনের অনুপাত কত?"
+   },
+   "o": [
+    "27:125",
+    "9:25",
+    "3:5",
+    "81:625"
+   ],
+   "steps": [
+    {
+     "en": "Volume of a sphere is proportional to $r^3$.",
+     "bn": "গোলকের আয়তন $r^3$-এর সমানুপাতী।"
+    },
+    {
+     "en": "$3^3 : 5^3 = 27:125$.",
+     "bn": "$3^3 : 5^3 = 27:125$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-039",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "ratio of areas from volumes",
+   "d": 3,
+   "q": {
+    "en": "The volumes of two spheres are in the ratio $8:27$. What is the ratio of their surface areas?",
+    "bn": "দুটি গোলকের আয়তনের অনুপাত $8:27$। তাদের পৃষ্ঠতলের ক্ষেত্রফলের অনুপাত কত?"
+   },
+   "o": [
+    "4:9",
+    "2:3",
+    "8:27",
+    "16:81"
+   ],
+   "steps": [
+    {
+     "en": "Take cube roots to get the ratio of radii: $2:3$.",
+     "bn": "ঘনমূল নিয়ে ব্যাসার্ধের অনুপাত পাও: $2:3$।"
+    },
+    {
+     "en": "Area is proportional to $r^2$: $4:9$.",
+     "bn": "ক্ষেত্রফল $r^2$-এর সমানুপাতী: $4:9$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-040",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "percent rise in area",
+   "d": 3,
+   "q": {
+    "en": "The radius of a sphere is increased by $50\\%$. By what percent does its surface area increase?",
+    "bn": "একটা গোলকের ব্যাসার্ধ $50\\%$ বাড়ানো হল। এর পৃষ্ঠতলের ক্ষেত্রফল শতকরা কত বাড়বে?"
+   },
+   "o": [
+    "125%",
+    "100%",
+    "50%",
+    "225%"
+   ],
+   "steps": [
+    {
+     "en": "New radius $= 1.5$ times the old one.",
+     "bn": "নতুন ব্যাসার্ধ আগের $1.5$ গুণ।"
+    },
+    {
+     "en": "Area becomes $1.5^2 = 2.25$ times.",
+     "bn": "ক্ষেত্রফল $1.5^2 = 2.25$ গুণ হয়।"
+    },
+    {
+     "en": "Increase $= 125\\%$.",
+     "bn": "বৃদ্ধি $= 125\\%$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-041",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume equals surface area",
+   "d": 3,
+   "q": {
+    "en": "The volume of a sphere (in cm³) is numerically equal to its surface area (in cm²). What is its radius?",
+    "bn": "একটা গোলকের আয়তন (ঘন সেমি) ও পৃষ্ঠতলের ক্ষেত্রফল (বর্গ সেমি) সংখ্যায় সমান। এর ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "3 cm",
+    "4 cm",
+    "1 cm",
+    "6 cm"
+   ],
+   "obn": [
+    "3 সেমি",
+    "4 সেমি",
+    "1 সেমি",
+    "6 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{4}{3}\\pi r^3 = 4\\pi r^2$.",
+     "bn": "$\\frac{4}{3}\\pi r^3 = 4\\pi r^2$।"
+    },
+    {
+     "en": "Divide by $4\\pi r^2$: $\\frac{r}{3} = 1$.",
+     "bn": "$4\\pi r^2$ দিয়ে ভাগ করো: $\\frac{r}{3} = 1$।"
+    },
+    {
+     "en": "$r = 3$ cm.",
+     "bn": "$r = 3$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-042",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "largest sphere in a cube",
+   "d": 2,
+   "q": {
+    "en": "What is the radius of the largest sphere that can be cut from a cube of side $14$ cm?",
+    "bn": "$14$ সেমি বাহুর একটা ঘনক থেকে সবচেয়ে বড় যে গোলক কাটা যায় তার ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "7 cm",
+    "14 cm",
+    "$7\\sqrt{2}$ cm",
+    "$7\\sqrt{3}$ cm"
+   ],
+   "obn": [
+    "7 সেমি",
+    "14 সেমি",
+    "$7\\sqrt{2}$ সেমি",
+    "$7\\sqrt{3}$ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The largest sphere touches all six faces.",
+     "bn": "সবচেয়ে বড় গোলক ছয়টা তলকেই ছোঁয়।"
+    },
+    {
+     "en": "Its diameter = side $= 14$, so radius $= 7$ cm.",
+     "bn": "এর ব্যাস = বাহু $= 14$, তাই ব্যাসার্ধ $= 7$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-043",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "sphere around a cube",
+   "d": 4,
+   "q": {
+    "en": "A cube of side $2\\sqrt{3}$ cm fits exactly inside a sphere, with all its corners on the sphere. What is the radius of the sphere?",
+    "bn": "$2\\sqrt{3}$ সেমি বাহুর একটা ঘনক একটা গোলকের ভেতরে ঠিকঠাক বসে আছে, সব কোণ গোলকের গায়ে। গোলকের ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "3 cm",
+    "6 cm",
+    "$\\sqrt{3}$ cm",
+    "$\\sqrt{6}$ cm"
+   ],
+   "obn": [
+    "3 সেমি",
+    "6 সেমি",
+    "$\\sqrt{3}$ সেমি",
+    "$\\sqrt{6}$ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The diagonal of the cube is the diameter of the sphere.",
+     "bn": "ঘনকের কর্ণই গোলকের ব্যাস।"
+    },
+    {
+     "en": "Diagonal $= 2\\sqrt{3} \\times \\sqrt{3} = 6$ cm.",
+     "bn": "কর্ণ $= 2\\sqrt{3} \\times \\sqrt{3} = 6$ সেমি।"
+    },
+    {
+     "en": "Radius $= 3$ cm.",
+     "bn": "ব্যাসার্ধ $= 3$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-044",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "spherical shell volume",
+   "d": 3,
+   "q": {
+    "en": "A hollow sphere has outer radius $5$ cm and inner radius $4$ cm. What is the volume of the material?",
+    "bn": "একটা ফাঁপা গোলকের বাইরের ব্যাসার্ধ $5$ সেমি ও ভেতরের ব্যাসার্ধ $4$ সেমি। উপাদানের আয়তন কত?"
+   },
+   "o": [
+    "$\\frac{244}{3}\\pi$ cm³",
+    "$\\frac{4}{3}\\pi$ cm³",
+    "$36\\pi$ cm³",
+    "$61\\pi$ cm³"
+   ],
+   "obn": [
+    "$\\frac{244}{3}\\pi$ ঘন সেমি",
+    "$\\frac{4}{3}\\pi$ ঘন সেমি",
+    "$36\\pi$ ঘন সেমি",
+    "$61\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Material = outer volume − inner volume.",
+     "bn": "উপাদান = বাইরের আয়তন − ভেতরের আয়তন।"
+    },
+    {
+     "en": "$\\frac{4}{3}\\pi (125 - 64) = \\frac{4}{3}\\pi \\times 61$.",
+     "bn": "$\\frac{4}{3}\\pi (125 - 64) = \\frac{4}{3}\\pi \\times 61$।"
+    },
+    {
+     "en": "$= \\frac{244}{3}\\pi$ cm³.",
+     "bn": "$= \\frac{244}{3}\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-045",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "difference of radii from area difference",
+   "d": 4,
+   "q": {
+    "en": "The sum of the radii of two spheres is $10$ cm and the difference of their surface areas is $80\\pi$ cm². What is the difference of their radii?",
+    "bn": "দুটি গোলকের ব্যাসার্ধের যোগফল $10$ সেমি এবং পৃষ্ঠতলের ক্ষেত্রফলের অন্তর $80\\pi$ বর্গ সেমি। ব্যাসার্ধ দুটির অন্তর কত?"
+   },
+   "o": [
+    "2 cm",
+    "4 cm",
+    "8 cm",
+    "1 cm"
+   ],
+   "obn": [
+    "2 সেমি",
+    "4 সেমি",
+    "8 সেমি",
+    "1 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$4\\pi(R^2 - r^2) = 80\\pi$, so $R^2 - r^2 = 20$.",
+     "bn": "$4\\pi(R^2 - r^2) = 80\\pi$, তাই $R^2 - r^2 = 20$।"
+    },
+    {
+     "en": "$(R - r)(R + r) = 20$ and $R + r = 10$.",
+     "bn": "$(R - r)(R + r) = 20$ এবং $R + r = 10$।"
+    },
+    {
+     "en": "$R - r = 2$ cm.",
+     "bn": "$R - r = 2$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-046",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "area times when radius tripled",
+   "d": 2,
+   "q": {
+    "en": "The radius of a balloon becomes $3$ times its old value. How many times does its surface area become?",
+    "bn": "একটা বেলুনের ব্যাসার্ধ আগের $3$ গুণ হল। এর পৃষ্ঠতলের ক্ষেত্রফল কত গুণ হবে?"
+   },
+   "o": [
+    "9",
+    "3",
+    "27",
+    "6"
+   ],
+   "steps": [
+    {
+     "en": "Surface area is proportional to $r^2$.",
+     "bn": "পৃষ্ঠতলের ক্ষেত্রফল $r^2$-এর সমানুপাতী।"
+    },
+    {
+     "en": "$3^2 = 9$.",
+     "bn": "$3^2 = 9$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-047",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "great circle area to sphere area",
+   "d": 3,
+   "q": {
+    "en": "A sphere is cut into two equal halves. The area of the flat circle on one half is $50$ cm². What is the surface area of the whole sphere?",
+    "bn": "একটা গোলককে কেটে সমান দুই ভাগ করা হল। এক ভাগের সমতল বৃত্তের ক্ষেত্রফল $50$ বর্গ সেমি। পুরো গোলকের পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "200 cm²",
+    "100 cm²",
+    "150 cm²",
+    "400 cm²"
+   ],
+   "obn": [
+    "200 বর্গ সেমি",
+    "100 বর্গ সেমি",
+    "150 বর্গ সেমি",
+    "400 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The flat circle has the same radius as the sphere, so $\\pi r^2 = 50$.",
+     "bn": "সমতল বৃত্তের ব্যাসার্ধ আর গোলকের ব্যাসার্ধ একই, তাই $\\pi r^2 = 50$।"
+    },
+    {
+     "en": "Sphere area $= 4\\pi r^2 = 4 \\times 50 = 200$ cm².",
+     "bn": "গোলকের পৃষ্ঠতল $= 4\\pi r^2 = 4 \\times 50 = 200$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-048",
+   "sub": "sphere",
+   "pattern": "cylinder_cone_sphere",
+   "c": "volume of sphere radius 21",
+   "d": 2,
+   "q": {
+    "en": "Find the volume of a sphere of radius $21$ cm. (Take $\\pi = 22/7$)",
+    "bn": "$21$ সেমি ব্যাসার্ধের গোলকের আয়তন বের করো। ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "38808 cm³",
+    "5544 cm³",
+    "19404 cm³",
+    "29106 cm³"
+   ],
+   "obn": [
+    "38808 ঘন সেমি",
+    "5544 ঘন সেমি",
+    "19404 ঘন সেমি",
+    "29106 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume $= \\frac{4}{3}\\pi r^3$.",
+     "bn": "আয়তন $= \\frac{4}{3}\\pi r^3$।"
+    },
+    {
+     "en": "$\\frac{4}{3} \\times \\frac{22}{7} \\times 21^3 = 38808$ cm³.",
+     "bn": "$\\frac{4}{3} \\times \\frac{22}{7} \\times 21^3 = 38808$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-049",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "curved area of hemisphere",
+   "d": 1,
+   "q": {
+    "en": "What is the curved surface area of a hemisphere of radius $7$ cm? (Take $\\pi = 22/7$)",
+    "bn": "$7$ সেমি ব্যাসার্ধের অর্ধগোলকের (hemisphere) বক্রতলের ক্ষেত্রফল কত? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "308 cm²",
+    "462 cm²",
+    "616 cm²",
+    "154 cm²"
+   ],
+   "obn": [
+    "308 বর্গ সেমি",
+    "462 বর্গ সেমি",
+    "616 বর্গ সেমি",
+    "154 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Curved area of hemisphere = $2\\pi r^2$.",
+     "bn": "অর্ধগোলকের বক্রতল = $2\\pi r^2$।"
+    },
+    {
+     "en": "$2 \\times \\frac{22}{7} \\times 49 = 308$ cm².",
+     "bn": "$2 \\times \\frac{22}{7} \\times 49 = 308$ বর্গ সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-050",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "volume of hemisphere",
+   "d": 1,
+   "q": {
+    "en": "What is the volume of a hemisphere of radius $6$ cm?",
+    "bn": "$6$ সেমি ব্যাসার্ধের অর্ধগোলকের আয়তন কত?"
+   },
+   "o": [
+    "$144\\pi$ cm³",
+    "$288\\pi$ cm³",
+    "$72\\pi$ cm³",
+    "$216\\pi$ cm³"
+   ],
+   "obn": [
+    "$144\\pi$ ঘন সেমি",
+    "$288\\pi$ ঘন সেমি",
+    "$72\\pi$ ঘন সেমি",
+    "$216\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of hemisphere = $\\frac{2}{3}\\pi r^3$.",
+     "bn": "অর্ধগোলকের আয়তন = $\\frac{2}{3}\\pi r^3$।"
+    },
+    {
+     "en": "$\\frac{2}{3}\\pi \\times 216 = 144\\pi$ cm³.",
+     "bn": "$\\frac{2}{3}\\pi \\times 216 = 144\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-051",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "total area of solid hemisphere",
+   "d": 2,
+   "q": {
+    "en": "What is the total surface area of a solid hemisphere of radius $5$ cm?",
+    "bn": "$5$ সেমি ব্যাসার্ধের নিরেট অর্ধগোলকের সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$75\\pi$ cm²",
+    "$50\\pi$ cm²",
+    "$100\\pi$ cm²",
+    "$25\\pi$ cm²"
+   ],
+   "obn": [
+    "$75\\pi$ বর্গ সেমি",
+    "$50\\pi$ বর্গ সেমি",
+    "$100\\pi$ বর্গ সেমি",
+    "$25\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Total area = curved part + flat circle $= 2\\pi r^2 + \\pi r^2$.",
+     "bn": "মোট ক্ষেত্রফল = বক্রতল + সমতল বৃত্ত $= 2\\pi r^2 + \\pi r^2$।"
+    },
+    {
+     "en": "$3\\pi \\times 25 = 75\\pi$ cm².",
+     "bn": "$3\\pi \\times 25 = 75\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-052",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "radius from total area",
+   "d": 2,
+   "q": {
+    "en": "The total surface area of a solid hemisphere is $108\\pi$ cm². What is its radius?",
+    "bn": "একটা নিরেট অর্ধগোলকের সমগ্র পৃষ্ঠতলের ক্ষেত্রফল $108\\pi$ বর্গ সেমি। এর ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "6 cm",
+    "$3\\sqrt{6}$ cm",
+    "$3\\sqrt{3}$ cm",
+    "36 cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "$3\\sqrt{6}$ সেমি",
+    "$3\\sqrt{3}$ সেমি",
+    "36 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$3\\pi r^2 = 108\\pi$.",
+     "bn": "$3\\pi r^2 = 108\\pi$।"
+    },
+    {
+     "en": "$r^2 = 36$, so $r = 6$ cm.",
+     "bn": "$r^2 = 36$, তাই $r = 6$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-053",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "capacity of hemispherical bowl in litres",
+   "d": 3,
+   "q": {
+    "en": "A hemispherical bowl has a radius of $21$ cm. How many litres of water can it hold? (Take $\\pi = 22/7$ and $1$ litre $= 1000$ cm³)",
+    "bn": "একটা অর্ধগোলাকার বাটির ব্যাসার্ধ $21$ সেমি। এতে কত লিটার জল ধরবে? ($\\pi = 22/7$ ও $1$ লিটার $= 1000$ ঘন সেমি ধরো)"
+   },
+   "o": [
+    "19.404 litres",
+    "38.808 litres",
+    "2.772 litres",
+    "29.106 litres"
+   ],
+   "obn": [
+    "19.404 লিটার",
+    "38.808 লিটার",
+    "2.772 লিটার",
+    "29.106 লিটার"
+   ],
+   "steps": [
+    {
+     "en": "Volume $= \\frac{2}{3}\\pi r^3$.",
+     "bn": "আয়তন $= \\frac{2}{3}\\pi r^3$।"
+    },
+    {
+     "en": "$\\frac{2}{3} \\times \\frac{22}{7} \\times 9261 = 19404$ cm³.",
+     "bn": "$\\frac{2}{3} \\times \\frac{22}{7} \\times 9261 = 19404$ ঘন সেমি।"
+    },
+    {
+     "en": "Divide by $1000$: $19.404$ litres.",
+     "bn": "$1000$ দিয়ে ভাগ করো: $19.404$ লিটার।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-054",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "ratio curved to total area",
+   "d": 3,
+   "q": {
+    "en": "What is the ratio of the curved surface area to the total surface area of a solid hemisphere?",
+    "bn": "একটা নিরেট অর্ধগোলকের বক্রতলের ক্ষেত্রফল ও সমগ্র পৃষ্ঠতলের ক্ষেত্রফলের অনুপাত কত?"
+   },
+   "o": [
+    "2:3",
+    "1:2",
+    "3:2",
+    "1:3"
+   ],
+   "steps": [
+    {
+     "en": "Curved $= 2\\pi r^2$, total $= 3\\pi r^2$.",
+     "bn": "বক্রতল $= 2\\pi r^2$, মোট $= 3\\pi r^2$।"
+    },
+    {
+     "en": "Ratio $= 2:3$.",
+     "bn": "অনুপাত $= 2:3$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-055",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "volume from curved area",
+   "d": 3,
+   "q": {
+    "en": "The curved surface area of a hemisphere is $162\\pi$ cm². What is its volume?",
+    "bn": "একটা অর্ধগোলকের বক্রতলের ক্ষেত্রফল $162\\pi$ বর্গ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "$486\\pi$ cm³",
+    "$972\\pi$ cm³",
+    "$243\\pi$ cm³",
+    "$729\\pi$ cm³"
+   ],
+   "obn": [
+    "$486\\pi$ ঘন সেমি",
+    "$972\\pi$ ঘন সেমি",
+    "$243\\pi$ ঘন সেমি",
+    "$729\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$2\\pi r^2 = 162\\pi$ gives $r = 9$ cm.",
+     "bn": "$2\\pi r^2 = 162\\pi$ থেকে $r = 9$ সেমি।"
+    },
+    {
+     "en": "Volume $= \\frac{2}{3}\\pi \\times 729 = 486\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{2}{3}\\pi \\times 729 = 486\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-056",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "area after cutting sphere into halves",
+   "d": 3,
+   "q": {
+    "en": "A solid sphere of radius $4$ cm is cut into two equal halves. What is the sum of the total surface areas of the two halves?",
+    "bn": "$4$ সেমি ব্যাসার্ধের একটা নিরেট গোলককে সমান দুই ভাগে কাটা হল। দুটি অর্ধেকের সমগ্র পৃষ্ঠতলের ক্ষেত্রফলের যোগফল কত?"
+   },
+   "o": [
+    "$96\\pi$ cm²",
+    "$64\\pi$ cm²",
+    "$80\\pi$ cm²",
+    "$48\\pi$ cm²"
+   ],
+   "obn": [
+    "$96\\pi$ বর্গ সেমি",
+    "$64\\pi$ বর্গ সেমি",
+    "$80\\pi$ বর্গ সেমি",
+    "$48\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Each half has area $3\\pi r^2 = 48\\pi$.",
+     "bn": "প্রতিটা অর্ধেকের ক্ষেত্রফল $3\\pi r^2 = 48\\pi$।"
+    },
+    {
+     "en": "Two halves: $96\\pi$ cm².",
+     "bn": "দুটি মিলে: $96\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-057",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "cost of painting dome",
+   "d": 3,
+   "q": {
+    "en": "A dome is a hemisphere of radius $14$ m. What is the cost of painting its outer curved surface at ₹ $5$ per m²? (Take $\\pi = 22/7$)",
+    "bn": "একটা গম্বুজ $14$ মি ব্যাসার্ধের অর্ধগোলক। প্রতি বর্গ মিটারে ₹ $5$ হারে বাইরের বক্রতল রং করতে কত খরচ হবে? ($\\pi = 22/7$ ধরো)"
+   },
+   "o": [
+    "₹ 6160",
+    "₹ 9240",
+    "₹ 12320",
+    "₹ 3080"
+   ],
+   "steps": [
+    {
+     "en": "Curved area $= 2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 196 = 1232$ m².",
+     "bn": "বক্রতল $= 2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 196 = 1232$ বর্গ মি।"
+    },
+    {
+     "en": "Cost $= 1232 \\times 5 = $ ₹ $6160$.",
+     "bn": "খরচ $= 1232 \\times 5 = $ ₹ $6160$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-058",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "hemisphere to sphere volume ratio",
+   "d": 2,
+   "q": {
+    "en": "A hemisphere and a sphere have the same radius. What is the ratio of the volume of the hemisphere to that of the sphere?",
+    "bn": "একটা অর্ধগোলক ও একটা গোলকের ব্যাসার্ধ সমান। অর্ধগোলক ও গোলকের আয়তনের অনুপাত কত?"
+   },
+   "o": [
+    "1:2",
+    "2:1",
+    "1:4",
+    "2:3"
+   ],
+   "steps": [
+    {
+     "en": "A hemisphere is exactly half of a sphere with the same radius.",
+     "bn": "অর্ধগোলক একই ব্যাসার্ধের গোলকের ঠিক অর্ধেক।"
+    },
+    {
+     "en": "Ratio $= 1:2$.",
+     "bn": "অনুপাত $= 1:2$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-059",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "largest hemisphere in a cube",
+   "d": 3,
+   "q": {
+    "en": "What is the volume of the largest hemisphere that can be carved from a cube of side $6$ cm, with its flat face on one face of the cube?",
+    "bn": "$6$ সেমি বাহুর একটা ঘনক থেকে সবচেয়ে বড় অর্ধগোলক কাটা হল, যার সমতল মুখ ঘনকের একটা তলের উপর। অর্ধগোলকের আয়তন কত?"
+   },
+   "o": [
+    "$18\\pi$ cm³",
+    "$36\\pi$ cm³",
+    "$144\\pi$ cm³",
+    "$54\\pi$ cm³"
+   ],
+   "obn": [
+    "$18\\pi$ ঘন সেমি",
+    "$36\\pi$ ঘন সেমি",
+    "$144\\pi$ ঘন সেমি",
+    "$54\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The flat circle fits in the square face, so diameter $= 6$ and $r = 3$.",
+     "bn": "সমতল বৃত্ত বর্গ তলে বসে, তাই ব্যাস $= 6$ ও $r = 3$।"
+    },
+    {
+     "en": "Volume $= \\frac{2}{3}\\pi \\times 27 = 18\\pi$ cm³.",
+     "bn": "আয়তন $= \\frac{2}{3}\\pi \\times 27 = 18\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-060",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "volume equals total area",
+   "d": 4,
+   "q": {
+    "en": "The volume of a solid hemisphere (in cm³) is numerically equal to its total surface area (in cm²). What is its radius?",
+    "bn": "একটা নিরেট অর্ধগোলকের আয়তন (ঘন সেমি) ও সমগ্র পৃষ্ঠতলের ক্ষেত্রফল (বর্গ সেমি) সংখ্যায় সমান। এর ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "4.5 cm",
+    "3 cm",
+    "1.5 cm",
+    "6 cm"
+   ],
+   "obn": [
+    "4.5 সেমি",
+    "3 সেমি",
+    "1.5 সেমি",
+    "6 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{2}{3}\\pi r^3 = 3\\pi r^2$.",
+     "bn": "$\\frac{2}{3}\\pi r^3 = 3\\pi r^2$।"
+    },
+    {
+     "en": "$r = 3 \\times \\frac{3}{2} = 4.5$ cm.",
+     "bn": "$r = 3 \\times \\frac{3}{2} = 4.5$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-061",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "thick hemispherical bowl total area",
+   "d": 4,
+   "q": {
+    "en": "A hemispherical bowl has inner radius $3$ cm and outer radius $5$ cm. What is its total surface area, including the flat ring at the top?",
+    "bn": "একটা অর্ধগোলাকার বাটির ভেতরের ব্যাসার্ধ $3$ সেমি ও বাইরের ব্যাসার্ধ $5$ সেমি। উপরের চ্যাপ্টা বলয় সহ এর সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$84\\pi$ cm²",
+    "$68\\pi$ cm²",
+    "$100\\pi$ cm²",
+    "$72\\pi$ cm²"
+   ],
+   "obn": [
+    "$84\\pi$ বর্গ সেমি",
+    "$68\\pi$ বর্গ সেমি",
+    "$100\\pi$ বর্গ সেমি",
+    "$72\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Outer curved $= 2\\pi \\times 25 = 50\\pi$; inner curved $= 2\\pi \\times 9 = 18\\pi$.",
+     "bn": "বাইরের বক্রতল $= 2\\pi \\times 25 = 50\\pi$; ভেতরের $= 2\\pi \\times 9 = 18\\pi$।"
+    },
+    {
+     "en": "Ring $= \\pi(25 - 9) = 16\\pi$.",
+     "bn": "বলয় $= \\pi(25 - 9) = 16\\pi$।"
+    },
+    {
+     "en": "Total $= 84\\pi$ cm².",
+     "bn": "মোট $= 84\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-062",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "radius from volume of hemisphere",
+   "d": 2,
+   "q": {
+    "en": "The volume of a hemisphere is $18\\pi$ cm³. What is its diameter?",
+    "bn": "একটা অর্ধগোলকের আয়তন $18\\pi$ ঘন সেমি। এর ব্যাস কত?"
+   },
+   "o": [
+    "6 cm",
+    "3 cm",
+    "9 cm",
+    "12 cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "3 সেমি",
+    "9 সেমি",
+    "12 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{2}{3}\\pi r^3 = 18\\pi$, so $r^3 = 27$.",
+     "bn": "$\\frac{2}{3}\\pi r^3 = 18\\pi$, তাই $r^3 = 27$।"
+    },
+    {
+     "en": "$r = 3$ cm, diameter $= 6$ cm.",
+     "bn": "$r = 3$ সেমি, ব্যাস $= 6$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-063",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "percent rise in hemisphere volume",
+   "d": 3,
+   "q": {
+    "en": "The radius of a hemisphere is increased by $10\\%$. By what percent does its volume increase?",
+    "bn": "একটা অর্ধগোলকের ব্যাসার্ধ $10\\%$ বাড়ানো হল। আয়তন শতকরা কত বাড়বে?"
+   },
+   "o": [
+    "33.1%",
+    "30%",
+    "21%",
+    "10%"
+   ],
+   "steps": [
+    {
+     "en": "Volume depends on $r^3$.",
+     "bn": "আয়তন $r^3$-এর উপর নির্ভর করে।"
+    },
+    {
+     "en": "$1.1^3 = 1.331$, so increase $= 33.1\\%$.",
+     "bn": "$1.1^3 = 1.331$, তাই বৃদ্ধি $= 33.1\\%$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-064",
+   "sub": "hemisphere",
+   "pattern": "hemisphere",
+   "c": "hemisphere and cone equal volume",
+   "d": 3,
+   "q": {
+    "en": "A cone and a hemisphere have the same base radius and the same volume. What is the ratio of the height of the cone to the radius?",
+    "bn": "একটা শঙ্কু ও একটা অর্ধগোলকের ভূমির ব্যাসার্ধ ও আয়তন সমান। শঙ্কুর উচ্চতা ও ব্যাসার্ধের অনুপাত কত?"
+   },
+   "o": [
+    "2:1",
+    "1:1",
+    "1:2",
+    "4:1"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{1}{3}\\pi r^2 h = \\frac{2}{3}\\pi r^3$.",
+     "bn": "$\\frac{1}{3}\\pi r^2 h = \\frac{2}{3}\\pi r^3$।"
+    },
+    {
+     "en": "$h = 2r$, so ratio $= 2:1$.",
+     "bn": "$h = 2r$, তাই অনুপাত $= 2:1$।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-065",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of prism from base area",
+   "d": 1,
+   "q": {
+    "en": "The base area of a right prism is $30$ cm² and its height is $8$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের (right prism) ভূমির ক্ষেত্রফল $30$ বর্গ সেমি ও উচ্চতা $8$ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "240 cm³",
+    "80 cm³",
+    "120 cm³",
+    "38 cm³"
+   ],
+   "obn": [
+    "240 ঘন সেমি",
+    "80 ঘন সেমি",
+    "120 ঘন সেমি",
+    "38 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of prism = base area × height.",
+     "bn": "প্রিজমের আয়তন = ভূমির ক্ষেত্রফল × উচ্চতা।"
+    },
+    {
+     "en": "$30 \\times 8 = 240$ cm³.",
+     "bn": "$30 \\times 8 = 240$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-066",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "lateral area of prism from perimeter",
+   "d": 1,
+   "q": {
+    "en": "The perimeter of the base of a right prism is $18$ cm and its height is $10$ cm. What is its lateral surface area?",
+    "bn": "একটা লম্ব প্রিজমের ভূমির পরিসীমা $18$ সেমি ও উচ্চতা $10$ সেমি। এর পার্শ্বতলের (lateral surface) ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "180 cm²",
+    "90 cm²",
+    "360 cm²",
+    "28 cm²"
+   ],
+   "obn": [
+    "180 বর্গ সেমি",
+    "90 বর্গ সেমি",
+    "360 বর্গ সেমি",
+    "28 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Lateral area = base perimeter × height.",
+     "bn": "পার্শ্বতলের ক্ষেত্রফল = ভূমির পরিসীমা × উচ্চতা।"
+    },
+    {
+     "en": "$18 \\times 10 = 180$ cm².",
+     "bn": "$18 \\times 10 = 180$ বর্গ সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-067",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of right triangle prism",
+   "d": 2,
+   "q": {
+    "en": "The base of a right prism is a right triangle with perpendicular sides $6$ cm and $8$ cm. The height of the prism is $5$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি সমকোণী ত্রিভুজ, যার লম্ব বাহু দুটি $6$ সেমি ও $8$ সেমি। প্রিজমের উচ্চতা $5$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "120 cm³",
+    "240 cm³",
+    "80 cm³",
+    "40 cm³"
+   ],
+   "obn": [
+    "120 ঘন সেমি",
+    "240 ঘন সেমি",
+    "80 ঘন সেমি",
+    "40 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base area $= \\frac{1}{2} \\times 6 \\times 8 = 24$ cm².",
+     "bn": "ভূমির ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 8 = 24$ বর্গ সেমি।"
+    },
+    {
+     "en": "Volume $= 24 \\times 5 = 120$ cm³.",
+     "bn": "আয়তন $= 24 \\times 5 = 120$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-068",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "total area of triangular prism",
+   "d": 3,
+   "q": {
+    "en": "A right prism has a triangular base with sides $3$ cm, $4$ cm and $5$ cm. Its height is $10$ cm. What is its total surface area?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $3$, $4$ ও $5$ সেমি বাহুর ত্রিভুজ। উচ্চতা $10$ সেমি। সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "132 cm²",
+    "120 cm²",
+    "126 cm²",
+    "60 cm²"
+   ],
+   "obn": [
+    "132 বর্গ সেমি",
+    "120 বর্গ সেমি",
+    "126 বর্গ সেমি",
+    "60 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Lateral area $= (3+4+5) \\times 10 = 120$.",
+     "bn": "পার্শ্বতল $= (3+4+5) \\times 10 = 120$।"
+    },
+    {
+     "en": "The triangle is right angled: area $= 6$. Two ends $= 12$.",
+     "bn": "ত্রিভুজটি সমকোণী: ক্ষেত্রফল $= 6$। দুই প্রান্ত $= 12$।"
+    },
+    {
+     "en": "Total $= 132$ cm².",
+     "bn": "মোট $= 132$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-069",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of equilateral triangle prism",
+   "d": 3,
+   "q": {
+    "en": "The base of a right prism is an equilateral triangle of side $4$ cm. Its height is $9$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $4$ সেমি বাহুর সমবাহু ত্রিভুজ। উচ্চতা $9$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "$36\\sqrt{3}$ cm³",
+    "$12\\sqrt{3}$ cm³",
+    "$72\\sqrt{3}$ cm³",
+    "$144\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$36\\sqrt{3}$ ঘন সেমি",
+    "$12\\sqrt{3}$ ঘন সেমি",
+    "$72\\sqrt{3}$ ঘন সেমি",
+    "$144\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Area of equilateral triangle $= \\frac{\\sqrt{3}}{4}a^2 = 4\\sqrt{3}$.",
+     "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল $= \\frac{\\sqrt{3}}{4}a^2 = 4\\sqrt{3}$।"
+    },
+    {
+     "en": "Volume $= 4\\sqrt{3} \\times 9 = 36\\sqrt{3}$ cm³.",
+     "bn": "আয়তন $= 4\\sqrt{3} \\times 9 = 36\\sqrt{3}$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-070",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "height of triangular prism from lateral area",
+   "d": 3,
+   "q": {
+    "en": "The base of a right prism is an equilateral triangle of side $6$ cm. Its lateral surface area is $180$ cm². What is its height?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $6$ সেমি বাহুর সমবাহু ত্রিভুজ। পার্শ্বতলের ক্ষেত্রফল $180$ বর্গ সেমি। উচ্চতা কত?"
+   },
+   "o": [
+    "10 cm",
+    "30 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "obn": [
+    "10 সেমি",
+    "30 সেমি",
+    "15 সেমি",
+    "5 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base perimeter $= 3 \\times 6 = 18$ cm.",
+     "bn": "ভূমির পরিসীমা $= 3 \\times 6 = 18$ সেমি।"
+    },
+    {
+     "en": "Height $= 180 \\div 18 = 10$ cm.",
+     "bn": "উচ্চতা $= 180 \\div 18 = 10$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-071",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "square prism volume",
+   "d": 2,
+   "q": {
+    "en": "A right prism has a square base of side $5$ cm and height $12$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $5$ সেমি বাহুর বর্গ এবং উচ্চতা $12$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "300 cm³",
+    "60 cm³",
+    "240 cm³",
+    "120 cm³"
+   ],
+   "obn": [
+    "300 ঘন সেমি",
+    "60 ঘন সেমি",
+    "240 ঘন সেমি",
+    "120 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base area $= 5^2 = 25$.",
+     "bn": "ভূমির ক্ষেত্রফল $= 5^2 = 25$।"
+    },
+    {
+     "en": "Volume $= 25 \\times 12 = 300$ cm³.",
+     "bn": "আয়তন $= 25 \\times 12 = 300$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-072",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "square prism total area to height",
+   "d": 3,
+   "q": {
+    "en": "The base of a right prism is a square of side $4$ cm. Its total surface area is $192$ cm². What is its height?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $4$ সেমি বাহুর বর্গ। সমগ্র পৃষ্ঠতলের ক্ষেত্রফল $192$ বর্গ সেমি। উচ্চতা কত?"
+   },
+   "o": [
+    "10 cm",
+    "12 cm",
+    "11 cm",
+    "8 cm"
+   ],
+   "obn": [
+    "10 সেমি",
+    "12 সেমি",
+    "11 সেমি",
+    "8 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Two square ends $= 2 \\times 16 = 32$.",
+     "bn": "দুটি বর্গ প্রান্ত $= 2 \\times 16 = 32$।"
+    },
+    {
+     "en": "Lateral area $= 192 - 32 = 160$.",
+     "bn": "পার্শ্বতল $= 192 - 32 = 160$।"
+    },
+    {
+     "en": "Height $= 160 \\div 16 = 10$ cm.",
+     "bn": "উচ্চতা $= 160 \\div 16 = 10$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-073",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of hexagonal prism",
+   "d": 3,
+   "q": {
+    "en": "The base of a right prism is a regular hexagon of side $2$ cm. The height of the prism is $5$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $2$ সেমি বাহুর সুষম ষড়ভুজ (regular hexagon)। উচ্চতা $5$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "$30\\sqrt{3}$ cm³",
+    "$5\\sqrt{3}$ cm³",
+    "$15\\sqrt{3}$ cm³",
+    "$60\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$30\\sqrt{3}$ ঘন সেমি",
+    "$5\\sqrt{3}$ ঘন সেমি",
+    "$15\\sqrt{3}$ ঘন সেমি",
+    "$60\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "A regular hexagon has $6$ equilateral triangles.",
+     "bn": "সুষম ষড়ভুজে $6$টা সমবাহু ত্রিভুজ থাকে।"
+    },
+    {
+     "en": "Base area $= 6 \\times \\frac{\\sqrt{3}}{4} \\times 4 = 6\\sqrt{3}$.",
+     "bn": "ভূমির ক্ষেত্রফল $= 6 \\times \\frac{\\sqrt{3}}{4} \\times 4 = 6\\sqrt{3}$।"
+    },
+    {
+     "en": "Volume $= 6\\sqrt{3} \\times 5 = 30\\sqrt{3}$ cm³.",
+     "bn": "আয়তন $= 6\\sqrt{3} \\times 5 = 30\\sqrt{3}$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-074",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "lateral area of hexagonal prism",
+   "d": 2,
+   "q": {
+    "en": "A right prism has a regular hexagonal base of side $3$ cm and height $7$ cm. What is its lateral surface area?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $3$ সেমি বাহুর সুষম ষড়ভুজ, উচ্চতা $7$ সেমি। পার্শ্বতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "126 cm²",
+    "63 cm²",
+    "105 cm²",
+    "21 cm²"
+   ],
+   "obn": [
+    "126 বর্গ সেমি",
+    "63 বর্গ সেমি",
+    "105 বর্গ সেমি",
+    "21 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "A hexagonal prism has $6$ rectangular side faces.",
+     "bn": "ষড়ভুজ প্রিজমের $6$টা আয়তাকার পার্শ্বতল।"
+    },
+    {
+     "en": "$6 \\times 3 \\times 7 = 126$ cm².",
+     "bn": "$6 \\times 3 \\times 7 = 126$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-075",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "count of edges of hexagonal prism",
+   "d": 2,
+   "q": {
+    "en": "How many edges does a hexagonal prism have?",
+    "bn": "একটা ষড়ভুজ প্রিজমের কটা ধার (edge) আছে?"
+   },
+   "o": [
+    "18",
+    "12",
+    "8",
+    "24"
+   ],
+   "steps": [
+    {
+     "en": "There are $6$ edges at the top, $6$ at the bottom and $6$ upright ones.",
+     "bn": "উপরে $6$টা, নিচে $6$টা এবং খাড়া $6$টা ধার।"
+    },
+    {
+     "en": "Total $= 18$.",
+     "bn": "মোট $= 18$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-076",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of trapezium base prism",
+   "d": 3,
+   "q": {
+    "en": "The base of a right prism is a trapezium with parallel sides $6$ cm and $10$ cm, and the distance between them is $4$ cm. The height of the prism is $7$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি ট্রাপিজিয়াম, যার সমান্তরাল বাহু $6$ সেমি ও $10$ সেমি এবং তাদের দূরত্ব $4$ সেমি। প্রিজমের উচ্চতা $7$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "224 cm³",
+    "448 cm³",
+    "112 cm³",
+    "420 cm³"
+   ],
+   "obn": [
+    "224 ঘন সেমি",
+    "448 ঘন সেমি",
+    "112 ঘন সেমি",
+    "420 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Trapezium area $= \\frac{1}{2}(6+10) \\times 4 = 32$.",
+     "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল $= \\frac{1}{2}(6+10) \\times 4 = 32$।"
+    },
+    {
+     "en": "Volume $= 32 \\times 7 = 224$ cm³.",
+     "bn": "আয়তন $= 32 \\times 7 = 224$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-077",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "volume of triangle prism from sides",
+   "d": 4,
+   "q": {
+    "en": "The base of a right prism is a triangle with sides $13$ cm, $14$ cm and $15$ cm. The height of the prism is $10$ cm. What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি $13$, $14$ ও $15$ সেমি বাহুর ত্রিভুজ। প্রিজমের উচ্চতা $10$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "840 cm³",
+    "420 cm³",
+    "1365 cm³",
+    "280 cm³"
+   ],
+   "obn": [
+    "840 ঘন সেমি",
+    "420 ঘন সেমি",
+    "1365 ঘন সেমি",
+    "280 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Use Heron's formula: $s = 21$.",
+     "bn": "হেরনের সূত্র: $s = 21$।"
+    },
+    {
+     "en": "Area $= \\sqrt{21 \\times 8 \\times 7 \\times 6} = 84$.",
+     "bn": "ক্ষেত্রফল $= \\sqrt{21 \\times 8 \\times 7 \\times 6} = 84$।"
+    },
+    {
+     "en": "Volume $= 84 \\times 10 = 840$ cm³.",
+     "bn": "আয়তন $= 84 \\times 10 = 840$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-078",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "hexagonal prism volume from lateral area",
+   "d": 4,
+   "q": {
+    "en": "A right prism has a regular hexagonal base. Its height is $10$ cm and its lateral surface area is $240$ cm². What is its volume?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি সুষম ষড়ভুজ। উচ্চতা $10$ সেমি এবং পার্শ্বতলের ক্ষেত্রফল $240$ বর্গ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "$240\\sqrt{3}$ cm³",
+    "$40\\sqrt{3}$ cm³",
+    "$120\\sqrt{3}$ cm³",
+    "$480\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$240\\sqrt{3}$ ঘন সেমি",
+    "$40\\sqrt{3}$ ঘন সেমি",
+    "$120\\sqrt{3}$ ঘন সেমি",
+    "$480\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Perimeter $= 240 \\div 10 = 24$, so side $= 4$ cm.",
+     "bn": "পরিসীমা $= 240 \\div 10 = 24$, তাই বাহু $= 4$ সেমি।"
+    },
+    {
+     "en": "Base area $= \\frac{3\\sqrt{3}}{2} \\times 16 = 24\\sqrt{3}$.",
+     "bn": "ভূমির ক্ষেত্রফল $= \\frac{3\\sqrt{3}}{2} \\times 16 = 24\\sqrt{3}$।"
+    },
+    {
+     "en": "Volume $= 240\\sqrt{3}$ cm³.",
+     "bn": "আয়তন $= 240\\sqrt{3}$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-079",
+   "sub": "right_prism",
+   "pattern": "right_prism",
+   "c": "side of equilateral prism from volume and lateral area",
+   "d": 5,
+   "q": {
+    "en": "The base of a right prism is an equilateral triangle. Its volume is $40\\sqrt{3}$ cm³ and its lateral surface area is $120$ cm². What is the side of the base?",
+    "bn": "একটা লম্ব প্রিজমের ভূমি সমবাহু ত্রিভুজ। আয়তন $40\\sqrt{3}$ ঘন সেমি ও পার্শ্বতলের ক্ষেত্রফল $120$ বর্গ সেমি। ভূমির বাহু কত?"
+   },
+   "o": [
+    "4 cm",
+    "8 cm",
+    "2 cm",
+    "6 cm"
+   ],
+   "obn": [
+    "4 সেমি",
+    "8 সেমি",
+    "2 সেমি",
+    "6 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Let side $a$, height $h$: $3ah = 120$, so $ah = 40$.",
+     "bn": "বাহু $a$, উচ্চতা $h$: $3ah = 120$, তাই $ah = 40$।"
+    },
+    {
+     "en": "Volume $= \\frac{\\sqrt{3}}{4}a^2 h = \\frac{\\sqrt{3}}{4}a \\times 40 = 10\\sqrt{3}a$.",
+     "bn": "আয়তন $= \\frac{\\sqrt{3}}{4}a^2 h = \\frac{\\sqrt{3}}{4}a \\times 40 = 10\\sqrt{3}a$।"
+    },
+    {
+     "en": "$10\\sqrt{3}a = 40\\sqrt{3}$, so $a = 4$ cm.",
+     "bn": "$10\\sqrt{3}a = 40\\sqrt{3}$, তাই $a = 4$ সেমি।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "sol-080",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "volume of pyramid from base area",
+   "d": 1,
+   "q": {
+    "en": "A pyramid has a base area of $36$ cm² and a height of $10$ cm. What is its volume?",
+    "bn": "একটা পিরামিডের ভূমির ক্ষেত্রফল $36$ বর্গ সেমি ও উচ্চতা $10$ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "120 cm³",
+    "360 cm³",
+    "180 cm³",
+    "60 cm³"
+   ],
+   "obn": [
+    "120 ঘন সেমি",
+    "360 ঘন সেমি",
+    "180 ঘন সেমি",
+    "60 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of pyramid = $\\frac{1}{3}$ × base area × height.",
+     "bn": "পিরামিডের আয়তন = $\\frac{1}{3}$ × ভূমির ক্ষেত্রফল × উচ্চতা।"
+    },
+    {
+     "en": "$\\frac{1}{3} \\times 36 \\times 10 = 120$ cm³.",
+     "bn": "$\\frac{1}{3} \\times 36 \\times 10 = 120$ ঘন সেমি।"
+    }
+   ],
+   "time": 40
+  },
+  {
+   "k": "sol-081",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "volume of square pyramid",
+   "d": 2,
+   "q": {
+    "en": "The base of a pyramid is a square of side $9$ cm and its height is $8$ cm. What is its volume?",
+    "bn": "একটা পিরামিডের ভূমি $9$ সেমি বাহুর বর্গ, উচ্চতা $8$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "216 cm³",
+    "648 cm³",
+    "324 cm³",
+    "72 cm³"
+   ],
+   "obn": [
+    "216 ঘন সেমি",
+    "648 ঘন সেমি",
+    "324 ঘন সেমি",
+    "72 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base area $= 81$.",
+     "bn": "ভূমির ক্ষেত্রফল $= 81$।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3} \\times 81 \\times 8 = 216$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3} \\times 81 \\times 8 = 216$ ঘন সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-082",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "slant height of square pyramid",
+   "d": 2,
+   "q": {
+    "en": "A square pyramid has base side $10$ cm and height $12$ cm. What is its slant height (height of a side triangle)?",
+    "bn": "একটা বর্গভূমি পিরামিডের ভূমির বাহু $10$ সেমি ও উচ্চতা $12$ সেমি। এর তির্যক উচ্চতা (পার্শ্ব ত্রিভুজের উচ্চতা) কত?"
+   },
+   "o": [
+    "13 cm",
+    "$\\sqrt{244}$ cm",
+    "$\\sqrt{194}$ cm",
+    "17 cm"
+   ],
+   "obn": [
+    "13 সেমি",
+    "$\\sqrt{244}$ সেমি",
+    "$\\sqrt{194}$ সেমি",
+    "17 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Slant height $= \\sqrt{h^2 + (a/2)^2}$.",
+     "bn": "তির্যক উচ্চতা $= \\sqrt{h^2 + (a/2)^2}$।"
+    },
+    {
+     "en": "$\\sqrt{144 + 25} = 13$ cm.",
+     "bn": "$\\sqrt{144 + 25} = 13$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-083",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "lateral area of square pyramid",
+   "d": 2,
+   "q": {
+    "en": "A square pyramid has base side $8$ cm and slant height $5$ cm. What is its lateral surface area?",
+    "bn": "একটা বর্গভূমি পিরামিডের ভূমির বাহু $8$ সেমি ও তির্যক উচ্চতা $5$ সেমি। পার্শ্বতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "80 cm²",
+    "160 cm²",
+    "40 cm²",
+    "144 cm²"
+   ],
+   "obn": [
+    "80 বর্গ সেমি",
+    "160 বর্গ সেমি",
+    "40 বর্গ সেমি",
+    "144 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Lateral area $= \\frac{1}{2} \\times$ base perimeter $\\times$ slant height.",
+     "bn": "পার্শ্বতল $= \\frac{1}{2} \\times$ ভূমির পরিসীমা $\\times$ তির্যক উচ্চতা।"
+    },
+    {
+     "en": "$\\frac{1}{2} \\times 32 \\times 5 = 80$ cm².",
+     "bn": "$\\frac{1}{2} \\times 32 \\times 5 = 80$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-084",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "total area of square pyramid from height",
+   "d": 3,
+   "q": {
+    "en": "The base of a pyramid is a square of side $6$ cm and its height is $4$ cm. What is its total surface area?",
+    "bn": "একটা পিরামিডের ভূমি $6$ সেমি বাহুর বর্গ, উচ্চতা $4$ সেমি। সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "96 cm²",
+    "60 cm²",
+    "84 cm²",
+    "132 cm²"
+   ],
+   "obn": [
+    "96 বর্গ সেমি",
+    "60 বর্গ সেমি",
+    "84 বর্গ সেমি",
+    "132 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Slant height $= \\sqrt{16 + 9} = 5$.",
+     "bn": "তির্যক উচ্চতা $= \\sqrt{16 + 9} = 5$।"
+    },
+    {
+     "en": "Side faces $= \\frac{1}{2} \\times 24 \\times 5 = 60$.",
+     "bn": "পার্শ্বতল $= \\frac{1}{2} \\times 24 \\times 5 = 60$।"
+    },
+    {
+     "en": "Add base $36$: total $= 96$ cm².",
+     "bn": "ভূমি $36$ যোগ করো: মোট $= 96$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-085",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "height from slant height and base",
+   "d": 3,
+   "q": {
+    "en": "A square pyramid has base side $14$ cm and slant height $25$ cm. What is its height?",
+    "bn": "একটা বর্গভূমি পিরামিডের ভূমির বাহু $14$ সেমি ও তির্যক উচ্চতা $25$ সেমি। উচ্চতা কত?"
+   },
+   "o": [
+    "24 cm",
+    "$\\sqrt{429}$ cm",
+    "$\\sqrt{674}$ cm",
+    "18 cm"
+   ],
+   "obn": [
+    "24 সেমি",
+    "$\\sqrt{429}$ সেমি",
+    "$\\sqrt{674}$ সেমি",
+    "18 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Height $= \\sqrt{l^2 - (a/2)^2}$.",
+     "bn": "উচ্চতা $= \\sqrt{l^2 - (a/2)^2}$।"
+    },
+    {
+     "en": "$\\sqrt{625 - 49} = 24$ cm.",
+     "bn": "$\\sqrt{625 - 49} = 24$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-086",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "slant edge of square pyramid",
+   "d": 4,
+   "q": {
+    "en": "A square pyramid has base diagonal $12$ cm and height $8$ cm. What is the length of each slant edge (from the top to a corner of the base)?",
+    "bn": "একটা বর্গভূমি পিরামিডের ভূমির কর্ণ $12$ সেমি ও উচ্চতা $8$ সেমি। প্রতিটা তির্যক ধার (শীর্ষ থেকে ভূমির কোণ) কত লম্বা?"
+   },
+   "o": [
+    "10 cm",
+    "$\\sqrt{208}$ cm",
+    "$\\sqrt{82}$ cm",
+    "14 cm"
+   ],
+   "obn": [
+    "10 সেমি",
+    "$\\sqrt{208}$ সেমি",
+    "$\\sqrt{82}$ সেমি",
+    "14 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The foot of the height is the centre of the square.",
+     "bn": "উচ্চতার পাদবিন্দু বর্গের কেন্দ্র।"
+    },
+    {
+     "en": "Centre to corner $=$ half diagonal $= 6$.",
+     "bn": "কেন্দ্র থেকে কোণ $=$ কর্ণের অর্ধেক $= 6$।"
+    },
+    {
+     "en": "Edge $= \\sqrt{64 + 36} = 10$ cm.",
+     "bn": "ধার $= \\sqrt{64 + 36} = 10$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-087",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "volume of pyramid with equilateral base",
+   "d": 3,
+   "q": {
+    "en": "The base of a pyramid is an equilateral triangle of side $6$ cm and its height is $10$ cm. What is its volume?",
+    "bn": "একটা পিরামিডের ভূমি $6$ সেমি বাহুর সমবাহু ত্রিভুজ, উচ্চতা $10$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "$30\\sqrt{3}$ cm³",
+    "$90\\sqrt{3}$ cm³",
+    "$45\\sqrt{3}$ cm³",
+    "$120\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$30\\sqrt{3}$ ঘন সেমি",
+    "$90\\sqrt{3}$ ঘন সেমি",
+    "$45\\sqrt{3}$ ঘন সেমি",
+    "$120\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base area $= \\frac{\\sqrt{3}}{4} \\times 36 = 9\\sqrt{3}$.",
+     "bn": "ভূমির ক্ষেত্রফল $= \\frac{\\sqrt{3}}{4} \\times 36 = 9\\sqrt{3}$।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3} \\times 9\\sqrt{3} \\times 10 = 30\\sqrt{3}$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3} \\times 9\\sqrt{3} \\times 10 = 30\\sqrt{3}$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-088",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "lateral area of triangular pyramid",
+   "d": 3,
+   "q": {
+    "en": "A regular pyramid has an equilateral triangle base of side $8$ cm. The slant height of each side face is $9$ cm. What is its lateral surface area?",
+    "bn": "একটা সুষম পিরামিডের ভূমি $8$ সেমি বাহুর সমবাহু ত্রিভুজ। প্রতিটা পার্শ্বতলের তির্যক উচ্চতা $9$ সেমি। পার্শ্বতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "108 cm²",
+    "216 cm²",
+    "36 cm²",
+    "144 cm²"
+   ],
+   "obn": [
+    "108 বর্গ সেমি",
+    "216 বর্গ সেমি",
+    "36 বর্গ সেমি",
+    "144 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "There are $3$ side triangles.",
+     "bn": "$3$টা পার্শ্ব ত্রিভুজ আছে।"
+    },
+    {
+     "en": "$3 \\times \\frac{1}{2} \\times 8 \\times 9 = 108$ cm².",
+     "bn": "$3 \\times \\frac{1}{2} \\times 8 \\times 9 = 108$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-089",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "total area of regular tetrahedron",
+   "d": 2,
+   "q": {
+    "en": "Each edge of a regular tetrahedron is $6$ cm. What is its total surface area?",
+    "bn": "একটা সুষম চতুস্তলকের (regular tetrahedron) প্রতিটা ধার $6$ সেমি। সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$36\\sqrt{3}$ cm²",
+    "$9\\sqrt{3}$ cm²",
+    "$27\\sqrt{3}$ cm²",
+    "$54\\sqrt{3}$ cm²"
+   ],
+   "obn": [
+    "$36\\sqrt{3}$ বর্গ সেমি",
+    "$9\\sqrt{3}$ বর্গ সেমি",
+    "$27\\sqrt{3}$ বর্গ সেমি",
+    "$54\\sqrt{3}$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "A tetrahedron has $4$ equal equilateral faces.",
+     "bn": "চতুস্তলকের $4$টা সমান সমবাহু তল।"
+    },
+    {
+     "en": "$4 \\times \\frac{\\sqrt{3}}{4} \\times 36 = 36\\sqrt{3}$ cm².",
+     "bn": "$4 \\times \\frac{\\sqrt{3}}{4} \\times 36 = 36\\sqrt{3}$ বর্গ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-090",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "volume of regular tetrahedron",
+   "d": 4,
+   "q": {
+    "en": "Each edge of a regular tetrahedron is $6$ cm. What is its volume?",
+    "bn": "একটা সুষম চতুস্তলকের প্রতিটা ধার $6$ সেমি। এর আয়তন কত?"
+   },
+   "o": [
+    "$18\\sqrt{2}$ cm³",
+    "$54\\sqrt{2}$ cm³",
+    "$36\\sqrt{2}$ cm³",
+    "$18\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$18\\sqrt{2}$ ঘন সেমি",
+    "$54\\sqrt{2}$ ঘন সেমি",
+    "$36\\sqrt{2}$ ঘন সেমি",
+    "$18\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Volume of regular tetrahedron $= \\frac{\\sqrt{2}}{12}a^3$.",
+     "bn": "সুষম চতুস্তলকের আয়তন $= \\frac{\\sqrt{2}}{12}a^3$।"
+    },
+    {
+     "en": "$\\frac{\\sqrt{2}}{12} \\times 216 = 18\\sqrt{2}$ cm³.",
+     "bn": "$\\frac{\\sqrt{2}}{12} \\times 216 = 18\\sqrt{2}$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-091",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "height of regular tetrahedron",
+   "d": 4,
+   "q": {
+    "en": "Each edge of a regular tetrahedron is $3\\sqrt{6}$ cm. What is its height?",
+    "bn": "একটা সুষম চতুস্তলকের প্রতিটা ধার $3\\sqrt{6}$ সেমি। এর উচ্চতা কত?"
+   },
+   "o": [
+    "6 cm",
+    "$3\\sqrt{3}$ cm",
+    "9 cm",
+    "$3\\sqrt{2}$ cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "$3\\sqrt{3}$ সেমি",
+    "9 সেমি",
+    "$3\\sqrt{2}$ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Height $= a\\sqrt{\\frac{2}{3}}$.",
+     "bn": "উচ্চতা $= a\\sqrt{\\frac{2}{3}}$।"
+    },
+    {
+     "en": "$3\\sqrt{6} \\times \\sqrt{\\frac{2}{3}} = 3\\sqrt{4} = 6$ cm.",
+     "bn": "$3\\sqrt{6} \\times \\sqrt{\\frac{2}{3}} = 3\\sqrt{4} = 6$ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-092",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "height of pyramid from volume",
+   "d": 3,
+   "q": {
+    "en": "The volume of a square pyramid is $400$ cm³ and its height is $12$ cm. What is the side of the base?",
+    "bn": "একটা বর্গভূমি পিরামিডের আয়তন $400$ ঘন সেমি ও উচ্চতা $12$ সেমি। ভূমির বাহু কত?"
+   },
+   "o": [
+    "10 cm",
+    "100 cm",
+    "$\\frac{10}{\\sqrt{3}}$ cm",
+    "20 cm"
+   ],
+   "obn": [
+    "10 সেমি",
+    "100 সেমি",
+    "$\\frac{10}{\\sqrt{3}}$ সেমি",
+    "20 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Base area $= \\frac{3V}{h} = \\frac{1200}{12} = 100$.",
+     "bn": "ভূমির ক্ষেত্রফল $= \\frac{3V}{h} = \\frac{1200}{12} = 100$।"
+    },
+    {
+     "en": "Side $= \\sqrt{100} = 10$ cm.",
+     "bn": "বাহু $= \\sqrt{100} = 10$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-093",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "pyramid and prism volume ratio",
+   "d": 3,
+   "q": {
+    "en": "A pyramid and a right prism have the same base and the same height. The volume of the pyramid is $50$ cm³. What is the volume of the prism?",
+    "bn": "একটা পিরামিড ও একটা লম্ব প্রিজমের ভূমি এবং উচ্চতা সমান। পিরামিডের আয়তন $50$ ঘন সেমি হলে প্রিজমের আয়তন কত?"
+   },
+   "o": [
+    "150 cm³",
+    "100 cm³",
+    "200 cm³",
+    "50 cm³"
+   ],
+   "obn": [
+    "150 ঘন সেমি",
+    "100 ঘন সেমি",
+    "200 ঘন সেমি",
+    "50 ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "A prism has $3$ times the volume of a pyramid with the same base and height.",
+     "bn": "একই ভূমি ও উচ্চতার প্রিজমের আয়তন পিরামিডের $3$ গুণ।"
+    },
+    {
+     "en": "$3 \\times 50 = 150$ cm³.",
+     "bn": "$3 \\times 50 = 150$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-094",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "faces of square pyramid",
+   "d": 2,
+   "q": {
+    "en": "How many faces does a pyramid with a square base have?",
+    "bn": "বর্গভূমি পিরামিডের মোট কটা তল (face) আছে?"
+   },
+   "o": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "steps": [
+    {
+     "en": "There is $1$ square base and $4$ triangular side faces.",
+     "bn": "$1$টা বর্গ ভূমি ও $4$টা ত্রিভুজ পার্শ্বতল।"
+    },
+    {
+     "en": "Total $= 5$.",
+     "bn": "মোট $= 5$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-095",
+   "sub": "pyramid",
+   "pattern": "pyramid",
+   "c": "volume from all equal edges square pyramid",
+   "d": 5,
+   "q": {
+    "en": "All $8$ edges of a square pyramid are $6$ cm long. What is its volume?",
+    "bn": "একটা বর্গভূমি পিরামিডের $8$টা ধারই $6$ সেমি লম্বা। এর আয়তন কত?"
+   },
+   "o": [
+    "$36\\sqrt{2}$ cm³",
+    "$108\\sqrt{2}$ cm³",
+    "$72\\sqrt{2}$ cm³",
+    "$36\\sqrt{3}$ cm³"
+   ],
+   "obn": [
+    "$36\\sqrt{2}$ ঘন সেমি",
+    "$108\\sqrt{2}$ ঘন সেমি",
+    "$72\\sqrt{2}$ ঘন সেমি",
+    "$36\\sqrt{3}$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Half diagonal of base $= 3\\sqrt{2}$.",
+     "bn": "ভূমির কর্ণের অর্ধেক $= 3\\sqrt{2}$।"
+    },
+    {
+     "en": "Height $= \\sqrt{36 - 18} = 3\\sqrt{2}$.",
+     "bn": "উচ্চতা $= \\sqrt{36 - 18} = 3\\sqrt{2}$।"
+    },
+    {
+     "en": "Volume $= \\frac{1}{3} \\times 36 \\times 3\\sqrt{2} = 36\\sqrt{2}$ cm³.",
+     "bn": "আয়তন $= \\frac{1}{3} \\times 36 \\times 3\\sqrt{2} = 36\\sqrt{2}$ ঘন সেমি।"
+    }
+   ],
+   "time": 90
+  },
+  {
+   "k": "sol-096",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "cubes melted into bigger cube",
+   "d": 2,
+   "q": {
+    "en": "Three metal cubes of sides $3$ cm, $4$ cm and $5$ cm are melted to make one cube. What is the side of the new cube?",
+    "bn": "$3$, $4$ ও $5$ সেমি বাহুর তিনটি ধাতব ঘনক গলিয়ে একটা ঘনক বানানো হল। নতুন ঘনকের বাহু কত?"
+   },
+   "o": [
+    "6 cm",
+    "12 cm",
+    "7 cm",
+    "9 cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "12 সেমি",
+    "7 সেমি",
+    "9 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Melting does not change the total volume.",
+     "bn": "গলালে মোট আয়তন বদলায় না।"
+    },
+    {
+     "en": "$27 + 64 + 125 = 216$.",
+     "bn": "$27 + 64 + 125 = 216$।"
+    },
+    {
+     "en": "Side $= 6$ cm.",
+     "bn": "বাহু $= 6$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-097",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "sphere melted into small spheres",
+   "d": 2,
+   "q": {
+    "en": "A metal sphere of radius $6$ cm is melted to make small spheres of radius $1$ cm. How many small spheres are made?",
+    "bn": "$6$ সেমি ব্যাসার্ধের একটা ধাতব গোলক গলিয়ে $1$ সেমি ব্যাসার্ধের ছোট গোলক বানানো হল। কটা ছোট গোলক হবে?"
+   },
+   "o": [
+    "216",
+    "36",
+    "6",
+    "72"
+   ],
+   "steps": [
+    {
+     "en": "Number = big volume ÷ small volume.",
+     "bn": "সংখ্যা = বড় আয়তন ÷ ছোট আয়তন।"
+    },
+    {
+     "en": "$\\left(\\frac{6}{1}\\right)^3 = 216$.",
+     "bn": "$\\left(\\frac{6}{1}\\right)^3 = 216$।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-098",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "sphere melted into cone",
+   "d": 3,
+   "q": {
+    "en": "A solid sphere of radius $3$ cm is melted to make a solid cone of base radius $3$ cm. What is the height of the cone?",
+    "bn": "$3$ সেমি ব্যাসার্ধের একটা নিরেট গোলক গলিয়ে $3$ সেমি ভূমি ব্যাসার্ধের একটা নিরেট শঙ্কু বানানো হল। শঙ্কুর উচ্চতা কত?"
+   },
+   "o": [
+    "12 cm",
+    "4 cm",
+    "9 cm",
+    "6 cm"
+   ],
+   "obn": [
+    "12 সেমি",
+    "4 সেমি",
+    "9 সেমি",
+    "6 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "$\\frac{4}{3}\\pi r^3 = \\frac{1}{3}\\pi r^2 h$.",
+     "bn": "$\\frac{4}{3}\\pi r^3 = \\frac{1}{3}\\pi r^2 h$।"
+    },
+    {
+     "en": "Same $r$, so $h = 4r = 12$ cm.",
+     "bn": "একই $r$, তাই $h = 4r = 12$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-099",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "sphere melted into wire",
+   "d": 3,
+   "q": {
+    "en": "A metal sphere of radius $3$ cm is drawn into a wire of circular cross section with radius $0.2$ cm. What is the length of the wire?",
+    "bn": "$3$ সেমি ব্যাসার্ধের একটা ধাতব গোলক থেকে $0.2$ সেমি ব্যাসার্ধের গোল প্রস্থচ্ছেদের তার বানানো হল। তারের দৈর্ঘ্য কত?"
+   },
+   "o": [
+    "900 cm",
+    "180 cm",
+    "450 cm",
+    "1800 cm"
+   ],
+   "obn": [
+    "900 সেমি",
+    "180 সেমি",
+    "450 সেমি",
+    "1800 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Sphere volume $= \\frac{4}{3}\\pi \\times 27 = 36\\pi$.",
+     "bn": "গোলকের আয়তন $= \\frac{4}{3}\\pi \\times 27 = 36\\pi$।"
+    },
+    {
+     "en": "Wire is a cylinder: $\\pi \\times 0.04 \\times L = 36\\pi$.",
+     "bn": "তার একটা চোঙ: $\\pi \\times 0.04 \\times L = 36\\pi$।"
+    },
+    {
+     "en": "$L = 900$ cm.",
+     "bn": "$L = 900$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-100",
+   "sub": "combined_solids",
+   "pattern": "water_rise_immersion",
+   "c": "water rise from submerged cube",
+   "d": 2,
+   "q": {
+    "en": "A tank has a base of $25$ cm $\\times$ $20$ cm and has some water. A metal cube of side $10$ cm is put in and goes fully under the water. No water spills. By how much does the water level rise?",
+    "bn": "একটা ট্যাঙ্কের তলা $25$ সেমি $\\times$ $20$ সেমি, তাতে কিছু জল আছে। $10$ সেমি বাহুর একটা ধাতব ঘনক জলে পুরো ডুবে গেল, জল উপচে পড়ল না। জলতল কতটা উঠল?"
+   },
+   "o": [
+    "2 cm",
+    "10 cm",
+    "5 cm",
+    "20 cm"
+   ],
+   "obn": [
+    "2 সেমি",
+    "10 সেমি",
+    "5 সেমি",
+    "20 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Rise = volume of solid ÷ base area of tank.",
+     "bn": "উচ্চতা বৃদ্ধি = ঘনবস্তুর আয়তন ÷ ট্যাঙ্কের তলার ক্ষেত্রফল।"
+    },
+    {
+     "en": "$1000 \\div 500 = 2$ cm.",
+     "bn": "$1000 \\div 500 = 2$ সেমি।"
+    }
+   ],
+   "time": 50
+  },
+  {
+   "k": "sol-101",
+   "sub": "combined_solids",
+   "pattern": "water_rise_immersion",
+   "c": "water rise from sphere in cylinder",
+   "d": 3,
+   "q": {
+    "en": "A cylindrical vessel of radius $6$ cm has water in it. A metal sphere of radius $3$ cm is fully dropped in. By how much does the water level rise?",
+    "bn": "$6$ সেমি ব্যাসার্ধের একটা চোঙ আকৃতির পাত্রে জল আছে। $3$ সেমি ব্যাসার্ধের একটা ধাতব গোলক পুরো ডুবিয়ে দেওয়া হল। জলতল কতটা উঠবে?"
+   },
+   "o": [
+    "1 cm",
+    "3 cm",
+    "0.5 cm",
+    "2 cm"
+   ],
+   "obn": [
+    "1 সেমি",
+    "3 সেমি",
+    "0.5 সেমি",
+    "2 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Sphere volume $= 36\\pi$ cm³.",
+     "bn": "গোলকের আয়তন $= 36\\pi$ ঘন সেমি।"
+    },
+    {
+     "en": "Rise: $\\pi \\times 36 \\times h = 36\\pi$.",
+     "bn": "বৃদ্ধি: $\\pi \\times 36 \\times h = 36\\pi$।"
+    },
+    {
+     "en": "$h = 1$ cm.",
+     "bn": "$h = 1$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-102",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone on hemisphere toy volume",
+   "d": 3,
+   "q": {
+    "en": "A toy is a cone placed on a hemisphere. Both have radius $3$ cm, and the height of the cone is $4$ cm. What is the volume of the toy?",
+    "bn": "একটা খেলনা হল অর্ধগোলকের উপর বসানো শঙ্কু। দুটোরই ব্যাসার্ধ $3$ সেমি এবং শঙ্কুর উচ্চতা $4$ সেমি। খেলনার আয়তন কত?"
+   },
+   "o": [
+    "$30\\pi$ cm³",
+    "$12\\pi$ cm³",
+    "$48\\pi$ cm³",
+    "$54\\pi$ cm³"
+   ],
+   "obn": [
+    "$30\\pi$ ঘন সেমি",
+    "$12\\pi$ ঘন সেমি",
+    "$48\\pi$ ঘন সেমি",
+    "$54\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Cone $= \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$.",
+     "bn": "শঙ্কু $= \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$।"
+    },
+    {
+     "en": "Hemisphere $= \\frac{2}{3}\\pi \\times 27 = 18\\pi$.",
+     "bn": "অর্ধগোলক $= \\frac{2}{3}\\pi \\times 27 = 18\\pi$।"
+    },
+    {
+     "en": "Total $= 30\\pi$ cm³.",
+     "bn": "মোট $= 30\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-103",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cone on hemisphere outer area",
+   "d": 4,
+   "q": {
+    "en": "A solid is a cone joined to a hemisphere on their flat circular faces. The radius is $5$ cm and the height of the cone is $12$ cm. What is the total outer surface area?",
+    "bn": "একটা ঘনবস্তুতে একটা শঙ্কু ও একটা অর্ধগোলক তাদের সমতল বৃত্তাকার মুখে জোড়া। ব্যাসার্ধ $5$ সেমি ও শঙ্কুর উচ্চতা $12$ সেমি। বাইরের মোট পৃষ্ঠতলের ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "$115\\pi$ cm²",
+    "$140\\pi$ cm²",
+    "$110\\pi$ cm²",
+    "$165\\pi$ cm²"
+   ],
+   "obn": [
+    "$115\\pi$ বর্গ সেমি",
+    "$140\\pi$ বর্গ সেমি",
+    "$110\\pi$ বর্গ সেমি",
+    "$165\\pi$ বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The joined circles are inside, so do not count them.",
+     "bn": "জোড়া লাগানো বৃত্ত ভেতরে থাকে, তাই ধরা হবে না।"
+    },
+    {
+     "en": "Slant height $= 13$: cone area $= 65\\pi$.",
+     "bn": "তির্যক উচ্চতা $= 13$: শঙ্কুর বক্রতল $= 65\\pi$।"
+    },
+    {
+     "en": "Hemisphere $= 50\\pi$; total $= 115\\pi$ cm².",
+     "bn": "অর্ধগোলক $= 50\\pi$; মোট $= 115\\pi$ বর্গ সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-104",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cylinder with hemisphere ends capsule volume",
+   "d": 3,
+   "q": {
+    "en": "A capsule is a cylinder with a hemisphere at each end. The radius is $3$ cm and the length of the cylinder part is $10$ cm. What is its volume?",
+    "bn": "একটা ক্যাপসুল হল একটা চোঙ, যার দুই প্রান্তে দুটি অর্ধগোলক। ব্যাসার্ধ $3$ সেমি ও চোঙ অংশের দৈর্ঘ্য $10$ সেমি। আয়তন কত?"
+   },
+   "o": [
+    "$126\\pi$ cm³",
+    "$90\\pi$ cm³",
+    "$108\\pi$ cm³",
+    "$162\\pi$ cm³"
+   ],
+   "obn": [
+    "$126\\pi$ ঘন সেমি",
+    "$90\\pi$ ঘন সেমি",
+    "$108\\pi$ ঘন সেমি",
+    "$162\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Cylinder $= \\pi \\times 9 \\times 10 = 90\\pi$.",
+     "bn": "চোঙ $= \\pi \\times 9 \\times 10 = 90\\pi$।"
+    },
+    {
+     "en": "Two hemispheres make one sphere $= 36\\pi$.",
+     "bn": "দুটি অর্ধগোলক মিলে একটা গোলক $= 36\\pi$।"
+    },
+    {
+     "en": "Total $= 126\\pi$ cm³.",
+     "bn": "মোট $= 126\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-105",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "cube on cube painted area",
+   "d": 3,
+   "q": {
+    "en": "A cube of side $2$ cm is placed on top of a cube of side $4$ cm. The small cube is fully on the top face. What is the total outer surface area of the solid, including the bottom?",
+    "bn": "$4$ সেমি বাহুর ঘনকের উপর $2$ সেমি বাহুর ঘনক রাখা হল। ছোট ঘনকটি পুরোপুরি উপরের তলের উপর। তলা সহ ঘনবস্তুটির বাইরের মোট ক্ষেত্রফল কত?"
+   },
+   "o": [
+    "112 cm²",
+    "120 cm²",
+    "116 cm²",
+    "96 cm²"
+   ],
+   "obn": [
+    "112 বর্গ সেমি",
+    "120 বর্গ সেমি",
+    "116 বর্গ সেমি",
+    "96 বর্গ সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Big cube area $= 6 \\times 16 = 96$.",
+     "bn": "বড় ঘনকের ক্ষেত্রফল $= 6 \\times 16 = 96$।"
+    },
+    {
+     "en": "The small cube adds only its $4$ side faces: $4 \\times 4 = 16$.",
+     "bn": "ছোট ঘনক শুধু $4$টা পার্শ্বতল যোগ করে: $4 \\times 4 = 16$।"
+    },
+    {
+     "en": "Total $= 112$ cm².",
+     "bn": "মোট $= 112$ বর্গ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-106",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "cone melted into spheres count",
+   "d": 4,
+   "q": {
+    "en": "A solid cone of radius $6$ cm and height $24$ cm is melted to make small balls of radius $2$ cm. How many balls are made?",
+    "bn": "$6$ সেমি ব্যাসার্ধ ও $24$ সেমি উচ্চতার নিরেট শঙ্কু গলিয়ে $2$ সেমি ব্যাসার্ধের ছোট বল বানানো হল। কটা বল হবে?"
+   },
+   "o": [
+    "27",
+    "9",
+    "81",
+    "54"
+   ],
+   "steps": [
+    {
+     "en": "Cone volume $= \\frac{1}{3}\\pi \\times 36 \\times 24 = 288\\pi$.",
+     "bn": "শঙ্কুর আয়তন $= \\frac{1}{3}\\pi \\times 36 \\times 24 = 288\\pi$।"
+    },
+    {
+     "en": "One ball $= \\frac{4}{3}\\pi \\times 8 = \\frac{32}{3}\\pi$.",
+     "bn": "একটা বল $= \\frac{4}{3}\\pi \\times 8 = \\frac{32}{3}\\pi$।"
+    },
+    {
+     "en": "Number $= 288 \\div \\frac{32}{3} = 27$.",
+     "bn": "সংখ্যা $= 288 \\div \\frac{32}{3} = 27$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-107",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "water cone poured into cylinder",
+   "d": 3,
+   "q": {
+    "en": "A conical vessel full of water has radius $6$ cm and height $12$ cm. All the water is poured into a cylinder of radius $4$ cm. What is the height of water in the cylinder?",
+    "bn": "জলভর্তি একটা শঙ্কু পাত্রের ব্যাসার্ধ $6$ সেমি ও উচ্চতা $12$ সেমি। সব জল $4$ সেমি ব্যাসার্ধের চোঙে ঢালা হল। চোঙে জলের উচ্চতা কত?"
+   },
+   "o": [
+    "9 cm",
+    "27 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "obn": [
+    "9 সেমি",
+    "27 সেমি",
+    "6 সেমি",
+    "8 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Water $= \\frac{1}{3}\\pi \\times 36 \\times 12 = 144\\pi$.",
+     "bn": "জল $= \\frac{1}{3}\\pi \\times 36 \\times 12 = 144\\pi$।"
+    },
+    {
+     "en": "$\\pi \\times 16 \\times h = 144\\pi$, so $h = 9$ cm.",
+     "bn": "$\\pi \\times 16 \\times h = 144\\pi$, তাই $h = 9$ সেমি।"
+    }
+   ],
+   "time": 60
+  },
+  {
+   "k": "sol-108",
+   "sub": "combined_solids",
+   "pattern": "cylinder_cone_sphere",
+   "c": "conical hole drilled in cylinder remaining volume",
+   "d": 4,
+   "q": {
+    "en": "From a solid cylinder of radius $6$ cm and height $8$ cm, a cone of the same radius and height is removed. What volume remains?",
+    "bn": "$6$ সেমি ব্যাসার্ধ ও $8$ সেমি উচ্চতার নিরেট চোঙ থেকে একই ব্যাসার্ধ ও উচ্চতার একটা শঙ্কু কেটে সরানো হল। কত আয়তন বাকি থাকবে?"
+   },
+   "o": [
+    "$192\\pi$ cm³",
+    "$96\\pi$ cm³",
+    "$288\\pi$ cm³",
+    "$384\\pi$ cm³"
+   ],
+   "obn": [
+    "$192\\pi$ ঘন সেমি",
+    "$96\\pi$ ঘন সেমি",
+    "$288\\pi$ ঘন সেমি",
+    "$384\\pi$ ঘন সেমি"
+   ],
+   "steps": [
+    {
+     "en": "The cone is one third of the cylinder, so two thirds remain.",
+     "bn": "শঙ্কু চোঙের এক-তৃতীয়াংশ, তাই দুই-তৃতীয়াংশ বাকি থাকে।"
+    },
+    {
+     "en": "$\\frac{2}{3} \\times \\pi \\times 36 \\times 8 = 192\\pi$ cm³.",
+     "bn": "$\\frac{2}{3} \\times \\pi \\times 36 \\times 8 = 192\\pi$ ঘন সেমি।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-109",
+   "sub": "combined_solids",
+   "pattern": "water_rise_immersion",
+   "c": "spheres needed to raise water level",
+   "d": 4,
+   "q": {
+    "en": "A cylindrical jar of radius $10$ cm has water. How many iron balls of radius $1$ cm must be fully dropped in to raise the water level by $2$ cm? No water spills.",
+    "bn": "$10$ সেমি ব্যাসার্ধের একটা চোঙ আকৃতির জারে জল আছে। জলতল $2$ সেমি তুলতে $1$ সেমি ব্যাসার্ধের কটা লোহার বল পুরো ডোবাতে হবে? জল উপচায় না।"
+   },
+   "o": [
+    "150",
+    "200",
+    "50",
+    "300"
+   ],
+   "steps": [
+    {
+     "en": "Extra volume needed $= \\pi \\times 100 \\times 2 = 200\\pi$.",
+     "bn": "দরকারি বাড়তি আয়তন $= \\pi \\times 100 \\times 2 = 200\\pi$।"
+    },
+    {
+     "en": "One ball $= \\frac{4}{3}\\pi$.",
+     "bn": "একটা বল $= \\frac{4}{3}\\pi$।"
+    },
+    {
+     "en": "Number $= 200 \\div \\frac{4}{3} = 150$.",
+     "bn": "সংখ্যা $= 200 \\div \\frac{4}{3} = 150$।"
+    }
+   ],
+   "time": 80
+  },
+  {
+   "k": "sol-110",
+   "sub": "combined_solids",
+   "pattern": "melting_and_recasing",
+   "c": "hemisphere melted into cone radius",
+   "d": 5,
+   "q": {
+    "en": "A solid hemisphere of radius $6$ cm is melted to make a cone whose height is $12$ cm. What is the radius of the base of the cone?",
+    "bn": "$6$ সেমি ব্যাসার্ধের একটা নিরেট অর্ধগোলক গলিয়ে $12$ সেমি উচ্চতার শঙ্কু বানানো হল। শঙ্কুর ভূমির ব্যাসার্ধ কত?"
+   },
+   "o": [
+    "6 cm",
+    "3 cm",
+    "$6\\sqrt{2}$ cm",
+    "12 cm"
+   ],
+   "obn": [
+    "6 সেমি",
+    "3 সেমি",
+    "$6\\sqrt{2}$ সেমি",
+    "12 সেমি"
+   ],
+   "steps": [
+    {
+     "en": "Hemisphere volume $= \\frac{2}{3}\\pi \\times 216 = 144\\pi$.",
+     "bn": "অর্ধগোলকের আয়তন $= \\frac{2}{3}\\pi \\times 216 = 144\\pi$।"
+    },
+    {
+     "en": "Cone: $\\frac{1}{3}\\pi r^2 \\times 12 = 4\\pi r^2$.",
+     "bn": "শঙ্কু: $\\frac{1}{3}\\pi r^2 \\times 12 = 4\\pi r^2$।"
+    },
+    {
+     "en": "$r^2 = 36$, so $r = 6$ cm.",
+     "bn": "$r^2 = 36$, তাই $r = 6$ সেমি।"
+    }
+   ],
+   "time": 90
+  }
+ ]
+}

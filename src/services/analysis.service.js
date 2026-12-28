@@ -29,6 +29,7 @@ const { targetExamOf } = require('./targetExam.service');
 const { patternName } = require('./insights.service');
 const skips = require('./skips.service');
 const learn = require('./learn.service');
+const { chaptersFor } = require('./examSubjects');
 const A = require('./analysis.logic');
 const AD = require('./adaptive.logic');
 const AppError = require('../utils/AppError');
@@ -98,7 +99,7 @@ async function prioritiesFor(userId) {
 
 /** Everything the analysis of one subject needs, loaded in parallel. */
 async function loadSubject(userId, subject, language) {
-  const [{ chapters }, avail, { answers, latestTest }, mistakes, { events, reasons }, pyq, study, priorities, unified] = await Promise.all([
+  const [{ chapters: all }, avail, { answers, latestTest }, mistakes, { events, reasons }, pyq, study, priorities, unified] = await Promise.all([
     learn.getSubject(subject),
     availability(subject, language),
     loadAnswers(userId, subject),
@@ -110,6 +111,7 @@ async function loadSubject(userId, subject, language) {
     // F9: the one mastery definition — this page shows the same score and stage as every other screen.
     chapterMastery(userId, { subjects: [subject] }),
   ]);
+  const chapters = await chaptersFor(userId, all, subject, answers.map((a) => ({ subject, topic: a.topic })));
   const facts = await questionFacts([...new Set([...answers.map((a) => a.qid), ...events.map((e) => e.qid)])]);
   for (const a of answers) {
     const q = facts.get(a.qid);

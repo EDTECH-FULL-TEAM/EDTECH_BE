@@ -14,7 +14,7 @@ const analysis = require('../services/analysis.service');
 const skips = require('../services/skips.service');
 const { ANALYSIS_SUBJECTS } = require('../services/analysis.logic');
 
-const PROGRESS_SUBJECTS = ['quant', 'english', 'gs', 'reasoning', 'bengali', 'computer'];
+const PROGRESS_SUBJECTS = ['quant', 'english', 'gs', 'reasoning', 'bengali', 'computer', 'agriculture'];
 const { language, slug, objectId } = require('../validators/common');
 
 const router = Router();

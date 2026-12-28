@@ -689,5 +689,91 @@ module.exports = {
         ],
       },
     },
+    {
+      key: 'right_prism',
+      emoji: '⛺',
+      name: t('Right prism', 'লম্ব প্রিজম'),
+      difficulty: 'intermediate',
+      practiceLevels: ['beginner', 'intermediate'],
+      typicalWording: t('“The base of a right prism is a triangle with sides 3, 4 and 5 cm. Its height is 10 cm. Find the volume.”', '“একটি লম্ব প্রিজমের ভূমি 3, 4 ও 5 সেমি বাহুর ত্রিভুজ। উচ্চতা 10 সেমি। আয়তন কত?”'),
+      formula: t(r`Volume $=$ base area $\times h$; side surface $=$ base perimeter $\times h$; total surface $=$ side surface $+ 2 \times$ base area.`, r`আয়তন $=$ ভূমির ক্ষেত্রফল $\times h$; পার্শ্বতল $=$ ভূমির পরিসীমা $\times h$; সমগ্র তল $=$ পার্শ্বতল $+ 2 \times$ ভূমির ক্ষেত্রফল।`),
+      shortcut: t('A box, a tent and a cylinder all follow one rule: base area × height.', 'বাক্স, তাঁবু আর বেলন, সবার নিয়ম একটাই: ভূমির ক্ষেত্রফল × উচ্চতা।'),
+      trap: t('The height of the prism is not the height of the base triangle. Do not mix the two.', 'প্রিজমের উচ্চতা আর ভূমির ত্রিভুজের উচ্চতা এক নয়। দুটো গুলিয়ে ফেলো না।'),
+      spot: t(
+        'A solid with the **same flat shape at both ends** (triangle, square, hexagon) and straight sides, like a tent or a hexagonal pencil.',
+        'যে ঘনবস্তুর **দুই মাথায় একই সমতল আকৃতি** (ত্রিভুজ, বর্গ, ষড়ভুজ) আর পাশগুলো খাড়া, যেমন তাঁবু বা ছয়কোণা পেনসিল।',
+      ),
+      method: [
+        t('Find the area of the base first.', 'আগে ভূমির ক্ষেত্রফল বের করো।'),
+        t('For volume, multiply it by the height of the prism.', 'আয়তন চাইলে তাকে প্রিজমের উচ্চতা দিয়ে গুণ করো।'),
+        t('For the side surface, multiply the perimeter of the base by the height. Add the two ends for the total surface.', 'পার্শ্বতল চাইলে ভূমির পরিসীমাকে উচ্চতা দিয়ে গুণ করো। সমগ্র তলের জন্য দুই মাথার ক্ষেত্রফল যোগ করো।'),
+      ],
+      example: {
+        question: t(
+          'The base of a right prism is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. The height of the prism is 10 cm. Find its volume.',
+          'একটি লম্ব প্রিজমের ভূমি 3 সেমি, 4 সেমি ও 5 সেমি বাহুর সমকোণী ত্রিভুজ। প্রিজমের উচ্চতা 10 সেমি। আয়তন কত?',
+        ),
+        steps: [
+          t(r`Base area $= \frac{1}{2} \times 3 \times 4 = 6$ cm².`, r`ভূমির ক্ষেত্রফল $= \frac{1}{2} \times 3 \times 4 = 6$ বর্গ সেমি।`),
+          t(r`Volume $= 6 \times 10 = 60$ cm³.`, r`আয়তন $= 6 \times 10 = 60$ ঘন সেমি।`),
+        ],
+        answer: t('60 cm³', '60 ঘন সেমি'),
+      },
+      tryIt: {
+        question: t(
+          'The base of a right prism is a right-angled triangle with sides 6 cm, 8 cm and 10 cm. Its height is 5 cm. What is the total surface area in cm²?',
+          'একটি লম্ব প্রিজমের ভূমি 6 সেমি, 8 সেমি ও 10 সেমি বাহুর সমকোণী ত্রিভুজ। উচ্চতা 5 সেমি। সমগ্র তলের ক্ষেত্রফল কত বর্গ সেমি?',
+        ),
+        options: [t('120', '120'), t('144', '144'), t('168', '168'), t('216', '216')],
+        correct: 2,
+        explanation: [
+          t(r`Side surface $= (6 + 8 + 10) \times 5 = 120$.`, r`পার্শ্বতল $= (6 + 8 + 10) \times 5 = 120$।`),
+          t(r`Two ends $= 2 \times \frac{1}{2} \times 6 \times 8 = 48$. Total $= 120 + 48 = 168$.`, r`দুই মাথা $= 2 \times \frac{1}{2} \times 6 \times 8 = 48$। মোট $= 120 + 48 = 168$।`),
+        ],
+      },
+    },
+    {
+      key: 'pyramid',
+      emoji: '🔺',
+      name: t('Pyramid', 'পিরামিড'),
+      difficulty: 'intermediate',
+      practiceLevels: ['beginner', 'intermediate'],
+      typicalWording: t('“A pyramid has a square base of side 10 cm and height 12 cm. Find its volume / slant surface.”', '“একটি পিরামিডের ভূমি 10 সেমি বাহুর বর্গ, উচ্চতা 12 সেমি। আয়তন / পার্শ্বতল কত?”'),
+      formula: t(r`Volume $= \frac{1}{3} \times$ base area $\times h$; side surface $= \frac{1}{2} \times$ base perimeter $\times$ slant height.`, r`আয়তন $= \frac{1}{3} \times$ ভূমির ক্ষেত্রফল $\times h$; পার্শ্বতল $= \frac{1}{2} \times$ ভূমির পরিসীমা $\times$ তির্যক উচ্চতা।`),
+      shortcut: t('A pyramid is one-third of the prism with the same base and height, just as a cone is one-third of a cylinder.', 'একই ভূমি ও উচ্চতার প্রিজমের তিন ভাগের এক ভাগ হল পিরামিড, ঠিক যেমন শঙ্কু হল বেলনের তিন ভাগের এক ভাগ।'),
+      trap: t('Use the straight height for volume and the slant height for the side surface.', 'আয়তনে লাগে সোজা উচ্চতা, পার্শ্বতলে লাগে তির্যক উচ্চতা।'),
+      spot: t(
+        'A flat base with straight edges, and **sides that meet at one point** on top.',
+        'সোজা ধারের সমতল ভূমি, আর **পাশগুলো উপরে এক বিন্দুতে মিলেছে**।',
+      ),
+      method: [
+        t('Find the area of the base.', 'ভূমির ক্ষেত্রফল বের করো।'),
+        t(r`Volume: multiply by the height and take $\frac{1}{3}$.`, r`আয়তন: উচ্চতা দিয়ে গুণ করে $\frac{1}{3}$ নাও।`),
+        t('Side surface: for a square base, the slant height, the height and half the side make a right-angled triangle.', 'পার্শ্বতল: ভূমি বর্গ হলে তির্যক উচ্চতা, উচ্চতা আর বাহুর অর্ধেক মিলে একটা সমকোণী ত্রিভুজ হয়।'),
+      ],
+      example: {
+        question: t(
+          'A right pyramid has a square base of side 10 cm and a height of 12 cm. Find its volume.',
+          'একটি লম্ব পিরামিডের ভূমি 10 সেমি বাহুর বর্গ, উচ্চতা 12 সেমি। আয়তন কত?',
+        ),
+        steps: [
+          t(r`Base area $= 10 \times 10 = 100$ cm².`, r`ভূমির ক্ষেত্রফল $= 10 \times 10 = 100$ বর্গ সেমি।`),
+          t(r`Volume $= \frac{1}{3} \times 100 \times 12 = 400$ cm³.`, r`আয়তন $= \frac{1}{3} \times 100 \times 12 = 400$ ঘন সেমি।`),
+        ],
+        answer: t('400 cm³', '400 ঘন সেমি'),
+      },
+      tryIt: {
+        question: t(
+          'A right pyramid has a square base of side 10 cm and a height of 12 cm. What is the area of its four sloping sides in cm²?',
+          'একটি লম্ব পিরামিডের ভূমি 10 সেমি বাহুর বর্গ, উচ্চতা 12 সেমি। এর চারটি ঢালু পাশের মোট ক্ষেত্রফল কত বর্গ সেমি?',
+        ),
+        options: [t('240', '240'), t('260', '260'), t('360', '360'), t('520', '520')],
+        correct: 1,
+        explanation: [
+          t(r`Slant height $= \sqrt{12^2 + 5^2} = 13$ cm.`, r`তির্যক উচ্চতা $= \sqrt{12^2 + 5^2} = 13$ সেমি।`),
+          t(r`Area $= \frac{1}{2} \times 40 \times 13 = 260$.`, r`ক্ষেত্রফল $= \frac{1}{2} \times 40 \times 13 = 260$।`),
+        ],
+      },
+    },
   ],
 };

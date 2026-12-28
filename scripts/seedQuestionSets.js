@@ -102,7 +102,7 @@ function checkSet(set, file = 'set') {
     const why = q.steps ?? [q.why];
     if (!why.length || why.some((s) => !s?.en || !s?.bn)) errors.push(`${at}: needs an explanation in both languages`);
     if (SOURCE_TALK.test(JSON.stringify([q.q, why]))) errors.push(`${at}: talks about its source`);
-    if (q.src && !/^https:\/\//.test(q.src)) errors.push(`${at}: src must be an https link`);
+    if (q.src && !/^https?:\/\//.test(q.src)) errors.push(`${at}: src must be a web link`);
   }
   return errors;
 }

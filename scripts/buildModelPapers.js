@@ -33,6 +33,7 @@ const rank = rankWith(SEED);
 // exam question, so papers leave them out.
 const TABLE_MADE = /-[TS]\d+$/; // -T: from a pack table; -S: from a fact's statement lines
 // Geometry is not in the Clerkship Arithmetic syllabus; a few such items sit under other chapters.
+// An exam whose syllabus has it says `geometry: true`.
 const GEOMETRY = /triangle|circle|circumcent|incent|∠|chord|tangent|polygon|quadrilateral/i;
 // Current affairs: no "how many / total number" counting trivia, and nothing above exam level.
 const CA_TRIVIA = /how many|total number|how much/i;
@@ -52,7 +53,7 @@ const shape = (stem) => (stem || '').replace(/[\d.,]+/g, '#');
 function usable(subject, topic, q, def = clerkship) {
   if (def.leaveOut?.codes.includes(q.code) || def.leaveOut?.stem.test(q.stem)) return false;
   if (TABLE_MADE.test(q.code)) return false;
-  if (subject === 'quant' && GEOMETRY.test(q.stem)) return false;
+  if (subject === 'quant' && !def.geometry && GEOMETRY.test(q.stem)) return false;
   if (topic === 'current_affairs' && CA_TRIVIA.test(q.stem)) return false;
   return true;
 }
@@ -85,20 +86,34 @@ function eligibility(section, def = clerkship) {
     f.$or = [
       { 'source_check.status': 'SOURCE_VERIFIED', topic: { $ne: 'current_affairs' } },
       { topic: 'current_affairs', subtopic: def.currentAffairsSubtopic },
+      // Our own checked questions in db/question_sets/.
+      { concept_tags: 'question_set' },
     ];
   }
   return f;
 }
 
-/** Target difficulty for each slot of a section: the section's mix, spread evenly. */
-function difficultySlots(n, mix = clerkship.difficultyMix) {
+/**
+ * The words of an English item without its instruction line ("Choose the option that ..."),
+ * and how much two items share: "Moumita is agree with the suggestion" repeats
+ * "Subhash is agree with the decision".
+ */
+const sentenceWords = (stem) => new Set((/"([^"]+)"\s*$/.exec(stem || '')?.[1] ?? (stem || '').replace(/^[^:\n]*[:\n]/, '')).toLowerCase().match(/[a-z']+/g) || []);
+function alike(a, b) {
+  if (a.size < 4 || b.size < 4) return false;
+  const both = [...a].filter((w) => b.has(w)).length;
+  return both / (a.size + b.size - both) >= 0.4;
+}
+
+/** Target difficulty for each slot of a section: the section's mix. `spread` mixes the levels, else they come in blocks. */
+function difficultySlots(n, mix = clerkship.difficultyMix, spread = false) {
   const out = [];
   const entries = Object.entries(mix).map(([d, s]) => [Number(d), s * n]);
   const counts = entries.map(([d, x]) => [d, Math.floor(x), x - Math.floor(x)]);
   let left = n - counts.reduce((a, [, c]) => a + c, 0);
   for (const c of [...counts].sort((a, b) => b[2] - a[2])) if (left-- > 0) c[1] += 1;
   for (const [d, c] of counts) for (let i = 0; i < c; i++) out.push(d);
-  // Interleave so each topic meets a spread of levels: 3,2,3,4,3,2,...
+  if (spread) return counts.flatMap(([d, c]) => Array.from({ length: c }, (_, i) => [d, (i + 0.5) / c])).sort((a, b) => a[1] - b[1] || a[0] - b[0]).map(([d]) => d);
   return out.sort((a, b) => ((a * 7919) % 5) - ((b * 7919) % 5));
 }
 
@@ -121,19 +136,22 @@ function pickPapers(pools, batch = null, used = new Set(), def = clerkship) {
   const first = batch ? batch.first : 1;
   const order = levels.map((l, i) => i).sort((a, b) => (LEVEL_ORDER[levels[a]] ?? 2) - (LEVEL_ORDER[levels[b]] ?? 2) || a - b);
   const papers = [];
+  const sentences = []; // English items already chosen, over all papers of this run
   for (const p of order) {
     const level = levels[p];
     const mix = level ? def.levels[level].mix : def.difficultyMix;
     const sections = [];
     for (const section of def.sections) {
       const topics = topicsIn(section, first + p, batch);
-      const slots = difficultySlots(section.count, mix);
+      const slots = difficultySlots(section.count, mix, def.spread);
+      const guarded = section.subject === 'gs' || section.guard;
+      const maxOpening = def.spread && guarded ? 1 : MAX_SAME;
       const patterns = new Set();
       const seen = new Map(); // "sub:<subtopic>" / "open:<first words>" -> count in this paper
       const bump = (k) => seen.set(k, (seen.get(k) || 0) + 1);
-      const terms = new Set(); // rare words and fact ids already in this paper (GS)
+      const terms = new Set(); // rare words and fact ids already in this paper (GS, and a section with `guard`)
       const clashes = (q) => (q.rare || []).some((w) => terms.has(w));
-      const roomFor = (q) => !clashes(q) && (!q.subtopic || (seen.get(`sub:${q.subtopic}`) || 0) < MAX_SAME) && (!q.opening || (seen.get(`open:${q.opening}`) || 0) < MAX_SAME);
+      const roomFor = (q) => !clashes(q) && (!q.subtopic || (seen.get(`sub:${q.subtopic}`) || 0) < MAX_SAME) && (!q.opening || (seen.get(`open:${q.opening}`) || 0) < maxOpening) && !(q.sentence && sentences.some((x) => alike(x, q.sentence)));
       const chosen = [];
       let s = 0;
       let owedHard = 0; // level-4 slots a topic could not fill; the next topic that can, does
@@ -162,6 +180,7 @@ function pickPapers(pools, batch = null, used = new Set(), def = clerkship) {
           }
           if (!pick) throw new Error(`Model paper ${first + p}: no question left for ${section.subject}/${topic}`);
           used.add(pick.code);
+          if (pick.sentence) sentences.push(pick.sentence);
           if (slot === 4 && pick.difficulty < 4) owedHard += 1;
           if (want === 4 && slot !== 4 && pick.difficulty === 4) owedHard -= 1;
           if (pick.pattern) patterns.add(pick.pattern);
@@ -218,11 +237,16 @@ async function loadPools(rankOf = rank, def = clerkship) {
       if (def.oneShape && section.subject === 'quant') row.pattern ??= shape(row.stem);
       row.passage = (q.concept_tags || []).find((x) => x.startsWith('passage:')) ?? null;
       row.opening = opening(row.stem);
+      if (def.oneShape && section.subject === 'english') {
+        // Every item of a kind has the same instruction line, so its own sentence is compared instead.
+        row.sentence = sentenceWords(row.stem);
+        row.opening = [...row.sentence].slice(0, 6).join(' ');
+      }
       row.words = words(`${row.stem} ${(q.options || []).map((o) => o.text?.en ?? '').join(' ')}`);
       row.facts = (q.fact_ids || []).map((f) => `fact:${f}`);
       rows.push(row);
     }
-    if (section.subject === 'gs') {
+    if (section.subject === 'gs' || section.guard) {
       const df = new Map();
       for (const r of rows) for (const w of r.words) df.set(w, (df.get(w) || 0) + 1);
       for (const r of rows) r.rare = [...[...r.words].filter((w) => df.get(w) <= RARE_DF), ...r.facts];
@@ -237,6 +261,9 @@ async function loadPools(rankOf = rank, def = clerkship) {
   }
   return pools;
 }
+
+/** Questions in the papers of the exams named in `apartFrom`: many students take both exams. */
+const usedElsewhere = (def) => new Set((def.apartFrom ?? []).flatMap((file) => JSON.parse(fs.readFileSync(papersFile({ file }), 'utf8')).papers.flatMap((p) => p.questions.map((q) => q.code))));
 
 /** Codes in the frozen file that are no longer published (they make a paper unavailable). */
 async function missingCodes(file) {
@@ -278,7 +305,7 @@ async function main(argv = process.argv.slice(2)) {
     if (argv.includes('--add')) {
       const file = JSON.parse(fs.readFileSync(OUT, 'utf8'));
       const have = new Set(file.papers.map((p) => p.code));
-      const used = new Set(file.papers.flatMap((p) => p.questions.map((q) => q.code)));
+      const used = new Set([...usedElsewhere(def), ...file.papers.flatMap((p) => p.questions.map((q) => q.code))]);
       for (const batch of def.batches.slice(def === clerkship ? 1 : 0)) {
         if (have.has(`${def.prefix}-${batch.first}`)) continue;
         const added = pickPapers(await loadPools(rankWith(batch.seed), def), batch, used, def);
@@ -296,7 +323,7 @@ async function main(argv = process.argv.slice(2)) {
       return;
     }
     const start = def === clerkship ? null : def.batches[0];
-    const papers = pickPapers(await loadPools(start ? rankWith(start.seed) : rank, def), start, new Set(), def);
+    const papers = pickPapers(await loadPools(start ? rankWith(start.seed) : rank, def), start, usedElsewhere(def), def);
     const out = { exam: def.exam, seed: start?.seed ?? SEED, built_at: new Date().toISOString().slice(0, 10), papers };
     fs.writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`);
     await writeBundle(def, papers);

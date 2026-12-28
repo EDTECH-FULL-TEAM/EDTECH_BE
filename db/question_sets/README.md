@@ -31,6 +31,10 @@ at start (`scripts/seedQuestionSets.js`) when a file changed, in production too.
 - `steps` (a list of `{ en, bn }`) replaces `why` where the working has several steps; `short`, `sub`, `pattern` and `time` are optional.
 - `reasoning/` is written by `scripts/exportReasoningSets.js` from the tested generators, because the server never runs generators in production.
 - `"plain": true` beside `topic` means ordinary text: marks such as `$`, `#`, `*` and `_` are shown as typed. Without it the text may hold Markdown and `$math$`. A single line end is a line end in both.
+- A chart is a fenced block named `chart` inside the question text (both languages), holding JSON the site draws itself (`ExamChart.jsx`): `{type:"bar",unit,labels,series:[{name?,values}]}`, `{type:"pie",unit:"%" or "°",labels,values}` (adds up to 100 or 360) or `{type:"histogram" or "polygon",x,y,edges,values}` (one more edge than values). Every number needed for the answer must be in the block.
+- `agriculture/` and the chapters geometry, trigonometry and data_charts in `quant/` are for ASRB students; who sees them is set in `src/services/examSubjects.js`. `quant/mensuration.json` and `quant/algebra.json` add questions to chapters everyone has.
 - `src` is the page the answer was checked on. It is kept for us, not shown in the explanation.
 
 Check the files: `node scripts/seedQuestionSets.js --check`.
+
+`gs/geography.json` belongs to the Geography chapter that every student sees; it is not limited to ASRB.

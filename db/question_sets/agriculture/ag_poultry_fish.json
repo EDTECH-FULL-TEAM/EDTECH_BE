@@ -1,0 +1,2577 @@
+{
+ "subject": "agriculture",
+ "topic": "ag_poultry_fish",
+ "plain": true,
+ "questions": [
+  {
+   "k": "agp-001",
+   "c": "chicken incubation period",
+   "d": 1,
+   "q": {
+    "en": "How many days does a hen's egg take to hatch?",
+    "bn": "মুরগির ডিম ফুটে বাচ্চা বের হতে কত দিন লাগে?"
+   },
+   "o": [
+    "21",
+    "28",
+    "18",
+    "35"
+   ],
+   "why": {
+    "en": "The incubation period of a chicken egg is 21 days.",
+    "bn": "মুরগির ডিমের incubation period (তা দেওয়ার সময়) 21 দিন।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-002",
+   "c": "duck incubation period",
+   "d": 2,
+   "q": {
+    "en": "What is the usual incubation period of a duck egg (not Muscovy duck)?",
+    "bn": "সাধারণ হাঁসের (Muscovy নয়) ডিমের incubation period কত?"
+   },
+   "o": [
+    "28 days",
+    "21 days",
+    "18 days",
+    "42 days"
+   ],
+   "obn": [
+    "28 দিন",
+    "21 দিন",
+    "18 দিন",
+    "42 দিন"
+   ],
+   "why": {
+    "en": "A duck egg takes 28 days to hatch. A Muscovy duck egg takes longer.",
+    "bn": "হাঁসের ডিম ফুটতে 28 দিন লাগে। Muscovy হাঁসের ডিমে আরও বেশি লাগে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-003",
+   "c": "shortest incubation among birds",
+   "d": 3,
+   "q": {
+    "en": "Which of these birds has the shortest incubation period?",
+    "bn": "নিচের কোন পাখির incubation period সবচেয়ে কম?"
+   },
+   "o": [
+    "Quail",
+    "Chicken",
+    "Turkey",
+    "Goose"
+   ],
+   "obn": [
+    "কোয়েল (quail)",
+    "মুরগি",
+    "টার্কি (turkey)",
+    "রাজহাঁস (goose)"
+   ],
+   "why": {
+    "en": "Quail eggs hatch in 17-18 days. Chicken takes 21 days; turkey and goose take about 28 days or more.",
+    "bn": "কোয়েলের ডিম 17-18 দিনে ফোটে। মুরগির লাগে 21 দিন; টার্কি ও রাজহাঁসের প্রায় 28 দিন বা বেশি।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-004",
+   "c": "meaning of brooding",
+   "d": 1,
+   "q": {
+    "en": "In poultry farming, 'brooding' means",
+    "bn": "পোল্ট্রি চাষে 'brooding' বলতে বোঝায়"
+   },
+   "o": [
+    "caring for young chicks with extra warmth",
+    "cutting the beak tips of young birds",
+    "removing birds that do not lay well",
+    "keeping eggs in cold storage"
+   ],
+   "obn": [
+    "ছোট বাচ্চাকে বাড়তি তাপ দিয়ে পালন করা",
+    "ছোট পাখির ঠোঁটের ডগা কাটা",
+    "যে পাখি ভালো ডিম দেয় না তাকে বাদ দেওয়া",
+    "ডিম ঠান্ডা ঘরে রেখে দেওয়া"
+   ],
+   "why": {
+    "en": "Young chicks cannot control their body temperature well, so they need warmth and care. This is brooding.",
+    "bn": "ছোট বাচ্চা নিজের শরীরের তাপ ঠিক রাখতে পারে না, তাই তাদের তাপ ও যত্ন লাগে। একেই brooding বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/brooding%20of%20chicks.html"
+  },
+  {
+   "k": "agp-005",
+   "c": "brooder temperature first week",
+   "d": 3,
+   "q": {
+    "en": "What brooder temperature is usually kept for chicks in the first week?",
+    "bn": "প্রথম সপ্তাহে বাচ্চা মুরগির জন্য brooder-এর তাপমাত্রা সাধারণত কত রাখা হয়?"
+   },
+   "o": [
+    "90-95 °F",
+    "60-65 °F",
+    "75-80 °F",
+    "110-115 °F"
+   ],
+   "why": {
+    "en": "Keep 90-95 °F in the first week, then lower it by about 5 °F each week.",
+    "bn": "প্রথম সপ্তাহে 90-95 °F রাখা হয়, তারপর প্রতি সপ্তাহে প্রায় 5 °F করে কমানো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/brooding%20of%20chicks.html"
+  },
+  {
+   "k": "agp-006",
+   "c": "chick behaviour when cold",
+   "d": 3,
+   "q": {
+    "en": "A farmer sees that all the chicks are crowding tightly right under the heat source. What is the likely reason?",
+    "bn": "একজন চাষি দেখলেন সব বাচ্চা তাপের উৎসের ঠিক নিচে গাদাগাদি করে আছে। সম্ভাব্য কারণ কী?"
+   },
+   "o": [
+    "The brooder temperature is too low",
+    "The brooder temperature is too high",
+    "The litter has too little ammonia",
+    "The chicks have been given too much light"
+   ],
+   "obn": [
+    "brooder-এর তাপমাত্রা খুব কম",
+    "brooder-এর তাপমাত্রা খুব বেশি",
+    "litter-এ অ্যামোনিয়া খুব কম",
+    "বাচ্চাদের খুব বেশি আলো দেওয়া হয়েছে"
+   ],
+   "why": {
+    "en": "Cold chicks crowd near the heat. When it is too hot they move away from it.",
+    "bn": "ঠান্ডা লাগলে বাচ্চারা তাপের কাছে ভিড় করে। বেশি গরম হলে তাপ থেকে দূরে সরে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/brooding%20of%20chicks.html"
+  },
+  {
+   "k": "agp-007",
+   "c": "use of brooder guard",
+   "d": 3,
+   "q": {
+    "en": "Why is a brooder guard (chick guard) placed around the brooder?",
+    "bn": "brooder-এর চারপাশে brooder guard (chick guard) কেন দেওয়া হয়?"
+   },
+   "o": [
+    "To stop chicks moving too far from the heat",
+    "To collect the eggs in one place",
+    "To cut down the light reaching the chicks",
+    "To keep chicks away from drinking water"
+   ],
+   "obn": [
+    "বাচ্চা যাতে তাপ থেকে বেশি দূরে না যায়",
+    "ডিম এক জায়গায় জড়ো করতে",
+    "বাচ্চাদের কাছে আলো কম পৌঁছাতে",
+    "বাচ্চাদের জলের থেকে দূরে রাখতে"
+   ],
+   "why": {
+    "en": "The guard keeps chicks near the heat until they learn where the warmth is.",
+    "bn": "বাচ্চারা তাপের জায়গা চিনে না নেওয়া পর্যন্ত guard তাদের কাছে রাখে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/brooding%20of%20chicks.html"
+  },
+  {
+   "k": "agp-008",
+   "c": "egg-type chicken breed",
+   "d": 1,
+   "q": {
+    "en": "Which of these is the best known egg-type breed of chicken?",
+    "bn": "নিচের কোনটি ডিমের জন্য সবচেয়ে পরিচিত মুরগির জাত?"
+   },
+   "o": [
+    "White Leghorn",
+    "Cornish",
+    "Aseel",
+    "Brahma"
+   ],
+   "obn": [
+    "হোয়াইট লেগহর্ন (White Leghorn)",
+    "কর্নিশ (Cornish)",
+    "আসিল (Aseel)",
+    "ব্রহ্মা (Brahma)"
+   ],
+   "why": {
+    "en": "White Leghorn is the most popular egg breed. Cornish and Brahma are meat types; Aseel is known for fighting and meat.",
+    "bn": "ডিমের জন্য White Leghorn সবচেয়ে জনপ্রিয়। Cornish ও Brahma মাংসের জাত; Aseel লড়াই ও মাংসের জন্য পরিচিত।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-009",
+   "c": "dual purpose chicken breed",
+   "d": 2,
+   "q": {
+    "en": "Which breed of chicken is called dual purpose (both eggs and meat)?",
+    "bn": "কোন মুরগির জাতকে dual purpose (ডিম ও মাংস দুই কাজের) বলা হয়?"
+   },
+   "o": [
+    "Rhode Island Red",
+    "White Leghorn",
+    "Ancona",
+    "Cornish"
+   ],
+   "obn": [
+    "রোড আইল্যান্ড রেড (Rhode Island Red)",
+    "হোয়াইট লেগহর্ন (White Leghorn)",
+    "অ্যাঙ্কোনা (Ancona)",
+    "কর্নিশ (Cornish)"
+   ],
+   "why": {
+    "en": "Rhode Island Red is dual purpose. Leghorn and Ancona are egg types; Cornish is a meat type.",
+    "bn": "Rhode Island Red দুই কাজের জাত। Leghorn ও Ancona ডিমের জাত; Cornish মাংসের জাত।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-010",
+   "c": "Mediterranean class breed",
+   "d": 3,
+   "q": {
+    "en": "Which breed belongs to the Mediterranean class of chickens?",
+    "bn": "কোন জাতটি মুরগির Mediterranean class-এর অন্তর্গত?"
+   },
+   "o": [
+    "Minorca",
+    "Sussex",
+    "New Hampshire",
+    "Orpington"
+   ],
+   "obn": [
+    "মিনর্কা (Minorca)",
+    "সাসেক্স (Sussex)",
+    "নিউ হ্যাম্পশায়ার (New Hampshire)",
+    "অরপিংটন (Orpington)"
+   ],
+   "why": {
+    "en": "Leghorn, Minorca and Ancona are Mediterranean breeds. Sussex and Orpington are English; New Hampshire is American.",
+    "bn": "Leghorn, Minorca ও Ancona হল Mediterranean জাত। Sussex ও Orpington English; New Hampshire American।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_chik_breeds%20of%20chicken.html"
+  },
+  {
+   "k": "agp-011",
+   "c": "feathered shanks class",
+   "d": 4,
+   "q": {
+    "en": "Large, heavy chickens with feathers on the shanks (lower legs) belong to which class?",
+    "bn": "যে বড়, ভারী মুরগির পায়ের নিচের অংশে (shank) পালক থাকে, তারা কোন class-এর?"
+   },
+   "o": [
+    "Asiatic",
+    "Mediterranean",
+    "English",
+    "American"
+   ],
+   "obn": [
+    "এশিয়াটিক (Asiatic)",
+    "মেডিটেরেনিয়ান (Mediterranean)",
+    "ইংলিশ (English)",
+    "আমেরিকান (American)"
+   ],
+   "why": {
+    "en": "Asiatic breeds have feathered shanks. The other three classes have clean shanks.",
+    "bn": "Asiatic জাতের shank-এ পালক থাকে। বাকি তিন class-এর shank পালকহীন।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-012",
+   "c": "Kadaknath black flesh",
+   "d": 1,
+   "q": {
+    "en": "Which Indian chicken breed is famous for its black flesh?",
+    "bn": "ভারতের কোন মুরগির জাত কালো মাংসের জন্য বিখ্যাত?"
+   },
+   "o": [
+    "Kadaknath",
+    "Aseel",
+    "White Leghorn",
+    "Naked Neck"
+   ],
+   "obn": [
+    "কড়কনাথ (Kadaknath)",
+    "আসিল (Aseel)",
+    "হোয়াইট লেগহর্ন (White Leghorn)",
+    "নেকেড নেক (Naked Neck)"
+   ],
+   "why": {
+    "en": "Kadaknath has black flesh because of the pigment melanin.",
+    "bn": "মেলানিন রঞ্জকের জন্য Kadaknath-এর মাংস কালো।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_chik_breeds%20of%20chicken.html"
+  },
+  {
+   "k": "agp-013",
+   "c": "Aseel breed specialty",
+   "d": 2,
+   "q": {
+    "en": "The Indian chicken breed Aseel is best known for",
+    "bn": "ভারতীয় মুরগির জাত Aseel সবচেয়ে বেশি পরিচিত"
+   },
+   "o": [
+    "fighting ability and meat quality",
+    "very high yearly egg production",
+    "laying eggs with blue shells",
+    "a neck without any feathers"
+   ],
+   "obn": [
+    "লড়াইয়ের ক্ষমতা ও মাংসের গুণের জন্য",
+    "বছরে খুব বেশি ডিম দেওয়ার জন্য",
+    "নীল খোসার ডিম দেওয়ার জন্য",
+    "পালকহীন গলার জন্য"
+   ],
+   "why": {
+    "en": "Aseel is a strong fighting bird with good meat, but it lays few eggs.",
+    "bn": "Aseel শক্তিশালী লড়াকু পাখি, মাংস ভালো, কিন্তু ডিম কম দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_chik_breeds%20of%20chicken.html"
+  },
+  {
+   "k": "agp-014",
+   "c": "broiler marketing age",
+   "d": 2,
+   "q": {
+    "en": "At about what age are broiler chickens usually sold for meat?",
+    "bn": "ব্রয়লার মুরগি সাধারণত কোন বয়সে মাংসের জন্য বিক্রি হয়?"
+   },
+   "o": [
+    "6-8 weeks",
+    "2-3 weeks",
+    "18-20 weeks",
+    "30-32 weeks"
+   ],
+   "obn": [
+    "6-8 সপ্তাহ",
+    "2-3 সপ্তাহ",
+    "18-20 সপ্তাহ",
+    "30-32 সপ্তাহ"
+   ],
+   "why": {
+    "en": "Broilers grow fast and are marketed at about 6-8 weeks.",
+    "bn": "ব্রয়লার দ্রুত বাড়ে এবং প্রায় 6-8 সপ্তাহে বাজারে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_chik_breeds%20of%20chicken.html"
+  },
+  {
+   "k": "agp-015",
+   "c": "layer period in weeks",
+   "d": 4,
+   "q": {
+    "en": "For egg production, the 'layer' period of a hen is usually taken as",
+    "bn": "ডিম উৎপাদনে মুরগির 'layer' পর্যায় সাধারণত ধরা হয়"
+   },
+   "o": [
+    "21 to 72 weeks of age",
+    "0 to 8 weeks of age",
+    "9 to 20 weeks of age",
+    "80 to 130 weeks of age"
+   ],
+   "obn": [
+    "21 থেকে 72 সপ্তাহ বয়স",
+    "0 থেকে 8 সপ্তাহ বয়স",
+    "9 থেকে 20 সপ্তাহ বয়স",
+    "80 থেকে 130 সপ্তাহ বয়স"
+   ],
+   "why": {
+    "en": "0-8 weeks is the chick stage, 9-20 weeks the grower stage and 21-72 weeks the layer stage.",
+    "bn": "0-8 সপ্তাহ chick, 9-20 সপ্তাহ grower এবং 21-72 সপ্তাহ layer পর্যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_chik_breeds%20of%20chicken.html"
+  },
+  {
+   "k": "agp-016",
+   "c": "order of broiler feeds",
+   "d": 2,
+   "q": {
+    "en": "What is the correct order of feeds given to broiler chicks?",
+    "bn": "ব্রয়লার বাচ্চাকে খাবার দেওয়ার সঠিক ক্রম কোনটি?"
+   },
+   "o": [
+    "Pre-starter, starter, finisher",
+    "Starter, finisher, pre-starter",
+    "Finisher, starter, pre-starter",
+    "Pre-starter, finisher, starter"
+   ],
+   "why": {
+    "en": "Broilers get pre-starter first, then starter, and finisher before sale.",
+    "bn": "ব্রয়লারকে প্রথমে pre-starter, তারপর starter, আর বিক্রির আগে finisher দেওয়া হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Broiler%20Management.html",
+   "obn": [
+    "প্রি-স্টার্টার, স্টার্টার, ফিনিশার",
+    "স্টার্টার, ফিনিশার, প্রি-স্টার্টার",
+    "ফিনিশার, স্টার্টার, প্রি-স্টার্টার",
+    "প্রি-স্টার্টার, ফিনিশার, স্টার্টার"
+   ]
+  },
+  {
+   "k": "agp-017",
+   "c": "light hours for layers",
+   "d": 3,
+   "q": {
+    "en": "How many hours of light a day are usually given to hens during the laying period?",
+    "bn": "ডিম দেওয়ার সময় মুরগিকে দিনে সাধারণত কত ঘণ্টা আলো দেওয়া হয়?"
+   },
+   "o": [
+    "16 hours",
+    "8 hours",
+    "12 hours",
+    "23 hours"
+   ],
+   "obn": [
+    "16 ঘণ্টা",
+    "8 ঘণ্টা",
+    "12 ঘণ্টা",
+    "23 ঘণ্টা"
+   ],
+   "why": {
+    "en": "About 16 hours of light supports steady egg laying.",
+    "bn": "প্রায় 16 ঘণ্টা আলো নিয়মিত ডিম দিতে সাহায্য করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Layer%20Management.html"
+  },
+  {
+   "k": "agp-018",
+   "c": "deep litter floor space per layer",
+   "d": 3,
+   "q": {
+    "en": "In the deep litter system, about how much floor space is allowed for each laying hen?",
+    "bn": "deep litter পদ্ধতিতে প্রতিটি ডিম-পাড়া মুরগিকে প্রায় কতটা মেঝের জায়গা দেওয়া হয়?"
+   },
+   "o": [
+    "2 square feet",
+    "0.25 square feet",
+    "6 square feet",
+    "12 square feet"
+   ],
+   "obn": [
+    "2 বর্গফুট",
+    "0.25 বর্গফুট",
+    "6 বর্গফুট",
+    "12 বর্গফুট"
+   ],
+   "why": {
+    "en": "A layer needs about 2 sq. ft in deep litter. A broiler needs about 1 sq. ft.",
+    "bn": "deep litter-এ একটি layer-এর প্রায় 2 বর্গফুট লাগে। ব্রয়লারের প্রায় 1 বর্গফুট।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Poultry%20House%20Construction.html"
+  },
+  {
+   "k": "agp-019",
+   "c": "poultry house orientation",
+   "d": 3,
+   "q": {
+    "en": "In a hot country like India, the long side (long axis) of a poultry house should run",
+    "bn": "ভারতের মতো গরম দেশে পোল্ট্রি ঘরের লম্বা দিক (long axis) কোন দিকে থাকা উচিত?"
+   },
+   "o": [
+    "east to west",
+    "north to south",
+    "north-east to south-west",
+    "north-west to south-east"
+   ],
+   "obn": [
+    "পূর্ব-পশ্চিমে",
+    "উত্তর-দক্ষিণে",
+    "উত্তর-পূর্ব থেকে দক্ষিণ-পশ্চিমে",
+    "উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে"
+   ],
+   "why": {
+    "en": "An east-west long axis keeps direct sunshine off the birds.",
+    "bn": "লম্বা দিক পূর্ব-পশ্চিমে থাকলে পাখির গায়ে সরাসরি রোদ পড়ে না।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Poultry%20House%20Construction.html"
+  },
+  {
+   "k": "agp-020",
+   "c": "excess litter moisture level",
+   "d": 4,
+   "q": {
+    "en": "Litter in a deep litter house stops working well when its moisture goes above about",
+    "bn": "deep litter ঘরে litter-এর আর্দ্রতা প্রায় কত শতাংশের বেশি হলে তা আর ভালোভাবে কাজ করে না?"
+   },
+   "o": [
+    "30%",
+    "5%",
+    "10%",
+    "70%"
+   ],
+   "why": {
+    "en": "Above about 30% moisture the bacteria that break down droppings stop working well.",
+    "bn": "আর্দ্রতা প্রায় 30%-এর বেশি হলে বিষ্ঠা ভাঙার ব্যাকটেরিয়া ভালোভাবে কাজ করে না।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Litter%20Management.html"
+  },
+  {
+   "k": "agp-021",
+   "c": "vitamins formed in built-up litter",
+   "d": 5,
+   "q": {
+    "en": "Which vitamins are formed in built-up poultry litter by bacterial and chemical action?",
+    "bn": "জমা হওয়া পোল্ট্রি litter-এ ব্যাকটেরিয়া ও রাসায়নিক ক্রিয়ায় কোন ভিটামিন তৈরি হয়?"
+   },
+   "o": [
+    "Riboflavin (B2) and B12",
+    "Vitamin A and vitamin C",
+    "Vitamin D and vitamin E",
+    "Vitamin C and vitamin K"
+   ],
+   "obn": [
+    "রাইবোফ্লেভিন (B2) ও B12",
+    "ভিটামিন A ও ভিটামিন C",
+    "ভিটামিন D ও ভিটামিন E",
+    "ভিটামিন C ও ভিটামিন K"
+   ],
+   "why": {
+    "en": "Droppings mixed with litter form riboflavin (B2) and vitamin B12, and birds get them by pecking the litter.",
+    "bn": "litter-এর সঙ্গে বিষ্ঠা মিশে B2 ও B12 তৈরি হয়; পাখি litter ঠুকরে তা পায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Litter%20Management.html"
+  },
+  {
+   "k": "agp-022",
+   "c": "unwanted property of litter",
+   "d": 3,
+   "q": {
+    "en": "Which is NOT a quality of good poultry litter?",
+    "bn": "ভালো পোল্ট্রি litter-এর গুণ কোনটি নয়?"
+   },
+   "o": [
+    "Forms hard cakes easily",
+    "Absorbs moisture quickly",
+    "Is free from mould",
+    "Is cheap and locally available"
+   ],
+   "obn": [
+    "সহজে শক্ত ডেলা বাঁধে",
+    "দ্রুত আর্দ্রতা শুষে নেয়",
+    "ছত্রাকমুক্ত থাকে",
+    "সস্তা ও স্থানীয়ভাবে পাওয়া যায়"
+   ],
+   "why": {
+    "en": "Good litter should not cake. It should absorb and release moisture quickly.",
+    "bn": "ভালো litter ডেলা বাঁধে না। এটি দ্রুত আর্দ্রতা নেয় ও ছাড়ে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Litter%20Management.html"
+  },
+  {
+   "k": "agp-023",
+   "c": "control of cannibalism",
+   "d": 2,
+   "q": {
+    "en": "Which practice is commonly used to prevent cannibalism (birds pecking and eating each other)?",
+    "bn": "cannibalism (পাখিরা একে অন্যকে ঠুকরে খাওয়া) রোধে সাধারণত কোন কাজটি করা হয়?"
+   },
+   "o": [
+    "Debeaking",
+    "Candling",
+    "Fumigation",
+    "Brooding"
+   ],
+   "obn": [
+    "ডিবিকিং (debeaking: ঠোঁটের ডগা কাটা)",
+    "ক্যান্ডলিং (candling)",
+    "ফিউমিগেশন (fumigation)",
+    "ব্রুডিং (brooding)"
+   ],
+   "why": {
+    "en": "Trimming the beak, called debeaking, is the cheapest way to prevent cannibalism.",
+    "bn": "ঠোঁটের ডগা কেটে দেওয়া বা debeaking হল cannibalism রোধের সবচেয়ে সস্তা উপায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Important%20Vices%20Of%20Poultry.html"
+  },
+  {
+   "k": "agp-024",
+   "c": "restricted feeding purpose",
+   "d": 4,
+   "q": {
+    "en": "Why is restricted feeding used for growing pullets (young hens)?",
+    "bn": "বাড়ন্ত pullet (কমবয়সী মুরগি)-কে restricted feeding (মাপা খাবার) দেওয়া হয় কেন?"
+   },
+   "o": [
+    "To stop fattening and too-early sexual maturity",
+    "To make them start laying as early as possible",
+    "To increase the fat stored in the body",
+    "To make them ready for sale as broilers"
+   ],
+   "obn": [
+    "চর্বি জমা ও খুব আগে যৌন পরিণত হওয়া ঠেকাতে",
+    "যত আগে সম্ভব ডিম দেওয়া শুরু করাতে",
+    "শরীরে জমা চর্বি বাড়াতে",
+    "ব্রয়লার হিসেবে বিক্রির জন্য তৈরি করতে"
+   ],
+   "why": {
+    "en": "Controlled feed stops the pullets from becoming fat and maturing too early, so later egg production is better.",
+    "bn": "মাপা খাবারে pullet মোটা হয় না ও খুব আগে পরিণত হয় না, ফলে পরে ডিম উৎপাদন ভালো হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Grower%20Management.html"
+  },
+  {
+   "k": "agp-025",
+   "c": "all-in all-out system",
+   "d": 3,
+   "q": {
+    "en": "In the 'all-in all-out' system of broiler rearing, the farm",
+    "bn": "ব্রয়লার পালনের 'all-in all-out' পদ্ধতিতে খামারে"
+   },
+   "o": [
+    "keeps only one batch of the same age at a time",
+    "keeps birds of many ages together all year",
+    "buys new chicks every week and sells weekly",
+    "lets the birds go out to graze in the daytime"
+   ],
+   "obn": [
+    "একসময়ে একই বয়সের একটিমাত্র ব্যাচ রাখা হয়",
+    "সারা বছর নানা বয়সের পাখি একসঙ্গে রাখা হয়",
+    "প্রতি সপ্তাহে নতুন বাচ্চা কেনা ও বিক্রি হয়",
+    "দিনের বেলা পাখিকে চরতে ছেড়ে দেওয়া হয়"
+   ],
+   "why": {
+    "en": "One batch is reared and sold together. This breaks the disease cycle and lowers deaths.",
+    "bn": "একটি ব্যাচ একসঙ্গে পালন ও বিক্রি করা হয়। এতে রোগের চক্র ভাঙে ও মৃত্যু কমে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Broiler%20Management.html"
+  },
+  {
+   "k": "agp-026",
+   "c": "candling of eggs",
+   "d": 2,
+   "q": {
+    "en": "What is 'candling' of eggs used for?",
+    "bn": "ডিমের 'candling' কী কাজে লাগে?"
+   },
+   "o": [
+    "Checking shell defects and embryo growth against light",
+    "Washing dirty eggs with warm water and soap",
+    "Turning eggs inside the incubator many times a day",
+    "Killing germs on eggs with a gas"
+   ],
+   "obn": [
+    "আলোর সামনে ধরে খোসার ত্রুটি ও ভ্রূণের বৃদ্ধি দেখা",
+    "গরম জল ও সাবানে নোংরা ডিম ধোয়া",
+    "incubator-এ দিনে বহুবার ডিম উল্টানো",
+    "গ্যাস দিয়ে ডিমের জীবাণু মারা"
+   ],
+   "why": {
+    "en": "In candling an egg is held before a light to see cracks and the growing embryo.",
+    "bn": "candling-এ ডিম আলোর সামনে ধরে ফাটল ও বাড়ন্ত ভ্রূণ দেখা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Incubation%20and%20Hatching.html"
+  },
+  {
+   "k": "agp-027",
+   "c": "why eggs are turned",
+   "d": 3,
+   "q": {
+    "en": "Why are eggs turned many times a day during incubation?",
+    "bn": "incubation-এর সময় দিনে বহুবার ডিম ঘোরানো হয় কেন?"
+   },
+   "o": [
+    "To stop the embryo sticking to the membranes",
+    "To make the shell thicker and stronger",
+    "To change the sex of the growing chick",
+    "To cool the egg below room temperature"
+   ],
+   "obn": [
+    "ভ্রূণ যাতে পর্দার গায়ে আটকে না যায়",
+    "খোসা যাতে পুরু ও শক্ত হয়",
+    "বাড়ন্ত বাচ্চার লিঙ্গ বদলাতে",
+    "ডিমকে ঘরের তাপের নিচে ঠান্ডা করতে"
+   ],
+   "why": {
+    "en": "Turning stops the embryo from sticking to the membranes and reduces deaths.",
+    "bn": "ঘোরালে ভ্রূণ পর্দায় আটকায় না এবং মৃত্যু কমে।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Incubation%20and%20Hatching.html"
+  },
+  {
+   "k": "agp-028",
+   "c": "virus cause of Ranikhet disease",
+   "d": 2,
+   "q": {
+    "en": "Ranikhet disease of poultry is also called",
+    "bn": "পোল্ট্রির রানিক্ষেত (Ranikhet) রোগের আর এক নাম কী?"
+   },
+   "o": [
+    "Newcastle disease",
+    "Gumboro disease",
+    "Marek's disease",
+    "Fowl pox"
+   ],
+   "obn": [
+    "নিউক্যাসল রোগ (Newcastle disease)",
+    "গামবোরো রোগ (Gumboro disease)",
+    "ম্যারেক রোগ (Marek's disease)",
+    "ফাউল পক্স (fowl pox)"
+   ],
+   "why": {
+    "en": "Ranikhet disease and Newcastle disease are the same viral disease.",
+    "bn": "Ranikhet ও Newcastle একই ভাইরাসজনিত রোগ।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Disease%20Control%20And%20Management.html"
+  },
+  {
+   "k": "agp-029",
+   "c": "Gumboro disease other name",
+   "d": 3,
+   "q": {
+    "en": "Gumboro disease of chickens is also known as",
+    "bn": "মুরগির Gumboro রোগ আর কী নামে পরিচিত?"
+   },
+   "o": [
+    "Infectious bursal disease",
+    "Infectious bronchitis",
+    "Infectious coryza",
+    "Newcastle disease"
+   ],
+   "obn": [
+    "ইনফেকশাস বার্সাল ডিজিজ (infectious bursal disease)",
+    "ইনফেকশাস ব্রঙ্কাইটিস (infectious bronchitis)",
+    "ইনফেকশাস কোরাইজা (infectious coryza)",
+    "নিউক্যাসল রোগ (Newcastle disease)"
+   ],
+   "why": {
+    "en": "Gumboro is infectious bursitis (infectious bursal disease). It weakens immunity.",
+    "bn": "Gumboro হল infectious bursal disease। এতে রোগ প্রতিরোধ ক্ষমতা কমে যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Disease%20Control%20And%20Management.html"
+  },
+  {
+   "k": "agp-030",
+   "c": "coccidiosis sign and cause",
+   "d": 3,
+   "q": {
+    "en": "Young broilers on litter have bloody droppings, drooping wings and ruffled feathers. Which disease is most likely?",
+    "bn": "litter-এ পালা কমবয়সী ব্রয়লারের রক্তমাখা পায়খানা, ঝুলে পড়া ডানা ও এলোমেলো পালক দেখা গেল। কোন রোগ হওয়ার সম্ভাবনা সবচেয়ে বেশি?"
+   },
+   "o": [
+    "Coccidiosis",
+    "Fowl pox",
+    "Marek's disease",
+    "Infectious coryza"
+   ],
+   "obn": [
+    "কক্সিডিওসিস (coccidiosis)",
+    "ফাউল পক্স (fowl pox)",
+    "ম্যারেক রোগ (Marek's disease)",
+    "ইনফেকশাস কোরাইজা (infectious coryza)"
+   ],
+   "why": {
+    "en": "Coccidiosis is caused by the protozoan Eimeria and gives bloody diarrhoea.",
+    "bn": "Eimeria নামের প্রোটোজোয়া থেকে coccidiosis হয় এবং রক্ত-পায়খানা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Disease%20Control%20And%20Management.html"
+  },
+  {
+   "k": "agp-031",
+   "c": "name of young turkey",
+   "d": 4,
+   "q": {
+    "en": "In poultry farming, what is a young turkey called?",
+    "bn": "পোল্ট্রিতে টার্কির বাচ্চাকে কী বলে?"
+   },
+   "o": [
+    "Poult",
+    "Keet",
+    "Squab",
+    "Cygnet"
+   ],
+   "obn": [
+    "পোল্ট (poult)",
+    "কিট (keet)",
+    "স্কোয়াব (squab)",
+    "সিগনেট (cygnet)"
+   ],
+   "why": {
+    "en": "A young turkey is a poult. Keet is a young guinea fowl, squab a young pigeon and cygnet a young swan.",
+    "bn": "টার্কির বাচ্চা হল poult। keet গিনি ফাউলের, squab পায়রার এবং cygnet সোয়ান (swan)-এর বাচ্চা।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  },
+  {
+   "k": "agp-032",
+   "c": "Marek's disease posture",
+   "d": 4,
+   "q": {
+    "en": "A young bird is paralysed, with one leg stretched forward and the other backward. This is a typical sign of",
+    "bn": "একটি কমবয়সী পাখি পক্ষাঘাতে এক পা সামনে ও অন্য পা পিছনে ছড়িয়ে আছে। এটি কোন রোগের বিশেষ লক্ষণ?"
+   },
+   "o": [
+    "Marek's disease",
+    "Coccidiosis",
+    "Fowl pox",
+    "Infectious coryza"
+   ],
+   "obn": [
+    "ম্যারেক রোগ (Marek's disease)",
+    "কক্সিডিওসিস (coccidiosis)",
+    "ফাউল পক্স (fowl pox)",
+    "ইনফেকশাস কোরাইজা (infectious coryza)"
+   ],
+   "why": {
+    "en": "Marek's disease, a herpes virus disease, affects nerves and causes this split-leg posture.",
+    "bn": "Marek রোগ হার্পিস ভাইরাসে হয়; স্নায়ু আক্রান্ত হয়ে পা দুদিকে ছড়ায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/Disease%20Control%20And%20Management.html"
+  },
+  {
+   "k": "agp-033",
+   "c": "Khaki Campbell purpose",
+   "d": 1,
+   "q": {
+    "en": "The Khaki Campbell duck is mainly kept for",
+    "bn": "খাকি ক্যাম্পবেল (Khaki Campbell) হাঁস প্রধানত পালা হয়"
+   },
+   "o": [
+    "eggs",
+    "meat",
+    "feathers",
+    "pest hunting only"
+   ],
+   "obn": [
+    "ডিমের জন্য",
+    "মাংসের জন্য",
+    "পালকের জন্য",
+    "শুধু পোকা ধরার জন্য"
+   ],
+   "why": {
+    "en": "Khaki Campbell is a top egg breed and can give about 300 eggs a year.",
+    "bn": "Khaki Campbell ডিমের সেরা জাত; বছরে প্রায় 300 ডিম দিতে পারে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_breed.html"
+  },
+  {
+   "k": "agp-034",
+   "c": "meat duck breed",
+   "d": 2,
+   "q": {
+    "en": "Which duck breed is popular mainly for meat?",
+    "bn": "কোন হাঁসের জাতটি মূলত মাংসের জন্য জনপ্রিয়?"
+   },
+   "o": [
+    "White Pekin",
+    "Khaki Campbell",
+    "Indian Runner",
+    "Nageswari"
+   ],
+   "obn": [
+    "হোয়াইট পিকিন (White Pekin)",
+    "খাকি ক্যাম্পবেল (Khaki Campbell)",
+    "ইন্ডিয়ান রানার (Indian Runner)",
+    "নাগেশ্বরী (Nageswari)"
+   ],
+   "why": {
+    "en": "White Pekin grows very fast and is a table (meat) breed.",
+    "bn": "White Pekin খুব দ্রুত বাড়ে; এটি মাংসের জাত।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_breed.html"
+  },
+  {
+   "k": "agp-035",
+   "c": "Indian duck breeds pair",
+   "d": 4,
+   "q": {
+    "en": "Which pair names important Indian breeds (types) of duck?",
+    "bn": "কোন জোড়াটি ভারতের গুরুত্বপূর্ণ দেশি হাঁসের জাত?"
+   },
+   "o": [
+    "Sylhet Mete and Nageswari",
+    "Aseel and Kadaknath",
+    "Barbari and Beetal",
+    "Mandya and Nellore"
+   ],
+   "obn": [
+    "সিলেট মেটে ও নাগেশ্বরী",
+    "আসিল ও কড়কনাথ",
+    "বারবারি ও বিটল",
+    "মান্ড্য ও নেল্লোর"
+   ],
+   "why": {
+    "en": "Sylhet Mete and Nageswari are Indian ducks. The other pairs are chicken, goat and sheep breeds.",
+    "bn": "Sylhet Mete ও Nageswari ভারতীয় হাঁস। বাকি জোড়াগুলি মুরগি, ছাগল ও ভেড়ার জাত।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_ifs_duck.html"
+  },
+  {
+   "k": "agp-036",
+   "c": "ducks per hectare in fish-duck farming",
+   "d": 4,
+   "q": {
+    "en": "In fish-cum-duck farming, about how many ducks are enough to manure one hectare of fish pond?",
+    "bn": "মাছ-হাঁস মিশ্র চাষে এক হেক্টর মাছের পুকুরে সার জোগাতে প্রায় কতটি হাঁস যথেষ্ট?"
+   },
+   "o": [
+    "200-300",
+    "20-30",
+    "1500-2000",
+    "5000-6000"
+   ],
+   "why": {
+    "en": "About 200-300 ducks give enough droppings to fertilise a one hectare pond.",
+    "bn": "প্রায় 200-300 হাঁসের বিষ্ঠা এক হেক্টর পুকুরে সার হিসেবে যথেষ্ট।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_ifs_duck.html"
+  },
+  {
+   "k": "agp-037",
+   "c": "benefit not of fish-duck system",
+   "d": 2,
+   "q": {
+    "en": "Which is NOT a benefit of raising ducks on a fish pond?",
+    "bn": "মাছের পুকুরে হাঁস পালনের উপকার কোনটি নয়?"
+   },
+   "o": [
+    "Fish no longer need any water oxygen",
+    "Duck droppings manure the pond",
+    "Swimming ducks help to aerate the water",
+    "No extra land is needed for the ducks"
+   ],
+   "obn": [
+    "মাছের আর জলের অক্সিজেন লাগে না",
+    "হাঁসের বিষ্ঠা পুকুরে সার হয়",
+    "সাঁতার কাটা হাঁস জলে বাতাস মেশায়",
+    "হাঁসের জন্য বাড়তি জমি লাগে না"
+   ],
+   "why": {
+    "en": "Fish always need dissolved oxygen. Ducks only help to add it by disturbing the water.",
+    "bn": "মাছের সবসময় দ্রবীভূত অক্সিজেন লাগে। হাঁস জল নাড়িয়ে তা বাড়াতে সাহায্য করে মাত্র।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_ifs_duck.html"
+  },
+  {
+   "k": "agp-038",
+   "c": "ducks as pest control in rice",
+   "d": 2,
+   "q": {
+    "en": "In the rice-duck system, one-month-old ducks released into the rice field mainly help by",
+    "bn": "ধান-হাঁস পদ্ধতিতে এক মাস বয়সী হাঁস ধানখেতে ছাড়লে প্রধানত কী উপকার হয়?"
+   },
+   "o": [
+    "eating insects and snails",
+    "fixing nitrogen in their roots",
+    "shading the field from the sun",
+    "pollinating the rice flowers"
+   ],
+   "obn": [
+    "পোকা ও শামুক খেয়ে",
+    "শিকড়ে নাইট্রোজেন বেঁধে",
+    "খেতকে রোদ থেকে ছায়া দিয়ে",
+    "ধানের ফুলে পরাগযোগ ঘটিয়ে"
+   ],
+   "why": {
+    "en": "Ducks forage in the field and eat pests such as hoppers and snails.",
+    "bn": "হাঁস খেতে ঘুরে শোষক পোকা ও শামুকের মতো ক্ষতিকর প্রাণী খায়।"
+   },
+   "src": "https://www.fao.org/4/y1187e/y1187e23.htm"
+  },
+  {
+   "k": "agp-039",
+   "c": "swimming water for ducks",
+   "d": 4,
+   "q": {
+    "en": "Which statement about water in duck farming is correct?",
+    "bn": "হাঁস পালনে জল সম্পর্কে কোন কথাটি ঠিক?"
+   },
+   "o": [
+    "Swimming water is not essential, but drinkers should be deep",
+    "Ducks cannot be reared at all without a swimming pond",
+    "Ducks should always be given dry feed without any water",
+    "Ducks need drinking water only in the summer months"
+   ],
+   "obn": [
+    "সাঁতারের জল জরুরি নয়, তবে পানপাত্র গভীর হওয়া চাই",
+    "সাঁতারের পুকুর ছাড়া হাঁস পালন একেবারেই অসম্ভব",
+    "হাঁসকে সবসময় জল ছাড়া শুকনো খাবার দিতে হয়",
+    "হাঁসের শুধু গ্রীষ্মকালে খাওয়ার জল লাগে"
+   ],
+   "why": {
+    "en": "Swimming is not needed, but a duck should be able to dip its head in the drinking water to keep its eyes healthy.",
+    "bn": "সাঁতার দরকার নেই, তবে চোখ ভালো রাখতে হাঁস যেন পানপাত্রে মাথা ডোবাতে পারে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_hosing%20%26%20feeding.html"
+  },
+  {
+   "k": "agp-040",
+   "c": "why wet mash for ducks",
+   "d": 3,
+   "q": {
+    "en": "Ducks usually prefer wet mash to dry mash because",
+    "bn": "হাঁস সাধারণত শুকনো mash-এর চেয়ে ভেজা mash বেশি পছন্দ করে কারণ"
+   },
+   "o": [
+    "they find dry mash hard to swallow",
+    "dry mash has no protein at all",
+    "wet mash never gets any mould",
+    "they cannot see dry mash well"
+   ],
+   "obn": [
+    "শুকনো mash গিলতে তাদের অসুবিধা হয়",
+    "শুকনো mash-এ একেবারে প্রোটিন থাকে না",
+    "ভেজা mash-এ কখনও ছত্রাক ধরে না",
+    "শুকনো mash তারা ভালো দেখতে পায় না"
+   ],
+   "why": {
+    "en": "Dry mash is hard for ducks to swallow, so wet mash or pellets suit them.",
+    "bn": "শুকনো mash গিলতে হাঁসের কষ্ট হয়, তাই ভেজা mash বা pellet ভালো।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_hosing%20%26%20feeding.html"
+  },
+  {
+   "k": "agp-041",
+   "c": "egg laying time of ducks",
+   "d": 3,
+   "q": {
+    "en": "Ducks usually lay their eggs",
+    "bn": "হাঁস সাধারণত কখন ডিম পাড়ে?"
+   },
+   "o": [
+    "at night or early morning",
+    "only around noon",
+    "in the late afternoon",
+    "just after sunset"
+   ],
+   "obn": [
+    "রাতে বা ভোরবেলা",
+    "শুধু দুপুরের দিকে",
+    "বিকেলের শেষে",
+    "সূর্যাস্তের ঠিক পরে"
+   ],
+   "why": {
+    "en": "Ducks lay mostly at night and early morning, so eggs are collected in the morning.",
+    "bn": "হাঁস মূলত রাতে ও ভোরে ডিম পাড়ে, তাই সকালে ডিম তোলা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_care%20of%20laying.html"
+  },
+  {
+   "k": "agp-042",
+   "c": "duck cholera causal agent",
+   "d": 4,
+   "q": {
+    "en": "Duck cholera is caused by",
+    "bn": "হাঁসের কলেরা (duck cholera) কী থেকে হয়?"
+   },
+   "o": [
+    "a bacterium (Pasteurella)",
+    "a virus (herpes)",
+    "a fungus (Aspergillus)",
+    "a protozoan (Eimeria)"
+   ],
+   "obn": [
+    "ব্যাকটেরিয়া (Pasteurella)",
+    "ভাইরাস (herpes)",
+    "ছত্রাক (Aspergillus)",
+    "প্রোটোজোয়া (Eimeria)"
+   ],
+   "why": {
+    "en": "Duck cholera is a bacterial disease caused by Pasteurella multocida.",
+    "bn": "duck cholera হল Pasteurella multocida ব্যাকটেরিয়ার রোগ।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_health%20care.html"
+  },
+  {
+   "k": "agp-043",
+   "c": "source of aflatoxin",
+   "d": 3,
+   "q": {
+    "en": "Ducks are very sensitive to aflatoxin. It comes from",
+    "bn": "হাঁস aflatoxin-এর প্রতি খুব সংবেদনশীল। এই বিষ কোথা থেকে আসে?"
+   },
+   "o": [
+    "mouldy feed with Aspergillus fungus",
+    "dirty water with many bacteria",
+    "green grass grown near the pond",
+    "too much common salt in feed"
+   ],
+   "obn": [
+    "Aspergillus ছত্রাকধরা খাবার থেকে",
+    "অনেক ব্যাকটেরিয়াযুক্ত নোংরা জল থেকে",
+    "পুকুরপাড়ের সবুজ ঘাস থেকে",
+    "খাবারে বেশি নুন থেকে"
+   ],
+   "why": {
+    "en": "The mould Aspergillus flavus grows on badly stored grain and oil cake and makes aflatoxin.",
+    "bn": "খারাপভাবে রাখা শস্য ও খৈলে Aspergillus flavus ছত্রাক জন্মে aflatoxin তৈরি করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_health%20care.html"
+  },
+  {
+   "k": "agp-044",
+   "c": "duck plague vaccine availability",
+   "d": 2,
+   "q": {
+    "en": "Which statement about duck plague is correct?",
+    "bn": "duck plague সম্পর্কে কোন কথাটি ঠিক?"
+   },
+   "o": [
+    "It is a viral disease that a vaccine can prevent",
+    "It is a fungal disease cured by copper sulphate",
+    "It is a worm infection cured by deworming",
+    "It is a vitamin shortage cured by green feed"
+   ],
+   "obn": [
+    "এটি ভাইরাসের রোগ, টিকা দিয়ে রোধ করা যায়",
+    "এটি ছত্রাকের রোগ, তুঁতে দিয়ে সারে",
+    "এটি কৃমির রোগ, কৃমির ওষুধে সারে",
+    "এটি ভিটামিনের অভাব, সবুজ খাবারে সারে"
+   ],
+   "why": {
+    "en": "Duck plague is viral. There is no cure, so vaccination is used.",
+    "bn": "duck plague ভাইরাসজনিত। চিকিৎসা নেই, তাই টিকা দেওয়া হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_duck_health%20care.html"
+  },
+  {
+   "k": "agp-045",
+   "c": "Jamunapari home district",
+   "d": 2,
+   "q": {
+    "en": "The Jamunapari goat is native to which district of Uttar Pradesh?",
+    "bn": "যমুনাপারি (Jamunapari) ছাগল উত্তরপ্রদেশের কোন জেলার দেশি জাত?"
+   },
+   "o": [
+    "Etawah",
+    "Gorakhpur",
+    "Varanasi",
+    "Meerut"
+   ],
+   "obn": [
+    "ইটাওয়া (Etawah)",
+    "গোরখপুর",
+    "বারাণসী",
+    "মেরঠ"
+   ],
+   "why": {
+    "en": "Jamunapari comes from Etawah. It is tall, with long hanging ears and a Roman nose.",
+    "bn": "Jamunapari-র আদি স্থান Etawah। এটি লম্বা, ঝোলা কান ও উঁচু (Roman) নাকওয়ালা।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-046",
+   "c": "Beetal home state",
+   "d": 3,
+   "q": {
+    "en": "The Beetal goat is mainly found in",
+    "bn": "বিটল (Beetal) ছাগল প্রধানত কোথায় পাওয়া যায়?"
+   },
+   "o": [
+    "Punjab",
+    "Kerala",
+    "Assam",
+    "Tamil Nadu"
+   ],
+   "obn": [
+    "পাঞ্জাব",
+    "কেরল",
+    "আসাম",
+    "তামিলনাড়ু"
+   ],
+   "why": {
+    "en": "Beetal is a milk goat of Punjab.",
+    "bn": "Beetal পাঞ্জাবের দুধের জাত।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-047",
+   "c": "Barbari suited to stall feeding",
+   "d": 4,
+   "q": {
+    "en": "Which goat breed is small, prolific and well suited to stall feeding (intensive rearing)?",
+    "bn": "কোন ছাগল ছোট আকারের, বেশি বাচ্চা দেয় এবং বেঁধে খাওয়ানো (stall feeding)-র খুব উপযোগী?"
+   },
+   "o": [
+    "Barbari",
+    "Jamunapari",
+    "Angora",
+    "Chegu"
+   ],
+   "obn": [
+    "বারবারি (Barbari)",
+    "যমুনাপারি (Jamunapari)",
+    "অ্যাঙ্গোরা (Angora)",
+    "চেগু (Chegu)"
+   ],
+   "why": {
+    "en": "Barbari is a small breed, usually stall fed, and often kids twice in 12-15 months.",
+    "bn": "Barbari ছোট জাত, সাধারণত stall-এ খাওয়ানো হয়; 12-15 মাসে প্রায়ই দুবার বাচ্চা দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-048",
+   "c": "pashmina fibre source",
+   "d": 2,
+   "q": {
+    "en": "Pashmina, a very soft and warm fibre, is obtained from",
+    "bn": "খুব নরম ও গরম তন্তু পশমিনা (pashmina) কোথা থেকে পাওয়া যায়?"
+   },
+   "o": [
+    "certain Himalayan goats",
+    "Merino sheep",
+    "Angora rabbits",
+    "yaks of Sikkim"
+   ],
+   "obn": [
+    "হিমালয়ের কিছু বিশেষ ছাগল",
+    "মেরিনো ভেড়া",
+    "অ্যাঙ্গোরা খরগোশ",
+    "সিকিমের ইয়াক (yak)"
+   ],
+   "why": {
+    "en": "Goats reared at high altitude in the Himalayas give pashmina.",
+    "bn": "হিমালয়ের উঁচু অঞ্চলের ছাগল থেকে pashmina পাওয়া যায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-049",
+   "c": "mohair from Angora goat",
+   "d": 2,
+   "q": {
+    "en": "The fibre called mohair is produced by the",
+    "bn": "'mohair' (মোহেয়ার) নামের তন্তু কোন প্রাণী থেকে পাওয়া যায়?"
+   },
+   "o": [
+    "Angora goat",
+    "Saanen goat",
+    "Merino sheep",
+    "Black Bengal goat"
+   ],
+   "obn": [
+    "অ্যাঙ্গোরা ছাগল",
+    "সানেন ছাগল",
+    "মেরিনো ভেড়া",
+    "ব্ল্যাক বেঙ্গল ছাগল"
+   ],
+   "why": {
+    "en": "Mohair is the silky fibre of the Angora goat, which came from Turkey (Asia Minor).",
+    "bn": "mohair হল Angora ছাগলের রেশমি লোম; এই ছাগলের উৎস তুরস্ক (Asia Minor)।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-050",
+   "c": "Saanen country of origin",
+   "d": 4,
+   "q": {
+    "en": "The Saanen dairy goat comes from",
+    "bn": "দুধের ছাগল Saanen কোন দেশের?"
+   },
+   "o": [
+    "Switzerland",
+    "Turkey",
+    "Egypt",
+    "New Zealand"
+   ],
+   "obn": [
+    "সুইজারল্যান্ড",
+    "তুরস্ক",
+    "মিশর",
+    "নিউজিল্যান্ড"
+   ],
+   "why": {
+    "en": "Saanen is a white, high-milk goat from the Saanen valley of Switzerland.",
+    "bn": "Saanen হল সুইজারল্যান্ডের Saanen উপত্যকার সাদা, বেশি দুধের ছাগল।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-051",
+   "c": "Jersey cow of goat world",
+   "d": 4,
+   "q": {
+    "en": "Which goat is known as the 'Jersey cow of the goat world'?",
+    "bn": "কোন ছাগলকে 'ছাগল জগতের Jersey গরু' বলা হয়?"
+   },
+   "o": [
+    "Anglo-Nubian",
+    "Toggenburg",
+    "Angora",
+    "Barbari"
+   ],
+   "obn": [
+    "অ্যাংলো-নুবিয়ান (Anglo-Nubian)",
+    "টোগেনবার্গ (Toggenburg)",
+    "অ্যাঙ্গোরা (Angora)",
+    "বারবারি (Barbari)"
+   ],
+   "why": {
+    "en": "Anglo-Nubian is a large milk goat with this nickname.",
+    "bn": "Anglo-Nubian বড় দুধের জাত, তার এই ডাকনাম।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_breeds%20of%20goat.html"
+  },
+  {
+   "k": "agp-052",
+   "c": "goat gestation period",
+   "d": 2,
+   "q": {
+    "en": "The gestation (pregnancy) period of a goat is about",
+    "bn": "ছাগলের gestation (গর্ভকাল) প্রায় কত?"
+   },
+   "o": [
+    "5 months",
+    "3 months",
+    "7 months",
+    "9 months"
+   ],
+   "obn": [
+    "5 মাস",
+    "3 মাস",
+    "7 মাস",
+    "9 মাস"
+   ],
+   "why": {
+    "en": "A goat carries its young for about 145-156 days, that is about 5 months.",
+    "bn": "ছাগলের গর্ভকাল প্রায় 145-156 দিন, অর্থাৎ প্রায় 5 মাস।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_reproduction.html"
+  },
+  {
+   "k": "agp-053",
+   "c": "PPR full form",
+   "d": 3,
+   "q": {
+    "en": "In the goat and sheep disease PPR, the letters stand for",
+    "bn": "ছাগল-ভেড়ার রোগ PPR-এর পুরো নাম কী?"
+   },
+   "o": [
+    "Peste des Petits Ruminants",
+    "Pneumonia and Pox of Ruminants",
+    "Parasitic Plague of Ruminants",
+    "Paralysis and Paresis of Rams"
+   ],
+   "why": {
+    "en": "PPR means Peste des Petits Ruminants, 'plague of small ruminants'.",
+    "bn": "PPR মানে Peste des Petits Ruminants, অর্থাৎ ছোট জাবরকাটা পশুর plague।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20%26%20v%20schedule.html",
+   "obn": [
+    "পেস্ত দে পেতি রুমিন্যান্টস (Peste des Petits Ruminants)",
+    "নিউমোনিয়া অ্যান্ড পক্স অফ রুমিন্যান্টস (Pneumonia and Pox of Ruminants)",
+    "প্যারাসিটিক প্লেগ অফ রুমিন্যান্টস (Parasitic Plague of Ruminants)",
+    "প্যারালাইসিস অ্যান্ড প্যারেসিস অফ র‍্যামস (Paralysis and Paresis of Rams)"
+   ]
+  },
+  {
+   "k": "agp-054",
+   "c": "PPR causal agent",
+   "d": 2,
+   "q": {
+    "en": "PPR (goat plague) is what type of disease?",
+    "bn": "PPR (ছাগলের plague) কী ধরনের রোগ?"
+   },
+   "o": [
+    "Viral",
+    "Bacterial",
+    "Fungal",
+    "Protozoan"
+   ],
+   "obn": [
+    "ভাইরাসজনিত",
+    "ব্যাকটেরিয়াজনিত",
+    "ছত্রাকজনিত",
+    "প্রোটোজোয়াজনিত"
+   ],
+   "why": {
+    "en": "PPR is a viral disease with fever, eye and nose discharge and mouth sores. Vaccination prevents it.",
+    "bn": "PPR ভাইরাসের রোগ; জ্বর, চোখ-নাক দিয়ে স্রাব ও মুখে ঘা হয়। টিকা দিলে রোধ হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20%26%20v%20schedule.html"
+  },
+  {
+   "k": "agp-055",
+   "c": "brucellosis sign in goats",
+   "d": 3,
+   "q": {
+    "en": "Several does (female goats) abort late in pregnancy, and the disease can also pass to people. Which disease is most likely?",
+    "bn": "কয়েকটি মা ছাগলের গর্ভের শেষদিকে গর্ভপাত হচ্ছে, আর রোগটি মানুষেও ছড়াতে পারে। কোন রোগ হওয়ার সম্ভাবনা বেশি?"
+   },
+   "o": [
+    "Brucellosis",
+    "Foot rot",
+    "Goat pox",
+    "Tapeworm infection"
+   ],
+   "obn": [
+    "ব্রুসেলোসিস (brucellosis)",
+    "ফুট রট (foot rot)",
+    "গোট পক্স (goat pox)",
+    "ফিতাকৃমির সংক্রমণ"
+   ],
+   "why": {
+    "en": "Brucellosis causes late abortion and infects humans, so wear gloves when handling the dead foetus and placenta.",
+    "bn": "brucellosis-এ শেষদিকে গর্ভপাত হয় এবং মানুষেও ছড়ায়; তাই মৃত ভ্রূণ ও ফুল ধরার সময় দস্তানা পরো।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20%26%20v%20schedule.html"
+  },
+  {
+   "k": "agp-056",
+   "c": "grazing on dewy grass",
+   "d": 3,
+   "q": {
+    "en": "Why should goats not be sent to graze before the morning dew dries?",
+    "bn": "সকালের শিশির শুকানোর আগে ছাগল চরাতে পাঠানো উচিত নয় কেন?"
+   },
+   "o": [
+    "Wet grass may cause bloat and gut trouble",
+    "Dew makes the grass lose all its protein",
+    "Goats cannot see grass that is wet",
+    "Dew on grass directly causes goat pox"
+   ],
+   "obn": [
+    "ভেজা ঘাসে পেট ফাঁপা ও অন্ত্রের রোগ হতে পারে",
+    "শিশিরে ঘাসের সব প্রোটিন নষ্ট হয়",
+    "ভেজা ঘাস ছাগল দেখতে পায় না",
+    "ঘাসের শিশির থেকে সরাসরি goat pox হয়"
+   ],
+   "why": {
+    "en": "Grazing wet grass can cause tympanites (bloat) and inflammation of the intestine.",
+    "bn": "ভেজা ঘাস খেলে tympanites (পেট ফাঁপা) ও অন্ত্রের প্রদাহ হতে পারে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_mgt%20practices.html"
+  },
+  {
+   "k": "agp-057",
+   "c": "enterotoxaemia vaccination timing",
+   "d": 5,
+   "q": {
+    "en": "For goats, the yearly vaccine against enterotoxaemia is best given",
+    "bn": "ছাগলের enterotoxaemia-র বাৎসরিক টিকা কখন দেওয়া সবচেয়ে ভালো?"
+   },
+   "o": [
+    "before the monsoon begins",
+    "at the end of winter",
+    "after the monsoon ends",
+    "in the middle of the rains"
+   ],
+   "obn": [
+    "বর্ষা শুরুর আগে",
+    "শীতের শেষে",
+    "বর্ষা শেষ হলে",
+    "ভরা বর্ষার মাঝে"
+   ],
+   "why": {
+    "en": "The disease can kill young kids suddenly, so vaccinate once a year before the monsoon.",
+    "bn": "এতে কমবয়সী বাচ্চা হঠাৎ মারা যায়, তাই বছরে একবার বর্ষার আগে টিকা দাও।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20%26%20v%20schedule.html"
+  },
+  {
+   "k": "agp-058",
+   "c": "flushing of ewes",
+   "d": 3,
+   "q": {
+    "en": "'Flushing' in sheep or goat farming means",
+    "bn": "ভেড়া বা ছাগল পালনে 'flushing' বলতে বোঝায়"
+   },
+   "o": [
+    "extra feed to females a few weeks before mating",
+    "washing the animals before cutting their wool",
+    "giving purgative salt to clean the stomach",
+    "removing weak lambs from the flock"
+   ],
+   "obn": [
+    "প্রজননের কয়েক সপ্তাহ আগে স্ত্রী পশুকে বাড়তি খাবার দেওয়া",
+    "লোম কাটার আগে পশুকে স্নান করানো",
+    "পেট পরিষ্কারের জন্য জোলাপের লবণ দেওয়া",
+    "পাল থেকে দুর্বল বাচ্চা বাদ দেওয়া"
+   ],
+   "why": {
+    "en": "Better feeding before mating raises ovulation and the lambing rate.",
+    "bn": "প্রজননের আগে ভালো খাবার দিলে ডিম্বাণু নিঃসরণ ও বাচ্চার হার বাড়ে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_sheep_feeding.html"
+  },
+  {
+   "k": "agp-059",
+   "c": "Merino native country",
+   "d": 2,
+   "q": {
+    "en": "The Merino sheep, famous for fine wool, is native to",
+    "bn": "সূক্ষ্ম পশমের জন্য বিখ্যাত Merino ভেড়ার আদি দেশ কোনটি?"
+   },
+   "o": [
+    "Spain",
+    "Australia",
+    "India",
+    "Mongolia"
+   ],
+   "obn": [
+    "স্পেন",
+    "অস্ট্রেলিয়া",
+    "ভারত",
+    "মঙ্গোলিয়া"
+   ],
+   "why": {
+    "en": "Merino comes from Spain and is the source of most fine wool breeds.",
+    "bn": "Merino স্পেনের জাত; বেশিরভাগ সূক্ষ্ম পশমের জাত এর থেকে এসেছে।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_breeds%20of%20sheep.html"
+  },
+  {
+   "k": "agp-060",
+   "c": "Mandya sheep home",
+   "d": 3,
+   "q": {
+    "en": "Mandya is a sheep breed of which state?",
+    "bn": "মান্ড্য (Mandya) কোন রাজ্যের ভেড়ার জাত?"
+   },
+   "o": [
+    "Karnataka",
+    "Rajasthan",
+    "Punjab",
+    "Bihar"
+   ],
+   "obn": [
+    "কর্ণাটক",
+    "রাজস্থান",
+    "পাঞ্জাব",
+    "বিহার"
+   ],
+   "why": {
+    "en": "Mandya sheep take their name from Mandya district of Karnataka.",
+    "bn": "কর্ণাটকের Mandya জেলার নামেই এই ভেড়ার নাম।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_breeds%20of%20sheep.html"
+  },
+  {
+   "k": "agp-061",
+   "c": "Nellore sheep home",
+   "d": 3,
+   "q": {
+    "en": "Nellore sheep, a tall breed with very little hair, belong to",
+    "bn": "খুব কম লোমওয়ালা লম্বা Nellore ভেড়া কোন রাজ্যের?"
+   },
+   "o": [
+    "Andhra Pradesh",
+    "Gujarat",
+    "Himachal Pradesh",
+    "West Bengal"
+   ],
+   "obn": [
+    "অন্ধ্রপ্রদেশ",
+    "গুজরাট",
+    "হিমাচল প্রদেশ",
+    "পশ্চিমবঙ্গ"
+   ],
+   "why": {
+    "en": "Nellore sheep come from Nellore, Prakasam and Ongole areas of Andhra Pradesh.",
+    "bn": "অন্ধ্রপ্রদেশের Nellore, Prakasam ও Ongole অঞ্চলের জাত।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_breeds%20of%20sheep.html"
+  },
+  {
+   "k": "agp-062",
+   "c": "Hissardale cross",
+   "d": 5,
+   "q": {
+    "en": "The Hissardale sheep was developed by crossing",
+    "bn": "Hissardale ভেড়া কোন দুটির সংকরায়ণে তৈরি?"
+   },
+   "o": [
+    "Bikaneri ewes with Merino rams",
+    "Mandya ewes with Dorset rams",
+    "Nellore ewes with Corriedale rams",
+    "Gaddi ewes with Rambouillet rams"
+   ],
+   "obn": [
+    "বিকানেরি ভেড়ি ও মেরিনো ভেড়া",
+    "মান্ড্য ভেড়ি ও ডরসেট ভেড়া",
+    "নেল্লোর ভেড়ি ও করিডেল ভেড়া",
+    "গাদ্দি ভেড়ি ও র‍্যাম্বুইয়ে ভেড়া"
+   ],
+   "why": {
+    "en": "Hissardale came from crossing Bikaneri sheep with Merino rams and gives good wool.",
+    "bn": "Bikaneri ভেড়ির সঙ্গে Merino পুরুষ ভেড়ার সংকর Hissardale; এর পশম ভালো।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_breeds%20of%20sheep.html"
+  },
+  {
+   "k": "agp-063",
+   "c": "dual purpose sheep Corriedale",
+   "d": 4,
+   "q": {
+    "en": "Corriedale, a dual purpose (wool and meat) sheep, was developed in",
+    "bn": "পশম ও মাংস দুই কাজের Corriedale ভেড়া কোন দেশে তৈরি?"
+   },
+   "o": [
+    "New Zealand",
+    "Spain",
+    "France",
+    "India"
+   ],
+   "obn": [
+    "নিউজিল্যান্ড",
+    "স্পেন",
+    "ফ্রান্স",
+    "ভারত"
+   ],
+   "why": {
+    "en": "Corriedale is from New Zealand, bred from Lincoln, Leicester and Merino.",
+    "bn": "Corriedale নিউজিল্যান্ডের; Lincoln, Leicester ও Merino থেকে তৈরি।"
+   },
+   "src": "https://agritech.tnau.ac.in/animal_husbandry/animhus_breeds%20of%20sheep.html"
+  },
+  {
+   "k": "agp-064",
+   "c": "largest honey bee species",
+   "d": 2,
+   "q": {
+    "en": "Which is the largest honey bee, building a single big comb in the open?",
+    "bn": "কোন মৌমাছি সবচেয়ে বড়, যে খোলা জায়গায় একটিই বড় চাক বানায়?"
+   },
+   "o": [
+    "Apis dorsata (rock bee)",
+    "Apis florea (little bee)",
+    "Apis cerana (Indian bee)",
+    "Apis mellifera (Italian bee)"
+   ],
+   "obn": [
+    "Apis dorsata (পাহাড়ি মৌমাছি)",
+    "Apis florea (ছোট মৌমাছি)",
+    "Apis cerana (ভারতীয় মৌমাছি)",
+    "Apis mellifera (ইতালীয় মৌমাছি)"
+   ],
+   "why": {
+    "en": "The rock bee, Apis dorsata, is the giant bee. It is fierce and hard to rear.",
+    "bn": "rock bee বা Apis dorsata সবচেয়ে বড়; এটি হিংস্র ও পালা কঠিন।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_typesofhoneybee.html"
+  },
+  {
+   "k": "agp-065",
+   "c": "introduced honey bee species",
+   "d": 2,
+   "q": {
+    "en": "Which honey bee was brought into India from Europe for beekeeping?",
+    "bn": "মৌমাছি পালনের জন্য কোন মৌমাছি ইউরোপ থেকে ভারতে আনা হয়েছে?"
+   },
+   "o": [
+    "Apis mellifera",
+    "Apis dorsata",
+    "Apis florea",
+    "Apis cerana indica"
+   ],
+   "why": {
+    "en": "Apis mellifera, the European or Italian bee, was imported. It gives high honey yields.",
+    "bn": "Apis mellifera বা ইতালীয় মৌমাছি আমদানি করা হয়েছে; এটি বেশি মধু দেয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_typesofhoneybee.html"
+  },
+  {
+   "k": "agp-066",
+   "c": "origin of drone bee",
+   "d": 2,
+   "q": {
+    "en": "A male honey bee (drone) develops from",
+    "bn": "পুরুষ মৌমাছি (drone) কী থেকে জন্মায়?"
+   },
+   "o": [
+    "an unfertilised egg",
+    "a fertilised egg",
+    "a larva fed on royal jelly",
+    "an egg laid outside the hive"
+   ],
+   "obn": [
+    "অনিষিক্ত ডিম",
+    "নিষিক্ত ডিম",
+    "রয়াল জেলি খাওয়া লার্ভা",
+    "চাকের বাইরে পাড়া ডিম"
+   ],
+   "why": {
+    "en": "Drones come from unfertilised eggs. Queens and workers come from fertilised eggs.",
+    "bn": "drone অনিষিক্ত ডিম থেকে হয়। রানি ও কর্মী হয় নিষিক্ত ডিম থেকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_castesofhoneybee.html"
+  },
+  {
+   "k": "agp-067",
+   "c": "worker bee nature",
+   "d": 1,
+   "q": {
+    "en": "Worker honey bees are",
+    "bn": "কর্মী (worker) মৌমাছি আসলে কী?"
+   },
+   "o": [
+    "sterile females",
+    "fertile males",
+    "sterile males",
+    "egg-laying queens"
+   ],
+   "obn": [
+    "বন্ধ্যা স্ত্রী মৌমাছি",
+    "প্রজননক্ষম পুরুষ",
+    "বন্ধ্যা পুরুষ",
+    "ডিম-পাড়া রানি"
+   ],
+   "why": {
+    "en": "Workers are females that normally do not lay eggs. They do the work of the colony.",
+    "bn": "কর্মীরা স্ত্রী, তবে সাধারণত ডিম পাড়ে না; তারাই চাকের সব কাজ করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_castesofhoneybee.html"
+  },
+  {
+   "k": "agp-068",
+   "c": "food of queen larva",
+   "d": 2,
+   "q": {
+    "en": "A female bee larva grows into a queen mainly because it is fed",
+    "bn": "একটি স্ত্রী লার্ভা রানি হয়ে ওঠে মূলত কোন খাবারের জন্য?"
+   },
+   "o": [
+    "royal jelly",
+    "propolis",
+    "bee venom",
+    "beeswax"
+   ],
+   "obn": [
+    "রয়াল জেলি (royal jelly)",
+    "প্রোপোলিস (propolis)",
+    "মৌবিষ (bee venom)",
+    "মোম (beeswax)"
+   ],
+   "why": {
+    "en": "The queen larva is fed royal jelly, made in glands of young worker bees.",
+    "bn": "রানি-লার্ভাকে রয়াল জেলি খাওয়ানো হয়; কর্মী মৌমাছির গ্রন্থিতে তা তৈরি হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_castesofhoneybee.html"
+  },
+  {
+   "k": "agp-069",
+   "c": "source of beeswax",
+   "d": 2,
+   "q": {
+    "en": "Beeswax, used to build the comb, comes from",
+    "bn": "চাক বানানোর মোম (beeswax) কোথা থেকে আসে?"
+   },
+   "o": [
+    "wax glands of worker bees",
+    "sticky gum of tree buds",
+    "pollen grains of flowers",
+    "the body of the drone"
+   ],
+   "obn": [
+    "কর্মী মৌমাছির মোম-গ্রন্থি",
+    "গাছের কুঁড়ির আঠা",
+    "ফুলের পরাগরেণু",
+    "পুরুষ মৌমাছির শরীর"
+   ],
+   "why": {
+    "en": "Worker bees secrete wax from glands on the abdomen. They eat much honey to make it.",
+    "bn": "কর্মী মৌমাছি পেটের গ্রন্থি থেকে মোম নিঃসরণ করে; তা বানাতে অনেক মধু খায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_castesofhoneybee.html"
+  },
+  {
+   "k": "agp-070",
+   "c": "use of queen excluder",
+   "d": 3,
+   "q": {
+    "en": "What is the use of a queen excluder in a bee hive?",
+    "bn": "মৌ-বাক্সে queen excluder কী কাজে লাগে?"
+   },
+   "o": [
+    "It keeps the queen out of the honey chamber",
+    "It keeps the workers out of the brood chamber",
+    "It collects pollen from the legs of bees",
+    "It draws honey out of the comb"
+   ],
+   "obn": [
+    "রানিকে মধুর কক্ষে যেতে বাধা দেয়",
+    "কর্মীদের ব্রুড কক্ষে ঢুকতে বাধা দেয়",
+    "মৌমাছির পা থেকে পরাগ সংগ্রহ করে",
+    "চাক থেকে মধু বের করে"
+   ],
+   "why": {
+    "en": "Its slots let workers pass but not the queen, so no eggs are laid in the honey combs.",
+    "bn": "এর ফাঁক দিয়ে কর্মী যেতে পারে, রানি পারে না; ফলে মধুর চাকে ডিম পড়ে না।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_beekeepingaccessories.html"
+  },
+  {
+   "k": "agp-071",
+   "c": "use of smoker",
+   "d": 1,
+   "q": {
+    "en": "A beekeeper uses a smoker to",
+    "bn": "মৌচাষি smoker ব্যবহার করেন কেন?"
+   },
+   "o": [
+    "calm bees while handling them",
+    "help the honey ripen much faster",
+    "kill an old and weak queen bee",
+    "melt the old wax off the frames"
+   ],
+   "obn": [
+    "নাড়াচাড়ার সময় মৌমাছিকে শান্ত রাখতে",
+    "মধু অনেক তাড়াতাড়ি পাকাতে",
+    "বুড়ো ও দুর্বল রানিকে মারতে",
+    "ফ্রেমের পুরনো মোম গলাতে"
+   ],
+   "why": {
+    "en": "Smoke calms bees and helps drive them away from the part being handled.",
+    "bn": "ধোঁয়া মৌমাছিকে শান্ত করে ও কাজের জায়গা থেকে সরায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_beekeepingaccessories.html"
+  },
+  {
+   "k": "agp-072",
+   "c": "storage chamber of hive",
+   "d": 3,
+   "q": {
+    "en": "In a movable-frame bee hive, surplus honey is mainly stored in the",
+    "bn": "ফ্রেম-বাক্সে বাড়তি মধু প্রধানত কোথায় জমা হয়?"
+   },
+   "o": [
+    "super chamber",
+    "brood chamber",
+    "floor board",
+    "entrance slit"
+   ],
+   "obn": [
+    "সুপার কক্ষ (super chamber)",
+    "ব্রুড কক্ষ (brood chamber)",
+    "তলার পাটা (floor board)",
+    "প্রবেশ-ছিদ্র"
+   ],
+   "why": {
+    "en": "The brood chamber is for rearing young; the super above it stores extra honey.",
+    "bn": "ব্রুড কক্ষে বাচ্চা বড় হয়; তার উপরের super-এ বাড়তি মধু জমে।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_beekeepingaccessories.html"
+  },
+  {
+   "k": "agp-073",
+   "c": "bee space discovery",
+   "d": 4,
+   "q": {
+    "en": "The idea of 'bee space', on which movable-frame hives are based, was discovered by",
+    "bn": "movable-frame মৌ-বাক্সের ভিত্তি 'bee space' কে আবিষ্কার করেন?"
+   },
+   "o": [
+    "L. L. Langstroth",
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Charles Darwin"
+   ],
+   "obn": [
+    "এল. এল. ল্যাংস্ট্রথ (L. L. Langstroth)",
+    "গ্রেগর মেন্ডেল",
+    "লুই পাস্তুর",
+    "চার্লস ডারউইন"
+   ],
+   "why": {
+    "en": "Langstroth found the gap bees leave free between combs. Hives are built around this space.",
+    "bn": "চাকের মাঝে মৌমাছি যে ফাঁক রাখে তা Langstroth আবিষ্কার করেন; বাক্স সেই মাপে তৈরি।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_beekeepingaccessories.html"
+  },
+  {
+   "k": "agp-074",
+   "c": "honey extractor principle",
+   "d": 3,
+   "q": {
+    "en": "A honey extractor takes honey out of the comb frames using",
+    "bn": "honey extractor কোন বলের সাহায্যে চাক থেকে মধু বের করে?"
+   },
+   "o": [
+    "centrifugal force",
+    "heating by a flame",
+    "pressing the comb flat",
+    "magnetic force"
+   ],
+   "obn": [
+    "অপকেন্দ্র বল (centrifugal force)",
+    "আগুনের তাপ",
+    "চাক চেপে চ্যাপটা করা",
+    "চৌম্বক বল"
+   ],
+   "why": {
+    "en": "Uncapped frames are spun; the honey flies out and the comb stays unharmed.",
+    "bn": "মুখ খোলা ফ্রেম ঘোরালে মধু ছিটকে বের হয়, চাক অক্ষত থাকে।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_beekeepingaccessories.html"
+  },
+  {
+   "k": "agp-075",
+   "c": "swarming prevention",
+   "d": 4,
+   "q": {
+    "en": "Which action helps a beekeeper prevent swarming (part of the colony leaving)?",
+    "bn": "swarming (দলের একাংশ উড়ে চলে যাওয়া) রোধে কোনটি সাহায্য করে?"
+   },
+   "o": [
+    "Removing new queen cells as they are built",
+    "Adding more drones to the hive",
+    "Closing the hive entrance for a week",
+    "Taking away the old comb foundation"
+   ],
+   "obn": [
+    "নতুন রানি-কোষ তৈরি হলেই তা ছেঁটে ফেলা",
+    "বাক্সে আরও পুরুষ মৌমাছি দেওয়া",
+    "বাক্সের মুখ এক সপ্তাহ বন্ধ রাখা",
+    "পুরনো comb foundation সরিয়ে নেওয়া"
+   ],
+   "why": {
+    "en": "A colony does not swarm unless a new queen is ready, so queen cells are clipped off.",
+    "bn": "নতুন রানি তৈরি না হলে দল swarm করে না, তাই রানি-কোষ ছেঁটে ফেলা হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_careandmanagement.html"
+  },
+  {
+   "k": "agp-076",
+   "c": "feeding bees in dearth",
+   "d": 3,
+   "q": {
+    "en": "When flowers are scarce (dearth period), beekeepers usually feed bees",
+    "bn": "ফুল কম থাকার সময় (dearth period) মৌচাষি মৌমাছিকে সাধারণত কী খাওয়ান?"
+   },
+   "o": [
+    "sugar syrup",
+    "salt water",
+    "milk",
+    "rice bran"
+   ],
+   "obn": [
+    "চিনির রস",
+    "নুন জল",
+    "দুধ",
+    "চালের কুঁড়ো"
+   ],
+   "why": {
+    "en": "Sugar syrup is a cheap substitute for nectar and stops the colony from starving or leaving.",
+    "bn": "চিনির রস মকরন্দের সস্তা বিকল্প; এতে দল না খেয়ে থাকে না বা পালায় না।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_careandmanagement.html"
+  },
+  {
+   "k": "agp-077",
+   "c": "main sugars of honey",
+   "d": 4,
+   "q": {
+    "en": "The two sugars that make up most of ripe honey are",
+    "bn": "পাকা মধুর বেশিরভাগ অংশ কোন দুটি শর্করা?"
+   },
+   "o": [
+    "fructose and glucose",
+    "sucrose and lactose",
+    "maltose and lactose",
+    "starch and sucrose"
+   ],
+   "obn": [
+    "ফ্রুক্টোজ ও গ্লুকোজ",
+    "সুক্রোজ ও ল্যাক্টোজ",
+    "মল্টোজ ও ল্যাক্টোজ",
+    "স্টার্চ ও সুক্রোজ"
+   ],
+   "why": {
+    "en": "Bee enzyme invertase breaks sucrose of nectar into glucose and fructose.",
+    "bn": "invertase উৎসেচক মকরন্দের sucrose ভেঙে glucose ও fructose বানায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_api_harvestingandprocessing.html"
+  },
+  {
+   "k": "agp-078",
+   "c": "surface feeding major carp",
+   "d": 1,
+   "q": {
+    "en": "Which Indian major carp mainly feeds at the surface of a pond?",
+    "bn": "কোন ভারতীয় major carp প্রধানত পুকুরের উপরের স্তরে খায়?"
+   },
+   "o": [
+    "Catla",
+    "Rohu",
+    "Mrigal",
+    "Common carp"
+   ],
+   "obn": [
+    "কাতলা (Catla)",
+    "রুই (Rohu)",
+    "মৃগেল (Mrigal)",
+    "কমন কার্প (Common carp)"
+   ],
+   "why": {
+    "en": "Catla is a surface feeder that eats zooplankton. Rohu feeds in the middle and Mrigal at the bottom.",
+    "bn": "কাতলা উপরের স্তরে প্রাণিকণা (zooplankton) খায়। রুই মাঝের স্তরে, মৃগেল তলায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-079",
+   "c": "feeding zone of rohu",
+   "d": 2,
+   "q": {
+    "en": "Rohu mainly feeds in which zone of a pond?",
+    "bn": "রুই মাছ প্রধানত পুকুরের কোন স্তরে খায়?"
+   },
+   "o": [
+    "Column (middle layer)",
+    "Surface only",
+    "Bottom mud only",
+    "Marginal weeds only"
+   ],
+   "obn": [
+    "মধ্য স্তর (column)",
+    "শুধু উপরের স্তর",
+    "শুধু তলার কাদা",
+    "শুধু পাড়ের আগাছা"
+   ],
+   "why": {
+    "en": "Rohu is a column feeder.",
+    "bn": "রুই মাঝের স্তরের (column feeder) মাছ।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-080",
+   "c": "feeding habit of mrigal",
+   "d": 2,
+   "q": {
+    "en": "Mrigal is best described as a",
+    "bn": "মৃগেল (Mrigal) মাছকে কী বলা যায়?"
+   },
+   "o": [
+    "bottom feeder",
+    "surface feeder",
+    "weed-only feeder",
+    "predator of other fish"
+   ],
+   "obn": [
+    "তলার স্তরে খাওয়া মাছ",
+    "উপরের স্তরে খাওয়া মাছ",
+    "শুধু আগাছা খাওয়া মাছ",
+    "অন্য মাছ শিকারি মাছ"
+   ],
+   "why": {
+    "en": "Mrigal lives near the bottom and eats decaying matter (detritus).",
+    "bn": "মৃগেল তলার কাছে থেকে পচা জৈব পদার্থ (detritus) খায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-081",
+   "c": "exotic carp not Indian major",
+   "d": 2,
+   "q": {
+    "en": "Which of these is NOT an Indian major carp?",
+    "bn": "নিচের কোনটি ভারতীয় major carp নয়?"
+   },
+   "o": [
+    "Silver carp",
+    "Catla",
+    "Rohu",
+    "Mrigal"
+   ],
+   "obn": [
+    "সিলভার কার্প (Silver carp)",
+    "কাতলা",
+    "রুই",
+    "মৃগেল"
+   ],
+   "why": {
+    "en": "Catla, Rohu and Mrigal are the Indian major carps. Silver carp is an exotic carp.",
+    "bn": "কাতলা, রুই ও মৃগেল ভারতীয় major carp। সিলভার কার্প বিদেশি।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-082",
+   "c": "silver carp food",
+   "d": 3,
+   "q": {
+    "en": "Silver carp feeds mainly on",
+    "bn": "সিলভার কার্প প্রধানত কী খায়?"
+   },
+   "o": [
+    "phytoplankton",
+    "snails",
+    "small fish",
+    "bottom mud"
+   ],
+   "obn": [
+    "উদ্ভিদকণা (phytoplankton)",
+    "শামুক",
+    "ছোট মাছ",
+    "তলার কাদা"
+   ],
+   "why": {
+    "en": "Silver carp is a surface feeder that eats tiny floating plants.",
+    "bn": "সিলভার কার্প উপরের স্তরে ভাসমান ক্ষুদ্র উদ্ভিদ খায়।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-083",
+   "c": "grass carp weed control",
+   "d": 2,
+   "q": {
+    "en": "Which fish is put into ponds to control submerged water weeds biologically?",
+    "bn": "জলের নিচের আগাছা জৈব উপায়ে দমন করতে পুকুরে কোন মাছ ছাড়া হয়?"
+   },
+   "o": [
+    "Grass carp",
+    "Catla",
+    "Silver carp",
+    "Rohu"
+   ],
+   "obn": [
+    "গ্রাস কার্প (Grass carp)",
+    "কাতলা",
+    "সিলভার কার্প",
+    "রুই"
+   ],
+   "why": {
+    "en": "Grass carp eats weeds such as Hydrilla and is the most effective biological weed control.",
+    "bn": "গ্রাস কার্প Hydrilla-র মতো আগাছা খায়; জৈব দমনে সবচেয়ে কার্যকর।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_culture.html"
+  },
+  {
+   "k": "agp-084",
+   "c": "sequence of carp ponds",
+   "d": 3,
+   "q": {
+    "en": "What is the correct order of ponds used in carp culture?",
+    "bn": "কার্প চাষে পুকুর ব্যবহারের সঠিক ক্রম কোনটি?"
+   },
+   "o": [
+    "Nursery, rearing, stocking",
+    "Rearing, nursery, stocking",
+    "Stocking, rearing, nursery",
+    "Nursery, stocking, rearing"
+   ],
+   "obn": [
+    "নার্সারি, রিয়ারিং, স্টকিং",
+    "রিয়ারিং, নার্সারি, স্টকিং",
+    "স্টকিং, রিয়ারিং, নার্সারি",
+    "নার্সারি, স্টকিং, রিয়ারিং"
+   ],
+   "why": {
+    "en": "Spawn grow to fry in nursery ponds, fry to fingerlings in rearing ponds, then to table size in stocking ponds.",
+    "bn": "nursery পুকুরে spawn থেকে fry, rearing পুকুরে fry থেকে fingerling, আর stocking পুকুরে বড় মাছ হয়।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_culture.html"
+  },
+  {
+   "k": "agp-085",
+   "c": "mahua oil cake use",
+   "d": 3,
+   "q": {
+    "en": "Why is mahua oil cake applied to a fish pond before stocking?",
+    "bn": "মাছ ছাড়ার আগে পুকুরে মহুয়া খৈল দেওয়া হয় কেন?"
+   },
+   "o": [
+    "To kill unwanted and predatory fish",
+    "To make the water more alkaline",
+    "To feed the newly stocked spawn",
+    "To stop water seeping into the soil"
+   ],
+   "obn": [
+    "অবাঞ্ছিত ও রাক্ষুসে মাছ মারতে",
+    "জলকে বেশি ক্ষারীয় করতে",
+    "নতুন ছাড়া ডিমপোনাকে খাওয়াতে",
+    "মাটিতে জল চুঁইয়ে যাওয়া থামাতে"
+   ],
+   "why": {
+    "en": "Mahua oil cake is a fish poison. Later it also works as organic manure.",
+    "bn": "মহুয়া খৈল মাছের বিষ; পরে এটি জৈব সার হিসেবেও কাজ করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_culture.html"
+  },
+  {
+   "k": "agp-086",
+   "c": "liming of acidic pond",
+   "d": 2,
+   "q": {
+    "en": "Lime is added to an acidic fish pond mainly to",
+    "bn": "অম্লীয় মাছের পুকুরে চুন দেওয়া হয় প্রধানত"
+   },
+   "o": [
+    "raise the pH of the water and soil",
+    "supply protein to the fish",
+    "make the water more acidic",
+    "increase the growth of weed fish"
+   ],
+   "obn": [
+    "জল ও মাটির pH বাড়াতে",
+    "মাছকে প্রোটিন দিতে",
+    "জলকে আরও অম্লীয় করতে",
+    "আগাছা-মাছের বৃদ্ধি বাড়াতে"
+   ],
+   "why": {
+    "en": "Lime corrects acidity and also helps to kill parasites.",
+    "bn": "চুন অম্লতা কমায় এবং পরজীবী মারতেও সাহায্য করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_culture.html"
+  },
+  {
+   "k": "agp-087",
+   "c": "purpose of composite fish culture",
+   "d": 3,
+   "q": {
+    "en": "In composite (mixed) fish culture, different carps are stocked together mainly so that",
+    "bn": "মিশ্র মাছ চাষে নানা কার্প একসঙ্গে ছাড়া হয় প্রধানত যাতে"
+   },
+   "o": [
+    "each uses food from a different zone of the pond",
+    "they all compete for the same surface food",
+    "the larger fish can eat the smaller ones",
+    "only one kind of fish needs to be harvested"
+   ],
+   "obn": [
+    "প্রত্যেকে পুকুরের আলাদা স্তরের খাবার কাজে লাগায়",
+    "সবাই উপরের একই খাবার নিয়ে কাড়াকাড়ি করে",
+    "বড় মাছ ছোট মাছ খেতে পারে",
+    "শুধু এক জাতের মাছ তুললেই চলে"
+   ],
+   "why": {
+    "en": "Surface, column and bottom feeders share the pond without much competition, so yield rises.",
+    "bn": "উপর, মাঝ ও তলার মাছ কম প্রতিযোগিতায় থাকে, তাই ফলন বাড়ে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_about.html"
+  },
+  {
+   "k": "agp-088",
+   "c": "circular flow in carp hatchery",
+   "d": 4,
+   "q": {
+    "en": "In a carp eco-hatchery, water is made to flow in a circle in the spawning pool in order to",
+    "bn": "কার্পের eco-hatchery-র spawning pool-এ জল গোল করে ঘোরানো হয় কেন?"
+   },
+   "o": [
+    "create river-like conditions for breeding",
+    "stop the eggs from getting any oxygen",
+    "separate male fish from female fish",
+    "cool the pool to freezing point"
+   ],
+   "obn": [
+    "প্রজননের জন্য নদীর মতো পরিবেশ তৈরি করতে",
+    "ডিমে অক্সিজেন পৌঁছানো বন্ধ করতে",
+    "পুরুষ ও স্ত্রী মাছ আলাদা করতে",
+    "পুলের জল জমে যাওয়ার মতো ঠান্ডা করতে"
+   ],
+   "why": {
+    "en": "Indian carps breed naturally in flowing river water, so the hatchery copies that current.",
+    "bn": "কার্প স্বাভাবিকভাবে নদীর স্রোতে প্রজনন করে, তাই hatchery সেই স্রোত নকল করে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_carps_hatchery.html"
+  },
+  {
+   "k": "agp-089",
+   "c": "rice field prawn species",
+   "d": 3,
+   "q": {
+    "en": "Macrobrachium rosenbergii is the scientific name of the",
+    "bn": "Macrobrachium rosenbergii কার বৈজ্ঞানিক নাম?"
+   },
+   "o": [
+    "giant freshwater prawn",
+    "tiger shrimp of brackish water",
+    "Indian mackerel",
+    "mud crab"
+   ],
+   "obn": [
+    "বড় মিঠা জলের গলদা চিংড়ি",
+    "নোনা-আধানোনা জলের বাগদা চিংড়ি",
+    "ভারতীয় ম্যাকারেল",
+    "কাদা কাঁকড়া"
+   ],
+   "why": {
+    "en": "It is the giant freshwater prawn (golda), now widely farmed. The tiger shrimp (bagda) is Penaeus monodon.",
+    "bn": "এটি মিঠা জলের গলদা চিংড়ি। বাগদা চিংড়ি হল Penaeus monodon।"
+   },
+   "src": "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_IN.pdf"
+  },
+  {
+   "k": "agp-090",
+   "c": "Chilika lagoon type",
+   "d": 3,
+   "q": {
+    "en": "Chilika, the biggest lagoon on India's east coast, holds which kind of water?",
+    "bn": "ভারতের পূর্ব উপকূলের সবচেয়ে বড় উপহ্রদ চিল্কায় কী ধরনের জল?"
+   },
+   "o": [
+    "Brackish water",
+    "Pure fresh water",
+    "Water saltier than the sea everywhere",
+    "Underground spring water only"
+   ],
+   "obn": [
+    "আধা-নোনা (brackish) জল",
+    "বিশুদ্ধ মিঠা জল",
+    "সর্বত্র সমুদ্রের চেয়ে বেশি নোনা জল",
+    "শুধু মাটির নিচের ঝরনার জল"
+   ],
+   "why": {
+    "en": "Chilika is a brackish lagoon in Odisha where river water mixes with sea water.",
+    "bn": "চিল্কা ওড়িশার আধা-নোনা উপহ্রদ; এখানে নদী ও সমুদ্রের জল মেশে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_estuarian.html"
+  },
+  {
+   "k": "agp-091",
+   "c": "meaning of pelagic fish",
+   "d": 3,
+   "q": {
+    "en": "Pelagic fish are those that",
+    "bn": "'pelagic' মাছ বলতে বোঝায়"
+   },
+   "o": [
+    "live in open water away from the bottom",
+    "live on or very near the sea bottom",
+    "live only in village freshwater ponds",
+    "live only inside coral rock holes"
+   ],
+   "obn": [
+    "তল থেকে দূরে খোলা জলে থাকে",
+    "সমুদ্রের তলায় বা খুব কাছে থাকে",
+    "শুধু গ্রামের মিঠা জলের পুকুরে থাকে",
+    "শুধু প্রবাল-পাথরের গর্তে থাকে"
+   ],
+   "why": {
+    "en": "Pelagic fish swim in open water. Fish that live near the bottom are called demersal.",
+    "bn": "pelagic মাছ খোলা জলে সাঁতরায়; তলার কাছের মাছকে demersal বলে।"
+   },
+   "src": "https://agritech.tnau.ac.in/fishery/fish_marine_pelagic.html"
+  },
+  {
+   "k": "agp-092",
+   "c": "main pelagic marine species India",
+   "d": 3,
+   "q": {
+    "en": "Which two fish are among the main pelagic marine catches of India?",
+    "bn": "ভারতে সমুদ্র থেকে যে pelagic মাছ সবচেয়ে বেশি ধরা হয়, তার মধ্যে কোন দুটি পড়ে?"
+   },
+   "o": [
+    "Oil sardine and mackerel",
+    "Rohu and catla",
+    "Silver carp and grass carp",
+    "Magur and singi"
+   ],
+   "obn": [
+    "অয়েল সার্ডিন ও ম্যাকারেল",
+    "রুই ও কাতলা",
+    "সিলভার কার্প ও গ্রাস কার্প",
+    "মাগুর ও শিঙি"
+   ],
+   "why": {
+    "en": "Indian oil sardine and Indian mackerel are major sea fish. The others are freshwater fish.",
+    "bn": "ভারতীয় oil sardine ও mackerel প্রধান সামুদ্রিক মাছ। বাকিগুলি মিঠা জলের।"
+   },
+   "src": "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_IN.pdf"
+  },
+  {
+   "k": "agp-093",
+   "c": "India EEZ area",
+   "d": 4,
+   "q": {
+    "en": "About how large is India's Exclusive Economic Zone (EEZ) in the sea?",
+    "bn": "ভারতের Exclusive Economic Zone (EEZ: সমুদ্রে অর্থনৈতিক অধিকারের এলাকা) প্রায় কত বড়?"
+   },
+   "o": [
+    "2.02 million sq km",
+    "0.20 million sq km",
+    "5.50 million sq km",
+    "8.50 million sq km"
+   ],
+   "obn": [
+    "20.2 লক্ষ বর্গ কিমি",
+    "2 লক্ষ বর্গ কিমি",
+    "55 লক্ষ বর্গ কিমি",
+    "85 লক্ষ বর্গ কিমি"
+   ],
+   "why": {
+    "en": "India's EEZ is about 2.02 million sq km, a large base for marine fisheries.",
+    "bn": "ভারতের EEZ প্রায় 20.2 লক্ষ বর্গ কিমি; সামুদ্রিক মাছ ধরার বড় ক্ষেত্র।"
+   },
+   "src": "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_IN.pdf"
+  },
+  {
+   "k": "agp-094",
+   "c": "top marine export product",
+   "d": 3,
+   "q": {
+    "en": "Which product earns India the largest share of its fishery export money?",
+    "bn": "মৎস্যজাত রপ্তানি থেকে ভারতের সবচেয়ে বেশি আয় হয় কোনটি থেকে?"
+   },
+   "o": [
+    "Shrimp",
+    "Oil sardine",
+    "Mackerel",
+    "Rohu"
+   ],
+   "obn": [
+    "চিংড়ি (shrimp)",
+    "অয়েল সার্ডিন",
+    "ম্যাকারেল",
+    "রুই"
+   ],
+   "why": {
+    "en": "Shrimp is a small part of the marine catch but has the highest export value.",
+    "bn": "সামুদ্রিক মাছের অল্প অংশ হলেও রপ্তানি-মূল্যে চিংড়িই এগিয়ে।"
+   },
+   "src": "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_IN.pdf"
+  },
+  {
+   "k": "agp-095",
+   "c": "meaning of Blue Revolution",
+   "d": 1,
+   "q": {
+    "en": "In India, the 'Blue Revolution' refers to a big rise in the production of",
+    "bn": "ভারতে 'নীল বিপ্লব' (Blue Revolution) বলতে কীসের উৎপাদনে বড় বৃদ্ধি বোঝায়?"
+   },
+   "o": [
+    "fish",
+    "milk",
+    "oilseeds",
+    "food grains"
+   ],
+   "obn": [
+    "মাছ",
+    "দুধ",
+    "তৈলবীজ",
+    "খাদ্যশস্য"
+   ],
+   "why": {
+    "en": "Blue Revolution is linked to fish. White Revolution is milk, Yellow is oilseeds, Green is food grains.",
+    "bn": "নীল বিপ্লব মাছের। শ্বেত বিপ্লব দুধ, হলুদ বিপ্লব তৈলবীজ, সবুজ বিপ্লব খাদ্যশস্যের।"
+   },
+   "src": "https://cifa.nic.in/"
+  },
+  {
+   "k": "agp-096",
+   "c": "sector of PM Matsya Sampada Yojana",
+   "d": 1,
+   "q": {
+    "en": "The Pradhan Mantri Matsya Sampada Yojana, launched in 2020, is a scheme for which sector?",
+    "bn": "2020 সালে চালু প্রধানমন্ত্রী মৎস্য সম্পদ যোজনা (PMMSY) কোন ক্ষেত্রের প্রকল্প?"
+   },
+   "o": [
+    "Fisheries",
+    "Dairy",
+    "Poultry",
+    "Horticulture"
+   ],
+   "obn": [
+    "মৎস্য (fisheries)",
+    "দুগ্ধ (dairy)",
+    "পোল্ট্রি",
+    "উদ্যানপালন (horticulture)"
+   ],
+   "why": {
+    "en": "PMMSY, launched in September 2020, is for the fisheries sector. 'Matsya' means fish.",
+    "bn": "2020-র সেপ্টেম্বরে চালু PMMSY মৎস্য ক্ষেত্রের জন্য। 'মৎস্য' মানে মাছ।"
+   },
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1652993"
+  },
+  {
+   "k": "agp-097",
+   "c": "location of CMFRI",
+   "d": 3,
+   "q": {
+    "en": "The headquarters of the ICAR Central Marine Fisheries Research Institute (CMFRI) is at",
+    "bn": "ICAR Central Marine Fisheries Research Institute (CMFRI)-এর সদর দপ্তর কোথায়?"
+   },
+   "o": [
+    "Kochi",
+    "Chennai",
+    "Mumbai",
+    "Visakhapatnam"
+   ],
+   "obn": [
+    "কোচি",
+    "চেন্নাই",
+    "মুম্বাই",
+    "বিশাখাপত্তনম"
+   ],
+   "why": {
+    "en": "CMFRI is at Kochi in Kerala.",
+    "bn": "CMFRI কেরলের কোচিতে।"
+   },
+   "src": "https://www.cmfri.org.in/"
+  },
+  {
+   "k": "agp-098",
+   "c": "location of freshwater aquaculture institute",
+   "d": 4,
+   "q": {
+    "en": "The ICAR Central Institute of Freshwater Aquaculture (CIFA) is located at",
+    "bn": "ICAR Central Institute of Freshwater Aquaculture (CIFA) কোথায় অবস্থিত?"
+   },
+   "o": [
+    "Bhubaneswar",
+    "Barrackpore",
+    "Kochi",
+    "Lucknow"
+   ],
+   "obn": [
+    "ভুবনেশ্বর",
+    "ব্যারাকপুর",
+    "কোচি",
+    "লখনউ"
+   ],
+   "why": {
+    "en": "CIFA works on fish farming in fresh water and is at Bhubaneswar, Odisha.",
+    "bn": "CIFA মিঠা জলে মাছ চাষ নিয়ে কাজ করে; এটি ওড়িশার ভুবনেশ্বরে।"
+   },
+   "src": "https://cifa.nic.in/"
+  },
+  {
+   "k": "agp-099",
+   "c": "meaning of apiculture",
+   "d": 1,
+   "q": {
+    "en": "'Apiculture' is the rearing of",
+    "bn": "'Apiculture' বলতে কী পালন বোঝায়?"
+   },
+   "o": [
+    "honey bees",
+    "silkworms",
+    "fish",
+    "earthworms"
+   ],
+   "obn": [
+    "মৌমাছি",
+    "রেশম পোকা",
+    "মাছ",
+    "কেঁচো"
+   ],
+   "why": {
+    "en": "Apiculture is beekeeping. Silkworm rearing is sericulture and fish farming is pisciculture.",
+    "bn": "Apiculture হল মৌমাছি পালন। রেশম পোকা পালন sericulture, মাছ চাষ pisciculture।"
+   },
+   "src": "https://agritech.tnau.ac.in/farm_enterprises/fe_apiculture_home.html"
+  },
+  {
+   "k": "agp-100",
+   "c": "name of male duck",
+   "d": 2,
+   "q": {
+    "en": "What is a male duck called?",
+    "bn": "পুরুষ হাঁসকে ইংরেজিতে কী বলে?"
+   },
+   "o": [
+    "Drake",
+    "Gander",
+    "Cob",
+    "Tom"
+   ],
+   "obn": [
+    "ড্রেক (drake)",
+    "গ্যান্ডার (gander)",
+    "কব (cob)",
+    "টম (tom)"
+   ],
+   "why": {
+    "en": "A male duck is a drake. A male goose is a gander, and a male turkey is a tom.",
+    "bn": "পুরুষ হাঁস হল drake। পুরুষ রাজহাঁস (goose) gander, পুরুষ টার্কি tom।"
+   },
+   "src": "https://agritech.tnau.ac.in/expert_system/poultry/strains.html"
+  }
+ ]
+}

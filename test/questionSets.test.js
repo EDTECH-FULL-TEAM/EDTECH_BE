@@ -8,7 +8,7 @@ const mongoose = require('mongoose');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const { Question } = require('../src/models');
 const { convertExamStyleQuestion } = require('../src/services/importers/examStyleJson');
-const { hiddenFor } = require('../src/services/examSubjects');
+const { hiddenChaptersFor, hiddenFor, onlyForExams } = require('../src/services/examSubjects');
 const { asPrinted, keepLines } = require('../src/utils/plainText');
 const sets = require('../scripts/seedQuestionSets');
 
@@ -20,7 +20,7 @@ test('every set file is valid, and every chapter has enough questions', () => {
     assert.deepEqual(sets.checkSet(set, files[i]), []);
     assert.ok(set.questions.length >= 20, `${set.topic}: ${set.questions.length}`);
   }
-  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['bengali', 'computer', 'reasoning']);
+  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['agriculture', 'bengali', 'computer', 'gs', 'quant', 'reasoning']);
   const keys = all.flatMap((s) => s.questions.map((q) => sets.codeOf(q.k)));
   assert.equal(new Set(keys).size, keys.length, 'codes are unique across the sets');
 });
@@ -72,10 +72,46 @@ test('a real paper question marked plain keeps its code and is shown as printed'
   assert.match(JSON.stringify(shown.options), /\\\\\$/, 'the $ signs are escaped');
 });
 
-test('Bengali and MS Office stay out of the lists of students of other exams', () => {
-  assert.deepEqual([...hiddenFor()].sort(), ['bengali', 'computer']);
-  assert.equal(hiddenFor({ targetExam: 'WBSETCL_OE' }).size, 0);
-  assert.deepEqual([...hiddenFor({ targetExam: 'WBPSC_CLERKSHIP', answered: new Set(['computer']) })], ['bengali']);
+test('Bengali, MS Office and Agriculture stay out of the lists of students of other exams', () => {
+  assert.deepEqual([...hiddenFor()].sort(), ['agriculture', 'bengali', 'computer']);
+  assert.deepEqual([...hiddenFor({ targetExam: 'WBSETCL_OE' })], ['agriculture']);
+  assert.deepEqual([...hiddenFor({ targetExam: 'ASRB_T3_T4_IT' })].sort(), ['bengali', 'computer']);
+  assert.deepEqual([...hiddenFor({ targetExam: 'WBPSC_CLERKSHIP', answered: new Set(['computer']) })].sort(), ['agriculture', 'bengali']);
+});
+
+test('geometry, trigonometry and charts show in Math only for ASRB students, or once answered', () => {
+  const own = ['quant.data_charts', 'quant.geometry', 'quant.trigonometry'];
+  assert.deepEqual([...hiddenChaptersFor()].sort(), own);
+  assert.equal(hiddenChaptersFor({ targetExam: 'ASRB_T3_T4_IT' }).size, 0);
+  assert.deepEqual([...hiddenChaptersFor({ targetExam: 'SSC_CGL', answered: new Set(['quant.geometry']) })].sort(), ['quant.data_charts', 'quant.trigonometry']);
+  assert.deepEqual(onlyForExams('quant', 'geometry'), ['ASRB_T3_T4_IT']);
+  assert.equal(onlyForExams('quant', 'percentage'), null);
+  assert.equal(onlyForExams('agriculture', 'ag_crops'), null, 'a whole subject has its own rule');
+});
+
+test('a chart in a question can be drawn: known type, one number for each label or class', () => {
+  let n = 0;
+  for (const set of all) {
+    for (const q of set.questions) {
+      for (const text of [q.q.en, q.q.bn].filter(Boolean)) {
+        const block = /```chart\n([\s\S]*?)\n```/.exec(text)?.[1];
+        assert.equal(Boolean(block), text.includes('```'), q.k);
+        if (!block) continue;
+        n += 1;
+        const c = JSON.parse(block);
+        if (c.type === 'bar') for (const s of c.series) assert.equal(s.values.length, c.labels.length, q.k);
+        else if (c.type === 'pie') {
+          assert.equal(c.values.length, c.labels.length, q.k);
+          assert.equal(c.values.reduce((a, v) => a + v, 0), c.unit === '%' ? 100 : 360, q.k);
+          assert.ok(c.labels.length <= 6, q.k);
+        } else {
+          assert.ok(['histogram', 'polygon'].includes(c.type), q.k);
+          assert.equal(c.edges.length, c.values.length + 1, q.k);
+        }
+      }
+    }
+  }
+  assert.ok(n > 100);
 });
 
 test('loading twice changes nothing; a question marked off is archived', async () => {

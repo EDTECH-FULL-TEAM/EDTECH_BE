@@ -661,5 +661,42 @@ module.exports = {
         ],
       },
     },
+    {
+      key: 'linear_graphs',
+      emoji: '📈',
+      name: t('Graph of a linear equation', 'রৈখিক সমীকরণের লেখচিত্র'),
+      difficulty: 'intermediate',
+      practiceLevels: ['beginner', 'intermediate'],
+      typicalWording: t('“Where does the graph of 2x + 3y = 12 cut the x-axis?” / “Find the slope of the line.”', '“2x + 3y = 12-এর লেখচিত্র x-অক্ষকে কোথায় কাটে?” / “রেখাটির ঢাল কত?”'),
+      formula: t(r`In $y = mx + c$, $m$ is the slope and $c$ is where the line cuts the y-axis. Slope through two points $= \frac{y_2 - y_1}{x_2 - x_1}$.`, r`$y = mx + c$-তে $m$ হল ঢাল, আর $c$ হল y-অক্ষকে যেখানে কাটে। দুই বিন্দুর ঢাল $= \frac{y_2 - y_1}{x_2 - x_1}$।`),
+      shortcut: t(r`For $ax + by = c$: cover $y$ to get the x-axis point ($x = \frac{c}{a}$), cover $x$ to get the y-axis point ($y = \frac{c}{b}$).`, r`$ax + by = c$ হলে $y$ ঢেকে দিলে x-অক্ষের বিন্দু ($x = \frac{c}{a}$), $x$ ঢেকে দিলে y-অক্ষের বিন্দু ($y = \frac{c}{b}$)।`),
+      trap: t(r`On the x-axis it is $y$ that is zero, not $x$. And $x = 3$ is a standing line, $y = 3$ is a lying line.`, r`x-অক্ষের উপর শূন্য হয় $y$, $x$ নয়। আর $x = 3$ খাড়া রেখা, $y = 3$ শোয়ানো রেখা।`),
+      spot: t(
+        'An equation with x and y of the **first power** only, and the question is about its **line**: a point on it, its slope, where it cuts an axis, or where two lines meet.',
+        'সমীকরণে x আর y শুধু **প্রথম ঘাতে** আছে, আর প্রশ্ন তার **রেখা** নিয়ে: রেখার উপর বিন্দু, ঢাল, কোন অক্ষকে কোথায় কাটে, বা দুই রেখা কোথায় মেলে।',
+      ),
+      method: [
+        t('Is a point on the line? Put its x and y in the equation. If both sides are equal, yes.', 'বিন্দুটা রেখার উপর আছে? তার x আর y সমীকরণে বসাও। দুই দিক সমান হলে আছে।'),
+        t(r`Cuts the x-axis: put $y = 0$. Cuts the y-axis: put $x = 0$.`, r`x-অক্ষকে কোথায় কাটে: $y = 0$ বসাও। y-অক্ষকে কোথায় কাটে: $x = 0$ বসাও।`),
+        t(r`Slope: write it as $y = mx + c$ and read $m$. Equal slopes mean parallel lines.`, r`ঢাল: $y = mx + c$ আকারে লিখে $m$ দেখো। ঢাল সমান হলে রেখা দুটি সমান্তরাল (বা একই রেখা)।`),
+      ],
+      example: {
+        question: t(r`At which point does the line $2x + 3y = 12$ cut the x-axis?`, r`$2x + 3y = 12$ রেখাটি x-অক্ষকে কোন বিন্দুতে কাটে?`),
+        steps: [
+          t(r`On the x-axis $y = 0$, so $2x = 12$.`, r`x-অক্ষের উপর $y = 0$, তাই $2x = 12$।`),
+          t(r`$x = 6$. The point is $(6, 0)$.`, r`$x = 6$। বিন্দুটি $(6, 0)$।`),
+        ],
+        answer: t('(6, 0)', 'বিন্দু (6, 0)'),
+      },
+      tryIt: {
+        question: t(r`What is the slope of the line $4x - 2y = 7$?`, r`$4x - 2y = 7$ রেখাটির ঢাল কত?`),
+        options: [t('4', '4'), t('−2', '−2'), t('2', '2'), t('1/2', '1/2')],
+        correct: 2,
+        explanation: [
+          t(r`Move $y$ to one side: $2y = 4x - 7$.`, r`$y$ এক দিকে আনো: $2y = 4x - 7$।`),
+          t(r`$y = 2x - \frac{7}{2}$, so the slope is $2$.`, r`$y = 2x - \frac{7}{2}$, তাই ঢাল $2$।`),
+        ],
+      },
+    },
   ],
 };

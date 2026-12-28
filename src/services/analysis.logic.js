@@ -37,8 +37,8 @@ const SUBJECT_CONFIG = Object.freeze({
     areas: [
       { key: 'arithmetic', topics: ['percentage', 'profit_loss', 'ratio_proportion', 'average', 'interest', 'partnership', 'mixture_alligation', 'ages'] },
       { key: 'time_rate', topics: ['time_work', 'pipes_cistern', 'time_speed_distance'] },
-      { key: 'numbers', topics: ['number_system', 'simplification'] },
-      { key: 'algebra_geometry', topics: ['algebra', 'mensuration'] },
+      { key: 'numbers', topics: ['number_system', 'simplification', 'data_charts'] },
+      { key: 'algebra_geometry', topics: ['algebra', 'mensuration', 'geometry', 'trigonometry'] },
     ],
   },
   english: {

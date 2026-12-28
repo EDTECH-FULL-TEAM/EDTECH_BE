@@ -7,4 +7,5 @@
 module.exports = [
   { def: require('./wbpsc_clerkship'), papers: require('./wbpsc_clerkship.papers.json').papers },
   { def: require('./wbsetcl_oe'), papers: require('./wbsetcl_oe.papers.json').papers },
+  { def: require('./asrb_prelims'), papers: require('./asrb_prelims.papers.json').papers },
 ];

@@ -86,7 +86,9 @@ test('GET /subjects: Math, English, Reasoning and GK', async () => {
 test('GET /subjects/:subject lists every chapter with level counts', async () => {
   const { body } = await call('/subjects/quant');
   const pct = body.data.chapters.find((c) => c.topic === 'percentage');
-  assert.equal(body.data.chapters.length, 15);
+  assert.equal(body.data.chapters.filter((c) => !c.onlyForExams).length, 15);
+  // Chapters one exam alone asks are marked, so the page shows them to its students only.
+  assert.deepEqual(body.data.chapters.filter((c) => c.onlyForExams).map((c) => [c.topic, c.onlyForExams]), ['geometry', 'trigonometry', 'data_charts'].map((t) => [t, ['ASRB_T3_T4_IT']]));
   // Percentage has a Hard bank: Advanced counts only bank questions (none here) and
   // never borrows Intermediate ones.
   assert.deepEqual(pct.levels.map((l) => l.count), [25, 5, 0]);

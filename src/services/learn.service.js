@@ -36,6 +36,7 @@ const AppError = require('../utils/AppError');
 const { gradeAnswers, peekAnswer } = require('./grading');
 const { signToken, verifySignedToken } = require('./signedToken');
 const { PUBLIC_QUESTION_FIELDS, presentQuestion } = require('./presenters');
+const { onlyForExams } = require('./examSubjects');
 const { HARD_AUTHORS, MIX: HARD_MIX, MIN_PATTERNS_PER_QUIZ, MAX_PER_PATTERN, hardBankFor } = require('./hardBanks');
 
 const SUBJECTS = [
@@ -160,7 +161,7 @@ async function listSubjects() {
   return {
     subjects: SUBJECTS.map((s) => ({
       ...s,
-      chapterCount: SUBJECT_TOPICS[s.code].length,
+      chapterCount: SUBJECT_TOPICS[s.code].filter((t) => !onlyForExams(s.code, t)).length,
       questionCount: SUBJECT_TOPICS[s.code].reduce((a, t) => a + chapterTotal(counts[`${s.code}.${t}`]), 0),
     })),
   };
@@ -179,6 +180,8 @@ async function getSubject(subject) {
         emoji: lesson?.emoji ?? s.emoji,
         intro: lesson?.intro ?? null,
         hasLesson: Boolean(lesson),
+        // A chapter only one exam asks: the page shows it to students of that exam.
+        ...(onlyForExams(subject, topic) && { onlyForExams: onlyForExams(subject, topic) }),
         levels: publicLevels(levelPools(counts[`${subject}.${topic}`], { subject, topic })),
       };
     }),
@@ -189,7 +192,9 @@ async function getChapter(subject, topic) {
   topicOr404(subject, topic);
   const s = subjectOr404(subject);
   const counts = await difficultyCounts();
-  const keys = SUBJECT_TOPICS[subject];
+  // Previous and next stay within the chapters every student sees, unless this is one exam's own chapter.
+  const own = onlyForExams(subject, topic);
+  const keys = SUBJECT_TOPICS[subject].filter((t) => own || !onlyForExams(subject, t));
   const i = keys.indexOf(topic);
   const neighbour = (t) => (t ? { topic: t, title: lessons().get(`${subject}.${t}`)?.title ?? TOPIC_TITLES[`${subject}.${t}`] } : null);
   return {
