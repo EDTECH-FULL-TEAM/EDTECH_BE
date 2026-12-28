@@ -31,11 +31,10 @@ const { validateLibrary } = require('../src/services/gkFacts.validate');
 const { tableQuestions } = require('../src/services/gkTableQuestions');
 const { questionDuplicateKeys } = require('../src/utils/questionDuplicateKeys');
 const { newOptionId } = require('../src/models/Question');
-const catalog = require('../db/seed/catalog');
+const { targetsFor: chapterTargets } = require('../db/seed/targets');
 
 const DIR = path.join(__dirname, '../db/gk');
 const AUTHOR = 'gk_library';
-const MAIN_TIER = { SSC: 'TIER_1', BANK: 'PRELIMS', WBPSC: 'PRELIMS', WB_POST: 'SINGLE', WB_POLICE: 'SINGLE' };
 
 const sha = (v) => crypto.createHash('sha256').update(typeof v === 'string' ? v : JSON.stringify(v)).digest('hex');
 const pair = ([en, bn]) => ({ en, bn });
@@ -61,11 +60,7 @@ function loadRecords(dir = DIR) {
 }
 
 /** Exam categories whose catalogue has this GS chapter (same rule as the question generator). */
-function targetsFor(topic) {
-  return catalog
-    .filter((c) => c.subjects.some((s) => s.code === 'gs' && s.topics.some((t) => t.code === topic)))
-    .map((c) => ({ category: c.code, tier: MAIN_TIER[c.code] }));
-}
+const targetsFor = (topic, opts) => chapterTargets('gs', topic, opts);
 
 function factDoc(rec, { origin = 'GK_LIBRARY', by = AUTHOR } = {}) {
   const status = rec.verification.status === 'VERIFIED' ? 'PUBLISHED' : 'DRAFT';

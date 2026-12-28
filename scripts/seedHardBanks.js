@@ -13,7 +13,7 @@
 
 const mongoose = require('mongoose');
 const Question = require('../src/models/Question');
-const catalog = require('../db/seed/catalog');
+const { targetsFor } = require('../db/seed/targets');
 const { questionDuplicateKeys } = require('../src/utils/questionDuplicateKeys');
 const { generateBank } = require('./generators/hard/framework');
 const { HARD_BANKS } = require('../src/services/hardBanks');
@@ -24,14 +24,9 @@ const TARGET_PER_CHAPTER = 200;
 // from the change in quantity), so its bank tops up further to seed them.
 const TARGET_BY_TOPIC = { percentage: 280 };
 const TOPICS = Object.values(HARD_BANKS).filter((b) => b.author === AUTHOR).map((b) => b.topic);
-const TIER_BY_CATEGORY = { SSC: 'TIER_1', BANK: 'PRELIMS', WBPSC: 'PRELIMS', WB_POST: 'SINGLE', WB_POLICE: 'SINGLE' };
 const CLERKSHIP_SYLLABUS = 'https://psc.wb.gov.in/Download?param1=Clerkship2024-SchemeSyllabus.pdf&param2=advertisement';
 
-function examTargets(topic) {
-  return catalog
-    .filter((c) => c.subjects.some((s) => s.code === 'quant' && s.topics.some((t) => t.code === topic)))
-    .map((c) => ({ category: c.code, tier: TIER_BY_CATEGORY[c.code] }));
-}
+const examTargets = (topic) => targetsFor('quant', topic);
 
 /** Provenance note shown to editors; never a claim that the item appeared in an exam. */
 function sourceReference(topic, pattern) {

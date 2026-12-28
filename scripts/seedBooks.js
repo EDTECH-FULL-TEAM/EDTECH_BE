@@ -38,7 +38,7 @@ function questionDoc(book, ch, q) {
   const published = books.isPublished(ch);
   return {
     code,
-    exam_targets: targetsFor(book.meta.topic),
+    exam_targets: targetsFor(book.meta.topic, { english: false }), // book questions are Bengali only
     subject: 'gs',
     topic: book.meta.topic,
     subtopic: ch.subtopics[0],

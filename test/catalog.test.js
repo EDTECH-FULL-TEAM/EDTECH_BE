@@ -98,16 +98,16 @@ test('importer reports unknown taxonomy instead of guessing', () => {
   assert.match(r.error, /#7: unknown topic "Trigonometry"/);
 });
 
-test('GET /categories: five categories in display order with exams and counts', async () => {
+test('GET /categories: every category in display order with exams and counts', async () => {
   const { status, body } = await get('/categories?language=bn');
   assert.equal(status, 200);
   const cats = body.data.categories;
-  assert.deepEqual(cats.map((c) => c.code), ['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE']);
+  assert.deepEqual(cats.map((c) => c.code), ['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE', 'WBSETCL', 'ASRB']);
   assert.deepEqual(cats[0].exams.map((e) => e.name.en), ['CGL', 'CHSL', 'MTS']);
   assert.deepEqual(cats.find((c) => c.code === 'WB_POST').exams.map((e) => e.name.en), ['GDS', 'Postman', 'MTS']);
   // 9 WBCS + 8 SSC CGL + 8 Bank PO in the sample file; the English-only PYQ is excluded in Bengali.
   assert.deepEqual(cats.find((c) => c.code === 'WB_POLICE').exams.map((e) => e.name.en), ['WBP Constable', 'Kolkata Police Constable']);
-  assert.deepEqual(cats.map((c) => c.questionCount), [8, 8, 9, 0, 0]);
+  assert.deepEqual(cats.map((c) => c.questionCount), [8, 8, 9, 0, 0, 0, 0]);
 });
 
 test('GET /categories/:category: subjects with language-aware question counts', async () => {
@@ -274,4 +274,22 @@ test('GET /categories/:category: exam details for the info panel, with sources',
     assert.ok(e.cycles.every((c) => /^https:\/\/prb\.wb\.gov\.in\//.test(c.sourceUrl)));
   }
   assert.match(gds.selectionNote.en, /no written exam/i);
+});
+
+test('WBSETCL and ASRB: official patterns, sources, and only chapters that can have questions', async () => {
+  const w = (await get('/categories/WBSETCL?language=en')).body.data;
+  const oe = w.category.exams.find((e) => e.code === 'WBSETCL_OE');
+  assert.deepEqual(oe.stages[0].sections.map((x) => [x.subject, x.questions, x.negative]), [
+    ['bengali', 10, 0.33], ['english', 10, 0.33], ['quant', 20, 0.33], ['reasoning', 15, 0.33], ['gs', 10, 0.33], ['computer', 20, 0.33],
+  ]);
+  assert.deepEqual([oe.stages[0].totalQuestions, oe.stages[0].totalMarks, oe.stages[0].durationMin], [85, 85, 90]);
+  assert.match(oe.sourceUrl, /^https:\/\/www\.wbsetcl\.in\//);
+  assert.deepEqual(w.subjects.map((s) => s.code), ['quant', 'reasoning', 'english', 'gs']);
+
+  const a = (await get('/categories/ASRB?language=en')).body.data;
+  const it = a.category.exams.find((e) => e.code === 'ASRB_T3_T4_IT');
+  assert.deepEqual(it.stages.map((s) => [s.tier, s.totalQuestions, s.totalMarks, s.durationMin]), [['PRELIMS', 100, 100, 60], ['MAINS', 100, 300, 120]]);
+  assert.ok(it.stages[0].sections.every((x) => x.questions === 25 && x.negative === 0.25));
+  assert.equal(it.stages[1].sections[0].negative, 1);
+  assert.deepEqual(a.subjects.map((s) => s.code), ['quant', 'english', 'gs'], 'no reasoning section in ASRB Prelims');
 });

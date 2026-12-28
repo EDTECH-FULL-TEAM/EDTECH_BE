@@ -185,14 +185,19 @@ test('--per-topic tops every chapter up, targets every syllabus category, and re
 
   const quantTopics = catalog[0].subjects.find((s) => s.code === 'quant').topics.map((t) => t.code);
   for (const topic of quantTopics) {
-    for (const category of ['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE']) {
+    for (const category of ['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE', 'WBSETCL', 'ASRB']) {
+      const listed = catalog.find((c) => c.code === category).subjects.find((s) => s.code === 'quant').topics.some((t) => t.code === topic);
+      if (!listed) { // ASRB's syllabus does not name ages or pipes
+        assert.equal(await Question.countDocuments({ subject: 'quant', topic, 'exam_targets.category': category }), 0);
+        continue;
+      }
       const n = await Question.countDocuments({ subject: 'quant', topic, 'exam_targets.category': category, status: 'PUBLISHED' });
       assert.ok(n >= 30, `quant.${topic} in ${category}: ${n}`);
     }
   }
   assert.ok((await Question.countDocuments({ topic: 'seating_arrangement' })) >= 30);
   const re = await Question.findOne({ code: 'QA-OLD-1' }).lean();
-  assert.deepEqual(re.exam_targets.map((t) => t.category).sort(), ['BANK', 'SSC', 'WBPSC', 'WB_POLICE', 'WB_POST']);
+  assert.deepEqual(re.exam_targets.map((t) => t.category).sort(), ['ASRB', 'BANK', 'SSC', 'WBPSC', 'WBSETCL', 'WB_POLICE', 'WB_POST']);
 
   // Second run: already topped up, inserts nothing, deletes nothing.
   const before = await Question.countDocuments();

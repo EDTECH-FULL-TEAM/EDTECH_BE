@@ -69,11 +69,14 @@ function blocksFor(examCode, pattern, subjects, idoSections = null) {
       blocks: idoSections.map((s) => ({ key: s.key, title: s.title, subject: s.subject, topics: s.topic ? [s.topic] : null, marks: s.count })),
     };
   }
-  if (pattern?.sections?.length) {
+  // A section whose subject has no chapters in the bank yet cannot be sampled.
+  const known = new Set(subjects.map((s) => s.code));
+  const sections = (pattern?.sections ?? []).filter((s) => !known.size || known.has(s.subject));
+  if (sections.length) {
     const map = SECTION_TOPICS[examCode] ?? {};
     return {
       basis: 'pattern',
-      blocks: pattern.sections.map((s, i) => ({
+      blocks: sections.map((s, i) => ({
         key: `s${i + 1}`,
         title: s.name,
         subject: s.subject,

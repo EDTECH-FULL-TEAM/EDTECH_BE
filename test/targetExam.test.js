@@ -264,17 +264,17 @@ test('F1 profile fields: daily study time + study language save, update, clear; 
   assert.equal(noExam.body.error.code, 'NO_TARGET_EXAM');
 });
 
-test('options list has all 16 exams with honest support levels and PYQ counts', async () => {
+test('options list has all 18 exams with honest support levels and PYQ counts', async () => {
   const u = await registerUser('target2@example.com');
   const res = await call('GET', '/me/target-exam/options', { cookie: u.cookie });
   assert.equal(res.status, 200, JSON.stringify(res.body));
   const exams = res.body.data.exams;
-  assert.equal(exams.length, 16);
+  assert.equal(exams.length, 18);
   const byCode = new Map(exams.map((e) => [e.code, e]));
   const support = (level) => exams.filter((e) => e.support === level).map((e) => e.code).sort();
   assert.deepEqual(support('full'), ['WBPSC_CLERKSHIP', 'WBPSC_IDO']);
   assert.deepEqual(support('partial'), ['KP_CONSTABLE', 'WBCS', 'WBPSC_MISC', 'WBP_CONSTABLE']);
-  assert.equal(support('minimal').length, 10);
+  assert.equal(support('minimal').length, 12);
   assert.deepEqual(exams.filter((e) => e.pyqCount > 0).map((e) => e.code).sort(),
     ['KP_CONSTABLE', 'WBCS', 'WBPSC_CLERKSHIP', 'WBP_CONSTABLE']);
   assert.equal(byCode.get('WBCS').pyqCount, 13);

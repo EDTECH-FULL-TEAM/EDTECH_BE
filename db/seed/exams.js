@@ -797,4 +797,114 @@ module.exports = {
       },
     ],
   },
+
+  // -------------------------------------------------------------- WBSETCL
+  // Read from notification REC/2026/04 itself (table on pp. 9-10), checked 28 Dec 2026.
+  // It prints no topic-wise syllabus. Its 2023 paper had another pattern (100 questions,
+  // 40 of them reasoning, no negative marking), so 2023 papers never set the marking here.
+  WBSETCL_OE: {
+    full_name: L('Office Executive, West Bengal State Electricity Transmission Company Limited', 'অফিস এক্সিকিউটিভ, পশ্চিমবঙ্গ রাজ্য বিদ্যুৎ সংবহন কোম্পানি লিমিটেড'),
+    pattern_as_of: 'Employment Notification REC/2026/04',
+    source_url: 'https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf',
+    stages: [
+      {
+        tier: 'SINGLE',
+        name: L('Computer Based Test', 'কম্পিউটার-ভিত্তিক পরীক্ষা (CBT)'),
+        mode: 'CBT',
+        duration_min: 90,
+        languages_note: L('Question paper in English, except the Bengali/Nepali part.', 'বাংলা/নেপালি অংশ ছাড়া প্রশ্নপত্র ইংরেজিতে।'),
+        note: L(
+          'You need at least 4 in Bengali/Nepali and 8 in MS Office, whatever your category. Overall minimum: General/EWS 40%, OBC and SC 35%, ST and PwBD 30%. These are minimum marks, not a cut-off.',
+          'সব শ্রেণির প্রার্থীকেই বাংলা/নেপালিতে অন্তত ৪ আর MS Office-এ অন্তত ৮ পেতে হবে। মোট নম্বরে ন্যূনতম: সাধারণ/EWS ৪০%, OBC ও SC ৩৫%, ST ও PwBD ৩০%। এগুলো ন্যূনতম নম্বর, কাট-অফ নয়।',
+        ),
+        sections: [
+          section('bengali', L('Bengali / Nepali (minimum 4)', 'বাংলা / নেপালি (ন্যূনতম ৪)'), 10, 1, 0.33),
+          section('english', L('General English', 'সাধারণ ইংরেজি'), 10, 1, 0.33),
+          section('quant', L('Arithmetic', 'পাটিগণিত'), 20, 1, 0.33),
+          section('reasoning', L('Reasoning', 'যুক্তি'), 15, 1, 0.33),
+          section('gs', L('General Knowledge', 'সাধারণ জ্ঞান'), 10, 1, 0.33),
+          section('computer', L('Proficiency in MS Office (minimum 8)', 'MS Office-এ দক্ষতা (ন্যূনতম ৮)'), 20, 1, 0.33),
+        ],
+      },
+    ],
+    next_stages: [
+      L('Interview (15 marks)', 'ইন্টারভিউ (১৫ নম্বর)'),
+      L('Medical examination', 'ডাক্তারি পরীক্ষা'),
+      L('Police and certificate verification', 'পুলিশ ও শংসাপত্র যাচাই'),
+    ],
+    notes: L(
+      'Age 18–37 on 1 January 2026 (relaxations as per the notification); pay level 4, Rs 29,000–84,500. The notification prints no topic list. The chapter notes here say what the two official Office Executive papers of 2023 asked. Our Bengali and MS Office questions are still being prepared.',
+      'বয়স ১ জানুয়ারি ২০২৬-এ ১৮–৩৭ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়); বেতন লেভেল ৪, ২৯,০০০–৮৪,৫০০ টাকা। বিজ্ঞপ্তিতে অধ্যায়ের তালিকা নেই। ২০২৩-এর দুটি সরকারি অফিস এক্সিকিউটিভ প্রশ্নপত্রে কী এসেছিল, তা এখানে অধ্যায়ের নোটে লেখা আছে। বাংলা ও MS Office-এর প্রশ্ন এখনও তৈরি হচ্ছে।',
+    ),
+    cycles: [
+      {
+        year: 2026,
+        stage: L('Computer Based Test', 'কম্পিউটার-ভিত্তিক পরীক্ষা (CBT)'),
+        vacancies: 20,
+        vacancies_note: L('Office Executive', 'অফিস এক্সিকিউটিভ'),
+        note: L('Not held yet. Applications closed on 15 Dec 2026; exam date not announced as of 28 Dec 2026.', 'এখনও হয়নি। আবেদন ১৫ ডিসেম্বর ২০২৬-এ শেষ হয়েছে; ২৮ ডিসেম্বর ২০২৬ পর্যন্ত পরীক্ষার তারিখ জানানো হয়নি।'),
+        source_url: 'https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf',
+      },
+      {
+        year: 2023,
+        stage: L('Computer Based Test (2 shifts)', 'কম্পিউটার-ভিত্তিক পরীক্ষা (২টি শিফট)'),
+        dates: '13 Aug 2023',
+        note: L('Old pattern: 100 questions, 90 minutes, no negative marking.', 'পুরোনো ধাঁচ: ১০০টি প্রশ্ন, ৯০ মিনিট, নেগেটিভ মার্কিং ছিল না।'),
+        source_url: 'https://www.wbsetcl.in/career/OE_Shift1.pdf',
+      },
+    ],
+  },
+
+  // ----------------------------------------------------------------- ASRB
+  // Notification F.No.2(2)/2025-Exam of 11 Nov 2026, its addendum of 23 Dec 2026 and the ICAR
+  // syllabus (OM TS-19(6)/2024-Estt.IV, 28 Sep 2026), checked 28 Dec 2026.
+  ASRB_T3_T4_IT: {
+    full_name: L('Technician (T-3) and Technical Assistant (T-4) in ICAR, Information Technology group', 'ICAR-এ টেকনিশিয়ান (T-3) ও টেকনিক্যাল অ্যাসিস্ট্যান্ট (T-4), তথ্যপ্রযুক্তি বিভাগ'),
+    pattern_as_of: 'Notification F.No.2(2)/2025-Exam, 11 Nov 2026',
+    source_url: 'https://asrb.gov.in/UserDocs/__/__3b2453ea-e7b2-4e40-85ed-406a5459a35b_NotificationofCentralizedExamination2026forthepostsofT3T4inICAR.pdf',
+    stages: [
+      {
+        tier: 'PRELIMS',
+        name: PRELIMS,
+        mode: 'CBT',
+        duration_min: 60,
+        note: L(
+          'Qualifying only: these marks are not added to the merit list. Minimum marks: UR 30%, EWS/OBC 25%, SC/ST/PwBD 20%. Up to 15 candidates per post go on to Mains.',
+          'শুধু পাস করার জন্য: এই নম্বর মেধা তালিকায় যোগ হয় না। ন্যূনতম নম্বর: UR ৩০%, EWS/OBC ২৫%, SC/ST/PwBD ২০%। প্রতি পদে সর্বোচ্চ ১৫ জন মেইনসে যান।',
+        ),
+        sections: [
+          section('gs', L('General Knowledge', 'সাধারণ জ্ঞান'), 25, 1, 0.25),
+          section('english', L('General English', 'সাধারণ ইংরেজি'), 25, 1, 0.25),
+          section('quant', L('Quantitative Aptitude', 'পরিমাণগত দক্ষতা'), 25, 1, 0.25),
+          section('agriculture', L('General Agriculture', 'সাধারণ কৃষিবিদ্যা'), 25, 1, 0.25),
+        ],
+      },
+      {
+        tier: 'MAINS',
+        name: L('Main Exam', 'মেইনস পরীক্ষা', 'मुख्य परीक्षा'),
+        mode: 'CBT',
+        duration_min: 120,
+        languages_note: L('In Hindi and English.', 'হিন্দি ও ইংরেজিতে।'),
+        note: L(
+          'The merit list is made from Mains marks only. The syllabus has 10 units: operating systems, networking, DBMS, software engineering, data structures and programming, web development, mobile apps, server administration, database administration, artificial intelligence.',
+          'মেধা তালিকা হয় শুধু মেইনসের নম্বরে। সিলেবাসে ১০টি ইউনিট: অপারেটিং সিস্টেম, নেটওয়ার্কিং, DBMS, সফটওয়্যার ইঞ্জিনিয়ারিং, ডেটা স্ট্রাকচার ও প্রোগ্রামিং, ওয়েব ডেভেলপমেন্ট, মোবাইল অ্যাপ, সার্ভার পরিচালনা, ডেটাবেস পরিচালনা, কৃত্রিম বুদ্ধিমত্তা।',
+        ),
+        sections: [section('it', L('Information Technology', 'তথ্যপ্রযুক্তি (IT)'), 100, 3, 1)],
+      },
+    ],
+    notes: L(
+      'No interview. Needs a bachelor’s degree in Computer Application, Computer Science or IT, or B.E./B.Tech in IT, Computer Science or ECE; age 21–30 (relaxations as per the notification). Last date extended to 6 January 2027, 11:59 PM. No official earlier paper was found for this exam. Our General Agriculture and IT questions are still being prepared.',
+      'ইন্টারভিউ নেই। যোগ্যতা: কম্পিউটার অ্যাপ্লিকেশন, কম্পিউটার সায়েন্স বা IT-তে স্নাতক, অথবা IT, কম্পিউটার সায়েন্স বা ECE-তে B.E./B.Tech; বয়স ২১–৩০ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়)। আবেদনের শেষ তারিখ বাড়িয়ে ৬ জানুয়ারি ২০২৭, রাত ১১:৫৯ করা হয়েছে। এই পরীক্ষার কোনো সরকারি পুরোনো প্রশ্নপত্র পাওয়া যায়নি। সাধারণ কৃষিবিদ্যা ও IT-র প্রশ্ন এখনও তৈরি হচ্ছে।',
+    ),
+    cycles: [
+      {
+        year: 2026,
+        stage: PRELIMS,
+        vacancies: 181,
+        vacancies_note: L('IT group: T-3 133, T-4 48', 'IT বিভাগ: T-3 ১৩৩, T-4 ৪৮'),
+        note: L('Not held yet. Tentatively February 2027.', 'এখনও হয়নি। সম্ভাব্য সময় ফেব্রুয়ারি ২০২৭।'),
+        source_url: 'https://asrb.gov.in/UserDocs/__/__3b2453ea-e7b2-4e40-85ed-406a5459a35b_NotificationofCentralizedExamination2026forthepostsofT3T4inICAR.pdf',
+      },
+    ],
+  },
 };

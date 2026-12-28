@@ -1,6 +1,6 @@
 # ASRB and WBSETCL: implementation plan
 
-Date: 2026-12-28. **Status: waiting for owner approval. Nothing is built.** The facts behind this plan are in `ASRB_WBSETCL_EXAM_RESEARCH.md`.
+Date: 2026-12-28. **Status: approved by the owner on 2026-12-28 (WBSETCL first; ASRB Mains starts with 10 mocks). Batch 1 is built; see the log at the end.** The facts behind this plan are in `ASRB_WBSETCL_EXAM_RESEARCH.md`.
 
 Order of importance: authenticity → syllabus coverage → question quality → PYQ relevance → exam readiness → quantity.
 
@@ -44,7 +44,7 @@ Subjects show only under the exams that need them, so SSC and WBPSC students see
 
 1. One question, many exams: add the new exam to the question's existing list of target exams. No copies.
 2. Tag by chapter, using the verified topic lists. Never tag a whole subject.
-3. Leave out questions that do not suit the exam: WBPSC-only descriptive facts, very hard WBCS items, out-of-date current affairs, and Bengali-only wording.
+3. Leave out Bengali-only questions and other exams' chapters when tagging. Leave out very hard items and out-of-date current affairs when a mock is built.
 4. Existing real questions keep their original exam name. They can be offered as practice for the new exams, but they do not count as that exam's PYQs.
 5. Topic mastery is shared, so earlier progress counts. Readiness is worked out separately for each exam from its own weights and mocks.
 
@@ -55,7 +55,7 @@ How "required new" is worked out:
 - Target: 25 mocks per exam with no question repeated between mocks.
 - New subjects get 20% extra, to allow for rejected questions and later replacement.
 - Extended subjects: 25 per missing ASRB Quant item, 40 per missing WBSETCL Reasoning topic, 40 for sentence order, and 50 for scientific research.
-- "Existing relevant" is the size of the matching bank before the suitability check, so the final tagged number will be lower.
+- "Existing relevant" is the number tagged in Batch 1 on the local database. Real papers of other exams and questions written only in Bengali are left out, because both exams are set in English.
 - "Missing topics" means topics with fewer than 20 published questions.
 
 ### WBSETCL Office Executive
@@ -64,10 +64,10 @@ How "required new" is worked out:
 |---|---:|---:|---|---:|---:|---:|---|
 | Bengali | 0 | 19 | All | 250 | 300 | 0% | 1 |
 | MS Office | about 34 | 33 | Word, Excel, PowerPoint | 500 | 600 | about 10% | 1 |
-| Reasoning | about 2,300 | 71 | 7 topics | 375 | 280 | 59% | 2 |
-| English | about 3,900 | 20 | Sentence order | 250 | 40 | 90% | 3 |
-| Arithmetic | about 7,600 | 20 | None | 500 | 0 | 100% | 3 |
-| GK | about 14,400 | 20 | None; keep current affairs fresh | 250 | 0 | 100% | 4 |
+| Reasoning | 2,105 | 71 | 7 topics | 375 | 280 | 59% | 2 |
+| English | 3,442 | 20 | Sentence order | 250 | 40 | 90% | 3 |
+| Arithmetic | 7,145 | 20 | None | 500 | 0 | 100% | 3 |
+| GK | 4,481 | 20 | None; keep current affairs fresh | 250 | 0 | 100% | 4 |
 | **Total** | | **183** | | **2,125** | **1,220** | **about 59%** | |
 
 A further 117 usable questions on shared subjects (aptitude, English, Bengali) come from three other official WBSETCL 2023 papers: AE Electrical, AE IT & CS and Technician Grade III. They keep their own paper's name.
@@ -77,9 +77,9 @@ A further 117 usable questions on shared subjects (aptitude, English, Bengali) c
 | Subject | Existing relevant | Official ASRB PYQs | Missing topics | Mock need (25) | Required new | Coverage | Priority |
 |---|---:|---:|---|---:|---:|---:|---|
 | General Agriculture | about 86, scattered | 0 | All 7 units | 625 | 750 | 0% | 1 |
-| Quantitative Aptitude | about 7,600 | 0 | 21 of 36 items | 625 | 525 | about 42% | 2 |
-| General English | about 3,900 | 0 | None | 625 | 0 | 100% | 4 |
-| GK | about 14,400 | 0 | Scientific research | 625 | 50 | about 89% | 4 |
+| Quantitative Aptitude | 6,425 | 0 | 21 of 36 items | 625 | 525 | about 42% | 2 |
+| General English | 3,442 | 0 | None | 625 | 0 | 100% | 4 |
+| GK | 3,867 | 0 | Scientific research | 625 | 50 | about 89% | 4 |
 | **Prelims total** | | **0** | | **2,500** | **1,325** | **about 58%** | |
 | **IT (Mains)** | about 7 | 0 (36 related questions in the WBSETCL paper, before leaving out doubtful ones) | All 10 units | 2,500 | 3,000 | 0% | 1 |
 
@@ -174,8 +174,7 @@ Batches 3 and 4 can change places if ASRB announces its Prelims date first. IT p
 - **Frontend:** exam picker, exam mode hides answers, review mode shows them, phone and desktop, old exams unchanged.
 - **Live site:** after each deployment, compare the question counts with the local ones.
 
-## 14. Decisions for the owner
+## 14. Log
 
-1. Approve this plan and start Batch 1?
-2. ASRB Mains: build 10 mocks first and grow to 25 (recommended), or finish all 25 before showing any?
-3. Order: WBSETCL first (recommended, because real papers exist and less is missing), or ASRB Prelims first?
+- **Batch 1, 2026-12-28 (built and tested).** Both exams are on `/exams` and the home page with their official patterns. Existing questions were tagged on the local database: WBSETCL 17,173, ASRB 13,734; no real papers of other exams and no Bengali-only questions. The category list now lives in one file, `db/seed/targets.js`. Tagging runs by itself when the server starts.
+- **Change from sections 2 and 9:** a new subject or chapter joins the catalogue only in the batch that brings its questions. Adding empty ones now would have put empty chapters in every student's Learn and progress lists. Until then the exam page shows the full official pattern and says which subjects are still being prepared. The `OFFICIAL_MODEL` label also waits until an official model paper exists.

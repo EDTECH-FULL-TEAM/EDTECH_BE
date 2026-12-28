@@ -14,7 +14,7 @@
  *
  *   4. GK library     db/gk/*.jsonl facts and their questions (scripts/seedGkFacts.js), after
  *                     the bank so links to existing questions resolve; only when the files changed
- *   4b. exam targets  tags existing questions for newly added exam categories (WB_POLICE),
+ *   4b. exam targets  tags existing questions for newly added exam categories (WB_POLICE, WBSETCL, ASRB),
  *                     once, and again only when that category's syllabus changes
  *   5. patterns       tags questions with their question pattern (db/patterns/match)
  *                     when the rules or the bank changed
@@ -316,7 +316,7 @@ async function seedBooks() {
  * db/seed/catalog.js changes. Older categories are not listed on purpose: their
  * targets include admin imports made for one exam, which must not be widened.
  */
-const AUTO_TAG_CATEGORIES = ['WB_POLICE'];
+const AUTO_TAG_CATEGORIES = ['WB_POLICE', 'WBSETCL', 'ASRB'];
 
 async function tagCategoryTargets() {
   if (!config.seed.auto) return;

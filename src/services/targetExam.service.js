@@ -599,7 +599,7 @@ async function getSyllabus(userId, examCode, language) {
     }
     return {
       subject: subjectCode,
-      name: catSubject ? compactLocalized(catSubject.name) : prettySlug(subjectCode),
+      name: catSubject ? compactLocalized(catSubject.name) : pattern?.sections.find((x) => x.subject === subjectCode)?.name ?? prettySlug(subjectCode),
       weight: subjectWeight,
       weightSource: pattern ? 'pattern' : null,
       ...(note ? { note } : {}),

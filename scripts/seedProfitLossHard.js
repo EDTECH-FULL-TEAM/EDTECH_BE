@@ -1,7 +1,7 @@
 'use strict';
 
 const Question = require('../src/models/Question');
-const catalog = require('../db/seed/catalog');
+const { targetsFor } = require('../db/seed/targets');
 const { registry } = require('../db/patterns/quant/profit_loss');
 const { questionDuplicateKeys } = require('../src/utils/questionDuplicateKeys');
 const { generateQuestions } = require('./generators/profit_loss_hard');
@@ -9,13 +9,8 @@ const { generateQuestions } = require('./generators/profit_loss_hard');
 const AUTHOR = 'profit_loss_hard_generator';
 const TARGET_COUNT = 100;
 const SOURCE_REFERENCE = 'Original practice informed by the WBPSC Clerkship arithmetic syllabus: https://psc.wb.gov.in/Download?param1=Clerkship2024-SchemeSyllabus.pdf&param2=advertisement';
-const TIER_BY_CATEGORY = { SSC: 'TIER_1', BANK: 'PRELIMS', WBPSC: 'PRELIMS', WB_POST: 'SINGLE', WB_POLICE: 'SINGLE' };
 
-function examTargets() {
-  return catalog
-    .filter((category) => category.subjects.some((subject) => subject.code === 'quant' && subject.topics.some((topic) => topic.code === 'profit_loss')))
-    .map((category) => ({ category: category.code, tier: TIER_BY_CATEGORY[category.code] }));
-}
+const examTargets = () => targetsFor('quant', 'profit_loss');
 
 async function ensureHardProfitLossQuestions(targetCount = TARGET_COUNT) {
   if (!Number.isInteger(targetCount) || targetCount < TARGET_COUNT) {

@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Exam catalogue + syllabus taxonomy for the four categories, in the
+ * Exam catalogue + syllabus taxonomy for every category, in the
  * ExamCategory model's shape. Seeded by `npm run db:seed`.
  *
  * Subject and topic codes are global: "quant.profit_loss" is the same pool of
@@ -242,6 +242,48 @@ const WBPSC_GS_SYLLABUS = {
   wb_industry: covered(WBPSC_SRC.ido, 'IDO (Advt 15/2024), Part-I section: "Industrial Scenario and Industrial Potential in West Bengal" — 15 of 100 marks. Not named in the Clerkship, Miscellaneous or WBCS syllabus.', 'IDO (বিজ্ঞাপন ১৫/২০২৪), পার্ট-I-এর বিভাগ: "পশ্চিমবঙ্গের শিল্প পরিস্থিতি ও শিল্প সম্ভাবনা" — ১০০-র মধ্যে ১৫ নম্বর। ক্লার্কশিপ, মিসলেনিয়াস বা WBCS সিলেবাসে উল্লেখ নেই।'),
 };
 
+/** WBSETCL prints no topic list, so a chapter's note says what the 2023 papers asked. */
+const bnDigits = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
+const asked2023 = (list, total, counts) => list.map((t) => (counts[t.code]
+  ? {
+    ...t,
+    syllabus_note: L(
+      `${counts[t.code]} of the ${total} questions of this subject in the two official Office Executive papers of 2023 came from here.`,
+      `২০২৩-এর দুটি সরকারি অফিস এক্সিকিউটিভ প্রশ্নপত্রে এই বিষয়ের ${bnDigits(total)}টি প্রশ্নের মধ্যে ${bnDigits(counts[t.code])}টি এখান থেকে এসেছিল।`,
+    ),
+  }
+  : t));
+
+/** ASRB T-3/T-4 Prelims: the official syllabus line each chapter comes under (ICAR, 28 Sep 2026, pp. 4-5). */
+const ASRB_SYLLABUS = 'https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf';
+const ASRB_LINES = {
+  number_system: ['whole numbers', 'পূর্ণসংখ্যা'],
+  simplification: ['decimals, fractions, square roots', 'দশমিক, ভগ্নাংশ, বর্গমূল'],
+  percentage: ['percentage', 'শতকরা'],
+  ratio_proportion: ['ratio and proportion', 'অনুপাত ও সমানুপাত'],
+  average: ['averages', 'গড়'],
+  interest: ['interest', 'সুদ'],
+  profit_loss: ['profit and loss, discount', 'লাভ-ক্ষতি, ছাড়'],
+  partnership: ['partnership business', 'অংশীদারি কারবার'],
+  mixture_alligation: ['mixture and alligation', 'মিশ্রণ ও অ্যালিগেশন'],
+  time_speed_distance: ['time and distance', 'সময় ও দূরত্ব'],
+  time_work: ['time and work', 'সময় ও কার্য'],
+  algebra: ['basic algebraic identities, elementary surds', 'বীজগণিতের মূল অভেদ, প্রাথমিক করণী'],
+  mensuration: ['cylinder, cone, sphere, prism, pyramid (cylinder has the most questions here so far)', 'বেলন, শঙ্কু, গোলক, প্রিজম, পিরামিড (এখানে এখনও বেলনের প্রশ্নই বেশি)'],
+  indian_history: ['history of India and its neighbours', 'ভারত ও প্রতিবেশী দেশের ইতিহাস'],
+  geography: ['geography of India and its neighbours', 'ভারত ও প্রতিবেশী দেশের ভূগোল'],
+  polity: ['general policy', 'সাধারণ নীতি'],
+  economy: ['economics', 'অর্থনীতি'],
+  general_science: ['everyday science', 'দৈনন্দিন বিজ্ঞান'],
+  current_affairs: ['current events', 'সাম্প্রতিক ঘটনা'],
+  art_culture: ['culture', 'সংস্কৃতি'],
+  indian_gk: ['general awareness', 'সাধারণ সচেতনতা'],
+};
+const asrbTopics = (list) => list.map((t) => {
+  const [en, bn] = ASRB_LINES[t.code] ?? ['correct English, comprehension, writing ability', 'শুদ্ধ ইংরেজি, পাঠ বোঝা, লেখার ক্ষমতা'];
+  return { ...t, ...covered(ASRB_SYLLABUS, `ASRB Prelims: ${en}.`, `ASRB প্রিলিমস: ${bn}।`) };
+});
+
 const exam = (code, en, bn = en, hi = en) => ({ code, name: L(en, bn, hi), stages: [], ...EXAM_DETAILS[code] });
 
 module.exports = [
@@ -326,6 +368,53 @@ module.exports = [
       reasoning(L('Reasoning and Logical Analysis', 'যুক্তি ও যৌক্তিক বিশ্লেষণ', 'तर्क और तार्किक विश्लेषण')),
       english,
       gs(L('General Awareness and General Knowledge', 'সাধারণ সচেতনতা ও সাধারণ জ্ঞান', 'सामान्य जागरूकता और सामान्य ज्ञान'), ['west_bengal_gk', 'indian_gk', 'static_gk', 'important_days']),
+    ],
+  },
+  {
+    // Topics follow the evidence in docs/ASRB_WBSETCL_EXAM_RESEARCH.md. A chapter joins a
+    // category only once it has questions: Bengali and MS Office come with their own batches.
+    code: 'WBSETCL',
+    name: L('WBSETCL', 'WBSETCL', 'WBSETCL'),
+    conducting_body: L('West Bengal State Electricity Transmission Company Limited', 'পশ্চিমবঙ্গ রাজ্য বিদ্যুৎ সংবহন কোম্পানি লিমিটেড'),
+    website: 'https://www.wbsetcl.in',
+    display_order: 6,
+    exams: [exam('WBSETCL_OE', 'Office Executive', 'অফিস এক্সিকিউটিভ')],
+    subjects: [
+      { ...quant, name: L('Arithmetic', 'পাটিগণিত', 'अंकगणित'), topics: asked2023(QUANT, 20, { time_speed_distance: 3, interest: 3, simplification: 2, number_system: 2, percentage: 2, profit_loss: 2, ratio_proportion: 2, time_work: 2, average: 1, partnership: 1 }) },
+      {
+        code: 'reasoning',
+        name: L('Reasoning', 'যুক্তি', 'तर्क'),
+        topics: asked2023(
+          topics('seating_arrangement', 'series', 'analogy', 'alphabet_test', 'syllogism', 'blood_relations', 'classification', 'ranking_order', 'coding_decoding', 'direction_sense', 'inequality'),
+          80,
+          { seating_arrangement: 11, series: 8, analogy: 8, alphabet_test: 7, syllogism: 6, blood_relations: 6, classification: 6, ranking_order: 6, coding_decoding: 4, direction_sense: 4, inequality: 3 },
+        ),
+      },
+      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asked2023(ENGLISH, 20, { sentence_improvement: 4, synonyms_antonyms: 4, idioms_phrases: 4, one_word_substitution: 2, voice: 2, spelling: 2 }) },
+      {
+        code: 'gs',
+        name: L('General Knowledge', 'সাধারণ জ্ঞান', 'सामान्य ज्ञान'),
+        topics: asked2023(
+          topics('west_bengal_gk', ...GS_CORE, 'art_culture', 'important_days'),
+          20,
+          { west_bengal_gk: 7, indian_history: 5, polity: 2, general_science: 2, current_affairs: 2, art_culture: 1, important_days: 1 },
+        ),
+      },
+    ],
+  },
+  {
+    // Prelims chapters named in the official ICAR syllabus. General Agriculture, geometry,
+    // trigonometry, charts and the Mains subject (Information Technology) come with their batches.
+    code: 'ASRB',
+    name: L('ASRB', 'ASRB', 'ASRB'),
+    conducting_body: L('Agricultural Scientists Recruitment Board', 'কৃষি বিজ্ঞানী নিয়োগ বোর্ড (ASRB)', 'कृषि वैज्ञानिक चयन मंडल'),
+    website: 'https://asrb.gov.in',
+    display_order: 7,
+    exams: [exam('ASRB_T3_T4_IT', 'T-3 / T-4 (Information Technology)', 'T-3 / T-4 (তথ্যপ্রযুক্তি)')],
+    subjects: [
+      { ...quant, topics: asrbTopics(QUANT.filter((t) => !['ages', 'pipes_cistern'].includes(t.code))) },
+      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asrbTopics(ENGLISH) },
+      { code: 'gs', name: L('General Knowledge', 'সাধারণ জ্ঞান', 'सामान्य ज्ञान'), topics: asrbTopics(topics(...GS_CORE, 'art_culture', 'indian_gk')) },
     ],
   },
 ];

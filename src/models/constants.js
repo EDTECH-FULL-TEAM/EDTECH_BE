@@ -2,7 +2,7 @@
 
 /** Shared enums. Kept in one place so models, validators and indexes never drift. */
 
-const EXAM_CATEGORIES = Object.freeze(['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE']);
+const EXAM_CATEGORIES = Object.freeze(['SSC', 'BANK', 'WBPSC', 'WB_POST', 'WB_POLICE', 'WBSETCL', 'ASRB']);
 
 // Stage of an exam. SINGLE = one-stage recruitment exams (e.g. WB Postal MTS).
 const TIERS = Object.freeze(['TIER_1', 'TIER_2', 'TIER_3', 'PRELIMS', 'MAINS', 'SINGLE']);

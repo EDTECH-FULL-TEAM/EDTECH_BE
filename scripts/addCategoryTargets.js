@@ -20,8 +20,8 @@
 
 const mongoose = require('mongoose');
 const catalog = require('../db/seed/catalog');
+const { MAIN_TIER, NEEDS_ENGLISH } = require('../db/seed/targets');
 
-const MAIN_TIER = { SSC: 'TIER_1', BANK: 'PRELIMS', WBPSC: 'PRELIMS', WB_POST: 'SINGLE', WB_POLICE: 'SINGLE' };
 
 /** [{ subject, topic }] for every chapter the category's syllabus lists. */
 function syllabusChapters(categoryCode) {
@@ -35,6 +35,8 @@ function filterFor(categoryCode) {
     $or: syllabusChapters(categoryCode),
     'pyq.is_pyq': { $ne: true },
     'exam_targets.category': { $ne: categoryCode },
+    // An exam set in English gets only questions that have English text.
+    ...(NEEDS_ENGLISH.includes(categoryCode) && { lang_set: /(^|_)en/ }),
   };
 }
 

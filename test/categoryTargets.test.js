@@ -64,6 +64,31 @@ test('apply tags syllabus chapters only, skips PYQs, keeps version, and is idemp
   assert.deepEqual(again, { matched: 0, modified: 0 });
 });
 
+test('an exam set in English gets only questions with English text, and only its own chapters', async () => {
+  const base = { exam_targets: [{ category: 'WBPSC', tier: 'PRELIMS' }] };
+  await col.insertMany([
+    { ...base, code: 'E-BOTH', subject: 'gs', topic: 'geography', lang_set: 'bn_en' },
+    { ...base, code: 'E-EN', subject: 'quant', topic: 'interest', lang_set: 'en' },
+    { ...base, code: 'E-BN', subject: 'gs', topic: 'geography', lang_set: 'bn' },
+    { ...base, code: 'E-IDO', subject: 'gs', topic: 'industrial_safety', lang_set: 'bn_en' },
+    { ...base, code: 'E-RE', subject: 'reasoning', topic: 'series', lang_set: 'bn_en' },
+    { ...base, code: 'E-PYQ', subject: 'gs', topic: 'geography', lang_set: 'bn_en', pyq: { is_pyq: true } },
+  ]);
+  await addCategoryTargets({ category: 'WBSETCL', apply: true, log: quiet });
+  await addCategoryTargets({ category: 'ASRB', apply: true, log: quiet });
+  assert.deepEqual(await targets('E-BOTH'), ['WBPSC', 'WBSETCL', 'ASRB']);
+  assert.deepEqual(await targets('E-EN'), ['WBPSC', 'WBSETCL', 'ASRB']);
+  assert.deepEqual(await targets('E-BN'), ['WBPSC'], 'Bengali-only question');
+  assert.deepEqual(await targets('E-IDO'), ['WBPSC'], 'chapter of another exam');
+  assert.deepEqual(await targets('E-RE'), ['WBPSC', 'WBSETCL'], 'ASRB Prelims has no reasoning');
+  assert.deepEqual(await targets('E-PYQ'), ['WBPSC'], 'a real paper question keeps its own exam');
+  await col.deleteMany({ code: /^E-/ });
+
+  const { targetsFor } = require('../db/seed/targets');
+  assert.ok(!targetsFor('gs', 'geography', { english: false }).some((t) => ['WBSETCL', 'ASRB'].includes(t.category)));
+  assert.ok(require('../db/seed/catalog').every((c) => require('../db/seed/targets').MAIN_TIER[c.code]), 'every category has a main stage');
+});
+
 test('server start tags WB_POLICE once by itself, then skips until the syllabus changes', async () => {
   const { tagCategoryTargets } = require('../src/db/bootstrap');
   const state = mongoose.connection.db.collection('seed_state');
