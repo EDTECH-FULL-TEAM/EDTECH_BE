@@ -12,6 +12,7 @@ const quiz = require('../services/english/quiz.service');
 const attempts = require('../services/english/attempt.service');
 const games = require('../services/english/games.service');
 const { GAME_IDS } = require('../services/english/games.logic');
+const pos = require('../services/english/pos.service');
 const mistakes = require('../services/english/mistake.service');
 const writing = require('../services/english/write.service');
 const spoken = require('../services/english/spoken.service');
@@ -34,7 +35,8 @@ const router = Router();
 const chapterId = z.string().regex(/^L[0-6]-\d{2}$/);
 const partId = z.string().regex(/^L[0-6]-\d{2}-p\d{2}$/);
 const previewQuery = z.object({ preview: z.enum(['0', '1']).optional() });
-const itemId = z.string().regex(/^(?:L[0-6]-\d{2}-p\d{2}-[qxtr]\d{2}|R-\d{2}-q\d|G-(?:V-[a-z]{2,20}|[TS]\d{2}-\d{1,2}))$/); // a lesson's questions (written q; made from its sentences x, t, r) and the games' own
+const POS_LABELS = Object.keys(pos.LABELS);
+const itemId = z.string().regex(/^(?:L[0-6]-\d{2}-p\d{2}-[qxtr]\d{2}|R-\d{2}-q\d|G-(?:V-[a-z]{2,20}|[TS]\d{2}-\d{1,2}|P-\d{3}-(?:[nmr]\d{1,2}|a-[a-z]{1,4}|b)|[WXY]-\d{2}))$/); // a lesson's questions (written q; made from its sentences x, t, r) and the games' own
 const quizToken = z.string().min(10).max(4096);
 const conceptId = z.string().regex(/^[a-z0-9_]+(\.[a-z0-9_]+)*$/).max(80);
 /** One answer; which field is used depends on the item type (services/english/grading.js). */
@@ -44,6 +46,9 @@ const itemResponse = z.object({
   segment: z.number().int().min(0).max(50).optional(),
   words: z.array(z.string().max(80)).max(40).optional(),
   texts: z.array(z.string().max(80)).max(4).optional(),
+  label: z.enum(POS_LABELS).optional(), // Parts of Speech Detective: one word, tapped words, a label for every word or line
+  picks: z.array(z.number().int().min(0).max(30)).max(20).optional(),
+  labels: z.array(z.enum(POS_LABELS).nullable()).max(20).optional(),
 }).optional();
 
 async function previewOf(req) {
@@ -166,10 +171,24 @@ router.get('/games', optionalAuth, async (req, res) => {
 router.post('/games/:id/start', optionalAuth, englishQuizLimiter, validate({
   query: previewQuery,
   params: z.object({ id: z.enum(GAME_IDS) }),
-  body: z.object({ exclude: z.array(itemId).max(300).default([]) }),
+  body: z.object({
+    exclude: z.array(itemId).max(300).default([]),
+    // Parts of Speech Detective only; everything left out is chosen from the student's own results.
+    parts: z.array(z.enum(pos.PARTS)).max(pos.PARTS.length).optional(),
+    level: z.number().int().min(1).max(4).optional(),
+    mode: z.enum(pos.MODES).optional(),
+    focus: z.enum(pos.FOCUS).optional(),
+    timed: z.boolean().optional(),
+  }),
 }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await games.startGame(req.valid.params.id, req.valid.body, { userId: req.user?.id || null, preview: await previewOf(req) }) });
+});
+
+/** Parts of Speech Detective: what this student knows, mixes up and is due to revise (an empty start for a guest). */
+router.get('/games/pos/profile', optionalAuth, async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await pos.overview(req.user?.id || null) });
 });
 
 // ---- Timed reading passages, open to guests: a test, submitted below.

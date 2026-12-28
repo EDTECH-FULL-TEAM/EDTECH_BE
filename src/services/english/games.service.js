@@ -16,6 +16,8 @@ const { toPublic, arrange } = require('./grading');
 const { selectRevision, memoryState, dayOf } = require('./revision.logic');
 const { GAMES, playItem, fits } = require('./games.logic');
 const { VERBS, TRANSFORMS, STORIES } = require('../../../db/english/games');
+const { POS_ITEMS } = require('../../../db/english/games/pos');
+const pos = require('./pos.service');
 
 const MIN_POOL = 60; // enough questions for a few different rounds
 const REPEAT_SHARE = 0.4; // of a round: earlier mistakes
@@ -89,16 +91,20 @@ function setRound(sets, count, { studied, states, exclude, now, rng }) {
   return shuffle(next, rng).sort((a, b) => played(a) - played(b) || weak(b) - weak(a) || a.level - b.level).slice(0, count).sort((a, b) => a.level - b.level);
 }
 
-async function startGame(id, { exclude = [] } = {}, { userId = null, preview = false, rng = Math.random, now = Date.now() } = {}) {
+async function startGame(id, { exclude = [], ...options } = {}, { userId = null, preview = false, rng = Math.random, now = Date.now() } = {}) {
   const game = byId.get(id);
   const [studied, wrong, recent] = userId ? await Promise.all([quiz.studiedParts(userId), openMistakes(userId), recentIds(userId, id)]) : [new Set(), new Set(), []];
   const at = new Date(now);
-  const states = userId ? await memory.statesFor(userId, [...content.load().concepts.keys()]) : new Map();
+  const states = userId && id !== 'pos' ? await memory.statesFor(userId, [...content.load().concepts.keys()]) : new Map();
   const ctx = { studied, states, wrong, exclude: new Set([...exclude, ...recent]), now: at, rng, preview };
 
   let items;
   let extra = {};
-  if (id === 'forms') items = verbRound(game, ctx);
+  if (id === 'pos') {
+    const round = pos.chooseRound(options, { size: game.size, wrong, recent: [...recent, ...exclude], profile: pos.profile(userId ? await pos.history(userId) : [], now), rng });
+    items = round.items;
+    extra = { setup: round.setup };
+  } else if (id === 'forms') items = verbRound(game, ctx);
   else if (id === 'change') {
     const chains = setRound(TRANSFORMS, CHAINS_IN_ROUND, ctx);
     items = chains.flatMap((c) => c.items);
@@ -128,6 +134,7 @@ async function startGame(id, { exclude = [] } = {}, { userId = null, preview = f
 /** How many questions a game has in all. */
 function totalOf(id, preview = false) {
   if (id === 'forms') return VERBS.length;
+  if (id === 'pos') return POS_ITEMS.size;
   if (id === 'change') return TRANSFORMS.reduce((n, c) => n + c.items.length, 0);
   if (id === 'story') return STORIES.reduce((n, s) => n + s.items.length, 0);
   return content.readingOrder(preview).reduce((n, p) => n + content.partWithItems(p).part.items.filter(fits[id]).length, 0);

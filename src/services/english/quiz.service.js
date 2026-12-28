@@ -33,6 +33,7 @@ const writing = require('./write.service');
 const { selectRevision, selectEarlier } = require('./revision.logic');
 const { buildSummary } = require('./summary.logic');
 const games = require('./games.logic');
+const pos = require('./pos.service');
 const { EnglishProgress, EnglishAttempt } = require('../../models');
 
 const TOKEN_PURPOSE = 'english-part-quiz';
@@ -305,6 +306,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
   const score = { total, correct, wrong: counted - correct - skipped, skipped, unsure, percent: counted ? Math.round((correct / counted) * 100) : 0 };
   const graded = { results, score };
   const summarize = (before = new Map(), after = new Map()) => summaryFor(quiz, results, { before, after, preview, now });
+  const before = quiz.game === 'pos' ? await pos.historyBefore(userId, quiz.token) : null;
   const saved = userId ? await attempts.recordPartAttempt(userId, quiz, graded, given, new Date(now), { summarize }) : null;
   const summary = saved?.summary || summarize();
   // Mistakes in a sentence of the student's own (the end of a story) belong to their own rules, not to the question's.
@@ -323,6 +325,7 @@ async function submitQuiz({ quizToken, responses = [] }, { userId = null, previe
     score,
     summary,
     results,
+    ...(before && { pos: pos.report(quiz.items, results, before, now) }),
   };
 }
 

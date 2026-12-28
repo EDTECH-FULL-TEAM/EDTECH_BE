@@ -82,6 +82,7 @@ async function recordPartAttempt(userId, quiz, graded, responses, at = new Date(
         skipped: r.skipped,
         unsure: Boolean(r.unsure),
         given: r.skipped ? null : answerText(byId.get(r.itemId), responses.get(r.itemId)),
+        ...(r.tags && { tags: r.tags }),
       })),
       score: graded.score,
       summary,

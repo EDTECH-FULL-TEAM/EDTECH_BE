@@ -12,6 +12,7 @@ const { normalize, matches } = require('./normalize');
 const { third } = require('./ai/rules');
 const { tilesOf } = require('./derive.logic');
 const { GAMES, OWN_ITEMS } = require('../../../db/english/games');
+const { POS_ITEMS } = require('../../../db/english/games/pos');
 const { READING_ITEMS } = require('../../../db/english/reading');
 
 const GAME_IDS = GAMES.map((g) => g.id);
@@ -20,7 +21,7 @@ const wordsOf = (s) => String(s).trim().split(/\s+/);
 
 /** A question by id with the lesson it belongs to ({ item, part, chapter }); the games' own and the reading passages' have no lesson. */
 function findItem(id) {
-  const own = OWN_ITEMS.get(id) || READING_ITEMS.get(id);
+  const own = OWN_ITEMS.get(id) || POS_ITEMS.get(id) || READING_ITEMS.get(id);
   return own ? { item: own, part: null, chapter: null } : content.itemWithContext(id);
 }
 

@@ -16,6 +16,7 @@ const ItemSchema = new Schema(
     skipped: { type: Boolean, default: false },
     unsure: { type: Boolean, default: false }, // typed answer that may be right: not counted (grading.js)
     given: { type: String, default: null }, // what the student answered, as text (null when skipped)
+    tags: { type: [String], default: undefined }, // Parts of Speech Detective: "right>chosen" for every word asked, e.g. "adv>adj"
   },
   { _id: false },
 );

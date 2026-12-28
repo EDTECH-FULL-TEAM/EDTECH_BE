@@ -15,6 +15,7 @@
  *   forms                            { texts: [V2, V3] }
  *   gap · change                     { text }
  *   free                             { text }  the student's own ending: known mistakes are shown, nothing is counted
+ *   pos_name · pos_tap · pos_label · pos_pair   see pos.grading.js
  * A missing, empty or malformed response counts as skipped (never as an error), so a half-filled quiz still grades.
  */
 
@@ -22,6 +23,7 @@ const crypto = require('node:crypto');
 const { normalize, matches } = require('./normalize');
 const { sameSentence, sameInOtherWords, maybeRight } = require('./loose');
 const { analyzeRules } = require('./ai/rules');
+const pos = require('./pos.grading');
 
 const TYPED = new Set(['fill', 'correct', 'translate', 'build', 'gap', 'change']);
 const WRITTEN = new Set([...TYPED, 'repair', 'forms', 'free']);
@@ -105,6 +107,7 @@ function reveal(item) {
  */
 function gradeItem(item, response) {
   if (!item || typeof item !== 'object') throw new TypeError('gradeItem: item is required');
+  if (pos.isPos(item)) return pos.grade(item, response);
   const r = response && typeof response === 'object' ? response : {};
   const result = { itemId: item.id, concept: item.concept, type: item.type, correct: false, skipped: false };
   const done = (correct, feedback) => ({ ...result, correct, ...(feedback && !correct && { feedback }), reveal: reveal(item) });
@@ -245,6 +248,7 @@ function arrange(item, seed) {
  * Order items get shuffled tiles and build items shuffled words. Options come in the item's order: see arrange().
  */
 function toPublic(item, { rng = Math.random } = {}) {
+  if (pos.isPos(item)) return pos.toPublic(item);
   const pub = { id: item.id, type: item.type, difficulty: item.difficulty, concept: item.concept, prompt: item.prompt };
   if (item.type === 'mcq') pub.options = item.options;
   if (item.type === 'fill' && Array.isArray(item.options)) pub.options = item.options;
@@ -257,6 +261,7 @@ function toPublic(item, { rng = Math.random } = {}) {
 
 /** What the student answered, as plain text for history and the mistake notebook (null when nothing was given). */
 function answerText(item, response) {
+  if (pos.isPos(item)) return pos.answerText(item, response);
   const r = response && typeof response === 'object' ? response : {};
   switch (item.type) {
     case 'mcq':
@@ -279,6 +284,7 @@ function answerText(item, response) {
 
 /** The right answer as plain text. Error items: the wrong segment and its fix ("go → goes"). */
 function rightText(item) {
+  if (pos.isPos(item)) return pos.rightText(item);
   switch (item.type) {
     case 'mcq':
       return item.options[item.answer];

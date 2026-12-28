@@ -16,6 +16,8 @@ const { gradeItem, toPublic, isWritten } = require('../src/services/english/grad
 const { startGame } = require('../src/services/english/games.service');
 const { validateGames } = require('../db/english/games/validate');
 const { GAMES, OWN_ITEMS, STORIES, TRANSFORMS } = require('../db/english/games');
+const { POS_ITEMS } = require('../db/english/games/pos');
+const pos = require('../src/services/english/pos.service');
 
 const bookItems = () => [...content.load().items.values()].map((h) => h.item);
 /** The right answer to a question, as the browser would send it. */
@@ -24,6 +26,10 @@ function solve(item) {
     case 'repair': return { segment: item.wrong, text: item.fix };
     case 'forms': return { texts: item.accept.map((f) => f[0]) };
     case 'order': return { words: item.answer };
+    case 'pos_name': return { label: item.answer };
+    case 'pos_tap': return { picks: item.answers };
+    case 'pos_label': return { labels: item.tokens.map((t) => t.label) };
+    case 'pos_pair': return { labels: item.lines.map((l) => l.label) };
     default: return { text: item.accept[0] };
   }
 }
@@ -195,4 +201,119 @@ test('rounds differ: chains and stories just played wait their turn', async () =
     assert.ok(r.items.length >= 12 && r.items.length <= 30, `${g.id}: ${r.items.length}`);
     assert.equal(new Set(r.items.map((it) => it.id)).size, r.items.length);
   }
+});
+
+// ---- Parts of Speech Detective
+
+const P = (id) => POS_ITEMS.get(id);
+/** A sentence's question by its text, so the tests do not depend on numbers. */
+const ask = (text, rest) => [...POS_ITEMS.values()].find((it) => it.words?.join(' ') === text && it.id.endsWith(rest));
+
+test('pos: the owner\'s own examples are marked as asked', () => {
+  const quickly = ask('Rahul runs very quickly.', '-r2');
+  assert.equal(gradeItem(quickly, { picks: [3] }).correct, true);
+  assert.equal(gradeItem(quickly, { picks: [2] }).correct, false, 'very describes quickly, not runs');
+  assert.equal(gradeItem(quickly, { picks: [2, 3] }).correct, false);
+  const both = ask('Rahul runs very quickly.', '-a-adv');
+  assert.equal(gradeItem(both, { picks: [3, 2] }).correct, true);
+  assert.deepEqual(gradeItem(both, { picks: [3] }).feedback.missed, [2]);
+  const adj = ask('The clever boy and his little sister walked to school.', '-a-adj');
+  assert.equal(gradeItem(adj, { picks: [1, 5] }).correct, true);
+  assert.equal(gradeItem(adj, { picks: [0, 1, 4, 5] }).correct, true, 'the and his are adjectives in many school books');
+  const r = gradeItem(adj, { picks: [1, 5, 7] });
+  assert.deepEqual([r.correct, r.feedback.extra, r.tags.includes('v>adj')], [false, [7], true]);
+});
+
+test('pos: another accepted name is right, an empty answer is skipped, a wrong one explains the difference', () => {
+  const both = [...POS_ITEMS.values()].filter((it) => it.type === 'pos_name' && it.also.length);
+  assert.ok(both.length > 20);
+  for (const it of both) for (const label of it.also) if (it.choices.includes(label)) assert.equal(gradeItem(it, { label }).correct, true, it.id);
+  const it = ask('She sings beautifully.', '-n3');
+  const r = gradeItem(it, { label: 'adj' });
+  assert.deepEqual([r.correct, r.tags, r.feedback.differences[0].pair], [false, ['adv>adj'], 'adj|adv']);
+  assert.deepEqual([gradeItem(it, {}).skipped, gradeItem(it, {}).tags], [true, ['adv>-']]);
+  assert.equal(gradeItem(it, { label: 'gerund' }).skipped, true, 'not one of the choices');
+  const line = ask('He runs fast.', '-b');
+  const l = gradeItem(line, { labels: ['pr', 'v', 'adj'] });
+  assert.deepEqual([l.correct, l.feedback.right, l.feedback.of, l.feedback.ok], [false, 2, 3, [true, true, false]]);
+  assert.equal(gradeItem(line, { labels: ['pr', 'v'] }).correct, false, 'every word is needed');
+  const he = ask('Although he was tired, he finished the work carefully.', '-m4');
+  assert.equal(gradeItem(he, { picks: [1] }).correct && gradeItem(he, { picks: [4] }).correct, true, 'both words are "he"');
+});
+
+test('pos: nothing a student sees before answering gives the answer away', () => {
+  for (const it of POS_ITEMS.values()) {
+    const pub = toPublic(it);
+    if (pub.given) for (const g of pub.given) assert.ok(it.given.includes(g.at));
+    assert.ok(!/"(label|why|answers?|also)":/.test(JSON.stringify({ ...pub, given: undefined })), it.id);
+  }
+});
+
+const seeded = (seed) => () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const round = (options, over = {}) => pos.chooseRound(options, { size: 15, wrong: new Set(), recent: [], profile: pos.profile([], Date.now()), rng: seeded(11), ...over });
+
+test('pos: options are kept, a sentence comes once in a round, and levels rise in length and difficulty', () => {
+  for (const level of [1, 2, 3, 4]) {
+    const r = round({ level });
+    assert.equal(r.items.length, 15);
+    assert.equal(new Set(r.items.map((it) => it.group)).size, 15);
+    assert.ok(r.items.every((it) => it.level === level), `level ${level}`);
+    assert.ok(new Set(r.items.map((it) => it.mode)).size >= 5, 'a mixed round has most kinds');
+  }
+  for (const part of pos.PARTS) {
+    const r = round({ parts: [part] });
+    assert.ok(r.items.length >= 12, `${part}: ${r.items.length}`);
+    for (const it of r.items) assert.ok(it.parts.some((p) => pos.LABELS[p].base === part || ['gerund', 'part'].includes(p)), `${part}: ${it.id}`);
+  }
+  for (const mode of pos.MODES) assert.ok(round({ mode }).items.every((it) => it.mode === mode) && round({ mode }).items.length >= 6, mode);
+  assert.ok(round({ timed: true }).setup.seconds > 300);
+  const length = (level) => { const s = [...POS_ITEMS.values()].filter((it) => it.level === level && it.words); return s.reduce((n, it) => n + it.words.length, 0) / s.length; };
+  assert.ok(length(1) < length(2) && length(2) < length(3) && length(3) < length(4));
+  assert.ok(toPublic(ask('He runs fast.', '-n3')).choices.length === 4 && [...POS_ITEMS.values()].filter((it) => it.level === 4 && it.words).every((it) => !toPublic(it).bn), 'less help later');
+});
+
+const DAY = 24 * 60 * 60 * 1000;
+test('pos: a mix-up comes back in new sentences, a weak part gets more questions, the level follows results', () => {
+  const now = Date.now();
+  const bad = [{ at: new Date(now - DAY), items: [{ id: 'G-P-002-n3', ok: false, tags: ['adv>adj'] }, { id: 'G-P-003-n5', ok: false, tags: ['adv>adj'] }, { id: 'G-P-008-n5', ok: false, tags: ['adv>adj'] }, { id: 'G-P-001-n1', ok: true, tags: ['n>n'] }] }];
+  const p = pos.profile(bad, now);
+  assert.deepEqual([p.weak, p.pairs.get('adv>adj'), p.level], [['adv'], 3, 1]);
+  assert.ok(p.due.includes('adv'));
+  const wrong = new Set(['G-P-002-n3']);
+  const r = round({}, { profile: p, wrong });
+  assert.ok(r.items.some((it) => it.id === 'G-P-002-n3'), 'the same question once more');
+  const about = (x) => x.items.filter((it) => it.parts.includes('adv')).length;
+  assert.ok(about(r) > about(round({})), `${about(r)} against ${about(round({}))}`);
+  assert.ok(r.setup.why.pair >= 1 && r.setup.why.weak >= 1);
+  assert.deepEqual(round({ focus: 'wrong' }, { profile: p, wrong }).items.length, 5, 'one mistake and four like it');
+  const good = [1, 2, 3].map((d) => ({ at: new Date(now - d * DAY), items: Array.from({ length: 12 }, () => ({ id: 'G-P-001-n1', ok: true, tags: ['n>n'] })) }));
+  assert.equal(pos.profile(good, now).level, 2);
+});
+
+test('API: a round of parts of speech is saved like any other, and the report compares with earlier days', async () => {
+  const start = async (body = {}) => (await api('POST', '/games/pos/start', body, 'u9')).body.data;
+  const d = await start({ level: 1 });
+  assert.equal(d.items.length, 15);
+  const target = d.items.find((it) => it.type === 'pos_name');
+  const wrongLabel = target.choices.find((c) => c !== P(target.id).answer && !P(target.id).also.includes(c));
+  const responses = d.items.map((it) => ({ itemId: it.id, response: it.id === target.id ? { label: wrongLabel } : solve(P(it.id)) }));
+  const r = (await api('POST', '/quiz/submit', { quizToken: d.quizToken, responses }, 'u9')).body.data;
+  assert.equal(r.score.correct, 14);
+  assert.deepEqual(r.pos.pairs.map((p) => [p.want, p.got, p.times]), [[P(target.id).answer, wrongLabel, 1]]);
+  assert.equal(r.pos.kept.length, 0);
+  assert.ok(r.pos.lessons.every((l) => l.title.bn));
+  assert.equal((await api('GET', '/mistakes', null, 'u9')).body.data.items[0].itemId, target.id);
+  assert.ok(await models.EnglishConceptState.countDocuments({ user_id: 'u9' }) > 0, 'the course\'s own memory is updated');
+  const me = (await api('GET', '/games/pos/profile', null, 'u9')).body.data;
+  assert.deepEqual([me.rounds, me.wrong], [1, 1]);
+
+  await models.EnglishAttempt.updateMany({ user_id: 'u9' }, { $set: { submitted_at: new Date(Date.now() - 3 * DAY) } });
+  const again = await start({ focus: 'wrong' });
+  assert.ok(again.items.some((it) => it.id === target.id));
+  const second = (await api('POST', '/quiz/submit', { quizToken: again.quizToken, responses: again.items.map((it) => ({ itemId: it.id, response: solve(P(it.id)) })) }, 'u9')).body.data;
+  assert.equal(second.pos.fixed, 1);
+  assert.ok(second.pos.kept.length > 0 && second.pos.kept.every((k) => k.days === 3));
+  assert.equal((await api('GET', '/games/pos/profile', null, 'u9')).body.data.wrong, 0);
+  assert.equal((await api('GET', '/games/pos/profile')).body.data.rounds, 0, 'a guest starts empty');
+  assert.equal((await api('POST', '/games/pos/start', { level: 7 })).status, 400);
 });
