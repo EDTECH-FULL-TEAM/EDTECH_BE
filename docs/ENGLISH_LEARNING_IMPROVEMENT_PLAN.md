@@ -112,6 +112,8 @@
 - [x] **B8-03** 28 Dec 2026: voice (L4-01), three new lessons: was laughed at, was made to / seen to / allowed to, passive back to active
 - [x] **B8-04** 28 Dec 2026: narration (L4-02), two new lessons: indirect back to direct, mixed speech
 - [x] **B8-05** 28 Dec 2026: transformation (L4-03), two new lessons: as soon as / no sooner … than / hardly … when, and lest / so that … not / for fear of
+- [x] **B8-06** 28 Dec 2026: person and number (L0-09-p04), before Agreement
+- [x] **B8-07** 28 Dec 2026: determiners (L1-04-p06): one-slot rule, which noun follows, all / both / half
 - [x] **X-06** 28 Dec 2026: reading page with colour and a photo on every story, 20 more stories (30 in all, 180 questions), and the grammar of each story: what is studied before the start, the sentences marked and explained after it (`reading.more.js`, `reading.grammar.js`, `reading.pictures.json`)
 - [x] **X-07** 28 Dec 2026: right answers in other words are marked right (wrong = incorrect, big = large, time phrase at either end), from a hand-made list with conditions, no AI (`services/english/synonyms.js`). Add a row there when a student meets a new pair.
 
@@ -150,6 +152,7 @@
 - **28 Dec 2026, X-06.** Asked for by the owner. A blind solver matched the key on all 120 new questions; two readers found all 14 planted errors and several real slips in the stories, now fixed. Photos are from Wikimedia Commons under free licences, with credit; none are AI-made. Small copies are kept in `frontend/public/reading/`, because Wikimedia refuses many photos at once.
 - **28 Dec 2026, B8-05.** 49 questions. The blind solver agreed with every choice question; the reader found 5 of 6 planted errors and one rule stated too strictly, now fixed. All readers were AI, not a human teacher.
 - **28 Dec 2026, X-07.** Asked for by the owner. Every swap the list allows in our own sentences (about 1,460) was listed, grouped by word pair and looked over; pairs that failed got conditions. None of the 2,553 known wrong sentences is newly accepted because of the list.
+- **28 Dec 2026, B8-06 and B8-07.** 72 questions (40 written, 32 from the lessons' sentences). The blind solver matched the key on all 71 it was given (one was added after); the reader found all 6 planted errors and several loose rules, now fixed. All readers were AI, not a human teacher. Next: vocabulary links into daily recall.
 <!--LOG-->
 
 ---

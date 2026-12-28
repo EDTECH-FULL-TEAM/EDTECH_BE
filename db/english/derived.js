@@ -12,6 +12,13 @@ const LEAVE_OUT = new Set([
 
 /** Other right answers: id → [sentence]. For word tiles, another order of the same words. */
 const ALSO_RIGHT = {
+  'L0-09-p04-t02': ['Rabi and I are friends.', 'Robi and I are friends.'],
+  'L0-09-p04-t03': ['My sister sings nicely.', 'My sister is a good singer.', 'My sister sings very well.', 'My sister sings beautifully.'],
+  'L0-09-p04-t04': ['Rina and Rabi work here.', 'Rina and Robi work here.'],
+  'L1-04-p06-t02': ['Each shop was closed.', 'All the shops were closed.', 'All shops were closed.', 'Every shop was shut.'],
+  'L1-04-p06-t03': ['Both of his hands are clean.', 'Both her hands are clean.', 'Both of her hands are clean.', 'His hands are both clean.'],
+  'L1-04-p06-t04': ['I do not have a lot of money.', 'I have not got much money.', 'I have not much money.'],
+  'L1-04-p06-t05': ['We waited half an hour.', 'We waited for thirty minutes.', 'We waited thirty minutes.'],
   'L0-03-p01-x04': ['Parking is illegal here.'],
   'L0-03-p02-t01': ['Happiness cannot be bought with money.'],
   'L0-03-p02-x04': ['Drive carefully and slowly.'],

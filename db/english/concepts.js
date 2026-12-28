@@ -57,6 +57,7 @@ const CONCEPTS = Object.freeze([
   k('pronoun.subject_object', 'L0-09', 'I/me, he/him: subject and object forms', 'I/me, he/him: কর্তা ও কর্মের রূপ'),
   k('pronoun.possessive', 'L0-09', 'My/mine: possessive forms', 'My/mine: সম্বন্ধের রূপ'),
   k('pronoun.he_she_it', 'L0-09', 'He, she or it for the Bengali "se"', '"সে"-র জন্য he, she না it'),
+  k('pronoun.person_number', 'L0-09', 'Person and number', 'Person ও number: কে বলছে, কতজন'),
   // L0-10 Prepositions (basic)
   k('prep.place_basic', 'L0-10', 'In, on, under, at for places', 'স্থানের preposition: in, on, under, at'),
   k('prep.time_in_on_at', 'L0-10', 'In, on, at for time', 'সময়ের preposition: in, on, at'),
@@ -92,6 +93,7 @@ const CONCEPTS = Object.freeze([
   k('adj.some_any_each_every', 'L1-04', 'Some / any, each / every', 'Some / any, each / every-এর ব্যবহার'),
   k('adj.ed_ing', 'L1-04', '-ed and -ing adjectives (bored / boring)', '-ed ও -ing বিশেষণ (bored / boring)'),
   k('adj.vs_adverb', 'L1-04', 'Adjective or adverb', 'বিশেষণ না ক্রিয়া-বিশেষণ'),
+  k('adj.determiners', 'L1-04', 'Determiners: a, the, my, this, each, many, much, both', 'Determiner: বিশেষ্যের আগের ছোট শব্দ'),
   // L1-05 Adverb
   k('adv.forming_ly', 'L1-05', 'Forming adverbs with -ly', '-ly দিয়ে ক্রিয়া-বিশেষণ তৈরি'),
   k('adv.manner_place_time', 'L1-05', 'Manner, place and time: order', 'ধরন, স্থান ও সময়ের ক্রিয়া-বিশেষণ ও ক্রম'),

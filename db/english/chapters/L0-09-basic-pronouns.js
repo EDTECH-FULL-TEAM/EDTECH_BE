@@ -24,8 +24,8 @@ module.exports = {
   status: 'PUBLISHED',
   review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
-    bn: 'বাংলার "সে / তিনি" ইংরেজিতে he, she না it; কর্তা আর কর্মের রূপ (I / me, he / him, they / them); আর সম্বন্ধের রূপ (my / mine, your / yours)।',
-    en: 'He, she or it for the Bengali "se"; subject and object forms; possessive forms.',
+    bn: 'বাংলার "সে / তিনি" ইংরেজিতে he, she না it; কর্তা আর কর্মের রূপ (I / me, he / him, they / them); সম্বন্ধের রূপ (my / mine, your / yours); আর person ও number: কে বলছে, কতজন।',
+    en: 'He, she or it for the Bengali "se"; subject and object forms; possessive forms; person and number.',
   },
   prerequisites: ['L0-08'],
   parts: [
@@ -278,6 +278,109 @@ My parents are teachers. **They** live in Howrah. The books are old. **They** ar
         q('correct', 2, 'pronoun.possessive', { prompt: { en: 'The book is your\'s.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['The book is yours.'] }, '**yours** নিজেই "তোমার" বোঝায়, এতে অ্যাপস্ট্রফি (\') বসে না। যেমন: The blue cup is ours. (নীল কাপটা আমাদের।)'),
         q('translate', 1, 'pronoun.possessive', { prompt: { bn: 'এটা আমার বই।' }, accept: ['This is my book.', 'It is my book.'] }, 'ঠিক পরে **book** আছে, তাই "আমার" হলো **my**, mine নয়। যেমন: That is my house. (ওটা আমার বাড়ি।)'),
         q('translate', 3, 'pronoun.possessive', { prompt: { bn: 'বইটা আমার।' }, accept: ['The book is mine.', 'This book is mine.'] }, 'বাক্যের শেষে "আমার" একা আছে, পরে কোনো জিনিসের নাম নেই, তাই **mine**। যেমন: This chair is mine. (চেয়ারটা আমার।)'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 4
+    part(4, {
+      title: { en: 'Person and number: who is speaking, and how many', bn: 'Person ও number: কে বলছে, আর কতজন' },
+      minutes: 12,
+      concepts: ['pronoun.person_number'],
+      learn: 'প্রত্যেক কর্তার দুটো পরিচয়: **person** (যে বলছে, যাকে বলছে, না যার কথা বলছে) আর **number** (একজন, না অনেক)। এই পাঠে যেকোনো কর্তা দেখে তার person আর number চিনতে শিখব। ক্রিয়ার ঠিক রূপ বাছতে এই দুটো পরিচয় লাগে।',
+      why: 'বাংলায় একজন হোক বা অনেক, ক্রিয়া একই থাকে: ছেলেটা যায়, ছেলেরা যায়। ইংরেজিতে **person**-এর সঙ্গে **number**-ও দেখতে হয়: the boy goes, the boys go। তাই কর্তাকে ঠিক চিনতে না পারলে **"Rina and I am"** বা **"My brother go"**-র মতো ভুল হয়। পরীক্ষার ভুল-ধরার প্রশ্নে এই ভুল খুব পরিচিত।',
+      concept: `ভাবো, তুমি বন্ধুর সঙ্গে কথা বলছ।
+
+- যে **বলছে**, সে নিজে: **I**, আর দলে থাকলে **we**। এটা **first person**।
+- যাকে **বলছে**: **you**। এটা **second person**।
+- যার **কথা** বলছে: **he, she, it, they**। এটা **third person**।
+
+মানুষ বা জিনিসের নামও (Rina, my father, the bus) third person, কারণ আমরা তাদের **কথা বলছি**।`,
+      explain: `**পুরো টেবিল:**
+
+| Person | একজন (singular) | অনেক (plural) |
+|---|---|---|
+| First (যে বলছে) | **I** (আমি) | **we** (আমরা) |
+| Second (যাকে বলছে) | **you** (তুমি, আপনি, তুই) | **you** (তোমরা, আপনারা) |
+| Third (যার কথা) | **he, she, it**, Rina, the bus | **they**, the boys, Rina and Ravi |
+
+**১. you একটাই শব্দ।** তুই, তুমি, আপনি, তোমরা, আপনারা: সবার জন্য **you**। একজন হলেও you-র সঙ্গে is নয়, **are** বসে: You **are** my friend.
+
+**২. নাম থাকলে সর্বনাম বসিয়ে দেখো।** My father → **he**। The bus → **it**। The boys → **they**। তখন person আর number সঙ্গে সঙ্গে বোঝা যায়।
+
+**৩. and দিয়ে দুজন জুড়লে:**
+
+| কর্তা | ভেতরে কে আছে | সর্বনাম |
+|---|---|---|
+| Rina and **I** | আমি আছি | **we** |
+| **You** and Ravi | তুমি আছ, আমি নেই | **you** |
+| Rina and Ravi | আমি-তুমি কেউ নেই | **they** |
+
+**৪. কেন এটা এত দরকারি?** বর্তমান কালের সাধারণ বাক্যে শুধু **third person singular** (he, she, it বা একজনের নাম) হলে ক্রিয়ার শেষে **-s / -es** বসে: I play, you play, they play, কিন্তু she play**s**।
+
+**be ক্রিয়া (বর্তমান কাল):** I **am**; he, she, it **is**; we, you, they **are**।
+
+**ভদ্রতার ক্রম:** একসঙ্গে বললে নিজেকে শেষে রাখো: **You, Ravi and I**; I and Ravi নয়, **Ravi and I**।`,
+      rules: [
+        { formula: 'speaker = first · listener = second · everyone else = third', note: 'যে বলছে first, যাকে বলছে second, বাকি সব third person।' },
+        { formula: '… and I = we · you and Ravi = you · Rina and Ravi = they', note: 'ভেতরে "আমি" থাকলে we; "আমি" নেই কিন্তু "তুমি" আছে, তাহলে you; নইলে they।' },
+        { formula: 'he / she / it / one name + verb-s', note: 'বর্তমান কালের সাধারণ হ্যাঁ-বাচক বাক্যে শুধু third person singular-এ ক্রিয়ার শেষে -s বা -es।' },
+      ],
+      examples: [
+        ex('আমি এক গ্রামে থাকি।', 'I live in a village.', 'I: first person, একজন। ক্রিয়ায় -s নেই।'),
+        ex('আমরা রোজ ক্রিকেট খেলি।', 'We play cricket every day.', 'We: first person, অনেক।'),
+        ex('তুমি আমার সবচেয়ে ভালো বন্ধু।', 'You are my best friend.', 'you একজন হলেও are।'),
+        ex('রিনা আর আমি একই ক্লাসে আছি।', 'Rina and I are in the same class.', 'ভেতরে I আছে, তাই we-র মতো: are।'),
+        ex('আমার বাবা মাছ বিক্রি করেন।', 'My father sells fish.', 'My father = he, তাই sell-এর শেষে -s।'),
+        ex('ছেলেগুলো মাঠে আছে।', 'The boys are in the field.', 'The boys = they, তাই are।'),
+        ex('বাসটা দেরি করেছে।', 'The bus is late.', 'The bus = it, তাই is।'),
+      ],
+      translate: [
+        { bn: 'আপনারা আমাদের অতিথি।', en: 'You are our guests.', note: '"আপনারা" মানেও you; অনেকজন, তাই guests।' },
+        { bn: 'রবি আর আমি বন্ধু।', en: 'Ravi and I are friends.', note: 'Ravi and I = we, তাই are।' },
+        { bn: 'আমার বোন ভালো গান গায়।', en: 'My sister sings well.', note: 'My sister = she, তাই sings।' },
+        { bn: 'রিনা আর রবি এখানে কাজ করে।', en: 'Rina and Ravi work here.', note: 'Rina and Ravi = they, তাই work-এ -s নেই।' },
+        { bn: 'আমরা প্রস্তুত।', en: 'We are ready.' },
+      ],
+      rightWrong: [
+        { wrong: 'Rina and I am sisters.', right: 'Rina and I are sisters.', why: 'Rina and I = we, আর we-র সঙ্গে are।' },
+        { wrong: 'You is late today.', right: 'You are late today.', why: 'you একজন হলেও তার সঙ্গে are বসে।' },
+        { wrong: 'My brother play football.', right: 'My brother plays football.', why: 'My brother = he, তাই ক্রিয়ার শেষে -s।' },
+        { wrong: 'My parents lives in Malda.', right: 'My parents live in Malda.', why: 'My parents = they, তাই ক্রিয়ায় -s বসে না।' },
+      ],
+      mistakes: [
+        { title: '"… and I"-এর পরে am', body: 'কাছে I দেখে am বসানো হয়: **"Ravi and I am"**। কর্তা কিন্তু দুজন মিলে, মানে **we**। তাই **Ravi and I are**।' },
+        { title: 'নামের পরে -s ভুলে যাওয়া', body: '**he / she** দেখলে -s মনে থাকে, কিন্তু নাম দেখলে ভুলে যাই: **"My uncle drive a bus"**। নামের জায়গায় he বসিয়ে দেখো: he drives, তাই **My uncle drives a bus**।' },
+        { title: 'plural বিশেষ্যের পরে ক্রিয়াতেও -s', body: '**"The boys plays"** ভুল। boys-এর -s মানে অনেক ছেলে, আর অনেক হলে ক্রিয়ায় -s বসে না: **The boys play**।' },
+      ],
+      realLife: 'নিজের পরিচয়ে: **"My father is a farmer. My mother and I run a small shop."** ফোনে: **"Are you ready? We are at the bus stop."** ইন্টারভিউয়ে দলের কথা বলতে: **"My friends and I started a library."**',
+      revision: [
+        'First person: I, we। Second person: you। Third person: he, she, it, they আর সব নাম।',
+        'তুই, তুমি, আপনি, তোমরা, আপনারা: সবই you, আর you-র সঙ্গে is নয়, are।',
+        'ভেতরে I থাকলে we; I নেই, you আছে, তাহলে you; শুধু দুটো নাম হলে they।',
+        'বর্তমান কালের সাধারণ বাক্যে শুধু he, she, it বা একজনের নামের পরে ক্রিয়ায় -s / -es।',
+        'কর্তা চিনতে নামের জায়গায় he, she, it বা they বসিয়ে দেখো।',
+      ],
+      items: [
+        q('mcq', 1, 'pronoun.person_number', { prompt: { bn: 'যে কথা বলছে সে নিজে: কোন সর্বনাম?' }, options: ['I', 'you', 'he'], answer: 0, whyWrong: [null, 'you হলো যাকে বলা হচ্ছে।', 'he হলো যার কথা বলা হচ্ছে।'] }, 'যে বলছে সে নিজের জন্য **I** বলে; এটাই first person। যেমন: I am a student. (আমি একজন ছাত্র।)'),
+        q('mcq', 1, 'pronoun.person_number', { prompt: { bn: '"আপনারা" বোঝাতে ইংরেজিতে কোন শব্দ?' }, options: ['they', 'we', 'you'], answer: 2, whyWrong: ['they মানে "তারা / তাঁরা"।', 'we মানে "আমরা"।', null] }, 'যাদের সঙ্গে কথা বলছি তারা second person, আর তার একটাই শব্দ: **you**। যেমন: You are welcome here. (আপনারা এখানে স্বাগত।)'),
+        q('mcq', 1, 'pronoun.person_number', { prompt: { bn: '"my father" কোন person?' }, options: ['first person', 'second person', 'third person'], answer: 2, whyWrong: ['my আছে বলে first person নয়; কথাটা বাবাকে নিয়ে।', 'বাবাকে বলছি না, বাবার কথা বলছি।', null] }, 'বাবার **কথা** বলা হচ্ছে, তাই third person; my father-এর জায়গায় **he** বসানো যায়। যেমন: My father is a driver. He is a driver.'),
+        q('mcq', 2, 'pronoun.person_number', { prompt: { en: 'Rina and I', bn: 'এর জায়গায় কোন সর্বনাম বসবে?' }, options: ['they', 'we', 'you'], answer: 1, whyWrong: ['ভেতরে "আমি" আছি, তাই they নয়।', null, 'ভেতরে "তুমি" নেই।'] }, 'দুজনের মধ্যে "আমি" আছি, তাই "আমরা" মানে **we**। যেমন: Rina and I are cousins. We are cousins.'),
+        q('mcq', 2, 'pronoun.person_number', { prompt: { en: 'You and Ravi', bn: 'এর জায়গায় কোন সর্বনাম বসবে?' }, options: ['you', 'they', 'we'], answer: 0, whyWrong: [null, 'ভেতরে "তুমি" আছ, তাই they নয়।', 'ভেতরে "আমি" নেই, তাই we নয়।'] }, 'তুমি আর রবি মিলে "তোমরা", আর তার ইংরেজি **you**। যেমন: You and Ravi are late. (তুমি আর রবি দেরি করেছ।)'),
+        q('mcq', 2, 'pronoun.person_number', { prompt: { bn: 'কোনটি third person singular?' }, options: ['the boys', 'the bus', 'we'], answer: 1, whyWrong: ['the boys অনেকজন, তাই plural।', null, 'we মানে "আমরা", তাই first person।'] }, 'একটা বাসের কথা বলা হচ্ছে, তার জায়গায় **it** বসে, তাই third person singular। যেমন: The bus is full. (বাসটা ভর্তি।)'),
+        q('mcq', 2, 'pronoun.person_number', { prompt: { en: 'My mother ___ rice every day.', bn: 'ঠিকটা বাছো।' }, options: ['cook', 'cooks', 'are cook'], answer: 1, whyWrong: ['My mother = she, তাই -s লাগবে।', null, 'are আর cook এভাবে পাশাপাশি বসে না।'] }, 'My mother মানে **she**, একজন, তাই cook-এর শেষে -s: **cooks**। যেমন: My sister reads at night.'),
+        q('mcq', 3, 'pronoun.person_number', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['My friend and I am ready.', 'My friend and I is ready.', 'My friend and I are ready.'], answer: 2, whyWrong: ['কর্তা শুধু I নয়, দুজন মিলে we।', 'is একজনের জন্য।', null] }, 'My friend and I মানে **we**, আর we-র সঙ্গে **are**। যেমন: My brother and I are at home.'),
+        q('mcq', 3, 'pronoun.person_number', { prompt: { bn: 'ভদ্র ক্রমে কোনটি লেখা ভালো?' }, options: ['I and Ravi are friends.', 'Ravi and I are friends.', 'Ravi and me are friends.'], answer: 1, whyWrong: ['নিজেকে শেষে রাখাই ভদ্র রীতি।', null, 'কর্তার জায়গায় me বসে না, I বসে।'] }, 'একসঙ্গে বললে অন্যের নাম আগে, **I** শেষে। কর্তা, তাই me নয়। যেমন: My wife and I live here.'),
+        q('fill', 1, 'pronoun.person_number', { prompt: { en: 'You ___ a good player.', bn: 'একজনকে বলা হচ্ছে: is না are?' }, accept: ['are'], options: ['are', 'is'] }, 'একজনকে বললেও **you**-র সঙ্গে is বসে না, **are** বসে। যেমন: You are very kind. (তুমি খুব দয়ালু।)'),
+        q('fill', 2, 'pronoun.person_number', { prompt: { en: 'The shops ___ at nine. (open)', bn: 'দোকানগুলো নটায় খোলে।' }, accept: ['open'], options: ['open', 'opens'] }, 'The shops মানে **they**, অনেক, তাই ক্রিয়ায় -s বসে না: **open**। যেমন: The buses stop here.'),
+        q('fill', 2, 'pronoun.person_number', { prompt: { en: 'This shop ___ at nine. (open)', bn: 'এই দোকানটা নটায় খোলে।' }, accept: ['opens'], options: ['open', 'opens'] }, 'This shop মানে **it**, একটাই, তাই ক্রিয়ার শেষে -s: **opens**। যেমন: The bus stops here.'),
+        q('fill', 3, 'pronoun.person_number', { prompt: { en: 'Anita and I are tired. ___ need some rest.', bn: 'সর্বনাম লেখো।' }, accept: ['We'] }, 'Anita and I-এর মধ্যে "আমি" আছি, তাই পরের বাক্যে **We**। যেমন: My father and I are hungry. We want food.'),
+        q('fill', 3, 'pronoun.person_number', { prompt: { en: 'Anita and Ravi are tired. ___ need some rest.', bn: 'সর্বনাম লেখো।' }, accept: ['They'] }, 'দুজনের কেউই "আমি" বা "তুমি" নয়, তাই **They**। যেমন: Rina and Salma are sisters. They live in Malda.'),
+        q('error', 2, 'pronoun.person_number', { prompt: TAP, segments: ['My brother and I', 'am', 'in the same school.'], wrong: 1, fix: 'are' }, 'My brother and I মানে **we**, তাই am নয়, **are**। যেমন: My cousin and I are the same age.'),
+        q('error', 2, 'pronoun.person_number', { prompt: TAP, segments: ['My uncle', 'drive a bus', 'in Kolkata.'], wrong: 1, fix: 'drives a bus' }, 'My uncle মানে **he**, একজন, তাই drive-এর শেষে -s: **drives**। যেমন: My uncle works in a bank.'),
+        q('error', 3, 'pronoun.person_number', { prompt: TAP, segments: ['The children', 'plays', 'in the park every evening.'], wrong: 1, fix: 'play' }, 'children অনেকজন, মানে **they**, তাই ক্রিয়ায় -s বসে না: **play**। যেমন: The women work in the field.'),
+        q('correct', 2, 'pronoun.person_number', { prompt: { en: 'You and Ravi is late.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['You and Ravi are late.'] }, 'You and Ravi মানে "তোমরা", অর্থাৎ you, তাই **are**। যেমন: You and your brother are welcome.'),
+        q('correct', 3, 'pronoun.person_number', { prompt: { en: 'My parents works in a tea garden.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['My parents work in a tea garden.'] }, 'My parents মানে **they**, দুজন, তাই work-এর শেষে -s বসে না। যেমন: My parents live in the village.'),
+        q('translate', 2, 'pronoun.person_number', { prompt: { bn: 'আমার বাবা আর আমি এই দোকানে কাজ করি।' }, accept: ['My father and I work in this shop.', 'My father and I work at this shop.'] }, 'My father and I মানে **we**, তাই works নয়, **work**। যেমন: My sister and I study here.'),
       ],
     }),
   ],

@@ -24,8 +24,8 @@ module.exports = {
   status: 'PUBLISHED',
   review: { by: 'owner', at: '2026-12-17', notes: 'Published on owner instruction; line-by-line review still pending.' },
   summary: {
-    bn: 'বিশেষণ বাক্যে কোথায় বসে আর তার প্রকারভেদ, একাধিক বিশেষণের ক্রম, some / any আর each / every, bored আর boring-এর তফাত, আর বিশেষণ না ক্রিয়া-বিশেষণ — কীভাবে বাছবে।',
-    en: 'Position and kinds of adjectives, order of adjectives, some/any and each/every, -ed vs -ing, adjective or adverb.',
+    bn: 'বিশেষণ বাক্যে কোথায় বসে আর তার প্রকারভেদ, একাধিক বিশেষণের ক্রম, some / any আর each / every, bored আর boring-এর তফাত, বিশেষণ না ক্রিয়া-বিশেষণ, কীভাবে বাছবে; আর determiner: বিশেষ্যের আগের ছোট শব্দ।',
+    en: 'Position and kinds of adjectives, order of adjectives, some/any and each/every, -ed vs -ing, adjective or adverb, determiners.',
   },
   prerequisites: ['L1-03'],
   parts: [
@@ -486,6 +486,121 @@ some / any দুটোই গোনা যায় (বহুবচন) আর
         q('error', 3, 'adj.vs_adverb', { prompt: TAP, segments: ['He works', 'hardly', 'to support his family.'], wrong: 1, fix: 'hard' }, 'পরিশ্রম করে বোঝাতে **hard**; hardly মানে \'প্রায় করেই না\', তাতে অর্থ উল্টে যায়। যেমন: She studies hard for her family.'),
         q('correct', 2, 'adj.vs_adverb', { prompt: { en: 'He speaks English fluent.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['He speaks English fluently.', 'He speaks fluent English.'] }, 'speaks ক্রিয়া কীভাবে হচ্ছে বলতে **fluently** লাগে; অথবা English-এর আগে বিশেষণ বসিয়ে fluent English। যেমন: She sings sweetly.'),
         q('translate', 2, 'adj.vs_adverb', { prompt: { bn: 'সে খুব দ্রুত উত্তর দিল।' }, accept: ['He replied very quickly.', 'She replied very quickly.', 'He answered very quickly.', 'She answered very quickly.'] }, 'কীভাবে উত্তর দিল সেটা বলছে, তাই quick নয়, **quickly**; \'খুব\' বোঝাতে তার আগে very। যেমন: He ran very quickly.'),
+      ],
+    }),
+
+    // ------------------------------------------------------------------------------------------------ Part 6
+    part(6, {
+      title: { en: 'Determiners: the small word before a noun', bn: 'Determiner: বিশেষ্যের আগের ছোট শব্দ' },
+      minutes: 14,
+      concepts: ['adj.determiners'],
+      learn: '**a, the, my, this, each, many, much, both**: এই ছোট শব্দগুলো তুমি আলাদা আলাদা পাঠে শিখেছ। এরা সবাই এক পরিবারের: **determiner**। এরা বিশেষ্যের আগে বসে বলে দেয় কোনটা, কার, বা কতটা। এই পাঠে দুটো জিনিস শিখব: কোন determiner-এর পরে কেমন বিশেষ্য, আর কোন দুটো একসঙ্গে বসে না।',
+      why: '**"the my book"**, **"a my friend"**, **"this kind of books"**, **"much people"**: প্রত্যেকটা ভুলের কারণ একটাই, determiner বাছাই। ভুল-ধরা আর শূন্যস্থান পূরণের প্রশ্নে এই ছোট শব্দগুলোই বেশি ফাঁদ পাতে। কয়েকটা নিয়ম জানা থাকলে অনেকগুলো আলাদা নিয়ম মনে রাখতে হয় না।',
+      concept: `ভাবো, বিশেষ্যের আগে একটাই **চেয়ার** আছে। সেই চেয়ারে বসতে পারে a, the, my, this, each-এর মতো **একজনই**।
+
+- **my** book ✓
+- **the** book ✓
+- **the my** book ✗ (দুজন এক চেয়ারে)
+
+বাংলায় "আমার এই বইটা" বলা যায়, তাই ইংরেজিতেও "my this book" বলতে ইচ্ছে করে। ইংরেজিতে সেটা হয় না; বলা যায় **this book of mine**, বা শুধু **my book**।`,
+      explain: `**নিয়ম ১: এক চেয়ারে একজন।** এদের থেকে একটাই নাও:
+
+| দল | শব্দ |
+|---|---|
+| Article | a, an, the |
+| সম্বন্ধ | my, your, his, her, its, our, their, Rina's |
+| নির্দেশ | this, that, these, those |
+| প্রত্যেক / কোনো | each, every, either, neither, some, any, no |
+
+✗ the my pen, a this boy, the every student
+
+"আমার এক বন্ধু" বলতে: **a friend of mine** অথবা **one of my friends**।
+
+**নিয়ম ২: determiner দেখে বিশেষ্য।**
+
+| পরে কী বসে | determiner | উদাহরণ |
+|---|---|---|
+| একটা জিনিস | a, an, this, that, each, every, either, neither, another | **every** child, **another** cup |
+| অনেক জিনিস | these, those, many, few, a few, several, both | **these** shoes, **both** hands |
+| গোনা যায় না | much, little, a little | **much** time, **a little** salt |
+| একটা, অনেক, বা না-গোনা, সব চলে | the, my, your, his, no | **the** cup, **the** cups, **the** water |
+| অনেক বা না-গোনা | some, any, all, enough, a lot of | **some** books, **some** rice |
+
+"যেকোনো একটা" অর্থে **any**-র পরে একবচনও বসে: Take **any** book.
+
+**this, that** না-গোনা জিনিসের আগেও বসে: this water, that money।
+
+**নিয়ম ৩: all, both, half বসে চেয়ারের আগে।**
+- **all my** friends ✓
+- **both the** brothers ✓
+- **half an** hour ✓
+
+সংখ্যা বসে চেয়ারের **পরে**: **my two** sisters, **the first** bus।
+
+**দুটোর মধ্যে:** both = দুটোই (both boys **are**), either = দুটোর যেকোনো একটা, neither = দুটোর কোনোটাই না। either আর neither-এর পরে একবচন: **Neither** answer **is** right। তবে side, end-এর মতো শব্দে either মানে "দু-দিকেই": trees on **either side** of the road।
+
+**kind-এর ফাঁদ:** this **kind** of book, these **kinds** of books। this আর kinds, বা these আর kind, একসঙ্গে লিখো না।`,
+      rules: [
+        { formula: 'one of: a / the / my / this / each + noun', note: 'এই দলের একটাই বসে: the my book নয়।' },
+        { formula: 'each, every, another, either, neither + ONE · many, few, several, both, these + MANY · much, little + uncountable', note: 'determiner দেখে পরের বিশেষ্য একবচন, বহুবচন, না গোনা যায় না, সেটা ঠিক করো।' },
+        { formula: 'all / both / half + the / my + noun', note: 'এই তিনটে শব্দ the বা my-এর আগে বসে, পরে নয়: all my friends।' },
+      ],
+      examples: [
+        ex('আমার সব বন্ধু এসেছিল।', 'All my friends came.', 'all বসে my-এর আগে।'),
+        ex('আমার দুই বোন আছে।', 'I have two sisters.', 'সংখ্যার পরে বহুবচন।'),
+        ex('আমাকে আরেকটা কাপ দাও।', 'Give me another cup.', 'another-এর পরে একটা জিনিস।'),
+        ex('এই জুতোগুলো নতুন।', 'These shoes are new.', 'অনেক জিনিস, তাই these।'),
+        ex('দুই ভাই-ই পুলিশ।', 'Both brothers are policemen.', 'both-এর পরে বহুবচন।'),
+        ex('দুটো উত্তরের কোনোটাই ঠিক নয়।', 'Neither answer is right.', 'neither-এর পরে একবচন আর is।'),
+        ex('আমাদের হাতে বেশি সময় নেই।', 'We do not have much time.', 'time গোনা যায় না, তাই much।'),
+      ],
+      translate: [
+        { bn: 'ওই ছেলেগুলো আমার ছাত্র।', en: 'Those boys are my students.', note: 'অনেকজন, তাই those।' },
+        { bn: 'প্রত্যেক দোকান বন্ধ ছিল।', en: 'Every shop was closed.', note: 'every-র পরে একবচন আর was।' },
+        { bn: 'তার দুই হাতই পরিষ্কার।', en: 'Both his hands are clean.', note: 'both বসে his-এর আগে।' },
+        { bn: 'আমার বেশি টাকা নেই।', en: 'I do not have much money.', note: 'money গোনা যায় না, তাই much।' },
+        { bn: 'আমরা আধ ঘণ্টা অপেক্ষা করলাম।', en: 'We waited for half an hour.', note: 'half বসে an-এর আগে।' },
+      ],
+      rightWrong: [
+        { wrong: 'This is the my book.', right: 'This is my book.', why: 'the আর my একসঙ্গে বসে না।' },
+        { wrong: 'He is a my friend.', right: 'He is a friend of mine.', why: 'a আর my একসঙ্গে বসে না; a friend of mine বলো।' },
+        { wrong: 'There were much people at the fair.', right: 'There were many people at the fair.', why: 'people গোনা যায়, তাই many।' },
+        { wrong: 'Neither roads are safe.', right: 'Neither road is safe.', why: 'neither-এর পরে একবচন বিশেষ্য আর একবচন ক্রিয়া।' },
+      ],
+      mistakes: [
+        { title: 'the আর my একসঙ্গে', body: '"আমার বইটা" বলতে গিয়ে **"the my book"** লেখা হয়, কারণ "-টা" মানে the মনে হয়। **my** নিজেই বলে দেয় কোন বই, তাই শুধু **my book**।' },
+        { title: 'another-এর পরে বহুবচন', body: '**another** মানে "আরেকটা", তাই পরে একটা জিনিস: another **pen**। "অন্য কলমগুলো" হলে **the other pens**।' },
+        { title: 'kind-এর আগে this না these', body: 'এক ধরনের বই হলে **this kind of book**; অনেক ধরনের হলে **these kinds of books**। kind-এ -s আছে কি না দেখে this বা these বাছো।' },
+      ],
+      realLife: 'দোকানে: **"Both these shirts are too small. Please show me another one."** দরখাস্তে: **"Some of my documents are enclosed."** নোটিসে: **"Every candidate must bring two photographs."**',
+      revision: [
+        'a, the, my, this, each: বিশেষ্যের আগে এদের একটাই বসে।',
+        'each, every, another, either, neither-এর পরে একবচন।',
+        'many, few, several, both, these, those-এর পরে বহুবচন; much, little-এর পরে গোনা যায় না এমন জিনিস।',
+        'all, both, half বসে the বা my-এর আগে; সংখ্যা বসে পরে: my two sisters।',
+        'আমার এক বন্ধু = a friend of mine বা one of my friends।',
+      ],
+      items: [
+        q('mcq', 1, 'adj.determiners', { prompt: { en: 'This is ___ pen.', bn: '"এটা আমার কলম।" ঠিকটা বাছো।' }, options: ['the my', 'my', 'my the'], answer: 1, whyWrong: ['the আর my একসঙ্গে বসে না।', null, 'my আর the একসঙ্গে বসে না।'] }, '**my** একাই বলে দেয় কোন কলম, তাই তার সঙ্গে the লাগে না। যেমন: This is our house. (এটা আমাদের বাড়ি।)'),
+        q('mcq', 1, 'adj.determiners', { prompt: { en: '___ shoes are dirty.', bn: 'ঠিকটা বাছো।' }, options: ['This', 'Every', 'These'], answer: 2, whyWrong: ['this একটা জিনিসের জন্য।', 'every-র পরে একবচন লাগে।', null] }, 'shoes অনেকগুলো, তাই কাছের অনেক জিনিস বোঝাতে **These**। যেমন: These books are heavy. (এই বইগুলো ভারী।)'),
+        q('mcq', 1, 'adj.determiners', { prompt: { en: 'Please give me another ___.', bn: 'ঠিকটা বাছো।' }, options: ['chair', 'chairs', 'furniture'], answer: 0, whyWrong: [null, 'another মানে "আরেকটা", তাই পরে বহুবচন বসে না।', 'furniture গোনা যায় না, তাই আগে another বসে না।'] }, '**another** মানে আরেকটা, তাই পরে একটাই জিনিস: chair। যেমন: I need another bag. (আমার আরেকটা ব্যাগ লাগবে।)'),
+        q('mcq', 2, 'adj.determiners', { prompt: { en: '___ friends live in Asansol.', bn: '"আমার সব বন্ধু আসানসোলে থাকে।"' }, options: ['My all', 'All my', 'The all my'], answer: 1, whyWrong: ['all বসে my-এর আগে, পরে নয়।', null, 'the আর my একসঙ্গে বসে না।'] }, '**all** বসে my বা the-এর আগে, তাই **All my** friends। যেমন: All my books are here. (আমার সব বই এখানে।)'),
+        q('mcq', 2, 'adj.determiners', { prompt: { en: 'There is not ___ water in the well.', bn: 'ঠিকটা বাছো।' }, options: ['many', 'few', 'much'], answer: 2, whyWrong: ['many গোনা যায় এমন জিনিসের জন্য।', 'few গোনা যায় এমন জিনিসের জন্য।', null] }, 'water গোনা যায় না, তাই "বেশি জল নেই" বলতে **much**। যেমন: There is not much rice. (বেশি চাল নেই।)'),
+        q('mcq', 2, 'adj.determiners', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['Both brother is a teacher.', 'Both brothers is teachers.', 'Both brothers are teachers.'], answer: 2, whyWrong: ['both-এর পরে বহুবচন লাগে।', 'দুজন, তাই are।', null] }, '**both** মানে দুজনই, তাই brothers আর **are**। যেমন: Both doors are open. (দুটো দরজাই খোলা।)'),
+        q('mcq', 3, 'adj.determiners', { prompt: { bn: '"সে আমার এক বন্ধু।" কোনটি ঠিক?' }, options: ['She is a my friend.', 'She is a friend of mine.', 'She is my a friend.'], answer: 1, whyWrong: ['a আর my একসঙ্গে বসে না।', null, 'my আর a একসঙ্গে বসে না।'] }, 'a আর my এক জায়গায় বসতে পারে না, তাই my-এর কাজ করে **of mine**। যেমন: He is a cousin of mine.'),
+        q('mcq', 3, 'adj.determiners', { prompt: { bn: 'কোন বাক্যটি ঠিক?' }, options: ['Neither road are safe.', 'Neither road is safe.', 'Neither roads is safe.'], answer: 1, whyWrong: ['neither road-এর পরে is।', null, 'neither-এর পরে একবচন বিশেষ্য।'] }, '**Neither** মানে দুটোর একটাও নয়; পরে একবচন **road** আর একবচন **is**। যেমন: Neither shop is open.'),
+        q('mcq', 3, 'adj.determiners', { prompt: { en: 'I do not like ___ of film.', bn: 'ঠিকটা বাছো।' }, options: ['these kind', 'this kind', 'this kinds'], answer: 1, whyWrong: ['these-এর পরে kinds লাগে।', null, 'this-এর পরে kind, -s নেই।'] }, 'এক ধরনের সিনেমার কথা, তাই **this kind** of film; দুটোই একবচন। যেমন: I like this kind of story.'),
+        q('fill', 1, 'adj.determiners', { prompt: { en: '___ student must bring a pen.', bn: 'Every না All?' }, accept: ['Every'], options: ['Every', 'All'] }, 'পরে student একবচন, তাই **Every**; All হলে students লাগত। যেমন: Every house has a tree. (প্রত্যেক বাড়িতে একটা গাছ আছে।)'),
+        q('fill', 2, 'adj.determiners', { prompt: { en: 'How ___ sugar do you want?', bn: 'many না much?' }, accept: ['much'], options: ['much', 'many'] }, 'sugar গোনা যায় না, তাই পরিমাণ জানতে **How much**। যেমন: How much milk do you need? (কতটা দুধ লাগবে?)'),
+        q('fill', 2, 'adj.determiners', { prompt: { en: 'How ___ eggs do you want?', bn: 'many না much?' }, accept: ['many'], options: ['much', 'many'] }, 'eggs গোনা যায়, তাই সংখ্যা জানতে **How many**। যেমন: How many chairs do we need? (কটা চেয়ার লাগবে?)'),
+        q('fill', 3, 'adj.determiners', { prompt: { en: 'There are trees on ___ side of the road, left and right.', bn: '"রাস্তার দু-পাশেই গাছ।" both না either?' }, accept: ['either'], options: ['either', 'both'] }, 'পরে side একবচন, তাই **either** side; both হলে লিখতে হত both sides। যেমন: There are shops on either side.'),
+        q('error', 1, 'adj.determiners', { prompt: TAP, segments: ['The my father', 'is', 'a farmer.'], wrong: 0, fix: 'My father' }, 'the আর my একসঙ্গে বসে না; **My father** বললেই বোঝা যায় কার বাবা। যেমন: My mother is a nurse.'),
+        q('error', 2, 'adj.determiners', { prompt: TAP, segments: ['There were', 'too much people', 'on the bus.'], wrong: 1, fix: 'too many people' }, 'people গোনা যায়, তাই much নয়, **too many** people। যেমন: There are too many cars here.'),
+        q('error', 3, 'adj.determiners', { prompt: TAP, segments: ['My all relatives', 'came to', 'the wedding.'], wrong: 0, fix: 'All my relatives' }, '**all** বসে my-এর আগে: **All my** relatives। যেমন: All our neighbours helped us.'),
+        q('correct', 2, 'adj.determiners', { prompt: { en: 'Those boy is my cousin.', bn: 'boy একজনই। বাক্যটি ঠিক করে লেখো।' }, accept: ['That boy is my cousin.'] }, 'একজন ছেলে, তাই those নয়, **That** boy। অনেকজন হলে হত Those boys are। যেমন: That girl is my sister.'),
+        q('correct', 3, 'adj.determiners', { prompt: { en: 'He is a my old friend.', bn: 'বাক্যটি ঠিক করে লেখো।' }, accept: ['He is an old friend of mine.', 'He is my old friend.', 'He is one of my old friends.'] }, 'a আর my একসঙ্গে বসে না: হয় **an old friend of mine**, নয় **my old friend**। যেমন: She is a good friend of mine.'),
+        q('translate', 2, 'adj.determiners', { prompt: { bn: 'দুটো বাসই দেরিতে এসেছিল।' }, accept: ['Both buses came late.', 'Both the buses came late.', 'Both of the buses came late.', 'Both buses were late.', 'Both the buses were late.', 'Both of the buses were late.', 'Both buses arrived late.', 'Both the buses arrived late.', 'Both of the buses arrived late.'] }, '"দুটোই" মানে **both**, আর তার পরে বহুবচন **buses**। যেমন: Both trains came late.'),
+        q('translate', 3, 'adj.determiners', { prompt: { bn: 'আমার আরেকটা কলম লাগবে।' }, accept: ['I need another pen.', 'I will need another pen.', 'I need one more pen.', 'I will need one more pen.'] }, '"আরেকটা" মানে **another**, পরে একবচন **pen**। যেমন: We need another table. (আমাদের আরেকটা টেবিল লাগবে।)'),
       ],
     }),
   ],
