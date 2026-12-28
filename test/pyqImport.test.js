@@ -43,3 +43,21 @@ test('PYQs from unofficial sites, or without year / question number, are rejecte
   assert.match(convertExamStyleQuestion({ ...base, pyq: { ...pyq, year: undefined } }).error, /year/);
   assert.match(convertExamStyleQuestion({ ...base, topic_code: 'not_a_topic' }).error, /unknown topic/);
 });
+
+test('WBSETCL 2023 papers: every question converts, is key-verified and has its own code', () => {
+  const codes = new Set();
+  let n = 0;
+  for (const shift of [1, 2]) {
+    for (const [i, raw] of require(`../db/pyq/wbsetcl-oe-2023-shift-${shift}.json`).entries()) {
+      const { doc, error } = convertExamStyleQuestion(raw, { index: i });
+      assert.equal(error, undefined);
+      assert.equal(doc.provenance, 'OFFICIAL_VERIFIED');
+      assert.deepEqual(doc.exam_targets, [{ category: 'WBSETCL', tier: 'SINGLE' }]);
+      codes.add(doc.code);
+      n += 1;
+    }
+  }
+  assert.equal(n, 126);
+  // "Select the one that is different" is printed on several questions: `identity` keeps them apart.
+  assert.equal(codes.size, n);
+});

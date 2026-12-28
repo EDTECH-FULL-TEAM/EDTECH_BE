@@ -7,6 +7,8 @@ is never imported twice (see README.md). Newest first.
 
 | import_key | Exam | Questions | Source | Key | Status |
 |---|---|---|---|---|---|
+| wbsetcl-office-executive-2023-shift-1 | WBSETCL_OE | 100 of 110 printed | Official paper of 13 Aug 2023, wbsetcl.in | Official, in the same PDF | Loads by itself (`auto_publish`); 3 questions carry no marks |
+| wbsetcl-office-executive-2023-shift-2 | WBSETCL_OE | 100 of 110 printed | Official paper of 13 Aug 2023, wbsetcl.in | Official, in the same PDF | Loads by itself (`auto_publish`); 6 questions carry no marks |
 | kp-constable-final-2024-held-2026-11-29 | KP_CONSTABLE | 70 of 85 | Official Final Written paper, 29 Nov 2026. Questions and answers come from the WBPRB provisional key (30 Nov 2026, kolkatapolice.gov.in). Options come from a candidate's booklet photo (adda247/careerpower). | Provisional. Re-check when the final key comes out. | Draft until the independent check passes |
 
 Left out of the KP Final paper:

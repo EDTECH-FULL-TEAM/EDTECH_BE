@@ -1,6 +1,6 @@
 # ASRB and WBSETCL: implementation plan
 
-Date: 2026-12-28. **Status: approved by the owner on 2026-12-28 (WBSETCL first; ASRB Mains starts with 10 mocks). Batch 1 is built; see the log at the end.** The facts behind this plan are in `ASRB_WBSETCL_EXAM_RESEARCH.md`.
+Date: 2026-12-28. **Status: approved by the owner on 2026-12-28 (WBSETCL first; ASRB Mains starts with 10 mocks). Batches 1 and 2 are built; see the log at the end.** The facts behind this plan are in `ASRB_WBSETCL_EXAM_RESEARCH.md`.
 
 Order of importance: authenticity → syllabus coverage → question quality → PYQ relevance → exam readiness → quantity.
 
@@ -178,3 +178,6 @@ Batches 3 and 4 can change places if ASRB announces its Prelims date first. IT p
 
 - **Batch 1, 2026-12-28 (built and tested).** Both exams are on `/exams` and the home page with their official patterns. Existing questions were tagged on the local database: WBSETCL 17,173, ASRB 13,734; no real papers of other exams and no Bengali-only questions. The category list now lives in one file, `db/seed/targets.js`. Tagging runs by itself when the server starts.
 - **Change from sections 2 and 9:** a new subject or chapter joins the catalogue only in the batch that brings its questions. Adding empty ones now would have put empty chapters in every student's Learn and progress lists. Until then the exam page shows the full official pattern and says which subjects are still being prepared. The `OFFICIAL_MODEL` label also waits until an official model paper exists.
+- **Batch 2, 2026-12-28 (built).** Both shifts of the official 2023 Office Executive paper are on `/mocks` as full 100-question papers, with the printed pictures, our own Bengali explanations and, for the parts printed in English, our own Bengali translation. 126 of the questions are also in the question bank as real questions (63 per shift: Reasoning 71, General Studies 18, Quantitative Aptitude 19, English 18). `ensureOfficialPapers()` loads the papers when the server starts.
+- **How Batch 2 was checked:** all 196 usable answers match the options marked in the official PDFs; two readers compared the picture-only questions with the page and found all 16 planted errors and no real one; 188 questions were solved without the key, and 186 agreed. The other two were already marked as doubtful.
+- **Kept out of the bank (still in the full papers):** 8 picture questions, 4 cancelled questions, 5 with a doubtful key, 1 with impossible data, 2 on bank head offices that changed after the 2025 merger, 2 on paragraph order (no chapter yet). 19 Bengali and 33 MS Office questions wait for their chapters in Batch 3. In the full papers the cancelled and doubtful questions carry no marks, so Shift 1 is out of 97 and Shift 2 out of 94.

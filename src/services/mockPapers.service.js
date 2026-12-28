@@ -104,6 +104,9 @@ function toStoredEditQuestion(q, before = null) {
     explanation_bn: q.explanationBn ?? null,
     warnings: [...(q.warnings || [])],
     section: q.section ?? before?.section ?? null,
+    figure: before?.figure ?? null,
+    // Bengali options belong to the printed ones: dropped when an option was edited.
+    ...(before?.options_bn?.length && String(before.options) === String(q.options) && { options_bn: [...before.options_bn] }),
     needs_review: correct === null ? flagged : (q.needsReview ?? (before?.needs_review && before.correct_index === correct)) === true,
     review_note: q.reviewNote ?? before?.review_note ?? null,
   };
@@ -135,6 +138,7 @@ function presentMeta(paper) {
   return {
     exam: paper.exam ?? null,
     source: presentSource(paper.source),
+    notice: paper.notice?.en ? { en: paper.notice.en, bn: paper.notice.bn ?? null } : null,
     marking: markingOf(paper),
     totalMarks: maxMarksOf(paper),
     difficulty: paper.difficulty ?? null,
@@ -161,6 +165,8 @@ function presentAdminPaper(paper) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      optionsBn: q.options_bn?.length ? [...q.options_bn] : null,
+      figure: q.figure ?? null,
       correctIndex: q.correct_index ?? null,
       explanationEn: q.explanation_en ?? null,
       explanationBn: q.explanation_bn ?? null,
@@ -377,6 +383,8 @@ async function getPaper(paperId, userId) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      optionsBn: q.options_bn?.length ? [...q.options_bn] : null,
+      figure: q.figure ?? null,
       section: q.section ?? null,
     })),
     myAttempts: attempts.map(presentAttemptSummary),
@@ -400,6 +408,8 @@ function questionsInOrder(paper, order) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      optionsBn: q.options_bn?.length ? [...q.options_bn] : null,
+      figure: q.figure ?? null,
       section: q.section ?? null,
     };
   });
@@ -464,6 +474,8 @@ function buildResult(paper, attempt) {
       stemEn: q.stem_en ?? null,
       stemBn: q.stem_bn ?? null,
       options: [...q.options],
+      optionsBn: q.options_bn?.length ? [...q.options_bn] : null,
+      figure: q.figure ?? null,
       selected,
       correctIndex: q.correct_index ?? null,
       correct: selected !== null && selected !== undefined && selected === q.correct_index,

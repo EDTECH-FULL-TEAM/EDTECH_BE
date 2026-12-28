@@ -7,7 +7,8 @@
  *   1. indexes        db/indexes.mongo.js, when autoIndex is off (production)
  *   2. reference data catalogue + cut-offs (synced from code), missing concept sheets,
  *                     missing sample questions (db/seed/pyq-sample-25.json) and
- *                     official previous-year papers (db/pyq/*.json)
+ *                     official previous-year papers (db/pyq/*.json), and the official
+ *                     full papers of /mocks (db/mock_papers files with auto_publish)
  *   3. question bank  tops every chapter up to SEED_QUESTIONS_PER_TOPIC generated questions
  *                     when the target or the question files changed; runs in the
  *                     background after the server is listening
@@ -78,6 +79,13 @@ async function bootstrapData() {
     if (v.draft.length) warn(`vocabulary bank: held back as draft: ${v.draft.join(', ')}`);
   } catch (e) {
     warn(`vocabulary bank not loaded: ${e.message}`);
+  }
+  // Official papers for /mocks (db/mock_papers files with auto_publish).
+  try {
+    const p = await require('../../scripts/importMockPaper').ensureOfficialPapers();
+    if (!p.skipped) log(`official mock papers: ${p.files} file(s), ${p.created ?? 0} new, ${p.updated ?? 0} updated`);
+  } catch (e) {
+    warn(`official mock papers not loaded: ${e.message}`);
   }
   return { fileTotals };
 }

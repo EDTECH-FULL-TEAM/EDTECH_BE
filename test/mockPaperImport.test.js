@@ -16,7 +16,7 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 
 const { createApp } = require('../src/app');
 const { MockPaper } = require('../src/models');
-const { checkPaper, answerIndex, importFile } = require('../scripts/importMockPaper');
+const { checkPaper, answerIndex, importFile, ensureOfficialPapers } = require('../scripts/importMockPaper');
 const statsBuffer = require('../src/services/questionStats.buffer');
 
 const q = (n, extra = {}) => ({ n, stem_en: `Question number ${n} about rivers?`, options: ['Ganga', 'Yamuna', 'Teesta', 'Damodar'], answer: 'A', ...extra });
@@ -159,8 +159,51 @@ test('taking an imported paper: metadata, printed order, own time, +1/−0.25, r
   assert.equal(review[3].section, 'GK');
 });
 
+test('official papers load by themselves once; admin unpublish and unchanged files are respected', async () => {
+  const first = await quiet(() => ensureOfficialPapers());
+  assert.ok(first.created >= 2, JSON.stringify(first));
+  assert.equal(first.error, undefined);
+  const papers = await MockPaper.find({ exam: 'WBSETCL_OE' }).lean();
+  assert.equal(papers.length, 2);
+  for (const p of papers) {
+    assert.equal(p.status, 'PUBLISHED');
+    assert.equal(p.questions.length, 100);
+    assert.equal(p.source.licence, 'official');
+    assert.match(p.source.url, /^https:\/\/www\.wbsetcl\.in\//);
+    assert.equal(p.questions.filter((x) => x.figure).length, 4);
+    // Cancelled questions have no answer and say so; nothing is guessed.
+    for (const x of p.questions.filter((y) => y.correct_index === null)) assert.match(x.review_note, /Cancelled/);
+  }
+  // KP Final stays a draft decision: it is official but not marked auto_publish.
+  assert.equal(await MockPaper.countDocuments({ exam: 'KP_CONSTABLE' }), 0);
+  assert.deepEqual(await quiet(() => ensureOfficialPapers()), { skipped: true });
+
+  // Bengali options, picture and notice reach the student; the answer does not.
+  const list = await api('GET', '/mock-papers');
+  const card = list.body.data.papers.find((p) => /Shift 1/.test(p.title));
+  assert.match(card.notice.en, /2026/);
+  const started = await api('POST', `/mock-papers/${card.id}/attempts`);
+  const q10 = started.body.data.questions[9];
+  assert.equal(q10.figure, '/papers/wbsetcl-oe-2023/s1-q10.png');
+  assert.equal(q10.optionsBn.length, 4);
+  assert.equal(q10.correctIndex, undefined);
+
+  // An admin hides one; a later file change updates it without publishing it again.
+  await MockPaper.updateOne({ _id: papers[0]._id }, { $set: { status: 'DRAFT' } });
+  await mongoose.connection.db.collection('seed_state').deleteOne({ _id: 'mock_papers' });
+  const again = await quiet(() => ensureOfficialPapers());
+  assert.equal(again.updated + (again.created || 0), first.created);
+  assert.equal((await MockPaper.findById(papers[0]._id).lean()).status, 'DRAFT');
+});
+
+test('checks: Bengali options must match one to one; pictures only from /papers', () => {
+  const bad = checkPaper(paper({ questions: [q(1, { options_bn: ['ক'], figure: 'https://x.test/a.png' })], expected_questions: 1 }), FILE).errors.join();
+  assert.match(bad, /options_bn/);
+  assert.match(bad, /figure/);
+});
+
 test('--unpublish-licence style hide: personal papers can be hidden in one step', async () => {
   await MockPaper.updateMany({ 'source.licence': 'personal', status: 'PUBLISHED' }, { $set: { status: 'DRAFT' } });
   const list = await api('GET', '/mock-papers');
-  assert.equal(list.body.data.papers.length, 0);
+  assert.ok(list.body.data.papers.every((p) => p.source.licence !== 'personal'));
 });

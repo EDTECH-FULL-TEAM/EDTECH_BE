@@ -32,6 +32,7 @@ const CATEGORY_MAP = {
   WB_POST: { category: 'WB_POST', tier: 'SINGLE' },
   WBP_CONSTABLE: { category: 'WB_POLICE', tier: 'SINGLE' },
   KP_CONSTABLE: { category: 'WB_POLICE', tier: 'SINGLE' },
+  WBSETCL_OE: { category: 'WBSETCL', tier: 'SINGLE' },
 };
 
 const SUBJECT_MAP = {
@@ -133,7 +134,7 @@ function buildSolution(content, langs) {
 // Real previous-year questions must come from the commission's own published
 // paper: these are the only hosts accepted as a PYQ source.
 const OFFICIAL_PAPER_HOSTS = [
-  'wbpsc.gov.in', 'psc.wb.gov.in', 'ssc.gov.in', 'ssc.nic.in', 'ibps.in', 'sbi.co.in', 'bank.sbi', 'indiapost.gov.in', 'wbssc.gov.in', 'wbsc.gov.in',
+  'wbpsc.gov.in', 'psc.wb.gov.in', 'ssc.gov.in', 'ssc.nic.in', 'ibps.in', 'sbi.co.in', 'bank.sbi', 'indiapost.gov.in', 'wbssc.gov.in', 'wbsc.gov.in', 'wbsetcl.in', 'asrb.gov.in',
 ];
 // The documented compilation-sourced paper (WBCS 2023): see questionProvenance.js.
 const isOfficialUrl = (u) => {
@@ -224,7 +225,9 @@ function convertExamStyleQuestion(raw, { status = 'PUBLISHED', index = 0 } = {})
   if (!langs.length) return { error: `#${index}: no en/bn/hi content`, warnings };
 
   // Stable identity from the English (or first) stem: re-importing updates, never duplicates.
-  const identity = raw.content[langs.includes('en') ? 'en' : langs[0]].question_text;
+  // Two questions of a paper can share the same instruction ("select the one that is different"):
+  // `identity` then keeps them apart.
+  const identity = raw.identity ?? raw.content[langs.includes('en') ? 'en' : langs[0]].question_text;
   const code = `IMP-${hash(identity, 10).toUpperCase()}`;
   const optionId = (letter) => `opt_${hash(`${code}:${letter}`)}`;
 

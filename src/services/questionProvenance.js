@@ -11,6 +11,8 @@ const OFFICIAL_HOSTS = [
   'indiapost.gov.in',
   'wbssc.gov.in',
   'wbsc.gov.in',
+  'wbsetcl.in',
+  'asrb.gov.in',
 ];
 
 // Documented exception (db/pyq/SOURCES.md): WBPSC never published the WBCS

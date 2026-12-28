@@ -32,6 +32,7 @@ Rules, enforced by the importer (`src/services/importers/examStyleJson.js`):
 - **Official source only.** `paper_url` (and `answer_key_url`) must be an https link on a commission's own site
   (`wbpsc.gov.in`, `ssc.gov.in`, `ibps.in`, `indiapost.gov.in`, ...). Never a coaching site.
 - **The question as printed, the answer as in the official key.** Explanations are ours; the question and answer are not edited.
+- `identity` (optional): a unique text for questions of a paper that share the same printed instruction and differ only in their options.
 - `question_no` is the number in the paper; with exam and year it forms the unique PYQ code, so re-importing never duplicates.
 
 Check a file with `node scripts/seed.js --dry-run db/pyq/<file>.json`. The server imports

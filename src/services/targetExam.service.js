@@ -49,7 +49,7 @@ const DAILY_STUDY_MINUTES = Object.freeze(
 const PREFERRED_LANGUAGES = Object.freeze(['en', 'bn']);
 
 /**
- * Catalogue code -> the exam_name the bank's PYQ refs carry. Only these six
+ * Catalogue code -> the exam_name the bank's PYQ refs carry. Only these seven
  * exams have real papers in the bank; every other code maps to null, and the
  * API says so instead of inventing papers.
  */
@@ -60,6 +60,7 @@ const PYQ_EXAM_NAME = Object.freeze({
   WBPSC_IDO: 'Industrial Development Officer',
   WBP_CONSTABLE: 'WBP Constable (Prelims)',
   KP_CONSTABLE: 'Kolkata Police Constable (Prelims)',
+  WBSETCL_OE: 'WBSETCL Office Executive',
 });
 
 /** Exams with a study plan, and where the client opens it. */

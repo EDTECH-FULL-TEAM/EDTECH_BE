@@ -69,6 +69,13 @@ node --env-file=.env scripts/importMockPaper.js db/mock_papers --publish   # imp
   for the owner's private study only. `official` is a government exam paper, `own` is
   written for this site. If the site is ever made public, run
   `scripts/importMockPaper.js --unpublish-licence personal` first.
+- `auto_publish`: `true` on a checked **official** paper makes the server load and publish it on
+  start (production too). An admin who unpublishes it afterwards is respected.
+- `notice` (`{en, bn}`): shown above the Start button, e.g. how this year's pattern differs.
+- `options_bn`: the options in Bengali, same order, for a paper printed only in English.
+- `figure`: picture of a figure question, `/papers/<paper>/<name>.png` (file in `frontend/public/papers`).
+- Official papers rarely print explanations. Ours may be added there; the question, options and
+  answer stay as printed.
 - `answer`: a letter (`"A"` to `"E"`), a 0-based index, or `null`.
 - `stem_bn` must be Bengali text and `stem_en` must not be mostly Bengali. Give either one or both.
 - Re-importing a file updates its paper unless someone has already attempted it. In that
@@ -76,5 +83,5 @@ node --env-file=.env scripts/importMockPaper.js db/mock_papers --publish   # imp
 
 ## Exam codes
 
-`WBPSC_CLERKSHIP`, `WBPSC_MISC`, `WBP_CONSTABLE`, `WBP_SI`, `KP_CONSTABLE`, `KP_SI`,
+`WBPSC_CLERKSHIP`, `WBPSC_MISC`, `WBP_CONSTABLE`, `WBP_SI`, `KP_CONSTABLE`, `KP_SI`, `WBSETCL_OE`,
 `SSC_CGL`, `SSC_CHSL`, `SSC_MTS`, `SSC_GD`.

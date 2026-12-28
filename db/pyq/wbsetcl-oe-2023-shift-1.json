@@ -1,0 +1,3848 @@
+[
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 1,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given information carefully and answer the questions that follow.\n\nSeven players of different games Badminton, Baseball, Basketball, Cricket, Football, Tennis and Volleyball stay on seven different floors of a building not necessarily on same order as per the following information. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and the topmost floor is numbered as 7.\n• Cricket player does not stay on an odd numbered floor.\n• There are exactly three players between Cricket player and Badminton player.\n• Volleyball player stays immediately below Badminton player.\n• Football player does not stay below Cricket player.\n• Exactly two players stay between Badminton player and Baseball player.\n• Basketball player does not stay on an odd numbered floor.\n• Badminton player is below Cricket player.\n\nHow many players stay above the Baseball player?",
+        "options": [
+          {
+            "id": "A",
+            "text": "0"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "2"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "From floor 7 down to floor 1: Football, Cricket, Baseball, Basketball, Tennis, Badminton, Volleyball. So 2 players (Football and Cricket) stay above the Baseball player."
+      },
+      "bn": {
+        "question_text": "নিচের তথ্যটি মন দিয়ে পড়ো এবং প্রশ্নের উত্তর দাও।\n\nব্যাডমিন্টন, বেসবল, বাস্কেটবল, ক্রিকেট, ফুটবল, টেনিস ও ভলিবল — এই আলাদা আলাদা খেলার সাতজন খেলোয়াড় একটি বাড়ির সাতটি আলাদা তলায় থাকেন, তবে অবশ্যই এই ক্রমে নয়, নিচের তথ্য অনুযায়ী। সবচেয়ে নিচের তলার নম্বর 1, তার ঠিক উপরের তলার নম্বর 2 এবং সবচেয়ে উপরের তলার নম্বর 7।\n• ক্রিকেট খেলোয়াড় বিজোড় নম্বরের তলায় থাকেন না।\n• ক্রিকেট খেলোয়াড় ও ব্যাডমিন্টন খেলোয়াড়ের মাঝে ঠিক তিনজন খেলোয়াড় আছেন।\n• ভলিবল খেলোয়াড় ব্যাডমিন্টন খেলোয়াড়ের ঠিক নিচে থাকেন।\n• ফুটবল খেলোয়াড় ক্রিকেট খেলোয়াড়ের নিচে থাকেন না।\n• ব্যাডমিন্টন খেলোয়াড় ও বেসবল খেলোয়াড়ের মাঝে ঠিক দুজন খেলোয়াড় থাকেন।\n• বাস্কেটবল খেলোয়াড় বিজোড় নম্বরের তলায় থাকেন না।\n• ব্যাডমিন্টন খেলোয়াড় ক্রিকেট খেলোয়াড়ের নিচে থাকেন।\n\nবেসবল খেলোয়াড়ের উপরে কতজন খেলোয়াড় থাকেন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "0"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "2"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "7 নম্বর তলা থেকে 1 নম্বর তলা পর্যন্ত: ফুটবল, ক্রিকেট, বেসবল, বাস্কেটবল, টেনিস, ব্যাডমিন্টন, ভলিবল। তাই বেসবল খেলোয়াড়ের উপরে 2 জন (ফুটবল ও ক্রিকেট) থাকেন।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 2,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given information carefully and answer the questions that follow.\n\nSeven players of different games Badminton, Baseball, Basketball, Cricket, Football, Tennis and Volleyball stay on seven different floors of a building not necessarily on same order as per the following information. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and the topmost floor is numbered as 7.\n• Cricket player does not stay on an odd numbered floor.\n• There are exactly three players between Cricket player and Badminton player.\n• Volleyball player stays immediately below Badminton player.\n• Football player does not stay below Cricket player.\n• Exactly two players stay between Badminton player and Baseball player.\n• Basketball player does not stay on an odd numbered floor.\n• Badminton player is below Cricket player.\n\nWho stays at floor numbered 3?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Volleyball player"
+          },
+          {
+            "id": "B",
+            "text": "Baseball player"
+          },
+          {
+            "id": "C",
+            "text": "Football player"
+          },
+          {
+            "id": "D",
+            "text": "Tennis player"
+          }
+        ],
+        "explanation": "From floor 7 down to floor 1: Football, Cricket, Baseball, Basketball, Tennis, Badminton, Volleyball. So the Tennis player stays on floor 3."
+      },
+      "bn": {
+        "question_text": "নিচের তথ্যটি মন দিয়ে পড়ো এবং প্রশ্নের উত্তর দাও।\n\nব্যাডমিন্টন, বেসবল, বাস্কেটবল, ক্রিকেট, ফুটবল, টেনিস ও ভলিবল — এই আলাদা আলাদা খেলার সাতজন খেলোয়াড় একটি বাড়ির সাতটি আলাদা তলায় থাকেন, তবে অবশ্যই এই ক্রমে নয়, নিচের তথ্য অনুযায়ী। সবচেয়ে নিচের তলার নম্বর 1, তার ঠিক উপরের তলার নম্বর 2 এবং সবচেয়ে উপরের তলার নম্বর 7।\n• ক্রিকেট খেলোয়াড় বিজোড় নম্বরের তলায় থাকেন না।\n• ক্রিকেট খেলোয়াড় ও ব্যাডমিন্টন খেলোয়াড়ের মাঝে ঠিক তিনজন খেলোয়াড় আছেন।\n• ভলিবল খেলোয়াড় ব্যাডমিন্টন খেলোয়াড়ের ঠিক নিচে থাকেন।\n• ফুটবল খেলোয়াড় ক্রিকেট খেলোয়াড়ের নিচে থাকেন না।\n• ব্যাডমিন্টন খেলোয়াড় ও বেসবল খেলোয়াড়ের মাঝে ঠিক দুজন খেলোয়াড় থাকেন।\n• বাস্কেটবল খেলোয়াড় বিজোড় নম্বরের তলায় থাকেন না।\n• ব্যাডমিন্টন খেলোয়াড় ক্রিকেট খেলোয়াড়ের নিচে থাকেন।\n\n3 নম্বর তলায় কে থাকেন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ভলিবল খেলোয়াড়"
+          },
+          {
+            "id": "B",
+            "text": "বেসবল খেলোয়াড়"
+          },
+          {
+            "id": "C",
+            "text": "ফুটবল খেলোয়াড়"
+          },
+          {
+            "id": "D",
+            "text": "টেনিস খেলোয়াড়"
+          }
+        ],
+        "explanation": "7 নম্বর তলা থেকে 1 নম্বর তলা পর্যন্ত: ফুটবল, ক্রিকেট, বেসবল, বাস্কেটবল, টেনিস, ব্যাডমিন্টন, ভলিবল। তাই 3 নম্বর তলায় টেনিস খেলোয়াড় থাকেন।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 3,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given information carefully and answer the questions that follow.\n\nThere are ten kids Vinay, Neha, Ajay, Gagan, Manoj, Sanjay, Mansi, Anand, Mahendra and Akash sitting in a linear row facing the north in an ice-cream mall, but not necessarily in the same order.\n• Mansi is sitting third from the right end of the row.\n• Vinay and Akash are immediate neighbours of Mansi.\n• Akash is sitting fourth to the right of Neha.\n• Ajay is sitting third from the left end.\n• Neha is sitting to the immediate right of Anand.\n• Only one kid is sitting between Anand and Mahendra.\n• Mahendra is sitting to the immediate left of Vinay.\n• Gagan is sitting to the immediate left of Sanjay.\n• Manoj is an immediate neighbour of Akash.\n• Sanjay is sitting second to the left of Anand.\n\nWho is sitting second to the right of Mansi?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Manoj"
+          },
+          {
+            "id": "B",
+            "text": "Mahendra"
+          },
+          {
+            "id": "C",
+            "text": "Anand"
+          },
+          {
+            "id": "D",
+            "text": "Sanjay"
+          }
+        ],
+        "explanation": "From left to right: Gagan, Sanjay, Ajay, Anand, Neha, Mahendra, Vinay, Mansi, Akash, Manoj. So Manoj is second to the right of Mansi."
+      },
+      "bn": {
+        "question_text": "নিচের তথ্যটি মন দিয়ে পড়ো এবং প্রশ্নের উত্তর দাও।\n\nদশটি বাচ্চা বিনয়, নেহা, অজয়, গগন, মনোজ, সঞ্জয়, মানসী, আনন্দ, মহেন্দ্র ও আকাশ একটি আইসক্রিম মলে উত্তর দিকে মুখ করে একটি সোজা সারিতে বসে আছে, তবে অবশ্যই এই ক্রমে নয়।\n• মানসী সারির ডান প্রান্ত থেকে তৃতীয় স্থানে বসে আছে।\n• বিনয় ও আকাশ মানসীর ঠিক পাশের প্রতিবেশী।\n• আকাশ নেহার ডানদিকে চতুর্থ স্থানে বসে আছে।\n• অজয় বাম প্রান্ত থেকে তৃতীয় স্থানে বসে আছে।\n• নেহা আনন্দের ঠিক ডানদিকে বসে আছে।\n• আনন্দ ও মহেন্দ্রের মাঝে মাত্র একটি বাচ্চা বসে আছে।\n• মহেন্দ্র বিনয়ের ঠিক বামদিকে বসে আছে।\n• গগন সঞ্জয়ের ঠিক বামদিকে বসে আছে।\n• মনোজ আকাশের ঠিক পাশের প্রতিবেশী।\n• সঞ্জয় আনন্দের বামদিকে দ্বিতীয় স্থানে বসে আছে।\n\nমানসীর ডানদিকে দ্বিতীয় স্থানে কে বসে আছে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "মনোজ"
+          },
+          {
+            "id": "B",
+            "text": "মহেন্দ্র"
+          },
+          {
+            "id": "C",
+            "text": "আনন্দ"
+          },
+          {
+            "id": "D",
+            "text": "সঞ্জয়"
+          }
+        ],
+        "explanation": "বাম থেকে ডানে: গগন, সঞ্জয়, অজয়, আনন্দ, নেহা, মহেন্দ্র, বিনয়, মানসী, আকাশ, মনোজ। তাই মানসীর ডানদিকে দ্বিতীয় স্থানে আছে মনোজ।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 4,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given information carefully and answer the questions that follow.\n\nThere are ten kids Vinay, Neha, Ajay, Gagan, Manoj, Sanjay, Mansi, Anand, Mahendra and Akash sitting in a linear row facing the north in an ice-cream mall, but not necessarily in the same order.\n• Mansi is sitting third from the right end of the row.\n• Vinay and Akash are immediate neighbours of Mansi.\n• Akash is sitting fourth to the right of Neha.\n• Ajay is sitting third from the left end.\n• Neha is sitting to the immediate right of Anand.\n• Only one kid is sitting between Anand and Mahendra.\n• Mahendra is sitting to the immediate left of Vinay.\n• Gagan is sitting to the immediate left of Sanjay.\n• Manoj is an immediate neighbour of Akash.\n• Sanjay is sitting second to the left of Anand.\n\nWho is sitting between Ajay and Gagan?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Anand"
+          },
+          {
+            "id": "B",
+            "text": "Neha"
+          },
+          {
+            "id": "C",
+            "text": "Sanjay"
+          },
+          {
+            "id": "D",
+            "text": "Vinay"
+          }
+        ],
+        "explanation": "From left to right: Gagan, Sanjay, Ajay, Anand, Neha, Mahendra, Vinay, Mansi, Akash, Manoj. So Sanjay sits between Gagan and Ajay."
+      },
+      "bn": {
+        "question_text": "নিচের তথ্যটি মন দিয়ে পড়ো এবং প্রশ্নের উত্তর দাও।\n\nদশটি বাচ্চা বিনয়, নেহা, অজয়, গগন, মনোজ, সঞ্জয়, মানসী, আনন্দ, মহেন্দ্র ও আকাশ একটি আইসক্রিম মলে উত্তর দিকে মুখ করে একটি সোজা সারিতে বসে আছে, তবে অবশ্যই এই ক্রমে নয়।\n• মানসী সারির ডান প্রান্ত থেকে তৃতীয় স্থানে বসে আছে।\n• বিনয় ও আকাশ মানসীর ঠিক পাশের প্রতিবেশী।\n• আকাশ নেহার ডানদিকে চতুর্থ স্থানে বসে আছে।\n• অজয় বাম প্রান্ত থেকে তৃতীয় স্থানে বসে আছে।\n• নেহা আনন্দের ঠিক ডানদিকে বসে আছে।\n• আনন্দ ও মহেন্দ্রের মাঝে মাত্র একটি বাচ্চা বসে আছে।\n• মহেন্দ্র বিনয়ের ঠিক বামদিকে বসে আছে।\n• গগন সঞ্জয়ের ঠিক বামদিকে বসে আছে।\n• মনোজ আকাশের ঠিক পাশের প্রতিবেশী।\n• সঞ্জয় আনন্দের বামদিকে দ্বিতীয় স্থানে বসে আছে।\n\nঅজয় ও গগনের মাঝে কে বসে আছে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "আনন্দ"
+          },
+          {
+            "id": "B",
+            "text": "নেহা"
+          },
+          {
+            "id": "C",
+            "text": "সঞ্জয়"
+          },
+          {
+            "id": "D",
+            "text": "বিনয়"
+          }
+        ],
+        "explanation": "বাম থেকে ডানে: গগন, সঞ্জয়, অজয়, আনন্দ, নেহা, মহেন্দ্র, বিনয়, মানসী, আকাশ, মনোজ। তাই গগন ও অজয়ের মাঝে বসে আছে সঞ্জয়।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 5,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "There are eight friends i.e. Anand, Sachin, Rahul, Ram, Kapil, Mohan, Ravi, and Nikhil sitting around a circular table facing towards the centre, but not necessarily in the same order.\n• Ram is sitting opposite to Nikhil.\n• Sachin is sitting to the immediate left of Anand.\n• Kapil is sitting to the immediate right of Mohan.\n• Sachin is sitting third to the right of Mohan.\n• Only Ram is sitting between Kapil and Sachin.\n• Rahul is sitting opposite to Kapil.\nWho among the following is sitting second to the left of Mohan?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Nikhil"
+          },
+          {
+            "id": "B",
+            "text": "Ram"
+          },
+          {
+            "id": "C",
+            "text": "Kapil"
+          },
+          {
+            "id": "D",
+            "text": "Rahul"
+          }
+        ],
+        "explanation": "Going anticlockwise (to the right): Mohan, Kapil, Ram, Sachin, Anand, Rahul, Nikhil, Ravi. Counting two places to the left (clockwise) from Mohan gives Nikhil."
+      },
+      "bn": {
+        "question_text": "আট বন্ধু অর্থাৎ আনন্দ, সচিন, রাহুল, রাম, কপিল, মোহন, রবি ও নিখিল একটি গোল টেবিলের চারপাশে কেন্দ্রের দিকে মুখ করে বসে আছেন, তবে অবশ্যই এই ক্রমে নয়।\n• রাম নিখিলের বিপরীতে বসে আছেন।\n• সচিন আনন্দের ঠিক বামদিকে বসে আছেন।\n• কপিল মোহনের ঠিক ডানদিকে বসে আছেন।\n• সচিন মোহনের ডানদিকে তৃতীয় স্থানে বসে আছেন।\n• কপিল ও সচিনের মাঝে শুধু রাম বসে আছেন।\n• রাহুল কপিলের বিপরীতে বসে আছেন।\nনিচের কে মোহনের বামদিকে দ্বিতীয় স্থানে বসে আছেন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "নিখিল"
+          },
+          {
+            "id": "B",
+            "text": "রাম"
+          },
+          {
+            "id": "C",
+            "text": "কপিল"
+          },
+          {
+            "id": "D",
+            "text": "রাহুল"
+          }
+        ],
+        "explanation": "ঘড়ির কাঁটার উল্টো দিকে (ডানদিকে) পরপর: মোহন, কপিল, রাম, সচিন, আনন্দ, রাহুল, নিখিল, রবি। মোহনের থেকে বামদিকে (ঘড়ির কাঁটার দিকে) দুই ঘর গেলে নিখিল।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "seating_arrangement",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 6,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "In a six-storey building six persons Anand, Gopal, Erum, Faizan, Gagan and Harish each lives on a different floor but not necessarily in the same order. The bottommost floor is numbered as 1 and the topmost floor is numbered as 6.\n• Harish lives three floors below Faizan.\n• Only one person lives between Gopal and Harish.\n• Only two people live between Gopal and Anand.\n• Harish lives on odd numbered floor but not on 1.\n• Erum does not live immediate above  Anand.\n• Anand does not live on floor numbered 4.\nWho among the following lives on the bottommost floor?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Anand"
+          },
+          {
+            "id": "B",
+            "text": "Harish"
+          },
+          {
+            "id": "C",
+            "text": "Gagan"
+          },
+          {
+            "id": "D",
+            "text": "Faizan"
+          }
+        ],
+        "explanation": "One arrangement from floor 1 to floor 6 is: Gagan, Anand, Harish, Erum, Gopal, Faizan. So Gagan lives on the bottommost floor. Erum could also be at the bottom by these clues, but Erum is not among the options."
+      },
+      "bn": {
+        "question_text": "একটি ছয়তলা বাড়িতে ছয়জন ব্যক্তি আনন্দ, গোপাল, এরুম, ফৈজান, গগন ও হরিশ প্রত্যেকে আলাদা আলাদা তলায় থাকেন, তবে অবশ্যই এই ক্রমে নয়। সবচেয়ে নিচের তলার নম্বর 1 এবং সবচেয়ে উপরের তলার নম্বর 6।\n• হরিশ ফৈজানের তিন তলা নিচে থাকেন।\n• গোপাল ও হরিশের মাঝে মাত্র একজন থাকেন।\n• গোপাল ও আনন্দের মাঝে মাত্র দুজন থাকেন।\n• হরিশ বিজোড় নম্বরের তলায় থাকেন, তবে 1 নম্বরে নয়।\n• এরুম আনন্দের ঠিক উপরে থাকেন না।\n• আনন্দ 4 নম্বর তলায় থাকেন না।\nনিচের কে সবচেয়ে নিচের তলায় থাকেন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "আনন্দ"
+          },
+          {
+            "id": "B",
+            "text": "হরিশ"
+          },
+          {
+            "id": "C",
+            "text": "গগন"
+          },
+          {
+            "id": "D",
+            "text": "ফৈজান"
+          }
+        ],
+        "explanation": "1 নম্বর থেকে 6 নম্বর তলা পর্যন্ত একটি সঠিক সাজানো হল: গগন, আনন্দ, হরিশ, এরুম, গোপাল, ফৈজান। তাই সবচেয়ে নিচের তলায় থাকেন গগন। এই সূত্রে এরুমও নিচের তলায় থাকতে পারতেন, কিন্তু বিকল্পে এরুমের নাম নেই।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "syllogism",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 7,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nA. All fans are clocks.\nB. All clocks are calendars.\nConclusions:\nI. All fans are calendars.\nII. Some calendars are clocks.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Both the conclusions I and II follow"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusion I follows"
+          },
+          {
+            "id": "C",
+            "text": "Only conclusion II follows"
+          },
+          {
+            "id": "D",
+            "text": "Either conclusion I or II follows"
+          }
+        ],
+        "explanation": "All fans are inside clocks and all clocks are inside calendars, so all fans are calendars. Since all clocks are calendars, some calendars are clocks."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিবৃতি ও সিদ্ধান্তগুলি মন দিয়ে পড়ো। বিবৃতির তথ্যকে সত্যি ধরে নিয়ে, তা সাধারণভাবে জানা তথ্যের সঙ্গে না মিললেও, ঠিক করো কোন সিদ্ধান্ত(গুলি) বিবৃতি থেকে যুক্তিসঙ্গতভাবে অনুসরণ করে।\n\nবিবৃতি:\nA. সব পাখা হল ঘড়ি।\nB. সব ঘড়ি হল ক্যালেন্ডার।\nসিদ্ধান্ত:\nI. সব পাখা হল ক্যালেন্ডার।\nII. কিছু ক্যালেন্ডার হল ঘড়ি।",
+        "options": [
+          {
+            "id": "A",
+            "text": "সিদ্ধান্ত I ও II দুটিই অনুসরণ করে"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I অনুসরণ করে"
+          },
+          {
+            "id": "C",
+            "text": "শুধু সিদ্ধান্ত II অনুসরণ করে"
+          },
+          {
+            "id": "D",
+            "text": "হয় সিদ্ধান্ত I নয়তো II অনুসরণ করে"
+          }
+        ],
+        "explanation": "সব পাখা ঘড়ির ভিতরে এবং সব ঘড়ি ক্যালেন্ডারের ভিতরে, তাই সব পাখা ক্যালেন্ডার। সব ঘড়ি ক্যালেন্ডার বলে কিছু ক্যালেন্ডার ঘড়ি।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "syllogism",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 8,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nA. All goats are lions.\nB. No elephants are lions.\nConclusions:\nI. All goats are elephants.\nII. Some lions are elephants.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Both the conclusions I and II follow"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusion I follows"
+          },
+          {
+            "id": "C",
+            "text": "Only conclusion II follows"
+          },
+          {
+            "id": "D",
+            "text": "Neither conclusion I nor II follows"
+          }
+        ],
+        "explanation": "No elephant is a lion, so no lion is an elephant and conclusion II is false. All goats are lions, so no goat can be an elephant and conclusion I is also false."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিবৃতি ও সিদ্ধান্তগুলি মন দিয়ে পড়ো। বিবৃতির তথ্যকে সত্যি ধরে নিয়ে, তা সাধারণভাবে জানা তথ্যের সঙ্গে না মিললেও, ঠিক করো কোন সিদ্ধান্ত(গুলি) বিবৃতি থেকে যুক্তিসঙ্গতভাবে অনুসরণ করে।\n\nবিবৃতি:\nA. সব ছাগল হল সিংহ।\nB. কোনো হাতি সিংহ নয়।\nসিদ্ধান্ত:\nI. সব ছাগল হল হাতি।\nII. কিছু সিংহ হল হাতি।",
+        "options": [
+          {
+            "id": "A",
+            "text": "সিদ্ধান্ত I ও II দুটিই অনুসরণ করে"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I অনুসরণ করে"
+          },
+          {
+            "id": "C",
+            "text": "শুধু সিদ্ধান্ত II অনুসরণ করে"
+          },
+          {
+            "id": "D",
+            "text": "সিদ্ধান্ত I বা II কোনোটিই অনুসরণ করে না"
+          }
+        ],
+        "explanation": "কোনো হাতি সিংহ নয়, তাই কোনো সিংহও হাতি নয়, ফলে সিদ্ধান্ত II ভুল। সব ছাগল সিংহ, তাই কোনো ছাগল হাতি হতে পারে না, ফলে সিদ্ধান্ত I-ও ভুল।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "syllogism",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 9,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance from commonly known facts, decide which of the conclusions logically follow(s) from the given statements.\n\nStatements:\nA. Some boats are buses.\nB. Some buses are trains.\nC. Some trains are engines.\nConclusions:\nI. No boat is a train.\nII. Some trains are buses.\nIII. No bus is an engine.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only conclusion II follows"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusions I and III follow"
+          },
+          {
+            "id": "C",
+            "text": "All the conclusions I, II and III follow"
+          },
+          {
+            "id": "D",
+            "text": "Neither conclusion I nor II nor III follows"
+          }
+        ],
+        "explanation": "\"Some buses are trains\" can be turned round to \"Some trains are buses\", so II follows. The statements give no definite link between boats and trains or between buses and engines, so I and III do not follow."
+      },
+      "bn": {
+        "question_text": "তিনটি বিবৃতি দেওয়া আছে, তার পরে I, II ও III নম্বরের তিনটি সিদ্ধান্ত আছে। বিবৃতিগুলিকে সত্যি ধরে নিয়ে, সেগুলি সাধারণভাবে জানা তথ্যের সঙ্গে না মিললেও, ঠিক করো কোন সিদ্ধান্ত(গুলি) দেওয়া বিবৃতি থেকে যুক্তিসঙ্গতভাবে অনুসরণ করে।\n\nবিবৃতি:\nA. কিছু নৌকা হল বাস।\nB. কিছু বাস হল ট্রেন।\nC. কিছু ট্রেন হল ইঞ্জিন।\nসিদ্ধান্ত:\nI. কোনো নৌকা ট্রেন নয়।\nII. কিছু ট্রেন হল বাস।\nIII. কোনো বাস ইঞ্জিন নয়।",
+        "options": [
+          {
+            "id": "A",
+            "text": "শুধু সিদ্ধান্ত II অনুসরণ করে"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I ও III অনুসরণ করে"
+          },
+          {
+            "id": "C",
+            "text": "সিদ্ধান্ত I, II ও III সবগুলিই অনুসরণ করে"
+          },
+          {
+            "id": "D",
+            "text": "সিদ্ধান্ত I, II বা III কোনোটিই অনুসরণ করে না"
+          }
+        ],
+        "explanation": "\"কিছু বাস হল ট্রেন\" কথাটি উল্টে বললে হয় \"কিছু ট্রেন হল বাস\", তাই II অনুসরণ করে। নৌকা ও ট্রেন কিংবা বাস ও ইঞ্জিনের মধ্যে কোনো নিশ্চিত সম্পর্ক বিবৃতিতে নেই, তাই I ও III অনুসরণ করে না।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "inequality",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 11,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nA > D, B < C, C > E and D > E\nConclusions:\nI. A > E\nII. E < B",
+        "options": [
+          {
+            "id": "A",
+            "text": "Both the conclusions I and II are true"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusion I is true"
+          },
+          {
+            "id": "C",
+            "text": "Only conclusion II is true"
+          },
+          {
+            "id": "D",
+            "text": "Neither conclusion I nor II is true"
+          }
+        ],
+        "explanation": "A > D and D > E give A > E, so I is true. B and E are both smaller than C, so B and E cannot be compared."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিবৃতি ও সিদ্ধান্তগুলি মন দিয়ে পড়ো এবং ঠিক করো দেওয়া বিবৃতি থেকে কোন সিদ্ধান্ত(গুলি) নিশ্চিতভাবে সত্যি।\n\nবিবৃতি:\nA > D, B < C, C > E এবং D > E\nসিদ্ধান্ত:\nI. A > E\nII. E < B",
+        "options": [
+          {
+            "id": "A",
+            "text": "সিদ্ধান্ত I ও II দুটিই সত্যি"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I সত্যি"
+          },
+          {
+            "id": "C",
+            "text": "শুধু সিদ্ধান্ত II সত্যি"
+          },
+          {
+            "id": "D",
+            "text": "সিদ্ধান্ত I বা II কোনোটিই সত্যি নয়"
+          }
+        ],
+        "explanation": "A > D এবং D > E থেকে পাই A > E, তাই I সত্যি। B ও E দুটিই C-এর চেয়ে ছোট, তাই B ও E-এর তুলনা করা যায় না।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "inequality",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 12,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nA ≤ N, P ≥ Q, R > A and R < P\nConclusions:\nI. R = N\nII. Q = R",
+        "options": [
+          {
+            "id": "A",
+            "text": "Both the conclusions I and II are true"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusion I is true"
+          },
+          {
+            "id": "C",
+            "text": "Only conclusion II is true"
+          },
+          {
+            "id": "D",
+            "text": "Neither conclusion I nor II is true"
+          }
+        ],
+        "explanation": "We only know R > A and N ≥ A, so R and N cannot be compared. R and Q are both below or up to P, so their relation is also unknown."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিবৃতি ও সিদ্ধান্তগুলি মন দিয়ে পড়ো এবং ঠিক করো দেওয়া বিবৃতি থেকে কোন সিদ্ধান্ত(গুলি) নিশ্চিতভাবে সত্যি।\n\nবিবৃতি:\nA ≤ N, P ≥ Q, R > A এবং R < P\nসিদ্ধান্ত:\nI. R = N\nII. Q = R",
+        "options": [
+          {
+            "id": "A",
+            "text": "সিদ্ধান্ত I ও II দুটিই সত্যি"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I সত্যি"
+          },
+          {
+            "id": "C",
+            "text": "শুধু সিদ্ধান্ত II সত্যি"
+          },
+          {
+            "id": "D",
+            "text": "সিদ্ধান্ত I বা II কোনোটিই সত্যি নয়"
+          }
+        ],
+        "explanation": "আমরা শুধু জানি R > A এবং N ≥ A, তাই R ও N-এর তুলনা করা যায় না। R ও Q দুটিকেই শুধু P-এর সঙ্গে তুলনা করা আছে, তাই এদের সম্পর্কও জানা যায় না।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "inequality",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 13,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given statements and conclusions carefully and decide which of the conclusions is/are definitely true from the given statements.\n\nStatements:\nP ≥ Q, R < P, S = T, T ≤ U, U > P\nConclusions:\nI. U = Q\nII. R > Q\nIII. S = P",
+        "options": [
+          {
+            "id": "A",
+            "text": "All the conclusions I, II and III are true"
+          },
+          {
+            "id": "B",
+            "text": "Only conclusion I is true"
+          },
+          {
+            "id": "C",
+            "text": "Only conclusion II is true"
+          },
+          {
+            "id": "D",
+            "text": "Neither conclusion I nor II nor III is true"
+          }
+        ],
+        "explanation": "U > P ≥ Q gives U > Q, so U = Q is false. R and Q cannot be compared, and S (= T ≤ U) cannot be compared with P."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিবৃতি ও সিদ্ধান্তগুলি মন দিয়ে পড়ো এবং ঠিক করো দেওয়া বিবৃতি থেকে কোন সিদ্ধান্ত(গুলি) নিশ্চিতভাবে সত্যি।\n\nবিবৃতি:\nP ≥ Q, R < P, S = T, T ≤ U, U > P\nসিদ্ধান্ত:\nI. U = Q\nII. R > Q\nIII. S = P",
+        "options": [
+          {
+            "id": "A",
+            "text": "সিদ্ধান্ত I, II ও III সবগুলিই সত্যি"
+          },
+          {
+            "id": "B",
+            "text": "শুধু সিদ্ধান্ত I সত্যি"
+          },
+          {
+            "id": "C",
+            "text": "শুধু সিদ্ধান্ত II সত্যি"
+          },
+          {
+            "id": "D",
+            "text": "সিদ্ধান্ত I বা II বা III কোনোটিই সত্যি নয়"
+          }
+        ],
+        "explanation": "U > P ≥ Q থেকে পাই U > Q, তাই U = Q ভুল। R ও Q-এর তুলনা করা যায় না, এবং S (= T ≤ U)-এর সঙ্গে P-এর তুলনাও করা যায় না।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "ranking_order",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 14,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Read the given information carefully and answer the question that follows.\nAmong five friends,\n• Laxman is older than Munna but younger than Meena and Shivani.\n• Varisha is younger than Munna.\n• No one is younger than Varisha.\n• Shivani is not the oldest person among all.\nWho is the third-oldest person among all?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Laxman"
+          },
+          {
+            "id": "B",
+            "text": "Shivani"
+          },
+          {
+            "id": "C",
+            "text": "Meena"
+          },
+          {
+            "id": "D",
+            "text": "Varisha"
+          }
+        ],
+        "explanation": "From oldest to youngest: Meena, Shivani, Laxman, Munna, Varisha. So the third-oldest is Laxman."
+      },
+      "bn": {
+        "question_text": "নিচের তথ্যটি মন দিয়ে পড়ো এবং প্রশ্নের উত্তর দাও।\nপাঁচ বন্ধুর মধ্যে,\n• লক্ষ্মণ মুন্নার চেয়ে বড় কিন্তু মীনা ও শিবানীর চেয়ে ছোট।\n• বরিশা মুন্নার চেয়ে ছোট।\n• বরিশার চেয়ে ছোট কেউ নেই।\n• সবার মধ্যে শিবানী সবচেয়ে বড় নন।\nসবার মধ্যে বয়সে তৃতীয় বড় কে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "লক্ষ্মণ"
+          },
+          {
+            "id": "B",
+            "text": "শিবানী"
+          },
+          {
+            "id": "C",
+            "text": "মীনা"
+          },
+          {
+            "id": "D",
+            "text": "বরিশা"
+          }
+        ],
+        "explanation": "বড় থেকে ছোট: মীনা, শিবানী, লক্ষ্মণ, মুন্না, বরিশা। তাই তৃতীয় বড় হলেন লক্ষ্মণ।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "series",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 15,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.\nDFJ, FBD, ?, JTR, LPL",
+        "options": [
+          {
+            "id": "A",
+            "text": "HYX"
+          },
+          {
+            "id": "B",
+            "text": "HXX"
+          },
+          {
+            "id": "C",
+            "text": "HXY"
+          },
+          {
+            "id": "D",
+            "text": "HXW"
+          }
+        ],
+        "explanation": "The first letters go +2 (D, F, H, J, L). The second letters go -4 (F, B, X, T, P) and the third letters go -6 (J, D, X, R, L), so the term is HXX."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিকল্পগুলির মধ্যে থেকে সেই অক্ষর-গুচ্ছটি (letter-cluster) বেছে নাও যেটি নিচের ধারায় প্রশ্নচিহ্ন (?)-এর জায়গায় বসবে।\nDFJ, FBD, ?, JTR, LPL",
+        "options": [
+          {
+            "id": "A",
+            "text": "HYX"
+          },
+          {
+            "id": "B",
+            "text": "HXX"
+          },
+          {
+            "id": "C",
+            "text": "HXY"
+          },
+          {
+            "id": "D",
+            "text": "HXW"
+          }
+        ],
+        "explanation": "প্রথম অক্ষর 2 ঘর করে বাড়ে (D, F, H, J, L)। দ্বিতীয় অক্ষর 4 ঘর করে কমে (F, B, X, T, P) এবং তৃতীয় অক্ষর 6 ঘর করে কমে (J, D, X, R, L), তাই পদটি HXX।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "series",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 16,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nBC22, FL39, ?, ND124, RM192",
+        "options": [
+          {
+            "id": "A",
+            "text": "IU76"
+          },
+          {
+            "id": "B",
+            "text": "JV76"
+          },
+          {
+            "id": "C",
+            "text": "IT73"
+          },
+          {
+            "id": "D",
+            "text": "JU73"
+          }
+        ],
+        "explanation": "The first letters go +4 (B, F, J, N, R) and the second letters go +9 (C, L, U, D, M). The differences between the numbers are 17, 34, 51, 68, so the number is 39 + 34 = 73, giving JU73."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিকল্পগুলির মধ্যে থেকে সেই অক্ষর-সংখ্যার পদটি (alpha-numeric term) বেছে নাও যেটি নিচের ধারায় প্রশ্নচিহ্ন (?)-এর জায়গায় বসবে।\nBC22, FL39, ?, ND124, RM192",
+        "options": [
+          {
+            "id": "A",
+            "text": "IU76"
+          },
+          {
+            "id": "B",
+            "text": "JV76"
+          },
+          {
+            "id": "C",
+            "text": "IT73"
+          },
+          {
+            "id": "D",
+            "text": "JU73"
+          }
+        ],
+        "explanation": "প্রথম অক্ষর 4 ঘর করে বাড়ে (B, F, J, N, R) এবং দ্বিতীয় অক্ষর 9 ঘর করে বাড়ে (C, L, U, D, M)। সংখ্যাগুলির পার্থক্য 17, 34, 51, 68, তাই সংখ্যাটি 39 + 34 = 73, অর্থাৎ JU73।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "series",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 17,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nCI13, HC26, MW104, ?, WK4992",
+        "options": [
+          {
+            "id": "A",
+            "text": "RS724"
+          },
+          {
+            "id": "B",
+            "text": "RQ624"
+          },
+          {
+            "id": "C",
+            "text": "SQ684"
+          },
+          {
+            "id": "D",
+            "text": "RQ724"
+          }
+        ],
+        "explanation": "The first letters go +5 (C, H, M, R, W) and the second letters go -6 (I, C, W, Q, K). The numbers are multiplied by 2, 4, 6, 8, so 104 × 6 = 624, giving RQ624."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিকল্পগুলির মধ্যে থেকে সেই অক্ষর-সংখ্যার পদটি (alpha-numeric term) বেছে নাও যেটি নিচের ধারায় প্রশ্নচিহ্ন (?)-এর জায়গায় বসবে।\nCI13, HC26, MW104, ?, WK4992",
+        "options": [
+          {
+            "id": "A",
+            "text": "RS724"
+          },
+          {
+            "id": "B",
+            "text": "RQ624"
+          },
+          {
+            "id": "C",
+            "text": "SQ684"
+          },
+          {
+            "id": "D",
+            "text": "RQ724"
+          }
+        ],
+        "explanation": "প্রথম অক্ষর 5 ঘর করে বাড়ে (C, H, M, R, W) এবং দ্বিতীয় অক্ষর 6 ঘর করে কমে (I, C, W, Q, K)। সংখ্যাকে পরপর 2, 4, 6, 8 দিয়ে গুণ করা হয়, তাই 104 × 6 = 624, অর্থাৎ RQ624।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "series",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 18,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the alpha-numeric term from among the given options that can replace the question mark (?) in the following series.\nGJR7, IDK26, KXD63, MRW124, ?",
+        "options": [
+          {
+            "id": "A",
+            "text": "QLP235"
+          },
+          {
+            "id": "B",
+            "text": "OMP315"
+          },
+          {
+            "id": "C",
+            "text": "OLP215"
+          },
+          {
+            "id": "D",
+            "text": "OLQ315"
+          }
+        ],
+        "explanation": "The first letters go +2 (to O), the second letters go -6 (to L) and the third letters go -7 (to P). The numbers are 2³-1, 3³-1, 4³-1, 5³-1, so the next is 6³-1 = 215, giving OLP215."
+      },
+      "bn": {
+        "question_text": "দেওয়া বিকল্পগুলির মধ্যে থেকে সেই অক্ষর-সংখ্যার পদটি (alpha-numeric term) বেছে নাও যেটি নিচের ধারায় প্রশ্নচিহ্ন (?)-এর জায়গায় বসবে।\nGJR7, IDK26, KXD63, MRW124, ?",
+        "options": [
+          {
+            "id": "A",
+            "text": "QLP235"
+          },
+          {
+            "id": "B",
+            "text": "OMP315"
+          },
+          {
+            "id": "C",
+            "text": "OLP215"
+          },
+          {
+            "id": "D",
+            "text": "OLQ315"
+          }
+        ],
+        "explanation": "প্রথম অক্ষর 2 ঘর করে বাড়ে (O হয়), দ্বিতীয় অক্ষর 6 ঘর করে কমে (L হয়) এবং তৃতীয় অক্ষর 7 ঘর করে কমে (P হয়)। সংখ্যাগুলি 2³-1, 3³-1, 4³-1, 5³-1, তাই পরেরটি 6³-1 = 215, অর্থাৎ OLP215।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "alphabet_test",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 19,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Among the following words, which one will come third if they are arranged as per their order in an English dictionary?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tensile"
+          },
+          {
+            "id": "B",
+            "text": "Torque"
+          },
+          {
+            "id": "C",
+            "text": "Tissue"
+          },
+          {
+            "id": "D",
+            "text": "Ticket"
+          }
+        ],
+        "explanation": "The dictionary order is Tensile, Ticket, Tissue, Torque. So the third word is Tissue."
+      },
+      "bn": {
+        "question_text": "নিচের শব্দগুলি ইংরেজি অভিধানের ক্রম অনুযায়ী সাজালে কোন শব্দটি তৃতীয় স্থানে আসবে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tensile"
+          },
+          {
+            "id": "B",
+            "text": "Torque"
+          },
+          {
+            "id": "C",
+            "text": "Tissue"
+          },
+          {
+            "id": "D",
+            "text": "Ticket"
+          }
+        ],
+        "explanation": "অভিধানের ক্রম হল Tensile, Ticket, Tissue, Torque। তাই তৃতীয় শব্দ Tissue।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "alphabet_test",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 20,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "How many such pairs of letters are there in the word ‘ENORMOUS’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "2"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "4"
+          },
+          {
+            "id": "D",
+            "text": "0"
+          }
+        ],
+        "explanation": "The pairs are N-O, O-M and R-U. So there are 3 such pairs."
+      },
+      "bn": {
+        "question_text": "‘ENORMOUS’ শব্দটিতে এমন কতগুলি অক্ষর-জোড়া আছে, যাদের মাঝে শব্দে যতগুলি অক্ষর আছে, ইংরেজি বর্ণমালাতেও তাদের মাঝে ততগুলি অক্ষর আছে (সামনে ও পিছনে দুই দিকেই গোনো)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "2"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "4"
+          },
+          {
+            "id": "D",
+            "text": "0"
+          }
+        ],
+        "explanation": "জোড়াগুলি হল N-O, O-M এবং R-U। তাই এমন জোড়া 3টি।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "alphabet_test",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 21,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "How many such pairs of letters are there in the word ‘KALEIDOSCOPE’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "0"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "2"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "The pairs are K-C, S-P and O-P. So there are 3 such pairs."
+      },
+      "bn": {
+        "question_text": "‘KALEIDOSCOPE’ শব্দটিতে এমন কতগুলি অক্ষর-জোড়া আছে, যাদের মাঝে শব্দে যতগুলি অক্ষর আছে, ইংরেজি বর্ণমালাতেও তাদের মাঝে ততগুলি অক্ষর আছে (সামনে ও পিছনে দুই দিকেই গোনো)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "0"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "2"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "জোড়াগুলি হল K-C, S-P এবং O-P। তাই এমন জোড়া 3টি।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "ranking_order",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 22,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the option that indicates the correct arrangement of the given words in a logical and meaningful order.\n1. Adolescence\n2. Elderly\n3. Birth\n4. Adulthood\n5. Childhood",
+        "options": [
+          {
+            "id": "A",
+            "text": "3, 5, 1, 4, 2"
+          },
+          {
+            "id": "B",
+            "text": "3, 5, 4, 1, 2"
+          },
+          {
+            "id": "C",
+            "text": "3, 4, 1, 2, 5"
+          },
+          {
+            "id": "D",
+            "text": "2, 5, 1, 4, 3"
+          }
+        ],
+        "explanation": "The stages of life are Birth, Childhood, Adolescence, Adulthood, Elderly. In numbers this is 3, 5, 1, 4, 2."
+      },
+      "bn": {
+        "question_text": "যে বিকল্পটি দেওয়া শব্দগুলির যুক্তিসঙ্গত ও অর্থপূর্ণ সঠিক ক্রম দেখায় সেটি বেছে নাও।\n1. কৈশোর\n2. বার্ধক্য\n3. জন্ম\n4. প্রাপ্তবয়স\n5. শৈশব",
+        "options": [
+          {
+            "id": "A",
+            "text": "3, 5, 1, 4, 2"
+          },
+          {
+            "id": "B",
+            "text": "3, 5, 4, 1, 2"
+          },
+          {
+            "id": "C",
+            "text": "3, 4, 1, 2, 5"
+          },
+          {
+            "id": "D",
+            "text": "2, 5, 1, 4, 3"
+          }
+        ],
+        "explanation": "জীবনের ধাপগুলি হল জন্ম, শৈশব, কৈশোর, প্রাপ্তবয়স, বার্ধক্য। সংখ্যায় এটি 3, 5, 1, 4, 2।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "alphabet_test",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 23,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "How many such pairs of letters are there in the word ‘HYDROMETER’, which has as many letters between them as in the English alphabetical series (count both forward and backward directions)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zero"
+          },
+          {
+            "id": "B",
+            "text": "One"
+          },
+          {
+            "id": "C",
+            "text": "Two"
+          },
+          {
+            "id": "D",
+            "text": "Four"
+          }
+        ],
+        "explanation": "The pairs are H-M and T-R. So there are two such pairs."
+      },
+      "bn": {
+        "question_text": "‘HYDROMETER’ শব্দটিতে এমন কতগুলি অক্ষর-জোড়া আছে, যাদের মাঝে শব্দে যতগুলি অক্ষর আছে, ইংরেজি বর্ণমালাতেও তাদের মাঝে ততগুলি অক্ষর আছে (সামনে ও পিছনে দুই দিকেই গোনো)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "শূন্য"
+          },
+          {
+            "id": "B",
+            "text": "একটি"
+          },
+          {
+            "id": "C",
+            "text": "দুটি"
+          },
+          {
+            "id": "D",
+            "text": "চারটি"
+          }
+        ],
+        "explanation": "জোড়াগুলি হল H-M এবং T-R। তাই এমন জোড়া দুটি।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "coding_decoding",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 24,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "In a certain code language, ‘LOVE’ is coded as ‘OLEV’ and ‘HATE’ is coded as ‘SZGV’. How will ‘BEST’ be coded in the same language?",
+        "options": [
+          {
+            "id": "A",
+            "text": "YVGH"
+          },
+          {
+            "id": "B",
+            "text": "YUHG"
+          },
+          {
+            "id": "C",
+            "text": "YVHG"
+          },
+          {
+            "id": "D",
+            "text": "VYHG"
+          }
+        ],
+        "explanation": "Each letter is replaced by its opposite letter in the alphabet (A↔Z, B↔Y, and so on). So B→Y, E→V, S→H, T→G, giving YVHG."
+      },
+      "bn": {
+        "question_text": "একটি নির্দিষ্ট সাংকেতিক ভাষায় ‘LOVE’-কে ‘OLEV’ এবং ‘HATE’-কে ‘SZGV’ লেখা হয়। ওই একই ভাষায় ‘BEST’-কে কীভাবে লেখা হবে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "YVGH"
+          },
+          {
+            "id": "B",
+            "text": "YUHG"
+          },
+          {
+            "id": "C",
+            "text": "YVHG"
+          },
+          {
+            "id": "D",
+            "text": "VYHG"
+          }
+        ],
+        "explanation": "প্রতিটি অক্ষরের জায়গায় বর্ণমালার বিপরীত অক্ষর বসে (A↔Z, B↔Y ইত্যাদি)। তাই B→Y, E→V, S→H, T→G, অর্থাৎ YVHG।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "coding_decoding",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 25,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "In a certain code language, ‘ACHIEVED’ is coded as ‘CEJKCTCB’ and ‘CAPACITY’ is coded as ‘ECRCAGRW’. How will ‘BREAKING’ be coded in the same language?",
+        "options": [
+          {
+            "id": "A",
+            "text": "DTGCGILE"
+          },
+          {
+            "id": "B",
+            "text": "DTCGIGLE"
+          },
+          {
+            "id": "C",
+            "text": "DTGCIGLE"
+          },
+          {
+            "id": "D",
+            "text": "DTGCELGI"
+          }
+        ],
+        "explanation": "The first four letters move 2 places forward and the last four move 2 places backward. BREA becomes DTGC and KING becomes IGLE, giving DTGCIGLE."
+      },
+      "bn": {
+        "question_text": "একটি নির্দিষ্ট সাংকেতিক ভাষায় ‘ACHIEVED’-কে ‘CEJKCTCB’ এবং ‘CAPACITY’-কে ‘ECRCAGRW’ লেখা হয়। ওই একই ভাষায় ‘BREAKING’-কে কীভাবে লেখা হবে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "DTGCGILE"
+          },
+          {
+            "id": "B",
+            "text": "DTCGIGLE"
+          },
+          {
+            "id": "C",
+            "text": "DTGCIGLE"
+          },
+          {
+            "id": "D",
+            "text": "DTGCELGI"
+          }
+        ],
+        "explanation": "প্রথম চারটি অক্ষর 2 ঘর এগোয় এবং শেষ চারটি অক্ষর 2 ঘর পিছোয়। BREA হয় DTGC এবং KING হয় IGLE, অর্থাৎ DTGCIGLE।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "blood_relations",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 26,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Pointing to a man, Amisha said, “His grandson is the only son of my brother.” How is the man related to Amisha?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Father"
+          },
+          {
+            "id": "B",
+            "text": "Brother"
+          },
+          {
+            "id": "C",
+            "text": "Son"
+          },
+          {
+            "id": "D",
+            "text": "Father’s father"
+          }
+        ],
+        "explanation": "The only son of Amisha's brother is the man's grandson, so the man is the father of Amisha's brother. So he is Amisha's father."
+      },
+      "bn": {
+        "question_text": "একজন পুরুষকে দেখিয়ে অমীশা বলল, “ওঁর নাতি আমার ভাইয়ের একমাত্র ছেলে।” পুরুষটি অমীশার সম্পর্কে কে হন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "বাবা"
+          },
+          {
+            "id": "B",
+            "text": "ভাই"
+          },
+          {
+            "id": "C",
+            "text": "ছেলে"
+          },
+          {
+            "id": "D",
+            "text": "বাবার বাবা"
+          }
+        ],
+        "explanation": "অমীশার ভাইয়ের একমাত্র ছেলে ওই পুরুষের নাতি, তাই পুরুষটি অমীশার ভাইয়ের বাবা। অতএব তিনি অমীশার বাবা।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "blood_relations",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 27,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Anand said to a man sitting in a car, “The son of the only brother of my wife is your son.” How is Anand related to the man’s father sitting in the car?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Son"
+          },
+          {
+            "id": "B",
+            "text": "Son-in-law"
+          },
+          {
+            "id": "C",
+            "text": "Wife’s husband"
+          },
+          {
+            "id": "D",
+            "text": "Brother"
+          }
+        ],
+        "explanation": "The man in the car is the only brother of Anand's wife. His father is Anand's wife's father, so Anand is his son-in-law."
+      },
+      "bn": {
+        "question_text": "আনন্দ গাড়িতে বসা একজন পুরুষকে বলল, “আমার স্ত্রীর একমাত্র ভাইয়ের ছেলে তোমার ছেলে।” গাড়িতে বসা ওই পুরুষটির বাবার সম্পর্কে আনন্দ কে হন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ছেলে"
+          },
+          {
+            "id": "B",
+            "text": "জামাই"
+          },
+          {
+            "id": "C",
+            "text": "স্ত্রীর স্বামী"
+          },
+          {
+            "id": "D",
+            "text": "ভাই"
+          }
+        ],
+        "explanation": "গাড়িতে বসা পুরুষটি আনন্দের স্ত্রীর একমাত্র ভাই। তাঁর বাবা আনন্দের স্ত্রীরও বাবা, তাই আনন্দ তাঁর জামাই।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "blood_relations",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 28,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "‘X # Y’ means that Y is the daughter of X.\n‘X @ Y’ means that Y is the Father of X.\n‘X & Y’ means that Y is the sister of X.\n‘X $ Y’ means that Y is the brother of X.\n‘X % Y’ means that Y is the mother of X.\nIn ‘P $ Q @ R # S % T & U’, how is ‘Q’ related to ‘T’?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Son"
+          },
+          {
+            "id": "B",
+            "text": "Father’s brother"
+          },
+          {
+            "id": "C",
+            "text": "Father"
+          },
+          {
+            "id": "D",
+            "text": "Wife’s husband"
+          }
+        ],
+        "explanation": "Q is P's brother (so male), R is Q's father, S is R's daughter and T is S's mother. So T is the mother of Q, and Q is T's son."
+      },
+      "bn": {
+        "question_text": "‘X # Y’ মানে Y হল X-এর মেয়ে।\n‘X @ Y’ মানে Y হল X-এর বাবা।\n‘X & Y’ মানে Y হল X-এর বোন।\n‘X $ Y’ মানে Y হল X-এর ভাই।\n‘X % Y’ মানে Y হল X-এর মা।\n‘P $ Q @ R # S % T & U’-তে ‘Q’ সম্পর্কে ‘T’-এর কে হয়?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ছেলে"
+          },
+          {
+            "id": "B",
+            "text": "বাবার ভাই"
+          },
+          {
+            "id": "C",
+            "text": "বাবা"
+          },
+          {
+            "id": "D",
+            "text": "স্ত্রীর স্বামী"
+          }
+        ],
+        "explanation": "Q হল P-এর ভাই (অর্থাৎ পুরুষ), R হল Q-এর বাবা, S হল R-এর মেয়ে এবং T হল S-এর মা। তাই T হল Q-এর মা, আর Q হল T-এর ছেলে।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "direction_sense",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 29,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Early in the morning, a man starts walking towards the Sun and covers 30 m. He then turns left and walks 20 m, then turns right and walks 10 m, then turns towards the south and walks 60 m, then turn towards the right and walks 10 m. After this he finally turn towards the north-west in the direction of the starting point and covers another 19 m before taking a stop. How far is he from the starting point?",
+        "options": [
+          {
+            "id": "A",
+            "text": "31 m"
+          },
+          {
+            "id": "B",
+            "text": "21 m"
+          },
+          {
+            "id": "C",
+            "text": "23 m"
+          },
+          {
+            "id": "D",
+            "text": "28 m"
+          }
+        ],
+        "explanation": "Before the last walk he is 30 m east and 40 m south of the start, so the straight distance is √(30² + 40²) = 50 m. After covering 19 m towards the start, the distance left is 50 - 19 = 31 m."
+      },
+      "bn": {
+        "question_text": "ভোরবেলা একজন ব্যক্তি সূর্যের দিকে হাঁটা শুরু করে 30 m যায়। তারপর সে বামদিকে ঘুরে 20 m হাঁটে, তারপর ডানদিকে ঘুরে 10 m হাঁটে, তারপর দক্ষিণ দিকে ঘুরে 60 m হাঁটে, তারপর ডানদিকে ঘুরে 10 m হাঁটে। এরপর সে শেষে শুরুর বিন্দুর দিকে উত্তর-পশ্চিমে ঘোরে এবং থামার আগে আরও 19 m যায়। সে শুরুর বিন্দু থেকে কত দূরে আছে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "31 m"
+          },
+          {
+            "id": "B",
+            "text": "21 m"
+          },
+          {
+            "id": "C",
+            "text": "23 m"
+          },
+          {
+            "id": "D",
+            "text": "28 m"
+          }
+        ],
+        "explanation": "শেষ হাঁটার আগে সে শুরুর বিন্দু থেকে 30 m পূর্বে ও 40 m দক্ষিণে থাকে, তাই সোজা দূরত্ব √(30² + 40²) = 50 m। শুরুর বিন্দুর দিকে 19 m যাওয়ার পরে বাকি থাকে 50 - 19 = 31 m।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "direction_sense",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 30,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Manoj starts walking towards the east and covers 49 m. He then turns right and walks 14 m, then turns right and walks 25 m, and then turns right and walks 7 m. After all this, he finally moves towards the north-west in the direction of the starting point and covers 6 m. How far is he from the starting point?",
+        "options": [
+          {
+            "id": "A",
+            "text": "18 m"
+          },
+          {
+            "id": "B",
+            "text": "19 m"
+          },
+          {
+            "id": "C",
+            "text": "20 m"
+          },
+          {
+            "id": "D",
+            "text": "21 m"
+          }
+        ],
+        "explanation": "Before the last walk he is 24 m east and 7 m south of the start, so the straight distance is √(24² + 7²) = 25 m. After covering 6 m towards the start, the distance left is 25 - 6 = 19 m."
+      },
+      "bn": {
+        "question_text": "মনোজ পূর্ব দিকে হাঁটা শুরু করে 49 m যায়। তারপর সে ডানদিকে ঘুরে 14 m হাঁটে, তারপর ডানদিকে ঘুরে 25 m হাঁটে, এবং তারপর ডানদিকে ঘুরে 7 m হাঁটে। এই সবের পরে সে শেষে শুরুর বিন্দুর দিকে উত্তর-পশ্চিমে এগোয় এবং 6 m যায়। সে শুরুর বিন্দু থেকে কত দূরে আছে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "18 m"
+          },
+          {
+            "id": "B",
+            "text": "19 m"
+          },
+          {
+            "id": "C",
+            "text": "20 m"
+          },
+          {
+            "id": "D",
+            "text": "21 m"
+          }
+        ],
+        "explanation": "শেষ হাঁটার আগে সে শুরুর বিন্দু থেকে 24 m পূর্বে ও 7 m দক্ষিণে থাকে, তাই সোজা দূরত্ব √(24² + 7²) = 25 m। শুরুর বিন্দুর দিকে 6 m যাওয়ার পরে বাকি থাকে 25 - 6 = 19 m।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "analogy",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 31,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the pairs follows the same relationship as in the given pair?\nDELICATE : CATEILED",
+        "options": [
+          {
+            "id": "A",
+            "text": "CONTRAST : RASTCOTN"
+          },
+          {
+            "id": "B",
+            "text": "CONVINCE : ECNIVNOC"
+          },
+          {
+            "id": "C",
+            "text": "ADEQUATE : UATEADEQ"
+          },
+          {
+            "id": "D",
+            "text": "BUSINESS : NESSISUB"
+          }
+        ],
+        "explanation": "The last four letters are written first (CATE), then the first four in reverse (ILED). BUSINESS follows this: NESS + ISUB = NESSISUB."
+      },
+      "bn": {
+        "question_text": "দেওয়া জোড়াটিতে যে সম্পর্ক আছে, নিচের কোন জোড়াটি সেই একই সম্পর্ক মেনে চলে?\nDELICATE : CATEILED",
+        "options": [
+          {
+            "id": "A",
+            "text": "CONTRAST : RASTCOTN"
+          },
+          {
+            "id": "B",
+            "text": "CONVINCE : ECNIVNOC"
+          },
+          {
+            "id": "C",
+            "text": "ADEQUATE : UATEADEQ"
+          },
+          {
+            "id": "D",
+            "text": "BUSINESS : NESSISUB"
+          }
+        ],
+        "explanation": "শেষের চারটি অক্ষর আগে লেখা হয় (CATE), তারপর প্রথম চারটি উল্টো করে (ILED)। BUSINESS এই নিয়ম মানে: NESS + ISUB = NESSISUB।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "analogy",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 32,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the pairs follows the same relationship as in the given pair?\nDEFINITE : IFEDETIN",
+        "options": [
+          {
+            "id": "A",
+            "text": "ABSOLUTE : OSBAETUL"
+          },
+          {
+            "id": "B",
+            "text": "BACHELOR : HCABELOR"
+          },
+          {
+            "id": "C",
+            "text": "CAPACITY : APACICTY"
+          },
+          {
+            "id": "D",
+            "text": "ADJUSTED : STEDJUDA"
+          }
+        ],
+        "explanation": "The first four letters and the last four letters are each written in reverse order. ABSOLUTE gives OSBA + ETUL = OSBAETUL."
+      },
+      "bn": {
+        "question_text": "দেওয়া জোড়াটিতে যে সম্পর্ক আছে, নিচের কোন জোড়াটি সেই একই সম্পর্ক মেনে চলে?\nDEFINITE : IFEDETIN",
+        "options": [
+          {
+            "id": "A",
+            "text": "ABSOLUTE : OSBAETUL"
+          },
+          {
+            "id": "B",
+            "text": "BACHELOR : HCABELOR"
+          },
+          {
+            "id": "C",
+            "text": "CAPACITY : APACICTY"
+          },
+          {
+            "id": "D",
+            "text": "ADJUSTED : STEDJUDA"
+          }
+        ],
+        "explanation": "প্রথম চারটি অক্ষর ও শেষের চারটি অক্ষর আলাদা আলাদা ভাবে উল্টো করে লেখা হয়। ABSOLUTE থেকে হয় OSBA + ETUL = OSBAETUL।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "analogy",
+    "difficulty": "Hard",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 33,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the pairs follows the same relationship as in the given pair?\nDRIVEN : TFXKPG",
+        "options": [
+          {
+            "id": "A",
+            "text": "ROSHAN : QTJUGP"
+          },
+          {
+            "id": "B",
+            "text": "RAKESH : CTMGJU"
+          },
+          {
+            "id": "C",
+            "text": "BEGUMS : GDWIUO"
+          },
+          {
+            "id": "D",
+            "text": "LAUNCH : CNPWIE"
+          }
+        ],
+        "explanation": "Each letter moves 2 places forward and then the letters in each pair are swapped. BEGUMS becomes DGIWOU, and after swapping it is GDWIUO."
+      },
+      "bn": {
+        "question_text": "দেওয়া জোড়াটিতে যে সম্পর্ক আছে, নিচের কোন জোড়াটি সেই একই সম্পর্ক মেনে চলে?\nDRIVEN : TFXKPG",
+        "options": [
+          {
+            "id": "A",
+            "text": "ROSHAN : QTJUGP"
+          },
+          {
+            "id": "B",
+            "text": "RAKESH : CTMGJU"
+          },
+          {
+            "id": "C",
+            "text": "BEGUMS : GDWIUO"
+          },
+          {
+            "id": "D",
+            "text": "LAUNCH : CNPWIE"
+          }
+        ],
+        "explanation": "প্রতিটি অক্ষর 2 ঘর এগোয় এবং তারপর প্রতি জোড়ার অক্ষর দুটি জায়গা বদল করে। BEGUMS থেকে হয় DGIWOU, আর জায়গা বদলের পরে GDWIUO।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "analogy",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 34,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the triads follows the same relationship as in the given triad?\nDOCTOR – TORCOD – FQETQV",
+        "options": [
+          {
+            "id": "A",
+            "text": "EXCUSE – USEEXC – EZGGUW"
+          },
+          {
+            "id": "B",
+            "text": "NUMBER – BERMUN – PWOTGD"
+          },
+          {
+            "id": "C",
+            "text": "GHOSTS – STSOHG – IJQUVW"
+          },
+          {
+            "id": "D",
+            "text": "ERODES – DESORE – GTQTGF"
+          }
+        ],
+        "explanation": "The second term is the last three letters followed by the first three reversed. The third term is the first three letters followed by the last three reversed, each moved 2 places forward, so NUMBER gives BERMUN and PWOTGD."
+      },
+      "bn": {
+        "question_text": "দেওয়া ত্রয়ীটিতে (তিনটির দল) যে সম্পর্ক আছে, নিচের কোন ত্রয়ীটি সেই একই সম্পর্ক মেনে চলে?\nDOCTOR – TORCOD – FQETQV",
+        "options": [
+          {
+            "id": "A",
+            "text": "EXCUSE – USEEXC – EZGGUW"
+          },
+          {
+            "id": "B",
+            "text": "NUMBER – BERMUN – PWOTGD"
+          },
+          {
+            "id": "C",
+            "text": "GHOSTS – STSOHG – IJQUVW"
+          },
+          {
+            "id": "D",
+            "text": "ERODES – DESORE – GTQTGF"
+          }
+        ],
+        "explanation": "দ্বিতীয় পদে শেষ তিনটি অক্ষর, তারপর প্রথম তিনটি অক্ষর উল্টো করে থাকে। তৃতীয় পদে প্রথম তিনটি অক্ষর, তারপর শেষ তিনটি উল্টো করে, প্রতিটি 2 ঘর এগিয়ে থাকে, তাই NUMBER থেকে হয় BERMUN ও PWOTGD।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "classification",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 35,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.",
+        "options": [
+          {
+            "id": "A",
+            "text": "REUSE : SEURE"
+          },
+          {
+            "id": "B",
+            "text": "METAL : ALTME"
+          },
+          {
+            "id": "C",
+            "text": "WRONG : NGOWR"
+          },
+          {
+            "id": "D",
+            "text": "ENEMY : MYENE"
+          }
+        ],
+        "explanation": "In the other pairs the order is: last two letters, middle letter, first two letters. ENEMY should give MYEEN, but MYENE is given."
+      },
+      "bn": {
+        "question_text": "চারটি অক্ষর-গুচ্ছের জোড়া দেওয়া আছে, যার মধ্যে তিনটি কোনো একভাবে একরকম এবং একটি আলাদা। আলাদা জোড়াটি বেছে নাও।",
+        "options": [
+          {
+            "id": "A",
+            "text": "REUSE : SEURE"
+          },
+          {
+            "id": "B",
+            "text": "METAL : ALTME"
+          },
+          {
+            "id": "C",
+            "text": "WRONG : NGOWR"
+          },
+          {
+            "id": "D",
+            "text": "ENEMY : MYENE"
+          }
+        ],
+        "explanation": "অন্য জোড়াগুলিতে ক্রমটি হল: শেষের দুটি অক্ষর, মাঝের অক্ষর, প্রথম দুটি অক্ষর। ENEMY থেকে হওয়া উচিত MYEEN, কিন্তু দেওয়া আছে MYENE।"
+      }
+    },
+    "correct_option_id": "D",
+    "identity": "WBSETCL-OE-2023-S1-Q35"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "classification",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 36,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VOWELS : OVEWSL"
+          },
+          {
+            "id": "B",
+            "text": "LENGTH : ELNGHT"
+          },
+          {
+            "id": "C",
+            "text": "LOCATE : OLACET"
+          },
+          {
+            "id": "D",
+            "text": "REMOTE : EROMET"
+          }
+        ],
+        "explanation": "In the other pairs the letters are swapped two at a time, for example VO-WE-LS becomes OV-EW-SL. LENGTH should give ELGNHT, but ELNGHT is given."
+      },
+      "bn": {
+        "question_text": "চারটি অক্ষর-গুচ্ছের জোড়া দেওয়া আছে, যার মধ্যে তিনটি কোনো একভাবে একরকম এবং একটি আলাদা। আলাদা জোড়াটি বেছে নাও।",
+        "options": [
+          {
+            "id": "A",
+            "text": "VOWELS : OVEWSL"
+          },
+          {
+            "id": "B",
+            "text": "LENGTH : ELNGHT"
+          },
+          {
+            "id": "C",
+            "text": "LOCATE : OLACET"
+          },
+          {
+            "id": "D",
+            "text": "REMOTE : EROMET"
+          }
+        ],
+        "explanation": "অন্য জোড়াগুলিতে দুটি দুটি করে অক্ষর জায়গা বদল করে, যেমন VO-WE-LS হয় OV-EW-SL। LENGTH থেকে হওয়া উচিত ELGNHT, কিন্তু দেওয়া আছে ELNGHT।"
+      }
+    },
+    "correct_option_id": "B",
+    "identity": "WBSETCL-OE-2023-S1-Q36"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "reasoning",
+    "topic_code": "classification",
+    "difficulty": "Hard",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 37,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Four letter-clusters triads have been given, out of which three are alike in some manner and one is different. Select the letter-cluster triad that is different.",
+        "options": [
+          {
+            "id": "A",
+            "text": "RBD – WYI – OEC"
+          },
+          {
+            "id": "B",
+            "text": "UAD – WZF – LFC"
+          },
+          {
+            "id": "C",
+            "text": "TBC – XYG – MED"
+          },
+          {
+            "id": "D",
+            "text": "RDE – VWI – ODB"
+          }
+        ],
+        "explanation": "In the other triads the positions of the middle letters of the first and third groups add up to 7 (B+E, A+F, B+E). In RDE – VWI – ODB it is D+D = 8, so this one is different."
+      },
+      "bn": {
+        "question_text": "চারটি অক্ষর-গুচ্ছের ত্রয়ী (তিনটির দল) দেওয়া আছে, যার মধ্যে তিনটি কোনো একভাবে একরকম এবং একটি আলাদা। আলাদা ত্রয়ীটি বেছে নাও।",
+        "options": [
+          {
+            "id": "A",
+            "text": "RBD – WYI – OEC"
+          },
+          {
+            "id": "B",
+            "text": "UAD – WZF – LFC"
+          },
+          {
+            "id": "C",
+            "text": "TBC – XYG – MED"
+          },
+          {
+            "id": "D",
+            "text": "RDE – VWI – ODB"
+          }
+        ],
+        "explanation": "অন্য ত্রয়ীগুলিতে প্রথম ও তৃতীয় গুচ্ছের মাঝের অক্ষর দুটির বর্ণমালার অবস্থান যোগ করলে 7 হয় (B+E, A+F, B+E)। RDE – VWI – ODB-তে D+D = 8, তাই এটি আলাদা।"
+      }
+    },
+    "correct_option_id": "D",
+    "identity": "WBSETCL-OE-2023-S1-Q37"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "art_culture",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 41,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "In which of the following Hindu Calendar months does the festival of Raksha Bandhan falls?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Shravan"
+          },
+          {
+            "id": "B",
+            "text": "Chaitra"
+          },
+          {
+            "id": "C",
+            "text": "Ashadha"
+          },
+          {
+            "id": "D",
+            "text": "Kartik"
+          }
+        ],
+        "explanation": "Raksha Bandhan is celebrated on the full moon day of the month of Shravan."
+      },
+      "bn": {
+        "question_text": "নীচের কোন হিন্দু পঞ্জিকার মাসে রাখি বন্ধন (Raksha Bandhan) উৎসব পড়ে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "শ্রাবণ"
+          },
+          {
+            "id": "B",
+            "text": "চৈত্র"
+          },
+          {
+            "id": "C",
+            "text": "আষাঢ়"
+          },
+          {
+            "id": "D",
+            "text": "কার্তিক"
+          }
+        ],
+        "explanation": "রাখি বন্ধন শ্রাবণ মাসের পূর্ণিমা তিথিতে পালন করা হয়।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "indian_history",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 42,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the following organisations was Keshub Chandra Sen primarily associated with?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Akhil Bharatiya Vidyarthi Parishad"
+          },
+          {
+            "id": "B",
+            "text": "Rashtriya Swayamsevak Sangh"
+          },
+          {
+            "id": "C",
+            "text": "Brahmo Samaj"
+          },
+          {
+            "id": "D",
+            "text": "Satyashodhak Samaj"
+          }
+        ],
+        "explanation": "Keshub Chandra Sen was a leading figure of the Brahmo Samaj."
+      },
+      "bn": {
+        "question_text": "কেশবচন্দ্র সেন প্রধানত নীচের কোন সংগঠনের সঙ্গে যুক্ত ছিলেন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "অখিল ভারতীয় বিদ্যার্থী পরিষদ"
+          },
+          {
+            "id": "B",
+            "text": "রাষ্ট্রীয় স্বয়ংসেবক সংঘ"
+          },
+          {
+            "id": "C",
+            "text": "ব্রাহ্মসমাজ"
+          },
+          {
+            "id": "D",
+            "text": "সত্যশোধক সমাজ"
+          }
+        ],
+        "explanation": "কেশবচন্দ্র সেন ব্রাহ্মসমাজের একজন প্রধান নেতা ছিলেন।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "indian_history",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 43,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Henry Vivian Derozio is associated with which of the following?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Servants of India Society"
+          },
+          {
+            "id": "B",
+            "text": "Young Bengal Movement"
+          },
+          {
+            "id": "C",
+            "text": "Home Rule League"
+          },
+          {
+            "id": "D",
+            "text": "Bombay Presidency Association"
+          }
+        ],
+        "explanation": "Derozio was a teacher at Hindu College in Calcutta. His students, inspired by his free thinking, formed the Young Bengal Movement."
+      },
+      "bn": {
+        "question_text": "হেনরি ভিভিয়ান ডিরোজিও নীচের কোনটির সঙ্গে যুক্ত?",
+        "options": [
+          {
+            "id": "A",
+            "text": "সার্ভেন্টস অব ইন্ডিয়া সোসাইটি"
+          },
+          {
+            "id": "B",
+            "text": "ইয়ং বেঙ্গল আন্দোলন"
+          },
+          {
+            "id": "C",
+            "text": "হোম রুল লীগ"
+          },
+          {
+            "id": "D",
+            "text": "বোম্বে প্রেসিডেন্সি অ্যাসোসিয়েশন"
+          }
+        ],
+        "explanation": "ডিরোজিও কলকাতার হিন্দু কলেজের শিক্ষক ছিলেন। তাঁর মুক্ত চিন্তায় অনুপ্রাণিত ছাত্ররাই ইয়ং বেঙ্গল আন্দোলন গড়ে তোলেন।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "polity",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 44,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the following Articles of the Indian Constitution includes the provision for the prohibition of employment of children in factories?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Article 27"
+          },
+          {
+            "id": "B",
+            "text": "Article 21"
+          },
+          {
+            "id": "C",
+            "text": "Article 17"
+          },
+          {
+            "id": "D",
+            "text": "Article 24"
+          }
+        ],
+        "explanation": "Article 24 prohibits employing children below 14 years in factories, mines and other dangerous work."
+      },
+      "bn": {
+        "question_text": "ভারতীয় সংবিধানের নীচের কোন ধারায় (Article) কারখানায় শিশুদের কাজে নিয়োগ নিষিদ্ধ করার বিধান আছে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ধারা 27"
+          },
+          {
+            "id": "B",
+            "text": "ধারা 21"
+          },
+          {
+            "id": "C",
+            "text": "ধারা 17"
+          },
+          {
+            "id": "D",
+            "text": "ধারা 24"
+          }
+        ],
+        "explanation": "ধারা 24 অনুযায়ী 14 বছরের কম বয়সী শিশুদের কারখানা, খনি ও অন্য বিপজ্জনক কাজে নিয়োগ করা নিষিদ্ধ।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "general_science",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 45,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the following is a Vitamin?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Folic Acid"
+          },
+          {
+            "id": "B",
+            "text": "Carbolic acid"
+          },
+          {
+            "id": "C",
+            "text": "Acetic acid"
+          },
+          {
+            "id": "D",
+            "text": "Formic acid"
+          }
+        ],
+        "explanation": "Folic acid is Vitamin B9. It is needed for making blood cells."
+      },
+      "bn": {
+        "question_text": "নীচের কোনটি একটি ভিটামিন?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ফোলিক অ্যাসিড"
+          },
+          {
+            "id": "B",
+            "text": "কার্বলিক অ্যাসিড"
+          },
+          {
+            "id": "C",
+            "text": "অ্যাসিটিক অ্যাসিড"
+          },
+          {
+            "id": "D",
+            "text": "ফরমিক অ্যাসিড"
+          }
+        ],
+        "explanation": "ফোলিক অ্যাসিড হল ভিটামিন B9। রক্তকণিকা তৈরিতে এটি দরকার হয়।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "indian_history",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 46,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the following cities was the capital of British India before the capital shifted to Delhi in 1911?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Jamshedpur"
+          },
+          {
+            "id": "B",
+            "text": "Calcutta"
+          },
+          {
+            "id": "C",
+            "text": "Madras"
+          },
+          {
+            "id": "D",
+            "text": "Mysore"
+          }
+        ],
+        "explanation": "Calcutta was the capital of British India until 1911, when the capital was moved to Delhi."
+      },
+      "bn": {
+        "question_text": "1911 সালে রাজধানী দিল্লিতে সরানোর আগে নীচের কোন শহর ব্রিটিশ ভারতের রাজধানী ছিল?",
+        "options": [
+          {
+            "id": "A",
+            "text": "জামশেদপুর"
+          },
+          {
+            "id": "B",
+            "text": "কলকাতা"
+          },
+          {
+            "id": "C",
+            "text": "মাদ্রাজ"
+          },
+          {
+            "id": "D",
+            "text": "মহীশূর"
+          }
+        ],
+        "explanation": "1911 সাল পর্যন্ত কলকাতা ব্রিটিশ ভারতের রাজধানী ছিল, তারপর রাজধানী দিল্লিতে সরানো হয়।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "west_bengal_gk",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 47,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Which of the following is a UNESCO site situated in West Bengal?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Eklakhi Mausoleum"
+          },
+          {
+            "id": "B",
+            "text": "Victoria Memorial"
+          },
+          {
+            "id": "C",
+            "text": "Jaldapara National Park"
+          },
+          {
+            "id": "D",
+            "text": "Darjeeling Himalayan Railway"
+          }
+        ],
+        "explanation": "The Darjeeling Himalayan Railway is on the UNESCO World Heritage list as part of the Mountain Railways of India."
+      },
+      "bn": {
+        "question_text": "নীচের কোনটি পশ্চিমবঙ্গে অবস্থিত একটি ইউনেস্কো (UNESCO) স্থান?",
+        "options": [
+          {
+            "id": "A",
+            "text": "একলাখী সমাধিসৌধ"
+          },
+          {
+            "id": "B",
+            "text": "ভিক্টোরিয়া মেমোরিয়াল"
+          },
+          {
+            "id": "C",
+            "text": "জলদাপাড়া জাতীয় উদ্যান"
+          },
+          {
+            "id": "D",
+            "text": "দার্জিলিং হিমালয়ান রেলওয়ে"
+          }
+        ],
+        "explanation": "দার্জিলিং হিমালয়ান রেলওয়ে ভারতের পার্বত্য রেলপথের অংশ হিসেবে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় আছে।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "west_bengal_gk",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 48,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Kulik Bird Sanctuary is situated in:",
+        "options": [
+          {
+            "id": "A",
+            "text": "Dakshin Dinajpur district"
+          },
+          {
+            "id": "B",
+            "text": "Malda district"
+          },
+          {
+            "id": "C",
+            "text": "Jalpaiguri district"
+          },
+          {
+            "id": "D",
+            "text": "Uttar Dinajpur district"
+          }
+        ],
+        "explanation": "Kulik Bird Sanctuary is near Raiganj, beside the Kulik river, in Uttar Dinajpur district."
+      },
+      "bn": {
+        "question_text": "কুলিক পক্ষী অভয়ারণ্য কোথায় অবস্থিত?",
+        "options": [
+          {
+            "id": "A",
+            "text": "দক্ষিণ দিনাজপুর জেলা"
+          },
+          {
+            "id": "B",
+            "text": "মালদা জেলা"
+          },
+          {
+            "id": "C",
+            "text": "জলপাইগুড়ি জেলা"
+          },
+          {
+            "id": "D",
+            "text": "উত্তর দিনাজপুর জেলা"
+          }
+        ],
+        "explanation": "কুলিক পক্ষী অভয়ারণ্য উত্তর দাওাজপুর জেলার রায়গঞ্জের কাছে কুলিক নদীর পাশে অবস্থিত।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "gs",
+    "topic_code": "current_affairs",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 49,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "As of July 2023, who among the following is the current Chief Justice of Calcutta High Court?",
+        "options": [
+          {
+            "id": "A",
+            "text": "TS Sivagnanam"
+          },
+          {
+            "id": "B",
+            "text": "Augustine George Masih"
+          },
+          {
+            "id": "C",
+            "text": "Ashish Jitendra Desai"
+          },
+          {
+            "id": "D",
+            "text": "Alok Aradhe"
+          }
+        ],
+        "explanation": "At the time of the 2023 exam, TS Sivagnanam was the Chief Justice of Calcutta High Court."
+      },
+      "bn": {
+        "question_text": "জুলাই 2023 অনুযায়ী, নীচের কে কলকাতা হাইকোর্টের বর্তমান প্রধান বিচারপতি?",
+        "options": [
+          {
+            "id": "A",
+            "text": "টি এস শিবজ্ঞানম"
+          },
+          {
+            "id": "B",
+            "text": "অগাস্টিন জর্জ মসিহ"
+          },
+          {
+            "id": "C",
+            "text": "আশিস জিতেন্দ্র দেশাই"
+          },
+          {
+            "id": "D",
+            "text": "অলোক আরাধে"
+          }
+        ],
+        "explanation": "2023 সালের পরীক্ষার সময় কলকাতা হাইকোর্টের প্রধান বিচারপতি ছিলেন টি এস শিবজ্ঞানম।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "simplification",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 51,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "The value of (0.15) × [(2.444… × 0.666… × 3 × 0.1666…) × [0.2727… × (0.8333… ÷ 0.1666…)]] is:",
+        "options": [
+          {
+            "id": "A",
+            "text": "1.666…"
+          },
+          {
+            "id": "B",
+            "text": "0.1666…"
+          },
+          {
+            "id": "C",
+            "text": "1.1616…"
+          },
+          {
+            "id": "D",
+            "text": "0.116116…"
+          }
+        ],
+        "explanation": "Change the recurring decimals to fractions: 2.444… = 22/9, 0.666… = 2/3, 0.1666… = 1/6, 0.2727… = 3/11 and 0.8333… = 5/6. The first bracket is 22/27 and the second is 3/11 × 5 = 15/11. So the value is 3/20 × 22/27 × 15/11 = 1/6 = 0.1666…."
+      },
+      "bn": {
+        "question_text": "(0.15) × [(2.444… × 0.666… × 3 × 0.1666…) × [0.2727… × (0.8333… ÷ 0.1666…)]] -এর মান হল:",
+        "options": [
+          {
+            "id": "A",
+            "text": "1.666…"
+          },
+          {
+            "id": "B",
+            "text": "0.1666…"
+          },
+          {
+            "id": "C",
+            "text": "1.1616…"
+          },
+          {
+            "id": "D",
+            "text": "0.116116…"
+          }
+        ],
+        "explanation": "আবৃত্ত দশমিকগুলোকে ভগ্নাংশ করো: 2.444… = 22/9, 0.666… = 2/3, 0.1666… = 1/6, 0.2727… = 3/11 এবং 0.8333… = 5/6। প্রথম বন্ধনী হয় 22/27 এবং দ্বিতীয়টি 3/11 × 5 = 15/11। তাই মান = 3/20 × 22/27 × 15/11 = 1/6 = 0.1666…।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "average",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 53,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "The average runs scored by a batsman in 15 innings is 22. If he scored 120 runs in the 15th inning and 78 runs in the 16th inning, then calculate the difference between the average runs scored by him in 14 innings and 16 innings.",
+        "options": [
+          {
+            "id": "A",
+            "text": "7.5"
+          },
+          {
+            "id": "B",
+            "text": "8.5"
+          },
+          {
+            "id": "C",
+            "text": "9.5"
+          },
+          {
+            "id": "D",
+            "text": "10.5"
+          }
+        ],
+        "explanation": "Total of 15 innings = 15 × 22 = 330, so the total of 14 innings = 330 - 120 = 210 and the average is 15. Total of 16 innings = 330 + 78 = 408 and the average is 25.5. The difference is 25.5 - 15 = 10.5."
+      },
+      "bn": {
+        "question_text": "একজন ব্যাটসম্যানের 15টি ইনিংসে গড় রান 22। তিনি 15তম ইনিংসে 120 রান এবং 16তম ইনিংসে 78 রান করলে, 14টি ইনিংস ও 16টি ইনিংসে তাঁর গড় রানের পার্থক্য নির্ণয় করো।",
+        "options": [
+          {
+            "id": "A",
+            "text": "7.5"
+          },
+          {
+            "id": "B",
+            "text": "8.5"
+          },
+          {
+            "id": "C",
+            "text": "9.5"
+          },
+          {
+            "id": "D",
+            "text": "10.5"
+          }
+        ],
+        "explanation": "15 ইনিংসের মোট = 15 × 22 = 330, তাই 14 ইনিংসের মোট = 330 - 120 = 210 এবং গড় 15। 16 ইনিংসের মোট = 330 + 78 = 408 এবং গড় 25.5। পার্থক্য 25.5 - 15 = 10.5।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "percentage",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 54,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "If the numerator of a fraction be increased by 20% and its denominator be decreased by 12%, the value of the fraction is 12/11. Find the original fraction.",
+        "options": [
+          {
+            "id": "A",
+            "text": "4/7"
+          },
+          {
+            "id": "B",
+            "text": "4/5"
+          },
+          {
+            "id": "C",
+            "text": "3/5"
+          },
+          {
+            "id": "D",
+            "text": "2/5"
+          }
+        ],
+        "explanation": "The new fraction = (1.2 × numerator)/(0.88 × denominator) = 12/11. So the original fraction = 12/11 × 0.88/1.2 = 4/5."
+      },
+      "bn": {
+        "question_text": "একটি ভগ্নাংশের লব (numerator) 20% বাড়ালে এবং হর (denominator) 12% কমালে ভগ্নাংশটির মান 12/11 হয়। আসল ভগ্নাংশটি নির্ণয় করো।",
+        "options": [
+          {
+            "id": "A",
+            "text": "4/7"
+          },
+          {
+            "id": "B",
+            "text": "4/5"
+          },
+          {
+            "id": "C",
+            "text": "3/5"
+          },
+          {
+            "id": "D",
+            "text": "2/5"
+          }
+        ],
+        "explanation": "নতুন ভগ্নাংশ = (1.2 × লব)/(0.88 × হর) = 12/11। তাই আসল ভগ্নাংশ = 12/11 × 0.88/1.2 = 4/5।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "profit_loss",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 55,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "When Sujatha sells an article A at a profit of 18% and article B at a loss of 25%, she has no loss or profit. When she sells A at a profit of 20% and B at a loss of 15%, she gains ₹46. What is the difference between the selling prices of A and B in the second case?",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹290"
+          },
+          {
+            "id": "B",
+            "text": "₹294"
+          },
+          {
+            "id": "C",
+            "text": "₹320"
+          },
+          {
+            "id": "D",
+            "text": "₹325"
+          }
+        ],
+        "explanation": "From the first case, 18% of A = 25% of B, so A = 25B/18. From the second case, 20% of A - 15% of B = 46, which gives B = ₹360 and A = ₹500. The selling prices are ₹600 and ₹306, so the difference is ₹294."
+      },
+      "bn": {
+        "question_text": "সুজাতা A জিনিসটি 18% লাভে এবং B জিনিসটি 25% ক্ষতিতে বিক্রি করলে তাঁর কোনো লাভ বা ক্ষতি হয় না। তিনি A 20% লাভে এবং B 15% ক্ষতিতে বিক্রি করলে ₹46 লাভ হয়। দ্বিতীয় ক্ষেত্রে A ও B-এর বিক্রয়মূল্যের (selling price) পার্থক্য কত?",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹290"
+          },
+          {
+            "id": "B",
+            "text": "₹294"
+          },
+          {
+            "id": "C",
+            "text": "₹320"
+          },
+          {
+            "id": "D",
+            "text": "₹325"
+          }
+        ],
+        "explanation": "প্রথম ক্ষেত্রে A-এর 18% = B-এর 25%, তাই A = 25B/18। দ্বিতীয় ক্ষেত্রে A-এর 20% - B-এর 15% = 46, তা থেকে B = ₹360 এবং A = ₹500। বিক্রয়মূল্য ₹600 ও ₹306, তাই পার্থক্য ₹294।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "ratio_proportion",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 56,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "If x/4 = y/5 = z/3, then find the value of (x+y+z)/z.",
+        "options": [
+          {
+            "id": "A",
+            "text": "2"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "1"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "Let x = 4k, y = 5k and z = 3k. Then (x+y+z)/z = 12k/3k = 4."
+      },
+      "bn": {
+        "question_text": "যদি x/4 = y/5 = z/3 হয়, তাহলে (x+y+z)/z -এর মান নির্ণয় করো।",
+        "options": [
+          {
+            "id": "A",
+            "text": "2"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "1"
+          },
+          {
+            "id": "D",
+            "text": "4"
+          }
+        ],
+        "explanation": "ধরো x = 4k, y = 5k এবং z = 3k। তাহলে (x+y+z)/z = 12k/3k = 4।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "partnership",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 57,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "X, Y and Z started a partnership and invested ₹54,000, ₹72,000, and ₹81,000, respectively. After 4 months, Y retired from the business. If at the end of the year, the profit earned by Z was ₹1,35,000, then the profit earned by Y would have been:",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹67,500"
+          },
+          {
+            "id": "B",
+            "text": "₹53,000"
+          },
+          {
+            "id": "C",
+            "text": "₹40,000"
+          },
+          {
+            "id": "D",
+            "text": "₹35,500"
+          }
+        ],
+        "explanation": "Profit is shared in the ratio of money × time. Y : Z = (72,000 × 4) : (81,000 × 12) = 8 : 27. So Y gets 1,35,000 × 8/27 = ₹40,000."
+      },
+      "bn": {
+        "question_text": "X, Y ও Z যথাক্রমে ₹54,000, ₹72,000 ও ₹81,000 বিনিয়োগ করে একটি অংশীদারি ব্যবসা (partnership) শুরু করল। 4 মাস পরে Y ব্যবসা থেকে সরে গেল। বছরের শেষে Z-এর লাভ ₹1,35,000 হলে, Y-এর লাভ হত:",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹67,500"
+          },
+          {
+            "id": "B",
+            "text": "₹53,000"
+          },
+          {
+            "id": "C",
+            "text": "₹40,000"
+          },
+          {
+            "id": "D",
+            "text": "₹35,500"
+          }
+        ],
+        "explanation": "লাভ ভাগ হয় টাকা × সময়ের অনুপাতে। Y : Z = (72,000 × 4) : (81,000 × 12) = 8 : 27। তাই Y পায় 1,35,000 × 8/27 = ₹40,000।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "interest",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 58,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Devi takes a loan of ₹500 at 4% simple interest. She returns ₹250 at the end of 1 year. In order to clear her dues at the end of 2 years, she would pay: (by taking integral value)",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹240"
+          },
+          {
+            "id": "B",
+            "text": "₹280"
+          },
+          {
+            "id": "C",
+            "text": "₹270"
+          },
+          {
+            "id": "D",
+            "text": "₹260"
+          }
+        ],
+        "explanation": "At the end of year 1 the amount due is 500 + 20 = 520, and after paying 250 the balance is ₹270. The interest on it for year 2 is 4% of 270 = 10.8. So she pays 280.8, that is ₹280 as a whole number."
+      },
+      "bn": {
+        "question_text": "দেবী 4% সরল সুদে (simple interest) ₹500 ধার নেন। তিনি 1 বছরের শেষে ₹250 ফেরত দেন। 2 বছরের শেষে সব দেনা শোধ করতে তাঁকে দিতে হবে: (পূর্ণসংখ্যার মান নাও)",
+        "options": [
+          {
+            "id": "A",
+            "text": "₹240"
+          },
+          {
+            "id": "B",
+            "text": "₹280"
+          },
+          {
+            "id": "C",
+            "text": "₹270"
+          },
+          {
+            "id": "D",
+            "text": "₹260"
+          }
+        ],
+        "explanation": "1 বছরের শেষে দেনা 500 + 20 = 520, আর 250 দেওয়ার পর বাকি থাকে ₹270। দ্বিতীয় বছরে এর সুদ 270-এর 4% = 10.8। তাই দিতে হবে 280.8, অর্থাৎ পূর্ণসংখ্যায় ₹280।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "time_speed_distance",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 59,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "A man rows a certain distance in a river upstream in 3 h 10 min, and twice the distance downstream in 90 min. What is the ratio of the speed of his rowing in still water to the speed of the current?",
+        "options": [
+          {
+            "id": "A",
+            "text": "27 : 19"
+          },
+          {
+            "id": "B",
+            "text": "17 : 9"
+          },
+          {
+            "id": "C",
+            "text": "37 : 19"
+          },
+          {
+            "id": "D",
+            "text": "47 : 29"
+          }
+        ],
+        "explanation": "Let the distance be d. Upstream speed = d/190 and downstream speed = 2d/90 = d/45, so downstream : upstream = 38 : 9. Still water : current = (38+9) : (38-9) = 47 : 29."
+      },
+      "bn": {
+        "question_text": "এক ব্যক্তি নদীতে স্রোতের প্রতিকূলে (upstream) একটি নির্দিষ্ট দূরত্ব 3 ঘণ্টা 10 মিনিটে এবং তার দ্বিগুণ দূরত্ব স্রোতের অনুকূলে (downstream) 90 মিনিটে নৌকা বেয়ে যান। স্থির জলে তাঁর নৌকা বাওয়ার বেগ ও স্রোতের বেগের অনুপাত কত?",
+        "options": [
+          {
+            "id": "A",
+            "text": "27 : 19"
+          },
+          {
+            "id": "B",
+            "text": "17 : 9"
+          },
+          {
+            "id": "C",
+            "text": "37 : 19"
+          },
+          {
+            "id": "D",
+            "text": "47 : 29"
+          }
+        ],
+        "explanation": "ধরো দূরত্ব d। প্রতিকূলে বেগ = d/190 এবং অনুকূলে বেগ = 2d/90 = d/45, তাই অনুকূল : প্রতিকূল = 38 : 9। স্থির জলে বেগ : স্রোতের বেগ = (38+9) : (38-9) = 47 : 29।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "quant",
+    "topic_code": "time_work",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 60,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "A car tyre has two punctures. The first puncture alone would have made the tyre flat in 8 min, and the second alone would have done it in 5 min. If air leeks out at a constant rate, how long does it take both the punctures together to make it flat?",
+        "options": [
+          {
+            "id": "A",
+            "text": "2 1/13 min"
+          },
+          {
+            "id": "B",
+            "text": "4 1/13 min"
+          },
+          {
+            "id": "C",
+            "text": "3 1/13 min"
+          },
+          {
+            "id": "D",
+            "text": "5 1/13 min"
+          }
+        ],
+        "explanation": "In 1 minute the two punctures together let out 1/8 + 1/5 = 13/40 of the air. So the time is 40/13 = 3 1/13 minutes."
+      },
+      "bn": {
+        "question_text": "একটি গাড়ির টায়ারে দুটি ফুটো আছে। শুধু প্রথম ফুটো থাকলে টায়ারটি 8 মিনিটে চুপসে যেত, আর শুধু দ্বিতীয় ফুটো থাকলে 5 মিনিটে চুপসে যেত। বাতাস যদি একই হারে বেরোয়, তাহলে দুটি ফুটো একসঙ্গে থাকলে টায়ারটি চুপসাতে কত সময় লাগবে?",
+        "options": [
+          {
+            "id": "A",
+            "text": "2 1/13 মিনিট"
+          },
+          {
+            "id": "B",
+            "text": "4 1/13 মিনিট"
+          },
+          {
+            "id": "C",
+            "text": "3 1/13 মিনিট"
+          },
+          {
+            "id": "D",
+            "text": "5 1/13 মিনিট"
+          }
+        ],
+        "explanation": "1 মিনিটে দুটি ফুটো দিয়ে একসঙ্গে 1/8 + 1/5 = 13/40 অংশ বাতাস বেরোয়। তাই সময় লাগে 40/13 = 3 1/13 মিনিট।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "one_word_substitution",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 61,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the option that can be used as a one-word substitute for the underlined group of words.\n\nWith the two factions reaching an/a situation in which no progress was possible no decision could be taken about the party president. (underlined: situation in which no progress was possible)",
+        "options": [
+          {
+            "id": "A",
+            "text": "overcrowding"
+          },
+          {
+            "id": "B",
+            "text": "scrape"
+          },
+          {
+            "id": "C",
+            "text": "impasse"
+          },
+          {
+            "id": "D",
+            "text": "congestion"
+          }
+        ],
+        "explanation": "'Impasse' means a situation in which no progress is possible (অচলাবস্থা)."
+      },
+      "bn": {
+        "question_text": "নিম্নরেখ শব্দগুচ্ছের বদলে এক কথায় যে শব্দটি ব্যবহার করা যায়, সেই বিকল্পটি বেছে নাও।\n\nWith the two factions reaching an/a situation in which no progress was possible no decision could be taken about the party president. (নিম্নরেখ অংশ: situation in which no progress was possible)",
+        "options": [
+          {
+            "id": "A",
+            "text": "overcrowding"
+          },
+          {
+            "id": "B",
+            "text": "scrape"
+          },
+          {
+            "id": "C",
+            "text": "impasse"
+          },
+          {
+            "id": "D",
+            "text": "congestion"
+          }
+        ],
+        "explanation": "'Impasse' মানে অচলাবস্থা, অর্থাৎ এমন অবস্থা যেখানে কোনো অগ্রগতি সম্ভব নয়।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "sentence_improvement",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 63,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement’.\n\nTomorrow, Dhriti registers her name for admission into the college. (underlined: registers)",
+        "options": [
+          {
+            "id": "A",
+            "text": "have registered"
+          },
+          {
+            "id": "B",
+            "text": "will be registering"
+          },
+          {
+            "id": "C",
+            "text": "has registering"
+          },
+          {
+            "id": "D",
+            "text": "No improvement"
+          }
+        ],
+        "explanation": "'Tomorrow' shows future time, so a future form is needed: 'will be registering' (নাম নথিভুক্ত করবে)."
+      },
+      "bn": {
+        "question_text": "বাক্যটির নিম্নরেখ অংশকে উন্নত করে এমন বিকল্পটি বেছে নাও। কোনো উন্নতির দরকার না থাকলে 'No improvement' বেছে নাও।\n\nTomorrow, Dhriti registers her name for admission into the college. (নিম্নরেখ অংশ: registers)",
+        "options": [
+          {
+            "id": "A",
+            "text": "have registered"
+          },
+          {
+            "id": "B",
+            "text": "will be registering"
+          },
+          {
+            "id": "C",
+            "text": "has registering"
+          },
+          {
+            "id": "D",
+            "text": "No improvement"
+          }
+        ],
+        "explanation": "'Tomorrow' (আগামীকাল) ভবিষ্যৎ সময় বোঝায়, তাই ভবিষ্যৎ কালের রূপ 'will be registering' (নাম নথিভুক্ত করবে) দরকার।"
+      }
+    },
+    "correct_option_id": "B"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "sentence_improvement",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 64,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement’.\n\nIf they had booking their tickets earlier, they would have got confirmed seats. (underlined: had booking)",
+        "options": [
+          {
+            "id": "A",
+            "text": "had book"
+          },
+          {
+            "id": "B",
+            "text": "have booked"
+          },
+          {
+            "id": "C",
+            "text": "had booked"
+          },
+          {
+            "id": "D",
+            "text": "No improvement"
+          }
+        ],
+        "explanation": "In a third conditional sentence, the 'if' part takes 'had + past participle' and the other part takes 'would have + past participle'. So 'had booked' (বুক করত) is correct."
+      },
+      "bn": {
+        "question_text": "বাক্যটির নিম্নরেখ অংশকে উন্নত করে এমন বিকল্পটি বেছে নাও। কোনো উন্নতির দরকার না থাকলে 'No improvement' বেছে নাও।\n\nIf they had booking their tickets earlier, they would have got confirmed seats. (নিম্নরেখ অংশ: had booking)",
+        "options": [
+          {
+            "id": "A",
+            "text": "had book"
+          },
+          {
+            "id": "B",
+            "text": "have booked"
+          },
+          {
+            "id": "C",
+            "text": "had booked"
+          },
+          {
+            "id": "D",
+            "text": "No improvement"
+          }
+        ],
+        "explanation": "অতীতের অবাস্তব শর্তে (third conditional) 'if' অংশে 'had + past participle' এবং অন্য অংশে 'would have + past participle' বসে। তাই 'had booked' (বুক করত) সঠিক।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "voice",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 65,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the option that expresses the given sentence in active voice.\n\nDeepa’s mother was given a beautiful shawl by Deepa for her birthday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Deepa has given her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "B",
+            "text": "Deepa was giving her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "C",
+            "text": "Deepa gave her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "D",
+            "text": "Deepa had given her mother a beautiful shawl for her birthday."
+          }
+        ],
+        "explanation": "'Was given' is simple past passive, so the active verb is simple past 'gave' (দিয়েছিল). The doer, Deepa, becomes the subject."
+      },
+      "bn": {
+        "question_text": "প্রদত্ত বাক্যটিকে active voice-এ প্রকাশ করে এমন বিকল্পটি বেছে নাও।\n\nDeepa’s mother was given a beautiful shawl by Deepa for her birthday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Deepa has given her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "B",
+            "text": "Deepa was giving her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "C",
+            "text": "Deepa gave her mother a beautiful shawl for her birthday."
+          },
+          {
+            "id": "D",
+            "text": "Deepa had given her mother a beautiful shawl for her birthday."
+          }
+        ],
+        "explanation": "'Was given' হল simple past passive, তাই active-এ ক্রিয়া হবে simple past 'gave' (দিয়েছিল)। কাজটি যে করেছে, সেই Deepa কর্তা (subject) হয়।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "synonyms_antonyms",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 66,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the most appropriate ANTONYM of the given word.\n\nWELDED",
+        "options": [
+          {
+            "id": "A",
+            "text": "Soldered"
+          },
+          {
+            "id": "B",
+            "text": "Bonded"
+          },
+          {
+            "id": "C",
+            "text": "Hardened"
+          },
+          {
+            "id": "D",
+            "text": "Separated"
+          }
+        ],
+        "explanation": "'Welded' means joined together (জোড়া লাগানো), so its opposite is 'Separated' (আলাদা করা)."
+      },
+      "bn": {
+        "question_text": "প্রদত্ত শব্দটির সবচেয়ে উপযুক্ত বিপরীত শব্দ (ANTONYM) বেছে নাও।\n\nWELDED",
+        "options": [
+          {
+            "id": "A",
+            "text": "Soldered"
+          },
+          {
+            "id": "B",
+            "text": "Bonded"
+          },
+          {
+            "id": "C",
+            "text": "Hardened"
+          },
+          {
+            "id": "D",
+            "text": "Separated"
+          }
+        ],
+        "explanation": "'Welded' মানে জোড়া লাগানো, তাই এর বিপরীত 'Separated' (আলাদা করা)।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "synonyms_antonyms",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 67,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the most appropriate synonym of the given word.\n\nForgo",
+        "options": [
+          {
+            "id": "A",
+            "text": "Relinquish"
+          },
+          {
+            "id": "B",
+            "text": "Precede"
+          },
+          {
+            "id": "C",
+            "text": "Lead"
+          },
+          {
+            "id": "D",
+            "text": "Organise"
+          }
+        ],
+        "explanation": "'Forgo' means to give up something (ত্যাগ করা), which is the same as 'Relinquish'."
+      },
+      "bn": {
+        "question_text": "প্রদত্ত শব্দটির সবচেয়ে উপযুক্ত সমার্থক শব্দ (synonym) বেছে নাও।\n\nForgo",
+        "options": [
+          {
+            "id": "A",
+            "text": "Relinquish"
+          },
+          {
+            "id": "B",
+            "text": "Precede"
+          },
+          {
+            "id": "C",
+            "text": "Lead"
+          },
+          {
+            "id": "D",
+            "text": "Organise"
+          }
+        ],
+        "explanation": "'Forgo' মানে কোনো কিছু ত্যাগ করা বা ছেড়ে দেওয়া, যা 'Relinquish'-এর একই অর্থ।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "spelling",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 68,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "The following sentence has been divided into parts. One of them may contain a spelling error. Select the segment that rectifies the spelling error. If you don’t find any error, mark ‘No error’ as your answer.\n\nA customer attacked a hotel staff member / when he refused to reduce the amount / of an unconnsumed dish from the bill.",
+        "options": [
+          {
+            "id": "A",
+            "text": "A customer attacked a hotel staff member"
+          },
+          {
+            "id": "B",
+            "text": "when he refused to reduce the amount"
+          },
+          {
+            "id": "C",
+            "text": "of an unconsumed dish from the bill"
+          },
+          {
+            "id": "D",
+            "text": "No error"
+          }
+        ],
+        "explanation": "The word 'unconnsumed' is wrong because it has an extra 'n'. The correct spelling is 'unconsumed' (যা খাওয়া হয়নি)."
+      },
+      "bn": {
+        "question_text": "নীচের বাক্যটি কয়েকটি অংশে ভাগ করা হয়েছে। এর একটিতে বানান ভুল থাকতে পারে। যে অংশটি বানান ভুলটি ঠিক করে সেটি বেছে নাও। কোনো ভুল না পেলে উত্তর হিসেবে ‘No error’ বেছে নাও।\n\nA customer attacked a hotel staff member / when he refused to reduce the amount / of an unconnsumed dish from the bill.",
+        "options": [
+          {
+            "id": "A",
+            "text": "A customer attacked a hotel staff member"
+          },
+          {
+            "id": "B",
+            "text": "when he refused to reduce the amount"
+          },
+          {
+            "id": "C",
+            "text": "of an unconsumed dish from the bill"
+          },
+          {
+            "id": "D",
+            "text": "No error"
+          }
+        ],
+        "explanation": "'unconnsumed' বানানটি ভুল, কারণ এতে একটি বাড়তি 'n' আছে। সঠিক বানান 'unconsumed' (যা খাওয়া হয়নি)।"
+      }
+    },
+    "correct_option_id": "C"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "idioms_phrases",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 69,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the most appropriate idiom/phrase that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’.\n\nMost colds and infections run their normal course for a week or seven days. (underlined: run their normal course)",
+        "options": [
+          {
+            "id": "A",
+            "text": "run against the grain"
+          },
+          {
+            "id": "B",
+            "text": "run for your money"
+          },
+          {
+            "id": "C",
+            "text": "give one a runaround"
+          },
+          {
+            "id": "D",
+            "text": "No substitution required"
+          }
+        ],
+        "explanation": "'Run their normal course' means an illness goes on in its usual way until it ends (স্বাভাবিক নিয়মে সেরে যাওয়া). The other idioms have different meanings, so no change is needed."
+      },
+      "bn": {
+        "question_text": "প্রদত্ত বাক্যের নিম্নরেখ অংশের বদলে সবচেয়ে উপযুক্ত যে বাগ্‌ধারা/শব্দগুচ্ছ (idiom/phrase) বসতে পারে সেটি বেছে নাও। বদলানোর দরকার না থাকলে ‘No substitution required’ বেছে নাও।\n\nMost colds and infections run their normal course for a week or seven days. (নিম্নরেখ অংশ: run their normal course)",
+        "options": [
+          {
+            "id": "A",
+            "text": "run against the grain"
+          },
+          {
+            "id": "B",
+            "text": "run for your money"
+          },
+          {
+            "id": "C",
+            "text": "give one a runaround"
+          },
+          {
+            "id": "D",
+            "text": "No substitution required"
+          }
+        ],
+        "explanation": "'Run their normal course' মানে রোগ স্বাভাবিক নিয়মে চলে শেষ হওয়া বা সেরে যাওয়া। অন্য বাগ্‌ধারাগুলির অর্থ আলাদা, তাই কোনো বদল দরকার নেই।"
+      }
+    },
+    "correct_option_id": "D"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
+    "topic_code": "idioms_phrases",
+    "difficulty": "Easy",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 70,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Select the most appropriate idiom/phrase that can substitute the underlined segment in the given sentence.\n\nWhen Pradeep squandered his money imprudently, everyone said “good things come to those who wait”. (underlined: “good things come to those who wait”)",
+        "options": [
+          {
+            "id": "A",
+            "text": "in for a penny, in for a pound"
+          },
+          {
+            "id": "B",
+            "text": "a fool and his money are soon parted"
+          },
+          {
+            "id": "C",
+            "text": "he had bigger fish to fry"
+          },
+          {
+            "id": "D",
+            "text": "he was saving it for a rainy day"
+          }
+        ],
+        "explanation": "'A fool and his money are soon parted' means a foolish person quickly wastes money (বোকার টাকা বেশিদিন থাকে না). 'Squandered' means wasted."
+      },
+      "bn": {
+        "question_text": "প্রদত্ত বাক্যের নিম্নরেখ অংশের বদলে সবচেয়ে উপযুক্ত যে বাগ্‌ধারা/শব্দগুচ্ছ (idiom/phrase) বসতে পারে সেটি বেছে নাও।\n\nWhen Pradeep squandered his money imprudently, everyone said “good things come to those who wait”. (নিম্নরেখ অংশ: “good things come to those who wait”)",
+        "options": [
+          {
+            "id": "A",
+            "text": "in for a penny, in for a pound"
+          },
+          {
+            "id": "B",
+            "text": "a fool and his money are soon parted"
+          },
+          {
+            "id": "C",
+            "text": "he had bigger fish to fry"
+          },
+          {
+            "id": "D",
+            "text": "he was saving it for a rainy day"
+          }
+        ],
+        "explanation": "'A fool and his money are soon parted' মানে বোকার হাতে টাকা বেশিদিন থাকে না। 'Squandered' মানে অপচয় করল।"
+      }
+    },
+    "correct_option_id": "B"
+  }
+]

@@ -31,6 +31,10 @@ const MockPaperQuestionSchema = new Schema(
         message: 'options must be 2-5 non-empty strings',
       },
     },
+    // The options in Bengali, same order; only when the paper prints them in English alone.
+    options_bn: { type: [String], default: undefined },
+    // Picture of a figure question: a path under the site's own /papers folder.
+    figure: { type: String, default: null, match: /^\/papers\/[a-z0-9/_-]+\.png$/ },
     correct_index: { type: Number, default: null, min: 0 },
     explanation_en: { type: String, default: null },
     explanation_bn: { type: String, default: null },
@@ -81,6 +85,8 @@ const MockPaperSchema = new Schema(
     import_key: { type: String, default: null },
     exam: { type: String, default: null },
     source: { type: SourceSchema, default: null },
+    // Shown to students above the Start button, e.g. how this year's pattern differs.
+    notice: { type: new Schema({ en: String, bn: String }, { _id: false }), default: null },
     time_limit_min: { type: Number, default: null, min: 1 },
     marking: {
       type: new Schema({ positive: { type: Number, default: 1 }, negative: { type: Number, default: 0, min: 0 } }, { _id: false }),

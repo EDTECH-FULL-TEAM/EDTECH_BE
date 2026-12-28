@@ -74,6 +74,7 @@ function checkPaper(raw, file) {
   if (src.licence !== 'own') req(src.url || src.file_url, 'source.url or source.file_url required');
   if (src.published_at && Number.isNaN(Date.parse(src.published_at))) errors.push('source.published_at is not a date');
   req(Number.isInteger(raw.time_limit_min) && raw.time_limit_min > 0, 'time_limit_min: whole minutes');
+  if (raw.notice) req(raw.notice.en && raw.notice.bn, 'notice needs both en and bn');
   const marking = raw.marking || {};
   req(typeof marking.positive === 'number' && marking.positive > 0, 'marking.positive required');
   req(typeof marking.negative === 'number' && marking.negative >= 0, 'marking.negative required (0 if none)');
@@ -97,6 +98,9 @@ function checkPaper(raw, file) {
     // Bengali stems often carry English words (codes, names, statements), so 20% Bengali letters is enough.
     if (stemBn && bengaliShare(stemBn) < 0.2) errors.push(`${at}: stem_bn is not Bengali text`);
     if (stemEn && bengaliShare(stemEn) > 0.3) errors.push(`${at}: stem_en is mostly Bengali (put it in stem_bn)`);
+    const optionsBn = q.options_bn ? q.options_bn.map((o) => String(o).trim()) : null;
+    if (optionsBn && (optionsBn.length !== options.length || optionsBn.some((o) => !o))) errors.push(`${at}: options_bn must match the options one to one`);
+    if (q.figure && !/^\/papers\/[a-z0-9/_-]+\.png$/.test(q.figure)) errors.push(`${at}: figure must be a /papers/….png path`);
     let correct = null;
     try { correct = answerIndex(q.answer, options.length); } catch (e) { errors.push(`${at}: ${e.message}`); }
     let needsReview = q.needs_review === true;
@@ -111,6 +115,8 @@ function checkPaper(raw, file) {
       stem_en: stemEn,
       stem_bn: stemBn,
       options,
+      ...(optionsBn && { options_bn: optionsBn }),
+      figure: q.figure || null,
       correct_index: correct,
       explanation_en: q.explanation_en?.trim() || null,
       explanation_bn: q.explanation_bn?.trim() || null,
@@ -151,6 +157,7 @@ function checkPaper(raw, file) {
         also_at: src.also_at || [],
         note: src.note || null,
       },
+      notice: raw.notice || null,
       time_limit_min: raw.time_limit_min,
       marking: { positive: marking.positive, negative: marking.negative },
       difficulty: raw.difficulty ?? null,
@@ -225,6 +232,33 @@ async function importFile(file, { publish, dryRun }) {
   return 'created';
 }
 
+const PAPERS_DIR = path.join(__dirname, '../db/mock_papers');
+
+/**
+ * Papers the server loads itself on start, so production has them too: official exam papers
+ * whose file says `"auto_publish": true`. A new paper is published once; later the file only
+ * updates it, so an admin who unpublishes a paper keeps it that way. Skipped when no file changed.
+ */
+async function ensureOfficialPapers({ state = mongoose.connection.db.collection('seed_state') } = {}) {
+  const files = filesIn(PAPERS_DIR).sort().filter((f) => {
+    const raw = JSON.parse(fs.readFileSync(f, 'utf8'));
+    return raw.auto_publish === true && raw.source?.licence === 'official';
+  });
+  const h = crypto.createHash('sha1');
+  for (const f of files) h.update(path.basename(f)).update(fs.readFileSync(f));
+  const fingerprint = h.digest('hex');
+  if ((await state.findOne({ _id: 'mock_papers' }))?.fingerprint === fingerprint) return { skipped: true };
+  const tally = {};
+  for (const f of files) {
+    const known = await MockPaper.exists({ import_key: path.basename(f, '.json') });
+    const r = await importFile(f, { publish: !known, dryRun: false });
+    tally[r] = (tally[r] || 0) + 1;
+  }
+  // A refused file is tried again on the next start.
+  if (!tally.error && !tally.duplicate) await state.updateOne({ _id: 'mock_papers' }, { $set: { fingerprint, at: new Date() } }, { upsert: true });
+  return { files: files.length, ...tally };
+}
+
 async function main(argv = process.argv.slice(2)) {
   await mongoose.connect(process.env.MONGODB_URI);
   try {
@@ -251,4 +285,4 @@ async function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { checkPaper, answerIndex, fingerprintOf, samePaper, importFile };
+module.exports = { checkPaper, answerIndex, fingerprintOf, samePaper, importFile, ensureOfficialPapers };
