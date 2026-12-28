@@ -54,15 +54,15 @@ test('fixture content loads without errors', () => {
   assert.deepEqual(content.load().errors, []);
 });
 
-test('course lists all 98 chapters; only published ones are available, nothing is locked', async () => {
+test('course lists all 99 chapters; only published ones are available, nothing is locked', async () => {
   const { status, body, cache } = await api('GET', '/course', null, null);
   assert.equal(status, 200);
   assert.match(cache, /public/);
   const chapters = body.data.levels.flatMap((l) => l.chapters);
   assert.equal(body.data.levels.length, 7);
-  assert.equal(chapters.length, 98);
+  assert.equal(chapters.length, 99);
   assert.deepEqual(chapters.filter((c) => c.available).map((c) => c.id), ['L0-05', 'L0-06']);
-  assert.deepEqual(body.data.totals, { chapters: 98, available: 2, parts: 3 });
+  assert.deepEqual(body.data.totals, { chapters: 99, available: 2, parts: 3 });
   const l005 = chapters.find((c) => c.id === 'L0-05');
   assert.deepEqual(l005.parts.map((p) => p.id), ['L0-05-p01', 'L0-05-p02']);
   assert.equal(chapters.find((c) => c.id === 'L2-02').available, false, 'a draft is hidden from students');

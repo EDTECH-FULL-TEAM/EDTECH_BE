@@ -18,9 +18,9 @@ const errorsOf = (mutate) => {
   return validateChapter(ch).join('\n');
 };
 
-test('course: 7 levels, 98 chapters, valid table of contents and concept map', () => {
+test('course: 7 levels, 99 chapters, valid table of contents and concept map', () => {
   assert.equal(LEVELS.length, 7);
-  assert.equal(CHAPTERS.length, 98);
+  assert.equal(CHAPTERS.length, 99);
   assert.ok(CONCEPTS.length >= 70);
   assert.deepEqual(validateAll({ files: [] }), []);
 });

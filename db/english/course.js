@@ -140,6 +140,7 @@ const CHAPTERS = Object.freeze([
   c('L6-13', 'grammar-and-error-correction', 'Grammar and Error Correction', 'ব্যাকরণ ও ভুল সংশোধন', ['error_spotting', 'sentence_improvement'], { exam: true }),
   c('L6-14', 'writing-practice-wbpsc', 'Writing Practice for WBPSC Exams', 'WBPSC পরীক্ষার লেখার অনুশীলন', [], { exam: true }),
   c('L6-15', 'writing-practice-police-si', 'Writing Practice for Police SI', 'Police SI পরীক্ষার লেখার অনুশীলন', [], { exam: true }),
+  c('L6-16', 'writing-practice-miscellaneous', 'Writing Practice for Miscellaneous Main', 'Miscellaneous Main পরীক্ষার লেখার অনুশীলন', [], { exam: true }),
 ]);
 
 module.exports = { LEVELS, CHAPTERS };

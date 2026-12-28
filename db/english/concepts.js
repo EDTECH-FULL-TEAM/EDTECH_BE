@@ -503,6 +503,12 @@ const CONCEPTS = Object.freeze([
   k('police.translate','L6-15','Translation into English (police contexts)','ইংরেজিতে অনুবাদ — পুলিশি প্রসঙ্গ'),
   k('police.precis','L6-15','Précis of a prose passage','গদ্যাংশ সংক্ষেপ'),
   k('police.usage','L6-15','Word usage, correction, phrases, synonyms and antonyms','শব্দ ব্যবহার, সংশোধন, বাক্যাংশ, প্রতিশব্দ'),
+  // L6-16 Writing practice for Miscellaneous Main (exam)
+  k('misc.paper','L6-16','Miscellaneous Main paper and time plan','Miscellaneous Main পেপার আর সময় ভাগ'),
+  k('misc.report','L6-16','A 200-word newspaper report','প্রায় ২০০ শব্দের প্রতিবেদন'),
+  k('misc.precis','L6-16','Précis of a long passage','লম্বা গদ্যাংশের précis'),
+  k('misc.translate','L6-16','Two translation passages','দুটো অনুচ্ছেদের অনুবাদ'),
+  k('misc.usage','L6-16','Written grammar and usage','লিখিত ব্যাকরণ আর শব্দ ব্যবহার'),
 ]);
 
 module.exports = { CONCEPTS };

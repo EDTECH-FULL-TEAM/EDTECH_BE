@@ -135,6 +135,7 @@ const NEEDS = Object.freeze({
   'L6-13': ['L4-12', 'sva2.long_subject', 'prep.confusing_pairs'],
   'L6-14': ['report.official', 'precis.method', 'trans.method', 'trans.tense_voice'],
   'L6-15': ['report.official', 'precis.method', 'trans.tense_voice', 'prep.verb', 'L5-07'],
+  'L6-16': ['report.official', 'precis.method', 'trans.method', 'narr.basics', 'prep.verb', 'L5-07'],
 });
 
 const KEY = new Map(SAME_SKILL.flatMap((group) => group.map((id) => [id, group[0]])));

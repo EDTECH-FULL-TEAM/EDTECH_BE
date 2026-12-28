@@ -53,7 +53,8 @@ const EXAM_ROUTE = [
   'L4-01', 'L4-02', 'L4-03', 'L4-04', 'L4-09', 'L4-12', 'L5-02', 'L5-03', 'L5-04', 'L5-05', 'L5-06', 'L6-01', 'L6-04', 'L6-08', 'L6-10',
 ];
 function examChapters(targetExam) {
-  return new Set([...EXAM_ROUTE, POLICE.test(targetExam || '') ? 'L6-15' : 'L6-14']);
+  const exam = targetExam || '';
+  return new Set([...EXAM_ROUTE, POLICE.test(exam) ? 'L6-15' : /MISC/.test(exam) ? 'L6-16' : 'L6-14']);
 }
 
 /** Days practised in a row. Today counts once something is done; until then the days up to yesterday are shown. */

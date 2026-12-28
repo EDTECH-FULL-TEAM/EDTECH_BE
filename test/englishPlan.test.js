@@ -90,7 +90,7 @@ test('a near exam date puts the short route first; a far or past one does not', 
 
 test('the exam route is short, exists in the Book, and ends with the paper of the student\'s own exam', () => {
   const ids = new Set(CHAPTERS.map((c) => c.id));
-  for (const [exam, own, other] of [['WBP_SI', 'L6-15', 'L6-14'], ['WBPSC_CLERKSHIP', 'L6-14', 'L6-15']]) {
+  for (const [exam, own, other] of [['WBP_SI', 'L6-15', 'L6-14'], ['WBPSC_CLERKSHIP', 'L6-14', 'L6-15'], ['WBPSC_MISC', 'L6-16', 'L6-14']]) {
     const route = examChapters(exam);
     assert.ok(route.size <= 30);
     assert.ok([...route].every((id) => ids.has(id)));

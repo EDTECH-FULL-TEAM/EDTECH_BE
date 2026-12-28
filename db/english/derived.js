@@ -7,11 +7,20 @@
 
 /** Rows that would make an unfair or unclear question. */
 const LEAVE_OUT = new Set([
-  'L1-10-p03-t04', 'L4-03-p02-x01',
+  'L1-10-p03-t04', 'L4-03-p02-x01', 'L6-16-p03-x01',
 ]);
 
 /** Other right answers: id → [sentence]. For word tiles, another order of the same words. */
 const ALSO_RIGHT = {
+  'L6-16-p01-t04': ['He had run out of time.', 'She ran out of time.', 'She had run out of time.', 'His time ran out.', 'His time had run out.', 'Her time had run out.', 'Her time ran out.'],
+  'L6-16-p02-t01': ['A two-day camp ended yesterday.', 'The two-day camp came to an end yesterday.', 'The two-day camp was over yesterday.', 'Yesterday the two-day camp ended.', 'The two-day camp finished yesterday.', 'The two-day camp concluded yesterday.'],
+  'L6-16-p02-t03': ['The editor said that they would hold a camp every year.', 'The editor said they would hold a camp every year.', 'The secretary said they would organise the camp every year.', 'The secretary said that they would hold camps every year.', 'The secretary said they would hold a camp every year.', 'The secretary said that they would organise a camp every year.', 'The secretary said they would organise a camp every year.', 'The secretary said that they would arrange a camp every year.', 'The secretary said that they would hold the camp every year.'],
+  'L6-16-p02-t04': ['The doctor told the villagers not to let water stagnate.', 'The doctor asked the villagers not to let water stagnate.', 'The doctor told the villagers not to let water collect.', 'The doctor asked the villagers not to let water accumulate.', 'The doctor told the villagers not to let water accumulate.', 'The doctor asked the villagers not to allow water to collect.', 'The doctor told the villagers not to allow water to collect.', 'The doctor asked the villagers not to allow water to accumulate.', 'The doctor told the villagers not to let water stand.', 'The doctor asked the villagers not to let the water collect.'],
+  'L6-16-p04-x06': ['For thirty years he has been selling fuchka here.'],
+  'L6-16-p03-t01': ['We have no lack of time.', 'We have no shortage of time.', 'We are not short of time.', 'We have enough time.', 'There is no lack of time for us.'],
+  'L6-16-p03-t03': ['Reading increases attention.', 'Reading improves attention.', 'Reading increases concentration.', 'Reading improves concentration.', 'Reading increases our attention.', 'Reading improves our concentration.', 'Reading sharpens our attention.'],
+  'L6-16-p05-t01': ['She is good at Mathematics.', 'He is good at maths.', 'She is good at maths.', 'He is good at math.', 'She is good at math.', 'He is strong in Mathematics.', 'He does well in Mathematics.'],
+  'L6-16-p05-t03': ['We congratulated her on her success.', 'We congratulated him on his achievement.', 'We congratulated her on her achievement.'],
   'L0-09-p04-t02': ['Rabi and I are friends.', 'Robi and I are friends.'],
   'L0-09-p04-t03': ['My sister sings nicely.', 'My sister is a good singer.', 'My sister sings very well.', 'My sister sings beautifully.'],
   'L0-09-p04-t04': ['Rina and Rabi work here.', 'Rina and Robi work here.'],
@@ -514,7 +523,7 @@ const NOT_WRONG = new Set([
   'L6-11-p02-r02', 'L6-11-p02-r03', 'L6-11-p03-r01', 'L6-11-p03-r02', 'L6-11-p03-r03', 'L6-12-p02-r02', 'L6-12-p02-r03', 'L6-12-p03-r01',
   'L6-12-p03-r02', 'L6-12-p03-r03', 'L6-12-p04-r01', 'L6-12-p04-r02', 'L6-12-p04-r03', 'L6-14-p01-r03', 'L6-14-p02-r02', 'L6-14-p02-r03',
   'L6-14-p03-r01', 'L6-14-p03-r03', 'L6-14-p04-r01', 'L6-14-p04-r02', 'L6-14-p04-r03', 'L6-15-p01-r01', 'L6-15-p02-r02', 'L6-15-p03-r01',
-  'L6-15-p03-r02',
+  'L6-15-p03-r02', 'L6-16-p01-r03', 'L6-16-p03-r03',
 ]);
 
 module.exports = { LEAVE_OUT, ALSO_RIGHT, NOT_WRONG };
