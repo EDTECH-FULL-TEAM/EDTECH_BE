@@ -43,7 +43,7 @@ const { loadLessons } = require('../../db/lessons');
 
 const BOOK_TAG = /^book:([A-Z]{3}-\d{2}):([a-z0-9_]+)$/;
 const LINK_FIELDS = 'subject topic subtopic pattern concept_tags fact_ids exam_targets.category pyq.refs.question_code';
-const SHEET_SUBJECTS = new Set(['reasoning', 'quant', 'english']);
+const SHEET_SUBJECTS = new Set(['reasoning', 'quant', 'english', 'bengali', 'computer']);
 const SHEET_TTL_MS = 5 * 60_000;
 
 /* ------------------------------------------------------------------ static indexes */

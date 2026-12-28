@@ -833,8 +833,8 @@ module.exports = {
       L('Police and certificate verification', 'পুলিশ ও শংসাপত্র যাচাই'),
     ],
     notes: L(
-      'Age 18–37 on 1 January 2026 (relaxations as per the notification); pay level 4, Rs 29,000–84,500. The notification prints no topic list. The chapter notes here say what the two official Office Executive papers of 2023 asked. Our Bengali and MS Office questions are still being prepared.',
-      'বয়স ১ জানুয়ারি ২০২৬-এ ১৮–৩৭ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়); বেতন লেভেল ৪, ২৯,০০০–৮৪,৫০০ টাকা। বিজ্ঞপ্তিতে অধ্যায়ের তালিকা নেই। ২০২৩-এর দুটি সরকারি অফিস এক্সিকিউটিভ প্রশ্নপত্রে কী এসেছিল, তা এখানে অধ্যায়ের নোটে লেখা আছে। বাংলা ও MS Office-এর প্রশ্ন এখনও তৈরি হচ্ছে।',
+      'Age 18–37 on 1 January 2026 (relaxations as per the notification); pay level 4, Rs 29,000–84,500. The notification prints no topic list. The chapter notes here say what the two official Office Executive papers of 2023 asked.',
+      'বয়স ১ জানুয়ারি ২০২৬-এ ১৮–৩৭ বছর (বিজ্ঞপ্তি অনুযায়ী ছাড়); বেতন লেভেল ৪, ২৯,০০০–৮৪,৫০০ টাকা। বিজ্ঞপ্তিতে অধ্যায়ের তালিকা নেই। ২০২৩-এর দুটি সরকারি অফিস এক্সিকিউটিভ প্রশ্নপত্রে কী এসেছিল, তা এখানে অধ্যায়ের নোটে লেখা আছে।',
     ),
     cycles: [
       {

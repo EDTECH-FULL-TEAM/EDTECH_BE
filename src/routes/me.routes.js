@@ -13,6 +13,8 @@ const AppError = require('../utils/AppError');
 const analysis = require('../services/analysis.service');
 const skips = require('../services/skips.service');
 const { ANALYSIS_SUBJECTS } = require('../services/analysis.logic');
+
+const PROGRESS_SUBJECTS = ['quant', 'english', 'gs', 'reasoning', 'bengali', 'computer'];
 const { language, slug, objectId } = require('../validators/common');
 
 const router = Router();
@@ -139,7 +141,7 @@ router.get('/insights', validate({ query: performanceQuery }), async (req, res) 
 // next stage needs — the one definition Home, subject pages, Today and
 // Readiness share. Optional ?subject= narrows it to one subject.
 const masterySvc = require('../services/mastery.service');
-router.get('/mastery', validate({ query: z.object({ subject: z.enum(['quant', 'english', 'gs', 'reasoning']).optional() }) }), async (req, res) => {
+router.get('/mastery', validate({ query: z.object({ subject: z.enum(PROGRESS_SUBJECTS).optional() }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await masterySvc.masterySummary(req.user.id, { subject: req.valid.query.subject }) });
 });
@@ -164,7 +166,7 @@ router.put('/leaderboard', validate({ body: z.object({ optIn: z.boolean() }) }),
 });
 
 // Past-paper questions answered per chapter of a subject (the Learn ladder's PYQ step).
-router.get('/pyq-progress', validate({ query: z.object({ subject: z.enum(['quant', 'english', 'gs', 'reasoning']) }) }), async (req, res) => {
+router.get('/pyq-progress', validate({ query: z.object({ subject: z.enum(PROGRESS_SUBJECTS) }) }), async (req, res) => {
   res.set('Cache-Control', 'private, no-store');
   res.json({ success: true, data: await pyqProgress(req.user.id, req.valid.query.subject) });
 });

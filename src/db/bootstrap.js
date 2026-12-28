@@ -15,6 +15,8 @@
  *
  *   4. GK library     db/gk/*.jsonl facts and their questions (scripts/seedGkFacts.js), after
  *                     the bank so links to existing questions resolve; only when the files changed
+ *   4a. question sets db/question_sets files (scripts/seedQuestionSets.js), when they changed
+ *   4aa. model papers the bank questions a frozen paper needs (scripts/seedModelPaperQuestions.js), when they changed
  *   4b. exam targets  tags existing questions for newly added exam categories (WB_POLICE, WBSETCL, ASRB),
  *                     once, and again only when that category's syllabus changes
  *   5. patterns       tags questions with their question pattern (db/patterns/match)
@@ -318,6 +320,34 @@ async function seedBooks() {
 }
 
 /**
+ * Loads the question sets written for this site (db/question_sets, scripts/seedQuestionSets.js) when a file
+ * changed since the last run. A file with an error is reported and skipped, and tried again next time.
+ */
+async function seedQuestionSets() {
+  if (!config.seed.auto) return;
+  const sets = require('../../scripts/seedQuestionSets');
+  const state = mongoose.connection.db.collection('seed_state');
+  const fingerprint = sets.setsFingerprint();
+  if ((await state.findOne({ _id: 'question_sets' }))?.fingerprint === fingerprint) return;
+  const s = await sets.ensureQuestionSets({ log: warn });
+  if (!s.invalid) await state.updateOne({ _id: 'question_sets' }, { $set: { fingerprint, at: new Date() } }, { upsert: true });
+  log(`question sets: ${s.files} file(s), ${s.inserted} new, ${s.updated} updated, ${s.archived} taken out${s.invalid ? `, ${s.invalid} invalid file(s) skipped` : ''}`);
+}
+
+/** Adds or finds the bank questions of the frozen model papers (db/model_papers/*.questions.json) when a file changed. */
+async function seedModelPapers() {
+  if (!config.seed.auto) return;
+  const seeder = require('../../scripts/seedModelPaperQuestions');
+  const state = mongoose.connection.db.collection('seed_state');
+  const fingerprint = seeder.bundleFingerprint();
+  if ((await state.findOne({ _id: seeder.STATE_ID }))?.fingerprint === fingerprint) return;
+  const s = await seeder.ensureModelPaperQuestions();
+  await state.updateOne({ _id: seeder.STATE_ID }, { $set: { fingerprint, codes: s.codes, at: new Date() } }, { upsert: true });
+  require('../services/modelPapers.service').refreshAvailability();
+  log(`model papers: ${s.total} bank questions (${s.kept} by code, ${s.matched} under another code, ${s.inserted} added)`);
+}
+
+/**
  * Exam categories added after the bank was built. Generation never re-tags existing
  * questions, so each of these gets its syllabus chapters' existing questions tagged
  * (scripts/addCategoryTargets.js) — once, and again only when its syllabus in
@@ -376,6 +406,8 @@ async function runSyncChain({ force = false } = {}) {
   await seedGkLibrary().catch((e) => warn(`GK library not loaded: ${e.message}`));
   await seedBooks().catch((e) => warn(`study books not loaded: ${e.message}`));
   watchBookFiles();
+  await seedQuestionSets().catch((e) => warn(`question sets not loaded: ${e.message}`));
+  await seedModelPapers().catch((e) => warn(`model paper questions not loaded: ${e.message}`));
   await applyContentCorrections().catch((e) => warn(`content corrections not applied: ${e.message}`));
   await tagCategoryTargets().catch((e) => warn(`exam category tagging failed: ${e.message}`));
   await tagGsSubtopics().catch((e) => warn(`GS subcategory tagging failed: ${e.message}`));
@@ -425,4 +457,4 @@ function requestQuestionBankSync() {
   return { started: true };
 }
 
-module.exports = { bootstrapData, seedQuestionBank, seedGkLibrary, seedBooks, applyContentCorrections, tagCategoryTargets, tagGsSubtopics, tagPatterns, startQuestionBankSeed, requestQuestionBankSync, sourcesFingerprint };
+module.exports = { bootstrapData, seedQuestionBank, seedGkLibrary, seedBooks, seedQuestionSets, seedModelPapers, applyContentCorrections, tagCategoryTargets, tagGsSubtopics, tagPatterns, startQuestionBankSeed, requestQuestionBankSync, sourcesFingerprint };

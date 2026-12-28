@@ -4,6 +4,7 @@
  * WBPSC Clerkship model papers: the frozen papers follow the official pattern, and a
  * student can take one end to end (printed order, 90 min, +1/−0.25, section scores,
  * mistakes filed under each question's own subject, ranks only within the same paper).
+ * WBSETCL Office Executive has its own papers in the same system (second half of the file).
  */
 
 const test = require('node:test');
@@ -18,7 +19,12 @@ const def = require('../db/model_papers/wbpsc_clerkship');
 const frozen = require('../db/model_papers/wbpsc_clerkship.papers.json');
 const exams = require('../db/seed/exams');
 const service = require('../src/services/modelPapers.service');
-const { difficultySlots, layout, usable } = require('../scripts/buildModelPapers');
+const wbs = require('../db/model_papers/wbsetcl_oe');
+const wbsFrozen = require('../db/model_papers/wbsetcl_oe.papers.json');
+const wbsBundle = require('../db/model_papers/wbsetcl_oe.questions.json').questions;
+const sets = require('../scripts/seedQuestionSets');
+const { ensureModelPaperQuestions } = require('../scripts/seedModelPaperQuestions');
+const { difficultySlots, layout, topicsIn, usable } = require('../scripts/buildModelPapers');
 
 /* ----------------------------------------------------------- the papers */
 
@@ -242,4 +248,106 @@ test('a full attempt: printed order, official marking, section scores, mistakes 
   const p1 = list.body.data.papers[0];
   assert.equal(p1.attempts, 1);
   assert.equal(p1.best.score, 20);
+});
+
+/* ------------------------------------------ WBSETCL Office Executive */
+
+const setQuestions = new Map(sets.setFiles().flatMap((f) => {
+  const set = sets.readSet(f);
+  return set.questions.map((q) => [sets.codeOf(q.k), { set, q }]);
+}));
+
+test('WBSETCL: the pattern is the official 2026 scheme, with its minimum marks', () => {
+  const stage = exams.WBSETCL_OE.stages[0];
+  assert.equal(wbs.minutes, stage.duration_min);
+  assert.equal(wbs.sections.reduce((a, s) => a + s.count, 0), 85);
+  for (const s of wbs.sections) {
+    const official = stage.sections.find((x) => x.subject === s.subject);
+    assert.ok(official, s.subject);
+    assert.equal(s.count, official.num_questions, s.subject);
+    assert.deepEqual([wbs.marking.positive, wbs.marking.negative], [official.marks_per_question, official.negative_marks]);
+    for (let n = 1; n <= 5; n++) assert.equal(Object.values(topicsIn(s, n)).reduce((a, b) => a + b, 0), s.count, `${s.subject} paper ${n}`);
+  }
+  assert.deepEqual(service.sectionMinimums('WBS-MP-1'), { bengali: 4, computer: 8 });
+  assert.equal(service.sectionMinimums('CLK-MP-1'), null);
+});
+
+test('WBSETCL: five papers in section order, no repeats, whole passages, no real exam question', () => {
+  assert.equal(wbsFrozen.papers.length, 5);
+  const inBundle = new Set(wbsBundle.map((q) => q.code));
+  const all = new Set();
+  const stems = new Set();
+  const avg = [];
+  for (const [i, p] of wbsFrozen.papers.entries()) {
+    assert.deepEqual(p.questions.map((q) => q.subject), wbs.sections.flatMap((s) => Array(s.count).fill(s.subject)), p.code);
+    for (const s of wbs.sections) {
+      for (const [topic, n] of Object.entries(topicsIn(s, i + 1))) assert.equal(p.questions.filter((q) => q.subject === s.subject && q.topic === topic).length, n, `${p.code} ${topic}`);
+    }
+    const passages = p.questions.filter((q) => q.topic === 'bn_passage').map((q) => setQuestions.get(q.code).q.p);
+    assert.equal(new Set(passages).size, 1, `${p.code}: one passage`);
+    avg.push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 85);
+    for (const q of p.questions) {
+      assert.ok(!all.has(q.code), `${q.code} repeats`);
+      all.add(q.code);
+      // Every question has a home that reaches production: a set, the GK library or the papers' own file.
+      assert.ok(setQuestions.has(q.code) || q.code.startsWith('GKQ-') || inBundle.has(q.code), q.code);
+      assert.ok(!wbs.leaveOut.codes.includes(q.code), q.code);
+    }
+  }
+  for (const q of wbsBundle) {
+    assert.notEqual(q.pyq?.is_pyq, true, q.code);
+    assert.ok(q.exam_targets.some((t) => t.category === 'WBSETCL'), q.code);
+    assert.ok(q.stem.bn && q.options.some((o) => o.oid === q.correct_option_id), q.code);
+    assert.ok(!stems.has(q.stem.en), q.stem.en);
+    stems.add(q.stem.en);
+  }
+  assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
+});
+
+test('WBSETCL: bank questions are found by content when their code differs here, and a paper runs end to end', async () => {
+  const paper = wbsFrozen.papers[0];
+  const generated = paper.questions.map((q) => wbsBundle.find((b) => b.code === q.code)).filter(Boolean);
+  const [sameCode, otherCode, takenCode] = generated;
+  const doc = (q, code = q.code) => ({ ...q, code, status: 'PUBLISHED' });
+  const strangerOf = (code) => ({ ...stand({ code, subject: 'quant', topic: 'average', difficulty: 2 }, 90000 + Number(code.slice(-4))) });
+  // 1: here under its own code. 2: here under another code, its own code being another question.
+  // 3: not here, and its code is taken. All others: not here.
+  await Question.create([doc(sameCode), doc(otherCode, 'QA-ENG-900001'), strangerOf(otherCode.code), strangerOf(takenCode.code)]);
+  const r = await ensureModelPaperQuestions();
+  assert.deepEqual([r.total, r.kept, r.matched], [wbsBundle.length, 1, 1]);
+  assert.equal(r.codes[otherCode.code], 'QA-ENG-900001');
+  assert.match(r.codes[takenCode.code], /^WBS-MPQ-[0-9A-F]{10}$/);
+  assert.equal((await ensureModelPaperQuestions()).inserted, 0, 'a second run adds nothing');
+  await mongoose.connection.db.collection('seed_state').updateOne({ _id: 'model_papers' }, { $set: { codes: r.codes } }, { upsert: true });
+  const rest = paper.questions.filter((q) => !wbsBundle.some((b) => b.code === q.code));
+  await Question.create(rest.map((q, i) => (setQuestions.has(q.code) ? sets.toQuestion(setQuestions.get(q.code).set, setQuestions.get(q.code).q) : stand(q, 80000 + i))));
+
+  service._resetAvailability();
+  const user = 'office_executive';
+  const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
+  assert.equal(list.exam, 'WBSETCL_OE');
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5]]);
+  assert.deepEqual(list.papers.map((p) => p.available), [true, false, false, false, false]);
+  assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
+  assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');
+
+  const started = await api('POST', '/model-papers/WBS-MP-1/start', { language: 'bn' }, user);
+  assert.equal(started.status, 201, JSON.stringify(started.body));
+  const s = started.body.data;
+  assert.deepEqual([s.questions.length, s.config.timeLimitMinutes, s.config.category], [85, 90, 'WBSETCL']);
+  assert.deepEqual([s.config.markingScheme.positive, s.config.markingScheme.negative, s.config.markingScheme.basis], [1, 0.33, 'OFFICIAL']);
+  const at = paper.questions.findIndex((q) => q.code === otherCode.code);
+  assert.equal(s.questions[at].stem.en, otherCode.stem.en, 'the question meant for that place, not the one that has its code');
+  assert.equal(s.questions[paper.questions.findIndex((q) => q.code === takenCode.code)].stem.en, takenCode.stem.en);
+
+  // Bengali: five right (minimum 4). MS Office: seven right (minimum 8).
+  const key = await keyOf(s.sessionId);
+  const left = { bengali: 5, computer: 7 };
+  const responses = s.questions
+    .filter((q) => (left[key[q.questionId].subject] ?? 0) > 0 && left[key[q.questionId].subject]--)
+    .map((q) => ({ questionId: q.questionId, selectedOptionId: key[q.questionId].right, timeSpentSec: 20 }));
+  const sub = await api('POST', '/mock/submit-session', { sessionId: s.sessionId, responses }, user);
+  assert.equal(sub.body.data.score, 12, JSON.stringify(sub.body));
+  const rows = (await api('GET', `/mock/session/${s.sessionId}/analytics`, null, user)).body.data.sectionBreakdown;
+  assert.deepEqual(rows.map((x) => [x.subject, x.marks, x.minimum ?? null]), [['bengali', 5, 4], ['english', 0, null], ['quant', 0, null], ['reasoning', 0, null], ['gs', 0, null], ['computer', 7, 8]]);
 });

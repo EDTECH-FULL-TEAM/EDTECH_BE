@@ -49,6 +49,22 @@ const T = {
   clock: L('Clock', 'ঘড়ি', 'घड़ी'),
   calendar: L('Calendar', 'ক্যালেন্ডার', 'कैलेंडर'),
   inequality: L('Inequality', 'অসমতা', 'असमानता'),
+  // Bengali language (WBSETCL)
+  bn_idioms: L('Idioms & Proverbs', 'বাগধারা ও প্রবাদ'),
+  bn_passage: L('Reading Passage', 'পাঠ থেকে প্রশ্ন'),
+  bn_spelling: L('Correct Spelling', 'শুদ্ধ বানান'),
+  bn_synonyms: L('Synonyms (Bengali)', 'সমার্থক শব্দ'),
+  bn_antonyms: L('Antonyms (Bengali)', 'বিপরীত শব্দ'),
+  bn_sentence: L('Sentences', 'বাক্য গঠন ও শুদ্ধ বাক্য'),
+  bn_word_sound: L('Words & Sounds', 'পদ, শব্দ ও ধ্বনি'),
+  bn_sandhi_samas: L('Sandhi & Samas', 'সন্ধি ও সমাস'),
+  bn_karak: L('Karak & Bibhakti', 'কারক ও বিভক্তি'),
+  bn_literature: L('Bengali Literature', 'বাংলা সাহিত্য'),
+  // MS Office (WBSETCL)
+  ms_word: L('Microsoft Word', 'মাইক্রোসফট ওয়ার্ড'),
+  ms_excel: L('Microsoft Excel', 'মাইক্রোসফট এক্সেল'),
+  ms_powerpoint: L('Microsoft PowerPoint', 'মাইক্রোসফট পাওয়ারপয়েন্ট'),
+  computer_basics: L('Computer Basics', 'কম্পিউটারের প্রাথমিক ধারণা'),
   // English
   // Foundations for a beginner (added 2026-11-05), first in the Learn order.
   parts_of_speech: L('Parts of Speech', 'পদ প্রকরণ (Parts of Speech)', 'शब्द भेद (Parts of Speech)'),
@@ -372,7 +388,7 @@ module.exports = [
   },
   {
     // Topics follow the evidence in docs/ASRB_WBSETCL_EXAM_RESEARCH.md. A chapter joins a
-    // category only once it has questions: Bengali and MS Office come with their own batches.
+    // category only once it has questions. Bengali and MS Office come from db/question_sets.
     code: 'WBSETCL',
     name: L('WBSETCL', 'WBSETCL', 'WBSETCL'),
     conducting_body: L('West Bengal State Electricity Transmission Company Limited', 'পশ্চিমবঙ্গ রাজ্য বিদ্যুৎ সংবহন কোম্পানি লিমিটেড'),
@@ -399,6 +415,20 @@ module.exports = [
           20,
           { west_bengal_gk: 7, indian_history: 5, polity: 2, general_science: 2, current_affairs: 2, art_culture: 1, important_days: 1 },
         ),
+      },
+      {
+        code: 'bengali',
+        name: L('Bengali Language', 'বাংলা ভাষা'),
+        topics: asked2023(
+          topics('bn_idioms', 'bn_passage', 'bn_spelling', 'bn_synonyms', 'bn_antonyms', 'bn_sentence', 'bn_word_sound', 'bn_sandhi_samas', 'bn_karak', 'bn_literature'),
+          20,
+          { bn_passage: 5, bn_idioms: 4, bn_spelling: 3, bn_synonyms: 2, bn_antonyms: 2, bn_sentence: 1, bn_word_sound: 1, bn_karak: 1, bn_literature: 1 },
+        ),
+      },
+      {
+        code: 'computer',
+        name: L('MS Office & Computer', 'MS Office ও কম্পিউটার'),
+        topics: asked2023(topics('ms_word', 'ms_excel', 'ms_powerpoint', 'computer_basics'), 40, { ms_powerpoint: 11, ms_excel: 10, ms_word: 10, computer_basics: 9 }),
       },
     ],
   },

@@ -1,0 +1,2323 @@
+{
+ "subject": "computer",
+ "topic": "computer_basics",
+ "plain": true,
+ "questions": [
+  {
+   "k": "comp-001",
+   "c": "ALU function",
+   "d": 2,
+   "q": {
+    "en": "Which part of the CPU does additions and comparisons?",
+    "bn": "CPU-র কোন অংশ যোগ করা ও তুলনা করার কাজ করে?"
+   },
+   "o": [
+    "Arithmetic Logic Unit",
+    "Control Unit",
+    "Program Counter",
+    "Instruction Register"
+   ],
+   "why": {
+    "en": "The ALU does arithmetic and logic work. The Control Unit only directs the other parts.",
+    "bn": "ALU গণিত আর logic-এর কাজ করে। Control Unit শুধু অন্য অংশগুলোকে নির্দেশ দেয়।"
+   }
+  },
+  {
+   "k": "comp-002",
+   "c": "control unit function",
+   "d": 2,
+   "q": {
+    "en": "Which unit of the CPU reads instructions and tells the other parts what to do?",
+    "bn": "CPU-র কোন ইউনিট instruction পড়ে অন্য অংশগুলোকে কী করতে হবে তা জানায়?"
+   },
+   "o": [
+    "Control Unit",
+    "Arithmetic Logic Unit",
+    "Cache memory",
+    "Power supply unit"
+   ],
+   "why": {
+    "en": "The Control Unit directs the work of the whole computer. The ALU does the calculations.",
+    "bn": "Control Unit পুরো কম্পিউটারের কাজ পরিচালনা করে। হিসাব করে ALU।"
+   }
+  },
+  {
+   "k": "comp-003",
+   "c": "register meaning",
+   "d": 3,
+   "q": {
+    "en": "What is a register in a computer?",
+    "bn": "কম্পিউটারে register কী?"
+   },
+   "o": [
+    "A very small and very fast storage place inside the CPU",
+    "A list of all files kept on the hard disk",
+    "A large and slow storage device outside the CPU",
+    "A program that checks the computer for viruses"
+   ],
+   "obn": [
+    "CPU-র ভিতরের খুব ছোট ও খুব দ্রুত জমা রাখার জায়গা",
+    "hard disk-এ রাখা সব file-এর তালিকা",
+    "CPU-র বাইরের বড় ও ধীর storage device",
+    "কম্পিউটারে virus খোঁজার একটি program"
+   ],
+   "why": {
+    "en": "Registers hold the data the CPU is working on right now. They are inside the CPU, so they are very fast.",
+    "bn": "CPU এই মুহূর্তে যে data নিয়ে কাজ করছে, register তা ধরে রাখে। CPU-র ভিতরে থাকে বলে খুব দ্রুত।"
+   }
+  },
+  {
+   "k": "comp-004",
+   "c": "program counter",
+   "d": 4,
+   "q": {
+    "en": "Which register holds the address of the next instruction to be fetched?",
+    "bn": "পরের যে instruction আনা হবে, তার address কোন register-এ থাকে?"
+   },
+   "o": [
+    "Program Counter",
+    "Instruction Register",
+    "Accumulator",
+    "Memory Data Register"
+   ],
+   "why": {
+    "en": "The Program Counter points to the next instruction. The Instruction Register holds the instruction now being worked on.",
+    "bn": "Program Counter পরের instruction-এর ঠিকানা রাখে। Instruction Register রাখে এখন যে instruction চলছে সেটি।"
+   }
+  },
+  {
+   "k": "comp-005",
+   "c": "instruction register",
+   "d": 4,
+   "q": {
+    "en": "Which register holds the instruction that the CPU is decoding at present?",
+    "bn": "CPU এখন যে instruction decode করছে, সেটি কোন register-এ থাকে?"
+   },
+   "o": [
+    "Instruction Register",
+    "Program Counter",
+    "Memory Address Register",
+    "Accumulator"
+   ],
+   "why": {
+    "en": "The Instruction Register keeps the current instruction. The Program Counter keeps only the address of the next one.",
+    "bn": "Instruction Register চলতি instruction ধরে রাখে। Program Counter রাখে শুধু পরেরটির ঠিকানা।"
+   }
+  },
+  {
+   "k": "comp-006",
+   "c": "accumulator",
+   "d": 3,
+   "q": {
+    "en": "In a simple CPU, which register usually stores the result of an ALU operation?",
+    "bn": "সাধারণ CPU-তে ALU-র হিসাবের ফল সাধারণত কোন register-এ জমা হয়?"
+   },
+   "o": [
+    "Accumulator",
+    "Program Counter",
+    "Instruction Register",
+    "Memory Address Register"
+   ],
+   "why": {
+    "en": "The Accumulator collects ALU results. The Memory Address Register holds a memory address, not a result.",
+    "bn": "Accumulator-এ ALU-র ফল জমা হয়। Memory Address Register রাখে memory-র ঠিকানা, ফল নয়।"
+   }
+  },
+  {
+   "k": "comp-007",
+   "c": "memory address register",
+   "d": 5,
+   "q": {
+    "en": "The CPU wants to read from a memory location. Which register holds the address of that location?",
+    "bn": "CPU memory-র একটি জায়গা থেকে পড়তে চায়। সেই জায়গার address কোন register-এ রাখা হয়?"
+   },
+   "o": [
+    "Memory Address Register",
+    "Memory Data Register",
+    "Accumulator",
+    "Instruction Register"
+   ],
+   "why": {
+    "en": "The Memory Address Register holds where to read or write. The Memory Data Register holds what is read or written.",
+    "bn": "কোথা থেকে পড়বে বা কোথায় লিখবে, তা থাকে Memory Address Register-এ। যা পড়া বা লেখা হয়, তা থাকে Memory Data Register-এ।"
+   }
+  },
+  {
+   "k": "comp-008",
+   "c": "microprocessor meaning",
+   "d": 3,
+   "q": {
+    "en": "A CPU built on a single integrated circuit chip is called a",
+    "bn": "একটি মাত্র integrated circuit chip-এর উপর তৈরি CPU-কে বলা হয়"
+   },
+   "o": [
+    "microprocessor",
+    "motherboard",
+    "transistor",
+    "coprocessor card"
+   ],
+   "why": {
+    "en": "A microprocessor is a whole CPU on one chip. The motherboard is the main board on which the chip sits.",
+    "bn": "একটি chip-এ পুরো CPU থাকলে তাকে microprocessor বলে। motherboard হল সেই মূল board যার উপর chip বসে।"
+   }
+  },
+  {
+   "k": "comp-009",
+   "c": "clock speed unit",
+   "d": 2,
+   "q": {
+    "en": "The clock speed of a processor is measured in",
+    "bn": "processor-এর clock speed কোন এককে মাপা হয়?"
+   },
+   "o": [
+    "Hertz",
+    "Byte",
+    "DPI",
+    "RPM"
+   ],
+   "why": {
+    "en": "Clock speed is the number of cycles each second, measured in hertz. A byte measures the size of data.",
+    "bn": "clock speed হল প্রতি সেকেন্ডে কতগুলো cycle, মাপা হয় hertz-এ। byte দিয়ে data-র পরিমাণ মাপা হয়।"
+   }
+  },
+  {
+   "k": "comp-010",
+   "c": "motherboard",
+   "d": 1,
+   "q": {
+    "en": "What is the main circuit board of a computer, to which the CPU and RAM are connected, called?",
+    "bn": "কম্পিউটারের যে প্রধান circuit board-এ CPU ও RAM লাগানো থাকে, তাকে কী বলে?"
+   },
+   "o": [
+    "Motherboard",
+    "Keyboard",
+    "Sound card",
+    "Heat sink"
+   ],
+   "why": {
+    "en": "The motherboard joins all the main parts. A heat sink only takes heat away from a chip.",
+    "bn": "motherboard সব প্রধান অংশকে জোড়ে। heat sink শুধু chip-এর তাপ সরায়।"
+   }
+  },
+  {
+   "k": "comp-011",
+   "c": "RAM volatility",
+   "d": 1,
+   "q": {
+    "en": "Which memory loses its contents when the power is switched off?",
+    "bn": "বিদ্যুৎ বন্ধ করলে কোন memory-র সব তথ্য মুছে যায়?"
+   },
+   "o": [
+    "RAM",
+    "ROM",
+    "Hard disk",
+    "DVD"
+   ],
+   "why": {
+    "en": "RAM is volatile: it needs power to keep data. ROM keeps its data without power.",
+    "bn": "RAM volatile: তথ্য ধরে রাখতে বিদ্যুৎ লাগে। ROM বিদ্যুৎ ছাড়াও তথ্য রাখে।"
+   }
+  },
+  {
+   "k": "comp-012",
+   "c": "ROM non volatile",
+   "d": 2,
+   "q": {
+    "en": "Which memory is normally used to keep the start-up instructions of a computer even without power?",
+    "bn": "বিদ্যুৎ না থাকলেও কম্পিউটার চালু করার প্রাথমিক নির্দেশ সাধারণত কোন memory-তে থাকে?"
+   },
+   "o": [
+    "ROM",
+    "RAM",
+    "Cache",
+    "Register"
+   ],
+   "why": {
+    "en": "ROM is non-volatile, so the start-up instructions stay safe. RAM, cache and registers are emptied when power goes.",
+    "bn": "ROM non-volatile, তাই চালু করার নির্দেশ থেকে যায়। RAM, cache আর register বিদ্যুৎ গেলে খালি হয়ে যায়।"
+   }
+  },
+  {
+   "k": "comp-013",
+   "c": "EPROM erase method",
+   "d": 3,
+   "q": {
+    "en": "Which type of ROM is erased by shining ultraviolet light on it?",
+    "bn": "কোন ধরনের ROM ultraviolet আলো ফেলে মোছা হয়?"
+   },
+   "o": [
+    "EPROM",
+    "PROM",
+    "EEPROM",
+    "Mask ROM"
+   ],
+   "why": {
+    "en": "EPROM is erased with ultraviolet light. EEPROM is erased with electricity.",
+    "bn": "EPROM মোছা হয় ultraviolet আলোয়। EEPROM মোছা হয় বিদ্যুৎ দিয়ে।"
+   }
+  },
+  {
+   "k": "comp-014",
+   "c": "EEPROM meaning",
+   "d": 3,
+   "q": {
+    "en": "Which type of ROM can be erased and written again by electrical signals?",
+    "bn": "কোন ধরনের ROM বৈদ্যুতিক signal দিয়ে মুছে আবার লেখা যায়?"
+   },
+   "o": [
+    "EEPROM",
+    "EPROM",
+    "PROM",
+    "Mask ROM"
+   ],
+   "why": {
+    "en": "EEPROM means Electrically Erasable Programmable ROM. EPROM needs ultraviolet light to erase.",
+    "bn": "EEPROM মানে Electrically Erasable Programmable ROM। EPROM মুছতে ultraviolet আলো লাগে।"
+   }
+  },
+  {
+   "k": "comp-015",
+   "c": "mask ROM factory programmed",
+   "d": 3,
+   "q": {
+    "en": "Which type of ROM gets its contents while the chip is being made in the factory?",
+    "bn": "কোন ধরনের ROM-এর তথ্য কারখানায় chip তৈরির সময়েই বসানো হয়?"
+   },
+   "o": [
+    "Mask ROM",
+    "PROM",
+    "EPROM",
+    "EEPROM"
+   ],
+   "why": {
+    "en": "A mask ROM is programmed during manufacture and cannot be changed later. A PROM is programmed after it leaves the factory.",
+    "bn": "Mask ROM-এ তৈরির সময়েই তথ্য বসে, পরে বদলানো যায় না। PROM-এ কারখানা থেকে বেরোনোর পরে লেখা হয়।"
+   }
+  },
+  {
+   "k": "comp-016",
+   "c": "cache purpose",
+   "d": 3,
+   "q": {
+    "en": "Why is cache memory used in a computer?",
+    "bn": "কম্পিউটারে cache memory কেন ব্যবহার করা হয়?"
+   },
+   "o": [
+    "To keep often used data close to the CPU for faster access",
+    "To store files permanently after the computer is shut down",
+    "To supply power to the processor during a power cut",
+    "To connect the computer to other computers"
+   ],
+   "obn": [
+    "বারবার লাগে এমন data CPU-র কাছে রেখে দ্রুত পাওয়ার জন্য",
+    "কম্পিউটার বন্ধ করার পরেও file স্থায়ীভাবে রাখার জন্য",
+    "বিদ্যুৎ গেলে processor-কে বিদ্যুৎ দেওয়ার জন্য",
+    "কম্পিউটারকে অন্য কম্পিউটারের সঙ্গে জোড়ার জন্য"
+   ],
+   "why": {
+    "en": "Cache is small but very fast memory between the CPU and RAM. It is not for permanent storage.",
+    "bn": "cache হল CPU আর RAM-এর মাঝের ছোট কিন্তু খুব দ্রুত memory। স্থায়ী ভাবে রাখার জন্য নয়।"
+   }
+  },
+  {
+   "k": "comp-017",
+   "c": "speed order of memory",
+   "d": 4,
+   "q": {
+    "en": "Which of these is the fastest to access?",
+    "bn": "নিচের কোনটি থেকে data সবচেয়ে দ্রুত পাওয়া যায়?"
+   },
+   "o": [
+    "CPU register",
+    "Cache memory",
+    "RAM",
+    "Solid state drive"
+   ],
+   "why": {
+    "en": "Registers are inside the CPU and are the fastest. Cache comes next, then RAM, then the drive.",
+    "bn": "register থাকে CPU-র ভিতরে, তাই সবচেয়ে দ্রুত। তারপর cache, তারপর RAM, তারপর drive।"
+   }
+  },
+  {
+   "k": "comp-018",
+   "c": "DRAM refresh",
+   "d": 4,
+   "q": {
+    "en": "Which memory must be refreshed again and again to keep its data while the power is on?",
+    "bn": "বিদ্যুৎ চালু থাকলেও কোন memory-র data ধরে রাখতে বারবার refresh করতে হয়?"
+   },
+   "o": [
+    "DRAM",
+    "SRAM",
+    "EEPROM",
+    "Flash memory"
+   ],
+   "why": {
+    "en": "DRAM stores data as charge that leaks away, so it is refreshed. SRAM needs power but no refresh.",
+    "bn": "DRAM-এ data থাকে charge হিসেবে, যা ক্ষয়ে যায়, তাই refresh লাগে। SRAM-এ বিদ্যুৎ লাগে কিন্তু refresh লাগে না।"
+   }
+  },
+  {
+   "k": "comp-019",
+   "c": "virtual memory",
+   "d": 3,
+   "q": {
+    "en": "When RAM becomes full, the operating system uses part of the drive as extra memory. This is called",
+    "bn": "RAM ভরে গেলে operating system drive-এর একটি অংশকে বাড়তি memory হিসেবে ব্যবহার করে। একে বলে"
+   },
+   "o": [
+    "virtual memory",
+    "cache memory",
+    "flash memory",
+    "read only memory"
+   ],
+   "why": {
+    "en": "Virtual memory uses drive space like RAM, but it is slower than real RAM. Cache is a fast memory near the CPU.",
+    "bn": "virtual memory drive-এর জায়গাকে RAM-এর মতো কাজে লাগায়, তবে আসল RAM-এর চেয়ে ধীর। cache হল CPU-র কাছের দ্রুত memory।"
+   }
+  },
+  {
+   "k": "comp-020",
+   "c": "bits in byte",
+   "d": 1,
+   "q": {
+    "en": "How many bits make one byte?",
+    "bn": "কতগুলো bit মিলে এক byte হয়?"
+   },
+   "o": [
+    "8",
+    "4",
+    "16",
+    "1024"
+   ],
+   "why": {
+    "en": "One byte is a group of 8 bits. A bit is a single 0 or 1.",
+    "bn": "8টি bit মিলে এক byte হয়। একটি bit মানে একটি 0 বা 1।"
+   }
+  },
+  {
+   "k": "comp-021",
+   "c": "bytes to bits conversion",
+   "d": 2,
+   "q": {
+    "en": "How many bits are there in 4 bytes?",
+    "bn": "4 byte-এ কতগুলো bit থাকে?"
+   },
+   "o": [
+    "32",
+    "16",
+    "24",
+    "40"
+   ],
+   "why": {
+    "en": "One byte has 8 bits, so 4 x 8 = 32.",
+    "bn": "এক byte-এ 8 bit, তাই 4 x 8 = 32।"
+   }
+  },
+  {
+   "k": "comp-022",
+   "c": "KB to bytes conversion",
+   "d": 2,
+   "q": {
+    "en": "If 1 KB = 1024 bytes, how many bytes are there in 4 KB?",
+    "bn": "1 KB = 1024 byte ধরলে 4 KB-তে কত byte?"
+   },
+   "o": [
+    "4096",
+    "4000",
+    "1028",
+    "2048"
+   ],
+   "why": {
+    "en": "4 x 1024 = 4096. The value 2048 is only 2 KB.",
+    "bn": "4 x 1024 = 4096। 2048 হল মাত্র 2 KB।"
+   }
+  },
+  {
+   "k": "comp-023",
+   "c": "MB to GB conversion",
+   "d": 3,
+   "q": {
+    "en": "If 1 GB = 1024 MB, then 2048 MB is equal to",
+    "bn": "1 GB = 1024 MB ধরলে 2048 MB সমান"
+   },
+   "o": [
+    "2 GB",
+    "1 GB",
+    "4 GB",
+    "20 GB"
+   ],
+   "why": {
+    "en": "2048 divided by 1024 is 2, so it is 2 GB.",
+    "bn": "2048-কে 1024 দিয়ে ভাগ করলে 2 হয়, তাই 2 GB।"
+   }
+  },
+  {
+   "k": "comp-024",
+   "c": "input device identification",
+   "d": 2,
+   "q": {
+    "en": "Which of these is an input device?",
+    "bn": "নিচের কোনটি input device?"
+   },
+   "o": [
+    "Scanner",
+    "Monitor",
+    "Speaker",
+    "Printer"
+   ],
+   "why": {
+    "en": "A scanner sends a picture of a page into the computer. Monitor, speaker and printer give output.",
+    "bn": "scanner কাগজের ছবি কম্পিউটারে ঢোকায়। monitor, speaker আর printer output দেয়।"
+   }
+  },
+  {
+   "k": "comp-025",
+   "c": "large drawing output device",
+   "d": 3,
+   "q": {
+    "en": "Which output device is specially used to draw large maps and engineering drawings?",
+    "bn": "বড় map ও engineering drawing আঁকার জন্য বিশেষ ভাবে কোন output device ব্যবহার হয়?"
+   },
+   "o": [
+    "Plotter",
+    "Scanner",
+    "Joystick",
+    "Webcam"
+   ],
+   "why": {
+    "en": "A plotter draws large and exact line drawings. A scanner does the opposite job: it reads a paper into the computer.",
+    "bn": "plotter বড় ও নিখুঁত রেখাচিত্র আঁকে। scanner উল্টো কাজ করে: কাগজ থেকে কম্পিউটারে নেয়।"
+   }
+  },
+  {
+   "k": "comp-026",
+   "c": "MICR use",
+   "d": 3,
+   "q": {
+    "en": "Which technology is used by banks to read the special numbers printed at the bottom of cheques?",
+    "bn": "চেকের নিচে ছাপা বিশেষ সংখ্যা পড়তে bank কোন প্রযুক্তি ব্যবহার করে?"
+   },
+   "o": [
+    "MICR",
+    "OMR",
+    "Barcode reader",
+    "Light pen"
+   ],
+   "why": {
+    "en": "MICR reads characters printed with magnetic ink. OMR reads marks filled on answer sheets.",
+    "bn": "MICR magnetic ink-এ ছাপা অক্ষর পড়ে। OMR পড়ে উত্তরপত্রে ভরাট করা দাগ।"
+   }
+  },
+  {
+   "k": "comp-027",
+   "c": "OMR use",
+   "d": 3,
+   "q": {
+    "en": "Which device checks answer sheets in which candidates fill small circles?",
+    "bn": "পরীক্ষার্থীরা ছোট গোল ঘর ভরাট করে যে উত্তরপত্র দেয়, তা কোন যন্ত্র পরীক্ষা করে?"
+   },
+   "o": [
+    "OMR reader",
+    "MICR reader",
+    "Plotter",
+    "Barcode reader"
+   ],
+   "why": {
+    "en": "OMR means Optical Mark Recognition: it detects filled marks. A barcode reader reads printed bars.",
+    "bn": "OMR মানে Optical Mark Recognition: ভরাট করা দাগ চেনে। barcode reader ছাপা দাগের সারি পড়ে।"
+   }
+  },
+  {
+   "k": "comp-028",
+   "c": "OCR function",
+   "d": 4,
+   "q": {
+    "en": "Which technology turns a scanned image of printed text into text that can be edited?",
+    "bn": "ছাপা লেখার scan করা ছবিকে সম্পাদনা করা যায় এমন text-এ কোন প্রযুক্তি বদলায়?"
+   },
+   "o": [
+    "OCR",
+    "OMR",
+    "MICR",
+    "QR code"
+   ],
+   "why": {
+    "en": "OCR means Optical Character Recognition: it recognises letters. OMR only detects marks, not letters.",
+    "bn": "OCR মানে Optical Character Recognition: অক্ষর চিনতে পারে। OMR শুধু দাগ ধরে, অক্ষর নয়।"
+   }
+  },
+  {
+   "k": "comp-029",
+   "c": "touch screen both input output",
+   "d": 2,
+   "q": {
+    "en": "Which of these works as both an input and an output device?",
+    "bn": "নিচের কোনটি input ও output দুই কাজই করে?"
+   },
+   "o": [
+    "Touch screen",
+    "Mouse",
+    "Speaker",
+    "Scanner"
+   ],
+   "why": {
+    "en": "A touch screen shows the picture and also takes your touch. A mouse only gives input.",
+    "bn": "touch screen ছবি দেখায় আবার তোমার ছোঁয়াও নেয়। mouse শুধু input দেয়।"
+   }
+  },
+  {
+   "k": "comp-030",
+   "c": "function keys group",
+   "d": 1,
+   "q": {
+    "en": "On a keyboard, the keys F1 to F12 are called",
+    "bn": "keyboard-এর F1 থেকে F12 key-গুলোকে বলে"
+   },
+   "o": [
+    "function keys",
+    "toggle keys",
+    "modifier keys",
+    "numeric keys"
+   ],
+   "why": {
+    "en": "F1 to F12 are function keys; each program can give them its own job. Toggle keys switch a mode on and off.",
+    "bn": "F1 থেকে F12 হল function key; প্রতিটি program এদের নিজস্ব কাজ দিতে পারে। toggle key একটি mode চালু ও বন্ধ করে।"
+   }
+  },
+  {
+   "k": "comp-031",
+   "c": "toggle keys",
+   "d": 4,
+   "q": {
+    "en": "Which of these keys is a toggle key?",
+    "bn": "নিচের কোনটি toggle key?"
+   },
+   "o": [
+    "Caps Lock",
+    "Enter",
+    "Esc",
+    "Page Down"
+   ],
+   "why": {
+    "en": "Caps Lock turns capital letters on with one press and off with the next. Enter does the same job at every press.",
+    "bn": "Caps Lock একবার চাপলে capital চালু, আবার চাপলে বন্ধ। Enter প্রতিবার একই কাজ করে।"
+   }
+  },
+  {
+   "k": "comp-032",
+   "c": "modifier keys",
+   "d": 3,
+   "q": {
+    "en": "Which of these sets has only modifier keys?",
+    "bn": "নিচের কোন দলে শুধু modifier key আছে?"
+   },
+   "o": [
+    "Ctrl, Alt, Shift",
+    "Home, End, Enter",
+    "F1, F2, F3",
+    "Caps Lock, Num Lock, Esc"
+   ],
+   "why": {
+    "en": "Modifier keys are held down together with another key to change its action. Home and End are used to move the cursor.",
+    "bn": "modifier key অন্য key-র সঙ্গে চেপে ধরে তার কাজ বদলায়। Home ও End cursor সরাতে লাগে।"
+   }
+  },
+  {
+   "k": "comp-033",
+   "c": "delete vs backspace",
+   "d": 2,
+   "q": {
+    "en": "Which key removes the character to the left of the cursor?",
+    "bn": "কোন key cursor-এর বাঁদিকের অক্ষর মুছে দেয়?"
+   },
+   "o": [
+    "Backspace",
+    "Delete",
+    "Home",
+    "Esc"
+   ],
+   "why": {
+    "en": "Backspace erases on the left side. Delete erases the character on the right side.",
+    "bn": "Backspace বাঁদিকের অক্ষর মোছে। Delete মোছে ডানদিকের অক্ষর।"
+   }
+  },
+  {
+   "k": "comp-034",
+   "c": "secondary storage example",
+   "d": 3,
+   "q": {
+    "en": "Which of these is a secondary storage device?",
+    "bn": "নিচের কোনটি secondary storage device?"
+   },
+   "o": [
+    "Hard disk",
+    "RAM",
+    "Cache",
+    "Register"
+   ],
+   "why": {
+    "en": "A hard disk keeps data for a long time, even without power. RAM, cache and registers are working memory.",
+    "bn": "hard disk বিদ্যুৎ ছাড়াও অনেক দিন data রাখে। RAM, cache আর register কাজের সময়কার memory।"
+   }
+  },
+  {
+   "k": "comp-035",
+   "c": "optical storage",
+   "d": 2,
+   "q": {
+    "en": "Which of these storage media is read with a laser beam?",
+    "bn": "নিচের কোন storage media laser রশ্মি দিয়ে পড়া হয়?"
+   },
+   "o": [
+    "DVD",
+    "Hard disk",
+    "Pen drive",
+    "Magnetic tape"
+   ],
+   "why": {
+    "en": "DVD is an optical disc read by laser. Hard disk and tape store data magnetically.",
+    "bn": "DVD হল optical disc, laser দিয়ে পড়া হয়। hard disk আর tape চুম্বকের সাহায্যে data রাখে।"
+   }
+  },
+  {
+   "k": "comp-036",
+   "c": "SSD no moving parts",
+   "d": 3,
+   "q": {
+    "en": "Which storage device has no moving parts and uses flash memory?",
+    "bn": "কোন storage device-এ কোনো ঘোরা বা নড়া অংশ নেই এবং flash memory ব্যবহার হয়?"
+   },
+   "o": [
+    "Solid state drive",
+    "Hard disk drive",
+    "DVD drive",
+    "Magnetic tape drive"
+   ],
+   "why": {
+    "en": "An SSD stores data in chips. A hard disk drive has spinning platters.",
+    "bn": "SSD chip-এ data রাখে। hard disk drive-এ ঘুরন্ত চাকতি থাকে।"
+   }
+  },
+  {
+   "k": "comp-037",
+   "c": "magnetic tape backup use",
+   "d": 3,
+   "q": {
+    "en": "Which of these is mainly used to keep low-cost backup copies of very large amounts of data?",
+    "bn": "খুব বেশি পরিমাণ data-র কম খরচে backup রাখতে নিচের কোনটি প্রধানত ব্যবহার হয়?"
+   },
+   "o": [
+    "Magnetic tape",
+    "Cache memory",
+    "CPU register",
+    "RAM"
+   ],
+   "why": {
+    "en": "Tape is cheap for large backups. Cache, registers and RAM are working memory and do not keep data without power.",
+    "bn": "বড় backup-এর জন্য tape সস্তা। cache, register আর RAM কাজের সময়কার memory, বিদ্যুৎ ছাড়া data রাখে না।"
+   }
+  },
+  {
+   "k": "comp-038",
+   "c": "Blu-ray capacity comparison",
+   "d": 3,
+   "q": {
+    "en": "Which optical disc can hold the most data on a single layer?",
+    "bn": "এক layer-এর কোন optical disc-এ সবচেয়ে বেশি data ধরে?"
+   },
+   "o": [
+    "Blu-ray Disc",
+    "DVD",
+    "CD",
+    "Video CD"
+   ],
+   "why": {
+    "en": "A single layer Blu-ray holds about 25 GB, a DVD about 4.7 GB and a CD about 700 MB.",
+    "bn": "এক layer-এর Blu-ray-তে প্রায় 25 GB, DVD-তে প্রায় 4.7 GB আর CD-তে প্রায় 700 MB ধরে।"
+   }
+  },
+  {
+   "k": "comp-039",
+   "c": "system software example",
+   "d": 2,
+   "q": {
+    "en": "Which of these is system software?",
+    "bn": "নিচের কোনটি system software?"
+   },
+   "o": [
+    "Operating system",
+    "Word processor",
+    "Web browser",
+    "Photo editor"
+   ],
+   "why": {
+    "en": "The operating system runs the computer itself. The other three are application software for user tasks.",
+    "bn": "operating system কম্পিউটারকে চালায়। বাকি তিনটি ব্যবহারকারীর কাজের application software।"
+   }
+  },
+  {
+   "k": "comp-040",
+   "c": "application software example",
+   "d": 2,
+   "q": {
+    "en": "Which of these is application software?",
+    "bn": "নিচের কোনটি application software?"
+   },
+   "o": [
+    "Spreadsheet program",
+    "Operating system",
+    "Device driver",
+    "BIOS firmware"
+   ],
+   "why": {
+    "en": "A spreadsheet program does the user's own work. A device driver only helps the system use a device.",
+    "bn": "spreadsheet program ব্যবহারকারীর নিজের কাজ করে। device driver শুধু system-কে কোনো যন্ত্র চালাতে সাহায্য করে।"
+   }
+  },
+  {
+   "k": "comp-041",
+   "c": "utility software",
+   "d": 3,
+   "q": {
+    "en": "Antivirus and disk cleanup tools belong to which kind of software?",
+    "bn": "antivirus ও disk cleanup-এর মতো tool কোন ধরনের software?"
+   },
+   "o": [
+    "Utility software",
+    "Presentation software",
+    "Programming language",
+    "Database software"
+   ],
+   "why": {
+    "en": "Utility software looks after and protects the computer. Database software stores and searches records.",
+    "bn": "utility software কম্পিউটারের দেখাশোনা ও সুরক্ষা করে। database software record রাখে ও খোঁজে।"
+   }
+  },
+  {
+   "k": "comp-042",
+   "c": "device driver",
+   "d": 2,
+   "q": {
+    "en": "What is the software that lets the operating system talk to a printer or other hardware called?",
+    "bn": "যে software-এর সাহায্যে operating system printer বা অন্য hardware-এর সঙ্গে যোগাযোগ করে, তাকে কী বলে?"
+   },
+   "o": [
+    "Device driver",
+    "Web browser",
+    "Compiler",
+    "Spreadsheet"
+   ],
+   "why": {
+    "en": "A driver is the link between the system and a device. A compiler translates program code.",
+    "bn": "driver হল system আর যন্ত্রের মধ্যে সংযোগ। compiler program-এর code অনুবাদ করে।"
+   }
+  },
+  {
+   "k": "comp-043",
+   "c": "operating system example",
+   "d": 1,
+   "q": {
+    "en": "Which of these is an operating system?",
+    "bn": "নিচের কোনটি operating system?"
+   },
+   "o": [
+    "Linux",
+    "Google Chrome",
+    "Microsoft Excel",
+    "Adobe Photoshop"
+   ],
+   "why": {
+    "en": "Linux is an operating system. Chrome is a web browser that runs on an operating system.",
+    "bn": "Linux একটি operating system। Chrome হল web browser, যা operating system-এর উপর চলে।"
+   }
+  },
+  {
+   "k": "comp-044",
+   "c": "open source operating system",
+   "d": 3,
+   "q": {
+    "en": "Which of these operating systems is open source?",
+    "bn": "নিচের কোন operating system open source?"
+   },
+   "o": [
+    "Linux",
+    "Microsoft Windows",
+    "macOS",
+    "iOS"
+   ],
+   "why": {
+    "en": "The source code of Linux is free to see and change. Windows is owned and closed by Microsoft.",
+    "bn": "Linux-এর source code দেখা ও বদলানো যায়। Windows-এর code Microsoft বন্ধ রাখে।"
+   }
+  },
+  {
+   "k": "comp-045",
+   "c": "OS kernel",
+   "d": 4,
+   "q": {
+    "en": "What is the central part of an operating system, which controls memory and the processor, called?",
+    "bn": "operating system-এর কেন্দ্রীয় অংশ, যা memory ও processor নিয়ন্ত্রণ করে, তাকে কী বলে?"
+   },
+   "o": [
+    "Kernel",
+    "Shell",
+    "Desktop",
+    "Taskbar"
+   ],
+   "why": {
+    "en": "The kernel manages the hardware. The shell is the part through which the user gives commands.",
+    "bn": "kernel hardware সামলায়। shell হল সেই অংশ যার মাধ্যমে ব্যবহারকারী নির্দেশ দেয়।"
+   }
+  },
+  {
+   "k": "comp-046",
+   "c": "compiler meaning",
+   "d": 2,
+   "q": {
+    "en": "Which program translates a whole source program into machine code before it is run?",
+    "bn": "কোন program চালানোর আগে পুরো source program-কে machine code-এ অনুবাদ করে?"
+   },
+   "o": [
+    "Compiler",
+    "Interpreter",
+    "Text editor",
+    "Web server"
+   ],
+   "why": {
+    "en": "A compiler translates the whole program first. An interpreter works through it a statement at a time while running.",
+    "bn": "compiler আগে পুরো program অনুবাদ করে। interpreter চালাতে চালাতে একটি একটি statement ধরে।"
+   }
+  },
+  {
+   "k": "comp-047",
+   "c": "interpreter meaning",
+   "d": 3,
+   "q": {
+    "en": "Which language translator runs a program one statement at a time?",
+    "bn": "কোন language translator program-কে একটি একটি statement করে চালায়?"
+   },
+   "o": [
+    "Interpreter",
+    "Compiler",
+    "Assembler",
+    "Linker"
+   ],
+   "why": {
+    "en": "An interpreter takes a statement, runs it, then goes to the next. A linker joins compiled pieces together.",
+    "bn": "interpreter একটি statement নিয়ে চালায়, তারপর পরেরটিতে যায়। linker compile করা টুকরো জোড়ে।"
+   }
+  },
+  {
+   "k": "comp-048",
+   "c": "assembler meaning",
+   "d": 3,
+   "q": {
+    "en": "Which translator converts assembly language into machine language?",
+    "bn": "কোন translator assembly language-কে machine language-এ বদলায়?"
+   },
+   "o": [
+    "Assembler",
+    "Compiler",
+    "Interpreter",
+    "Debugger"
+   ],
+   "why": {
+    "en": "An assembler is made for assembly language. A compiler is used for high-level languages.",
+    "bn": "assembly language-এর জন্য assembler। high-level language-এর জন্য compiler।"
+   }
+  },
+  {
+   "k": "comp-049",
+   "c": "machine language",
+   "d": 2,
+   "q": {
+    "en": "Which language can the CPU understand directly, without any translation?",
+    "bn": "কোনো অনুবাদ ছাড়াই CPU কোন language সরাসরি বোঝে?"
+   },
+   "o": [
+    "Machine language",
+    "Assembly language",
+    "High-level language",
+    "Markup language"
+   ],
+   "why": {
+    "en": "Machine language is made of 0s and 1s. Assembly language must first be turned into it by an assembler.",
+    "bn": "machine language 0 আর 1 দিয়ে তৈরি। assembly language-কে আগে assembler দিয়ে তাতে বদলাতে হয়।"
+   }
+  },
+  {
+   "k": "comp-050",
+   "c": "booting",
+   "d": 1,
+   "q": {
+    "en": "The process of starting a computer and loading the operating system is called",
+    "bn": "কম্পিউটার চালু হয়ে operating system load হওয়ার প্রক্রিয়াকে বলে"
+   },
+   "o": [
+    "booting",
+    "formatting",
+    "debugging",
+    "downloading"
+   ],
+   "why": {
+    "en": "Starting up and loading the system is booting. Formatting prepares a drive and erases what was on it.",
+    "bn": "চালু হয়ে system load হওয়াকে booting বলে। formatting drive-কে তৈরি করে এবং আগের তথ্য মুছে দেয়।"
+   }
+  },
+  {
+   "k": "comp-051",
+   "c": "open file explorer shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens File Explorer in Windows 10 and 11?",
+    "bn": "Windows 10 ও 11-এ কোন shortcut দিয়ে File Explorer খোলে?"
+   },
+   "o": [
+    "Windows key + E",
+    "Windows key + R",
+    "Windows key + I",
+    "Windows key + D"
+   ],
+   "why": {
+    "en": "Windows + E opens File Explorer. Windows + R opens the Run box.",
+    "bn": "Windows + E দিয়ে File Explorer খোলে। Windows + R খোলে Run box।"
+   }
+  },
+  {
+   "k": "comp-052",
+   "c": "show desktop shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut hides all windows and shows the desktop, and brings them back when pressed again?",
+    "bn": "কোন shortcut সব window সরিয়ে desktop দেখায়, আর আবার চাপলে সেগুলো ফিরিয়ে আনে?"
+   },
+   "o": [
+    "Windows key + D",
+    "Windows key + L",
+    "Windows key + E",
+    "Alt + Tab"
+   ],
+   "why": {
+    "en": "Windows + D shows or hides the desktop. Alt + Tab only moves between open windows.",
+    "bn": "Windows + D desktop দেখায় বা লুকায়। Alt + Tab শুধু খোলা window-গুলোর মধ্যে যাতায়াত করায়।"
+   }
+  },
+  {
+   "k": "comp-053",
+   "c": "lock computer shortcut",
+   "d": 1,
+   "q": {
+    "en": "You are leaving your desk for a few minutes. Which shortcut locks the Windows computer at once?",
+    "bn": "কয়েক মিনিটের জন্য টেবিল ছেড়ে যাচ্ছ। কোন shortcut সঙ্গে সঙ্গে Windows কম্পিউটার lock করে?"
+   },
+   "o": [
+    "Windows key + L",
+    "Ctrl + L",
+    "Alt + F4",
+    "Windows key + P"
+   ],
+   "why": {
+    "en": "Windows + L locks the screen and your programs stay open. Alt + F4 closes the active window.",
+    "bn": "Windows + L screen lock করে, program খোলাই থাকে। Alt + F4 চলতি window বন্ধ করে।"
+   }
+  },
+  {
+   "k": "comp-054",
+   "c": "switch windows shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut is used to move from one open window to another?",
+    "bn": "একটি খোলা window থেকে অন্যটিতে যেতে কোন shortcut ব্যবহার হয়?"
+   },
+   "o": [
+    "Alt + Tab",
+    "Ctrl + Tab",
+    "Shift + Tab",
+    "Alt + F4"
+   ],
+   "why": {
+    "en": "Alt + Tab switches between open apps. Ctrl + Tab usually moves between tabs inside one program.",
+    "bn": "Alt + Tab খোলা app বদলায়। Ctrl + Tab সাধারণত একটি program-এর ভিতরের tab বদলায়।"
+   }
+  },
+  {
+   "k": "comp-055",
+   "c": "close active window shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut closes the active window or app in Windows?",
+    "bn": "Windows-এ চলতি window বা app বন্ধ করার shortcut কোনটি?"
+   },
+   "o": [
+    "Alt + F4",
+    "Alt + F2",
+    "Ctrl + Esc",
+    "Shift + F4"
+   ],
+   "why": {
+    "en": "Alt + F4 closes the active item. Ctrl + Esc opens the Start menu.",
+    "bn": "Alt + F4 চলতি জিনিস বন্ধ করে। Ctrl + Esc Start menu খোলে।"
+   }
+  },
+  {
+   "k": "comp-056",
+   "c": "task manager shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut opens Task Manager directly?",
+    "bn": "কোন shortcut সরাসরি Task Manager খোলে?"
+   },
+   "o": [
+    "Ctrl + Shift + Esc",
+    "Ctrl + Alt + Tab",
+    "Ctrl + Shift + N",
+    "Alt + Shift + Esc"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + Esc opens Task Manager at once. Ctrl + Shift + N makes a new folder in File Explorer.",
+    "bn": "Ctrl + Shift + Esc সোজা Task Manager খোলে। Ctrl + Shift + N File Explorer-এ নতুন folder বানায়।"
+   }
+  },
+  {
+   "k": "comp-057",
+   "c": "new folder shortcut",
+   "d": 4,
+   "q": {
+    "en": "In File Explorer, which shortcut creates a new folder?",
+    "bn": "File Explorer-এ কোন shortcut নতুন folder তৈরি করে?"
+   },
+   "o": [
+    "Ctrl + Shift + N",
+    "Ctrl + N",
+    "Alt + N",
+    "Ctrl + F"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + N creates a new folder. Ctrl + N opens a new window.",
+    "bn": "Ctrl + Shift + N নতুন folder তৈরি করে। Ctrl + N নতুন window খোলে।"
+   }
+  },
+  {
+   "k": "comp-058",
+   "c": "rename shortcut",
+   "d": 2,
+   "q": {
+    "en": "You have selected a file in File Explorer. Which key lets you rename it?",
+    "bn": "File Explorer-এ একটি file select করেছ। কোন key চাপলে তার নাম বদলানো যায়?"
+   },
+   "o": [
+    "F2",
+    "F1",
+    "F5",
+    "F12"
+   ],
+   "why": {
+    "en": "F2 renames the selected item. F5 refreshes the window.",
+    "bn": "F2 দিয়ে নাম বদলানো যায়। F5 window refresh করে।"
+   }
+  },
+  {
+   "k": "comp-059",
+   "c": "permanent delete shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut deletes a selected file without first moving it to the Recycle Bin?",
+    "bn": "কোন shortcut select করা file-কে Recycle Bin-এ না পাঠিয়ে মুছে দেয়?"
+   },
+   "o": [
+    "Shift + Delete",
+    "Ctrl + D",
+    "Alt + Delete",
+    "Ctrl + Z"
+   ],
+   "why": {
+    "en": "Shift + Delete deletes without using the Recycle Bin. Ctrl + D deletes and sends the file to the Recycle Bin.",
+    "bn": "Shift + Delete Recycle Bin ছাড়াই মোছে। Ctrl + D মুছে Recycle Bin-এ পাঠায়।"
+   }
+  },
+  {
+   "k": "comp-060",
+   "c": "open settings shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut opens the Settings app in Windows 10 and 11?",
+    "bn": "Windows 10 ও 11-এ Settings app খোলার shortcut কোনটি?"
+   },
+   "o": [
+    "Windows key + I",
+    "Windows key + S",
+    "Windows key + A",
+    "Windows key + X"
+   ],
+   "why": {
+    "en": "Windows + I opens Settings. Windows + S opens search.",
+    "bn": "Windows + I দিয়ে Settings খোলে। Windows + S খোলে search।"
+   }
+  },
+  {
+   "k": "comp-061",
+   "c": "clipboard history shortcut",
+   "d": 4,
+   "q": {
+    "en": "Clipboard history is turned on. Which shortcut shows the list of earlier copied items?",
+    "bn": "clipboard history চালু আছে। আগে copy করা জিনিসের তালিকা কোন shortcut দেখায়?"
+   },
+   "o": [
+    "Windows key + V",
+    "Ctrl + V",
+    "Windows key + C",
+    "Ctrl + Shift + V"
+   ],
+   "why": {
+    "en": "Windows + V opens clipboard history. Ctrl + V only pastes the current item.",
+    "bn": "Windows + V clipboard history খোলে। Ctrl + V শুধু শেষ copy করা জিনিস paste করে।"
+   }
+  },
+  {
+   "k": "comp-062",
+   "c": "snip screenshot shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut lets you select a part of the screen and take a screenshot of it?",
+    "bn": "screen-এর একটি অংশ বেছে নিয়ে তার screenshot নিতে কোন shortcut লাগে?"
+   },
+   "o": [
+    "Windows key + Shift + S",
+    "Windows key + Shift + M",
+    "Ctrl + Shift + S",
+    "Alt + Print Screen"
+   ],
+   "why": {
+    "en": "Windows + Shift + S lets you draw the area to capture. Alt + Print Screen takes the whole active window.",
+    "bn": "Windows + Shift + S দিয়ে অংশ বেছে নেওয়া যায়। Alt + Print Screen পুরো চলতি window-র ছবি নেয়।"
+   }
+  },
+  {
+   "k": "comp-063",
+   "c": "recycle bin restore",
+   "d": 1,
+   "q": {
+    "en": "A file deleted from the hard disk by mistake can usually be brought back from the",
+    "bn": "hard disk থেকে ভুল করে মোছা file সাধারণত কোথা থেকে ফিরিয়ে আনা যায়?"
+   },
+   "o": [
+    "Recycle Bin",
+    "Control Panel",
+    "Task Manager",
+    "Notepad"
+   ],
+   "why": {
+    "en": "Deleted files usually go to the Recycle Bin, where you can restore them. Task Manager shows running programs.",
+    "bn": "মোছা file সাধারণত Recycle Bin-এ যায়, সেখান থেকে restore করা যায়। Task Manager চলতি program দেখায়।"
+   }
+  },
+  {
+   "k": "comp-064",
+   "c": "Notepad use",
+   "d": 2,
+   "q": {
+    "en": "Which built-in Windows program is a simple editor for plain text files?",
+    "bn": "Windows-এর কোন built-in program সাধারণ plain text file লেখার সরল editor?"
+   },
+   "o": [
+    "Notepad",
+    "Paint",
+    "Calculator",
+    "Snipping Tool"
+   ],
+   "why": {
+    "en": "Notepad writes plain text without rich formatting. Paint is for drawing pictures.",
+    "bn": "Notepad সাজসজ্জা ছাড়া সাধারণ text লেখে। Paint ছবি আঁকার জন্য।"
+   }
+  },
+  {
+   "k": "comp-065",
+   "c": "task view shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut opens Task view, which shows all open windows and desktops?",
+    "bn": "কোন shortcut Task view খোলে, যেখানে সব খোলা window ও desktop দেখা যায়?"
+   },
+   "o": [
+    "Windows key + Tab",
+    "Windows key + T",
+    "Ctrl + Tab",
+    "Windows key + M"
+   ],
+   "why": {
+    "en": "Windows + Tab opens Task view. Windows + M only minimises all windows.",
+    "bn": "Windows + Tab দিয়ে Task view খোলে। Windows + M শুধু সব window ছোট করে।"
+   }
+  },
+  {
+   "k": "comp-066",
+   "c": "Word file extension",
+   "d": 2,
+   "q": {
+    "en": "What is the default file extension of a document saved in Microsoft Word 2007 and later?",
+    "bn": "Microsoft Word 2007 ও তার পরের version-এ save করা document-এর default extension কী?"
+   },
+   "o": [
+    ".docx",
+    ".xlsx",
+    ".pptx",
+    ".txt"
+   ],
+   "why": {
+    "en": ".docx is the Word document format. .xlsx is for Excel workbooks.",
+    "bn": ".docx হল Word-এর document। .xlsx হল Excel workbook।"
+   }
+  },
+  {
+   "k": "comp-067",
+   "c": "compressed file extension",
+   "d": 3,
+   "q": {
+    "en": "Which extension shows a compressed file that can hold many files together?",
+    "bn": "কোন extension দেখলে বোঝা যায় এটি অনেক file একসঙ্গে রাখা একটি compressed file?"
+   },
+   "o": [
+    ".zip",
+    ".bmp",
+    ".txt",
+    ".wav"
+   ],
+   "why": {
+    "en": "A .zip file packs files into a smaller bundle. .bmp is a picture and .wav is a sound file.",
+    "bn": ".zip file অনেক file ছোট করে একসঙ্গে রাখে। .bmp হল ছবি আর .wav হল শব্দের file।"
+   }
+  },
+  {
+   "k": "comp-068",
+   "c": "executable extension",
+   "d": 2,
+   "q": {
+    "en": "Which of these file extensions is used for a program that can be run directly in Windows?",
+    "bn": "নিচের কোন extension Windows-এ সরাসরি চালানো যায় এমন program-এর?"
+   },
+   "o": [
+    ".exe",
+    ".jpg",
+    ".pdf",
+    ".csv"
+   ],
+   "why": {
+    "en": ".exe files are programs, so open them only from a trusted source. .csv holds table data as text.",
+    "bn": ".exe হল program, তাই বিশ্বাসযোগ্য জায়গা থেকে পাওয়া না হলে খুলো না। .csv text আকারে table-এর data রাখে।"
+   }
+  },
+  {
+   "k": "comp-069",
+   "c": "image file extension",
+   "d": 1,
+   "q": {
+    "en": "Which of these files is a picture file?",
+    "bn": "নিচের কোনটি ছবির file?"
+   },
+   "o": [
+    "photo.jpg",
+    "song.mp3",
+    "movie.mp4",
+    "letter.txt"
+   ],
+   "why": {
+    "en": ".jpg is a picture format. .mp3 is sound and .mp4 is mostly video.",
+    "bn": ".jpg ছবির format। .mp3 শব্দ আর .mp4 সাধারণত video।"
+   }
+  },
+  {
+   "k": "comp-070",
+   "c": "invalid filename character",
+   "d": 3,
+   "q": {
+    "en": "Which character is NOT allowed in a file name in Windows?",
+    "bn": "Windows-এ file-এর নামে কোন চিহ্ন ব্যবহার করা যায় না?"
+   },
+   "o": [
+    "?",
+    "-",
+    "_",
+    "@"
+   ],
+   "why": {
+    "en": "Windows keeps ? for special use, like \\ / : * and a few others. The hyphen, underscore and @ are allowed.",
+    "bn": "? চিহ্নটি Windows বিশেষ কাজে রাখে, যেমন \\ / : * ও আরও কয়েকটি। hyphen, underscore আর @ ব্যবহার করা যায়।"
+   }
+  },
+  {
+   "k": "comp-071",
+   "c": "same name same folder",
+   "d": 3,
+   "q": {
+    "en": "In the same folder on a normal Windows computer, which pair of files can NOT exist together?",
+    "bn": "সাধারণ Windows কম্পিউটারের একই folder-এ কোন দুটি file একসঙ্গে থাকতে পারে না?"
+   },
+   "o": [
+    "Report.txt and report.txt",
+    "report.txt and report.docx",
+    "report1.txt and report2.txt",
+    "report.txt and reports.txt"
+   ],
+   "why": {
+    "en": "Windows normally treats capital and small letters in names as the same. A different extension makes a different name.",
+    "bn": "Windows সাধারণত নামের capital আর small অক্ষরকে একই ধরে। extension আলাদা হলে নাম আলাদা।"
+   }
+  },
+  {
+   "k": "comp-072",
+   "c": "cut paste moves file",
+   "d": 2,
+   "q": {
+    "en": "You want to move a file from one folder to another. Which pair of shortcuts should you use?",
+    "bn": "একটি file এক folder থেকে অন্য folder-এ সরাতে চাও। কোন দুটি shortcut ব্যবহার করবে?"
+   },
+   "o": [
+    "Ctrl + X, then Ctrl + V",
+    "Ctrl + C, then Ctrl + V",
+    "Ctrl + Z, then Ctrl + V",
+    "Ctrl + A, then Ctrl + V"
+   ],
+   "why": {
+    "en": "Cut and paste moves the file. Copy and paste leaves the old one in place and makes a second copy.",
+    "bn": "cut করে paste করলে file সরে যায়। copy করে paste করলে পুরনোটি থাকে, আর একটি নকল হয়।"
+   }
+  },
+  {
+   "k": "comp-073",
+   "c": "browser example",
+   "d": 1,
+   "q": {
+    "en": "Which of these is a web browser?",
+    "bn": "নিচের কোনটি web browser?"
+   },
+   "o": [
+    "Mozilla Firefox",
+    "Google Drive",
+    "Gmail",
+    "Linux"
+   ],
+   "why": {
+    "en": "Firefox is a browser used to open web pages. Google Drive is an online storage service.",
+    "bn": "Firefox দিয়ে web page খোলা হয়। Google Drive হল online-এ file রাখার পরিষেবা।"
+   }
+  },
+  {
+   "k": "comp-074",
+   "c": "Bcc meaning",
+   "d": 3,
+   "q": {
+    "en": "In an e-mail, you want one person to get a copy without the other receivers knowing. Which field do you use?",
+    "bn": "e-mail-এ একজনকে কপি পাঠাতে চাও, অন্য প্রাপকরা যেন না জানে। কোন ঘরটি ব্যবহার করবে?"
+   },
+   "o": [
+    "Bcc",
+    "Cc",
+    "To",
+    "Subject"
+   ],
+   "why": {
+    "en": "Addresses in Bcc are hidden from other receivers. Addresses in Cc can be seen by all.",
+    "bn": "Bcc-র ঠিকানা অন্যরা দেখতে পায় না। Cc-র ঠিকানা সবাই দেখে।"
+   }
+  },
+  {
+   "k": "comp-075",
+   "c": "SMTP role",
+   "d": 3,
+   "q": {
+    "en": "Which protocol is used to send e-mail from one mail server to another?",
+    "bn": "এক mail server থেকে অন্য mail server-এ e-mail পাঠাতে কোন protocol ব্যবহার হয়?"
+   },
+   "o": [
+    "SMTP",
+    "POP3",
+    "FTP",
+    "HTTP"
+   ],
+   "why": {
+    "en": "SMTP sends mail. POP3 is used to fetch mail from the server.",
+    "bn": "SMTP mail পাঠায়। POP3 server থেকে mail নামিয়ে আনে।"
+   }
+  },
+  {
+   "k": "comp-076",
+   "c": "IMAP role",
+   "d": 3,
+   "q": {
+    "en": "Which e-mail protocol keeps the messages on the server, so that the same mailbox can be seen from a phone and a computer?",
+    "bn": "কোন e-mail protocol message-গুলো server-এ রাখে, ফলে phone ও computer থেকে একই mailbox দেখা যায়?"
+   },
+   "o": [
+    "IMAP",
+    "SMTP",
+    "DHCP",
+    "FTP"
+   ],
+   "why": {
+    "en": "IMAP works with mail kept on the server. SMTP only sends mail.",
+    "bn": "IMAP server-এ রাখা mail নিয়েই কাজ করে। SMTP শুধু mail পাঠায়।"
+   }
+  },
+  {
+   "k": "comp-077",
+   "c": "FTP use",
+   "d": 2,
+   "q": {
+    "en": "Which protocol was made specially for transferring files between computers on a network?",
+    "bn": "network-এর এক কম্পিউটার থেকে অন্যটিতে file পাঠানোর জন্য বিশেষ ভাবে কোন protocol তৈরি?"
+   },
+   "o": [
+    "FTP",
+    "SMTP",
+    "DNS",
+    "DHCP"
+   ],
+   "why": {
+    "en": "FTP means File Transfer Protocol. DNS finds the address for a name.",
+    "bn": "FTP মানে File Transfer Protocol। DNS নাম থেকে ঠিকানা খুঁজে দেয়।"
+   }
+  },
+  {
+   "k": "comp-078",
+   "c": "DNS function",
+   "d": 4,
+   "q": {
+    "en": "Which system changes a website name like example.com into an IP address?",
+    "bn": "কোন ব্যবস্থা example.com-এর মতো website-এর নামকে IP address-এ বদলে দেয়?"
+   },
+   "o": [
+    "DNS",
+    "URL",
+    "HTML",
+    "SMTP"
+   ],
+   "why": {
+    "en": "DNS looks up the IP address for a domain name. A URL is only the written address of a resource.",
+    "bn": "DNS domain name থেকে IP address বের করে। URL হল কেবল কোনো জিনিসের লেখা ঠিকানা।"
+   }
+  },
+  {
+   "k": "comp-079",
+   "c": "HTTPS meaning",
+   "d": 1,
+   "q": {
+    "en": "In a web address, which beginning shows that the connection to the website is encrypted?",
+    "bn": "web address-এর কোন শুরু দেখলে বোঝা যায় website-এর সঙ্গে সংযোগ encrypted?"
+   },
+   "o": [
+    "https://",
+    "http://",
+    "ftp://",
+    "www."
+   ],
+   "why": {
+    "en": "https uses encryption between browser and site. It does not by itself prove that the site is honest.",
+    "bn": "https browser আর site-এর মধ্যের তথ্য encrypt করে। তবে শুধু এতে site সৎ কি না প্রমাণ হয় না।"
+   }
+  },
+  {
+   "k": "comp-080",
+   "c": "HTML purpose",
+   "d": 3,
+   "q": {
+    "en": "Which language is used to describe the structure of a web page?",
+    "bn": "web page-এর গঠন বর্ণনা করতে কোন language ব্যবহার হয়?"
+   },
+   "o": [
+    "HTML",
+    "HTTP",
+    "SMTP",
+    "BIOS"
+   ],
+   "why": {
+    "en": "HTML is the markup language of web pages. HTTP is the protocol that carries them.",
+    "bn": "HTML হল web page-এর markup language। HTTP হল সেই page আনা-নেওয়ার protocol।"
+   }
+  },
+  {
+   "k": "comp-081",
+   "c": "URL host part",
+   "d": 3,
+   "q": {
+    "en": "In the address https://www.example.com/docs/page.html, which part is the host name?",
+    "bn": "https://www.example.com/docs/page.html ঠিকানায় host name কোন অংশটি?"
+   },
+   "o": [
+    "www.example.com",
+    "https",
+    "docs",
+    "page.html"
+   ],
+   "why": {
+    "en": "The host name tells which server to reach. https is the scheme, and docs and page.html are parts of the path.",
+    "bn": "host name বলে কোন server-এ যেতে হবে। https হল scheme, আর docs ও page.html হল path-এর অংশ।"
+   }
+  },
+  {
+   "k": "comp-082",
+   "c": "URL fragment",
+   "d": 5,
+   "q": {
+    "en": "In the address https://example.com/page?id=5#top, which part is the fragment?",
+    "bn": "https://example.com/page?id=5#top ঠিকানায় fragment অংশ কোনটি?"
+   },
+   "o": [
+    "top",
+    "id=5",
+    "page",
+    "example.com"
+   ],
+   "why": {
+    "en": "The fragment comes after # and points to a place inside the page. id=5, after ?, is the query.",
+    "bn": "# চিহ্নের পরের অংশ fragment, যা page-এর ভিতরের একটি জায়গা দেখায়। ? চিহ্নের পরের id=5 হল query।"
+   }
+  },
+  {
+   "k": "comp-083",
+   "c": "government domain India",
+   "d": 2,
+   "q": {
+    "en": "Websites of Indian government offices usually end with",
+    "bn": "ভারতের সরকারি দপ্তরের website-এর ঠিকানা সাধারণত কী দিয়ে শেষ হয়?"
+   },
+   "o": [
+    ".gov.in",
+    ".com",
+    ".edu",
+    ".net"
+   ],
+   "why": {
+    "en": ".gov.in is meant for government bodies in India. .com is open to anyone.",
+    "bn": ".gov.in ভারতের সরকারি সংস্থার জন্য। .com যে কেউ নিতে পারে।"
+   }
+  },
+  {
+   "k": "comp-084",
+   "c": "e-mail address format",
+   "d": 1,
+   "q": {
+    "en": "Which of these is written in the correct form of an e-mail address?",
+    "bn": "নিচের কোনটি e-mail address-এর সঠিক রূপে লেখা?"
+   },
+   "o": [
+    "ravi.das@example.com",
+    "ravi.das.example.com",
+    "www.ravidas.com",
+    "ravi das@example com"
+   ],
+   "why": {
+    "en": "An e-mail address has a user name, then @, then the domain name, with no spaces.",
+    "bn": "e-mail address-এ প্রথমে user name, তারপর @, তারপর domain name থাকে, ফাঁকা জায়গা থাকে না।"
+   }
+  },
+  {
+   "k": "comp-085",
+   "c": "LAN scope",
+   "d": 2,
+   "q": {
+    "en": "A network that connects the computers inside one office building is usually called a",
+    "bn": "একটি অফিস বাড়ির ভিতরের কম্পিউটারগুলোকে জোড়া network-কে সাধারণত কী বলে?"
+   },
+   "o": [
+    "LAN",
+    "WAN",
+    "MAN",
+    "PAN"
+   ],
+   "why": {
+    "en": "LAN means Local Area Network, for a small area. A WAN covers very large areas such as countries.",
+    "bn": "LAN মানে Local Area Network, ছোট এলাকার জন্য। WAN দেশ জুড়ে বড় এলাকা জোড়ে।"
+   }
+  },
+  {
+   "k": "comp-086",
+   "c": "WAN example",
+   "d": 2,
+   "q": {
+    "en": "Which of these is the best example of a Wide Area Network (WAN)?",
+    "bn": "নিচের কোনটি Wide Area Network (WAN)-এর সবচেয়ে ভালো উদাহরণ?"
+   },
+   "o": [
+    "The Internet",
+    "A Bluetooth link between a phone and an earphone",
+    "The computers of one classroom",
+    "A printer joined to one PC by USB cable"
+   ],
+   "obn": [
+    "Internet",
+    "phone ও earphone-এর Bluetooth সংযোগ",
+    "একটি classroom-এর কম্পিউটার",
+    "USB cable দিয়ে একটি PC-তে লাগানো printer"
+   ],
+   "why": {
+    "en": "The Internet spreads over the whole world. A Bluetooth earphone link is a very small personal network.",
+    "bn": "Internet সারা পৃথিবী জুড়ে ছড়ানো। Bluetooth earphone-এর সংযোগ খুব ছোট ব্যক্তিগত network।"
+   }
+  },
+  {
+   "k": "comp-087",
+   "c": "router function",
+   "d": 2,
+   "q": {
+    "en": "Which device connects different networks and chooses a path for data packets?",
+    "bn": "কোন যন্ত্র আলাদা আলাদা network-কে জোড়ে এবং data packet-এর পথ ঠিক করে?"
+   },
+   "o": [
+    "Router",
+    "Switch",
+    "Repeater",
+    "Scanner"
+   ],
+   "why": {
+    "en": "A router forwards packets between networks. A switch mainly joins devices inside one local network.",
+    "bn": "router এক network থেকে অন্য network-এ packet পাঠায়। switch মূলত একটি local network-এর ভিতরের যন্ত্রগুলো জোড়ে।"
+   }
+  },
+  {
+   "k": "comp-088",
+   "c": "switch function",
+   "d": 4,
+   "q": {
+    "en": "Inside a LAN, which device sends a data frame only to the port of the intended computer, using its MAC address?",
+    "bn": "LAN-এর ভিতরে কোন যন্ত্র MAC address দেখে শুধু নির্দিষ্ট কম্পিউটারের port-এই data frame পাঠায়?"
+   },
+   "o": [
+    "Switch",
+    "Hub",
+    "Repeater",
+    "Modem"
+   ],
+   "why": {
+    "en": "A switch learns MAC addresses and sends only where needed. A hub copies the data to every port.",
+    "bn": "switch MAC address মনে রেখে ঠিক জায়গায় পাঠায়। hub সব port-এ data পাঠিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "comp-089",
+   "c": "modem function",
+   "d": 2,
+   "q": {
+    "en": "Which device modulates and demodulates signals so that digital data can travel over a telephone or cable line?",
+    "bn": "digital data যাতে telephone বা cable line দিয়ে যেতে পারে, তার জন্য কোন যন্ত্র signal modulate ও demodulate করে?"
+   },
+   "o": [
+    "Modem",
+    "Switch",
+    "Hub",
+    "Plotter"
+   ],
+   "why": {
+    "en": "Modem comes from modulator and demodulator. A switch does not change the form of the signal for the line.",
+    "bn": "modulator আর demodulator থেকে Modem নাম। switch line-এর জন্য signal-এর রূপ বদলায় না।"
+   }
+  },
+  {
+   "k": "comp-090",
+   "c": "IPv4 length",
+   "d": 3,
+   "q": {
+    "en": "How many bits long is an IPv4 address?",
+    "bn": "একটি IPv4 address কত bit-এর?"
+   },
+   "o": [
+    "32",
+    "48",
+    "64",
+    "128"
+   ],
+   "why": {
+    "en": "IPv4 uses 32 bits. IPv6 uses 128 bits and a MAC address has 48 bits.",
+    "bn": "IPv4 হয় 32 bit-এর। IPv6 হয় 128 bit-এর আর MAC address 48 bit-এর।"
+   }
+  },
+  {
+   "k": "comp-091",
+   "c": "star topology",
+   "d": 3,
+   "q": {
+    "en": "In which network topology is every computer joined to one central device?",
+    "bn": "কোন network topology-তে প্রতিটি কম্পিউটার একটি কেন্দ্রীয় যন্ত্রের সঙ্গে যুক্ত থাকে?"
+   },
+   "o": [
+    "Star",
+    "Bus",
+    "Ring",
+    "Mesh"
+   ],
+   "why": {
+    "en": "In a star, each computer has its own cable to the centre. In a bus, all share one main cable.",
+    "bn": "star-এ প্রতিটি কম্পিউটারের আলাদা তার কেন্দ্রে যায়। bus-এ সবাই একটি মূল তার ভাগ করে।"
+   }
+  },
+  {
+   "k": "comp-092",
+   "c": "bus topology",
+   "d": 3,
+   "q": {
+    "en": "In which topology do all computers share a single main cable?",
+    "bn": "কোন topology-তে সব কম্পিউটার একটি মাত্র মূল cable ভাগ করে ব্যবহার করে?"
+   },
+   "o": [
+    "Bus",
+    "Star",
+    "Ring",
+    "Mesh"
+   ],
+   "why": {
+    "en": "A bus has one backbone cable, so a break in it can stop the network. A ring joins computers in a closed loop.",
+    "bn": "bus-এ একটি মূল তার থাকে, সেটি কাটলে network বন্ধ হতে পারে। ring-এ কম্পিউটার গোল করে যুক্ত থাকে।"
+   }
+  },
+  {
+   "k": "comp-093",
+   "c": "phishing",
+   "d": 1,
+   "q": {
+    "en": "A fake e-mail that looks as if it is from your bank asks you to type your password on a link. This attack is called",
+    "bn": "তোমার bank-এর মতো দেখতে একটি ভুয়ো e-mail একটি link-এ password লিখতে বলছে। এই আক্রমণকে বলে"
+   },
+   "o": [
+    "phishing",
+    "defragmenting",
+    "formatting",
+    "buffering"
+   ],
+   "why": {
+    "en": "Phishing tricks people into giving secret details. Do not use the link; open the bank's site yourself.",
+    "bn": "phishing মানুষকে ঠকিয়ে গোপন তথ্য নেয়। ওই link ব্যবহার না করে নিজে bank-এর site খোলো।"
+   }
+  },
+  {
+   "k": "comp-094",
+   "c": "ransomware",
+   "d": 2,
+   "q": {
+    "en": "Which malware locks or encrypts your files and then asks for money to give them back?",
+    "bn": "কোন malware তোমার file lock বা encrypt করে ফেরত দেওয়ার জন্য টাকা চায়?"
+   },
+   "o": [
+    "Ransomware",
+    "Spyware",
+    "Adware",
+    "Worm"
+   ],
+   "why": {
+    "en": "Ransomware demands a ransom. Spyware secretly collects information about the user.",
+    "bn": "ransomware মুক্তিপণ চায়। spyware গোপনে ব্যবহারকারীর তথ্য জোগাড় করে।"
+   }
+  },
+  {
+   "k": "comp-095",
+   "c": "worm",
+   "d": 4,
+   "q": {
+    "en": "Which malware copies itself and spreads across a network on its own, without attaching to another program?",
+    "bn": "কোন malware অন্য কোনো program-এর সঙ্গে না জুড়ে নিজে নিজে copy হয়ে network-এ ছড়ায়?"
+   },
+   "o": [
+    "Worm",
+    "Virus",
+    "Trojan horse",
+    "Spyware"
+   ],
+   "why": {
+    "en": "A worm spreads by itself. A virus needs to insert itself into another file or program.",
+    "bn": "worm নিজেই ছড়ায়। virus-কে অন্য file বা program-এর ভিতরে ঢুকতে হয়।"
+   }
+  },
+  {
+   "k": "comp-096",
+   "c": "trojan horse",
+   "d": 3,
+   "q": {
+    "en": "A program looks like a useful free game but secretly does harmful work. It is a",
+    "bn": "একটি program দেখতে কাজের free game-এর মতো, কিন্তু গোপনে ক্ষতি করে। এটি হল"
+   },
+   "o": [
+    "Trojan horse",
+    "firewall",
+    "cookie",
+    "backup"
+   ],
+   "why": {
+    "en": "A Trojan hides harm inside something that looks useful. A firewall is a protection, not a threat.",
+    "bn": "Trojan কাজের জিনিসের আড়ালে ক্ষতি লুকিয়ে রাখে। firewall হল সুরক্ষা, বিপদ নয়।"
+   }
+  },
+  {
+   "k": "comp-097",
+   "c": "keylogger",
+   "d": 3,
+   "q": {
+    "en": "What does a keylogger do?",
+    "bn": "keylogger কী করে?"
+   },
+   "o": [
+    "Records the keys that the user presses",
+    "Locks the keyboard with a password",
+    "Makes typing faster",
+    "Repairs damaged keys"
+   ],
+   "obn": [
+    "ব্যবহারকারী যে key চাপে তা লিখে রাখে",
+    "password দিয়ে keyboard lock করে",
+    "typing দ্রুত করে",
+    "খারাপ key সারায়"
+   ],
+   "why": {
+    "en": "A keylogger records typing and can steal passwords.",
+    "bn": "keylogger টাইপ করা সব লিখে রাখে, তাই password চুরি হতে পারে।"
+   }
+  },
+  {
+   "k": "comp-098",
+   "c": "firewall",
+   "d": 2,
+   "q": {
+    "en": "Which security tool watches incoming and outgoing network traffic and blocks it according to rules?",
+    "bn": "কোন security tool network-এ আসা-যাওয়া করা data দেখে এবং নিয়ম অনুযায়ী আটকায়?"
+   },
+   "o": [
+    "Firewall",
+    "Compiler",
+    "Disk defragmenter",
+    "File compressor"
+   ],
+   "why": {
+    "en": "A firewall filters traffic between networks. A defragmenter only rearranges data on a disk.",
+    "bn": "firewall network-এর data ছাঁকে। defragmenter শুধু disk-এর data সাজায়।"
+   }
+  },
+  {
+   "k": "comp-099",
+   "c": "two factor authentication",
+   "d": 3,
+   "q": {
+    "en": "Which of these is an example of two-factor authentication?",
+    "bn": "নিচের কোনটি two-factor authentication-এর উদাহরণ?"
+   },
+   "o": [
+    "A password and then an OTP on your phone",
+    "A password and then a second password",
+    "A user name and then a password",
+    "A PIN typed two times"
+   ],
+   "obn": [
+    "password, তারপর phone-এ আসা OTP",
+    "password, তারপর আর একটি password",
+    "user name, তারপর password",
+    "একই PIN দুবার লেখা"
+   ],
+   "why": {
+    "en": "Two factors must be of different kinds, such as something you know and something you have. Two passwords are the same kind.",
+    "bn": "দুটি factor আলাদা ধরনের হতে হয়, যেমন যা তুমি জানো আর যা তোমার কাছে আছে। দুটি password একই ধরনের।"
+   }
+  },
+  {
+   "k": "comp-100",
+   "c": "IDS vs IPS",
+   "d": 4,
+   "q": {
+    "en": "Which system watches a network, finds suspicious activity and raises an alert, but is not itself meant to block it?",
+    "bn": "কোন ব্যবস্থা network নজরে রেখে সন্দেহজনক কাজ ধরে সতর্ক করে, কিন্তু নিজে আটকানোর জন্য তৈরি নয়?"
+   },
+   "o": [
+    "Intrusion Detection System",
+    "Intrusion Prevention System",
+    "Uninterruptible Power Supply",
+    "Domain Name System"
+   ],
+   "why": {
+    "en": "An IDS detects and warns. An IPS also tries to stop the attack.",
+    "bn": "IDS ধরে আর সতর্ক করে। IPS আক্রমণ থামানোর চেষ্টাও করে।"
+   }
+  },
+  {
+   "k": "comp-101",
+   "c": "encryption",
+   "d": 1,
+   "q": {
+    "en": "Changing readable data into a secret form that needs a key to read is called",
+    "bn": "পড়া যায় এমন data-কে গোপন রূপে বদলানো, যা পড়তে key লাগে, তাকে বলে"
+   },
+   "o": [
+    "encryption",
+    "compression",
+    "formatting",
+    "indexing"
+   ],
+   "why": {
+    "en": "Encryption protects data from others. Compression only makes data smaller.",
+    "bn": "encryption অন্যের হাত থেকে data বাঁচায়। compression শুধু data ছোট করে।"
+   }
+  },
+  {
+   "k": "comp-102",
+   "c": "backup purpose",
+   "d": 2,
+   "q": {
+    "en": "Which habit best helps you get your files back if the hard disk fails or ransomware attacks?",
+    "bn": "hard disk নষ্ট হলে বা ransomware আক্রমণ করলে file ফিরে পেতে কোন অভ্যাস সবচেয়ে কাজে লাগে?"
+   },
+   "o": [
+    "Keeping a regular backup on a separate disk kept offline",
+    "Keeping a second copy in the same folder",
+    "Changing the desktop picture every week",
+    "Renaming the files often"
+   ],
+   "obn": [
+    "আলাদা disk-এ নিয়মিত backup রেখে disk-টি offline রাখা",
+    "একই folder-এ আর একটি copy রাখা",
+    "প্রতি সপ্তাহে desktop-এর ছবি বদলানো",
+    "মাঝে মাঝে file-এর নাম বদলানো"
+   ],
+   "why": {
+    "en": "A separate offline backup is not damaged along with the computer. A copy in the same folder is lost with the original.",
+    "bn": "আলাদা offline backup কম্পিউটারের সঙ্গে নষ্ট হয় না। একই folder-এর copy আসলটির সঙ্গেই হারায়।"
+   }
+  },
+  {
+   "k": "comp-103",
+   "c": "denial of service",
+   "d": 4,
+   "q": {
+    "en": "An attacker floods a website with so many requests that real users cannot open it. This is a",
+    "bn": "একজন আক্রমণকারী একটি website-এ এত request পাঠাল যে আসল ব্যবহারকারীরা খুলতে পারছে না। এটি হল"
+   },
+   "o": [
+    "denial of service attack",
+    "phishing attack",
+    "shoulder surfing attack",
+    "password guessing attack"
+   ],
+   "why": {
+    "en": "A denial of service attack makes a service unavailable. Phishing tries to steal details by trickery.",
+    "bn": "denial of service পরিষেবাকে ব্যবহারের অযোগ্য করে দেয়। phishing ঠকিয়ে তথ্য চুরি করে।"
+   }
+  },
+  {
+   "k": "comp-104",
+   "c": "strong password",
+   "d": 1,
+   "q": {
+    "en": "Which of these is the strongest password?",
+    "bn": "নিচের কোন password সবচেয়ে শক্তিশালী?"
+   },
+   "o": [
+    "T7#mQz!4kL9@wp",
+    "12345678",
+    "password",
+    "ravi1990"
+   ],
+   "why": {
+    "en": "A long mix of letters, digits and signs is hard to guess. Names, birth years and common words are easy to guess.",
+    "bn": "অক্ষর, সংখ্যা আর চিহ্ন মেশানো লম্বা password আন্দাজ করা কঠিন। নাম, জন্মসাল আর সাধারণ শব্দ সহজে ধরা যায়।"
+   }
+  },
+  {
+   "k": "comp-105",
+   "c": "binary to decimal",
+   "d": 2,
+   "q": {
+    "en": "What is the decimal value of the binary number 1011?",
+    "bn": "binary সংখ্যা 1011-এর decimal মান কত?"
+   },
+   "o": [
+    "11",
+    "9",
+    "13",
+    "7"
+   ],
+   "why": {
+    "en": "1011 = 8 + 0 + 2 + 1 = 11.",
+    "bn": "1011 = 8 + 0 + 2 + 1 = 11।"
+   }
+  },
+  {
+   "k": "comp-106",
+   "c": "decimal to binary",
+   "d": 4,
+   "q": {
+    "en": "What is the binary form of the decimal number 25?",
+    "bn": "decimal সংখ্যা 25-এর binary রূপ কী?"
+   },
+   "o": [
+    "11001",
+    "10011",
+    "11011",
+    "10101"
+   ],
+   "why": {
+    "en": "25 = 16 + 8 + 1, so it is 11001. 10011 is 19.",
+    "bn": "25 = 16 + 8 + 1, তাই 11001। 10011 হল 19।"
+   }
+  },
+  {
+   "k": "comp-107",
+   "c": "hexadecimal base",
+   "d": 2,
+   "q": {
+    "en": "How many different symbols does the hexadecimal number system use?",
+    "bn": "hexadecimal সংখ্যা পদ্ধতিতে কতগুলো আলাদা চিহ্ন ব্যবহার হয়?"
+   },
+   "o": [
+    "16",
+    "8",
+    "10",
+    "2"
+   ],
+   "why": {
+    "en": "Hexadecimal uses 0 to 9 and A to F. Octal uses only 8 symbols.",
+    "bn": "hexadecimal-এ 0 থেকে 9 আর A থেকে F থাকে। octal-এ মাত্র 8টি চিহ্ন।"
+   }
+  },
+  {
+   "k": "comp-108",
+   "c": "hex to decimal",
+   "d": 4,
+   "q": {
+    "en": "What is the decimal value of the hexadecimal number 2F?",
+    "bn": "hexadecimal সংখ্যা 2F-এর decimal মান কত?"
+   },
+   "o": [
+    "47",
+    "31",
+    "37",
+    "215"
+   ],
+   "why": {
+    "en": "F means 15, so 2F = 2 x 16 + 15 = 47.",
+    "bn": "F মানে 15, তাই 2F = 2 x 16 + 15 = 47।"
+   }
+  },
+  {
+   "k": "comp-109",
+   "c": "binary addition",
+   "d": 3,
+   "q": {
+    "en": "What is the sum of the binary numbers 1010 and 0110?",
+    "bn": "binary সংখ্যা 1010 আর 0110-এর যোগফল কত?"
+   },
+   "o": [
+    "10000",
+    "1100",
+    "1110",
+    "10010"
+   ],
+   "why": {
+    "en": "1010 is 10 and 0110 is 6. Their sum 16 is written 10000 in binary.",
+    "bn": "1010 মানে 10 আর 0110 মানে 6। যোগফল 16, binary-তে 10000।"
+   }
+  },
+  {
+   "k": "comp-110",
+   "c": "CPU full form",
+   "d": 1,
+   "q": {
+    "en": "What is the full form of CPU?",
+    "bn": "CPU-র পুরো কথা কী?"
+   },
+   "o": [
+    "Central Processing Unit",
+    "Central Program Unit",
+    "Computer Processing Unit",
+    "Control Processing Unit"
+   ],
+   "why": {
+    "en": "CPU means Central Processing Unit. It carries out the instructions of programs.",
+    "bn": "CPU মানে Central Processing Unit। এটি program-এর নির্দেশ পালন করে।"
+   }
+  },
+  {
+   "k": "comp-111",
+   "c": "USB full form",
+   "d": 2,
+   "q": {
+    "en": "What is the full form of USB?",
+    "bn": "USB-র পুরো কথা কী?"
+   },
+   "o": [
+    "Universal Serial Bus",
+    "Universal System Bus",
+    "Unique Serial Bus",
+    "United Serial Board"
+   ],
+   "why": {
+    "en": "USB means Universal Serial Bus, a common standard for joining devices to a computer.",
+    "bn": "USB মানে Universal Serial Bus, কম্পিউটারে যন্ত্র জোড়ার একটি সাধারণ মান।"
+   }
+  },
+  {
+   "k": "comp-112",
+   "c": "URL full form",
+   "d": 2,
+   "q": {
+    "en": "What is the full form of URL?",
+    "bn": "URL-এর পুরো কথা কী?"
+   },
+   "o": [
+    "Uniform Resource Locator",
+    "Universal Reference Link",
+    "Uniform Reading Language",
+    "Unified Resource Library"
+   ],
+   "why": {
+    "en": "URL means Uniform Resource Locator, the address of something on the web.",
+    "bn": "URL মানে Uniform Resource Locator, web-এ কোনো জিনিসের ঠিকানা।"
+   }
+  },
+  {
+   "k": "comp-113",
+   "c": "BIOS full form",
+   "d": 3,
+   "q": {
+    "en": "What does BIOS stand for?",
+    "bn": "BIOS-এর পুরো রূপ কী?"
+   },
+   "o": [
+    "Basic Input Output System",
+    "Binary Input Output System",
+    "Basic Internal Operating System",
+    "Built In Operating Software"
+   ],
+   "why": {
+    "en": "BIOS means Basic Input Output System. It helps start the computer before the operating system loads.",
+    "bn": "BIOS মানে Basic Input Output System। operating system load হওয়ার আগে কম্পিউটার চালু করতে সাহায্য করে।"
+   }
+  },
+  {
+   "k": "comp-114",
+   "c": "UPS full form",
+   "d": 3,
+   "q": {
+    "en": "In a computer room, what does UPS stand for?",
+    "bn": "কম্পিউটার ঘরে UPS-এর পুরো কথা কী?"
+   },
+   "o": [
+    "Uninterruptible Power Supply",
+    "Universal Power System",
+    "Unit Power Saver",
+    "Uniform Power Source"
+   ],
+   "why": {
+    "en": "An Uninterruptible Power Supply gives battery power for a while when electricity goes, so that you can save your work.",
+    "bn": "Uninterruptible Power Supply বিদ্যুৎ গেলে কিছুক্ষণ battery থেকে শক্তি দেয়, যাতে কাজ save করা যায়।"
+   }
+  },
+  {
+   "k": "comp-115",
+   "c": "PDF full form",
+   "d": 2,
+   "q": {
+    "en": "What is the full form of PDF, the file format?",
+    "bn": "PDF file format-এর পুরো নাম কী?"
+   },
+   "o": [
+    "Portable Document Format",
+    "Printed Document File",
+    "Public Data Format",
+    "Personal Document File"
+   ],
+   "why": {
+    "en": "PDF means Portable Document Format. A page looks the same on different computers.",
+    "bn": "PDF মানে Portable Document Format। আলাদা কম্পিউটারেও page একই রকম দেখায়।"
+   }
+  },
+  {
+   "k": "comp-116",
+   "c": "first generation component",
+   "d": 1,
+   "q": {
+    "en": "What was the main electronic part of first generation computers?",
+    "bn": "প্রথম প্রজন্মের কম্পিউটারের প্রধান electronic অংশ কী ছিল?"
+   },
+   "o": [
+    "Vacuum tube",
+    "Transistor",
+    "Integrated circuit",
+    "Microprocessor"
+   ],
+   "why": {
+    "en": "First generation machines used vacuum tubes, which were big and became very hot. Transistors came in the second generation.",
+    "bn": "প্রথম প্রজন্মে vacuum tube ব্যবহার হত, যা বড় আর খুব গরম হত। transistor আসে দ্বিতীয় প্রজন্মে।"
+   }
+  },
+  {
+   "k": "comp-117",
+   "c": "third generation component",
+   "d": 2,
+   "q": {
+    "en": "Which technology is the mark of third generation computers?",
+    "bn": "তৃতীয় প্রজন্মের কম্পিউটারের পরিচয় কোন প্রযুক্তি?"
+   },
+   "o": [
+    "Integrated circuit",
+    "Vacuum tube",
+    "Transistor",
+    "Microprocessor"
+   ],
+   "why": {
+    "en": "Third generation computers used integrated circuits, with many parts on one chip. The microprocessor marks the fourth.",
+    "bn": "তৃতীয় প্রজন্মে integrated circuit আসে, এক chip-এ অনেক অংশ। microprocessor চতুর্থ প্রজন্মের পরিচয়।"
+   }
+  },
+  {
+   "k": "comp-118",
+   "c": "Babbage analytical engine",
+   "d": 2,
+   "q": {
+    "en": "Who designed the Analytical Engine, an early design for a general purpose computer?",
+    "bn": "সাধারণ কাজের কম্পিউটারের প্রাথমিক নকশা Analytical Engine কে তৈরি করেন?"
+   },
+   "o": [
+    "Charles Babbage",
+    "Blaise Pascal",
+    "Alan Turing",
+    "John von Neumann"
+   ],
+   "why": {
+    "en": "Charles Babbage designed it in the nineteenth century. Pascal made an earlier adding machine.",
+    "bn": "Charles Babbage উনিশ শতকে এর নকশা করেন। Pascal তার আগে একটি যোগ করার যন্ত্র বানিয়েছিলেন।"
+   }
+  },
+  {
+   "k": "comp-119",
+   "c": "transistor invention place",
+   "d": 4,
+   "q": {
+    "en": "At which research centre was the transistor invented in 1947?",
+    "bn": "1947 সালে কোন গবেষণাকেন্দ্রে transistor আবিষ্কার হয়?"
+   },
+   "o": [
+    "Bell Laboratories",
+    "IBM Research",
+    "Intel",
+    "Xerox PARC"
+   ],
+   "why": {
+    "en": "Bardeen, Brattain and Shockley worked on the transistor at Bell Laboratories. Intel was started much later.",
+    "bn": "Bardeen, Brattain ও Shockley Bell Laboratories-এ transistor নিয়ে কাজ করেন। Intel তৈরি হয় অনেক পরে।"
+   }
+  },
+  {
+   "k": "comp-120",
+   "c": "PARAM developer",
+   "d": 3,
+   "q": {
+    "en": "Which Indian organisation developed the PARAM series of supercomputers?",
+    "bn": "ভারতের কোন সংস্থা PARAM নামের supercomputer তৈরি করেছে?"
+   },
+   "o": [
+    "C-DAC",
+    "ISRO",
+    "DRDO",
+    "BARC"
+   ],
+   "why": {
+    "en": "PARAM was built by the Centre for Development of Advanced Computing (C-DAC). ISRO is the space agency.",
+    "bn": "PARAM তৈরি করেছে Centre for Development of Advanced Computing (C-DAC)। ISRO হল মহাকাশ সংস্থা।"
+   }
+  }
+ ]
+}

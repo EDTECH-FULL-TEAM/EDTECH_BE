@@ -1,17 +1,16 @@
 'use strict';
 
 /**
- * WBPSC Clerkship Part-I model papers (db/model_papers/wbpsc_clerkship.js): fifteen fixed
- * 100-question papers at three levels (easy, exam level, hard) in the official pattern. A start is an ordinary timed MockSession
+ * Fixed full-length model papers of several exams (db/model_papers/index.js), at three levels
+ * (easy, exam level, hard) in each exam's official pattern. A start is an ordinary timed MockSession
  * in printed order, with official marking, so the existing test page, results, analysis,
  * mistake book and peer standing all work. Every question keeps its own subject
- * (English, GS, Arithmetic); config.subject is FULL_PAPER and config.model_paper names
+ * (English, GS, Arithmetic, ...); config.subject is FULL_PAPER and config.model_paper names
  * the paper, so ranks compare only students who took the same paper.
  */
 
 const catalog = require('../../db/seed/catalog');
-const def = require('../../db/model_papers/wbpsc_clerkship');
-const frozen = require('../../db/model_papers/wbpsc_clerkship.papers.json');
+const EXAMS = require('../../db/model_papers');
 const { Question, MockSession } = require('../models');
 const AppError = require('../utils/AppError');
 const { PUBLIC_QUESTION_FIELDS, compactLocalized } = require('./presenters');
@@ -21,12 +20,12 @@ const mock = require('./mock.service');
 const FULL_PAPER = 'full_paper';
 const AVAILABILITY_TTL_MS = 10 * 60_000;
 
-// Papers 1–5 were built before levels existed; they are all exam level.
-const papers = frozen.papers.map((p, i) => ({ ...p, number: i + 1, level: p.level ?? 'standard' }));
+// Clerkship papers 1–5 were built before levels existed; they are all exam level.
+const papers = EXAMS.flatMap(({ def, papers: list }) => list.map((p, i) => ({ ...p, def, number: i + 1, level: p.level ?? 'standard' })));
 const byCode = new Map(papers.map((p) => [p.code, p]));
 
 /** Topic names of every subject in the paper, for the test page and the report. */
-function topicNames() {
+function topicNames(def) {
   const cat = catalog.find((c) => c.code === def.category);
   const out = {};
   for (const s of cat?.subjects ?? []) {
@@ -39,16 +38,26 @@ function topicNames() {
 // A paper is offered only while all its questions are published (a retired question would
 // leave a gap). Checked at most every ten minutes.
 let availability = { at: 0, missing: new Map() };
+const refreshAvailability = () => { availability = { at: 0, missing: new Map() }; };
+
+// Generated questions can have another code in this database (scripts/seedModelPaperQuestions.js).
+async function codesHere() {
+  const { codes = {} } = (await Question.db.db.collection('seed_state').findOne({ _id: 'model_papers' })) ?? {};
+  return (code) => codes[code] ?? code;
+}
+
 async function missingByPaper() {
   if (Date.now() - availability.at < AVAILABILITY_TTL_MS) return availability.missing;
-  const codes = papers.flatMap((p) => p.questions.map((q) => q.code));
+  const here = await codesHere();
+  const codes = papers.flatMap((p) => p.questions.map((q) => here(q.code)));
   const live = new Set((await Question.find({ code: { $in: codes }, status: 'PUBLISHED' }).select('code').lean()).map((q) => q.code));
-  const missing = new Map(papers.map((p) => [p.code, p.questions.filter((q) => !live.has(q.code)).length]));
+  const missing = new Map(papers.map((p) => [p.code, p.questions.filter((q) => !live.has(here(q.code))).length]));
   availability = { at: Date.now(), missing };
   return missing;
 }
 
 function presentPaper(p, { missing = 0, attempts = [] } = {}) {
+  const { def } = p;
   const best = attempts.reduce((b, a) => (b == null || a.score > b.score ? a : b), null);
   return {
     code: p.code,
@@ -60,18 +69,23 @@ function presentPaper(p, { missing = 0, attempts = [] } = {}) {
     questionCount: p.questions.length,
     minutes: def.minutes,
     marking: def.marking,
-    sections: def.sections.map((s) => ({ subject: s.subject, name: s.name, count: p.questions.filter((q) => q.subject === s.subject).length })),
+    category: def.category,
+    sections: def.sections.map((s) => presentSection(s, p.questions.filter((q) => q.subject === s.subject).length)),
     available: missing === 0,
     attempts: attempts.length,
     best: best && { score: best.score, maxScore: best.maxScore, submittedAt: best.submittedAt, sessionId: best.sessionId },
   };
 }
 
-/** The papers, with the student's own attempts when signed in. */
-async function listPapers(userId = null) {
+const presentSection = (s, count = s.count) => ({ subject: s.subject, name: s.name, count, ...(s.minimum && { minimum: s.minimum }) });
+
+/** One exam's papers (the first exam by default), with the student's own attempts when signed in. */
+async function listPapers(userId = null, { exam } = {}) {
+  const def = (EXAMS.find((e) => e.def.exam === exam) ?? EXAMS[0]).def;
+  const own = papers.filter((p) => p.def === def);
   const missing = await missingByPaper();
   const mine = userId
-    ? await MockSession.find({ user_id: userId, status: 'SUBMITTED', 'config.model_paper': { $in: papers.map((p) => p.code) } })
+    ? await MockSession.find({ user_id: userId, status: 'SUBMITTED', 'config.model_paper': { $in: own.map((p) => p.code) } })
       .select('config.model_paper result.score result.max_score submitted_at')
       .lean()
     : [];
@@ -80,28 +94,32 @@ async function listPapers(userId = null) {
     .map((s) => ({ score: s.result?.score ?? 0, maxScore: s.result?.max_score ?? 0, submittedAt: s.submitted_at, sessionId: String(s._id) }));
   return {
     exam: def.exam,
+    exams: EXAMS.map((e) => ({ code: e.def.exam, name: e.def.name, category: e.def.category, count: e.papers.length })),
     levels: Object.entries(def.levels).map(([code, l]) => ({ code, name: l.name })),
-    pattern: { minutes: def.minutes, marking: def.marking, sections: def.sections.map((s) => ({ subject: s.subject, name: s.name, count: s.count })) },
-    papers: papers.map((p) => presentPaper(p, { missing: missing.get(p.code) ?? 0, attempts: attemptsOf(p.code) })),
+    pattern: { minutes: def.minutes, marking: def.marking, sections: def.sections.map((s) => presentSection(s)) },
+    papers: own.map((p) => presentPaper(p, { missing: missing.get(p.code) ?? 0, attempts: attemptsOf(p.code) })),
   };
 }
 
-/** Starts a timed attempt at one paper: printed order, 90 minutes, +1 / −0.25. */
+/** Starts a timed attempt at one paper: printed order, the exam's own time and marking. */
 async function startPaper(userId, code, { language = 'en' } = {}) {
   const paper = byCode.get(code);
   if (!paper) throw AppError.notFound('MODEL_PAPER_NOT_FOUND', `No model paper ${code}`);
+  const { def } = paper;
 
-  const docs = await Question.find({ code: { $in: paper.questions.map((q) => q.code) }, status: 'PUBLISHED' })
+  const here = await codesHere();
+  const docs = await Question.find({ code: { $in: paper.questions.map((q) => here(q.code)) }, status: 'PUBLISHED' })
     .select(`${PUBLIC_QUESTION_FIELDS} +correct_option_id`)
     .lean();
   const byQ = new Map(docs.map((d) => [d.code, d]));
-  const ordered = paper.questions.map((q) => byQ.get(q.code)).filter(Boolean);
+  const ordered = paper.questions.map((q) => byQ.get(here(q.code))).filter(Boolean);
   if (ordered.length !== paper.questions.length) {
     availability.at = 0;
     throw new AppError(503, 'MODEL_PAPER_INCOMPLETE', 'This paper is being updated. Please try another paper.');
   }
 
-  // Every section of this exam has the same official marks (1, −0.25); English stands for them.
+  // Every section of an exam here has the same official marks; the first one stands for them
+  // (test/modelPapers.test.js checks this).
   const marking = resolveMarking({ category: def.category, subject: def.sections[0].subject, examCode: def.exam });
   const now = new Date();
   const expiresAt = new Date(now.getTime() + def.minutes * 60_000);
@@ -135,11 +153,17 @@ async function startPaper(userId, code, { language = 'en' } = {}) {
     status: session.status,
     config: mock.presentConfig(session.toObject().config),
     paper: presentPaper(paper),
-    topicNames: topicNames(),
+    topicNames: topicNames(def),
     startedAt: now,
     expiresAt,
     questions: ordered.map((q, i) => mock.presentLiveQuestion(session, q, i + 1)),
   };
 }
 
-module.exports = { listPapers, startPaper, topicNames, FULL_PAPER, papers, _resetAvailability: () => { availability = { at: 0, missing: new Map() }; } };
+/** The minimum marks a paper asks for in some sections: { bengali: 4, computer: 8 }, or null. */
+function sectionMinimums(code) {
+  const entries = (byCode.get(code)?.def.sections ?? []).filter((s) => s.minimum).map((s) => [s.subject, s.minimum]);
+  return entries.length ? Object.fromEntries(entries) : null;
+}
+
+module.exports = { listPapers, sectionMinimums, startPaper, topicNames, FULL_PAPER, papers, refreshAvailability, _resetAvailability: refreshAvailability };

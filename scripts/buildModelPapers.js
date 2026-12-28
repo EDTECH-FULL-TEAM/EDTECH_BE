@@ -1,9 +1,9 @@
 'use strict';
 
 /**
- * Builds the fixed WBPSC Clerkship Part-I model papers (db/model_papers/wbpsc_clerkship.js)
- * from the published bank and freezes the chosen question codes in
- * db/model_papers/wbpsc_clerkship.papers.json. Nothing in the bank is changed.
+ * Builds an exam's fixed model papers (db/model_papers/<exam>.js) from the published bank and
+ * freezes the chosen question codes in db/model_papers/<exam>.papers.json. Nothing in the bank
+ * is changed. `--exam wbsetcl_oe` names the exam; without it, WBPSC Clerkship.
  *
  *   node --env-file=.env scripts/buildModelPapers.js            build (keeps an existing file)
  *   node --env-file=.env scripts/buildModelPapers.js --rebuild  build afresh (new papers!)
@@ -19,10 +19,10 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const mongoose = require('mongoose');
-const def = require('../db/model_papers/wbpsc_clerkship');
+const clerkship = require('../db/model_papers/wbpsc_clerkship');
 const { Question } = require('../src/models');
 
-const OUT = path.join(__dirname, '../db/model_papers/wbpsc_clerkship.papers.json');
+const papersFile = (def) => path.join(__dirname, `../db/model_papers/${def.file}.papers.json`);
 const SEED = 'wbpsc-clerkship-model-2026-11';
 
 const rankWith = (seed) => (code) => crypto.createHash('sha1').update(`${seed}:${code}`).digest('hex');
@@ -45,24 +45,41 @@ const words = (text) => new Set((text || '').toLowerCase().match(/[a-z]{5,}/g) |
 
 const opening = (stem) => (stem || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 6).join(' ');
 
+/** The stem without its numbers: two sums that differ only in the numbers have the same shape. */
+const shape = (stem) => (stem || '').replace(/[\d.,]+/g, '#');
+
 /** A question a paper may use beyond the database filter (wording checks). */
-function usable(subject, topic, q) {
+function usable(subject, topic, q, def = clerkship) {
+  if (def.leaveOut?.codes.includes(q.code) || def.leaveOut?.stem.test(q.stem)) return false;
   if (TABLE_MADE.test(q.code)) return false;
   if (subject === 'quant' && GEOMETRY.test(q.stem)) return false;
   if (topic === 'current_affairs' && CA_TRIVIA.test(q.stem)) return false;
   return true;
 }
 
+/** Every topic a section can ask, over all papers. */
+const topicsOf = (section) => [...new Set([section.topics, ...(section.rotate ?? [])].flatMap(Object.keys))];
+
+/** A section's topic counts in paper number `n` (1-based): `rotate` replaces its own topics in turn. */
+function topicsIn(section, n, batch = null) {
+  const topics = { ...section.topics, ...(batch?.topics?.[section.subject] ?? {}) };
+  if (!section.rotate) return topics;
+  for (const t of new Set(section.rotate.flatMap(Object.keys))) delete topics[t];
+  return { ...topics, ...section.rotate[(n - 1) % section.rotate.length] };
+}
+
 /** Question filter a model paper may use; shared with the --check run and the tests. */
-function eligibility(section) {
+function eligibility(section, def = clerkship) {
   const f = {
     status: 'PUBLISHED',
     subject: section.subject,
-    topic: { $in: Object.keys(section.topics) },
+    topic: { $in: topicsOf(section) },
     'stem.en': { $nin: [null, ''] },
     'stem.bn': { $nin: [null, ''] },
     media: { $in: [null, []] },
-    'pyq.refs.exam_name': { $not: /Clerkship/ },
+    ...(def.noPyq
+      ? { 'exam_targets.category': def.category, 'pyq.is_pyq': { $ne: true } }
+      : { 'pyq.refs.exam_name': { $not: /Clerkship/ } }),
   };
   if (section.subject === 'gs') {
     f.$or = [
@@ -74,7 +91,7 @@ function eligibility(section) {
 }
 
 /** Target difficulty for each slot of a section: the section's mix, spread evenly. */
-function difficultySlots(n, mix = def.difficultyMix) {
+function difficultySlots(n, mix = clerkship.difficultyMix) {
   const out = [];
   const entries = Object.entries(mix).map(([d, s]) => [Number(d), s * n]);
   const counts = entries.map(([d, x]) => [d, Math.floor(x), x - Math.floor(x)]);
@@ -98,7 +115,7 @@ const LEVEL_ORDER = { hard: 0, easy: 1, standard: 2 };
  * A question is used once across all papers; inside a paper a pattern appears once when
  * the pool allows, so two questions never test the same trick.
  */
-function pickPapers(pools, batch = null, used = new Set()) {
+function pickPapers(pools, batch = null, used = new Set(), def = clerkship) {
   // No batch: the first build exactly as it was made (five exam-level papers).
   const levels = batch ? batch.levels : Array(def.count).fill(null);
   const first = batch ? batch.first : 1;
@@ -109,19 +126,24 @@ function pickPapers(pools, batch = null, used = new Set()) {
     const mix = level ? def.levels[level].mix : def.difficultyMix;
     const sections = [];
     for (const section of def.sections) {
-      const topics = { ...section.topics, ...(batch?.topics?.[section.subject] ?? {}) };
+      const topics = topicsIn(section, first + p, batch);
       const slots = difficultySlots(section.count, mix);
       const patterns = new Set();
       const seen = new Map(); // "sub:<subtopic>" / "open:<first words>" -> count in this paper
       const bump = (k) => seen.set(k, (seen.get(k) || 0) + 1);
       const terms = new Set(); // rare words and fact ids already in this paper (GS)
       const clashes = (q) => (q.rare || []).some((w) => terms.has(w));
-      const roomFor = (q) => !clashes(q) && (!q.subtopic || (seen.get(`sub:${q.subtopic}`) || 0) < MAX_SAME) && (seen.get(`open:${q.opening}`) || 0) < MAX_SAME;
+      const roomFor = (q) => !clashes(q) && (!q.subtopic || (seen.get(`sub:${q.subtopic}`) || 0) < MAX_SAME) && (!q.opening || (seen.get(`open:${q.opening}`) || 0) < MAX_SAME);
       const chosen = [];
       let s = 0;
       let owedHard = 0; // level-4 slots a topic could not fill; the next topic that can, does
       for (const [topic, n] of Object.entries(topics)) {
         const pool = pools[section.subject]?.[topic] ?? [];
+        if (section.grouped === topic) {
+          chosen.push(...pickPassage(pool, n, used, mix).map((q) => ({ code: q.code, subject: section.subject, topic, difficulty: q.difficulty })));
+          s += n;
+          continue;
+        }
         for (let k = 0; k < n; k++) {
           const slot = slots[(s + p * 7) % slots.length];
           const want = slot === 3 && owedHard > 0 && topic !== 'current_affairs' && pool.some((q) => q.difficulty === 4 && !used.has(q.code)) ? 4 : slot;
@@ -151,9 +173,22 @@ function pickPapers(pools, batch = null, used = new Set()) {
       }
       sections.push(chosen);
     }
-    papers[p] = { code: `${def.prefix}-${first + p}`, ...(level ? { level } : {}), questions: layout(sections) };
+    papers[p] = { code: `${def.prefix}-${first + p}`, ...(level ? { level } : {}), questions: def.layout === 'sections' ? sections.flat() : layout(sections) };
   }
   return papers;
+}
+
+/** The questions of one reading passage, in order: the unused passage nearest to the level's average difficulty. */
+function pickPassage(pool, n, used, mix) {
+  const want = Object.entries(mix).reduce((a, [d, x]) => a + Number(d) * x, 0);
+  const by = new Map();
+  for (const q of pool) if (q.passage && !used.has(q.code)) by.set(q.passage, [...(by.get(q.passage) ?? []), q]);
+  const avg = (qs) => qs.reduce((a, q) => a + q.difficulty, 0) / qs.length;
+  const best = [...by.values()].filter((qs) => qs.length === n).sort((a, b) => Math.abs(avg(a) - want) - Math.abs(avg(b) - want))[0];
+  if (!best) throw new Error(`No unused passage with ${n} questions`);
+  const picked = best.sort((a, b) => (a.code < b.code ? -1 : 1));
+  picked.forEach((q) => used.add(q.code));
+  return picked;
 }
 
 /** Q1–30 English, then GS and Arithmetic spread evenly through the rest (as in the 2023 paper). */
@@ -171,14 +206,17 @@ function layout([english, gs, quant]) {
   return [...english, ...rest];
 }
 
-async function loadPools(rankOf = rank) {
+async function loadPools(rankOf = rank, def = clerkship) {
   const pools = {};
   for (const section of def.sections) {
-    const docs = await Question.find(eligibility(section)).select('code topic subtopic difficulty pattern stem.en options.text.en fact_ids').lean();
+    const docs = await Question.find(eligibility(section, def)).select('code topic concept_tags subtopic difficulty pattern stem.en options.text.en fact_ids').lean();
     const rows = [];
     for (const q of docs) {
       const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', r: rankOf(q.code) };
-      if (!usable(section.subject, q.topic, row)) continue;
+      if (!usable(section.subject, q.topic, row, def)) continue;
+      // Older sums have no pattern name; the shape of the sentence does the same job.
+      if (def.oneShape && section.subject === 'quant') row.pattern ??= shape(row.stem);
+      row.passage = (q.concept_tags || []).find((x) => x.startsWith('passage:')) ?? null;
       row.opening = opening(row.stem);
       row.words = words(`${row.stem} ${(q.options || []).map((o) => o.text?.en ?? '').join(' ')}`);
       row.facts = (q.fact_ids || []).map((f) => `fact:${f}`);
@@ -207,6 +245,14 @@ async function missingCodes(file) {
   return codes.filter((c) => !live.has(c));
 }
 
+/** The papers' generated questions in full, for databases that number them differently (seedModelPaperQuestions.js). */
+async function writeBundle(def, papers) {
+  if (!def.bundle) return;
+  const { bundleFile, toBundle } = require('./seedModelPaperQuestions');
+  const docs = await Question.find({ code: { $in: papers.flatMap((p) => p.questions.map((q) => q.code)) } }).select('+correct_option_id +solution').lean();
+  fs.writeFileSync(bundleFile(def), `${JSON.stringify({ questions: toBundle(docs) }, null, 1)}\n`);
+}
+
 function report(papers) {
   for (const p of papers) {
     const by = (k) => Object.entries(p.questions.reduce((a, q) => ({ ...a, [q[k]]: (a[q[k]] || 0) + 1 }), {})).map(([x, n]) => `${x}:${n}`).join(' ');
@@ -216,6 +262,10 @@ function report(papers) {
 }
 
 async function main(argv = process.argv.slice(2)) {
+  const exam = argv.includes('--exam') ? argv[argv.indexOf('--exam') + 1] : clerkship.file;
+  const def = require('../db/model_papers').map((e) => e.def).find((d) => d.file === exam);
+  if (!def) throw new Error(`No model paper definition ${exam}`);
+  const OUT = papersFile(def);
   await mongoose.connect(process.env.MONGODB_URI);
   try {
     if (argv.includes('--check')) {
@@ -229,24 +279,27 @@ async function main(argv = process.argv.slice(2)) {
       const file = JSON.parse(fs.readFileSync(OUT, 'utf8'));
       const have = new Set(file.papers.map((p) => p.code));
       const used = new Set(file.papers.flatMap((p) => p.questions.map((q) => q.code)));
-      for (const batch of def.batches.slice(1)) {
+      for (const batch of def.batches.slice(def === clerkship ? 1 : 0)) {
         if (have.has(`${def.prefix}-${batch.first}`)) continue;
-        const added = pickPapers(await loadPools(rankWith(batch.seed)), batch, used);
+        const added = pickPapers(await loadPools(rankWith(batch.seed), def), batch, used, def);
         file.papers.push(...added);
         (file.batches ??= [{ seed: file.seed, built_at: file.built_at, first: 1 }]).push({ seed: batch.seed, built_at: new Date().toISOString().slice(0, 10), first: batch.first });
         report(added);
       }
       fs.writeFileSync(OUT, `${JSON.stringify(file, null, 1)}
 `);
+      await writeBundle(def, file.papers);
       return;
     }
-    if (fs.existsSync(OUT) && !argv.includes('--rebuild')) {
+    if (fs.existsSync(OUT) && JSON.parse(fs.readFileSync(OUT, 'utf8')).papers.length && !argv.includes('--rebuild')) {
       console.log(`${path.basename(OUT)} exists; pass --rebuild to choose new questions.`);
       return;
     }
-    const papers = pickPapers(await loadPools());
-    const out = { exam: def.exam, seed: SEED, built_at: new Date().toISOString().slice(0, 10), papers };
+    const start = def === clerkship ? null : def.batches[0];
+    const papers = pickPapers(await loadPools(start ? rankWith(start.seed) : rank, def), start, new Set(), def);
+    const out = { exam: def.exam, seed: start?.seed ?? SEED, built_at: new Date().toISOString().slice(0, 10), papers };
     fs.writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`);
+    await writeBundle(def, papers);
     report(papers);
   } finally {
     await mongoose.disconnect();
@@ -255,4 +308,4 @@ async function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { eligibility, usable, difficultySlots, pickPapers, layout, missingCodes, SEED };
+module.exports = { topicsIn, eligibility, usable, difficultySlots, pickPapers, layout, missingCodes, SEED };

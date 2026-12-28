@@ -57,7 +57,7 @@ test('WBSETCL 2023 papers: every question converts, is key-verified and has its 
       n += 1;
     }
   }
-  assert.equal(n, 126);
+  assert.equal(n, 178);
   // "Select the one that is different" is printed on several questions: `identity` keeps them apart.
   assert.equal(codes.size, n);
 });

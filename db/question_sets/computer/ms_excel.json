@@ -1,0 +1,3137 @@
+{
+ "subject": "computer",
+ "topic": "ms_excel",
+ "plain": true,
+ "questions": [
+  {
+   "k": "excel-001",
+   "c": "edit active cell shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which key puts the active cell into edit mode with the cursor at the end of its contents?",
+    "bn": "কোন key চাপলে active cell edit mode-এ যায় এবং cursor লেখার শেষে বসে?"
+   },
+   "o": [
+    "F2",
+    "F4",
+    "F5",
+    "F7"
+   ],
+   "why": {
+    "en": "F2 starts editing the active cell. F4 repeats the last action and does not open the cell.",
+    "bn": "F2 active cell edit করা শুরু করে। F4 শেষ কাজটা আবার করে, cell খোলে না।"
+   }
+  },
+  {
+   "k": "excel-002",
+   "c": "new line inside cell",
+   "d": 2,
+   "q": {
+    "en": "While typing in a cell, which keys start a new line inside the same cell?",
+    "bn": "একটা cell-এ লেখার সময় সেই cell-এর ভিতরেই নতুন line শুরু করতে কোন key চাপবে?"
+   },
+   "o": [
+    "Alt + Enter",
+    "Ctrl + Enter",
+    "Shift + Enter",
+    "Tab + Enter"
+   ],
+   "why": {
+    "en": "Alt + Enter adds a line break inside the cell. Shift + Enter only finishes the entry and moves to another cell.",
+    "bn": "Alt + Enter cell-এর ভিতরে line break দেয়। Shift + Enter শুধু লেখা শেষ করে অন্য cell-এ যায়।"
+   }
+  },
+  {
+   "k": "excel-003",
+   "c": "fill selected range with same entry",
+   "d": 3,
+   "q": {
+    "en": "Cells A1:A10 are selected and you type OK once. Which keys put OK into all ten cells together?",
+    "bn": "A1:A10 cell বেছে তুমি একবার OK লিখলে। কোন key চাপলে দশটা cell-এই একসাথে OK বসবে?"
+   },
+   "o": [
+    "Ctrl + Enter",
+    "Alt + Enter",
+    "Shift + Enter",
+    "Ctrl + E"
+   ],
+   "why": {
+    "en": "Ctrl + Enter fills the whole selected range with the current entry. Shift + Enter fills only the active cell and moves back within the selection.",
+    "bn": "Ctrl + Enter বেছে রাখা পুরো range-এ একই লেখা ভরে। Shift + Enter শুধু active cell-টা ভরে selection-এর ভিতরে পিছনের দিকে যায়।"
+   }
+  },
+  {
+   "k": "excel-004",
+   "c": "Shift Enter moves up",
+   "d": 3,
+   "q": {
+    "en": "You finish typing in cell B5 and press Shift + Enter. Which cell becomes active?",
+    "bn": "তুমি B5 cell-এ লেখা শেষ করে Shift + Enter চাপলে। এবার কোন cell active হবে?"
+   },
+   "o": [
+    "B4",
+    "B6",
+    "A5",
+    "C5"
+   ],
+   "why": {
+    "en": "Shift + Enter completes the entry and moves to the cell above. Plain Enter would move down to B6.",
+    "bn": "Shift + Enter লেখা শেষ করে উপরের cell-এ যায়। শুধু Enter চাপলে নিচের B6-এ যেত।"
+   }
+  },
+  {
+   "k": "excel-005",
+   "c": "current date shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut enters today's date into a cell as a fixed value?",
+    "bn": "কোন shortcut দিয়ে আজকের তারিখ cell-এ স্থির value হিসেবে বসে?"
+   },
+   "o": [
+    "Ctrl + ;",
+    "Ctrl + '",
+    "Ctrl + D",
+    "Ctrl + Shift + #"
+   ],
+   "why": {
+    "en": "Ctrl + ; types the current date and it does not change later. Ctrl + Shift + # only applies a date format.",
+    "bn": "Ctrl + ; আজকের তারিখ লিখে দেয়, পরে বদলায় না। Ctrl + Shift + # শুধু date format দেয়।"
+   }
+  },
+  {
+   "k": "excel-006",
+   "c": "what Ctrl Shift colon does",
+   "d": 3,
+   "q": {
+    "en": "In Excel for Windows, what does Ctrl + Shift + : do?",
+    "bn": "Windows-এর Excel-এ Ctrl + Shift + : কী করে?"
+   },
+   "o": [
+    "Enters the current time",
+    "Enters the current date",
+    "Shows formulas in cells",
+    "Opens the Format Cells box"
+   ],
+   "obn": [
+    "এখনকার সময় বসায়",
+    "আজকের তারিখ বসায়",
+    "cell-এ formula দেখায়",
+    "Format Cells box খোলে"
+   ],
+   "why": {
+    "en": "This shortcut types the current time as a fixed value, so it does not keep changing.",
+    "bn": "এই shortcut এখনকার সময়কে স্থির value হিসেবে লেখে, তাই পরে বদলায় না।"
+   }
+  },
+  {
+   "k": "excel-007",
+   "c": "show formulas shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut switches the worksheet between showing results and showing formulas?",
+    "bn": "কোন shortcut দিয়ে worksheet-এ result দেখা আর formula দেখার মধ্যে অদলবদল করা যায়?"
+   },
+   "o": [
+    "Ctrl + Grave accent",
+    "Ctrl + Apostrophe",
+    "Ctrl + Semicolon",
+    "Ctrl + Minus sign"
+   ],
+   "why": {
+    "en": "The grave accent key is usually above Tab. Press the same keys again to see results.",
+    "bn": "Grave accent key সাধারণত Tab-এর উপরে থাকে। আবার একই key চাপলে result ফিরে আসে।"
+   }
+  },
+  {
+   "k": "excel-008",
+   "c": "copy formula from cell above",
+   "d": 4,
+   "q": {
+    "en": "What does Ctrl + Apostrophe (') do in Excel?",
+    "bn": "Excel-এ Ctrl + Apostrophe (') কী করে?"
+   },
+   "o": [
+    "Copies the formula from the cell above",
+    "Copies the formatting from the cell above",
+    "Shows all formulas on the worksheet",
+    "Turns the cell content into text"
+   ],
+   "obn": [
+    "উপরের cell-এর formula copy করে",
+    "উপরের cell-এর formatting copy করে",
+    "worksheet-এর সব formula দেখায়",
+    "cell-এর লেখাকে text বানায়"
+   ],
+   "why": {
+    "en": "It copies the formula of the cell above into the active cell without changing its references. No formatting is copied.",
+    "bn": "এটা উপরের cell-এর formula হুবহু active cell-এ আনে, reference বদলায় না। formatting copy হয় না।"
+   }
+  },
+  {
+   "k": "excel-009",
+   "c": "Format Cells dialog shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens the Format Cells dialog box?",
+    "bn": "কোন shortcut দিয়ে Format Cells dialog box খোলে?"
+   },
+   "o": [
+    "Ctrl + 1",
+    "Ctrl + F",
+    "Ctrl + 5",
+    "Ctrl + T"
+   ],
+   "why": {
+    "en": "Ctrl + 1 opens Format Cells. Ctrl + F opens Find, not formatting.",
+    "bn": "Ctrl + 1 Format Cells খোলে। Ctrl + F খোলে Find, formatting নয়।"
+   }
+  },
+  {
+   "k": "excel-010",
+   "c": "fill down shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut copies the top cell of a selected range into the cells below it?",
+    "bn": "বেছে রাখা range-এর সবচেয়ে উপরের cell-টা নিচের cell-গুলোতে copy করে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + D",
+    "Ctrl + B",
+    "Ctrl + U",
+    "Ctrl + K"
+   ],
+   "why": {
+    "en": "Ctrl + D is Fill Down. Ctrl + U only underlines the text.",
+    "bn": "Ctrl + D হল Fill Down। Ctrl + U শুধু লেখার নিচে দাগ দেয়।"
+   }
+  },
+  {
+   "k": "excel-011",
+   "c": "AutoSum shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut inserts the SUM formula automatically (AutoSum)?",
+    "bn": "কোন shortcut দিয়ে SUM formula নিজে থেকে বসে (AutoSum)?"
+   },
+   "o": [
+    "Alt + =",
+    "Alt + F1",
+    "Ctrl + =",
+    "Alt + S"
+   ],
+   "why": {
+    "en": "Alt + = inserts AutoSum. Alt + F1 makes a chart from the selected data.",
+    "bn": "Alt + = AutoSum বসায়। Alt + F1 বেছে রাখা data থেকে chart বানায়।"
+   }
+  },
+  {
+   "k": "excel-012",
+   "c": "cycle reference types key",
+   "d": 2,
+   "q": {
+    "en": "While editing a formula, you select a cell reference. Which key changes it between relative, absolute and mixed forms?",
+    "bn": "Formula edit করার সময় তুমি একটা cell reference বেছে নিলে। কোন key চাপলে সেটা relative, absolute ও mixed রূপে বদলায়?"
+   },
+   "o": [
+    "F4",
+    "F9",
+    "F3",
+    "F11"
+   ],
+   "why": {
+    "en": "F4 cycles through the $ combinations. F9, pressed here, would replace the selected part with its value.",
+    "bn": "F4 চাপলে $ চিহ্নের নানা রূপ পালা করে আসে। এখানে F9 চাপলে বেছে রাখা অংশের জায়গায় তার মান বসে যেত।"
+   }
+  },
+  {
+   "k": "excel-013",
+   "c": "insert function dialog shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut opens the Insert Function dialog box?",
+    "bn": "কোন shortcut দিয়ে Insert Function dialog box খোলে?"
+   },
+   "o": [
+    "Shift + F3",
+    "Shift + F9",
+    "Shift + F2",
+    "Shift + F11"
+   ],
+   "why": {
+    "en": "Shift + F3 opens Insert Function. Shift + F2 is for a cell note.",
+    "bn": "Shift + F3 Insert Function খোলে। Shift + F2 হল cell note-এর জন্য।"
+   }
+  },
+  {
+   "k": "excel-014",
+   "c": "chart on new chart sheet key",
+   "d": 3,
+   "q": {
+    "en": "Data is selected in a worksheet. Which single key creates a chart of it on a separate chart sheet?",
+    "bn": "Worksheet-এ data বেছে রাখা আছে। কোন একটা key চাপলে আলাদা chart sheet-এ তার chart তৈরি হয়?"
+   },
+   "o": [
+    "F11",
+    "F10",
+    "F12",
+    "F9"
+   ],
+   "why": {
+    "en": "F11 makes the chart on a new chart sheet. Alt + F1 would place the chart on the same worksheet.",
+    "bn": "F11 নতুন chart sheet-এ chart বানায়। Alt + F1 দিলে chart একই worksheet-এ বসত।"
+   }
+  },
+  {
+   "k": "excel-015",
+   "c": "insert new worksheet shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut inserts a new worksheet into the workbook?",
+    "bn": "কোন shortcut দিয়ে workbook-এ নতুন worksheet যোগ হয়?"
+   },
+   "o": [
+    "Shift + F11",
+    "Ctrl + N",
+    "Ctrl + Shift + N",
+    "Shift + F10"
+   ],
+   "why": {
+    "en": "Shift + F11 adds a worksheet. Ctrl + N opens a whole new workbook.",
+    "bn": "Shift + F11 একটা worksheet যোগ করে। Ctrl + N পুরো নতুন workbook খোলে।"
+   }
+  },
+  {
+   "k": "excel-016",
+   "c": "next worksheet shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut moves you to the next sheet in a workbook?",
+    "bn": "Workbook-এর পরের sheet-এ যেতে কোন shortcut ব্যবহার হয়?"
+   },
+   "o": [
+    "Ctrl + Page Down",
+    "Alt + Page Down",
+    "Shift + Page Down",
+    "Ctrl + Page Up"
+   ],
+   "why": {
+    "en": "Ctrl + Page Down goes to the next sheet. Alt + Page Down only moves one screen to the right.",
+    "bn": "Ctrl + Page Down পরের sheet-এ যায়। Alt + Page Down শুধু এক screen ডানদিকে সরায়।"
+   }
+  },
+  {
+   "k": "excel-017",
+   "c": "go to cell A1 shortcut",
+   "d": 1,
+   "q": {
+    "en": "You are far down in a worksheet with no frozen panes. Which shortcut takes you back to cell A1?",
+    "bn": "তুমি worksheet-এর অনেক নিচে আছ, কোনো frozen pane নেই। কোন shortcut তোমাকে A1 cell-এ ফিরিয়ে আনবে?"
+   },
+   "o": [
+    "Ctrl + Home",
+    "Ctrl + End",
+    "Alt + Home",
+    "Ctrl + Page Up"
+   ],
+   "why": {
+    "en": "Ctrl + Home goes to the start of the worksheet. Ctrl + Page Up moves to the previous sheet.",
+    "bn": "Ctrl + Home worksheet-এর শুরুতে নিয়ে যায়। Ctrl + Page Up আগের sheet-এ যায়।"
+   }
+  },
+  {
+   "k": "excel-018",
+   "c": "Ctrl End destination",
+   "d": 3,
+   "q": {
+    "en": "Data is in A1, D2 and B9 only, and nothing else has ever been used. Where does Ctrl + End take you?",
+    "bn": "শুধু A1, D2 আর B9-এ data আছে, আর কোনো cell কখনও ব্যবহার হয়নি। Ctrl + End চাপলে কোথায় যাবে?"
+   },
+   "o": [
+    "D9",
+    "B9",
+    "D2",
+    "A9"
+   ],
+   "why": {
+    "en": "Ctrl + End goes to the meeting point of the lowest used row (9) and the rightmost used column (D).",
+    "bn": "Ctrl + End যায় সবচেয়ে নিচের ব্যবহৃত row (9) আর সবচেয়ে ডানের ব্যবহৃত column (D)-এর মিলন cell-এ।"
+   }
+  },
+  {
+   "k": "excel-019",
+   "c": "select entire column shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut selects the whole column of the active cell?",
+    "bn": "Active cell-এর পুরো column বেছে নেয় কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Spacebar",
+    "Shift + Spacebar",
+    "Alt + Spacebar",
+    "Ctrl + Shift + Spacebar"
+   ],
+   "why": {
+    "en": "Ctrl + Spacebar selects the column. Ctrl + Shift + Spacebar selects much more, the region or the whole sheet.",
+    "bn": "Ctrl + Spacebar column বেছে নেয়। Ctrl + Shift + Spacebar অনেক বেশি, data region বা পুরো sheet বেছে নেয়।"
+   }
+  },
+  {
+   "k": "excel-020",
+   "c": "Macro dialog shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut opens the Macro dialog box, where you can run or delete a macro?",
+    "bn": "Macro চালানো বা delete করার Macro dialog box খোলে কোন shortcut?"
+   },
+   "o": [
+    "Alt + F8",
+    "Alt + F11",
+    "Alt + F4",
+    "Alt + F1"
+   ],
+   "why": {
+    "en": "Alt + F8 opens the Macro box. Alt + F11 opens the Visual Basic Editor instead.",
+    "bn": "Alt + F8 Macro box খোলে। Alt + F11 খোলে Visual Basic Editor।"
+   }
+  },
+  {
+   "k": "excel-021",
+   "c": "hide rows shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut hides the selected rows?",
+    "bn": "বেছে রাখা row লুকিয়ে (hide) ফেলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + 9",
+    "Ctrl + 0",
+    "Ctrl + 8",
+    "Ctrl + 6"
+   ],
+   "why": {
+    "en": "Ctrl + 9 hides rows and Ctrl + 0 hides columns.",
+    "bn": "Ctrl + 9 row লুকায়, আর Ctrl + 0 column লুকায়।"
+   }
+  },
+  {
+   "k": "excel-022",
+   "c": "Create Table shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut opens the Create Table dialog box for the selected data?",
+    "bn": "বেছে রাখা data-র জন্য Create Table dialog box খোলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + T",
+    "Ctrl + B",
+    "Ctrl + Q",
+    "Ctrl + M"
+   ],
+   "why": {
+    "en": "Ctrl + T (or Ctrl + L) creates a table. Ctrl + Q opens Quick Analysis.",
+    "bn": "Ctrl + T (বা Ctrl + L) table বানায়। Ctrl + Q খোলে Quick Analysis।"
+   }
+  },
+  {
+   "k": "excel-023",
+   "c": "Flash Fill shortcut",
+   "d": 3,
+   "q": {
+    "en": "Column A has full names. You typed the first person's first name in B1. Which shortcut fills the rest of column B by following the pattern?",
+    "bn": "Column A-তে পুরো নাম আছে। তুমি B1-এ প্রথম জনের first name লিখেছ। কোন shortcut দিয়ে pattern দেখে column B-র বাকিটা ভরবে?"
+   },
+   "o": [
+    "Ctrl + E",
+    "Ctrl + D",
+    "Ctrl + F",
+    "Ctrl + G"
+   ],
+   "why": {
+    "en": "Ctrl + E runs Flash Fill, which works out the pattern from your example. The other keys do not fill by pattern.",
+    "bn": "Ctrl + E চালায় Flash Fill, যা তোমার উদাহরণ থেকে pattern বুঝে ভরে। অন্য key-গুলো pattern দেখে ভরে না।"
+   }
+  },
+  {
+   "k": "excel-024",
+   "c": "calculate all workbooks key",
+   "d": 3,
+   "q": {
+    "en": "Calculation is set to Manual. Which key recalculates the formulas in all open workbooks?",
+    "bn": "Calculation Manual করা আছে। কোন key চাপলে খোলা সব workbook-এর formula আবার হিসাব হবে?"
+   },
+   "o": [
+    "F9",
+    "F5",
+    "F7",
+    "F8"
+   ],
+   "why": {
+    "en": "F9 calculates all open workbooks. F5 opens a box for jumping to a cell and calculates nothing.",
+    "bn": "F9 খোলা সব workbook হিসাব করে। F5 শুধু কোনো cell-এ যাওয়ার box খোলে, হিসাব করে না।"
+   }
+  },
+  {
+   "k": "excel-025",
+   "c": "calculate active sheet only",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut recalculates only the active worksheet?",
+    "bn": "শুধু active worksheet-টা আবার হিসাব করে কোন shortcut?"
+   },
+   "o": [
+    "Shift + F9",
+    "Ctrl + F9",
+    "Alt + F9",
+    "Ctrl + Alt + F9"
+   ],
+   "why": {
+    "en": "Shift + F9 works on the active sheet. Ctrl + F9 minimizes the workbook window.",
+    "bn": "Shift + F9 শুধু active sheet-এ কাজ করে। Ctrl + F9 workbook window ছোট (minimize) করে।"
+   }
+  },
+  {
+   "k": "excel-026",
+   "c": "Paste Special shortcut",
+   "d": 2,
+   "q": {
+    "en": "After copying cells, which shortcut opens the Paste Special dialog box?",
+    "bn": "Cell copy করার পরে Paste Special dialog box খুলতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Alt + V",
+    "Ctrl + Shift + P",
+    "Ctrl + Alt + P",
+    "Ctrl + Alt + C"
+   ],
+   "why": {
+    "en": "Ctrl + Alt + V opens Paste Special, where you can paste only values, only formats and so on.",
+    "bn": "Ctrl + Alt + V Paste Special খোলে, যেখানে শুধু value বা শুধু format paste করা যায়।"
+   }
+  },
+  {
+   "k": "excel-027",
+   "c": "insert hyperlink shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut opens the box to insert a hyperlink in a cell?",
+    "bn": "Cell-এ hyperlink বসানোর box খোলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + K",
+    "Ctrl + H",
+    "Ctrl + L",
+    "Ctrl + J"
+   ],
+   "why": {
+    "en": "Ctrl + K inserts a hyperlink. Ctrl + L creates a table.",
+    "bn": "Ctrl + K hyperlink বসায়। Ctrl + L table বানায়।"
+   }
+  },
+  {
+   "k": "excel-028",
+   "c": "percentage format shortcut",
+   "d": 3,
+   "q": {
+    "en": "A selected cell holds 0.25. Which shortcut makes it show as 25%?",
+    "bn": "বেছে রাখা cell-এ 0.25 আছে। কোন shortcut দিলে সেটা 25% দেখাবে?"
+   },
+   "o": [
+    "Ctrl + Shift + %",
+    "Ctrl + Shift + $",
+    "Ctrl + Shift + !",
+    "Ctrl + Shift + ^"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + % applies the Percentage format with no decimals. Ctrl + Shift + ! gives the Number format with two decimals.",
+    "bn": "Ctrl + Shift + % দশমিক ছাড়া Percentage format দেয়। Ctrl + Shift + ! দেয় দুই দশমিকের Number format।"
+   }
+  },
+  {
+   "k": "excel-029",
+   "c": "currency format shortcut",
+   "d": 4,
+   "q": {
+    "en": "What does Ctrl + Shift + $ apply to the selected cells?",
+    "bn": "Ctrl + Shift + $ বেছে রাখা cell-এ কী প্রয়োগ করে?"
+   },
+   "o": [
+    "Currency format with two decimals",
+    "Currency format with no decimals",
+    "Percentage format with two decimals",
+    "Scientific format with two decimals"
+   ],
+   "obn": [
+    "দুই দশমিকের Currency format",
+    "দশমিক ছাড়া Currency format",
+    "দুই দশমিকের Percentage format",
+    "দুই দশমিকের Scientific format"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + $ gives Currency with two decimal places. The Scientific format uses Ctrl + Shift + ^.",
+    "bn": "Ctrl + Shift + $ দুই দশমিকের Currency format দেয়। Scientific format-এর জন্য Ctrl + Shift + ^।"
+   }
+  },
+  {
+   "k": "excel-030",
+   "c": "strikethrough shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut draws a line through the text of the selected cells (strikethrough)?",
+    "bn": "বেছে রাখা cell-এর লেখার মাঝখান দিয়ে দাগ (strikethrough) দেয় কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + 5",
+    "Ctrl + 4",
+    "Ctrl + 2",
+    "Ctrl + 3"
+   ],
+   "why": {
+    "en": "Ctrl + 5 is strikethrough. Ctrl + 4 is underline, Ctrl + 2 is bold and Ctrl + 3 is italic.",
+    "bn": "Ctrl + 5 হল strikethrough। Ctrl + 4 underline, Ctrl + 2 bold আর Ctrl + 3 italic।"
+   }
+  },
+  {
+   "k": "excel-031",
+   "c": "toggle filter shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut turns the filter arrows on or off for the selected data?",
+    "bn": "বেছে রাখা data-তে filter arrow চালু বা বন্ধ করে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Shift + L",
+    "Ctrl + Shift + F",
+    "Ctrl + Shift + U",
+    "Ctrl + Shift + G"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + L toggles AutoFilter. Ctrl + Shift + U expands or collapses the formula bar.",
+    "bn": "Ctrl + Shift + L AutoFilter চালু-বন্ধ করে। Ctrl + Shift + U formula bar বড়-ছোট করে।"
+   }
+  },
+  {
+   "k": "excel-032",
+   "c": "Go To dialog key",
+   "d": 2,
+   "q": {
+    "en": "Which function key opens the Go To dialog box?",
+    "bn": "Go To dialog box খোলে কোন function key?"
+   },
+   "o": [
+    "F5",
+    "F3",
+    "F1",
+    "F8"
+   ],
+   "why": {
+    "en": "F5 opens Go To, where you type a cell address to jump there. F3 pastes a defined name.",
+    "bn": "F5 Go To খোলে, সেখানে cell address লিখে সরাসরি যাওয়া যায়। F3 দেওয়া নাম (defined name) বসায়।"
+   }
+  },
+  {
+   "k": "excel-033",
+   "c": "Replace dialog shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut opens Find and Replace directly on the Replace tab?",
+    "bn": "Find and Replace box সরাসরি Replace tab-এ খোলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + H",
+    "Ctrl + F",
+    "Ctrl + R",
+    "Ctrl + P"
+   ],
+   "why": {
+    "en": "Ctrl + H opens Replace. Ctrl + F opens the same box on the Find tab.",
+    "bn": "Ctrl + H Replace খোলে। Ctrl + F একই box-এর Find tab খোলে।"
+   }
+  },
+  {
+   "k": "excel-034",
+   "c": "spelling check key",
+   "d": 1,
+   "q": {
+    "en": "Which key starts the spelling check in an Excel worksheet?",
+    "bn": "Excel worksheet-এ বানান পরীক্ষা (spelling check) শুরু করে কোন key?"
+   },
+   "o": [
+    "F7",
+    "F6",
+    "F4",
+    "F10"
+   ],
+   "why": {
+    "en": "F7 opens the Spelling box. F6 only moves between parts of the window.",
+    "bn": "F7 Spelling box খোলে। F6 শুধু window-র এক অংশ থেকে অন্য অংশে যায়।"
+   }
+  },
+  {
+   "k": "excel-035",
+   "c": "SUM ignores text in range",
+   "d": 2,
+   "q": {
+    "en": "A1 = 10, A2 = 20, A3 contains the word Ten, A4 = 5. What does =SUM(A1:A4) return?",
+    "bn": "A1 = 10, A2 = 20, A3-এ Ten শব্দটি লেখা, A4 = 5। =SUM(A1:A4) কী দেবে?"
+   },
+   "o": [
+    "35",
+    "45",
+    "30",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "SUM adds only the numbers in a range and skips text, so it is 10 + 20 + 5 = 35.",
+    "bn": "SUM range-এর শুধু সংখ্যা যোগ করে, text বাদ দেয়। তাই 10 + 20 + 5 = 35।"
+   }
+  },
+  {
+   "k": "excel-036",
+   "c": "AVERAGE blank versus zero",
+   "d": 3,
+   "q": {
+    "en": "A1 = 10, A2 is empty, A3 = 20, A4 = 0. What does =AVERAGE(A1:A4) return?",
+    "bn": "A1 = 10, A2 ফাঁকা, A3 = 20, A4 = 0। =AVERAGE(A1:A4) কী দেবে?"
+   },
+   "o": [
+    "10",
+    "7.5",
+    "15",
+    "30"
+   ],
+   "why": {
+    "en": "The empty cell is ignored but the zero is counted: (10 + 20 + 0) / 3 = 10.",
+    "bn": "ফাঁকা cell বাদ যায় কিন্তু 0 গোনা হয়: (10 + 20 + 0) / 3 = 10।"
+   }
+  },
+  {
+   "k": "excel-037",
+   "c": "COUNT counts numbers and dates",
+   "d": 3,
+   "q": {
+    "en": "A1 = 5, A2 = Rina, A3 is empty, A4 = 12, A5 holds a date. What does =COUNT(A1:A5) return?",
+    "bn": "A1 = 5, A2 = Rina, A3 ফাঁকা, A4 = 12, A5-এ একটা তারিখ। =COUNT(A1:A5) কী দেবে?"
+   },
+   "o": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "why": {
+    "en": "COUNT counts numbers only, and a date is stored as a number. So A1, A4 and A5 are counted.",
+    "bn": "COUNT শুধু সংখ্যা গোনে, আর তারিখ আসলে সংখ্যা হিসেবেই থাকে। তাই A1, A4 ও A5 গোনা হয়।"
+   }
+  },
+  {
+   "k": "excel-038",
+   "c": "COUNTA counts non-empty cells",
+   "d": 2,
+   "q": {
+    "en": "A1 = 7, A2 = Yes, A3 is empty, A4 = 0, A5 = No. What does =COUNTA(A1:A5) return?",
+    "bn": "A1 = 7, A2 = Yes, A3 ফাঁকা, A4 = 0, A5 = No। =COUNTA(A1:A5) কী দেবে?"
+   },
+   "o": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "why": {
+    "en": "COUNTA counts every cell that is not empty, including text and zero. COUNT would give only 2.",
+    "bn": "COUNTA ফাঁকা নয় এমন সব cell গোনে, text আর 0 সহ। COUNT দিলে হত মাত্র 2।"
+   }
+  },
+  {
+   "k": "excel-039",
+   "c": "COUNTBLANK result",
+   "d": 2,
+   "q": {
+    "en": "A1 = 1, A2 is empty, A3 = 0, A4 is empty, A5 = x. What does =COUNTBLANK(A1:A5) return?",
+    "bn": "A1 = 1, A2 ফাঁকা, A3 = 0, A4 ফাঁকা, A5 = x। =COUNTBLANK(A1:A5) কী দেবে?"
+   },
+   "o": [
+    "2",
+    "3",
+    "1",
+    "5"
+   ],
+   "why": {
+    "en": "Only A2 and A4 are blank. A cell with 0 is not blank.",
+    "bn": "শুধু A2 আর A4 ফাঁকা। যে cell-এ 0 আছে সেটা ফাঁকা নয়।"
+   }
+  },
+  {
+   "k": "excel-040",
+   "c": "IF with greater than boundary",
+   "d": 2,
+   "q": {
+    "en": "A1 = 40. What does =IF(A1>40,\"Pass\",\"Fail\") show?",
+    "bn": "A1 = 40। =IF(A1>40,\"Pass\",\"Fail\") কী দেখাবে?"
+   },
+   "o": [
+    "Fail",
+    "Pass",
+    "40",
+    "TRUE"
+   ],
+   "why": {
+    "en": "40 is not greater than 40, so the false part runs. With >= the answer would be Pass.",
+    "bn": "40 সংখ্যাটা 40-এর চেয়ে বড় নয়, তাই false অংশ চলে। >= থাকলে উত্তর Pass হত।"
+   }
+  },
+  {
+   "k": "excel-041",
+   "c": "nested IF grade result",
+   "d": 3,
+   "q": {
+    "en": "A1 = 65. What does =IF(A1>=75,\"A\",IF(A1>=60,\"B\",IF(A1>=45,\"C\",\"D\"))) return?",
+    "bn": "A1 = 65। =IF(A1>=75,\"A\",IF(A1>=60,\"B\",IF(A1>=45,\"C\",\"D\"))) কী দেবে?"
+   },
+   "o": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "why": {
+    "en": "65 fails the first test (75) but passes the second (60), so Excel stops there with B.",
+    "bn": "65 প্রথম শর্ত (75) পূরণ করে না, দ্বিতীয়টা (60) করে, তাই Excel B দিয়ে থেমে যায়।"
+   }
+  },
+  {
+   "k": "excel-042",
+   "c": "IF with AND",
+   "d": 3,
+   "q": {
+    "en": "A1 = 55 and B1 = 35. What does =IF(AND(A1>=40,B1>=40),\"Pass\",\"Fail\") show?",
+    "bn": "A1 = 55 আর B1 = 35। =IF(AND(A1>=40,B1>=40),\"Pass\",\"Fail\") কী দেখাবে?"
+   },
+   "o": [
+    "Fail",
+    "Pass",
+    "TRUE",
+    "FALSE"
+   ],
+   "why": {
+    "en": "AND needs both tests to be true. B1 is below 40, so IF shows Fail, not the word FALSE.",
+    "bn": "AND-এর দুটো শর্তই সত্যি হতে হয়। B1 40-এর কম, তাই IF দেখায় Fail, FALSE শব্দটা নয়।"
+   }
+  },
+  {
+   "k": "excel-043",
+   "c": "SUMIF with criteria on same range",
+   "d": 3,
+   "q": {
+    "en": "A1:A5 hold 100, 250, 300, 150, 400. What does =SUMIF(A1:A5,\">200\") return?",
+    "bn": "A1:A5-এ আছে 100, 250, 300, 150, 400। =SUMIF(A1:A5,\">200\") কী দেবে?"
+   },
+   "o": [
+    "950",
+    "3",
+    "1200",
+    "250"
+   ],
+   "why": {
+    "en": "SUMIF adds the values above 200: 250 + 300 + 400 = 950. Counting them (3) is the job of COUNTIF.",
+    "bn": "SUMIF 200-র বেশি মানগুলো যোগ করে: 250 + 300 + 400 = 950। সেগুলো গোনা (3) হল COUNTIF-এর কাজ।"
+   }
+  },
+  {
+   "k": "excel-044",
+   "c": "SUMIF with separate sum range",
+   "d": 3,
+   "q": {
+    "en": "A1:A4 hold Pen, Book, Pen, Bag and B1:B4 hold 5, 8, 7, 4. What does =SUMIF(A1:A4,\"Pen\",B1:B4) return?",
+    "bn": "A1:A4-এ Pen, Book, Pen, Bag আর B1:B4-এ 5, 8, 7, 4 আছে। =SUMIF(A1:A4,\"Pen\",B1:B4) কী দেবে?"
+   },
+   "o": [
+    "12",
+    "2",
+    "24",
+    "15"
+   ],
+   "why": {
+    "en": "It finds the Pen rows and adds their column B values: 5 + 7 = 12.",
+    "bn": "এটা Pen লেখা row খুঁজে সেগুলোর column B-র মান যোগ করে: 5 + 7 = 12।"
+   }
+  },
+  {
+   "k": "excel-045",
+   "c": "COUNTIF greater or equal",
+   "d": 3,
+   "q": {
+    "en": "A1:A6 hold 45, 50, 72, 38, 90, 50. What does =COUNTIF(A1:A6,\">=50\") return?",
+    "bn": "A1:A6-এ আছে 45, 50, 72, 38, 90, 50। =COUNTIF(A1:A6,\">=50\") কী দেবে?"
+   },
+   "o": [
+    "4",
+    "2",
+    "262",
+    "3"
+   ],
+   "why": {
+    "en": "The values 50, 72, 90 and 50 meet the test, so the count is 4. The >= sign includes 50 itself.",
+    "bn": "50, 72, 90 ও 50 শর্ত পূরণ করে, তাই সংখ্যা 4। >= চিহ্নে 50 নিজেও ধরা হয়।"
+   }
+  },
+  {
+   "k": "excel-046",
+   "c": "SUMIFS two conditions",
+   "d": 4,
+   "q": {
+    "en": "Rows 1 to 4 hold (A, B, C): East, Pen, 10 / West, Pen, 20 / East, Book, 30 / East, Pen, 40. What does =SUMIFS(C1:C4,A1:A4,\"East\",B1:B4,\"Pen\") return?",
+    "bn": "Row 1 থেকে 4-এ (A, B, C) আছে: East, Pen, 10 / West, Pen, 20 / East, Book, 30 / East, Pen, 40। =SUMIFS(C1:C4,A1:A4,\"East\",B1:B4,\"Pen\") কী দেবে?"
+   },
+   "o": [
+    "50",
+    "80",
+    "70",
+    "100"
+   ],
+   "why": {
+    "en": "Both conditions must match, which happens in rows 1 and 4: 10 + 40 = 50. In SUMIFS the sum range comes first.",
+    "bn": "দুটো শর্তই মিলতে হবে, যা হয় row 1 ও 4-এ: 10 + 40 = 50। SUMIFS-এ যোগের range আগে লেখা হয়।"
+   }
+  },
+  {
+   "k": "excel-047",
+   "c": "ROUND to one decimal",
+   "d": 1,
+   "q": {
+    "en": "What does =ROUND(45.678,1) return?",
+    "bn": "=ROUND(45.678,1) কী দেবে?"
+   },
+   "o": [
+    "45.7",
+    "45.6",
+    "46",
+    "45.68"
+   ],
+   "why": {
+    "en": "The 1 asks for one decimal place. The next digit is 7, so 45.6 goes up to 45.7.",
+    "bn": "1 মানে দশমিকের পরে এক ঘর। পরের অঙ্ক 7, তাই 45.6 বেড়ে 45.7 হয়।"
+   }
+  },
+  {
+   "k": "excel-048",
+   "c": "ROUND with negative digits",
+   "d": 4,
+   "q": {
+    "en": "What does =ROUND(1234.567,-2) return?",
+    "bn": "=ROUND(1234.567,-2) কী দেবে?"
+   },
+   "o": [
+    "1200",
+    "1234.57",
+    "1230",
+    "1300"
+   ],
+   "why": {
+    "en": "A negative second number rounds to the left of the decimal point. -2 means to the nearest hundred.",
+    "bn": "দ্বিতীয় সংখ্যা ঋণাত্মক হলে দশমিকের বাঁদিকে round হয়। -2 মানে কাছের শতকে।"
+   }
+  },
+  {
+   "k": "excel-049",
+   "c": "INT of negative number",
+   "d": 4,
+   "q": {
+    "en": "What does =INT(-7.3) return?",
+    "bn": "=INT(-7.3) কী দেবে?"
+   },
+   "o": [
+    "-8",
+    "-7",
+    "7",
+    "8"
+   ],
+   "why": {
+    "en": "INT always goes down to the next lower whole number. Below -7.3 that is -8, not -7.",
+    "bn": "INT সবসময় নিচের পূর্ণসংখ্যায় নামে। -7.3-এর নিচে সেটা -8, -7 নয়।"
+   }
+  },
+  {
+   "k": "excel-050",
+   "c": "TRUNC of negative number",
+   "d": 4,
+   "q": {
+    "en": "What does =TRUNC(-9.8) return?",
+    "bn": "=TRUNC(-9.8) কী দেবে?"
+   },
+   "o": [
+    "-9",
+    "-10",
+    "9",
+    "-9.8"
+   ],
+   "why": {
+    "en": "TRUNC just cuts off the decimal part without any rounding, so -9 remains.",
+    "bn": "TRUNC কোনো round না করে শুধু দশমিক অংশ কেটে দেয়, তাই থাকে -9।"
+   }
+  },
+  {
+   "k": "excel-051",
+   "c": "MOD positive remainder",
+   "d": 2,
+   "q": {
+    "en": "What does =MOD(29,6) return?",
+    "bn": "=MOD(29,6) কী দেবে?"
+   },
+   "o": [
+    "5",
+    "4",
+    "6",
+    "1"
+   ],
+   "why": {
+    "en": "MOD gives the remainder. 6 goes into 29 four times (24), leaving 5.",
+    "bn": "MOD ভাগশেষ দেয়। 29-এর মধ্যে 6 চার বার যায় (24), বাকি থাকে 5।"
+   }
+  },
+  {
+   "k": "excel-052",
+   "c": "MOD with negative number",
+   "d": 5,
+   "q": {
+    "en": "What does =MOD(-13,4) return?",
+    "bn": "=MOD(-13,4) কী দেবে?"
+   },
+   "o": [
+    "3",
+    "-1",
+    "1",
+    "-3"
+   ],
+   "why": {
+    "en": "In Excel the result of MOD takes the sign of the divisor. -13 = 4 x (-4) + 3, so the answer is 3.",
+    "bn": "Excel-এ MOD-এর উত্তরের চিহ্ন ভাজকের (divisor) মতো হয়। -13 = 4 x (-4) + 3, তাই উত্তর 3।"
+   }
+  },
+  {
+   "k": "excel-053",
+   "c": "ROUNDUP goes away from zero",
+   "d": 3,
+   "q": {
+    "en": "What does =ROUNDUP(3.201,1) return?",
+    "bn": "=ROUNDUP(3.201,1) কী দেবে?"
+   },
+   "o": [
+    "3.3",
+    "3.2",
+    "3.21",
+    "4"
+   ],
+   "why": {
+    "en": "ROUNDUP always goes up, even when the next digit is small. ROUND would give 3.2.",
+    "bn": "ROUNDUP পরের অঙ্ক ছোট হলেও উপরে তোলে। ROUND দিলে 3.2 হত।"
+   }
+  },
+  {
+   "k": "excel-054",
+   "c": "LEFT characters",
+   "d": 1,
+   "q": {
+    "en": "What does =LEFT(\"WBSETCL\",3) return?",
+    "bn": "=LEFT(\"WBSETCL\",3) কী দেবে?"
+   },
+   "o": [
+    "WBS",
+    "TCL",
+    "SET",
+    "WB"
+   ],
+   "why": {
+    "en": "LEFT takes characters from the start of the text. RIGHT with 3 would give TCL.",
+    "bn": "LEFT লেখার শুরু থেকে অক্ষর নেয়। RIGHT-এ 3 দিলে পাওয়া যেত TCL।"
+   }
+  },
+  {
+   "k": "excel-055",
+   "c": "join RIGHT and LEFT",
+   "d": 3,
+   "q": {
+    "en": "What does =RIGHT(\"Office\",2)&LEFT(\"Excel\",2) return?",
+    "bn": "=RIGHT(\"Office\",2)&LEFT(\"Excel\",2) কী দেবে?"
+   },
+   "o": [
+    "ceEx",
+    "OfEx",
+    "ceel",
+    "Exce"
+   ],
+   "why": {
+    "en": "RIGHT gives ce, LEFT gives Ex, and & joins them in that order.",
+    "bn": "RIGHT দেয় ce, LEFT দেয় Ex, আর & সেগুলো ওই ক্রমেই জোড়ে।"
+   }
+  },
+  {
+   "k": "excel-056",
+   "c": "MID extraction",
+   "d": 3,
+   "q": {
+    "en": "What does =MID(\"Computer\",4,3) return?",
+    "bn": "=MID(\"Computer\",4,3) কী দেবে?"
+   },
+   "o": [
+    "put",
+    "mpu",
+    "ute",
+    "pute"
+   ],
+   "why": {
+    "en": "MID starts at the 4th letter (p) and takes 3 characters: put.",
+    "bn": "MID 4 নম্বর অক্ষর (p) থেকে শুরু করে 3টি অক্ষর নেয়: put।"
+   }
+  },
+  {
+   "k": "excel-057",
+   "c": "LEN counts spaces",
+   "d": 2,
+   "q": {
+    "en": "What does =LEN(\"New Delhi\") return?",
+    "bn": "=LEN(\"New Delhi\") কী দেবে?"
+   },
+   "o": [
+    "9",
+    "8",
+    "2",
+    "10"
+   ],
+   "why": {
+    "en": "LEN counts every character including the space: 3 + 1 + 5 = 9.",
+    "bn": "LEN space সহ প্রতিটি অক্ষর গোনে: 3 + 1 + 5 = 9।"
+   }
+  },
+  {
+   "k": "excel-058",
+   "c": "PROPER case result",
+   "d": 2,
+   "q": {
+    "en": "What does =PROPER(\"rINA das\") return?",
+    "bn": "=PROPER(\"rINA das\") কী দেবে?"
+   },
+   "o": [
+    "Rina Das",
+    "RINA DAS",
+    "rina das",
+    "Rina das"
+   ],
+   "why": {
+    "en": "PROPER makes the first letter of each word capital and the rest small. UPPER would capitalise everything.",
+    "bn": "PROPER প্রতিটি শব্দের প্রথম অক্ষর বড় আর বাকিগুলো ছোট করে। UPPER সব অক্ষর বড় করত।"
+   }
+  },
+  {
+   "k": "excel-059",
+   "c": "TRIM then LEN",
+   "d": 4,
+   "q": {
+    "en": "A1 holds Data Entry typed with 2 spaces before it, 3 spaces between the words and 2 spaces after it. What does =LEN(TRIM(A1)) return?",
+    "bn": "A1-এ Data Entry লেখা, আগে 2টি space, দুই শব্দের মাঝে 3টি space আর পরে 2টি space। =LEN(TRIM(A1)) কী দেবে?"
+   },
+   "o": [
+    "10",
+    "9",
+    "12",
+    "16"
+   ],
+   "why": {
+    "en": "TRIM removes the outer spaces and leaves one space between words: 4 + 1 + 5 = 10.",
+    "bn": "TRIM দুই পাশের space সরায় আর শব্দের মাঝে একটা space রাখে: 4 + 1 + 5 = 10।"
+   }
+  },
+  {
+   "k": "excel-060",
+   "c": "LARGE second value",
+   "d": 2,
+   "q": {
+    "en": "A1:A5 hold 18, 42, 7, 35, 29. What does =LARGE(A1:A5,2) return?",
+    "bn": "A1:A5-এ আছে 18, 42, 7, 35, 29। =LARGE(A1:A5,2) কী দেবে?"
+   },
+   "o": [
+    "35",
+    "42",
+    "29",
+    "18"
+   ],
+   "why": {
+    "en": "LARGE with 2 gives the second largest value. The largest, 42, would come from LARGE with 1.",
+    "bn": "LARGE-এ 2 দিলে দ্বিতীয় বড় মান আসে। সবচেয়ে বড় 42 আসত 1 দিলে।"
+   }
+  },
+  {
+   "k": "excel-061",
+   "c": "MAX minus MIN with negatives",
+   "d": 3,
+   "q": {
+    "en": "A1:A4 hold -4, 9, 0, -11. What does =MAX(A1:A4)-MIN(A1:A4) return?",
+    "bn": "A1:A4-এ আছে -4, 9, 0, -11। =MAX(A1:A4)-MIN(A1:A4) কী দেবে?"
+   },
+   "o": [
+    "20",
+    "13",
+    "-2",
+    "9"
+   ],
+   "why": {
+    "en": "MAX is 9 and MIN is -11, so 9 - (-11) = 20.",
+    "bn": "MAX হল 9 আর MIN হল -11, তাই 9 - (-11) = 20।"
+   }
+  },
+  {
+   "k": "excel-062",
+   "c": "VLOOKUP exact match",
+   "d": 3,
+   "q": {
+    "en": "A2:C4 holds: 101, Amit, 67 / 102, Sima, 82 / 103, Ravi, 74. What does =VLOOKUP(102,A2:C4,3,FALSE) return?",
+    "bn": "A2:C4-এ আছে: 101, Amit, 67 / 102, Sima, 82 / 103, Ravi, 74। =VLOOKUP(102,A2:C4,3,FALSE) কী দেবে?"
+   },
+   "o": [
+    "82",
+    "Sima",
+    "74",
+    "67"
+   ],
+   "why": {
+    "en": "It finds 102 in the first column and returns the value from the 3rd column of that row. Column 2 would give Sima.",
+    "bn": "এটা প্রথম column-এ 102 খুঁজে সেই row-র 3 নম্বর column-এর মান দেয়। 2 দিলে আসত Sima।"
+   }
+  },
+  {
+   "k": "excel-063",
+   "c": "VLOOKUP approximate match slab",
+   "d": 4,
+   "q": {
+    "en": "A1:B4 holds: 0, D / 40, C / 60, B / 80, A. What does =VLOOKUP(72,A1:B4,2,TRUE) return?",
+    "bn": "A1:B4-এ আছে: 0, D / 40, C / 60, B / 80, A। =VLOOKUP(72,A1:B4,2,TRUE) কী দেবে?"
+   },
+   "o": [
+    "B",
+    "A",
+    "C",
+    "#N/A"
+   ],
+   "why": {
+    "en": "With TRUE, VLOOKUP takes the largest value that is not more than 72, which is 60. It gives no #N/A here.",
+    "bn": "TRUE থাকলে VLOOKUP 72-এর বেশি নয় এমন সবচেয়ে বড় মান (60) নেয়। তাই এখানে #N/A আসে না।"
+   }
+  },
+  {
+   "k": "excel-064",
+   "c": "INDEX row and column",
+   "d": 3,
+   "q": {
+    "en": "A1:C3 holds: 1, 2, 3 in row 1; 4, 5, 6 in row 2; 7, 8, 9 in row 3. What does =INDEX(A1:C3,2,3) return?",
+    "bn": "A1:C3-এর row 1-এ 1, 2, 3; row 2-তে 4, 5, 6; row 3-তে 7, 8, 9 আছে। =INDEX(A1:C3,2,3) কী দেবে?"
+   },
+   "o": [
+    "6",
+    "8",
+    "5",
+    "3"
+   ],
+   "why": {
+    "en": "INDEX takes the row number first and then the column number: row 2, column 3 is 6.",
+    "bn": "INDEX-এ আগে row নম্বর, পরে column নম্বর: row 2, column 3-এ আছে 6।"
+   }
+  },
+  {
+   "k": "excel-065",
+   "c": "MATCH returns position",
+   "d": 3,
+   "q": {
+    "en": "A1:A4 hold Apple, Banana, Mango, Orange. What does =MATCH(\"Mango\",A1:A4,0) return?",
+    "bn": "A1:A4-এ Apple, Banana, Mango, Orange আছে। =MATCH(\"Mango\",A1:A4,0) কী দেবে?"
+   },
+   "o": [
+    "3",
+    "Mango",
+    "A3",
+    "2"
+   ],
+   "why": {
+    "en": "MATCH returns the position of the item in the range, not the item or its address. 0 asks for an exact match.",
+    "bn": "MATCH range-এর মধ্যে item-টা কত নম্বরে আছে তা দেয়, item বা address নয়। 0 মানে হুবহু মিল।"
+   }
+  },
+  {
+   "k": "excel-066",
+   "c": "INDEX with MATCH lookup",
+   "d": 4,
+   "q": {
+    "en": "A1:A3 hold Raju, Mina, Tapan and B1:B3 hold 500, 700, 900. What does =INDEX(B1:B3,MATCH(\"Mina\",A1:A3,0)) return?",
+    "bn": "A1:A3-এ Raju, Mina, Tapan আর B1:B3-এ 500, 700, 900 আছে। =INDEX(B1:B3,MATCH(\"Mina\",A1:A3,0)) কী দেবে?"
+   },
+   "o": [
+    "700",
+    "2",
+    "500",
+    "900"
+   ],
+   "why": {
+    "en": "MATCH finds Mina at position 2, then INDEX picks the 2nd value of column B, which is 700.",
+    "bn": "MATCH দেখে Mina 2 নম্বরে, তারপর INDEX column B-র 2 নম্বর মান 700 তুলে আনে।"
+   }
+  },
+  {
+   "k": "excel-067",
+   "c": "XLOOKUP if not found",
+   "d": 4,
+   "q": {
+    "en": "In Microsoft 365, A1:A3 hold Rice, Wheat, Dal. What does =XLOOKUP(\"Jute\",A1:A3,B1:B3,\"Not found\") show?",
+    "bn": "Microsoft 365-এ A1:A3-তে Rice, Wheat, Dal আছে। =XLOOKUP(\"Jute\",A1:A3,B1:B3,\"Not found\") কী দেখাবে?"
+   },
+   "o": [
+    "Not found",
+    "#N/A",
+    "0",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "The 4th argument is what XLOOKUP shows when there is no match. Without it the result would be #N/A.",
+    "bn": "চতুর্থ argument হল মিল না পেলে কী দেখাবে। সেটা না দিলে #N/A আসত।"
+   }
+  },
+  {
+   "k": "excel-068",
+   "c": "power before multiply before add",
+   "d": 3,
+   "q": {
+    "en": "What does =2+3*4^2 return?",
+    "bn": "=2+3*4^2 কী দেবে?"
+   },
+   "o": [
+    "50",
+    "80",
+    "146",
+    "400"
+   ],
+   "why": {
+    "en": "Excel does the power first (4^2 = 16), then multiplication (48), then addition: 50.",
+    "bn": "Excel আগে power করে (4^2 = 16), তারপর গুণ (48), শেষে যোগ: 50।"
+   }
+  },
+  {
+   "k": "excel-069",
+   "c": "negation before exponent",
+   "d": 5,
+   "q": {
+    "en": "What does =-3^2 return in Excel?",
+    "bn": "Excel-এ =-3^2 কী দেবে?"
+   },
+   "o": [
+    "9",
+    "-9",
+    "-6",
+    "6"
+   ],
+   "why": {
+    "en": "In Excel the minus sign (negation) is applied before the power, so it is (-3)^2 = 9. This differs from school maths.",
+    "bn": "Excel-এ power-এর আগে minus চিহ্ন (negation) কাজ করে, তাই (-3)^2 = 9। এটা স্কুলের অঙ্কের থেকে আলাদা।"
+   }
+  },
+  {
+   "k": "excel-070",
+   "c": "concatenation after addition",
+   "d": 4,
+   "q": {
+    "en": "What does =\"5\"&2+3 return?",
+    "bn": "=\"5\"&2+3 কী দেবে?"
+   },
+   "o": [
+    "55",
+    "523",
+    "10",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "Addition is done before &, so 2+3 gives 5 first, and then \"5\" is joined with 5 to make 55.",
+    "bn": "& এর আগে যোগ হয়, তাই প্রথমে 2+3 = 5, তারপর \"5\"-এর সাথে 5 জুড়ে হয় 55।"
+   }
+  },
+  {
+   "k": "excel-071",
+   "c": "same precedence left to right",
+   "d": 2,
+   "q": {
+    "en": "What does =10-4/2*3 return?",
+    "bn": "=10-4/2*3 কী দেবে?"
+   },
+   "o": [
+    "4",
+    "9",
+    "3",
+    "8"
+   ],
+   "why": {
+    "en": "Division and multiplication come first, from left to right: 4/2 = 2, 2*3 = 6. Then 10 - 6 = 4.",
+    "bn": "ভাগ আর গুণ আগে, বাঁ থেকে ডানে: 4/2 = 2, 2*3 = 6। তারপর 10 - 6 = 4।"
+   }
+  },
+  {
+   "k": "excel-072",
+   "c": "TODAY function returns",
+   "d": 1,
+   "q": {
+    "en": "What does the formula =TODAY() show?",
+    "bn": "=TODAY() formula কী দেখায়?"
+   },
+   "o": [
+    "The current date",
+    "The current date and time",
+    "The current time only",
+    "The date the file was made"
+   ],
+   "obn": [
+    "আজকের তারিখ",
+    "আজকের তারিখ আর সময়",
+    "শুধু এখনকার সময়",
+    "file তৈরির তারিখ"
+   ],
+   "why": {
+    "en": "TODAY gives the current date and updates when the sheet recalculates. NOW gives date and time together.",
+    "bn": "TODAY আজকের তারিখ দেয় এবং আবার হিসাব হলে বদলায়। তারিখ ও সময় একসাথে দেয় NOW।"
+   }
+  },
+  {
+   "k": "excel-073",
+   "c": "DAYS between two dates",
+   "d": 2,
+   "q": {
+    "en": "What does =DAYS(DATE(2025,3,1),DATE(2025,2,1)) return?",
+    "bn": "=DAYS(DATE(2025,3,1),DATE(2025,2,1)) কী দেবে?"
+   },
+   "o": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "why": {
+    "en": "DAYS subtracts the second date from the first. February 2025 has 28 days, as 2025 is not a leap year.",
+    "bn": "DAYS প্রথম তারিখ থেকে দ্বিতীয়টা বাদ দেয়। 2025 leap year নয়, তাই February-তে 28 দিন।"
+   }
+  },
+  {
+   "k": "excel-074",
+   "c": "DATE month overflow",
+   "d": 4,
+   "q": {
+    "en": "Which date does =DATE(2025,13,5) give?",
+    "bn": "=DATE(2025,13,5) কোন তারিখ দেয়?"
+   },
+   "o": [
+    "5 January 2026",
+    "5 December 2025",
+    "13 May 2025",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "A month above 12 rolls over into the next year. Month 13 of 2025 is January 2026, so there is no error.",
+    "bn": "মাস 12-র বেশি হলে পরের বছরে গড়ায়। 2025-এর 13তম মাস মানে January 2026, তাই error আসে না।"
+   }
+  },
+  {
+   "k": "excel-075",
+   "c": "EOMONTH leap year",
+   "d": 3,
+   "q": {
+    "en": "Which date does =EOMONTH(DATE(2024,2,10),0) give?",
+    "bn": "=EOMONTH(DATE(2024,2,10),0) কোন তারিখ দেয়?"
+   },
+   "o": [
+    "29 February 2024",
+    "28 February 2024",
+    "31 March 2024",
+    "10 February 2024"
+   ],
+   "why": {
+    "en": "EOMONTH with 0 gives the last day of the same month. 2024 is a leap year, so February ends on the 29th.",
+    "bn": "EOMONTH-এ 0 দিলে ওই মাসেরই শেষ দিন আসে। 2024 leap year, তাই February শেষ হয় 29 তারিখে।"
+   }
+  },
+  {
+   "k": "excel-076",
+   "c": "WEEKDAY default numbering",
+   "d": 4,
+   "q": {
+    "en": "4 January 2026 is a Sunday. What does =WEEKDAY(DATE(2026,1,4)) return?",
+    "bn": "4 January 2026 রবিবার। =WEEKDAY(DATE(2026,1,4)) কী দেবে?"
+   },
+   "o": [
+    "1",
+    "7",
+    "0",
+    "Sunday"
+   ],
+   "why": {
+    "en": "Without a second argument WEEKDAY counts Sunday as 1 up to Saturday as 7. It returns a number, not a name.",
+    "bn": "দ্বিতীয় argument না দিলে WEEKDAY রবিবারকে 1 থেকে শনিবারকে 7 ধরে। এটা সংখ্যা দেয়, দিনের নাম নয়।"
+   }
+  },
+  {
+   "k": "excel-077",
+   "c": "category of COUNTIF",
+   "d": 3,
+   "q": {
+    "en": "In Excel's function list by category, where does COUNTIF belong?",
+    "bn": "Excel-এর category অনুযায়ী function তালিকায় COUNTIF কোন ভাগে পড়ে?"
+   },
+   "o": [
+    "Statistical",
+    "Math and trigonometry",
+    "Logical",
+    "Lookup and reference"
+   ],
+   "why": {
+    "en": "COUNTIF counts cells that meet a condition, and Excel lists it with the Statistical functions.",
+    "bn": "COUNTIF শর্ত মেলা cell গোনে, আর Excel এটাকে Statistical function-এর তালিকায় রাখে।"
+   }
+  },
+  {
+   "k": "excel-078",
+   "c": "category of AVERAGE",
+   "d": 2,
+   "q": {
+    "en": "Which function category does AVERAGE belong to?",
+    "bn": "AVERAGE কোন function category-তে পড়ে?"
+   },
+   "o": [
+    "Statistical",
+    "Information",
+    "Financial",
+    "Database"
+   ],
+   "why": {
+    "en": "AVERAGE is a Statistical function, along with MAX, MIN and COUNT.",
+    "bn": "MAX, MIN, COUNT-এর সাথে AVERAGE হল Statistical function।"
+   }
+  },
+  {
+   "k": "excel-079",
+   "c": "category of PMT",
+   "d": 2,
+   "q": {
+    "en": "The PMT function, used to find a loan instalment, is in which category?",
+    "bn": "Loan-এর কিস্তি বার করার PMT function কোন category-তে আছে?"
+   },
+   "o": [
+    "Financial",
+    "Math and trigonometry",
+    "Statistical",
+    "Information"
+   ],
+   "why": {
+    "en": "PMT, FV, PV and RATE are Financial functions.",
+    "bn": "PMT, FV, PV আর RATE হল Financial function।"
+   }
+  },
+  {
+   "k": "excel-080",
+   "c": "category of VLOOKUP",
+   "d": 1,
+   "q": {
+    "en": "VLOOKUP belongs to which function category?",
+    "bn": "VLOOKUP কোন function category-র অন্তর্গত?"
+   },
+   "o": [
+    "Lookup and reference",
+    "Text",
+    "Logical",
+    "Database"
+   ],
+   "why": {
+    "en": "VLOOKUP searches down a table for a value, so it is a Lookup and reference function.",
+    "bn": "VLOOKUP table-এ উপর থেকে নিচে মান খোঁজে, তাই এটা Lookup and reference function।"
+   }
+  },
+  {
+   "k": "excel-081",
+   "c": "category of IFERROR",
+   "d": 3,
+   "q": {
+    "en": "In which category is the IFERROR function listed?",
+    "bn": "IFERROR function কোন category-তে আছে?"
+   },
+   "o": [
+    "Logical",
+    "Information",
+    "Math and trigonometry",
+    "Lookup and reference"
+   ],
+   "why": {
+    "en": "IFERROR is Logical, like IF: it chooses what to show depending on whether there is an error.",
+    "bn": "IF-এর মতো IFERROR হল Logical: error আছে কি না দেখে কী দেখাবে তা ঠিক করে।"
+   }
+  },
+  {
+   "k": "excel-082",
+   "c": "category of ISBLANK",
+   "d": 3,
+   "q": {
+    "en": "Which category includes the ISBLANK function?",
+    "bn": "ISBLANK function কোন category-তে পড়ে?"
+   },
+   "o": [
+    "Information",
+    "Logical",
+    "Text",
+    "Statistical"
+   ],
+   "why": {
+    "en": "ISBLANK and other IS functions report facts about a cell, so they are Information functions.",
+    "bn": "ISBLANK ও অন্য IS function cell সম্পর্কে তথ্য দেয়, তাই এগুলো Information function।"
+   }
+  },
+  {
+   "k": "excel-083",
+   "c": "category of PROPER",
+   "d": 1,
+   "q": {
+    "en": "PROPER is listed under which function category?",
+    "bn": "PROPER কোন function category-তে আছে?"
+   },
+   "o": [
+    "Text",
+    "Information",
+    "Logical",
+    "Engineering"
+   ],
+   "why": {
+    "en": "PROPER changes the letter case of text, so it is a Text function like UPPER and LOWER.",
+    "bn": "PROPER লেখার অক্ষর বড়-ছোট বদলায়, তাই UPPER, LOWER-এর মতো এটা Text function।"
+   }
+  },
+  {
+   "k": "excel-084",
+   "c": "category of DSUM",
+   "d": 3,
+   "q": {
+    "en": "DSUM belongs to which category of Excel functions?",
+    "bn": "DSUM Excel function-এর কোন category-তে পড়ে?"
+   },
+   "o": [
+    "Database",
+    "Math and trigonometry",
+    "Date and time",
+    "Statistical"
+   ],
+   "why": {
+    "en": "The D in DSUM stands for database. It is not a date function and it is separate from SUM.",
+    "bn": "DSUM-এর D মানে database। এটা তারিখের function নয়, আর SUM-এর থেকে আলাদা।"
+   }
+  },
+  {
+   "k": "excel-085",
+   "c": "category of EOMONTH",
+   "d": 2,
+   "q": {
+    "en": "The EOMONTH function is in which category?",
+    "bn": "EOMONTH function কোন category-তে আছে?"
+   },
+   "o": [
+    "Date and time",
+    "Financial",
+    "Information",
+    "Lookup and reference"
+   ],
+   "why": {
+    "en": "EOMONTH returns a month-end date, so it is a Date and time function, even though banks use it often.",
+    "bn": "EOMONTH মাসের শেষ তারিখ দেয়, তাই bank-এ বেশি লাগলেও এটা Date and time function।"
+   }
+  },
+  {
+   "k": "excel-086",
+   "c": "category of BIN2DEC",
+   "d": 4,
+   "q": {
+    "en": "BIN2DEC, which converts a binary number to decimal, is in which category?",
+    "bn": "Binary সংখ্যাকে decimal-এ বদলায় যে BIN2DEC, সেটা কোন category-তে?"
+   },
+   "o": [
+    "Engineering",
+    "Math and trigonometry",
+    "Information",
+    "Text"
+   ],
+   "why": {
+    "en": "Number base conversions such as BIN2DEC and DEC2HEX are Engineering functions.",
+    "bn": "BIN2DEC, DEC2HEX-এর মতো সংখ্যা-পদ্ধতি বদলের function হল Engineering function।"
+   }
+  },
+  {
+   "k": "excel-087",
+   "c": "category of TRANSPOSE",
+   "d": 4,
+   "q": {
+    "en": "TRANSPOSE, which swaps rows and columns, belongs to which category?",
+    "bn": "Row আর column অদলবদল করে যে TRANSPOSE, সেটা কোন category-তে পড়ে?"
+   },
+   "o": [
+    "Lookup and reference",
+    "Math and trigonometry",
+    "Text",
+    "Database"
+   ],
+   "why": {
+    "en": "Excel lists TRANSPOSE under Lookup and reference. It rearranges a range and does no calculation.",
+    "bn": "Excel TRANSPOSE-কে Lookup and reference-এ রাখে। এটা range সাজিয়ে দেয়, কোনো হিসাব করে না।"
+   }
+  },
+  {
+   "k": "excel-088",
+   "c": "pick the logical function",
+   "d": 4,
+   "q": {
+    "en": "Which of these functions is in the Logical category?",
+    "bn": "নিচের কোন function-টি Logical category-তে আছে?"
+   },
+   "o": [
+    "XOR",
+    "ISTEXT",
+    "EXACT",
+    "ISNUMBER"
+   ],
+   "why": {
+    "en": "XOR combines true or false tests, like AND and OR. The other three check or compare a value and are listed elsewhere.",
+    "bn": "AND, OR-এর মতো XOR সত্যি-মিথ্যা শর্ত মেলায়। বাকি তিনটে কোনো মান যাচাই বা তুলনা করে, সেগুলো অন্য category-তে।"
+   }
+  },
+  {
+   "k": "excel-089",
+   "c": "absolute reference notation",
+   "d": 1,
+   "q": {
+    "en": "Which of these is an absolute cell reference?",
+    "bn": "নিচের কোনটি absolute cell reference?"
+   },
+   "o": [
+    "$B$5",
+    "B5",
+    "$B5",
+    "B$5"
+   ],
+   "why": {
+    "en": "$ before both the column and the row fixes both. $B5 and B$5 are mixed references.",
+    "bn": "Column আর row দুটোর আগেই $ থাকলে দুটোই স্থির থাকে। $B5 আর B$5 হল mixed reference।"
+   }
+  },
+  {
+   "k": "excel-090",
+   "c": "meaning of mixed reference",
+   "d": 2,
+   "q": {
+    "en": "In the reference $A1, what stays fixed when the formula is copied?",
+    "bn": "$A1 reference-এ formula copy করলে কোনটা স্থির থাকে?"
+   },
+   "o": [
+    "Only the column",
+    "Only the row",
+    "Both column and row",
+    "Neither column nor row"
+   ],
+   "obn": [
+    "শুধু column",
+    "শুধু row",
+    "column আর row দুটোই",
+    "column বা row কোনোটাই নয়"
+   ],
+   "why": {
+    "en": "The $ sits before A, so only column A is fixed. The row number can still change.",
+    "bn": "$ আছে A-র আগে, তাই শুধু column A স্থির। row নম্বর বদলাতে পারে।"
+   }
+  },
+  {
+   "k": "excel-091",
+   "c": "default reference type",
+   "d": 1,
+   "q": {
+    "en": "By default, what type of cell reference does Excel use in a formula?",
+    "bn": "সাধারণভাবে (default) Excel formula-তে কোন ধরনের cell reference ব্যবহার করে?"
+   },
+   "o": [
+    "Relative",
+    "Absolute",
+    "Mixed",
+    "3-D"
+   ],
+   "why": {
+    "en": "A reference like A1 is relative and changes when copied. Absolute references need $ signs.",
+    "bn": "A1-এর মতো reference হল relative, copy করলে বদলায়। Absolute করতে $ চিহ্ন লাগে।"
+   }
+  },
+  {
+   "k": "excel-092",
+   "c": "relative formula copied down",
+   "d": 2,
+   "q": {
+    "en": "C1 contains =A1+B1. It is copied to C5. What will C5 contain?",
+    "bn": "C1-এ আছে =A1+B1। এটা C5-এ copy করা হল। C5-এ কী থাকবে?"
+   },
+   "o": [
+    "=A5+B5",
+    "=A1+B1",
+    "=C1+D1",
+    "=A4+B4"
+   ],
+   "why": {
+    "en": "The formula moved 4 rows down, so each relative row number goes up by 4.",
+    "bn": "Formula 4 row নিচে গেছে, তাই প্রতিটি relative row নম্বর 4 বাড়ে।"
+   }
+  },
+  {
+   "k": "excel-093",
+   "c": "absolute and relative copied down",
+   "d": 3,
+   "q": {
+    "en": "B2 contains =$A$1*A2. It is copied to B4. What will B4 contain?",
+    "bn": "B2-তে আছে =$A$1*A2। এটা B4-এ copy করা হল। B4-এ কী থাকবে?"
+   },
+   "o": [
+    "=$A$1*A4",
+    "=$A$3*A4",
+    "=$A$1*A2",
+    "=$A$1*B4"
+   ],
+   "why": {
+    "en": "$A$1 never changes, while A2 moves down two rows to A4.",
+    "bn": "$A$1 কখনও বদলায় না, আর A2 দুই row নিচে গিয়ে A4 হয়।"
+   }
+  },
+  {
+   "k": "excel-094",
+   "c": "mixed references copied across and down",
+   "d": 4,
+   "q": {
+    "en": "D1 contains =A$1+$B1. It is copied to E3. What will E3 contain?",
+    "bn": "D1-এ আছে =A$1+$B1। এটা E3-তে copy করা হল। E3-তে কী থাকবে?"
+   },
+   "o": [
+    "=B$1+$B3",
+    "=B$3+$C3",
+    "=A$1+$B3",
+    "=B$1+$C1"
+   ],
+   "why": {
+    "en": "The copy moves 1 column right and 2 rows down. A$1 changes only its column, and $B1 changes only its row.",
+    "bn": "Copy গেছে 1 column ডানে আর 2 row নিচে। A$1-এর শুধু column বদলায়, $B1-এর শুধু row।"
+   }
+  },
+  {
+   "k": "excel-095",
+   "c": "single relative reference copied diagonally",
+   "d": 3,
+   "q": {
+    "en": "C3 contains =A1. It is copied to E6. What will E6 contain?",
+    "bn": "C3-তে আছে =A1। এটা E6-এ copy করা হল। E6-এ কী থাকবে?"
+   },
+   "o": [
+    "=C4",
+    "=A1",
+    "=E6",
+    "=D3"
+   ],
+   "why": {
+    "en": "The formula moved 2 columns right and 3 rows down, so A1 becomes C4.",
+    "bn": "Formula 2 column ডানে আর 3 row নিচে গেছে, তাই A1 হয়ে যায় C4।"
+   }
+  },
+  {
+   "k": "excel-096",
+   "c": "3-D reference syntax",
+   "d": 3,
+   "q": {
+    "en": "Which formula adds cell B2 from all sheets from Jan to Mar (sheets Jan, Feb, Mar)?",
+    "bn": "Jan থেকে Mar পর্যন্ত সব sheet (Jan, Feb, Mar)-এর B2 cell যোগ করে কোন formula?"
+   },
+   "o": [
+    "=SUM(Jan:Mar!B2)",
+    "=SUM(Jan!B2:Mar!B2)",
+    "=SUM(Jan-Mar!B2)",
+    "=SUM(B2!Jan:Mar)"
+   ],
+   "why": {
+    "en": "A 3-D reference names the first and last sheet with a colon, then ! and the cell.",
+    "bn": "3-D reference-এ প্রথম ও শেষ sheet-এর নাম colon দিয়ে, তারপর ! আর cell লেখা হয়।"
+   }
+  },
+  {
+   "k": "excel-097",
+   "c": "sheet inserted inside 3-D range",
+   "d": 3,
+   "q": {
+    "en": "A total uses =SUM(Sheet2:Sheet6!A1). You insert a new sheet between Sheet3 and Sheet4. What happens to its A1 value?",
+    "bn": "একটা total-এ আছে =SUM(Sheet2:Sheet6!A1)। তুমি Sheet3 আর Sheet4-এর মাঝে নতুন sheet ঢোকালে। তার A1-এর কী হবে?"
+   },
+   "o": [
+    "It is included in the total",
+    "It is ignored by the formula",
+    "It makes the formula show #REF!",
+    "It replaces the value of Sheet3"
+   ],
+   "obn": [
+    "total-এ যোগ হয়ে যাবে",
+    "formula সেটা ধরবে না",
+    "formula #REF! দেখাবে",
+    "Sheet3-এর মান বদলে দেবে"
+   ],
+   "why": {
+    "en": "A 3-D reference covers every sheet lying between the two end sheets, so the new one is counted.",
+    "bn": "3-D reference দুই প্রান্তের sheet-এর মাঝের সব sheet ধরে, তাই নতুনটাও যোগ হয়।"
+   }
+  },
+  {
+   "k": "excel-098",
+   "c": "reference to another sheet syntax",
+   "d": 2,
+   "q": {
+    "en": "Which formula brings the value of cell A1 from a sheet named Sales?",
+    "bn": "Sales নামের sheet থেকে A1 cell-এর মান আনে কোন formula?"
+   },
+   "o": [
+    "=Sales!A1",
+    "=Sales:A1",
+    "=Sales.A1",
+    "=Sales->A1"
+   ],
+   "why": {
+    "en": "The ! mark separates the sheet name from the cell address. The colon is used for a range.",
+    "bn": "! চিহ্ন sheet-এর নাম আর cell address-কে আলাদা করে। Colon ব্যবহার হয় range বোঝাতে।"
+   }
+  },
+  {
+   "k": "excel-099",
+   "c": "moving a formula keeps references",
+   "d": 4,
+   "q": {
+    "en": "C1 contains =A1+B1. You cut C1 and paste it into E7. What will E7 contain?",
+    "bn": "C1-এ আছে =A1+B1। তুমি C1 cut করে E7-এ paste করলে। E7-এ কী থাকবে?"
+   },
+   "o": [
+    "=A1+B1",
+    "=C7+D7",
+    "=A7+B7",
+    "=C1+D1"
+   ],
+   "why": {
+    "en": "Moving a formula with cut and paste keeps its references the same. Copying it would give =C7+D7.",
+    "bn": "Cut-paste করে formula সরালে reference একই থাকে। Copy করলে হত =C7+D7।"
+   }
+  },
+  {
+   "k": "excel-100",
+   "c": "space as intersection operator",
+   "d": 5,
+   "q": {
+    "en": "A1:C3 is filled with 1, 2, 3 / 4, 5, 6 / 7, 8, 9 row by row. What does =SUM(A1:B2 B2:C3) return, where a space separates the two ranges?",
+    "bn": "A1:C3-এ row ধরে ধরে 1, 2, 3 / 4, 5, 6 / 7, 8, 9 ভরা। =SUM(A1:B2 B2:C3) কী দেবে, যেখানে দুই range-এর মাঝে একটা space?"
+   },
+   "o": [
+    "5",
+    "40",
+    "12",
+    "45"
+   ],
+   "why": {
+    "en": "A space is the intersection operator: only the cells common to both ranges are used. Here that is B2, which holds 5.",
+    "bn": "Space হল intersection operator: দুই range-এ যে cell সাধারণ (common) শুধু সেটাই ধরা হয়। এখানে তা B2, যার মান 5।"
+   }
+  },
+  {
+   "k": "excel-101",
+   "c": "divide by blank cell error",
+   "d": 1,
+   "q": {
+    "en": "C1 is empty. What does =B1/C1 show?",
+    "bn": "C1 ফাঁকা। =B1/C1 কী দেখাবে?"
+   },
+   "o": [
+    "#DIV/0!",
+    "#VALUE!",
+    "#NAME?",
+    "#REF!"
+   ],
+   "why": {
+    "en": "An empty cell is treated as zero, and dividing by zero gives #DIV/0!.",
+    "bn": "ফাঁকা cell-কে 0 ধরা হয়, আর 0 দিয়ে ভাগ করলে #DIV/0! আসে।"
+   }
+  },
+  {
+   "k": "excel-102",
+   "c": "lookup value missing error",
+   "d": 2,
+   "q": {
+    "en": "Which error usually appears when an exact match VLOOKUP cannot find the value it is looking for?",
+    "bn": "Exact match-এর VLOOKUP যে মান খুঁজছে তা না পেলে সাধারণত কোন error দেখায়?"
+   },
+   "o": [
+    "#N/A",
+    "#NAME?",
+    "#VALUE!",
+    "#DIV/0!"
+   ],
+   "why": {
+    "en": "#N/A means the value is not available. #VALUE! means a wrong kind of value was used in the formula.",
+    "bn": "#N/A মানে মান পাওয়া যায়নি। #VALUE! মানে formula-তে ভুল ধরনের মান ব্যবহার হয়েছে।"
+   }
+  },
+  {
+   "k": "excel-103",
+   "c": "deleted referenced cell error",
+   "d": 3,
+   "q": {
+    "en": "D1 contains =A1+B1+C1. You delete the whole column B. Which error does the formula show?",
+    "bn": "D1-এ আছে =A1+B1+C1। তুমি পুরো column B delete করলে। Formula কোন error দেখাবে?"
+   },
+   "o": [
+    "#REF!",
+    "#N/A",
+    "#NAME?",
+    "#NUM!"
+   ],
+   "why": {
+    "en": "#REF! means a reference is no longer valid, because the cell it pointed to was deleted.",
+    "bn": "#REF! মানে reference আর ঠিক নেই, কারণ যে cell-কে দেখাচ্ছিল সেটা মুছে গেছে।"
+   }
+  },
+  {
+   "k": "excel-104",
+   "c": "misspelled function name error",
+   "d": 1,
+   "q": {
+    "en": "You type =SUMM(A1:A3) by mistake. What will the cell show?",
+    "bn": "তুমি ভুল করে =SUMM(A1:A3) লিখলে। Cell-এ কী দেখাবে?"
+   },
+   "o": [
+    "#NAME?",
+    "#VALUE!",
+    "#N/A",
+    "#REF!"
+   ],
+   "why": {
+    "en": "Excel does not recognise the name SUMM, so it shows #NAME?.",
+    "bn": "SUMM নামটা Excel চেনে না, তাই #NAME? দেখায়।"
+   }
+  },
+  {
+   "k": "excel-105",
+   "c": "text plus number error",
+   "d": 2,
+   "q": {
+    "en": "A1 contains the word Ten. What does =A1+5 show?",
+    "bn": "A1-এ Ten শব্দটা লেখা। =A1+5 কী দেখাবে?"
+   },
+   "o": [
+    "#VALUE!",
+    "15",
+    "#NAME?",
+    "Ten5"
+   ],
+   "why": {
+    "en": "The + sign cannot add a word to a number, so Excel shows #VALUE!. Joining them needs &.",
+    "bn": "+ চিহ্ন শব্দের সাথে সংখ্যা যোগ করতে পারে না, তাই #VALUE! আসে। জোড়া লাগাতে & লাগে।"
+   }
+  },
+  {
+   "k": "excel-106",
+   "c": "meaning of hash marks",
+   "d": 1,
+   "q": {
+    "en": "A cell with a large number shows only #####. What is the usual fix?",
+    "bn": "বড় সংখ্যার একটা cell-এ শুধু ##### দেখাচ্ছে। সাধারণত কী করলে ঠিক হয়?"
+   },
+   "o": [
+    "Make the column wider",
+    "Retype the formula",
+    "Delete the row",
+    "Turn on Wrap Text"
+   ],
+   "obn": [
+    "column চওড়া করা",
+    "formula আবার লেখা",
+    "row delete করা",
+    "Wrap Text চালু করা"
+   ],
+   "why": {
+    "en": "##### usually means the column is too narrow to show the number. Wrap Text does not split a number into lines.",
+    "bn": "##### মানে সাধারণত সংখ্যা দেখানোর মতো column চওড়া নয়। Wrap Text সংখ্যাকে ভাঙে না।"
+   }
+  },
+  {
+   "k": "excel-107",
+   "c": "VLOOKUP column index too large",
+   "d": 4,
+   "q": {
+    "en": "What does =VLOOKUP(A8,A2:D5,5,FALSE) show?",
+    "bn": "=VLOOKUP(A8,A2:D5,5,FALSE) কী দেখাবে?"
+   },
+   "o": [
+    "#REF!",
+    "#N/A",
+    "#VALUE!",
+    "#NAME?"
+   ],
+   "why": {
+    "en": "The range A2:D5 has only 4 columns, so asking for column 5 points outside it and gives #REF!.",
+    "bn": "A2:D5 range-এ মাত্র 4টি column, তাই 5 নম্বর চাইলে range-এর বাইরে পড়ে ও #REF! আসে।"
+   }
+  },
+  {
+   "k": "excel-108",
+   "c": "negative date shows hashes",
+   "d": 4,
+   "q": {
+    "en": "A date formula gives a negative result in a cell formatted as a date, using the default 1900 date system. What does the cell show?",
+    "bn": "Default 1900 date system-এ date format করা cell-এ একটা তারিখের formula ঋণাত্মক ফল দিল। Cell-এ কী দেখাবে?"
+   },
+   "o": [
+    "#####",
+    "#DIV/0!",
+    "#N/A",
+    "#REF!"
+   ],
+   "why": {
+    "en": "Excel cannot show a negative date in the 1900 system, so it fills the cell with #####, even in a wide column.",
+    "bn": "1900 system-এ Excel ঋণাত্মক তারিখ দেখাতে পারে না, তাই column চওড়া হলেও ##### দেখায়।"
+   }
+  },
+  {
+   "k": "excel-109",
+   "c": "Wrap Text location",
+   "d": 1,
+   "q": {
+    "en": "On which ribbon tab is the Wrap Text button?",
+    "bn": "Wrap Text button ribbon-এর কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Home",
+    "Insert",
+    "Page Layout",
+    "View"
+   ],
+   "why": {
+    "en": "Wrap Text is an alignment setting, so it sits on the Home tab. Page Layout is for margins, orientation and printing.",
+    "bn": "Wrap Text হল alignment-এর setting, তাই Home tab-এ থাকে। Page Layout হল margin, orientation আর print-এর জন্য।"
+   }
+  },
+  {
+   "k": "excel-110",
+   "c": "Conditional Formatting group",
+   "d": 2,
+   "q": {
+    "en": "On the Home tab, which group holds Conditional Formatting?",
+    "bn": "Home tab-এর কোন group-এ Conditional Formatting থাকে?"
+   },
+   "o": [
+    "Styles",
+    "Font",
+    "Editing",
+    "Number"
+   ],
+   "why": {
+    "en": "Conditional Formatting sits in the Styles group with Format as Table and Cell Styles.",
+    "bn": "Conditional Formatting থাকে Styles group-এ, Format as Table আর Cell Styles-এর সাথে।"
+   }
+  },
+  {
+   "k": "excel-111",
+   "c": "PivotTable command tab",
+   "d": 1,
+   "q": {
+    "en": "From which tab do you add a PivotTable?",
+    "bn": "কোন tab থেকে PivotTable যোগ করা হয়?"
+   },
+   "o": [
+    "Insert",
+    "Data",
+    "Formulas",
+    "Review"
+   ],
+   "why": {
+    "en": "You select the data and choose Insert > PivotTable. The Data tab is for sorting, filtering and similar tools.",
+    "bn": "Data বেছে Insert > PivotTable দিতে হয়। Data tab হল sort, filter এ ধরনের কাজের জন্য।"
+   }
+  },
+  {
+   "k": "excel-112",
+   "c": "Data Validation location",
+   "d": 2,
+   "q": {
+    "en": "On which tab will you find Data Validation?",
+    "bn": "Data Validation কোন tab-এ পাবে?"
+   },
+   "o": [
+    "Data",
+    "Review",
+    "Home",
+    "Formulas"
+   ],
+   "why": {
+    "en": "Data Validation is in the Data Tools group of the Data tab, not on the Review tab.",
+    "bn": "Data Validation আছে Data tab-এর Data Tools group-এ, Review tab-এ নয়।"
+   }
+  },
+  {
+   "k": "excel-113",
+   "c": "Freeze Panes tab",
+   "d": 1,
+   "q": {
+    "en": "Freeze Panes is on which ribbon tab?",
+    "bn": "Freeze Panes ribbon-এর কোন tab-এ আছে?"
+   },
+   "o": [
+    "View",
+    "Page Layout",
+    "Data",
+    "Home"
+   ],
+   "why": {
+    "en": "Freeze Panes is on the View tab because it changes only how you see the sheet, not the data.",
+    "bn": "Freeze Panes View tab-এ, কারণ এটা data বদলায় না, শুধু দেখার ধরন বদলায়।"
+   }
+  },
+  {
+   "k": "excel-114",
+   "c": "Protect Sheet tab",
+   "d": 2,
+   "q": {
+    "en": "Which tab has the Protect Sheet command?",
+    "bn": "Protect Sheet command কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Review",
+    "View",
+    "Data",
+    "Insert"
+   ],
+   "why": {
+    "en": "Protect Sheet and Protect Workbook are on the Review tab.",
+    "bn": "Protect Sheet আর Protect Workbook থাকে Review tab-এ।"
+   }
+  },
+  {
+   "k": "excel-115",
+   "c": "Trace Precedents location",
+   "d": 3,
+   "q": {
+    "en": "Where is the Trace Precedents button?",
+    "bn": "Trace Precedents button কোথায় থাকে?"
+   },
+   "o": [
+    "Formulas tab",
+    "Data tab",
+    "Review tab",
+    "View tab"
+   ],
+   "why": {
+    "en": "Trace Precedents is in the Formula Auditing group of the Formulas tab. It draws arrows from the cells a formula uses.",
+    "bn": "Trace Precedents আছে Formulas tab-এর Formula Auditing group-এ। Formula যেসব cell ব্যবহার করে সেখান থেকে তির আঁকে।"
+   }
+  },
+  {
+   "k": "excel-116",
+   "c": "Print Titles location",
+   "d": 3,
+   "q": {
+    "en": "You want row 1 to print at the top of every page. On which tab is Print Titles?",
+    "bn": "তুমি চাও row 1 প্রতিটি পাতার উপরে print হোক। Print Titles কোন tab-এ আছে?"
+   },
+   "o": [
+    "Page Layout",
+    "View",
+    "Review",
+    "Data"
+   ],
+   "why": {
+    "en": "Print Titles is in the Page Setup group of the Page Layout tab, with the other printing settings.",
+    "bn": "Print Titles আছে Page Layout tab-এর Page Setup group-এ, print-এর অন্য setting-গুলোর সাথে।"
+   }
+  },
+  {
+   "k": "excel-117",
+   "c": "Define Name group",
+   "d": 3,
+   "q": {
+    "en": "In which group of the Formulas tab is Define Name?",
+    "bn": "Formulas tab-এর কোন group-এ Define Name থাকে?"
+   },
+   "o": [
+    "Defined Names",
+    "Function Library",
+    "Formula Auditing",
+    "Calculation"
+   ],
+   "why": {
+    "en": "Define Name and Name Manager are in the Defined Names group. Function Library holds the functions.",
+    "bn": "Define Name ও Name Manager থাকে Defined Names group-এ। Function Library-তে থাকে function-গুলো।"
+   }
+  },
+  {
+   "k": "excel-118",
+   "c": "Remove Duplicates tab",
+   "d": 3,
+   "q": {
+    "en": "The Remove Duplicates command for a normal range is on which tab?",
+    "bn": "সাধারণ range-এর জন্য Remove Duplicates command কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Data",
+    "Home",
+    "Review",
+    "Page Layout"
+   ],
+   "why": {
+    "en": "It is at Data > Remove Duplicates. The Home tab can only highlight duplicates through Conditional Formatting.",
+    "bn": "পথটা হল Data > Remove Duplicates। Home tab থেকে Conditional Formatting দিয়ে শুধু duplicate রং করা যায়।"
+   }
+  },
+  {
+   "k": "excel-119",
+   "c": "Goal Seek menu path",
+   "d": 3,
+   "q": {
+    "en": "Which path opens Goal Seek?",
+    "bn": "Goal Seek খোলার সঠিক পথ কোনটি?"
+   },
+   "o": [
+    "Data > What-If Analysis",
+    "Formulas > Formula Auditing",
+    "Insert > Recommended Charts",
+    "Review > Protect Sheet"
+   ],
+   "why": {
+    "en": "Goal Seek is one of the What-If Analysis tools on the Data tab, in the Forecast group.",
+    "bn": "Goal Seek হল Data tab-এর Forecast group-এ থাকা What-If Analysis-এর একটা tool।"
+   }
+  },
+  {
+   "k": "excel-120",
+   "c": "Slicer insert tab",
+   "d": 4,
+   "q": {
+    "en": "Your data is in a table. From which tab do you add a Slicer to filter it with buttons?",
+    "bn": "তোমার data একটা table-এ আছে। Button দিয়ে filter করার জন্য Slicer কোন tab থেকে যোগ করবে?"
+   },
+   "o": [
+    "Insert",
+    "View",
+    "Review",
+    "Formulas"
+   ],
+   "why": {
+    "en": "Slicer is in the Filters group of the Insert tab. It filters a table or PivotTable by clicking buttons.",
+    "bn": "Slicer আছে Insert tab-এর Filters group-এ। Button click করে table বা PivotTable filter করা যায়।"
+   }
+  },
+  {
+   "k": "excel-121",
+   "c": "Merge and Center group",
+   "d": 2,
+   "q": {
+    "en": "Merge & Center is found in which group of the Home tab?",
+    "bn": "Merge & Center Home tab-এর কোন group-এ পাওয়া যায়?"
+   },
+   "o": [
+    "Alignment",
+    "Cells",
+    "Styles",
+    "Font"
+   ],
+   "why": {
+    "en": "Merge & Center is an Alignment command. The Cells group is for inserting, deleting and formatting cells.",
+    "bn": "Merge & Center হল Alignment-এর command। Cells group থাকে cell insert, delete আর format-এর জন্য।"
+   }
+  },
+  {
+   "k": "excel-122",
+   "c": "Subtotal command location",
+   "d": 4,
+   "q": {
+    "en": "The Subtotal command, which adds totals after each group in a sorted list, is on which tab?",
+    "bn": "Sort করা তালিকার প্রতিটি দলের পরে total বসায় যে Subtotal command, সেটা কোন tab-এ?"
+   },
+   "o": [
+    "Data",
+    "Formulas",
+    "Insert",
+    "Home"
+   ],
+   "why": {
+    "en": "Subtotal is in the Outline group of the Data tab. It uses the SUBTOTAL function but is not on the Formulas tab.",
+    "bn": "Subtotal আছে Data tab-এর Outline group-এ। এটা SUBTOTAL function ব্যবহার করলেও Formulas tab-এ থাকে না।"
+   }
+  },
+  {
+   "k": "excel-123",
+   "c": "Formulas tab access key",
+   "d": 4,
+   "q": {
+    "en": "Which access keys open the Formulas tab from the keyboard?",
+    "bn": "Keyboard থেকে Formulas tab খোলার access key কোনটি?"
+   },
+   "o": [
+    "Alt + M",
+    "Alt + F",
+    "Alt + A",
+    "Alt + R"
+   ],
+   "why": {
+    "en": "Alt + M opens the Formulas tab. Alt + F opens the File menu, not Formulas.",
+    "bn": "Alt + M Formulas tab খোলে। Alt + F খোলে File menu, Formulas নয়।"
+   }
+  },
+  {
+   "k": "excel-124",
+   "c": "Data tab access key",
+   "d": 4,
+   "q": {
+    "en": "Which access keys take you to the Data tab?",
+    "bn": "কোন access key চাপলে Data tab-এ যাওয়া যায়?"
+   },
+   "o": [
+    "Alt + A",
+    "Alt + D",
+    "Alt + T",
+    "Alt + W"
+   ],
+   "why": {
+    "en": "The Data tab uses Alt + A, not the letter D. Alt + W opens the View tab.",
+    "bn": "Data tab-এর key হল Alt + A, D অক্ষর নয়। Alt + W খোলে View tab।"
+   }
+  },
+  {
+   "k": "excel-125",
+   "c": "collapse ribbon shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut hides or shows the ribbon in Excel for Windows?",
+    "bn": "Windows-এর Excel-এ ribbon লুকানো বা দেখানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + F1",
+    "Ctrl + F4",
+    "Ctrl + F2",
+    "Ctrl + F10"
+   ],
+   "why": {
+    "en": "Ctrl + F1 expands or collapses the ribbon. Ctrl + F4 closes the workbook window.",
+    "bn": "Ctrl + F1 ribbon বড় বা ছোট করে। Ctrl + F4 workbook window বন্ধ করে।"
+   }
+  },
+  {
+   "k": "excel-126",
+   "c": "chart for trend over time",
+   "d": 1,
+   "q": {
+    "en": "Which chart type is best for showing how monthly sales change over a year?",
+    "bn": "এক বছরে মাসে মাসে বিক্রি কীভাবে বদলায় তা দেখাতে কোন chart সবচেয়ে ভালো?"
+   },
+   "o": [
+    "Line chart",
+    "Pie chart",
+    "Doughnut chart",
+    "Radar chart"
+   ],
+   "why": {
+    "en": "A line chart shows a trend across equal time steps such as months.",
+    "bn": "Line chart মাসের মতো সমান সময়ের ব্যবধানে ওঠানামা (trend) দেখায়।"
+   }
+  },
+  {
+   "k": "excel-127",
+   "c": "chart for parts of a whole",
+   "d": 1,
+   "q": {
+    "en": "You have one series: the share of each department in this year's total budget. Which chart shows parts of the whole most directly?",
+    "bn": "তোমার কাছে একটা data series আছে: এ বছরের মোট budget-এ প্রতিটি বিভাগের ভাগ। কোন chart সবচেয়ে সরাসরি অংশগুলো দেখায়?"
+   },
+   "o": [
+    "Pie chart",
+    "Line chart",
+    "Scatter chart",
+    "Stock chart"
+   ],
+   "why": {
+    "en": "A pie chart shows each item of one series as a slice of the total.",
+    "bn": "Pie chart একটা series-এর প্রতিটি item-কে মোটের একটা টুকরো হিসেবে দেখায়।"
+   }
+  },
+  {
+   "k": "excel-128",
+   "c": "chart for two numeric variables",
+   "d": 3,
+   "q": {
+    "en": "Which chart is meant for showing the relationship between two sets of numbers, such as height and weight?",
+    "bn": "উচ্চতা আর ওজনের মতো দুই সেট সংখ্যার সম্পর্ক দেখাতে কোন chart?"
+   },
+   "o": [
+    "XY (scatter) chart",
+    "Clustered column chart",
+    "Stacked area chart",
+    "Doughnut chart"
+   ],
+   "why": {
+    "en": "A scatter chart puts numbers on both axes, so it shows how one value relates to another.",
+    "bn": "Scatter chart দুই axis-এই সংখ্যা রাখে, তাই একটা মানের সাথে আরেকটার সম্পর্ক বোঝা যায়।"
+   }
+  },
+  {
+   "k": "excel-129",
+   "c": "bar chart use for long names",
+   "d": 2,
+   "q": {
+    "en": "Which chart type draws horizontal bars and suits categories with long names?",
+    "bn": "কোন chart type আড়াআড়ি (horizontal) bar আঁকে এবং লম্বা নামের category-র জন্য মানানসই?"
+   },
+   "o": [
+    "Bar chart",
+    "Column chart",
+    "Line chart",
+    "Area chart"
+   ],
+   "why": {
+    "en": "In Excel a bar chart is horizontal, leaving room for long labels. A column chart is vertical.",
+    "bn": "Excel-এ bar chart আড়াআড়ি হয়, তাই লম্বা নামের জায়গা থাকে। Column chart খাড়া হয়।"
+   }
+  },
+  {
+   "k": "excel-130",
+   "c": "chart legend purpose",
+   "d": 1,
+   "q": {
+    "en": "What does the legend of a chart tell you?",
+    "bn": "Chart-এর legend কী বোঝায়?"
+   },
+   "o": [
+    "Which colour stands for which series",
+    "What the highest value of the axis is",
+    "What the title of the workbook is",
+    "Which cell the chart is placed on"
+   ],
+   "obn": [
+    "কোন রং কোন series-এর",
+    "axis-এর সবচেয়ে বড় মান কত",
+    "workbook-এর title কী",
+    "chart কোন cell-এ বসানো"
+   ],
+   "why": {
+    "en": "The legend matches colours or symbols with the names of the data series.",
+    "bn": "Legend রং বা চিহ্নের সাথে data series-এর নাম মিলিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "excel-131",
+   "c": "category axis of column chart",
+   "d": 2,
+   "q": {
+    "en": "In a column chart, along which axis are the categories usually shown?",
+    "bn": "Column chart-এ category সাধারণত কোন axis বরাবর দেখানো হয়?"
+   },
+   "o": [
+    "Horizontal axis",
+    "Vertical axis",
+    "Depth axis",
+    "Secondary axis"
+   ],
+   "why": {
+    "en": "A column chart normally has categories on the horizontal axis and values on the vertical axis.",
+    "bn": "Column chart-এ সাধারণত horizontal axis-এ category আর vertical axis-এ value থাকে।"
+   }
+  },
+  {
+   "k": "excel-132",
+   "c": "data labels element",
+   "d": 2,
+   "q": {
+    "en": "Which chart element writes the actual value on each column or slice?",
+    "bn": "Chart-এর কোন element প্রতিটি column বা slice-এর গায়ে আসল মান লিখে দেয়?"
+   },
+   "o": [
+    "Data labels",
+    "Axis titles",
+    "Gridlines",
+    "Legend"
+   ],
+   "why": {
+    "en": "Data labels show the values on the data points. Gridlines only help you read values from the axis.",
+    "bn": "Data labels data point-এর গায়ে মান দেখায়। Gridlines শুধু axis থেকে মান পড়তে সাহায্য করে।"
+   }
+  },
+  {
+   "k": "excel-133",
+   "c": "100 percent stacked column meaning",
+   "d": 3,
+   "q": {
+    "en": "What does a 100% stacked column chart compare across categories?",
+    "bn": "100% stacked column chart category-গুলোর মধ্যে কী তুলনা করে?"
+   },
+   "o": [
+    "The percentage share of each part",
+    "The total amount of each category",
+    "The change of one value over time",
+    "The link between two number sets"
+   ],
+   "obn": [
+    "প্রতিটি অংশের শতকরা ভাগ",
+    "প্রতিটি category-র মোট পরিমাণ",
+    "সময়ের সাথে একটা মানের বদল",
+    "দুই সেট সংখ্যার সম্পর্ক"
+   ],
+   "why": {
+    "en": "Every column has the same full height, so you compare shares. Totals are seen in an ordinary stacked column chart.",
+    "bn": "সব column সমান উঁচু, তাই ভাগের তুলনা হয়। মোট পরিমাণ দেখা যায় সাধারণ stacked column chart-এ।"
+   }
+  },
+  {
+   "k": "excel-134",
+   "c": "recommended charts command",
+   "d": 3,
+   "q": {
+    "en": "You are not sure which chart suits your data. Which command on the Insert tab suggests suitable ones?",
+    "bn": "তোমার data-র জন্য কোন chart ভালো হবে বুঝছ না। Insert tab-এর কোন command উপযুক্ত chart প্রস্তাব করে?"
+   },
+   "o": [
+    "Recommended Charts",
+    "Chart Filters",
+    "Sparklines",
+    "Chart Styles"
+   ],
+   "why": {
+    "en": "Recommended Charts previews charts that fit the selected data. Chart Styles only changes the look of a chart.",
+    "bn": "Recommended Charts বেছে রাখা data-র মানানসই chart দেখায়। Chart Styles শুধু চেহারা বদলায়।"
+   }
+  },
+  {
+   "k": "excel-135",
+   "c": "histogram shows distribution",
+   "d": 3,
+   "q": {
+    "en": "Which chart groups numbers into ranges and shows how many fall in each range?",
+    "bn": "কোন chart সংখ্যাগুলোকে নানা range-এ ভাগ করে প্রতিটি range-এ কতগুলো পড়ে তা দেখায়?"
+   },
+   "o": [
+    "Histogram",
+    "Waterfall",
+    "Funnel",
+    "Treemap"
+   ],
+   "why": {
+    "en": "A histogram shows frequency in bins. A waterfall shows a running total as values are added or taken away.",
+    "bn": "Histogram প্রতিটি bin-এ কতবার (frequency) তা দেখায়। Waterfall দেখায় যোগ-বিয়োগ হতে হতে চলতি মোট।"
+   }
+  },
+  {
+   "k": "excel-136",
+   "c": "ascending number sort order",
+   "d": 1,
+   "q": {
+    "en": "The values 8, -3, 0, 5 are sorted in ascending order. What is the result?",
+    "bn": "8, -3, 0, 5 মানগুলো ascending order-এ sort করলে কী হবে?"
+   },
+   "o": [
+    "-3, 0, 5, 8",
+    "8, 5, 0, -3",
+    "0, -3, 5, 8",
+    "0, 5, 8, -3"
+   ],
+   "why": {
+    "en": "Ascending sort goes from the smallest negative number to the largest positive number.",
+    "bn": "Ascending sort সবচেয়ে ছোট ঋণাত্মক থেকে সবচেয়ে বড় ধনাত্মক সংখ্যার দিকে যায়।"
+   }
+  },
+  {
+   "k": "excel-137",
+   "c": "filter hides rows",
+   "d": 2,
+   "q": {
+    "en": "What happens to rows that do not match when you apply a filter?",
+    "bn": "Filter দিলে যে row-গুলো শর্তে মেলে না সেগুলোর কী হয়?"
+   },
+   "o": [
+    "They are hidden for the time being",
+    "They are deleted from the sheet",
+    "They are moved to a new sheet",
+    "They are shifted to the bottom"
+   ],
+   "obn": [
+    "সাময়িকভাবে লুকিয়ে থাকে",
+    "sheet থেকে মুছে যায়",
+    "নতুন sheet-এ চলে যায়",
+    "নিচে সরে যায়"
+   ],
+   "why": {
+    "en": "A filter only hides rows. Clearing the filter brings all of them back.",
+    "bn": "Filter শুধু row লুকিয়ে রাখে। Filter clear করলে সব আবার ফিরে আসে।"
+   }
+  },
+  {
+   "k": "excel-138",
+   "c": "purpose of conditional formatting",
+   "d": 1,
+   "q": {
+    "en": "You want marks below 40 to turn red automatically. Which feature will you use?",
+    "bn": "40-এর কম নম্বরগুলো নিজে থেকেই লাল হবে, এর জন্য কোন feature ব্যবহার করবে?"
+   },
+   "o": [
+    "Conditional Formatting",
+    "Data Validation",
+    "Format Painter",
+    "Cell Protection"
+   ],
+   "why": {
+    "en": "Conditional Formatting changes the look of a cell based on its value. Data Validation controls what can be typed.",
+    "bn": "Conditional Formatting মান অনুযায়ী cell-এর চেহারা বদলায়। Data Validation ঠিক করে কী লেখা যাবে।"
+   }
+  },
+  {
+   "k": "excel-139",
+   "c": "data validation drop-down list",
+   "d": 2,
+   "q": {
+    "en": "In Data Validation, which Allow setting creates a drop-down list in a cell?",
+    "bn": "Data Validation-এ কোন Allow setting বেছে নিলে cell-এ drop-down list তৈরি হয়?"
+   },
+   "o": [
+    "List",
+    "Custom",
+    "Text Length",
+    "Whole Number"
+   ],
+   "why": {
+    "en": "Allow: List shows the permitted items in a drop-down. Custom is for a rule written as a formula.",
+    "bn": "Allow: List অনুমোদিত item-গুলো drop-down-এ দেখায়। Custom হল formula দিয়ে নিয়ম লেখার জন্য।"
+   }
+  },
+  {
+   "k": "excel-140",
+   "c": "data validation text length",
+   "d": 3,
+   "q": {
+    "en": "A cell must accept a PIN code of exactly 6 characters. Which Data Validation Allow option limits the number of characters?",
+    "bn": "একটা cell-এ ঠিক 6 অক্ষরের PIN code নিতে হবে। Data Validation-এর কোন Allow option অক্ষরের সংখ্যা বেঁধে দেয়?"
+   },
+   "o": [
+    "Text Length",
+    "Decimal",
+    "List",
+    "Time"
+   ],
+   "why": {
+    "en": "Text Length restricts how many characters can be typed. Decimal restricts the size of a number.",
+    "bn": "Text Length কত অক্ষর লেখা যাবে তা বেঁধে দেয়। Decimal সংখ্যার মান বেঁধে দেয়।"
+   }
+  },
+  {
+   "k": "excel-141",
+   "c": "freeze first row and column",
+   "d": 3,
+   "q": {
+    "en": "You want both row 1 and column A to stay visible while scrolling. Which cell should you select before choosing Freeze Panes?",
+    "bn": "Scroll করার সময় row 1 আর column A দুটোই চোখের সামনে রাখতে চাও। Freeze Panes দেওয়ার আগে কোন cell বাছবে?"
+   },
+   "o": [
+    "B2",
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "why": {
+    "en": "Freeze Panes locks the rows above and the columns to the left of the selected cell. For B2 that is row 1 and column A.",
+    "bn": "Freeze Panes বাছা cell-এর উপরের row আর বাঁদিকের column আটকে রাখে। B2 হলে তা row 1 আর column A।"
+   }
+  },
+  {
+   "k": "excel-142",
+   "c": "PivotTable main use",
+   "d": 2,
+   "q": {
+    "en": "Which tool quickly summarises thousands of sales rows, for example total sales by region?",
+    "bn": "হাজার হাজার বিক্রির row থেকে দ্রুত সারাংশ, যেমন অঞ্চলভিত্তিক মোট বিক্রি, বানায় কোন tool?"
+   },
+   "o": [
+    "PivotTable",
+    "Goal Seek",
+    "Flash Fill",
+    "Freeze Panes"
+   ],
+   "why": {
+    "en": "A PivotTable groups and totals large data. Goal Seek works backwards to find one input value.",
+    "bn": "PivotTable বড় data দল করে যোগফল দেয়। Goal Seek উল্টো পথে একটা input মান বার করে।"
+   }
+  },
+  {
+   "k": "excel-143",
+   "c": "PivotTable default summary of numbers",
+   "d": 3,
+   "q": {
+    "en": "A numeric field with no blanks or text is added to the Values area of a PivotTable. Which summary is used by default?",
+    "bn": "ফাঁকা বা text নেই এমন একটা সংখ্যার field PivotTable-এর Values area-তে দিলে default কোন হিসাব হয়?"
+   },
+   "o": [
+    "Sum",
+    "Count",
+    "Average",
+    "Max"
+   ],
+   "why": {
+    "en": "Values are summed by default. If Excel reads the data as text, it counts the items.",
+    "bn": "Default-এ Values যোগ (Sum) হয়। Data-কে text ধরলে Excel সেগুলো গোনে (Count)।"
+   }
+  },
+  {
+   "k": "excel-144",
+   "c": "update PivotTable after source change",
+   "d": 3,
+   "q": {
+    "en": "You changed the source data of a PivotTable but its totals are still old. What should you do?",
+    "bn": "PivotTable-এর source data বদলালে, কিন্তু total পুরোনোই আছে। কী করবে?"
+   },
+   "o": [
+    "Refresh the PivotTable",
+    "Freeze the header row",
+    "Sort the source data",
+    "Merge the total cells"
+   ],
+   "obn": [
+    "PivotTable Refresh করা",
+    "header row freeze করা",
+    "source data sort করা",
+    "total cell merge করা"
+   ],
+   "why": {
+    "en": "A PivotTable does not update itself immediately. Right-click it and choose Refresh.",
+    "bn": "PivotTable সাথে সাথে নিজে থেকে বদলায় না। Right-click করে Refresh দাও।"
+   }
+  },
+  {
+   "k": "excel-145",
+   "c": "Goal Seek purpose",
+   "d": 3,
+   "q": {
+    "en": "You know the result a formula should give and want Excel to find the one input value that produces it. Which tool will you use?",
+    "bn": "Formula-র ফল কত হওয়া চাই তা জানো, Excel দিয়ে সেই একটা input মান বার করতে চাও। কোন tool ব্যবহার করবে?"
+   },
+   "o": [
+    "Goal Seek",
+    "Scenario Manager",
+    "Data Table",
+    "Data Validation"
+   ],
+   "why": {
+    "en": "Goal Seek works back from the result to one input. Scenarios and data tables start from inputs.",
+    "bn": "Goal Seek ফল থেকে উল্টো দিকে একটা input বার করে। Scenario আর Data Table input থেকে শুরু করে।"
+   }
+  },
+  {
+   "k": "excel-146",
+   "c": "data table variable limit",
+   "d": 4,
+   "q": {
+    "en": "In What-If Analysis, a Data Table can work with at most how many variables?",
+    "bn": "What-If Analysis-এ একটা Data Table সর্বোচ্চ কতগুলো variable নিয়ে কাজ করতে পারে?"
+   },
+   "o": [
+    "2",
+    "1",
+    "3",
+    "32"
+   ],
+   "why": {
+    "en": "A data table takes one or two variables. The figure 32 is the limit of changing cells in a scenario.",
+    "bn": "Data table এক বা দুটো variable নেয়। 32 হল একটা scenario-র changing cell-এর সীমা।"
+   }
+  },
+  {
+   "k": "excel-147",
+   "c": "default workbook file extension",
+   "d": 1,
+   "q": {
+    "en": "What is the default file extension of an Excel 2021 workbook?",
+    "bn": "Excel 2021 workbook-এর default file extension কী?"
+   },
+   "o": [
+    ".xlsx",
+    ".xls",
+    ".xlsm",
+    ".xltx"
+   ],
+   "why": {
+    "en": ".xlsx is the normal workbook format. .xls is the old Excel 97-2003 format.",
+    "bn": ".xlsx হল সাধারণ workbook format। .xls হল পুরোনো Excel 97-2003 format।"
+   }
+  },
+  {
+   "k": "excel-148",
+   "c": "macro-enabled workbook extension",
+   "d": 2,
+   "q": {
+    "en": "A workbook contains macros. In which format should it be saved to keep them?",
+    "bn": "একটা workbook-এ macro আছে। Macro রেখে save করতে কোন format নেবে?"
+   },
+   "o": [
+    ".xlsm",
+    ".xlsx",
+    ".xltx",
+    ".csv"
+   ],
+   "why": {
+    "en": ".xlsm is the macro-enabled workbook. .xlsx cannot store macro code.",
+    "bn": ".xlsm হল macro-enabled workbook। .xlsx-এ macro রাখা যায় না।"
+   }
+  },
+  {
+   "k": "excel-149",
+   "c": "template file extension",
+   "d": 3,
+   "q": {
+    "en": "Which extension is used for an Excel template that has no macros?",
+    "bn": "Macro ছাড়া Excel template-এর extension কোনটি?"
+   },
+   "o": [
+    ".xltx",
+    ".xlsb",
+    ".xlam",
+    ".xltm"
+   ],
+   "why": {
+    "en": ".xltx is the template format. .xltm is the template that can hold macros.",
+    "bn": ".xltx হল template format। .xltm হল macro রাখতে পারে এমন template।"
+   }
+  },
+  {
+   "k": "excel-150",
+   "c": "number of rows in worksheet",
+   "d": 2,
+   "q": {
+    "en": "How many rows does one worksheet have in Excel 2021?",
+    "bn": "Excel 2021-এর একটা worksheet-এ কতগুলো row থাকে?"
+   },
+   "o": [
+    "1,048,576",
+    "1,000,000",
+    "65,536",
+    "16,384"
+   ],
+   "why": {
+    "en": "A worksheet has 1,048,576 rows. 65,536 was the old .xls limit and 16,384 is the number of columns.",
+    "bn": "একটা worksheet-এ 1,048,576 row। 65,536 ছিল পুরোনো .xls-এর সীমা, আর 16,384 হল column সংখ্যা।"
+   }
+  },
+  {
+   "k": "excel-151",
+   "c": "last column letters",
+   "d": 3,
+   "q": {
+    "en": "What is the name of the last column in an Excel 2021 worksheet?",
+    "bn": "Excel 2021 worksheet-এর শেষ column-এর নাম কী?"
+   },
+   "o": [
+    "XFD",
+    "IV",
+    "ZZZ",
+    "XFZ"
+   ],
+   "why": {
+    "en": "There are 16,384 columns and the last is XFD. IV was the last column in the old .xls format.",
+    "bn": "মোট 16,384 column, শেষটা XFD। পুরোনো .xls format-এ শেষ column ছিল IV।"
+   }
+  },
+  {
+   "k": "excel-152",
+   "c": "default sheet count new workbook",
+   "d": 3,
+   "q": {
+    "en": "With default settings, how many worksheets does a new blank workbook have in Excel 2021?",
+    "bn": "Default setting-এ Excel 2021-এর নতুন blank workbook-এ কটি worksheet থাকে?"
+   },
+   "o": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "why": {
+    "en": "Excel 2013 and later start with one sheet named Sheet1. Older versions started with three.",
+    "bn": "Excel 2013 ও পরের version Sheet1 নামে একটা sheet নিয়ে শুরু হয়। পুরোনো version-এ তিনটে থাকত।"
+   }
+  },
+  {
+   "k": "excel-153",
+   "c": "Name Box display",
+   "d": 1,
+   "q": {
+    "en": "What does the Name Box at the left of the formula bar normally show?",
+    "bn": "Formula bar-এর বাঁদিকের Name Box সাধারণত কী দেখায়?"
+   },
+   "o": [
+    "Address of the active cell",
+    "Name of the workbook file",
+    "Formula of the active cell",
+    "Name of the logged-in user"
+   ],
+   "obn": [
+    "active cell-এর address",
+    "workbook file-এর নাম",
+    "active cell-এর formula",
+    "login করা user-এর নাম"
+   ],
+   "why": {
+    "en": "The Name Box shows the address, such as C5, or the defined name. The formula appears in the formula bar.",
+    "bn": "Name Box C5-এর মতো address বা দেওয়া নাম দেখায়। Formula দেখা যায় formula bar-এ।"
+   }
+  },
+  {
+   "k": "excel-154",
+   "c": "formula bar content",
+   "d": 2,
+   "q": {
+    "en": "Cell C1 shows 15 and contains =10+5. When C1 is selected, what appears in the formula bar?",
+    "bn": "C1 cell-এ 15 দেখাচ্ছে, ভিতরে আছে =10+5। C1 বাছলে formula bar-এ কী দেখা যাবে?"
+   },
+   "o": [
+    "=10+5",
+    "15",
+    "C1",
+    "10+5=15"
+   ],
+   "why": {
+    "en": "The cell shows the result, while the formula bar shows the formula behind it.",
+    "bn": "Cell ফলটা দেখায়, আর formula bar দেখায় তার পিছনের formula।"
+   }
+  },
+  {
+   "k": "excel-155",
+   "c": "fill handle position",
+   "d": 2,
+   "q": {
+    "en": "Where is the fill handle of a selected cell?",
+    "bn": "বেছে রাখা cell-এর fill handle কোথায় থাকে?"
+   },
+   "o": [
+    "Bottom-right corner",
+    "Top-left corner",
+    "Top-right corner",
+    "Bottom-left corner"
+   ],
+   "obn": [
+    "নিচের ডান কোণে",
+    "উপরের বাঁ কোণে",
+    "উপরের ডান কোণে",
+    "নিচের বাঁ কোণে"
+   ],
+   "why": {
+    "en": "The small square at the bottom-right corner is dragged to fill other cells.",
+    "bn": "নিচের ডান কোণের ছোট চৌকো ঘরটা টেনে অন্য cell ভরা হয়।"
+   }
+  },
+  {
+   "k": "excel-156",
+   "c": "fill series from two numbers",
+   "d": 2,
+   "q": {
+    "en": "A1 = 2 and A2 = 4. You select both and drag the fill handle down to A4. What is in A4?",
+    "bn": "A1 = 2 আর A2 = 4। দুটো বেছে fill handle টেনে A4 পর্যন্ত নামালে। A4-এ কী থাকবে?"
+   },
+   "o": [
+    "8",
+    "4",
+    "6",
+    "16"
+   ],
+   "why": {
+    "en": "Excel continues the step of 2: 2, 4, 6, 8. It does not double the numbers.",
+    "bn": "Excel 2 করে বাড়ানোর ধারা চালায়: 2, 4, 6, 8। সংখ্যা দ্বিগুণ করে না।"
+   }
+  },
+  {
+   "k": "excel-157",
+   "c": "data kept after merging",
+   "d": 3,
+   "q": {
+    "en": "A1, B1 and C1 contain Jan, Feb and Mar. You merge them. What remains in the merged cell?",
+    "bn": "A1, B1, C1-এ আছে Jan, Feb, Mar। তুমি merge করলে। Merge হওয়া cell-এ কী থাকবে?"
+   },
+   "o": [
+    "Jan",
+    "Mar",
+    "JanFebMar",
+    "Jan Feb Mar"
+   ],
+   "why": {
+    "en": "Merging keeps only the upper-left value (in left-to-right languages) and removes the others.",
+    "bn": "Merge করলে (বাঁ থেকে ডানে লেখা ভাষায়) শুধু উপরের বাঁদিকের মান থাকে, বাকিগুলো মুছে যায়।"
+   }
+  },
+  {
+   "k": "excel-158",
+   "c": "effect of Wrap Text",
+   "d": 2,
+   "q": {
+    "en": "What does Wrap Text do to a long sentence in a cell?",
+    "bn": "Cell-এর লম্বা বাক্যে Wrap Text দিলে কী হয়?"
+   },
+   "o": [
+    "Shows it on several lines in the cell",
+    "Shrinks the font to fit the cell",
+    "Splits it into the cells on the right",
+    "Widens the column to fit one line"
+   ],
+   "obn": [
+    "cell-এর মধ্যেই কয়েক line-এ দেখায়",
+    "cell-এ ধরাতে অক্ষর ছোট করে",
+    "ডানদিকের cell-গুলোতে ভাগ করে",
+    "এক line ধরাতে column চওড়া করে"
+   ],
+   "why": {
+    "en": "Wrap Text keeps the column width and breaks the text into lines. Shrinking the font is Shrink to Fit.",
+    "bn": "Wrap Text column-এর চওড়া ঠিক রেখে লেখা কয়েক line-এ ভাঙে। অক্ষর ছোট করে Shrink to Fit।"
+   }
+  },
+  {
+   "k": "excel-159",
+   "c": "default alignment of numbers",
+   "d": 2,
+   "q": {
+    "en": "With default formatting, how are a number and a text entry aligned in their cells?",
+    "bn": "Default format-এ সংখ্যা আর text cell-এর কোন দিকে বসে?"
+   },
+   "o": [
+    "Number right, text left",
+    "Number left, text right",
+    "Both on the left",
+    "Both in the centre"
+   ],
+   "obn": [
+    "সংখ্যা ডানে, text বাঁয়ে",
+    "সংখ্যা বাঁয়ে, text ডানে",
+    "দুটোই বাঁয়ে",
+    "দুটোই মাঝখানে"
+   ],
+   "why": {
+    "en": "Excel puts numbers on the right and text on the left. A number sitting on the left is often stored as text.",
+    "bn": "Excel সংখ্যা ডানে আর text বাঁয়ে রাখে। সংখ্যা বাঁয়ে থাকলে প্রায়ই সেটা text হিসেবে রাখা।"
+   }
+  },
+  {
+   "k": "excel-160",
+   "c": "maximum characters in a cell",
+   "d": 4,
+   "q": {
+    "en": "What is the maximum number of characters one Excel cell can contain?",
+    "bn": "একটা Excel cell-এ সর্বোচ্চ কতগুলো অক্ষর রাখা যায়?"
+   },
+   "o": [
+    "32,767",
+    "255",
+    "1,024",
+    "65,536"
+   ],
+   "why": {
+    "en": "A cell can hold 32,767 characters. 255 is the largest column width.",
+    "bn": "একটা cell-এ 32,767 অক্ষর ধরে। 255 হল column-এর সবচেয়ে বেশি width।"
+   }
+  }
+ ]
+}

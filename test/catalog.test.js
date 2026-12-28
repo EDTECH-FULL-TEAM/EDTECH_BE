@@ -284,7 +284,7 @@ test('WBSETCL and ASRB: official patterns, sources, and only chapters that can h
   ]);
   assert.deepEqual([oe.stages[0].totalQuestions, oe.stages[0].totalMarks, oe.stages[0].durationMin], [85, 85, 90]);
   assert.match(oe.sourceUrl, /^https:\/\/www\.wbsetcl\.in\//);
-  assert.deepEqual(w.subjects.map((s) => s.code), ['quant', 'reasoning', 'english', 'gs']);
+  assert.deepEqual(w.subjects.map((s) => s.code), ['quant', 'reasoning', 'english', 'gs', 'bengali', 'computer']);
 
   const a = (await get('/categories/ASRB?language=en')).body.data;
   const it = a.category.exams.find((e) => e.code === 'ASRB_T3_T4_IT');

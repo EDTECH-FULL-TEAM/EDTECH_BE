@@ -1,6 +1,7 @@
 'use strict';
 
 const { inCatalog } = require('../taxonomy');
+const { asPrinted, keepLines } = require('../../utils/plainText');
 const { isExceptionPaperSource, isUnofficialPaperSource } = require('../questionProvenance');
 
 const crypto = require('node:crypto');
@@ -242,7 +243,12 @@ function convertExamStyleQuestion(raw, { status = 'PUBLISHED', index = 0 } = {})
     return { error: `#${index}: correct_option_id "${raw.correct_option_id}" is not an option`, warnings };
   }
 
-  const { solution, aligned } = buildSolution(raw.content, langs);
+  // `plain`: the text holds marks of its own ($C$2, X # Y) that must not be read as Markdown or math.
+  const shown = raw.plain ? asPrinted : (s) => s;
+  const { solution, aligned } = buildSolution(
+    raw.plain ? Object.fromEntries(langs.map((l) => [l, { ...raw.content[l], explanation: asPrinted(raw.content[l].explanation) }])) : raw.content,
+    langs,
+  );
   if (!aligned) warnings.push(`#${index} (${code}): explanation sentences differ across languages; kept as one step`);
 
   // "... pattern (exam-style, not verbatim)" is NOT a previous-year question: no PYQ ref.
@@ -270,10 +276,10 @@ function convertExamStyleQuestion(raw, { status = 'PUBLISHED', index = 0 } = {})
       topic,
       ...(subtopic && { subtopic }),
       difficulty,
-      stem: Object.fromEntries(langs.map((l) => [l, raw.content[l].question_text])),
+      stem: Object.fromEntries(langs.map((l) => [l, keepLines(shown(raw.content[l].question_text))])),
       options: letters.map((letter, i) => ({
         oid: optionId(letter),
-        text: Object.fromEntries(langs.map((l) => [l, raw.content[l].options[i].text])),
+        text: Object.fromEntries(langs.map((l) => [l, shown(raw.content[l].options[i].text)])),
       })),
       correct_option_id: optionId(raw.correct_option_id),
       solution,

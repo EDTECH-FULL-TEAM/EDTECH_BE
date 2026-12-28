@@ -1,0 +1,3000 @@
+{
+ "subject": "computer",
+ "topic": "ms_word",
+ "plain": true,
+ "questions": [
+  {
+   "k": "word-001",
+   "c": "bold shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut makes the selected text bold in Word?",
+    "bn": "Word-এ বাছাই করা লেখা bold (মোটা) করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + B",
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + D"
+   ],
+   "why": {
+    "en": "Ctrl + B turns bold on or off. Ctrl + D opens the Font box, it does not make text bold by itself.",
+    "bn": "Ctrl + B দিলে bold চালু বা বন্ধ হয়। Ctrl + D শুধু Font box খোলে।"
+   }
+  },
+  {
+   "k": "word-002",
+   "c": "italic shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut slants the selected text (italic)?",
+    "bn": "বাছাই করা লেখা হেলানো (italic) করতে কোন shortcut চাপবে?"
+   },
+   "o": [
+    "Ctrl + I",
+    "Ctrl + T",
+    "Ctrl + L",
+    "Ctrl + E"
+   ],
+   "why": {
+    "en": "Ctrl + I applies italic. Ctrl + T makes a hanging indent.",
+    "bn": "Ctrl + I দিয়ে italic হয়। Ctrl + T দিয়ে hanging indent হয়।"
+   }
+  },
+  {
+   "k": "word-003",
+   "c": "double underline shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut puts a double underline under the selected text?",
+    "bn": "বাছাই করা লেখার নিচে দুটি দাগ (double underline) দেওয়ার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + D",
+    "Ctrl + Shift + W",
+    "Ctrl + U",
+    "Ctrl + D"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + D gives a double underline. Ctrl + Shift + W underlines words only, not the spaces.",
+    "bn": "Ctrl + Shift + D দিলে double underline হয়। Ctrl + Shift + W শুধু শব্দের নিচে দাগ দেয়, ফাঁকা জায়গায় নয়।"
+   }
+  },
+  {
+   "k": "word-004",
+   "c": "center alignment shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut places a heading in the centre of the line?",
+    "bn": "কোনো heading-কে লাইনের ঠিক মাঝখানে আনতে কোন shortcut ব্যবহার করবে?"
+   },
+   "o": [
+    "Ctrl + E",
+    "Ctrl + M",
+    "Ctrl + J",
+    "Ctrl + R"
+   ],
+   "why": {
+    "en": "Ctrl + E centres the paragraph. Ctrl + M increases the indent; it does not centre.",
+    "bn": "Ctrl + E paragraph-কে মাঝখানে আনে। Ctrl + M শুধু indent বাড়ায়।"
+   }
+  },
+  {
+   "k": "word-005",
+   "c": "right alignment shortcut",
+   "d": 2,
+   "q": {
+    "en": "A date must sit against the right margin. Which shortcut does this?",
+    "bn": "একটি তারিখ ডান দিকের margin ঘেঁষে বসাতে হবে। কোন shortcut চাপবে?"
+   },
+   "o": [
+    "Ctrl + R",
+    "Ctrl + L",
+    "Ctrl + E",
+    "Ctrl + Shift + R"
+   ],
+   "why": {
+    "en": "Ctrl + R is right align. Ctrl + L does the opposite and aligns left.",
+    "bn": "Ctrl + R মানে right align। Ctrl + L উল্টো কাজ করে, বাঁ দিকে সাজায়।"
+   }
+  },
+  {
+   "k": "word-006",
+   "c": "justify shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut makes a paragraph line up evenly with both the left and right margins?",
+    "bn": "paragraph-এর লেখা বাঁ ও ডান দুই margin-এই সমান করে সাজানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + J",
+    "Ctrl + E",
+    "Ctrl + L",
+    "Ctrl + Q"
+   ],
+   "why": {
+    "en": "Ctrl + J justifies the paragraph. Ctrl + Q removes paragraph formatting.",
+    "bn": "Ctrl + J দিলে justify হয়। Ctrl + Q paragraph formatting মুছে দেয়।"
+   }
+  },
+  {
+   "k": "word-007",
+   "c": "left alignment shortcut",
+   "d": 1,
+   "q": {
+    "en": "A paragraph is centred. Which shortcut brings it back to the left margin?",
+    "bn": "একটি paragraph মাঝখানে সাজানো আছে। সেটিকে বাঁ margin-এ ফিরিয়ে আনবে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + L",
+    "Ctrl + R",
+    "Ctrl + Home",
+    "Ctrl + M"
+   ],
+   "why": {
+    "en": "Ctrl + L aligns text to the left. Ctrl + Home only moves the cursor to the start of the document.",
+    "bn": "Ctrl + L লেখা বাঁ দিকে সাজায়। Ctrl + Home শুধু cursor-কে document-এর শুরুতে নেয়।"
+   }
+  },
+  {
+   "k": "word-008",
+   "c": "single line spacing shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut sets single line spacing for the selected paragraph?",
+    "bn": "বাছাই করা paragraph-এ single line spacing দেওয়ার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + 1",
+    "Ctrl + 2",
+    "Ctrl + 5",
+    "Ctrl + 0"
+   ],
+   "why": {
+    "en": "Ctrl + 1 gives single spacing. Ctrl + 2 gives double and Ctrl + 5 gives 1.5 lines.",
+    "bn": "Ctrl + 1 single spacing দেয়। Ctrl + 2 double আর Ctrl + 5 দেয় 1.5 lines।"
+   }
+  },
+  {
+   "k": "word-009",
+   "c": "one and half spacing shortcut",
+   "d": 3,
+   "q": {
+    "en": "What does Ctrl + 5 (top-row number key) do in Word?",
+    "bn": "Word-এ Ctrl + 5 (উপরের সারির 5) চাপলে কী হয়?"
+   },
+   "o": [
+    "Sets 1.5 line spacing",
+    "Sets 5 line spacing",
+    "Sets font size to 5",
+    "Makes 5 columns"
+   ],
+   "obn": [
+    "1.5 লাইনের spacing হয়",
+    "5 লাইনের spacing হয়",
+    "font size 5 হয়",
+    "5টি column হয়"
+   ],
+   "why": {
+    "en": "Ctrl + 5 means one and a half lines, not five lines.",
+    "bn": "Ctrl + 5 মানে দেড় লাইনের spacing, পাঁচ লাইনের নয়।"
+   }
+  },
+  {
+   "k": "word-010",
+   "c": "superscript shortcut",
+   "d": 3,
+   "q": {
+    "en": "You want to type the 2 in x² as a raised character. Which shortcut turns superscript on?",
+    "bn": "x² লেখার সময় 2-কে উপরে ছোট করে বসাতে হবে। superscript চালু করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + Plus (+)",
+    "Ctrl + Equal (=)",
+    "Ctrl + Shift + A",
+    "Alt + Shift + Plus (+)"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + Plus makes the text small and raised (superscript). Press it again to go back to normal text.",
+    "bn": "Ctrl + Shift + Plus দিলে লেখা ছোট হয়ে উপরে ওঠে (superscript)। আবার চাপলে সাধারণ লেখা ফিরে আসে।"
+   }
+  },
+  {
+   "k": "word-012",
+   "c": "change case shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which key combination cycles selected text between lowercase, UPPERCASE and Capitalize Each Word?",
+    "bn": "বাছাই করা লেখাকে lowercase, UPPERCASE ও Capitalize Each Word-এর মধ্যে ঘুরিয়ে বদলায় কোন key combination?"
+   },
+   "o": [
+    "Shift + F3",
+    "Ctrl + F3",
+    "Shift + F5",
+    "Shift + F7"
+   ],
+   "why": {
+    "en": "Shift + F3 changes the case. Shift + F7 opens the Thesaurus.",
+    "bn": "Shift + F3 case বদলায়। Shift + F7 Thesaurus খোলে।"
+   }
+  },
+  {
+   "k": "word-013",
+   "c": "all caps shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut applies the All caps format to selected letters?",
+    "bn": "বাছাই করা অক্ষরে All caps format দেওয়ার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + A",
+    "Ctrl + Shift + K",
+    "Ctrl + A",
+    "Ctrl + Shift + C"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + A is All caps. Ctrl + Shift + K gives Small caps.",
+    "bn": "Ctrl + Shift + A হল All caps। Ctrl + Shift + K দেয় Small caps।"
+   }
+  },
+  {
+   "k": "word-014",
+   "c": "grow font one point",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut increases the font size of selected text by exactly 1 point?",
+    "bn": "বাছাই করা লেখার font size ঠিক 1 point বাড়ানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + ]",
+    "Ctrl + [",
+    "Ctrl + Plus (+)",
+    "Ctrl + Shift + ]"
+   ],
+   "why": {
+    "en": "Ctrl + ] adds 1 point each time. Ctrl + [ reduces it by 1 point.",
+    "bn": "Ctrl + ] প্রতিবার 1 point বাড়ায়। Ctrl + [ 1 point কমায়।"
+   }
+  },
+  {
+   "k": "word-015",
+   "c": "clear character formatting",
+   "d": 3,
+   "q": {
+    "en": "Selected text has manual bold, colour and size. Which shortcut removes this character formatting?",
+    "bn": "বাছাই করা লেখায় হাতে দেওয়া bold, রং ও size আছে। এই character formatting সরাবে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Spacebar",
+    "Ctrl + Q",
+    "Ctrl + Delete",
+    "Ctrl + Shift + Spacebar"
+   ],
+   "why": {
+    "en": "Ctrl + Spacebar removes character formatting. Ctrl + Q removes paragraph formatting only.",
+    "bn": "Ctrl + Spacebar character formatting মোছে। Ctrl + Q শুধু paragraph formatting মোছে।"
+   }
+  },
+  {
+   "k": "word-016",
+   "c": "font dialog shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens the Font dialog box?",
+    "bn": "Font dialog box সরাসরি খোলার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + D",
+    "Ctrl + F",
+    "Ctrl + T",
+    "Ctrl + Shift + F1"
+   ],
+   "why": {
+    "en": "Ctrl + D opens the Font box. Ctrl + F is for finding text.",
+    "bn": "Ctrl + D Font box খোলে। Ctrl + F লেখা খোঁজার জন্য।"
+   }
+  },
+  {
+   "k": "word-017",
+   "c": "hanging indent shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut creates a hanging indent (first line stays, other lines move in)?",
+    "bn": "প্রথম লাইন জায়গায় রেখে বাকি লাইনগুলো ভেতরে সরানো (hanging indent) যায় কোন shortcut দিয়ে?"
+   },
+   "o": [
+    "Ctrl + T",
+    "Ctrl + M",
+    "Ctrl + Shift + T",
+    "Ctrl + H"
+   ],
+   "why": {
+    "en": "Ctrl + T makes a hanging indent. Ctrl + M moves all lines in.",
+    "bn": "Ctrl + T hanging indent করে। Ctrl + M সব লাইনকে ভেতরে সরায়।"
+   }
+  },
+  {
+   "k": "word-018",
+   "c": "increase left indent shortcut",
+   "d": 3,
+   "q": {
+    "en": "What does Ctrl + M do to a paragraph in Word?",
+    "bn": "Word-এ Ctrl + M চাপলে paragraph-এ কী হয়?"
+   },
+   "o": [
+    "Increases its left indent",
+    "Removes its left indent",
+    "Centres it",
+    "Starts a new page before it"
+   ],
+   "obn": [
+    "বাঁ দিকের indent বাড়ে",
+    "বাঁ দিকের indent উঠে যায়",
+    "মাঝখানে সাজানো হয়",
+    "আগে নতুন page শুরু হয়"
+   ],
+   "why": {
+    "en": "Ctrl + M moves the paragraph in from the left. Ctrl + Shift + M takes that indent back.",
+    "bn": "Ctrl + M paragraph-কে বাঁ দিক থেকে ভেতরে সরায়। Ctrl + Shift + M সেই indent ফিরিয়ে নেয়।"
+   }
+  },
+  {
+   "k": "word-019",
+   "c": "show formatting marks shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut shows or hides formatting marks such as paragraph marks?",
+    "bn": "paragraph mark-এর মতো formatting mark দেখানো বা লুকানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + 8",
+    "Ctrl + 8",
+    "Ctrl + Shift + H",
+    "Ctrl + Shift + M"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + 8 turns the formatting marks on or off. Ctrl + Shift + H makes text hidden.",
+    "bn": "Ctrl + Shift + 8 formatting mark চালু বা বন্ধ করে। Ctrl + Shift + H লেখাকে hidden করে।"
+   }
+  },
+  {
+   "k": "word-020",
+   "c": "page break shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut starts a new page at the cursor (manual page break)?",
+    "bn": "cursor যেখানে আছে সেখান থেকে নতুন page শুরু করার (page break) shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Enter",
+    "Shift + Enter",
+    "Alt + Enter",
+    "Ctrl + N"
+   ],
+   "why": {
+    "en": "Ctrl + Enter inserts a page break. Ctrl + N opens a new blank document.",
+    "bn": "Ctrl + Enter page break দেয়। Ctrl + N নতুন ফাঁকা document খোলে।"
+   }
+  },
+  {
+   "k": "word-021",
+   "c": "line break shortcut",
+   "d": 3,
+   "q": {
+    "en": "You want the next words on a new line but in the same paragraph. What will you press?",
+    "bn": "একই paragraph-এ থেকে পরের শব্দগুলো নতুন লাইনে নিতে কী চাপবে?"
+   },
+   "o": [
+    "Shift + Enter",
+    "Enter",
+    "Ctrl + Enter",
+    "Ctrl + Shift + Enter"
+   ],
+   "why": {
+    "en": "Shift + Enter gives a line break. Enter alone starts a new paragraph.",
+    "bn": "Shift + Enter line break দেয়। শুধু Enter নতুন paragraph শুরু করে।"
+   }
+  },
+  {
+   "k": "word-022",
+   "c": "column break shortcut",
+   "d": 4,
+   "q": {
+    "en": "In a two-column page, which shortcut sends the text after the cursor to the next column?",
+    "bn": "দুই column-এর page-এ cursor-এর পরের লেখা পরের column-এ পাঠানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + Enter",
+    "Shift + Enter",
+    "Alt + Shift + C",
+    "Ctrl + Tab"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + Enter inserts a column break. Shift + Enter only breaks the line.",
+    "bn": "Ctrl + Shift + Enter column break দেয়। Shift + Enter শুধু লাইন ভাঙে।"
+   }
+  },
+  {
+   "k": "word-023",
+   "c": "undo shortcut",
+   "d": 1,
+   "q": {
+    "en": "You deleted a paragraph by mistake. Which shortcut brings it back at once?",
+    "bn": "ভুল করে একটি paragraph মুছে ফেলেছ। সঙ্গে সঙ্গে ফিরিয়ে আনবে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + Y",
+    "Ctrl + X",
+    "Ctrl + B"
+   ],
+   "why": {
+    "en": "Ctrl + Z undoes the last action. Ctrl + Y does it again (redo).",
+    "bn": "Ctrl + Z শেষ কাজটি বাতিল করে। Ctrl + Y সেটি আবার করে (redo)।"
+   }
+  },
+  {
+   "k": "word-024",
+   "c": "redo shortcut",
+   "d": 2,
+   "q": {
+    "en": "You pressed Undo once too often. Which shortcut redoes that action?",
+    "bn": "Undo একবার বেশি চাপা হয়ে গেছে। কাজটি আবার ফিরিয়ে করবে (redo) কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Y",
+    "Ctrl + Z",
+    "Ctrl + R",
+    "Ctrl + Shift + Y"
+   ],
+   "why": {
+    "en": "Ctrl + Y is redo. Ctrl + Z would undo one more step.",
+    "bn": "Ctrl + Y হল redo। Ctrl + Z আরও এক ধাপ পিছিয়ে দেবে।"
+   }
+  },
+  {
+   "k": "word-025",
+   "c": "find shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens the Navigation pane so that you can search for a word?",
+    "bn": "কোনো শব্দ খোঁজার জন্য Navigation pane খোলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + F",
+    "Ctrl + H",
+    "Ctrl + N",
+    "Ctrl + K"
+   ],
+   "why": {
+    "en": "Ctrl + F is Find. Ctrl + H opens Replace.",
+    "bn": "Ctrl + F হল Find। Ctrl + H Replace খোলে।"
+   }
+  },
+  {
+   "k": "word-026",
+   "c": "replace shortcut",
+   "d": 2,
+   "q": {
+    "en": "The word 'Calcutta' must be changed to 'Kolkata' everywhere. Which shortcut opens the needed box directly?",
+    "bn": "সব জায়গায় 'Calcutta' বদলে 'Kolkata' করতে হবে। দরকারি box সরাসরি খোলার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + H",
+    "Ctrl + F",
+    "Ctrl + R",
+    "Ctrl + E"
+   ],
+   "why": {
+    "en": "Ctrl + H opens Find and Replace on the Replace tab. Ctrl + R only aligns text to the right.",
+    "bn": "Ctrl + H Find and Replace-এর Replace tab খোলে। Ctrl + R শুধু লেখা ডান দিকে সাজায়।"
+   }
+  },
+  {
+   "k": "word-027",
+   "c": "go to shortcut",
+   "d": 3,
+   "q": {
+    "en": "In a 200-page document you want to jump to page 150. Which key opens the Go To box?",
+    "bn": "200 page-এর document-এ 150 নম্বর page-এ যেতে চাও। কোন key-তে Go To box খোলে?"
+   },
+   "o": [
+    "F5",
+    "F3",
+    "F6",
+    "F8"
+   ],
+   "why": {
+    "en": "F5 (or Ctrl + G) opens Go To. F8 starts extend-selection mode.",
+    "bn": "F5 (বা Ctrl + G) Go To খোলে। F8 extend selection mode চালু করে।"
+   }
+  },
+  {
+   "k": "word-028",
+   "c": "end of document shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut moves the cursor straight to the end of the document?",
+    "bn": "cursor-কে এক ধাপে document-এর একেবারে শেষে নেওয়ার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + End",
+    "End",
+    "Ctrl + Page Down",
+    "Alt + End"
+   ],
+   "why": {
+    "en": "Ctrl + End goes to the end of the document. End alone goes only to the end of the line.",
+    "bn": "Ctrl + End document-এর শেষে যায়। শুধু End লাইনের শেষে যায়।"
+   }
+  },
+  {
+   "k": "word-029",
+   "c": "word by word movement",
+   "d": 2,
+   "q": {
+    "en": "How can you move the cursor one word to the right with the keyboard?",
+    "bn": "keyboard দিয়ে cursor-কে এক শব্দ ডানে সরাবে কীভাবে?"
+   },
+   "o": [
+    "Ctrl + Right Arrow",
+    "Shift + Right Arrow",
+    "Alt + Right Arrow",
+    "Ctrl + Down Arrow"
+   ],
+   "why": {
+    "en": "Ctrl + Right Arrow jumps one word. Shift + Right Arrow selects one character.",
+    "bn": "Ctrl + Right Arrow এক শব্দ এগোয়। Shift + Right Arrow একটি অক্ষর select করে।"
+   }
+  },
+  {
+   "k": "word-030",
+   "c": "previous paragraph movement",
+   "d": 3,
+   "q": {
+    "en": "What happens when you press Ctrl + Up Arrow in a document?",
+    "bn": "document-এ Ctrl + Up Arrow চাপলে কী হয়?"
+   },
+   "o": [
+    "The cursor moves up by a paragraph",
+    "The cursor moves to the first page",
+    "The font size increases",
+    "The screen zooms in"
+   ],
+   "obn": [
+    "cursor এক paragraph উপরে যায়",
+    "cursor প্রথম page-এ যায়",
+    "font size বাড়ে",
+    "screen zoom হয়"
+   ],
+   "why": {
+    "en": "Ctrl + Up Arrow moves paragraph by paragraph. To reach the very start, use Ctrl + Home.",
+    "bn": "Ctrl + Up Arrow paragraph ধরে ধরে উপরে যায়। একেবারে শুরুতে যেতে Ctrl + Home।"
+   }
+  },
+  {
+   "k": "word-031",
+   "c": "select to line end",
+   "d": 3,
+   "q": {
+    "en": "The cursor is in the middle of a line. Which keys select from the cursor to the end of that line?",
+    "bn": "cursor একটি লাইনের মাঝখানে আছে। সেখান থেকে লাইনের শেষ পর্যন্ত select করবে কোন keys?"
+   },
+   "o": [
+    "Shift + End",
+    "Ctrl + End",
+    "End",
+    "Ctrl + Shift + End"
+   ],
+   "why": {
+    "en": "Shift + End selects to the line end. Ctrl + Shift + End selects to the end of the whole document.",
+    "bn": "Shift + End লাইনের শেষ পর্যন্ত select করে। Ctrl + Shift + End পুরো document-এর শেষ পর্যন্ত করে।"
+   }
+  },
+  {
+   "k": "word-032",
+   "c": "select all shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut selects the whole document?",
+    "bn": "পুরো document একসঙ্গে select করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + A",
+    "Ctrl + S",
+    "Ctrl + W",
+    "Ctrl + Shift + A"
+   ],
+   "why": {
+    "en": "Ctrl + A selects everything. Ctrl + Shift + A only turns text into All caps.",
+    "bn": "Ctrl + A সব select করে। Ctrl + Shift + A শুধু All caps করে।"
+   }
+  },
+  {
+   "k": "word-033",
+   "c": "extend selection mode key",
+   "d": 4,
+   "q": {
+    "en": "Which function key turns on extend-selection mode, so that arrow keys keep extending the selection?",
+    "bn": "কোন function key extend selection mode চালু করে, যাতে arrow key চাপলেই selection বাড়তে থাকে?"
+   },
+   "o": [
+    "F8",
+    "F4",
+    "F9",
+    "F11"
+   ],
+   "why": {
+    "en": "F8 starts the mode and Esc ends it. F9 updates fields.",
+    "bn": "F8 এই mode চালু করে, Esc দিয়ে বন্ধ হয়। F9 field update করে।"
+   }
+  },
+  {
+   "k": "word-034",
+   "c": "help function key",
+   "d": 1,
+   "q": {
+    "en": "Which function key opens Word Help?",
+    "bn": "Word Help খোলে কোন function key-তে?"
+   },
+   "o": [
+    "F1",
+    "F2",
+    "F10",
+    "F11"
+   ],
+   "why": {
+    "en": "F1 opens Help. F10 shows the ribbon key letters.",
+    "bn": "F1 Help খোলে। F10 ribbon-এর key অক্ষরগুলো দেখায়।"
+   }
+  },
+  {
+   "k": "word-035",
+   "c": "spelling check key",
+   "d": 2,
+   "q": {
+    "en": "Which function key starts the spelling and grammar check?",
+    "bn": "spelling ও grammar check শুরু করে কোন function key?"
+   },
+   "o": [
+    "F7",
+    "F5",
+    "F9",
+    "F12"
+   ],
+   "why": {
+    "en": "F7 runs the proofing check. F12 opens Save As.",
+    "bn": "F7 বানান ও grammar পরীক্ষা করে। F12 Save As খোলে।"
+   }
+  },
+  {
+   "k": "word-036",
+   "c": "save as key",
+   "d": 2,
+   "q": {
+    "en": "Which single key opens the Save As dialog box in Word?",
+    "bn": "Word-এ Save As dialog box খোলে কোন একটি key চাপলে?"
+   },
+   "o": [
+    "F12",
+    "F1",
+    "F5",
+    "F7"
+   ],
+   "why": {
+    "en": "F12 opens Save As, used to save a copy with a new name or type.",
+    "bn": "F12 Save As খোলে, নতুন নামে বা নতুন type-এ save করতে লাগে।"
+   }
+  },
+  {
+   "k": "word-037",
+   "c": "repeat last action key",
+   "d": 3,
+   "q": {
+    "en": "You just shaded one cell and want to repeat the same action on another. Which function key repeats the last action?",
+    "bn": "এইমাত্র একটি কাজ করেছ, অন্য জায়গায় সেই কাজই আবার করতে চাও। শেষ কাজটি repeat করে কোন function key?"
+   },
+   "o": [
+    "F4",
+    "F2",
+    "F6",
+    "F11"
+   ],
+   "why": {
+    "en": "F4 repeats your last command or action, if it can be repeated.",
+    "bn": "F4 শেষ command বা কাজটি আবার করে, যদি সেটি repeat করা সম্ভব হয়।"
+   }
+  },
+  {
+   "k": "word-038",
+   "c": "update fields key",
+   "d": 4,
+   "q": {
+    "en": "Figure numbers are wrong after moving pictures. After selecting all, which key updates the fields?",
+    "bn": "ছবি সরানোর পর figure number ভুল দেখাচ্ছে। সব select করে কোন key চাপলে field-গুলো update হবে?"
+   },
+   "o": [
+    "F9",
+    "F5",
+    "F4",
+    "F2"
+   ],
+   "why": {
+    "en": "F9 updates selected fields, such as caption numbers and a table of contents.",
+    "bn": "F9 বাছাই করা field update করে, যেমন caption number ও table of contents।"
+   }
+  },
+  {
+   "k": "word-039",
+   "c": "insert hyperlink shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens the box to insert a hyperlink on selected text?",
+    "bn": "বাছাই করা লেখায় hyperlink দেওয়ার box খোলে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + K",
+    "Ctrl + H",
+    "Ctrl + L",
+    "Ctrl + Shift + K"
+   ],
+   "why": {
+    "en": "Ctrl + K inserts a link. Ctrl + H is Replace.",
+    "bn": "Ctrl + K link বসায়। Ctrl + H হল Replace।"
+   }
+  },
+  {
+   "k": "word-040",
+   "c": "new blank document shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut creates a new blank document?",
+    "bn": "নতুন একটি ফাঁকা document তৈরি করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + N",
+    "Ctrl + O",
+    "Ctrl + W",
+    "Ctrl + M"
+   ],
+   "why": {
+    "en": "Ctrl + N makes a new document. Ctrl + O opens one that already exists.",
+    "bn": "Ctrl + N নতুন document বানায়। Ctrl + O আগে থেকে থাকা document খোলে।"
+   }
+  },
+  {
+   "k": "word-041",
+   "c": "close document shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut closes the current document?",
+    "bn": "চালু থাকা document-টি বন্ধ করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + W",
+    "Ctrl + Q",
+    "Ctrl + X",
+    "Ctrl + E"
+   ],
+   "why": {
+    "en": "Ctrl + W closes the document. Ctrl + X cuts the selected text.",
+    "bn": "Ctrl + W document বন্ধ করে। Ctrl + X বাছাই করা লেখা cut করে।"
+   }
+  },
+  {
+   "k": "word-042",
+   "c": "format painter location",
+   "d": 1,
+   "q": {
+    "en": "On which ribbon tab do you find the Format Painter button?",
+    "bn": "Format Painter button কোন ribbon tab-এ পাওয়া যায়?"
+   },
+   "o": [
+    "Home",
+    "Insert",
+    "Design",
+    "Review"
+   ],
+   "why": {
+    "en": "Format Painter is in the Clipboard group of the Home tab.",
+    "bn": "Format Painter থাকে Home tab-এর Clipboard group-এ।"
+   }
+  },
+  {
+   "k": "word-043",
+   "c": "styles group tab",
+   "d": 1,
+   "q": {
+    "en": "Heading 1 and Normal are shown in a gallery on which tab?",
+    "bn": "Heading 1, Normal ইত্যাদি style-এর gallery কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Home",
+    "Design",
+    "Layout",
+    "References"
+   ],
+   "why": {
+    "en": "The Styles gallery is on the Home tab. Design holds themes and style sets for the whole document.",
+    "bn": "Styles gallery থাকে Home tab-এ। Design tab-এ থাকে পুরো document-এর theme ও style set।"
+   }
+  },
+  {
+   "k": "word-044",
+   "c": "bullets group",
+   "d": 2,
+   "q": {
+    "en": "In which group of the Home tab is the Bullets button?",
+    "bn": "Home tab-এর কোন group-এ Bullets button থাকে?"
+   },
+   "o": [
+    "Paragraph",
+    "Font",
+    "Styles",
+    "Editing"
+   ],
+   "why": {
+    "en": "Bullets and numbering act on paragraphs, so they are in the Paragraph group.",
+    "bn": "Bullets ও numbering paragraph-এর উপর কাজ করে, তাই এগুলো Paragraph group-এ থাকে।"
+   }
+  },
+  {
+   "k": "word-045",
+   "c": "highlighter group",
+   "d": 3,
+   "q": {
+    "en": "The Text Highlight Color button belongs to which group on the Home tab?",
+    "bn": "Text Highlight Color button Home tab-এর কোন group-এ পড়ে?"
+   },
+   "o": [
+    "Font",
+    "Paragraph",
+    "Styles",
+    "Clipboard"
+   ],
+   "why": {
+    "en": "Highlight colour is in the Font group. The Shading paint bucket is the one in the Paragraph group.",
+    "bn": "Highlight color থাকে Font group-এ। Paragraph group-এ থাকে Shading-এর বালতি চিহ্ন।"
+   }
+  },
+  {
+   "k": "word-046",
+   "c": "table insert tab",
+   "d": 1,
+   "q": {
+    "en": "Which tab do you open to put a new table in a document?",
+    "bn": "document-এ নতুন table বসাতে কোন tab খুলবে?"
+   },
+   "o": [
+    "Insert",
+    "Layout",
+    "Design",
+    "View"
+   ],
+   "why": {
+    "en": "Use Insert > Table. The table Layout tab appears only after a table exists and is selected.",
+    "bn": "Insert > Table ব্যবহার করো। table-এর Layout tab আসে table তৈরি হওয়ার পরে।"
+   }
+  },
+  {
+   "k": "word-047",
+   "c": "smartart group",
+   "d": 3,
+   "q": {
+    "en": "In which group of the Insert tab is SmartArt found?",
+    "bn": "Insert tab-এর কোন group-এ SmartArt থাকে?"
+   },
+   "o": [
+    "Illustrations",
+    "Text",
+    "Symbols",
+    "Media"
+   ],
+   "why": {
+    "en": "SmartArt is in Illustrations with Pictures, Shapes and Chart. The Text group has WordArt, not SmartArt.",
+    "bn": "SmartArt থাকে Illustrations group-এ, Pictures, Shapes ও Chart-এর সঙ্গে। Text group-এ থাকে WordArt।"
+   }
+  },
+  {
+   "k": "word-048",
+   "c": "wordart group",
+   "d": 3,
+   "q": {
+    "en": "WordArt is placed in which group of the Insert tab?",
+    "bn": "WordArt Insert tab-এর কোন group-এ রাখা আছে?"
+   },
+   "o": [
+    "Text",
+    "Illustrations",
+    "Symbols",
+    "Links"
+   ],
+   "why": {
+    "en": "WordArt sits in the Text group with Text Box and Drop Cap.",
+    "bn": "WordArt থাকে Text group-এ, Text Box ও Drop Cap-এর সঙ্গে।"
+   }
+  },
+  {
+   "k": "word-049",
+   "c": "equation group",
+   "d": 2,
+   "q": {
+    "en": "Where on the Insert tab is the Equation button for writing a maths formula?",
+    "bn": "অঙ্কের সূত্র লেখার Equation button Insert tab-এর কোথায় থাকে?"
+   },
+   "o": [
+    "Symbols group",
+    "Text group",
+    "Tables group",
+    "Links group"
+   ],
+   "why": {
+    "en": "Equation and Symbol are together in the Symbols group.",
+    "bn": "Equation ও Symbol একসঙ্গে Symbols group-এ থাকে।"
+   }
+  },
+  {
+   "k": "word-050",
+   "c": "bookmark group",
+   "d": 3,
+   "q": {
+    "en": "The Bookmark command is in which group of the Insert tab?",
+    "bn": "Bookmark command Insert tab-এর কোন group-এ থাকে?"
+   },
+   "o": [
+    "Links",
+    "Pages",
+    "Comments",
+    "Text"
+   ],
+   "why": {
+    "en": "Bookmark is in the Links group together with Link and Cross-reference.",
+    "bn": "Bookmark থাকে Links group-এ, Link ও Cross-reference-এর সঙ্গে।"
+   }
+  },
+  {
+   "k": "word-051",
+   "c": "cover page group",
+   "d": 2,
+   "q": {
+    "en": "Which group of the Insert tab has Cover Page and Blank Page?",
+    "bn": "Insert tab-এর কোন group-এ Cover Page ও Blank Page আছে?"
+   },
+   "o": [
+    "Pages",
+    "Text",
+    "Header & Footer",
+    "Illustrations"
+   ],
+   "why": {
+    "en": "Cover Page, Blank Page and Page Break are in the Pages group.",
+    "bn": "Cover Page, Blank Page ও Page Break থাকে Pages group-এ।"
+   }
+  },
+  {
+   "k": "word-052",
+   "c": "watermark tab",
+   "d": 2,
+   "q": {
+    "en": "In Word 2021, on which tab is the Watermark button?",
+    "bn": "Word 2021-এ Watermark button কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Design",
+    "Insert",
+    "Layout",
+    "Review"
+   ],
+   "why": {
+    "en": "Watermark is in the Page Background group of the Design tab, not on Insert.",
+    "bn": "Watermark থাকে Design tab-এর Page Background group-এ, Insert-এ নয়।"
+   }
+  },
+  {
+   "k": "word-053",
+   "c": "page borders group",
+   "d": 3,
+   "q": {
+    "en": "Page Color and Page Borders are in which group of the Design tab?",
+    "bn": "Design tab-এর কোন group-এ Page Color ও Page Borders থাকে?"
+   },
+   "o": [
+    "Page Background",
+    "Page Setup",
+    "Document Formatting",
+    "Arrange"
+   ],
+   "why": {
+    "en": "They decorate the whole page, so they are in the Page Background group.",
+    "bn": "এগুলো পুরো page সাজায়, তাই এগুলো Page Background group-এ থাকে।"
+   }
+  },
+  {
+   "k": "word-054",
+   "c": "themes tab",
+   "d": 2,
+   "q": {
+    "en": "Which tab lets you change the Theme of the whole document?",
+    "bn": "পুরো document-এর Theme বদলাতে কোন tab-এ যাবে?"
+   },
+   "o": [
+    "Design",
+    "Home",
+    "View",
+    "Layout"
+   ],
+   "why": {
+    "en": "Themes are on the Design tab. A theme changes colours, fonts and effects together.",
+    "bn": "Themes থাকে Design tab-এ। একটি theme রং, font ও effect একসঙ্গে বদলায়।"
+   }
+  },
+  {
+   "k": "word-055",
+   "c": "margins tab",
+   "d": 1,
+   "q": {
+    "en": "On which tab do you find the Margins button?",
+    "bn": "Margins button কোন tab-এ পাবে?"
+   },
+   "o": [
+    "Layout",
+    "Insert",
+    "Home",
+    "Review"
+   ],
+   "why": {
+    "en": "Margins is in the Page Setup group of the Layout tab.",
+    "bn": "Margins থাকে Layout tab-এর Page Setup group-এ।"
+   }
+  },
+  {
+   "k": "word-056",
+   "c": "wrap text tab group",
+   "d": 4,
+   "q": {
+    "en": "Besides the Picture Format tab, which Layout tab group offers Wrap Text for a selected picture?",
+    "bn": "Picture Format tab ছাড়া, বাছাই করা ছবির Wrap Text পাওয়া যায় Layout tab-এর কোন group-এ?"
+   },
+   "o": [
+    "Arrange",
+    "Page Setup",
+    "Paragraph",
+    "Page Background"
+   ],
+   "why": {
+    "en": "Wrap Text, Position and Bring Forward are in the Arrange group.",
+    "bn": "Wrap Text, Position ও Bring Forward থাকে Arrange group-এ।"
+   }
+  },
+  {
+   "k": "word-057",
+   "c": "citations tab",
+   "d": 2,
+   "q": {
+    "en": "Which tab is used to add citations and a bibliography?",
+    "bn": "citation ও bibliography যোগ করতে কোন tab ব্যবহার হয়?"
+   },
+   "o": [
+    "References",
+    "Mailings",
+    "Insert",
+    "Review"
+   ],
+   "why": {
+    "en": "The References tab has the Citations & Bibliography group.",
+    "bn": "References tab-এ আছে Citations & Bibliography group।"
+   }
+  },
+  {
+   "k": "word-058",
+   "c": "table of figures group",
+   "d": 4,
+   "q": {
+    "en": "In which group of the References tab is Insert Table of Figures?",
+    "bn": "References tab-এর কোন group-এ Insert Table of Figures থাকে?"
+   },
+   "o": [
+    "Captions",
+    "Table of Contents",
+    "Index",
+    "Footnotes"
+   ],
+   "why": {
+    "en": "A table of figures is built from captions, so the button is in the Captions group.",
+    "bn": "table of figures তৈরি হয় caption থেকে, তাই button-টি Captions group-এ থাকে।"
+   }
+  },
+  {
+   "k": "word-059",
+   "c": "envelopes tab",
+   "d": 2,
+   "q": {
+    "en": "Which tab holds the Envelopes and Labels commands?",
+    "bn": "Envelopes ও Labels command কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Mailings",
+    "Insert",
+    "Layout",
+    "References"
+   ],
+   "why": {
+    "en": "Both are in the Create group of the Mailings tab.",
+    "bn": "দুটিই Mailings tab-এর Create group-এ থাকে।"
+   }
+  },
+  {
+   "k": "word-060",
+   "c": "thesaurus tab",
+   "d": 2,
+   "q": {
+    "en": "You want a word with a similar meaning. On which tab is the Thesaurus button?",
+    "bn": "একই অর্থের অন্য শব্দ চাও। Thesaurus button কোন tab-এ আছে?"
+   },
+   "o": [
+    "Review",
+    "References",
+    "View",
+    "Home"
+   ],
+   "why": {
+    "en": "Thesaurus is in the Proofing group of the Review tab.",
+    "bn": "Thesaurus থাকে Review tab-এর Proofing group-এ।"
+   }
+  },
+  {
+   "k": "word-061",
+   "c": "accept changes group",
+   "d": 3,
+   "q": {
+    "en": "On the Review tab, the Accept and Reject buttons are in which group?",
+    "bn": "Review tab-এর কোন group-এ Accept ও Reject button থাকে?"
+   },
+   "o": [
+    "Changes",
+    "Tracking",
+    "Comments",
+    "Protect"
+   ],
+   "why": {
+    "en": "Accept and Reject are in Changes. Tracking is the group that turns Track Changes on.",
+    "bn": "Accept ও Reject থাকে Changes group-এ। Track Changes চালু হয় Tracking group থেকে।"
+   }
+  },
+  {
+   "k": "word-062",
+   "c": "compare documents tab",
+   "d": 3,
+   "q": {
+    "en": "Which tab has the Compare command for finding differences between two versions of a document?",
+    "bn": "document-এর দুটি version-এর তফাত বের করার Compare command কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Review",
+    "View",
+    "References",
+    "Design"
+   ],
+   "why": {
+    "en": "Compare is on the Review tab. View Side by Side on the View tab only places windows next to each other.",
+    "bn": "Compare থাকে Review tab-এ। View tab-এর View Side by Side শুধু দুটি window পাশাপাশি রাখে।"
+   }
+  },
+  {
+   "k": "word-063",
+   "c": "translate tab",
+   "d": 2,
+   "q": {
+    "en": "From which tab can you translate selected text in Word 2021?",
+    "bn": "Word 2021-এ বাছাই করা লেখা translate করা যায় কোন tab থেকে?"
+   },
+   "o": [
+    "Review",
+    "Home",
+    "Insert",
+    "References"
+   ],
+   "why": {
+    "en": "Translate is in the Language group of the Review tab.",
+    "bn": "Translate থাকে Review tab-এর Language group-এ।"
+   }
+  },
+  {
+   "k": "word-064",
+   "c": "navigation pane checkbox",
+   "d": 3,
+   "q": {
+    "en": "The Navigation Pane check box is on which tab?",
+    "bn": "Navigation Pane-এর check box কোন tab-এ থাকে?"
+   },
+   "o": [
+    "View",
+    "Review",
+    "References",
+    "Layout"
+   ],
+   "why": {
+    "en": "It is in the Show group of the View tab, with Ruler and Gridlines.",
+    "bn": "এটি View tab-এর Show group-এ থাকে, Ruler ও Gridlines-এর সঙ্গে।"
+   }
+  },
+  {
+   "k": "word-065",
+   "c": "macros tab",
+   "d": 3,
+   "q": {
+    "en": "Without enabling the Developer tab, on which standard tab can you find the Macros button?",
+    "bn": "Developer tab চালু না করে কোন সাধারণ tab-এ Macros button পাওয়া যায়?"
+   },
+   "o": [
+    "View",
+    "Review",
+    "Insert",
+    "Home"
+   ],
+   "why": {
+    "en": "The Macros button is at the right end of the View tab.",
+    "bn": "Macros button View tab-এর ডান প্রান্তে থাকে।"
+   }
+  },
+  {
+   "k": "word-066",
+   "c": "split window group",
+   "d": 3,
+   "q": {
+    "en": "In which group of the View tab is the Split command?",
+    "bn": "View tab-এর কোন group-এ Split command থাকে?"
+   },
+   "o": [
+    "Window",
+    "Views",
+    "Show",
+    "Zoom"
+   ],
+   "why": {
+    "en": "Split is in the Window group. It shows two parts of the same document at once.",
+    "bn": "Split থাকে Window group-এ। এতে একই document-এর দুটি অংশ একসঙ্গে দেখা যায়।"
+   }
+  },
+  {
+   "k": "word-067",
+   "c": "repeat header location",
+   "d": 4,
+   "q": {
+    "en": "After selecting a table's first row, where is Repeat Header Rows?",
+    "bn": "table-এর প্রথম row বাছাই করার পরে Repeat Header Rows কোথায় পাওয়া যায়?"
+   },
+   "o": [
+    "Table Layout tab, Data group",
+    "Table Design tab, Borders group",
+    "Insert tab, Tables group",
+    "Home tab, Paragraph group"
+   ],
+   "obn": [
+    "Table Layout tab-এর Data group",
+    "Table Design tab-এর Borders group",
+    "Insert tab-এর Tables group",
+    "Home tab-এর Paragraph group"
+   ],
+   "why": {
+    "en": "It is on the table Layout tab in the Data group, with Sort and Formula.",
+    "bn": "এটি table-এর Layout tab-এর Data group-এ থাকে, Sort ও Formula-র সঙ্গে।"
+   }
+  },
+  {
+   "k": "word-068",
+   "c": "quick access toolbar",
+   "d": 2,
+   "q": {
+    "en": "What is the small customisable row of buttons, with commands like Save and Undo, called?",
+    "bn": "Save, Undo-র মতো command থাকা ছোট, নিজের মতো সাজানো যায় এমন button-এর সারিকে কী বলে?"
+   },
+   "o": [
+    "Quick Access Toolbar",
+    "Status bar",
+    "Title ruler",
+    "Navigation pane"
+   ],
+   "why": {
+    "en": "The Quick Access Toolbar keeps your most used commands. The status bar is at the bottom and shows information.",
+    "bn": "Quick Access Toolbar-এ বেশি ব্যবহার করা command রাখা যায়। status bar থাকে নিচে, তথ্য দেখায়।"
+   }
+  },
+  {
+   "k": "word-069",
+   "c": "backstage view tab",
+   "d": 2,
+   "q": {
+    "en": "Which tab opens the Backstage view with Info, Print, Export and Options?",
+    "bn": "Info, Print, Export, Options থাকা Backstage view কোন tab-এ খোলে?"
+   },
+   "o": [
+    "File",
+    "Home",
+    "View",
+    "Review"
+   ],
+   "why": {
+    "en": "The File tab opens Backstage, where you manage the file itself.",
+    "bn": "File tab Backstage খোলে, যেখানে file-টি নিয়ে কাজ করা হয়।"
+   }
+  },
+  {
+   "k": "word-070",
+   "c": "change styles design",
+   "d": 4,
+   "q": {
+    "en": "Which Design tab feature changes the look of all built-in styles in one click?",
+    "bn": "এক click-এ সব built-in style-এর চেহারা বদলায় Design tab-এর কোন জিনিস?"
+   },
+   "o": [
+    "Style Set",
+    "Page Color",
+    "Watermark",
+    "Page Borders"
+   ],
+   "why": {
+    "en": "A style set in Document Formatting restyles headings and body text together.",
+    "bn": "Document Formatting-এর style set heading ও সাধারণ লেখার চেহারা একসঙ্গে বদলায়।"
+   }
+  },
+  {
+   "k": "word-071",
+   "c": "line numbers command",
+   "d": 4,
+   "q": {
+    "en": "To print a number beside every line of a legal draft, which command do you use?",
+    "bn": "খসড়া দলিলের প্রতিটি লাইনের পাশে নম্বর বসাতে কোন command ব্যবহার করবে?"
+   },
+   "o": [
+    "Layout > Line Numbers",
+    "Insert > Page Number",
+    "Home > Numbering",
+    "References > Insert Caption"
+   ],
+   "why": {
+    "en": "Line Numbers numbers the lines of the page. Home > Numbering only numbers paragraphs.",
+    "bn": "Line Numbers page-এর লাইনগুলোতে নম্বর দেয়। Home > Numbering শুধু paragraph-এ নম্বর দেয়।"
+   }
+  },
+  {
+   "k": "word-072",
+   "c": "default file extension",
+   "d": 1,
+   "q": {
+    "en": "What is the normal file extension of a document saved in Word 2021?",
+    "bn": "Word 2021-এ save করা সাধারণ document-এর file extension কী?"
+   },
+   "o": [
+    ".docx",
+    ".dotx",
+    ".xlsx",
+    ".pptx"
+   ],
+   "why": {
+    "en": ".docx is a Word document. .dotx is a Word template.",
+    "bn": ".docx হল Word document। .dotx হল Word template।"
+   }
+  },
+  {
+   "k": "word-073",
+   "c": "template extension",
+   "d": 2,
+   "q": {
+    "en": "You save a letter layout as a Word template without macros. Which extension does it get?",
+    "bn": "চিঠির একটি layout macro ছাড়া Word template হিসেবে save করলে কোন extension হবে?"
+   },
+   "o": [
+    ".dotx",
+    ".docx",
+    ".dotm",
+    ".rtf"
+   ],
+   "why": {
+    "en": ".dotx is a template without macros. .dotm is the template type that can keep macros.",
+    "bn": ".dotx হল macro ছাড়া template। .dotm template-এ macro রাখা যায়।"
+   }
+  },
+  {
+   "k": "word-074",
+   "c": "macro enabled document",
+   "d": 3,
+   "q": {
+    "en": "A document contains VBA macros. In which format must it be saved to keep them?",
+    "bn": "একটি document-এ VBA macro আছে। macro রেখে দিতে কোন format-এ save করতে হবে?"
+   },
+   "o": [
+    ".docm",
+    ".docx",
+    ".dotx",
+    ".txt"
+   ],
+   "why": {
+    "en": "The m in .docm means macro-enabled. A .docx file cannot store macros.",
+    "bn": ".docm-এর m মানে macro-enabled। .docx file-এ macro রাখা যায় না।"
+   }
+  },
+  {
+   "k": "word-075",
+   "c": "pdf export purpose",
+   "d": 2,
+   "q": {
+    "en": "Which format keeps the layout of a Word document the same on other computers and is not meant for easy editing?",
+    "bn": "অন্য computer-এও layout একই রাখে এবং সহজে edit করার জন্য নয়, এমন format কোনটি?"
+   },
+   "o": [
+    "PDF",
+    "DOCX",
+    "TXT",
+    "DOTX"
+   ],
+   "why": {
+    "en": "PDF preserves the look of the page. DOCX is meant for editing.",
+    "bn": "PDF page-এর চেহারা একই রাখে। DOCX হল edit করার জন্য।"
+   }
+  },
+  {
+   "k": "word-076",
+   "c": "plain text format loss",
+   "d": 2,
+   "q": {
+    "en": "What happens to bold text and pictures if a document is saved as Plain Text (.txt)?",
+    "bn": "document-কে Plain Text (.txt) হিসেবে save করলে bold লেখা ও ছবির কী হয়?"
+   },
+   "o": [
+    "They are lost",
+    "They are kept as they are",
+    "They move to the last page",
+    "They become hyperlinks"
+   ],
+   "obn": [
+    "সেগুলো হারিয়ে যায়",
+    "যেমন আছে তেমনই থাকে",
+    "শেষ page-এ চলে যায়",
+    "hyperlink হয়ে যায়"
+   ],
+   "why": {
+    "en": "A .txt file stores only characters, with no formatting and no pictures.",
+    "bn": ".txt file-এ শুধু অক্ষর থাকে, কোনো formatting বা ছবি থাকে না।"
+   }
+  },
+  {
+   "k": "word-077",
+   "c": "rich text format extension",
+   "d": 3,
+   "q": {
+    "en": "Which extension stands for Rich Text Format?",
+    "bn": "Rich Text Format-এর extension কোনটি?"
+   },
+   "o": [
+    ".rtf",
+    ".txt",
+    ".odt",
+    ".xps"
+   ],
+   "why": {
+    "en": ".rtf keeps basic formatting and opens in many programs. .txt keeps no formatting.",
+    "bn": ".rtf সাধারণ formatting রাখে এবং অনেক program-এ খোলে। .txt কোনো formatting রাখে না।"
+   }
+  },
+  {
+   "k": "word-078",
+   "c": "opendocument extension",
+   "d": 4,
+   "q": {
+    "en": "Word can save in OpenDocument Text format. What is its extension?",
+    "bn": "Word OpenDocument Text format-এ save করতে পারে। তার extension কী?"
+   },
+   "o": [
+    ".odt",
+    ".ods",
+    ".odp",
+    ".opt"
+   ],
+   "why": {
+    "en": ".odt is the OpenDocument text file. .ods is for spreadsheets and .odp for presentations.",
+    "bn": ".odt হল OpenDocument-এর text file। .ods spreadsheet-এর আর .odp presentation-এর জন্য।"
+   }
+  },
+  {
+   "k": "word-079",
+   "c": "word 97-2003 format",
+   "d": 3,
+   "q": {
+    "en": "Which extension did Word 97-2003 documents use?",
+    "bn": "Word 97-2003-এর document-এ কোন extension ব্যবহার হত?"
+   },
+   "o": [
+    ".doc",
+    ".docx",
+    ".wps",
+    ".dot"
+   ],
+   "why": {
+    "en": ".doc is the old binary document format. .dot was the old template format.",
+    "bn": ".doc হল পুরোনো document format। .dot ছিল পুরোনো template format।"
+   }
+  },
+  {
+   "k": "word-080",
+   "c": "new from template behaviour",
+   "d": 3,
+   "q": {
+    "en": "You double-click a Word template (.dotx) file in File Explorer. What opens?",
+    "bn": "File Explorer-এ একটি Word template (.dotx) file-এ double-click করলে কী খোলে?"
+   },
+   "o": [
+    "A new document based on the template",
+    "The template file itself for editing",
+    "A blank document without any of its formatting",
+    "A read-only PDF copy"
+   ],
+   "obn": [
+    "template অনুযায়ী একটি নতুন document",
+    "edit করার জন্য template file-টি নিজেই",
+    "কোনো formatting ছাড়া ফাঁকা document",
+    "শুধু পড়ার জন্য একটি PDF copy"
+   ],
+   "why": {
+    "en": "Double-clicking makes a new copy, so the template stays unchanged. Use File > Open to edit the template itself.",
+    "bn": "double-click করলে নতুন একটি copy তৈরি হয়, তাই template বদলায় না। template edit করতে File > Open ব্যবহার করো।"
+   }
+  },
+  {
+   "k": "word-081",
+   "c": "save shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut saves the document you are working on?",
+    "bn": "যে document-এ কাজ করছ সেটি save করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + S",
+    "Ctrl + P",
+    "Ctrl + A",
+    "Ctrl + V"
+   ],
+   "why": {
+    "en": "Ctrl + S saves. The first time, Word asks for a name and place.",
+    "bn": "Ctrl + S save করে। প্রথমবার Word নাম ও জায়গা জানতে চায়।"
+   }
+  },
+  {
+   "k": "word-082",
+   "c": "print shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut opens the Print screen in Word?",
+    "bn": "Word-এ Print screen খোলার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + P",
+    "Ctrl + R",
+    "Ctrl + E",
+    "Ctrl + T"
+   ],
+   "why": {
+    "en": "Ctrl + P opens printing options. Ctrl + R aligns text to the right.",
+    "bn": "Ctrl + P print-এর option খোলে। Ctrl + R লেখা ডান দিকে সাজায়।"
+   }
+  },
+  {
+   "k": "word-083",
+   "c": "format painter multiple use",
+   "d": 3,
+   "q": {
+    "en": "How can you apply copied formatting to several places with Format Painter?",
+    "bn": "Format Painter দিয়ে একই formatting কয়েক জায়গায় দিতে কী করবে?"
+   },
+   "o": [
+    "Double-click the Format Painter button",
+    "Click the button once",
+    "Right-click the button",
+    "Press the button while holding Shift"
+   ],
+   "obn": [
+    "Format Painter button-এ double-click",
+    "button-এ একবার click",
+    "button-এ right-click",
+    "Shift ধরে button চাপা"
+   ],
+   "why": {
+    "en": "A double-click keeps it on until you press Esc. A single click works only once.",
+    "bn": "double-click করলে Esc না চাপা পর্যন্ত চালু থাকে। একবার click করলে একবারই কাজ করে।"
+   }
+  },
+  {
+   "k": "word-084",
+   "c": "format painter purpose",
+   "d": 1,
+   "q": {
+    "en": "What does Format Painter copy?",
+    "bn": "Format Painter কী copy করে?"
+   },
+   "o": [
+    "Formatting of text",
+    "The text itself",
+    "A whole page",
+    "A file name"
+   ],
+   "obn": [
+    "লেখার formatting",
+    "লেখাটি নিজে",
+    "একটি পুরো page",
+    "file-এর নাম"
+   ],
+   "why": {
+    "en": "It copies the look, such as font, size and colour, and not the words.",
+    "bn": "এটি font, size, রং-এর মতো চেহারা copy করে, শব্দ নয়।"
+   }
+  },
+  {
+   "k": "word-085",
+   "c": "default font word 2021",
+   "d": 2,
+   "q": {
+    "en": "What is the default body font of a new blank document in Word 2021?",
+    "bn": "Word 2021-এর নতুন ফাঁকা document-এ default body font কোনটি?"
+   },
+   "o": [
+    "Calibri",
+    "Times New Roman",
+    "Arial",
+    "Cambria"
+   ],
+   "why": {
+    "en": "Word 2021 uses Calibri by default. Times New Roman was the default in Word 2003 and earlier.",
+    "bn": "Word 2021-এ default হল Calibri। Times New Roman ছিল Word 2003 ও তার আগে।"
+   }
+  },
+  {
+   "k": "word-086",
+   "c": "strikethrough effect",
+   "d": 2,
+   "q": {
+    "en": "Which effect draws a line through the middle of the text?",
+    "bn": "কোন effect লেখার মাঝ বরাবর দাগ টানে?"
+   },
+   "o": [
+    "Strikethrough",
+    "Underline",
+    "Superscript",
+    "Shadow"
+   ],
+   "why": {
+    "en": "Strikethrough crosses out text. Underline draws the line below it.",
+    "bn": "Strikethrough লেখা কেটে দেখায়। Underline দাগ দেয় নিচে।"
+   }
+  },
+  {
+   "k": "word-087",
+   "c": "first line indent",
+   "d": 3,
+   "q": {
+    "en": "Which type of indent moves only the first line of a paragraph inwards?",
+    "bn": "কোন ধরনের indent paragraph-এর শুধু প্রথম লাইনটিকে ভেতরে সরায়?"
+   },
+   "o": [
+    "First line indent",
+    "Hanging indent",
+    "Left indent",
+    "Right indent"
+   ],
+   "why": {
+    "en": "A first line indent moves line one only. A hanging indent moves all lines except the first.",
+    "bn": "First line indent শুধু প্রথম লাইন সরায়। Hanging indent প্রথম লাইন বাদে বাকিগুলো সরায়।"
+   }
+  },
+  {
+   "k": "word-088",
+   "c": "ruler hanging marker",
+   "d": 5,
+   "q": {
+    "en": "On the horizontal ruler, what does dragging the bottom triangle (not the square under it) change?",
+    "bn": "horizontal ruler-এর নিচের ত্রিভুজটি (তার তলার চৌকো নয়) টানলে কী বদলায়?"
+   },
+   "o": [
+    "Hanging indent",
+    "First line indent",
+    "Right margin of the page",
+    "Tab stop type"
+   ],
+   "obn": [
+    "Hanging indent",
+    "First line indent",
+    "page-এর ডান margin",
+    "tab stop-এর ধরন"
+   ],
+   "why": {
+    "en": "The bottom triangle sets the hanging indent. The top triangle is the first line indent.",
+    "bn": "নিচের ত্রিভুজ hanging indent ঠিক করে। উপরের ত্রিভুজ first line indent-এর।"
+   }
+  },
+  {
+   "k": "word-089",
+   "c": "decimal tab",
+   "d": 3,
+   "q": {
+    "en": "Amounts like 12.5 and 1450.75 must line up at the decimal point. Which tab stop will you use?",
+    "bn": "12.5, 1450.75-এর মতো অঙ্কগুলো দশমিক বিন্দুতে এক লাইনে রাখতে কোন tab stop ব্যবহার করবে?"
+   },
+   "o": [
+    "Decimal tab",
+    "Center tab",
+    "Right tab",
+    "Bar tab"
+   ],
+   "why": {
+    "en": "A decimal tab lines up the points. A right tab lines up the last character, so points can shift.",
+    "bn": "Decimal tab বিন্দুগুলো এক লাইনে রাখে। Right tab শেষ অক্ষর মেলায়, তাই বিন্দু সরে যেতে পারে।"
+   }
+  },
+  {
+   "k": "word-090",
+   "c": "bar tab",
+   "d": 4,
+   "q": {
+    "en": "Which tab stop only draws a vertical line at its position and does not move text?",
+    "bn": "কোন tab stop লেখা না সরিয়ে শুধু নিজের জায়গায় একটি খাড়া দাগ টানে?"
+   },
+   "o": [
+    "Bar tab",
+    "Decimal tab",
+    "Left tab",
+    "Center tab"
+   ],
+   "why": {
+    "en": "A bar tab just puts a vertical line. The other tab types control where text sits.",
+    "bn": "Bar tab শুধু খাড়া দাগ দেয়। অন্য tab-গুলো লেখা কোথায় বসবে তা ঠিক করে।"
+   }
+  },
+  {
+   "k": "word-091",
+   "c": "paragraph spacing before after",
+   "d": 3,
+   "q": {
+    "en": "Which setting adds extra gap between paragraphs without pressing Enter twice?",
+    "bn": "দুবার Enter না চেপে paragraph-এর মাঝে বাড়তি ফাঁক দেওয়ার setting কোনটি?"
+   },
+   "o": [
+    "Spacing Before and After",
+    "Character Spacing",
+    "First line indent",
+    "Text Direction"
+   ],
+   "why": {
+    "en": "Before and After add space around a paragraph. Character Spacing changes the gap between letters.",
+    "bn": "Before ও After paragraph-এর আগে-পরে ফাঁক দেয়। Character Spacing অক্ষরের মাঝের ফাঁক বদলায়।"
+   }
+  },
+  {
+   "k": "word-092",
+   "c": "exactly line spacing",
+   "d": 4,
+   "q": {
+    "en": "Which Line spacing option fixes the line height at a value in points that does not grow for larger letters?",
+    "bn": "কোন Line spacing option লাইনের উচ্চতা point-এ বেঁধে দেয়, বড় অক্ষর থাকলেও বাড়ে না?"
+   },
+   "o": [
+    "Exactly",
+    "At least",
+    "Multiple",
+    "Single"
+   ],
+   "why": {
+    "en": "Exactly keeps the height fixed. At least can grow to fit larger text.",
+    "bn": "Exactly উচ্চতা স্থির রাখে। At least বড় লেখার জন্য বাড়তে পারে।"
+   }
+  },
+  {
+   "k": "word-093",
+   "c": "character spacing location",
+   "d": 4,
+   "q": {
+    "en": "Where do you increase the space between letters (Expanded)?",
+    "bn": "অক্ষরের মাঝের ফাঁক বাড়ানোর (Expanded) setting কোথায়?"
+   },
+   "o": [
+    "Font dialog box, Advanced tab",
+    "Paragraph dialog box, Indents and Spacing tab",
+    "Page Setup dialog box, Margins tab",
+    "Font dialog box, Font tab"
+   ],
+   "obn": [
+    "Font dialog box-এর Advanced tab",
+    "Paragraph dialog box-এর Indents and Spacing tab",
+    "Page Setup dialog box-এর Margins tab",
+    "Font dialog box-এর Font tab"
+   ],
+   "why": {
+    "en": "Character spacing is in the Advanced tab of the Font box. The Paragraph box spaces lines, not letters.",
+    "bn": "Character spacing থাকে Font box-এর Advanced tab-এ। Paragraph box লাইনের ফাঁক ঠিক করে, অক্ষরের নয়।"
+   }
+  },
+  {
+   "k": "word-094",
+   "c": "modify style effect",
+   "d": 3,
+   "q": {
+    "en": "You modify the Heading 1 style from blue to red. What happens?",
+    "bn": "Heading 1 style-এর রং নীল থেকে লাল করে modify করলে কী হবে?"
+   },
+   "o": [
+    "All text using Heading 1 turns red",
+    "Only the first heading turns red",
+    "All text in the document turns red",
+    "Nothing changes until a new file is made"
+   ],
+   "obn": [
+    "Heading 1 দেওয়া সব লেখা লাল হবে",
+    "শুধু প্রথম heading লাল হবে",
+    "document-এর সব লেখা লাল হবে",
+    "নতুন file না বানালে কিছু বদলাবে না"
+   ],
+   "why": {
+    "en": "A style change updates every place where that style is used.",
+    "bn": "style বদলালে যেখানে যেখানে সেই style আছে সবই বদলে যায়।"
+   }
+  },
+  {
+   "k": "word-095",
+   "c": "drop cap meaning",
+   "d": 2,
+   "q": {
+    "en": "What is a drop cap?",
+    "bn": "drop cap কী?"
+   },
+   "o": [
+    "A large first letter of a paragraph that spans several lines",
+    "A capital letter written below the line",
+    "A heading written in all capital letters",
+    "A lower space left at the bottom of a page"
+   ],
+   "obn": [
+    "paragraph-এর প্রথম বড় অক্ষর, যা কয়েক লাইন জুড়ে থাকে",
+    "লাইনের নিচে লেখা capital অক্ষর",
+    "সব capital অক্ষরে লেখা heading",
+    "page-এর নিচে রাখা ফাঁকা জায়গা"
+   ],
+   "why": {
+    "en": "A drop cap is the big opening letter often seen in magazines.",
+    "bn": "drop cap হল শুরুর বড় অক্ষর, যা পত্রিকায় প্রায়ই দেখা যায়।"
+   }
+  },
+  {
+   "k": "word-096",
+   "c": "drop cap default lines",
+   "d": 4,
+   "q": {
+    "en": "In Drop Cap Options, how many lines does the letter drop by default?",
+    "bn": "Drop Cap Options-এ অক্ষরটি default হিসেবে কয়টি লাইন জুড়ে নামে?"
+   },
+   "o": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "why": {
+    "en": "The default for Lines to drop is 3, and you can change it.",
+    "bn": "Lines to drop-এর default মান 3, চাইলে বদলানো যায়।"
+   }
+  },
+  {
+   "k": "word-097",
+   "c": "max zoom",
+   "d": 3,
+   "q": {
+    "en": "What is the maximum zoom level in Word 2021?",
+    "bn": "Word 2021-এ সর্বোচ্চ কত zoom করা যায়?"
+   },
+   "o": [
+    "500%",
+    "400%",
+    "200%",
+    "1000%"
+   ],
+   "why": {
+    "en": "Word can zoom from 10% up to 500%. 400% is the limit in Excel and PowerPoint, not Word.",
+    "bn": "Word-এ 10% থেকে 500% পর্যন্ত zoom করা যায়। 400% হল Excel ও PowerPoint-এর সীমা, Word-এর নয়।"
+   }
+  },
+  {
+   "k": "word-098",
+   "c": "default margins",
+   "d": 2,
+   "q": {
+    "en": "What are the Normal margins of a new document in Word 2021 (US settings)?",
+    "bn": "Word 2021-এ নতুন document-এর Normal margin কত (US setting)?"
+   },
+   "o": [
+    "1 inch on all sides",
+    "0.5 inch on all sides",
+    "2 inch on all sides",
+    "1.5 inch on all sides"
+   ],
+   "obn": [
+    "চারদিকে 1 inch",
+    "চারদিকে 0.5 inch",
+    "চারদিকে 2 inch",
+    "চারদিকে 1.5 inch"
+   ],
+   "why": {
+    "en": "Normal margins are 1 inch (2.54 cm) each. 0.5 inch is the Narrow setting.",
+    "bn": "Normal margin চারদিকে 1 inch (2.54 cm)। 0.5 inch হল Narrow setting।"
+   }
+  },
+  {
+   "k": "word-099",
+   "c": "orientation types",
+   "d": 1,
+   "q": {
+    "en": "Which page orientation makes the page wider than it is tall?",
+    "bn": "কোন page orientation-এ page-এর চওড়া দিকটি উচ্চতার চেয়ে বড় হয়?"
+   },
+   "o": [
+    "Landscape",
+    "Portrait",
+    "Justified",
+    "Centered"
+   ],
+   "why": {
+    "en": "Landscape is the wide way. Portrait is the tall way.",
+    "bn": "Landscape হল আড়াআড়ি। Portrait হল লম্বালম্বি।"
+   }
+  },
+  {
+   "k": "word-100",
+   "c": "gutter margin",
+   "d": 4,
+   "q": {
+    "en": "In Page Setup, what is the gutter margin used for?",
+    "bn": "Page Setup-এর gutter margin কীসের জন্য?"
+   },
+   "o": [
+    "Extra space for binding",
+    "Space for page numbers",
+    "Space between two columns",
+    "Space for footnotes"
+   ],
+   "obn": [
+    "binding-এর জন্য বাড়তি জায়গা",
+    "page number-এর জায়গা",
+    "দুই column-এর মাঝের ফাঁক",
+    "footnote-এর জায়গা"
+   ],
+   "why": {
+    "en": "The gutter adds room on the side or top where pages are bound.",
+    "bn": "gutter বাঁধাইয়ের দিকে বাড়তি জায়গা রাখে।"
+   }
+  },
+  {
+   "k": "word-101",
+   "c": "one landscape page",
+   "d": 4,
+   "q": {
+    "en": "Only one page in the middle of a portrait document must be landscape. What do you need around that page?",
+    "bn": "portrait document-এর মাঝের শুধু একটি page landscape করতে হবে। ওই page-এর আগে-পরে কী লাগবে?"
+   },
+   "o": [
+    "Section breaks",
+    "Column breaks",
+    "Line breaks",
+    "Bookmarks"
+   ],
+   "why": {
+    "en": "Orientation can differ only between sections. Page or line breaks do not make a new section.",
+    "bn": "orientation আলাদা করা যায় শুধু আলাদা section-এ। page break বা line break নতুন section তৈরি করে না।"
+   }
+  },
+  {
+   "k": "word-102",
+   "c": "continuous section break",
+   "d": 3,
+   "q": {
+    "en": "Which section break starts a new section on the same page?",
+    "bn": "কোন section break একই page-এ নতুন section শুরু করে?"
+   },
+   "o": [
+    "Continuous",
+    "Next Page",
+    "Even Page",
+    "Odd Page"
+   ],
+   "why": {
+    "en": "A Continuous break does not move to a new page. The other three do.",
+    "bn": "Continuous break নতুন page-এ যায় না। বাকি তিনটি যায়।"
+   }
+  },
+  {
+   "k": "word-103",
+   "c": "odd page section break",
+   "d": 3,
+   "q": {
+    "en": "Each chapter of a book must begin on a right-hand, odd-numbered page. Which break is suitable?",
+    "bn": "বইয়ের প্রতিটি chapter বিজোড় নম্বরের page থেকে শুরু হবে। কোন break উপযুক্ত?"
+   },
+   "o": [
+    "Odd Page section break",
+    "Even Page section break",
+    "Continuous section break",
+    "Column break"
+   ],
+   "why": {
+    "en": "An Odd Page break starts the next section on the next odd-numbered page.",
+    "bn": "Odd Page break পরের section-কে পরের বিজোড় page থেকে শুরু করে।"
+   }
+  },
+  {
+   "k": "word-104",
+   "c": "different first page",
+   "d": 3,
+   "q": {
+    "en": "The title page should not show the header used on other pages. Which option helps?",
+    "bn": "অন্য page-এর header যেন title page-এ না দেখায়, তার জন্য কোন option?"
+   },
+   "o": [
+    "Different First Page",
+    "Different Odd & Even Pages",
+    "Link to Previous",
+    "Show Document Text"
+   ],
+   "why": {
+    "en": "Different First Page gives page one its own header and footer, which can be left empty.",
+    "bn": "Different First Page প্রথম page-কে আলাদা header ও footer দেয়, যা ফাঁকা রাখা যায়।"
+   }
+  },
+  {
+   "k": "word-105",
+   "c": "page numbers command",
+   "d": 2,
+   "q": {
+    "en": "Which command adds automatic numbers to every page?",
+    "bn": "প্রতিটি page-এ আপনা থেকে নম্বর বসানোর command কোনটি?"
+   },
+   "o": [
+    "Insert > Page Number",
+    "Home > Numbering",
+    "Layout > Line Numbers",
+    "Review > Word Count"
+   ],
+   "why": {
+    "en": "Page Number in the Header & Footer group numbers the pages. Numbering on Home is for lists.",
+    "bn": "Header & Footer group-এর Page Number page-এ নম্বর দেয়। Home-এর Numbering তালিকার জন্য।"
+   }
+  },
+  {
+   "k": "word-106",
+   "c": "header footer editing",
+   "d": 2,
+   "q": {
+    "en": "How can you quickly start editing the header of a page in Print Layout view?",
+    "bn": "Print Layout view-তে page-এর header দ্রুত edit শুরু করবে কীভাবে?"
+   },
+   "o": [
+    "Double-click in the top margin area",
+    "Double-click in the middle of the text",
+    "Triple-click the first paragraph",
+    "Right-click the status bar"
+   ],
+   "obn": [
+    "উপরের margin অংশে double-click",
+    "লেখার মাঝখানে double-click",
+    "প্রথম paragraph-এ triple-click",
+    "status bar-এ right-click"
+   ],
+   "why": {
+    "en": "Double-clicking the top or bottom margin opens the header or footer.",
+    "bn": "উপরের বা নিচের margin-এ double-click করলে header বা footer খোলে।"
+   }
+  },
+  {
+   "k": "word-107",
+   "c": "column line between",
+   "d": 3,
+   "q": {
+    "en": "In the Columns dialog box, which option draws a vertical line separating the columns?",
+    "bn": "Columns dialog box-এর কোন option দুই column-এর মাঝে খাড়া দাগ টানে?"
+   },
+   "o": [
+    "Line between",
+    "Equal column width",
+    "Apply to whole document",
+    "Start new column"
+   ],
+   "why": {
+    "en": "Tick Line between to draw the separator line.",
+    "bn": "Line between-এ টিক দিলে মাঝে দাগ পড়ে।"
+   }
+  },
+  {
+   "k": "word-108",
+   "c": "paper size location",
+   "d": 2,
+   "q": {
+    "en": "To change the paper from Letter to A4, which Layout tab button do you use?",
+    "bn": "কাগজ Letter থেকে A4 করতে Layout tab-এর কোন button?"
+   },
+   "o": [
+    "Size",
+    "Orientation",
+    "Margins",
+    "Columns"
+   ],
+   "why": {
+    "en": "Size chooses the paper size. Orientation only turns the page tall or wide.",
+    "bn": "Size কাগজের মাপ বাছে। Orientation শুধু page লম্বা বা আড়াআড়ি করে।"
+   }
+  },
+  {
+   "k": "word-109",
+   "c": "watermark meaning",
+   "d": 1,
+   "q": {
+    "en": "A faint word like DRAFT printed behind the text of each page is called what?",
+    "bn": "প্রতিটি page-এর লেখার পিছনে হালকা করে DRAFT-এর মতো শব্দ থাকলে তাকে কী বলে?"
+   },
+   "o": [
+    "Watermark",
+    "Footnote",
+    "Caption",
+    "Page border"
+   ],
+   "why": {
+    "en": "A watermark is faded text or a picture behind the page content.",
+    "bn": "watermark হল page-এর লেখার পিছনে হালকা লেখা বা ছবি।"
+   }
+  },
+  {
+   "k": "word-110",
+   "c": "tab key in last cell",
+   "d": 2,
+   "q": {
+    "en": "The cursor is in the last cell of a table. What happens when you press Tab?",
+    "bn": "cursor table-এর শেষ cell-এ আছে। Tab চাপলে কী হয়?"
+   },
+   "o": [
+    "A new row is added",
+    "A new column is added",
+    "The cursor leaves the table",
+    "The table is deleted"
+   ],
+   "obn": [
+    "একটি নতুন row যোগ হয়",
+    "একটি নতুন column যোগ হয়",
+    "cursor table-এর বাইরে যায়",
+    "table মুছে যায়"
+   ],
+   "why": {
+    "en": "Tab in the last cell creates a new row at the bottom.",
+    "bn": "শেষ cell-এ Tab চাপলে নিচে নতুন row তৈরি হয়।"
+   }
+  },
+  {
+   "k": "word-111",
+   "c": "merge cells meaning",
+   "d": 1,
+   "q": {
+    "en": "Which command joins several selected table cells into one?",
+    "bn": "কয়েকটি বাছাই করা table cell জুড়ে একটি করে কোন command?"
+   },
+   "o": [
+    "Merge Cells",
+    "Split Cells",
+    "Split Table",
+    "AutoFit"
+   ],
+   "why": {
+    "en": "Merge Cells joins cells. Split Cells does the reverse.",
+    "bn": "Merge Cells cell জোড়ে। Split Cells উল্টো কাজ করে।"
+   }
+  },
+  {
+   "k": "word-112",
+   "c": "split table command",
+   "d": 3,
+   "q": {
+    "en": "You want one table to become two separate tables at the selected row. Which command will you use?",
+    "bn": "বাছাই করা row থেকে একটি table-কে দুটি আলাদা table করতে কোন command?"
+   },
+   "o": [
+    "Split Table",
+    "Split Cells",
+    "Merge Cells",
+    "Convert to Text"
+   ],
+   "why": {
+    "en": "Split Table breaks the table so the selected row starts the second table. Split Cells only divides cells.",
+    "bn": "Split Table বাছাই করা row থেকে দ্বিতীয় table শুরু করে। Split Cells শুধু cell ভাগ করে।"
+   }
+  },
+  {
+   "k": "word-113",
+   "c": "sort table command",
+   "d": 2,
+   "q": {
+    "en": "How can you arrange the names in a table column in alphabetical order?",
+    "bn": "table-এর একটি column-এর নামগুলো বর্ণানুক্রমে সাজাবে কীভাবে?"
+   },
+   "o": [
+    "Use the Sort command",
+    "Use the Merge Cells command",
+    "Use the AutoFit command",
+    "Use the Text Direction command"
+   ],
+   "obn": [
+    "Sort command ব্যবহার করে",
+    "Merge Cells command ব্যবহার করে",
+    "AutoFit command ব্যবহার করে",
+    "Text Direction command ব্যবহার করে"
+   ],
+   "why": {
+    "en": "Sort on the table Layout tab arranges rows by text, number or date.",
+    "bn": "table-এর Layout tab-এর Sort লেখা, সংখ্যা বা তারিখ অনুযায়ী row সাজায়।"
+   }
+  },
+  {
+   "k": "word-114",
+   "c": "convert table to text",
+   "d": 3,
+   "q": {
+    "en": "Which command removes the grid of a table but keeps its contents as ordinary paragraphs with separators?",
+    "bn": "table-এর ঘর তুলে দিয়ে ভেতরের লেখা separator-সহ সাধারণ paragraph হিসেবে রাখে কোন command?"
+   },
+   "o": [
+    "Convert to Text",
+    "Delete Table",
+    "Split Table",
+    "Merge Cells"
+   ],
+   "why": {
+    "en": "Convert to Text keeps the words. Delete Table removes the words too.",
+    "bn": "Convert to Text লেখা রেখে দেয়। Delete Table লেখাসহ মুছে দেয়।"
+   }
+  },
+  {
+   "k": "word-115",
+   "c": "delete key on table",
+   "d": 4,
+   "q": {
+    "en": "You select a whole table and press only the Delete key. What happens in Word?",
+    "bn": "পুরো table বাছাই করে শুধু Delete key চাপলে Word-এ কী হয়?"
+   },
+   "o": [
+    "Cell contents are erased but the table stays",
+    "The whole table is removed",
+    "Only the borders are removed",
+    "The table turns into text"
+   ],
+   "obn": [
+    "cell-এর লেখা মোছে কিন্তু table থেকে যায়",
+    "পুরো table মুছে যায়",
+    "শুধু border মুছে যায়",
+    "table লেখায় বদলে যায়"
+   ],
+   "why": {
+    "en": "Delete clears the cells only. Backspace removes the selected table itself.",
+    "bn": "Delete শুধু cell খালি করে। Backspace চাপলে বাছাই করা table-ই মুছে যায়।"
+   }
+  },
+  {
+   "k": "word-116",
+   "c": "maximum table columns",
+   "d": 5,
+   "q": {
+    "en": "What is the maximum number of columns a Word table can have?",
+    "bn": "Word-এর একটি table-এ সর্বোচ্চ কয়টি column রাখা যায়?"
+   },
+   "o": [
+    "63",
+    "64",
+    "255",
+    "16384"
+   ],
+   "why": {
+    "en": "Word allows up to 63 columns. 16384 is the column count of an Excel sheet.",
+    "bn": "Word-এ সর্বোচ্চ 63টি column হয়। 16384 হল Excel sheet-এর column সংখ্যা।"
+   }
+  },
+  {
+   "k": "word-117",
+   "c": "autofit window",
+   "d": 3,
+   "q": {
+    "en": "A table is wider than the page margins. Which AutoFit choice fits it between the margins?",
+    "bn": "table margin-এর বাইরে চলে গেছে। কোন AutoFit option দিলে margin-এর মধ্যে চলে আসবে?"
+   },
+   "o": [
+    "AutoFit Window",
+    "AutoFit Contents",
+    "Fixed Column Width",
+    "Distribute Rows"
+   ],
+   "why": {
+    "en": "AutoFit Window sizes the table to the page width. AutoFit Contents sizes columns to their text.",
+    "bn": "AutoFit Window table-কে page-এর চওড়ার সঙ্গে মেলায়। AutoFit Contents column-কে লেখার মাপে করে।"
+   }
+  },
+  {
+   "k": "word-118",
+   "c": "table formula cell address",
+   "d": 4,
+   "q": {
+    "en": "In a Word table, what is the address of the cell in the second column and third row?",
+    "bn": "Word table-এ দ্বিতীয় column ও তৃতীয় row-এর cell-এর address কী?"
+   },
+   "o": [
+    "B3",
+    "C2",
+    "2C",
+    "R2"
+   ],
+   "why": {
+    "en": "Columns are lettered and rows are numbered, as in a spreadsheet, so column 2 row 3 is B3.",
+    "bn": "spreadsheet-এর মতো column-এ অক্ষর আর row-তে সংখ্যা, তাই column 2 row 3 হল B3।"
+   }
+  },
+  {
+   "k": "word-119",
+   "c": "table sum formula",
+   "d": 3,
+   "q": {
+    "en": "Which formula does Word usually suggest to add the numbers in the cells above?",
+    "bn": "উপরের cell-গুলোর সংখ্যা যোগ করতে Word সাধারণত কোন formula দেখায়?"
+   },
+   "o": [
+    "=SUM(ABOVE)",
+    "=SUM(LEFT)",
+    "=ADD(UP)",
+    "=TOTAL(ABOVE)"
+   ],
+   "why": {
+    "en": "=SUM(ABOVE) adds the numbers above. =SUM(LEFT) adds those to the left.",
+    "bn": "=SUM(ABOVE) উপরের সংখ্যা যোগ করে। =SUM(LEFT) বাঁ দিকের সংখ্যা যোগ করে।"
+   }
+  },
+  {
+   "k": "word-120",
+   "c": "hyperlink bookmark target",
+   "d": 4,
+   "q": {
+    "en": "You want a link that jumps to a particular spot inside the same document. What can you create first to mark that spot?",
+    "bn": "একই document-এর একটি নির্দিষ্ট জায়গায় যাওয়ার link বানাতে, সেই জায়গা চিহ্নিত করতে আগে কী তৈরি করতে পারো?"
+   },
+   "o": [
+    "A bookmark",
+    "A watermark",
+    "A comment",
+    "A text box"
+   ],
+   "why": {
+    "en": "A hyperlink can point to a bookmark, which is a named place in the document.",
+    "bn": "hyperlink একটি bookmark-কে নির্দেশ করতে পারে, যা document-এর নাম দেওয়া একটি জায়গা।"
+   }
+  },
+  {
+   "k": "word-121",
+   "c": "footnote placement",
+   "d": 1,
+   "q": {
+    "en": "Where does a footnote's text appear?",
+    "bn": "footnote-এর লেখা কোথায় দেখা যায়?"
+   },
+   "o": [
+    "At the bottom of the same page",
+    "At the end of the document",
+    "At the top of the next page",
+    "In the right margin"
+   ],
+   "obn": [
+    "একই page-এর নিচে",
+    "document-এর শেষে",
+    "পরের page-এর উপরে",
+    "ডান margin-এ"
+   ],
+   "why": {
+    "en": "A footnote is at the foot of its page. An endnote goes to the end of the document.",
+    "bn": "footnote থাকে সেই page-এর নিচে। endnote যায় document-এর শেষে।"
+   }
+  },
+  {
+   "k": "word-122",
+   "c": "endnote shortcut",
+   "d": 5,
+   "q": {
+    "en": "Which shortcut inserts an endnote?",
+    "bn": "endnote বসানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Alt + D",
+    "Ctrl + Alt + F",
+    "Ctrl + Alt + M",
+    "Ctrl + Alt + E"
+   ],
+   "why": {
+    "en": "Ctrl + Alt + D inserts an endnote. Ctrl + Alt + F inserts a footnote.",
+    "bn": "Ctrl + Alt + D endnote বসায়। Ctrl + Alt + F footnote বসায়।"
+   }
+  },
+  {
+   "k": "word-123",
+   "c": "toc source",
+   "d": 3,
+   "q": {
+    "en": "An automatic table of contents is mainly built from which formatting?",
+    "bn": "আপনা থেকে তৈরি table of contents মূলত কোন formatting থেকে বানানো হয়?"
+   },
+   "o": [
+    "Heading styles",
+    "Bold text",
+    "Large font size",
+    "Numbered lists"
+   ],
+   "why": {
+    "en": "Word collects text with Heading styles. Making text bold or big is not enough.",
+    "bn": "Word Heading style দেওয়া লেখা তুলে নেয়। শুধু bold বা বড় করলে হয় না।"
+   }
+  },
+  {
+   "k": "word-124",
+   "c": "update toc",
+   "d": 3,
+   "q": {
+    "en": "New headings were added after the table of contents was made. What should you do?",
+    "bn": "table of contents বানানোর পরে নতুন heading যোগ হয়েছে। কী করবে?"
+   },
+   "o": [
+    "Use Update Table",
+    "Press Ctrl + Z",
+    "Turn on Track Changes",
+    "Change the page orientation"
+   ],
+   "obn": [
+    "Update Table চালাবে",
+    "Ctrl + Z চাপবে",
+    "Track Changes চালু করবে",
+    "page orientation বদলাবে"
+   ],
+   "why": {
+    "en": "The table does not change by itself; Update Table refreshes headings and page numbers.",
+    "bn": "table নিজে থেকে বদলায় না; Update Table চালালে heading ও page number নতুন করে বসে।"
+   }
+  },
+  {
+   "k": "word-125",
+   "c": "caption purpose",
+   "d": 2,
+   "q": {
+    "en": "What is used to add a numbered label such as 'Figure 1' below a picture?",
+    "bn": "ছবির নিচে 'Figure 1'-এর মতো নম্বরওয়ালা label দিতে কী ব্যবহার হয়?"
+   },
+   "o": [
+    "Insert Caption",
+    "Insert Footnote",
+    "Insert Bookmark",
+    "Insert Citation"
+   ],
+   "why": {
+    "en": "A caption labels and numbers figures and tables automatically.",
+    "bn": "caption ছবি ও table-এ আপনা থেকে label ও নম্বর দেয়।"
+   }
+  },
+  {
+   "k": "word-126",
+   "c": "smartart use",
+   "d": 2,
+   "q": {
+    "en": "Which feature is best for quickly drawing an organisation chart from a list of names and posts?",
+    "bn": "নাম ও পদের তালিকা থেকে দ্রুত organisation chart বানাতে কোন সুবিধাটি সবচেয়ে ভালো?"
+   },
+   "o": [
+    "SmartArt",
+    "WordArt",
+    "Drop Cap",
+    "Watermark"
+   ],
+   "why": {
+    "en": "SmartArt has ready layouts such as hierarchy. WordArt only decorates words.",
+    "bn": "SmartArt-এ hierarchy-র মতো তৈরি layout আছে। WordArt শুধু শব্দ সাজায়।"
+   }
+  },
+  {
+   "k": "word-127",
+   "c": "mail merge purpose",
+   "d": 1,
+   "q": {
+    "en": "The same letter must go to 500 people with each person's name and address. Which feature is meant for this?",
+    "bn": "500 জনকে একই চিঠি পাঠাতে হবে, প্রত্যেকের নাম-ঠিকানা আলাদা। এর জন্য কোন সুবিধা?"
+   },
+   "o": [
+    "Mail Merge",
+    "Track Changes",
+    "AutoCorrect",
+    "Macro Security"
+   ],
+   "why": {
+    "en": "Mail Merge joins one main document with a list of recipients.",
+    "bn": "Mail Merge একটি মূল document-কে প্রাপকের তালিকার সঙ্গে জোড়ে।"
+   }
+  },
+  {
+   "k": "word-128",
+   "c": "mail merge data source",
+   "d": 2,
+   "q": {
+    "en": "In a mail merge, what is the file that holds the names and addresses called?",
+    "bn": "mail merge-এ নাম-ঠিকানা রাখা file-টিকে কী বলে?"
+   },
+   "o": [
+    "Data source",
+    "Main document",
+    "Merge field",
+    "Template"
+   ],
+   "why": {
+    "en": "The data source has the records. The main document has the common letter text.",
+    "bn": "data source-এ record থাকে। main document-এ থাকে সবার জন্য একই চিঠির লেখা।"
+   }
+  },
+  {
+   "k": "word-129",
+   "c": "mail merge field marks",
+   "d": 3,
+   "q": {
+    "en": "How does a merge field usually appear in the main document before preview?",
+    "bn": "preview করার আগে main document-এ merge field সাধারণত কেমন দেখায়?"
+   },
+   "o": [
+    "«FirstName»",
+    "[FirstName]",
+    "(FirstName)",
+    "{FirstName}"
+   ],
+   "why": {
+    "en": "Word shows merge fields between chevrons « ».",
+    "bn": "Word merge field-কে « » চিহ্নের মাঝে দেখায়।"
+   }
+  },
+  {
+   "k": "word-130",
+   "c": "mail merge preview",
+   "d": 3,
+   "q": {
+    "en": "Which Mailings tab command shows real names in place of the merge fields before printing?",
+    "bn": "print করার আগে merge field-এর জায়গায় আসল নাম দেখায় Mailings tab-এর কোন command?"
+   },
+   "o": [
+    "Preview Results",
+    "Highlight Merge Fields",
+    "Select Recipients",
+    "Greeting Line"
+   ],
+   "why": {
+    "en": "Preview Results shows the data. Highlight Merge Fields only shades where the fields are.",
+    "bn": "Preview Results data দেখায়। Highlight Merge Fields শুধু field-এর জায়গা রঙিন করে।"
+   }
+  },
+  {
+   "k": "word-131",
+   "c": "mail merge recipient choice",
+   "d": 4,
+   "q": {
+    "en": "Where can you untick some people so that they do not get a merged letter?",
+    "bn": "কিছু লোক যাতে চিঠি না পায়, তার জন্য কোথায় তাদের টিক তুলে দেবে?"
+   },
+   "o": [
+    "Edit Recipient List",
+    "Address Block",
+    "Insert Merge Field",
+    "Start Mail Merge"
+   ],
+   "why": {
+    "en": "Edit Recipient List lets you filter, sort and untick records.",
+    "bn": "Edit Recipient List-এ record filter, sort ও টিক তোলা যায়।"
+   }
+  },
+  {
+   "k": "word-132",
+   "c": "finish and merge",
+   "d": 4,
+   "q": {
+    "en": "Which Finish & Merge choice puts all merged letters into a new Word file that you can change?",
+    "bn": "Finish & Merge-এর কোন option সব চিঠি একটি নতুন Word file-এ দেয়, যা বদলানো যায়?"
+   },
+   "o": [
+    "Edit Individual Documents",
+    "Print Documents",
+    "Send Email Messages",
+    "Preview Results"
+   ],
+   "why": {
+    "en": "Edit Individual Documents makes a new editable file. Print Documents sends them to the printer.",
+    "bn": "Edit Individual Documents নতুন edit করা যায় এমন file বানায়। Print Documents সোজা printer-এ পাঠায়।"
+   }
+  },
+  {
+   "k": "word-133",
+   "c": "track changes shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut turns Track Changes on or off?",
+    "bn": "Track Changes চালু বা বন্ধ করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + E",
+    "Ctrl + E",
+    "Ctrl + Shift + T",
+    "Ctrl + Alt + M"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + E toggles Track Changes. Ctrl + Alt + M adds a comment.",
+    "bn": "Ctrl + Shift + E Track Changes চালু-বন্ধ করে। Ctrl + Alt + M comment যোগ করে।"
+   }
+  },
+  {
+   "k": "word-134",
+   "c": "new comment shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut adds a new comment on the selected text?",
+    "bn": "বাছাই করা লেখায় নতুন comment যোগ করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Alt + M",
+    "Ctrl + Shift + M",
+    "Ctrl + M",
+    "Ctrl + Alt + F"
+   ],
+   "why": {
+    "en": "Ctrl + Alt + M adds a comment. Ctrl + M only increases the indent.",
+    "bn": "Ctrl + Alt + M comment যোগ করে। Ctrl + M শুধু indent বাড়ায়।"
+   }
+  },
+  {
+   "k": "word-135",
+   "c": "track changes purpose",
+   "d": 1,
+   "q": {
+    "en": "Which feature marks every insertion and deletion so another person can accept or reject them?",
+    "bn": "প্রতিটি যোগ ও বাদ চিহ্নিত করে, যাতে অন্য কেউ accept বা reject করতে পারে, সেই সুবিধা কোনটি?"
+   },
+   "o": [
+    "Track Changes",
+    "Mail Merge",
+    "Format Painter",
+    "AutoSave"
+   ],
+   "why": {
+    "en": "Track Changes records edits. AutoSave only saves the file.",
+    "bn": "Track Changes বদলগুলো লিখে রাখে। AutoSave শুধু file save করে।"
+   }
+  },
+  {
+   "k": "word-136",
+   "c": "red wavy underline",
+   "d": 2,
+   "q": {
+    "en": "In Word, what does a red wavy line under a word usually show?",
+    "bn": "Word-এ শব্দের নিচে লাল ঢেউ-খেলানো দাগ সাধারণত কী বোঝায়?"
+   },
+   "o": [
+    "A possible spelling mistake",
+    "A grammar mistake",
+    "A hyperlink",
+    "A tracked deletion"
+   ],
+   "obn": [
+    "সম্ভাব্য বানান ভুল",
+    "grammar-এর ভুল",
+    "একটি hyperlink",
+    "track করা মুছে ফেলা লেখা"
+   ],
+   "why": {
+    "en": "Red wavy lines mark spelling. Grammar suggestions are usually shown with a blue double line.",
+    "bn": "লাল ঢেউ দাগ বানানের জন্য। grammar-এর পরামর্শ সাধারণত নীল double line-এ দেখায়।"
+   }
+  },
+  {
+   "k": "word-137",
+   "c": "word count place",
+   "d": 1,
+   "q": {
+    "en": "Where can you see the number of words of the document at a glance while typing?",
+    "bn": "type করার সময় এক নজরে document-এর শব্দসংখ্যা কোথায় দেখা যায়?"
+   },
+   "o": [
+    "Status bar",
+    "Title bar",
+    "Ruler",
+    "Navigation scroll bar"
+   ],
+   "why": {
+    "en": "The status bar at the bottom shows the word count. Clicking it gives more details.",
+    "bn": "নিচের status bar শব্দসংখ্যা দেখায়। সেখানে click করলে আরও তথ্য মেলে।"
+   }
+  },
+  {
+   "k": "word-138",
+   "c": "restrict editing",
+   "d": 3,
+   "q": {
+    "en": "Which Review tab command lets others read a document but limits what they can change?",
+    "bn": "অন্যরা document পড়তে পারবে কিন্তু বদলানোয় বাধা থাকবে, Review tab-এর কোন command?"
+   },
+   "o": [
+    "Restrict Editing",
+    "Track Changes",
+    "Compare",
+    "New Comment"
+   ],
+   "why": {
+    "en": "Restrict Editing limits editing or formatting. Track Changes records edits but does not stop them.",
+    "bn": "Restrict Editing edit বা formatting আটকায়। Track Changes বদল লিখে রাখে, আটকায় না।"
+   }
+  },
+  {
+   "k": "word-139",
+   "c": "password protect file",
+   "d": 3,
+   "q": {
+    "en": "How do you make a Word file ask for a password before it can be opened?",
+    "bn": "Word file খোলার আগে password চাইবে, এমন করতে কী করবে?"
+   },
+   "o": [
+    "File > Info > Protect Document > Encrypt with Password",
+    "Review > Compare > Combine",
+    "View > Read Mode",
+    "Home > Styles > Clear All"
+   ],
+   "why": {
+    "en": "Encrypt with Password locks the file from being opened without the password.",
+    "bn": "Encrypt with Password দিলে password ছাড়া file খোলা যায় না।"
+   }
+  },
+  {
+   "k": "word-140",
+   "c": "ignore all spelling",
+   "d": 2,
+   "q": {
+    "en": "A correctly spelt local name is flagged throughout this document. Which spelling choice skips every occurrence without adding it to the dictionary?",
+    "bn": "একটি ঠিক বানানের স্থানীয় নামকে বারবার ভুল দেখাচ্ছে। dictionary-তে না তুলে সবগুলো এড়িয়ে যাওয়ার option কোনটি?"
+   },
+   "o": [
+    "Ignore All",
+    "Ignore Once",
+    "Add to Dictionary",
+    "Change All"
+   ],
+   "why": {
+    "en": "Ignore All skips every case in the document. Ignore Once skips only the current one.",
+    "bn": "Ignore All document-এর সব জায়গায় এড়িয়ে যায়। Ignore Once শুধু এখনকারটি।"
+   }
+  },
+  {
+   "k": "word-141",
+   "c": "default view print layout",
+   "d": 2,
+   "q": {
+    "en": "Which view shows the document as it will look on the printed page, with headers and margins?",
+    "bn": "header ও margin-সহ ছাপলে যেমন দেখাবে, তেমন দেখায় কোন view?"
+   },
+   "o": [
+    "Print Layout",
+    "Web Layout",
+    "Draft",
+    "Outline"
+   ],
+   "why": {
+    "en": "Print Layout matches the printed page. Draft hides headers and footers.",
+    "bn": "Print Layout ছাপা page-এর মতো দেখায়। Draft header ও footer দেখায় না।"
+   }
+  },
+  {
+   "k": "word-142",
+   "c": "outline view use",
+   "d": 3,
+   "q": {
+    "en": "Which view is best for rearranging sections by moving headings and their text?",
+    "bn": "heading ও তার লেখা সরিয়ে অংশগুলো নতুন করে সাজাতে কোন view সবচেয়ে ভালো?"
+   },
+   "o": [
+    "Outline",
+    "Read Mode",
+    "Web Layout",
+    "Print Layout"
+   ],
+   "why": {
+    "en": "Outline view shows heading levels, which can be collapsed and moved.",
+    "bn": "Outline view-তে heading-এর স্তর দেখা যায়, গুটিয়ে সরানো যায়।"
+   }
+  },
+  {
+   "k": "word-143",
+   "c": "read mode purpose",
+   "d": 2,
+   "q": {
+    "en": "Which view hides most editing tools and is made for comfortable reading?",
+    "bn": "বেশিরভাগ editing tool লুকিয়ে আরাম করে পড়ার জন্য কোন view?"
+   },
+   "o": [
+    "Read Mode",
+    "Draft",
+    "Outline",
+    "Print Layout"
+   ],
+   "why": {
+    "en": "Read Mode is for reading, not for heavy editing.",
+    "bn": "Read Mode পড়ার জন্য, বেশি edit করার জন্য নয়।"
+   }
+  },
+  {
+   "k": "word-144",
+   "c": "double click selection",
+   "d": 1,
+   "q": {
+    "en": "What gets selected when you double-click a word in the text?",
+    "bn": "লেখার কোনো শব্দে double-click করলে কী select হয়?"
+   },
+   "o": [
+    "That word",
+    "The whole line",
+    "The whole paragraph",
+    "The whole document"
+   ],
+   "obn": [
+    "শব্দটি",
+    "পুরো লাইন",
+    "পুরো paragraph",
+    "পুরো document"
+   ],
+   "why": {
+    "en": "A double-click selects one word. A triple-click selects the paragraph.",
+    "bn": "double-click একটি শব্দ select করে। triple-click paragraph select করে।"
+   }
+  },
+  {
+   "k": "word-145",
+   "c": "sentence selection with mouse",
+   "d": 3,
+   "q": {
+    "en": "Which mouse action selects one whole sentence?",
+    "bn": "mouse দিয়ে একটি পুরো বাক্য select করার উপায় কোনটি?"
+   },
+   "o": [
+    "Ctrl + click inside the sentence",
+    "Shift + double-click",
+    "Triple-click inside the sentence",
+    "Alt + click inside the sentence"
+   ],
+   "obn": [
+    "বাক্যের ভেতরে Ctrl + click",
+    "Shift + double-click",
+    "বাক্যের ভেতরে triple-click",
+    "বাক্যের ভেতরে Alt + click"
+   ],
+   "why": {
+    "en": "Ctrl + click selects the sentence. A triple-click takes the whole paragraph.",
+    "bn": "Ctrl + click বাক্য select করে। triple-click পুরো paragraph নেয়।"
+   }
+  },
+  {
+   "k": "word-146",
+   "c": "selection bar single click",
+   "d": 2,
+   "q": {
+    "en": "You click once in the left margin beside a line. What is selected?",
+    "bn": "কোনো লাইনের বাঁ পাশের margin-এ একবার click করলে কী select হয়?"
+   },
+   "o": [
+    "That line",
+    "That word",
+    "That paragraph",
+    "The whole document"
+   ],
+   "obn": [
+    "ওই লাইন",
+    "ওই শব্দ",
+    "ওই paragraph",
+    "পুরো document"
+   ],
+   "why": {
+    "en": "In the left margin, one click selects a line, two a paragraph and three the whole document.",
+    "bn": "বাঁ margin-এ এক click লাইন, দুই click paragraph, তিন click পুরো document select করে।"
+   }
+  },
+  {
+   "k": "word-147",
+   "c": "vertical block selection",
+   "d": 4,
+   "q": {
+    "en": "Which key do you hold while dragging the mouse to select a rectangular block of text?",
+    "bn": "mouse টেনে চৌকো আকারের অংশ select করতে কোন key ধরে রাখবে?"
+   },
+   "o": [
+    "Alt",
+    "Ctrl",
+    "Shift",
+    "Tab"
+   ],
+   "why": {
+    "en": "Alt + drag selects a vertical block. Ctrl is used to add separate selections.",
+    "bn": "Alt + drag চৌকো অংশ select করে। Ctrl দিয়ে আলাদা আলাদা অংশ যোগ করা হয়।"
+   }
+  },
+  {
+   "k": "word-148",
+   "c": "separate selections",
+   "d": 3,
+   "q": {
+    "en": "How can you select two words that are far apart, at the same time?",
+    "bn": "দূরে দূরে থাকা দুটি শব্দ একসঙ্গে select করবে কীভাবে?"
+   },
+   "o": [
+    "Hold Ctrl while selecting each",
+    "Hold Shift while selecting each",
+    "Hold Tab while selecting each",
+    "Double-click each word without any key"
+   ],
+   "obn": [
+    "প্রতিটি select করার সময় Ctrl ধরে",
+    "প্রতিটি select করার সময় Shift ধরে",
+    "প্রতিটি select করার সময় Tab ধরে",
+    "কোনো key ছাড়া প্রতিটিতে double-click"
+   ],
+   "why": {
+    "en": "Ctrl adds separate selections. Shift selects everything between two points.",
+    "bn": "Ctrl আলাদা অংশ যোগ করে। Shift দুই বিন্দুর মাঝের সবটা select করে।"
+   }
+  },
+  {
+   "k": "word-149",
+   "c": "zoom slider location",
+   "d": 1,
+   "q": {
+    "en": "Where is the zoom slider of Word normally found?",
+    "bn": "Word-এর zoom slider সাধারণত কোথায় থাকে?"
+   },
+   "o": [
+    "Right end of the status bar",
+    "Left end of the title bar",
+    "Inside the horizontal ruler",
+    "Below the File tab"
+   ],
+   "obn": [
+    "status bar-এর ডান প্রান্তে",
+    "title bar-এর বাঁ প্রান্তে",
+    "horizontal ruler-এর ভেতরে",
+    "File tab-এর নিচে"
+   ],
+   "why": {
+    "en": "The zoom slider sits at the bottom right and changes only the view, not the print size.",
+    "bn": "zoom slider থাকে নিচে ডান দিকে। এটি শুধু দেখা বদলায়, ছাপার মাপ নয়।"
+   }
+  },
+  {
+   "k": "word-150",
+   "c": "zoom with mouse wheel",
+   "d": 2,
+   "q": {
+    "en": "Which mouse action zooms the Word page in or out?",
+    "bn": "mouse দিয়ে Word-এর page zoom in বা zoom out করবে কীভাবে?"
+   },
+   "o": [
+    "Hold Ctrl and turn the scroll wheel",
+    "Hold Shift and click the wheel",
+    "Hold Alt and double-click",
+    "Hold Tab and turn the scroll wheel"
+   ],
+   "obn": [
+    "Ctrl ধরে scroll wheel ঘোরানো",
+    "Shift ধরে wheel-এ click",
+    "Alt ধরে double-click",
+    "Tab ধরে scroll wheel ঘোরানো"
+   ],
+   "why": {
+    "en": "Ctrl with the scroll wheel changes the zoom. The wheel alone only scrolls the page.",
+    "bn": "Ctrl ধরে wheel ঘোরালে zoom বদলায়। শুধু wheel ঘোরালে page scroll হয়।"
+   }
+  }
+ ]
+}

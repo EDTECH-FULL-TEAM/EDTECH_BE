@@ -1,0 +1,2597 @@
+{
+ "subject": "computer",
+ "topic": "ms_powerpoint",
+ "plain": true,
+ "questions": [
+  {
+   "k": "ppt-001",
+   "c": "new slide shortcut",
+   "d": 1,
+   "q": {
+    "en": "In PowerPoint for Windows, which shortcut adds a new slide?",
+    "bn": "Windows-এর PowerPoint-এ কোন shortcut দিয়ে নতুন slide যোগ হয়?"
+   },
+   "o": [
+    "Ctrl + M",
+    "Ctrl + N",
+    "Ctrl + T",
+    "Ctrl + W"
+   ],
+   "why": {
+    "en": "Ctrl + M adds a new slide. Ctrl + N makes a whole new presentation, not a slide.",
+    "bn": "Ctrl + M একটি নতুন slide যোগ করে। Ctrl + N একটি পুরো নতুন presentation তৈরি করে, slide নয়।"
+   }
+  },
+  {
+   "k": "ppt-002",
+   "c": "new presentation shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut creates a new blank presentation in PowerPoint?",
+    "bn": "PowerPoint-এ কোন shortcut দিয়ে একটি নতুন ফাঁকা presentation তৈরি হয়?"
+   },
+   "o": [
+    "Ctrl + N",
+    "Ctrl + M",
+    "Ctrl + O",
+    "Ctrl + S"
+   ],
+   "why": {
+    "en": "Ctrl + N starts a new presentation. Ctrl + O opens one that is already saved.",
+    "bn": "Ctrl + N নতুন presentation শুরু করে। Ctrl + O আগে save করা ফাইল খোলে।"
+   }
+  },
+  {
+   "k": "ppt-003",
+   "c": "duplicate slide shortcut",
+   "d": 3,
+   "q": {
+    "en": "A slide is selected. Which shortcut makes a duplicate copy of it?",
+    "bn": "একটি slide select করা আছে। কোন shortcut দিয়ে তার একটি duplicate copy তৈরি হয়?"
+   },
+   "o": [
+    "Ctrl + Shift + D",
+    "Ctrl + Shift + C",
+    "Ctrl + Shift + M",
+    "Ctrl + Shift + V"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + D duplicates the selected slide. Ctrl + Shift + C copies only formatting, not a slide.",
+    "bn": "Ctrl + Shift + D select করা slide-এর duplicate বানায়। Ctrl + Shift + C শুধু formatting copy করে, slide নয়।"
+   }
+  },
+  {
+   "k": "ppt-004",
+   "c": "group objects shortcut",
+   "d": 2,
+   "q": {
+    "en": "Several shapes are selected. Which shortcut groups them into one object?",
+    "bn": "কয়েকটি shape select করা আছে। কোন shortcut দিয়ে সেগুলো একটি object হিসেবে group হয়?"
+   },
+   "o": [
+    "Ctrl + G",
+    "Ctrl + J",
+    "Ctrl + U",
+    "Ctrl + Q"
+   ],
+   "why": {
+    "en": "Ctrl + G groups the selected objects. Ctrl + J justifies text and Ctrl + U underlines it.",
+    "bn": "Ctrl + G select করা object গুলো group করে। Ctrl + J লেখা justify করে আর Ctrl + U underline করে।"
+   }
+  },
+  {
+   "k": "ppt-005",
+   "c": "ungroup shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut ungroups a selected group of objects?",
+    "bn": "Select করা object-এর group ভাঙতে (ungroup) কোন shortcut লাগে?"
+   },
+   "o": [
+    "Ctrl + Shift + G",
+    "Ctrl + Alt + G",
+    "Ctrl + Shift + U",
+    "Ctrl + Alt + U"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + G ungroups. It is the group shortcut Ctrl + G with Shift added.",
+    "bn": "Ctrl + Shift + G দিয়ে ungroup হয়। এটি group করার Ctrl + G-এর সঙ্গে Shift যোগ করা।"
+   }
+  },
+  {
+   "k": "ppt-006",
+   "c": "regroup shortcut",
+   "d": 5,
+   "q": {
+    "en": "You ungrouped some shapes. In PowerPoint for Microsoft 365, which shortcut groups them again as before (Regroup)?",
+    "bn": "তুমি কিছু shape ungroup করেছ। Microsoft 365-এর PowerPoint-এ কোন shortcut সেগুলোকে আগের মতো আবার group করে (Regroup)?"
+   },
+   "o": [
+    "Ctrl + Shift + J",
+    "Ctrl + Shift + R",
+    "Ctrl + Alt + R",
+    "Ctrl + Shift + Y"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + J regroups objects that were grouped before. You do not need to select every shape again.",
+    "bn": "Ctrl + Shift + J আগে group করা object গুলো আবার group করে। সব shape আবার select করতে হয় না।"
+   }
+  },
+  {
+   "k": "ppt-007",
+   "c": "center align shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut centres the selected paragraph in a text box?",
+    "bn": "Text box-এর select করা paragraph মাঝখানে (center) আনতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + E",
+    "Ctrl + C",
+    "Ctrl + L",
+    "Ctrl + R"
+   ],
+   "why": {
+    "en": "Ctrl + E aligns text to the centre. Ctrl + C copies, Ctrl + L aligns left and Ctrl + R aligns right.",
+    "bn": "Ctrl + E লেখা মাঝখানে আনে। Ctrl + C copy করে, Ctrl + L বাঁদিকে আর Ctrl + R ডানদিকে align করে।"
+   }
+  },
+  {
+   "k": "ppt-008",
+   "c": "justify shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut justifies text, so that lines are even on both the left and right sides?",
+    "bn": "কোন shortcut লেখা justify করে, যাতে বাঁ ও ডান দুই দিকই সমান হয়?"
+   },
+   "o": [
+    "Ctrl + J",
+    "Ctrl + E",
+    "Ctrl + I",
+    "Ctrl + K"
+   ],
+   "why": {
+    "en": "Ctrl + J justifies text. Ctrl + E only centres it, so the edges stay uneven.",
+    "bn": "Ctrl + J লেখা justify করে। Ctrl + E শুধু মাঝখানে আনে, তাই দুই ধার অসমান থাকে।"
+   }
+  },
+  {
+   "k": "ppt-009",
+   "c": "insert hyperlink shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut opens the dialog box to insert a hyperlink on a slide?",
+    "bn": "Slide-এ hyperlink বসানোর dialog box কোন shortcut দিয়ে খোলে?"
+   },
+   "o": [
+    "Ctrl + K",
+    "Ctrl + H",
+    "Ctrl + L",
+    "Ctrl + Y"
+   ],
+   "why": {
+    "en": "Ctrl + K inserts a link. While editing, Ctrl + H opens Replace.",
+    "bn": "Ctrl + K দিয়ে link বসানো যায়। Edit করার সময় Ctrl + H দিয়ে Replace খোলে।"
+   }
+  },
+  {
+   "k": "ppt-010",
+   "c": "find and replace shortcut",
+   "d": 2,
+   "q": {
+    "en": "While editing a presentation, which shortcut opens the Replace dialog box?",
+    "bn": "Presentation edit করার সময় কোন shortcut দিয়ে Replace dialog box খোলে?"
+   },
+   "o": [
+    "Ctrl + H",
+    "Ctrl + F",
+    "Ctrl + R",
+    "Ctrl + P"
+   ],
+   "why": {
+    "en": "Ctrl + H opens Replace. Ctrl + F opens Find, which only searches.",
+    "bn": "Ctrl + H Replace খোলে। Ctrl + F খোলে Find, যা শুধু খোঁজে।"
+   }
+  },
+  {
+   "k": "ppt-011",
+   "c": "font dialog shortcut",
+   "d": 3,
+   "q": {
+    "en": "Text is selected in a text box. Which shortcut opens the Font dialog box?",
+    "bn": "Text box-এ কিছু লেখা select করা আছে। Font dialog box কোন shortcut দিয়ে খোলে?"
+   },
+   "o": [
+    "Ctrl + T",
+    "Ctrl + F",
+    "Ctrl + D",
+    "Ctrl + O"
+   ],
+   "why": {
+    "en": "Ctrl + T opens the Font dialog in PowerPoint. Ctrl + D, which does this in Word, duplicates in PowerPoint.",
+    "bn": "PowerPoint-এ Ctrl + T দিয়ে Font dialog খোলে। Word-এ এই কাজ করে Ctrl + D, কিন্তু PowerPoint-এ সেটি duplicate করে।"
+   }
+  },
+  {
+   "k": "ppt-012",
+   "c": "change case shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut changes selected text between lowercase, UPPERCASE and Capitalised words?",
+    "bn": "Select করা লেখা ছোট হাতের, বড় হাতের আর প্রতিটি শব্দের প্রথম অক্ষর বড়, এভাবে বদলাতে কোন shortcut?"
+   },
+   "o": [
+    "Shift + F3",
+    "Shift + F5",
+    "Shift + F7",
+    "Shift + F9"
+   ],
+   "why": {
+    "en": "Shift + F3 changes the letter case. Shift + F5 starts the show from the current slide and Shift + F9 shows the grid.",
+    "bn": "Shift + F3 অক্ষরের case বদলায়। Shift + F5 বর্তমান slide থেকে show শুরু করে আর Shift + F9 grid দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-013",
+   "c": "increase font size shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut makes the font size of selected text bigger?",
+    "bn": "Select করা লেখার font size বড় করতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Shift + >",
+    "Ctrl + Shift + <",
+    "Ctrl + Shift + =",
+    "Ctrl + ="
+   ],
+   "why": {
+    "en": "Ctrl + Shift + > increases the size and Ctrl + Shift + < decreases it. The = keys are for superscript and subscript.",
+    "bn": "Ctrl + Shift + > size বাড়ায় আর Ctrl + Shift + < কমায়। = key গুলো superscript ও subscript-এর জন্য।"
+   }
+  },
+  {
+   "k": "ppt-014",
+   "c": "subscript shortcut",
+   "d": 3,
+   "q": {
+    "en": "To type the 2 in H2O as a subscript, which shortcut do you use in PowerPoint?",
+    "bn": "H2O-এর 2 কে subscript হিসেবে লিখতে PowerPoint-এ কোন shortcut লাগে?"
+   },
+   "o": [
+    "Ctrl + =",
+    "Ctrl + Shift + =",
+    "Ctrl + Shift + >",
+    "Alt + ="
+   ],
+   "why": {
+    "en": "Ctrl + = turns on subscript. Ctrl + Shift + = gives superscript, which sits above the line.",
+    "bn": "Ctrl + = subscript চালু করে। Ctrl + Shift + = দেয় superscript, যা লাইনের উপরে থাকে।"
+   }
+  },
+  {
+   "k": "ppt-015",
+   "c": "guides show hide shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut shows or hides the drawing guides on a slide?",
+    "bn": "Slide-এর drawing guides দেখাতে বা লুকাতে কোন shortcut?"
+   },
+   "o": [
+    "Alt + F9",
+    "Alt + F5",
+    "Alt + F10",
+    "Alt + F4"
+   ],
+   "why": {
+    "en": "Alt + F9 toggles the guides, while Shift + F9 toggles the gridlines. Alt + F10 opens the Selection Pane.",
+    "bn": "Alt + F9 guides চালু বা বন্ধ করে, আর Shift + F9 করে gridlines। Alt + F10 Selection Pane খোলে।"
+   }
+  },
+  {
+   "k": "ppt-016",
+   "c": "selection pane shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut opens the Selection Pane, which lists all objects on the slide?",
+    "bn": "Slide-এর সব object-এর তালিকা দেখায় যে Selection Pane, তা কোন shortcut দিয়ে খোলে?"
+   },
+   "o": [
+    "Alt + F10",
+    "Alt + F8",
+    "Alt + F9",
+    "Alt + F11"
+   ],
+   "why": {
+    "en": "Alt + F10 opens the Selection Pane, where you can select, hide or reorder objects. Alt + F11 opens the VBA editor.",
+    "bn": "Alt + F10 Selection Pane খোলে, সেখানে object select, hide বা আগে-পিছে করা যায়। Alt + F11 VBA editor খোলে।"
+   }
+  },
+  {
+   "k": "ppt-017",
+   "c": "next placeholder shortcut",
+   "d": 4,
+   "q": {
+    "en": "While typing in a placeholder, which shortcut moves the cursor to the next placeholder?",
+    "bn": "একটি placeholder-এ type করার সময় cursor পরের placeholder-এ নিতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Enter",
+    "Shift + Enter",
+    "Alt + Enter",
+    "Ctrl + Tab"
+   ],
+   "why": {
+    "en": "Ctrl + Enter jumps to the next placeholder; after the last one it adds a new slide. Shift + Enter only starts a new line.",
+    "bn": "Ctrl + Enter পরের placeholder-এ যায়; শেষটির পরে চাপলে নতুন slide যোগ হয়। Shift + Enter শুধু নতুন লাইন দেয়।"
+   }
+  },
+  {
+   "k": "ppt-018",
+   "c": "move selected slide up",
+   "d": 3,
+   "q": {
+    "en": "A slide is selected in the thumbnail pane. Which shortcut moves it one position up?",
+    "bn": "Thumbnail pane-এ একটি slide select করা আছে। সেটিকে এক ধাপ উপরে তুলতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Up Arrow",
+    "Alt + Up Arrow",
+    "Shift + Up Arrow",
+    "Ctrl + Page Up"
+   ],
+   "why": {
+    "en": "Ctrl + Up Arrow moves the slide up one place. Shift + Up Arrow only adds the slide above to the selection.",
+    "bn": "Ctrl + Up Arrow slide-টিকে এক ধাপ উপরে নেয়। Shift + Up Arrow শুধু উপরের slide-টিও select করে।"
+   }
+  },
+  {
+   "k": "ppt-019",
+   "c": "rotate object clockwise keyboard",
+   "d": 4,
+   "q": {
+    "en": "Which keys rotate a selected shape 15 degrees clockwise?",
+    "bn": "Select করা shape ঘড়ির কাঁটার দিকে 15 ডিগ্রি ঘোরাতে কোন key?"
+   },
+   "o": [
+    "Alt + Right Arrow",
+    "Alt + Left Arrow",
+    "Ctrl + Right Arrow",
+    "Shift + Right Arrow"
+   ],
+   "why": {
+    "en": "Alt + Right Arrow rotates clockwise and Alt + Left Arrow anticlockwise. Ctrl + arrow only moves the shape and Shift + arrow resizes it.",
+    "bn": "Alt + Right Arrow ঘড়ির কাঁটার দিকে আর Alt + Left Arrow উল্টো দিকে ঘোরায়। Ctrl + arrow শুধু সরায়, Shift + arrow size বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-020",
+   "c": "collapse ribbon shortcut",
+   "d": 3,
+   "q": {
+    "en": "In PowerPoint, which shortcut collapses or expands the ribbon?",
+    "bn": "PowerPoint-এ ribbon গুটিয়ে ফেলতে বা আবার খুলতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + F1",
+    "Ctrl + F4",
+    "Ctrl + F6",
+    "Ctrl + F9"
+   ],
+   "why": {
+    "en": "Ctrl + F1 shows or hides the ribbon commands. F1 alone opens Help.",
+    "bn": "Ctrl + F1 ribbon দেখায় বা লুকায়। শুধু F1 চাপলে Help খোলে।"
+   }
+  },
+  {
+   "k": "ppt-021",
+   "c": "Alt key opens Transitions tab",
+   "d": 4,
+   "q": {
+    "en": "In PowerPoint for Windows (English), which key combination opens the Transitions tab?",
+    "bn": "Windows-এর PowerPoint-এ (English) কোন key combination দিয়ে Transitions tab খোলে?"
+   },
+   "o": [
+    "Alt + K",
+    "Alt + T",
+    "Alt + A",
+    "Alt + S"
+   ],
+   "why": {
+    "en": "Alt + K opens Transitions. Alt + A opens Animations and Alt + S opens Slide Show.",
+    "bn": "Alt + K দিয়ে Transitions খোলে। Alt + A খোলে Animations আর Alt + S খোলে Slide Show।"
+   }
+  },
+  {
+   "k": "ppt-022",
+   "c": "remove manual character formatting",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut removes manual character formatting (such as bold or colour) from selected text?",
+    "bn": "Select করা লেখা থেকে হাতে দেওয়া character formatting (যেমন bold বা রং) মুছতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Spacebar",
+    "Shift + Spacebar",
+    "Ctrl + Delete",
+    "Ctrl + Backspace"
+   ],
+   "why": {
+    "en": "Ctrl + Spacebar brings the characters back to the default style. Ctrl + Delete and Ctrl + Backspace delete words.",
+    "bn": "Ctrl + Spacebar অক্ষরগুলোকে default style-এ ফেরায়। Ctrl + Delete আর Ctrl + Backspace শব্দ মুছে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-023",
+   "c": "tab inside table cell",
+   "d": 3,
+   "q": {
+    "en": "The cursor is inside a table cell on a slide. How do you insert a tab space within that cell?",
+    "bn": "Cursor slide-এর table-এর একটি cell-এর ভিতরে আছে। সেই cell-এর মধ্যে tab space দেবে কীভাবে?"
+   },
+   "o": [
+    "Ctrl + Tab",
+    "Tab",
+    "Shift + Tab",
+    "Alt + Tab"
+   ],
+   "why": {
+    "en": "Ctrl + Tab puts a tab inside the cell. Tab alone moves to the next cell.",
+    "bn": "Ctrl + Tab cell-এর ভিতরে tab বসায়। শুধু Tab চাপলে পরের cell-এ চলে যায়।"
+   }
+  },
+  {
+   "k": "ppt-024",
+   "c": "start show from beginning key",
+   "d": 1,
+   "q": {
+    "en": "Which key starts the slide show from the first slide?",
+    "bn": "প্রথম slide থেকে slide show শুরু করতে কোন key?"
+   },
+   "o": [
+    "F5",
+    "F1",
+    "F7",
+    "F12"
+   ],
+   "why": {
+    "en": "F5 starts the show from the beginning. F7 checks spelling and F12 opens Save As.",
+    "bn": "F5 শুরু থেকে show চালায়। F7 বানান পরীক্ষা করে আর F12 Save As খোলে।"
+   }
+  },
+  {
+   "k": "ppt-025",
+   "c": "start show from current slide",
+   "d": 2,
+   "q": {
+    "en": "You are editing slide 7. Which shortcut starts the slide show from this slide?",
+    "bn": "তুমি 7 নম্বর slide edit করছ। এই slide থেকেই slide show শুরু করতে কোন shortcut?"
+   },
+   "o": [
+    "Shift + F5",
+    "Ctrl + F5",
+    "Ctrl + Shift + F5",
+    "Shift + F6"
+   ],
+   "why": {
+    "en": "Shift + F5 starts from the current slide. F5 alone would go back to slide 1.",
+    "bn": "Shift + F5 বর্তমান slide থেকে শুরু করে। শুধু F5 চাপলে 1 নম্বর slide থেকে শুরু হত।"
+   }
+  },
+  {
+   "k": "ppt-026",
+   "c": "start Presenter View shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut starts the slide show in Presenter View?",
+    "bn": "Presenter View-তে slide show শুরু করতে কোন shortcut?"
+   },
+   "o": [
+    "Alt + F5",
+    "Ctrl + F5",
+    "Alt + F6",
+    "Shift + F5"
+   ],
+   "why": {
+    "en": "Alt + F5 opens Presenter View. Shift + F5 is the normal show from the current slide.",
+    "bn": "Alt + F5 Presenter View খোলে। Shift + F5 হল বর্তমান slide থেকে সাধারণ show।"
+   }
+  },
+  {
+   "k": "ppt-027",
+   "c": "black screen during show",
+   "d": 2,
+   "q": {
+    "en": "During a slide show, which key makes the screen go black, and brings the slide back when pressed again?",
+    "bn": "Slide show চলার সময় কোন key চাপলে screen কালো হয়, আবার চাপলে slide ফিরে আসে?"
+   },
+   "o": [
+    "B",
+    "W",
+    "K",
+    "D"
+   ],
+   "why": {
+    "en": "B means black screen. W gives a white screen instead.",
+    "bn": "B মানে black screen। W চাপলে সাদা screen আসে।"
+   }
+  },
+  {
+   "k": "ppt-028",
+   "c": "white screen punctuation key",
+   "d": 4,
+   "q": {
+    "en": "During a slide show, which punctuation key shows a blank white screen?",
+    "bn": "Slide show চলার সময় কোন যতিচিহ্নের key চাপলে ফাঁকা সাদা screen আসে?"
+   },
+   "o": [
+    "Comma (,)",
+    "Full stop (.)",
+    "Semicolon (;)",
+    "Slash (/)"
+   ],
+   "why": {
+    "en": "The comma key works like W and shows a white screen. The full stop works like B and shows a black screen.",
+    "bn": "Comma key W-এর মতোই সাদা screen দেখায়। Full stop B-এর মতো কালো screen দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-029",
+   "c": "go to slide number in show",
+   "d": 2,
+   "q": {
+    "en": "During a slide show, how do you jump straight to slide 12 using the keyboard?",
+    "bn": "Slide show চলার সময় keyboard দিয়ে সরাসরি 12 নম্বর slide-এ যাবে কীভাবে?"
+   },
+   "o": [
+    "Type 12 and press Enter",
+    "Press F12 and then Enter",
+    "Hold Ctrl and type 12",
+    "Hold Alt and type 12"
+   ],
+   "obn": [
+    "12 type করে Enter চাপো",
+    "F12 চেপে তারপর Enter",
+    "Ctrl ধরে 12 type করো",
+    "Alt ধরে 12 type করো"
+   ],
+   "why": {
+    "en": "Type the slide number and press Enter. No Ctrl or Alt key is needed.",
+    "bn": "Slide-এর নম্বর type করে Enter চাপলেই হয়। Ctrl বা Alt লাগে না।"
+   }
+  },
+  {
+   "k": "ppt-030",
+   "c": "end show key",
+   "d": 1,
+   "q": {
+    "en": "Which key ends a running slide show and returns you to editing?",
+    "bn": "চলতে থাকা slide show বন্ধ করে edit-এ ফিরতে কোন key?"
+   },
+   "o": [
+    "Esc",
+    "End",
+    "Delete",
+    "Backspace"
+   ],
+   "why": {
+    "en": "Esc ends the show. End only jumps to the last slide and Backspace goes back one step.",
+    "bn": "Esc show বন্ধ করে। End শুধু শেষ slide-এ যায় আর Backspace এক ধাপ পিছায়।"
+   }
+  },
+  {
+   "k": "ppt-031",
+   "c": "pen pointer during show",
+   "d": 2,
+   "q": {
+    "en": "During a slide show, which shortcut changes the mouse pointer to a pen so you can write on the slide?",
+    "bn": "Slide show চলার সময় slide-এর উপর লিখতে mouse pointer-কে pen বানাতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + P",
+    "Ctrl + A",
+    "Ctrl + L",
+    "Ctrl + M"
+   ],
+   "why": {
+    "en": "In a running show, Ctrl + P gives the pen. Ctrl + A brings back the arrow pointer.",
+    "bn": "Show চলার সময় Ctrl + P pen দেয়। Ctrl + A আবার arrow pointer আনে।"
+   }
+  },
+  {
+   "k": "ppt-032",
+   "c": "laser pointer shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut turns the mouse pointer into a laser pointer during a slide show?",
+    "bn": "Slide show-তে mouse pointer-কে laser pointer করতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + L",
+    "Ctrl + P",
+    "Ctrl + E",
+    "Ctrl + H"
+   ],
+   "why": {
+    "en": "Ctrl + L starts the laser pointer. Ctrl + E is the eraser and Ctrl + H hides the pointer.",
+    "bn": "Ctrl + L laser pointer চালু করে। Ctrl + E হল eraser আর Ctrl + H pointer লুকায়।"
+   }
+  },
+  {
+   "k": "ppt-033",
+   "c": "erase all annotations key",
+   "d": 3,
+   "q": {
+    "en": "During a show you drew marks on a slide with the pen. Which key erases all of them from that slide?",
+    "bn": "Show চলার সময় তুমি pen দিয়ে slide-এ দাগ কেটেছ। সেই slide-এর সব দাগ মুছতে কোন key?"
+   },
+   "o": [
+    "E",
+    "X",
+    "D",
+    "Z"
+   ],
+   "why": {
+    "en": "Pressing E erases the on-screen drawings. Ctrl + E is different: it gives an eraser to rub out parts by hand.",
+    "bn": "E চাপলে screen-এর সব দাগ মুছে যায়। Ctrl + E আলাদা: সেটি হাতে ঘষে মোছার eraser দেয়।"
+   }
+  },
+  {
+   "k": "ppt-034",
+   "c": "show hide ink markup",
+   "d": 5,
+   "q": {
+    "en": "During a slide show, which shortcut hides or shows the ink markup without erasing it?",
+    "bn": "Slide show চলার সময় ink markup না মুছে লুকাতে বা দেখাতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + M",
+    "Ctrl + I",
+    "Ctrl + K",
+    "Ctrl + U"
+   ],
+   "why": {
+    "en": "In a running show, Ctrl + M shows or hides the ink. While editing, the same keys add a new slide.",
+    "bn": "Show চলার সময় Ctrl + M ink দেখায় বা লুকায়। Edit করার সময় একই key নতুন slide যোগ করে।"
+   }
+  },
+  {
+   "k": "ppt-035",
+   "c": "first slide during show",
+   "d": 2,
+   "q": {
+    "en": "During a slide show, which single key takes you back to the first slide?",
+    "bn": "Slide show চলার সময় কোন একটি key চাপলে প্রথম slide-এ ফিরে যাওয়া যায়?"
+   },
+   "o": [
+    "Home",
+    "End",
+    "Page Up",
+    "Insert"
+   ],
+   "why": {
+    "en": "Home goes to the first slide. Page Up moves back only one step.",
+    "bn": "Home প্রথম slide-এ নিয়ে যায়। Page Up শুধু এক ধাপ পিছায়।"
+   }
+  },
+  {
+   "k": "ppt-036",
+   "c": "previous slide letter key",
+   "d": 3,
+   "q": {
+    "en": "During a slide show, which letter key goes to the previous animation or slide?",
+    "bn": "Slide show চলার সময় কোন অক্ষরের key আগের animation বা slide-এ নিয়ে যায়?"
+   },
+   "o": [
+    "P",
+    "N",
+    "Q",
+    "L"
+   ],
+   "why": {
+    "en": "P means previous and N means next.",
+    "bn": "P মানে previous (আগেরটি) আর N মানে next (পরেরটি)।"
+   }
+  },
+  {
+   "k": "ppt-037",
+   "c": "show next hidden slide key",
+   "d": 4,
+   "q": {
+    "en": "In a full screen slide show without Presenter View, the next slide is hidden. Which key displays that hidden slide?",
+    "bn": "Presenter View ছাড়া full screen slide show চলছে, পরের slide-টি hidden। সেই hidden slide দেখাতে কোন key?"
+   },
+   "o": [
+    "H",
+    "S",
+    "U",
+    "V"
+   ],
+   "why": {
+    "en": "H goes to the next slide when it is hidden. Enter would skip over it.",
+    "bn": "পরের slide hidden থাকলে H চাপলে সেটি দেখা যায়। Enter চাপলে সেটি বাদ পড়ে যেত।"
+   }
+  },
+  {
+   "k": "ppt-038",
+   "c": "All Slides dialog during show",
+   "d": 5,
+   "q": {
+    "en": "During a slide show, which shortcut opens the All Slides dialog box so you can pick a slide by its title?",
+    "bn": "Slide show চলার সময় title দেখে slide বেছে নেওয়ার All Slides dialog box কোন shortcut দিয়ে খোলে?"
+   },
+   "o": [
+    "Ctrl + S",
+    "Ctrl + O",
+    "Ctrl + F",
+    "Ctrl + D"
+   ],
+   "why": {
+    "en": "In a running show, Ctrl + S opens All Slides. While editing, the same keys save the file.",
+    "bn": "Show চলার সময় Ctrl + S দিয়ে All Slides খোলে। Edit করার সময় একই key ফাইল save করে।"
+   }
+  },
+  {
+   "k": "ppt-039",
+   "c": "Layout command location",
+   "d": 2,
+   "q": {
+    "en": "On which ribbon tab is the Layout button that changes the layout of the current slide?",
+    "bn": "বর্তমান slide-এর layout বদলানোর Layout button কোন ribbon tab-এ থাকে?"
+   },
+   "o": [
+    "Home",
+    "Design",
+    "View",
+    "Review"
+   ],
+   "why": {
+    "en": "Layout is in the Slides group on the Home tab. The Design tab has themes and variants, not slide layouts.",
+    "bn": "Layout আছে Home tab-এর Slides group-এ। Design tab-এ theme ও variant থাকে, slide layout নয়।"
+   }
+  },
+  {
+   "k": "ppt-040",
+   "c": "Themes gallery tab",
+   "d": 1,
+   "q": {
+    "en": "Which tab contains the Themes gallery in PowerPoint?",
+    "bn": "PowerPoint-এ Themes gallery কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Design",
+    "Insert",
+    "Transitions",
+    "View"
+   ],
+   "why": {
+    "en": "Themes are on the Design tab. A theme sets the colours, fonts and effects of the slides.",
+    "bn": "Theme থাকে Design tab-এ। Theme slide-এর রং, font আর effect ঠিক করে।"
+   }
+  },
+  {
+   "k": "ppt-041",
+   "c": "Slide Size location",
+   "d": 2,
+   "q": {
+    "en": "From which tab do you change the slide size from Widescreen (16:9) to Standard (4:3)?",
+    "bn": "Slide size Widescreen (16:9) থেকে Standard (4:3) কোন tab থেকে বদলানো হয়?"
+   },
+   "o": [
+    "Design",
+    "Home",
+    "Slide Show",
+    "View"
+   ],
+   "why": {
+    "en": "Slide Size is in the Customize group on the Design tab.",
+    "bn": "Slide Size আছে Design tab-এর Customize group-এ।"
+   }
+  },
+  {
+   "k": "ppt-042",
+   "c": "Animation Pane tab",
+   "d": 2,
+   "q": {
+    "en": "On which tab do you find the Animation Pane button?",
+    "bn": "Animation Pane button কোন tab-এ পাওয়া যায়?"
+   },
+   "o": [
+    "Animations",
+    "Transitions",
+    "Slide Show",
+    "View"
+   ],
+   "why": {
+    "en": "Animation Pane is in the Advanced Animation group on the Animations tab. The Transitions tab only handles the change between slides.",
+    "bn": "Animation Pane আছে Animations tab-এর Advanced Animation group-এ। Transitions tab শুধু এক slide থেকে অন্য slide-এ যাওয়ার কাজ করে।"
+   }
+  },
+  {
+   "k": "ppt-043",
+   "c": "Advanced Animation group command",
+   "d": 3,
+   "q": {
+    "en": "Which of these commands is in the Advanced Animation group of the Animations tab?",
+    "bn": "Animations tab-এর Advanced Animation group-এ নিচের কোন command থাকে?"
+   },
+   "o": [
+    "Trigger",
+    "Duration",
+    "Preview",
+    "Effect Options"
+   ],
+   "why": {
+    "en": "Trigger sits with Add Animation, Animation Pane and Animation Painter. Duration is in the Timing group.",
+    "bn": "Trigger থাকে Add Animation, Animation Pane ও Animation Painter-এর সঙ্গে। Duration থাকে Timing group-এ।"
+   }
+  },
+  {
+   "k": "ppt-044",
+   "c": "Set Up group command",
+   "d": 3,
+   "q": {
+    "en": "Which of these commands is on the Slide Show tab?",
+    "bn": "নিচের কোন command Slide Show tab-এ থাকে?"
+   },
+   "o": [
+    "Rehearse Timings",
+    "Animation Painter",
+    "Slide Sorter",
+    "New Comment"
+   ],
+   "why": {
+    "en": "Rehearse Timings is on the Slide Show tab. Slide Sorter is on the View tab.",
+    "bn": "Rehearse Timings থাকে Slide Show tab-এ। Slide Sorter থাকে View tab-এ।"
+   }
+  },
+  {
+   "k": "ppt-045",
+   "c": "Master Views group tab",
+   "d": 1,
+   "q": {
+    "en": "Which tab has the Master Views group (Slide Master, Handout Master, Notes Master)?",
+    "bn": "Master Views group (Slide Master, Handout Master, Notes Master) কোন tab-এ থাকে?"
+   },
+   "o": [
+    "View",
+    "Design",
+    "Home",
+    "Insert"
+   ],
+   "why": {
+    "en": "All three master views are on the View tab, even though they control design.",
+    "bn": "Master view তিনটি View tab-এ থাকে, যদিও এগুলো design নিয়ন্ত্রণ করে।"
+   }
+  },
+  {
+   "k": "ppt-046",
+   "c": "Insert Header and Footer tab",
+   "d": 1,
+   "q": {
+    "en": "Which tab do you use to open the Header & Footer dialog box?",
+    "bn": "Header & Footer dialog box খুলতে কোন tab ব্যবহার করো?"
+   },
+   "o": [
+    "Insert",
+    "Design",
+    "Home",
+    "Review"
+   ],
+   "why": {
+    "en": "Header & Footer is in the Text group on the Insert tab.",
+    "bn": "Header & Footer আছে Insert tab-এর Text group-এ।"
+   }
+  },
+  {
+   "k": "ppt-047",
+   "c": "Section button location",
+   "d": 3,
+   "q": {
+    "en": "In the Slides group of the Home tab, which button lets you add, rename or remove sections?",
+    "bn": "Home tab-এর Slides group-এ কোন button দিয়ে section যোগ, নাম বদল বা সরানো যায়?"
+   },
+   "o": [
+    "Section",
+    "Reset",
+    "Layout",
+    "Arrange"
+   ],
+   "why": {
+    "en": "The Section button manages sections. Reset puts the placeholders of a slide back to the layout settings.",
+    "bn": "Section button দিয়ে section সামলানো হয়। Reset slide-এর placeholder গুলো layout-এর মতো করে ফিরিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-048",
+   "c": "Reset button function",
+   "d": 3,
+   "q": {
+    "en": "You moved and resized the placeholders on a slide. What does the Reset button on the Home tab do?",
+    "bn": "তুমি একটি slide-এর placeholder সরিয়েছ ও size বদলেছ। Home tab-এর Reset button কী করে?"
+   },
+   "o": [
+    "Restores placeholders to the layout's default position and format",
+    "Deletes all text and pictures from the slide",
+    "Removes all transitions from the presentation",
+    "Changes the theme back to the blank Office theme"
+   ],
+   "obn": [
+    "Placeholder গুলোকে layout-এর default জায়গা ও format-এ ফেরায়",
+    "Slide-এর সব লেখা ও ছবি মুছে দেয়",
+    "Presentation-এর সব transition সরিয়ে দেয়",
+    "Theme বদলে ফাঁকা Office theme করে দেয়"
+   ],
+   "why": {
+    "en": "Reset returns position, size and formatting to what the layout says. Your text is not deleted.",
+    "bn": "Reset জায়গা, size আর formatting layout অনুযায়ী ফিরিয়ে দেয়। তোমার লেখা মোছে না।"
+   }
+  },
+  {
+   "k": "ppt-049",
+   "c": "Media group contents",
+   "d": 2,
+   "q": {
+    "en": "Audio, Video and Screen Recording are found in which group of the Insert tab?",
+    "bn": "Audio, Video আর Screen Recording Insert tab-এর কোন group-এ থাকে?"
+   },
+   "o": [
+    "Media",
+    "Illustrations",
+    "Images",
+    "Links"
+   ],
+   "why": {
+    "en": "They are in the Media group. Illustrations holds Shapes, SmartArt and Chart.",
+    "bn": "এগুলো Media group-এ থাকে। Illustrations-এ থাকে Shapes, SmartArt ও Chart।"
+   }
+  },
+  {
+   "k": "ppt-050",
+   "c": "Merge Shapes tab",
+   "d": 4,
+   "q": {
+    "en": "After selecting two shapes, on which tab do you find the Merge Shapes command?",
+    "bn": "দুটি shape select করার পর Merge Shapes command কোন tab-এ পাবে?"
+   },
+   "o": [
+    "Shape Format",
+    "Home",
+    "Design",
+    "Animations"
+   ],
+   "why": {
+    "en": "Merge Shapes is in the Insert Shapes group of the Shape Format tab, which appears when a shape is selected.",
+    "bn": "Merge Shapes আছে Shape Format tab-এর Insert Shapes group-এ। Shape select করলে এই tab দেখা যায়।"
+   }
+  },
+  {
+   "k": "ppt-051",
+   "c": "Zoom feature on Insert tab",
+   "d": 4,
+   "q": {
+    "en": "In PowerPoint for Microsoft 365, the Zoom feature that creates a clickable thumbnail of another slide or section is on which tab?",
+    "bn": "Microsoft 365-এর PowerPoint-এ অন্য slide বা section-এর clickable thumbnail বানানোর Zoom feature কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Insert",
+    "View",
+    "Transitions",
+    "Slide Show"
+   ],
+   "why": {
+    "en": "Insert > Zoom makes Summary, Section or Slide Zoom. The Zoom button on the View tab only magnifies the screen.",
+    "bn": "Insert > Zoom দিয়ে Summary, Section বা Slide Zoom বানানো হয়। View tab-এর Zoom শুধু screen বড়-ছোট করে।"
+   }
+  },
+  {
+   "k": "ppt-052",
+   "c": "Show group check boxes",
+   "d": 2,
+   "q": {
+    "en": "Which three items have check boxes in the Show group of the View tab?",
+    "bn": "View tab-এর Show group-এ কোন তিনটি জিনিসের check box থাকে?"
+   },
+   "o": [
+    "Ruler, Gridlines, Guides",
+    "Header, Footer, Date",
+    "Themes, Variants, Background",
+    "Audio, Video, Pictures"
+   ],
+   "why": {
+    "en": "Ruler, Gridlines and Guides are helpers for placing objects. Guides do not appear in the slide show.",
+    "bn": "Ruler, Gridlines আর Guides object ঠিক জায়গায় বসাতে সাহায্য করে। Slide show-তে guides দেখা যায় না।"
+   }
+  },
+  {
+   "k": "ppt-053",
+   "c": "Apply To All transition group",
+   "d": 3,
+   "q": {
+    "en": "You want the chosen transition on every slide. Which button in the Timing group of the Transitions tab do you click?",
+    "bn": "বেছে নেওয়া transition সব slide-এ চাই। Transitions tab-এর Timing group-এর কোন button চাপবে?"
+   },
+   "o": [
+    "Apply To All",
+    "Preview",
+    "Effect Options",
+    "Set Up Slide Show"
+   ],
+   "why": {
+    "en": "Apply To All copies the transition and its timing to all slides. Effect Options only changes things like direction.",
+    "bn": "Apply To All transition ও তার timing সব slide-এ দেয়। Effect Options শুধু দিক ইত্যাদি বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-054",
+   "c": "Format Background from Design tab",
+   "d": 2,
+   "q": {
+    "en": "To open the Format Background pane, which tab do you go to?",
+    "bn": "Format Background pane খুলতে কোন tab-এ যাবে?"
+   },
+   "o": [
+    "Design",
+    "Home",
+    "Insert",
+    "Transitions"
+   ],
+   "why": {
+    "en": "Format Background is on the Design tab. You can also right-click an empty part of the slide.",
+    "bn": "Format Background আছে Design tab-এ। Slide-এর ফাঁকা জায়গায় right-click করেও খোলা যায়।"
+   }
+  },
+  {
+   "k": "ppt-055",
+   "c": "main editing view",
+   "d": 1,
+   "q": {
+    "en": "Which view is the main editing view, with slide thumbnails on the left, a large slide and a notes pane?",
+    "bn": "কোন view প্রধান editing view, যেখানে বাঁদিকে thumbnail, বড় slide আর notes pane থাকে?"
+   },
+   "o": [
+    "Normal",
+    "Slide Sorter",
+    "Reading View",
+    "Notes Page"
+   ],
+   "why": {
+    "en": "Normal view is where you usually create slides. Slide Sorter shows only small thumbnails.",
+    "bn": "সাধারণত Normal view-তেই slide বানানো হয়। Slide Sorter শুধু ছোট thumbnail দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-056",
+   "c": "view to reorder many slides",
+   "d": 1,
+   "q": {
+    "en": "You want to see all slides as thumbnails in a grid and drag them into a new order. Which view is best?",
+    "bn": "সব slide-কে grid-এ ছোট ছবি হিসেবে দেখে টেনে নতুন ক্রমে সাজাতে চাও। কোন view সবচেয়ে ভালো?"
+   },
+   "o": [
+    "Slide Sorter",
+    "Outline View",
+    "Reading View",
+    "Slide Master"
+   ],
+   "why": {
+    "en": "Slide Sorter shows the whole deck in a grid for reordering. Outline View shows mainly text.",
+    "bn": "Slide Sorter পুরো presentation grid-এ দেখায়, তাই সাজানো সহজ। Outline View মূলত লেখা দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-057",
+   "c": "Outline view purpose",
+   "d": 2,
+   "q": {
+    "en": "Which view shows mainly the titles and text of the slides, so you can edit the content as a list?",
+    "bn": "কোন view মূলত slide-এর title ও লেখা দেখায়, যাতে তালিকার মতো লেখা edit করা যায়?"
+   },
+   "o": [
+    "Outline View",
+    "Slide Sorter",
+    "Slide Master",
+    "Reading View"
+   ],
+   "why": {
+    "en": "Outline View lists the slide text in the left pane. Slide Sorter shows pictures of slides and does not let you edit text.",
+    "bn": "Outline View বাঁদিকের pane-এ slide-এর লেখা দেখায়। Slide Sorter slide-এর ছবি দেখায়, সেখানে লেখা edit করা যায় না।"
+   }
+  },
+  {
+   "k": "ppt-058",
+   "c": "Notes Page view",
+   "d": 3,
+   "q": {
+    "en": "Which view shows one slide image with its speaker notes below it, the way it would print?",
+    "bn": "কোন view একটি slide-এর ছবি ও তার নিচে speaker notes দেখায়, ঠিক print-এ যেমন আসবে?"
+   },
+   "o": [
+    "Notes Page",
+    "Normal",
+    "Notes Master",
+    "Reading View"
+   ],
+   "why": {
+    "en": "Notes Page shows the slide and its notes as a page. Notes Master only sets the common design of those pages.",
+    "bn": "Notes Page slide ও notes একটি পাতার মতো দেখায়। Notes Master শুধু ওই পাতাগুলোর সাধারণ design ঠিক করে।"
+   }
+  },
+  {
+   "k": "ppt-059",
+   "c": "Reading view purpose",
+   "d": 3,
+   "q": {
+    "en": "A colleague will review your deck alone on their computer, with simple arrows to move between slides inside the PowerPoint window. Which view suits this?",
+    "bn": "একজন সহকর্মী একা নিজের computer-এ তোমার presentation দেখবেন, PowerPoint window-র ভিতরে সহজ arrow দিয়ে slide বদলে। কোন view উপযুক্ত?"
+   },
+   "o": [
+    "Reading View",
+    "Presenter View",
+    "Slide Sorter",
+    "Outline View"
+   ],
+   "why": {
+    "en": "Reading View plays the slides with a few simple controls. Presenter View is for a speaker facing an audience.",
+    "bn": "Reading View অল্প কিছু control দিয়ে slide চালায়। Presenter View দর্শকের সামনে বক্তার জন্য।"
+   }
+  },
+  {
+   "k": "ppt-060",
+   "c": "Presenter View benefit",
+   "d": 2,
+   "q": {
+    "en": "With a projector connected, what does Presenter View let the speaker do?",
+    "bn": "Projector লাগানো থাকলে Presenter View বক্তাকে কী করতে দেয়?"
+   },
+   "o": [
+    "See notes and the next slide while the audience sees only the current slide",
+    "Show the notes to the audience and hide the slides from them",
+    "Edit the slide master while the show is running",
+    "Print handouts for the audience while the show is running"
+   ],
+   "obn": [
+    "দর্শক শুধু বর্তমান slide দেখেন, বক্তা notes ও পরের slide-ও দেখেন",
+    "দর্শককে notes দেখানো আর slide লুকানো",
+    "Show চলার সময় slide master edit করা",
+    "Show চলার সময় দর্শকের জন্য handout print করা"
+   ],
+   "why": {
+    "en": "Your screen shows notes, the next slide and a timer. The audience screen shows only the slide.",
+    "bn": "তোমার screen-এ notes, পরের slide আর timer থাকে। দর্শকের screen-এ শুধু slide দেখা যায়।"
+   }
+  },
+  {
+   "k": "ppt-061",
+   "c": "Slide Master use",
+   "d": 2,
+   "q": {
+    "en": "You want your office logo on every slide, adding it only once. Where should you put it?",
+    "bn": "Office-এর logo একবারই বসিয়ে সব slide-এ চাও। কোথায় বসাবে?"
+   },
+   "o": [
+    "On the slide master",
+    "On the first slide",
+    "In the notes pane",
+    "On the handout master"
+   ],
+   "obn": [
+    "Slide master-এ",
+    "প্রথম slide-এ",
+    "Notes pane-এ",
+    "Handout master-এ"
+   ],
+   "why": {
+    "en": "Anything on the slide master appears on the slides that use it. The handout master affects only printed handouts.",
+    "bn": "Slide master-এ যা থাকে, তা সেই master-এর সব slide-এ দেখা যায়। Handout master শুধু print করা handout বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-062",
+   "c": "top thumbnail in Slide Master view",
+   "d": 3,
+   "q": {
+    "en": "In Slide Master view, what is the large thumbnail at the top of the left pane?",
+    "bn": "Slide Master view-তে বাঁদিকের pane-এর একেবারে উপরের বড় thumbnail-টি কী?"
+   },
+   "o": [
+    "The slide master",
+    "The title slide",
+    "The first content slide",
+    "The handout master"
+   ],
+   "obn": [
+    "Slide master",
+    "Title slide",
+    "প্রথম content slide",
+    "Handout master"
+   ],
+   "why": {
+    "en": "The top item is the slide master, and the smaller ones under it are its layouts.",
+    "bn": "উপরেরটি slide master, আর তার নিচের ছোটগুলো তার layout।"
+   }
+  },
+  {
+   "k": "ppt-063",
+   "c": "leave Slide Master view",
+   "d": 3,
+   "q": {
+    "en": "You finished editing in Slide Master view. Which button returns you to normal editing?",
+    "bn": "Slide Master view-তে কাজ শেষ। কোন button চাপলে সাধারণ editing-এ ফিরবে?"
+   },
+   "o": [
+    "Close Master View",
+    "End Show",
+    "Reset",
+    "Exit Outline"
+   ],
+   "why": {
+    "en": "Close Master View is on the Slide Master tab. End Show belongs to a running slide show.",
+    "bn": "Close Master View থাকে Slide Master tab-এ। End Show চলতি slide show-র জন্য।"
+   }
+  },
+  {
+   "k": "ppt-064",
+   "c": "switch Outline and Thumbnail panes",
+   "d": 4,
+   "q": {
+    "en": "In Normal view, which shortcut switches between the thumbnail pane and the outline pane?",
+    "bn": "Normal view-তে thumbnail pane আর outline pane-এর মধ্যে বদলাতে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Shift + Tab",
+    "Ctrl + Alt + Tab",
+    "Shift + Tab",
+    "Ctrl + Shift + O"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + Tab toggles between Thumbnails and Outline. Shift + Tab is used to move back between objects or cells.",
+    "bn": "Ctrl + Shift + Tab Thumbnail ও Outline অদলবদল করে। Shift + Tab object বা cell-এ পিছনে যেতে লাগে।"
+   }
+  },
+  {
+   "k": "ppt-065",
+   "c": "view buttons on status bar",
+   "d": 3,
+   "q": {
+    "en": "Which set of view buttons appears on the status bar at the bottom right of PowerPoint (besides Slide Show)?",
+    "bn": "PowerPoint-এর নিচের ডানদিকে status bar-এ (Slide Show ছাড়া) কোন view button গুলো থাকে?"
+   },
+   "o": [
+    "Normal, Slide Sorter, Reading View",
+    "Normal, Outline View, Slide Master",
+    "Notes Page, Slide Master, Print Preview",
+    "Outline View, Handout Master, Notes Master"
+   ],
+   "why": {
+    "en": "The status bar has Normal, Slide Sorter, Reading View and Slide Show. Outline and master views are opened from the View tab.",
+    "bn": "Status bar-এ Normal, Slide Sorter, Reading View আর Slide Show থাকে। Outline ও master view খুলতে View tab লাগে।"
+   }
+  },
+  {
+   "k": "ppt-066",
+   "c": "transition versus animation",
+   "d": 2,
+   "q": {
+    "en": "In PowerPoint, what is a transition?",
+    "bn": "PowerPoint-এ transition কী?"
+   },
+   "o": [
+    "The effect seen when one slide changes to the next",
+    "The effect that moves a single object on a slide",
+    "The design that sets colours and fonts of slides",
+    "The link that opens a web page from a slide"
+   ],
+   "obn": [
+    "এক slide থেকে পরের slide-এ যাওয়ার সময়ের effect",
+    "Slide-এর একটি object-কে নড়ানোর effect",
+    "Slide-এর রং ও font ঠিক করা design",
+    "Slide থেকে web page খোলার link"
+   ],
+   "why": {
+    "en": "A transition works between slides. Moving an object on a slide is an animation.",
+    "bn": "Transition কাজ করে দুই slide-এর মধ্যে। Slide-এর object নড়ানো হল animation।"
+   }
+  },
+  {
+   "k": "ppt-067",
+   "c": "four animation categories",
+   "d": 3,
+   "q": {
+    "en": "Which list gives the four main types of animation effects?",
+    "bn": "কোন তালিকায় animation effect-এর চারটি প্রধান ধরন আছে?"
+   },
+   "o": [
+    "Entrance, Emphasis, Exit, Motion Paths",
+    "Subtle, Exciting, Dynamic, Morph",
+    "On Click, With Previous, After Previous, Delay",
+    "Title, Content, Comparison, Blank"
+   ],
+   "why": {
+    "en": "These are the four animation groups. Subtle, Exciting and Dynamic Content are groups of transitions.",
+    "bn": "এই চারটি animation-এর দল। Subtle, Exciting ও Dynamic Content হল transition-এর দল।"
+   }
+  },
+  {
+   "k": "ppt-068",
+   "c": "Fly In effect type",
+   "d": 2,
+   "q": {
+    "en": "An object is not visible at first and then flies onto the slide. Which type of animation is this?",
+    "bn": "একটি object প্রথমে দেখা যায় না, তারপর উড়ে slide-এ আসে। এটি কোন ধরনের animation?"
+   },
+   "o": [
+    "Entrance",
+    "Emphasis",
+    "Exit",
+    "Motion Path"
+   ],
+   "why": {
+    "en": "An entrance effect brings an object onto the slide. An exit effect takes it away.",
+    "bn": "Entrance effect object-কে slide-এ নিয়ে আসে। Exit effect সরিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-069",
+   "c": "Spin is emphasis",
+   "d": 3,
+   "q": {
+    "en": "The Spin effect turns an object that is already on the slide. To which animation category does Spin belong?",
+    "bn": "Spin effect slide-এ আগে থেকেই থাকা object-কে ঘোরায়। Spin কোন animation category-র?"
+   },
+   "o": [
+    "Emphasis",
+    "Entrance",
+    "Exit",
+    "Motion Paths"
+   ],
+   "why": {
+    "en": "Emphasis effects draw attention to an object that stays on the slide.",
+    "bn": "Emphasis effect slide-এ থাকা object-এর দিকে নজর টানে।"
+   }
+  },
+  {
+   "k": "ppt-070",
+   "c": "After Previous start option",
+   "d": 2,
+   "q": {
+    "en": "Which Start option plays an animation automatically once the animation before it has finished?",
+    "bn": "আগের animation শেষ হলে পরেরটি নিজে থেকে চলবে, এর জন্য কোন Start option?"
+   },
+   "o": [
+    "After Previous",
+    "With Previous",
+    "On Click",
+    "Delay"
+   ],
+   "why": {
+    "en": "After Previous waits for the earlier effect to end. With Previous plays at the same time.",
+    "bn": "After Previous আগেরটি শেষ হওয়া পর্যন্ত অপেক্ষা করে। With Previous একই সঙ্গে চলে।"
+   }
+  },
+  {
+   "k": "ppt-071",
+   "c": "With Previous start option",
+   "d": 2,
+   "q": {
+    "en": "Two pictures must appear at exactly the same time. How should the second animation start?",
+    "bn": "দুটি ছবি একই সময়ে আসবে। দ্বিতীয় animation-এর Start কী হবে?"
+   },
+   "o": [
+    "With Previous",
+    "After Previous",
+    "On Click",
+    "On Double Click"
+   ],
+   "why": {
+    "en": "With Previous starts it together with the one above. After Previous would make it wait.",
+    "bn": "With Previous উপরেরটির সঙ্গে একসাথে শুরু করে। After Previous দিলে অপেক্ষা করত।"
+   }
+  },
+  {
+   "k": "ppt-072",
+   "c": "animation Delay setting",
+   "d": 3,
+   "q": {
+    "en": "Which animation timing setting adds a waiting time before the effect begins?",
+    "bn": "Effect শুরু হওয়ার আগে কিছুক্ষণ অপেক্ষা যোগ করে কোন animation timing setting?"
+   },
+   "o": [
+    "Delay",
+    "Duration",
+    "Repeat",
+    "Rewind"
+   ],
+   "why": {
+    "en": "Delay is the wait before the start. Duration is how long the effect itself takes.",
+    "bn": "Delay হল শুরুর আগের অপেক্ষা। Duration হল effect-টি চলতে কত সময় নেয়।"
+   }
+  },
+  {
+   "k": "ppt-073",
+   "c": "transition Duration effect",
+   "d": 2,
+   "q": {
+    "en": "If you increase the Duration value of a transition from 1 second to 3 seconds, what happens?",
+    "bn": "Transition-এর Duration 1 second থেকে বাড়িয়ে 3 second করলে কী হবে?"
+   },
+   "o": [
+    "The transition plays more slowly",
+    "The transition plays more quickly",
+    "The slide stays 3 seconds then moves on",
+    "The transition repeats three times"
+   ],
+   "obn": [
+    "Transition ধীরে চলবে",
+    "Transition দ্রুত চলবে",
+    "Slide 3 second থেকে তারপর পরেরটিতে যাবে",
+    "Transition তিনবার চলবে"
+   ],
+   "why": {
+    "en": "Duration is the length of the effect, so a bigger number is slower. Staying time on a slide is set with After.",
+    "bn": "Duration হল effect-এর দৈর্ঘ্য, তাই সংখ্যা বড় হলে ধীর হয়। Slide কতক্ষণ থাকবে তা After দিয়ে ঠিক হয়।"
+   }
+  },
+  {
+   "k": "ppt-074",
+   "c": "Advance Slide After setting",
+   "d": 3,
+   "q": {
+    "en": "Which setting on the Transitions tab moves to the next slide by itself after 5 seconds?",
+    "bn": "5 second পরে নিজে থেকে পরের slide-এ যেতে Transitions tab-এর কোন setting লাগে?"
+   },
+   "o": [
+    "Advance Slide: After",
+    "Duration",
+    "Sound",
+    "Advance Slide: On Mouse Click"
+   ],
+   "why": {
+    "en": "Tick After and enter 00:05.00. Duration only controls how fast the transition effect plays.",
+    "bn": "After-এ tick দিয়ে 00:05.00 লেখো। Duration শুধু transition কত দ্রুত চলবে তা ঠিক করে।"
+   }
+  },
+  {
+   "k": "ppt-075",
+   "c": "remove transition",
+   "d": 2,
+   "q": {
+    "en": "How do you remove the transition from the selected slide?",
+    "bn": "Select করা slide থেকে transition কীভাবে সরাবে?"
+   },
+   "o": [
+    "Choose None in the Transitions gallery",
+    "Set the transition Duration to zero",
+    "Untick On Mouse Click in the Timing group",
+    "Choose Hide Slide on the Slide Show tab"
+   ],
+   "obn": [
+    "Transitions gallery থেকে None বাছো",
+    "Transition-এর Duration শূন্য করো",
+    "Timing group-এ On Mouse Click-এর tick তুলে দাও",
+    "Slide Show tab থেকে Hide Slide বাছো"
+   ],
+   "why": {
+    "en": "None means no transition. Hide Slide would skip the whole slide during the show.",
+    "bn": "None মানে কোনো transition নেই। Hide Slide দিলে show-তে পুরো slide-টাই বাদ পড়বে।"
+   }
+  },
+  {
+   "k": "ppt-076",
+   "c": "Morph transition",
+   "d": 4,
+   "q": {
+    "en": "Which transition in PowerPoint 2019, 2021 and Microsoft 365 moves and resizes matching objects smoothly from one slide to the next?",
+    "bn": "PowerPoint 2019, 2021 ও Microsoft 365-এর কোন transition এক slide থেকে পরের slide-এ মিল থাকা object মসৃণভাবে সরায় ও size বদলায়?"
+   },
+   "o": [
+    "Morph",
+    "Push",
+    "Wipe",
+    "Fade"
+   ],
+   "why": {
+    "en": "Morph animates the change in position or size of objects common to both slides. Fade only dissolves one slide into the other.",
+    "bn": "Morph দুই slide-এ থাকা একই object-এর জায়গা ও size বদল animate করে। Fade শুধু এক slide মিলিয়ে অন্যটি আনে।"
+   }
+  },
+  {
+   "k": "ppt-077",
+   "c": "Animation Painter",
+   "d": 3,
+   "q": {
+    "en": "Which tool copies the animation of one object and applies it to another object?",
+    "bn": "একটি object-এর animation copy করে অন্য object-এ দিতে কোন tool?"
+   },
+   "o": [
+    "Animation Painter",
+    "Format Painter",
+    "Animation Pane",
+    "Effect Options"
+   ],
+   "why": {
+    "en": "Animation Painter copies animations. Format Painter copies looks such as colour and font, not animation.",
+    "bn": "Animation Painter animation copy করে। Format Painter রং, font-এর মতো চেহারা copy করে, animation নয়।"
+   }
+  },
+  {
+   "k": "ppt-078",
+   "c": "Add Animation for second effect",
+   "d": 4,
+   "q": {
+    "en": "A shape already has an entrance effect. What should you use to give it an exit effect as well?",
+    "bn": "একটি shape-এ entrance effect আছে। সেটিতে exit effect-ও দিতে কী ব্যবহার করবে?"
+   },
+   "o": [
+    "Add Animation",
+    "Effect Options",
+    "Animation gallery",
+    "Trigger"
+   ],
+   "why": {
+    "en": "Add Animation adds one more effect. Picking from the Animation gallery replaces the existing effect.",
+    "bn": "Add Animation আরও একটি effect যোগ করে। Animation gallery থেকে বাছলে আগের effect বদলে যায়।"
+   }
+  },
+  {
+   "k": "ppt-079",
+   "c": "reorder animations",
+   "d": 3,
+   "q": {
+    "en": "Where can you see all the animations of a slide in order and change which one plays first?",
+    "bn": "একটি slide-এর সব animation ক্রম অনুযায়ী দেখে কোনটি আগে চলবে তা কোথায় বদলানো যায়?"
+   },
+   "o": [
+    "Animation Pane",
+    "Slide Sorter",
+    "Selection Pane",
+    "Notes pane"
+   ],
+   "why": {
+    "en": "The Animation Pane lists the effects and lets you move them up or down. The Selection Pane lists objects, not effects.",
+    "bn": "Animation Pane effect-এর তালিকা দেখায়, উপরে-নিচে সরানো যায়। Selection Pane object-এর তালিকা দেখায়, effect-এর নয়।"
+   }
+  },
+  {
+   "k": "ppt-080",
+   "c": "custom motion path",
+   "d": 4,
+   "q": {
+    "en": "You want an object to travel along a route that you draw yourself. What do you choose?",
+    "bn": "একটি object তোমার নিজের আঁকা পথ ধরে চলবে। কী বাছবে?"
+   },
+   "o": [
+    "Custom Path",
+    "Lines",
+    "Fly In",
+    "Wipe"
+   ],
+   "why": {
+    "en": "Custom Path is under Motion Paths and lets you draw the route. Lines moves the object only in a straight line.",
+    "bn": "Custom Path থাকে Motion Paths-এ, এতে পথ আঁকা যায়। Lines object-কে শুধু সোজা লাইনে সরায়।"
+   }
+  },
+  {
+   "k": "ppt-081",
+   "c": "meaning of placeholder",
+   "d": 1,
+   "q": {
+    "en": "What are the dotted-border boxes in a slide layout that hold titles, text or pictures called?",
+    "bn": "Slide layout-এ title, লেখা বা ছবি রাখার dotted border-এর box গুলোকে কী বলে?"
+   },
+   "o": [
+    "Placeholders",
+    "Variants",
+    "Sections",
+    "Handouts"
+   ],
+   "why": {
+    "en": "A placeholder is a ready-made box for content. A variant is a colour version of a theme.",
+    "bn": "Placeholder হল content বসানোর তৈরি box। Variant হল theme-এর অন্য রঙের রূপ।"
+   }
+  },
+  {
+   "k": "ppt-082",
+   "c": "default first slide layout",
+   "d": 1,
+   "q": {
+    "en": "In a new blank presentation, which layout does the first slide have?",
+    "bn": "নতুন ফাঁকা presentation-এর প্রথম slide-এ কোন layout থাকে?"
+   },
+   "o": [
+    "Title Slide",
+    "Title and Content",
+    "Title Only",
+    "Blank"
+   ],
+   "why": {
+    "en": "The first slide uses Title Slide, with a title and a subtitle box.",
+    "bn": "প্রথম slide-এ Title Slide layout থাকে, তাতে title ও subtitle box থাকে।"
+   }
+  },
+  {
+   "k": "ppt-083",
+   "c": "Comparison layout",
+   "d": 2,
+   "q": {
+    "en": "Which built-in layout has two content areas side by side, each with its own small heading box?",
+    "bn": "কোন built-in layout-এ পাশাপাশি দুটি content অংশ থাকে, প্রতিটির নিজস্ব ছোট heading box সহ?"
+   },
+   "o": [
+    "Comparison",
+    "Two Content",
+    "Title and Content",
+    "Content with Caption"
+   ],
+   "why": {
+    "en": "Comparison adds a heading above each of the two areas. Two Content has the two areas without those headings.",
+    "bn": "Comparison দুটি অংশের উপরে আলাদা heading দেয়। Two Content-এ দুটি অংশ থাকে, কিন্তু ওই heading থাকে না।"
+   }
+  },
+  {
+   "k": "ppt-084",
+   "c": "contents of a theme",
+   "d": 2,
+   "q": {
+    "en": "A PowerPoint theme is mainly a set of which three things?",
+    "bn": "PowerPoint theme মূলত কোন তিনটি জিনিসের সেট?"
+   },
+   "o": [
+    "Colours, fonts and effects",
+    "Slides, notes and handouts",
+    "Audio, video and pictures",
+    "Transitions, animations and timings"
+   ],
+   "obn": [
+    "রং, font আর effect",
+    "Slide, notes আর handout",
+    "Audio, video আর ছবি",
+    "Transition, animation আর timing"
+   ],
+   "why": {
+    "en": "A theme gives a matching set of colours, fonts and effects. It does not add animations.",
+    "bn": "Theme মানানসই রং, font আর effect দেয়। এটি animation যোগ করে না।"
+   }
+  },
+  {
+   "k": "ppt-085",
+   "c": "theme variants meaning",
+   "d": 3,
+   "q": {
+    "en": "You like the current theme but want it in a different colour style. What on the Design tab gives this directly?",
+    "bn": "বর্তমান theme পছন্দ, কিন্তু অন্য রঙের ধাঁচে চাও। Design tab-এর কী দিয়ে সরাসরি তা হয়?"
+   },
+   "o": [
+    "Variants",
+    "Slide Size",
+    "Designer",
+    "Layout"
+   ],
+   "why": {
+    "en": "Variants are other colour versions of the same theme. Designer suggests arrangements for one slide's content.",
+    "bn": "Variant হল একই theme-এর অন্য রঙের রূপ। Designer একটি slide-এর content সাজানোর পরামর্শ দেয়।"
+   }
+  },
+  {
+   "k": "ppt-086",
+   "c": "background fill choices",
+   "d": 3,
+   "q": {
+    "en": "Which of these is a fill choice in the Format Background pane?",
+    "bn": "Format Background pane-এ নিচের কোনটি একটি fill option?"
+   },
+   "o": [
+    "Gradient fill",
+    "Checker fill",
+    "Motion fill",
+    "Outline fill"
+   ],
+   "why": {
+    "en": "The choices are Solid, Gradient, Picture or texture, and Pattern fill.",
+    "bn": "Option গুলো হল Solid, Gradient, Picture or texture আর Pattern fill।"
+   }
+  },
+  {
+   "k": "ppt-087",
+   "c": "background applied to all slides",
+   "d": 2,
+   "q": {
+    "en": "You set a background in the Format Background pane, but only the current slide changed. What should you click so every slide gets it?",
+    "bn": "Format Background pane-এ background দিলে, কিন্তু শুধু বর্তমান slide বদলাল। সব slide-এ দিতে কী চাপবে?"
+   },
+   "o": [
+    "Apply to All",
+    "Reset Background",
+    "Close",
+    "Hide Background Graphics"
+   ],
+   "why": {
+    "en": "Without Apply to All, the background affects only the selected slides. Reset Background undoes the change.",
+    "bn": "Apply to All না চাপলে শুধু select করা slide বদলায়। Reset Background পরিবর্তন বাতিল করে।"
+   }
+  },
+  {
+   "k": "ppt-088",
+   "c": "two themes need multiple masters",
+   "d": 4,
+   "q": {
+    "en": "One presentation must use two different themes for different groups of slides. What does it need?",
+    "bn": "একটি presentation-এর আলাদা slide-দলে দুটি ভিন্ন theme লাগবে। কী দরকার?"
+   },
+   "o": [
+    "Two slide masters",
+    "Two notes masters",
+    "Two handout masters",
+    "Two custom shows"
+   ],
+   "obn": [
+    "দুটি slide master",
+    "দুটি notes master",
+    "দুটি handout master",
+    "দুটি custom show"
+   ],
+   "why": {
+    "en": "Each slide master carries one theme. A presentation can hold more than one slide master.",
+    "bn": "প্রতিটি slide master একটি theme বহন করে। একটি presentation-এ একাধিক slide master থাকতে পারে।"
+   }
+  },
+  {
+   "k": "ppt-089",
+   "c": "change layout of existing slide",
+   "d": 2,
+   "q": {
+    "en": "How can you change the layout of a slide that already has content, by using the mouse on its thumbnail?",
+    "bn": "Content থাকা একটি slide-এর layout তার thumbnail-এ mouse ব্যবহার করে কীভাবে বদলাবে?"
+   },
+   "o": [
+    "Right-click it and choose Layout",
+    "Double-click it and choose Layout",
+    "Drag it onto another thumbnail",
+    "Ctrl-click it and choose Layout"
+   ],
+   "obn": [
+    "Right-click করে Layout বাছো",
+    "Double-click করে Layout বাছো",
+    "অন্য thumbnail-এর উপর টেনে আনো",
+    "Ctrl-click করে Layout বাছো"
+   ],
+   "why": {
+    "en": "The right-click menu of a thumbnail has Layout. Dragging a thumbnail only changes the slide order.",
+    "bn": "Thumbnail-এর right-click menu-তে Layout থাকে। Thumbnail টানলে শুধু slide-এর ক্রম বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-090",
+   "c": "reuse design as template",
+   "d": 3,
+   "q": {
+    "en": "Your office wants every new presentation to start with the same design and layouts. What should you save?",
+    "bn": "Office চায় প্রতিটি নতুন presentation একই design ও layout দিয়ে শুরু হোক। কী হিসেবে save করবে?"
+   },
+   "o": [
+    "A PowerPoint template",
+    "A PowerPoint show",
+    "A PDF document",
+    "A rich text outline"
+   ],
+   "obn": [
+    "PowerPoint template",
+    "PowerPoint show",
+    "PDF document",
+    "Rich text outline"
+   ],
+   "why": {
+    "en": "A template (.potx) is a starting file for new presentations. A show (.ppsx) is for playing.",
+    "bn": "Template (.potx) হল নতুন presentation শুরুর ফাইল। Show (.ppsx) চালানোর জন্য।"
+   }
+  },
+  {
+   "k": "ppt-091",
+   "c": "Screen Recording feature",
+   "d": 2,
+   "q": {
+    "en": "You want to capture your actions on the computer screen as a video and place it on a slide. Which Insert option do you use?",
+    "bn": "Computer screen-এর কাজ video হিসেবে ধরে slide-এ বসাতে চাও। Insert-এর কোন option?"
+   },
+   "o": [
+    "Screen Recording",
+    "Screenshot",
+    "Object",
+    "3D Models"
+   ],
+   "why": {
+    "en": "Screen Recording makes a video of the screen. Screenshot takes only a still picture.",
+    "bn": "Screen Recording screen-এর video বানায়। Screenshot শুধু স্থির ছবি তোলে।"
+   }
+  },
+  {
+   "k": "ppt-092",
+   "c": "SmartArt purpose",
+   "d": 2,
+   "q": {
+    "en": "Which feature quickly turns a list of steps into a visual diagram such as a process or cycle?",
+    "bn": "ধাপের তালিকাকে process বা cycle-এর মতো diagram-এ দ্রুত বদলায় কোন feature?"
+   },
+   "o": [
+    "SmartArt",
+    "WordArt",
+    "Chart",
+    "Table"
+   ],
+   "why": {
+    "en": "SmartArt shows ideas and relationships as diagrams. A chart shows numbers, and WordArt styles letters.",
+    "bn": "SmartArt ধারণা ও সম্পর্ক diagram-এ দেখায়। Chart সংখ্যা দেখায়, আর WordArt অক্ষর সাজায়।"
+   }
+  },
+  {
+   "k": "ppt-093",
+   "c": "add action button",
+   "d": 3,
+   "q": {
+    "en": "Where do you find the ready-made Action Buttons such as Forward, Back and Home?",
+    "bn": "Forward, Back, Home-এর মতো তৈরি Action Button কোথায় পাবে?"
+   },
+   "o": [
+    "At the bottom of the Insert > Shapes list",
+    "In the Animations gallery",
+    "In the Slide Show > Set Up group",
+    "In the Design > Variants list"
+   ],
+   "obn": [
+    "Insert > Shapes তালিকার একেবারে নিচে",
+    "Animations gallery-তে",
+    "Slide Show > Set Up group-এ",
+    "Design > Variants তালিকায়"
+   ],
+   "why": {
+    "en": "Action Buttons are a group inside the Shapes list. You draw one and then choose what it does.",
+    "bn": "Action Button থাকে Shapes তালিকার ভিতরে। Button এঁকে তারপর তার কাজ ঠিক করা হয়।"
+   }
+  },
+  {
+   "k": "ppt-094",
+   "c": "Action Settings two triggers",
+   "d": 4,
+   "q": {
+    "en": "In the Action Settings dialog box, which two tabs decide how an action is started?",
+    "bn": "Action Settings dialog box-এ কোন দুটি tab ঠিক করে action কীভাবে শুরু হবে?"
+   },
+   "o": [
+    "Mouse Click and Mouse Over",
+    "Single Click and Double Click",
+    "Left Click and Right Click",
+    "On Click and After Previous"
+   ],
+   "why": {
+    "en": "An action can run on a click or when the pointer is moved over the object.",
+    "bn": "Click করলে বা object-এর উপর pointer নিলে action চলতে পারে।"
+   }
+  },
+  {
+   "k": "ppt-095",
+   "c": "hide slide number on title slide",
+   "d": 3,
+   "q": {
+    "en": "Slide numbers should appear on all slides except the title slide. What do you tick in the Header & Footer dialog along with Slide number?",
+    "bn": "Title slide ছাড়া সব slide-এ নম্বর চাই। Header & Footer dialog-এ Slide number-এর সঙ্গে কোথায় tick দেবে?"
+   },
+   "o": [
+    "Don't show on title slide",
+    "Update automatically",
+    "Fixed",
+    "Footer"
+   ],
+   "why": {
+    "en": "Don't show on title slide leaves it off the title slide. Update automatically is for the date.",
+    "bn": "Don't show on title slide দিলে title slide-এ নম্বর থাকে না। Update automatically তারিখের জন্য।"
+   }
+  },
+  {
+   "k": "ppt-096",
+   "c": "date updates automatically",
+   "d": 2,
+   "q": {
+    "en": "The date on your slides should always show the current day. Which date option do you choose?",
+    "bn": "Slide-এর তারিখ সবসময় আজকের দিন দেখাবে। কোন date option বাছবে?"
+   },
+   "o": [
+    "Update automatically",
+    "Fixed",
+    "Slide number",
+    "Footer"
+   ],
+   "why": {
+    "en": "Update automatically changes with the computer's date. Fixed keeps the date you typed.",
+    "bn": "Update automatically computer-এর তারিখ অনুযায়ী বদলায়। Fixed তোমার লেখা তারিখই রাখে।"
+   }
+  },
+  {
+   "k": "ppt-097",
+   "c": "record audio on slide",
+   "d": 2,
+   "q": {
+    "en": "Which option under Insert > Audio lets you speak into the microphone and add the sound to a slide?",
+    "bn": "Insert > Audio-র কোন option দিয়ে microphone-এ বলে সেই শব্দ slide-এ যোগ করা যায়?"
+   },
+   "o": [
+    "Record Audio",
+    "Audio on My PC",
+    "Screen Recording",
+    "Narration Pane"
+   ],
+   "why": {
+    "en": "Record Audio captures your voice. Audio on My PC adds a sound file that already exists.",
+    "bn": "Record Audio তোমার কণ্ঠ record করে। Audio on My PC আগে থেকে থাকা sound file যোগ করে।"
+   }
+  },
+  {
+   "k": "ppt-098",
+   "c": "linked Excel data",
+   "d": 3,
+   "q": {
+    "en": "An Excel chart on a slide must change when the Excel file changes. How should it be inserted?",
+    "bn": "Slide-এর Excel chart, Excel file বদলালে বদলাবে। কীভাবে বসাতে হবে?"
+   },
+   "o": [
+    "As a linked object",
+    "As a picture",
+    "As an embedded object",
+    "As a screenshot"
+   ],
+   "obn": [
+    "Linked object হিসেবে",
+    "ছবি হিসেবে",
+    "Embedded object হিসেবে",
+    "Screenshot হিসেবে"
+   ],
+   "why": {
+    "en": "A linked object follows its source file. An embedded object is a separate copy inside the presentation.",
+    "bn": "Linked object মূল ফাইলের সঙ্গে update হয়। Embedded object হল presentation-এর ভিতরে আলাদা copy।"
+   }
+  },
+  {
+   "k": "ppt-099",
+   "c": "embedded object file size",
+   "d": 4,
+   "q": {
+    "en": "What happens when a large Excel worksheet is embedded in a presentation rather than linked?",
+    "bn": "বড় Excel worksheet link না করে presentation-এ embed করলে কী হয়?"
+   },
+   "o": [
+    "The presentation file becomes much larger",
+    "The presentation becomes read-only",
+    "The data updates when the source changes",
+    "The data turns into a flat picture"
+   ],
+   "obn": [
+    "Presentation file অনেক বড় হয়ে যায়",
+    "Presentation read-only হয়ে যায়",
+    "মূল ফাইল বদলালে data নিজে update হয়",
+    "Data একটি সাধারণ ছবি হয়ে যায়"
+   ],
+   "why": {
+    "en": "Embedding stores a copy of the data inside the file, so the size grows. Automatic updating happens only with a link.",
+    "bn": "Embed করলে data-র copy ফাইলের ভিতরে থাকে, তাই size বাড়ে। নিজে update হয় শুধু link করলে।"
+   }
+  },
+  {
+   "k": "ppt-100",
+   "c": "default file extension",
+   "d": 1,
+   "q": {
+    "en": "What is the default file extension of a presentation in PowerPoint 2021?",
+    "bn": "PowerPoint 2021-এ presentation-এর default file extension কী?"
+   },
+   "o": [
+    ".pptx",
+    ".ppsx",
+    ".potx",
+    ".ppt"
+   ],
+   "why": {
+    "en": ".pptx is the standard format since 2007. .ppt is the old 97-2003 format.",
+    "bn": "2007 থেকে .pptx হল standard format। .ppt পুরনো 97-2003 format।"
+   }
+  },
+  {
+   "k": "ppt-101",
+   "c": "slide show file format",
+   "d": 2,
+   "q": {
+    "en": "Which file type opens directly as a slide show when you double-click it?",
+    "bn": "কোন file type double-click করলে সরাসরি slide show হিসেবে খোলে?"
+   },
+   "o": [
+    ".ppsx",
+    ".pptx",
+    ".potx",
+    ".pptm"
+   ],
+   "why": {
+    "en": ".ppsx is a PowerPoint Show. A .pptx file opens in Normal view for editing.",
+    "bn": ".ppsx হল PowerPoint Show। .pptx ফাইল edit করার জন্য Normal view-তে খোলে।"
+   }
+  },
+  {
+   "k": "ppt-102",
+   "c": "template file extension",
+   "d": 3,
+   "q": {
+    "en": "Which extension is used for a PowerPoint template that has no macros?",
+    "bn": "Macro ছাড়া PowerPoint template-এর extension কোনটি?"
+   },
+   "o": [
+    ".potx",
+    ".potm",
+    ".thmx",
+    ".ppsx"
+   ],
+   "why": {
+    "en": ".potx is a template. .potm is a template with macros and .thmx holds only a theme.",
+    "bn": ".potx হল template। .potm macro সহ template আর .thmx শুধু theme রাখে।"
+   }
+  },
+  {
+   "k": "ppt-103",
+   "c": "macro-enabled presentation format",
+   "d": 3,
+   "q": {
+    "en": "A presentation contains VBA macros. In which format must it be saved to keep them and still open for editing?",
+    "bn": "একটি presentation-এ VBA macro আছে। Macro রেখে edit করার মতো করে কোন format-এ save করতে হবে?"
+   },
+   "o": [
+    ".pptm",
+    ".pptx",
+    ".odp",
+    ".rtf"
+   ],
+   "why": {
+    "en": ".pptm is the macro-enabled presentation. A .pptx file cannot store macros.",
+    "bn": ".pptm হল macro-enabled presentation। .pptx ফাইলে macro রাখা যায় না।"
+   }
+  },
+  {
+   "k": "ppt-104",
+   "c": "export as video format",
+   "d": 2,
+   "q": {
+    "en": "When you turn a presentation into a video in PowerPoint for Windows, which format can you choose?",
+    "bn": "Windows-এর PowerPoint-এ presentation থেকে video বানালে কোন format বাছা যায়?"
+   },
+   "o": [
+    "MP4",
+    "AVI",
+    "MKV",
+    "FLV"
+   ],
+   "why": {
+    "en": "PowerPoint exports video as MPEG-4 (.mp4) or Windows Media Video (.wmv).",
+    "bn": "PowerPoint video export করে MPEG-4 (.mp4) বা Windows Media Video (.wmv) হিসেবে।"
+   }
+  },
+  {
+   "k": "ppt-105",
+   "c": "save outline as text format",
+   "d": 4,
+   "q": {
+    "en": "Which save format keeps only the text outline of the slides in a file that Word can open?",
+    "bn": "কোন save format শুধু slide-এর text outline রাখে, যা Word-এ খোলা যায়?"
+   },
+   "o": [
+    "Outline/RTF (.rtf)",
+    "PowerPoint Picture Presentation (.pptx)",
+    "XPS Document (.xps)",
+    "Enhanced Windows Metafile (.emf)"
+   ],
+   "why": {
+    "en": "RTF saves the outline text only; pictures and notes are not kept. The other formats save slides as page or picture images.",
+    "bn": "RTF শুধু outline-এর লেখা রাখে; ছবি ও notes থাকে না। অন্য format গুলো slide-কে পাতা বা ছবি হিসেবে রাখে।"
+   }
+  },
+  {
+   "k": "ppt-106",
+   "c": "PDF keeps layout for sharing",
+   "d": 1,
+   "q": {
+    "en": "You want to send slides so that they look the same on any computer and are not easily edited. Which format suits best?",
+    "bn": "Slide এমনভাবে পাঠাতে চাও যাতে সব computer-এ একই দেখায় এবং সহজে edit না হয়। কোন format ভালো?"
+   },
+   "o": [
+    "PDF",
+    "PPTX",
+    "POTX",
+    "RTF"
+   ],
+   "why": {
+    "en": "PDF keeps a fixed layout. PPTX is meant for editing.",
+    "bn": "PDF layout অটুট রাখে। PPTX edit করার জন্য।"
+   }
+  },
+  {
+   "k": "ppt-107",
+   "c": "handout layout with note lines",
+   "d": 2,
+   "q": {
+    "en": "Which handout layout prints blank lines beside each slide for the audience to write notes?",
+    "bn": "কোন handout layout প্রতিটি slide-এর পাশে দর্শকের notes লেখার ফাঁকা লাইন print করে?"
+   },
+   "o": [
+    "3 Slides",
+    "2 Slides",
+    "4 Slides Horizontal",
+    "6 Slides Horizontal"
+   ],
+   "why": {
+    "en": "Only the 3 slides per page layout adds the writing lines.",
+    "bn": "শুধু 3 slides per page layout-এ লেখার লাইন থাকে।"
+   }
+  },
+  {
+   "k": "ppt-108",
+   "c": "maximum slides per handout page",
+   "d": 3,
+   "q": {
+    "en": "Using PowerPoint's handout print layouts, what is the largest number of slides you can print on one page?",
+    "bn": "PowerPoint-এর handout print layout দিয়ে এক পাতায় সর্বাধিক কতটি slide print করা যায়?"
+   },
+   "o": [
+    "9",
+    "6",
+    "12",
+    "16"
+   ],
+   "why": {
+    "en": "Handouts offer 1, 2, 3, 4, 6 or 9 slides per page.",
+    "bn": "Handout-এ প্রতি পাতায় 1, 2, 3, 4, 6 বা 9টি slide রাখা যায়।"
+   }
+  },
+  {
+   "k": "ppt-109",
+   "c": "print speaker notes layout",
+   "d": 2,
+   "q": {
+    "en": "Which print layout do you choose to get your speaker notes on paper with the slide?",
+    "bn": "Speaker notes সহ slide কাগজে পেতে কোন print layout বাছবে?"
+   },
+   "o": [
+    "Notes Pages",
+    "Full Page Slides",
+    "Outline",
+    "6 Slides Horizontal"
+   ],
+   "why": {
+    "en": "Notes Pages prints one slide with its notes on each page. Handouts and full page slides leave the notes out.",
+    "bn": "Notes Pages প্রতি পাতায় একটি slide ও তার notes print করে। Handout ও full page slide-এ notes আসে না।"
+   }
+  },
+  {
+   "k": "ppt-110",
+   "c": "handout master controls",
+   "d": 4,
+   "q": {
+    "en": "Where do you set the header, footer and placement that all printed handout pages share?",
+    "bn": "সব print করা handout পাতার সাধারণ header, footer ও সাজানো কোথায় ঠিক করবে?"
+   },
+   "o": [
+    "Handout Master",
+    "Slide Master",
+    "Notes Page",
+    "Slide Sorter"
+   ],
+   "why": {
+    "en": "Handout Master controls the look of printed handouts. Slide Master controls the slides themselves.",
+    "bn": "Handout Master print করা handout-এর চেহারা ঠিক করে। Slide Master ঠিক করে slide-এর।"
+   }
+  },
+  {
+   "k": "ppt-111",
+   "c": "Outline print layout",
+   "d": 3,
+   "q": {
+    "en": "Which print layout prints only the titles and text of the presentation, without slide pictures?",
+    "bn": "কোন print layout slide-এর ছবি ছাড়া শুধু title ও লেখা print করে?"
+   },
+   "o": [
+    "Outline",
+    "Notes Pages",
+    "Full Page Slides",
+    "1 Slide Handout"
+   ],
+   "why": {
+    "en": "The Outline layout prints the text outline. The other three print images of the slides.",
+    "bn": "Outline layout লেখার outline print করে। অন্য তিনটি slide-এর ছবি print করে।"
+   }
+  },
+  {
+   "k": "ppt-112",
+   "c": "purpose of sections",
+   "d": 1,
+   "q": {
+    "en": "Your presentation has 60 slides. Which feature lets you divide them into named groups that can be collapsed?",
+    "bn": "তোমার presentation-এ 60টি slide। কোন feature দিয়ে সেগুলো নাম দেওয়া, গুটিয়ে রাখা যায় এমন দলে ভাগ করবে?"
+   },
+   "o": [
+    "Sections",
+    "Variants",
+    "Transitions",
+    "Placeholders"
+   ],
+   "why": {
+    "en": "Sections work like folders for slides and make a long deck easy to manage.",
+    "bn": "Section slide-এর folder-এর মতো কাজ করে, বড় presentation সামলানো সহজ হয়।"
+   }
+  },
+  {
+   "k": "ppt-113",
+   "c": "effect of hidden slide",
+   "d": 1,
+   "q": {
+    "en": "What happens to a slide after you apply Hide Slide?",
+    "bn": "Hide Slide করার পর slide-টির কী হয়?"
+   },
+   "o": [
+    "It stays in the file but is skipped in the show",
+    "It is deleted from the file permanently",
+    "It is moved to the end of the presentation",
+    "It is shown as a blank black slide in the show"
+   ],
+   "obn": [
+    "ফাইলে থাকে, কিন্তু show-তে বাদ পড়ে",
+    "ফাইল থেকে চিরতরে মুছে যায়",
+    "Presentation-এর শেষে চলে যায়",
+    "Show-তে ফাঁকা কালো slide হিসেবে আসে"
+   ],
+   "why": {
+    "en": "A hidden slide is not deleted; its number appears crossed out in the thumbnail pane.",
+    "bn": "Hidden slide মোছা হয় না; thumbnail pane-এ তার নম্বর কাটা দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-114",
+   "c": "custom show purpose",
+   "d": 3,
+   "q": {
+    "en": "From one presentation you want to show only selected slides to the finance team, without making a second file. What do you create?",
+    "bn": "একটি presentation থেকে দ্বিতীয় ফাইল না বানিয়ে finance দলকে শুধু বাছাই করা slide দেখাতে চাও। কী তৈরি করবে?"
+   },
+   "o": [
+    "A custom show",
+    "A slide master",
+    "A new section break",
+    "A handout master"
+   ],
+   "obn": [
+    "Custom show",
+    "Slide master",
+    "নতুন section break",
+    "Handout master"
+   ],
+   "why": {
+    "en": "A custom show is a named list of chosen slides inside the same file, made from Slide Show > Custom Slide Show.",
+    "bn": "Custom show হল একই ফাইলের বাছাই করা slide-এর নাম দেওয়া তালিকা। Slide Show > Custom Slide Show থেকে বানানো হয়।"
+   }
+  },
+  {
+   "k": "ppt-115",
+   "c": "kiosk show type behaviour",
+   "d": 3,
+   "q": {
+    "en": "In Set Up Show, which show type runs full screen and keeps looping until Esc is pressed, for an unattended stall?",
+    "bn": "Set Up Show-তে কোন show type full screen-এ চলে আর Esc না চাপা পর্যন্ত ঘুরে ঘুরে চলে, যেমন লোকহীন stall-এ?"
+   },
+   "o": [
+    "Browsed at a kiosk",
+    "Presented by a speaker",
+    "Browsed by an individual",
+    "Custom show"
+   ],
+   "why": {
+    "en": "Kiosk mode loops on its own. Browsed by an individual runs in a window.",
+    "bn": "Kiosk mode নিজে থেকে বারবার চলে। Browsed by an individual window-তে চলে।"
+   }
+  },
+  {
+   "k": "ppt-116",
+   "c": "show in a window type",
+   "d": 4,
+   "q": {
+    "en": "Which Set Up Show type plays the slide show inside a window instead of full screen?",
+    "bn": "Set Up Show-র কোন type slide show-কে full screen-এর বদলে window-র ভিতরে চালায়?"
+   },
+   "o": [
+    "Browsed by an individual",
+    "Presented by a speaker",
+    "Browsed at a kiosk",
+    "Loop continuously"
+   ],
+   "why": {
+    "en": "Browsed by an individual uses a window. The speaker and kiosk types use the full screen.",
+    "bn": "Browsed by an individual window ব্যবহার করে। Speaker ও kiosk type পুরো screen নেয়।"
+   }
+  },
+  {
+   "k": "ppt-117",
+   "c": "result of Rehearse Timings",
+   "d": 2,
+   "q": {
+    "en": "What does Rehearse Timings do?",
+    "bn": "Rehearse Timings কী করে?"
+   },
+   "o": [
+    "Records how long you spend on each slide while you practise",
+    "Sets the same speed for every animation in the file",
+    "Checks the spelling of the text while you practise",
+    "Counts how many slides will fit on one handout page"
+   ],
+   "obn": [
+    "অনুশীলনের সময় প্রতিটি slide-এ কত সময় লাগল তা record করে",
+    "ফাইলের সব animation-এর গতি সমান করে",
+    "অনুশীলনের সময় লেখার বানান পরীক্ষা করে",
+    "এক handout পাতায় কটি slide ধরবে তা গোনে"
+   ],
+   "why": {
+    "en": "It times each slide and can save those times to advance the slides automatically.",
+    "bn": "এটি প্রতিটি slide-এর সময় মাপে; সেই সময় রেখে দিলে slide নিজে থেকে এগোতে পারে।"
+   }
+  },
+  {
+   "k": "ppt-118",
+   "c": "ignore saved timings",
+   "d": 4,
+   "q": {
+    "en": "Saved timings are moving your slides on automatically. To control them by hand without deleting the timings, what do you set under Advance slides in Set Up Slide Show?",
+    "bn": "Save করা timing-এর জন্য slide নিজে থেকে এগোচ্ছে। Timing না মুছে হাতে চালাতে Set Up Slide Show-র Advance slides-এ কী বাছবে?"
+   },
+   "o": [
+    "Manually",
+    "Using timings, if present",
+    "Loop continuously until 'Esc'",
+    "Show without animation"
+   ],
+   "why": {
+    "en": "Manually ignores the saved timings during the show. You can switch back later.",
+    "bn": "Manually বাছলে show-তে save করা timing মানা হয় না। পরে আবার বদলানো যায়।"
+   }
+  },
+  {
+   "k": "ppt-119",
+   "c": "select multiple objects with mouse",
+   "d": 1,
+   "q": {
+    "en": "Which key do you hold while clicking to select several separate shapes on a slide?",
+    "bn": "Slide-এর কয়েকটি আলাদা shape click করে select করতে কোন key ধরে রাখবে?"
+   },
+   "o": [
+    "Ctrl",
+    "Alt",
+    "Tab",
+    "Caps Lock"
+   ],
+   "why": {
+    "en": "Hold Ctrl (Shift also works) and click each shape. Alt does not add to the selection.",
+    "bn": "Ctrl ধরে (Shift-ও চলে) প্রতিটি shape click করো। Alt দিয়ে selection-এ যোগ হয় না।"
+   }
+  },
+  {
+   "k": "ppt-120",
+   "c": "distribute objects evenly",
+   "d": 3,
+   "q": {
+    "en": "Three boxes in a row have unequal gaps. Which Align option makes the gaps between them equal?",
+    "bn": "এক সারিতে তিনটি box-এর ফাঁক অসমান। কোন Align option ফাঁকগুলো সমান করে?"
+   },
+   "o": [
+    "Distribute Horizontally",
+    "Distribute Vertically",
+    "Align Center",
+    "Align Middle"
+   ],
+   "why": {
+    "en": "Distribute Horizontally evens the left-to-right spacing. Align Middle only puts them at the same height.",
+    "bn": "Distribute Horizontally বাঁ থেকে ডানে ফাঁক সমান করে। Align Middle শুধু একই উচ্চতায় আনে।"
+   }
+  },
+  {
+   "k": "ppt-121",
+   "c": "bring object in front",
+   "d": 2,
+   "q": {
+    "en": "A picture is hiding behind a shape. Which command puts the picture on top of all other objects in one step?",
+    "bn": "একটি ছবি একটি shape-এর পিছনে ঢাকা। কোন command এক ধাপে ছবিকে সবার উপরে আনে?"
+   },
+   "o": [
+    "Bring to Front",
+    "Send to Back",
+    "Send Backward",
+    "Align Top"
+   ],
+   "why": {
+    "en": "Bring to Front moves it above everything. Align Top changes its position on the slide, not the stacking order.",
+    "bn": "Bring to Front সেটিকে সবার উপরে আনে। Align Top slide-এ জায়গা বদলায়, স্তরের ক্রম নয়।"
+   }
+  },
+  {
+   "k": "ppt-122",
+   "c": "Intersect merge result",
+   "d": 4,
+   "q": {
+    "en": "Two circles overlap. Which Merge Shapes option keeps only the overlapping part?",
+    "bn": "দুটি circle একটির উপর অন্যটি আংশিক পড়েছে। কোন Merge Shapes option শুধু সাধারণ অংশটি রাখে?"
+   },
+   "o": [
+    "Intersect",
+    "Union",
+    "Combine",
+    "Subtract"
+   ],
+   "why": {
+    "en": "Intersect keeps the shared area. Combine does the opposite and leaves a gap where they overlap.",
+    "bn": "Intersect সাধারণ অংশটি রাখে। Combine উল্টো কাজ করে, সাধারণ অংশ ফাঁকা থাকে।"
+   }
+  },
+  {
+   "k": "ppt-123",
+   "c": "Union merge result",
+   "d": 3,
+   "q": {
+    "en": "Which Merge Shapes option joins the selected shapes into one solid shape covering their whole area?",
+    "bn": "কোন Merge Shapes option বাছাই করা shape গুলোর পুরো অংশ নিয়ে একটি নিরেট shape বানায়?"
+   },
+   "o": [
+    "Union",
+    "Fragment",
+    "Intersect",
+    "Subtract"
+   ],
+   "why": {
+    "en": "Union makes one shape with no inner borders. Fragment cuts the overlap into separate pieces.",
+    "bn": "Union ভিতরের কোনো দাগ ছাড়া একটি shape বানায়। Fragment ভাগ ভাগ টুকরো করে।"
+   }
+  },
+  {
+   "k": "ppt-124",
+   "c": "paste slide with target theme",
+   "d": 3,
+   "q": {
+    "en": "You paste a slide from another presentation and want it to take the look of the current presentation. Which paste option do you choose?",
+    "bn": "অন্য presentation থেকে slide paste করছ, চাও এটি বর্তমান presentation-এর চেহারা নিক। কোন paste option?"
+   },
+   "o": [
+    "Use Destination Theme",
+    "Keep Source Formatting",
+    "Picture",
+    "Keep Text Only"
+   ],
+   "why": {
+    "en": "Use Destination Theme applies the current file's theme. Keep Source Formatting keeps the old look.",
+    "bn": "Use Destination Theme বর্তমান ফাইলের theme দেয়। Keep Source Formatting আগের চেহারা রাখে।"
+   }
+  },
+  {
+   "k": "ppt-125",
+   "c": "show only a slide range",
+   "d": 3,
+   "q": {
+    "en": "You want the slide show to play only slides 3 to 8, without hiding any slide. What do you set in Set Up Slide Show?",
+    "bn": "কোনো slide hide না করে slide show-তে শুধু 3 থেকে 8 নম্বর slide চালাতে চাও। Set Up Slide Show-তে কী ঠিক করবে?"
+   },
+   "o": [
+    "Show slides: From 3 To 8",
+    "Advance slides: Manually",
+    "Show type: Browsed by an individual",
+    "Show options: Show without animation"
+   ],
+   "why": {
+    "en": "Under Show slides you can give a From and To number. Advance slides only controls how the show moves forward.",
+    "bn": "Show slides-এ From ও To নম্বর দেওয়া যায়। Advance slides শুধু show কীভাবে এগোবে তা ঠিক করে।"
+   }
+  },
+  {
+   "k": "ppt-126",
+   "c": "insert whole file as OLE object",
+   "d": 4,
+   "q": {
+    "en": "Which Insert tab command places an existing Excel or Word file on a slide as an embedded object?",
+    "bn": "আগের একটি Excel বা Word file slide-এ embedded object হিসেবে বসায় Insert tab-এর কোন command?"
+   },
+   "o": [
+    "Object",
+    "Link",
+    "Action",
+    "Icons"
+   ],
+   "why": {
+    "en": "Insert > Object has a Create from file choice. Link only adds a clickable connection.",
+    "bn": "Insert > Object-এ Create from file option আছে। Link শুধু click করার সংযোগ যোগ করে।"
+   }
+  },
+  {
+   "k": "ppt-127",
+   "c": "drag thumbnail to reorder",
+   "d": 1,
+   "q": {
+    "en": "In Normal view, how can you move slide 5 so that it comes before slide 2?",
+    "bn": "Normal view-তে 5 নম্বর slide-কে 2 নম্বরের আগে আনবে কীভাবে?"
+   },
+   "o": [
+    "Drag its thumbnail above slide 2",
+    "Double-click its thumbnail twice",
+    "Hide slide 2, 3 and 4",
+    "Apply a transition to slide 5"
+   ],
+   "obn": [
+    "তার thumbnail টেনে 2 নম্বরের উপরে ছাড়ো",
+    "তার thumbnail দুবার double-click করো",
+    "2, 3 আর 4 নম্বর slide hide করো",
+    "5 নম্বর slide-এ transition দাও"
+   ],
+   "why": {
+    "en": "Dragging thumbnails changes the slide order. Hiding slides does not move any slide.",
+    "bn": "Thumbnail টেনে slide-এর ক্রম বদলানো যায়। Hide করলে কোনো slide সরে না।"
+   }
+  },
+  {
+   "k": "ppt-128",
+   "c": "Duplicate Slide menu result",
+   "d": 2,
+   "q": {
+    "en": "You right-click a thumbnail and choose Duplicate Slide. Where does the copy appear?",
+    "bn": "Thumbnail-এ right-click করে Duplicate Slide বাছলে copy কোথায় আসে?"
+   },
+   "o": [
+    "Directly after the original slide",
+    "At the very end of the presentation",
+    "At the beginning of the presentation",
+    "In a new presentation file"
+   ],
+   "obn": [
+    "মূল slide-এর ঠিক পরে",
+    "Presentation-এর একেবারে শেষে",
+    "Presentation-এর শুরুতে",
+    "নতুন presentation file-এ"
+   ],
+   "why": {
+    "en": "The duplicate is placed right below the original, ready to edit.",
+    "bn": "Duplicate মূল slide-এর ঠিক নিচে বসে, সঙ্গে সঙ্গে edit করা যায়।"
+   }
+  },
+  {
+   "k": "ppt-129",
+   "c": "compress media to reduce size",
+   "d": 4,
+   "q": {
+    "en": "A presentation with videos is too large to share. Which command under File > Info (Windows) helps reduce its size?",
+    "bn": "Video থাকা presentation share করার পক্ষে খুব বড়। File > Info-র (Windows) কোন command size কমাতে সাহায্য করে?"
+   },
+   "o": [
+    "Compress Media",
+    "Protect Presentation",
+    "Check for Issues",
+    "Manage Presentation"
+   ],
+   "why": {
+    "en": "Compress Media lowers the size of audio and video files. Protect Presentation is for security.",
+    "bn": "Compress Media audio ও video-র size কমায়। Protect Presentation নিরাপত্তার জন্য।"
+   }
+  },
+  {
+   "k": "ppt-130",
+   "c": "password protect presentation",
+   "d": 3,
+   "q": {
+    "en": "How do you stop people from opening your presentation without a password?",
+    "bn": "Password ছাড়া কেউ যেন তোমার presentation খুলতে না পারে, কীভাবে করবে?"
+   },
+   "o": [
+    "File > Info > Protect Presentation",
+    "Review > Spelling",
+    "Slide Show > Set Up Slide Show",
+    "Design > Format Background"
+   ],
+   "why": {
+    "en": "Protect Presentation has Encrypt with Password. Set Up Slide Show only controls how the show runs.",
+    "bn": "Protect Presentation-এ Encrypt with Password আছে। Set Up Slide Show শুধু show কীভাবে চলবে তা ঠিক করে।"
+   }
+  }
+ ]
+}

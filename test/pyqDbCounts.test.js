@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Verifies the real PYQ count in the database against the 3,117 file rows:
+ * Verifies the real PYQ count in the database against the 3,169 file rows:
  * the importer keys a question by its English stem (IMP-<sha1>), so a stem printed
  * in two papers is ONE document, and a later file overwrites the earlier file's
  * pyq ref on the same document. This test imports every db/pyq file and counts
@@ -39,7 +39,7 @@ test.after(async () => {
   await mongod?.stop();
 });
 
-test('distinct PYQ documents and question codes, against the 3,117 file rows', async () => {
+test('distinct PYQ documents and question codes, against the 3,169 file rows', async () => {
   const docs = await Question.countDocuments({ status: 'PUBLISHED', 'pyq.is_pyq': true });
   const codes = await Question.distinct('pyq.refs.question_code', { status: 'PUBLISHED', 'pyq.is_pyq': true });
   const bySubject = await Question.aggregate([
@@ -64,21 +64,21 @@ test('distinct PYQ documents and question codes, against the 3,117 file rows', a
   ]);
   // eslint-disable-next-line no-console
   console.log('[pyq-db-counts]', JSON.stringify({
-    fileRows: 3117, documents: docs, distinctCodes: codes.length, refRows: refRows[0]?.total ?? 0,
+    fileRows: 3169, documents: docs, distinctCodes: codes.length, refRows: refRows[0]?.total ?? 0,
     bySubject: Object.fromEntries(bySubject.map((r) => [r._id, r.n])),
     byProvenance: Object.fromEntries(byProvenance.map((r) => [r._id, r.n])),
     byExam: Object.fromEntries(byExam.map((r) => [r._id, r.n])),
   }));
-  assert.equal(docs, 3100, '3,117 file rows collapse to 3,100 documents (17 colliding stems, none from the police papers)');
-  assert.equal(codes.length, 3100, 'one distinct question code per document');
-  assert.equal(refRows[0]?.total, 3100, 'one ref per document after overwrite');
-  assert.equal(bySubject.reduce((a, r) => a + r.n, 0), 3100);
-  assert.equal(byProvenance.reduce((a, r) => a + r.n, 0), 3100);
+  assert.equal(docs, 3152, '3,169 file rows collapse to 3,152 documents (17 colliding stems, none from the police papers)');
+  assert.equal(codes.length, 3152, 'one distinct question code per document');
+  assert.equal(refRows[0]?.total, 3152, 'one ref per document after overwrite');
+  assert.equal(bySubject.reduce((a, r) => a + r.n, 0), 3152);
+  assert.equal(byProvenance.reduce((a, r) => a + r.n, 0), 3152);
 });
 
 test('every PYQ has a stored explanation in English and Bengali', async () => {
   const rows = await Question.find({ status: 'PUBLISHED', 'pyq.is_pyq': true }).select('+solution').lean();
-  assert.equal(rows.length, 3100);
+  assert.equal(rows.length, 3152);
   const missing = rows.filter((q) => !(q.solution?.steps || []).some((s) => s.en && s.bn));
   assert.equal(missing.length, 0, `PYQs without an en+bn explanation: ${missing.map((q) => q.code).slice(0, 5).join(', ')}`);
 });

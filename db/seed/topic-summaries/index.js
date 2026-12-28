@@ -12,7 +12,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { MAIN_TIER, categoriesFor } = require('../targets');
 
-const SUBJECTS = ['quant', 'reasoning', 'english', 'gs'];
+const SUBJECTS = ['quant', 'reasoning', 'english', 'gs', 'bengali', 'computer'];
 // A subject's sheets may be split across files: quant.js, quant_more_a.js, ...
 const SUBJECT_FILES = fs
   .readdirSync(__dirname)

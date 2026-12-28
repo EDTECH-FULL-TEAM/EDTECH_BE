@@ -25,6 +25,8 @@ const bnNum = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭�
 
 module.exports = {
   exam: 'WBPSC_CLERKSHIP',
+  name: t('WBPSC Clerkship', 'WBPSC ক্লার্কশিপ'),
+  file: 'wbpsc_clerkship',
   category: 'WBPSC',
   prefix: 'CLK-MP',
   count: 5,

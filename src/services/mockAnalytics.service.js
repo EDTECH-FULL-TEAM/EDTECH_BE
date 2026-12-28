@@ -5,6 +5,7 @@ const AppError = require('../utils/AppError');
 const { PUBLIC_QUESTION_FIELDS, compactLocalized, presentQuestion } = require('./presenters');
 const { presentResult } = require('./mock.service');
 const { learnLinksSafe } = require('./learnLinks.service');
+const { sectionMinimums } = require('./modelPapers.service');
 
 // Below this many comparable submissions, a percentile is noise: don't show one.
 const MIN_PEERS = 5;
@@ -25,8 +26,10 @@ function sectionBreakdown(session, subjects) {
     if (p.outcome === 'CORRECT') { r.correct += 1; r.marks += positive; } else if (p.outcome === 'INCORRECT') { r.incorrect += 1; r.marks -= negative; } else r.unattempted += 1;
     rows.set(code, r);
   }
+  // Some exams ask for a minimum in a section (WBSETCL: Bengali 4, MS Office 8).
+  const minimums = sectionMinimums(session.config.model_paper) ?? {};
   const names = new Map(subjects.map((s) => [s.code, compactLocalized(s.name)]));
-  return [...rows.values()].map((r) => ({ ...r, name: names.get(r.subject) ?? null, marks: Math.round(r.marks * 100) / 100, maxMarks: r.total * positive }));
+  return [...rows.values()].map((r) => ({ ...r, name: names.get(r.subject) ?? null, marks: Math.round(r.marks * 100) / 100, maxMarks: r.total * positive, ...(minimums[r.subject] && { minimum: minimums[r.subject] }) }));
 }
 
 /**
