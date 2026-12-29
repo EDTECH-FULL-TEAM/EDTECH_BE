@@ -9,7 +9,7 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 const { Question } = require('../src/models');
 const { convertExamStyleQuestion } = require('../src/services/importers/examStyleJson');
 const { hiddenChaptersFor, hiddenFor, onlyForExams } = require('../src/services/examSubjects');
-const { asPrinted, keepLines } = require('../src/utils/plainText');
+const { asPrinted, keepLines, withCode } = require('../src/utils/plainText');
 const sets = require('../scripts/seedQuestionSets');
 
 const files = sets.setFiles();
@@ -20,7 +20,7 @@ test('every set file is valid, and every chapter has enough questions', () => {
     assert.deepEqual(sets.checkSet(set, files[i]), []);
     assert.ok(set.questions.length >= 20, `${set.topic}: ${set.questions.length}`);
   }
-  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['agriculture', 'bengali', 'computer', 'gs', 'quant', 'reasoning']);
+  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['agriculture', 'bengali', 'computer', 'gs', 'it', 'quant', 'reasoning']);
   const keys = all.flatMap((s) => s.questions.map((q) => sets.codeOf(q.k)));
   assert.equal(new Set(keys).size, keys.length, 'codes are unique across the sets');
 });
@@ -31,7 +31,7 @@ test('no set question is ever a previous-year question; each one is a valid docu
       const doc = sets.toQuestion(set, q);
       assert.equal(doc.provenance, 'ORIGINAL_PRACTICE');
       assert.equal(doc.pyq, undefined);
-      assert.equal(doc.options.find((o) => o.oid === doc.correct_option_id).text.en, (set.plain ? asPrinted : keepLines)(q.o[0]), doc.code);
+      assert.equal(doc.options.find((o) => o.oid === doc.correct_option_id).text.en, (set.code ? withCode : set.plain ? asPrinted : keepLines)(q.o[0]), doc.code);
       const error = await new Question(doc).validate().catch((e) => e);
       assert.equal(error, undefined, `${doc.code}: ${error?.message}`);
     }
@@ -72,11 +72,11 @@ test('a real paper question marked plain keeps its code and is shown as printed'
   assert.match(JSON.stringify(shown.options), /\\\\\$/, 'the $ signs are escaped');
 });
 
-test('Bengali, MS Office and Agriculture stay out of the lists of students of other exams', () => {
-  assert.deepEqual([...hiddenFor()].sort(), ['agriculture', 'bengali', 'computer']);
-  assert.deepEqual([...hiddenFor({ targetExam: 'WBSETCL_OE' })], ['agriculture']);
+test('Bengali, MS Office, Agriculture and IT stay out of the lists of students of other exams', () => {
+  assert.deepEqual([...hiddenFor()].sort(), ['agriculture', 'bengali', 'computer', 'it']);
+  assert.deepEqual([...hiddenFor({ targetExam: 'WBSETCL_OE' })].sort(), ['agriculture', 'it']);
   assert.deepEqual([...hiddenFor({ targetExam: 'ASRB_T3_T4_IT' })].sort(), ['bengali', 'computer']);
-  assert.deepEqual([...hiddenFor({ targetExam: 'WBPSC_CLERKSHIP', answered: new Set(['computer']) })].sort(), ['agriculture', 'bengali']);
+  assert.deepEqual([...hiddenFor({ targetExam: 'WBPSC_CLERKSHIP', answered: new Set(['computer']) })].sort(), ['agriculture', 'bengali', 'it']);
 });
 
 test('geometry, trigonometry and charts show in Math only for ASRB students, or once answered', () => {
@@ -89,9 +89,27 @@ test('geometry, trigonometry and charts show in Math only for ASRB students, or 
   assert.equal(onlyForExams('agriculture', 'ag_crops'), null, 'a whole subject has its own rule');
 });
 
+test('code in a question: the same program in both languages, and only marks outside it are escaped', () => {
+  assert.equal(withCode('Is `a[*p]` < 5?\n```cpp\nint *p = &a[0];\n```\n* x'), 'Is `a[*p]` \\< 5?\n```cpp\nint *p = &a[0];\n```\n\\* x');
+  let n = 0;
+  for (const set of all.filter((s) => s.code)) {
+    assert.equal(set.subject, 'it');
+    for (const q of set.questions) {
+      for (const text of [q.q.en, q.q.bn, q.why.en, q.why.bn, ...q.o, ...(q.obn ?? [])]) {
+        const outside = text.replace(/```\w+\n[\s\S]*?\n```/g, '');
+        assert.ok(!outside.includes('```') && (outside.match(/`/g) ?? []).length % 2 === 0, `${q.k}: open code mark`);
+      }
+      const code = (s) => [...s.matchAll(/```(?!text)\w+\n([\s\S]*?)\n```/g)].map((m) => m[1]);
+      assert.deepEqual(code(q.q.bn), code(q.q.en), q.k);
+      n += code(q.q.en).length;
+    }
+  }
+  assert.ok(n > 100);
+});
+
 test('a chart in a question can be drawn: known type, one number for each label or class', () => {
   let n = 0;
-  for (const set of all) {
+  for (const set of all.filter((s) => !s.code)) {
     for (const q of set.questions) {
       for (const text of [q.q.en, q.q.bn].filter(Boolean)) {
         const block = /```chart\n([\s\S]*?)\n```/.exec(text)?.[1];

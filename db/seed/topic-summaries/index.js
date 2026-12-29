@@ -10,9 +10,9 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { MAIN_TIER, categoriesFor } = require('../targets');
+const { categoriesFor, stageFor } = require('../targets');
 
-const SUBJECTS = ['quant', 'reasoning', 'english', 'gs', 'bengali', 'computer', 'agriculture'];
+const SUBJECTS = ['quant', 'reasoning', 'english', 'gs', 'bengali', 'computer', 'agriculture', 'it'];
 // A subject's sheets may be split across files: quant.js, quant_more_a.js, ...
 const SUBJECT_FILES = fs
   .readdirSync(__dirname)
@@ -23,7 +23,7 @@ const SUBJECT_FILES = fs
 /** Categories whose syllabus has this subject.topic, with their exam codes. */
 function syllabusMapFor(subject, topic) {
   return categoriesFor(subject, topic)
-    .map((c) => ({ category: c.code, tier: MAIN_TIER[c.code], exam_codes: c.exams.map((e) => e.code) }));
+    .map((c) => ({ category: c.code, tier: stageFor(c.code, subject), exam_codes: c.exams.map((e) => e.code) }));
 }
 
 function buildTopicSummaries() {

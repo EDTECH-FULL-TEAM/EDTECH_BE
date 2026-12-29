@@ -76,6 +76,11 @@ const T = {
   ag_icar_extension: L('ICAR, KVK & Extension', 'ICAR, KVK ও কৃষি সম্প্রসারণ'),
   ag_laws: L('Agricultural Laws', 'কৃষি আইন'),
   ag_world_centres: L('World Agricultural Centres', 'বিশ্বের কৃষি কেন্দ্র'),
+  // Information Technology (ASRB Mains)
+  it_os: L('Operating Systems', 'অপারেটিং সিস্টেম'),
+  it_networks: L('Computer Networks', 'কম্পিউটার নেটওয়ার্ক'),
+  it_dbms: L('Database Management Systems', 'ডেটাবেস ম্যানেজমেন্ট সিস্টেম (DBMS)'),
+  it_programming: L('Data Structures & Programming', 'ডেটা স্ট্রাকচার ও প্রোগ্রামিং'),
   // English
   // Foundations for a beginner (added 2026-11-05), first in the Learn order.
   parts_of_speech: L('Parts of Speech', 'পদ প্রকরণ (Parts of Speech)', 'शब्द भेद (Parts of Speech)'),
@@ -321,6 +326,18 @@ const asrbTopics = (list) => list.map((t) => {
   return { ...t, ...covered(ASRB_SYLLABUS, `ASRB Prelims: ${en}.`, `ASRB প্রিলিমস: ${bn}।`) };
 });
 
+// The Mains is one subject, Information Technology, in 10 official units. A unit joins the list with its questions.
+const ASRB_MAINS_LINES = {
+  it_programming: ['data structures and programming languages (C++, Java, Python)', 'ডেটা স্ট্রাকচার ও প্রোগ্রামিং ভাষা (C++, Java, Python)'],
+  it_dbms: ['database management systems, SQL and PL/SQL', 'ডেটাবেস ম্যানেজমেন্ট সিস্টেম, SQL ও PL/SQL'],
+  it_networks: ['computer networking, cryptography, authentication and firewalls', 'কম্পিউটার নেটওয়ার্কিং, ক্রিপ্টোগ্রাফি, authentication ও firewall'],
+  it_os: ['operating system concepts', 'অপারেটিং সিস্টেমের ধারণা'],
+};
+const asrbMains = () => topics(...Object.keys(ASRB_MAINS_LINES)).map((t) => {
+  const [en, bn] = ASRB_MAINS_LINES[t.code];
+  return { ...t, ...covered(ASRB_SYLLABUS, `ASRB Mains: ${en}.`, `ASRB মেইনস: ${bn}।`) };
+});
+
 const exam = (code, en, bn = en, hi = en) => ({ code, name: L(en, bn, hi), stages: [], ...EXAM_DETAILS[code] });
 
 module.exports = [
@@ -455,8 +472,8 @@ module.exports = [
   },
   {
     // Prelims chapters named in the official ICAR syllabus. Geometry, trigonometry and charts are
-    // only here: other students' lists leave them out (src/services/examSubjects.js). The Mains
-    // subject (Information Technology) comes with its batches.
+    // only here: other students' lists leave them out (src/services/examSubjects.js). Information
+    // Technology is the whole Mains paper.
     code: 'ASRB',
     name: L('ASRB', 'ASRB', 'ASRB'),
     conducting_body: L('Agricultural Scientists Recruitment Board', 'কৃষি বিজ্ঞানী নিয়োগ বোর্ড (ASRB)', 'कृषि वैज्ञानिक चयन मंडल'),
@@ -472,6 +489,7 @@ module.exports = [
         name: L('General Agriculture', 'সাধারণ কৃষিবিদ্যা'),
         topics: asrbTopics(topics('ag_crops', 'ag_livestock', 'ag_poultry_fish', 'ag_machinery_market', 'ag_icar_extension', 'ag_laws', 'ag_world_centres')),
       },
+      { code: 'it', name: L('Information Technology', 'তথ্যপ্রযুক্তি (IT)'), topics: asrbMains() },
     ],
   },
 ];

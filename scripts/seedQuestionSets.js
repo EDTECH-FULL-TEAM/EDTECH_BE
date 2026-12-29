@@ -19,7 +19,7 @@ const path = require('node:path');
 const mongoose = require('mongoose');
 const { targetsFor } = require('../db/seed/targets');
 const { inCatalog } = require('../src/services/taxonomy');
-const { asPrinted, keepLines } = require('../src/utils/plainText');
+const { asPrinted, keepLines, withCode } = require('../src/utils/plainText');
 
 const SETS_DIR = path.join(__dirname, '../db/question_sets');
 const AUTHOR = 'question_sets';
@@ -46,7 +46,8 @@ function toQuestion(set, q) {
   const code = codeOf(q.k);
   const bnOnly = !q.q.en;
   // A set marked `plain` is ordinary text; the generated ones already hold Markdown and math.
-  const show = set.plain ? asPrinted : keepLines;
+  // With `code` it may hold programs.
+  const show = set.code ? withCode : set.plain ? asPrinted : keepLines;
   // The question stands apart from its passage.
   const ask = (s) => show(q.p ? s.replace(/\s*\n(?=[^\n]*$)/, '\n\n') : s);
   const stem = { en: ask(q.q.en ?? q.q.bn), bn: ask(q.q.bn) };

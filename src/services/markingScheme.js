@@ -1,6 +1,7 @@
 'use strict';
 
 const catalog = require('../../db/seed/catalog');
+const { LATER_STAGE } = require('../../db/seed/targets');
 const AppError = require('../utils/AppError');
 
 /**
@@ -9,7 +10,8 @@ const AppError = require('../utils/AppError');
  * source_url). The browser never chooses marks.
  *
  * Only the first stage (Tier-I / Prelims / Part-I) is used: that is what a
- * single-subject mock imitates. A section counts when it states marks per
+ * single-subject mock imitates, except a subject asked only at a later stage
+ * (ASRB's Information Technology: the Mains, +3/-1). A section counts when it states marks per
  * question; its negative marks count only when the notice states the amount.
  *
  * basis:
@@ -21,8 +23,9 @@ const AppError = require('../utils/AppError');
 
 const PRACTICE = Object.freeze({ positive: 1, negative: 0, basis: 'PRACTICE', examCode: null, sourceUrl: null, patternAsOf: null });
 
-function sectionMarking(exam, subject) {
-  const stage = exam.stages?.[0];
+function sectionMarking(exam, subject, category) {
+  const later = LATER_STAGE[category]?.[subject];
+  const stage = later ? exam.stages?.find((s) => s.tier === later) : exam.stages?.[0];
   const section = stage?.sections?.find((s) => s.subject === subject && typeof s.marks_per_question === 'number');
   if (!section) return null;
   const negativeStated = typeof section.negative_marks === 'number';
@@ -48,11 +51,11 @@ function resolveMarking({ category, subject, examCode }) {
   if (examCode) {
     const exam = exams.find((e) => e.code === examCode);
     if (!exam) throw AppError.unprocessable('UNKNOWN_EXAM', `${examCode} is not an exam in ${category}`);
-    const marking = sectionMarking(exam, subject);
+    const marking = sectionMarking(exam, subject, category);
     if (!marking) throw AppError.unprocessable('SUBJECT_NOT_IN_EXAM', `${examCode} has no ${subject} section with stated marks`);
     return marking;
   }
-  const candidates = exams.map((e) => sectionMarking(e, subject)).filter(Boolean);
+  const candidates = exams.map((e) => sectionMarking(e, subject, category)).filter(Boolean);
   return candidates.find((m) => m.basis === 'OFFICIAL') ?? candidates[0] ?? PRACTICE;
 }
 

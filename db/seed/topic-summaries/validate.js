@@ -37,6 +37,7 @@ const MIN = {
   bengali: { formulas: 0, derivation_rules: 3, speed_tricks: 3, common_traps: 3 },
   computer: { formulas: 0, derivation_rules: 3, speed_tricks: 3, common_traps: 3 },
   agriculture: { formulas: 0, derivation_rules: 3, speed_tricks: 3, common_traps: 3 },
+  it: { formulas: 0, derivation_rules: 3, speed_tricks: 3, common_traps: 3 },
 };
 
 const topicsOf = (subject) =>

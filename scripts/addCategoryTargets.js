@@ -20,7 +20,7 @@
 
 const mongoose = require('mongoose');
 const catalog = require('../db/seed/catalog');
-const { MAIN_TIER, NEEDS_ENGLISH } = require('../db/seed/targets');
+const { MAIN_TIER, NEEDS_ENGLISH, stageFor } = require('../db/seed/targets');
 
 
 /** [{ subject, topic }] for every chapter the category's syllabus lists. */
@@ -41,8 +41,7 @@ function filterFor(categoryCode) {
 }
 
 async function addCategoryTargets({ category, apply = false, db = mongoose.connection.db, log = console.log }) {
-  const tier = MAIN_TIER[category];
-  if (!tier) throw new Error(`no main tier for ${category}`);
+  if (!MAIN_TIER[category]) throw new Error(`no main tier for ${category}`);
   const col = db.collection('questions');
   const filter = filterFor(category);
   const bySubject = await col.aggregate([{ $match: filter }, { $group: { _id: '$subject', n: { $sum: 1 } } }, { $sort: { _id: 1 } }]).toArray();
@@ -53,9 +52,14 @@ async function addCategoryTargets({ category, apply = false, db = mongoose.conne
     return { matched: total, modified: 0 };
   }
   // $addToSet, not $push: two instances starting together cannot add the target twice.
-  const r = await col.updateMany(filter, { $addToSet: { exam_targets: { category, tier } } });
-  log(`${category}: tagged ${r.modifiedCount} questions`);
-  return { matched: total, modified: r.modifiedCount };
+  let modified = 0;
+  for (const stage of new Set(bySubject.map((r) => stageFor(category, r._id)))) {
+    const subjects = bySubject.map((r) => r._id).filter((s) => stageFor(category, s) === stage);
+    const r = await col.updateMany({ ...filter, subject: { $in: subjects } }, { $addToSet: { exam_targets: { category, tier: stage } } });
+    modified += r.modifiedCount;
+  }
+  log(`${category}: tagged ${modified} questions`);
+  return { matched: total, modified };
 }
 
 /** Changes when the category's syllabus chapters change, so the startup step re-runs only then. */

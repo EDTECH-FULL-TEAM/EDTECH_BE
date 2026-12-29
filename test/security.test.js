@@ -207,6 +207,8 @@ test('marks come from the verified exam pattern, never from the client', async (
     [resolveMarking({ category: 'SSC', subject: 'quant' }).examCode, resolveMarking({ category: 'SSC', subject: 'quant' }).positive],
     ['SSC_CGL', 2],
   );
+  // ASRB asks Information Technology only in the Mains (+3/-1); the Prelims subjects keep 0.25.
+  assert.deepEqual(['it', 'agriculture'].map((x) => resolveMarking({ category: 'ASRB', subject: x }).negative), [1, 0.25]);
   // No verified pattern: a plain practice scheme, labelled as such.
   // (The WB Post exams in exams.js have no sectional marking from a notice.)
   const practice = resolveMarking({ category: 'WB_POST', subject: 'quant' });

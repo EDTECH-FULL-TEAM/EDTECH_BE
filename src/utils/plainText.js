@@ -20,4 +20,11 @@ function asPrinted(s) {
   );
 }
 
-module.exports = { keepLines, asPrinted };
+/** Text as written, except code: fenced blocks and `code` spans stay Markdown, so a program keeps its shape. */
+const withCode = (s) =>
+  String(s)
+    .split(/(```\w*\n[\s\S]*?\n```|`[^`\n]+`)/)
+    .map((part, i) => (i % 2 ? part : asPrinted(part)))
+    .join('');
+
+module.exports = { keepLines, asPrinted, withCode };

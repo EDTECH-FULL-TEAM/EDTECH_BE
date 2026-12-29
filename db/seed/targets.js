@@ -19,6 +19,12 @@ const MAIN_TIER = Object.freeze({
   ASRB: 'PRELIMS',
 });
 
+/** Subjects asked only at a later stage: ASRB's Information Technology is the whole of its Mains. */
+const LATER_STAGE = Object.freeze({ ASRB: { it: 'MAINS' } });
+
+/** The stage at which a category asks a subject. */
+const stageFor = (category, subject) => LATER_STAGE[category]?.[subject] ?? MAIN_TIER[category];
+
 /** Exams set in English: a question written only in Bengali does not serve them. */
 const NEEDS_ENGLISH = Object.freeze(['WBSETCL', 'ASRB']);
 
@@ -32,6 +38,6 @@ const categoriesFor = (subject, topic) => catalog.filter((c) => hasChapter(c, su
 const targetsFor = (subject, topic, { english = true } = {}) =>
   categoriesFor(subject, topic)
     .filter((c) => english || !NEEDS_ENGLISH.includes(c.code))
-    .map((c) => ({ category: c.code, tier: MAIN_TIER[c.code] }));
+    .map((c) => ({ category: c.code, tier: stageFor(c.code, subject) }));
 
-module.exports = { MAIN_TIER, NEEDS_ENGLISH, categoriesFor, targetsFor };
+module.exports = { LATER_STAGE, MAIN_TIER, NEEDS_ENGLISH, categoriesFor, stageFor, targetsFor };

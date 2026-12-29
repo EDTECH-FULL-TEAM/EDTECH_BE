@@ -291,5 +291,5 @@ test('WBSETCL and ASRB: official patterns, sources, and only chapters that can h
   assert.deepEqual(it.stages.map((s) => [s.tier, s.totalQuestions, s.totalMarks, s.durationMin]), [['PRELIMS', 100, 100, 60], ['MAINS', 100, 300, 120]]);
   assert.ok(it.stages[0].sections.every((x) => x.questions === 25 && x.negative === 0.25));
   assert.equal(it.stages[1].sections[0].negative, 1);
-  assert.deepEqual(a.subjects.map((s) => s.code), ['quant', 'english', 'gs', 'agriculture'], 'no reasoning section in ASRB Prelims');
+  assert.deepEqual(a.subjects.map((s) => s.code), ['quant', 'english', 'gs', 'agriculture', 'it'], 'no reasoning section in ASRB');
 });
