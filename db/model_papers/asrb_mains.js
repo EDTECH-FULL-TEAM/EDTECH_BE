@@ -35,6 +35,8 @@ module.exports = {
   },
   batches: [
     { seed: 'asrb-mains-model-2026-12', first: 1, levels: ['easy', 'easy', 'standard', 'standard', 'standard', 'standard', 'standard', 'standard', 'hard', 'hard'] },
+    // Fifteen more: 5 easy, 14 exam level and 6 hard in all. --add keeps the papers already built.
+    { seed: 'asrb-mains-model-2026-12-b', first: 11, levels: [...Array(3).fill('easy'), ...Array(8).fill('standard'), ...Array(4).fill('hard')] },
   ],
   sections: [
     {

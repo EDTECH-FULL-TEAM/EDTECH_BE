@@ -26,7 +26,10 @@
  *                                     starting-level diagnostic
  *   4. unfinished high-priority    — the next not-started / in-progress
  *      learning content               in-syllabus chapter: learn, then
- *                                     practise it
+ *                                     practise it. An exam with a roadmap
+ *                                     (db/roadmaps/) gives the order: the same
+ *                                     next chapter its roadmap page shows, and
+ *                                     one from its daily track (ASRB Mains)
  *   5. PYQ practice                — the exam's PYQ-heaviest subject
  *   6. GK daily set                — today's facts, when GS is in scope
  *   7. general practice            — the daily answer goal (platform
@@ -64,6 +67,8 @@ const gk = require('./gk.service');
 const { topicName, subjectName } = require('./catalogNames');
 const diagnostic = require('./diagnostic.service');
 const { OWN_DATA_MIN } = require('./diagnostic.logic');
+const { roadmapOf } = require('./roadmap.service');
+const roadmapLogic = require('./roadmap.logic');
 
 const t = (en, bn) => ({ en, bn });
 const bnD = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
@@ -148,13 +153,15 @@ const STAGE_DONE = new Set(['strong', 'mastered']);
  * the lower accuracy. One chapter per subject first, so three priorities
  * are not three chapters of the same subject while others need work.
  * Without a target exam (no map) only measured chapters are considered.
+ * `order` is the exam's roadmap, when it has one: it decides bucket 2, and its chapters count
+ * even where the exam prints no chapter list.
  */
-function buildTopPriorities({ chapters, mastery, diagWeak = [], prioRank }) {
+function buildTopPriorities({ chapters, mastery, diagWeak = [], prioRank, order = null }) {
   const key = (x) => `${x.subject}.${x.topic}`;
   const mByKey = new Map(mastery.map((m) => [key(m), m]));
   const diagKeys = new Set(diagWeak.map(key));
   const pool = chapters.length
-    ? chapters.filter((c) => c.syllabus === 'in').map((c) => ({ c, m: mByKey.get(key(c)) }))
+    ? chapters.filter((c) => c.syllabus === 'in' || order?.has(key(c))).map((c) => ({ c, m: mByKey.get(key(c)) }))
     : mastery.filter((m) => m.stage && m.stage !== 'not_started').map((m) => ({ c: { subject: m.subject, topic: m.topic, priority: null, weight: null }, m }));
 
   const rows = [];
@@ -170,7 +177,9 @@ function buildTopPriorities({ chapters, mastery, diagWeak = [], prioRank }) {
     if (bucket === 2 && !chapters.length) continue;
     rows.push({ subject: c.subject, topic: c.topic, stage, accuracy, priority: c.priority ?? null, weight: c.weight ?? null, hasLesson: Boolean(c.hasLesson), bucket, fromDiagnostic: diagKeys.has(key(c)) && !(measured && accuracy < 50) });
   }
+  const placeOf = (r) => (order && r.bucket === 2 ? order.get(key(r)) ?? order.size : 0);
   rows.sort((a, b) => a.bucket - b.bucket
+    || placeOf(a) - placeOf(b)
     || (prioRank[a.priority] ?? 3) - (prioRank[b.priority] ?? 3)
     || (b.weight ?? -1) - (a.weight ?? -1)
     || (a.accuracy ?? 101) - (b.accuracy ?? 101));
@@ -194,6 +203,7 @@ function buildTopPriorities({ chapters, mastery, diagWeak = [], prioRank }) {
     if (r.bucket === 0 && r.fromDiagnostic) reason = t('Your starting check: a good place to begin', 'তোমার শুরুর পরীক্ষা: শুরু করার ভালো জায়গা');
     else if (r.bucket === 0) reason = t(`${r.accuracy}% right so far — needs work`, `এখন পর্যন্ত ${bnD(r.accuracy)}% ঠিক — আরও অনুশীলন দরকার`);
     else if (r.bucket === 1) reason = t('Developing — keep practising', 'উন্নতি হচ্ছে — অনুশীলন চালিয়ে যাও');
+    else if (order) reason = t('Early on your roadmap', 'তোমার রোডম্যাপের শুরুর দিকের অধ্যায়');
     else if (r.priority === 'high') reason = t('High priority in your exam, not started yet', 'তোমার পরীক্ষায় উচ্চ অগ্রাধিকার, এখনও শুরু হয়নি');
     else reason = t('In your syllabus, not started yet', 'তোমার সিলেবাসে আছে, এখনও শুরু হয়নি');
     return {
@@ -357,7 +367,26 @@ async function getToday(userId, { tz = 330 } = {}) {
       && !(weakPick && weakPick.m.subject === c.subject && weakPick.m.topic === c.topic)
       && !(diagPick && keyOf(diagPick.x) === keyOf(c)));
   const unfinished = [...unfinishedPool].sort((a, b) => solidLast(a, b) || byPriority(a, b));
-  const next = unfinished[0] ?? null;
+  const roadmap = map ? roadmapOf(map.exam.code) : null;
+  const next = roadmap ? null : unfinished[0] ?? null;
+  if (roadmap) {
+    const skip = new Set([...planChapters, weakPick && keyOf(weakPick.m), diagPick && keyOf(diagPick.x)].filter(Boolean));
+    const upNext = roadmapLogic.nextChapters(roadmap, (k) => chapterOf.get(k)?.mastery?.stage ?? 'not_started', { later: diagStrong, skip });
+    for (const [k, daily] of [[upNext.main, false], [upNext.daily, true]]) {
+      const ch = k && chapterOf.get(k);
+      if (!ch) continue;
+      const name = topicName(ch.subject, ch.topic);
+      const from = { source: daily ? 'roadmap_daily' : 'roadmap', subject: ch.subject, topic: ch.topic };
+      const reason = daily
+        ? t('A little every day for Mains', 'মেইনসের জন্য রোজ একটু')
+        : t('Next on your roadmap', 'তোমার রোডম্যাপের পরের অধ্যায়');
+      // GK chapters are read on their own page. Any other chapter without a lesson opens on its
+      // practice page, which has its concept sheet.
+      const read = ch.hasLesson || ch.subject === 'gs';
+      if (read) push({ kind: 'learn', ...from, title: t(`Learn — ${name.en}`, `শেখো — ${name.bn ?? name.en}`), reason, minutes: 20 });
+      if (ch.bankCount > 0) push({ kind: 'practice', ...from, title: t(`Practice — ${name.en}`, `অনুশীলন — ${name.bn ?? name.en}`), ...(!read && { reason }), minutes: 15 });
+    }
+  }
   if (next && diagStrong.size) {
     const withoutSignal = [...unfinishedPool].sort(byPriority)[0];
     if (withoutSignal && keyOf(withoutSignal) !== keyOf(next)) diagUsed = true;
@@ -436,7 +465,7 @@ async function getToday(userId, { tz = 330 } = {}) {
     });
   }
 
-  const topPriorities = buildTopPriorities({ chapters, mastery: ins?.mastery ?? [], diagWeak, prioRank });
+  const topPriorities = buildTopPriorities({ chapters, mastery: ins?.mastery ?? [], diagWeak, prioRank, order: roadmap && new Map(roadmapLogic.chaptersOf(roadmap).map((k, i) => [k, i])) });
 
   // Budget trim, in priority order; the first item always stays.
   const budget = user?.daily_study_minutes ?? null;

@@ -385,8 +385,8 @@ test('rounds: one question of every topic in turn', () => {
   assert.deepEqual(rounds([q('a', 1), q('a', 2), q('b', 3), q('b', 4), q('c', 5), q('c', 6)]).map((x) => x.code), [1, 3, 5, 2, 4, 6]);
 });
 
-test('ASRB Mains: ten papers of 100 from our IT sets, no repeats, the units mixed, levels in order', () => {
-  assert.deepEqual(mainsFrozen.papers.map((p) => p.code), Array.from({ length: 10 }, (_, i) => `ASRBM-MP-${i + 1}`));
+test('ASRB Mains: 25 papers of 100 from our IT sets, no repeats, the units mixed, levels in order', () => {
+  assert.deepEqual(mainsFrozen.papers.map((p) => p.code), Array.from({ length: 25 }, (_, i) => `ASRBM-MP-${i + 1}`));
   const all = new Set();
   const avg = { easy: [], standard: [], hard: [] };
   for (const p of mainsFrozen.papers) {
@@ -401,7 +401,7 @@ test('ASRB Mains: ten papers of 100 from our IT sets, no repeats, the units mixe
       assert.deepEqual([home.set.subject, home.set.topic, home.q.d], [q.subject, q.topic, q.difficulty], q.code);
     }
   }
-  assert.deepEqual([avg.easy.length, avg.standard.length, avg.hard.length], [2, 6, 2]);
+  assert.deepEqual([avg.easy.length, avg.standard.length, avg.hard.length], [5, 14, 6]);
   assert.ok(Math.max(...avg.easy) < Math.min(...avg.standard) && Math.max(...avg.standard) < Math.min(...avg.hard), JSON.stringify(avg));
 });
 
@@ -448,7 +448,7 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 25], ['ASRB_T3_T4_IT', 25], ['ASRB_T3_T4_IT_MAINS', 10]]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 25], ['ASRB_T3_T4_IT', 25], ['ASRB_T3_T4_IT_MAINS', 25]]);
   assert.deepEqual(list.papers.map((p) => p.available), [true, ...Array(24).fill(false)]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');
