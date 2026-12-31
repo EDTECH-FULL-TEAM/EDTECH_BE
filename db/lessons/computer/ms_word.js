@@ -316,7 +316,6 @@ module.exports = {
             ['Ctrl + Shift + W', 'Underline words, not spaces', 'শুধু শব্দের নিচে দাগ, ফাঁকে নয়'],
             ['Ctrl + Shift + A / K', 'All caps / Small caps', 'All caps / Small caps'],
             ['Ctrl + Shift + Plus', 'Superscript, as in x²', 'Superscript, যেমন x²'],
-            ['Ctrl + =', 'Subscript, as in H₂O', 'Subscript, যেমন H₂O'],
             ['Ctrl + Spacebar', 'Remove character formatting', 'অক্ষরের সাজ মোছা'],
             ['Ctrl + Q', 'Remove paragraph formatting', 'Paragraph-এর সাজ মোছা'],
             ['Ctrl + Shift + N', 'Normal style', 'Normal style'],

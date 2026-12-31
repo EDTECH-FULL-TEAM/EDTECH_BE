@@ -48,7 +48,7 @@ module.exports = {
       ),
       chapters: [
         'english.articles', 'quant.mensuration', 'gs.geography', 'reasoning.mathematical_operations',
-        'english.prepositions', 'quant.algebra', 'gs.economy', 'bengali.bn_sandhi_samas',
+        'english.prepositions', 'quant.algebra', 'gs.economy', 'bengali.bn_sandhi_samas', 'bengali.bn_one_word', 'bengali.bn_terminology',
         'english.error_spotting', 'quant.mixture_alligation', 'english.fill_blanks', 'quant.ages',
         'english.reading_comprehension', 'quant.pipes_cistern', 'english.narration',
         'english.modals_conditionals', 'english.question_tags',

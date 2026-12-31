@@ -62,6 +62,8 @@ const T = {
   bn_sandhi_samas: L('Sandhi & Samas', 'সন্ধি ও সমাস'),
   bn_karak: L('Karak & Bibhakti', 'কারক ও বিভক্তি'),
   bn_literature: L('Bengali Literature', 'বাংলা সাহিত্য'),
+  bn_one_word: L('One Word for Many', 'এক কথায় প্রকাশ'),
+  bn_terminology: L('Office Terms in Bengali', 'পরিভাষা'),
   // MS Office (WBSETCL)
   ms_word: L('Microsoft Word', 'মাইক্রোসফট ওয়ার্ড'),
   ms_excel: L('Microsoft Excel', 'মাইক্রোসফট এক্সেল'),
@@ -475,7 +477,7 @@ module.exports = [
         code: 'bengali',
         name: L('Bengali Language', 'বাংলা ভাষা'),
         topics: asked2023(
-          topics('bn_idioms', 'bn_passage', 'bn_spelling', 'bn_synonyms', 'bn_antonyms', 'bn_sentence', 'bn_word_sound', 'bn_sandhi_samas', 'bn_karak', 'bn_literature'),
+          topics('bn_idioms', 'bn_passage', 'bn_spelling', 'bn_synonyms', 'bn_antonyms', 'bn_sentence', 'bn_word_sound', 'bn_sandhi_samas', 'bn_karak', 'bn_literature', 'bn_one_word', 'bn_terminology'),
           20,
           { bn_passage: 5, bn_idioms: 4, bn_spelling: 3, bn_synonyms: 2, bn_antonyms: 2, bn_sentence: 1, bn_word_sound: 1, bn_karak: 1, bn_literature: 1 },
         ),
