@@ -334,6 +334,19 @@ async function seedQuestionSets() {
   log(`question sets: ${s.files} file(s), ${s.inserted} new, ${s.updated} updated, ${s.archived} taken out${s.invalid ? `, ${s.invalid} invalid file(s) skipped` : ''}`);
 }
 
+/** Family puzzles made with misfit names, fixed in place (scripts/repairFamilyPuzzles.js); again only when the bank grew. */
+async function repairFamilyNames() {
+  if (!config.seed.auto) return;
+  const f = require('../../scripts/repairFamilyPuzzles');
+  const state = mongoose.connection.db.collection('seed_state');
+  const fingerprint = `${f.VERSION}:${await mongoose.connection.db.collection('questions').countDocuments({ topic: 'blood_relations' })}`;
+  if ((await state.findOne({ _id: 'family_puzzles' }))?.fingerprint === fingerprint) return;
+  const s = await f.repairFamilyPuzzles();
+  await state.updateOne({ _id: 'family_puzzles' }, { $set: { fingerprint, at: new Date(), renamed: s.renamed } }, { upsert: true });
+  log(`family puzzles: ${s.renamed} with new names, ${s.reworded} reworded, ${s.unchanged} unchanged`);
+  if (s.unknown.length) warn(`family puzzles not recognised: ${s.unknown.join(', ')}`);
+}
+
 /** Adds or finds the bank questions of the frozen model papers (db/model_papers/*.questions.json) when a file changed. */
 async function seedModelPapers() {
   if (!config.seed.auto) return;
@@ -407,6 +420,8 @@ async function runSyncChain({ force = false } = {}) {
   await seedBooks().catch((e) => warn(`study books not loaded: ${e.message}`));
   watchBookFiles();
   await seedQuestionSets().catch((e) => warn(`question sets not loaded: ${e.message}`));
+  // Before the model papers: they look their questions up by the text.
+  await repairFamilyNames().catch((e) => warn(`family puzzles not repaired: ${e.message}`));
   await seedModelPapers().catch((e) => warn(`model paper questions not loaded: ${e.message}`));
   await applyContentCorrections().catch((e) => warn(`content corrections not applied: ${e.message}`));
   await tagCategoryTargets().catch((e) => warn(`exam category tagging failed: ${e.message}`));

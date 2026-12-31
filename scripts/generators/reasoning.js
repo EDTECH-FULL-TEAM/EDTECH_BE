@@ -1,6 +1,7 @@
 'use strict';
 
 const { ri, pick, sample, shuffle, T, same, NAMES_M, NAMES_F, NAMES_ALL, names, build, numOptions, textOptions } = require('./common');
+const family = require('./familyPuzzles');
 
 const S = same;
 const num = (v) => S(String(v));
@@ -140,7 +141,7 @@ function relPhraseQ() {
   const { correct, wrong } = textOptions(T(ansEn, ansBn), pool);
   return build({
     topic: 'blood_relations', subtopic: 'relation_statement', tags: ['blood_relation', 'family_tree'], difficulty: ri(2, 4), time: 40,
-    stem: T(`Pointing to a ${person}, ${who.en} said, "${pronoun} is ${phrase}." How is the ${person} related to ${who.en}?`, `একজন ${g === 'M' ? 'পুরুষ' : 'মহিলা'}কে দেখিয়ে ${who.bn} বলল, "${g === 'M' ? 'ইনি' : 'ইনি'} ${phraseBn}।" ${g === 'M' ? 'ওই পুরুষটি' : 'ওই মহিলাটি'} ${who.bn}-এর কী হন?`),
+    stem: T(`Pointing to a ${person}, ${who.en} said, "${pronoun} is ${phrase}." How is the ${person} related to ${who.en}?`, `একজন ${g === 'M' ? 'পুরুষ' : 'মহিলা'}কে দেখিয়ে ${who.bn} বলল, "${g === 'M' ? 'ইনি' : 'ইনি'} ${phraseBn}।" ${g === 'M' ? 'ওই পুরুষটি' : 'ওই মহিলাটি'} ${family.of(who)} কী হন?`),
     correct, wrong,
     steps: [
       T(`The ${person} is "${phrase}", so the relation is ${ansEn}.`, `${g === 'M' ? 'পুরুষটি' : 'মহিলাটি'} "${phraseBn}", অতএব সম্পর্ক: ${ansBn}।`),
@@ -157,12 +158,8 @@ function relChainQ() {
     const { correct, wrong } = textOptions(T(parent[2], parent[3]), [T('Nephew', 'ভাইপো/ভাগ্নে'), T('Cousin', 'ভাই-বোন (খুড়তুতো/জ্যাঠতুতো)'), T('Brother', 'ভাই'), T('Grandfather', 'ঠাকুরদা/দাদু')]);
     return build({
       topic: 'blood_relations', subtopic: 'chain_relation', tags: ['blood_relation', 'chain'], difficulty: 3, time: 50,
-      stem: T(`${a.en} is the brother of ${b.en}. ${b.en} is the sister of ${c.en}. ${c.en} is the ${parent[0]} of ${d.en}. How is ${a.en} related to ${d.en}?`, `${a.bn} ${b.bn}-এর ভাই। ${b.bn} ${c.bn}-এর বোন। ${c.bn} ${d.bn}-এর ${parent[1]}। ${a.bn} ${d.bn}-এর কী হন?`),
       correct, wrong,
-      steps: [
-        T(`${a.en} and ${c.en} are siblings (${a.en} is male), and ${c.en} is the ${parent[0]} of ${d.en}.`, `${a.bn} ও ${c.bn} ভাই-বোন (${a.bn} পুরুষ), আর ${c.bn} ${d.bn}-এর ${parent[1]}।`),
-        T(`So ${a.en} is ${d.en}'s ${parent[2]}.`, `সুতরাং ${a.bn}, ${d.bn}-এর ${parent[3]}।`),
-      ],
+      ...family.write('uncle', [a, b, c, d], parent[0]),
       shortcut: T('Convert each statement into sibling/parent links and chain them.', 'প্রতিটি বিবৃতিকে ভাই-বোন/অভিভাবক সম্পর্কে রূপান্তর করে শিকল তৈরি করো।'),
     });
   }
@@ -171,12 +168,8 @@ function relChainQ() {
     const { correct, wrong } = textOptions(T('Maternal grandfather', 'দাদু'), [T('Paternal grandfather', 'ঠাকুরদা'), T('Father', 'বাবা'), T('Uncle', 'কাকা/মামা'), T('Brother', 'ভাই')]);
     return build({
       topic: 'blood_relations', subtopic: 'chain_relation', tags: ['blood_relation', 'chain'], difficulty: 3, time: 50,
-      stem: T(`${a.en} is the father of ${b.en}. ${c.en} is the sister of ${b.en}. ${d.en} is the ${ch[0]} of ${c.en}. How is ${a.en} related to ${d.en}?`, `${a.bn} ${b.bn}-এর বাবা। ${c.bn} ${b.bn}-এর বোন। ${d.bn} ${c.bn}-এর ${ch[1]}। ${a.bn} ${d.bn}-এর কী হন?`),
       correct, wrong,
-      steps: [
-        T(`${c.en} is also ${a.en}'s daughter (sister of ${b.en}).`, `${c.bn}-ও ${a.bn}-এর মেয়ে (${b.bn}-এর বোন)।`),
-        T(`${d.en} is ${c.en}'s child, so ${a.en} is the maternal grandfather.`, `${d.bn} ${c.bn}-এর সন্তান, তাই ${a.bn} মাতামহ (দাদু)।`),
-      ],
+      ...family.write('grandfather', [a, b, c, d], ch[0]),
       shortcut: T('A daughter’s child calls the daughter’s father “maternal grandfather”.', 'মেয়ের সন্তানের কাছে মেয়ের বাবা মাতামহ।'),
     });
   }
@@ -185,12 +178,8 @@ function relChainQ() {
     const [x, y, z] = names(3, NAMES_M).concat([]);
     return build({
       topic: 'blood_relations', subtopic: 'chain_relation', tags: ['blood_relation', 'chain'], difficulty: 3, time: 50,
-      stem: T(`${x.en} is the brother of ${y.en}. ${z.en} is the mother of ${y.en}. ${d.en} is the father of ${z.en}. How is ${x.en} related to ${d.en}?`, `${x.bn} ${y.bn}-এর ভাই। ${z.bn} ${y.bn}-এর মা। ${d.bn} ${z.bn}-এর বাবা। ${x.bn} ${d.bn}-এর কী হন?`),
       correct, wrong,
-      steps: [
-        T(`${x.en} is the son of ${z.en}, and ${d.en} is ${z.en}'s father.`, `${x.bn} ${z.bn}-এর ছেলে, আর ${d.bn} ${z.bn}-এর বাবা।`),
-        T(`Hence ${x.en} is ${d.en}'s grandson.`, `অতএব ${x.bn} ${d.bn}-এর নাতি।`),
-      ],
+      ...family.write('grandson', [x, y, z, d]),
       shortcut: T('Go up one generation at a time: sibling → parent → grandparent.', 'প্রজন্ম ধরে ধরে ওঠো: ভাই-বোন → অভিভাবক → ঠাকুরদা/দাদু।'),
     });
   }
@@ -201,14 +190,8 @@ function relChainQ() {
     const { correct, wrong } = textOptions(isM ? T('Son', 'ছেলে') : T('Daughter', 'মেয়ে'), [T('Brother', 'ভাই'), T('Nephew', 'ভাইপো/ভাগ্নে'), T('Cousin', 'ভাই-বোন (খুড়তুতো/জ্যাঠতুতো)'), T('Father', 'বাবা'), T('Husband', 'স্বামী'), T('Sister', 'বোন')]);
     return build({
       topic: 'blood_relations', subtopic: 'puzzle_statement', tags: ['blood_relation', 'photograph'], difficulty: 4, time: 60,
-      stem: isM
-        ? T(`Pointing to a man in a photograph, ${sp.en} said, "I have no brother or sister, but that man's father is my father's son." How is the man related to ${sp.en}?`, `একটি ছবিতে একজন পুরুষকে দেখিয়ে ${sp.bn} বলল, "আমার কোনো ভাই বা বোন নেই, কিন্তু ওই পুরুষটির বাবা আমার বাবার ছেলে।" ওই পুরুষটি ${sp.bn}-এর কী হন?`)
-        : T(`Pointing to a woman in a photograph, ${sp.en} said, "I have no brother or sister, but that woman's mother is my mother's daughter." How is the woman related to ${sp.en}?`, `একটি ছবিতে একজন মহিলাকে দেখিয়ে ${sp.bn} বলল, "আমার কোনো ভাই বা বোন নেই, কিন্তু ওই মহিলাটির মা আমার মায়ের মেয়ে।" ওই মহিলাটি ${sp.bn}-এর কী হন?`),
       correct, wrong,
-      steps: [
-        T(`With no siblings, "my ${isM ? "father's son" : "mother's daughter"}" is ${sp.en} himself/herself.`, `কোনো ভাই-বোন না থাকায় "আমার ${isM ? 'বাবার ছেলে' : 'মায়ের মেয়ে'}" মানে বক্তা নিজেই।`),
-        T(`So the person in the photograph is ${sp.en}'s ${isM ? 'son' : 'daughter'}.`, `সুতরাং ছবির ব্যক্তি ${sp.bn}-এর ${isM ? 'ছেলে' : 'মেয়ে'}।`),
-      ],
+      ...family.write('photograph', [sp], isM ? 'man' : 'woman'),
       shortcut: T('“My father’s son” with no brother = myself.', 'ভাই না থাকলে "আমার বাবার ছেলে" = আমি নিজে।'),
     });
   }
@@ -219,12 +202,8 @@ function relChainQ() {
     const [m1, m2] = names(2, NAMES_M);
     return build({
       topic: 'blood_relations', subtopic: 'chain_relation', tags: ['blood_relation', 'chain'], difficulty: 4, time: 55,
-      stem: T(`${s1.en} and ${s2.en} are sisters. ${m1.en} is the son of ${s2.en}. ${m2.en} is the maternal uncle of ${m1.en}. How is ${m2.en} related to ${s1.en}?`, `${s1.bn} ও ${s2.bn} দুই বোন। ${m1.bn} ${s2.bn}-এর ছেলে। ${m2.bn} ${m1.bn}-এর মামা। ${m2.bn} ${s1.bn}-এর কী হন?`),
       correct, wrong,
-      steps: [
-        T(`A maternal uncle is the mother's brother, so ${m2.en} is ${s2.en}'s brother.`, `মামা হলেন মায়ের ভাই, তাই ${m2.bn} ${s2.bn}-এর ভাই।`),
-        T(`${s1.en} is ${s2.en}'s sister, hence ${m2.en} is ${s1.en}'s brother.`, `${s1.bn} ${s2.bn}-এর বোন, অতএব ${m2.bn} ${s1.bn}-এরও ভাই।`),
-      ],
+      ...family.write('brother', [s1, s2, m1, m2]),
       shortcut: T('Maternal uncle = mother’s brother; siblings share the same brothers.', 'মামা = মায়ের ভাই; ভাই-বোনদের ভাই একই।'),
     });
   }
@@ -234,9 +213,8 @@ function relChainQ() {
   const k = pick(NAMES_ALL);
   return build({
     topic: 'blood_relations', subtopic: 'chain_relation', tags: ['blood_relation', 'chain'], difficulty: 3, time: 45,
-    stem: T(`${w.en} is the mother of ${k.en}. ${h.en} is the father of ${k.en}. ${h.en} is married to ${w.en}. How is ${h.en} related to ${w.en}?`, `${w.bn} ${k.bn}-এর মা। ${h.bn} ${k.bn}-এর বাবা। ${h.bn}-এর বিয়ে ${w.bn}-এর সঙ্গে হয়েছে। ${h.bn} ${w.bn}-এর কী হন?`),
     correct, wrong,
-    steps: [T(`${h.en} is ${w.en}'s spouse and is male, so he is her husband.`, `${h.bn}, ${w.bn}-এর বিবাহিত সঙ্গী এবং পুরুষ, তাই স্বামী।`)],
+    ...family.write('husband', [w, k, h]),
     shortcut: T('Identify the gender of each person first.', 'প্রথমে প্রতিটি ব্যক্তির লিঙ্গ চিহ্নিত করো।'),
   });
 }
