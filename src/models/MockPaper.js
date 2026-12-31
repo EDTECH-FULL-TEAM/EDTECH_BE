@@ -84,6 +84,9 @@ const MockPaperSchema = new Schema(
     // the old behaviour (1 minute a question, +1 / 0, shuffled order).
     import_key: { type: String, default: null },
     exam: { type: String, default: null },
+    // A real exam paper: the day it was held and its session or shift ("Shift 1").
+    held_on: { type: Date, default: null },
+    sitting: { type: String, default: null, maxlength: 60 },
     source: { type: SourceSchema, default: null },
     // Shown to students above the Start button, e.g. how this year's pattern differs.
     notice: { type: new Schema({ en: String, bn: String }, { _id: false }), default: null },

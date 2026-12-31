@@ -272,18 +272,20 @@ test('WBSETCL: the pattern is the official 2026 scheme, with its minimum marks',
     assert.ok(official, s.subject);
     assert.equal(s.count, official.num_questions, s.subject);
     assert.deepEqual([wbs.marking.positive, wbs.marking.negative], [official.marks_per_question, official.negative_marks]);
-    for (let n = 1; n <= 5; n++) assert.equal(Object.values(topicsIn(s, n)).reduce((a, b) => a + b, 0), s.count, `${s.subject} paper ${n}`);
+    for (let n = 1; n <= 15; n++) assert.equal(Object.values(topicsIn(s, n)).reduce((a, b) => a + b, 0), s.count, `${s.subject} paper ${n}`);
   }
   assert.deepEqual(service.sectionMinimums('WBS-MP-1'), { bengali: 4, computer: 8 });
   assert.equal(service.sectionMinimums('CLK-MP-1'), null);
 });
 
-test('WBSETCL: five papers in section order, no repeats, whole passages, no real exam question', () => {
-  assert.equal(wbsFrozen.papers.length, 5);
+test('WBSETCL: fifteen papers in section order, no repeats, whole passages, no real exam question', () => {
+  assert.equal(wbsFrozen.papers.length, 15);
+  const byLevel = { easy: [], standard: [], hard: [] };
+  const usedPassages = new Set();
+  const clerkship = new Set(frozen.papers.flatMap((p) => p.questions.map((q) => q.code)));
   const inBundle = new Set(wbsBundle.map((q) => q.code));
   const all = new Set();
   const stems = new Set();
-  const avg = [];
   for (const [i, p] of wbsFrozen.papers.entries()) {
     assert.deepEqual(p.questions.map((q) => q.subject), wbs.sections.flatMap((s) => Array(s.count).fill(s.subject)), p.code);
     for (const s of wbs.sections) {
@@ -291,23 +293,29 @@ test('WBSETCL: five papers in section order, no repeats, whole passages, no real
     }
     const passages = p.questions.filter((q) => q.topic === 'bn_passage').map((q) => setQuestions.get(q.code).q.p);
     assert.equal(new Set(passages).size, 1, `${p.code}: one passage`);
-    avg.push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 85);
+    assert.ok(!usedPassages.has(passages[0]), `${p.code}: its own passage`);
+    usedPassages.add(passages[0]);
+    byLevel[p.level].push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 85);
     for (const q of p.questions) {
       assert.ok(!all.has(q.code), `${q.code} repeats`);
       all.add(q.code);
       // Every question has a home that reaches production: a set, the GK library or the papers' own file.
       assert.ok(setQuestions.has(q.code) || q.code.startsWith('GKQ-') || inBundle.has(q.code), q.code);
       assert.ok(!wbs.leaveOut.codes.includes(q.code), q.code);
+      if (i >= 5) assert.ok(!clerkship.has(q.code), `${q.code} is in a Clerkship paper too`);
     }
   }
+  const later = new Set(wbsFrozen.papers.slice(5).flatMap((p) => p.questions.map((q) => q.code)));
   for (const q of wbsBundle) {
     assert.notEqual(q.pyq?.is_pyq, true, q.code);
     assert.ok(q.exam_targets.some((t) => t.category === 'WBSETCL'), q.code);
     assert.ok(q.stem.bn && q.options.some((o) => o.oid === q.correct_option_id), q.code);
     assert.ok(!stems.has(q.stem.en), q.stem.en);
     stems.add(q.stem.en);
+    if (later.has(q.code)) assert.ok(!wbs.leaveOut.stem.test(q.stem.en) && !wbs.leaveOut.stemBn.test(q.stem.bn), q.code);
   }
-  assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
+  assert.deepEqual(Object.values(byLevel).map((l) => l.length), [5, 5, 5]);
+  assert.ok(Math.max(...byLevel.easy) < Math.min(...byLevel.standard) && Math.max(...byLevel.standard) < Math.min(...byLevel.hard), JSON.stringify(byLevel));
 });
 
 /* ------------------------------------------------- ASRB T-3 / T-4 Prelims */
@@ -437,8 +445,8 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
-  assert.deepEqual(list.papers.map((p) => p.available), [true, false, false, false, false]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 15], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
+  assert.deepEqual(list.papers.map((p) => p.available), [true, ...Array(14).fill(false)]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');
 

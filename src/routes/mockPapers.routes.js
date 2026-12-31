@@ -2,15 +2,21 @@
 
 const { Router } = require('express');
 const validate = require('../middleware/validate');
-const { requireAuth } = require('../middleware/auth');
+const { optionalAuth, requireAuth } = require('../middleware/auth');
 const { createSessionLimiter, submitSessionLimiter } = require('../middleware/rateLimiters');
-const { paperIdParams, attemptIdParams, submitAttemptBody } = require('../validators/mockPapers.schemas');
+const { paperIdParams, attemptIdParams, submitAttemptBody, officialQuery } = require('../validators/mockPapers.schemas');
 const service = require('../services/mockPapers.service');
 
 /** Student mock papers: published papers only, never with answers before submit. */
 const router = Router();
 
-// Attempts belong to a user, so the whole section requires identity.
+// The list of real papers is open to everyone: the exam page shows it before login too.
+router.get('/official', optionalAuth, validate({ query: officialQuery }), async (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ success: true, data: await service.listOfficialPapers(req.valid.query.exams, req.user?.id ?? null) });
+});
+
+// Attempts belong to a user, so everything below requires identity.
 // Auth runs before the limiters so they key on user id, not IP.
 router.use(requireAuth);
 

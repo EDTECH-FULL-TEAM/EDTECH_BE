@@ -196,6 +196,45 @@ test('official papers load by themselves once; admin unpublish and unchanged fil
   assert.equal((await MockPaper.findById(papers[0]._id).lean()).status, 'DRAFT');
 });
 
+test('WBSEDCL 2021: six official sessions with their own pictures; dropped questions carry no marks', async () => {
+  const papers = await MockPaper.find({ exam: 'WBSEDCL_OE' }).lean();
+  assert.equal(papers.length, 6);
+  const pictures = path.join(__dirname, '../../frontend/public');
+  for (const p of papers) {
+    assert.equal(p.status, 'PUBLISHED');
+    assert.match(p.source.url, /^https:\/\/www\.wbsedcl\.in\//);
+    assert.deepEqual([p.questions.length, p.time_limit_min, p.marking.negative], [85, 90, 0.33]);
+    assert.deepEqual(['General Awareness', 'Reasoning', 'Quantitative Aptitude', 'General English', 'Data Interpretation', 'MS Office'].map((s) => p.questions.filter((x) => x.section === s).length), [10, 10, 20, 20, 5, 20]);
+    assert.match(p.notice.en, /not of WBSETCL/, 'the student is told whose paper it is');
+    for (const x of p.questions) {
+      assert.ok(x.stem_en && x.stem_bn && x.explanation_en && x.explanation_bn, `${p.title} Q${x.n}`);
+      if (x.correct_index === null) assert.match(x.review_note, /dropped/);
+      if (x.figure && fs.existsSync(pictures)) assert.ok(fs.existsSync(path.join(pictures, x.figure)), x.figure);
+    }
+  }
+  assert.equal(papers.flatMap((p) => p.questions).filter((x) => x.needs_review).length, 10);
+});
+
+test('the list of real papers is open to everyone, in order, without questions or answers', async () => {
+  const res = await fetch(`${base}/mock-papers/official?exams=WBSETCL_OE,WBSEDCL_OE`);
+  const { papers } = (await res.json()).data;
+  assert.equal(res.status, 200);
+  // Newest year first; inside a year, by day and session. Drafts stay hidden.
+  assert.deepEqual(papers.filter((p) => p.exam === 'WBSEDCL_OE').map((p) => `${String(p.heldOn).slice(0, 10)} ${p.sitting}`), ['2021-09-08 Session 1', '2021-09-08 Session 2', '2021-09-08 Session 3', '2021-09-09 Session 1', '2021-09-09 Session 2', '2021-09-09 Session 3']);
+  const oe = papers.filter((p) => p.exam === 'WBSETCL_OE');
+  assert.deepEqual([oe.length, papers[0].exam, oe[0].questionCount], [1, 'WBSETCL_OE', 100]);
+  assert.equal(papers[0].questions, undefined);
+  assert.deepEqual(papers[0].myAttempts, { count: 0, bestScore: null });
+  assert.equal(papers.find((p) => p.exam === 'WBSEDCL_OE').totalMarks, 83, 'two dropped questions');
+
+  // A signed-in student sees their own attempts; a wrong query is refused.
+  await api('POST', `/mock-papers/${papers[0].id}/attempts`, null, 'opener');
+  const mine = (await api('GET', '/mock-papers/official?exams=WBSETCL_OE', null, 'opener')).body.data.papers[0];
+  assert.equal(mine.myAttempts.count, 1);
+  assert.equal((await api('GET', '/mock-papers/official?exams=<x>')).status, 400);
+  assert.equal((await fetch(`${base}/mock-papers`)).status, 401, 'the full list still needs a login');
+});
+
 test('checks: Bengali options must match one to one; pictures only from /papers', () => {
   const bad = checkPaper(paper({ questions: [q(1, { options_bn: ['ক'], figure: 'https://x.test/a.png' })], expected_questions: 1 }), FILE).errors.join();
   assert.match(bad, /options_bn/);

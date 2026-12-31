@@ -9,6 +9,11 @@ const { objectId, slug } = require('./common');
 const paperIdParams = z.object({ paperId: objectId });
 const attemptIdParams = z.object({ attemptId: objectId });
 
+// ?exams=WBSETCL_OE,WBSEDCL_OE
+const officialQuery = z.object({
+  exams: z.string().trim().max(200).regex(/^[A-Z0-9_]+(?:,[A-Z0-9_]+)*$/, 'exam codes separated by commas').transform((v) => [...new Set(v.split(','))]),
+});
+
 // Subjects offered in the admin paper form (PLAN §5 / contract §5).
 const SUBJECTS = ['quant', 'english', 'gs', 'reasoning', 'mixed'];
 
@@ -79,6 +84,7 @@ const submitAttemptBody = z.object({
 
 module.exports = {
   paperIdParams,
+  officialQuery,
   attemptIdParams,
   createPaperBody,
   updatePaperBody,

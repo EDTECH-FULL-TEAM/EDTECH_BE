@@ -16,6 +16,11 @@
 const t = (en, bn) => ({ en, bn });
 const bnNum = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
 
+// Family puzzles made with random names: a man's name for a mother, a woman's for a father.
+const MEN = 'Subhash|Tapan|Kaushik|Rajesh|Sourav|Sandip|Debashis|Biswajit|Anirban|Amit|Arjun|Rahul';
+const WOMEN = 'Rina|Kavita|Mita|Tanushree|Priya|Sneha|Moumita|Swati|Rima|Sunita|Anita|Puja';
+const WRONG_NAMES = `\\b(?:${MEN}) is the (?:mother|sister|daughter|wife)|\\b(?:${WOMEN}) is the (?:father|brother|son|husband)`;
+
 module.exports = {
   exam: 'WBSETCL_OE',
   name: t('WBSETCL Office Executive', 'WBSETCL অফিস এক্সিকিউটিভ'),
@@ -33,10 +38,23 @@ module.exports = {
   oneShape: true,
   // Ship the generated questions with the papers (wbsetcl_oe.questions.json).
   bundle: true,
+  // Many students take these exams too, so no question is shared with their papers.
+  apartFrom: ['wbpsc_clerkship', 'asrb_prelims'],
   // Fine as practice, unsuitable in a paper: a "(Set 7)" ending, a weak analogy, a family
-  // puzzle whose names mislead, two on the Akademi's regional centres, and a Word shortcut that
-  // a PowerPoint question in the same paper asks too.
-  leaveOut: { stem: /\(Set \d+\)/, codes: ['QA-RSN-000574', 'QA-RSN-000167', 'GKQ-ART-119-2', 'GKQ-ART-103-2', 'WBS-WORD-015'] },
+  // puzzle whose names mislead, two on the Akademi's regional centres, a Word shortcut that
+  // a PowerPoint question in the same paper asks too, an odd-one-out with a second defensible
+  // answer, a sentence two options improve, and sums that repeat another of the same paper.
+  // Two people of one name ("How is Tapan related to Tapan?") cannot be answered.
+  // `stemBn`: a clumsy "মিতা-এর" (for "মিতার"), and "মেলান / সাজান" instead of the তুমি form.
+  leaveOut: {
+    stem: new RegExp(`\\(Set \\d+\\)|How is (\\w+) related to \\1\\?|${WRONG_NAMES}`),
+    stemBn: /[\u09BE-\u09CC\u09DF]-(?:এর|কে)|মেলান|সাজান|করুন/,
+    codes: [
+      'QA-RSN-000574', 'QA-RSN-000167', 'GKQ-ART-119-2', 'GKQ-ART-103-2', 'WBS-WORD-015',
+      'QA-RSN-001049', 'QA-RSN-000914', 'WBS-CLAS-050', 'WBS-CLAS-059', 'WBS-CLAS-149', 'QA-ENG-002333', 'QA-ENG-001760',
+      'QA-PLH-95A207FC84F12FB59F3A', 'QA-QNT-004903', 'QA-QNT-005351', 'QA-QNT-005352',
+    ],
+  },
   levels: {
     easy: { name: t('Easy', 'সহজ'), mix: { 1: 0.2, 2: 0.5, 3: 0.3 } },
     standard: { name: t('Exam level', 'পরীক্ষার মান'), mix: { 2: 0.35, 3: 0.5, 4: 0.15 } },
@@ -44,6 +62,8 @@ module.exports = {
   },
   batches: [
     { seed: 'wbsetcl-oe-model-2026-12', first: 1, levels: ['easy', 'easy', 'standard', 'standard', 'hard'] },
+    // Ten more: five papers at each level in all. --add keeps the papers already built.
+    { seed: 'wbsetcl-oe-model-2026-12-b', first: 6, levels: ['easy', 'easy', 'easy', 'standard', 'standard', 'standard', 'hard', 'hard', 'hard', 'hard'] },
   ],
   sections: [
     {

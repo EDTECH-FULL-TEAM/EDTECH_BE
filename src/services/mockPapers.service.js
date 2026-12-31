@@ -137,6 +137,8 @@ function presentMeta(paper) {
   const questions = paper.questions || [];
   return {
     exam: paper.exam ?? null,
+    heldOn: paper.held_on ?? null,
+    sitting: paper.sitting ?? null,
     source: presentSource(paper.source),
     notice: paper.notice?.en ? { en: paper.notice.en, bn: paper.notice.bn ?? null } : null,
     marking: markingOf(paper),
@@ -371,6 +373,28 @@ async function listPapers(userId) {
   };
 }
 
+/**
+ * Real papers of the named exams, newest exam day first and sessions in order. Open to
+ * everyone (facts only, no questions); a signed-in student also gets their own attempts.
+ */
+async function listOfficialPapers(exams, userId = null) {
+  const papers = await MockPaper.find({ status: 'PUBLISHED', 'source.licence': 'official', exam: { $in: exams } })
+    .select('-questions.stem_en -questions.stem_bn -questions.options -questions.options_bn -questions.explanation_en -questions.explanation_bn -unparsed')
+    .lean();
+  const attempts = userId && papers.length
+    ? await MockPaperAttempt.find({ paper_id: { $in: papers.map((p) => p._id) }, user_id: userId }).select('paper_id score status').lean()
+    : [];
+  const day = (p) => (p.held_on ? new Date(p.held_on).getTime() : 0);
+  papers.sort((a, b) => new Date(b.held_on ?? 0).getUTCFullYear() - new Date(a.held_on ?? 0).getUTCFullYear() || day(a) - day(b) || a.title.localeCompare(b.title));
+  return {
+    papers: papers.map((p) => {
+      const mine = attempts.filter((a) => String(a.paper_id) === String(p._id));
+      const scores = mine.filter((a) => a.status === 'SUBMITTED' && a.score != null).map((a) => a.score);
+      return { ...presentSummary(p), myAttempts: { count: mine.length, bestScore: scores.length ? Math.max(...scores) : null } };
+    }),
+  };
+}
+
 async function getPaper(paperId, userId) {
   const paper = await getPublishedPaperOr404(paperId);
   const attempts = await MockPaperAttempt.find({ paper_id: paper._id, user_id: userId })
@@ -561,6 +585,7 @@ module.exports = {
   unpublishPaper,
   deletePaper,
   listPapers,
+  listOfficialPapers,
   getPaper,
   listMyAttempts,
   startAttempt,

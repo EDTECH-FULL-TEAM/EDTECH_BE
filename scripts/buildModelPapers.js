@@ -51,7 +51,7 @@ const shape = (stem) => (stem || '').replace(/[\d.,]+/g, '#');
 
 /** A question a paper may use beyond the database filter (wording checks). */
 function usable(subject, topic, q, def = clerkship) {
-  if (def.leaveOut?.codes.includes(q.code) || def.leaveOut?.stem.test(q.stem)) return false;
+  if (def.leaveOut?.codes.includes(q.code) || def.leaveOut?.stem.test(q.stem) || def.leaveOut?.stemBn?.test(q.stemBn ?? '')) return false;
   if (TABLE_MADE.test(q.code)) return false;
   if (subject === 'quant' && !def.geometry && GEOMETRY.test(q.stem)) return false;
   if (topic === 'current_affairs' && CA_TRIVIA.test(q.stem)) return false;
@@ -121,7 +121,7 @@ function difficultySlots(n, mix = clerkship.difficultyMix, spread = false) {
 // the slot from the nearest level it has (extending a list only changes picks that used to fail).
 const NEAREST = { 1: [1, 2, 3, 4, 5], 2: [2, 3, 1, 4, 5], 3: [3, 2, 4, 1, 5], 4: [4, 3, 5, 2, 1], 5: [5, 4, 3, 2, 1] };
 // Current affairs never goes above exam level (3), even in a hard paper.
-const CA_NEAREST = { 1: [1, 2, 3], 2: [2, 3], 3: [3, 2], 4: [3, 2], 5: [3, 2] };
+const CA_NEAREST = { 1: [1, 2, 3], 2: [2, 3, 1], 3: [3, 2, 1], 4: [3, 2, 1], 5: [3, 2, 1] };
 // Hard papers pick first (hard questions are scarcest), then easy, then exam level.
 const LEVEL_ORDER = { hard: 0, easy: 1, standard: 2 };
 
@@ -237,11 +237,15 @@ function layout([english, gs, quant]) {
 
 async function loadPools(rankOf = rank, def = clerkship) {
   const pools = {};
+  // A set question later taken out of its file can still sit in this database, but never reaches production.
+  const sets = require('./seedQuestionSets');
+  const inFiles = new Set(sets.setFiles().flatMap((f) => sets.readSet(f).questions.map((q) => sets.codeOf(q.k))));
   for (const section of def.sections) {
-    const docs = await Question.find(eligibility(section, def)).select('code topic concept_tags subtopic difficulty pattern stem.en options.text.en fact_ids').lean();
+    const docs = await Question.find(eligibility(section, def)).select('code topic concept_tags subtopic difficulty pattern stem.en stem.bn options.text.en fact_ids').lean();
     const rows = [];
     for (const q of docs) {
-      const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', r: rankOf(q.code) };
+      if (/^WBS-/.test(q.code) && !inFiles.has(q.code)) continue;
+      const row = { code: q.code, topic: q.topic, difficulty: q.difficulty, pattern: q.pattern ?? null, subtopic: q.subtopic ?? null, stem: q.stem?.en ?? '', stemBn: q.stem?.bn ?? '', r: rankOf(q.code) };
       if (!usable(section.subject, q.topic, row, def)) continue;
       // Older sums have no pattern name; the shape of the sentence does the same job.
       if (def.oneShape && section.subject === 'quant') row.pattern ??= shape(row.stem);
@@ -264,6 +268,7 @@ async function loadPools(rankOf = rank, def = clerkship) {
     const byTopic = {};
     for (const row of rows) {
       delete row.words;
+      delete row.stemBn;
       (byTopic[row.topic] ??= []).push(row);
     }
     for (const list of Object.values(byTopic)) list.sort((a, b) => (a.r < b.r ? -1 : 1));
@@ -345,4 +350,4 @@ async function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { topicsIn, eligibility, usable, difficultySlots, pickPapers, layout, rounds, missingCodes, SEED };
+module.exports = { topicsIn, loadPools, eligibility, usable, difficultySlots, pickPapers, layout, rounds, missingCodes, SEED };

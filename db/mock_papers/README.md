@@ -65,6 +65,8 @@ node --env-file=.env scripts/importMockPaper.js db/mock_papers --publish   # imp
 }
 ```
 
+- `held_on` (`YYYY-MM-DD`) and `sitting` (`"Shift 1"`, `"Session 2"`): for a real exam paper, the exam day and
+  session. The exam page (`/exams/...`) sorts and names its cards by them.
 - `licence`: use `personal` for a third-party paper (coaching, website, book). It is copied
   for the owner's private study only. `official` is a government exam paper, `own` is
   written for this site. If the site is ever made public, run

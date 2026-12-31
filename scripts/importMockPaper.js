@@ -74,6 +74,7 @@ function checkPaper(raw, file) {
   if (src.licence !== 'own') req(src.url || src.file_url, 'source.url or source.file_url required');
   if (src.published_at && Number.isNaN(Date.parse(src.published_at))) errors.push('source.published_at is not a date');
   req(Number.isInteger(raw.time_limit_min) && raw.time_limit_min > 0, 'time_limit_min: whole minutes');
+  if (raw.held_on != null) req(/^\d{4}-\d{2}-\d{2}$/.test(raw.held_on) && !Number.isNaN(Date.parse(raw.held_on)), 'held_on: YYYY-MM-DD');
   if (raw.notice) req(raw.notice.en && raw.notice.bn, 'notice needs both en and bn');
   const marking = raw.marking || {};
   req(typeof marking.positive === 'number' && marking.positive > 0, 'marking.positive required');
@@ -148,6 +149,8 @@ function checkPaper(raw, file) {
       subject: raw.subject || 'mixed',
       language: service.deriveLanguage(stored),
       exam: raw.exam,
+      held_on: raw.held_on ? new Date(raw.held_on) : null,
+      sitting: raw.sitting?.trim() || null,
       source: {
         name: src.name,
         url: src.url || null,
