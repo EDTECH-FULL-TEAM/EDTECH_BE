@@ -45,8 +45,9 @@ const SUBJECTS = [
   { code: 'reasoning', title: { en: 'Reasoning', bn: 'যুক্তি', hi: 'तर्क' }, emoji: '🧩' },
   // General Knowledge: the GS chapters. Its dashboard (cards, facts) is served by gk.service.
   { code: 'gs', title: { en: 'General Knowledge', bn: 'সাধারণ জ্ঞান', hi: 'सामान्य ज्ञान' }, emoji: '🌏' },
-  // Only WBSETCL asks Bengali: the app shows its tab to those students.
+  // Only WBSETCL asks Bengali and MS Office: the app shows their tabs to those students.
   { code: 'bengali', title: { en: 'Bengali', bn: 'বাংলা', hi: 'बांग्ला' }, emoji: '📜' },
+  { code: 'computer', title: { en: 'MS Office', bn: 'MS Office', hi: 'MS Office' }, emoji: '💻' },
 ];
 const LEVELS = [
   { level: 'beginner', difficulties: [1, 2], borrow: [], timed: false },

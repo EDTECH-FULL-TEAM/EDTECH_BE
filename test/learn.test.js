@@ -79,7 +79,7 @@ test('Profit & Loss Hard keeps its intended difficulty band without easier fallb
 test('GET /subjects: Math, English, Reasoning, GK and Bengali', async () => {
   const { status, body } = await call('/subjects');
   assert.equal(status, 200);
-  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'reasoning', 'gs', 'bengali']);
+  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'reasoning', 'gs', 'bengali', 'computer']);
   assert.equal(body.data.subjects[0].questionCount, 130, 'English-only questions are not counted');
 });
 
@@ -257,6 +257,7 @@ test('each chapter names the exam category that really asks it', () => {
   const { loadLessons } = require('../db/lessons');
   assert.equal(practiceCategory('quant', 'percentage'), 'WBPSC');
   assert.equal(practiceCategory('bengali', 'bn_karak'), 'WBSETCL');
+  assert.equal(practiceCategory('computer', 'ms_excel'), 'WBSETCL');
   for (const { lesson: { subject, topic } } of loadLessons()) {
     const codes = categoriesFor(subject, topic).map((c) => c.code);
     assert.ok(codes.includes(practiceCategory(subject, topic)), `${subject}.${topic}`);

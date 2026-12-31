@@ -11,7 +11,7 @@
  * may use Markdown and KaTeX ($inline$, $$display$$).
  *
  * module.exports = {
- *   subject: 'quant' | 'english' | 'reasoning' | 'bengali',
+ *   subject: 'quant' | 'english' | 'reasoning' | 'bengali' | 'computer',
  *   topic: '<catalogue topic code>',          // db/seed/catalog.js
  *   title: T,                                 // chapter name
  *   emoji: '💯',                              // one emoji for the chapter card
