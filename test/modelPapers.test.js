@@ -263,6 +263,8 @@ const setQuestions = new Map(sets.setFiles().flatMap((f) => {
   return set.questions.map((q) => [sets.codeOf(q.k), { set, q }]);
 }));
 
+const wbsBatch = (n) => wbs.batches.findLast((b) => n >= b.first);
+
 test('WBSETCL: the pattern is the official 2026 scheme, with its minimum marks', () => {
   const stage = exams.WBSETCL_OE.stages[0];
   assert.equal(wbs.minutes, stage.duration_min);
@@ -272,14 +274,14 @@ test('WBSETCL: the pattern is the official 2026 scheme, with its minimum marks',
     assert.ok(official, s.subject);
     assert.equal(s.count, official.num_questions, s.subject);
     assert.deepEqual([wbs.marking.positive, wbs.marking.negative], [official.marks_per_question, official.negative_marks]);
-    for (let n = 1; n <= 15; n++) assert.equal(Object.values(topicsIn(s, n)).reduce((a, b) => a + b, 0), s.count, `${s.subject} paper ${n}`);
+    for (let n = 1; n <= 25; n++) assert.equal(Object.values(topicsIn(s, n, wbsBatch(n))).reduce((a, b) => a + b, 0), s.count, `${s.subject} paper ${n}`);
   }
   assert.deepEqual(service.sectionMinimums('WBS-MP-1'), { bengali: 4, computer: 8 });
   assert.equal(service.sectionMinimums('CLK-MP-1'), null);
 });
 
-test('WBSETCL: fifteen papers in section order, no repeats, whole passages, no real exam question', () => {
-  assert.equal(wbsFrozen.papers.length, 15);
+test('WBSETCL: twenty-five papers in section order, no repeats, whole passages, no real exam question', () => {
+  assert.equal(wbsFrozen.papers.length, 25);
   const byLevel = { easy: [], standard: [], hard: [] };
   const usedPassages = new Set();
   const clerkship = new Set(frozen.papers.flatMap((p) => p.questions.map((q) => q.code)));
@@ -289,7 +291,7 @@ test('WBSETCL: fifteen papers in section order, no repeats, whole passages, no r
   for (const [i, p] of wbsFrozen.papers.entries()) {
     assert.deepEqual(p.questions.map((q) => q.subject), wbs.sections.flatMap((s) => Array(s.count).fill(s.subject)), p.code);
     for (const s of wbs.sections) {
-      for (const [topic, n] of Object.entries(topicsIn(s, i + 1))) assert.equal(p.questions.filter((q) => q.subject === s.subject && q.topic === topic).length, n, `${p.code} ${topic}`);
+      for (const [topic, n] of Object.entries(topicsIn(s, i + 1, wbsBatch(i + 1)))) assert.equal(p.questions.filter((q) => q.subject === s.subject && q.topic === topic).length, n, `${p.code} ${topic}`);
     }
     const passages = p.questions.filter((q) => q.topic === 'bn_passage').map((q) => setQuestions.get(q.code).q.p);
     assert.equal(new Set(passages).size, 1, `${p.code}: one passage`);
@@ -314,7 +316,7 @@ test('WBSETCL: fifteen papers in section order, no repeats, whole passages, no r
     stems.add(q.stem.en);
     if (later.has(q.code)) assert.ok(!wbs.leaveOut.stem.test(q.stem.en) && !wbs.leaveOut.stemBn.test(q.stem.bn), q.code);
   }
-  assert.deepEqual(Object.values(byLevel).map((l) => l.length), [5, 5, 5]);
+  assert.deepEqual(Object.values(byLevel).map((l) => l.length), [5, 15, 5]);
   assert.ok(Math.max(...byLevel.easy) < Math.min(...byLevel.standard) && Math.max(...byLevel.standard) < Math.min(...byLevel.hard), JSON.stringify(byLevel));
 });
 
@@ -445,8 +447,8 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 15], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
-  assert.deepEqual(list.papers.map((p) => p.available), [true, ...Array(14).fill(false)]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 25], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
+  assert.deepEqual(list.papers.map((p) => p.available), [true, ...Array(24).fill(false)]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');
 

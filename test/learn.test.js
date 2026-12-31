@@ -76,10 +76,10 @@ test('Profit & Loss Hard keeps its intended difficulty band without easier fallb
   assert.equal(hard.count, 6);
 });
 
-test('GET /subjects: Math, English, Reasoning and GK', async () => {
+test('GET /subjects: Math, English, Reasoning, GK and Bengali', async () => {
   const { status, body } = await call('/subjects');
   assert.equal(status, 200);
-  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'reasoning', 'gs']);
+  assert.deepEqual(body.data.subjects.map((s) => s.code), ['quant', 'english', 'reasoning', 'gs', 'bengali']);
   assert.equal(body.data.subjects[0].questionCount, 130, 'English-only questions are not counted');
 });
 
@@ -249,4 +249,16 @@ test('peek: "Check answer" returns one answer and explanation, records nothing, 
   assert.equal(unanswered.body.data.selectedOptionId, null);
   assert.equal((await call('/quiz/peek', { subject: 'quant', topic: 'percentage', quizToken: quiz.quizToken, questionId: '0'.repeat(24) })).status, 403);
   assert.equal((await call('/quiz/peek', { subject: 'quant', topic: 'percentage', quizToken: 'forged', questionId: q.questionId })).status, 403);
+});
+
+test('each chapter names the exam category that really asks it', () => {
+  const { practiceCategory } = require('../src/services/examSubjects');
+  const { categoriesFor } = require('../db/seed/targets');
+  const { loadLessons } = require('../db/lessons');
+  assert.equal(practiceCategory('quant', 'percentage'), 'WBPSC');
+  assert.equal(practiceCategory('bengali', 'bn_karak'), 'WBSETCL');
+  for (const { lesson: { subject, topic } } of loadLessons()) {
+    const codes = categoriesFor(subject, topic).map((c) => c.code);
+    assert.ok(codes.includes(practiceCategory(subject, topic)), `${subject}.${topic}`);
+  }
 });

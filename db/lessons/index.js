@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Chapter lessons for the Learn section (Math, English and Reasoning), one file per
+ * Chapter lessons for the Learn section (Math, English, Reasoning and Bengali), one file per
  * chapter: db/lessons/<subject>/<topic>.js. Content lives in code and ships
  * with each deploy; src/services/learn.service.js serves it.
  *
@@ -13,7 +13,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const SUBJECTS = ['quant', 'english', 'reasoning'];
+const SUBJECTS = ['quant', 'english', 'reasoning', 'bengali'];
 
 function loadLessons() {
   const out = [];

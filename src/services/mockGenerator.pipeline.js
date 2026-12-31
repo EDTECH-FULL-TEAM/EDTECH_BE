@@ -150,18 +150,48 @@ function selectWithBackfill(facets, quotas) {
     }
   }
 
+  return { picked, mix: mixOf(picked) };
+}
+
+function mixOf(picked) {
   const mix = { EASY: 0, MEDIUM: 0, HARD: 0 };
   for (const q of picked) {
     const band = Object.keys(DIFFICULTY_BANDS).find((b) => DIFFICULTY_BANDS[b].includes(q.difficulty));
     mix[band] += 1;
   }
-  return { picked, mix };
+  return mix;
+}
+
+/**
+ * For a mock over several chosen chapters: the same difficulty quotas, but the questions are
+ * shared evenly between the chapters (a big chapter would otherwise crowd out a small one).
+ * Each turn goes to the chapter with the fewest questions so far that still has one in the band.
+ * @param {Array<Record<string, Array>>} facetsByTopic  one $facet result per chapter
+ */
+function selectBalanced(facetsByTopic, quotas) {
+  const topics = facetsByTopic.map((facets) => ({ n: 0, left: Object.fromEntries(Object.keys(quotas).map((b) => [b, [...(facets?.[b] || [])]])) }));
+  const picked = [];
+  const takeOne = (band) => {
+    const open = topics.filter((t) => t.left[band].length);
+    if (!open.length) return false;
+    const topic = open.reduce((a, b) => (b.n < a.n ? b : a));
+    picked.push(topic.left[band].shift());
+    topic.n += 1;
+    return true;
+  };
+  for (const band of Object.keys(quotas)) {
+    for (let i = 0; i < quotas[band]; i++) {
+      if (!takeOne(band) && !BACKFILL_ORDER[band].some(takeOne)) break;
+    }
+  }
+  return { picked, mix: mixOf(picked) };
 }
 
 module.exports = {
   buildMockGenerationPipeline,
   allocateQuotas,
   selectWithBackfill,
+  selectBalanced,
   weightExpression,
   DIFFICULTY_MIX,
 };

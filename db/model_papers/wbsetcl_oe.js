@@ -64,6 +64,18 @@ module.exports = {
     { seed: 'wbsetcl-oe-model-2026-12', first: 1, levels: ['easy', 'easy', 'standard', 'standard', 'hard'] },
     // Ten more: five papers at each level in all. --add keeps the papers already built.
     { seed: 'wbsetcl-oe-model-2026-12-b', first: 6, levels: ['easy', 'easy', 'easy', 'standard', 'standard', 'standard', 'hard', 'hard', 'hard', 'hard'] },
+    // Ten more at exam level: 5 easy, 15 exam level and 5 hard in all. Their Reasoning also has the
+    // pictures, inequalities and Venn diagrams of 2023 (6, 6 and 2 of its 80 questions), and their
+    // English its sentence order (one in each shift).
+    {
+      seed: 'wbsetcl-oe-model-2026-12-c',
+      first: 16,
+      levels: Array(10).fill('standard'),
+      topics: {
+        english: { sentence_improvement: 1, sentence_order: 1 },
+        reasoning: { analogy: 1, alphabet_test: 1, classification: 1, figure_reasoning: 1, inequality: 1, venn_diagram: 1 },
+      },
+    },
   ],
   sections: [
     {
@@ -121,5 +133,6 @@ module.exports = {
       topics: { ms_powerpoint: 5, ms_excel: 5, ms_word: 5, computer_basics: 5 },
     },
   ],
-  currentAffairsSubtopic: /^ca_\d{4}_\d{2}$/,
+  // Monthly questions, and the GK library's checked facts of the year. Days and their themes have a topic of their own.
+  currentAffairsSubtopic: /^(ca_\d{4}_\d{2}|appointments|awards|economy_banking|international|national|reports_indexes|schemes|sci_tech|sports|summits|west_bengal)$/,
 };

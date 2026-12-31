@@ -33,6 +33,7 @@ at start (`scripts/seedQuestionSets.js`) when a file changed, in production too.
 - `"plain": true` beside `topic` means ordinary text: marks such as `$`, `#`, `*` and `_` are shown as typed. Without it the text may hold Markdown and `$math$`. A single line end is a line end in both.
 - `"code": true` (Information Technology) is ordinary text too, but fenced blocks (```python) and `` `code` `` between backticks are shown as code. Everything else is shown as typed.
 - A chart is a fenced block named `chart` inside the question text (both languages), holding JSON the site draws itself (`ExamChart.jsx`): `{type:"bar",unit,labels,series:[{name?,values}]}`, `{type:"pie",unit:"%" or "°",labels,values}` (adds up to 100 or 360) or `{type:"histogram" or "polygon",x,y,edges,values}` (one more edge than values). Every number needed for the answer must be in the block.
+- A picture is a fenced block named `figure`, the same in both languages, drawn by the site (`ReasonFigure.jsx`, which lists the shapes): `{panels:[..],options?:[4 pictures]}`. With `options` the four answers are "Figure A" to "Figure D", and they keep that order.
 - `agriculture/` and the chapters geometry, trigonometry and data_charts in `quant/` are for ASRB students; who sees them is set in `src/services/examSubjects.js`. `quant/mensuration.json` and `quant/algebra.json` add questions to chapters everyone has.
 - `src` is the page the answer was checked on. It is kept for us, not shown in the explanation.
 

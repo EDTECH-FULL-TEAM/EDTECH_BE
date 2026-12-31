@@ -2995,6 +2995,588 @@
     "en": "Ctrl with the scroll wheel changes the zoom. The wheel alone only scrolls the page.",
     "bn": "Ctrl ধরে wheel ঘোরালে zoom বদলায়। শুধু wheel ঘোরালে page scroll হয়।"
    }
+  },
+  {
+   "k": "word-151",
+   "c": "open document shortcut",
+   "d": 1,
+   "q": {
+    "en": "Which shortcut is used to open an existing document in Word?",
+    "bn": "Word-এ আগে থেকে থাকা document খোলার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + O",
+    "Ctrl + N",
+    "Ctrl + W",
+    "Ctrl + D"
+   ],
+   "why": {
+    "en": "Ctrl + O opens a file. Ctrl + N makes a new blank one.",
+    "bn": "Ctrl + O file খোলে। Ctrl + N নতুন ফাঁকা file বানায়।"
+   }
+  },
+  {
+   "k": "word-152",
+   "c": "Home key line start",
+   "d": 1,
+   "q": {
+    "en": "The cursor is in the middle of a line. Which key takes it to the beginning of that line?",
+    "bn": "Cursor একটি line-এর মাঝখানে আছে। কোন key চাপলে সেটি line-এর শুরুতে যাবে?"
+   },
+   "o": [
+    "Home",
+    "End",
+    "Page Up",
+    "Insert"
+   ],
+   "why": {
+    "en": "Home goes to the start of the line, End to its end.",
+    "bn": "Home line-এর শুরুতে নেয়, End শেষে।"
+   }
+  },
+  {
+   "k": "word-153",
+   "c": "AutoCorrect typing mistakes",
+   "d": 1,
+   "q": {
+    "en": "You type 'teh' and Word changes it to 'the' by itself. Which feature does this?",
+    "bn": "তুমি 'teh' লিখলে Word নিজে থেকে 'the' করে দেয়। কোন feature এটি করে?"
+   },
+   "o": [
+    "AutoCorrect",
+    "AutoSave",
+    "AutoFit",
+    "AutoRecover"
+   ],
+   "why": {
+    "en": "AutoCorrect fixes common typing mistakes as you type.",
+    "bn": "AutoCorrect লেখার সময় সাধারণ টাইপের ভুল ঠিক করে।"
+   }
+  },
+  {
+   "k": "word-154",
+   "c": "ruler show hide location",
+   "d": 1,
+   "q": {
+    "en": "On which tab is the check box that shows or hides the Ruler?",
+    "bn": "Ruler দেখানো বা লুকানোর check box কোন tab-এ থাকে?"
+   },
+   "o": [
+    "View",
+    "Layout",
+    "Review",
+    "Insert"
+   ],
+   "why": {
+    "en": "The Ruler check box is in the Show group of the View tab.",
+    "bn": "Ruler check box থাকে View tab-এর Show group-এ।"
+   }
+  },
+  {
+   "k": "word-155",
+   "c": "Keep Text Only paste",
+   "d": 2,
+   "q": {
+    "en": "You copy text from a web page and want to paste it without its fonts, colours and links. Which paste option do you choose?",
+    "bn": "Web page থেকে লেখা copy করে তার font, রং, link ছাড়া paste করতে চাও। কোন paste option বেছে নেবে?"
+   },
+   "o": [
+    "Keep Text Only",
+    "Keep Source Formatting",
+    "Merge Formatting",
+    "Paste as Picture"
+   ],
+   "why": {
+    "en": "Keep Text Only pastes plain text. Merge Formatting still keeps some emphasis such as bold.",
+    "bn": "Keep Text Only শুধু লেখা বসায়। Merge Formatting-এ bold-এর মতো কিছু formatting থেকে যায়।"
+   }
+  },
+  {
+   "k": "word-156",
+   "c": "multilevel list numbering",
+   "d": 2,
+   "q": {
+    "en": "A rule book needs numbering like 1, 1.1, 1.1.1. Which Home tab button gives this?",
+    "bn": "একটি rule book-এ 1, 1.1, 1.1.1 এমন নম্বর দরকার। Home tab-এর কোন button এটি দেয়?"
+   },
+   "o": [
+    "Multilevel List",
+    "Bullets",
+    "Sort",
+    "Increase Indent"
+   ],
+   "why": {
+    "en": "Multilevel List gives numbers at more than one level.",
+    "bn": "Multilevel List একাধিক স্তরের নম্বর দেয়।"
+   }
+  },
+  {
+   "k": "word-157",
+   "c": "restart numbering at 1",
+   "d": 2,
+   "q": {
+    "en": "A second numbered list continues as 6, 7, 8 but should start again from 1. What do you choose on right-click?",
+    "bn": "দ্বিতীয় numbered list 6, 7, 8 চলছে, কিন্তু 1 থেকে শুরু হওয়া উচিত। right-click করে কী বেছে নেবে?"
+   },
+   "o": [
+    "Restart at 1",
+    "Continue Numbering",
+    "Adjust List Indents",
+    "Update Field"
+   ],
+   "why": {
+    "en": "Restart at 1 begins the numbering afresh.",
+    "bn": "Restart at 1 নম্বর নতুন করে শুরু করে।"
+   }
+  },
+  {
+   "k": "word-158",
+   "c": "Text Direction in table",
+   "d": 2,
+   "q": {
+    "en": "A narrow table column needs its heading written from bottom to top. Which command do you use?",
+    "bn": "Table-এর সরু column-এর heading নিচ থেকে উপরে লিখতে চাও। কোন command দেবে?"
+   },
+   "o": [
+    "Text Direction",
+    "Cell Margins",
+    "AutoFit",
+    "Merge Cells"
+   ],
+   "why": {
+    "en": "Text Direction turns the text inside the cell.",
+    "bn": "Text Direction cell-এর ভিতরের লেখা ঘুরিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "word-159",
+   "c": "Distribute Rows evenly",
+   "d": 2,
+   "q": {
+    "en": "The rows of a table have different heights. Which command makes the selected rows equal in height?",
+    "bn": "Table-এর row গুলোর উচ্চতা আলাদা আলাদা। select করা row সমান উচ্চতার করতে কোন command দেবে?"
+   },
+   "o": [
+    "Distribute Rows",
+    "Distribute Columns",
+    "AutoFit Contents",
+    "Repeat Header Rows"
+   ],
+   "why": {
+    "en": "Distribute Rows gives the selected rows the same height. Distribute Columns works on widths.",
+    "bn": "Distribute Rows row-গুলোর উচ্চতা সমান করে। Distribute Columns চওড়ার জন্য।"
+   }
+  },
+  {
+   "k": "word-160",
+   "c": "picture behind text wrapping",
+   "d": 2,
+   "q": {
+    "en": "You want a faint picture to sit under the words so that the text is written over it. Which wrapping option do you choose?",
+    "bn": "একটি হালকা ছবি লেখার নিচে থাকবে, লেখা তার উপর দিয়ে যাবে। কোন wrapping option বেছে নেবে?"
+   },
+   "o": [
+    "Behind Text",
+    "In Front of Text",
+    "Square",
+    "Top and Bottom"
+   ],
+   "why": {
+    "en": "Behind Text places the picture under the words. In Front of Text would cover them.",
+    "bn": "Behind Text ছবিকে লেখার নিচে রাখে। In Front of Text লেখা ঢেকে দিত।"
+   }
+  },
+  {
+   "k": "word-161",
+   "c": "different odd even headers",
+   "d": 2,
+   "q": {
+    "en": "In a booklet, left pages and right pages must have different headers. Which Header & Footer option do you tick?",
+    "bn": "একটি booklet-এ বাঁ ও ডান page-এর header আলাদা হবে। Header & Footer-এর কোন option-এ টিক দেবে?"
+   },
+   "o": [
+    "Different Odd & Even Pages",
+    "Different First Page",
+    "Show Document Text",
+    "Link to Previous"
+   ],
+   "why": {
+    "en": "Different Odd & Even Pages lets odd and even pages carry their own headers.",
+    "bn": "Different Odd & Even Pages দিলে বিজোড় ও জোড় page-এর header আলাদা করা যায়।"
+   }
+  },
+  {
+   "k": "word-162",
+   "c": "Normal style shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut applies the Normal style to the current paragraph?",
+    "bn": "বর্তমান paragraph-এ Normal style লাগানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + N",
+    "Ctrl + Alt + N",
+    "Ctrl + Shift + M",
+    "Ctrl + Shift + S"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + N applies Normal. Ctrl + Shift + M only removes a left indent step.",
+    "bn": "Ctrl + Shift + N Normal style দেয়। Ctrl + Shift + M শুধু বাঁ indent এক ধাপ কমায়।"
+   }
+  },
+  {
+   "k": "word-163",
+   "c": "Heading 1 shortcut",
+   "d": 3,
+   "q": {
+    "en": "Which shortcut applies the Heading 1 style to a line?",
+    "bn": "একটি line-এ Heading 1 style দেওয়ার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Alt + 1",
+    "Ctrl + Shift + 1",
+    "Ctrl + 1",
+    "Alt + Shift + 1"
+   ],
+   "why": {
+    "en": "Ctrl + Alt + 1 applies Heading 1. Ctrl + 1 sets single line spacing.",
+    "bn": "Ctrl + Alt + 1 Heading 1 দেয়। Ctrl + 1 single line spacing করে।"
+   }
+  },
+  {
+   "k": "word-164",
+   "c": "delete word to the right",
+   "d": 3,
+   "q": {
+    "en": "The cursor is just before a word. Which keys delete that whole word at once?",
+    "bn": "Cursor একটি শব্দের ঠিক আগে আছে। কোন key চাপলে পুরো শব্দটি একবারে মুছবে?"
+   },
+   "o": [
+    "Ctrl + Delete",
+    "Ctrl + Backspace",
+    "Shift + Delete",
+    "Alt + Delete"
+   ],
+   "why": {
+    "en": "Ctrl + Delete removes the word to the right. Ctrl + Backspace removes the word to the left.",
+    "bn": "Ctrl + Delete ডান দিকের শব্দ মোছে। Ctrl + Backspace বাঁ দিকের শব্দ মোছে।"
+   }
+  },
+  {
+   "k": "word-165",
+   "c": "Quick Parts reusable text",
+   "d": 3,
+   "q": {
+    "en": "You type the same long office address many times a week. Where do you save it to insert it again quickly?",
+    "bn": "অফিসের একই লম্বা ঠিকানা সপ্তাহে বহুবার লিখতে হয়। দ্রুত আবার বসাতে সেটা কোথায় save করবে?"
+   },
+   "o": [
+    "Quick Parts",
+    "Bookmark",
+    "Cross-reference",
+    "Comment"
+   ],
+   "why": {
+    "en": "Quick Parts (AutoText) stores blocks of text for reuse. A bookmark only marks a place in one document.",
+    "bn": "Quick Parts (AutoText) বারবার ব্যবহারের লেখা রাখে। Bookmark শুধু একটি document-এর জায়গা চিহ্নিত করে।"
+   }
+  },
+  {
+   "k": "word-166",
+   "c": "cross reference updates number",
+   "d": 3,
+   "q": {
+    "en": "Your text says 'see Table 3' and this number should change by itself if tables are added before it. What do you insert?",
+    "bn": "লেখায় আছে 'see Table 3', আগে নতুন table যোগ হলে নম্বরটি যেন নিজে বদলায়। কী insert করবে?"
+   },
+   "o": [
+    "Cross-reference",
+    "Hyperlink to a web page",
+    "Footnote",
+    "Text Box"
+   ],
+   "obn": [
+    "Cross-reference",
+    "web page-এর Hyperlink",
+    "Footnote",
+    "Text Box"
+   ],
+   "why": {
+    "en": "A cross-reference is a field tied to the table, so it can be updated to the new number.",
+    "bn": "Cross-reference table-এর সঙ্গে যুক্ত field, তাই নতুন নম্বরে update হয়।"
+   }
+  },
+  {
+   "k": "word-167",
+   "c": "Draft view use",
+   "d": 3,
+   "q": {
+    "en": "Which view shows mainly the text for quick typing and editing, without headers, footers and page layout?",
+    "bn": "Header, footer, page-এর সাজ ছাড়া দ্রুত লেখা ও edit করার জন্য মূলত লেখাটুকু দেখায় কোন view?"
+   },
+   "o": [
+    "Draft",
+    "Print Layout",
+    "Web Layout",
+    "Read Mode"
+   ],
+   "why": {
+    "en": "Draft view hides headers and footers. Read Mode is for reading, not editing.",
+    "bn": "Draft view header-footer লুকিয়ে রাখে। Read Mode পড়ার জন্য, edit করার জন্য নয়।"
+   }
+  },
+  {
+   "k": "word-168",
+   "c": "mail merge document types",
+   "d": 3,
+   "q": {
+    "en": "Which of these is NOT a document type offered under Start Mail Merge?",
+    "bn": "Start Mail Merge-এর নিচে নিচের কোন ধরনের document পাওয়া যায় না?"
+   },
+   "o": [
+    "Spreadsheet",
+    "Letters",
+    "Envelopes",
+    "Directory"
+   ],
+   "why": {
+    "en": "Mail Merge makes letters, e-mails, envelopes, labels and directories, not spreadsheets.",
+    "bn": "Mail Merge letter, e-mail, envelope, label ও directory বানায়, spreadsheet নয়।"
+   }
+  },
+  {
+   "k": "word-169",
+   "c": "Address Block merge",
+   "d": 3,
+   "q": {
+    "en": "In a mail merge letter, which single command puts the person's name and full postal address together?",
+    "bn": "Mail merge চিঠিতে একটি command-এই নাম ও পুরো ডাক ঠিকানা একসাথে বসায় কোনটি?"
+   },
+   "o": [
+    "Address Block",
+    "Greeting Line",
+    "Highlight Merge Fields",
+    "Match Fields"
+   ],
+   "why": {
+    "en": "Address Block inserts name and address. Greeting Line adds a salutation such as Dear Sir.",
+    "bn": "Address Block নাম-ঠিকানা বসায়। Greeting Line Dear Sir-এর মতো সম্বোধন দেয়।"
+   }
+  },
+  {
+   "k": "word-170",
+   "c": "open PDF in Word",
+   "d": 3,
+   "q": {
+    "en": "You have only a PDF of a typed letter and want to edit its text in Word. What can you do?",
+    "bn": "একটি type করা চিঠির শুধু PDF আছে, Word-এ লেখা edit করতে চাও। কী করা যায়?"
+   },
+   "o": [
+    "Open the PDF with Word, which converts it",
+    "Rename .pdf to .docx",
+    "Insert the PDF as a watermark",
+    "Change the file to .txt by renaming"
+   ],
+   "obn": [
+    "Word দিয়ে PDF খোলা, Word সেটা convert করে",
+    "নাম .pdf থেকে .docx করা",
+    "PDF-টি watermark হিসেবে বসানো",
+    "নাম বদলে .txt করা"
+   ],
+   "why": {
+    "en": "Word can open a PDF and turn it into an editable document. Renaming does not change what is inside the file.",
+    "bn": "Word PDF খুলে edit করার মতো document বানায়। নাম বদলালে ভিতরের format বদলায় না।"
+   }
+  },
+  {
+   "k": "word-171",
+   "c": "clear paragraph formatting shortcut",
+   "d": 4,
+   "q": {
+    "en": "A paragraph has manual indent and spacing. Which shortcut removes this paragraph formatting?",
+    "bn": "একটি paragraph-এ হাতে দেওয়া indent ও spacing আছে। এই paragraph formatting সরানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Q",
+    "Ctrl + Spacebar",
+    "Ctrl + M",
+    "Ctrl + 0"
+   ],
+   "why": {
+    "en": "Ctrl + Q clears paragraph formatting. Ctrl + Spacebar clears only character formatting.",
+    "bn": "Ctrl + Q paragraph formatting সরায়। Ctrl + Spacebar শুধু অক্ষরের formatting সরায়।"
+   }
+  },
+  {
+   "k": "word-172",
+   "c": "underline words only shortcut",
+   "d": 4,
+   "q": {
+    "en": "You want to underline the words of a sentence but not the spaces between them. Which shortcut do you use?",
+    "bn": "বাক্যের শুধু শব্দগুলোর নিচে দাগ দিতে চাও, ফাঁকা জায়গায় নয়। কোন shortcut দেবে?"
+   },
+   "o": [
+    "Ctrl + Shift + W",
+    "Ctrl + U",
+    "Ctrl + Shift + U",
+    "Ctrl + Shift + Q"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + W underlines words only. Ctrl + U underlines the spaces too.",
+    "bn": "Ctrl + Shift + W শুধু শব্দের নিচে দাগ দেয়। Ctrl + U ফাঁকাতেও দেয়।"
+   }
+  },
+  {
+   "k": "word-173",
+   "c": "nonbreaking space shortcut",
+   "d": 4,
+   "q": {
+    "en": "A name like 'S. Roy' must never split over two lines. Which keys type a space that keeps the two parts together?",
+    "bn": "'S. Roy'-এর মতো নাম যেন দুই line-এ ভেঙে না যায়। দুই অংশ একসাথে রাখে এমন space কোন key-তে হয়?"
+   },
+   "o": [
+    "Ctrl + Shift + Spacebar",
+    "Shift + Spacebar",
+    "Ctrl + Spacebar",
+    "Alt + Spacebar"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + Spacebar types a nonbreaking space. Ctrl + Spacebar removes character formatting.",
+    "bn": "Ctrl + Shift + Spacebar nonbreaking space দেয়। Ctrl + Spacebar অক্ষরের formatting সরায়।"
+   }
+  },
+  {
+   "k": "word-174",
+   "c": "paragraph Shading not highlight",
+   "d": 4,
+   "q": {
+    "en": "You want a coloured background across the whole paragraph, from the left indent to the right indent. Which tool do you use?",
+    "bn": "পুরো paragraph জুড়ে, বাঁ indent থেকে ডান indent পর্যন্ত রঙিন background চাও। কোন tool ব্যবহার করবে?"
+   },
+   "o": [
+    "Shading",
+    "Text Highlight Color",
+    "Font Color",
+    "Page Color"
+   ],
+   "why": {
+    "en": "Shading fills the paragraph area. Highlight colours only behind the letters and Page Color the whole page.",
+    "bn": "Shading paragraph-এর জায়গা ভরে। Highlight শুধু অক্ষরের পিছনে আর Page Color পুরো page রং করে।"
+   }
+  },
+  {
+   "k": "word-175",
+   "c": "Keep with next heading",
+   "d": 4,
+   "q": {
+    "en": "A heading sits alone at the bottom of a page and its paragraph starts on the next page. Which paragraph option stops this?",
+    "bn": "Heading page-এর একদম নিচে একা, তার paragraph পরের page-এ। কোন paragraph option এটি আটকায়?"
+   },
+   "o": [
+    "Keep with next",
+    "Keep lines together",
+    "Suppress line numbers",
+    "Widow/Orphan control"
+   ],
+   "why": {
+    "en": "Keep with next holds the heading on the same page as the paragraph after it. Keep lines together only stops one paragraph from splitting.",
+    "bn": "Keep with next heading-কে পরের paragraph-এর সঙ্গে রাখে। Keep lines together শুধু একটি paragraph ভাঙা আটকায়।"
+   }
+  },
+  {
+   "k": "word-176",
+   "c": "No Markup review view",
+   "d": 4,
+   "q": {
+    "en": "A document has tracked changes. You want to see how it would look if all were accepted, with no marks, without accepting them. What do you choose?",
+    "bn": "Document-এ tracked changes আছে। accept না করেই, সব accept হলে কেমন হবে তা কোনো চিহ্ন ছাড়া দেখতে চাও। কী বেছে নেবে?"
+   },
+   "o": [
+    "No Markup",
+    "Original",
+    "All Markup",
+    "Accept All Changes"
+   ],
+   "why": {
+    "en": "No Markup shows the final text without marks and keeps the changes pending. Original shows the text before the changes.",
+    "bn": "No Markup চিহ্ন ছাড়া শেষ চেহারা দেখায়, বদলগুলো pending থাকে। Original বদলের আগের লেখা দেখায়।"
+   }
+  },
+  {
+   "k": "word-177",
+   "c": "return to last edit shortcut",
+   "d": 4,
+   "q": {
+    "en": "After reopening or scrolling far away, which shortcut takes the cursor back to the place where you last edited?",
+    "bn": "অনেক দূরে scroll করার পর, শেষ যেখানে edit করেছিলে সেখানে cursor ফেরাতে কোন shortcut?"
+   },
+   "o": [
+    "Shift + F5",
+    "Shift + F3",
+    "Ctrl + F5",
+    "Shift + F8"
+   ],
+   "why": {
+    "en": "Shift + F5 goes back to earlier edit places. Shift + F3 changes the letter case.",
+    "bn": "Shift + F5 আগের edit-এর জায়গায় ফেরায়। Shift + F3 অক্ষরের case বদলায়।"
+   }
+  },
+  {
+   "k": "word-178",
+   "c": "small caps shortcut",
+   "d": 4,
+   "q": {
+    "en": "Which shortcut shows small letters as small-sized capitals (Small caps)?",
+    "bn": "ছোট হাতের অক্ষরকে ছোট আকারের বড় হাতের অক্ষর (Small caps) করে কোন shortcut?"
+   },
+   "o": [
+    "Ctrl + Shift + K",
+    "Ctrl + Shift + A",
+    "Ctrl + Shift + H",
+    "Ctrl + Shift + M"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + K is Small caps. Ctrl + Shift + A gives full-size All caps.",
+    "bn": "Ctrl + Shift + K হল Small caps। Ctrl + Shift + A পুরো মাপের All caps দেয়।"
+   }
+  },
+  {
+   "k": "word-179",
+   "c": "Link to Previous section header",
+   "d": 5,
+   "q": {
+    "en": "A document has two sections. You change the header in section 2 and section 1 changes too. What must you turn off first?",
+    "bn": "Document-এ দুটি section। section 2-এর header বদলালে section 1-ও বদলে যায়। আগে কী বন্ধ করবে?"
+   },
+   "o": [
+    "Link to Previous",
+    "Different First Page",
+    "Different Odd & Even Pages",
+    "Show Document Text"
+   ],
+   "why": {
+    "en": "While Link to Previous is on, a section shares the header of the section before it.",
+    "bn": "Link to Previous চালু থাকলে section আগের section-এর header-ই ব্যবহার করে।"
+   }
+  },
+  {
+   "k": "word-180",
+   "c": "End key line end",
+   "d": 1,
+   "q": {
+    "en": "Which key moves the cursor to the end of the current line?",
+    "bn": "Cursor-কে চলতি line-এর শেষে নিয়ে যায় কোন key?"
+   },
+   "o": [
+    "End",
+    "Home",
+    "Page Down",
+    "Enter"
+   ],
+   "why": {
+    "en": "End goes to the end of the line. Enter would break the line at the cursor.",
+    "bn": "End line-এর শেষে নেয়। Enter cursor-এর জায়গায় line ভেঙে দিত।"
+   }
   }
  ]
 }

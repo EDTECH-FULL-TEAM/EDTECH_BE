@@ -28,6 +28,35 @@ const KEY = /^[a-z]+-\d{2,3}[a-z]?$/;
 // A question or explanation never talks about its source or how it was made.
 const SOURCE_TALK = /\b(ncert|textbook|according to microsoft|support\.microsoft|2023 paper)\b|পাঠ্যবই/i;
 
+const PICTURE = /```figure\n([\s\S]*?)\n```/;
+const PICTURE_OPTIONS = ['Figure A', 'Figure B', 'Figure C', 'Figure D'];
+const num = (v) => typeof v === 'number' && Number.isFinite(v) && v >= -5 && v <= 105;
+const pts = (list, least) => Array.isArray(list) && list.length >= least && list.every((p) => p.length === 2 && p.every(num));
+const SHAPES = {
+  c: (s) => num(s.x) && num(s.y) && s.r > 0,
+  e: (s) => num(s.x) && num(s.y) && s.rx > 0 && s.ry > 0,
+  r: (s) => num(s.x) && num(s.y) && s.w > 0 && s.h > 0,
+  p: (s) => pts(s.pts, 3),
+  l: (s) => pts(s.pts, 2),
+  t: (s) => num(s.x) && num(s.y) && typeof s.s === 'string' && s.s,
+};
+
+/** What is wrong with a ```figure block (drawn by the site, ReasonFigure.jsx), or null. */
+function pictureProblem(q) {
+  const [en, bn] = [PICTURE.exec(q.q?.en ?? '')?.[1], PICTURE.exec(q.q?.bn ?? '')?.[1]];
+  if (!en && !bn) return PICTURE_OPTIONS.includes(q.o?.[0]) ? 'picture answers without a picture' : null;
+  if (en !== bn) return 'the two languages hold different pictures';
+  let d;
+  try { d = JSON.parse(en); } catch { return 'the picture is not JSON'; }
+  const all = [...(d.panels ?? []), ...(d.options ?? [])];
+  if (!d.panels?.length || all.some((p) => !p.ask && !(p.shapes?.length && p.shapes.every((s) => SHAPES[s.k]?.(s))))) return 'the picture has a shape that cannot be drawn';
+  if (d.options) {
+    if (d.options.length !== 4 || new Set(d.options.map((p) => JSON.stringify(p))).size !== 4) return 'needs 4 different answer pictures';
+    if ([...q.o].sort().join() !== PICTURE_OPTIONS.join()) return 'the answers must be Figure A to Figure D';
+  }
+  return null;
+}
+
 const sha = (s, n) => crypto.createHash('sha1').update(s).digest('hex').slice(0, n);
 const same = (s) => String(s).normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
 
@@ -54,7 +83,8 @@ function toQuestion(set, q) {
   const options = q.o.map((en, i) => ({ oid: `opt_${sha(`${code}:${i}`, 8)}`, text: { en: show(en), bn: show(q.obn?.[i] ?? en) } }));
   const correct = options[0].oid;
   // A fixed order that does not depend on the option's place in the file.
-  const ordered = [...options].sort((a, b) => (sha(`${code}/${a.oid}`, 12) < sha(`${code}/${b.oid}`, 12) ? -1 : 1));
+  // Picture answers stay A, B, C, D like the pictures.
+  const ordered = PICTURE_OPTIONS.includes(q.o[0]) ? [...options].sort((a, b) => (a.text.en < b.text.en ? -1 : 1)) : [...options].sort((a, b) => (sha(`${code}/${a.oid}`, 12) < sha(`${code}/${b.oid}`, 12) ? -1 : 1));
   return {
     code,
     exam_targets: targetsFor(set.subject, set.topic),
@@ -103,6 +133,8 @@ function checkSet(set, file = 'set') {
     const why = q.steps ?? [q.why];
     if (!why.length || why.some((s) => !s?.en || !s?.bn)) errors.push(`${at}: needs an explanation in both languages`);
     if (SOURCE_TALK.test(JSON.stringify([q.q, why]))) errors.push(`${at}: talks about its source`);
+    const picture = pictureProblem(q);
+    if (picture) errors.push(`${at}: ${picture}`);
     if (q.src && !/^https?:\/\//.test(q.src)) errors.push(`${at}: src must be a web link`);
   }
   return errors;

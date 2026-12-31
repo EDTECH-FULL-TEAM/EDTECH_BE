@@ -10,6 +10,7 @@
 
 const mongoose = require('mongoose');
 const catalog = require('../../db/seed/catalog');
+const { categoriesFor } = require('../../db/seed/targets');
 const { User } = require('../models');
 
 const EXAM_ONLY = (() => {
@@ -19,7 +20,7 @@ const EXAM_ONLY = (() => {
 })();
 
 /** Categories whose own chapters in a shared subject stay out of other students' lists. */
-const OWN_CHAPTERS = ['ASRB'];
+const OWN_CHAPTERS = ['ASRB', 'WBSETCL'];
 const EXAM_ONLY_CHAPTERS = (() => {
   const by = new Map();
   for (const c of catalog) for (const s of c.subjects) for (const t of s.topics) by.set(`${s.code}.${t.code}`, [...(by.get(`${s.code}.${t.code}`) ?? []), c.code]);
@@ -32,6 +33,12 @@ const EXAM_ONLY_CHAPTERS = (() => {
 function onlyForExams(subject, topic) {
   const cat = EXAM_ONLY_CHAPTERS.get(`${subject}.${topic}`);
   return cat ? catalog.find((c) => c.code === cat).exams.map((e) => e.code) : null;
+}
+
+/** The category whose question pool a Learn chapter practises: WBPSC, or the first one that asks the chapter. */
+function practiceCategory(subject, topic) {
+  const codes = categoriesFor(subject, topic).map((c) => c.code);
+  return codes.includes('WBPSC') ? 'WBPSC' : codes[0] ?? 'WBPSC';
 }
 
 const categoryOfExam = (code) => catalog.find((c) => c.exams.some((e) => e.code === code))?.code ?? null;
@@ -68,4 +75,4 @@ async function chaptersFor(userId, chapters, subject, answers) {
   return chapters.filter((c) => !hidden({ subject, topic: c.topic }) || EXAM_ONLY.has(subject));
 }
 
-module.exports = { chaptersFor, EXAM_ONLY, EXAM_ONLY_CHAPTERS, onlyForExams, hiddenFor, hiddenChaptersFor, hiddenRows };
+module.exports = { chaptersFor, EXAM_ONLY, EXAM_ONLY_CHAPTERS, onlyForExams, hiddenFor, hiddenChaptersFor, hiddenRows, practiceCategory };

@@ -136,6 +136,7 @@ test('GET /categories/:category/subjects/:subject: topics with difficulty, PYQs,
   assert.equal(pl.verifiedPyqCount, 1, 'one question with repeated verified references counts once');
   assert.equal(pl.wbcsPyqCount, 1);
   assert.equal(pl.hasSummary, true);
+  assert.equal(pl.hasLesson, true, 'the study page links to the full lesson');
   assert.ok(['EASY', 'MODERATE', 'HARD'].includes(pl.difficulty));
 
   const mixture = body.data.topics.find((t) => t.code === 'mixture_alligation');

@@ -58,6 +58,7 @@ const COVERAGE_QUANT_MODS = ['mensuration', 'tsd', 'mixture', 'algebra', 'pipes'
 
 // One generator per Reasoning chapter added for WBP / KP Constable (2026-12-09):
 // scripts/generators/supplement/reasoning_<chapter>.js; a chapter without one is skipped.
+// venn_diagram and figure_reasoning (WBSETCL only) come from db/question_sets alone.
 const REASONING_MORE_MODS = ['alphabet_test', 'classification', 'ranking_order', 'mathematical_operations', 'clock', 'calendar', 'inequality']
   .map((c) => `./generators/supplement/reasoning_${c}`)
   .filter((m) => require('fs').existsSync(require('path').join(__dirname, `${m}.js`)));
@@ -236,7 +237,8 @@ function toDocument(body, subject, code, index, opts) {
     // Served to every category whose syllabus has this chapter.
     targets = syllabus;
     const pool = CATEGORIES.filter((c) => syllabus.some((t) => t.category === c.category));
-    primary = pool[index % pool.length];
+    // A chapter only a newer exam asks (WBSETCL, ASRB) has no entry in CATEGORIES.
+    primary = pool.length ? pool[index % pool.length] : { key: syllabus[0].category, ...syllabus[0], exam: syllabus[0].category };
   } else {
     // Chapter not in the catalogue (warned about elsewhere): Copilot's original random targeting.
     primary = CATEGORIES[index % CATEGORIES.length];

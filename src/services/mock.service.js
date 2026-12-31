@@ -15,6 +15,7 @@ const {
   buildMockGenerationPipeline,
   allocateQuotas,
   selectWithBackfill,
+  selectBalanced,
   DIFFICULTY_MIX,
 } = require('./mockGenerator.pipeline');
 
@@ -43,11 +44,16 @@ async function recentlyServedQuestionIds(userId) {
 
 async function generateQuestionSet(params, questionCount) {
   const quotas = allocateQuotas(questionCount, DIFFICULTY_MIX);
-  const run = async (excludeIds) => {
+  const candidates = async (excludeIds, topicIds) => {
     const [facets] = await Question.aggregate(
-      buildMockGenerationPipeline({ ...params, excludeIds, perBandLimit: questionCount }),
+      buildMockGenerationPipeline({ ...params, topicIds, excludeIds, perBandLimit: questionCount }),
     );
-    return selectWithBackfill(facets, quotas);
+    return facets;
+  };
+  const run = async (excludeIds) => {
+    const { topicIds = [] } = params;
+    if (topicIds.length < 2) return selectWithBackfill(await candidates(excludeIds, topicIds), quotas);
+    return selectBalanced(await Promise.all(topicIds.map((t) => candidates(excludeIds, [t]))), quotas);
   };
 
   let selection = await run(params.excludeIds);

@@ -5,7 +5,7 @@
  * generators (src/db/bootstrap.js), so chapters whose generator was added after the bank was built reach
  * students only as committed files. Same seed, same questions; a file that exists is kept unless --rebuild.
  *
- *   node scripts/exportReasoningSets.js [--rebuild]
+ *   node scripts/exportReasoningSets.js [--rebuild] [--only <topic>]
  */
 
 const fs = require('node:fs');
@@ -14,7 +14,8 @@ const { seed } = require('./generators/common');
 const { SETS_DIR, checkSet } = require('./seedQuestionSets');
 
 const PER_CHAPTER = 180;
-const CHAPTERS = [['alphabet_test', 'alph'], ['classification', 'clas'], ['ranking_order', 'rank']];
+const CHAPTERS = [['alphabet_test', 'alph'], ['classification', 'clas'], ['ranking_order', 'rank'],
+  ['mathematical_operations', 'mops'], ['inequality', 'ineq'], ['venn_diagram', 'venn'], ['figure_reasoning', 'figr', 240], ['clock', 'clok'], ['calendar', 'cald']];
 const norm = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
 
 function buildSet(topic, prefix, n = PER_CHAPTER) {
@@ -53,10 +54,11 @@ module.exports = { buildSet, CHAPTERS };
 if (require.main === module) {
   const dir = path.join(SETS_DIR, 'reasoning');
   fs.mkdirSync(dir, { recursive: true });
-  for (const [topic, prefix] of CHAPTERS) {
+  for (const [topic, prefix, n] of CHAPTERS) {
+    if (process.argv.includes('--only') && process.argv.at(-1) !== topic) continue;
     const file = path.join(dir, `${topic}.json`);
     if (fs.existsSync(file) && !process.argv.includes('--rebuild')) { console.log(`${topic}: kept`); continue; }
-    const set = buildSet(topic, prefix);
+    const set = buildSet(topic, prefix, n);
     const errors = checkSet(set, topic);
     if (errors.length) { console.error(errors.slice(0, 10).join('\n')); process.exitCode = 1; continue; }
     fs.writeFileSync(file, `${JSON.stringify(set, null, 1)}\n`);

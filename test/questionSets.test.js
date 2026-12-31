@@ -20,7 +20,7 @@ test('every set file is valid, and every chapter has enough questions', () => {
     assert.deepEqual(sets.checkSet(set, files[i]), []);
     assert.ok(set.questions.length >= 20, `${set.topic}: ${set.questions.length}`);
   }
-  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['agriculture', 'bengali', 'computer', 'gs', 'it', 'quant', 'reasoning']);
+  assert.deepEqual([...new Set(all.map((s) => s.subject))].sort(), ['agriculture', 'bengali', 'computer', 'english', 'gs', 'it', 'quant', 'reasoning']);
   const keys = all.flatMap((s) => s.questions.map((q) => sets.codeOf(q.k)));
   assert.equal(new Set(keys).size, keys.length, 'codes are unique across the sets');
 });
@@ -79,12 +79,16 @@ test('Bengali, MS Office, Agriculture and IT stay out of the lists of students o
   assert.deepEqual([...hiddenFor({ targetExam: 'WBPSC_CLERKSHIP', answered: new Set(['computer']) })].sort(), ['agriculture', 'bengali', 'it']);
 });
 
-test('geometry, trigonometry and charts show in Math only for ASRB students, or once answered', () => {
-  const own = ['quant.data_charts', 'quant.geometry', 'quant.trigonometry'];
+test('chapters one exam alone asks show only to its students, or once answered', () => {
+  const math = ['quant.data_charts', 'quant.geometry', 'quant.trigonometry'];
+  const pictures = ['reasoning.figure_reasoning', 'reasoning.venn_diagram'];
+  const own = [...math, ...pictures];
   assert.deepEqual([...hiddenChaptersFor()].sort(), own);
-  assert.equal(hiddenChaptersFor({ targetExam: 'ASRB_T3_T4_IT' }).size, 0);
-  assert.deepEqual([...hiddenChaptersFor({ targetExam: 'SSC_CGL', answered: new Set(['quant.geometry']) })].sort(), ['quant.data_charts', 'quant.trigonometry']);
+  assert.deepEqual([...hiddenChaptersFor({ targetExam: 'ASRB_T3_T4_IT' })].sort(), pictures);
+  assert.deepEqual([...hiddenChaptersFor({ targetExam: 'WBSETCL_OE' })].sort(), math);
+  assert.deepEqual([...hiddenChaptersFor({ targetExam: 'SSC_CGL', answered: new Set(['quant.geometry']) })].sort(), ['quant.data_charts', 'quant.trigonometry', ...pictures]);
   assert.deepEqual(onlyForExams('quant', 'geometry'), ['ASRB_T3_T4_IT']);
+  assert.deepEqual(onlyForExams('reasoning', 'venn_diagram'), ['WBSETCL_OE']);
   assert.equal(onlyForExams('quant', 'percentage'), null);
   assert.equal(onlyForExams('agriculture', 'ag_crops'), null, 'a whole subject has its own rule');
 });
@@ -113,7 +117,7 @@ test('a chart in a question can be drawn: known type, one number for each label 
     for (const q of set.questions) {
       for (const text of [q.q.en, q.q.bn].filter(Boolean)) {
         const block = /```chart\n([\s\S]*?)\n```/.exec(text)?.[1];
-        assert.equal(Boolean(block), text.includes('```'), q.k);
+        assert.equal(Boolean(block), text.includes('```') && !text.includes('```figure'), q.k);
         if (!block) continue;
         n += 1;
         const c = JSON.parse(block);
@@ -130,6 +134,24 @@ test('a chart in a question can be drawn: known type, one number for each label 
     }
   }
   assert.ok(n > 100);
+});
+
+test('a picture in a question: the same in both languages, only known shapes, four different answers in A to D order', () => {
+  const figure = (d) => `Which one?\n\`\`\`figure\n${JSON.stringify(d)}\n\`\`\``;
+  const square = (x) => ({ shapes: [{ k: 'r', x, y: 10, w: 20, h: 20 }] });
+  const letters = ['Figure C', 'Figure A', 'Figure B', 'Figure D'];
+  const problems = (d, o = letters, bn = d) => sets.checkSet({ subject: 'reasoning', topic: 'figure_reasoning', questions: [{
+    k: 'x-001', c: 'x', d: 2, q: { en: figure(d), bn: figure(bn) }, o, obn: o.map((s) => s.replace('Figure', 'ছবি')), steps: [{ en: 'Look.', bn: 'দেখো।' }, { en: 'C.', bn: 'C।' }],
+  }] }, 'x').filter((e) => /picture|Figure|shape/.test(e));
+  const good = { panels: [square(1), { ask: true }], options: [square(5), square(15), square(25), square(35)] };
+  assert.deepEqual(problems(good), []);
+  assert.match(problems({ ...good, options: [square(5), square(5), square(25), square(35)] })[0], /4 different/);
+  assert.match(problems({ ...good, panels: [{ shapes: [{ k: 'z' }] }] })[0], /shape/);
+  assert.match(problems(good, letters, { ...good, panels: [square(2)] })[0], /different pictures/);
+  assert.match(problems(good, ['1', '2', '3', '4'])[0], /Figure A/);
+  const doc = sets.toQuestion({ subject: 'reasoning', topic: 'figure_reasoning' }, { k: 'x-001', c: 'x', d: 2, q: { en: figure(good), bn: figure(good) }, o: letters, steps: [] });
+  assert.deepEqual(doc.options.map((o) => o.text.en), ['Figure A', 'Figure B', 'Figure C', 'Figure D']);
+  assert.equal(doc.options.find((o) => o.oid === doc.correct_option_id).text.en, 'Figure C');
 });
 
 test('loading twice changes nothing; a question marked off is archived', async () => {

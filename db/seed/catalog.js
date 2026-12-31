@@ -49,6 +49,8 @@ const T = {
   clock: L('Clock', 'ঘড়ি', 'घड़ी'),
   calendar: L('Calendar', 'ক্যালেন্ডার', 'कैलेंडर'),
   inequality: L('Inequality', 'অসমতা', 'असमानता'),
+  venn_diagram: L('Venn Diagrams', 'ভেন চিত্র', 'वेन आरेख'),
+  figure_reasoning: L('Figure Reasoning', 'ছবির যুক্তি', 'आकृति तर्क'),
   // Bengali language (WBSETCL)
   bn_idioms: L('Idioms & Proverbs', 'বাগধারা ও প্রবাদ'),
   bn_passage: L('Reading Passage', 'পাঠ থেকে প্রশ্ন'),
@@ -102,6 +104,7 @@ const T = {
   fill_blanks: L('Fill in the Blanks', 'শূন্যস্থান পূরণ', 'रिक्त स्थान भरें'),
   synonyms_antonyms: L('Synonyms & Antonyms', 'সমার্থক ও বিপরীত শব্দ', 'पर्यायवाची और विलोम'),
   idioms_phrases: L('Idioms & Phrases', 'বাগধারা ও শব্দগুচ্ছ', 'मुहावरे और वाक्यांश'),
+  sentence_order: L('Sentence Order (Para Jumbles)', 'বাক্য সাজানো (Para Jumbles)', 'वाक्य क्रम (Para Jumbles)'),
   one_word_substitution: L('One-Word Substitution', 'এক কথায় প্রকাশ', 'एक शब्द प्रतिस्थापन'),
   // Foundations for a beginner (added 2026-11-25), first in the Learn order.
   sentence_basics: L('Sentence Basics', 'বাক্যের গঠন (Sentence Basics)', 'वाक्य की बनावट (Sentence Basics)'),
@@ -223,6 +226,8 @@ const ENGLISH = topics(
   'error_spotting', 'sentence_improvement', 'fill_blanks', 'spelling',
   'synonyms_antonyms', 'idioms_phrases', 'one_word_substitution',
 );
+// Asked by WBSETCL and ASRB.
+const ENGLISH_ORDER = [...ENGLISH, ...topics('sentence_order')];
 const GS_CORE = ['indian_history', 'geography', 'polity', 'economy', 'general_science', 'current_affairs'];
 
 const quant = { code: 'quant', name: L('Quantitative Aptitude', 'পরিমাণগত দক্ষতা', 'मात्रात्मक योग्यता'), topics: QUANT };
@@ -451,12 +456,12 @@ module.exports = [
         code: 'reasoning',
         name: L('Reasoning', 'যুক্তি', 'तर्क'),
         topics: asked2023(
-          topics('seating_arrangement', 'series', 'analogy', 'alphabet_test', 'syllogism', 'blood_relations', 'classification', 'ranking_order', 'coding_decoding', 'direction_sense', 'inequality'),
+          topics('seating_arrangement', 'series', 'analogy', 'alphabet_test', 'syllogism', 'blood_relations', 'classification', 'ranking_order', 'coding_decoding', 'direction_sense', 'figure_reasoning', 'inequality', 'venn_diagram', 'mathematical_operations'),
           80,
-          { seating_arrangement: 11, series: 8, analogy: 8, alphabet_test: 7, syllogism: 6, blood_relations: 6, classification: 6, ranking_order: 6, coding_decoding: 4, direction_sense: 4, inequality: 3 },
+          { seating_arrangement: 11, series: 8, analogy: 8, alphabet_test: 7, syllogism: 6, blood_relations: 6, classification: 6, ranking_order: 6, coding_decoding: 4, direction_sense: 4, figure_reasoning: 6, inequality: 6, venn_diagram: 2 },
         ),
       },
-      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asked2023(ENGLISH, 20, { sentence_improvement: 4, synonyms_antonyms: 4, idioms_phrases: 4, one_word_substitution: 2, voice: 2, spelling: 2 }) },
+      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asked2023(ENGLISH_ORDER, 20, { sentence_order: 2, sentence_improvement: 4, synonyms_antonyms: 4, idioms_phrases: 4, one_word_substitution: 2, voice: 2, spelling: 2 }) },
       {
         code: 'gs',
         name: L('General Knowledge', 'সাধারণ জ্ঞান', 'सामान्य ज्ञान'),
@@ -494,7 +499,7 @@ module.exports = [
     exams: [exam('ASRB_T3_T4_IT', 'T-3 / T-4 (Information Technology)', 'T-3 / T-4 (তথ্যপ্রযুক্তি)')],
     subjects: [
       { ...quant, topics: asrbTopics([...QUANT.filter((t) => !['ages', 'pipes_cistern'].includes(t.code)), ...topics('geometry', 'trigonometry', 'data_charts')]) },
-      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asrbTopics(ENGLISH) },
+      { ...english, name: L('General English', 'সাধারণ ইংরেজি', 'सामान्य अंग्रेज़ी'), topics: asrbTopics(ENGLISH_ORDER) },
       { code: 'gs', name: L('General Knowledge', 'সাধারণ জ্ঞান', 'सामान्य ज्ञान'), topics: asrbTopics(topics(...GS_CORE, 'art_culture', 'indian_gk')) },
       {
         code: 'agriculture',

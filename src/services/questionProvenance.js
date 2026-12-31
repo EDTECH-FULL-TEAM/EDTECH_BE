@@ -12,6 +12,7 @@ const OFFICIAL_HOSTS = [
   'wbssc.gov.in',
   'wbsc.gov.in',
   'wbsetcl.in',
+  'wbsedcl.in',
   'asrb.gov.in',
 ];
 
@@ -117,5 +118,5 @@ function classifyLegacyQuestion(question) {
 }
 
 module.exports = {
-  EXCEPTION_PAPER_HOSTS, UNOFFICIAL_PAPER_HOSTS, classifyLegacyQuestion, hasVerifiedPaperReference, isExceptionPaperSource, isOfficialSource, isUnofficialPaperSource, isVerifiedPaperRef, pyqRefBasis,
+  EXCEPTION_PAPER_HOSTS, OFFICIAL_HOSTS, UNOFFICIAL_PAPER_HOSTS, classifyLegacyQuestion, hasVerifiedPaperReference, isExceptionPaperSource, isOfficialSource, isUnofficialPaperSource, isVerifiedPaperRef, pyqRefBasis,
 };

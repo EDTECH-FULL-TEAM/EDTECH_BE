@@ -58,6 +58,8 @@ function minuteOptions(ans, fmt, hints, step, max = Infinity) {
 const KM = { en: 'km', bn: 'কিমি', rateEn: 'km/h', rateBn: 'কিমি/ঘণ্টা' };
 const PAGES = { en: 'pages', bn: 'পৃষ্ঠা', rateEn: 'pages per hour', rateBn: 'পৃষ্ঠা/ঘণ্টা' };
 
+const TYPING_ASK = T('How many pages will each have typed when they reach the same page?', 'যখন দুজনে একই পৃষ্ঠায় পৌঁছবে, তখন প্রত্যেকে কত পৃষ্ঠা টাইপ করে ফেলেছে?');
+
 /**
  * Framings: rates (slow a, difference d), gap in minutes, and the stems.
  * stem(kind, p) gets p = { X, Y, a, b, c1, c2, gap } and returns { en, bn }.
@@ -92,7 +94,7 @@ const FRAMINGS = [
       const ask = {
         clock: T('At what time will both be typing the same page?', 'কোন সময়ে দুজনে একই পৃষ্ঠা টাইপ করবে?'),
         duration: T(`How long after starting will ${Y.en} catch up with ${X.en}?`, `শুরু করার কত সময় পরে ${Y.bn} ${X.bn}-কে ধরে ফেলবে?`),
-        distance: T('How many pages will each have typed at that moment?', 'সেই মুহূর্তে প্রত্যেকে কত পৃষ্ঠা টাইপ করে ফেলেছে?'),
+        distance: TYPING_ASK,
       }[kind];
       return T(
         `${X.en} types ${a} pages per hour and ${Y.en} types ${b} pages per hour. Both type copies of the same manuscript from page 1. ${when.en} ${ask.en}`,
@@ -247,6 +249,7 @@ module.exports = {
   topics: [{ topic: 'time_speed_distance', weight: 1, gens: FRAMINGS.map((f) => () => chaseHeadStart(f)) }],
   chaseHeadStart,
   FRAMINGS,
+  TYPING_ASK,
   clock,
   duration,
 };

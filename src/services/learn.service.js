@@ -36,7 +36,7 @@ const AppError = require('../utils/AppError');
 const { gradeAnswers, peekAnswer } = require('./grading');
 const { signToken, verifySignedToken } = require('./signedToken');
 const { PUBLIC_QUESTION_FIELDS, presentQuestion } = require('./presenters');
-const { onlyForExams } = require('./examSubjects');
+const { onlyForExams, practiceCategory } = require('./examSubjects');
 const { HARD_AUTHORS, MIX: HARD_MIX, MIN_PATTERNS_PER_QUIZ, MAX_PER_PATTERN, hardBankFor } = require('./hardBanks');
 
 const SUBJECTS = [
@@ -45,6 +45,8 @@ const SUBJECTS = [
   { code: 'reasoning', title: { en: 'Reasoning', bn: 'যুক্তি', hi: 'तर्क' }, emoji: '🧩' },
   // General Knowledge: the GS chapters. Its dashboard (cards, facts) is served by gk.service.
   { code: 'gs', title: { en: 'General Knowledge', bn: 'সাধারণ জ্ঞান', hi: 'सामान्य ज्ञान' }, emoji: '🌏' },
+  // Only WBSETCL asks Bengali: the app shows its tab to those students.
+  { code: 'bengali', title: { en: 'Bengali', bn: 'বাংলা', hi: 'बांग्ला' }, emoji: '📜' },
 ];
 const LEVELS = [
   { level: 'beginner', difficulties: [1, 2], borrow: [], timed: false },
@@ -76,6 +78,8 @@ function lessons() {
   if (!lessonsCache) lessonsCache = new Map(loadLessons().map(({ lesson }) => [`${lesson.subject}.${lesson.topic}`, lesson]));
   return lessonsCache;
 }
+
+const hasLesson = (subject, topic) => lessons().has(`${subject}.${topic}`);
 
 function subjectOr404(subject) {
   const s = SUBJECTS.find((x) => x.code === subject);
@@ -201,6 +205,8 @@ async function getChapter(subject, topic) {
     subject: s,
     topic,
     title: TOPIC_TITLES[`${subject}.${topic}`],
+    // Whose questions the chapter's practice and exam modes ask for
+    practiceCategory: practiceCategory(subject, topic),
     lesson: lessons().get(`${subject}.${topic}`) ?? null,
     levels: publicLevels(levelPools(counts[`${subject}.${topic}`], { subject, topic })),
     previous: neighbour(keys[i - 1]),
@@ -452,6 +458,7 @@ module.exports = {
   listSubjects,
   getSubject,
   getChapter,
+  hasLesson,
   createQuiz,
   checkQuiz,
   peekQuiz,

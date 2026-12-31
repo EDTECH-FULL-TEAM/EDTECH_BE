@@ -5,6 +5,8 @@ const { langSetsContaining } = require('../models/schemas/localized');
 const AppError = require('../utils/AppError');
 const { createTtlCache } = require('../utils/ttlCache');
 const { compactLocalized } = require('./presenters');
+const { OFFICIAL_HOSTS } = require('./questionProvenance');
+const { hasLesson } = require('./learn.service');
 
 /**
  * Data for the selection funnel: categories -> subjects -> topics, with
@@ -15,7 +17,8 @@ const { compactLocalized } = require('./presenters');
  * editors publish.
  */
 const cache = createTtlCache(5 * 60_000);
-const OFFICIAL_URL = '^https://([a-z0-9-]+\\.)*(psc\\.wb\\.gov\\.in|wbpsc\\.gov\\.in|ssc\\.gov\\.in|ssc\\.nic\\.in|ibps\\.in|sbi\\.co\\.in|bank\\.sbi|indiapost\\.gov\\.in|wbssc\\.gov\\.in|wbsc\\.gov\\.in)([:/?#]|$)';
+// The one list of official hosts: a paper from a host missing here would count as no previous-year question.
+const OFFICIAL_URL = `^https://([a-z0-9-]+\\.)*(${OFFICIAL_HOSTS.map((h) => h.replaceAll('.', '\\.')).join('|')})([:/?#]|$)`;
 const WBPSC_EXAM = '^(WBCS\\b|WBPSC\\b|Clerkship\\b|Miscellaneous\\b)';
 const WBCS_EXAM = '^WBCS\\b';
 
@@ -320,6 +323,7 @@ async function getSubject(code, subjectCode, language) {
         avgDifficulty: c ? Math.round(c.avgDifficulty * 10) / 10 : null,
         difficulty: difficultyLevel(c?.avgDifficulty),
         hasSummary: summaries.has(`${subject.code}.${t.code}`),
+        hasLesson: hasLesson(subject.code, t.code),
         subtopics: (t.subtopics || []).map((subtopic) => ({
           code: subtopic.code,
           name: compactLocalized(subtopic.name),

@@ -11,7 +11,7 @@
  * may use Markdown and KaTeX ($inline$, $$display$$).
  *
  * module.exports = {
- *   subject: 'quant' | 'english' | 'reasoning',
+ *   subject: 'quant' | 'english' | 'reasoning' | 'bengali',
  *   topic: '<catalogue topic code>',          // db/seed/catalog.js
  *   title: T,                                 // chapter name
  *   emoji: '💯',                              // one emoji for the chapter card
@@ -62,6 +62,9 @@ function checkTex(tex, display, where, errors) {
   }
 }
 
+// A Bengali-language lesson names Bengali words inside its English text.
+let bengaliInEnglish = false;
+
 function checkText(value, where, errors) {
   if (!value || typeof value !== 'object') return errors.push(`${where}: missing { en, bn }`);
   for (const lang of ['en', 'bn']) {
@@ -75,12 +78,13 @@ function checkText(value, where, errors) {
   if (typeof value.bn === 'string' && !BENGALI.test(value.bn.replace(/\$[^$]*\$/g, ''))) {
     errors.push(`${where}.bn: no Bengali script (translate it)`);
   }
-  if (typeof value.en === 'string' && BENGALI.test(value.en)) errors.push(`${where}.en: contains Bengali script`);
+  if (!bengaliInEnglish && typeof value.en === 'string' && BENGALI.test(value.en)) errors.push(`${where}.en: contains Bengali script`);
 }
 
 function validateLesson(lesson, file = '') {
   const errors = [];
   const at = path.basename(file || `${lesson?.subject}/${lesson?.topic}`);
+  bengaliInEnglish = lesson?.subject === 'bengali';
   if (!lesson || typeof lesson !== 'object') return [`${at}: does not export an object`];
   if (!topicsBySubject[lesson.subject]?.has(lesson.topic)) errors.push(`${at}: ${lesson.subject}/${lesson.topic} is not in db/seed/catalog.js`);
   if (file && path.basename(file, '.js') !== lesson.topic) errors.push(`${at}: file name must be <topic>.js`);

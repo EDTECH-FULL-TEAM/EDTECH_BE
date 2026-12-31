@@ -2592,6 +2592,1004 @@
     "en": "Protect Presentation has Encrypt with Password. Set Up Slide Show only controls how the show runs.",
     "bn": "Protect Presentation-এ Encrypt with Password আছে। Set Up Slide Show শুধু show কীভাবে চলবে তা ঠিক করে।"
    }
+  },
+  {
+   "k": "ppt-131",
+   "c": "select all objects shortcut",
+   "d": 1,
+   "q": {
+    "en": "You want to select every object on the current slide at once. Which shortcut do you press?",
+    "bn": "বর্তমান slide-এর সব object একসাথে select করতে কোন shortcut চাপবে?"
+   },
+   "o": [
+    "Ctrl + A",
+    "Ctrl + E",
+    "Ctrl + L",
+    "Ctrl + Q"
+   ],
+   "why": {
+    "en": "Ctrl + A selects all objects on the slide. Ctrl + E only centres a paragraph.",
+    "bn": "Ctrl + A slide-এর সব object select করে। Ctrl + E শুধু paragraph মাঝখানে আনে।"
+   }
+  },
+  {
+   "k": "ppt-132",
+   "c": "delete selected slide key",
+   "d": 1,
+   "q": {
+    "en": "A slide is selected in the thumbnail pane. Which key removes it from the presentation?",
+    "bn": "Thumbnail pane-এ একটি slide select করা আছে। কোন key চাপলে সেটি presentation থেকে মুছে যাবে?"
+   },
+   "o": [
+    "Delete",
+    "Esc",
+    "Insert",
+    "End"
+   ],
+   "why": {
+    "en": "The Delete key removes the selected slide. Esc only cancels the current action.",
+    "bn": "Delete key select করা slide মুছে দেয়। Esc শুধু চলতি কাজ বাতিল করে।"
+   }
+  },
+  {
+   "k": "ppt-133",
+   "c": "flip picture horizontally",
+   "d": 1,
+   "q": {
+    "en": "A picture of a car faces left and you want its mirror image facing right. Which command do you use?",
+    "bn": "একটি গাড়ির ছবি বাঁ দিকে মুখ করে আছে, তুমি আয়নার মতো ডান মুখো করতে চাও। কোন command ব্যবহার করবে?"
+   },
+   "o": [
+    "Flip Horizontal",
+    "Flip Vertical",
+    "Rotate Right 90°",
+    "Rotate Left 90°"
+   ],
+   "why": {
+    "en": "Flip Horizontal swaps left and right. Flip Vertical turns the picture upside down.",
+    "bn": "Flip Horizontal ডান আর বাঁ দিক উল্টে দেয়। Flip Vertical ছবিকে উপর-নিচ উল্টায়।"
+   }
+  },
+  {
+   "k": "ppt-134",
+   "c": "crop picture",
+   "d": 1,
+   "q": {
+    "en": "Which tool cuts away unwanted outer edges of a picture on a slide?",
+    "bn": "Slide-এর একটি ছবির অদরকারি বাইরের অংশ কেটে বাদ দেয় কোন tool?"
+   },
+   "o": [
+    "Crop",
+    "Group",
+    "Rotate",
+    "Align"
+   ],
+   "why": {
+    "en": "Crop trims the edges of a picture. Rotate only turns it.",
+    "bn": "Crop ছবির ধার ছেঁটে দেয়। Rotate শুধু ছবিকে ঘোরায়।"
+   }
+  },
+  {
+   "k": "ppt-135",
+   "c": "transition sound setting",
+   "d": 1,
+   "q": {
+    "en": "Which tab has the Sound box for playing a sound while one slide changes to the next?",
+    "bn": "এক slide থেকে পরের slide-এ যাওয়ার সময় শব্দ বাজানোর Sound box কোন tab-এ থাকে?"
+   },
+   "o": [
+    "Transitions",
+    "Animations",
+    "Design",
+    "Review"
+   ],
+   "why": {
+    "en": "The Sound box is in the Timing group of the Transitions tab.",
+    "bn": "Sound box থাকে Transitions tab-এর Timing group-এ।"
+   }
+  },
+  {
+   "k": "ppt-136",
+   "c": "Blank layout has no placeholders",
+   "d": 1,
+   "q": {
+    "en": "You want a new slide with no placeholder boxes at all. Which layout do you choose?",
+    "bn": "একটিও placeholder box ছাড়া নতুন slide চাইলে কোন layout বেছে নেবে?"
+   },
+   "o": [
+    "Blank",
+    "Title Only",
+    "Title Slide",
+    "Section Header"
+   ],
+   "why": {
+    "en": "The Blank layout has no title or content boxes. Title Only still has a title box.",
+    "bn": "Blank layout-এ কোনো title বা content box থাকে না। Title Only-তে title box থাকে।"
+   }
+  },
+  {
+   "k": "ppt-137",
+   "c": "Grid show hide shortcut",
+   "d": 2,
+   "q": {
+    "en": "Which shortcut shows or hides the gridlines on a slide?",
+    "bn": "Slide-এ gridlines দেখানো বা লুকানোর shortcut কোনটি?"
+   },
+   "o": [
+    "Shift + F9",
+    "Shift + F7",
+    "Shift + F4",
+    "Shift + F12"
+   ],
+   "why": {
+    "en": "Shift + F9 switches the gridlines on and off.",
+    "bn": "Shift + F9 gridlines চালু বা বন্ধ করে।"
+   }
+  },
+  {
+   "k": "ppt-138",
+   "c": "Shift draws perfect circle",
+   "d": 2,
+   "q": {
+    "en": "Which key do you hold while dragging the Oval shape to draw a perfect circle?",
+    "bn": "Oval shape টেনে আঁকার সময় একদম গোল circle পেতে কোন key ধরে রাখবে?"
+   },
+   "o": [
+    "Shift",
+    "Ctrl",
+    "Alt",
+    "Tab"
+   ],
+   "why": {
+    "en": "Shift keeps width and height equal. Ctrl only draws the shape outwards from its centre.",
+    "bn": "Shift ধরলে প্রস্থ আর উচ্চতা সমান থাকে। Ctrl শুধু কেন্দ্র থেকে shape আঁকে।"
+   }
+  },
+  {
+   "k": "ppt-139",
+   "c": "Ctrl drag copies object",
+   "d": 2,
+   "q": {
+    "en": "What happens when you hold Ctrl and drag a selected shape to a new place with the mouse?",
+    "bn": "Ctrl ধরে রেখে একটি select করা shape mouse দিয়ে অন্য জায়গায় টেনে নিলে কী হয়?"
+   },
+   "o": [
+    "A copy of the shape is made",
+    "The shape is deleted",
+    "The shape is rotated",
+    "The shape is locked"
+   ],
+   "obn": [
+    "shape-এর একটি copy তৈরি হয়",
+    "shape মুছে যায়",
+    "shape ঘুরে যায়",
+    "shape lock হয়ে যায়"
+   ],
+   "why": {
+    "en": "Ctrl + drag leaves the original in place and puts a copy where you drop it.",
+    "bn": "Ctrl + drag করলে আসল shape জায়গায় থাকে, যেখানে ছাড়ো সেখানে copy বসে।"
+   }
+  },
+  {
+   "k": "ppt-140",
+   "c": "remove picture background",
+   "d": 2,
+   "q": {
+    "en": "A photo of a person has a messy wall behind. Which Picture Format tool takes the wall away and keeps the person?",
+    "bn": "একজনের photo-র পিছনে অগোছালো দেয়াল আছে। Picture Format-এর কোন tool দেয়াল সরিয়ে শুধু মানুষটিকে রাখে?"
+   },
+   "o": [
+    "Remove Background",
+    "Compress Pictures",
+    "Reset Picture",
+    "Artistic Effects"
+   ],
+   "why": {
+    "en": "Remove Background makes the unwanted background disappear. Artistic Effects only changes the style of the picture.",
+    "bn": "Remove Background অদরকারি পিছনের অংশ সরিয়ে দেয়। Artistic Effects শুধু ছবির ধরন বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-141",
+   "c": "reset picture formatting",
+   "d": 2,
+   "q": {
+    "en": "You added borders, shadow and colour changes to a picture and want to throw them all away. Which command do you use?",
+    "bn": "একটি ছবিতে border, shadow আর রঙের বদল করেছ, এখন সব বাদ দিতে চাও। কোন command দেবে?"
+   },
+   "o": [
+    "Reset Picture",
+    "Change Picture",
+    "Remove Background",
+    "Compress Pictures"
+   ],
+   "why": {
+    "en": "Reset Picture discards the formatting changes. Change Picture puts a different picture in its place.",
+    "bn": "Reset Picture করা formatting সব বাদ দেয়। Change Picture সেই জায়গায় অন্য ছবি বসায়।"
+   }
+  },
+  {
+   "k": "ppt-142",
+   "c": "alt text for screen readers",
+   "d": 2,
+   "q": {
+    "en": "Which feature lets you write a description of a picture for people who use a screen reader?",
+    "bn": "যাঁরা screen reader ব্যবহার করেন তাঁদের জন্য ছবির বর্ণনা লেখার feature কোনটি?"
+   },
+   "o": [
+    "Alt Text",
+    "Hyperlink",
+    "Speaker notes",
+    "Action Settings"
+   ],
+   "why": {
+    "en": "Alt Text is the description read aloud by a screen reader. Speaker notes are meant for the presenter.",
+    "bn": "Alt Text-এর বর্ণনা screen reader পড়ে শোনায়। Speaker notes বক্তার নিজের জন্য।"
+   }
+  },
+  {
+   "k": "ppt-143",
+   "c": "animation Preview button",
+   "d": 2,
+   "q": {
+    "en": "You want to watch the animations of the current slide without starting the slide show. Which button on the Animations tab do you click?",
+    "bn": "Slide show চালু না করে বর্তমান slide-এর animation দেখতে Animations tab-এর কোন button-এ click করবে?"
+   },
+   "o": [
+    "Preview",
+    "Trigger",
+    "Animation Painter",
+    "Effect Options"
+   ],
+   "why": {
+    "en": "Preview plays the animations in the editing view. Effect Options changes how an effect behaves.",
+    "bn": "Preview editing view-তেই animation চালিয়ে দেখায়। Effect Options effect-এর ধরন বদলায়।"
+   }
+  },
+  {
+   "k": "ppt-144",
+   "c": "save slide as picture",
+   "d": 2,
+   "q": {
+    "en": "In Save As, which file type saves a slide as a picture file?",
+    "bn": "Save As-এ কোন file type বেছে নিলে slide ছবির file হিসেবে save হয়?"
+   },
+   "o": [
+    "PNG",
+    "PPSX",
+    "POTX",
+    "RTF"
+   ],
+   "why": {
+    "en": "PNG is a picture format. PPSX is a slide show and RTF holds only the outline text.",
+    "bn": "PNG ছবির format। PPSX হল slide show, আর RTF-এ শুধু outline-এর লেখা থাকে।"
+   }
+  },
+  {
+   "k": "ppt-145",
+   "c": "PowerPoint 97-2003 extension",
+   "d": 1,
+   "q": {
+    "en": "Which extension did a PowerPoint 97-2003 presentation use?",
+    "bn": "PowerPoint 97-2003-এর presentation-এর extension কী ছিল?"
+   },
+   "o": [
+    ".ppt",
+    ".pps",
+    ".pot",
+    ".ppa"
+   ],
+   "why": {
+    "en": ".ppt is the old presentation format. .pps was the old slide show and .pot the old template.",
+    "bn": ".ppt ছিল পুরনো presentation format। .pps ছিল slide show আর .pot ছিল template।"
+   }
+  },
+  {
+   "k": "ppt-146",
+   "c": "Photo Album feature",
+   "d": 2,
+   "q": {
+    "en": "You have 40 office event photos and want a presentation made from them in one go. Which Insert option do you use?",
+    "bn": "অফিসের অনুষ্ঠানের 40টি photo থেকে একবারে presentation বানাতে চাও। Insert-এর কোন option ব্যবহার করবে?"
+   },
+   "o": [
+    "Photo Album",
+    "SmartArt",
+    "Screenshot",
+    "Object"
+   ],
+   "why": {
+    "en": "Photo Album creates slides from many pictures together.",
+    "bn": "Photo Album একসাথে অনেক ছবি দিয়ে slide তৈরি করে।"
+   }
+  },
+  {
+   "k": "ppt-147",
+   "c": "double click slide in Slide Sorter",
+   "d": 2,
+   "q": {
+    "en": "In Slide Sorter view, what happens when you double-click a slide thumbnail?",
+    "bn": "Slide Sorter view-তে কোনো slide thumbnail-এ double-click করলে কী হয়?"
+   },
+   "o": [
+    "That slide opens in Normal view",
+    "The slide show starts from that slide",
+    "That slide is duplicated",
+    "That slide is hidden"
+   ],
+   "obn": [
+    "সেই slide Normal view-তে খোলে",
+    "সেই slide থেকে slide show শুরু হয়",
+    "সেই slide-এর copy হয়",
+    "সেই slide লুকিয়ে যায়"
+   ],
+   "why": {
+    "en": "A double-click in Slide Sorter opens the slide in Normal view for editing.",
+    "bn": "Slide Sorter-এ double-click করলে slide-টি edit করার জন্য Normal view-তে খোলে।"
+   }
+  },
+  {
+   "k": "ppt-148",
+   "c": "no Web Layout view",
+   "d": 2,
+   "q": {
+    "en": "Which of these is NOT a view of PowerPoint?",
+    "bn": "নিচের কোনটি PowerPoint-এর view নয়?"
+   },
+   "o": [
+    "Web Layout",
+    "Slide Sorter",
+    "Notes Page",
+    "Reading View"
+   ],
+   "why": {
+    "en": "Web Layout is a view of Word. The other three belong to PowerPoint.",
+    "bn": "Web Layout হল Word-এর view। বাকি তিনটি PowerPoint-এর।"
+   }
+  },
+  {
+   "k": "ppt-149",
+   "c": "select consecutive thumbnails",
+   "d": 2,
+   "q": {
+    "en": "You click slide 3 in the thumbnail pane. Which action then selects slides 3 to 7 together?",
+    "bn": "Thumbnail pane-এ slide 3-এ click করলে। এরপর কী করলে slide 3 থেকে 7 একসাথে select হবে?"
+   },
+   "o": [
+    "Hold Shift and click slide 7",
+    "Hold Alt and click slide 7",
+    "Double-click slide 7",
+    "Click slide 7 alone"
+   ],
+   "obn": [
+    "Shift ধরে slide 7-এ click",
+    "Alt ধরে slide 7-এ click",
+    "slide 7-এ double-click",
+    "শুধু slide 7-এ click"
+   ],
+   "why": {
+    "en": "Shift + click selects the whole run from the first clicked slide to the last one.",
+    "bn": "Shift + click করলে প্রথম থেকে শেষ click করা slide পর্যন্ত সব select হয়।"
+   }
+  },
+  {
+   "k": "ppt-150",
+   "c": "trim video",
+   "d": 2,
+   "q": {
+    "en": "A video on a slide is too long at the start. Which command removes that part without any other software?",
+    "bn": "Slide-এ রাখা video-র শুরুর অংশটা বেশি লম্বা। অন্য software ছাড়া কোন command দিয়ে সেটা বাদ দেবে?"
+   },
+   "o": [
+    "Trim Video",
+    "Video Styles",
+    "Poster Frame",
+    "Compress Media"
+   ],
+   "why": {
+    "en": "Trim Video sets a new start and end time. Poster Frame only chooses the picture shown before playing.",
+    "bn": "Trim Video শুরু আর শেষের সময় নতুন করে ঠিক করে। Poster Frame শুধু চালানোর আগের ছবিটি ঠিক করে।"
+   }
+  },
+  {
+   "k": "ppt-151",
+   "c": "copy formatting shortcut",
+   "d": 3,
+   "q": {
+    "en": "You want to give a second shape the same formatting as the first. Which shortcut copies the formatting of the selected shape?",
+    "bn": "দ্বিতীয় shape-কে প্রথমটির মতো formatting দিতে চাও। select করা shape-এর formatting copy করার shortcut কোনটি?"
+   },
+   "o": [
+    "Ctrl + Shift + C",
+    "Ctrl + Alt + C",
+    "Ctrl + C",
+    "Ctrl + Shift + X"
+   ],
+   "why": {
+    "en": "Ctrl + Shift + C copies only the formatting; Ctrl + Shift + V pastes it. Ctrl + C copies the object itself.",
+    "bn": "Ctrl + Shift + C শুধু formatting copy করে, Ctrl + Shift + V সেটা বসায়। Ctrl + C পুরো object copy করে।"
+   }
+  },
+  {
+   "k": "ppt-152",
+   "c": "Tab key demotes bullet",
+   "d": 2,
+   "q": {
+    "en": "The cursor is at the start of a bullet line in a text box. Which key moves that line one level down, making it a sub-point?",
+    "bn": "Text box-এর একটি bullet line-এর শুরুতে cursor আছে। কোন key চাপলে line-টি এক ধাপ নিচের sub-point হবে?"
+   },
+   "o": [
+    "Tab",
+    "Enter",
+    "End",
+    "Insert"
+   ],
+   "why": {
+    "en": "Tab increases the list level by one. Enter only starts a new bullet.",
+    "bn": "Tab list level এক ধাপ বাড়ায়। Enter শুধু নতুন bullet শুরু করে।"
+   }
+  },
+  {
+   "k": "ppt-153",
+   "c": "Tab cycles through objects",
+   "d": 3,
+   "q": {
+    "en": "One object on a slide is selected (you are not typing in it). Which key moves the selection to the next object?",
+    "bn": "Slide-এর একটি object select করা আছে (তার ভিতরে লিখছ না)। কোন key চাপলে পরের object select হবে?"
+   },
+   "o": [
+    "Tab",
+    "Enter",
+    "F6",
+    "Insert"
+   ],
+   "why": {
+    "en": "Tab moves through the objects one by one. F6 moves between parts of the window.",
+    "bn": "Tab একটি একটি করে object-এ যায়। F6 window-এর বিভিন্ন অংশে যায়।"
+   }
+  },
+  {
+   "k": "ppt-154",
+   "c": "Eyedropper colour pick",
+   "d": 3,
+   "q": {
+    "en": "You want a shape to have exactly the same colour as a part of your office logo picture. Which fill option do you use?",
+    "bn": "একটি shape-কে অফিসের logo ছবির কোনো অংশের হুবহু একই রং দিতে চাও। কোন fill option ব্যবহার করবে?"
+   },
+   "o": [
+    "Eyedropper",
+    "Gradient",
+    "Texture",
+    "No Fill"
+   ],
+   "why": {
+    "en": "The Eyedropper picks a colour from anything on the slide and applies it.",
+    "bn": "Eyedropper slide-এর যেকোনো জিনিস থেকে রং তুলে লাগিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-155",
+   "c": "Selection Pane hide object",
+   "d": 3,
+   "q": {
+    "en": "You want to hide one picture on a slide for now without deleting it. Which way does this?",
+    "bn": "একটি slide-এর একটি ছবি না মুছে আপাতত লুকাতে চাও। কোন উপায়ে হবে?"
+   },
+   "o": [
+    "Click its eye icon in the Selection Pane",
+    "Choose Hide Slide on its thumbnail",
+    "Use Send to Back",
+    "Use Remove Background"
+   ],
+   "obn": [
+    "Selection Pane-এ তার চোখের icon-এ click",
+    "তার thumbnail-এ Hide Slide",
+    "Send to Back",
+    "Remove Background"
+   ],
+   "why": {
+    "en": "The eye icon hides only that object. Hide Slide would skip the whole slide in the show.",
+    "bn": "চোখের icon শুধু ঐ object লুকায়। Hide Slide পুরো slide-কেই show থেকে বাদ দেয়।"
+   }
+  },
+  {
+   "k": "ppt-156",
+   "c": "Send Backward one layer",
+   "d": 3,
+   "q": {
+    "en": "Three shapes overlap. You want the top shape to go down by only one layer. Which command do you use?",
+    "bn": "তিনটি shape একটির উপর আরেকটি আছে। সবচেয়ে উপরের shape-কে মাত্র এক ধাপ নিচে নামাতে কোন command দেবে?"
+   },
+   "o": [
+    "Send Backward",
+    "Send to Back",
+    "Bring Forward",
+    "Align Bottom"
+   ],
+   "why": {
+    "en": "Send Backward moves one layer down. Send to Back moves it below all the others.",
+    "bn": "Send Backward এক ধাপ নিচে নামায়। Send to Back সবার নিচে পাঠায়।"
+   }
+  },
+  {
+   "k": "ppt-157",
+   "c": "Effect Options direction",
+   "d": 2,
+   "q": {
+    "en": "A shape flies in from the bottom. You want it to fly in from the left, keeping the same effect. What do you use?",
+    "bn": "একটি shape নিচ থেকে উড়ে আসে। একই effect রেখে তাকে বাঁ দিক থেকে আনতে কী ব্যবহার করবে?"
+   },
+   "o": [
+    "Effect Options",
+    "Add Animation",
+    "Animation Painter",
+    "Delay"
+   ],
+   "why": {
+    "en": "Effect Options changes the direction of the chosen effect. Add Animation would add one more effect.",
+    "bn": "Effect Options বেছে নেওয়া effect-এর দিক বদলায়। Add Animation আরও একটি effect যোগ করে।"
+   }
+  },
+  {
+   "k": "ppt-158",
+   "c": "bullets appear one by one",
+   "d": 3,
+   "q": {
+    "en": "A text box has four bullet points with a Fade effect. Which Effect Options choice makes the points appear one after another?",
+    "bn": "একটি text box-এর চারটি bullet point-এ Fade effect আছে। Effect Options-এর কোন পছন্দে point গুলো একটার পর একটা আসবে?"
+   },
+   "o": [
+    "By Paragraph",
+    "As One Object",
+    "All at Once",
+    "Apply To All"
+   ],
+   "why": {
+    "en": "By Paragraph animates each bullet separately. As One Object brings the whole box together.",
+    "bn": "By Paragraph প্রতিটি bullet আলাদা করে আনে। As One Object পুরো box একসাথে আনে।"
+   }
+  },
+  {
+   "k": "ppt-159",
+   "c": "animation number markers",
+   "d": 3,
+   "q": {
+    "en": "On the Animations tab, small numbered boxes appear beside objects on the slide. What do the numbers show?",
+    "bn": "Animations tab খোলা অবস্থায় slide-এর object-গুলোর পাশে ছোট নম্বর দেখা যায়। এই নম্বর কী বোঝায়?"
+   },
+   "o": [
+    "The order in which the animations play",
+    "The number of seconds each animation lasts",
+    "The layer order of the objects",
+    "The number of the slide"
+   ],
+   "obn": [
+    "কোন ক্রমে animation চলবে",
+    "প্রতিটি animation কত second চলবে",
+    "object-গুলোর layer-এর ক্রম",
+    "slide-এর নম্বর"
+   ],
+   "why": {
+    "en": "The numbers show the playing order. Time is set in the Duration box.",
+    "bn": "নম্বরগুলো animation চলার ক্রম দেখায়। সময় ঠিক হয় Duration box-এ।"
+   }
+  },
+  {
+   "k": "ppt-160",
+   "c": "show without animation option",
+   "d": 3,
+   "q": {
+    "en": "You want to run the show once with all animations switched off, without removing them from the slides. Where do you turn this on?",
+    "bn": "Slide থেকে animation না মুছে একবার সব animation বন্ধ রেখে show চালাতে চাও। কোথায় এটি চালু করবে?"
+   },
+   "o": [
+    "Set Up Show dialog box",
+    "Animation Pane",
+    "Header & Footer dialog box",
+    "Slide Size dialog box"
+   ],
+   "why": {
+    "en": "Set Up Show has the box 'Show without animation'. The Animation Pane can only change or remove effects.",
+    "bn": "Set Up Show-এ 'Show without animation' box আছে। Animation Pane-এ শুধু effect বদলানো বা মোছা যায়।"
+   }
+  },
+  {
+   "k": "ppt-161",
+   "c": "hyperlink to slide in same file",
+   "d": 3,
+   "q": {
+    "en": "You want a word on slide 2 to jump to slide 9 when clicked in the show. In the Insert Hyperlink box, which choice do you pick?",
+    "bn": "Show-এর সময় slide 2-এর একটি শব্দে click করলে slide 9-এ যাবে। Insert Hyperlink box-এ কোনটি বেছে নেবে?"
+   },
+   "o": [
+    "Place in This Document",
+    "Existing File or Web Page",
+    "Create New Document",
+    "E-mail Address"
+   ],
+   "why": {
+    "en": "Place in This Document lists the slides of the same presentation.",
+    "bn": "Place in This Document একই presentation-এর slide-গুলোর তালিকা দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-162",
+   "c": "embedded chart data sheet",
+   "d": 3,
+   "q": {
+    "en": "You use Insert > Chart on a slide. Where do you type the numbers for the chart?",
+    "bn": "Slide-এ Insert > Chart দিলে। chart-এর সংখ্যাগুলো কোথায় লিখবে?"
+   },
+   "o": [
+    "In a small spreadsheet window that opens",
+    "In the notes pane below the slide",
+    "In the Outline pane",
+    "In the title placeholder"
+   ],
+   "obn": [
+    "খুলে যাওয়া ছোট spreadsheet window-তে",
+    "slide-এর নিচের notes pane-এ",
+    "Outline pane-এ",
+    "title placeholder-এ"
+   ],
+   "why": {
+    "en": "A chart on a slide keeps its data in a worksheet that opens for editing.",
+    "bn": "Slide-এর chart-এর data একটি worksheet-এ থাকে, যেটি edit করার জন্য খোলে।"
+   }
+  },
+  {
+   "k": "ppt-163",
+   "c": "audio play across slides",
+   "d": 3,
+   "q": {
+    "en": "Music inserted on slide 1 stops as soon as you move to slide 2. Which audio playback option makes it continue?",
+    "bn": "Slide 1-এ রাখা গান slide 2-তে গেলেই থেমে যায়। কোন audio playback option দিলে গান চলতে থাকবে?"
+   },
+   "o": [
+    "Play Across Slides",
+    "Rewind after Playing",
+    "Hide During Show",
+    "Fade In"
+   ],
+   "why": {
+    "en": "Play Across Slides keeps the sound going over later slides. The other options do not carry it to the next slide.",
+    "bn": "Play Across Slides পরের slide-গুলোতেও শব্দ চালু রাখে। অন্য option গুলো পরের slide-এ নিয়ে যায় না।"
+   }
+  },
+  {
+   "k": "ppt-164",
+   "c": "grayscale preview before printing",
+   "d": 3,
+   "q": {
+    "en": "Your handouts will be printed on a black and white printer. Which View tab option lets you check how the slides will look?",
+    "bn": "Handout সাদা-কালো printer-এ ছাপা হবে। slide গুলো কেমন দেখাবে তা View tab-এর কোন option দিয়ে দেখবে?"
+   },
+   "o": [
+    "Grayscale",
+    "Slide Sorter",
+    "Gridlines",
+    "Notes Page"
+   ],
+   "why": {
+    "en": "Grayscale in the View tab previews the slides in shades of grey.",
+    "bn": "View tab-এর Grayscale ধূসর রঙে slide দেখিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-165",
+   "c": "new slide after title slide layout",
+   "d": 3,
+   "q": {
+    "en": "A new presentation has only the Title Slide. You press Ctrl + M. Which layout does the new second slide get?",
+    "bn": "নতুন presentation-এ শুধু Title Slide আছে। Ctrl + M চাপলে দ্বিতীয় slide কোন layout পাবে?"
+   },
+   "o": [
+    "Title and Content",
+    "Title Slide",
+    "Title Only",
+    "Two Content"
+   ],
+   "why": {
+    "en": "After a Title Slide, the next new slide uses Title and Content.",
+    "bn": "Title Slide-এর পরের নতুন slide Title and Content layout নেয়।"
+   }
+  },
+  {
+   "k": "ppt-166",
+   "c": "Insert Layout in master view",
+   "d": 3,
+   "q": {
+    "en": "In Slide Master view, you want to add your own new layout under the master. Which button do you click?",
+    "bn": "Slide Master view-তে master-এর নিচে নিজের একটি নতুন layout যোগ করতে কোন button-এ click করবে?"
+   },
+   "o": [
+    "Insert Layout",
+    "Insert Slide Master",
+    "Insert Placeholder",
+    "Master Layout"
+   ],
+   "why": {
+    "en": "Insert Layout adds one layout. Insert Slide Master adds a whole new master with its own layouts.",
+    "bn": "Insert Layout একটি layout যোগ করে। Insert Slide Master নিজের layout সহ পুরো নতুন master যোগ করে।"
+   }
+  },
+  {
+   "k": "ppt-167",
+   "c": "Convert to SmartArt",
+   "d": 3,
+   "q": {
+    "en": "You have a bulleted list on a slide and want to turn that same text into a diagram. Which Home tab command does this?",
+    "bn": "Slide-এ একটি bulleted list আছে, সেই লেখাকেই diagram বানাতে চাও। Home tab-এর কোন command এটি করে?"
+   },
+   "o": [
+    "Convert to SmartArt",
+    "Text Direction",
+    "Align Text",
+    "Format Painter"
+   ],
+   "why": {
+    "en": "Convert to SmartArt changes existing bullet text into a diagram.",
+    "bn": "Convert to SmartArt লেখা bullet-কে diagram-এ বদলে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-168",
+   "c": "Align Middle one horizontal line",
+   "d": 4,
+   "q": {
+    "en": "Three shapes are at different heights. You want their middle points to lie on one horizontal line. Which Align option do you use?",
+    "bn": "তিনটি shape আলাদা আলাদা উচ্চতায় আছে। তাদের মাঝবিন্দু একটি আড়াআড়ি সরলরেখায় আনতে কোন Align option দেবে?"
+   },
+   "o": [
+    "Align Middle",
+    "Align Center",
+    "Align Top",
+    "Distribute Vertically"
+   ],
+   "why": {
+    "en": "Align Middle lines up the middle points across. Align Center puts them one above another on a vertical line.",
+    "bn": "Align Middle মাঝবিন্দুগুলো পাশাপাশি এক লাইনে আনে। Align Center তাদের খাড়া এক লাইনে আনে।"
+   }
+  },
+  {
+   "k": "ppt-169",
+   "c": "Subtract merge shapes",
+   "d": 4,
+   "q": {
+    "en": "A circle partly covers a square. You select the square first, then the circle. You want only the square with the covered part cut out. Which Merge Shapes option do you use?",
+    "bn": "একটি circle একটি square-এর কিছুটা ঢেকে আছে। আগে square, পরে circle select করলে। ঢাকা অংশ কাটা square-টুকুই শুধু রাখতে Merge Shapes-এর কোনটি দেবে?"
+   },
+   "o": [
+    "Subtract",
+    "Combine",
+    "Fragment",
+    "Intersect"
+   ],
+   "why": {
+    "en": "Subtract removes the second shape and the overlapped part from the first. Combine would keep the rest of the circle also.",
+    "bn": "Subtract প্রথম shape থেকে দ্বিতীয়টি ও ঢাকা অংশ বাদ দেয়। Combine circle-এর বাকি অংশও রেখে দিত।"
+   }
+  },
+  {
+   "k": "ppt-170",
+   "c": "Combine merge removes overlap",
+   "d": 4,
+   "q": {
+    "en": "Two circles partly overlap. You want one shape that keeps both circles but leaves a hole where they overlapped. Which Merge Shapes option does this?",
+    "bn": "দুটি circle কিছুটা একটির উপর আরেকটি। দুটোই থাকবে কিন্তু সাধারণ অংশটি ফাঁকা হবে, এমন একটি shape চাই। কোন Merge Shapes option দেবে?"
+   },
+   "o": [
+    "Combine",
+    "Union",
+    "Fragment",
+    "Subtract"
+   ],
+   "why": {
+    "en": "Combine joins the shapes and removes the overlap. Fragment would cut them into separate pieces.",
+    "bn": "Combine shape দুটি জুড়ে সাধারণ অংশ ফাঁকা করে। Fragment আলাদা আলাদা টুকরো করে দিত।"
+   }
+  },
+  {
+   "k": "ppt-171",
+   "c": "eraser pointer during show",
+   "d": 4,
+   "q": {
+    "en": "During a slide show you want to rub out only one of several pen lines. Which shortcut turns the pointer into an eraser?",
+    "bn": "Slide show চলার সময় কয়েকটি pen-এর দাগের মধ্যে শুধু একটি মুছতে চাও। কোন shortcut-এ pointer eraser হবে?"
+   },
+   "o": [
+    "Ctrl + E",
+    "Ctrl + A",
+    "Ctrl + U",
+    "Ctrl + M"
+   ],
+   "why": {
+    "en": "Ctrl + E gives the eraser. The E key alone would erase all the drawings on the slide.",
+    "bn": "Ctrl + E eraser দেয়। শুধু E চাপলে slide-এর সব দাগ মুছে যেত।"
+   }
+  },
+  {
+   "k": "ppt-172",
+   "c": "arrow pointer during show",
+   "d": 4,
+   "q": {
+    "en": "You were writing with the pen during a slide show. Which shortcut changes the pointer back to the arrow?",
+    "bn": "Slide show-তে pen দিয়ে লিখছিলে। pointer আবার arrow করতে কোন shortcut চাপবে?"
+   },
+   "o": [
+    "Ctrl + A",
+    "Ctrl + P",
+    "Ctrl + E",
+    "Ctrl + L"
+   ],
+   "why": {
+    "en": "Ctrl + A brings back the arrow. Ctrl + P is the pen and Ctrl + L the laser pointer.",
+    "bn": "Ctrl + A arrow ফিরিয়ে আনে। Ctrl + P হল pen আর Ctrl + L laser pointer।"
+   }
+  },
+  {
+   "k": "ppt-173",
+   "c": "F1 slide show help",
+   "d": 4,
+   "q": {
+    "en": "During a slide show you forget the keyboard controls. Which key shows the list of slide show shortcuts?",
+    "bn": "Slide show চলার সময় keyboard-এর নিয়ম ভুলে গেছ। কোন key চাপলে slide show-এর shortcut-এর তালিকা দেখা যাবে?"
+   },
+   "o": [
+    "F1",
+    "F3",
+    "F6",
+    "F10"
+   ],
+   "why": {
+    "en": "F1 during a show opens the Slide Show Help list.",
+    "bn": "Show চলার সময় F1 Slide Show Help-এর তালিকা খোলে।"
+   }
+  },
+  {
+   "k": "ppt-174",
+   "c": "New Slide Slides from Outline",
+   "d": 4,
+   "q": {
+    "en": "A report is typed in Word with Heading styles. Which PowerPoint command makes slides directly from it?",
+    "bn": "Word-এ Heading style দিয়ে একটি report লেখা আছে। PowerPoint-এর কোন command দিয়ে সেখান থেকে সরাসরি slide বানাবে?"
+   },
+   "o": [
+    "New Slide > Slides from Outline",
+    "New Slide > Duplicate Selected Slides",
+    "Insert > Photo Album",
+    "Design > Variants"
+   ],
+   "why": {
+    "en": "Slides from Outline reads the headings of the file and makes slides from them.",
+    "bn": "Slides from Outline file-এর heading পড়ে slide বানিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "ppt-175",
+   "c": "embed fonts in file",
+   "d": 4,
+   "q": {
+    "en": "Your presentation uses a special font that the other office computer does not have. Which save option helps keep the same look there?",
+    "bn": "Presentation-এ একটি বিশেষ font আছে যা অন্য অফিসের computer-এ নেই। সেখানে একই চেহারা রাখতে কোন save option কাজে লাগবে?"
+   },
+   "o": [
+    "Embed fonts in the file",
+    "Save AutoRecover information",
+    "Keep the default file location",
+    "Change the default save format"
+   ],
+   "obn": [
+    "file-এ font embed করা",
+    "AutoRecover তথ্য save করা",
+    "default file location রাখা",
+    "default save format বদলানো"
+   ],
+   "why": {
+    "en": "Embedding puts the font inside the presentation file, so it travels with it.",
+    "bn": "Embed করলে font presentation file-এর ভিতরেই থাকে, তাই সঙ্গে যায়।"
+   }
+  },
+  {
+   "k": "ppt-176",
+   "c": "Inspect Document hidden data",
+   "d": 4,
+   "q": {
+    "en": "Before sending a presentation outside the office, you want to find and remove speaker notes and personal details. Which tool do you use?",
+    "bn": "Presentation অফিসের বাইরে পাঠানোর আগে speaker notes আর ব্যক্তিগত তথ্য খুঁজে সরাতে চাও। কোন tool ব্যবহার করবে?"
+   },
+   "o": [
+    "Inspect Document",
+    "Check Accessibility",
+    "Check Compatibility",
+    "Compress Media"
+   ],
+   "why": {
+    "en": "Inspect Document finds hidden data and personal information and can remove it.",
+    "bn": "Inspect Document লুকানো তথ্য ও ব্যক্তিগত তথ্য খুঁজে সরাতে পারে।"
+   }
+  },
+  {
+   "k": "ppt-177",
+   "c": "Slide Master NOT correct statement",
+   "d": 5,
+   "q": {
+    "en": "Which statement about the Slide Master is NOT correct?",
+    "bn": "Slide Master সম্পর্কে কোন কথাটি ঠিক নয়?"
+   },
+   "o": [
+    "A change on one layout is copied to the slide master",
+    "A presentation can have more than one slide master",
+    "Each slide master has its own set of layouts",
+    "A logo placed on the slide master shows on its layouts"
+   ],
+   "obn": [
+    "একটি layout-এর বদল slide master-এও চলে যায়",
+    "একটি presentation-এ একাধিক slide master থাকতে পারে",
+    "প্রতিটি slide master-এর নিজের layout থাকে",
+    "slide master-এর logo তার layout-গুলোতে দেখা যায়"
+   ],
+   "why": {
+    "en": "Changes go from the master down to its layouts, not from a layout up to the master.",
+    "bn": "বদল master থেকে layout-এ নামে, layout থেকে master-এ ওঠে না।"
+   }
+  },
+  {
+   "k": "ppt-178",
+   "c": "Set Transparent Color",
+   "d": 5,
+   "q": {
+    "en": "A logo picture has a plain white box around it. Which Picture Format > Color choice lets you click that white and make it see-through?",
+    "bn": "একটি logo ছবির চারপাশে সাদা box আছে। Picture Format > Color-এর কোন পছন্দে সেই সাদায় click করে তাকে স্বচ্ছ করা যায়?"
+   },
+   "o": [
+    "Set Transparent Color",
+    "Washout Recolor",
+    "Color Saturation",
+    "Color Tone"
+   ],
+   "why": {
+    "en": "Set Transparent Color makes the clicked colour of the picture see-through. Washout only makes the whole picture pale.",
+    "bn": "Set Transparent Color click করা রংটিকে স্বচ্ছ করে। Washout পুরো ছবিকে শুধু ফিকে করে।"
+   }
+  },
+  {
+   "k": "ppt-179",
+   "c": "Fit slide to window button",
+   "d": 1,
+   "q": {
+    "en": "You zoomed in too far on a slide. Which small button on the status bar makes the whole slide fit the window again?",
+    "bn": "Slide খুব বেশি zoom করে ফেলেছ। status bar-এর কোন ছোট button-এ পুরো slide আবার window-তে ধরে যাবে?"
+   },
+   "o": [
+    "Fit slide to current window",
+    "Reading View",
+    "Slide Sorter",
+    "Notes"
+   ],
+   "why": {
+    "en": "The fit button, next to the zoom slider, sizes the slide to the window. The others change the view or show notes.",
+    "bn": "zoom slider-এর পাশের fit button slide-কে window-র মাপে আনে। বাকিগুলো view বদলায় বা notes দেখায়।"
+   }
+  },
+  {
+   "k": "ppt-180",
+   "c": "Arrange All two presentations",
+   "d": 4,
+   "q": {
+    "en": "Two presentations are open and you want both windows side by side on the screen. Which View tab command does this?",
+    "bn": "দুটি presentation খোলা আছে, দুটি window পাশাপাশি দেখতে চাও। View tab-এর কোন command এটি করে?"
+   },
+   "o": [
+    "Arrange All",
+    "New Window",
+    "Switch Windows",
+    "Fit to Window"
+   ],
+   "why": {
+    "en": "Arrange All tiles the open windows side by side. Switch Windows only moves from one to another.",
+    "bn": "Arrange All খোলা window-গুলো পাশাপাশি সাজায়। Switch Windows শুধু একটা থেকে আরেকটায় নেয়।"
+   }
   }
  ]
 }

@@ -1,6 +1,7 @@
 'use strict';
 
 const { ri, pick, sample, shuffle, T, same, names, NAMES_M, NAMES_ALL, build, textOptions } = require('./common');
+const { withoutClashes } = require('./synonymClashes');
 
 const S = same;
 
@@ -437,7 +438,8 @@ function synAntQ() {
   const trapWord = pick(isSyn ? entry.ant : entry.syn);
   const taken = new Set([entry.word, ...entry.syn, ...entry.ant]);
   const others = WORDS.filter((w) => w !== entry).flatMap((w) => [...w.syn, ...w.ant]).filter((w) => !taken.has(w));
-  const rest = sample(others, 2);
+  // A word that means the same as the answer must not be a wrong option.
+  const rest = withoutClashes(entry.word, isSyn, sample(others, 2), others);
   return build({
     topic: 'synonyms_antonyms', subtopic: isSyn ? 'synonyms' : 'antonyms', tags: ['vocabulary', isSyn ? 'synonym' : 'antonym'], difficulty: ri(2, 4), time: 20,
     stem: T(`${variant}: "${entry.word}"`, `"${entry.word}" শব্দটির ${isSyn ? 'সমার্থক (Synonym)' : 'বিপরীতার্থক (Antonym)'} শব্দ কোনটি?`),
@@ -527,6 +529,7 @@ function owsQ() {
 }
 
 module.exports = {
+  WORDS,
   subject: 'english',
   topics: [
     { topic: 'error_detection', weight: 5, gens: errTemplates.map(errorDetectionGen) },

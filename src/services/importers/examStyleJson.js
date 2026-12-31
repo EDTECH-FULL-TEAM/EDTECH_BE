@@ -135,7 +135,7 @@ function buildSolution(content, langs) {
 // Real previous-year questions must come from the commission's own published
 // paper: these are the only hosts accepted as a PYQ source.
 const OFFICIAL_PAPER_HOSTS = [
-  'wbpsc.gov.in', 'psc.wb.gov.in', 'ssc.gov.in', 'ssc.nic.in', 'ibps.in', 'sbi.co.in', 'bank.sbi', 'indiapost.gov.in', 'wbssc.gov.in', 'wbsc.gov.in', 'wbsetcl.in', 'asrb.gov.in',
+  'wbpsc.gov.in', 'psc.wb.gov.in', 'ssc.gov.in', 'ssc.nic.in', 'ibps.in', 'sbi.co.in', 'bank.sbi', 'indiapost.gov.in', 'wbssc.gov.in', 'wbsc.gov.in', 'wbsetcl.in', 'wbsedcl.in', 'asrb.gov.in',
 ];
 // The documented compilation-sourced paper (WBCS 2023): see questionProvenance.js.
 const isOfficialUrl = (u) => {

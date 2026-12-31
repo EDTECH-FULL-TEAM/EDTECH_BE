@@ -3361,6 +3361,67 @@
   {
     "category": "WBSETCL_OE",
     "subject_code": "english",
+    "topic_code": "sentence_order",
+    "difficulty": "Medium",
+    "pyq": {
+      "exam_name": "WBSETCL Office Executive",
+      "year": 2023,
+      "shift": "Shift 1",
+      "question_no": 62,
+      "paper_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf",
+      "answer_key_url": "https://www.wbsetcl.in/career/OE_Shift1.pdf"
+    },
+    "content": {
+      "en": {
+        "question_text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. These types of industries can be either manufacturing industries or service providers.\nB. Small-scale industries (SSIs) are the building blocks of the economy of any country.\nC. They play an essential role in generating employment.\nD. Small-scale industries are labour intensive, require less capital and undertake production at a small scale.",
+        "options": [
+          {
+            "id": "A",
+            "text": "BCDA"
+          },
+          {
+            "id": "B",
+            "text": "CDAB"
+          },
+          {
+            "id": "C",
+            "text": "CBAD"
+          },
+          {
+            "id": "D",
+            "text": "ACBD"
+          }
+        ],
+        "explanation": "B introduces small-scale industries (ক্ষুদ্র শিল্প), and C says 'They' create employment. D explains their features, and A follows with 'These types of industries', so the order is BCDA."
+      },
+      "bn": {
+        "question_text": "একটি অনুচ্ছেদের বাক্যগুলি এলোমেলো ক্রমে দেওয়া আছে। অর্থপূর্ণ ও সুসংগত অনুচ্ছেদ তৈরি করতে বাক্যগুলি সঠিক ক্রমে সাজাও।\n\nA. These types of industries can be either manufacturing industries or service providers.\nB. Small-scale industries (SSIs) are the building blocks of the economy of any country.\nC. They play an essential role in generating employment.\nD. Small-scale industries are labour intensive, require less capital and undertake production at a small scale.",
+        "options": [
+          {
+            "id": "A",
+            "text": "BCDA"
+          },
+          {
+            "id": "B",
+            "text": "CDAB"
+          },
+          {
+            "id": "C",
+            "text": "CBAD"
+          },
+          {
+            "id": "D",
+            "text": "ACBD"
+          }
+        ],
+        "explanation": "B বাক্যটি ক্ষুদ্র শিল্পের (small-scale industries) পরিচয় দেয়, আর C বলে যে 'They' অর্থাৎ এগুলি কর্মসংস্থান তৈরি করে। D এদের বৈশিষ্ট্য বোঝায় এবং A 'These types of industries' দিয়ে তার পরে আসে, তাই ক্রম BCDA।"
+      }
+    },
+    "correct_option_id": "A"
+  },
+  {
+    "category": "WBSETCL_OE",
+    "subject_code": "english",
     "topic_code": "sentence_improvement",
     "difficulty": "Easy",
     "pyq": {

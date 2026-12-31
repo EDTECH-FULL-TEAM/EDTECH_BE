@@ -347,6 +347,18 @@ async function repairFamilyNames() {
   if (s.unknown.length) warn(`family puzzles not recognised: ${s.unknown.join(', ')}`);
 }
 
+/** Older generated questions with a second right option or an unclear sentence (scripts/repairGeneratedWording.js); again only when the bank grew. */
+async function repairWording() {
+  if (!config.seed.auto) return;
+  const r = require('../../scripts/repairGeneratedWording');
+  const state = mongoose.connection.db.collection('seed_state');
+  const fingerprint = `${r.VERSION}:${await mongoose.connection.db.collection('questions').countDocuments({ topic: { $in: ['synonyms_antonyms', 'time_speed_distance'] } })}`;
+  if ((await state.findOne({ _id: 'generated_wording' }))?.fingerprint === fingerprint) return;
+  const s = await r.repairGeneratedWording();
+  await state.updateOne({ _id: 'generated_wording' }, { $set: { fingerprint, at: new Date(), options: s.options, stems: s.stems } }, { upsert: true });
+  log(`generated questions: ${s.options} with a better wrong option, ${s.stems} reworded`);
+}
+
 /** Adds or finds the bank questions of the frozen model papers (db/model_papers/*.questions.json) when a file changed. */
 async function seedModelPapers() {
   if (!config.seed.auto) return;
@@ -422,6 +434,7 @@ async function runSyncChain({ force = false } = {}) {
   await seedQuestionSets().catch((e) => warn(`question sets not loaded: ${e.message}`));
   // Before the model papers: they look their questions up by the text.
   await repairFamilyNames().catch((e) => warn(`family puzzles not repaired: ${e.message}`));
+  await repairWording().catch((e) => warn(`generated questions not repaired: ${e.message}`));
   await seedModelPapers().catch((e) => warn(`model paper questions not loaded: ${e.message}`));
   await applyContentCorrections().catch((e) => warn(`content corrections not applied: ${e.message}`));
   await tagCategoryTargets().catch((e) => warn(`exam category tagging failed: ${e.message}`));

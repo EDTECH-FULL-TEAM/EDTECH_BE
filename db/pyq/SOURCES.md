@@ -36,14 +36,20 @@ unofficial reproductions, answers cross-checked — owner-approved 11 Nov 2026).
 | `misc-2023.json` | Miscellaneous Services Recruitment (Prelims) Examination, 2023 (Advt. 11/2023, held 15.09.2024), GS, Arithmetic, English & Reasoning, **Test Booklet Series A** (bilingual: English + Bengali) | https://psc.wb.gov.in/Download?param1=20250831234054_MISCELLANEOUS_SERVICES_RECRUITMENT_PRELI_EXM_2023_11_2023.pdf&param2=PYQP | https://psc.wb.gov.in/Download?param1=202503171627_Final_Ans_Key_Miscellaneous_Preli_2023.pdf&param2=advertisement | **Final**, notice No. 651-PSC/CON(Q), 13 Mar 2025 — Series A column machine-parsed from the official PDF and verified 97/97 | 97 of 100 transcribed (3 skipped: key marks `*`); **96 appear under this exam in the bank** — Q88 shares its stem with WBCS 2023 Q27 (same answer, Bengal Gazette) and the later file's ref wins (see the Miscellaneous notes below) |
 | `wbp-constable-2021.json` | West Bengal Police Constable (Prelims), 26 Sep 2021, 100 Q, 1 hr / 100 marks, booklet **RB/CN_LC(P)/2020**, bilingual English + Bengali (**and Nepali** — the booklet's second language is Nepali, not Hindi) | **UNOFFICIAL scan** — https://teachingninja.in/wp-content/uploads/2025/11/WBP-Constable-Prelims-26-Sept-2021-English.pdf (WBPRB never publishes the paper; see the police notes below) | **NONE cited — no official key in hand** (the board did publish a provisional key in early Dec 2021, but the key table is no longer retrievable; notice PDFs hold only the notice text) | **Not official-key verified** — answers cross-checked against the GSCE solved paper + Testbook/Prepp per-question keys, recomputed (quant/reasoning) or fact-checked (GK) | 100 of 100 |
 | `kp-constable-2023.json` | Kolkata Police Constable (Prelims), 04 Jun 2023, 100 Q, 1 hr / 100 marks, booklet **RB/CN_LC/KP(Prlm)/2022**, bilingual English + Bengali (and Nepali) | **UNOFFICIAL scan** — https://teachingninja.in/wp-content/uploads/2025/11/Kolkata-Police-Constable-Prelims-Exam-Official-Paper-Held-On_-04-Jun-2023-1.pdf (WBPRB never publishes the paper; see the police notes below) | **NONE cited — no official key in hand** (the board did publish a provisional key 2 Aug 2023, Notice WBPRB/NOTICE-2023/25, and a final key 13 Sep 2023, but the key tables are no longer retrievable; notice PDFs hold only the notice text) | **Not official-key verified** — answers cross-checked against Testbook/Prepp per-question keys + wbpscupsc solved key, recomputed (quant/reasoning) or fact-checked (GK) | 99 of 100 (Q62 held: print error — correct value 98,989 not among the options) |
-| `wbsetcl-oe-2023-shift-1.json` | WBSETCL Office Executive, Computer Based Test, 13 Aug 2023, **Shift 1** | https://www.wbsetcl.in/career/OE_Shift1.pdf | The same PDF (the right option is printed in green with a tick) | **Official**, published by WBSETCL | 90 of 100 (see the WBSETCL note below) |
-| `wbsetcl-oe-2023-shift-2.json` | WBSETCL Office Executive, Computer Based Test, 13 Aug 2023, **Shift 2** | https://www.wbsetcl.in/career/OE_Shift2.pdf | The same PDF (the right option is printed in green with a tick) | **Official**, published by WBSETCL | 88 of 100 (see the WBSETCL note below) |
+| `wbsetcl-oe-2023-shift-1.json` | WBSETCL Office Executive, Computer Based Test, 13 Aug 2023, **Shift 1** | https://www.wbsetcl.in/career/OE_Shift1.pdf | The same PDF (the right option is printed in green with a tick) | **Official**, published by WBSETCL | 91 of 100 (see the WBSETCL note below) |
+| `wbsetcl-oe-2023-shift-2.json` | WBSETCL Office Executive, Computer Based Test, 13 Aug 2023, **Shift 2** | https://www.wbsetcl.in/career/OE_Shift2.pdf | The same PDF (the right option is printed in green with a tick) | **Official**, published by WBSETCL | 89 of 100 (see the WBSETCL note below) |
+| `wbsedcl-oe-2021-09-08/09-session-1..3.json` (6 files) | WBSEDCL Office Executive, Computer Based Test, 8 and 9 Sep 2021, three sessions a day | the official PDFs on www.wbsedcl.in (link in each question) | The same PDFs (the right option is marked) | **Official**, published by WBSEDCL | 440 of 510 (see the WBSEDCL note below) |
 
 Both papers are listed on the WBPSC page "Previous Year Question Paper" (https://psc.wb.gov.in/previous_year_question_paper.jsp).
 Both keys are listed under "What's New" (https://psc.wb.gov.in/whats_new.jsp).
 
 ### Notes on the imported papers
 
+- **WBSEDCL Office Executive 2021** (added 31 Dec 2026). Another company (distribution) with nearly the
+  same pattern, so the questions are for WBSETCL students but always carry the name WBSEDCL. Written by
+  `scripts/exportWbsedclPyqs.js` from db/mock_papers/wbsedcl_oe, whose 500 usable answers were confirmed
+  by two independent readings. Left out: 51 with a picture, 7 in doubt, 11 of the data tables chapter
+  (not in this list) and 1 repeat. All six papers are complete on /mocks. The papers give no difficulty; all are Medium.
 - **WBSETCL Office Executive 2023** (added 28 Dec 2026). English, GK and MS Office are real text in the
   PDFs and were compared with our copy by program; every answer was read from the green option by
   program. Reasoning, Arithmetic and Bengali are pictures of text: each question was compared with the
@@ -52,8 +58,8 @@ Both keys are listed under "What's New" (https://psc.wb.gov.in/whats_new.jsp).
   Bengali (19) and MS Office (33) joined the bank with their chapters (plan Batch 3). Left out of the
   bank: figure questions (Q10, 38, 39, 40 of both shifts); cancelled questions (Shift 1 Q108; Shift 2
   Q107, 108, 109); doubtful keys (Shift 1 Q79, 104; Shift 2 Q23, 94, 101); impossible data (Shift 1
-  Q52); bank head offices that changed in the 2025 merger (Q50 of both); paragraph order, which has
-  no chapter yet (Q62 of both). Both papers are complete on /mocks (db/mock_papers/wbsetcl_oe).
+  Q52); bank head offices that changed in the 2025 merger (Q50 of both). Q62 of both (paragraph order) joined with its chapter
+  (Batch 7). Both papers are complete on /mocks (db/mock_papers/wbsetcl_oe).
 
 - **Scanned PDFs.** Both papers are image scans with no text layer. Questions were transcribed
   page by page from rendered images, and every question was cross-checked against the key

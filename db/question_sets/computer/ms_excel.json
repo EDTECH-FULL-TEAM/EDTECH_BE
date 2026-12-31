@@ -3132,6 +3132,784 @@
     "en": "A cell can hold 32,767 characters. 255 is the largest column width.",
     "bn": "একটা cell-এ 32,767 অক্ষর ধরে। 255 হল column-এর সবচেয়ে বেশি width।"
    }
+  },
+  {
+   "k": "excel-161",
+   "c": "NOT function result",
+   "d": 1,
+   "q": {
+    "en": "What does =NOT(10>5) return?",
+    "bn": "=NOT(10>5) কী ফল দেবে?"
+   },
+   "o": [
+    "FALSE",
+    "TRUE",
+    "5",
+    "10"
+   ],
+   "why": {
+    "en": "10>5 is TRUE, and NOT turns it into FALSE.",
+    "bn": "10>5 হল TRUE, আর NOT সেটাকে উল্টে FALSE করে।"
+   }
+  },
+  {
+   "k": "excel-162",
+   "c": "POWER function result",
+   "d": 1,
+   "q": {
+    "en": "What does =POWER(2,5) return?",
+    "bn": "=POWER(2,5) কী ফল দেবে?"
+   },
+   "o": [
+    "32",
+    "10",
+    "25",
+    "7"
+   ],
+   "why": {
+    "en": "POWER(2,5) means 2 raised to 5: 2×2×2×2×2 = 32. 25 would be 5 squared.",
+    "bn": "POWER(2,5) মানে 2-এর ঘাত 5: 2×2×2×2×2 = 32। 25 হল 5-এর বর্গ।"
+   }
+  },
+  {
+   "k": "excel-163",
+   "c": "Esc cancels cell entry",
+   "d": 1,
+   "q": {
+    "en": "You started typing in a cell and want to cancel it, keeping the old value. Which key do you press?",
+    "bn": "Cell-এ লিখতে শুরু করেছ, এখন বাতিল করে আগের মান রাখতে চাও। কোন key চাপবে?"
+   },
+   "o": [
+    "Esc",
+    "Enter",
+    "Tab",
+    "End"
+   ],
+   "why": {
+    "en": "Esc cancels the entry. Enter and Tab accept what you typed.",
+    "bn": "Esc লেখা বাতিল করে। Enter আর Tab লেখাটা বসিয়ে দেয়।"
+   }
+  },
+  {
+   "k": "excel-164",
+   "c": "Tab moves right",
+   "d": 1,
+   "q": {
+    "en": "You type a value in B2 and press Tab. Which cell becomes active?",
+    "bn": "B2-তে কিছু লিখে Tab চাপলে কোন cell active হবে?"
+   },
+   "o": [
+    "C2",
+    "B3",
+    "A2",
+    "B1"
+   ],
+   "why": {
+    "en": "Tab accepts the entry and moves one cell to the right. Enter would go down to B3 by default.",
+    "bn": "Tab লেখা বসিয়ে ডান দিকের cell-এ যায়। Enter সাধারণত নিচে B3-তে যেত।"
+   }
+  },
+  {
+   "k": "excel-165",
+   "c": "OR function result",
+   "d": 2,
+   "q": {
+    "en": "What does =OR(3>5,2=2) return?",
+    "bn": "=OR(3>5,2=2) কী ফল দেবে?"
+   },
+   "o": [
+    "TRUE",
+    "FALSE",
+    "2",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "OR gives TRUE if at least one condition is true. 2=2 is true.",
+    "bn": "যেকোনো একটি শর্ত সত্যি হলেই OR TRUE দেয়। 2=2 সত্যি।"
+   }
+  },
+  {
+   "k": "excel-166",
+   "c": "QUOTIENT integer division",
+   "d": 2,
+   "q": {
+    "en": "What does =QUOTIENT(47,5) return?",
+    "bn": "=QUOTIENT(47,5) কী ফল দেবে?"
+   },
+   "o": [
+    "9",
+    "2",
+    "9.4",
+    "10"
+   ],
+   "why": {
+    "en": "QUOTIENT gives only the whole part of 47 ÷ 5, which is 9. 2 is the remainder.",
+    "bn": "QUOTIENT শুধু ভাগফলের পূর্ণ অংশ দেয়: 47 ÷ 5 = 9। 2 হল ভাগশেষ।"
+   }
+  },
+  {
+   "k": "excel-167",
+   "c": "SUBSTITUTE all occurrences",
+   "d": 2,
+   "q": {
+    "en": "What does =SUBSTITUTE(\"2024-25\",\"-\",\"/\") return?",
+    "bn": "=SUBSTITUTE(\"2024-25\",\"-\",\"/\") কী ফল দেবে?"
+   },
+   "o": [
+    "2024/25",
+    "2024-25",
+    "/",
+    "202425"
+   ],
+   "why": {
+    "en": "SUBSTITUTE puts / wherever - appears in the text.",
+    "bn": "SUBSTITUTE লেখার যেখানে - আছে সেখানে / বসায়।"
+   }
+  },
+  {
+   "k": "excel-168",
+   "c": "UPPER and LOWER joined",
+   "d": 2,
+   "q": {
+    "en": "What does =UPPER(\"wb\")&LOWER(\"OE\") return?",
+    "bn": "=UPPER(\"wb\")&LOWER(\"OE\") কী ফল দেবে?"
+   },
+   "o": [
+    "WBoe",
+    "wbOE",
+    "WBOE",
+    "Wboe"
+   ],
+   "why": {
+    "en": "UPPER makes WB, LOWER makes oe, and & joins them.",
+    "bn": "UPPER থেকে WB, LOWER থেকে oe, আর & দুটো জুড়ে দেয়।"
+   }
+  },
+  {
+   "k": "excel-169",
+   "c": "REPT repeats text",
+   "d": 2,
+   "q": {
+    "en": "What does =REPT(\"*\",3)&\"5\" return?",
+    "bn": "=REPT(\"*\",3)&\"5\" কী ফল দেবে?"
+   },
+   "o": [
+    "***5",
+    "*5*5*5",
+    "15",
+    "*35"
+   ],
+   "why": {
+    "en": "REPT writes * three times, then & adds 5 at the end.",
+    "bn": "REPT * তিনবার লেখে, তারপর & শেষে 5 জোড়ে।"
+   }
+  },
+  {
+   "k": "excel-170",
+   "c": "IFERROR replaces error",
+   "d": 2,
+   "q": {
+    "en": "What does =IFERROR(10/0,\"Check\") show?",
+    "bn": "=IFERROR(10/0,\"Check\") কী দেখাবে?"
+   },
+   "o": [
+    "Check",
+    "#DIV/0!",
+    "0",
+    "10"
+   ],
+   "why": {
+    "en": "10/0 is an error, so IFERROR shows the second value.",
+    "bn": "10/0 একটি error, তাই IFERROR দ্বিতীয় মানটি দেখায়।"
+   }
+  },
+  {
+   "k": "excel-171",
+   "c": "Paste Special Values",
+   "d": 2,
+   "q": {
+    "en": "C1 contains a formula. You want to paste only its result into E1, not the formula. Which paste choice do you use?",
+    "bn": "C1-এ একটি formula আছে। E1-এ শুধু তার ফল বসাতে চাও, formula নয়। কোন paste পছন্দ ব্যবহার করবে?"
+   },
+   "o": [
+    "Values",
+    "Formulas",
+    "Formats",
+    "Column widths"
+   ],
+   "why": {
+    "en": "Paste Values puts only the result. Paste Formulas would carry the formula.",
+    "bn": "Paste Values শুধু ফল বসায়। Paste Formulas formula-টাই নিয়ে যেত।"
+   }
+  },
+  {
+   "k": "excel-172",
+   "c": "Text to Columns split",
+   "d": 2,
+   "q": {
+    "en": "Each cell of column A holds text like Amit,Das. Which Data tab command splits it into two columns at the comma?",
+    "bn": "Column A-র প্রতিটি cell-এ Amit,Das-এর মতো লেখা। comma থেকে দুই column-এ ভাগ করতে Data tab-এর কোন command দেবে?"
+   },
+   "o": [
+    "Text to Columns",
+    "Consolidate",
+    "Data Validation",
+    "Remove Duplicates"
+   ],
+   "why": {
+    "en": "Text to Columns breaks the text at a chosen mark such as a comma.",
+    "bn": "Text to Columns comma-র মতো চিহ্ন ধরে লেখা ভাগ করে।"
+   }
+  },
+  {
+   "k": "excel-173",
+   "c": "apostrophe keeps leading zeros",
+   "d": 2,
+   "q": {
+    "en": "You want to type the code 007 and keep both zeros, with default cell format. What do you type first?",
+    "bn": "সাধারণ format-এর cell-এ 007 code লিখে দুটি শূন্যই রাখতে চাও। প্রথমে কী type করবে?"
+   },
+   "o": [
+    "An apostrophe (')",
+    "An equals sign (=)",
+    "A plus sign (+)",
+    "A minus sign (-)"
+   ],
+   "obn": [
+    "একটি apostrophe (')",
+    "একটি সমান চিহ্ন (=)",
+    "একটি যোগ চিহ্ন (+)",
+    "একটি বিয়োগ চিহ্ন (-)"
+   ],
+   "why": {
+    "en": "An apostrophe makes Excel keep the entry as text, so the zeros stay.",
+    "bn": "Apostrophe দিলে Excel লেখাটিকে text ধরে, তাই শূন্য থেকে যায়।"
+   }
+  },
+  {
+   "k": "excel-174",
+   "c": "Sparklines in cell",
+   "d": 2,
+   "q": {
+    "en": "Which feature draws a tiny chart inside a single cell to show the trend of a row of numbers?",
+    "bn": "এক সারি সংখ্যার ওঠানামা দেখাতে একটি cell-এর ভিতরেই ছোট chart আঁকে কোন feature?"
+   },
+   "o": [
+    "Sparklines",
+    "Data Bars",
+    "Icon Sets",
+    "Slicer"
+   ],
+   "why": {
+    "en": "A sparkline is a small chart that sits in one cell. Data Bars draw one bar for the value of each cell.",
+    "bn": "Sparkline এক cell-এর ভিতরের ছোট chart। Data Bars প্রতিটি cell-এর নিজের মানের বার আঁকে।"
+   }
+  },
+  {
+   "k": "excel-175",
+   "c": "ABS plus SQRT",
+   "d": 2,
+   "q": {
+    "en": "What does =ABS(-15)+SQRT(16) return?",
+    "bn": "=ABS(-15)+SQRT(16) কী ফল দেবে?"
+   },
+   "o": [
+    "19",
+    "-11",
+    "31",
+    "1"
+   ],
+   "why": {
+    "en": "ABS(-15) is 15 and SQRT(16) is 4, so the total is 19.",
+    "bn": "ABS(-15) হল 15 আর SQRT(16) হল 4, মোট 19।"
+   }
+  },
+  {
+   "k": "excel-176",
+   "c": "MODE most frequent",
+   "d": 2,
+   "q": {
+    "en": "What does =MODE(2,4,4,6,7) return?",
+    "bn": "=MODE(2,4,4,6,7) কী ফল দেবে?"
+   },
+   "o": [
+    "4",
+    "4.6",
+    "6",
+    "7"
+   ],
+   "why": {
+    "en": "MODE gives the value that appears most often, here 4. 4.6 is the average.",
+    "bn": "MODE সবচেয়ে বেশি বার আসা সংখ্যা দেয়, এখানে 4। 4.6 হল গড়।"
+   }
+  },
+  {
+   "k": "excel-177",
+   "c": "MEDIAN of even count",
+   "d": 3,
+   "q": {
+    "en": "What does =MEDIAN(8,3,9,1) return?",
+    "bn": "=MEDIAN(8,3,9,1) কী ফল দেবে?"
+   },
+   "o": [
+    "5.5",
+    "6",
+    "5.25",
+    "3"
+   ],
+   "why": {
+    "en": "In order the numbers are 1, 3, 8, 9. The median is (3+8)/2 = 5.5. 5.25 is the average.",
+    "bn": "সাজালে 1, 3, 8, 9। মাঝের দুটির গড় (3+8)/2 = 5.5। 5.25 হল সবগুলোর গড়।"
+   }
+  },
+  {
+   "k": "excel-178",
+   "c": "PRODUCT skips blank",
+   "d": 3,
+   "q": {
+    "en": "A1 = 4, A2 is empty, A3 = 5. What does =PRODUCT(A1:A3) return?",
+    "bn": "A1 = 4, A2 ফাঁকা, A3 = 5। =PRODUCT(A1:A3) কী ফল দেবে?"
+   },
+   "o": [
+    "20",
+    "0",
+    "9",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "PRODUCT ignores the empty cell and multiplies 4 × 5 = 20. The blank is not treated as 0.",
+    "bn": "PRODUCT ফাঁকা cell বাদ দিয়ে 4 × 5 = 20 করে। ফাঁকাকে 0 ধরে না।"
+   }
+  },
+  {
+   "k": "excel-179",
+   "c": "SEARCH returns position",
+   "d": 3,
+   "q": {
+    "en": "What does =SEARCH(\"data\",\"My Data File\") return?",
+    "bn": "=SEARCH(\"data\",\"My Data File\") কী ফল দেবে?"
+   },
+   "o": [
+    "4",
+    "3",
+    "0",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "SEARCH ignores capital and small letters. D is the 4th character, counting the space.",
+    "bn": "SEARCH বড়-ছোট হাতের অক্ষর আলাদা ধরে না। space গুনে D হল 4 নম্বর অক্ষর।"
+   }
+  },
+  {
+   "k": "excel-180",
+   "c": "EXACT is case sensitive",
+   "d": 3,
+   "q": {
+    "en": "What does =EXACT(\"Abc\",\"abc\") return?",
+    "bn": "=EXACT(\"Abc\",\"abc\") কী ফল দেবে?"
+   },
+   "o": [
+    "FALSE",
+    "TRUE",
+    "Abc",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "EXACT treats capital and small letters as different, so the two are not the same.",
+    "bn": "EXACT বড় আর ছোট হাতের অক্ষর আলাদা ধরে, তাই দুটি এক নয়।"
+   }
+  },
+  {
+   "k": "excel-181",
+   "c": "TEXT date format",
+   "d": 3,
+   "q": {
+    "en": "What does =TEXT(DATE(2025,3,5),\"dd-mm-yyyy\") return?",
+    "bn": "=TEXT(DATE(2025,3,5),\"dd-mm-yyyy\") কী ফল দেবে?"
+   },
+   "o": [
+    "05-03-2025",
+    "03-05-2025",
+    "5-3-2025",
+    "2025-03-05"
+   ],
+   "why": {
+    "en": "dd is the two-digit day 05 and mm the two-digit month 03.",
+    "bn": "dd মানে দুই অঙ্কের দিন 05, আর mm মানে দুই অঙ্কের মাস 03।"
+   }
+  },
+  {
+   "k": "excel-182",
+   "c": "AVERAGEIF above limit",
+   "d": 3,
+   "q": {
+    "en": "A1:A5 hold 40, 60, 80, 50, 70. What does =AVERAGEIF(A1:A5,\">50\") return?",
+    "bn": "A1:A5-এ আছে 40, 60, 80, 50, 70। =AVERAGEIF(A1:A5,\">50\") কী ফল দেবে?"
+   },
+   "o": [
+    "70",
+    "65",
+    "60",
+    "210"
+   ],
+   "why": {
+    "en": "Only 60, 80 and 70 are greater than 50. Their average is 210/3 = 70. 50 itself is not counted.",
+    "bn": "50-এর বেশি শুধু 60, 80, 70; গড় 210/3 = 70। 50 নিজে গোনা হয় না।"
+   }
+  },
+  {
+   "k": "excel-183",
+   "c": "COUNTIF wildcard start letter",
+   "d": 3,
+   "q": {
+    "en": "A1:A5 hold Rahim, Rina, Tarun, Ria, Amar. What does =COUNTIF(A1:A5,\"R*\") return?",
+    "bn": "A1:A5-এ আছে Rahim, Rina, Tarun, Ria, Amar। =COUNTIF(A1:A5,\"R*\") কী ফল দেবে?"
+   },
+   "o": [
+    "3",
+    "4",
+    "5",
+    "0"
+   ],
+   "why": {
+    "en": "R* means text that begins with R: Rahim, Rina and Ria. Tarun has r inside but does not begin with it.",
+    "bn": "R* মানে R দিয়ে শুরু লেখা: Rahim, Rina, Ria। Tarun-এ r ভিতরে আছে, শুরুতে নয়।"
+   }
+  },
+  {
+   "k": "excel-184",
+   "c": "absolute reference copied sum down",
+   "d": 3,
+   "q": {
+    "en": "B1 contains =SUM($A$1:A1). It is copied to B3. What will B3 contain?",
+    "bn": "B1-এ আছে =SUM($A$1:A1)। এটি B3-তে copy করলে B3-তে কী থাকবে?"
+   },
+   "o": [
+    "=SUM($A$1:A3)",
+    "=SUM($A$3:A3)",
+    "=SUM($A$1:A1)",
+    "=SUM($A$3:A1)"
+   ],
+   "why": {
+    "en": "$A$1 stays fixed, while A1 moves two rows down to A3.",
+    "bn": "$A$1 স্থির থাকে, আর A1 দুই row নিচে নেমে A3 হয়।"
+   }
+  },
+  {
+   "k": "excel-185",
+   "c": "fixed rate copied down value",
+   "d": 3,
+   "q": {
+    "en": "A1 = 2, A2 = 3, A3 = 4 and E1 = 10. B1 contains =A1*$E$1 and is copied down to B3. What does B3 show?",
+    "bn": "A1 = 2, A2 = 3, A3 = 4, E1 = 10। B1-এ =A1*$E$1 লিখে B3 পর্যন্ত copy করা হল। B3-তে কী দেখাবে?"
+   },
+   "o": [
+    "40",
+    "20",
+    "0",
+    "30"
+   ],
+   "why": {
+    "en": "In B3 the formula is =A3*$E$1 = 4 × 10 = 40. Without the $ signs it would point to the empty cell E3.",
+    "bn": "B3-তে formula হয় =A3*$E$1 = 4 × 10 = 40। $ না থাকলে ফাঁকা E3 ধরত।"
+   }
+  },
+  {
+   "k": "excel-186",
+   "c": "row inserted above shifts references",
+   "d": 3,
+   "q": {
+    "en": "C5 contains =A1+A2. You insert a new row above row 1. What will the formula become?",
+    "bn": "C5-এ আছে =A1+A2। row 1-এর উপরে একটি নতুন row ঢোকালে formula কী হবে?"
+   },
+   "o": [
+    "=A2+A3",
+    "=A1+A2",
+    "=A1+A3",
+    "#REF!"
+   ],
+   "why": {
+    "en": "The data moves one row down, and Excel changes the references so they still point to it. The formula itself moves to C6.",
+    "bn": "data এক row নিচে যায়, Excel reference-ও বদলে দেয় যাতে একই data ধরে থাকে। formula নিজে C6-এ যায়।"
+   }
+  },
+  {
+   "k": "excel-187",
+   "c": "percent in formula",
+   "d": 3,
+   "q": {
+    "en": "What does =50%*200+10 return?",
+    "bn": "=50%*200+10 কী ফল দেবে?"
+   },
+   "o": [
+    "110",
+    "105",
+    "10010",
+    "210"
+   ],
+   "why": {
+    "en": "50% is 0.5. 0.5 × 200 = 100, then add 10 to get 110.",
+    "bn": "50% মানে 0.5। 0.5 × 200 = 100, তার সঙ্গে 10 যোগ করলে 110।"
+   }
+  },
+  {
+   "k": "excel-188",
+   "c": "custom sort levels",
+   "d": 3,
+   "q": {
+    "en": "You want to sort a list by department, and by name inside each department. What do you use in the Sort dialog box?",
+    "bn": "একটি list প্রথমে department অনুযায়ী, তার ভিতরে নাম অনুযায়ী সাজাতে চাও। Sort dialog box-এ কী ব্যবহার করবে?"
+   },
+   "o": [
+    "Add Level",
+    "Copy Level",
+    "Sort left to right",
+    "Case sensitive"
+   ],
+   "obn": [
+    "Add Level",
+    "Copy Level",
+    "বাঁ থেকে ডানে sort",
+    "Case sensitive"
+   ],
+   "why": {
+    "en": "Add Level adds a second sort key below the first.",
+    "bn": "Add Level প্রথম sort-এর নিচে দ্বিতীয় শর্ত যোগ করে।"
+   }
+  },
+  {
+   "k": "excel-189",
+   "c": "MROUND to multiple",
+   "d": 4,
+   "q": {
+    "en": "What does =MROUND(17,5) return?",
+    "bn": "=MROUND(17,5) কী ফল দেবে?"
+   },
+   "o": [
+    "15",
+    "20",
+    "17",
+    "3"
+   ],
+   "why": {
+    "en": "MROUND rounds to the nearest multiple of 5. 17 is nearer to 15 than to 20.",
+    "bn": "MROUND 5-এর সবচেয়ে কাছের গুণিতকে নেয়। 17, 20-এর চেয়ে 15-এর কাছে।"
+   }
+  },
+  {
+   "k": "excel-190",
+   "c": "CEILING rounds up to multiple",
+   "d": 4,
+   "q": {
+    "en": "What does =CEILING(21,5) return?",
+    "bn": "=CEILING(21,5) কী ফল দেবে?"
+   },
+   "o": [
+    "25",
+    "20",
+    "21",
+    "5"
+   ],
+   "why": {
+    "en": "CEILING goes up to the next multiple of 5, even though 20 is nearer.",
+    "bn": "20 কাছে হলেও CEILING উপরের দিকে 5-এর পরের গুণিতক 25-এ যায়।"
+   }
+  },
+  {
+   "k": "excel-191",
+   "c": "RANK ascending order",
+   "d": 4,
+   "q": {
+    "en": "A1:A6 hold 40, 95, 60, 80, 70, 85. What does =RANK(A4,A1:A6,1) return?",
+    "bn": "A1:A6-এ আছে 40, 95, 60, 80, 70, 85। =RANK(A4,A1:A6,1) কী ফল দেবে?"
+   },
+   "o": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "why": {
+    "en": "A4 is 80. With 1 the smallest number gets rank 1: 40, 60, 70, 80, so the rank is 4. Without the 1 it would be 3.",
+    "bn": "A4 হল 80। শেষে 1 থাকলে ছোট সংখ্যার rank 1: 40, 60, 70, 80, তাই rank 4। 1 না দিলে 3 হত।"
+   }
+  },
+  {
+   "k": "excel-192",
+   "c": "SUBSTITUTE nth occurrence",
+   "d": 4,
+   "q": {
+    "en": "What does =SUBSTITUTE(\"banana\",\"a\",\"o\",2) return?",
+    "bn": "=SUBSTITUTE(\"banana\",\"a\",\"o\",2) কী ফল দেবে?"
+   },
+   "o": [
+    "banona",
+    "bonona",
+    "bonana",
+    "banano"
+   ],
+   "why": {
+    "en": "The last number 2 means only the second a is changed.",
+    "bn": "শেষের 2 মানে শুধু দ্বিতীয় a বদলাবে।"
+   }
+  },
+  {
+   "k": "excel-193",
+   "c": "REPLACE by position",
+   "d": 4,
+   "q": {
+    "en": "What does =REPLACE(\"ABCDEF\",2,3,\"x\") return?",
+    "bn": "=REPLACE(\"ABCDEF\",2,3,\"x\") কী ফল দেবে?"
+   },
+   "o": [
+    "AxEF",
+    "AxxxEF",
+    "ABxEF",
+    "AxDEF"
+   ],
+   "why": {
+    "en": "Starting at the 2nd character, 3 characters (BCD) are removed and x is put there.",
+    "bn": "2 নম্বর অক্ষর থেকে 3টি অক্ষর (BCD) সরে সেখানে x বসে।"
+   }
+  },
+  {
+   "k": "excel-194",
+   "c": "date plus one crosses month",
+   "d": 4,
+   "q": {
+    "en": "What does =MONTH(DATE(2025,11,30)+1) return?",
+    "bn": "=MONTH(DATE(2025,11,30)+1) কী ফল দেবে?"
+   },
+   "o": [
+    "12",
+    "11",
+    "1",
+    "2"
+   ],
+   "why": {
+    "en": "One day after 30 November is 1 December, so the month is 12.",
+    "bn": "30 November-এর পরের দিন 1 December, তাই মাস 12।"
+   }
+  },
+  {
+   "k": "excel-195",
+   "c": "ISNUMBER of quoted number",
+   "d": 4,
+   "q": {
+    "en": "What does =ISNUMBER(\"25\") return?",
+    "bn": "=ISNUMBER(\"25\") কী ফল দেবে?"
+   },
+   "o": [
+    "FALSE",
+    "TRUE",
+    "25",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": "25 inside quotation marks is text, not a number.",
+    "bn": "quotation mark-এর ভিতরের 25 হল text, সংখ্যা নয়।"
+   }
+  },
+  {
+   "k": "excel-196",
+   "c": "circular reference warning",
+   "d": 4,
+   "q": {
+    "en": "You type =SUM(A1:A3) into cell A3 itself. What is the problem called?",
+    "bn": "A3 cell-এই =SUM(A1:A3) লিখলে। এই সমস্যাকে কী বলে?"
+   },
+   "o": [
+    "Circular reference",
+    "Relative reference",
+    "Mixed reference",
+    "External reference"
+   ],
+   "why": {
+    "en": "A formula that includes its own cell is a circular reference, and Excel warns about it.",
+    "bn": "যে formula নিজের cell-কেই ধরে তাকে circular reference বলে, Excel সতর্ক করে।"
+   }
+  },
+  {
+   "k": "excel-197",
+   "c": "Scenario Manager purpose",
+   "d": 4,
+   "q": {
+    "en": "You want to save several sets of input values, such as best case and worst case, and switch between them. Which What-If tool do you use?",
+    "bn": "best case, worst case-এর মতো কয়েক set input মান save করে বদলে বদলে দেখতে চাও। কোন What-If tool ব্যবহার করবে?"
+   },
+   "o": [
+    "Scenario Manager",
+    "Goal Seek",
+    "Data Table",
+    "Consolidate"
+   ],
+   "why": {
+    "en": "Scenario Manager stores named sets of inputs. Goal Seek finds one input for a wanted result.",
+    "bn": "Scenario Manager নাম দিয়ে input-এর set রাখে। Goal Seek চাওয়া ফলের জন্য একটি input খোঁজে।"
+   }
+  },
+  {
+   "k": "excel-198",
+   "c": "rounded display sum trap",
+   "d": 5,
+   "q": {
+    "en": "A1 = 2.4 and A2 = 2.4, both formatted to show no decimals. A3 = A1+A2 has the same format. What do A1, A2 and A3 show?",
+    "bn": "A1 = 2.4, A2 = 2.4, দুটিই দশমিক ছাড়া দেখানোর format-এ। A3 = A1+A2-ও একই format-এ। A1, A2, A3-তে কী দেখাবে?"
+   },
+   "o": [
+    "2, 2 and 5",
+    "2, 2 and 4",
+    "2, 2 and 4.8",
+    "3, 3 and 5"
+   ],
+   "obn": [
+    "2, 2 আর 5",
+    "2, 2 আর 4",
+    "2, 2 আর 4.8",
+    "3, 3 আর 5"
+   ],
+   "why": {
+    "en": "Formatting changes only what is shown. A3 adds 2.4 + 2.4 = 4.8, which shows as 5.",
+    "bn": "format শুধু দেখানো বদলায়। A3 আসলে 2.4 + 2.4 = 4.8 যোগ করে, যা 5 দেখায়।"
+   }
+  },
+  {
+   "k": "excel-199",
+   "c": "COUNTIF not equal counts blanks",
+   "d": 5,
+   "q": {
+    "en": "A1 = Yes, A2 = No, A3 = Yes, A4 is empty, A5 = Maybe. What does =COUNTIF(A1:A5,\"<>Yes\") return?",
+    "bn": "A1 = Yes, A2 = No, A3 = Yes, A4 ফাঁকা, A5 = Maybe। =COUNTIF(A1:A5,\"<>Yes\") কী ফল দেবে?"
+   },
+   "o": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "why": {
+    "en": "<>Yes counts every cell that is not Yes: No, the empty cell and Maybe.",
+    "bn": "<>Yes মানে Yes নয় এমন সব cell: No, ফাঁকা cell আর Maybe।"
+   }
+  },
+  {
+   "k": "excel-200",
+   "c": "comparison returns logical value",
+   "d": 1,
+   "q": {
+    "en": "What does =10>=10 show in a cell?",
+    "bn": "Cell-এ =10>=10 দিলে কী দেখাবে?"
+   },
+   "o": [
+    "TRUE",
+    "FALSE",
+    "10",
+    "#VALUE!"
+   ],
+   "why": {
+    "en": ">= means greater than or equal to. 10 is equal to 10, so the result is TRUE.",
+    "bn": ">= মানে বড় বা সমান। 10, 10-এর সমান, তাই TRUE।"
+   }
   }
  ]
 }

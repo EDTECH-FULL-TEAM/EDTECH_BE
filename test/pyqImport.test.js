@@ -57,7 +57,20 @@ test('WBSETCL 2023 papers: every question converts, is key-verified and has its 
       n += 1;
     }
   }
-  assert.equal(n, 178);
+  assert.equal(n, 180);
   // "Select the one that is different" is printed on several questions: `identity` keeps them apart.
   assert.equal(codes.size, n);
+});
+
+test('every host a paper may come from counts as official on the subject page too', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { OFFICIAL_HOSTS, isOfficialSource } = require('../src/services/questionProvenance');
+  const importer = fs.readFileSync(path.join(__dirname, '../src/services/importers/examStyleJson.js'), 'utf8');
+  for (const host of OFFICIAL_HOSTS) assert.ok(importer.includes(`'${host}'`), host);
+  // The page once had its own copy of the list without wbsetcl.in and showed 0 previous-year questions.
+  assert.match(fs.readFileSync(path.join(__dirname, '../src/services/catalog.service.js'), 'utf8'), /OFFICIAL_HOSTS\.map/);
+  for (const f of fs.readdirSync(path.join(__dirname, '../db/pyq')).filter((x) => /^wbse[td]cl/.test(x))) {
+    for (const q of require(`../db/pyq/${f}`)) assert.ok(isOfficialSource(q.pyq.paper_url), f);
+  }
 });

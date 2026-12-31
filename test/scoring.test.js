@@ -3,7 +3,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { scoreSession } = require('../src/services/scoring');
-const { allocateQuotas, selectWithBackfill } = require('../src/services/mockGenerator.pipeline');
+const { allocateQuotas, selectWithBackfill, selectBalanced } = require('../src/services/mockGenerator.pipeline');
 const { langSetsContaining, langSetKey } = require('../src/models/schemas/localized');
 
 const q = (n, topic, difficulty) => ({ qid: `q${n}`.padEnd(24, '0'), seq: n, topic, difficulty });
@@ -86,4 +86,22 @@ test('scoreSession: per-question timer and inflated client times', () => {
   assert.equal(res.score, 1);
   assert.equal(res.time_adjusted, true);
   assert.ok(res.total_time_sec <= 45.01);
+});
+
+test('selectBalanced shares a mock evenly between the chosen chapters', () => {
+  const pool = (topic, n) => Object.fromEntries([['EASY', 1], ['MEDIUM', 3], ['HARD', 5]].map(([b, d]) => [b, Array.from({ length: n }, (_, i) => ({ _id: `${topic}-${b}-${i}`, topic, difficulty: d }))]));
+  const count = (picked) => picked.reduce((m, q) => ({ ...m, [q.topic]: (m[q.topic] || 0) + 1 }), {});
+
+  const even = selectBalanced([pool('big', 50), pool('small', 10), pool('mid', 20)], allocateQuotas(25));
+  assert.equal(even.picked.length, 25);
+  assert.equal(new Set(even.picked.map((q) => q._id)).size, 25);
+  const shares = Object.values(count(even.picked));
+  assert.ok(Math.max(...shares) - Math.min(...shares) <= 1, JSON.stringify(shares));
+  assert.deepEqual(even.mix, allocateQuotas(25));
+
+  // A chapter with too few questions gives all it has; the others fill the paper.
+  const thin = selectBalanced([pool('big', 50), pool('tiny', 1)], allocateQuotas(25));
+  assert.deepEqual(count(thin.picked), { big: 22, tiny: 3 });
+  // Not enough in total: no more than exist, and no repeats.
+  assert.equal(selectBalanced([pool('a', 1), pool('b', 1)], allocateQuotas(10)).picked.length, 6);
 });

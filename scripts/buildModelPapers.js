@@ -58,8 +58,8 @@ function usable(subject, topic, q, def = clerkship) {
   return true;
 }
 
-/** Every topic a section can ask, over all papers. */
-const topicsOf = (section) => [...new Set([section.topics, ...(section.rotate ?? [])].flatMap(Object.keys))];
+/** Every topic a section can ask, over all papers and batches. */
+const topicsOf = (section, def) => [...new Set([section.topics, ...(section.rotate ?? []), ...(def.batches ?? []).map((b) => b.topics?.[section.subject] ?? {})].flatMap(Object.keys))];
 
 /** A section's topic counts in paper number `n` (1-based): `rotate` replaces its own topics in turn. */
 function topicsIn(section, n, batch = null) {
@@ -74,7 +74,7 @@ function eligibility(section, def = clerkship) {
   const f = {
     status: 'PUBLISHED',
     subject: section.subject,
-    topic: { $in: topicsOf(section) },
+    topic: { $in: topicsOf(section, def) },
     'stem.en': { $nin: [null, ''] },
     'stem.bn': { $nin: [null, ''] },
     media: { $in: [null, []] },
@@ -288,11 +288,17 @@ async function missingCodes(file) {
 }
 
 /** The papers' generated questions in full, for databases that number them differently (seedModelPaperQuestions.js). */
-async function writeBundle(def, papers) {
+async function writeBundle(def, papers, { keep = false } = {}) {
   if (!def.bundle) return;
   const { bundleFile, toBundle } = require('./seedModelPaperQuestions');
-  const docs = await Question.find({ code: { $in: papers.flatMap((p) => p.questions.map((q) => q.code)) } }).select('+correct_option_id +solution').lean();
-  fs.writeFileSync(bundleFile(def), `${JSON.stringify({ questions: toBundle(docs) }, null, 1)}\n`);
+  const codes = new Set(papers.flatMap((p) => p.questions.map((q) => q.code)));
+  // Questions already in the bundle stay as they are: here the same code can be another question.
+  const file = bundleFile(def);
+  const kept = keep && fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).questions.filter((q) => codes.has(q.code)) : [];
+  for (const q of kept) codes.delete(q.code);
+  const docs = await Question.find({ code: { $in: [...codes] } }).select('+correct_option_id +solution').lean();
+  const questions = [...kept, ...toBundle(docs)].sort((a, b) => (a.code < b.code ? -1 : 1));
+  fs.writeFileSync(file, `${JSON.stringify({ questions }, null, 1)}\n`);
 }
 
 function report(papers) {
@@ -321,6 +327,15 @@ async function main(argv = process.argv.slice(2)) {
       const file = JSON.parse(fs.readFileSync(OUT, 'utf8'));
       const have = new Set(file.papers.map((p) => p.code));
       const used = new Set([...usedElsewhere(def), ...file.papers.flatMap((p) => p.questions.map((q) => q.code))]);
+      // Paper questions that have another code in this database (scripts/seedModelPaperQuestions.js).
+      const { codes = {} } = (await mongoose.connection.db.collection('seed_state').findOne({ _id: 'model_papers' })) ?? {};
+      for (const code of Object.values(codes)) used.add(code);
+      // The same sentence with other wrong options is still the same question.
+      const { bundleFile } = require('./seedModelPaperQuestions');
+      if (def.bundle && fs.existsSync(bundleFile(def))) {
+        const stems = JSON.parse(fs.readFileSync(bundleFile(def), 'utf8')).questions.map((q) => q.stem.en);
+        for (const q of await Question.find({ 'stem.en': { $in: stems } }).select('code').lean()) used.add(q.code);
+      }
       for (const batch of def.batches.slice(def === clerkship ? 1 : 0)) {
         if (have.has(`${def.prefix}-${batch.first}`)) continue;
         const added = pickPapers(await loadPools(rankWith(batch.seed), def), batch, used, def);
@@ -330,7 +345,7 @@ async function main(argv = process.argv.slice(2)) {
       }
       fs.writeFileSync(OUT, `${JSON.stringify(file, null, 1)}
 `);
-      await writeBundle(def, file.papers);
+      await writeBundle(def, file.papers, { keep: true });
       return;
     }
     if (fs.existsSync(OUT) && JSON.parse(fs.readFileSync(OUT, 'utf8')).papers.length && !argv.includes('--rebuild')) {
@@ -350,4 +365,4 @@ async function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { topicsIn, loadPools, eligibility, usable, difficultySlots, pickPapers, layout, rounds, missingCodes, SEED };
+module.exports = { main, topicsIn, loadPools, eligibility, usable, difficultySlots, pickPapers, layout, rounds, missingCodes, SEED };
