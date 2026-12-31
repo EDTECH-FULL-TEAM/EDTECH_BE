@@ -23,6 +23,8 @@ const AVAILABILITY_TTL_MS = 10 * 60_000;
 // Clerkship papers 1–5 were built before levels existed; they are all exam level.
 const papers = EXAMS.flatMap(({ def, papers: list }) => list.map((p, i) => ({ ...p, def, number: i + 1, level: p.level ?? 'standard' })));
 const byCode = new Map(papers.map((p) => [p.code, p]));
+/** The name of a set of papers in the picker: the exam, or one stage of it (ASRB Mains). */
+const setOf = (def) => def.set ?? def.exam;
 
 /** Topic names of every subject in the paper, for the test page and the report. */
 function topicNames(def) {
@@ -65,7 +67,7 @@ function presentPaper(p, { missing = 0, attempts = [] } = {}) {
     title: def.title(p.number),
     level: p.level,
     levelName: def.levels[p.level].name,
-    exam: def.exam,
+    exam: setOf(def),
     questionCount: p.questions.length,
     minutes: def.minutes,
     marking: def.marking,
@@ -81,7 +83,7 @@ const presentSection = (s, count = s.count) => ({ subject: s.subject, name: s.na
 
 /** One exam's papers (the first exam by default), with the student's own attempts when signed in. */
 async function listPapers(userId = null, { exam } = {}) {
-  const def = (EXAMS.find((e) => e.def.exam === exam) ?? EXAMS[0]).def;
+  const def = (EXAMS.find((e) => setOf(e.def) === exam) ?? EXAMS[0]).def;
   const own = papers.filter((p) => p.def === def);
   const missing = await missingByPaper();
   const mine = userId
@@ -93,8 +95,8 @@ async function listPapers(userId = null, { exam } = {}) {
     .filter((s) => s.config.model_paper === code)
     .map((s) => ({ score: s.result?.score ?? 0, maxScore: s.result?.max_score ?? 0, submittedAt: s.submitted_at, sessionId: String(s._id) }));
   return {
-    exam: def.exam,
-    exams: EXAMS.map((e) => ({ code: e.def.exam, name: e.def.name, category: e.def.category, count: e.papers.length })),
+    exam: setOf(def),
+    exams: EXAMS.map((e) => ({ code: setOf(e.def), name: e.def.name, category: e.def.category, count: e.papers.length })),
     levels: Object.entries(def.levels).map(([code, l]) => ({ code, name: l.name })),
     pattern: { minutes: def.minutes, marking: def.marking, sections: def.sections.map((s) => presentSection(s)) },
     papers: own.map((p) => presentPaper(p, { missing: missing.get(p.code) ?? 0, attempts: attemptsOf(p.code) })),

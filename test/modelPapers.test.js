@@ -26,9 +26,11 @@ const wbsBundle = require('../db/model_papers/wbsetcl_oe.questions.json').questi
 const asrb = require('../db/model_papers/asrb_prelims');
 const asrbFrozen = require('../db/model_papers/asrb_prelims.papers.json');
 const asrbBundle = require('../db/model_papers/asrb_prelims.questions.json').questions;
+const mains = require('../db/model_papers/asrb_mains');
+const mainsFrozen = require('../db/model_papers/asrb_mains.papers.json');
 const sets = require('../scripts/seedQuestionSets');
 const { ensureModelPaperQuestions } = require('../scripts/seedModelPaperQuestions');
-const { difficultySlots, layout, topicsIn, usable } = require('../scripts/buildModelPapers');
+const { difficultySlots, layout, rounds, topicsIn, usable } = require('../scripts/buildModelPapers');
 
 /* ----------------------------------------------------------- the papers */
 
@@ -350,6 +352,69 @@ test('ASRB: five papers of 100, no repeats, nothing shared with another exam\'s 
   assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
 });
 
+/* --------------------------------------------- ASRB T-3 / T-4 Mains (IT) */
+
+test('ASRB Mains: the pattern is the official second stage, ten questions from each of the 10 units', () => {
+  const stage = exams.ASRB_T3_T4_IT.stages[1];
+  assert.equal(stage.tier, 'MAINS');
+  assert.equal(mains.minutes, stage.duration_min);
+  assert.equal(mains.sections.length, 1);
+  const [s] = mains.sections;
+  assert.equal(s.count, 100);
+  assert.equal(s.count * mains.marking.positive, 300);
+  assert.equal(mains.marking.negative, 1);
+  assert.equal(Object.keys(s.topics).length, 10);
+  assert.ok(Object.values(s.topics).every((n) => n === 10));
+  const units = catalog.find((c) => c.code === 'ASRB').subjects.find((x) => x.code === 'it').topics.map((t) => t.code).sort();
+  assert.deepEqual(Object.keys(s.topics).sort(), units, 'every IT chapter is in the papers');
+});
+
+test('rounds: one question of every topic in turn', () => {
+  const q = (topic, code) => ({ topic, code });
+  assert.deepEqual(rounds([q('a', 1), q('a', 2), q('b', 3), q('b', 4), q('c', 5), q('c', 6)]).map((x) => x.code), [1, 3, 5, 2, 4, 6]);
+});
+
+test('ASRB Mains: ten papers of 100 from our IT sets, no repeats, the units mixed, levels in order', () => {
+  assert.deepEqual(mainsFrozen.papers.map((p) => p.code), Array.from({ length: 10 }, (_, i) => `ASRBM-MP-${i + 1}`));
+  const all = new Set();
+  const avg = { easy: [], standard: [], hard: [] };
+  for (const p of mainsFrozen.papers) {
+    assert.equal(p.questions.length, 100, p.code);
+    for (let round = 0; round < 10; round++) assert.equal(new Set(p.questions.slice(round * 10, round * 10 + 10).map((q) => q.topic)).size, 10, `${p.code} round ${round + 1}`);
+    avg[p.level].push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 100);
+    for (const q of p.questions) {
+      assert.ok(!all.has(q.code), `${q.code} repeats`);
+      all.add(q.code);
+      const home = setQuestions.get(q.code);
+      assert.ok(home, `${q.code} has no home that reaches production`);
+      assert.deepEqual([home.set.subject, home.set.topic, home.q.d], [q.subject, q.topic, q.difficulty], q.code);
+    }
+  }
+  assert.deepEqual([avg.easy.length, avg.standard.length, avg.hard.length], [2, 6, 2]);
+  assert.ok(Math.max(...avg.easy) < Math.min(...avg.standard) && Math.max(...avg.standard) < Math.min(...avg.hard), JSON.stringify(avg));
+});
+
+test('ASRB Mains: a paper runs end to end at +3 / −1 for 120 minutes', async () => {
+  const paper = mainsFrozen.papers[0];
+  await Question.create(paper.questions.map((q) => sets.toQuestion(setQuestions.get(q.code).set, setQuestions.get(q.code).q)).map((q) => ({ ...q, status: 'PUBLISHED' })));
+  service._resetAvailability();
+  const user = 'asrb_mains';
+  const list = (await api('GET', '/model-papers?exam=ASRB_T3_T4_IT_MAINS', null, user)).body.data;
+  assert.equal(list.exam, 'ASRB_T3_T4_IT_MAINS');
+  assert.deepEqual([list.pattern.minutes, list.pattern.marking.positive, list.pattern.marking.negative], [120, 3, 1]);
+  assert.equal(list.papers[0].available, true);
+  const started = await api('POST', '/model-papers/ASRBM-MP-1/start', { language: 'bn' }, user);
+  assert.equal(started.status, 201, JSON.stringify(started.body));
+  const s = started.body.data;
+  assert.deepEqual([s.questions.length, s.config.timeLimitMinutes, s.config.category], [100, 120, 'ASRB']);
+  assert.deepEqual([s.config.markingScheme.positive, s.config.markingScheme.negative, s.config.markingScheme.basis], [3, 1, 'OFFICIAL']);
+  const key = await keyOf(s.sessionId);
+  // 10 right, 4 wrong: 30 - 4.
+  const responses = s.questions.slice(0, 14).map((q, i) => ({ questionId: q.questionId, selectedOptionId: i < 10 ? key[q.questionId].right : q.options.find((o) => o.optionId !== key[q.questionId].right).optionId, timeSpentSec: 30 }));
+  const sub = await api('POST', '/mock/submit-session', { sessionId: s.sessionId, responses }, user);
+  assert.equal(sub.body.data.score, 26, JSON.stringify(sub.body));
+});
+
 test('WBSETCL: bank questions are found by content when their code differs here, and a paper runs end to end', async () => {
   const paper = wbsFrozen.papers[0];
   const generated = paper.questions.map((q) => wbsBundle.find((b) => b.code === q.code)).filter(Boolean);
@@ -372,7 +437,7 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5], ['ASRB_T3_T4_IT', 5]]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 5], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
   assert.deepEqual(list.papers.map((p) => p.available), [true, false, false, false, false]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');

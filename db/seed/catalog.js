@@ -81,6 +81,12 @@ const T = {
   it_networks: L('Computer Networks', 'কম্পিউটার নেটওয়ার্ক'),
   it_dbms: L('Database Management Systems', 'ডেটাবেস ম্যানেজমেন্ট সিস্টেম (DBMS)'),
   it_programming: L('Data Structures & Programming', 'ডেটা স্ট্রাকচার ও প্রোগ্রামিং'),
+  it_software: L('Software Engineering', 'সফটওয়্যার ইঞ্জিনিয়ারিং'),
+  it_web: L('Web Development', 'ওয়েব ডেভেলপমেন্ট'),
+  it_mobile: L('Mobile App Development', 'মোবাইল অ্যাপ ডেভেলপমেন্ট'),
+  it_servers: L('Linux & Windows Server Administration', 'Linux ও Windows সার্ভার অ্যাডমিনিস্ট্রেশন'),
+  it_dba: L('Database Administration', 'ডেটাবেস অ্যাডমিনিস্ট্রেশন'),
+  it_ai: L('Artificial Intelligence', 'কৃত্রিম বুদ্ধিমত্তা (AI)'),
   // English
   // Foundations for a beginner (added 2026-11-05), first in the Learn order.
   parts_of_speech: L('Parts of Speech', 'পদ প্রকরণ (Parts of Speech)', 'शब्द भेद (Parts of Speech)'),
@@ -332,6 +338,12 @@ const ASRB_MAINS_LINES = {
   it_dbms: ['database management systems, SQL and PL/SQL', 'ডেটাবেস ম্যানেজমেন্ট সিস্টেম, SQL ও PL/SQL'],
   it_networks: ['computer networking, cryptography, authentication and firewalls', 'কম্পিউটার নেটওয়ার্কিং, ক্রিপ্টোগ্রাফি, authentication ও firewall'],
   it_os: ['operating system concepts', 'অপারেটিং সিস্টেমের ধারণা'],
+  it_software: ['software engineering: requirements, process models, metrics, testing, PERT and CPM', 'সফটওয়্যার ইঞ্জিনিয়ারিং: requirement, process model, metrics, testing, PERT ও CPM'],
+  it_web: ['website development (HTML, CSS, JavaScript, CMS, .NET, JSP, PHP)', 'ওয়েবসাইট তৈরি (HTML, CSS, JavaScript, CMS, .NET, JSP, PHP)'],
+  it_dba: ['database administration: SQL and NoSQL, tuning, security, backup', 'ডেটাবেস অ্যাডমিনিস্ট্রেশন: SQL ও NoSQL, tuning, security, backup'],
+  it_servers: ['Linux and Windows Server system administration', 'Linux ও Windows Server সিস্টেম অ্যাডমিনিস্ট্রেশন'],
+  it_mobile: ['mobile application development (Android, iOS, React Native, Flutter)', 'মোবাইল অ্যাপ তৈরি (Android, iOS, React Native, Flutter)'],
+  it_ai: ['artificial intelligence and machine learning', 'কৃত্রিম বুদ্ধিমত্তা ও machine learning'],
 };
 const asrbMains = () => topics(...Object.keys(ASRB_MAINS_LINES)).map((t) => {
   const [en, bn] = ASRB_MAINS_LINES[t.code];

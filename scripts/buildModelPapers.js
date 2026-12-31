@@ -192,7 +192,7 @@ function pickPapers(pools, batch = null, used = new Set(), def = clerkship) {
       }
       sections.push(chosen);
     }
-    papers[p] = { code: `${def.prefix}-${first + p}`, ...(level ? { level } : {}), questions: def.layout === 'sections' ? sections.flat() : layout(sections) };
+    papers[p] = { code: `${def.prefix}-${first + p}`, ...(level ? { level } : {}), questions: def.layout === 'sections' ? sections.flat() : def.layout === 'rounds' ? rounds(sections.flat()) : layout(sections) };
   }
   return papers;
 }
@@ -208,6 +208,16 @@ function pickPassage(pool, n, used, mix) {
   const picked = best.sort((a, b) => (a.code < b.code ? -1 : 1));
   picked.forEach((q) => used.add(q.code));
   return picked;
+}
+
+/** One question of every topic in turn: the first of each, then the second of each, ... */
+function rounds(questions) {
+  const nth = new Map();
+  const turn = questions.map((q) => {
+    nth.set(q.topic, (nth.get(q.topic) ?? 0) + 1);
+    return nth.get(q.topic);
+  });
+  return questions.map((q, i) => [q, turn[i], i]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(([q]) => q);
 }
 
 /** Q1–30 English, then GS and Arithmetic spread evenly through the rest (as in the 2023 paper). */
@@ -335,4 +345,4 @@ async function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { topicsIn, eligibility, usable, difficultySlots, pickPapers, layout, missingCodes, SEED };
+module.exports = { topicsIn, eligibility, usable, difficultySlots, pickPapers, layout, rounds, missingCodes, SEED };

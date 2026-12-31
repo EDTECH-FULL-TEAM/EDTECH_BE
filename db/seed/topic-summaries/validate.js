@@ -54,6 +54,8 @@ function checkTex(tex, where, errors, display) {
 /** Find $..$ / $$..$$ in Markdown and make sure KaTeX can render each. */
 function checkMarkdown(md, where, errors) {
   if (typeof md !== 'string') return;
+  // A $ inside code (PHP, shell) is not maths.
+  md = md.replace(/```[\s\S]*?```|`[^`\n]+`/g, '');
   for (const m of md.matchAll(/\$\$([\s\S]+?)\$\$/g)) checkTex(m[1], where, errors, true);
   const inline = md.replace(/\$\$[\s\S]+?\$\$/g, '');
   const dollars = (inline.match(/\$/g) || []).length;
