@@ -34,7 +34,16 @@ module.exports = {
   apartFrom: ['wbsetcl_oe', 'wbpsc_clerkship'],
   // Geometry is in this syllabus.
   geometry: true,
-  leaveOut: { stem: /\(Set \d+\)|NCERT|Archaeological Survey/, codes: ['GKQ-ART-119-2', 'GKQ-ART-103-2', 'QA-ENG-000562'] },
+  // Left out: other papers' numbering, source names, and practice sentences that are correct grammar but mean nothing.
+  leaveOut: {
+    stem: new RegExp([
+      '\\(Set \\d+\\)', '\\((article|preposition) question \\d+\\)', 'NCERT', 'Archaeological Survey',
+      'be examined next week', 'not been announced yet', 'considered a serious matter', 'been reported in the newspaper',
+      '(scenery|luggage|information) are extremely useful', 'I wish I was .* in this country',
+      '(girls?|boys?|books|butter|roads|principal|teachers|players|police|Economics|friends?|students?|Cattle|The (young|poor|rich|blind|old)|Rice and curry|jury|Mathematics|scissors|trousers|spectacles) ___ discussed in detail',
+    ].join('|')),
+    codes: ['GKQ-ART-119-2', 'GKQ-ART-103-2', 'QA-ENG-000562', 'QA-ENG-003326', 'QA-QNT-003794', 'QA-QNT-003993'],
+  },
   levels: {
     easy: { name: t('Easy', 'সহজ'), mix: { 1: 0.2, 2: 0.5, 3: 0.3 } },
     standard: { name: t('Exam level', 'পরীক্ষার মান'), mix: { 2: 0.35, 3: 0.5, 4: 0.15 } },
@@ -42,6 +51,8 @@ module.exports = {
   },
   batches: [
     { seed: 'asrb-prelims-model-2026-12', first: 1, levels: ['easy', 'easy', 'standard', 'standard', 'hard'] },
+    // Twenty more, same topics: 6 easy, 13 exam level and 6 hard in all. --add keeps the papers already built.
+    { seed: 'asrb-prelims-model-2026-12-b', first: 6, levels: [...Array(4).fill('easy'), ...Array(11).fill('standard'), ...Array(5).fill('hard')] },
   ],
   sections: [
     {

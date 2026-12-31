@@ -334,18 +334,18 @@ test('ASRB: the pattern is the official Prelims scheme', () => {
   }
 });
 
-test('ASRB: five papers of 100, no repeats, nothing shared with another exam\'s papers, no real exam question', () => {
-  assert.equal(asrbFrozen.papers.length, 5);
+test('ASRB: 25 papers of 100, no repeats, nothing shared with another exam\'s papers, no real exam question', () => {
+  assert.equal(asrbFrozen.papers.length, 25);
   const inBundle = new Set(asrbBundle.map((q) => q.code));
   const elsewhere = new Set([...frozen.papers, ...wbsFrozen.papers].flatMap((p) => p.questions.map((q) => q.code)));
   const all = new Set();
-  const avg = [];
+  const avg = { easy: [], standard: [], hard: [] };
   for (const p of asrbFrozen.papers) {
     assert.deepEqual(p.questions.map((q) => q.subject), asrb.sections.flatMap((s) => Array(s.count).fill(s.subject)), p.code);
     for (const s of asrb.sections) {
       for (const [topic, n] of Object.entries(s.topics)) assert.equal(p.questions.filter((q) => q.subject === s.subject && q.topic === topic).length, n, `${p.code} ${topic}`);
     }
-    avg.push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 100);
+    avg[p.level].push(p.questions.reduce((a, q) => a + q.difficulty, 0) / 100);
     for (const q of p.questions) {
       assert.ok(!all.has(q.code), `${q.code} repeats`);
       all.add(q.code);
@@ -359,7 +359,8 @@ test('ASRB: five papers of 100, no repeats, nothing shared with another exam\'s 
     assert.ok(q.exam_targets.some((t) => t.category === 'ASRB'), q.code);
     assert.ok(q.stem.en && q.options.some((o) => o.oid === q.correct_option_id), q.code);
   }
-  assert.ok(Math.max(avg[0], avg[1]) < Math.min(avg[2], avg[3]) && Math.max(avg[2], avg[3]) < avg[4], JSON.stringify(avg));
+  assert.deepEqual([avg.easy.length, avg.standard.length, avg.hard.length], [6, 13, 6]);
+  assert.ok(Math.max(...avg.easy) < Math.min(...avg.standard) && Math.max(...avg.standard) < Math.min(...avg.hard), JSON.stringify(avg));
 });
 
 /* --------------------------------------------- ASRB T-3 / T-4 Mains (IT) */
@@ -447,7 +448,7 @@ test('WBSETCL: bank questions are found by content when their code differs here,
   const user = 'office_executive';
   const list = (await api('GET', '/model-papers?exam=WBSETCL_OE', null, user)).body.data;
   assert.equal(list.exam, 'WBSETCL_OE');
-  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 25], ['ASRB_T3_T4_IT', 5], ['ASRB_T3_T4_IT_MAINS', 10]]);
+  assert.deepEqual(list.exams.map((e) => [e.code, e.count]), [['WBPSC_CLERKSHIP', 15], ['WBSETCL_OE', 25], ['ASRB_T3_T4_IT', 25], ['ASRB_T3_T4_IT_MAINS', 10]]);
   assert.deepEqual(list.papers.map((p) => p.available), [true, ...Array(24).fill(false)]);
   assert.equal(list.pattern.sections.find((s) => s.subject === 'computer').minimum, 8);
   assert.equal((await api('GET', '/model-papers')).body.data.exam, 'WBPSC_CLERKSHIP', 'the default stays Clerkship');

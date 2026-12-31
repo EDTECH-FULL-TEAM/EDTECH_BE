@@ -1,0 +1,1933 @@
+{
+ "subject": "gs",
+ "topic": "economy",
+ "plain": true,
+ "questions": [
+  {
+   "k": "gse-001",
+   "c": "stock versus flow",
+   "d": 2,
+   "q": {
+    "en": "Which of these is a stock, not a flow?",
+    "bn": "নিচের কোনটি স্টক (stock), প্রবাহ (flow) নয়?"
+   },
+   "o": [
+    "The machines in a factory on 31 March",
+    "The income of a family in a month",
+    "The output of rice in a year",
+    "The profit of a firm in a quarter"
+   ],
+   "obn": [
+    "31 মার্চ তারিখে একটি কারখানার যন্ত্রপাতি",
+    "একটি পরিবারের এক মাসের আয়",
+    "এক বছরে ধানের উৎপাদন",
+    "একটি সংস্থার তিন মাসের মুনাফা"
+   ],
+   "why": {
+    "en": "A stock is measured at a point of time. Income, output and profit are flows over a period.",
+    "bn": "স্টক মাপা হয় একটি নির্দিষ্ট সময়বিন্দুতে। আয়, উৎপাদন ও মুনাফা একটি সময়কাল জুড়ে প্রবাহ।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-002",
+   "c": "intermediate good case",
+   "d": 3,
+   "q": {
+    "en": "In which case is the good an intermediate good?",
+    "bn": "কোন ক্ষেত্রে দ্রব্যটি মধ্যবর্তী দ্রব্য (intermediate good)?"
+   },
+   "o": [
+    "A sweet shop buys sugar to make sweets",
+    "A family buys sugar for its own tea",
+    "A farmer buys a tractor for his farm",
+    "A student buys a bicycle for college"
+   ],
+   "obn": [
+    "মিষ্টির দোকান মিষ্টি বানাতে চিনি কেনে",
+    "একটি পরিবার নিজেদের চায়ের জন্য চিনি কেনে",
+    "একজন চাষি নিজের খেতের জন্য ট্রাক্টর কেনেন",
+    "একজন ছাত্র কলেজে যেতে সাইকেল কেনে"
+   ],
+   "why": {
+    "en": "Sugar is used up to make another good for sale. The tractor is a capital good, which is counted as a final good.",
+    "bn": "চিনি বিক্রির অন্য দ্রব্য বানাতে ফুরিয়ে যায়। ট্রাক্টর হল মূলধনী দ্রব্য, যাকে চূড়ান্ত দ্রব্য ধরা হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-003",
+   "c": "value added calculation",
+   "d": 3,
+   "q": {
+    "en": "A farmer grows wheat without bought inputs and sells it for Rs 100. A miller makes flour and sells it for Rs 150. A baker sells the bread for Rs 220. What is the total value added?",
+    "bn": "একজন চাষি কোনো কেনা উপকরণ ছাড়া গম ফলিয়ে 100 টাকায় বেচলেন। মিল মালিক আটা বানিয়ে 150 টাকায় বেচলেন। বেকারি রুটি বেচল 220 টাকায়। মোট সংযোজিত মূল্য (value added) কত?"
+   },
+   "o": [
+    "Rs 220",
+    "Rs 470",
+    "Rs 250",
+    "Rs 120"
+   ],
+   "obn": [
+    "220 টাকা",
+    "470 টাকা",
+    "250 টাকা",
+    "120 টাকা"
+   ],
+   "why": {
+    "en": "Value added is 100 + 50 + 70 = 220, equal to the value of the final good. Adding all sales (470) counts the same goods again.",
+    "bn": "সংযোজিত মূল্য 100 + 50 + 70 = 220, যা চূড়ান্ত দ্রব্যের দামের সমান। সব বিক্রি যোগ করলে (470) একই জিনিস বারবার গোনা হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-004",
+   "c": "change in inventories",
+   "d": 3,
+   "q": {
+    "en": "A firm has an opening stock of goods worth Rs 100. In the year it produces goods worth Rs 1000 and sells goods worth Rs 800. What is its change in inventories?",
+    "bn": "বছরের শুরুতে একটি সংস্থার মজুত দ্রব্য 100 টাকার। বছরে সে 1000 টাকার দ্রব্য উৎপাদন করে ও 800 টাকার বিক্রি করে। মজুতের পরিবর্তন (change in inventories) কত?"
+   },
+   "o": [
+    "Rs 200",
+    "Rs 300",
+    "Rs 100",
+    "Rs 800"
+   ],
+   "obn": [
+    "200 টাকা",
+    "300 টাকা",
+    "100 টাকা",
+    "800 টাকা"
+   ],
+   "why": {
+    "en": "Change in inventories = production minus sales = 200. Rs 300 is the closing stock, not the change.",
+    "bn": "মজুতের পরিবর্তন = উৎপাদন বিয়োগ বিক্রি = 200। 300 টাকা হল বছরের শেষের মজুত, পরিবর্তন নয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-005",
+   "c": "investment in national accounts",
+   "d": 2,
+   "q": {
+    "en": "In national income accounting, which of these is counted as investment?",
+    "bn": "জাতীয় আয়ের হিসাবে নিচের কোনটিকে বিনিয়োগ (investment) ধরা হয়?"
+   },
+   "o": [
+    "A firm buying a new machine",
+    "A person buying old shares",
+    "A family buying old gold from a neighbour",
+    "A person depositing cash in a bank"
+   ],
+   "obn": [
+    "কোনো সংস্থার নতুন যন্ত্র কেনা",
+    "কারও পুরোনো শেয়ার কেনা",
+    "প্রতিবেশীর কাছ থেকে পরিবারের পুরোনো সোনা কেনা",
+    "কারও ব্যাঙ্কে নগদ জমা রাখা"
+   ],
+   "why": {
+    "en": "Investment means adding to the stock of capital. Buying old shares or old goods only changes the owner.",
+    "bn": "বিনিয়োগ মানে মূলধনের ভাণ্ডারে নতুন কিছু যোগ হওয়া। পুরোনো শেয়ার বা পুরোনো জিনিস কেনায় শুধু মালিক বদলায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-006",
+   "c": "pollution externality and GDP",
+   "d": 3,
+   "q": {
+    "en": "A factory adds output but pollutes a river, and fishermen lose income. The harm that the factory does not pay for is called a:",
+    "bn": "একটি কারখানা উৎপাদন বাড়ায় কিন্তু নদী দূষিত করে, ফলে মৎস্যজীবীদের আয় কমে। কারখানা যে ক্ষতির দাম দেয় না, তাকে কী বলে?"
+   },
+   "o": [
+    "Negative externality",
+    "Transfer payment",
+    "Sunk cost",
+    "Positive externality"
+   ],
+   "obn": [
+    "ঋণাত্মক বাহ্যিকতা (negative externality)",
+    "হস্তান্তর পাওনা (transfer payment)",
+    "নিমজ্জিত ব্যয় (sunk cost)",
+    "ধনাত্মক বাহ্যিকতা (positive externality)"
+   ],
+   "why": {
+    "en": "An externality is a harm or benefit to others that is not paid for. So GDP can overstate welfare here.",
+    "bn": "যে ক্ষতি বা লাভ অন্যের হয় অথচ দাম দেওয়া-নেওয়া হয় না, তাই বাহ্যিকতা। তাই এখানে GDP কল্যাণকে বাড়িয়ে দেখাতে পারে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-007",
+   "c": "non-market activity in GDP",
+   "d": 2,
+   "q": {
+    "en": "Cooking and child care done by family members at home are left out of GDP. What is the effect?",
+    "bn": "বাড়ির লোক ঘরে যে রান্না ও শিশুর যত্ন করেন তা GDP-তে ধরা হয় না। এর ফল কী?"
+   },
+   "o": [
+    "GDP understates the real productive activity",
+    "GDP overstates the real productive activity",
+    "GDP deflator becomes equal to one",
+    "Net factor income from abroad falls"
+   ],
+   "obn": [
+    "GDP প্রকৃত উৎপাদনমূলক কাজকে কম দেখায়",
+    "GDP প্রকৃত উৎপাদনমূলক কাজকে বেশি দেখায়",
+    "GDP ডিফ্লেটর 1-এর সমান হয়ে যায়",
+    "বিদেশ থেকে নিট উপাদান আয় কমে যায়"
+   ],
+   "why": {
+    "en": "Unpaid work has no market payment, so it is not recorded even though it is useful work.",
+    "bn": "বিনা পারিশ্রমিকের কাজে বাজারে টাকা লেনদেন হয় না, তাই কাজটি দরকারি হলেও হিসাবে ওঠে না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-008",
+   "c": "national income to personal income",
+   "d": 4,
+   "q": {
+    "en": "To get Personal Income from National Income, which of these is subtracted?",
+    "bn": "জাতীয় আয় (National Income) থেকে ব্যক্তিগত আয় (Personal Income) পেতে নিচের কোনটি বাদ দিতে হয়?"
+   },
+   "o": [
+    "Undistributed profits of firms",
+    "Old-age pensions from government",
+    "Scholarships given to students",
+    "Prizes paid by government to households"
+   ],
+   "obn": [
+    "সংস্থাগুলির অবণ্টিত মুনাফা",
+    "সরকারের দেওয়া বার্ধক্য ভাতা",
+    "ছাত্রদের দেওয়া বৃত্তি",
+    "সরকারের কাছ থেকে পরিবারের পাওয়া পুরস্কার"
+   ],
+   "why": {
+    "en": "Undistributed profit is earned but does not reach households. Pensions, scholarships and prizes are transfers that are added.",
+    "bn": "অবণ্টিত মুনাফা আয় হলেও পরিবারের হাতে পৌঁছায় না। পেনশন, বৃত্তি ও পুরস্কার হল হস্তান্তর পাওনা, যা যোগ হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-009",
+   "c": "GDP versus GNP case",
+   "d": 3,
+   "q": {
+    "en": "A foreign company earns a profit from its factory in India and sends it to its home country. How is this profit treated?",
+    "bn": "একটি বিদেশি কোম্পানি ভারতে তার কারখানা থেকে মুনাফা করে নিজের দেশে পাঠায়। এই মুনাফা কীভাবে ধরা হয়?"
+   },
+   "o": [
+    "Part of India's GDP but not of India's GNP",
+    "Part of India's GNP but not of India's GDP",
+    "Part of both GDP and GNP of India",
+    "Part of neither GDP nor GNP of India"
+   ],
+   "obn": [
+    "ভারতের GDP-র অংশ, কিন্তু GNP-র নয়",
+    "ভারতের GNP-র অংশ, কিন্তু GDP-র নয়",
+    "ভারতের GDP ও GNP দুটোরই অংশ",
+    "ভারতের GDP বা GNP কোনোটিরই অংশ নয়"
+   ],
+   "why": {
+    "en": "GDP counts production inside India. GNP counts income of India's residents, so this profit is taken out.",
+    "bn": "GDP ভারতের ভেতরের উৎপাদন গোনে। GNP ভারতের অধিবাসীদের আয় গোনে, তাই এই মুনাফা বাদ যায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-010",
+   "c": "CPI versus GDP deflator",
+   "d": 4,
+   "q": {
+    "en": "Consider the statements about CPI and the GDP deflator.\n1. CPI can include prices of imported goods, but the GDP deflator does not.\n2. CPI uses fixed weights, while weights in the GDP deflator change with production.\nWhich is correct?",
+    "bn": "CPI ও GDP ডিফ্লেটর নিয়ে বিবৃতি দুটি দেখো।\n1. CPI-তে আমদানি দ্রব্যের দাম থাকতে পারে, GDP ডিফ্লেটরে থাকে না।\n2. CPI-তে ওজন (weight) স্থির থাকে, GDP ডিফ্লেটরে উৎপাদনের সঙ্গে ওজন বদলায়।\nকোনটি ঠিক?"
+   },
+   "o": [
+    "Both 1 and 2",
+    "Only 1",
+    "Only 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "1 ও 2 দুটোই",
+    "শুধু 1",
+    "শুধু 2",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "CPI follows the basket a consumer buys, including imports. The deflator follows only goods produced inside the country.",
+    "bn": "CPI ভোক্তার কেনা ঝুড়ি দেখে, তাতে আমদানি দ্রব্যও থাকে। ডিফ্লেটর শুধু দেশের ভেতরে উৎপাদিত দ্রব্য দেখে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-011",
+   "c": "double coincidence of wants",
+   "d": 1,
+   "q": {
+    "en": "The main difficulty of barter is that two people must each want what the other offers. This is called:",
+    "bn": "বিনিময় প্রথার (barter) প্রধান অসুবিধা হল, দুজনের প্রত্যেকেরই অন্যের দেওয়া জিনিসটি চাই। একে কী বলে?"
+   },
+   "o": [
+    "Double coincidence of wants",
+    "Law of diminishing returns",
+    "Paradox of thrift",
+    "Division of labour"
+   ],
+   "obn": [
+    "অভাবের দ্বৈত সমাপতন (double coincidence of wants)",
+    "ক্রমহ্রাসমান প্রতিদান বিধি",
+    "সঞ্চয়ের আপাতবিরোধ",
+    "শ্রম বিভাজন"
+   ],
+   "why": {
+    "en": "Money removes this problem because everyone accepts it in exchange.",
+    "bn": "টাকা সবাই নিতে রাজি, তাই টাকা এই অসুবিধা দূর করে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess203.pdf"
+  },
+  {
+   "k": "gse-012",
+   "c": "components of M1",
+   "d": 2,
+   "q": {
+    "en": "In the RBI measures of money supply, M1 consists mainly of currency held by the public and:",
+    "bn": "RBI-এর অর্থ জোগানের মাপে M1-এ প্রধানত থাকে জনগণের হাতের নগদ এবং:"
+   },
+   "o": [
+    "Net demand deposits of commercial banks",
+    "Net time deposits of commercial banks",
+    "All deposits with post office savings banks",
+    "National Savings Certificates"
+   ],
+   "obn": [
+    "বাণিজ্যিক ব্যাঙ্কের নিট চাহিদা আমানত",
+    "বাণিজ্যিক ব্যাঙ্কের নিট মেয়াদি আমানত",
+    "ডাকঘর সঞ্চয় ব্যাঙ্কের সব আমানত",
+    "ন্যাশনাল সেভিংস সার্টিফিকেট"
+   ],
+   "why": {
+    "en": "Demand deposits can be withdrawn any time, so they work like cash. Time deposits enter only in M3 and M4.",
+    "bn": "চাহিদা আমানত যখন খুশি তোলা যায়, তাই নগদের মতো কাজ করে। মেয়াদি আমানত আসে M3 ও M4-এ।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-013",
+   "c": "liquidity order of money measures",
+   "d": 3,
+   "q": {
+    "en": "Which measure of money supply is the most liquid?",
+    "bn": "অর্থ জোগানের কোন মাপটি সবচেয়ে তরল (liquid)?"
+   },
+   "o": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "why": {
+    "en": "Liquidity falls from M1 to M4. M1 has only cash and deposits that can be used at once.",
+    "bn": "M1 থেকে M4-এ যেতে যেতে তরলতা কমে। M1-এ শুধু নগদ ও সঙ্গে সঙ্গে ব্যবহারযোগ্য আমানত থাকে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-014",
+   "c": "simple deposit multiplier",
+   "d": 3,
+   "q": {
+    "en": "If banks keep 20% of deposits as reserves and lend the rest, and all money returns to banks, what is the deposit multiplier?",
+    "bn": "ব্যাঙ্ক যদি আমানতের 20% রিজার্ভ রেখে বাকিটা ঋণ দেয় এবং সব টাকা ব্যাঙ্কে ফিরে আসে, আমানত গুণক (deposit multiplier) কত?"
+   },
+   "o": [
+    "5",
+    "4",
+    "20",
+    "1.25"
+   ],
+   "why": {
+    "en": "The multiplier is 1 divided by the reserve ratio: 1/0.2 = 5.",
+    "bn": "গুণক = 1 ভাগ রিজার্ভ অনুপাত: 1/0.2 = 5।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-015",
+   "c": "high powered money",
+   "d": 4,
+   "q": {
+    "en": "\"High powered money\" or the monetary base mainly consists of:",
+    "bn": "\"হাই পাওয়ার্ড মানি\" বা মুদ্রা ভিত্তি (monetary base) প্রধানত কী দিয়ে গঠিত?"
+   },
+   "o": [
+    "Currency with the public and reserves of banks",
+    "Currency with the public and time deposits",
+    "Demand deposits and time deposits of banks",
+    "Bank loans and government securities held by banks"
+   ],
+   "obn": [
+    "জনগণের হাতের নগদ ও ব্যাঙ্কের রিজার্ভ",
+    "জনগণের হাতের নগদ ও মেয়াদি আমানত",
+    "ব্যাঙ্কের চাহিদা আমানত ও মেয়াদি আমানত",
+    "ব্যাঙ্কের দেওয়া ঋণ ও ব্যাঙ্কের হাতের সরকারি ঋণপত্র"
+   ],
+   "why": {
+    "en": "It is the liability of the monetary authority, and deposits are built on top of it.",
+    "bn": "এটি মুদ্রা কর্তৃপক্ষের দায়, এর উপর ভিত্তি করেই আমানত তৈরি হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-016",
+   "c": "sterilisation",
+   "d": 4,
+   "q": {
+    "en": "Foreign money flows heavily into India and raises money supply. The RBI sells government securities to offset this. This is called:",
+    "bn": "ভারতে প্রচুর বিদেশি অর্থ আসায় অর্থের জোগান বাড়ছে। তা সামলাতে RBI সরকারি ঋণপত্র বেচল। একে কী বলে?"
+   },
+   "o": [
+    "Sterilisation",
+    "Devaluation",
+    "Monetisation",
+    "Disinvestment"
+   ],
+   "obn": [
+    "স্টেরিলাইজেশন (sterilisation)",
+    "অবমূল্যায়ন (devaluation)",
+    "মুদ্রায়ন (monetisation)",
+    "বিলগ্নিকরণ (disinvestment)"
+   ],
+   "why": {
+    "en": "By selling securities the RBI takes back money, so the outside shock does not change money supply.",
+    "bn": "ঋণপত্র বেচে RBI টাকা তুলে নেয়, তাই বাইরের ধাক্কায় অর্থের জোগান বদলায় না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-017",
+   "c": "repo versus outright open market operation",
+   "d": 3,
+   "q": {
+    "en": "The RBI buys a security with an agreement to sell it back on a fixed date. This transaction is a:",
+    "bn": "RBI একটি ঋণপত্র কিনল এই চুক্তিতে যে নির্দিষ্ট তারিখে তা আবার বেচে দেবে। এই লেনদেনটি হল:"
+   },
+   "o": [
+    "Repurchase agreement (repo)",
+    "Outright open market purchase",
+    "Change in the Cash Reserve Ratio",
+    "Change in the Statutory Liquidity Ratio"
+   ],
+   "obn": [
+    "পুনঃক্রয় চুক্তি (repo)",
+    "সরাসরি (outright) খোলা বাজারে ক্রয়",
+    "ক্যাশ রিজার্ভ রেশিওর পরিবর্তন",
+    "স্ট্যাটিউটরি লিকুইডিটি রেশিওর পরিবর্তন"
+   ],
+   "why": {
+    "en": "A repo puts money in only for a fixed period. An outright purchase has no promise to sell back.",
+    "bn": "repo-তে টাকা বাজারে আসে নির্দিষ্ট সময়ের জন্য। সরাসরি ক্রয়ে ফেরত বেচার কোনো প্রতিশ্রুতি থাকে না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-018",
+   "c": "currency deposit ratio in festivals",
+   "d": 4,
+   "q": {
+    "en": "During a festival season people hold more cash and keep less in bank deposits. Other things same, the money multiplier will:",
+    "bn": "উৎসবের মরসুমে লোকে বেশি নগদ হাতে রাখে, ব্যাঙ্কে কম জমা রাখে। বাকি সব এক থাকলে অর্থ গুণক (money multiplier):"
+   },
+   "o": [
+    "Fall",
+    "Rise",
+    "Stay the same",
+    "Become infinite"
+   ],
+   "obn": [
+    "কমবে",
+    "বাড়বে",
+    "একই থাকবে",
+    "অসীম হবে"
+   ],
+   "why": {
+    "en": "A higher currency-deposit ratio means less money stays with banks to be lent again and again.",
+    "bn": "নগদ-আমানত অনুপাত বাড়লে ব্যাঙ্কের কাছে বারবার ঋণ দেওয়ার মতো টাকা কম থাকে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-019",
+   "c": "effect of CRR rise",
+   "d": 3,
+   "q": {
+    "en": "The RBI raises the Cash Reserve Ratio.\n1. Banks have less money to lend.\n2. The money multiplier rises.\nWhich is correct?",
+    "bn": "RBI ক্যাশ রিজার্ভ রেশিও (CRR) বাড়াল।\n1. ব্যাঙ্কের ঋণ দেওয়ার টাকা কমে।\n2. অর্থ গুণক বাড়ে।\nকোনটি ঠিক?"
+   },
+   "o": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "শুধু 1",
+    "শুধু 2",
+    "1 ও 2 দুটোই",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "A higher CRR locks up more deposits with the RBI, so lending and the multiplier both fall.",
+    "bn": "CRR বাড়লে আমানতের বেশি অংশ RBI-তে আটকে থাকে, তাই ঋণ ও গুণক দুটোই কমে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-020",
+   "c": "bond price and interest rate",
+   "d": 3,
+   "q": {
+    "en": "When the market rate of interest rises, the price of an existing bond with a fixed coupon:",
+    "bn": "বাজারে সুদের হার বাড়লে স্থির কুপনের একটি পুরোনো বন্ডের দাম:"
+   },
+   "o": [
+    "Falls",
+    "Rises",
+    "Stays equal to its face value",
+    "Becomes double"
+   ],
+   "obn": [
+    "কমে",
+    "বাড়ে",
+    "অভিহিত মূল্যের সমানই থাকে",
+    "দ্বিগুণ হয়"
+   ],
+   "why": {
+    "en": "New bonds now pay more, so buyers will pay less for the old one. Bond prices and interest rates move in opposite directions.",
+    "bn": "নতুন বন্ডে এখন বেশি সুদ, তাই পুরোনোটার জন্য ক্রেতা কম দাম দেবে। বন্ডের দাম ও সুদের হার উল্টো দিকে চলে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-021",
+   "c": "liquidity trap",
+   "d": 4,
+   "q": {
+    "en": "In a liquidity trap, what happens when more money is put into the economy?",
+    "bn": "তরলতা ফাঁদে (liquidity trap) অর্থনীতিতে আরও টাকা ঢাললে কী হয়?"
+   },
+   "o": [
+    "People keep it as cash and the interest rate does not fall",
+    "The interest rate falls sharply and investment booms",
+    "People use all of it to buy bonds at once",
+    "The demand for money becomes zero"
+   ],
+   "obn": [
+    "লোকে তা নগদই রেখে দেয়, সুদের হার কমে না",
+    "সুদের হার হুড়মুড়িয়ে কমে ও বিনিয়োগ বাড়ে",
+    "লোকে সঙ্গে সঙ্গে পুরোটা দিয়ে বন্ড কেনে",
+    "টাকার চাহিদা শূন্য হয়ে যায়"
+   ],
+   "why": {
+    "en": "At a very low interest rate everyone expects it to rise, so the speculative demand for money has no limit.",
+    "bn": "সুদ খুব নিচে থাকলে সবাই ভাবে তা বাড়বে, তাই ফটকা উদ্দেশ্যে টাকার চাহিদার সীমা থাকে না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+  },
+  {
+   "k": "gse-022",
+   "c": "informal source of credit",
+   "d": 1,
+   "q": {
+    "en": "Which of these is an informal source of credit?",
+    "bn": "নিচের কোনটি ঋণের অপ্রাতিষ্ঠানিক (informal) উৎস?"
+   },
+   "o": [
+    "A village moneylender",
+    "A commercial bank",
+    "A cooperative society",
+    "A Regional Rural Bank"
+   ],
+   "obn": [
+    "গ্রামের মহাজন",
+    "বাণিজ্যিক ব্যাঙ্ক",
+    "সমবায় সমিতি",
+    "আঞ্চলিক গ্রামীণ ব্যাঙ্ক"
+   ],
+   "why": {
+    "en": "Informal lenders are not supervised by the RBI. Banks and cooperatives are formal sources.",
+    "bn": "অপ্রাতিষ্ঠানিক ঋণদাতার উপর RBI-এর নজরদারি নেই। ব্যাঙ্ক ও সমবায় হল প্রাতিষ্ঠানিক উৎস।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess203.pdf"
+  },
+  {
+   "k": "gse-023",
+   "c": "self help group and collateral",
+   "d": 2,
+   "q": {
+    "en": "Poor women in a village save together in a group, and the group gets a bank loan without collateral. This group is a:",
+    "bn": "গ্রামের গরিব মহিলারা দল করে একসঙ্গে টাকা জমান, আর দলটি কোনো বন্ধক ছাড়াই ব্যাঙ্ক ঋণ পায়। এই দলটি হল:"
+   },
+   "o": [
+    "Self-Help Group",
+    "Joint stock company",
+    "Chit fund company",
+    "Trade union"
+   ],
+   "obn": [
+    "স্বনির্ভর গোষ্ঠী (Self-Help Group)",
+    "যৌথ মূলধনী কোম্পানি",
+    "চিট ফান্ড কোম্পানি",
+    "শ্রমিক সংগঠন"
+   ],
+   "why": {
+    "en": "The members are jointly responsible for repayment, which takes the place of collateral.",
+    "bn": "ঋণ শোধের দায় সদস্যদের সবার, সেটাই বন্ধকের জায়গা নেয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess203.pdf"
+  },
+  {
+   "k": "gse-024",
+   "c": "meaning of collateral",
+   "d": 2,
+   "q": {
+    "en": "A farmer pledges his land papers with a bank while taking a loan. The land here serves as:",
+    "bn": "একজন চাষি ঋণ নেওয়ার সময় ব্যাঙ্কে জমির দলিল জমা রাখলেন। এখানে জমিটি হল:"
+   },
+   "o": [
+    "Collateral",
+    "Principal",
+    "Equity capital",
+    "Subsidy"
+   ],
+   "obn": [
+    "জামানত (collateral)",
+    "আসল (principal)",
+    "শেয়ার মূলধন",
+    "ভর্তুকি"
+   ],
+   "why": {
+    "en": "Collateral is an asset the lender can sell if the loan is not repaid. Principal is the amount borrowed.",
+    "bn": "জামানত হল এমন সম্পদ যা ঋণ শোধ না হলে ঋণদাতা বেচতে পারে। আসল হল ধার করা টাকা।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess203.pdf"
+  },
+  {
+   "k": "gse-025",
+   "c": "autonomous consumption",
+   "d": 3,
+   "q": {
+    "en": "The consumption function is C = 100 + 0.8Y. What does the number 100 show?",
+    "bn": "ভোগ অপেক্ষক C = 100 + 0.8Y। এখানে 100 কী বোঝায়?"
+   },
+   "o": [
+    "Consumption when income is zero",
+    "Saving when income is zero",
+    "Extra consumption from each extra rupee",
+    "Investment at every level of income"
+   ],
+   "obn": [
+    "আয় শূন্য হলে যে ভোগ হয়",
+    "আয় শূন্য হলে যে সঞ্চয় হয়",
+    "প্রতি বাড়তি টাকা আয়ে বাড়তি ভোগ",
+    "প্রতিটি আয়স্তরে বিনিয়োগ"
+   ],
+   "why": {
+    "en": "It is autonomous consumption, which does not depend on income. The extra consumption per rupee is 0.8.",
+    "bn": "এটি স্বয়ম্ভূত ভোগ (autonomous consumption), আয়ের উপর নির্ভর করে না। প্রতি টাকায় বাড়তি ভোগ হল 0.8।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+  },
+  {
+   "k": "gse-026",
+   "c": "average propensity to consume above one",
+   "d": 4,
+   "q": {
+    "en": "A household has an average propensity to consume (APC) greater than 1. This means that it:",
+    "bn": "একটি পরিবারের গড় ভোগ প্রবণতা (APC) 1-এর বেশি। এর মানে পরিবারটি:"
+   },
+   "o": [
+    "Spends more than its income",
+    "Saves more than it consumes",
+    "Has a marginal propensity to save of 1",
+    "Spends exactly what it earns"
+   ],
+   "obn": [
+    "আয়ের চেয়ে বেশি খরচ করে",
+    "ভোগের চেয়ে বেশি সঞ্চয় করে",
+    "প্রান্তিক সঞ্চয় প্রবণতা 1",
+    "ঠিক যতটা আয় ততটাই খরচ করে"
+   ],
+   "why": {
+    "en": "APC is consumption divided by income. Above 1, the gap is met by borrowing or using past savings.",
+    "bn": "APC = ভোগ ভাগ আয়। 1-এর বেশি হলে ফাঁকটা ধার বা পুরোনো সঞ্চয় দিয়ে মেটে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+  },
+  {
+   "k": "gse-027",
+   "c": "paradox of thrift",
+   "d": 4,
+   "q": {
+    "en": "If everyone in an economy tries to save a larger part of income, total saving may not rise and can even fall. This is called the:",
+    "bn": "অর্থনীতিতে সবাই যদি আয়ের বেশি অংশ জমাতে চায়, মোট সঞ্চয় না-ও বাড়তে পারে, এমনকি কমতে পারে। একে কী বলে?"
+   },
+   "o": [
+    "Paradox of thrift",
+    "Paradox of value",
+    "Liquidity trap",
+    "Money illusion"
+   ],
+   "obn": [
+    "সঞ্চয়ের আপাতবিরোধ (paradox of thrift)",
+    "মূল্যের আপাতবিরোধ (paradox of value)",
+    "তরলতা ফাঁদ (liquidity trap)",
+    "অর্থ বিভ্রম (money illusion)"
+   ],
+   "why": {
+    "en": "Less spending lowers demand and so lowers income, out of which saving is made.",
+    "bn": "খরচ কমলে চাহিদা ও আয় কমে, আর সঞ্চয় তো আয় থেকেই হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+  },
+  {
+   "k": "gse-028",
+   "c": "effective demand principle",
+   "d": 3,
+   "q": {
+    "en": "According to the principle of effective demand, with prices fixed and supply able to respond, the level of output is decided by:",
+    "bn": "কার্যকর চাহিদার নীতি (effective demand) অনুযায়ী দাম স্থির ও জোগান নমনীয় হলে উৎপাদনের স্তর ঠিক করে:"
+   },
+   "o": [
+    "Aggregate demand",
+    "Money wage rate alone",
+    "Stock of gold with the central bank",
+    "Population growth"
+   ],
+   "obn": [
+    "সামগ্রিক চাহিদা (aggregate demand)",
+    "শুধু আর্থিক মজুরি হার",
+    "কেন্দ্রীয় ব্যাঙ্কের সোনার ভাণ্ডার",
+    "জনসংখ্যা বৃদ্ধি"
+   ],
+   "why": {
+    "en": "Firms produce as much as is demanded at the given price level.",
+    "bn": "নির্দিষ্ট দামস্তরে যত চাহিদা, সংস্থাগুলি তত উৎপাদন করে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+  },
+  {
+   "k": "gse-029",
+   "c": "features of a public good",
+   "d": 2,
+   "q": {
+    "en": "A pure public good such as national defence is:",
+    "bn": "জাতীয় প্রতিরক্ষার মতো বিশুদ্ধ গণদ্রব্য (public good) হল:"
+   },
+   "o": [
+    "Non-rival and non-excludable",
+    "Rival and excludable",
+    "Rival but non-excludable",
+    "Excludable but non-rival"
+   ],
+   "obn": [
+    "অপ্রতিদ্বন্দ্বী ও অবর্জনীয় (non-rival, non-excludable)",
+    "প্রতিদ্বন্দ্বী ও বর্জনযোগ্য",
+    "প্রতিদ্বন্দ্বী কিন্তু অবর্জনীয়",
+    "বর্জনযোগ্য কিন্তু অপ্রতিদ্বন্দ্বী"
+   ],
+   "why": {
+    "en": "One person using it does not reduce its use for others, and no one can easily be kept out.",
+    "bn": "একজনের ব্যবহারে অন্যের ভাগ কমে না, আর কাউকে সহজে বাইরে রাখা যায় না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-030",
+   "c": "free rider problem",
+   "d": 2,
+   "q": {
+    "en": "People enjoy a public park but avoid paying for it, hoping that others will pay. This is the:",
+    "bn": "লোকে পার্ক উপভোগ করে কিন্তু অন্যেরা দেবে ভেবে টাকা দিতে চায় না। এটি হল:"
+   },
+   "o": [
+    "Free-rider problem",
+    "Problem of moral hazard",
+    "Problem of adverse selection",
+    "Problem of double counting"
+   ],
+   "obn": [
+    "বিনা-খরচে ভোগীর সমস্যা (free-rider problem)",
+    "নৈতিক ঝুঁকির সমস্যা (moral hazard)",
+    "প্রতিকূল নির্বাচনের সমস্যা (adverse selection)",
+    "দ্বৈত গণনার সমস্যা"
+   ],
+   "why": {
+    "en": "Since no one can be shut out, private firms cannot collect the price. So the government provides such goods.",
+    "bn": "কাউকে বাদ দেওয়া যায় না বলে বেসরকারি সংস্থা দাম আদায় করতে পারে না। তাই সরকার এমন দ্রব্য জোগায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-031",
+   "c": "budget distribution function",
+   "d": 3,
+   "q": {
+    "en": "A government taxes the rich at higher rates and gives money transfers to the poor. Which function of the budget is this?",
+    "bn": "সরকার ধনীদের বেশি হারে কর বসায় ও গরিবদের টাকা দেয়। এটি বাজেটের কোন কাজ?"
+   },
+   "o": [
+    "Redistribution function",
+    "Allocation function",
+    "Stabilisation function",
+    "Monetary function"
+   ],
+   "obn": [
+    "পুনর্বণ্টন সংক্রান্ত কাজ (redistribution)",
+    "সম্পদ বরাদ্দ সংক্রান্ত কাজ (allocation)",
+    "স্থিতিশীলতা সংক্রান্ত কাজ (stabilisation)",
+    "মুদ্রা সংক্রান্ত কাজ"
+   ],
+   "why": {
+    "en": "It changes the share of income among people. Allocation is about providing public goods; stabilisation is about demand and employment.",
+    "bn": "এতে মানুষের মধ্যে আয়ের ভাগ বদলায়। বরাদ্দ হল গণদ্রব্য জোগানো, আর স্থিতিশীলতা হল চাহিদা ও কর্মসংস্থান সামলানো।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-032",
+   "c": "automatic stabiliser",
+   "d": 4,
+   "q": {
+    "en": "Why is a proportional income tax called an automatic stabiliser?",
+    "bn": "আনুপাতিক আয়করকে (proportional income tax) স্বয়ংক্রিয় স্থিতিকারক (automatic stabiliser) বলা হয় কেন?"
+   },
+   "o": [
+    "It makes spending less sensitive to changes in GDP without a new decision",
+    "It keeps the government budget balanced in every year",
+    "It fixes the price level by law",
+    "It makes the tax paid the same in boom and slump"
+   ],
+   "obn": [
+    "নতুন সিদ্ধান্ত ছাড়াই GDP-র ওঠানামায় খরচ কম দোলে",
+    "প্রতি বছর সরকারি বাজেটকে সুষম রাখে",
+    "আইন করে দামস্তর বেঁধে দেয়",
+    "তেজি ও মন্দা দুই সময়েই করের অঙ্ক সমান রাখে"
+   ],
+   "why": {
+    "en": "When GDP rises tax takes a part of the rise, and when GDP falls tax also falls, so disposable income changes less.",
+    "bn": "GDP বাড়লে বাড়তি আয়ের একাংশ করে যায়, কমলে করও কমে, তাই হাতে থাকা আয় কম বদলায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-033",
+   "c": "balanced budget multiplier",
+   "d": 5,
+   "q": {
+    "en": "In the simple Keynesian model with lump-sum taxes, government spending and taxes both rise by Rs 100. By how much does equilibrium output rise?",
+    "bn": "থোক কর (lump-sum tax) সহ সরল কেইনসীয় মডেলে সরকারি ব্যয় ও কর দুটোই 100 টাকা বাড়ল। ভারসাম্য উৎপাদন কত বাড়বে?"
+   },
+   "o": [
+    "Rs 100",
+    "Rs 0",
+    "Rs 200",
+    "Rs 500"
+   ],
+   "obn": [
+    "100 টাকা",
+    "0 টাকা",
+    "200 টাকা",
+    "500 টাকা"
+   ],
+   "why": {
+    "en": "The balanced budget multiplier is 1. The tax cuts consumption by less than the spending adds to demand.",
+    "bn": "সুষম বাজেট গুণক 1। করে ভোগ যতটা কমে, সরকারি ব্যয়ে চাহিদা তার চেয়ে বেশি বাড়ে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-034",
+   "c": "interest receipts classification",
+   "d": 3,
+   "q": {
+    "en": "Which of these is a revenue receipt of the Union government?",
+    "bn": "নিচের কোনটি কেন্দ্রীয় সরকারের রাজস্ব প্রাপ্তি (revenue receipt)?"
+   },
+   "o": [
+    "Interest received on loans given to states",
+    "Money raised by market borrowing",
+    "Money from selling shares in a public company",
+    "Money from the public provident fund"
+   ],
+   "obn": [
+    "রাজ্যকে দেওয়া ঋণের উপর পাওয়া সুদ",
+    "বাজার থেকে ধার করা টাকা",
+    "রাষ্ট্রায়ত্ত কোম্পানির শেয়ার বেচার টাকা",
+    "পাবলিক প্রভিডেন্ট ফান্ডের টাকা"
+   ],
+   "why": {
+    "en": "Revenue receipts neither create a liability nor reduce an asset. The other three do one of these.",
+    "bn": "রাজস্ব প্রাপ্তিতে দায় তৈরি হয় না, সম্পদও কমে না। বাকি তিনটিতে এর কোনো একটি ঘটে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-035",
+   "c": "specific tax",
+   "d": 2,
+   "q": {
+    "en": "A tax is charged as a fixed amount on every litre of a good, whatever its price. It is a:",
+    "bn": "দাম যাই হোক, কোনো দ্রব্যের প্রতি লিটারে নির্দিষ্ট অঙ্কের কর নেওয়া হয়। এটি হল:"
+   },
+   "o": [
+    "Specific tax",
+    "Ad valorem tax",
+    "Progressive income tax",
+    "Value added tax"
+   ],
+   "obn": [
+    "নির্দিষ্ট কর (specific tax)",
+    "মূল্যানুসারী কর (ad valorem tax)",
+    "প্রগতিশীল আয়কর",
+    "মূল্যযুক্ত কর (value added tax)"
+   ],
+   "why": {
+    "en": "A specific tax is per unit of quantity. An ad valorem tax is a percentage of the value.",
+    "bn": "নির্দিষ্ট কর বসে পরিমাণের একক ধরে। মূল্যানুসারী কর বসে দামের শতাংশ হিসেবে।"
+   },
+   "src": "https://www.law.cornell.edu/wex/specific_tax"
+  },
+  {
+   "k": "gse-036",
+   "c": "function of the Finance Commission",
+   "d": 2,
+   "q": {
+    "en": "Which of these is a task of the Finance Commission?",
+    "bn": "নিচের কোনটি অর্থ কমিশনের (Finance Commission) কাজ?"
+   },
+   "o": [
+    "To recommend how net tax proceeds are shared between the Union and the States",
+    "To audit the accounts of the Union and the States",
+    "To fix the repo rate for commercial banks",
+    "To prepare the Union Budget every year"
+   ],
+   "obn": [
+    "কেন্দ্র ও রাজ্যের মধ্যে করের নিট আয় কীভাবে ভাগ হবে তা সুপারিশ করা",
+    "কেন্দ্র ও রাজ্যের হিসাব নিরীক্ষা করা",
+    "বাণিজ্যিক ব্যাঙ্কের জন্য repo হার ঠিক করা",
+    "প্রতি বছর কেন্দ্রীয় বাজেট তৈরি করা"
+   ],
+   "why": {
+    "en": "Article 280 gives it this task. Audit is done by the CAG.",
+    "bn": "280 অনুচ্ছেদ একে এই দায়িত্ব দেয়। নিরীক্ষা করেন CAG।"
+   },
+   "src": "https://www.constitutionofindia.net/articles/article-280-finance-commission/"
+  },
+  {
+   "k": "gse-037",
+   "c": "remittances in balance of payments",
+   "d": 2,
+   "q": {
+    "en": "Money sent home by Indians working abroad is recorded in the Balance of Payments as:",
+    "bn": "বিদেশে কর্মরত ভারতীয়দের দেশে পাঠানো টাকা লেনদেন ভারসাম্যে (Balance of Payments) কীভাবে ধরা হয়?"
+   },
+   "o": [
+    "A transfer in the current account",
+    "A borrowing in the capital account",
+    "An export in the trade of goods",
+    "A foreign direct investment"
+   ],
+   "obn": [
+    "চলতি খাতে (current account) হস্তান্তর পাওনা",
+    "মূলধনী খাতে (capital account) ঋণ",
+    "দ্রব্য বাণিজ্যে রপ্তানি",
+    "প্রত্যক্ষ বিদেশি বিনিয়োগ"
+   ],
+   "why": {
+    "en": "Remittances are received without giving goods or services in return and create no debt.",
+    "bn": "রেমিট্যান্স পেতে বদলে কোনো দ্রব্য বা সেবা দিতে হয় না, কোনো দেনাও তৈরি হয় না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+  },
+  {
+   "k": "gse-038",
+   "c": "capital account item",
+   "d": 2,
+   "q": {
+    "en": "Which of these is recorded in the capital account of the Balance of Payments?",
+    "bn": "নিচের কোনটি লেনদেন ভারসাম্যের মূলধনী খাতে ধরা হয়?"
+   },
+   "o": [
+    "A foreign firm buying shares of an Indian company",
+    "India exporting tea to another country",
+    "A foreign tourist paying a hotel bill in India",
+    "A gift sent by a relative living abroad"
+   ],
+   "obn": [
+    "বিদেশি সংস্থার ভারতীয় কোম্পানির শেয়ার কেনা",
+    "ভারতের অন্য দেশে চা রপ্তানি",
+    "বিদেশি পর্যটকের ভারতে হোটেলের বিল মেটানো",
+    "বিদেশে থাকা আত্মীয়ের পাঠানো উপহার"
+   ],
+   "why": {
+    "en": "The capital account records dealings in assets. Goods, tourism services and gifts belong to the current account.",
+    "bn": "মূলধনী খাতে সম্পদের লেনদেন ধরা হয়। দ্রব্য, পর্যটন সেবা ও উপহার চলতি খাতের।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+  },
+  {
+   "k": "gse-039",
+   "c": "direct versus portfolio investment",
+   "d": 2,
+   "q": {
+    "en": "A foreign company sets up its own car plant in India. This is an example of:",
+    "bn": "একটি বিদেশি কোম্পানি ভারতে নিজের গাড়ি কারখানা খুলল। এটি কীসের উদাহরণ?"
+   },
+   "o": [
+    "Foreign Direct Investment",
+    "Foreign Institutional Investment",
+    "External commercial borrowing",
+    "Official foreign aid"
+   ],
+   "obn": [
+    "প্রত্যক্ষ বিদেশি বিনিয়োগ (FDI)",
+    "বিদেশি প্রাতিষ্ঠানিক বিনিয়োগ (FII)",
+    "বৈদেশিক বাণিজ্যিক ঋণ",
+    "সরকারি বিদেশি সাহায্য"
+   ],
+   "why": {
+    "en": "FDI creates or controls a business. FII is buying of shares and bonds in financial markets.",
+    "bn": "FDI-তে ব্যবসা তৈরি বা নিয়ন্ত্রণ করা হয়। FII হল আর্থিক বাজারে শেয়ার ও বন্ড কেনা।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+  },
+  {
+   "k": "gse-040",
+   "c": "effect of rupee depreciation",
+   "d": 2,
+   "q": {
+    "en": "Other things same, a depreciation of the rupee against the dollar will usually make:",
+    "bn": "বাকি সব এক থাকলে ডলারের তুলনায় টাকার দাম কমলে (depreciation) সাধারণত কী হয়?"
+   },
+   "o": [
+    "Indian exports cheaper for foreigners and imports costlier for Indians",
+    "Indian exports costlier for foreigners and imports cheaper for Indians",
+    "Both exports and imports cheaper",
+    "Both exports and imports costlier for foreigners"
+   ],
+   "obn": [
+    "বিদেশির কাছে ভারতের রপ্তানি সস্তা, ভারতীয়ের কাছে আমদানি দামি",
+    "বিদেশির কাছে ভারতের রপ্তানি দামি, ভারতীয়ের কাছে আমদানি সস্তা",
+    "রপ্তানি ও আমদানি দুটোই সস্তা",
+    "বিদেশির কাছে রপ্তানি ও আমদানি দুটোই দামি"
+   ],
+   "why": {
+    "en": "A dollar now buys more rupees, so Indian goods look cheaper, while each imported dollar item needs more rupees.",
+    "bn": "এখন এক ডলারে বেশি টাকা মেলে, তাই ভারতীয় পণ্য সস্তা লাগে; আর ডলারে কেনা পণ্যে বেশি টাকা লাগে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+  },
+  {
+   "k": "gse-041",
+   "c": "managed floating exchange rate",
+   "d": 3,
+   "q": {
+    "en": "A system in which the exchange rate is mostly set by the market but the central bank buys or sells foreign currency to limit swings is called:",
+    "bn": "যে ব্যবস্থায় বিনিময় হার মূলত বাজার ঠিক করে, কিন্তু ওঠানামা সামলাতে কেন্দ্রীয় ব্যাঙ্ক বিদেশি মুদ্রা কেনাবেচা করে, তাকে কী বলে?"
+   },
+   "o": [
+    "Managed floating",
+    "Fixed exchange rate",
+    "Freely flexible exchange rate",
+    "Gold standard"
+   ],
+   "obn": [
+    "নিয়ন্ত্রিত ভাসমান হার (managed floating)",
+    "স্থির বিনিময় হার",
+    "সম্পূর্ণ নমনীয় বিনিময় হার",
+    "স্বর্ণমান (gold standard)"
+   ],
+   "why": {
+    "en": "It mixes a floating rate with intervention. Under a free float the central bank does not step in.",
+    "bn": "এতে ভাসমান হারের সঙ্গে হস্তক্ষেপ মেশানো। সম্পূর্ণ ভাসমান ব্যবস্থায় কেন্দ্রীয় ব্যাঙ্ক নামে না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+  },
+  {
+   "k": "gse-042",
+   "c": "real exchange rate",
+   "d": 4,
+   "q": {
+    "en": "Which rate compares the prices of foreign goods with domestic goods, after converting them into the same currency?",
+    "bn": "কোন হারটি বিদেশি ও দেশি দ্রব্যের দামকে একই মুদ্রায় এনে তুলনা করে?"
+   },
+   "o": [
+    "Real exchange rate",
+    "Nominal exchange rate",
+    "Bank rate",
+    "Forward premium rate"
+   ],
+   "obn": [
+    "প্রকৃত বিনিময় হার (real exchange rate)",
+    "আর্থিক বিনিময় হার (nominal exchange rate)",
+    "ব্যাঙ্ক রেট",
+    "ফরোয়ার্ড প্রিমিয়াম হার"
+   ],
+   "why": {
+    "en": "The nominal rate only gives the price of one currency in another. The real rate also uses the price levels of both countries.",
+    "bn": "আর্থিক হার শুধু এক মুদ্রার দাম অন্য মুদ্রায় বলে। প্রকৃত হার দুই দেশের দামস্তরও ধরে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+  },
+  {
+   "k": "gse-043",
+   "c": "tariff versus quota",
+   "d": 1,
+   "q": {
+    "en": "A limit on the quantity of a good that may be imported is called a:",
+    "bn": "কোনো দ্রব্য কতটা আমদানি করা যাবে তার পরিমাণগত সীমাকে কী বলে?"
+   },
+   "o": [
+    "Quota",
+    "Tariff",
+    "Subsidy",
+    "Cess"
+   ],
+   "obn": [
+    "কোটা (quota)",
+    "শুল্ক (tariff)",
+    "ভর্তুকি (subsidy)",
+    "সেস (cess)"
+   ],
+   "why": {
+    "en": "A quota fixes the quantity. A tariff is a tax on imports that raises their price.",
+    "bn": "কোটা পরিমাণ বেঁধে দেয়। শুল্ক হল আমদানির উপর কর, যা দাম বাড়ায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-044",
+   "c": "import substitution strategy",
+   "d": 3,
+   "q": {
+    "en": "India's early policy of producing at home the goods that were being imported, with protection from foreign competition, is called:",
+    "bn": "আমদানি হওয়া পণ্য বিদেশি প্রতিযোগিতা থেকে সুরক্ষা দিয়ে দেশেই তৈরি করার ভারতের প্রথম দিকের নীতিকে কী বলে?"
+   },
+   "o": [
+    "Import substitution",
+    "Export promotion",
+    "Trade liberalisation",
+    "Disinvestment"
+   ],
+   "obn": [
+    "আমদানি প্রতিস্থাপন (import substitution)",
+    "রপ্তানি প্রসার",
+    "বাণিজ্য উদারীকরণ",
+    "বিলগ্নিকরণ"
+   ],
+   "why": {
+    "en": "It was an inward looking strategy that used tariffs and quotas.",
+    "bn": "এটি ছিল অন্তর্মুখী কৌশল, যাতে শুল্ক ও কোটা ব্যবহার করা হত।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-045",
+   "c": "Karve Committee",
+   "d": 4,
+   "q": {
+    "en": "The Karve Committee of 1955 noted that which of these could be used to promote rural development?",
+    "bn": "1955 সালের কার্ভে কমিটি গ্রামীণ উন্নয়নের জন্য কোনটি ব্যবহারের সম্ভাবনার কথা বলে?"
+   },
+   "o": [
+    "Small-scale industries",
+    "Large steel plants",
+    "Foreign direct investment",
+    "Export processing zones"
+   ],
+   "obn": [
+    "ক্ষুদ্র শিল্প",
+    "বড় ইস্পাত কারখানা",
+    "প্রত্যক্ষ বিদেশি বিনিয়োগ",
+    "রপ্তানি প্রক্রিয়াকরণ অঞ্চল"
+   ],
+   "why": {
+    "en": "It was the Village and Small-Scale Industries Committee. Small units use more labour and can create jobs in villages.",
+    "bn": "এটি ছিল গ্রাম ও ক্ষুদ্র শিল্প কমিটি। ছোট ইউনিটে শ্রম বেশি লাগে, গ্রামে কাজ তৈরি হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-046",
+   "c": "purpose of land ceiling",
+   "d": 2,
+   "q": {
+    "en": "What was the main purpose of the land ceiling laws?",
+    "bn": "জমির ঊর্ধ্বসীমা (land ceiling) আইনের প্রধান উদ্দেশ্য কী ছিল?"
+   },
+   "o": [
+    "To reduce concentration of land in a few hands",
+    "To increase the export of food grains",
+    "To fix the minimum price of crops",
+    "To stop the use of farm machines"
+   ],
+   "obn": [
+    "অল্প লোকের হাতে জমির কেন্দ্রীভবন কমানো",
+    "খাদ্যশস্যের রপ্তানি বাড়ানো",
+    "ফসলের ন্যূনতম দাম বেঁধে দেওয়া",
+    "চাষের যন্ত্রের ব্যবহার বন্ধ করা"
+   ],
+   "why": {
+    "en": "A ceiling fixes the largest area one person may own, so that extra land can be given to others.",
+    "bn": "ঊর্ধ্বসীমা ঠিক করে একজন সর্বাধিক কত জমি রাখতে পারেন, যাতে বাড়তি জমি অন্যদের দেওয়া যায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-047",
+   "c": "marketed surplus",
+   "d": 3,
+   "q": {
+    "en": "The part of farm output that a farmer sells in the market is called:",
+    "bn": "চাষি উৎপাদনের যে অংশ বাজারে বিক্রি করেন তাকে কী বলে?"
+   },
+   "o": [
+    "Marketed surplus",
+    "Buffer stock",
+    "Disguised output",
+    "Value added"
+   ],
+   "obn": [
+    "বিপণনযোগ্য উদ্বৃত্ত (marketed surplus)",
+    "বাফার স্টক",
+    "প্রচ্ছন্ন উৎপাদন",
+    "সংযোজিত মূল্য"
+   ],
+   "why": {
+    "en": "Higher output helps the economy when a good part of it reaches the market. Buffer stock is grain held by the government.",
+    "bn": "উৎপাদনের ভালো অংশ বাজারে এলে তবেই অর্থনীতির লাভ। বাফার স্টক হল সরকারের মজুত শস্য।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-048",
+   "c": "first phase of Green Revolution",
+   "d": 4,
+   "q": {
+    "en": "Consider the statements about the first phase of the Green Revolution (about mid 1960s to mid 1970s).\n1. HYV seeds were used mainly in more affluent states such as Punjab and Tamil Nadu.\n2. The gains came mainly in the wheat growing regions.\nWhich is correct?",
+    "bn": "সবুজ বিপ্লবের প্রথম পর্ব (মোটামুটি 1960-এর দশকের মাঝ থেকে 1970-এর দশকের মাঝ) নিয়ে বিবৃতি দুটি দেখো।\n1. HYV বীজ ব্যবহার হয়েছিল মূলত পাঞ্জাব, তামিলনাড়ুর মতো সচ্ছল রাজ্যে।\n2. লাভ এসেছিল মূলত গম উৎপাদক অঞ্চলে।\nকোনটি ঠিক?"
+   },
+   "o": [
+    "Both 1 and 2",
+    "Only 1",
+    "Only 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "1 ও 2 দুটোই",
+    "শুধু 1",
+    "শুধু 2",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "The new seeds needed assured water and inputs. The technology spread to more states and crops in the second phase.",
+    "bn": "নতুন বীজে নিশ্চিত সেচ ও উপকরণ লাগত। দ্বিতীয় পর্বে প্রযুক্তি আরও রাজ্য ও ফসলে ছড়ায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-049",
+   "c": "farmers markets and states",
+   "d": 4,
+   "q": {
+    "en": "Which pair (farmers' market - state) is correctly matched?",
+    "bn": "কোন জোড়াটি (কৃষক বাজার - রাজ্য) ঠিকভাবে মেলানো?"
+   },
+   "o": [
+    "Uzhavar Sandies - Tamil Nadu",
+    "Rythu Bazars - Punjab",
+    "Apni Mandi - Kerala",
+    "Hadaspar Mandi - Gujarat"
+   ],
+   "obn": [
+    "উঝাভর সন্ধাই (Uzhavar Sandies) - তামিলনাড়ু",
+    "রাইতু বাজার (Rythu Bazar) - পাঞ্জাব",
+    "আপনি মান্ডি (Apni Mandi) - কেরল",
+    "হাদাসপার মান্ডি (Hadaspar Mandi) - গুজরাট"
+   ],
+   "why": {
+    "en": "Rythu Bazars are in Andhra Pradesh and Telangana, Apni Mandi in Punjab, Haryana and Rajasthan, and Hadaspar Mandi in Pune.",
+    "bn": "রাইতু বাজার অন্ধ্রপ্রদেশ ও তেলেঙ্গানায়, আপনি মান্ডি পাঞ্জাব, হরিয়ানা ও রাজস্থানে, হাদাসপার মান্ডি পুনেতে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+  },
+  {
+   "k": "gse-050",
+   "c": "purpose of regulated markets",
+   "d": 3,
+   "q": {
+    "en": "Why were regulated markets for farm produce set up in India?",
+    "bn": "ভারতে কৃষিপণ্যের নিয়ন্ত্রিত বাজার (regulated market) কেন তৈরি হয়েছিল?"
+   },
+   "o": [
+    "To make marketing orderly and transparent against unfair trade practices",
+    "To stop farmers from selling outside their own village",
+    "To collect income tax from small farmers",
+    "To sell only imported farm goods"
+   ],
+   "obn": [
+    "অন্যায্য ব্যবসা রুখে বিপণনকে সুশৃঙ্খল ও স্বচ্ছ করতে",
+    "চাষিদের নিজের গ্রামের বাইরে বিক্রি বন্ধ করতে",
+    "ছোট চাষিদের কাছ থেকে আয়কর তুলতে",
+    "শুধু আমদানি করা কৃষিপণ্য বেচতে"
+   ],
+   "why": {
+    "en": "Farmers were cheated by wrong weights and hidden charges of traders.",
+    "bn": "ব্যবসায়ীদের ভুল ওজন ও গোপন কাটছাঁটে চাষিরা ঠকতেন।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+  },
+  {
+   "k": "gse-051",
+   "c": "formal sector definition",
+   "d": 4,
+   "q": {
+    "en": "As used in the classification of workers, which of these belongs to the formal (organised) sector?",
+    "bn": "কর্মীদের শ্রেণিবিভাগ অনুযায়ী নিচের কোনটি সংগঠিত (formal) ক্ষেত্রে পড়ে?"
+   },
+   "o": [
+    "A private factory employing 25 hired workers",
+    "A tea stall run with two hired helpers",
+    "A farmer working on his own land",
+    "A tailor working alone at home"
+   ],
+   "obn": [
+    "25 জন ভাড়া করা কর্মী থাকা একটি বেসরকারি কারখানা",
+    "দুজন সহকারী নিয়ে চালানো চায়ের দোকান",
+    "নিজের জমিতে কাজ করা চাষি",
+    "বাড়িতে একা কাজ করা দর্জি"
+   ],
+   "why": {
+    "en": "All public sector units and private units with 10 or more hired workers are formal.",
+    "bn": "সব রাষ্ট্রায়ত্ত প্রতিষ্ঠান ও 10 বা তার বেশি ভাড়া করা কর্মী থাকা বেসরকারি প্রতিষ্ঠান সংগঠিত।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+  },
+  {
+   "k": "gse-052",
+   "c": "casualisation of workforce",
+   "d": 3,
+   "q": {
+    "en": "A movement of workers from self-employment and regular salaried jobs to casual wage work is called:",
+    "bn": "স্বনিযুক্তি ও নিয়মিত বেতনের কাজ থেকে কর্মীদের দিনমজুরির কাজে সরে যাওয়াকে কী বলে?"
+   },
+   "o": [
+    "Casualisation of the workforce",
+    "Formalisation of the workforce",
+    "Structural transformation to industry",
+    "Disguised unemployment"
+   ],
+   "obn": [
+    "শ্রমশক্তির অস্থায়ীকরণ (casualisation)",
+    "শ্রমশক্তির সংগঠিতকরণ",
+    "শিল্পমুখী কাঠামোগত রূপান্তর",
+    "প্রচ্ছন্ন বেকারত্ব"
+   ],
+   "why": {
+    "en": "Casual work gives no job security, so it makes workers more vulnerable.",
+    "bn": "দিনমজুরিতে কাজের নিশ্চয়তা নেই, তাই কর্মীরা বেশি ঝুঁকিতে পড়েন।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+  },
+  {
+   "k": "gse-053",
+   "c": "jobless growth",
+   "d": 2,
+   "q": {
+    "en": "An economy produces much more goods and services, but employment hardly rises. This is called:",
+    "bn": "অর্থনীতিতে দ্রব্য ও সেবার উৎপাদন অনেক বাড়ল, কিন্তু কর্মসংস্থান প্রায় বাড়ল না। একে কী বলে?"
+   },
+   "o": [
+    "Jobless growth",
+    "Stagflation",
+    "Recession",
+    "Inclusive growth"
+   ],
+   "obn": [
+    "কর্মহীন বৃদ্ধি (jobless growth)",
+    "স্ট্যাগফ্লেশন",
+    "মন্দা (recession)",
+    "অন্তর্ভুক্তিমূলক বৃদ্ধি"
+   ],
+   "why": {
+    "en": "Output grows mainly through higher productivity, not more workers.",
+    "bn": "উৎপাদন বাড়ে মূলত উৎপাদনশীলতা বাড়ায়, বেশি লোক নিয়ে নয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+  },
+  {
+   "k": "gse-054",
+   "c": "worker population ratio calculation",
+   "d": 3,
+   "q": {
+    "en": "A town has a population of 2,000, of whom 800 are workers. What is its worker-population ratio?",
+    "bn": "একটি শহরের জনসংখ্যা 2,000, তার মধ্যে 800 জন কর্মী। কর্মী-জনসংখ্যা অনুপাত (worker-population ratio) কত?"
+   },
+   "o": [
+    "40 per cent",
+    "60 per cent",
+    "25 per cent",
+    "80 per cent"
+   ],
+   "obn": [
+    "40 শতাংশ",
+    "60 শতাংশ",
+    "25 শতাংশ",
+    "80 শতাংশ"
+   ],
+   "why": {
+    "en": "Workers divided by population times 100: 800/2000 x 100 = 40.",
+    "bn": "কর্মী ভাগ জনসংখ্যা গুণ 100: 800/2000 x 100 = 40।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+  },
+  {
+   "k": "gse-055",
+   "c": "meaning of outsourcing",
+   "d": 1,
+   "q": {
+    "en": "A foreign bank hires a firm in India to run its call centre. This activity is known as:",
+    "bn": "একটি বিদেশি ব্যাঙ্ক তার কল সেন্টার চালাতে ভারতের একটি সংস্থাকে কাজ দিল। এই কাজকে কী বলে?"
+   },
+   "o": [
+    "Outsourcing",
+    "Disinvestment",
+    "Dumping",
+    "Devaluation"
+   ],
+   "obn": [
+    "আউটসোর্সিং (outsourcing)",
+    "বিলগ্নিকরণ",
+    "ডাম্পিং (dumping)",
+    "অবমূল্যায়ন"
+   ],
+   "why": {
+    "en": "In outsourcing a company takes a regular service from an outside source, often in another country.",
+    "bn": "আউটসোর্সিং-এ কোম্পানি বাইরের উৎস থেকে, প্রায়ই অন্য দেশ থেকে, নিয়মিত সেবা নেয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+  },
+  {
+   "k": "gse-056",
+   "c": "multinational corporation",
+   "d": 1,
+   "q": {
+    "en": "A company that owns or controls production in more than one country is called a:",
+    "bn": "যে কোম্পানি একাধিক দেশে উৎপাদনের মালিক বা নিয়ন্ত্রক, তাকে কী বলে?"
+   },
+   "o": [
+    "Multinational corporation",
+    "Public sector undertaking",
+    "Cooperative society",
+    "Regional Rural Bank"
+   ],
+   "obn": [
+    "বহুজাতিক সংস্থা (MNC)",
+    "রাষ্ট্রায়ত্ত সংস্থা",
+    "সমবায় সমিতি",
+    "আঞ্চলিক গ্রামীণ ব্যাঙ্ক"
+   ],
+   "why": {
+    "en": "MNCs place factories and offices where costs and markets suit them.",
+    "bn": "MNC খরচ ও বাজার দেখে নানা দেশে কারখানা ও অফিস বসায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess204.pdf"
+  },
+  {
+   "k": "gse-057",
+   "c": "sectors by ownership",
+   "d": 2,
+   "q": {
+    "en": "Dividing economic activities into public and private sectors is based on:",
+    "bn": "অর্থনৈতিক কাজকে সরকারি ও বেসরকারি ক্ষেত্রে ভাগ করা হয় কীসের ভিত্তিতে?"
+   },
+   "o": [
+    "Ownership of assets",
+    "Nature of the activity",
+    "Conditions of employment",
+    "Size of the output"
+   ],
+   "obn": [
+    "সম্পদের মালিকানা",
+    "কাজের প্রকৃতি",
+    "চাকরির শর্ত",
+    "উৎপাদনের পরিমাণ"
+   ],
+   "why": {
+    "en": "Nature of activity gives primary, secondary and tertiary. Employment conditions give organised and unorganised.",
+    "bn": "কাজের প্রকৃতি দিয়ে প্রাথমিক, দ্বিতীয় ও সেবা ক্ষেত্র হয়। চাকরির শর্ত দিয়ে সংগঠিত ও অসংগঠিত।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/jess202.pdf"
+  },
+  {
+   "k": "gse-058",
+   "c": "specific human capital investment",
+   "d": 2,
+   "q": {
+    "en": "A firm sends its workers for training to learn a new machine. Economists treat this cost mainly as:",
+    "bn": "একটি সংস্থা কর্মীদের নতুন যন্ত্র শেখাতে প্রশিক্ষণে পাঠাল। অর্থনীতিবিদরা এই খরচকে প্রধানত কী মনে করেন?"
+   },
+   "o": [
+    "Investment in human capital",
+    "Transfer payment to households",
+    "Depreciation of physical capital",
+    "Indirect tax on production"
+   ],
+   "obn": [
+    "মানব মূলধনে বিনিয়োগ",
+    "পরিবারকে হস্তান্তর পাওনা",
+    "বস্তুগত মূলধনের ক্ষয়",
+    "উৎপাদনের উপর পরোক্ষ কর"
+   ],
+   "why": {
+    "en": "Training raises the future productivity of workers, like a machine raises output.",
+    "bn": "প্রশিক্ষণ কর্মীদের ভবিষ্যৎ উৎপাদনশীলতা বাড়ায়, যেমন যন্ত্র উৎপাদন বাড়ায়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec104.pdf"
+  },
+  {
+   "k": "gse-059",
+   "c": "IMF quotas",
+   "d": 4,
+   "q": {
+    "en": "A member's quota in the IMF decides which of these?\n1. Its voting strength.\n2. How much it can draw from IMF funds.",
+    "bn": "IMF-এ কোনো সদস্যের কোটা নিচের কোনটি ঠিক করে?\n1. তার ভোটের ক্ষমতা।\n2. IMF-এর তহবিল থেকে সে কতটা অর্থ নিতে পারবে।"
+   },
+   "o": [
+    "Both 1 and 2",
+    "Only 1",
+    "Only 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "1 ও 2 দুটোই",
+    "শুধু 1",
+    "শুধু 2",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "Quotas are the basic link between a member and the IMF.",
+    "bn": "কোটা হল সদস্য দেশ ও IMF-এর মূল যোগসূত্র।"
+   },
+   "src": "https://www.imf.org/en/About/Factsheets/Sheets/2022/IMF-Quotas"
+  },
+  {
+   "k": "gse-060",
+   "c": "WTO trade policy review",
+   "d": 3,
+   "q": {
+    "en": "Under the WTO system, the regular examination of a member government's trade policies, meant to improve transparency, is called:",
+    "bn": "WTO ব্যবস্থায় স্বচ্ছতা বাড়াতে কোনো সদস্য সরকারের বাণিজ্য নীতির নিয়মিত পরীক্ষাকে কী বলে?"
+   },
+   "o": [
+    "Trade Policy Review",
+    "Dispute settlement",
+    "Ministerial arbitration",
+    "Tariff binding"
+   ],
+   "obn": [
+    "বাণিজ্য নীতি পর্যালোচনা (Trade Policy Review)",
+    "বিবাদ নিষ্পত্তি (dispute settlement)",
+    "মন্ত্রী পর্যায়ের সালিশি",
+    "শুল্ক বেঁধে রাখা (tariff binding)"
+   ],
+   "why": {
+    "en": "A review only examines and discusses policies. Dispute settlement deals with a complaint that a rule is broken.",
+    "bn": "পর্যালোচনায় শুধু নীতি যাচাই ও আলোচনা হয়। নিয়ম ভাঙার অভিযোগ যায় বিবাদ নিষ্পত্তিতে।"
+   },
+   "src": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/agrm1_e.htm"
+  },
+  {
+   "k": "gse-061",
+   "c": "original name of World Bank",
+   "d": 3,
+   "q": {
+    "en": "The World Bank was first known by the name:",
+    "bn": "বিশ্বব্যাঙ্ক প্রথমে কোন নামে পরিচিত ছিল?"
+   },
+   "o": [
+    "International Bank for Reconstruction and Development",
+    "International Development Association",
+    "International Finance Corporation",
+    "Bank for International Settlements"
+   ],
+   "obn": [
+    "ইন্টারন্যাশনাল ব্যাঙ্ক ফর রিকনস্ট্রাকশন অ্যান্ড ডেভেলপমেন্ট",
+    "ইন্টারন্যাশনাল ডেভেলপমেন্ট অ্যাসোসিয়েশন",
+    "ইন্টারন্যাশনাল ফিন্যান্স কর্পোরেশন",
+    "ব্যাঙ্ক ফর ইন্টারন্যাশনাল সেটলমেন্টস"
+   ],
+   "why": {
+    "en": "IBRD was set up to help rebuild after the war. IDA and IFC came later within the group.",
+    "bn": "যুদ্ধের পরে পুনর্গঠনের জন্য IBRD তৈরি হয়। IDA ও IFC পরে গোষ্ঠীতে আসে।"
+   },
+   "src": "https://www.worldbank.org/en/archive/history"
+  },
+  {
+   "k": "gse-062",
+   "c": "publisher of World Development Report",
+   "d": 2,
+   "q": {
+    "en": "The World Development Report is published by the:",
+    "bn": "ওয়ার্ল্ড ডেভেলপমেন্ট রিপোর্ট (World Development Report) কে প্রকাশ করে?"
+   },
+   "o": [
+    "World Bank",
+    "International Monetary Fund",
+    "World Trade Organization",
+    "World Economic Forum"
+   ],
+   "obn": [
+    "বিশ্বব্যাঙ্ক",
+    "আন্তর্জাতিক অর্থ ভাণ্ডার (IMF)",
+    "বিশ্ব বাণিজ্য সংস্থা (WTO)",
+    "ওয়ার্ল্ড ইকোনমিক ফোরাম"
+   ],
+   "why": {
+    "en": "It is the World Bank's yearly report on a theme of development.",
+    "bn": "এটি উন্নয়নের একটি বিষয় নিয়ে বিশ্বব্যাঙ্কের বার্ষিক প্রতিবেদন।"
+   },
+   "src": "https://www.worldbank.org/en/publication/wdr"
+  },
+  {
+   "k": "gse-063",
+   "c": "TRIPS agreement",
+   "d": 2,
+   "q": {
+    "en": "Which WTO agreement deals with intellectual property such as patents and copyrights?",
+    "bn": "পেটেন্ট ও কপিরাইটের মতো মেধাস্বত্ব নিয়ে WTO-র কোন চুক্তি?"
+   },
+   "o": [
+    "TRIPS",
+    "GATS",
+    "GATT",
+    "TRIMS"
+   ],
+   "why": {
+    "en": "TRIPS means Trade-Related Aspects of Intellectual Property Rights. GATS is for services and GATT for goods.",
+    "bn": "TRIPS হল Trade-Related Aspects of Intellectual Property Rights। GATS সেবার জন্য, GATT দ্রব্যের জন্য।"
+   },
+   "src": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/agrm1_e.htm"
+  },
+  {
+   "k": "gse-064",
+   "c": "GATS scope",
+   "d": 3,
+   "q": {
+    "en": "International trade in banking, tourism and telecom services comes under which WTO agreement?",
+    "bn": "ব্যাঙ্কিং, পর্যটন ও টেলিকম সেবার আন্তর্জাতিক বাণিজ্য WTO-র কোন চুক্তির অধীনে?"
+   },
+   "o": [
+    "GATS",
+    "TRIPS",
+    "GATT",
+    "Agreement on Agriculture"
+   ],
+   "obn": [
+    "GATS",
+    "TRIPS",
+    "GATT",
+    "কৃষি চুক্তি (Agreement on Agriculture)"
+   ],
+   "why": {
+    "en": "GATS is the General Agreement on Trade in Services.",
+    "bn": "GATS হল General Agreement on Trade in Services।"
+   },
+   "src": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/agrm1_e.htm"
+  },
+  {
+   "k": "gse-065",
+   "c": "lump-sum versus proportional tax multiplier",
+   "d": 4,
+   "q": {
+    "en": "In the simple Keynesian model, how does a proportional income tax affect the government spending multiplier, compared with a lump-sum tax?",
+    "bn": "সরল কেইনসীয় মডেলে থোক করের তুলনায় আনুপাতিক আয়কর সরকারি ব্যয় গুণকের উপর কী প্রভাব ফেলে?"
+   },
+   "o": [
+    "It makes the multiplier smaller",
+    "It makes the multiplier larger",
+    "It leaves the multiplier unchanged",
+    "It makes the multiplier negative"
+   ],
+   "obn": [
+    "গুণক ছোট করে",
+    "গুণক বড় করে",
+    "গুণক একই রাখে",
+    "গুণক ঋণাত্মক করে"
+   ],
+   "why": {
+    "en": "Part of each round of extra income goes as tax, so less is spent in the next round.",
+    "bn": "প্রতি দফার বাড়তি আয়ের একাংশ করে চলে যায়, তাই পরের দফায় খরচ কম হয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-066",
+   "c": "meaning of public debt burden on future",
+   "d": 4,
+   "q": {
+    "en": "Consider the statements about government borrowing and deficits.\n1. A deficit can be financed by borrowing, which adds to public debt.\n2. Ricardian equivalence says that people save more today because they expect higher taxes later.\nWhich is correct?",
+    "bn": "সরকারি ঋণ ও ঘাটতি নিয়ে বিবৃতি দুটি দেখো।\n1. ঘাটতি ঋণ নিয়ে মেটানো যায়, তাতে সরকারি দেনা বাড়ে।\n2. রিকার্ডীয় সমতুল্যতা (Ricardian equivalence) বলে, পরে বেশি কর আসবে ভেবে লোকে আজ বেশি সঞ্চয় করে।\nকোনটি ঠিক?"
+   },
+   "o": [
+    "Both 1 and 2",
+    "Only 1",
+    "Only 2",
+    "Neither 1 nor 2"
+   ],
+   "obn": [
+    "1 ও 2 দুটোই",
+    "শুধু 1",
+    "শুধু 2",
+    "1 বা 2 কোনোটিই নয়"
+   ],
+   "why": {
+    "en": "Under this view, borrowing today and taxing today have the same effect on spending.",
+    "bn": "এই মতে আজ ধার করা আর আজ কর বসানো, খরচের উপর দুটোর প্রভাব সমান।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+  },
+  {
+   "k": "gse-067",
+   "c": "real interest rate calculation",
+   "d": 3,
+   "q": {
+    "en": "A bank pays 7% interest a year and prices rise by 5% in that year. What is the approximate real rate of interest?",
+    "bn": "ব্যাঙ্ক বছরে 7% সুদ দেয়, আর সেই বছরে দাম বাড়ে 5%। প্রকৃত সুদের হার (real rate of interest) প্রায় কত?"
+   },
+   "o": [
+    "2%",
+    "12%",
+    "5%",
+    "7%"
+   ],
+   "why": {
+    "en": "Real rate is about nominal rate minus inflation: 7 - 5 = 2.",
+    "bn": "প্রকৃত হার প্রায় আর্থিক হার বিয়োগ মূল্যস্ফীতি: 7 - 5 = 2।"
+   },
+   "src": "https://www.stlouisfed.org/publications/page-one-economics/2023/01/03/adjusting-for-inflation"
+  },
+  {
+   "k": "gse-068",
+   "c": "inflation and fixed incomes",
+   "d": 1,
+   "q": {
+    "en": "Who is likely to lose the most from unexpected high inflation?",
+    "bn": "হঠাৎ চড়া মূল্যস্ফীতিতে কার সবচেয়ে বেশি ক্ষতি হওয়ার সম্ভাবনা?"
+   },
+   "o": [
+    "A person living on a fixed pension",
+    "A trader holding large stocks of goods",
+    "A person who has taken a fixed-rate loan",
+    "A firm that sells at rising prices"
+   ],
+   "obn": [
+    "নির্দিষ্ট পেনশনে চলা একজন মানুষ",
+    "প্রচুর মাল মজুত রাখা ব্যবসায়ী",
+    "স্থির সুদে ঋণ নেওয়া ব্যক্তি",
+    "বাড়তি দামে বিক্রি করা সংস্থা"
+   ],
+   "why": {
+    "en": "A fixed money income buys less when prices rise. Borrowers and stock holders may even gain.",
+    "bn": "দাম বাড়লে নির্দিষ্ট আয়ে কম জিনিস মেলে। ঋণগ্রহীতা ও মজুতদারের বরং লাভ হতে পারে।"
+   },
+   "src": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+  },
+  {
+   "k": "gse-069",
+   "c": "per capita real income case",
+   "d": 4,
+   "q": {
+    "en": "In a year real national income rises by 5% and population also rises by 5%. What happens to real per capita income?",
+    "bn": "কোনো বছরে প্রকৃত জাতীয় আয় 5% বাড়ল এবং জনসংখ্যাও 5% বাড়ল। প্রকৃত মাথাপিছু আয়ের কী হবে?"
+   },
+   "o": [
+    "It stays about the same",
+    "It rises by about 10%",
+    "It rises by about 5%",
+    "It falls by about 5%"
+   ],
+   "obn": [
+    "প্রায় একই থাকবে",
+    "প্রায় 10% বাড়বে",
+    "প্রায় 5% বাড়বে",
+    "প্রায় 5% কমবে"
+   ],
+   "why": {
+    "en": "Per capita income is income divided by population. When both grow at the same rate the ratio does not change.",
+    "bn": "মাথাপিছু আয় = আয় ভাগ জনসংখ্যা। দুটোই সমান হারে বাড়লে অনুপাত বদলায় না।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-070",
+   "c": "net investment",
+   "d": 2,
+   "q": {
+    "en": "Gross investment in a year is Rs 500 and depreciation is Rs 120. What is net investment?",
+    "bn": "কোনো বছরে মোট বিনিয়োগ 500 টাকা ও অবচয় (depreciation) 120 টাকা। নিট বিনিয়োগ কত?"
+   },
+   "o": [
+    "Rs 380",
+    "Rs 620",
+    "Rs 500",
+    "Rs 120"
+   ],
+   "obn": [
+    "380 টাকা",
+    "620 টাকা",
+    "500 টাকা",
+    "120 টাকা"
+   ],
+   "why": {
+    "en": "Net investment = gross investment minus depreciation. Depreciation only replaces worn-out capital.",
+    "bn": "নিট বিনিয়োগ = মোট বিনিয়োগ বিয়োগ অবচয়। অবচয় শুধু ক্ষয়ে যাওয়া মূলধন পূরণ করে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-071",
+   "c": "three methods of national income",
+   "d": 3,
+   "q": {
+    "en": "Which of these is NOT one of the standard methods of measuring GDP?",
+    "bn": "GDP মাপার প্রচলিত পদ্ধতি নিচের কোনটি নয়?"
+   },
+   "o": [
+    "Money supply method",
+    "Product method",
+    "Income method",
+    "Expenditure method"
+   ],
+   "obn": [
+    "অর্থ জোগান পদ্ধতি",
+    "উৎপাদন পদ্ধতি",
+    "আয় পদ্ধতি",
+    "ব্যয় পদ্ধতি"
+   ],
+   "why": {
+    "en": "The same value of final output can be seen as production, as income paid out or as spending. Money supply measures something else.",
+    "bn": "একই চূড়ান্ত উৎপাদনকে উৎপাদন, আয় বা ব্যয় হিসেবে দেখা যায়। অর্থ জোগান আলাদা জিনিস মাপে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+  },
+  {
+   "k": "gse-072",
+   "c": "Self-employment in workforce",
+   "d": 2,
+   "q": {
+    "en": "A shopkeeper who owns and runs his own small shop is counted in which employment category?",
+    "bn": "নিজের ছোট দোকানের মালিক ও পরিচালক একজন দোকানদার কর্মসংস্থানের কোন শ্রেণিতে পড়েন?"
+   },
+   "o": [
+    "Self-employed",
+    "Regular salaried employee",
+    "Casual wage labourer",
+    "Unemployed"
+   ],
+   "obn": [
+    "স্বনিযুক্ত (self-employed)",
+    "নিয়মিত বেতনভুক কর্মী",
+    "দিনমজুর",
+    "বেকার"
+   ],
+   "why": {
+    "en": "He works in his own enterprise and earns from it, not from a wage paid by another.",
+    "bn": "তিনি নিজের উদ্যোগে কাজ করে আয় করেন, অন্যের দেওয়া মজুরিতে নয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+  },
+  {
+   "k": "gse-073",
+   "c": "rural non-farm diversification reason",
+   "d": 3,
+   "q": {
+    "en": "Why is diversification into non-farm work such as dairy, fisheries and food processing advised for rural India?",
+    "bn": "গ্রামীণ ভারতে দুগ্ধ, মৎস্য, খাদ্য প্রক্রিয়াকরণের মতো চাষ-বহির্ভূত কাজে বৈচিত্র্য আনতে বলা হয় কেন?"
+   },
+   "o": [
+    "To reduce the risk of depending only on crops and add income",
+    "To shift all farmers to cities",
+    "To stop the growing of food grains",
+    "To end the need for rural credit"
+   ],
+   "obn": [
+    "শুধু ফসলের উপর নির্ভরতার ঝুঁকি কমিয়ে আয় বাড়াতে",
+    "সব চাষিকে শহরে সরাতে",
+    "খাদ্যশস্য চাষ বন্ধ করতে",
+    "গ্রামীণ ঋণের প্রয়োজন শেষ করতে"
+   ],
+   "why": {
+    "en": "Other work gives income in the lean season and when a crop fails.",
+    "bn": "ফাঁকা মরসুমে ও ফসল মার গেলে অন্য কাজ আয় দেয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+  },
+  {
+   "k": "gse-074",
+   "c": "subsidy debate on fertiliser",
+   "d": 3,
+   "q": {
+    "en": "A common argument against continuing large farm input subsidies is that:",
+    "bn": "কৃষি উপকরণে বড় ভর্তুকি চালিয়ে যাওয়ার বিরুদ্ধে একটি প্রচলিত যুক্তি হল:"
+   },
+   "o": [
+    "Much of the benefit goes to fertiliser firms and better-off farmers",
+    "They make imported goods costlier for consumers",
+    "They directly reduce the money multiplier",
+    "They are counted as revenue receipts of government"
+   ],
+   "obn": [
+    "সুবিধার বড় অংশ যায় সার কোম্পানি ও সচ্ছল চাষিদের কাছে",
+    "এতে ভোক্তার কাছে আমদানি পণ্য দামি হয়",
+    "এতে সরাসরি অর্থ গুণক কমে",
+    "এটি সরকারের রাজস্ব প্রাপ্তি হিসেবে গোনা হয়"
+   ],
+   "why": {
+    "en": "So many economists ask for subsidies to be targeted. They are government expenditure, not receipts.",
+    "bn": "তাই অনেকে ভর্তুকি লক্ষ্যভিত্তিক করতে বলেন। ভর্তুকি সরকারের ব্যয়, প্রাপ্তি নয়।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+  },
+  {
+   "k": "gse-075",
+   "c": "organic farming feature",
+   "d": 2,
+   "q": {
+    "en": "Which of these is a feature of organic farming?",
+    "bn": "নিচের কোনটি জৈব চাষের (organic farming) বৈশিষ্ট্য?"
+   },
+   "o": [
+    "It uses inputs that are largely produced on the farm or locally",
+    "It depends mainly on imported chemical fertilisers",
+    "It needs heavy use of synthetic pesticides",
+    "It grows only one crop on the same land every season"
+   ],
+   "obn": [
+    "মূলত খামারে বা স্থানীয়ভাবে তৈরি উপকরণ ব্যবহার",
+    "প্রধানত আমদানি করা রাসায়নিক সারের উপর নির্ভরতা",
+    "কৃত্রিম কীটনাশকের ভারী ব্যবহার",
+    "প্রতি মরসুমে একই জমিতে শুধু একটি ফসল"
+   ],
+   "why": {
+    "en": "Organic farming cuts costly chemical inputs and helps keep the soil healthy.",
+    "bn": "জৈব চাষ দামি রাসায়নিক উপকরণ কমায় ও মাটির স্বাস্থ্য ধরে রাখে।"
+   },
+   "src": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+  }
+ ]
+}
